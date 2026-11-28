@@ -1,16 +1,17 @@
 {
   "date": "2026-11-28",
   "purpose": "Continuation of the #145 R0 Candidate Register after the Independent Search Review returned 'Corrections required'. C01-C60 remain in issue-145-2026-11-28-candidates.json. R01-R10 are the omitted candidates named in the first review record, section 3. R11-R13 are the candidates named in the repeat review record, sections 4 and 7 (correction round 2).",
-  "status": "Correction pass by the primary searcher, round 2 (after the repeat review returned 'Corrections required'). A further Independent Search Review is pending. No candidate is accepted evidence.",
+  "status": "Correction pass by the primary searcher, round 3 (after the third review returned 'Corrections required'). A further Independent Search Review is pending. No candidate is accepted evidence.",
   "prior_register": "issue-145-2026-11-28-candidates.json",
   "review_record": [
     "issue-145-2026-11-28-independent-search-review.md",
-    "issue-145-2026-11-28-independent-search-rereview.md"
+    "issue-145-2026-11-28-independent-search-rereview.md",
+    "issue-145-2026-11-28-independent-search-review-3.md"
   ],
   "criteria": "Unchanged frozen strategy (issue-145-2026-11-28-strategy.md). Routing follows the Accept-versus-Context rule written in the discovery report, section 1. 'Earliest located' never means 'first'. No inference of copying, influence or intent.",
   "common_boundaries": [
-    "Each original was re-opened with WebFetch by the primary searcher on 2026-11-28 before the entry was written (R01-R10 in round 1, R11-R13 in round 2). Quotations come from WebFetch extracts produced by a helper model and must be re-checked verbatim in Flow A.",
-    "E4 is No for all thirteen under the E4 rule in the discovery report, section 1: none states a hypothesis of its own. R12 states research questions and reports a t-test; that is a measurable claim under the rule.",
+    "Each original was re-opened with WebFetch by the primary searcher on 2026-11-28 before the entry was written (R01-R10 in round 1, R11-R13 in round 2). The R12 and R13 v1 PDFs were re-opened again in round 3 before those entries were corrected. Quotations come from WebFetch extracts produced by a helper model and must be re-checked verbatim in Flow A.",
+    "E4 is No for all thirteen under the E4 rule in the discovery report, section 1: none states a hypothesis of its own. R12 states four research questions (RQ1-RQ4) and reports a t-test; that is a measurable claim under the rule.",
     "Funding unknown and replication unavailable unless stated."
   ],
   "count": 13,
@@ -703,15 +704,15 @@
       },
       "relevance": "Contextual",
       "relationship": "Context for E5 (both functions stated as the general purpose of review). Mixed evidence for E2: with an AI review tool, pull request closure time rose. Weakens PR-1 for E5 only as a restatement of general theory.",
-      "hypothesis_comparison": "PR-3 for E5: the two functions are stated as review's established purpose, in a study of AI review tools. It concerns AI reviewing human-written changes, not review of AI-written code. It states no E1.",
-      "diagnostic_assessment": "Abstract (v1): \"Code review is a widespread practice to improve software quality and transfer knowledge.\"; \"73.8% of automated comments were resolved\"; \"the average pull request closure duration increased from five hours 52 minutes to eight hours 20 minutes\"; drawbacks \"like faulty reviews, unnecessary corrections, and irrelevant comments\". Body (v1 PDF): RQ1 on usefulness, RQ2 on \"the pace of the pull request closure process\"; an independent samples t-test reports the closure-time increase as significant (p < 0.001). Industrial study, one company, three projects, 4,335 pull requests.",
+      "hypothesis_comparison": "PR-3 for E5: the two functions are stated as review's established purpose, in a study of AI review tools. It concerns AI as reviewer. The paper does not say whether the reviewed changes were written by people or with AI; reading them as human-written changes, not AI-written code, is the searcher's inference. It states no E1.",
+      "diagnostic_assessment": "Abstract (v1): \"Code review is a widespread practice to improve software quality and transfer knowledge.\"; \"73.8% of automated comments were resolved\"; \"the average pull request closure duration increased from five hours 52 minutes to eight hours 20 minutes\"; drawbacks \"like faulty reviews, unnecessary corrections, and irrelevant comments\". Body (v1 PDF): four research questions, RQ1 on usefulness, RQ2 on \"the pace of the pull request closure process\", RQ3 on the volume of human code review activities and RQ4 on developers' perceptions; an independent samples t-test reports the closure-time increase as significant (p < 0.001). Industrial study, one company, three projects, 4,335 pull requests.",
       "inclusion_result": "Included",
       "decision_reason": "Public, dated, attributed, pre-cutoff, about AI-assisted development (LLM-based review), and states E2 in part. Routed Accept for Flow A under rule A3: it is the earliest located dated Yes for E5 in a work on AI-assisted development. Its E5 statement is a background statement of review's purpose, not an application to AI-written code; Flow A should weigh it as such. The repeat review proposed context only; the written rule A3 gives Accept.",
-      "research_entity": "Bilkent University and an industrial partner (affiliations as shown on the paper; to verify in Flow A).",
-      "funding": "Not checked.",
-      "conflicts": "Not established.",
+      "research_entity": "Bilkent University (Ankara) and Beko (İstanbul), as printed in the v1 PDF: four authors at Bilkent University (Cihan, Haratian, İçöz, Tüzün) and four at Beko (Gül, Devran, Bayendur, Uçar). Beko is the company where the tool was deployed and studied. Re-checked in the v1 PDF, 2026-11-28, correction round 3.",
+      "funding": "No funding, grant or acknowledgement statement appears in the v1 PDF (re-opened 2026-11-28, correction round 3).",
+      "conflicts": "Four co-authors are employed by Beko, the company where the tool was deployed and the data were collected. The v1 PDF says \"Some authors of this paper are part of Beko's software development organization\" and that \"one of the authors is in a managerial position in the organization\". Recorded as a conflict position for Flow A to weigh, not as a reason to change routing.",
       "scope": "One software company; about 238 practitioners with access; three projects analysed; surveys.",
-      "external_validity": "One company; AI as reviewer, not as code author.",
+      "external_validity": "One company; AI as reviewer. The paper does not say whether the reviewed code was written with AI.",
       "replication": "Unavailable.",
       "proposed_routing": "Accept for Flow A",
       "coverage": {
@@ -729,7 +730,7 @@
         },
         "E4": {
           "rating": "No",
-          "locator": "Two research questions (RQ1, RQ2) and a t-test on closure time. No hypothesis is stated. Under the E4 rule this is a measurable claim."
+          "locator": "Four research questions (RQ1–RQ4) and a t-test on closure time. No hypothesis is stated. Under the E4 rule this is a measurable claim. Corrected from \"two research questions\" in correction round 3, after the v1 PDF was re-opened."
         },
         "E5": {
           "rating": "Yes",
@@ -740,7 +741,7 @@
           "locator": "Section III.B: \"From a business standpoint, implementing such tools involves costs that their benefits must justify.\"; token cost about $0.48 per pull request. Tool cost against benefit; no delivery value or lifecycle cost."
         }
       },
-      "access_depth": "Abstract pages (current and v1) and v1 PDF read via WebFetch; figures seen as captions only."
+      "access_depth": "Abstract pages (current and v1) and v1 PDF read via WebFetch; figures seen as captions only. v1 PDF re-opened in correction round 3 (2026-11-28) for research questions, affiliations, funding and conflicts."
     },
     {
       "id": "R13",
@@ -764,14 +765,14 @@
       "relevance": "Direct",
       "relationship": "Weakens PR-1 for E5. Supports PR-3 for E5.",
       "hypothesis_comparison": "Discriminating question for E5: does a dated pre-cutoff work state both functions of review in the context of AI-assisted development? v1 does, as practitioner expectations and the authors' discussion. It states no E1.",
-      "diagnostic_assessment": "Survey of 100 developers at five companies. Abstract (v1): \"Practitioners expect code review to remain essential\"; respondents \"referenced AI and large language models (LLMs)\"; \"emerging tensions concerning understanding, accountability, and trust in automation-mediated code review\". Body (v1 PDF): review as \"a meaningful safeguard for code quality and collaboration\"; \"acts as a mechanism for capturing and preserving human understanding of the software system\"; \"ensures that every line of code has a clear owner\"; \"an increased volume of LLM-generated code and thus review workload\".",
+      "diagnostic_assessment": "Survey of 92 professional software developers from four large software-driven companies, per the v1 PDF body (Introduction: \"a survey of 92 professional software developers from four large software-driven companies\"; Study Design sidebar: \"Our sample includes 92 developers\"). The companies are SAP, Ericsson, an anonymous bank and JetBrains. The v1 abstract page differs: \"We conducted a cross-sectional survey with 100 developers across five software-driven companies.\" The figure here is from the v1 body, the text the ratings rest on; the difference is noted for Flow A. Abstract (v1): \"Practitioners expect code review to remain essential\"; respondents \"referenced AI and large language models (LLMs)\"; \"emerging tensions concerning understanding, accountability, and trust in automation-mediated code review\". Body (v1 PDF): review as \"a meaningful safeguard for code quality and collaboration\"; \"acts as a mechanism for capturing and preserving human understanding of the software system\"; \"ensures that every line of code has a clear owner\"; \"an increased volume of LLM-generated code and thus review workload\".",
       "inclusion_result": "Included",
       "decision_reason": "Public, dated, attributed, pre-cutoff (v1), about AI-assisted development, and states E2 in part. The v1 body was readable, so the access reason for a hold proposed in the repeat review no longer applies. Context only: no Yes on E1 or E2 (A1, A2), not the earliest located E5 Yes (A3; R12 and R11 are earlier), and not a must-screen work (A4).",
-      "research_entity": "Blekinge Institute of Technology and co-authors' institutions (to verify in Flow A).",
-      "funding": "Not checked.",
-      "conflicts": "Not established; some co-authors may be industry-affiliated (to verify).",
+      "research_entity": "Blekinge Institute of Technology, with co-authors at fortiss (Mendez), Ericsson (Britto), JetBrains Research (Lukasczyk) and SAP (Kormann), as printed in the v1 PDF. Re-checked 2026-11-28, correction round 3.",
+      "funding": "v1 PDF: \"This work was supported by the KKS Foundation through the SERT Project (Research Profile Grant 2018/010)\" at Blekinge Institute of Technology.",
+      "conflicts": "Co-authors are employed at Ericsson, JetBrains Research and SAP; Ericsson, JetBrains and SAP are three of the four companies sampled. Recorded as an industry-affiliation position for Flow A to weigh.",
       "scope": "Practitioner survey on expected changes to code review over five years.",
-      "external_validity": "100 respondents, five companies; expectations, not observed outcomes.",
+      "external_validity": "92 respondents at four companies (v1 body; the v1 abstract page says 100 developers and five companies); expectations, not observed outcomes.",
       "replication": "Unavailable.",
       "proposed_routing": "Context only",
       "coverage": {
@@ -800,7 +801,7 @@
           "locator": "Review time (median about three hours per week) only; no value or cost endpoint."
         }
       },
-      "access_depth": "Abstract pages (current and v1) and v1 PDF read via WebFetch; figures seen as captions only. Later versions not read."
+      "access_depth": "Abstract pages (current and v1) and v1 PDF read via WebFetch; figures seen as captions only. Later versions not read. v1 PDF and v1 abstract page re-opened in correction round 3 (2026-11-28) for the sample figures, funding and affiliations."
     }
   ]
 }

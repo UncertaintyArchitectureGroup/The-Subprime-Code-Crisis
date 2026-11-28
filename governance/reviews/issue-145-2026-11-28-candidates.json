@@ -1385,7 +1385,7 @@
       },
       "E4": {
         "rating": "No",
-        "locator": "Estimated effects on review load, original-code productivity and rework after Copilot's introduction; the abstract states no labelled hypothesis (re-checked 2026-11-28, correction round 2), and none was recorded in the v3 PDF read. Not a decomposition. Under the E4 rule (discovery report, section 1), a statistical or causal estimate without a hypothesis the work itself states is a measurable claim and rates No."
+        "locator": "Estimated effects on review load, original-code productivity and rework after Copilot's introduction. No labelled hypothesis and no \"we hypothesize\" sentence in the v1 or v3 PDF (both re-opened 2026-11-28, correction round 3). v1 states one expectation about usage, section 1.1: \"we expect increased contributor engagement and more frequent usage of Copilot\". v3, which is post-cutoff (2026-01-28), adds in section 2.2: \"If this logic is valid, we expect that GenAI may lead to a greater accumulation of technical debt in OSS projects.\" That v3 sentence is borderline under the E4 rule; it is not in v1, which is the pre-cutoff version, so the rating stays No. Not a decomposition. Under the E4 rule (discovery report, section 1), a statistical or causal estimate without a hypothesis the work itself states is a measurable claim and rates No."
       },
       "E5": {
         "rating": "No",
@@ -1396,7 +1396,7 @@
         "locator": "\"short-term productivity gains and long-term system sustainability\" (abstract)."
       }
     },
-    "access_depth": "v3 PDF read via WebFetch."
+    "access_depth": "v3 PDF read via WebFetch; v1 and v3 PDFs re-opened in correction round 3 (2026-11-28) for E4."
   },
   {
     "id": "C24",
@@ -3132,8 +3132,8 @@
         "locator": "Task-level study; no delivery-system content."
       },
       "E4": {
-        "rating": "No",
-        "locator": "RCT on task time; no hypothesis recorded in the abstract read; the test concerns individual task speed, not E1 or E2 content. Under the E4 rule (discovery report, section 1), a statistical or causal estimate without a hypothesis the work itself states is a measurable claim and rates No."
+        "rating": "Partial",
+        "locator": "The v3 PDF states five labelled hypotheses (Section IV-B, \"Theoretical framework, variables and hypotheses\"), for example H1: \"Participants randomly assigned to the AI condition will spend less time on task\". H3–H5 are interaction hypotheses (coding hours, seniority, frequency of AI tool use). The results section (Section VI) reports each: \"Hypothesis 1: Supported.\"; \"Hypothesis 2: Partially Supported.\"; \"Hypothesis 3: Partially supported.\"; \"Hypothesis 4 and 5: Rejected.\" The hypotheses concern individual task time, not E1 or E2, and state no weakening observations for the delivery-system thesis. Under the E4 rule (discovery report, section 1), a hypothesis the work itself states, which it tests but which does not decompose the delivery-system thesis or state weakening observations, rates Partial. Corrected from No in correction round 3 (2026-11-28), after the v3 PDF was re-opened; the earlier No rested on the abstract only. WebFetch extract; wording to be re-checked verbatim in Flow A."
       },
       "E5": {
         "rating": "No",
@@ -3144,7 +3144,7 @@
         "locator": "Task-level study; no delivery-system content."
       }
     },
-    "access_depth": "Abstract page read via WebFetch."
+    "access_depth": "Abstract page read via WebFetch; v3 PDF read via WebFetch in correction round 3 (2026-11-28) for the hypotheses and results sections."
   },
   {
     "id": "C53",
@@ -3192,8 +3192,8 @@
         "locator": "Not addressed in the inspected text."
       },
       "E4": {
-        "rating": "No",
-        "locator": "Two-phase controlled experiment with a stated objective (\"investigates whether co-development with AI assistants affects software maintainability\"); no labelled hypothesis in the abstract (re-checked 2026-11-28, correction round 2) or the first portion read. Under the E4 rule (discovery report, section 1), a statistical or causal estimate without a hypothesis the work itself states is a measurable claim and rates No."
+        "rating": "Partial",
+        "locator": "The v1 PDF (stamped \"arXiv:2507.00788v1 [cs.SE] 1 Jul 2025\"), section 4.2.1 \"Frequentist Hypotheses\": \"we hypothesize that the use of AI assistants will have a positive impact on the dependent variables in the Phase 2 RCT\", with four null hypotheses H01–H04 (H01: \"There is no difference in completion time.\"; H02 CodeHealth; H03 test coverage; H04 perceived productivity). The introduction describes \"a preregistered two-phase controlled experiment\", and section 4.4 refers to \"the registered report\". The hypotheses concern task-level effects, not a decomposition of the delivery-system thesis, and state no weakening observations for it. Under the E4 rule (discovery report, section 1), a hypothesis the work itself states, which it tests but which does not decompose the delivery-system thesis or state weakening observations, rates Partial. Corrected from No in correction round 3 (2026-11-28), after the v1 PDF was re-opened; the earlier No rested on the abstract and the first portion read. WebFetch extract; wording to be re-checked verbatim in Flow A."
       },
       "E5": {
         "rating": "No",
@@ -3204,7 +3204,7 @@
         "locator": "Not addressed in the inspected text."
       }
     },
-    "access_depth": "PDF read via WebFetch (first portion)."
+    "access_depth": "PDF read via WebFetch (first portion); v1 PDF re-opened in correction round 3 (2026-11-28) and read through section 4 (about the first 100,000 of 113,164 characters)."
   },
   {
     "id": "C54",
@@ -3253,7 +3253,7 @@
       },
       "E4": {
         "rating": "No",
-        "locator": "Causal estimates by \"a state-of-the-art difference-in-differences design\" and \"panel generalized-method-of-moments estimation\"; no research question or hypothesis named in the abstract (re-checked 2026-11-28, correction round 2). Body not read. Under the E4 rule (discovery report, section 1), a statistical or causal estimate without a hypothesis the work itself states is a measurable claim and rates No."
+        "locator": "Causal estimates by \"a state-of-the-art difference-in-differences design\" and \"panel generalized-method-of-moments estimation\". The v2 PDF body (re-opened 2026-11-28, correction round 3) states one research question in section 1: \"RQ: How does the adoption of LLM agent assistants impact project-level development velocity and software quality?\" It states no hypothesis; results are given as Findings 1–3. A research question without a stated expected result is not a hypothesis under the E4 rule (discovery report, section 1), and a statistical or causal estimate without a hypothesis the work itself states is a measurable claim and rates No."
       },
       "E5": {
         "rating": "No",
@@ -3264,7 +3264,7 @@
         "locator": "Not addressed in the inspected text."
       }
     },
-    "access_depth": "Abstract page read via WebFetch."
+    "access_depth": "Abstract page read via WebFetch; v2 PDF read via WebFetch in correction round 3 (2026-11-28) for the research question and hypotheses."
   },
   {
     "id": "C55",
