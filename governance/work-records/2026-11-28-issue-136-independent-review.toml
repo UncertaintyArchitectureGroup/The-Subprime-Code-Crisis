@@ -1,0 +1,24 @@
+record_version = 1
+title = "Issue #136: record post-merge independent review of PR #137"
+primary_flow = "Close-out of the maintainer-approved governance clarification (#136); no Flow A-E"
+human_decision = "Maintainer approved the research-first replan on 2026-11-28, including the #136 close-out through independent review (#143). The earlier record governance/work-records/2026-10-24-issue-136-session-checkpoints.toml stays unchanged; it truthfully recorded Review unavailable at merge time. This record adds the later outcome."
+independent_review = "Confirmed"
+
+[changelog]
+decision = "Not required"
+reason = "Records a review outcome and a dated handoff only; no rule, workflow, claim or source state changes."
+
+[synchronization]
+assessed_surfaces = ["governance", "history", "contributor-guidance", "reader-navigation", "doctrine", "repository-architecture", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
+
+[synchronization.non_applicable]
+contributor-guidance = "No contributor obligation changes; O-1 to O-4 wording observations are optional and not applied here."
+reader-navigation = "No README or navigation change."
+doctrine = "No interpretation rule, claim class or term change."
+repository-architecture = "No artifact boundary or route change."
+source-registry = "No source identity, current use or state change."
+evidence = "No evidence brief change."
+evidence-indexes = "No index change."
+references = "No bibliography change."
+report = "No report text change."
+protocols = "No protocol change."
