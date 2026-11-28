@@ -1,0 +1,623 @@
+{
+  "date": "2026-11-28",
+  "purpose": "Continuation of the #145 R0 Candidate Register after the Independent Search Review returned 'Corrections required'. C01-C60 remain in issue-145-2026-11-28-candidates.json. R01-R10 are the omitted candidates named in the review record, section 3.",
+  "status": "Correction pass by the primary searcher. Repeat Independent Search Review pending. No candidate is accepted evidence.",
+  "prior_register": "issue-145-2026-11-28-candidates.json",
+  "review_record": "issue-145-2026-11-28-independent-search-review.md",
+  "criteria": "Unchanged frozen strategy (issue-145-2026-11-28-strategy.md). Routing follows the Accept-versus-Context rule written in the discovery report, section 1. 'Earliest located' never means 'first'. No inference of copying, influence or intent.",
+  "common_boundaries": [
+    "Each original was re-opened with WebFetch by the primary searcher on 2026-11-28 before the entry was written. Quotations come from WebFetch extracts produced by a helper model and must be re-checked verbatim in Flow A.",
+    "E4 is No for all ten: no testable hypotheses with stated weakening observations were found in the text read.",
+    "Funding unknown and replication unavailable unless stated."
+  ],
+  "count": 10,
+  "candidates": [
+    {
+      "id": "R01",
+      "citation": {
+        "title": "Generative Value Streams: When Code is not a Constraint",
+        "authors_or_entity": "Mik Kersten (CTO, Planview)",
+        "year": 2023
+      },
+      "canonical_url": "https://videos.itrevolution.com/watch/872728914/",
+      "canonical_version": "Conference talk, video with transcript, IT Revolution video library, \"2023 Vegas Talks on AI\" playlist. DevOps Enterprise Summit Las Vegas 2023.",
+      "publication_date": "2023 (day not established)",
+      "date_established_by": "The page shows the event year 2023 only. A third-party event listing gives DevOps Enterprise Summit Las Vegas as 2023-10-03 to 2023-10-05 (query CQ01); the talk day is not shown. The summit Slack archive (2023-10-04) mentions \"Mik's earlier talk\" without naming the speaker, so it does not fix the day.",
+      "pre_cutoff": true,
+      "search_provenance": {
+        "queries": [
+          "IRQ01",
+          "CQ01"
+        ],
+        "channel": "Independent Search Review, WebSearch general web index (US); original re-opened with WebFetch by the primary searcher in the correction pass, 2026-11-28",
+        "date": "2026-11-28"
+      },
+      "relevance": "Direct",
+      "relationship": "Supports PR-2 and PR-3; weakens PR-1 for E1+E2; widens PR-4 back to 2023.",
+      "hypothesis_comparison": "PR-1 to PR-4. Discriminating question: does a dated pre-cutoff original state E1 and E2 for AI-assisted software, and which of E3-E6 does it also state? Here E1 and E2 are stated for AI code generation in 2023.",
+      "diagnostic_assessment": "Observed (transcript): development is \"only 8% of the end-to-end value delivery time\"; \"So 10xing that won't help in these organizations.\"; work is \"getting stuck upstream and downstream of development teams\"; \"it's not enough to look at how much code was generated\"; \"we're not addressing the constraint.\" Theory of Constraints is not named. Basis is vendor customer data; method not inspected.",
+      "inclusion_result": "Held",
+      "decision_reason": "Pre-cutoff by year, and the transcript wording was confirmed in the correction pass. Held because the exact date of the talk is not established and the original is a video transcript whose wording needs a Flow A check against the recording.",
+      "research_entity": "Planview.",
+      "funding": "Unknown.",
+      "conflicts": "Inferred risk: Planview sells value-stream management software.",
+      "scope": "Practitioner conference talk using Planview customer data; enterprise value streams; AI code generation.",
+      "external_validity": "Practitioner talk; vendor data; not an independent study.",
+      "replication": "Unavailable.",
+      "proposed_routing": "Hold",
+      "coverage": {
+        "E1": {
+          "rating": "Yes",
+          "locator": "\"So 10xing that won't help in these organizations.\"; \"it's not enough to look at how much code was generated\". WebFetch extract of the original, re-opened 2026-11-28; wording to be re-checked verbatim in Flow A."
+        },
+        "E2": {
+          "rating": "Yes",
+          "locator": "Development is \"only 8% of the end-to-end value delivery time\"; work \"stuck upstream and downstream of development teams\"; \"we're not addressing the constraint.\""
+        },
+        "E3": {
+          "rating": "Partial",
+          "locator": "End-to-end value stream named; functions not analysed one by one."
+        },
+        "E4": {
+          "rating": "No",
+          "locator": "No testable hypotheses with stated weakening observations in the text read."
+        },
+        "E5": {
+          "rating": "No",
+          "locator": "Review not addressed as a function in the text read."
+        },
+        "E6": {
+          "rating": "Partial",
+          "locator": "Value delivery to market as the endpoint; no lifecycle cost."
+        }
+      },
+      "access_depth": "Transcript text on the video page read via WebFetch; recording not watched."
+    },
+    {
+      "id": "R02",
+      "citation": {
+        "title": "Three things GenAI will not change about software delivery",
+        "authors_or_entity": "Birgitta Böckeler, Thoughtworks",
+        "year": 2023
+      },
+      "canonical_url": "https://www.thoughtworks.com/insights/blog/generative-ai/three-things-GenAI-will-not-change-about-software-delivery",
+      "canonical_version": "Blog post, Thoughtworks Insights.",
+      "publication_date": "2023-11-29",
+      "date_established_by": "Displayed date on the page (re-opened 2026-11-28).",
+      "pre_cutoff": true,
+      "search_provenance": {
+        "queries": [
+          "IRQ02"
+        ],
+        "channel": "Independent Search Review, WebSearch general web index (US); original re-opened with WebFetch by the primary searcher in the correction pass, 2026-11-28",
+        "date": "2026-11-28"
+      },
+      "relevance": "Direct",
+      "relationship": "Supports PR-2; weakens PR-1 for E1+E2; widens PR-4 back to 2023.",
+      "hypothesis_comparison": "PR-1 to PR-4. Discriminating question: does a dated pre-cutoff original state E1 and E2 for AI-assisted software, and which of E3-E6 does it also state? Here E1 and E2 are stated for generative AI in software delivery in 2023.",
+      "diagnostic_assessment": "Observed: heading \"Pitfall: Creating bottlenecks by boosting individual parts\"; teams \"spend only a little more than 30% of their time on coding\" (citing a 2023 GitHub survey); \"The focus, therefore, always has to be on the team and the collaborative system as a whole\"; \"Measure outcomes over outputs.\" The pitfall section names \"fill the backlog faster\", \"ship faster\", \"more maintenance and technical debt\", customer support and monitoring \"the value of all of those features\".",
+      "inclusion_result": "Included",
+      "decision_reason": "Dated, attributable, pre-cutoff original with explicit E1 and E2.",
+      "research_entity": "Thoughtworks.",
+      "funding": "Unknown.",
+      "conflicts": "Inferred risk: consultancy selling delivery services.",
+      "scope": "Practitioner essay; software delivery teams using generative AI.",
+      "external_validity": "Essay; the 30% figure comes from a cited vendor survey.",
+      "replication": "Unavailable.",
+      "proposed_routing": "Accept for Flow A",
+      "coverage": {
+        "E1": {
+          "rating": "Yes",
+          "locator": "\"The focus, therefore, always has to be on the team and the collaborative system as a whole\". WebFetch extract of the original, re-opened 2026-11-28; wording to be re-checked verbatim in Flow A."
+        },
+        "E2": {
+          "rating": "Yes",
+          "locator": "\"Pitfall: Creating bottlenecks by boosting individual parts\"; \"more maintenance and technical debt\"."
+        },
+        "E3": {
+          "rating": "Partial",
+          "locator": "Backlog, shipping, customer support and monitoring value are named, not analysed as separate functions."
+        },
+        "E4": {
+          "rating": "No",
+          "locator": "No testable hypotheses with stated weakening observations in the text read."
+        },
+        "E5": {
+          "rating": "No",
+          "locator": "Review not addressed as a function in the text read."
+        },
+        "E6": {
+          "rating": "Partial",
+          "locator": "\"Measure outcomes over outputs.\"; monitoring \"the value of all of those features\"."
+        }
+      },
+      "access_depth": "Full page read via WebFetch."
+    },
+    {
+      "id": "R03",
+      "citation": {
+        "title": "Beyond Code Generation: More Efficient Software Development (Technology Report 2024)",
+        "authors_or_entity": "David Crawford, Bill Radzevych, Jue Wang, Purna Doddapaneni, Martin Goette; Bain & Company",
+        "year": 2024
+      },
+      "canonical_url": "https://www.bain.com/insights/beyond-code-generation-more-efficient-software-development-tech-report-2024/",
+      "canonical_version": "Report chapter, Bain Technology Report 2024. Same-entity predecessor of C29, with two shared authors (Radzevych, Doddapaneni).",
+      "publication_date": "2024-09-25",
+      "date_established_by": "Displayed \"Published on September 25, 2024\" (re-opened 2026-11-28).",
+      "pre_cutoff": true,
+      "search_provenance": {
+        "queries": [
+          "IRQ03"
+        ],
+        "channel": "Independent Search Review, WebSearch general web index (US); original re-opened with WebFetch by the primary searcher in the correction pass, 2026-11-28",
+        "date": "2026-11-28"
+      },
+      "relevance": "Direct",
+      "relationship": "Supports PR-2; places Bain's statement one year before C29.",
+      "hypothesis_comparison": "PR-1 to PR-4. Discriminating question: does a dated pre-cutoff original state E1 and E2 for AI-assisted software, and which of E3-E6 does it also state? Here E1 and E2 are partial: attenuation by share of time, without a queue mechanism.",
+      "diagnostic_assessment": "Observed: generative AI \"appears to save about 10% to 15% of total software engineering time\"; \"Developers spend about half their time writing and testing code\"; \"companies fail to monetize even these gains because they're unable to reposition the saved time\". The word \"bottleneck\" does not appear.",
+      "inclusion_result": "Included",
+      "decision_reason": "Dated pre-cutoff original with partial E1 and E2.",
+      "research_entity": "Bain & Company.",
+      "funding": "Unknown.",
+      "conflicts": "Inferred risk: consultancy.",
+      "scope": "Consulting report; survey and client-experience basis not inspected.",
+      "external_validity": "Consulting synthesis; method not inspected.",
+      "replication": "Same-entity (C29).",
+      "proposed_routing": "Context only",
+      "coverage": {
+        "E1": {
+          "rating": "Partial",
+          "locator": "Gains not monetized: \"fail to monetize even these gains\". WebFetch extract of the original, re-opened 2026-11-28; wording to be re-checked verbatim in Flow A."
+        },
+        "E2": {
+          "rating": "Partial",
+          "locator": "Attenuation by share of time (\"about half their time writing and testing code\"); no queue or accumulation mechanism."
+        },
+        "E3": {
+          "rating": "Partial",
+          "locator": "Names test development, CI/CD, deployment, architecture, documentation and maintenance; not a requirements-to-operations chain."
+        },
+        "E4": {
+          "rating": "No",
+          "locator": "No testable hypotheses with stated weakening observations in the text read."
+        },
+        "E5": {
+          "rating": "No",
+          "locator": "Review not addressed as a function in the text read."
+        },
+        "E6": {
+          "rating": "Partial",
+          "locator": "Monetization of saved time as the endpoint; no lifecycle cost."
+        }
+      },
+      "access_depth": "Full page read via WebFetch.",
+      "deduplicated_records": [
+        "Record with C29 in Flow A as the earlier same-entity version; it does not change C29's routing."
+      ]
+    },
+    {
+      "id": "R04",
+      "citation": {
+        "title": "How much faster can coding assistants really make software delivery?",
+        "authors_or_entity": "Sichu Zhang, Thoughtworks",
+        "year": 2025
+      },
+      "canonical_url": "https://www.thoughtworks.com/insights/blog/generative-ai/how-faster-coding-assistants-software-delivery",
+      "canonical_version": "Blog post, Thoughtworks Insights.",
+      "publication_date": "2025-02-18",
+      "date_established_by": "Displayed date on the page (re-opened 2026-11-28).",
+      "pre_cutoff": true,
+      "search_provenance": {
+        "queries": [
+          "IRQ02"
+        ],
+        "channel": "Independent Search Review, WebSearch general web index (US); original re-opened with WebFetch by the primary searcher in the correction pass, 2026-11-28",
+        "date": "2026-11-28"
+      },
+      "relevance": "Direct",
+      "relationship": "Contextualizes PR-2 (quantified attenuation).",
+      "hypothesis_comparison": "PR-1 to PR-4. Discriminating question: does a dated pre-cutoff original state E1 and E2 for AI-assisted software, and which of E3-E6 does it also state? Here E2 is attenuation arithmetic for one team.",
+      "diagnostic_assessment": "Observed: \"Whenever the team is using the coding assistant, they are 55% faster.\"; \"Development work accounted for about 55% of the team's total time.\"; \"an approximate cycle time improvement of about 8% in this particular case.\" No queue, bottleneck or debt mechanism in the text read.",
+      "inclusion_result": "Included",
+      "decision_reason": "Dated pre-cutoff original with a quantified attenuation example, five months before Faros (C05).",
+      "research_entity": "Thoughtworks.",
+      "funding": "Unknown.",
+      "conflicts": "Inferred risk: consultancy.",
+      "scope": "Single-team case.",
+      "external_validity": "One team; arithmetic estimate.",
+      "replication": "Unavailable.",
+      "proposed_routing": "Context only",
+      "coverage": {
+        "E1": {
+          "rating": "Partial",
+          "locator": "Cycle time gain far below coding gain. WebFetch extract of the original, re-opened 2026-11-28; wording to be re-checked verbatim in Flow A."
+        },
+        "E2": {
+          "rating": "Partial",
+          "locator": "Attenuation by share of time; \"about 8%\" cycle time improvement."
+        },
+        "E3": {
+          "rating": "No",
+          "locator": "Not addressed in the text read."
+        },
+        "E4": {
+          "rating": "No",
+          "locator": "No testable hypotheses with stated weakening observations in the text read."
+        },
+        "E5": {
+          "rating": "No",
+          "locator": "Review appears only as a test-validation practice."
+        },
+        "E6": {
+          "rating": "No",
+          "locator": "Not addressed in the text read."
+        }
+      },
+      "access_depth": "Full page read via WebFetch."
+    },
+    {
+      "id": "R05",
+      "citation": {
+        "title": "Как ИИ действительно влияет на продуктивность разработчика: неожиданные выводы из исследований",
+        "authors_or_entity": "IBS company blog (account IBS_habrablog), Habr; no individual author",
+        "year": 2025
+      },
+      "canonical_url": "https://habr.com/ru/articles/944508",
+      "canonical_version": "Company blog post on Habr; not marked as a translation.",
+      "publication_date": "2025-09-06",
+      "date_established_by": "Displayed \"6 сен 2025 в 10:55\" (re-opened 2026-11-28).",
+      "pre_cutoff": true,
+      "search_provenance": {
+        "queries": [
+          "IRQ04"
+        ],
+        "channel": "Independent Search Review, WebSearch general web index (US); original re-opened with WebFetch by the primary searcher in the correction pass, 2026-11-28",
+        "date": "2026-11-28"
+      },
+      "relevance": "Direct",
+      "relationship": "Supports PR-4: a non-English statement of E1+E2 before the cutoff.",
+      "hypothesis_comparison": "PR-1 to PR-4. Discriminating question: does a dated pre-cutoff original state E1 and E2 for AI-assisted software, and which of E3-E6 does it also state? It is a synthesis that cites Faros (C05), METR, Google (C52) and Atlassian (C51).",
+      "diagnostic_assessment": "Observed: «ИИ-модели повышают производительность разработчиков, но не производительность компании»; «экономия времени в написании кода не означает ускорения всего жизненного цикла разработки продукта»; review takes longer («ревью кода занимает на 91% больше времени») and testers and DevOps cannot keep pace (helper summary). The 91% figure matches Faros; the text is derivative of the studies it cites.",
+      "inclusion_result": "Included",
+      "decision_reason": "Dated, attributable entity, pre-cutoff.",
+      "research_entity": "IBS (Russian IT services company).",
+      "funding": "Unknown.",
+      "conflicts": "Inferred risk: vendor blog.",
+      "scope": "Synthesis of published studies.",
+      "external_validity": "Secondary synthesis; Russian-language audience.",
+      "replication": "Unavailable.",
+      "proposed_routing": "Context only",
+      "coverage": {
+        "E1": {
+          "rating": "Yes",
+          "locator": "«ИИ-модели повышают производительность разработчиков, но не производительность компании». WebFetch extract of the original, re-opened 2026-11-28; wording to be re-checked verbatim in Flow A."
+        },
+        "E2": {
+          "rating": "Yes",
+          "locator": "«ревью кода занимает на 91% больше времени»; testers and DevOps cannot keep pace (helper summary)."
+        },
+        "E3": {
+          "rating": "Partial",
+          "locator": "«всего жизненного цикла разработки продукта»; functions not analysed one by one."
+        },
+        "E4": {
+          "rating": "No",
+          "locator": "No testable hypotheses with stated weakening observations in the text read."
+        },
+        "E5": {
+          "rating": "No",
+          "locator": "Review as time cost only in the text read."
+        },
+        "E6": {
+          "rating": "No",
+          "locator": "Not addressed in the text read."
+        }
+      },
+      "access_depth": "Full page read via WebFetch."
+    },
+    {
+      "id": "R06",
+      "citation": {
+        "title": "Непопулярное мнение: ИИ не изменит IT",
+        "authors_or_entity": "\"ulechka\" (pseudonymous), Beget company blog, Habr",
+        "year": 2025
+      },
+      "canonical_url": "https://habr.com/ru/articles/918772",
+      "canonical_version": "Company blog post on Habr.",
+      "publication_date": "2025-06-16",
+      "date_established_by": "Displayed \"16 июн 2025 в 16:22\" (re-opened 2026-11-28).",
+      "pre_cutoff": true,
+      "search_provenance": {
+        "queries": [
+          "IRQ04"
+        ],
+        "channel": "Independent Search Review, WebSearch general web index (US); original re-opened with WebFetch by the primary searcher in the correction pass, 2026-11-28",
+        "date": "2026-11-28"
+      },
+      "relevance": "Adjacent",
+      "relationship": "Contextualizes E2 and E3 (upstream constraint).",
+      "hypothesis_comparison": "PR-1 to PR-4. Discriminating question: does a dated pre-cutoff original state E1 and E2 for AI-assisted software, and which of E3-E6 does it also state? Here the constraint is placed upstream, in requirements and hypothesis testing.",
+      "diagnostic_assessment": "Observed: «Производительность разработки ограничена не скоростью написания кода, а скоростью уточнения требований и проверки гипотез»; lists «рост технического долга из-за неоптимальных решений» as a hidden cost of AI-generated code; AI output must be checked by humans, adding load on testers.",
+      "inclusion_result": "Included",
+      "decision_reason": "Dated pre-cutoff; pseudonymous author on a company blog, so the entity is attributable.",
+      "research_entity": "Beget (hosting company blog); individual author pseudonymous.",
+      "funding": "Unknown.",
+      "conflicts": "Unknown.",
+      "scope": "Opinion essay; ChatGPT and Copilot use in IDEs.",
+      "external_validity": "Opinion; no data.",
+      "replication": "Unavailable.",
+      "proposed_routing": "Context only",
+      "coverage": {
+        "E1": {
+          "rating": "Partial",
+          "locator": "Code-writing speed is not the limit. WebFetch extract of the original, re-opened 2026-11-28; wording to be re-checked verbatim in Flow A."
+        },
+        "E2": {
+          "rating": "Partial",
+          "locator": "Upstream constraint; «рост технического долга»."
+        },
+        "E3": {
+          "rating": "Partial",
+          "locator": "Requirements and hypothesis testing named."
+        },
+        "E4": {
+          "rating": "No",
+          "locator": "No testable hypotheses with stated weakening observations in the text read."
+        },
+        "E5": {
+          "rating": "No",
+          "locator": "Code review not named; human checking of AI output only."
+        },
+        "E6": {
+          "rating": "No",
+          "locator": "Not addressed in the text read."
+        }
+      },
+      "access_depth": "Full page read via WebFetch."
+    },
+    {
+      "id": "R07",
+      "citation": {
+        "title": "GitLab Survey Reveals the 'AI Paradox,' Faster Coding Creates New Bottlenecks Requiring Platform Solutions",
+        "authors_or_entity": "GitLab Inc. (survey by The Harris Poll)",
+        "year": 2025
+      },
+      "canonical_url": "https://about.gitlab.com/press/releases/2025-11-10-gitlab-survey-reveals-the-ai-paradox/",
+      "canonical_version": "Press release. The full Global DevSecOps Report was not inspected.",
+      "publication_date": "2025-11-10",
+      "date_established_by": "Displayed date and URL path (re-opened 2026-11-28).",
+      "pre_cutoff": true,
+      "search_provenance": {
+        "queries": [
+          "IRQ05"
+        ],
+        "channel": "Independent Search Review, WebSearch general web index (US); original re-opened with WebFetch by the primary searcher in the correction pass, 2026-11-28",
+        "date": "2026-11-28"
+      },
+      "relevance": "Direct",
+      "relationship": "Supports PR-2 and PR-4.",
+      "hypothesis_comparison": "PR-1 to PR-4. Discriminating question: does a dated pre-cutoff original state E1 and E2 for AI-assisted software, and which of E3-E6 does it also state? The mechanism named is toolchain fragmentation and compliance, not review capacity.",
+      "diagnostic_assessment": "Observed: \"fragmented toolchains and new compliance complexities are creating bottlenecks\"; \"DevSecOps professionals lose 7 hours per week to inefficient processes\". Survey of 3,266 DevSecOps professionals by The Harris Poll. Remedy proposed: platform engineering.",
+      "inclusion_result": "Held",
+      "decision_reason": "Press release only, as with C33 Harness; the full report was not inspected.",
+      "research_entity": "GitLab Inc.; The Harris Poll.",
+      "funding": "GitLab (commissioned survey).",
+      "conflicts": "Inferred risk: the remedy named in the title is the publisher's product category.",
+      "scope": "Survey of 3,266 DevSecOps professionals.",
+      "external_validity": "Commissioned survey; self-report.",
+      "replication": "Unavailable.",
+      "proposed_routing": "Hold",
+      "coverage": {
+        "E1": {
+          "rating": "Yes",
+          "locator": "\"Faster Coding Creates New Bottlenecks\" (title). WebFetch extract of the original, re-opened 2026-11-28; wording to be re-checked verbatim in Flow A."
+        },
+        "E2": {
+          "rating": "Partial",
+          "locator": "\"fragmented toolchains and new compliance complexities are creating bottlenecks\"."
+        },
+        "E3": {
+          "rating": "Partial",
+          "locator": "Operations and security in scope."
+        },
+        "E4": {
+          "rating": "No",
+          "locator": "No testable hypotheses with stated weakening observations in the text read."
+        },
+        "E5": {
+          "rating": "No",
+          "locator": "Not addressed in the text read."
+        },
+        "E6": {
+          "rating": "Partial",
+          "locator": "Lost time per week as a cost."
+        }
+      },
+      "access_depth": "Press release read via WebFetch; full report not inspected."
+    },
+    {
+      "id": "R08",
+      "citation": {
+        "title": "First Keynote at QCon San Francisco 2025: Reducing Friction by Nicole Forsgren",
+        "authors_or_entity": "Nicole Forsgren (keynote); reported by Steef-Jan Wiggers, InfoQ",
+        "year": 2025
+      },
+      "canonical_url": "https://www.infoq.com/news/2025/11/forsgren-reduce-ai-friction",
+      "canonical_version": "Secondary news report of a keynote. Keynote recording not inspected. The book Frictionless (Forsgren and Noda, 2025) is not mentioned in the report and was not inspected.",
+      "publication_date": "2025-11-18 (InfoQ report)",
+      "date_established_by": "Displayed date of the InfoQ report (re-opened 2026-11-28). Keynote date within QCon San Francisco, November 2025; day not checked.",
+      "pre_cutoff": true,
+      "search_provenance": {
+        "queries": [
+          "IRQ06"
+        ],
+        "channel": "Independent Search Review, WebSearch general web index (US); original re-opened with WebFetch by the primary searcher in the correction pass, 2026-11-28",
+        "date": "2026-11-28"
+      },
+      "relevance": "Direct",
+      "relationship": "Supports PR-2 and PR-4.",
+      "hypothesis_comparison": "PR-1 to PR-4. Discriminating question: does a dated pre-cutoff original state E1 and E2 for AI-assisted software, and which of E3-E6 does it also state? The wording is the reporter's, so attribution to Forsgren is not established.",
+      "diagnostic_assessment": "Reporter narration, not quotes attributed to Forsgren: \"code can be written in minutes, but in large organizations, deployment can still take months\"; AI \"only exposes and amplifies existing bottlenecks in deployment and organizational processes\"; \"This systemic friction prevents companies from realizing the value of their faster development cycles\". The page has no direct quotation of Forsgren.",
+      "inclusion_result": "Held",
+      "decision_reason": "Secondary report; the keynote recording and the book need inspection before attribution.",
+      "research_entity": "InfoQ (C4Media); Nicole Forsgren.",
+      "funding": "Unknown.",
+      "conflicts": "Unknown.",
+      "scope": "Keynote report.",
+      "external_validity": "Secondary paraphrase.",
+      "replication": "Unavailable.",
+      "proposed_routing": "Hold",
+      "coverage": {
+        "E1": {
+          "rating": "Yes",
+          "locator": "\"prevents companies from realizing the value of their faster development cycles\" (reporter narration). WebFetch extract of the original, re-opened 2026-11-28; wording to be re-checked verbatim in Flow A."
+        },
+        "E2": {
+          "rating": "Yes",
+          "locator": "\"exposes and amplifies existing bottlenecks in deployment and organizational processes\" (reporter narration)."
+        },
+        "E3": {
+          "rating": "Partial",
+          "locator": "Deployment and organizational processes named."
+        },
+        "E4": {
+          "rating": "No",
+          "locator": "No testable hypotheses with stated weakening observations in the text read."
+        },
+        "E5": {
+          "rating": "No",
+          "locator": "Not addressed in the text read."
+        },
+        "E6": {
+          "rating": "Partial",
+          "locator": "Value of faster cycles not realized."
+        }
+      },
+      "access_depth": "InfoQ report read via WebFetch; keynote and book not inspected."
+    },
+    {
+      "id": "R09",
+      "citation": {
+        "title": "The Shifting Bottleneck Conundrum: How AI Is Reshaping the Software Development Lifecycle",
+        "authors_or_entity": "Logilica (no byline on the original; Ralf Huuck, CEO, named after the references; the DZone copy is bylined Ralf Huuck)",
+        "year": 2025
+      },
+      "canonical_url": "https://www.logilica.com/blog/the-shifting-bottleneck-conundrum-how-ai-is-reshaping-the-software-development-lifecycle",
+      "canonical_version": "Company blog original. The DZone copy (https://dzone.com/articles/shifting-bottleneck-how-ai-is-reshaping-the-sdlc, 2026-03-10) is a later syndication: it says \"Published at DZone with permission of Ralf Huuck\" and opens with the same sentence.",
+      "publication_date": "2025-12-09",
+      "date_established_by": "Displayed date on the Logilica original (re-opened 2026-11-28). Same opening sentence on both pages: \"The software development industry has witnessed an unprecedented transformation…\".",
+      "pre_cutoff": true,
+      "search_provenance": {
+        "queries": [
+          "IRQ07"
+        ],
+        "channel": "Independent Search Review, WebSearch general web index (US); original re-opened with WebFetch by the primary searcher in the correction pass, 2026-11-28",
+        "date": "2026-11-28"
+      },
+      "relevance": "Direct",
+      "relationship": "Supports PR-2 and PR-4.",
+      "hypothesis_comparison": "PR-1 to PR-4. Discriminating question: does a dated pre-cutoff original state E1 and E2 for AI-assisted software, and which of E3-E6 does it also state? It is a synthesis that cites Bain 2024 and 2025, METR and DORA 2024.",
+      "diagnostic_assessment": "Observed: accelerating one phase \"merely exposes or creates bottlenecks\" elsewhere in the pipeline; names \"the shifting bottleneck paradox\". Discusses review and merge approval, testing, release and deployment, security reviews, production debugging, planning, design, documentation and maintenance. Review is treated as a bottleneck and an accountability checkpoint, not as knowledge sharing.",
+      "inclusion_result": "Included",
+      "decision_reason": "Pre-cutoff original. The primary had classified the object as post-cutoff from its syndicated DZone copy (correction 2).",
+      "research_entity": "Logilica.",
+      "funding": "Unknown.",
+      "conflicts": "Inferred risk: sells engineering analytics.",
+      "scope": "Vendor blog synthesis.",
+      "external_validity": "Secondary synthesis; vendor.",
+      "replication": "Unavailable.",
+      "proposed_routing": "Context only",
+      "coverage": {
+        "E1": {
+          "rating": "Yes",
+          "locator": "\"merely exposes or creates bottlenecks\" elsewhere in the pipeline. WebFetch extract of the original, re-opened 2026-11-28; wording to be re-checked verbatim in Flow A."
+        },
+        "E2": {
+          "rating": "Yes",
+          "locator": "\"the shifting bottleneck paradox\"."
+        },
+        "E3": {
+          "rating": "Partial",
+          "locator": "Review, testing, security, release, production debugging; planning and maintenance by citation."
+        },
+        "E4": {
+          "rating": "No",
+          "locator": "No testable hypotheses with stated weakening observations in the text read."
+        },
+        "E5": {
+          "rating": "Partial",
+          "locator": "Review as an accountability checkpoint where developers keep merge approval; no shared understanding (gate-side function only)."
+        },
+        "E6": {
+          "rating": "Partial",
+          "locator": "Business value cited via Bain; no lifecycle cost."
+        }
+      },
+      "access_depth": "Full page read via WebFetch (original and DZone copy).",
+      "deduplicated_records": [
+        "DZone syndication, 2026-03-10, bylined Ralf Huuck (formerly listed in queries.json screened_beyond_stop_rule as post-cutoff) - same object."
+      ]
+    },
+    {
+      "id": "R10",
+      "citation": {
+        "title": "Expectations, Outcomes, and Challenges of Modern Code Review",
+        "authors_or_entity": "Alberto Bacchelli, Christian Bird",
+        "year": 2013
+      },
+      "canonical_url": "https://2013.icse-conferences.org/content/expectations-outcomes-and-challenges-modern-code-review.html",
+      "canonical_version": "Peer-reviewed conference paper, ICSE 2013 (San Francisco, May 2013). Conference page with abstract.",
+      "publication_date": "2013-05",
+      "date_established_by": "ICSE 2013 conference page (re-opened 2026-11-28).",
+      "pre_cutoff": true,
+      "search_provenance": {
+        "queries": [
+          "IRQ08"
+        ],
+        "channel": "Independent Search Review, WebSearch general web index (US); original re-opened with WebFetch by the primary searcher in the correction pass, 2026-11-28",
+        "date": "2026-11-28"
+      },
+      "relevance": "Contextual",
+      "relationship": "Contextual general theory for E5, the role C06 and C07 play for E2. Supports PR-3 for E5.",
+      "hypothesis_comparison": "PR-3 for E5: are the two functions of review established theory before AI-assisted development? Not about AI-assisted development, so PR-1, PR-2 and PR-4 are not applicable.",
+      "diagnostic_assessment": "Abstract: \"Our study reveals that while finding defects remains the main motivation for review\"; reviews \"provide additional benefits such as knowledge transfer, increased team awareness\". Study at Microsoft; not about AI.",
+      "inclusion_result": "Excluded",
+      "decision_reason": "Excluded under the strategy (not about AI-assisted development); recorded as context for E5.",
+      "research_entity": "University of Lugano; Microsoft Research.",
+      "funding": "Not checked.",
+      "conflicts": "Unknown.",
+      "scope": "Microsoft developers and code review data; pre-AI.",
+      "external_validity": "One company; 2013 practice.",
+      "replication": "Not checked.",
+      "proposed_routing": "Context only",
+      "coverage": {
+        "E1": {
+          "rating": "No",
+          "locator": "Not about AI-assisted development."
+        },
+        "E2": {
+          "rating": "No",
+          "locator": "Not addressed."
+        },
+        "E3": {
+          "rating": "No",
+          "locator": "Not addressed."
+        },
+        "E4": {
+          "rating": "No",
+          "locator": "Not addressed."
+        },
+        "E5": {
+          "rating": "Yes",
+          "locator": "General theory, not for AI: defects as main motivation plus \"knowledge transfer, increased team awareness\". WebFetch extract of the original, re-opened 2026-11-28; wording to be re-checked verbatim in Flow A."
+        },
+        "E6": {
+          "rating": "No",
+          "locator": "Not addressed."
+        }
+      },
+      "access_depth": "Abstract on the conference page read via WebFetch; full paper not read."
+    }
+  ]
+}

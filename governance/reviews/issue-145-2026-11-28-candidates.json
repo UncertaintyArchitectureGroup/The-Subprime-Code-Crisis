@@ -72,10 +72,10 @@
       "year": "2024 research; document labelled v2025.2"
     },
     "canonical_url": "https://dora.dev/research/ai/gen-ai-report/dora-impact-of-generative-ai-in-software-development.pdf",
-    "canonical_version": "Institutional report, version 2025.2; earlier version not located.",
-    "publication_date": "Undetermined (v2025.2; cites the 2024 DORA report)",
-    "date_established_by": "No publication date in the document; version label only.",
-    "pre_cutoff": "unknown",
+    "canonical_version": "Institutional report, PDF labelled v2025.2; released with a Google Cloud announcement on 2025-04-24. Earlier version not located.",
+    "publication_date": "2025-04-24",
+    "date_established_by": "Google Cloud blog announcement by Nathen Harvey (DORA Lead), displayed date 2025-04-24, which announces and links the report (https://cloud.google.com/blog/products/ai-machine-learning/sharing-new-dora-research-for-gen-ai-in-software-development). Re-opened with WebFetch 2026-11-28 in the correction pass. The PDF itself carries a version label only.",
+    "pre_cutoff": true,
     "search_provenance": {
       "queries": [
         "Q08"
@@ -86,9 +86,9 @@
     "relevance": "Direct",
     "relationship": "May support E2 (batch size) and contradict a review-bottleneck mechanism",
     "hypothesis_comparison": "PR-2 and PR-3. It offers named hypotheses (vacuum hypothesis; batch size). It also reports AI reducing review bottlenecks, which favours rivals to the review-constraint mechanism.",
-    "diagnostic_assessment": "Observed p.12: \"AI also helps reduce costly bottlenecks in the code review and approval process.\" p.14: larger changelists suspected. Mixed direction for E2. Date of first release unknown.",
+    "diagnostic_assessment": "Observed p.12: \"AI also helps reduce costly bottlenecks in the code review and approval process.\" p.14: larger changelists suspected. Mixed direction for E2. Announcement (2025-04-24): \"A 25% increase in AI adoption is associated with increases in document quality, code quality, code review speed and approval speed.\" This is contrary evidence for a review-specific E2.",
     "inclusion_result": "Held",
-    "decision_reason": "Relevant and pre-cutoff in substance, but the exact publication date and version history are not established.",
+    "decision_reason": "Dated (2025-04-24) and pre-cutoff, so the date is no longer the obstacle. Held because the announcement reports AI adoption associated with faster \"code review speed and approval speed\", which is contrary evidence for a review-specific E2, and because only the first portion of the PDF was read. The report is a DORA same-entity object next to C01 and C03; whether it registers separately or with the DORA series is a Flow A identity decision.",
     "research_entity": "DORA / Google.",
     "funding": "Google; no separate statement inspected.",
     "conflicts": "Inferred risk: the publisher sells tools or services in this area.",
@@ -122,7 +122,7 @@
         "locator": "p.16: five kinds of developer-ascribed value, including economic."
       }
     },
-    "access_depth": "PDF text read via WebFetch (first portion)."
+    "access_depth": "PDF text read via WebFetch (first portion). Announcement page re-opened 2026-11-28 for the date."
   },
   {
     "id": "C03",
@@ -147,7 +147,7 @@
     "relevance": "Direct",
     "relationship": "Supports PR-2; contextualizes PR-1",
     "hypothesis_comparison": "Discriminating observation for PR-2: states E1 for AI-assisted software and names downstream absorption; mechanism detail is partial in the report text read and fuller in C04.",
-    "diagnostic_assessment": "Observed: AI adoption now positively associated with throughput and product performance, and still negatively with stability. p.3 states local gains are lost downstream. Correlational survey model; capability effects are moderation estimates.",
+    "diagnostic_assessment": "Observed: AI adoption now positively associated with throughput and product performance, and still negatively with stability. p.3 states local gains are lost downstream. Correlational survey model; capability effects are moderation estimates. E2, E3 and E5 carry missing measurement for the unread part (after about p.52); E2 could be Yes once the VSM chapter is read. The same-object blog C04 already states E2 Yes.",
     "inclusion_result": "Included",
     "decision_reason": "Must-screen pre-cutoff original with an explicit E1 statement for AI-assisted development.",
     "research_entity": "DORA research programme, Google Cloud.",
@@ -164,11 +164,11 @@
       },
       "E2": {
         "rating": "Partial",
-        "locator": "p.40: \"an increase in change volume without a corresponding set of evolved guardrails\" may raise verification and coordination costs; p.5 VSM as \"force multiplier\"."
+        "locator": "p.40: \"an increase in change volume without a corresponding set of evolved guardrails\" may raise verification and coordination costs; p.5 VSM as \"force multiplier\". Missing measurement: pages after about p.52, including the VSM chapter, are unread."
       },
       "E3": {
         "rating": "Partial",
-        "locator": "Outcomes p.37 include product and organizational performance; \"user-centric focus\" capability (p.5). Requirements-to-operations chain not traced."
+        "locator": "Outcomes p.37 include product and organizational performance; \"user-centric focus\" capability (p.5). Requirements-to-operations chain not traced. Missing measurement: pages after about p.52, including the VSM chapter, are unread."
       },
       "E4": {
         "rating": "Partial",
@@ -176,14 +176,14 @@
       },
       "E5": {
         "rating": "No",
-        "locator": "p.22: \"striving for smaller changes that may be easier to review\"; review not analysed as two functions."
+        "locator": "p.22: \"striving for smaller changes that may be easier to review\"; review not analysed as two functions. Missing measurement: pages after about p.52, including the VSM chapter, are unread."
       },
       "E6": {
         "rating": "Partial",
         "locator": "p.37: organizational performance defined by characteristics \"like profitability\"; p.35: \"Widespread adoption doesn't automatically equal widespread value.\""
       }
     },
-    "access_depth": "PDF read via WebFetch to ~100,000 of 117,615 characters, plus the final segment; the VSM chapter (p.73) and the capabilities chapter (p.49) were not fully extracted.",
+    "access_depth": "PDF read via WebFetch; the extract is 117,615 characters and ends at about p.51-52 (re-checked 2026-11-28 with offset 110,000: last visible page 51, inside the DORA AI Capabilities Model chapter, first capability). The value stream management chapter (about p.73) and every chapter after about p.52 are unread. A direct PDF download was refused by the egress proxy (HTTP 403) in the correction pass. The VSM chapter must be read by another route before C03 enters Flow A.",
     "deduplicated_records": [
       "Google Cloud announcement blog, 2025-09-23 (cloud.google.com/blog/products/ai-machine-learning/announcing-the-2025-dora-report) - same object.",
       "InfoQ, Matt Saunders, 2025-09-29 (https://www.infoq.com/news/2025/09/dora-state-of-ai-in-dev-2025) - secondary; duplicate of inspected original.",
@@ -472,23 +472,23 @@
         "locator": "Repository record D-2025-05: section titled 'Subprime Code and the Illusion of Velocity' (not re-inspected)."
       },
       "E2": {
-        "rating": "No",
+        "rating": "Not read",
         "locator": "Not established; text inaccessible (missing measurement)."
       },
       "E3": {
-        "rating": "No",
+        "rating": "Not read",
         "locator": "Not established; text inaccessible."
       },
       "E4": {
-        "rating": "No",
+        "rating": "Not read",
         "locator": "Not established; text inaccessible."
       },
       "E5": {
-        "rating": "No",
+        "rating": "Not read",
         "locator": "Not established; text inaccessible."
       },
       "E6": {
-        "rating": "No",
+        "rating": "Not read",
         "locator": "Not established; text inaccessible."
       }
     },
@@ -590,27 +590,27 @@
     "proposed_routing": "Hold",
     "coverage": {
       "E1": {
-        "rating": "No",
+        "rating": "Not read",
         "locator": "Not established; text inaccessible (missing measurement)."
       },
       "E2": {
-        "rating": "No",
+        "rating": "Not read",
         "locator": "Not established; text inaccessible (missing measurement)."
       },
       "E3": {
-        "rating": "No",
+        "rating": "Not read",
         "locator": "Not established; text inaccessible (missing measurement)."
       },
       "E4": {
-        "rating": "No",
+        "rating": "Not read",
         "locator": "Not established; text inaccessible (missing measurement)."
       },
       "E5": {
-        "rating": "No",
+        "rating": "Not read",
         "locator": "Not established; text inaccessible (missing measurement)."
       },
       "E6": {
-        "rating": "No",
+        "rating": "Not read",
         "locator": "Not established; text inaccessible (missing measurement)."
       }
     },
@@ -2516,27 +2516,27 @@
     "proposed_routing": "Hold",
     "coverage": {
       "E1": {
-        "rating": "No",
+        "rating": "Not read",
         "locator": "Not established; book not inspected (missing measurement)."
       },
       "E2": {
-        "rating": "No",
+        "rating": "Not read",
         "locator": "Not established; book not inspected (missing measurement)."
       },
       "E3": {
-        "rating": "No",
+        "rating": "Not read",
         "locator": "Not established; book not inspected (missing measurement)."
       },
       "E4": {
-        "rating": "No",
+        "rating": "Not read",
         "locator": "Not established; book not inspected (missing measurement)."
       },
       "E5": {
-        "rating": "No",
+        "rating": "Not read",
         "locator": "Not established; book not inspected (missing measurement)."
       },
       "E6": {
-        "rating": "No",
+        "rating": "Not read",
         "locator": "Not established; book not inspected (missing measurement)."
       }
     },
@@ -3169,8 +3169,8 @@
     "relationship": "Weakens the code-level accumulation part of E2",
     "hypothesis_comparison": "Contrary: no degraded maintainability observed in a controlled two-phase experiment.",
     "diagnostic_assessment": "151 participants; 30.7% median speedup; no significant maintainability loss.",
-    "inclusion_result": "Excluded",
-    "decision_reason": "Does not state E1 or E2; relevant only as contrary context for accumulation.",
+    "inclusion_result": "Included",
+    "decision_reason": "Dated pre-cutoff original that addresses E2 as contrary evidence (code-level accumulation). Unfavourable relevance is not an exclusion reason under the strategy, so it is included. Routed Context only because it is already a #111 Select lead; the #111 register owns its onward routing. Corrected 2026-11-28 (was Excluded with the reason \"Does not state E1 or E2\", which disagreed with the E2 Partial rating).",
     "research_entity": "CodeScene; Equal Experts; Lund University.",
     "funding": "Not inspected.",
     "conflicts": "Inferred risk: CodeScene sells code-health tooling.",

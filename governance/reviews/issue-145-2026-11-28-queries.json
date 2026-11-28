@@ -14,9 +14,10 @@
   ],
   "channels_not_used_directly": [
     "Google Scholar, SSRN and NBER search interfaces (reached only through the web index)",
-    "IEEE Software and ACM Queue site searches",
+    "IEEE Xplore, ACM Digital Library, IEEE Software and ACM Queue site searches",
     "Web archive (Wayback) snapshots for date verification",
-    "Non-English queries"
+    "Non-English queries by the primary searcher. The independent reviewer ran one Russian, one German and one Ukrainian query; only the Russian one yielded register entries (R05, R06).",
+    "LinkedIn (refused by the egress proxy)"
   ],
   "status_note": "Rank and full result lists were not retained per query; the result titles/URLs displayed were used for screening. Inspected originals are recorded per candidate in the candidates file.",
   "queries": [
@@ -430,17 +431,19 @@
   "candidate_register": {
     "title": "Issue 145 R0 Flow E Candidate Register (prior-art landscape)",
     "cutoff": "Published before 2026-01-05",
-    "status": "Primary screening complete. Independent Search Review pending. No candidate is accepted evidence.",
+    "status": "Primary screening complete; corrected 2026-11-28 after Independent Search Review outcome 'Corrections required'. Repeat Independent Search Review pending. No candidate is accepted evidence.",
     "common_boundaries": [
       "Accept for Flow A means a candidate for later registration and full review, not evidence acceptance.",
-      "Coverage ratings E1-E6 are screening judgements on the inspected text. 'No' means not found in the inspected text; where the text was inaccessible this is stated as missing measurement.",
+      "Coverage ratings E1-E6 are screening judgements on the inspected text. 'No' means not found in the text read. 'Not read' means the text could not be read; that is missing measurement, not measured absence.",
       "Quotations come from WebFetch extracts produced by a helper model. They must be re-checked verbatim against the original during Flow A.",
       "Dates are displayed or metadata dates, not archived timestamps. 'Earliest located' never means 'first'.",
       "No inference of copying, influence or intent is made.",
-      "Stop rule reached at 60 candidates. Objects screened after the cap are listed in screened_beyond_stop_rule; all are post-cutoff, undated or unfetched."
+      "Stop rule reached at 60 candidates; the cap was binding. 18 of the 60 slots went to post-cutoff works and 5 to works of undetermined date after correction (C31, C37, C44, C60, and C02 before its date was found). Objects screened after the cap are listed in screened_beyond_stop_rule. One of them (the Huuck article) was misdated through a syndicated copy and is now R09."
     ],
     "file": "governance/reviews/issue-145-2026-11-28-candidates.json",
-    "count": 60
+    "count": 60,
+    "continuation_file": "governance/reviews/issue-145-2026-11-28-candidates-continuation.json",
+    "continuation_count": 10
   },
   "screened_beyond_stop_rule": [
     {
@@ -461,8 +464,9 @@
       "title": "Shifting bottleneck: how AI is reshaping the SDLC",
       "author": "Ralf Huuck, DZone",
       "url": "https://dzone.com/articles/shifting-bottleneck-how-ai-is-reshaping-the-sdlc",
-      "date": "2026-03-10",
-      "note": "Post-cutoff."
+      "date": "2026-03-10 (DZone copy); original 2025-12-09",
+      "note": "Not post-cutoff as an object. The DZone copy (2026-03-10) is a later syndication: it says it was \"Published at DZone with permission of Ralf Huuck\" and opens with the same sentence as the Logilica original, \"The Shifting Bottleneck Conundrum: How AI Is Reshaping the Software Development Lifecycle\" (https://www.logilica.com/blog/the-shifting-bottleneck-conundrum-how-ai-is-reshaping-the-software-development-lifecycle), displayed 2025-12-09. Moved into the register as R09 (issue-145-2026-11-28-candidates-continuation.json). Corrected 2026-11-28 after Independent Search Review correction 2.",
+      "moved_to_register": "R09"
     },
     {
       "title": "AI coding tools shift the bottleneck to review",
@@ -513,5 +517,134 @@
       "date": "2026-02-09 (from URL path)",
       "note": "Search result only; post-cutoff; not fetched."
     }
-  ]
+  ],
+  "independent_review_queries": {
+    "note": "Queries run by the independent reviewer (Claude Fable 5.2) that located R01-R10, as recorded in issue-145-2026-11-28-independent-search-review.md section 3. The review record gives abbreviated text (shown with an ellipsis); full text and result lists were not retained. The reviewer ran 24 searches in all (6 extended); the German and Ukrainian query texts are not recorded.",
+    "queries": [
+      {
+        "id": "IRQ01",
+        "family": "F1/F3/PR-3",
+        "channel": "WebSearch general web index (extended mode, US index)",
+        "date": "2026-11-28",
+        "text": "\"generative AI\" software \"value stream\" bottleneck \"theory of constraints\" Planview OR \"Mik Kersten\" …",
+        "located": [
+          "R01"
+        ]
+      },
+      {
+        "id": "IRQ02",
+        "family": "F1",
+        "channel": "WebSearch general web index (standard mode, US index)",
+        "date": "2026-11-28",
+        "text": "Thoughtworks Böckeler \"How much faster can coding assistants really make software delivery\"",
+        "located": [
+          "R02",
+          "R04"
+        ],
+        "note": "R02 came from the result list."
+      },
+      {
+        "id": "IRQ03",
+        "family": "F3",
+        "channel": "WebSearch general web index (standard mode, US index)",
+        "date": "2026-11-28",
+        "text": "Bain Technology Report 2024 \"Beyond Code Generation\" …",
+        "located": [
+          "R03"
+        ]
+      },
+      {
+        "id": "IRQ04",
+        "family": "F2/non-English (Russian)",
+        "channel": "WebSearch general web index (standard mode, US index)",
+        "date": "2026-11-28",
+        "text": "ИИ ассистенты кодирования \"узкое место\" код-ревью производительность … habr",
+        "located": [
+          "R05",
+          "R06"
+        ]
+      },
+      {
+        "id": "IRQ05",
+        "family": "F1/F5",
+        "channel": "WebSearch general web index (standard mode, US index)",
+        "date": "2026-11-28",
+        "text": "GitLab 2025 DevSecOps report \"AI paradox\" …",
+        "located": [
+          "R07"
+        ]
+      },
+      {
+        "id": "IRQ06",
+        "family": "F1",
+        "channel": "WebSearch general web index (standard mode, US index)",
+        "date": "2026-11-28",
+        "text": "Nicole Forsgren \"Frictionless\" OR interview 2025 …",
+        "located": [
+          "R08"
+        ]
+      },
+      {
+        "id": "IRQ07",
+        "family": "F1/F3",
+        "channel": "WebSearch general web index (extended mode, US index)",
+        "date": "2026-11-28",
+        "text": "IEEE Software OR \"ACM Queue\" … generative AI developer productivity \"bottleneck\" …",
+        "located": [
+          "R09"
+        ]
+      },
+      {
+        "id": "IRQ08",
+        "family": "F4/E5",
+        "channel": "WebSearch general web index (standard mode, US index)",
+        "date": "2026-11-28",
+        "text": "Bacchelli Bird \"Expectations, Outcomes, and Challenges of Modern Code Review\" …",
+        "located": [
+          "R10"
+        ]
+      }
+    ]
+  },
+  "correction_pass": {
+    "date": "2026-11-28",
+    "searcher": "Primary searcher: Claude agent session (Opus 5.5), correction pass after Independent Search Review outcome 'Corrections required'.",
+    "actions": [
+      {
+        "id": "CQ01",
+        "type": "WebSearch general web index (standard mode, US index)",
+        "text": "\"DevOps Enterprise Summit\" Las Vegas 2023 dates August Kersten \"Generative Value Streams\"",
+        "purpose": "Date R01.",
+        "result": "Event listing gives DevOps Enterprise Summit Las Vegas 2023-10-03 to 2023-10-05 (third-party post title). The talk day is not established."
+      },
+      {
+        "id": "CF01",
+        "type": "WebFetch re-open of originals",
+        "targets": [
+          "R01",
+          "R02",
+          "R03",
+          "R04",
+          "R05",
+          "R06",
+          "R07",
+          "R08",
+          "R09 (Logilica original and DZone copy)",
+          "R10",
+          "C02 announcement",
+          "C03 PDF at offset 110,000",
+          "DOES 2023 Slack archive pages 2023-10-03, 2023-10-04, 2023-10-05"
+        ],
+        "result": "All ten R originals opened. Dates and short quotes recorded in the continuation register. C02 date 2025-04-24 confirmed. C03 extract ends at p.51. Archive pages do not identify Kersten's talk day."
+      },
+      {
+        "id": "CF02",
+        "type": "curl direct PDF download",
+        "targets": [
+          "C03 DORA 2025 PDF"
+        ],
+        "result": "Refused by the egress proxy (HTTP 403). VSM chapter still unread."
+      }
+    ]
+  }
 }
