@@ -1,0 +1,24 @@
+record_version = 1
+title = "Issue #145 R0: bounded prior-art search for the systemic thesis (Flow E)"
+primary_flow = "Flow E"
+human_decision = "Maintainer approved the research-first plan #143 and R0 start on 2026-11-28. Claim wording (AC-4) awaits the maintainer's decision."
+independent_review = "Confirmed"
+
+[changelog]
+decision = "Not required"
+reason = "Discovery records only; no report claim, source state, protocol or rule changes. Accepted candidates route to a later Flow A intake."
+
+[synchronization]
+assessed_surfaces = ["governance", "history", "contributor-guidance", "reader-navigation", "doctrine", "repository-architecture", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
+
+[synchronization.non_applicable]
+contributor-guidance = "No contributor obligation changes."
+reader-navigation = "No README or navigation change."
+doctrine = "No interpretation rule or term change; E-element rules are local to this search record."
+repository-architecture = "No artifact boundary change."
+source-registry = "Flow E does not register sources; 10 accepted candidate IDs route to phase 1 Flow A."
+evidence = "No evidence brief change."
+evidence-indexes = "No index change."
+references = "No bibliography change."
+report = "No report text change; TERMINOLOGY_AND_ATTRIBUTION.md wording awaits AC-4."
+protocols = "No protocol change."

@@ -6,6 +6,8 @@
 - **Active #133** now on final source-only Flow D branch `issue-133-final-agarwal-verification`; one narrow metadata PR required to restore accepted use of P-2026-02 after actual-main confirmation. **Do not report issue complete until final PR review, checks, merge and main registry/brief parity.**
 - Historical governance #136 independent-review gap remains separately open.
 
+- 2026-11-28: R0 #145 Flow E prior-art search complete on branch `issue-145-r0-prior-art` (73 candidates; four independent search reviews, last Confirmed). Thesis and mechanism were public from 2023; no located pre-cutoff work combines all six elements or states E4. Claim wording awaits maintainer (AC-4).
+
 ## Active owners
 
 - [#133](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/133) owns Chapter5 and final source metadata, #88 editorial umbrella, #84 sole master plan.
