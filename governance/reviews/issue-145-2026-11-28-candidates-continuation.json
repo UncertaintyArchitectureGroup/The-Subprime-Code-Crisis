@@ -1,16 +1,19 @@
 {
   "date": "2026-11-28",
-  "purpose": "Continuation of the #145 R0 Candidate Register after the Independent Search Review returned 'Corrections required'. C01-C60 remain in issue-145-2026-11-28-candidates.json. R01-R10 are the omitted candidates named in the review record, section 3.",
-  "status": "Correction pass by the primary searcher. Repeat Independent Search Review pending. No candidate is accepted evidence.",
+  "purpose": "Continuation of the #145 R0 Candidate Register after the Independent Search Review returned 'Corrections required'. C01-C60 remain in issue-145-2026-11-28-candidates.json. R01-R10 are the omitted candidates named in the first review record, section 3. R11-R13 are the candidates named in the repeat review record, sections 4 and 7 (correction round 2).",
+  "status": "Correction pass by the primary searcher, round 2 (after the repeat review returned 'Corrections required'). A further Independent Search Review is pending. No candidate is accepted evidence.",
   "prior_register": "issue-145-2026-11-28-candidates.json",
-  "review_record": "issue-145-2026-11-28-independent-search-review.md",
+  "review_record": [
+    "issue-145-2026-11-28-independent-search-review.md",
+    "issue-145-2026-11-28-independent-search-rereview.md"
+  ],
   "criteria": "Unchanged frozen strategy (issue-145-2026-11-28-strategy.md). Routing follows the Accept-versus-Context rule written in the discovery report, section 1. 'Earliest located' never means 'first'. No inference of copying, influence or intent.",
   "common_boundaries": [
-    "Each original was re-opened with WebFetch by the primary searcher on 2026-11-28 before the entry was written. Quotations come from WebFetch extracts produced by a helper model and must be re-checked verbatim in Flow A.",
-    "E4 is No for all ten: no testable hypotheses with stated weakening observations were found in the text read.",
+    "Each original was re-opened with WebFetch by the primary searcher on 2026-11-28 before the entry was written (R01-R10 in round 1, R11-R13 in round 2). Quotations come from WebFetch extracts produced by a helper model and must be re-checked verbatim in Flow A.",
+    "E4 is No for all thirteen under the E4 rule in the discovery report, section 1: none states a hypothesis of its own. R12 states research questions and reports a t-test; that is a measurable claim under the rule.",
     "Funding unknown and replication unavailable unless stated."
   ],
-  "count": 10,
+  "count": 13,
   "candidates": [
     {
       "id": "R01",
@@ -124,7 +127,7 @@
         },
         "E5": {
           "rating": "No",
-          "locator": "Review not addressed as a function in the text read."
+          "locator": "Review not addressed as a function in the text read. The page has a pair-programming section that names knowledge exchange, and \"shorter code review loops\" appears only in an image caption; review itself is not given that function (repeat review, section 3)."
         },
         "E6": {
           "rating": "Partial",
@@ -618,6 +621,186 @@
         }
       },
       "access_depth": "Abstract on the conference page read via WebFetch; full paper not read."
+    },
+    {
+      "id": "R11",
+      "citation": {
+        "title": "Code review in the age of AI: Why developers will always own the merge button",
+        "authors_or_entity": "Elle Shwer (Senior Product Manager, GitHub), GitHub Blog",
+        "year": 2025
+      },
+      "canonical_url": "https://github.blog/ai-and-ml/generative-ai/code-review-in-the-age-of-ai-why-developers-will-always-own-the-merge-button/",
+      "canonical_version": "Company blog original. Search results also list old-style github.blog paths with 2024 dates in the slug (2024-04-11, 2024-06-12, 2024-10-29). The 2024-04-11 path was opened: it serves the same page, with the same 2025-07-14 date. These paths are taken as URL aliases, not earlier versions. No web-archive check was made.",
+      "publication_date": "2025-07-14",
+      "date_established_by": "Displayed date \"July 14, 2025\"; metadata published 2025-07-14T16:38:03+00:00, modified 2025-07-14T16:38:05+00:00. The author page lists the post under 2025-07-14.",
+      "pre_cutoff": true,
+      "search_provenance": {
+        "queries": [
+          "CQ02"
+        ],
+        "channel": "Repeat Independent Search Review, section 4 (WebSearch general web index, US; query text not given in the review record). Located again by the primary searcher with CQ02; original re-opened with WebFetch in correction round 2, 2026-11-28",
+        "date": "2026-11-28"
+      },
+      "relevance": "Direct",
+      "relationship": "Weakens PR-1 for E5. Supports PR-3 for E5: the two functions of review are restated for AI-assisted development.",
+      "hypothesis_comparison": "PR-1 to PR-4. Discriminating question for E5: is review stated as both a quality gate and a means of shared understanding or ownership, for AI-assisted development, before the cutoff? Here both are stated, in July 2025. It does not state E1.",
+      "diagnostic_assessment": "Observed: under the heading \"What a code review is (still) for\" the list includes \"Catches defects and security issues\" and \"Shares knowledge across the team and maintains consistency with your codebase's patterns and standards\". Also \"PR threads are team classrooms.\" The pull request is \"the social contract that says nothing ships until a person is willing to own it.\" On AI: \"AI changes none of that; it only moves the bottlenecks.\" Basis: developer interviews; one figure (Copilot self-review cut back-and-forth \"by roughly a third\"). No delivery-system thesis.",
+      "inclusion_result": "Included",
+      "decision_reason": "Public, dated, attributed, pre-cutoff, about AI-assisted development, and states E2 in part (bottleneck shift). It makes an argument, so the product-marketing exclusion does not apply. Routed Accept for Flow A under rule A3: it is the earliest located dated Yes for E5 that applies both functions to AI-assisted development.",
+      "research_entity": "GitHub (Microsoft).",
+      "funding": "GitHub.",
+      "conflicts": "GitHub sells Copilot code review; the article promotes it and says the interviews inform how GitHub builds it.",
+      "scope": "Vendor blog; developer interviews; code review practice with AI reviewers.",
+      "external_validity": "Vendor view; qualitative; not an independent study.",
+      "replication": "Unavailable.",
+      "proposed_routing": "Accept for Flow A",
+      "coverage": {
+        "E1": {
+          "rating": "No",
+          "locator": "No claim that code-production gains fail to reach delivered value in the text read."
+        },
+        "E2": {
+          "rating": "Partial",
+          "locator": "\"AI changes none of that; it only moves the bottlenecks.\" Bottleneck shift named, not developed. WebFetch extract of the original, re-opened 2026-11-28; wording to be re-checked verbatim in Flow A."
+        },
+        "E3": {
+          "rating": "No",
+          "locator": "Review only; tests and static analysis named as pre-review checks."
+        },
+        "E4": {
+          "rating": "No",
+          "locator": "No hypothesis stated; one interview-based figure (\"by roughly a third\"). Measurable claim only."
+        },
+        "E5": {
+          "rating": "Yes",
+          "locator": "Heading \"What a code review is (still) for\": \"Catches defects and security issues\"; \"Shares knowledge across the team ...\"; \"PR threads are team classrooms.\"; \"nothing ships until a person is willing to own it\"; \"AI changes none of that\"."
+        },
+        "E6": {
+          "rating": "No",
+          "locator": "No cost or value endpoint; \"business goals\" named only for reviewer roles."
+        }
+      },
+      "access_depth": "Full page read via WebFetch; author page and one 2024-dated alias path also opened."
+    },
+    {
+      "id": "R12",
+      "citation": {
+        "title": "Automated Code Review In Practice",
+        "authors_or_entity": "Umut Cihan, Vahid Haratian, Arda İçöz, Mert Kaan Gül, Ömercan Devran, Emircan Furkan Bayendur, Baykal Mehmet Uçar, Eray Tüzün",
+        "year": 2024
+      },
+      "canonical_url": "https://arxiv.org/abs/2412.18531",
+      "canonical_version": "Preprint v1 (2024-12-24); v2 (2024-12-28). Comments: to be presented at ICSE 2025, Software Engineering in Practice track. v1 PDF read.",
+      "publication_date": "2024-12-24 (v1)",
+      "date_established_by": "arXiv submission history (v1 2024-12-24 16:24:45 UTC).",
+      "pre_cutoff": true,
+      "search_provenance": {
+        "queries": [
+          "CQ03"
+        ],
+        "channel": "Repeat Independent Search Review, section 4 (WebSearch general web index, US; query text not given in the review record). Located again by the primary searcher with CQ03; original re-opened with WebFetch in correction round 2, 2026-11-28",
+        "date": "2026-11-28"
+      },
+      "relevance": "Contextual",
+      "relationship": "Context for E5 (both functions stated as the general purpose of review). Mixed evidence for E2: with an AI review tool, pull request closure time rose. Weakens PR-1 for E5 only as a restatement of general theory.",
+      "hypothesis_comparison": "PR-3 for E5: the two functions are stated as review's established purpose, in a study of AI review tools. It concerns AI reviewing human-written changes, not review of AI-written code. It states no E1.",
+      "diagnostic_assessment": "Abstract (v1): \"Code review is a widespread practice to improve software quality and transfer knowledge.\"; \"73.8% of automated comments were resolved\"; \"the average pull request closure duration increased from five hours 52 minutes to eight hours 20 minutes\"; drawbacks \"like faulty reviews, unnecessary corrections, and irrelevant comments\". Body (v1 PDF): RQ1 on usefulness, RQ2 on \"the pace of the pull request closure process\"; an independent samples t-test reports the closure-time increase as significant (p < 0.001). Industrial study, one company, three projects, 4,335 pull requests.",
+      "inclusion_result": "Included",
+      "decision_reason": "Public, dated, attributed, pre-cutoff, about AI-assisted development (LLM-based review), and states E2 in part. Routed Accept for Flow A under rule A3: it is the earliest located dated Yes for E5 in a work on AI-assisted development. Its E5 statement is a background statement of review's purpose, not an application to AI-written code; Flow A should weigh it as such. The repeat review proposed context only; the written rule A3 gives Accept.",
+      "research_entity": "Bilkent University and an industrial partner (affiliations as shown on the paper; to verify in Flow A).",
+      "funding": "Not checked.",
+      "conflicts": "Not established.",
+      "scope": "One software company; about 238 practitioners with access; three projects analysed; surveys.",
+      "external_validity": "One company; AI as reviewer, not as code author.",
+      "replication": "Unavailable.",
+      "proposed_routing": "Accept for Flow A",
+      "coverage": {
+        "E1": {
+          "rating": "No",
+          "locator": "No whole-system thesis in the text read."
+        },
+        "E2": {
+          "rating": "Partial",
+          "locator": "Closure time rose \"from five hours 52 minutes to eight hours 20 minutes\"; Introduction: \"Due to developers' workloads, developers often postpone code review tasks.\" A review-delay observation, not a mechanism across functions. WebFetch extract of the original, re-opened 2026-11-28; wording to be re-checked verbatim in Flow A."
+        },
+        "E3": {
+          "rating": "No",
+          "locator": "Pull request review only."
+        },
+        "E4": {
+          "rating": "No",
+          "locator": "Two research questions (RQ1, RQ2) and a t-test on closure time. No hypothesis is stated. Under the E4 rule this is a measurable claim."
+        },
+        "E5": {
+          "rating": "Yes",
+          "locator": "Abstract: review is a practice \"to improve software quality and transfer knowledge\"; Introduction: \"knowledge sharing, learning, defect identification, and code improvement\". Stated as review's general purpose, in an AI-review study."
+        },
+        "E6": {
+          "rating": "Partial",
+          "locator": "Section III.B: \"From a business standpoint, implementing such tools involves costs that their benefits must justify.\"; token cost about $0.48 per pull request. Tool cost against benefit; no delivery value or lifecycle cost."
+        }
+      },
+      "access_depth": "Abstract pages (current and v1) and v1 PDF read via WebFetch; figures seen as captions only."
+    },
+    {
+      "id": "R13",
+      "citation": {
+        "title": "Quo Vadis, Code Review? Exploring the Future of Code Review",
+        "authors_or_entity": "Michael Dorner, Andreas Bauer, Darja Šmite, Lukas Thode, Daniel Mendez, Ricardo Britto, Stephan Lukasczyk, Ehsan Zabardast, Michael Kormann",
+        "year": 2025
+      },
+      "canonical_url": "https://arxiv.org/abs/2508.06879v1",
+      "canonical_version": "Preprint v1 (2025-08-09), read. Current version v6 (2026-06-12) is post-cutoff; the abstract page shows DOI 10.1145/3816483.3816556. Only v1 is rated here.",
+      "publication_date": "2025-08-09 (v1)",
+      "date_established_by": "arXiv submission history (v1 2025-08-09).",
+      "pre_cutoff": true,
+      "search_provenance": {
+        "queries": [
+          "CQ04"
+        ],
+        "channel": "Repeat Independent Search Review, section 4 (WebSearch general web index, US; query text not given in the review record). Located again by the primary searcher with CQ04; original re-opened with WebFetch in correction round 2, 2026-11-28",
+        "date": "2026-11-28"
+      },
+      "relevance": "Direct",
+      "relationship": "Weakens PR-1 for E5. Supports PR-3 for E5.",
+      "hypothesis_comparison": "Discriminating question for E5: does a dated pre-cutoff work state both functions of review in the context of AI-assisted development? v1 does, as practitioner expectations and the authors' discussion. It states no E1.",
+      "diagnostic_assessment": "Survey of 100 developers at five companies. Abstract (v1): \"Practitioners expect code review to remain essential\"; respondents \"referenced AI and large language models (LLMs)\"; \"emerging tensions concerning understanding, accountability, and trust in automation-mediated code review\". Body (v1 PDF): review as \"a meaningful safeguard for code quality and collaboration\"; \"acts as a mechanism for capturing and preserving human understanding of the software system\"; \"ensures that every line of code has a clear owner\"; \"an increased volume of LLM-generated code and thus review workload\".",
+      "inclusion_result": "Included",
+      "decision_reason": "Public, dated, attributed, pre-cutoff (v1), about AI-assisted development, and states E2 in part. The v1 body was readable, so the access reason for a hold proposed in the repeat review no longer applies. Context only: no Yes on E1 or E2 (A1, A2), not the earliest located E5 Yes (A3; R12 and R11 are earlier), and not a must-screen work (A4).",
+      "research_entity": "Blekinge Institute of Technology and co-authors' institutions (to verify in Flow A).",
+      "funding": "Not checked.",
+      "conflicts": "Not established; some co-authors may be industry-affiliated (to verify).",
+      "scope": "Practitioner survey on expected changes to code review over five years.",
+      "external_validity": "100 respondents, five companies; expectations, not observed outcomes.",
+      "replication": "Unavailable.",
+      "proposed_routing": "Context only",
+      "coverage": {
+        "E1": {
+          "rating": "No",
+          "locator": "No whole-system thesis in the text read."
+        },
+        "E2": {
+          "rating": "Partial",
+          "locator": "\"an increased volume of LLM-generated code and thus review workload\"; \"The amount and pace of generated code by AI will force us to review the code in a different way.\" WebFetch extract of the original, re-opened 2026-11-28; wording to be re-checked verbatim in Flow A."
+        },
+        "E3": {
+          "rating": "No",
+          "locator": "Code review only; a wider range of reviewed artifacts is expected, not analysed."
+        },
+        "E4": {
+          "rating": "No",
+          "locator": "No hypothesis stated; survey questions only."
+        },
+        "E5": {
+          "rating": "Yes",
+          "locator": "\"a meaningful safeguard for code quality and collaboration\"; \"capturing and preserving human understanding of the software system\"; \"every line of code has a clear owner\" (v1 PDF, sections on erosion of trust, understanding and accountability)."
+        },
+        "E6": {
+          "rating": "No",
+          "locator": "Review time (median about three hours per week) only; no value or cost endpoint."
+        }
+      },
+      "access_depth": "Abstract pages (current and v1) and v1 PDF read via WebFetch; figures seen as captions only. Later versions not read."
     }
   ]
 }

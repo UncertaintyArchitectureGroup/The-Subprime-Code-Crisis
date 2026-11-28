@@ -172,7 +172,7 @@
       },
       "E4": {
         "rating": "Partial",
-        "locator": "Hypotheses are tested statistically (e.g., the \"fail fast, fix fast\" idea found unsupported, per InfoQ 2025-09-29); not a falsifiable decomposition of the delivery-system thesis."
+        "locator": "The report states its own hypotheses and reports tests: p.38 \"To construct these hypotheses, we're going to follow the literature\"; p.45 \"We hypothesized that AI adoption would either (1) increase developers' sense of meaning\", with \"no impact\" found. Re-checked in the PDF on 2026-11-28 (correction round 2); earlier locator relied on InfoQ 2025-09-29. Not a falsifiable decomposition of the delivery-system thesis, and no weakening observations stated."
       },
       "E5": {
         "rating": "No",
@@ -297,7 +297,7 @@
       },
       "E4": {
         "rating": "No",
-        "locator": "Not addressed."
+        "locator": "Spearman correlations with a p < 0.05 threshold; no hypothesis stated on the page (re-checked 2026-11-28, correction round 2). Under the E4 rule (discovery report, section 1), a statistical or causal estimate without a hypothesis the work itself states is a measurable claim and rates No."
       },
       "E5": {
         "rating": "No",
@@ -818,10 +818,10 @@
     },
     "relevance": "Direct",
     "relationship": "Contextualizes PR-4 (boundary date)",
-    "hypothesis_comparison": "Not pre-cutoff. It is the earliest located explicit E5 statement, dated on the cutoff day.",
+    "hypothesis_comparison": "Not pre-cutoff. An explicit E5 statement dated on the cutoff day. It is not the earliest located E5 statement for AI-assisted development: R12 (2024-12-24), R11 (2025-07-14) and R13 (2025-08-09) are earlier.",
     "diagnostic_assessment": "Essay; cites a Cortex benchmark (incidents per PR ~+24%, change failure ~+30%) not inspected here.",
-    "inclusion_result": "Included",
-    "decision_reason": "Boundary-date work; context only under the strategy.",
+    "inclusion_result": "Excluded",
+    "decision_reason": "Not published before 2026-01-05: dated on the cutoff day. Excluded under the strategy's inclusion criteria, like the other post-cutoff records, and recorded as context only. Corrected 2026-11-28 in correction round 2 (was Included).",
     "research_entity": "Addy Osmani.",
     "funding": "None.",
     "conflicts": "None declared in the inspected text; not otherwise established.",
@@ -1385,7 +1385,7 @@
       },
       "E4": {
         "rating": "No",
-        "locator": "Not a decomposition."
+        "locator": "Estimated effects on review load, original-code productivity and rework after Copilot's introduction; the abstract states no labelled hypothesis (re-checked 2026-11-28, correction round 2), and none was recorded in the v3 PDF read. Not a decomposition. Under the E4 rule (discovery report, section 1), a statistical or causal estimate without a hypothesis the work itself states is a measurable claim and rates No."
       },
       "E5": {
         "rating": "No",
@@ -3133,7 +3133,7 @@
       },
       "E4": {
         "rating": "No",
-        "locator": "Task-level study; no delivery-system content."
+        "locator": "RCT on task time; no hypothesis recorded in the abstract read; the test concerns individual task speed, not E1 or E2 content. Under the E4 rule (discovery report, section 1), a statistical or causal estimate without a hypothesis the work itself states is a measurable claim and rates No."
       },
       "E5": {
         "rating": "No",
@@ -3193,7 +3193,7 @@
       },
       "E4": {
         "rating": "No",
-        "locator": "Not addressed in the inspected text."
+        "locator": "Two-phase controlled experiment with a stated objective (\"investigates whether co-development with AI assistants affects software maintainability\"); no labelled hypothesis in the abstract (re-checked 2026-11-28, correction round 2) or the first portion read. Under the E4 rule (discovery report, section 1), a statistical or causal estimate without a hypothesis the work itself states is a measurable claim and rates No."
       },
       "E5": {
         "rating": "No",
@@ -3253,7 +3253,7 @@
       },
       "E4": {
         "rating": "No",
-        "locator": "Not addressed in the inspected text."
+        "locator": "Causal estimates by \"a state-of-the-art difference-in-differences design\" and \"panel generalized-method-of-moments estimation\"; no research question or hypothesis named in the abstract (re-checked 2026-11-28, correction round 2). Body not read. Under the E4 rule (discovery report, section 1), a statistical or causal estimate without a hypothesis the work itself states is a measurable claim and rates No."
       },
       "E5": {
         "rating": "No",

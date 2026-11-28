@@ -431,7 +431,7 @@
   "candidate_register": {
     "title": "Issue 145 R0 Flow E Candidate Register (prior-art landscape)",
     "cutoff": "Published before 2026-01-05",
-    "status": "Primary screening complete; corrected 2026-11-28 after Independent Search Review outcome 'Corrections required'. Repeat Independent Search Review pending. No candidate is accepted evidence.",
+    "status": "Primary screening complete; corrected 2026-11-28 after Independent Search Review outcome 'Corrections required' (round 1), and again after the repeat review's 'Corrections required' (round 2). A further Independent Search Review is pending. No candidate is accepted evidence.",
     "common_boundaries": [
       "Accept for Flow A means a candidate for later registration and full review, not evidence acceptance.",
       "Coverage ratings E1-E6 are screening judgements on the inspected text. 'No' means not found in the text read. 'Not read' means the text could not be read; that is missing measurement, not measured absence.",
@@ -443,7 +443,7 @@
     "file": "governance/reviews/issue-145-2026-11-28-candidates.json",
     "count": 60,
     "continuation_file": "governance/reviews/issue-145-2026-11-28-candidates-continuation.json",
-    "continuation_count": 10
+    "continuation_count": 13
   },
   "screened_beyond_stop_rule": [
     {
@@ -465,7 +465,7 @@
       "author": "Ralf Huuck, DZone",
       "url": "https://dzone.com/articles/shifting-bottleneck-how-ai-is-reshaping-the-sdlc",
       "date": "2026-03-10 (DZone copy); original 2025-12-09",
-      "note": "Not post-cutoff as an object. The DZone copy (2026-03-10) is a later syndication: it says it was \"Published at DZone with permission of Ralf Huuck\" and opens with the same sentence as the Logilica original, \"The Shifting Bottleneck Conundrum: How AI Is Reshaping the Software Development Lifecycle\" (https://www.logilica.com/blog/the-shifting-bottleneck-conundrum-how-ai-is-reshaping-the-software-development-lifecycle), displayed 2025-12-09. Moved into the register as R09 (issue-145-2026-11-28-candidates-continuation.json). Corrected 2026-11-28 after Independent Search Review correction 2.",
+      "note": "Not post-cutoff as an object. The DZone copy (2026-03-10) is a later syndication: it says it was \"Published at DZone with permission of Ralf Huuck\" and opens with the same sentence as the Logilica original, \"The software development industry has witnessed an unprecedented transformation…\". The original is titled \"The Shifting Bottleneck Conundrum: How AI Is Reshaping the Software Development Lifecycle\" (https://www.logilica.com/blog/the-shifting-bottleneck-conundrum-how-ai-is-reshaping-the-software-development-lifecycle), displayed 2025-12-09. Moved into the register as R09 (issue-145-2026-11-28-candidates-continuation.json). Corrected 2026-11-28 after Independent Search Review correction 2. Wording corrected in round 2: the note had quoted the original's title as its opening sentence; the opening sentence is the one recorded in R09.",
       "moved_to_register": "R09"
     },
     {
@@ -645,6 +645,54 @@
         ],
         "result": "Refused by the egress proxy (HTTP 403). VSM chapter still unread."
       }
+    ],
+    "round_2": {
+      "date": "2026-11-28",
+      "searcher": "Primary searcher: Claude agent session (Opus 5.5), correction round 2 after the repeat review returned 'Corrections required'.",
+      "actions": [
+        {
+          "id": "CQ02",
+          "type": "WebSearch general web index (standard mode, US index)",
+          "text": "\"Code review in the age of AI\" \"merge button\" GitHub blog",
+          "purpose": "Locate R11.",
+          "result": "Original located. Results also list github.blog paths with 2024 dates in the slug; the 2024-04-11 path serves the same page dated 2025-07-14."
+        },
+        {
+          "id": "CQ03",
+          "type": "WebSearch general web index (standard mode, US index)",
+          "text": "\"Automated Code Review In Practice\" LLM pull request closure knowledge transfer arXiv",
+          "purpose": "Locate R12.",
+          "result": "arXiv 2412.18531 (v1, v2) and ICSE 2025 SEIP listing located."
+        },
+        {
+          "id": "CQ04",
+          "type": "WebSearch general web index (standard mode, US index)",
+          "text": "\"Quo Vadis, Code Review\" Dorner arXiv understanding accountability trust",
+          "purpose": "Locate R13.",
+          "result": "arXiv 2508.06879 v1 PDF and later versions located."
+        },
+        {
+          "id": "CF03",
+          "type": "WebFetch re-open of originals",
+          "targets": [
+            "R11 original, GitHub author page, 2024-04-11 alias path",
+            "R12 abstract (current and v1) and v1 PDF",
+            "R13 abstract (current and v1) and v1 PDF",
+            "C03 DORA 2025 PDF (first 100,000 characters; search for stated hypotheses)",
+            "C05 Faros page, C23, C53 and C54 abstract pages (search for stated hypotheses and designs)"
+          ],
+          "result": "All opened. R11 date 2025-07-14 and quotes confirmed. R12 v1 2024-12-24 and abstract phrases confirmed; body read. R13 v1 2025-08-09 and abstract phrase confirmed; v1 body read. C03 states its own hypotheses (p.38, p.45). C05, C23, C53 and C54 state no hypothesis in the text re-checked. The DORA 2025 VSM chapter was not reached."
+        }
+      ]
+    }
+  },
+  "repeat_review_queries": {
+    "note": "The repeat Independent Search Review (issue-145-2026-11-28-independent-search-rereview.md, section 1 and 4) ran 8 omission searches (4 extended) on E4 and E5 and opened 7 further originals. The review record does not give the query texts, so they are not recorded here and are not counted as recorded queries. R11-R13 come from that review; the primary searcher located each again with CQ02-CQ04.",
+    "count_run": 8,
+    "located": [
+      "R11",
+      "R12",
+      "R13"
     ]
   }
 }
