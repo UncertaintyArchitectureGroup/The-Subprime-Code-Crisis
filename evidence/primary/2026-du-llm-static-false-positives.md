@@ -1,0 +1,186 @@
++++
+source_ids = ["P-2026-07"]
+evidence_review = "Reviewed brief"
+integration_audit = "Verified"
+last_verified = "2026-11-29"
+independent_review = "Confirmed"
+current_use = ["REFERENCES.md"]
++++
+
+# Du et al.: LLMs filtering static-analysis false alarms at Tencent
+
+## Current state — 2026-11-29, #153 Batch B
+
+Registered and briefed under Flow A in [#153](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/153)
+Batch B (#111 candidate D15, routed "Accept for Flow A" in the
+[#111 Candidate Register](../../governance/reviews/issue-111-2026-10-23-candidates.json)).
+Evidence review is **Reviewed brief**; integration audit is proposed as
+**Verified / 2026-11-29** in this verification-proposal commit (implementation
+record item F-1). As the
+[same-PR final verification rule](../../governance/status-model.md#same-pr-final-verification)
+requires, the head under review already carries the proposed state, the proposed
+date and `independent_review = "Confirmed"` in the front matter. **No independent
+review has taken place yet**: these values are a proposal for the named review
+below (F-2), not its result. They stand only if that review confirms this exact
+head on 2026-11-29; any other outcome or date changes the state or date in a new
+commit and the review is repeated. The work record keeps a non-`Confirmed` value
+until the record-only commit (F-4). See the
+[Batch B implementation record](../../governance/reviews/issue-153-2026-11-29-batch-b-implementation.md).
+
+## Citation, version and access
+
+Xueying Du, Jiayi Feng, Yi Zou, Wei Xu, Jie Ma, Wei Zhang, Sisi Liu, Xin Peng and
+Yiling Lou. *Reducing False Positives in Static Bug Detection with LLMs: An
+Empirical Study in Industry*. [arXiv:2601.18844v1](https://arxiv.org/abs/2601.18844v1),
+26 January 2026, the only version listed. No comment, journal reference or venue;
+preprint.
+
+**P-2026-07; primary empirical research; industrial evaluation study.** Reviewed
+object: arXiv **v1**. Read on 2026-11-29 through WebFetch (abstract page and the
+whole v1 HTML text in three passes; quotes confirmed by exact-string prompts).
+Figure 3 (results by bug type) is an image and was not read.
+
+## Research question, design and population
+
+RQs (§1, §3.2): prevalence of false positives in industry (RQ1); effectiveness of
+LLM-based false-alarm reduction, by basic LLMs, prompting strategies, hybrid
+LLM-plus-static-analysis techniques and comparison with learning-based methods
+(RQ2); time and monetary cost (RQ3); results by bug type and failure cases (RQ4).
+Setting: Tencent's advertising and marketing services business line; proprietary
+static analyzer BkCheck; three bug types (null-pointer dereference, out-of-bounds,
+divide-by-zero), September 2024 to June 2025, mostly C/C++. Dataset (Table 1):
+**433 alarms, 328 false and 105 true** (NPD 107/29, DBZ 139/19, OOB 82/57),
+labelled in two manual rounds (developers, then reviewers, seniors for disputes);
+unresolved or context-incomplete cases were removed, and §3.1 asserts "it is
+highly unlikely that true positives were inadvertently discarded". Methods: four
+LLMs (GPT-4o, Claude-Opus-4, Qwen-3-Coder, DeepSeek-R1) with four prompting
+strategies; two hybrid techniques, LLM4SA and LLM4PFA; four learning-based
+baselines trained on public data. FPR_R is the share of false alarms eliminated;
+recall is on true bugs.
+
+## Directly observed findings
+
+Every summary result of §4 (as extracted from Tables 2–4):
+
+- **Hybrid techniques (favourable).** Abstract (verbatim): "hybrid techniques of
+  LLM and static analysis eliminate 94–98% of false positives with high recall".
+  LLM4PFA: FPR_R 0.98 / 0.94 / 0.98 / 0.95 with recall 0.75 / 0.88 / 0.79 / 0.86
+  (GPT-4o / Claude / Qwen / DeepSeek). LLM4SA: FPR_R 0.84–0.96, recall 0.65–0.86.
+- **Recall below the firm's threshold (limiting).** §5.1.1 (verbatim): "recall
+  remains below the enterprise-expected threshold of 90%".
+- **Standalone prompting (weaker).** FPR_R ranges: basic 0.26–0.52, chain of
+  thought 0.24–0.40, few-shot 0.43–0.72, bug-type prompts 0.52–0.65; accuracy as low
+  as 0.40 for basic prompting.
+- **Learning-based baselines.** FPR_R 0.19–0.34 for Devign, ReGVD and LLMAO;
+  LineVul labelled everything a false positive (FPR_R 1.00, recall 0.00). §4.3.2
+  (verbatim): "all evaluated LLM-based methods consistently outperform deep
+  learning approaches"; this is not true for every metric in the tables (basic
+  prompting accuracy 0.40 is below Devign's 0.44).
+- **Cost (favourable, Table 4).** Time per alarm 2.1 s to 109.5 s (LLM4PFA 12.6–58.3
+  s); API cost per alarm $0.0011 to $0.12 (LLM4PFA $0.0025–$0.120). The manual
+  comparison is interview-based: §4.2 "the average time required to examine a
+  single alarm was approximately 10 minutes per round" and "one single bug alarm
+  would cost 10 to 20 minutes of manual inspection effort" (five interviewees). It
+  is not a measured labour comparison.
+- **Prevalence.** The dataset is 76% false positives; the RQ1 answer cites about 90%
+  including excluded records (two figures for different denominators).
+- **Failure cases (§4.5).** Failures concentrated in long functions and many
+  conditionals; most methods did best on divide-by-zero and worst on null pointers
+  (figure values not read).
+- **Unmeasured claim.** §5.1.1: explanations cut reviewer time "from about 10
+  minutes to approximately 3 minutes" (partial quote); no method is described.
+
+## Derived calculations
+
+Recomputed by script: 328 / 433 = **75.8%** false; per-type totals 136, 158 and
+139. Missed true bugs implied by LLM4PFA recall on 105 true alarms: about **26**
+(GPT-4o), **13** (Claude), **22** (Qwen) and **15** (DeepSeek), rounded from the
+printed recall. Machine time is about 10× to 95× below the 600–1,200-second
+interview estimate, but the two are measured differently.
+
+## Source-author interpretation
+
+LLM-based filtering, especially combined with static analysis, shows large
+potential for reducing false alarms cost-effectively; recall must
+improve for enterprise use.
+
+## Repository interpretation
+
+A narrow, favourable control result in one company: an automated triage step
+removed almost all false static-analysis alarms at low machine cost, while missing
+roughly 12–25% of the true bugs, below the firm's own 90% recall threshold. It is
+a candidate functional substitute for one review/test chore, alarm triage, not a
+whole-node improvement. Labour savings are inferred from interview estimates, not
+measured. LLM4PFA is the authors' own earlier technique and the evaluation runs on
+company-controlled data.
+
+## Hypothesis cards this source bears on (AC-2)
+
+| Card | Direction | Why |
+| --- | --- | --- |
+| TST-2 | Supports (narrow, bounded) | The better hybrid technique, LLM4PFA, eliminated 94–98% of false alarms with recall 0.75–0.88 (Table 2); across both hybrid techniques FPR_R is 0.84–0.98 and recall 0.65–0.88 (LLM4SA 0.84–0.96 and 0.65–0.86). The abstract's "94–98% … with high recall" is the source's wording. This cuts false-alarm burden at low machine cost; but recall below 0.90 means missed true bugs, below the 90% threshold (§5.1.1), and human effort was not measured. |
+| ALT-1 | Partly consistent (narrow) | Automated triage supplies part of the alarm-review function; the missed true bugs show the substitute is incomplete. |
+| REV-2 | Context | Alarm triage is adjacent to review; no review-path cost or ownership outcome. |
+| ALT-6b | Context | Net value depends on the cost of missed true bugs, which is not valued. |
+
+**Source hypothesis comparison.** TST-2 predicts better assurance per total
+effort from suitable automation; its weakening condition includes "unchanged or
+worse relevant detection". Here false-alarm burden falls sharply while some true
+detections are lost, so the result supports a lower-burden triage step only if
+the lost recall is acceptable to the owner, which the source does not decide.
+Strength if used: moderate for false-alarm reduction on this dataset; weak for
+labour or lifecycle value.
+
+## What the source does not establish
+
+Measured reviewer time savings; acceptability of the missed true bugs;
+generalization to other analyzers, languages, bug types or firms; lifecycle ROI;
+performance on alarms excluded during labelling.
+
+## Limitations, conflicts and external validity
+
+§6: label reliability rests on internal reviewers without agreement statistics;
+LLM randomness (three runs, majority vote); one company over ten months; mostly
+C/C++ memory-safety bugs; cost and time depend on the API and hardware. Four
+authors are Tencent employees and the data are Tencent's; four authors (Du, Zou,
+Peng, Lou) wrote LLM4PFA, the best technique evaluated. Affiliations: Fudan
+University and Tencent. No funding or acknowledgements statement appears in the
+text read.
+
+## Repository locations using the source
+
+- `REFERENCES.md`: bibliography entry added in #153 Batch B. No report, README,
+  map, protocol or attribution use.
+
+## Repository integration audit
+
+- Source ID and exact version: P-2026-07, arXiv v1 (2026-01-26), read 2026-11-29.
+- Search on 2026-11-29: ID, "2601.18844", "Xueying", "Tencent", "LLM4PFA",
+  "BkCheck", "false positives" across `report/`, `README.md`, `protocols/`,
+  `REFERENCES.md`, `evidence/`, `TERMINOLOGY_AND_ATTRIBUTION.md`, `GLOSSARY.md`,
+  `DOCTRINE.md`. Only the #111 review records mention it.
+- Trace and script: [Batch B implementation record](../../governance/reviews/issue-153-2026-11-29-batch-b-implementation.md).
+- Protocol outcome: **No protocol change**.
+- Integration status: proposed **Verified**, Last verified
+  2026-11-29, pending the independent review below; not yet confirmed.
+
+## Independent review
+
+- Primary agent: #153 Batch B implementer (Claude, this session).
+- Proposed independent reviewer: Claude Fable 5.2, in a clean session without the
+  author's notes, opening the originals and recomputing numbers (item F-2).
+- Proposed outcome under review: `Confirmed` on 2026-11-29 for the corrected head
+  (correction round 1) under repeat review, the value the front matter carries. This is a
+  proposal pending that review, not a review result.
+- Review records: the first independent review (Claude Fable 5.2, 2026-11-29,
+  head `37153f9`) is recorded in two parts, [part 1](../../governance/reviews/issue-153-2026-11-29-batch-b-review-part-1.md)
+  (`governance/reviews/issue-153-2026-11-29-batch-b-review-part-1.md`, the seven
+  sources P-2023-03, P-2025-13, P-2025-14 and P-2026-07 to P-2026-10, which include
+  this one); the other six sources are in [part 2](../../governance/reviews/issue-153-2026-11-29-batch-b-review-part-2.md)
+  (`governance/reviews/issue-153-2026-11-29-batch-b-review-part-2.md`). Its outcome was `Corrections
+  required`; the corrections are applied in correction round 1 of the
+  [implementation record](../../governance/reviews/issue-153-2026-11-29-batch-b-implementation.md).
+  The repeat review of the corrected head is to be recorded at
+  `governance/reviews/issue-153-2026-11-29-batch-b-rereview.md` (not yet written).
+- Review date: — (repeat review pending; the first review on 2026-11-29 did not
+  confirm head `37153f9`).

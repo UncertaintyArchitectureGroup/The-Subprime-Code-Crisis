@@ -129,6 +129,71 @@ A source appearing here is not automatically peer reviewed, independently valida
 - He, Miller, Agarwal, Kästner & Vasilescu. [*Speed at the Cost of Quality: How Cursor AI Increases Short-Term Velocity and Long-Term Complexity in Open-Source Projects*](https://arxiv.org/abs/2511.04427v3). arXiv v3, 26 January 2026 (v1: 6 November 2025); MSR '26 per arXiv.
 - [Evidence brief](evidence/primary/2025-he-cursor-velocity-quality.md) records the matched DiD and GMM estimates, a source-internal complexity-percentage discrepancy and shared authorship with P-2026-02.
 
+### P-2023-03 — Code generators for young novice learners
+
+- Kazemitabaar, Chow, Ma, Ericson, Weintrop & Grossman. [*Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming*](https://arxiv.org/abs/2302.07427v2). arXiv v2, 21 February 2023; CHI '23 per arXiv (ACM version not checked).
+- [Evidence brief](evidence/primary/2023-kazemitabaar-novice-code-generators.md) records assisted authoring gains and non-significant unaided and one-week differences, which are not equivalence.
+
+### P-2025-13 — An agent versus a copilot
+
+- Chen, Talwalkar, Brennan & Neubig. [*Code with Me or for Me? How Increasing AI Automation Transforms Developer Workflows*](https://arxiv.org/abs/2507.08149v2). arXiv v2, 13 September 2025.
+- Preprint. [Evidence brief](evidence/primary/2025-chen-agent-vs-copilot.md) records the 35-point correctness difference, the asymmetric effort measure and the authors' affiliation with the agent's developer.
+
+### P-2025-14 — Copilot at NAV over two years
+
+- Stray, Brandtzæg, Wivestad, Barbala & Moe. [*Developer Productivity With and Without GitHub Copilot: A Longitudinal Mixed-Methods Case Study*](https://arxiv.org/abs/2509.20353v2). arXiv v2, 28 January 2026 (v1: 24 September 2025); HICSS-59 per arXiv.
+- [Evidence brief](evidence/primary/2025-stray-nav-copilot-longitudinal.md) records the null commit-activity result and the pre-adoption difference between users and non-users.
+
+### P-2026-07 — LLM filtering of static-analysis alarms
+
+- Du, Feng, Zou, Xu, Ma, Zhang, Liu, Peng & Lou. [*Reducing False Positives in Static Bug Detection with LLMs: An Empirical Study in Industry*](https://arxiv.org/abs/2601.18844v1). arXiv v1, 26 January 2026.
+- Preprint. [Evidence brief](evidence/primary/2026-du-llm-static-false-positives.md) records false-alarm reduction, missed true bugs, interview-based manual time and author/employer conflicts.
+
+### P-2026-08 — Human and ChatGPT review recommendations
+
+- Crupi, Tufano & Bavota. [*Studying Quality Improvements Recommended via Manual and Automated Code Review*](https://arxiv.org/abs/2602.11925v1). arXiv v1, 12 February 2026; ICPC '26 per the manuscript (not checked).
+- [Evidence brief](evidence/primary/2026-crupi-manual-vs-automated-review.md) records the low overlap with human recommendations and the validity of extra comments.
+
+### P-2026-09 — Orchestrated agentic delivery in three programs
+
+- Armesto & Kolb. [*Orchestrating Human-AI Software Delivery: A Retrospective Longitudinal Field Study of Three Software Modernization Programs*](https://arxiv.org/abs/2603.20028v1). arXiv v1, 20 March 2026.
+- Preprint by executives of the platform's developer. [Evidence brief](evidence/primary/2026-armesto-orchestrated-delivery.md) records the descriptive, retrospective design, modelled effort and the tool-centric validation result.
+
+### P-2026-10 — Copilot versus a human pair partner
+
+- Gardella, Prather, Leinonen, Denny, Pettit & Riggs. [*Fast and Forgettable: A Controlled Study of Novices’ Performance, Learning, Workload, and Emotion in AI-Assisted and Human Pair Programming Paradigms*](https://arxiv.org/abs/2604.18538v1). arXiv v1, 20 April 2026.
+- Preprint. [Evidence brief](evidence/primary/2026-gardella-pair-programming-retention.md) records the performance and workload results and the imprecise one-week retest.
+
+### P-2026-11 — Deferred AI hints in a course
+
+- Singh, Brooks, Li, Kim & Wang. [*Hint-Writing with Deferred AI Assistance: Fostering Critical Engagement in Data Science Education*](https://arxiv.org/abs/2604.19931v1). arXiv v1, 21 April 2026.
+- Preprint. [Evidence brief](evidence/primary/2026-singh-deferred-ai-hints.md) records better hint quality, no significant learning difference, attrition and matching.
+
+### P-2026-12 — An enterprise "2×" mandate and review load
+
+- He, Agarwal, Denisov-Blanch, Azaletskiy, Koyejo & Vasilescu. [*AI Writes Faster Than Humans Can Review: A Longitudinal Study of an Enterprise "2×" Mandate*](https://arxiv.org/abs/2607.01904v3). arXiv v3, 11 November 2026 (first submitted 3 July 2026).
+- Preprint. [Evidence brief](evidence/primary/2026-he-enterprise-2x-mandate.md) records the adoption estimates, review-load and coverage changes, null short-horizon quality proxies and shared authorship with P-2025-12 and P-2026-02.
+
+### P-2026-13 — Judging LLM-generated assertions
+
+- Kaufman, Brun, Murali & Endres. [*Programmers Are Poor and Overconfident Judges of LLM-Generated Assertions*](https://arxiv.org/abs/2607.08885v1). arXiv v1, 9 July 2026.
+- Preprint. [Evidence brief](evidence/primary/2026-kaufman-llm-assertion-judgment.md) records accuracy on incorrect assertions and the null and adverse comment results.
+
+### P-2026-14 — Coding agents and code comprehension
+
+- Balepur, Baumler, Chen, Choi, Rudinger & Boyd-Graber. [*(Im)Paired Programming: Coding Agents Improve Productivity but Harm Understanding*](https://arxiv.org/abs/2607.26375v1). arXiv v1, 29 July 2026.
+- Preprint. [Evidence brief](evidence/primary/2026-balepur-agent-comprehension.md) records the comprehension result, the chatbot comparator, the appendix values and the figure-only main-outcome means (not read).
+
+### P-2026-15 — ChatGPT, recall and ownership in a novice course
+
+- Bergh, Tag, Vassar & Renzella. [*Your Programming Students' Cognition with ChatGPT: Higher Performance, Lower Retention, and Reduced Ownership*](https://arxiv.org/abs/2609.21194v1). arXiv v1, 18 September 2026.
+- Preprint. [Evidence brief](evidence/primary/2026-bergh-chatgpt-retention-ownership.md) records higher scores with lower immediate and 48-hour recall and no statistically detected difference in decay over 48 hours.
+
+### P-2026-16 — Linux Foundation survey of OSS communities
+
+- Boysel & Lai / Linux Foundation Research. [*Navigating Open Source Software Development in the Generative AI Era: Challenges and Opportunities for Project Communities*](https://www.linuxfoundation.org/research/oss-development-gen-ai-era-2026?hsLang=en). October 2026; DOI 10.70828/BUHS3754.
+- Institutional survey report; not peer reviewed. [Evidence brief](evidence/primary/2026-linux-foundation-oss-genai-survey.md) records self-selected respondents, item denominators and the combined "low-quality and/or AI-generated" item.
+
 ## Primary documentary sources
 
 ### D-2022-01 — GitHub: the scope of its Copilot productivity claim

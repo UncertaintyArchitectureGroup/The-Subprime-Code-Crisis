@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-11-29 — Phase 1 Flow A intake, Batch B (#153)
+
+- Register 13 #111 candidates routed "Accept for Flow A" and add evidence briefs, index entries and bibliography entries: P-2023-03 (Kazemitabaar et al.), P-2025-13 (Chen et al.), P-2025-14 (Stray et al.), P-2026-07 (Du et al.), P-2026-08 (Crupi et al.), P-2026-09 (Armesto and Kolb), P-2026-10 (Gardella et al.), P-2026-11 (Singh et al.), P-2026-12 (He et al., enterprise mandate), P-2026-13 (Kaufman et al.), P-2026-14 (Balepur et al.), P-2026-15 (Bergh et al.) and P-2026-16 (Linux Foundation Research survey).
+- Candidate D11 (Cihan et al.) is already registered as P-2024-03 and is not registered again; no other candidate duplicates or versions a registered object.
+- Each brief records the version read and access route, re-checked quotes, the summary results the source states in text, captions and tables, favourable, null and adverse, with figure-only and chart-only values named as not read, recomputed numbers where possible, and the hypothesis cards it bears on with a direction, for the C1–C4 evidence matrices.
+- The first independent review (two parts, `governance/reviews/issue-153-2026-11-29-batch-b-review-part-1.md` and `-part-2.md`) returned `Corrections required`; correction round 1 adds omitted results and fixes wording in nine briefs (outcome definition for P-2026-12; Appendix A for P-2026-14, whose COD-1 direction becomes `Context`), five registry rows' wording, one bibliography note and every brief's review-record pointer. A repeat review of the corrected head is pending.
+- All 13 are `Reviewed brief` and carry the proposed final state `Verified`, `Last verified` 2026-11-29, for the repeat independent review of the corrected head under the same-PR final verification rule. The state stands only if that review confirms it.
+- No report claim, hypothesis card, verdict, evidence matrix, protocol, map or attribution text changed.
+
 ## 2026-11-29 — Phase 1 Flow A intake, Batch A (#153)
 
 - Register nine R0-accepted objects (#145) and add evidence briefs, index entries and bibliography entries: S-2023-01 (Böckeler/Thoughtworks), P-2024-02 (DORA 2024), P-2024-03 (Cihan et al.), D-2025-11 (GitHub on code review), P-2025-11 (Faros AI), S-2025-06 (Bain), P-2025-10 (DORA 2025 with the AI Capabilities Model post, one object), S-2025-07 (Patzak/AWS) and P-2025-12 (He et al.).

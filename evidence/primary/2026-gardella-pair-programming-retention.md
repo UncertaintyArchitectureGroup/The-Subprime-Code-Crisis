@@ -1,0 +1,181 @@
++++
+source_ids = ["P-2026-10"]
+evidence_review = "Reviewed brief"
+integration_audit = "Verified"
+last_verified = "2026-11-29"
+independent_review = "Confirmed"
+current_use = ["REFERENCES.md"]
++++
+
+# Gardella et al.: Copilot versus a human pair partner, and a one-week retest
+
+## Current state — 2026-11-29, #153 Batch B
+
+Registered and briefed under Flow A in [#153](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/153)
+Batch B (#111 candidate D09, routed "Accept for Flow A" in the
+[#111 Candidate Register](../../governance/reviews/issue-111-2026-10-23-candidates.json)).
+Evidence review is **Reviewed brief**; integration audit is proposed as
+**Verified / 2026-11-29** in this verification-proposal commit (implementation
+record item F-1). As the
+[same-PR final verification rule](../../governance/status-model.md#same-pr-final-verification)
+requires, the head under review already carries the proposed state, the proposed
+date and `independent_review = "Confirmed"` in the front matter. **No independent
+review has taken place yet**: these values are a proposal for the named review
+below (F-2), not its result. They stand only if that review confirms this exact
+head on 2026-11-29; any other outcome or date changes the state or date in a new
+commit and the review is repeated. The work record keeps a non-`Confirmed` value
+until the record-only commit (F-4). See the
+[Batch B implementation record](../../governance/reviews/issue-153-2026-11-29-batch-b-implementation.md).
+
+## Citation, version and access
+
+Nicholas Gardella, James Prather, Juho Leinonen, Paul Denny, Raymond Pettit and
+Sara L. Riggs. *Fast and Forgettable: A Controlled Study of Novices' Performance,
+Learning, Workload, and Emotion in AI-Assisted and Human Pair Programming
+Paradigms*. [arXiv:2604.18538v1](https://arxiv.org/abs/2604.18538v1), 20 April
+2026, the only version listed (cs.HC). arXiv comment: online appendices at
+Zenodo 10.5281/zenodo.19665253 (not opened). No journal reference; preprint.
+
+**P-2026-10; primary empirical research; within-subjects controlled study.**
+Reviewed object: arXiv **v1**. Read on 2026-11-29 through WebFetch: abstract page
+and the HTML full text. The versioned HTML URL was repeatedly rate-limited; the
+text was read from the unversioned HTML URL, whose header stamp identifies v1.
+Two passes plus exact-string checks; figures were not rendered and the weighting
+symbol of Eq. 1 was lost in conversion.
+
+## Research question, design and population
+
+Four RQs (§1): actual and perceived performance (RQ1), learning retention (RQ2),
+workload (RQ3) and emotion (RQ4), comparing human–human pair programming with
+working alone with an AI teammate. §3.1: 62 prospective participants, 25 reached
+screening, two were ineligible and one dropped out; "The remaining 22 participants
+completed the full study." (11 pairs; novice or intermediate Python; mean age
+20.8). Within-subjects, counterbalanced over eight permutations (§3.4). Session 1:
+each participant worked 20 minutes with the human partner and 20 minutes alone
+with GitHub Copilot and Copilot Chat using GPT-4.1 (the human condition had
+standard IntelliSense). Tasks: eight HumanEval problems in two pools; Copilot Chat
+solved all eight in one shot when given the text (§3.3). Session 2, about one week
+later (0.8–1.29 weeks), each participant retook **the same tasks** solo, without
+assistance; participants learned this only at week 2. Incentive: participants
+were told to "balance productivity and understanding the code" (§3.5) and that a
+top-15% score earned a bonus; under IRB-approved deception no grand score was
+computed and everyone received the bonus. Analysis: regressions with wild
+cluster bootstrap, Benjamini–Hochberg adjustment within each RQ.
+
+## Directly observed findings
+
+Every summary result of §4 (B = AI-condition coefficient):
+
+- **Performance (favourable to AI, Table 1).** Team performance B = 14.09, 95% CI
+  [6.46, 22.89], p < .001, p_adj < .001, g = 0.99 (human-condition constant
+  74.30). Self-graded performance B = −0.23, p = .435, **not significant**.
+- **Retention (Table 2).** Retest change (Session 2 minus Session 1) B = −18.88,
+  CI [−32.87, −5.01], p = .015, **p_adj = .054**, g = −1.13; §4.2 (verbatim):
+  "Relative retest performance was worse for the AI condition, a marginally
+  significant difference". Absolute retest B = −4.79, CI [−16.86, 7.46], p = .397,
+  **p_adj = .529**, g = −0.27; §4.2 (verbatim): "absolute retest performance was
+  not significantly different". Abstract (verbatim): "there was a nonsignificant
+  absolute retest performance reduction in the AI condition". Subgroups: weaker
+  teammates B = −6.18, p = .606; stronger teammates B = −3.40, CI [−6.88, −0.40],
+  p = .027, p_adj = .054.
+- **Workload (favourable to AI, Table 3, NASA-TLX subscales).** Mental demand
+  B = −23.41 (p_adj = .003, g = −1.22), temporal demand −29.09 (p_adj = .002),
+  effort −22.95 (p_adj = .002); frustration −3.64, p = .470, **not significant**.
+- **Emotion (Table 4).** Change in valence B = −1.18 (p_adj = .002, g = −1.61) and
+  arousal B = −2.09 (p_adj = .004, g = −1.74): the human-partner condition was
+  more positive and more arousing.
+
+## Derived calculations
+
+Per-participant data are not in the text, so no model can be re-estimated.
+Checked by script: the absolute-retest coefficient minus the Session 1
+performance coefficient, −4.79 − 14.09 = **−18.88**, equals the reported
+retest-change coefficient. The large decrement therefore mostly reflects the AI
+condition's higher Session 1 score, not a much lower retest level.
+
+## Source-author interpretation
+
+Copilot raised performance and lowered several workload dimensions, while the
+human partner produced more positive emotion and possibly better retention of
+performance; §7 (verbatim): "We recommend that human-human pair programming be
+reconsidered for its power as an educational tool" (partial quote).
+
+## Repository interpretation
+
+The comparator is a human pair partner, not solo unassisted work. With 22
+participants, AI assistance clearly raised immediate performance and lowered
+mental demand, temporal demand and effort. A week later the AI-condition
+advantage did not persist: the absolute retest level was not clearly different
+(wide interval), and the larger decrement is marginal after adjustment. Neither
+value establishes a retention deficit; neither establishes equivalence. Retesting
+the same tasks measures recall of solved problems rather than transfer.
+
+## Hypothesis cards this source bears on (AC-2)
+
+| Card | Direction | Why |
+| --- | --- | --- |
+| HUM-1 | Mixed (imprecise) | A one-week unaided retest shows no clear absolute difference (p_adj = .529) and a marginal larger decrement (p_adj = .054) after a clear initial AI advantage; the comparator is human pairing; same-task retest; n = 22. |
+| HUM-2 | Context | Lower mental, temporal and effort workload with AI in a 20-minute session is a favourable short-run result; sustained workload is not measured. |
+| COD-1 | Context | Higher task performance with Copilot on HumanEval tasks the tool solves reliably; no delivery endpoint. |
+| ALT-1 | Context | The AI supplied task performance; the human-pair functions it replaces (emotion, possibly retention) are only partly measured. |
+| ALT-5 | Context | Small volunteer sample at one university, counterbalanced within-subjects design; Type II error acknowledged. |
+
+**Source hypothesis comparison.** HUM-1 predicts weaker later unaided
+performance after AI-assisted practice; ALT-1 predicts adequate retained
+capability. The source cannot distinguish them: the absolute retest difference is
+imprecise and the decrement is marginal. It does show that an initial AI
+advantage did not carry into the unaided retest. Strength if used: weak.
+
+## What the source does not establish
+
+A retention deficit or equivalence; transfer to new tasks; effects versus solo
+unassisted work; durable learning beyond about one week; effects for experienced
+developers or team settings.
+
+## Limitations, conflicts and external validity
+
+§6: small sample and clustered dependence; possible emotion carry-over; volunteers
+at one selective US university; fixed 20-minute tasks; HumanEval tasks the tool
+solves reliably; qualitative quotes selected by one author. Affiliations:
+University of Virginia, Abilene Christian University, Aalto University,
+University of Auckland. Acknowledged support: a UVA fellowship, NSF NRT
+(1829004), NSF GRFP (1842490) and the Commonwealth Cyber Initiative (GR102900).
+UVA IRB-SBS #7557; deception approved and debriefed.
+
+## Repository locations using the source
+
+- `REFERENCES.md`: bibliography entry added in #153 Batch B. No report, README,
+  map, protocol or attribution use.
+
+## Repository integration audit
+
+- Source ID and exact version: P-2026-10, arXiv v1 (2026-04-20), read 2026-11-29.
+- Search on 2026-11-29: ID, "2604.18538", "Gardella", "Prather", "Fast and
+  Forgettable" across `report/`, `README.md`, `protocols/`, `REFERENCES.md`,
+  `evidence/`, `TERMINOLOGY_AND_ATTRIBUTION.md`, `GLOSSARY.md`, `DOCTRINE.md`.
+  Only the #111 review records mention it.
+- Trace and script: [Batch B implementation record](../../governance/reviews/issue-153-2026-11-29-batch-b-implementation.md).
+- Protocol outcome: **No protocol change**.
+- Integration status: proposed **Verified**, Last verified
+  2026-11-29, pending the independent review below; not yet confirmed.
+
+## Independent review
+
+- Primary agent: #153 Batch B implementer (Claude, this session).
+- Proposed independent reviewer: Claude Fable 5.2, in a clean session without the
+  author's notes, opening the originals and recomputing numbers (item F-2).
+- Proposed outcome under review: `Confirmed` on 2026-11-29 for the corrected head
+  (correction round 1) under repeat review, the value the front matter carries. This is a
+  proposal pending that review, not a review result.
+- Review records: the first independent review (Claude Fable 5.2, 2026-11-29,
+  head `37153f9`) is recorded in two parts, [part 1](../../governance/reviews/issue-153-2026-11-29-batch-b-review-part-1.md)
+  (`governance/reviews/issue-153-2026-11-29-batch-b-review-part-1.md`, the seven
+  sources P-2023-03, P-2025-13, P-2025-14 and P-2026-07 to P-2026-10, which include
+  this one); the other six sources are in [part 2](../../governance/reviews/issue-153-2026-11-29-batch-b-review-part-2.md)
+  (`governance/reviews/issue-153-2026-11-29-batch-b-review-part-2.md`). Its outcome was `Corrections
+  required`; the corrections are applied in correction round 1 of the
+  [implementation record](../../governance/reviews/issue-153-2026-11-29-batch-b-implementation.md).
+  The repeat review of the corrected head is to be recorded at
+  `governance/reviews/issue-153-2026-11-29-batch-b-rereview.md` (not yet written).
+- Review date: — (repeat review pending; the first review on 2026-11-29 did not
+  confirm head `37153f9`).

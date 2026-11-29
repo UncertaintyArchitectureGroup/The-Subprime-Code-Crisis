@@ -1,0 +1,212 @@
++++
+source_ids = ["P-2026-09"]
+evidence_review = "Reviewed brief"
+integration_audit = "Verified"
+last_verified = "2026-11-29"
+independent_review = "Confirmed"
+current_use = ["REFERENCES.md"]
++++
+
+# Armesto and Kolb: tool-centric versus orchestrated agentic delivery in three modernization programs
+
+## Current state — 2026-11-29, #153 Batch B
+
+Registered and briefed under Flow A in [#153](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/153)
+Batch B (#111 candidate D24, routed "Accept for Flow A" in the
+[#111 Candidate Register continuation](../../governance/reviews/issue-111-2026-10-23-candidates-continuation.json)).
+Evidence review is **Reviewed brief**; integration audit is proposed as
+**Verified / 2026-11-29** in this verification-proposal commit (implementation
+record item F-1). As the
+[same-PR final verification rule](../../governance/status-model.md#same-pr-final-verification)
+requires, the head under review already carries the proposed state, the proposed
+date and `independent_review = "Confirmed"` in the front matter. **No independent
+review has taken place yet**: these values are a proposal for the named review
+below (F-2), not its result. They stand only if that review confirms this exact
+head on 2026-11-29; any other outcome or date changes the state or date in a new
+commit and the review is repeated. The work record keeps a non-`Confirmed` value
+until the record-only commit (F-4). See the
+[Batch B implementation record](../../governance/reviews/issue-153-2026-11-29-batch-b-implementation.md).
+
+## Citation, version and access
+
+Maximiliano Armesto and Christophe Kolb. *Orchestrating Human-AI Software
+Delivery: A Retrospective Longitudinal Field Study of Three Software Modernization
+Programs*. [arXiv:2603.20028v1](https://arxiv.org/abs/2603.20028v1), 20 March 2026,
+the only version listed (comment: 18 pages, 4 figures, 12 tables). No journal
+reference; preprint.
+
+**P-2026-09; primary empirical research; retrospective descriptive field study by
+the platform developer.** Reviewed object: arXiv **v1**. Read on 2026-11-29 through
+WebFetch (abstract page and v1 HTML, two passes; quotes and Table 3 confirmed by
+exact-string prompts; per-project table values extracted by the helper model and
+cross-checked by recomputing Table 3 from them; figures seen only as captions).
+
+## Research question, design and population
+
+RQ1: how delivery durations change across platform versions and relative to a
+traditional baseline; RQ2: validation outcomes and first-release coverage; RQ3:
+modelled raw and senior-equivalent effort under staffing scenarios; RQ4: which
+platform changes are most plausibly associated with the gains (§2.4). Three
+modernization programs at one firm: Bank (~30k LOC, COBOL to Python/Next.js/
+PostgreSQL), ACAS (~400k LOC accounting system) and Mortgage (~30k LOC, .NET 3 to 8,
+Angular to React). Five configurations: a traditional baseline, then V1
+(tool-centric agent use), V2 (CLI-orchestrated pipelines), V3 (shared workspace,
+task board, acceptance-criteria validation) and V4 (repository and PR workflows,
+code review, monitoring, hybrid human–agent execution) of the authors' platform,
+Chiron; 15 project-version cells, successive and dependent, no significance tests.
+**Provenance of the cells is not stated.** The paper does not say whether any of the
+three programs was actually delivered by a traditional team, or whether a program
+was executed again under each platform version; Table 2 gives a traditional
+duration per project without saying how it was obtained. It states only that the
+benchmark "was compiled retrospectively from engineering records and practitioner
+recall", that "The versions are not independent replications" and that the source
+manuscript "did not contain a cell-level provenance matrix" (partial quotes). The
+15 cells are therefore a retrospective benchmark, not 15 observed deliveries.
+Observed: stage durations (analysis, planning, implementation, validation; deployment
+excluded), task counts, validation-stage issues and first-release coverage. Abstract
+(verbatim): "The benchmark was assembled retrospectively from engineering records
+and practitioner recall." Effort is modelled (§3.3, verbatim): "These scenarios are
+used only for modeled effort calculations. They are not direct labor-hour logs."
+
+## Directly observed and modelled findings
+
+Every summary result of §4:
+
+- **Portfolio (Table 3).** Summed weeks / raw person-days (modelled) /
+  senior-equivalent days (modelled) / validation issues per 100 tasks / task-weighted
+  coverage: Traditional 36.0 / 1,080 / 1,080 / 8.03 / 77.0%; V1 28.6 / 715 / 429 /
+  8.63 / 52.6%; V2 26.4 / 660 / 396 / 8.17 / 57.6%; V3 13.8 / 345 / 207 / 4.19 /
+  83.4%; V4 9.3 / 232.5 / 139.5 / 2.09 / 90.5%.
+- **Contrasts (Table 4).** Traditional → V4: 3.87× faster, issue load −74.0%,
+  coverage +13.4 points; modelled effort −78.5% (raw) and −87.1% (senior-equivalent).
+  V1 → V4: 3.08× faster, issue load −75.8%, coverage +37.9 points.
+- **Absolute counts (Tables 6–8, summed).** Tasks: 3,200 (traditional) and 5,850
+  for each of V1–V4 (Bank 400 → 800, ACAS 2,500 → 4,500, Mortgage 300 → 550).
+  Validation issues: 257 (traditional), 505 (V1), 478 (V2), 245 (V3), 122 (V4).
+  Against the baseline in absolute terms: V1 +96.5%, V2 +86.0%, V3 −4.7%, V4
+  −52.5% (per 100 tasks: +7.5%, +1.7%, −47.8%, −74.0%). Because the task
+  denominator rises by 83%, the normalized loads understate the V1/V2 increase
+  and overstate the V4 reduction.
+- **Adverse results for tool-centric use (Tables 3, 6–9).** V1 and V2 had higher
+  validation issue loads than the baseline at portfolio level (8.63, 8.17 versus
+  8.03), lower coverage in every project, and longer validation stages in every
+  project (Bank 3.0 versus 2.0 weeks; ACAS 7.0 versus 4.0; Mortgage 2.0 versus 1.5),
+  while implementation stages shortened.
+- **V4 review containment (Table 12).** About half the issues found before
+  validation were contained (251 pre-validation, 122 reached validation; counts
+  approximate per the source).
+- **Sensitivity.** Senior-equivalent effort reduction 78.5–91.4% across junior
+  weights 1.00–0.25 (Table 5); leave-one-project-out duration ratio 0.243–0.275 and
+  coverage gain +7.8 to +14.3 points (Table 11).
+- **Where gains fall (§4.4, verbatim).** "The interpretation is that the system
+  reduces time-to-engineering-readiness, not only time-to-code."
+- **Caution (§4.5, verbatim).** "The main downstream quality metric is not a pure
+  measure of defect generation" (partial quote).
+
+## Derived calculations
+
+Recomputed by script from the per-project values: summed weeks, raw and
+senior-equivalent days (5 days × headcount or SEE × weeks), issue load and
+task-weighted coverage reproduce every Table 3 row exactly. 36.0 / 9.3 = **3.87**;
+28.6 / 9.3 = **3.08**; 90.5 − 77.0 = 13.5 points from rounded values (stated
+13.4, rounding); containment 1 − 122 / 251 = **51.4%**. From Tables 6–8: task
+totals 400 + 2,500 + 300 = 3,200 and 800 + 4,500 + 550 = 5,850 (+82.8%);
+validation issues 35 + 200 + 22 = 257, 80 + 380 + 45 = 505, 76 + 360 + 42 = 478,
+40 + 180 + 25 = 245, 20 + 90 + 12 = 122; 257 / 32.00 = 8.03 and 122 / 58.50 = 2.09
+per 100 tasks, matching Table 3; absolute changes 505 / 257 − 1 = +96.5%,
+478 / 257 − 1 = +86.0%, 245 / 257 − 1 = −4.7%, 122 / 257 − 1 = −52.5%.
+
+## Source-author interpretation
+
+Abstract (verbatim): "the largest gains from agentic software delivery appear when
+AI is embedded in an orchestrated workflow" and "the results should be interpreted
+descriptively rather than causally". §1 (verbatim): "It does not identify the
+contribution of any single foundation model, prompt, tool, or workflow feature."
+
+## Repository interpretation
+
+A vendor-authored, retrospective, descriptive record with a pattern directly
+relevant to the thesis: tool-centric agent use (V1/V2) shortened implementation but
+lengthened validation and raised validation-stage issue load relative to the
+traditional baseline, while later configurations that added shared planning,
+acceptance-criteria validation and review workflows shortened every stage and lowered
+issue load. Successive configurations at one firm are confounded with learning,
+time and backlog changes; §6 (verbatim): "Agentic configurations produce more
+granular backlogs than the traditional baseline." Effort figures are scenarios, not
+measured labour. No post-release defects, maintenance or lifecycle cost.
+
+## Hypothesis cards this source bears on (AC-2)
+
+| Card | Direction | Why |
+| --- | --- | --- |
+| H0-B | Supports (weak, descriptive) | In V1/V2, faster implementation coincided with longer validation in all three projects and higher issue load at portfolio level (Tables 3, 6–9; in absolute terms validation issues rose from 257 to 505 and 478 while tasks rose from 3,200 to 5,850): a downstream-constraint pattern. The baseline's provenance is unstated: the paper does not say that any program was delivered by a traditional team or re-executed under each version, and the cells come from records and recall with no cell-level provenance. Available capability and required work were not measured independently, and useful delivery is not measured; retrospective, recalled, no tests, authors' own platform. |
+| H0-R | Context (consistent, not a test) | V3/V4, which changed planning, validation and review workflows, coincide with shorter stages and lower validation issue load than both tool-centric use and the baseline. H0-R requires a predefined change aimed at an independently identified constraint and warns against inferring the constraint from success; the versions were not specified in advance as such a test and are not ablations, so no component is identified. |
+| BAL-1 | Context (consistent, not a test) | Same observation framed as improving the constraint rather than local output; confounded with time, learning and backlog granularity. |
+| ALT-2 | Context | The V1→V4 sequence could reflect transitional adaptation as much as the specified workflow change; the design cannot separate them. |
+| ALT-5 | Context | One firm, three dependent programs, authors who lead the platform developer, recall-based data without a provenance matrix. |
+| ALT-6a | Context | Effort reductions are modelled staffing scenarios; no cost, post-release or user outcome. |
+
+**Source hypothesis comparison.** The thesis predicts that tool-level acceleration
+without downstream adaptation shifts load to validation, and that rebalancing the
+workflow improves the system; ALT-2 predicts the same sequence from learning alone.
+The V1/V2 pattern is predicted more specifically by the downstream-constraint
+account, but the source cannot separate H0-R from ALT-2 or from backlog and
+selection changes. Strength if used: weak (descriptive, vendor-authored,
+retrospective).
+
+## What the source does not establish
+
+Causal effects of any configuration or feature; measured labour savings; defect
+rates after release; generalization beyond one firm's modernization programs;
+independent replication.
+
+## Limitations, conflicts and external validity
+
+§6: retrospective records and recall without cell-level provenance, and no
+statement that a traditional delivery or a per-version re-execution was observed;
+one
+organization; cumulative versions, not ablations; changing backlog granularity;
+issue load counts escapes to validation, not total defects; coverage measured at
+handoff; modelled effort depends on staffing and junior weights; descriptive only.
+§7 (verbatim): "Both authors hold executive roles at Taller Technologies, the
+company that developed Chiron."; the authors state this creates incentives toward
+favourable interpretation and that no independent audit was done. No funding
+statement appears.
+
+## Repository locations using the source
+
+- `REFERENCES.md`: bibliography entry added in #153 Batch B. No report, README,
+  map, protocol or attribution use.
+
+## Repository integration audit
+
+- Source ID and exact version: P-2026-09, arXiv v1 (2026-03-20), read 2026-11-29.
+- Search on 2026-11-29: ID, "2603.20028", "Armesto", "Taller", "Chiron", title
+  fragments across `report/`, `README.md`, `protocols/`, `REFERENCES.md`,
+  `evidence/`, `TERMINOLOGY_AND_ATTRIBUTION.md`, `GLOSSARY.md`, `DOCTRINE.md`.
+  Only the #111 review records mention it.
+- Trace and script: [Batch B implementation record](../../governance/reviews/issue-153-2026-11-29-batch-b-implementation.md).
+- Protocol outcome: **No protocol change**.
+- Integration status: proposed **Verified**, Last verified
+  2026-11-29, pending the independent review below; not yet confirmed.
+
+## Independent review
+
+- Primary agent: #153 Batch B implementer (Claude, this session).
+- Proposed independent reviewer: Claude Fable 5.2, in a clean session without the
+  author's notes, opening the originals and recomputing numbers (item F-2).
+- Proposed outcome under review: `Confirmed` on 2026-11-29 for the corrected head
+  (correction round 1) under repeat review, the value the front matter carries. This is a
+  proposal pending that review, not a review result.
+- Review records: the first independent review (Claude Fable 5.2, 2026-11-29,
+  head `37153f9`) is recorded in two parts, [part 1](../../governance/reviews/issue-153-2026-11-29-batch-b-review-part-1.md)
+  (`governance/reviews/issue-153-2026-11-29-batch-b-review-part-1.md`, the seven
+  sources P-2023-03, P-2025-13, P-2025-14 and P-2026-07 to P-2026-10, which include
+  this one); the other six sources are in [part 2](../../governance/reviews/issue-153-2026-11-29-batch-b-review-part-2.md)
+  (`governance/reviews/issue-153-2026-11-29-batch-b-review-part-2.md`). Its outcome was `Corrections
+  required`; the corrections are applied in correction round 1 of the
+  [implementation record](../../governance/reviews/issue-153-2026-11-29-batch-b-implementation.md).
+  The repeat review of the corrected head is to be recorded at
+  `governance/reviews/issue-153-2026-11-29-batch-b-rereview.md` (not yet written).
+- Review date: — (repeat review pending; the first review on 2026-11-29 did not
+  confirm head `37153f9`).
