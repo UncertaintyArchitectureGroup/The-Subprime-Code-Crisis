@@ -5,18 +5,21 @@ Date: 2026-11-29. Owning issue: [#146](https://github.com/UncertaintyArchitectur
 Branch: `issue-146-c1-matrices`, from `main` at `abd9428` (merge of PR #156).
 Primary flow: Flow D (changed repository use) under the per-cluster rule, with
 Flow C for P-2026-04 (changed source edition, found in the first independent
+review) and P-2025-02 (later arXiv versions, found in the repeat independent
 review). Commits: `671a70f` (matrices and verdicts), `7b45e1e` (Flow D audit and
-verification proposal, F-1) and the correction round 1 commit (see
-[Correction round 1](#correction-round-1-2026-11-29)).
+verification proposal, F-1), `a8cd7dd` (correction round 1, see
+[Correction round 1](#correction-round-1-2026-11-29)) and the correction round 2
+commit (see [Correction round 2](#correction-round-2-2026-11-29)).
 
 This is the author's record. It is not an independent review. The first
 independent review of head `7b45e1e`
-([record](issue-146-2026-11-29-c1-independent-review.md)) returned
+([record](issue-146-2026-11-29-c1-independent-review.md)) and the repeat review
+of head `a8cd7dd` ([record](issue-146-2026-11-29-c1-rereview.md)) each returned
 `Corrections required`; the work record carries that outcome.
 
 ## What changed
 
-Describes the head after correction round 1.
+Describes the head after correction round 2.
 
 - `report/appendices/mechanism-hypotheses.md`: the Code, Review and Test cards
   each gain a dated "Assessment after #146 (C1), 2026-11-29" and V4 evidence
@@ -29,17 +32,22 @@ Describes the head after correction round 1.
   2026 edition, pending Flow C re-review). Four register sentences corrected
   against the briefs in `7b45e1e` (R-1 to R-4 below) and the round 1 corrections.
 - `evidence/SOURCES.md` and 26 source briefs: Flow D state for the 26 matrix
-  sources (eight proposed `Verified / 2026-11-29`; seventeen gain the register in
-  `Current use` and are reset to `Needs re-verification` / —); P-2026-04 set to
-  `Needs re-review` / `Needs re-verification` / — under Flow C, with its citation
-  cell naming the unreviewed 19 November edition. Round 1 also adds dated notes to
+  sources (seven proposed `Verified / 2026-11-29`; seventeen gain the register in
+  `Current use` and are reset to `Needs re-verification` / —); P-2026-04 and
+  P-2025-02 set to `Needs re-review` / `Needs re-verification` / — under Flow C,
+  with citation cells naming the unreviewed 19 November edition and the
+  unreviewed arXiv v2–v4 respectively. Round 1 also adds dated notes to
   the P-2026-12 (design of the load figures) and P-2026-16 (denominators) briefs
-  and changes the REV-2 strength listed in the P-2026-13 brief.
+  and changes the REV-2 strength listed in the P-2026-13 brief. Round 2 adds a
+  Flow C note to the P-2025-02 brief and corrects a section locator in the
+  P-2026-12 brief.
 - `CHANGELOG.md`: one entry.
 - `governance/memory.md`: one dated handoff line.
 - `governance/work-records/2026-11-29-issue-146-c1-matrices.toml`: work record.
 - `governance/reviews/issue-146-2026-11-29-c1-independent-review.md`: first
   independent review record, added unchanged in round 1.
+- `governance/reviews/issue-146-2026-11-29-c1-rereview.md`: repeat independent
+  review record, added unchanged in round 2.
 - `governance/repository-intelligence/agent-context.json`: regenerated.
 - This record.
 
@@ -81,7 +89,7 @@ mechanism and quality/ownership consequences". The matrices name the parts
   weakening condition ("worse relevant detection") is met in part.
 - **REV-1 review-process component, an upgrade to the triangulated verdict.**
   Proposed in `671a70f` and withdrawn in correction round 1 (independent review,
-  finding 2; PR owner's decision not to upgrade). Not assigned: the two moderate
+  finding 2; the author's decision not to upgrade, the conservative default, which needs no maintainer approval). Not assigned: the two moderate
   families share only review elapsed time; per-reviewer load is one family's
   descriptive series; Chen–Stratton measures share of workers reviewing; the
   pre-period movement on Chen–Stratton's outcome plots limits attribution; and
@@ -188,12 +196,22 @@ the register is now a changed use for every included source:
 
 ## Follow-ups
 
-- Flow C re-review of P-2026-04 (Chen–Stratton) against the 19 November 2026
-  edition: new brief version, then a complete re-audit of every use (`README.md`,
-  `report/01_the_illusion.md`, `report/02_broken_mechanics.md`, the register's
-  E-CHEN-STRATTON entry, comparison C2 and the #146 matrix rows and sentences,
-  `REFERENCES.md`). Until then the register marks the August figures as
-  superseded and no verdict is raised on them.
+- One Flow C re-review issue for both superseded sources, to be opened and
+  linked on #146 / #143 so the escalation reaches the maintainer:
+  - P-2026-04 (Chen–Stratton) against the 19 November 2026 edition: new brief
+    version, then a complete re-audit of every use (`README.md`, first the
+    undated line 19 sentence; `report/01_the_illusion.md`,
+    `report/02_broken_mechanics.md`, the register's E-CHEN-STRATTON entry,
+    comparison C2 and the #146 matrix rows and sentences, `REFERENCES.md`).
+    Until then the register marks the August figures as superseded and no
+    verdict is raised on them.
+  - P-2025-02 (METR task horizon) against arXiv v4 (with v2 and v3 noted):
+    new brief version (including whether v1's internal count differences
+    remain), then a complete re-audit of every use (`README.md`,
+    `report/02_broken_mechanics.md` Ch5, the register's E-METR-Horizon entry,
+    comparison C8 and the #146 matrix rows and sentences, `REFERENCES.md`).
+    Until then the register marks these uses as resting on v1 and no verdict
+    rests on them.
 - #143's statement that the register "still has no Plausible / triangulated
   verdict" stays true; no update needed.
 - Brief notes, no change made: P-2026-12's 0.3- versus 0.5-point
@@ -230,7 +248,8 @@ commit's register corrections.
 
 - **Nine register sources** (P-2023-01, P-2025-01, P-2025-02, P-2025-03,
   P-2026-01, P-2026-02, P-2026-03, P-2026-04, P-2026-05; P-2026-04's proposal is
-  withdrawn in correction round 1, Flow C, so eight remain): `Current use` already
+  withdrawn in correction round 1, Flow C, and P-2025-02's in correction round 2,
+  Flow C, so seven remain): `Current use` already
   lists the register and is unchanged. Proposed `Integration audit = Verified`,
   `Last verified = 2026-11-29` (from 2026-10-23 or 2026-10-24) in the registry and
   brief; brief `independent_review = "Confirmed"`, as the
@@ -290,7 +309,7 @@ from the brief's card table are explained under *Sources considered* above.
 | P-2023-01 Peng et al. | COD-1 CD/Weak | Task experiment with a favourable local task-time result; no candidate-versus-accepted-change comparison | Findings table: completion time 71.17 versus 160.89 minutes; success-rate difference inconclusive | Supported. |
 | P-2025-01 METR 2025 | COD-1 CD/Weak | Task trial with an adverse local result; no accepted-change endpoint | Findings table: adjusted +19% task time with AI allowed (CI +2 to +39%), familiar open-source repositories | Supported. |
 | P-2026-03 METR 2026 update | COD-1 CD/Weak | Uncertain local result; same METR programme as P-2025-01 (one family) | Findings table: −18% and −4% raw time estimates, both intervals cross zero; 10 returning developers | Supported. |
-| P-2025-02 METR horizon | REV-1 mech. Weakens/Weak; REV-2 CD/Weak | Internal scoring exercise faster than implementation weakens equating checking time with doing time; bounds effort claims | Appendix B2 "Time to score": 3.5 and 8 minutes, all issues faster to score than to complete; "not a representative estimate of production ... review" | Supported. |
+| P-2025-02 METR horizon | REV-1 mech. Weakens/Weak; REV-2 CD/Weak | Internal scoring exercise faster than implementation weakens equating checking time with doing time; bounds effort claims | Appendix B2 "Time to score": 3.5 and 8 minutes, all issues faster to score than to complete; "not a representative estimate of production ... review" | Supported **against arXiv v1 only**. Round 2: arXiv lists v2–v4 (repeat review, N-1); the source is `Needs re-review` under Flow C, the register marks its uses as resting on v1, and no verdict rests on it. The reviewer reports the scoring finding in v4 Appendix C.2; not yet re-reviewed. |
 | P-2026-05 Shen–Tamkin | COD-1 CD/Weak; REV-1 mech. CD/Weak | Local learning result; individual comprehension adjacent to the ownership gate, no team ownership | Findings table: lower immediate quiz score (d = 0.738), uncertain task time, favourable completion | Supported. |
 | P-2025-13 Chen et al. | COD-1 CD/Weak | Task experiment, local correctness result; no accepted-change endpoint | Card table COD-1 "Context (favourable local result)", 25% → 60% on six tasks | Supported. |
 | P-2026-14 Balepur et al. | COD-1 CD/Weak; REV-1 mech. CD/Weak; REV-2 CD/Weak | Local result; individual comprehension adjacent to ownership; exploratory association of file-by-file acceptance with comprehension (n = 7 versus 6) suggests but does not test a practice | Card table COD-1 and REV-2 rows; HUM-1 row (comprehension, self-rated ownership, no team measure) | Supported. The REV-1 row is the card-prose judgment stated in the register ("adjacent ... measure no team ownership"). |
@@ -339,20 +358,22 @@ them.
 Met on this head, for independent review: current rules read; source versions
 unchanged from the reviewed briefs (not met for P-2026-04, found changed in the
 first independent review; P-2026-04 is withdrawn from the proposal and reset
-under Flow C in round 1); reviewed briefs exist; every changed use
+under Flow C in round 1; not met for P-2025-02, whose later arXiv versions were
+found in the repeat review; it is withdrawn and reset under Flow C in round 2); reviewed briefs exist; every changed use
 searched and traced (above); numbers, units and populations checked against
 the briefs; strength and fit checked row by row; source hypothesis comparisons
 match the briefs or the stated deviations; neighbouring report and README text
 assessed; protocol outcome recorded; `Current use` records actual locations for
 all 26; brief and registry match (`evidence_state_check`). Open: independent
 review (`Confirmed` required); for the seventeen, the final `Verified`
-transition; for P-2026-04, the Flow C re-review. After round 1 no human decision
+transition; for P-2026-04 and P-2025-02, the Flow C re-review. After round 1 no human decision
 is pending for REV-1 or REV-2: both verdicts are retained.
 
 **Expected checks on this head.** Every check passes except the Repository
 Gate, which is expected to fail only because the work record is not
-`Confirmed` while the nine register sources carry a new `Last verified` date.
-F-2 (independent review of this exact head) is next.
+`Confirmed` while seven register sources carry a new `Last verified` date
+(corrected in round 2, finding N-2). Independent review of this exact head is
+next.
 
 ## Correction round 1 (2026-11-29)
 
@@ -361,7 +382,8 @@ Added on 2026-11-29 after the first independent review of head `7b45e1e`
 [issue-146-2026-11-29-c1-independent-review.md](issue-146-2026-11-29-c1-independent-review.md),
 outcome `Corrections required`. This round adds that record unchanged and applies
 every numbered finding in one commit that is not record-only. Decisions taken by
-the PR owner before this round: do not upgrade REV-1's review-process component;
+the author before this round (decisions are the conservative default; no
+maintainer approval needed): do not upgrade REV-1's review-process component;
 keep a single `Open` REV-2 verdict; treat the new Chen–Stratton edition as a
 Flow C trigger in this PR. No figure from the 19 November 2026 Chen–Stratton
 edition is imported into any matrix row, sentence or verdict; the figures in the
@@ -392,5 +414,47 @@ hypothesis verdict in the Code, Review and Test cards is the one held before
 Observations in the review needing no correction were not acted on, except that
 the REV-2 prose now says the tested aids did not deliver as tested (the
 reviewer's caution on the non-split).
+
+Next: independent review of this delta; then a record-only commit.
+
+## Correction round 2 (2026-11-29)
+
+Added on 2026-11-29 after the repeat independent review of head `a8cd7dd`
+(Claude Fable 5.2, separate clean-context session), recorded at
+[issue-146-2026-11-29-c1-rereview.md](issue-146-2026-11-29-c1-rereview.md),
+outcome `Corrections required`. This round adds that record unchanged and applies
+N-1 to N-3 in one commit that is not record-only. The decision to reset
+P-2025-02 under Flow C, rather than keep the pinned v1 with a dated decision, was
+taken by the author (decisions are the conservative default; no maintainer
+approval needed); it mirrors round 1's treatment of P-2026-04. Originals opened
+by the author in this round: the arXiv abstract page of 2503.14499 (version
+history) and the v3 HTML of 2607.01904 (section of one quote), both through a
+helper-model reading. No figure from arXiv v2–v4 of P-2025-02 is imported into
+any matrix row, sentence or verdict.
+
+State after this round: P-2023-01, P-2025-01, P-2025-03, P-2026-01, P-2026-02,
+P-2026-03 and P-2026-05 keep the proposed `Reviewed brief` / `Verified` /
+2026-11-29 with brief `independent_review = "Confirmed"`, for review of the new
+head. P-2026-04 and P-2025-02 are `Needs re-review` / `Needs re-verification` /
+—. The seventeen stay `Needs re-verification` / —. The work record stays
+`Corrections required`, so the Repository Gate is still expected to fail only
+with the Verified-without-`Confirmed` message. Every hypothesis verdict in the
+Code, Review and Test cards is the one held before #146. No matrix row changed.
+
+| Finding | Location | Fix |
+| --- | --- | --- |
+| N-1 — P-2025-02 (METR task horizon) has later arXiv versions | `evidence/SOURCES.md` P-2025-02; brief front matter and first section; register E-METR-Horizon and the two #146 REV-1 mechanism and REV-2 sentences that cite it; this record (opening, "What changed", state section, trace row, checklist, follow-ups); `CHANGELOG.md`; `governance/memory.md`; work record | Flow C per the [status model](../status-model.md#flow-c--changed-or-superseded-source): `Evidence review = Needs re-review`, `Integration audit = Needs re-verification`, `Last verified = —` in registry and brief; the `Verified` / 2026-11-29 proposal is withdrawn. Version history checked by the author on the [arXiv abstract page](https://arxiv.org/abs/2503.14499) on 2026-11-29: v1 18 March 2025, v2 30 March 2025, v3 25 February 2026, v4 10 July 2026 (comment: adds Chris Painter as author). The registry citation names v1 as the reviewed version, still served at its own URL, and v2–v4 as not yet reviewed. The brief's "Cluster-end Flow D proposal" section is replaced by a dated "Flow C state" note recording v2–v4, that v1 remains served at its own URL, and that the finding the #146 rows use (scoring 3.5 and 8 minutes per run, faster than implementing) is reported by the reviewer as still present in v4 Appendix C.2 but not yet re-reviewed; its "unchanged" statement is withdrawn. The register keeps the two matrix rows unchanged; E-METR-Horizon gains a version note, and the two #146 sentences citing the source are marked as resting on v1, pending Flow C re-review. Follow-up: one Flow C re-review issue for P-2026-04 and P-2025-02 (see *Follow-ups*). |
+| N-2 — stale count in "Expected checks on this head" | This record | "the nine register sources" corrected to seven, the count proposed `Verified` on this head. |
+| N-3 — section locator of the He et al. quote | P-2026-12 brief, design note | The author checked the [v3 HTML](https://arxiv.org/html/2607.01904v3) on 2026-11-29: the sentence "… so we report them descriptively rather than model them" is in §III-C "Analysis Approach" (paragraph "Downstream models"), not §IV-C. Locator corrected to §III-C; the note says the figures themselves are in §IV-C. |
+
+Observations taken up where cheap: `CHANGELOG.md` no longer says the matrices are
+"from 26 `Verified` sources" but that the sources were `Verified` when the
+matrices were written (observation 3); "PR owner" wording is replaced by "the
+author (decisions are the conservative default; no maintainer approval needed)"
+in this record and the work record (observation 1). The stale "No independent
+review ... yet" wording in the seven remaining proposal briefs is left unchanged
+(observation 2), as is the heading of the *Flow D state* section (observation 4).
+The escalation of P-2026-04 and P-2025-02 to the maintainer on #146 or #143,
+with an owning Flow C re-review issue, is a follow-up outside this commit.
 
 Next: independent review of this delta; then a record-only commit.

@@ -686,6 +686,13 @@ complete production assurance or ownership. The historical version, scaffold/tim
 limits and internal count discrepancies remain explicit. It constrains REV-1/2
 and legacy H3/H4 without validating a remedy.
 
+**Version note, 2026-11-29 (#146):** this entry, and every use of the source in
+the Review assessment after #146, rests on the reviewed **arXiv v1** (18 March
+2025), which is still served at its own URL. arXiv lists later versions v2 (30
+March 2025), v3 (25 February 2026) and v4 (10 July 2026), which have not been
+reviewed. The source is `Needs re-review` pending a Flow C re-review (see the
+[brief](../../evidence/primary/2025-metr-task-horizon.md)); no verdict rests on it.
+
 ### E-SHEN-TAMKIN
 
 [P-2026-05 — arXiv v2, 1 February 2026](../../evidence/primary/2026-ai-impacts-skill-formation.md),
@@ -1364,7 +1371,9 @@ short-horizon proxies show no harm (reverts fell; the fix-minus-placebo
 difference is null, p = 0.78) while automated review replaced much human coverage;
 the source cannot tell a function preserved by automation from one weakened but
 not yet visible. METR's internal scoring exercise, where scoring was faster than
-implementation, weakens equating checking time with doing time. Kaufman et al.
+implementation, weakens equating checking time with doing time (arXiv v1;
+later versions not yet reviewed, pending Flow C re-review,
+[version note](#e-metr-horizon)). Kaufman et al.
 find that programmers accepted about half of incorrect LLM-generated
 postconditions without any overload, so a quality gap can arise without the
 demand mechanism. Individual comprehension results (Shen–Tamkin, Bergh et al.,
@@ -1401,7 +1410,8 @@ counted as support: automated review coverage in He et al. (about 19% to 84%),
 near-80% firm take-up of AI review tools in Chen–Stratton (4 August 2026 edition,
 superseded, pending Flow C re-review), small batches as DORA moderators, Linux
 Foundation policies and self-reported review time savings, and GitHub's "roughly
-a third" claim, which has no stated basis. METR's scoring counterexample bounds effort claims.
+a third" claim, which has no stated basis. METR's scoring counterexample bounds effort claims
+(arXiv v1, pending Flow C re-review; [version note](#e-metr-horizon)).
 Next owner: [#93](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/93)
 under [#146](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/146).
 

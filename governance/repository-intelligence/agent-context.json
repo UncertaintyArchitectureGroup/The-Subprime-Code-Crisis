@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "9be9ad3cecae41fa853d6bd6193f67a3d8553c243623c90e96242b2488bc624e",
+    "digest": "d3d556a122765124e4441817c11a15dcee0676b57ae9044b63e5306e994677dd",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -62,7 +62,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "26f706751081bb29564469e64aacd631e4cee43166bc336e93a42f462a950d6a"
+        "sha256": "7b7ac9e7f54f3c1128a8d33826183feffe204ef5217ebd4e17513217e25c6d92"
       },
       {
         "path": "CITATION.cff",
@@ -127,7 +127,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "dbee9ead041244ad9c6ed8508172600c01c006b0a5c33240d9e3c2a40e2fb26c"
+        "sha256": "08377bc97749d3a726acde3d0a8120d815fc8a8fe51de10979a24bea6148c7e9"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -302,7 +302,7 @@
       {
         "path": "evidence/primary/2025-metr-task-horizon.md",
         "identity_mode": "content",
-        "sha256": "1d56a6734f8657c7a367c3002a81fae0736c9b306117bf6a5cd3d61c88037bea"
+        "sha256": "1e6119c20f53730f7bdb4c7c48cd972913d7749da5914f5ff9436fe69052367b"
       },
       {
         "path": "evidence/primary/2025-stray-nav-copilot-longitudinal.md",
@@ -367,7 +367,7 @@
       {
         "path": "evidence/primary/2026-he-enterprise-2x-mandate.md",
         "identity_mode": "content",
-        "sha256": "da28bb6bd6e01afbfe6624bb3881579818c0b935006f3ee23189e1382a53842f"
+        "sha256": "2200556ac8e873a348b6fe3805f34f3e6a10fbb47e71098311083a47b34dcd11"
       },
       {
         "path": "evidence/primary/2026-kaufman-llm-assertion-judgment.md",
@@ -502,7 +502,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "34876c1d41e614fe61919a07db4c96a5f87dac25c6885b7ae1eb9368c953fd44"
+        "sha256": "daa817ea9022d7b5cf0e9039617d709b97c202da630a0319fd6f7938d9e59927"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -752,12 +752,17 @@
       {
         "path": "governance/reviews/issue-146-2026-11-29-c1-implementation.md",
         "identity_mode": "content",
-        "sha256": "5bafc1b3bd3f669b4c3f825988afe0baa7eab2926e06ef47f0059f8c2358c306"
+        "sha256": "30c1c467ee85e701190599c9429ea7a9ee5c9dfb0e5f8b21b64e8e46fa4bac9c"
       },
       {
         "path": "governance/reviews/issue-146-2026-11-29-c1-independent-review.md",
         "identity_mode": "content",
         "sha256": "7cfec15b84e856c4f45e85650f9c19e968d6aabbf6448c52a86aaee78eade481"
+      },
+      {
+        "path": "governance/reviews/issue-146-2026-11-29-c1-rereview.md",
+        "identity_mode": "content",
+        "sha256": "a346a9a6f3a2ad214d28a2f5a70f7c5a8c669bbd2a52333aaace5114184d6114"
       },
       {
         "path": "governance/reviews/issue-153-2026-11-29-batch-b-implementation.md",
@@ -1262,7 +1267,7 @@
       {
         "path": "governance/work-records/2026-11-29-issue-146-c1-matrices.toml",
         "identity_mode": "content",
-        "sha256": "056d87f6183dc1084746b224a45cd8c4347e5909d908e149764c2a257b37352b"
+        "sha256": "acd01aa0c1a1b14d792630f3e52f8ddb0a6006954634c5ec532d974a50ef808c"
       },
       {
         "path": "governance/work-records/2026-11-29-issue-153-phase1-batch-b.toml",
@@ -1327,7 +1332,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "c945121c55563a0c15e2431f896e8f1d3541cbc15fd37f40b48f9e5fb92ea0fc"
+        "sha256": "661716648d0fcfc2559981550b2a6b6b5c6f6b7521a7dbb43cb32e6dcd60a0ed"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -2022,10 +2027,10 @@
     {
       "id": "P-2025-02",
       "path": "evidence/SOURCES.md",
-      "source": "METR, *Measuring AI Ability to Complete Long Tasks*, arXiv v1 (18 March 2025); author post 19 March with later live-chart data",
-      "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-11-29",
+      "source": "METR, *Measuring AI Ability to Complete Long Tasks*, arXiv v1 (18 March 2025) (reviewed version, still served at its own URL); later arXiv versions v2 (30 March 2025), v3 (25 February 2026) and v4 (10 July 2026, adds an author) are not yet reviewed (Flow C); author post 19 March with later live-chart data",
+      "evidence_review": "Needs re-review",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "Historical v1 benchmark methods/trend and bounded internal-PR scoring evidence; not current-model thresholds, global reliability or production review demand",
       "current_use": "`README.md`; `report/02_broken_mechanics.md` Ch5; `report/appendices/mechanism-hypotheses.md`; `REFERENCES.md`",
       "brief_path": "evidence/primary/2025-metr-task-horizon.md"
@@ -3686,6 +3691,13 @@
     {
       "path": "governance/reviews/issue-146-2026-11-29-c1-independent-review.md",
       "title": "Issue #146 (C1) — independent review of the Code, Review and Test matrices, verdicts and Flow D state",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-146-2026-11-29-c1-rereview.md",
+      "title": "Issue #146 (C1) — repeat independent review of the correction-round-1 head",
       "instructions": [
         "AGENTS.md"
       ]

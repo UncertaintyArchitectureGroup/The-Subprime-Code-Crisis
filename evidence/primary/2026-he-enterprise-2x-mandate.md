@@ -38,8 +38,11 @@ and review-share figures under "Review load (RQ3, §IV-C)" below — PR volume 3
 reviewer pool 1.5×, load per reviewer about 2.0×, any human review 89% → 68%,
 automated AI review about 19% → 84%, substantive human review about 39% → 21% —
 are organization-wide before/after series against the January–April 2025
-baseline. The paper (v3, §IV-C; quoted from the #146 independent review's reading
-of v3) states that "Trends in review supply across the organization
+baseline. The paper (v3, §III-C "Analysis Approach", paragraph "Downstream
+models"; the figures themselves are in §IV-C; quoted from the #146 independent
+review's reading of v3, and the §III-C locator checked by the author against the
+[v3 HTML](https://arxiv.org/html/2607.01904v3) on 2026-11-29 after the repeat
+review, finding N-3) states that "Trends in review supply across the organization
 form a single time series, so we report them descriptively rather than model
 them". They are not difference-in-differences estimates; the staggered
 difference-in-differences design applies to authored PRs per developer (Table I).

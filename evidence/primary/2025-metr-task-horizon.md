@@ -1,37 +1,62 @@
 +++
 source_ids = ["P-2025-02"]
-evidence_review = "Reviewed brief"
-integration_audit = "Verified"
-last_verified = "2026-11-29"
+evidence_review = "Needs re-review"
+integration_audit = "Needs re-verification"
+last_verified = "—"
 independent_review = "Confirmed"
 current_use = ["README.md", "report/02_broken_mechanics.md", "REFERENCES.md", "report/appendices/mechanism-hypotheses.md"]
 +++
 
 # METR: long-task capability, measurement and verification boundaries
 
-## Cluster-end Flow D proposal — 2026-11-29, #146 (C1)
+## Flow C state — 2026-11-29, #146 (C1): later arXiv versions not yet reviewed
 
-Changed use: under [#146](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/146) (C1) the Code, Review and Test cards of the
-[hypothesis register](../../report/appendices/mechanism-hypotheses.md) gain V4 evidence matrices and a dated "Assessment
-after #146 (C1), 2026-11-29". This source appears in these matrix rows: REV-1 (mechanism and consequences) `Weakens` / `Weak` (`metr-horizon`); REV-2 `Cannot distinguish` / `Weak` (`metr-horizon`);
-the assessment sentences that name it are traced in the
-[C1 implementation record](../../governance/reviews/issue-146-2026-11-29-c1-implementation.md) (section "Flow D integration audit (cluster
-end, same PR)"). The register path was already in `Current use`; the `Current
-use` set is unchanged. Source, version and findings are unchanged; evidence
-review stays **Reviewed brief**.
+**Dated note, 2026-11-29.** The repeat independent review of the #146 (C1)
+change ([record](../../governance/reviews/issue-146-2026-11-29-c1-rereview.md),
+finding N-1) found that arXiv 2503.14499 has versions after the v1 that this
+brief reviews. The author confirmed the version history on the
+[arXiv abstract page](https://arxiv.org/abs/2503.14499) on 2026-11-29: v1
+18 March 2025 (27,258 KB), **v2 30 March 2025** (27,258 KB), **v3 25 February
+2026** (6,625 KB) and **v4 10 July 2026** (6,625 KB; the listing's comment says
+v4 adds Chris Painter as an author, to match the PDF). The reviewed v1 remains
+served at its own URL ([arXiv:2503.14499v1](https://arxiv.org/abs/2503.14499v1)),
+so the pinned object below is still identifiable. **Versions 2, 3 and 4 have
+not been reviewed.** This brief does not say whether they change the methods,
+findings, figures or the v1 internal count differences recorded below.
 
-Integration audit is proposed as **Verified / 2026-11-29** in this
-verification-proposal commit (C1 item F-1), replacing the earlier date. As the
-[same-PR final verification rule](../../governance/status-model.md#same-pr-final-verification) requires, the head under review already
-carries the proposed date and `independent_review = "Confirmed"` in the front
-matter. **No independent review of the #146 change has taken place yet**: these
-values are a proposal for that review (F-2), not its result. They stand only if
-that review confirms this exact head on 2026-11-29; any other outcome or date
-changes the state or date in a new commit and the review is repeated. The work
-record keeps a non-`Confirmed` value until the record-only commit (F-4). The
-review record is to be added at
-`governance/reviews/issue-146-2026-11-29-c1-independent-review.md`. The dated
-checkpoints below are history; this section supersedes them as the current state.
+The one finding that the #146 matrix rows use (the internal-PR "Time to score"
+result: mean manual scoring of 3.5 minutes per run for maintainers and 8 minutes
+for contractors, all issues faster to score than to complete; v1 Appendix B2,
+p31) is reported by the repeat reviewer as still present in v4, in Appendix
+C.2. That report comes from the reviewer's helper-model reading of the first
+part of the v4 HTML; it is not a re-review, and this brief does not adopt the
+v4 text.
+
+This is a Flow C trigger (changed or superseded source). Under the
+[status model](../../governance/status-model.md#flow-c--changed-or-superseded-source)
+the source is set to **Evidence review = Needs re-review**, **Integration audit
+= Needs re-verification**, **Last verified = —** here and in the
+[Source Registry](../SOURCES.md). The `Verified` / 2026-11-29 proposal that the
+#146 verification-proposal commit (F-1) made for this source is **withdrawn**.
+The statement in that commit's section that "Source, version and findings are
+unchanged" is **withdrawn**: later versions exist that the repository had not
+recorded. The front-matter `independent_review = "Confirmed"` records the
+earlier reviews of v1 and its earlier uses; it is not a review of v2–v4 or of
+the #146 use.
+
+Repository use while re-review is pending: the
+[hypothesis register](../../report/appendices/mechanism-hypotheses.md) keeps
+this source's #146 matrix rows (REV-1 (mechanism and consequences) `Weakens` /
+`Weak`; REV-2 `Cannot distinguish` / `Weak`; both `metr-horizon`). They rest
+on v1, and the register marks the E-METR-Horizon entry and the #146 sentences
+that cite the source as resting on v1, pending Flow C re-review. No verdict
+rests on these rows. The other uses in `Current use` (`README.md`,
+`report/02_broken_mechanics.md`, `REFERENCES.md`) also fall under this Flow C
+re-review. Follow-up: Flow C re-review of P-2025-02 against v4 (new brief
+version, then a complete re-audit of every use), recorded with P-2026-04's in
+the [C1 implementation record](../../governance/reviews/issue-146-2026-11-29-c1-implementation.md).
+The dated checkpoints below are history; this section supersedes them as the
+current state.
 
 ## Final integration checkpoint — 2026-10-23, #110
 
