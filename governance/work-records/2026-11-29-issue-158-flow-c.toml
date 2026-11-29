@@ -9,7 +9,9 @@ human_decision = "Maintainer instruction \"Роби\" of 2026-11-29 to proceed w
 # evidence-state transition gate then requires Needs re-review / Needs
 # re-verification / —). This value stays non-Confirmed until the record-only
 # commit adds the review record.
-independent_review = "Corrections required"
+independent_review = "Confirmed"
+# Record-only commit (2026-11-29): review 3 of head d33943f (Claude Fable 5.2) returned
+# Confirmed; see governance/reviews/issue-158-2026-11-29-review-3.md. Earlier rounds below.
 
 [changelog]
 decision = "Updated"
