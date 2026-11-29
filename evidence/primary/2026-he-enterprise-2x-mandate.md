@@ -33,6 +33,25 @@ review of this source and its earlier use; it is not a review of the #146 use.
 The #153 sections below are history: where they state `Verified / 2026-11-29`
 or `REFERENCES.md` as the only use, this section supersedes them.
 
+**Design note, 2026-11-29 (#146 independent review, finding 3).** The review-load
+and review-share figures under "Review load (RQ3, §IV-C)" below — PR volume 3.1×,
+reviewer pool 1.5×, load per reviewer about 2.0×, any human review 89% → 68%,
+automated AI review about 19% → 84%, substantive human review about 39% → 21% —
+are organization-wide before/after series against the January–April 2025
+baseline. The paper (v3, §IV-C; quoted from the #146 independent review's reading
+of v3) states that "Trends in review supply across the organization
+form a single time series, so we report them descriptively rather than model
+them". They are not difference-in-differences estimates; the staggered
+difference-in-differences design applies to authored PRs per developer (Table I).
+PR volume is total volume, not volume attributed to AI. The Table IV estimates
+(review lead time, total cycle time, comments, rounds, coverage, merge, revert)
+are per-PR regressions on the non-randomized `created-by-ai` label. The strength
+note "moderate for the review-load and coverage observations (large panel,
+within-firm)" below is read accordingly: the register's `Moderate` row for the
+REV-1 review-process component rests on the Table IV per-PR estimates; the load
+and coverage series are one firm's descriptive observations and are not counted
+as a modelled estimate.
+
 ## Current state — 2026-11-29, #153 Batch B
 
 Registered and briefed under Flow A in [#153](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/153)

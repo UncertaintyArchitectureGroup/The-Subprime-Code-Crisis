@@ -33,6 +33,17 @@ review of this source and its earlier use; it is not a review of the #146 use.
 The #153 sections below are history: where they state `Verified / 2026-11-29`
 or `REFERENCES.md` as the only use, this section supersedes them.
 
+**Denominator note, 2026-11-29 (#146 independent review, finding 7).** The report
+states: "of the 234 contributors and/or maintainers surveyed, 206 identify as
+contributors and 134 as maintainers (Figure 23)"; the roles overlap. Figure 1's
+note reads "Q39 x Q28 x Q29. Number of respondents = 174." for a cross-tabulation.
+174 therefore exceeds the 134 respondents who identify as maintainers and is not a
+count of maintainers; the report does not explain the difference. The source
+words the review-time result as maintainers' reports ("64% of maintainers on
+these projects report extended review periods"), and the register follows that
+wording. Where this brief writes "n = 174" for the review-time item, it means the
+Figure 1 respondent count, not a maintainer subset.
+
 ## Current state — 2026-11-29, #153 Batch B
 
 Registered and briefed under Flow A in [#153](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/153)

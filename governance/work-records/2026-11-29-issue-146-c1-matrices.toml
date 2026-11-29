@@ -1,21 +1,25 @@
 record_version = 1
 title = "Issue #146 (C1): evidence matrices and dated verdicts for COD-1/2, REV-1/2 and TST-1/2"
-primary_flow = "Flow D — Changed repository use, per-cluster rule under #146, cluster-end audit for the 26 matrix sources (D-2025-11, P-2023-01, P-2023-03, P-2024-03, P-2025-01, P-2025-02, P-2025-03, P-2025-10, P-2025-11, P-2025-12, P-2025-13, P-2025-14, P-2026-01, P-2026-02, P-2026-03, P-2026-04, P-2026-05, P-2026-07, P-2026-08, P-2026-09, P-2026-10, P-2026-12, P-2026-13, P-2026-14, P-2026-15, P-2026-16); same-PR final verification proposed for the nine register sources (P-2023-01, P-2025-01, P-2025-02, P-2025-03, P-2026-01, P-2026-02, P-2026-03, P-2026-04, P-2026-05), Flow D reset to Needs re-verification for the other seventeen; hypothesis evaluation method (governance/hypothesis-evaluation.md) for the verdicts"
-human_decision = "Maintainer decisions of 2026-11-28 (research-first replan) and 2026-11-29 (Edition 1 target) on #143 name C1 #146 as the next active issue; #146 acceptance AC-2/AC-3 require matrices and revised or retained verdicts. The REV-1 process-component upgrade and the REV-2 non-split are flagged for maintainer confirmation in governance/reviews/issue-146-2026-11-29-c1-implementation.md."
-# Pre-review placeholder: no independent review has taken place yet. This value
-# changes only after a reviewer who did not produce the work records an outcome.
-# Verification-proposal commit (F-1, 2026-11-29): the nine register sources carry
-# the proposed Verified / 2026-11-29 state and their briefs say
-# independent_review = "Confirmed", as the same-PR rule requires of the head
-# under review; the other seventeen are reset to Needs re-verification / — because
-# their previous Last verified is already 2026-11-29 and the transition gate needs
-# a strictly later date. This record stays non-Confirmed until the record-only
-# commit (F-4), so the Repository Gate is expected to fail on this head by design.
+primary_flow = "Flow D — Changed repository use, per-cluster rule under #146, cluster-end audit for the 26 matrix sources (D-2025-11, P-2023-01, P-2023-03, P-2024-03, P-2025-01, P-2025-02, P-2025-03, P-2025-10, P-2025-11, P-2025-12, P-2025-13, P-2025-14, P-2026-01, P-2026-02, P-2026-03, P-2026-04, P-2026-05, P-2026-07, P-2026-08, P-2026-09, P-2026-10, P-2026-12, P-2026-13, P-2026-14, P-2026-15, P-2026-16); same-PR final verification proposed for eight register sources (P-2023-01, P-2025-01, P-2025-02, P-2025-03, P-2026-01, P-2026-02, P-2026-03, P-2026-05), Flow C reset for P-2026-04 (19 November 2026 edition not yet reviewed), Flow D reset to Needs re-verification for the other seventeen; hypothesis evaluation method (governance/hypothesis-evaluation.md) for the verdicts"
+human_decision = "Maintainer decisions of 2026-11-28 (research-first replan) and 2026-11-29 (Edition 1 target) on #143 name C1 #146 as the next active issue; #146 acceptance AC-2/AC-3 require matrices and revised or retained verdicts. Correction round 1 follows the PR owner's decisions of 2026-11-29 after the first independent review: REV-1's review-process component is not upgraded and keeps Provisional support; REV-2 keeps a single Open verdict (a split is a possible future refinement, not a pending decision); P-2026-04's new edition is handled under Flow C in this PR. Every Code, Review and Test verdict is retained, so no verdict change awaits approval."
+# First independent review (Claude Fable 5.2, 2026-11-29, head 7b45e1e):
+# Corrections required, recorded in
+# governance/reviews/issue-146-2026-11-29-c1-independent-review.md.
+# Correction round 1 (2026-11-29) applies the eight findings in one commit that
+# is not record-only: REV-1 process component restored to Provisional support,
+# P-2026-04 reset under Flow C (Verified proposal withdrawn), He et al. load
+# figures labelled descriptive, Kaufman Weak for REV-2, GitHub and Linux
+# Foundation wording, implementation record synchronized. Eight register sources
+# keep the proposed Verified / 2026-11-29 with brief independent_review =
+# "Confirmed", as the same-PR rule requires of the head under review. This value
+# stays "Corrections required" until a repeat independent review of the new head
+# records an outcome; only the record-only commit (F-4) may change it, so the
+# Repository Gate is expected to fail on this head by design.
 independent_review = "Corrections required"
 
 [changelog]
 decision = "Updated"
-reason = "Changes hypothesis verdicts readers rely on: REV-1's review-process component becomes Plausible — triangulated, and seven evidence matrices are added to the Code, Review and Test cards. The verification-proposal commit (F-1) changes source states readers see in the Source Registry: Current use gains the register for seventeen sources, which are reset to Needs re-verification, and the nine register sources carry a proposed Verified / 2026-11-29, pending independent review."
+reason = "Adds seven evidence matrices and dated assessments to the Code, Review and Test cards that readers rely on; every earlier verdict is retained. Changes source states readers see in the Source Registry: Current use gains the register for seventeen sources, which are reset to Needs re-verification; eight register sources carry a proposed Verified / 2026-11-29, pending independent review; P-2026-04 is reset to Needs re-review under Flow C because a newer edition exists."
 
 [synchronization]
 assessed_surfaces = ["governance", "contributor-guidance", "history", "doctrine", "repository-architecture", "reader-navigation", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]

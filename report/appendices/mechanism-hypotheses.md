@@ -128,8 +128,8 @@ reviewed evidence; #87 adds the reviewed Chen–Stratton firm study and the expl
 dated successor assessments below; #4 adds the reviewed Shen–Tamkin skill-formation
 study and a bounded immediate individual-learning assessment; #146 (C1) adds
 evidence matrices and a dated assessment to the Code, Review and Test cards on
-2026-11-29, which assigns a triangulated verdict to REV-1's review-process
-component only. These are not systematic searches of every node.
+2026-11-29, which retains every earlier verdict in those cards and assigns no
+triangulated verdict. These are not systematic searches of every node.
 No full-chain **Plausible — triangulated** verdict
 is assigned. Independent macro/micro evidence can justify that verdict when it
 fits the same scoped proposition, methods and contrary evidence have been assessed,
@@ -606,11 +606,21 @@ observational; visible pre-period movements and incomplete exposure/coverage lim
 causal attribution. The source's two-stage model interprets these patterns but
 does not identify review saturation or prove that AI review is ineffective.
 
-This extends H0-A/H0-B/COD-1's bounded premise and gives REV-1 process
+This extends H0-A/H0-B/COD-1's bounded premise and gives REV-1 provisional process
 support (current verdict in the [Review card](#review--rev-1-and-rev-2)). The causal demand/capacity mechanism, quality/ownership consequences,
 INTG-1/2 and remedies remain Open. The brief records exact coefficients, uncertainty,
 source-reporting discrepancies and the NBER comparison; the [#87 impact report](../../governance/reviews/issue-87-2026-10-22-source-impact.md)
 maps every affected Code/Review/Integration function, including the unmeasured ones.
+
+**Edition note, 2026-11-29 (#146):** every figure in this entry, and every
+Chen–Stratton figure in the Code and Review assessments after #146, is from the
+reviewed **4 August 2026 edition**. That edition is superseded at the same URL
+by a **19 November 2026 edition** with a different sample and different headline
+estimates, which has not been reviewed. The source is
+`Needs re-review` pending a Flow C re-review (see the
+[brief](../../evidence/primary/2026-chen-stratton-firm-production.md)); the
+August figures are not current figures for the source, and no verdict is raised
+on them.
 
 ### E-PENG
 
@@ -1176,8 +1186,11 @@ lists every source considered and why it was included or left out.
 *COD-1.* Two independent observational families carry the support. NBER's
 selected public-GitHub cohorts show commits rising far more than releases
 (headline about +240% versus +30%), with positive releases. Chen–Stratton's
-Jellyfish firm telemetry shows about +23% PRs per active worker-month with agent
-adoption against an uncertain +3% resolved-issue estimate (about −6% to +12%).
+Jellyfish firm telemetry, in the reviewed 4 August 2026 edition, shows about
++23% PRs per active worker-month with agent adoption against an uncertain +3%
+resolved-issue estimate (about −6% to +12%); that edition is superseded by a
+19 November 2026 edition, not yet reviewed, with different estimates, pending
+Flow C re-review ([edition note](#e-chen-stratton)).
 Faros's vendor telemetry adds a third, weak and descriptive family: within-team
 gains (+98% merged PRs) with no significant company-level correlation for
 throughput, DORA metrics or quality KPIs. The verdict is not raised. Neither
@@ -1290,44 +1303,58 @@ consequences**. REV-2 remains **Open**. #93 retains the full quality and ownersh
 assessment; no review practice is validated by the new learning result.
 
 **Assessment after #146 (C1), 2026-11-29:** REV-1 keeps its split, with the same two parts.
-REV-1's review-process component is revised to **Plausible — triangulated**.
+REV-1's review-process component retains **Provisional support**.
 Its demand/capacity mechanism and quality/ownership consequences remain **Open**.
 REV-2 remains **Open**. Only sources that were `Verified` on this date are used;
 each linked brief owns the figures below, and the
 [implementation record](../../governance/reviews/issue-146-2026-11-29-c1-implementation.md)
 lists every source considered.
 
-*REV-1, review-process component.* Scope: where AI or agent adoption raises the
-volume of admitted changes, review elapsed time and per-reviewer review load rise
-with it in the observed settings. Two independent families with direct process
-measures converge. Chen–Stratton (Jellyfish firm telemetry) reports, with agent
-adoption, about +23% PRs per active worker-month and 3.45 additional elapsed days
-from submission to merge on a 7.03-day baseline, with more formal change requests
-and comments and broader reviewer participation. He et al. (one enterprise,
-separate proprietary data, staggered difference-in-differences) report PR volume
-3.1× against a reviewer pool 1.5×, so load per reviewer about 2.0×; post-mandate,
-AI-labelled PRs had review lead time +0.181 and total cycle time +0.202 (log
-points, about +20% and +22%), and substantive human review fell from about 39% to
-about 21% of PRs. Two weak families agree in direction: Faros's within-team
-telemetry (review time +91%, average PR size +154%) and the Linux Foundation
-survey's maintainer reports (increased review time reported by 64%, 55% and 46% of
-maintainers on large, medium and small projects; self-reported). Limiting evidence
-narrows the scope without contradicting the association: in He et al. the
-organization-level 90th-percentile cycle time peaked and receded in 2026, and the
-label shows no significant effect on review rounds or human coverage per PR;
-Chen–Stratton's assistant estimates show no significant change in merge elapsed
-time, formal change requests or comments per PR (only reviewer participation
-rises, modestly), and its pre-period movements limit causal attribution; in the Linux
-Foundation survey solo maintainers report reduced review time approaching or
-exceeding an increase. Cihan et al.'s rise in average closure time (5h52m to
-8h20m) follows an AI reviewer, not more AI-generated demand, and Xu et al.'s core
-review-count estimate is uncertain (p = .086); neither distinguishes the claim.
-This verdict covers elapsed waiting and process load only. It does not establish
-active review labour, a capacity shortfall, lost quality or lost ownership; the
-broader mechanism remains an inference. It would be weakened by comparable
-settings in which higher AI-associated admitted volume leaves review elapsed time
-and per-reviewer load unchanged, or by evidence that both families' patterns come
-from selection or pre-existing trends (ALT-5).
+*REV-1, review-process component.* Scope: in the observed settings, review
+elapsed time is longer with AI or agent adoption; this is an association, not a
+volume-linked or causal relation. Two independent moderate families bear on it,
+but they share only one measure, review elapsed time. Chen–Stratton (Jellyfish
+firm telemetry; figures from the reviewed 4 August 2026 edition, superseded by a
+19 November 2026 edition pending Flow C re-review, see the
+[edition note](#e-chen-stratton)) reports, with agent adoption, 3.45 additional
+elapsed days from submission to merge on a 7.03-day baseline (approximate 95%
+interval +0.31 to +6.59 days, as the brief records it), with more formal change
+requests and comments per PR and a larger share of workers reviewing at least
+one PR. That share measures participation, not load per reviewer. Its agent
+plots for merge latency, change requests and reviewer participation show
+pre-period estimates below zero that rise toward the reference period, and no
+pretrend test is reported. He et al. (one enterprise, separate proprietary data)
+estimate, post-mandate, review lead time +0.181 and total cycle time +0.202 (log
+points, about +20% and +22%) for AI-labelled PRs against other PRs; this
+Table IV estimate is a per-PR regression on a non-randomized label. He et al.
+alone report per-reviewer load: organization-wide PR volume 3.1× against a
+reviewer pool 1.5× over a January–April 2025 baseline, so load per reviewer
+about 2.0×, and substantive human review falling from about 39% to about 21% of
+PRs. These load and coverage figures are descriptive organization-level series: the
+authors "report them descriptively rather than model them". PR volume is total
+volume, not volume attributed to AI. Per-reviewer load therefore rests on
+one family and one descriptive series. Two weak families agree in direction:
+Faros's within-team telemetry (review time +91%, average PR size +154%) and the
+Linux Foundation survey's maintainer reports (increased review time reported by
+64%, 55% and 46% of maintainers on large, medium and small projects;
+self-reported). Limiting evidence: in He et al. the organization-level
+90th-percentile cycle time peaked and receded in 2026, and the label shows no
+significant effect on review rounds or human coverage per PR; Chen–Stratton's
+assistant estimates show no significant change in merge elapsed time, formal
+change requests or comments per PR (only reviewer participation rises,
+modestly); in the Linux Foundation survey solo maintainers report reduced review
+time approaching or exceeding an increase. Cihan et al.'s rise in average
+closure time (5h52m to 8h20m) follows an AI reviewer, not more AI-generated
+demand, and Xu et al.'s core review-count estimate is uncertain (p = .086);
+neither distinguishes the claim. The verdict is not raised: only elapsed time is
+measured by both moderate families, one of them is cited from a superseded
+edition, and the pre-period movement limits attribution. A later upgrade limited
+to review elapsed time could be considered after the Flow C re-review of
+Chen–Stratton. This verdict covers elapsed waiting and process observations
+only. It does not establish active review labour, a capacity shortfall, lost
+quality or lost ownership. It would be weakened by comparable settings in which
+AI or agent adoption leaves review elapsed time unchanged, or by evidence that
+the patterns come from selection or pre-existing trends (ALT-5).
 
 *REV-1, demand/capacity mechanism and quality/ownership consequences.* No
 `Verified` source independently estimates service demand and available competent
@@ -1355,7 +1382,8 @@ assistance" and point against them as tested. Crupi et al.: ChatGPT-4 Turbo
 reproduced 10% of 447 human review recommendations (23% with partial matches),
 about 43% of sampled extra comments were meaningful, and with fuller context it
 approved 56% of changes with no issues; the authors expect it to increase review
-cost. Kaufman et al.: generated comments gave no overall accuracy benefit in
+cost. Kaufman et al. (a controlled single-function task, so weak for production
+review): generated comments gave no overall accuracy benefit in
 judging assertions, lengthened responses, and under-specified comments raised
 confidence. Cihan et al.: with an LLM reviewer, 73.8% of automated comments were
 resolved but average closure time rose, with one of three projects faster. These
@@ -1364,18 +1392,20 @@ and fit ALT-6b for those aids. None evaluates the specified combination of AI
 assistance, risk-based review and smaller batches against actual practice, or
 measures escaped defects or ownership, and Crupi et al. leave a complementary role
 open; a weakened verdict for the AI-assistance component was considered and not
-assigned for those reasons. Balepur et al.'s exploratory association between
+assigned for those reasons. The tested aids did not deliver as tested. A split
+REV-2 verdict is a possible future refinement, not a pending decision. Balepur et al.'s exploratory association between
 file-by-file acceptance of agent edits and comprehension (n = 7 versus 6)
 suggests, but does not test, a review practice. Du et al.'s automated triage of
 static-analysis alarms is adjacent (see TST-2). Adoption without evaluation is not
 counted as support: automated review coverage in He et al. (about 19% to 84%),
-near-80% firm take-up of AI review tools in Chen–Stratton, small batches as DORA
-moderators, Linux Foundation policies and self-reported review time savings, and
-GitHub's unquantified claim. METR's scoring counterexample bounds effort claims.
+near-80% firm take-up of AI review tools in Chen–Stratton (4 August 2026 edition,
+superseded, pending Flow C re-review), small batches as DORA moderators, Linux
+Foundation policies and self-reported review time savings, and GitHub's "roughly
+a third" claim, which has no stated basis. METR's scoring counterexample bounds effort claims.
 Next owner: [#93](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/93)
 under [#146](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/146).
 
-**Evidence matrix — REV-1 (review-process component) — verdict: Plausible — triangulated**
+**Evidence matrix — REV-1 (review-process component) — verdict: Provisional support**
 
 | Source | Direction | Strength | Independence family |
 | --- | --- | --- | --- |
@@ -1411,7 +1441,7 @@ under [#146](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-C
 | Source | Direction | Strength | Independence family |
 | --- | --- | --- | --- |
 | P-2026-08 | Weakens | Moderate | usi-review-comparison |
-| P-2026-13 | Weakens | Moderate | kaufman-assertion-study |
+| P-2026-13 | Weakens | Weak | kaufman-assertion-study |
 | P-2024-03 | Weakens | Weak | beko-case-study |
 | P-2026-14 | Cannot distinguish | Weak | balepur-comprehension-rct |
 | P-2026-07 | Cannot distinguish | Weak | tencent-alarm-triage |

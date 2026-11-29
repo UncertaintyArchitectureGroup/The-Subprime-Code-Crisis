@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "da2a63e2d678780462bd843c60b0d9b336f6a991ff6b1f02459ba24b72fd00a3",
+    "digest": "9be9ad3cecae41fa853d6bd6193f67a3d8553c243623c90e96242b2488bc624e",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -62,7 +62,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "3345b81c56751d848310e96bfdec7257f0cbc13e69e3a4e80282dc074d51f72f"
+        "sha256": "26f706751081bb29564469e64aacd631e4cee43166bc336e93a42f462a950d6a"
       },
       {
         "path": "CITATION.cff",
@@ -127,7 +127,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "9617baa32b8f8e2607e9d53daa2089fb879a590c675e6ea141e06c558100238c"
+        "sha256": "dbee9ead041244ad9c6ed8508172600c01c006b0a5c33240d9e3c2a40e2fb26c"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -347,7 +347,7 @@
       {
         "path": "evidence/primary/2026-chen-stratton-firm-production.md",
         "identity_mode": "content",
-        "sha256": "1bb6eacfb5124f09d40abda1080bc67da8fd6421087191b4823befe6c51052aa"
+        "sha256": "8b537340eda00c77987e512b8545247c295c451f93934d3de4724247a8b2360c"
       },
       {
         "path": "evidence/primary/2026-crupi-manual-vs-automated-review.md",
@@ -367,17 +367,17 @@
       {
         "path": "evidence/primary/2026-he-enterprise-2x-mandate.md",
         "identity_mode": "content",
-        "sha256": "62a3817fd98700de881a6e0aa51c5ca670e19cde94c0db986eb982acd4c84836"
+        "sha256": "da28bb6bd6e01afbfe6624bb3881579818c0b935006f3ee23189e1382a53842f"
       },
       {
         "path": "evidence/primary/2026-kaufman-llm-assertion-judgment.md",
         "identity_mode": "content",
-        "sha256": "832c54ae9f24642fa94eaa487f0f3d634a61cf9ce0859e4dda5bb590f1f6a6e2"
+        "sha256": "6fd70b1fa32ec9b773533ecc3e126df453e45fa53ce8261b27936df53d818c07"
       },
       {
         "path": "evidence/primary/2026-linux-foundation-oss-genai-survey.md",
         "identity_mode": "content",
-        "sha256": "f464e452d2d936734f85c89b9145560411056421a079372711052c42ffba34a2"
+        "sha256": "5825f62ad811d3e29183817b0fce56cf144d52b1be2f519c136acab1827808c0"
       },
       {
         "path": "evidence/primary/2026-metr-productivity-design-update.md",
@@ -502,7 +502,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "8d618430a5f4dc9c9180718d235d1fb7d5dd645deaa9a19c59e4b09be95173d8"
+        "sha256": "34876c1d41e614fe61919a07db4c96a5f87dac25c6885b7ae1eb9368c953fd44"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -752,7 +752,12 @@
       {
         "path": "governance/reviews/issue-146-2026-11-29-c1-implementation.md",
         "identity_mode": "content",
-        "sha256": "f05bee88286f46fd88a24b4acce301e2c5db2e30442712754df96a74c8e530ed"
+        "sha256": "5bafc1b3bd3f669b4c3f825988afe0baa7eab2926e06ef47f0059f8c2358c306"
+      },
+      {
+        "path": "governance/reviews/issue-146-2026-11-29-c1-independent-review.md",
+        "identity_mode": "content",
+        "sha256": "7cfec15b84e856c4f45e85650f9c19e968d6aabbf6448c52a86aaee78eade481"
       },
       {
         "path": "governance/reviews/issue-153-2026-11-29-batch-b-implementation.md",
@@ -1257,7 +1262,7 @@
       {
         "path": "governance/work-records/2026-11-29-issue-146-c1-matrices.toml",
         "identity_mode": "content",
-        "sha256": "8808f37d4743764d090ccdce0c1ba74bef676691858e511fe5285e8a71141b53"
+        "sha256": "056d87f6183dc1084746b224a45cd8c4347e5909d908e149764c2a257b37352b"
       },
       {
         "path": "governance/work-records/2026-11-29-issue-153-phase1-batch-b.toml",
@@ -1322,7 +1327,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "ffc9706b25d2252142f68e8a774acc9dbb9e49174acb8ded8753afed4aee61e0"
+        "sha256": "c945121c55563a0c15e2431f896e8f1d3541cbc15fd37f40b48f9e5fb92ea0fc"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -1973,10 +1978,10 @@
     {
       "id": "P-2026-04",
       "path": "evidence/SOURCES.md",
-      "source": "Chen & Stratton, [*Artificial Intelligence in the Firm: Bottlenecks in Software Production*](https://fion.ac/jellyfish.pdf), Job Market Paper, 4 August 2026; first version 7 January 2026",
-      "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-11-29",
+      "source": "Chen & Stratton, [*Artificial Intelligence in the Firm: Bottlenecks in Software Production*](https://fion.ac/jellyfish.pdf), Job Market Paper, 4 August 2026 (reviewed edition); first version 7 January 2026; a 19 November 2026 edition at the same URL is not yet reviewed (Flow C)",
+      "evidence_review": "Needs re-review",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "Firm-level coding, uncertain tracked completion and review-process estimates; observational adoption and pre-period movements; no measured ownership or active review labor",
       "current_use": "`README.md`; `report/01_the_illusion.md`; `report/02_broken_mechanics.md`; `report/appendices/mechanism-hypotheses.md`; `REFERENCES.md`",
       "brief_path": "evidence/primary/2026-chen-stratton-firm-production.md"
@@ -3674,6 +3679,13 @@
     {
       "path": "governance/reviews/issue-146-2026-11-29-c1-implementation.md",
       "title": "Issue #146 (C1) implementation record — Code, Review and Test matrices and verdicts",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-146-2026-11-29-c1-independent-review.md",
+      "title": "Issue #146 (C1) — independent review of the Code, Review and Test matrices, verdicts and Flow D state",
       "instructions": [
         "AGENTS.md"
       ]

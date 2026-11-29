@@ -13,7 +13,7 @@ current_use = ["REFERENCES.md", "report/appendices/mechanism-hypotheses.md"]
 
 New use: under [#146](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/146) (C1) the Code, Review and Test cards of the
 [hypothesis register](../../report/appendices/mechanism-hypotheses.md) gain V4 evidence matrices and a dated "Assessment
-after #146 (C1), 2026-11-29". This source appears in these matrix rows: REV-1 (mechanism and consequences) `Cannot distinguish` / `Weak` (`kaufman-assertion-study`); REV-2 `Weakens` / `Moderate` (`kaufman-assertion-study`); TST-1 `Cannot distinguish` / `Weak` (`kaufman-assertion-study`); TST-2 `Cannot distinguish` / `Weak` (`kaufman-assertion-study`);
+after #146 (C1), 2026-11-29". This source appears in these matrix rows: REV-1 (mechanism and consequences) `Cannot distinguish` / `Weak` (`kaufman-assertion-study`); REV-2 `Weakens` / `Weak` (`kaufman-assertion-study`); TST-1 `Cannot distinguish` / `Weak` (`kaufman-assertion-study`); TST-2 `Cannot distinguish` / `Weak` (`kaufman-assertion-study`);
 the assessment sentences that name it are traced in the
 [C1 implementation record](../../governance/reviews/issue-146-2026-11-29-c1-implementation.md) (section "Flow D integration audit (cluster
 end, same PR)"). `report/appendices/mechanism-hypotheses.md` is added to
@@ -194,7 +194,7 @@ and University of Wisconsin–Madison. No conflict is evident.
 
 - `REFERENCES.md`: bibliography entry added in #153 Batch B. No README, map, protocol or attribution use.
 - `report/appendices/mechanism-hypotheses.md` (new in #146 C1, 2026-11-29): rows in the
-  Code, Review and Test evidence matrices (REV-1 (mechanism and consequences) `Cannot distinguish` / `Weak` (`kaufman-assertion-study`); REV-2 `Weakens` / `Moderate` (`kaufman-assertion-study`); TST-1 `Cannot distinguish` / `Weak` (`kaufman-assertion-study`); TST-2 `Cannot distinguish` / `Weak` (`kaufman-assertion-study`)) and the
+  Code, Review and Test evidence matrices (REV-1 (mechanism and consequences) `Cannot distinguish` / `Weak` (`kaufman-assertion-study`); REV-2 `Weakens` / `Weak` (`kaufman-assertion-study`); TST-1 `Cannot distinguish` / `Weak` (`kaufman-assertion-study`); TST-2 `Cannot distinguish` / `Weak` (`kaufman-assertion-study`)) and the
   assessment sentences that name this source; see the
   [C1 implementation record](../../governance/reviews/issue-146-2026-11-29-c1-implementation.md).
 
