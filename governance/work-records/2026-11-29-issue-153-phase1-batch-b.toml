@@ -6,10 +6,15 @@ independent_review = "Corrections required"
 # Pre-review placeholder: no independent review has taken place. The value is
 # one of the four allowed outcomes, blocks any Verified transition and records
 # no reviewer finding. See governance/reviews/issue-153-2026-11-29-batch-b-implementation.md.
+# Verification-proposal commit (F-1, 2026-11-29): the 13 Reviewed brief sources
+# carry the proposed Verified / 2026-11-29 state and the briefs say
+# independent_review = "Confirmed", as the same-PR rule requires of the head
+# under review. This record stays non-Confirmed until the record-only commit
+# (F-4), so the Repository Gate is expected to fail on this head by design.
 
 [changelog]
 decision = "Updated"
-reason = "Registers 13 new sources with evidence briefs, index and bibliography entries, which changes the evidence library readers and contributors use. No report claim, verdict, protocol, map or attribution text changes."
+reason = "Registers 13 new sources with evidence briefs, index and bibliography entries, which changes the evidence library readers and contributors use. The verification-proposal commit (F-1) proposes Verified / 2026-11-29 for all 13, pending independent review. No report claim, verdict, protocol, map or attribution text changes."
 
 [synchronization]
 assessed_surfaces = ["governance", "contributor-guidance", "history", "doctrine", "repository-architecture", "reader-navigation", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]

@@ -1,9 +1,9 @@
 +++
 source_ids = ["P-2026-08"]
 evidence_review = "Reviewed brief"
-integration_audit = "In progress"
-last_verified = "—"
-independent_review = "Corrections required"
+integration_audit = "Verified"
+last_verified = "2026-11-29"
+independent_review = "Confirmed"
 current_use = ["REFERENCES.md"]
 +++
 
@@ -14,10 +14,17 @@ current_use = ["REFERENCES.md"]
 Registered and briefed under Flow A in [#153](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/153)
 Batch B (#111 candidate D14, routed "Accept for Flow A" in the
 [#111 Candidate Register](../../governance/reviews/issue-111-2026-10-23-candidates.json)).
-Evidence review is **Reviewed brief**; integration audit is **In progress**;
-`Last verified` is `—`. No independent review has taken place. The front-matter
-value `independent_review = "Corrections required"` is a pre-review placeholder:
-it blocks any `Verified` transition and records no reviewer finding. See the
+Evidence review is **Reviewed brief**; integration audit is proposed as
+**Verified / 2026-11-29** in this verification-proposal commit (implementation
+record item F-1). As the
+[same-PR final verification rule](../../governance/status-model.md#same-pr-final-verification)
+requires, the head under review already carries the proposed state, the proposed
+date and `independent_review = "Confirmed"` in the front matter. **No independent
+review has taken place yet**: these values are a proposal for the named review
+below (F-2), not its result. They stand only if that review confirms this exact
+head on 2026-11-29; any other outcome or date changes the state or date in a new
+commit and the review is repeated. The work record keeps a non-`Confirmed` value
+until the record-only commit (F-4). See the
 [Batch B implementation record](../../governance/reviews/issue-153-2026-11-29-batch-b-implementation.md).
 
 ## Citation, version and access
@@ -149,13 +156,17 @@ All authors at Università della Svizzera italiana. No conflict is evident.
   Only the #111 review records mention it.
 - Trace and script: [Batch B implementation record](../../governance/reviews/issue-153-2026-11-29-batch-b-implementation.md).
 - Protocol outcome: **No protocol change**.
-- Integration status: **In progress**; Last verified —.
+- Integration status: proposed **Verified**, Last verified
+  2026-11-29, pending the independent review below; not yet confirmed.
 
 ## Independent review
 
 - Primary agent: #153 Batch B implementer (Claude, this session).
-- Independent reviewer: to be arranged (proposed: Claude Fable 5.2, in a clean
-  session without the author's notes).
-- Outcome: none yet; the front-matter value is a pre-review placeholder.
-- Review record: —
-- Review date: —
+- Proposed independent reviewer: Claude Fable 5.2, in a clean session without the
+  author's notes, opening the originals and recomputing numbers (item F-2).
+- Proposed outcome under review: `Confirmed` on 2026-11-29 for the
+  verification-proposal head, the value the front matter carries. This is a
+  proposal pending that review, not a review result.
+- Review record: to be added at
+  `governance/reviews/issue-153-2026-11-29-batch-b-independent-review.md`.
+- Review date: — (pending).

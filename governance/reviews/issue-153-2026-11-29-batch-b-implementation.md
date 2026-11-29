@@ -253,3 +253,45 @@ requires the head under review to carry the proposed state:
 
 AC status at this commit: AC-1 met for 13 objects (registration and reviewed
 briefs); AC-2 met (card directions for each); AC-3 and AC-4 open.
+
+## Verification proposal (F-1)
+
+Added on 2026-11-29 in the verification-proposal commit, before independent
+review. D = **2026-11-29**. Nothing in this section states that a review has taken
+place or that any source is verified; it lists the proposed state that the named
+review is asked to confirm.
+
+**Branch currency.** `git fetch origin` on 2026-11-29: `origin/main` is still
+`e1cff0d`, an ancestor of this branch (0 commits behind). No merge was needed.
+
+**Eligibility.** All 13 briefs are complete (`Reviewed brief`) and the
+repository-wide audit is complete for each: the only use is the new
+`REFERENCES.md` entry, which matches the brief, and no defect is open. No source
+is held back at an earlier state. The reviewer may hold any source back, notably
+P-2026-14 (figure-only statistics, judgment call 2).
+
+**Exactly what changed** (P-2023-03, P-2025-13, P-2025-14, P-2026-07 to P-2026-16):
+
+- `evidence/SOURCES.md`: each of the 13 rows changes `Integration audit` from
+  `In progress` to `Verified` and `Last verified` from `—` to `2026-11-29`. No
+  other column changes; `Current use` sets are unchanged.
+- Each brief, front matter: `integration_audit = "Verified"`,
+  `last_verified = "2026-11-29"`, `independent_review = "Confirmed"`; `current_use`
+  unchanged.
+- Each brief, prose: "Current state" states the proposed `Verified / 2026-11-29`
+  state, that no independent review has yet taken place and that the values stand
+  only if the review confirms this exact head on 2026-11-29; "Repository
+  integration audit" states the proposed status, not yet confirmed; "Independent
+  review" names the proposed reviewer (Claude Fable 5.2, clean session without the
+  author's notes), the proposed outcome as pending and the future record path
+  `governance/reviews/issue-153-2026-11-29-batch-b-independent-review.md`, with
+  review date `—` (pending).
+- `CHANGELOG.md` Batch B entry, `governance/memory.md` Batch B line and the work
+  record's changelog reason and comment state the proposal. The work record keeps
+  `independent_review = "Corrections required"`.
+- **Unchanged:** briefs' findings, card directions and limitations; report,
+  protocols, maps, `TERMINOLOGY_AND_ATTRIBUTION.md`, `DOCTRINE.md`, `GLOSSARY.md`.
+
+**Expected checks on this head.** Every check passes except the Repository Gate,
+which is expected to fail only with the Verified-without-`Confirmed` message for
+the 13 IDs. F-2 (independent review of this exact head) is next.
