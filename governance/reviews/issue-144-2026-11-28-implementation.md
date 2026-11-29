@@ -204,3 +204,29 @@ are in the PR record.
 
 This section does not establish independent review, verification or merge
 readiness.
+
+## Correction round 4
+
+Source: an automated Codex review finding on PR #152 at `9e26ebb`
+(P2, `tools/repository_validator/evidence_matrix.py`), confirmed by
+reproduction before the fix.
+
+- Finding: `_mentioned_ids` returned the IDs of the first sentence that
+  carried a triangulated mention and named a card ID, so a paragraph
+  "COD-1 is Plausible — triangulated. COD-2 is Plausible — triangulated."
+  passed with only a COD-1 matrix.
+- Fix: the IDs of every sentence in the unit that carries a mention are now
+  combined; each sentence that names no card ID still falls back to the
+  unit's IDs, then to every ID in the card heading. The docstring states this.
+- Test: `test_every_triangulated_sentence_in_a_paragraph_is_checked` fails
+  without the fix and passes with it.
+- Review 4 was Confirmed at `a4a043f`; this delta needs its own independent
+  review before the work record may keep `independent_review = "Confirmed"`.
+
+### Checks after correction round 4
+
+Same commands as after round 3, at the corrected head with
+`PYTHONDONTWRITEBYTECODE=1`. Results are in the PR record.
+
+This section does not establish independent review, verification or merge
+readiness.

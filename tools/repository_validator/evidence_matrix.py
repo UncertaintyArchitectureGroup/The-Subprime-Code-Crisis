@@ -277,22 +277,26 @@ def _text_units(active_lines, label_lines: set[int]) -> list[tuple[int, str]]:
 def _mentioned_ids(unit: str, card_ids: list[str]) -> list[str]:
     """Return the card's hypothesis IDs that a triangulated mention refers to.
 
-    The card's IDs (or their lower-case-suffix sub-hypotheses) named in the
-    sentence that carries the mention; if it names none, those named anywhere
-    in the unit; if the unit names none, every ID in the card heading.
+    For every sentence in the unit that carries a mention: the card's IDs (or
+    their lower-case-suffix sub-hypotheses) named in that sentence; if it
+    names none, those named anywhere in the unit; if the unit names none,
+    every ID in the card heading. The IDs from all such sentences are
+    combined.
     """
     plain = visible_text(unit)
 
     def named_in(text: str) -> list[str]:
         return [i for i in hypothesis_ids(text) if belongs_to_card(i, card_ids)]
 
+    fallback = named_in(plain) or list(card_ids)
+    result: list[str] = []
     for sentence in _SENTENCE_SPLIT_RE.split(plain):
         if not _TRIANGULATED_RE.search(sentence):
             continue
-        named = named_in(sentence)
-        if named:
-            return named
-    return named_in(plain) or list(card_ids)
+        for hypothesis_id in named_in(sentence) or fallback:
+            if hypothesis_id not in result:
+                result.append(hypothesis_id)
+    return result or fallback
 
 
 def _triangulated_without_matrix(active_lines, headings, matrices, label_lines):

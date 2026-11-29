@@ -258,6 +258,18 @@ class EvidenceMatrixTests(unittest.TestCase):
         self.assertEqual([i.code for i in issues], ["evidence-matrix-triangulated-missing"])
         self.assertIn("COD-2", issues[0].message)
 
+    def test_every_triangulated_sentence_in_a_paragraph_is_checked(self) -> None:
+        text = (
+            "### Code — COD-1 and COD-2\n\n"
+            "COD-1 is Plausible — triangulated. COD-2 is Plausible — triangulated.\n\n"
+            + "**Evidence matrix — COD-1 — verdict: Plausible — triangulated**\n\n"
+            + HEADER
+            + TRIANGULATED_ROWS
+        )
+        issues = validate_evidence_matrices(text, SOURCES)
+        self.assertEqual([i.code for i in issues], ["evidence-matrix-triangulated-missing"])
+        self.assertIn("COD-2", issues[0].message)
+
     def test_two_id_card_with_one_triangulated_id_passes(self) -> None:
         text = (
             "### Code — COD-1 and COD-2\n\n"
