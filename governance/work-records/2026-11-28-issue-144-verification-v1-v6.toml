@@ -2,7 +2,7 @@ record_version = 1
 title = "Issue #144: Verification and review rules V1-V6"
 primary_flow = "Maintainer-approved governance change procedure (V1-V6); no Flow A-E"
 human_decision = "Maintainer approved all of V1-V6 exactly as proposed on 2026-11-28 in the #144 decision record: https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/144#issuecomment-7246988983. Alternatives (only V1, V2 and V6; no change) were rejected."
-independent_review = "Corrections required"
+independent_review = "Confirmed"
 
 [changelog]
 decision = "Updated"
