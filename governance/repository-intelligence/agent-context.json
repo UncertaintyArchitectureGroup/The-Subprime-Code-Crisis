@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "720d728a2a6425ae3cb61228d4a1b630a6201ebf114e658787094a8ff72c258b",
+    "digest": "8cb8f913a22286778ab43d489c40af4a470fa44cb895e525004a67d46bbc57cc",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -62,7 +62,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "d298292c5f1499506c5011b2e51beef80f3d214b7d690f95ed78cfc644fed1df"
+        "sha256": "6c2f072a90ebb9ca53a36049290ed3371efcad0640d4a6f51b75db70e67f8203"
       },
       {
         "path": "CITATION.cff",
@@ -92,7 +92,7 @@
       {
         "path": "README.md",
         "identity_mode": "content",
-        "sha256": "6cc88b962339a5d50d505b2b13eeb83cdd749f357f365d3938c5789efeea22f7"
+        "sha256": "80399d1eaa454bfee0aeeff5cd882a059de0ec685e950b6a86ccce361aa45aad"
       },
       {
         "path": "REFERENCES.md",
@@ -107,7 +107,7 @@
       {
         "path": "TERMINOLOGY_AND_ATTRIBUTION.md",
         "identity_mode": "content",
-        "sha256": "09dbe41609c2399c64fbccdf092a25f1517d8dd8e5d879a491d08a1a640ef290"
+        "sha256": "2e2eb688a66c75d873dc1a7fcf47cf0dfd5c3b823ebb98bb4199413527cf7836"
       },
       {
         "path": "assets/Pasted image 20260209153307.png",
@@ -1068,6 +1068,11 @@
         "path": "governance/work-records/2026-11-28-issue-145-r0-prior-art.toml",
         "identity_mode": "content",
         "sha256": "17b074bb11d53d86f3f00d75f620ef79ad3347d0394a46e7b1c0e7e29df89d60"
+      },
+      {
+        "path": "governance/work-records/2026-11-29-issue-145-w2-attribution.toml",
+        "identity_mode": "content",
+        "sha256": "de768e1334eabf43b7eb3490f167b53cff118ccb462c1f07367e9b5eb22a5936"
       },
       {
         "path": "governance/work-records/README.md",
@@ -3673,6 +3678,13 @@
     {
       "path": "governance/work-records/2026-11-28-issue-145-r0-prior-art.toml",
       "title": "governance/work-records/2026-11-28-issue-145-r0-prior-art.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-11-29-issue-145-w2-attribution.toml",
+      "title": "governance/work-records/2026-11-29-issue-145-w2-attribution.toml",
       "instructions": [
         "AGENTS.md"
       ]

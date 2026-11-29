@@ -188,7 +188,7 @@ See the [project provenance brief](evidence/documentary/project-provenance.md) a
 
 Use [`CITATION.cff`](CITATION.cff) with GitHub's **Cite this repository** function. When reusing a specific diagram, report chapter, evidence brief, or protocol, cite that artifact in addition to the repository. See [Terminology & Attribution](TERMINOLOGY_AND_ATTRIBUTION.md) for name provenance and contribution boundaries, and [Changelog](CHANGELOG.md) for selected material history.
 
-This repository does not claim ownership of, or exclusive authorship over, the phrase **Subprime Code Crisis**. Its attributable contribution is the evidence-governed delivery-system synthesis, claim boundaries, risk mechanism, maps, and operational protocols.
+This repository does not claim ownership of, or exclusive authorship over, the phrase **Subprime Code Crisis**. Its attributable contribution is the evidence-governed delivery-system synthesis, its decomposition into separately testable hypotheses for each delivery function, claim boundaries, maps, and operational protocols. Earlier works also state the whole-system thesis and its mechanism; see [prior statements](TERMINOLOGY_AND_ATTRIBUTION.md#prior-statements-of-the-thesis-and-mechanism).
 
 ---
 *License: [CC-BY-SA 4.0](LICENSE.md)*

@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-11-29 — Contribution wording after the prior-art search (#145)
+
+- `TERMINOLOGY_AND_ATTRIBUTION.md` gains a section on prior statements of the thesis and mechanism, from the bounded R0 search (#145): public statements from at least 2023 that AI coding gains do not reach end-to-end delivery, and no located earlier work that decomposes the thesis into separately testable hypotheses per delivery function.
+- The maintainer-approved contribution wording (W2) is recorded there; the contribution list now names the hypothesis decomposition and no longer implies that the whole-system thesis or mechanism is new.
+- No source, evidence brief, report claim, hypothesis verdict or protocol changed.
+
 ## 2026-11-28 — Verification and review rules V1–V6 (#144)
 
 - **V1:** allow the final `Verified` transition and its `Last verified` date in the content PR when the reviewed head tree becomes the merge tree; after review only a record-only commit may follow, with a recorded diff recheck. A new Main health job runs `tools/merge_tree_check.py` on push to `main`; it applies to every merge commit that introduces a `Verified` transition, including a separate final verification PR. A merge whose tree differs from its PR head fails, and the next PR reverts those states. Squash, rebase and fast-forward merges only warn; a same-PR transition carried by one does not stand and is reverted the same way. The transition gate accepts a changed verified surface that stays `Verified` only with a valid, strictly later verification date, and the trusted Repository Gate fails a PR that introduces a `Verified` transition unless its work record says `independent_review = "Confirmed"`. These are consistency checks, not proof of review.
