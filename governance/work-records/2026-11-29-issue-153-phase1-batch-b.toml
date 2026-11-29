@@ -2,21 +2,13 @@ record_version = 1
 title = "Issue #153 phase 1 Batch B: Flow A registration and briefs for 13 #111 candidates"
 primary_flow = "Flow A — Add source, for P-2023-03, P-2025-13, P-2025-14, P-2026-07, P-2026-08, P-2026-09, P-2026-10, P-2026-11, P-2026-12, P-2026-13, P-2026-14, P-2026-15 and P-2026-16"
 human_decision = "Maintainer decision of 2026-11-29 on #143 names #153 as phase 1 (https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/143#issuecomment-7255882585); that decision scopes phase 1 as the nine R0-accepted objects, then the #111 candidates (Batch B), and #153 lists Batch B as a separate PR under the issue."
-independent_review = "Corrections required"
-# Pre-review placeholder: no independent review has taken place. The value is
-# one of the four allowed outcomes, blocks any Verified transition and records
-# no reviewer finding. See governance/reviews/issue-153-2026-11-29-batch-b-implementation.md.
-# Verification-proposal commit (F-1, 2026-11-29): the 13 Reviewed brief sources
-# carry the proposed Verified / 2026-11-29 state and the briefs say
-# independent_review = "Confirmed", as the same-PR rule requires of the head
-# under review. This record stays non-Confirmed until the record-only commit
-# (F-4), so the Repository Gate is expected to fail on this head by design.
-# Correction round 1 (2026-11-29): the first independent review of head 37153f9
-# (Claude Fable 5.2), recorded in governance/reviews/issue-153-2026-11-29-batch-b-review-part-1.md
-# and governance/reviews/issue-153-2026-11-29-batch-b-review-part-2.md, returned
-# Corrections required. This value is now that reviewer outcome as well; the
-# corrections are applied in a new commit and the repeat review is to be
-# recorded at governance/reviews/issue-153-2026-11-29-batch-b-rereview.md.
+independent_review = "Confirmed"
+# Record-only commit (F-4, 2026-11-29). Review history, all Claude Fable 5.2:
+# head 37153f9 -> Corrections required (batch-b-review-part-1.md, -part-2.md);
+# head 0132044 -> Confirmed (batch-b-rereview.md); Codex P1 on PR #156 (Bergh
+# decay wording) corrected in ad1f91b; delta 95b9e58..ad1f91b -> Confirmed
+# (governance/reviews/issue-153-2026-11-29-batch-b-review-4.md). This commit
+# changes only review records, this work record and Repository Intelligence.
 
 [changelog]
 decision = "Updated"
