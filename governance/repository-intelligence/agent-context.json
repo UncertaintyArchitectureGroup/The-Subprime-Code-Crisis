@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "11829daeefb4a4158a26c63594bfc7b27fb684a37beca52a045829b207a4157f",
+    "digest": "31c38a8087bdc80d371864568f5656e1e60e4c140c6ac1005b16c846db8bd560",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -705,6 +705,11 @@
         "sha256": "1b17b39be88b054912194d24db4f07256299d31ad620e876c33d9abbf025294e"
       },
       {
+        "path": "governance/reviews/issue-153-2026-11-29-review-4.md",
+        "identity_mode": "content",
+        "sha256": "13f0c66fd66c47697d2b07eb9031e0759980a0f744230cabdc02e5df4f3f26fc"
+      },
+      {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
         "identity_mode": "content",
         "sha256": "9887da42ea614c861d594eb26a8aec57a9bd0458fd8a4ff2365e61c3fa422a33"
@@ -1157,7 +1162,7 @@
       {
         "path": "governance/work-records/2026-11-29-issue-153-phase1-flow-a.toml",
         "identity_mode": "content",
-        "sha256": "ba83c07f8049c407023cbd9ecb25ccb8944d80048a4a18ee69a6b036afeb869c"
+        "sha256": "fba6a35331a7e3b58a1bb24f963e61d5e2833994fcc51fd0d3a8ba819bc17f78"
       },
       {
         "path": "governance/work-records/README.md",
@@ -3351,6 +3356,13 @@
     {
       "path": "governance/reviews/issue-153-2026-11-29-review-3.md",
       "title": "Issue #153 phase 1, Batch A — third independent review, after correction round 2",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-153-2026-11-29-review-4.md",
+      "title": "Issue #153 phase 1, Batch A — fourth independent review, after correction round 3",
       "instructions": [
         "AGENTS.md"
       ]
