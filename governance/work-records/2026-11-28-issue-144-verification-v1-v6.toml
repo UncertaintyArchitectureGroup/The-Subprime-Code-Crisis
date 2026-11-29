@@ -2,11 +2,11 @@ record_version = 1
 title = "Issue #144: Verification and review rules V1-V6"
 primary_flow = "Maintainer-approved governance change procedure (V1-V6); no Flow A-E"
 human_decision = "Maintainer approved all of V1-V6 exactly as proposed on 2026-11-28 in the #144 decision record: https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/144#issuecomment-7246988983. Alternatives (only V1, V2 and V6; no change) were rejected."
-independent_review = "Review unavailable"
+independent_review = "Corrections required"
 
 [changelog]
 decision = "Updated"
-reason = "Changes governance: same-PR final verification with a post-merge tree check, per-cluster Flow D, reviewer standard, evidence-matrix format and validation, checkpoint volume limit and edition criterion."
+reason = "Changes governance: same-PR final verification with a post-merge tree check, per-cluster Flow D, reviewer standard, mandatory evidence matrix with staged application and validation, checkpoint volume limit and edition criterion. Separate item, not part of V1-V6: live-plan references now name #143 and keep #84 as history, as exact synchronization of the maintainer's 2026-11-28 successor decision recorded on #143 and linked from #84."
 
 [synchronization]
 assessed_surfaces = ["governance", "contributor-guidance", "history", "reader-navigation", "doctrine", "repository-architecture", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
@@ -19,5 +19,4 @@ source-registry = "No source identity, evidence-review state, integration state,
 evidence = "No evidence brief or source interpretation changed."
 evidence-indexes = "No evidence classification or index changed."
 references = "No bibliography or citation changed."
-report = "No report text, hypothesis card or verdict changed; the matrix format is defined but no matrix is added."
 protocols = "No operational control, role, threshold or protocol text changed."

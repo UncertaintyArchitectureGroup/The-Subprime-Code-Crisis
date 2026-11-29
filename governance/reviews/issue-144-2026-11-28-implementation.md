@@ -5,8 +5,8 @@ Decision record: [#144 decision comment](https://github.com/UncertaintyArchitect
 which approves all of V1–V6 exactly as proposed. Branch: `issue-144-verification-v1-v6`.
 Owner plan: #143. Procedure: governance change procedure; no Flow A–E.
 
-This is the author's assessment. It is not an independent review. The work record
-says `Review unavailable` until an independent review is recorded. The new rules
+This is the author's assessment. It is not an independent review. The first
+independent review returned `Corrections required`; see Correction round 1. The new rules
 are not canonical until merged.
 
 ## Mapping of V1–V6 to files and sections
@@ -16,7 +16,7 @@ are not canonical until merged.
 | V1 | Final `Verified` transition in the content PR when the reviewed head tree becomes the merge tree; post-merge tree check on push to `main`; the next PR reverts on mismatch | `governance/status-model.md` — new section *Same-PR final verification*, plus one sentence under *Transition rules*. `AGENTS.md` — *Canonical source state model* (summary and changed-surface sentence), *Completion and verification gates* (last paragraph), *PR and implementation rules* (separate-PR bullet, `Verified` bullet, revert bullet). `governance/integration-audit.md` — *Correction handling and verification completion*. `CONTRIBUTING.md` — source steps item 14 and the separate-PR list. Tool: `tools/merge_tree_check.py`; tests: `tests/test_merge_tree_check.py`. CI: new `post-merge-tree` job in `.github/workflows/main-health.yml`. Transition gate: `tools/repository_validator/evidence_state.py` `validate_transition`; tests in `tests/test_evidence_state_integrity.py` |
 | V2 | Flow D per research cluster or edition: reset once at the start, verify once at the end | `governance/status-model.md` — *Flow D — changed repository content*, paragraph *Per cluster or edition*. `governance/integration-audit.md` — new subsection *Cluster or edition audit*. `AGENTS.md` — Flow D row (completion column) and *Short flow rules* Flow D |
 | V3 | Reviewer opens originals, recomputes numbers by script where possible, records model ID and session; a different model in a clean session without the author's notes qualifies | `governance/independent-review.md` — *Reviewer independence* (qualifying sentence), new section *Reviewer standard*, *Required metadata*. `governance/templates.md` — *Independent review record* gains four fields. `AGENTS.md` unchanged for V3: its completion gate already defers to the playbook |
-| V4 | Optional evidence matrix per hypothesis card; validator checks any matrix present | `governance/hypothesis-evaluation.md` — new subsection *Evidence matrix* under *Judge evidence by fit and independence*. `governance/templates.md` — new section *Hypothesis evidence matrix*. Validator: `tools/repository_validator/evidence_matrix.py`, wired into `tools/repository_validator/validator.py`; tests: `tests/repository_validator/test_evidence_matrix.py`. `governance/README.md` — validator check list |
+| V4 | An evidence matrix inside each hypothesis card in the existing register. Implemented as a staged application: every card carries a matrix; existing cards receive theirs through their owning cluster issue (#146–#149); no verdict stronger than `Open` is assigned or changed without one; a triangulated verdict without one is invalid (see Correction round 1) | `governance/hypothesis-evaluation.md` — new subsection *Evidence matrix* under *Judge evidence by fit and independence*. `governance/templates.md` — new section *Hypothesis evidence matrix*. Validator: `tools/repository_validator/evidence_matrix.py`, wired into `tools/repository_validator/validator.py`; tests: `tests/repository_validator/test_evidence_matrix.py`. `governance/README.md` — validator check list |
 | V5 | Checkpoints about 300 words or fewer, detail in `governance/reviews/`; live plan within two screens | `AGENTS.md` — *Within-issue checkpoints and end-of-session reporting* (new paragraph). `governance/issue-workflow.md` — *Within-issue session checkpoint*. `CONTRIBUTING.md` — checkpoint paragraph |
 | V6 | Every load-bearing claim in a released edition maps to a verdict of at least `Provisional support` or is labelled open | `AGENTS.md` — *Completion and verification gates*, paragraph *Edition criterion*. `governance/content-synchronization.md` — new section *Edition release check*. `governance/hypothesis-evaluation.md` — last paragraph cross-reference |
 
@@ -100,3 +100,39 @@ matrix was added to an existing card.
 - Unresolved drift or maintainer decision: independent review is pending.
 - Assessment record status: Completed. This does not establish independent
   review, verification or merge readiness.
+
+## Correction round 1
+
+Date: 2026-11-29. Review record:
+[issue-144-2026-11-29-independent-review.md](issue-144-2026-11-29-independent-review.md),
+outcome `Corrections required`, reviewed head `fd31055`. The review record is
+committed unedited. The work record now says `independent_review =
+"Corrections required"`; it changes only after a repeated independent review.
+The primary agent cannot confirm its own corrections. Sections above this one
+describe the original candidate except where this round names an edit to them.
+
+| # | Correction | Change |
+| --- | --- | --- |
+| 1 | Bytecode committed | All 25 tracked `.pyc` files removed from the index with `git rm -r --cached`. **Deviation:** `__pycache__/` and `*.pyc` are in `tools/.gitignore` and `tests/.gitignore`, not the root `.gitignore`. The trusted `governance/synchronization-matrix.toml` on `main` classifies no rule for `.gitignore`, so the base-branch Repository Gate would fail this PR on an unclassified path. The two nested files cover every directory that held tracked bytecode and are classified as governance paths. A root rule needs a matrix classifier merged to `main` first |
+| 2 | V4 implemented as optional | `governance/hypothesis-evaluation.md` *Evidence matrix*: every card carries a matrix; an owner table names #146 (COD, REV, TST), #147 (INT, REQ, DES), #148 (INTG, DEP, OPS) and #149 (VAL, ECO, H0, and the MKT, HUM, DEBT, BAL and ALT cards unless #143 assigns them earlier); from adoption no verdict stronger than `Open` is assigned or changed without a matrix; a triangulated verdict without one is invalid. `governance/templates.md` matches. `report/appendices/mechanism-hypotheses.md` *How to use this register* gains one navigation paragraph pointing to the format; it changes no claim, verdict or source-relying text, so no Flow D reset applies. "Approved change" column above restored to the approved wording. Enforcement: the validator rejects a card verdict paragraph that names `Plausible — triangulated` without a triangulated matrix in the same card (`evidence-matrix-triangulated-missing`). It does not fail on existing cards without a matrix. "Assigned or changed" is a base-versus-head property that the validator cannot detect from prose verdict paragraphs reliably, so the playbook states it as a rule that the author and independent review check against the diff |
+| 3 | Validator satisfiable by one source | `tools/repository_validator/evidence_matrix.py` rejects a repeated Source ID in a matrix (`evidence-matrix-source-repeated`) and does not count the repeat toward triangulation; rejects a second matrix for the same hypothesis ID, a repeated part, and a mix of a matrix with and without a part (`evidence-matrix-duplicate`). Split-verdict label defined in the playbook and template: `**Evidence matrix — H0-B (attenuation premise) — verdict: Provisional support**`, one matrix per part. Tests added in `tests/repository_validator/test_evidence_matrix.py` |
+| 4 | Gate exception accepts any date; not tied to review | (a) `validate_transition` keeps a changed surface `Verified` only with a valid `Last verified` strictly later than the old date; tests for an earlier and an invalid date. (b) `tools/repository_gate.py` `introduced_verified_transitions` reads the trusted contract and compares the base and candidate registries; `validate` fails a PR that introduces a `Verified` transition unless the work record says `independent_review = "Confirmed"`. An unparseable registry fails closed. Script mode imports the trusted checkout's package. Tests in `tests/test_repository_gate.py` with a synthetic registry (`tests/registry_fixture.py`). `status-model.md` states these are consistency checks, not proof of review. Not added: a check against future dates, which the fix text did not ask for |
+| 5 | Condition 3 cannot be met | `status-model.md` *Same-PR final verification*: the reviewed head already carries the proposed state and date; another outcome or date needs a new commit and a repeated review; after review only a record-only commit (review record, work-record `independent_review`, regenerated RI) is permitted, with a recorded `git diff --name-only <reviewed head> HEAD` recheck as for #123 |
+| 6 | One-parent merges; `AGENTS.md` overstates the check | `status-model.md`: a same-PR transition carried by a one-parent commit does not stand and is reverted by the next PR; the check applies to every merge commit that introduces a `Verified` transition, including a separate final verification PR, which must be up to date with `main`; "two-PR path stays valid in every case" removed. `AGENTS.md`: "decides whether the transition stands" replaced; revert bullet covers one-parent commits and separate PRs. `tools/merge_tree_check.py` warning text matches |
+| 7 | Stale plan-owner references | Separate item, not part of V1–V6: exact synchronization of the maintainer's 2026-11-28 successor decision recorded on #143 and linked from #84. `AGENTS.md` (three places), `CONTRIBUTING.md` (two), `governance/issue-workflow.md` (two) now name #143 and keep #84 as history. `governance/memory.md`: one dated snapshot line and one owner line, kept minimal because other open PRs edit memory. Disclosed separately in the CHANGELOG entry and the work record's changelog reason |
+| 8 | V1 tool test gaps | `tests/test_merge_tree_check.py` calls `main()` for exit 0 (pass and one-parent warning), 1 (failure) and 2 (unknown commit, unparseable registry); the fixture is a synthetic registry, not a copy of the live one. A commit with three or more parents is reported as "Merge commit with N parents", with a test |
+| 9 | Records after review | Work record `independent_review = "Corrections required"`; review record committed as is; RI rebuilt and verified after adding it. Repeated independent review is required |
+
+### Checks after correction round 1
+
+Commands run at the corrected head. Results are in the PR record.
+
+- `python3 -m unittest discover -s tests -p 'test_*.py'`
+- `python3 -m tools.repository_validator`
+- `python3 -m tools.evidence_state_check`
+- `python3 -m tools.repository_gate --policy-root . --candidate-root . --repo . --base main --head HEAD`
+- `PYTHONPATH=. python3 tools/evidence_transition_gate.py --policy-root . --candidate-root . --repo . --base main`
+- Repository Intelligence rebuild and `verify`.
+
+This section does not establish independent review, verification or merge
+readiness.
