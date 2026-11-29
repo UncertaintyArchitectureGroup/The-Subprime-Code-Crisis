@@ -13,8 +13,8 @@ extension of [AGENTS](../AGENTS.md#sdlc-hypotheses-and-complete-node-outcomes). 
 for relevant source assessments/searches. It runs inside the existing source and
 governance procedures, not as a new source flow.
 The [hypothesis register](../report/appendices/mechanism-hypotheses.md) owns the
-research content; [master plan #84](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/84)
-records the order of work. This is a method for testing the thesis and proposed
+research content; [live master plan #143](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/143)
+(successor to #84, now historical) records the order of work. This is a method for testing the thesis and proposed
 controls; adopting the method does not establish that either is correct.
 
 ## Start with a thesis and a discriminating question

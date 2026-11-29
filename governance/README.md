@@ -25,7 +25,7 @@ The Python 3.11+ standard-library validator under [`tools/repository_validator/`
 - Source ID uniqueness, ASCII format, class placement, and `DS-YYYY-NN` dataset IDs;
 - `Last verified` ASCII-date invariants;
 - local evidence-brief links for sources marked `Reviewed brief`, including the configured evidence class, exclusion of class-index `README.md` files, non-empty active content, and the exact Source ID; and
-- every [evidence matrix](hypothesis-evaluation.md#evidence-matrix) present in a hypothesis card: registered Source IDs, no repeated Source ID, allowed values, one matrix per hypothesis or verdict part, and the two-family rule for `Plausible — triangulated`; and no card verdict of `Plausible — triangulated` without such a matrix.
+- every [evidence matrix](hypothesis-evaluation.md#evidence-matrix) present in a hypothesis card: registered Source IDs, no repeated Source ID, allowed values, one matrix per hypothesis or verdict part, and the two-family rule for `Plausible — triangulated`; and no paragraph, list item or table row in a card that names `Plausible — triangulated` (em dash, en dash or hyphen) for a hypothesis ID without such a matrix for that ID. Limits, pinned by a test: a negated mention in a card also fails; text under a heading without a hypothesis ID is not checked; other wordings are not detected; the validator does not compare with the base, so whether a verdict was assigned or changed without a matrix is checked in review.
 
 Fenced code, multiline HTML comments, and indented code are treated as inactive Markdown and cannot satisfy required headings, status enums, Source Registry tables, or evidence-brief identity checks.
 
@@ -50,7 +50,8 @@ On a pull request, Main health executes the validator version proposed by that p
 
 ## Task intake and navigation
 
-- [Live master plan #84](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/84):
+- [Live master plan #143](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/143)
+  (successor to [#84](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/84), now historical):
   current sequence and dependencies; after each completed issue, reread/revise it,
   show one next issue/scope and obtain approval before starting that issue.
 - [Issue workflow](issue-workflow.md): durable intent, input-impact report,

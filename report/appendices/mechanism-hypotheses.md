@@ -1,6 +1,6 @@
 # SDLC rebalancing: functions, outcomes and testable hypotheses
 
-> [Home](../../README.md) | [Evidence and delivery outcomes](../01_the_illusion.md) | [Mechanisms](../02_broken_mechanics.md) | [Source Registry](../../evidence/SOURCES.md) | [Live work plan #84](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/84)
+> [Home](../../README.md) | [Evidence and delivery outcomes](../01_the_illusion.md) | [Mechanisms](../02_broken_mechanics.md) | [Source Registry](../../evidence/SOURCES.md) | [Live work plan #143](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/143)
 
 ## The thesis and the outcome that matters
 
