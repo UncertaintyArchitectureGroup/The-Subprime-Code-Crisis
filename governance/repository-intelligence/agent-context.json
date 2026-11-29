@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "590fc5896d5df5ffd8e227fa27f13472a1fadd8fa7629db7256b365e28635b74",
+    "digest": "46a957baa3562155f19de0d2d79da3baa49560a9c136aaf33221f6b1f999ee96",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -755,6 +755,11 @@
         "sha256": "957e4cc16a598756b1e8724e9a26fd92e15ab75896b5ccf9412898e1ea437ad9"
       },
       {
+        "path": "governance/reviews/issue-153-2026-11-29-batch-b-rereview.md",
+        "identity_mode": "content",
+        "sha256": "708dc736ed932f6214440a2ded6574a6fccfccd8c2e8fc1ab4a9a70dfbb7a20e"
+      },
+      {
         "path": "governance/reviews/issue-153-2026-11-29-batch-b-review-part-1.md",
         "identity_mode": "content",
         "sha256": "24815956ef74a4182749e26f9c4b8380ea697ca9cee9b97dc616e3676399d8ac"
@@ -1242,7 +1247,7 @@
       {
         "path": "governance/work-records/2026-11-29-issue-153-phase1-batch-b.toml",
         "identity_mode": "content",
-        "sha256": "491f21357533679d866c10b7101571cc165c3893a689117bf7a6ff1302f1a059"
+        "sha256": "e5fcda3d46193528e16c97bc20a43967aa94a5208de5bfbacdfd3864437499e7"
       },
       {
         "path": "governance/work-records/2026-11-29-issue-153-phase1-flow-a.toml",
@@ -3654,6 +3659,13 @@
     {
       "path": "governance/reviews/issue-153-2026-11-29-batch-b-implementation.md",
       "title": "Issue #153 phase 1, Batch B — Flow A implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-153-2026-11-29-batch-b-rereview.md",
+      "title": "Issue #153 phase 1, Batch B — repeat independent review of the correction-round-1 head",
       "instructions": [
         "AGENTS.md"
       ]
