@@ -13,7 +13,7 @@
 
 Continue Chapter 4's conditional scenario: more proposed work reaches review than the stage can handle. The workload depends on the size and risk of changes, reviewers' familiarity with them, available tools and capacity. The evidence reviewed here establishes neither a universal senior-to-junior staffing ratio nor a permanent disruption of one by AI.
 
-[Chen–Stratton](../evidence/primary/2026-chen-stratton-firm-production.md) adds direct firm-level review-process evidence: agent adoption is associated with longer submission-to-merge elapsed time and more formal change requests and comments. This makes Review a concrete candidate constraint. It does not establish that active reviewer demand exceeded competent capacity, or that shared ownership deteriorated. [Chapter 1](01_the_illusion.md#firm-evidence-the-work-around-code-changes-too) gives the estimates and design limits; the [REV-1/REV-2 assessment](appendices/mechanism-hypotheses.md#review--rev-1-and-rev-2) separates the supported process component from those causal and capability questions.
+[Chen–Stratton](../evidence/primary/2026-chen-stratton-firm-production.md) adds direct firm-level review-process evidence: agent adoption is associated with longer submission-to-merge elapsed time, including a longer wait for a first reviewer comment, and more comments per PR. This makes Review a concrete candidate constraint. It does not establish that active reviewer demand exceeded competent capacity, or that shared ownership deteriorated. [Chapter 1](01_the_illusion.md#firm-evidence-the-work-around-code-changes-too) gives the estimates and design limits; the [REV-1/REV-2 assessment](appendices/mechanism-hypotheses.md#review--rev-1-and-rev-2) separates the supported process component from those causal and capability questions.
 
 ### Activity Growth Does Not Set Staffing Ratios
 
@@ -88,7 +88,7 @@ Alongside completion, quality and total effort, test whether the proposed workfl
 #### References
 
 * **Shen and Tamkin (arXiv v2, 1 February 2026):** [How AI Impacts Skill Formation](https://arxiv.org/abs/2601.20245v2) and [source brief](../evidence/primary/2026-ai-impacts-skill-formation.md) — randomized unfamiliar-library tasks and immediate individual assessment; no delayed retention or collective-ownership result.
-* **Chen and Stratton (August 2026):** [Firm evidence in Chapter 1](01_the_illusion.md#firm-evidence-the-work-around-code-changes-too) and [source brief](../evidence/primary/2026-chen-stratton-firm-production.md) — observed review-process measures, with identification and outcome limits; not measured review capacity or lost ownership.
+* **Chen and Stratton (19 November 2026 edition):** [Firm evidence in Chapter 1](01_the_illusion.md#firm-evidence-the-work-around-code-changes-too) and [source brief](../evidence/primary/2026-chen-stratton-firm-production.md) — observed review-process measures, with identification and outcome limits; not measured review capacity or lost ownership.
 *   **GitClear developer output:** [Evidence brief](../evidence/primary/2025-gitclear-developer-output.md) — selected output comparisons and aggregation/window limits; not a staffing or review-time estimate.
 * **METR (March 2025; arXiv v4, July 2026):** [Pinned v4 definition and review boundary](../evidence/primary/2025-metr-task-horizon.md) — historical benchmark methods, limitations and bounded scoring evidence; no current-model threshold adopted.
 
@@ -151,7 +151,7 @@ If coding takes less time and useful delivery improves at comparable or lower to
 #### References
 
 - **NBER September 2026 revision:** [Chapter 1 synthesis](01_the_illusion.md#writing-code-vs-shipping-code) and [evidence brief](../evidence/primary/2026-writing-code-vs-shipping-code.md); original, uncertainty and historical versions pinned in the brief.
-- **Chen–Stratton August 2026:** [Firm-level findings and NBER comparison](../evidence/primary/2026-chen-stratton-firm-production.md); review-process observations do not identify the complete capacity mechanism or test a rebalancing remedy.
+- **Chen–Stratton, 19 November 2026 edition:** [Firm-level findings and NBER comparison](../evidence/primary/2026-chen-stratton-firm-production.md); review-process observations do not identify the complete capacity mechanism or test a rebalancing remedy.
 - **Goldratt and Cox:** [Methodology/access-gap record](../evidence/methodology/1984-the-goal.md); interpretive lens, not an empirically identified AI bottleneck or an edition-verified theorem.
 - **Repository synthesis:** [Claim graph, alternatives and proposed tests](appendices/mechanism-hypotheses.md), coordinated with #54; no empirical results inferred from a diagram or protocol.
 

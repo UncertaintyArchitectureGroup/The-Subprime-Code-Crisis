@@ -9,7 +9,400 @@ current_use = ["README.md", "report/01_the_illusion.md", "report/02_broken_mecha
 
 # Chen–Stratton: AI adoption and firm software production
 
-## Flow C re-review attempt — 2026-11-29, #158: blocked by access
+## Flow C re-review against the 19 November 2026 edition — 2026-11-29, #158 (part 2)
+
+**Current state.** This section is the current review of P-2026-04. It
+supersedes the dated sections below, which are history. The registry citation
+now names the 19 November 2026 edition. The evidence-state transition gate
+accepts a changed source identity only with **Evidence review = Needs re-review /
+Integration audit = Needs re-verification / Last verified = —**, so the source
+keeps those states in this change, even though the brief and the re-audit of
+every use are complete for review. `Reviewed brief` and `Verified` can follow in
+a separate final verification PR, once this change is independently confirmed
+and merged with the identity in place. The front-matter
+`independent_review = "Confirmed"` still records the earlier reviews of the
+4 August edition and its uses, not a review of this re-review.
+
+### Object read, provenance and limits
+
+- **Object.** Fiona Chen and James Stratton, *Artificial Intelligence in the
+  Firm: Bottlenecks in Software Production*, Job Market Paper. Title page:
+  "Current: November 19, 2026", "First: January 7, 2026". Both authors list
+  Harvard. This is the edition the canonical URL serves (see the #146 and #158
+  part 1 notes below).
+- **Provenance.** A **text extract supplied by the maintainer** on 2026-11-29,
+  not the PDF: SHA256
+  `dbd7eea48b51c6f2b89612e0459b3c7013ad024110c2a06d4f43318b7e0fb32e`, 5,646
+  lines. The PDF itself was not obtained here (`fion.ac` is still refused by the
+  egress proxy), so the extract could not be compared with the PDF's bytes. Its
+  content matches everything #146 and #158 part 1 recorded from pages 1–32 of
+  the served edition (title-page dates, 720,542 workers, 655 firms, 445M work
+  events, January 2021–August 2026, the §4.3 coefficients). No original is
+  redistributed.
+- **Locators** are the printed page numbers in the extract (pp.1–122; main text
+  pp.1–48, figures pp.49–58, tables pp.59–64, appendices C–G pp.65–112,
+  references pp.113–122).
+- **What a text extract cannot show.** The event-study plots are absent: for
+  each panel the extract gives only the axis labels and the printed line
+  "Baseline mean …, β12 (or β16) … (s.e. …), Pooled β … (s.e. …)". Pre-period
+  coefficients, confidence bands and the point estimates of Figure 7C–D and the
+  heterogeneity figures cannot be read. Every pre-trend statement below is
+  therefore the authors' own statement or an absence in the text, not a visual
+  check by this review. Mathematical notation is rendered in Unicode italics.
+- **Funding and relationships.** Unchanged in kind: Stripe Economics of AI
+  Fellowship; Harvard Kennedy School's Stone Program; Schmidt Sciences AI at
+  Work; Jellyfish data partnership. "The manuscript was reviewed by the data
+  partner solely to verify that it does not disclose proprietary information"
+  and was "not reviewed for its scientific content" (title page). Working paper;
+  journal acceptance or completed peer review not established. No misconduct is
+  implied.
+- Data and code were not obtained; arithmetic below uses printed values.
+
+### What changed from the 4 August edition
+
+| Item | 4 August 2026 (reviewed 22 October 2026) | 19 November 2026 (this review) |
+| --- | --- | --- |
+| Length and structure | 78 pages; model in §5 and App. G; review results Figures 11–13 | 122 pages; model §3; effects §4; review bottleneck §5; model estimation and simulations §6 |
+| Sample | 718 firms; 725,938 workers; January 2021–March 2026 | **655 firms; 720,542 workers; January 2021–August 2026** (§2.1.1, p.9; Table 1, p.59). Firms must have both Jira and GitHub data (§2.2, p.12) |
+| Activity records | 200.9M commits; 49.1M PRs; 68.3M Jira issues; 21.3M calendar events | 297.6M commits; 54.1M PRs; 73.1M issues; 20.3M calendar events (192 firms, 29.3%) (Table 1) |
+| Roles | 55.2% software engineering among 372,912 workers with a role | 76.6% software engineering, from HR titles or LinkedIn (Table 3, p.61) |
+| Statistic in the text | Pooled post-period coefficients (this brief's table) | **Month-12 coefficients** for agents (and, per the text, for assistants): "For comparability across the two tools, the estimates we report in the text are the coefficients twelve months after adoption." (§4.2, p.29). Figures print the end-of-window coefficient and the pooled coefficient with SEs |
+| Agents, PR submission-to-merge | Pooled +3.45 days (SE 1.60) on 7.03 days, ≈ +49.1% | Month 12 **+1.99 days (SE 0.64) on 3.56 days, 56.1%**; pooled +1.09 (0.35), ≈ +30.6% (Figure 7A, p.55) |
+| Waiting and active review | Not reported separately | **New:** time to first non-author human comment +1.67 days on 2.78 (59.9%); first comment to merge +2.33 days on 3.98 (58.5%) (§5.2, p.37; Figure 7C) |
+| Formal change requests | Pooled +11.84 pp (1.01) on 13.00% | Month 12 +1.07 pp on **2.77%** (38.5%), "marginally insignificant" (§5.2, p.37) |
+| Comments | Comments per PR pooled +0.58 (0.11) on 1.66 | Comments per PR month 12 +0.629 on 1.63 (38.6%); share of PRs with a comment +4.61 pp on 35.17% (13.1%), "marginally insignificant" (pp.37–38) |
+| Reviewer participation | Workers reviewing ≥1 PR: +4.14 pp (1.28) on 29.42% | **Not reported** |
+| Coding (agents) | Pooled lines +29.8%, commits +20.2%, PRs +22.8% | Month 12 lines +44.0% ("marginally insignificant"), commits +36.0%, PRs +35.7%; pooled ≈ +22.6%, +15.1%, +16.4% |
+| Completion (agents) | Pooled issues +0.12 (0.17) on 3.67, ≈ +3.3% | Month 12 issues +0.35 (0.22) on 2.55, 13.7%, "marginally insignificant" (§4.5) and "borderline significant" (§1); pooled +0.16 (0.12), ≈ +6.3% |
+| New outcomes | — | PRs merged (App. Fig. A13), Jira bug reports (A12), backlog size (Fig. 7B), calendar activity (A20), heterogeneity (§5.4, A21–A28), IV per adopter (A8) |
+| Interviews | 17 (main text) versus 21 (appendix) | 21 in both (§2.1.3, p.11; App. C, p.65) |
+| AI review tools | Near 80% of firms by March 2026 | 79.1% of firms by July 2026; 23.3% of comments and 10.8% of PRs AI (§5.3, p.39) |
+
+The two editions differ in sample, period, statistic and, for merge time, a
+baseline that halves (7.03 to 3.56 days) under the same outcome name. The text
+does not explain the baseline change. The editions' figures are therefore not
+interchangeable, and the 4 August figures stay below only as dated history.
+
+### Research question, design and identification
+
+The question is unchanged: how firm adoption of AI coding assistants and agents
+relates to code output, final software output, employment and code review.
+
+- **Design.** Firm-month staggered difference-in-differences event study with
+  two-way fixed effects, time-varying controls for baseline firm size and months
+  since onboarding to Jellyfish, firm-clustered standard errors, month −1 as
+  reference, 8 pre-periods, 16 post-periods for assistants and 12 for agents,
+  binned tails (§4.2, pp.28–29). The sample for each tool is the firms that adopt
+  it in the window: not-yet-adopters are the comparison group.
+- **Exposure.** Firm adoption date: earliest seat activation (Copilot, Cursor)
+  for assistants; earliest Claude Code API or GitHub agent signal (bot accounts,
+  commit and PR-body signatures) for agents (§2.4, pp.15–16; App. F.1). The
+  agent estimate is an increment on top of assistants. Measured take-up 12
+  months after agent adoption is 35.30% of baseline coders (Figure 2D, p.50); the
+  authors call firm and worker take-up lower bounds.
+- **Outcomes** are firm totals divided by engineers active in Jellyfish in that
+  firm-month (Figure 3 notes, p.51), not per labor-hour. Merge-time outcomes are
+  means over merged PRs (Figure A22 notes, p.90).
+- **Identification.** "absent adoption, earlier- and later-adopting firms would
+  have followed similar trajectories" (§1, p.3). Adoption is **not
+  randomized**. Larger firms adopt earlier for both tools (Table 4, p.62); for
+  agents, digital service operators adopt earlier and software-as-input firms
+  and older firms later. The authors motivate timing by procurement length and
+  argue that remaining confounders would bias estimates upward and similarly
+  across outcomes (pp.29–30); the second point is an argument, not a test.
+
+**Pre-period evidence.** The authors say they assess parallel trends "by
+examining pre-period coefficients, displayed in the results" (p.30). The only
+numeric or stated pre-trend checks are for **agent lines of code**: alternative
+DiD estimators "all show flat pre-periods" (§4.4, p.32; App. Fig. A7A), and a
+balanced panel with never-adopters gives 73.8% "with no evidence of pre-trends"
+(p = 0.624; §4.4, p.32). Worker take-up is near zero before adoption (p.17). No
+pre-trend test or statement is given in the text for completion, employment or
+any review outcome; their event studies (Figures 4–5 and 7A–B) plot pre-period
+coefficients from month −8, which the extract cannot show. Figure 7C–D shows only the month-12 coefficient, so time in backlog,
+active review time, change requests and comments have **no pre-period
+information at all**. The 4 August edition's plots showed earlier agent
+pre-period estimates below zero rising toward the reference period for
+commits/PRs, merge latency, change requests and reviewer participation; whether
+that persists in this edition cannot be checked from the extract.
+
+### Published estimates and reproduced calculations
+
+Units: per active worker-month unless stated; days for review time. "Month 12"
+(agents) and "month 16" (assistants) are the end-of-window coefficients printed
+in the figures; "pooled" is the coefficient printed as "Pooled β" beside
+them; the extract does not define it (read here as a pooled post-adoption
+coefficient; see *Reporting ambiguities*). SEs are as printed. Percentages are `100 × coefficient / baseline`;
+intervals are approximate normal 95% intervals from printed rounded values,
+holding the baseline fixed. They are this review's derivations, except where
+quoted.
+
+| Outcome (agents) | Baseline | Month 12 (SE) | ≈ % (95% interval) | Pooled (SE) | ≈ % (95% interval) | Locator |
+| --- | --- | --- | --- | --- | --- | --- |
+| Lines of code added | 4,806.06 | +2,113.65 (1,401.59) | +44.0% (−13.2% to +101.1%) | +1,084.59 (715.68) | +22.6% (−6.6% to +51.8%) | Fig. 3B, p.51; §4.3 |
+| Commits | 26.43 | +9.51 (3.50) | +36.0% (+10.0% to +61.9%) | +3.99 (1.79) | +15.1% (+1.8% to +28.4%) | Fig. 3D |
+| PRs opened | 4.83 | +1.73 (0.58) | +35.7% (+12.3% to +59.4%) | +0.79 (0.28) | +16.4% (+5.0% to +27.7%) | Fig. 3F |
+| PRs merged | 4.16 | +1.08 (0.50) | +26.0% (+2.4% to +49.5%) | +0.48 (0.24) | +11.5% (+0.2% to +22.8%) | App. Fig. A13B, p.81 |
+| Jira issues resolved | 2.55 | +0.35 (0.22) | +13.7% (−3.2% to +30.6%) | +0.16 (0.12) | +6.3% (−2.9% to +15.5%) | Fig. 4B, p.52; §4.5 |
+| Jira epics resolved | 0.14 | +0.02 (0.02) | text 18.0%, upper bound 41.5% | +0.01 (0.01) | coarsely rounded | Fig. 4D |
+| PR submission to merge (days) | 3.56 | +1.99 (0.64) | +56.1% in text (+20.7% to +91.1%) | +1.09 (0.35) | +30.6% (+11.3% to +49.9%) | Fig. 7A, p.55; §5.2 |
+| Backlog size | 0.51 | +0.51 (0.07) | ≈ +100% | +0.23 (0.04) | ≈ +45% | Fig. 7B |
+| Jira bug reports created | 1.09 | −0.06 (0.15) | −5.5% (−32.5% to +21.5%) | −0.02 (0.08) | −1.8% | App. Fig. A12B, p.80 |
+| Lines added per PR | 1,208.23 | −221.76 (239.01) | −18.4% (−57.1% to +20.4%) | −128.85 (142.34) | −10.7% | App. Fig. A15B, p.83 |
+
+The authors' own bounds: issues "rule out increases larger than 30.7% on issues
+and 41.5% on epics" (p.34). "only about 62.7% of the additional pull requests
+opened following agent adoption are merged, well below the 86.1% of pull
+requests merged at baseline." (p.31).
+
+**Assistants.** The text gives month-12 values (lines +1,045.9, 30.4%,
+"marginally insignificant"; commits +3.11, 16.8%; PRs +0.734, 20.9%; issues
+−0.027, −1.5%; epics +0.003, 3.4%; pp.30–34), but the figures print month-16 and
+pooled coefficients, so those month-12 values cannot be checked against them.
+Printed: lines β16 +1,331.52 (764.52), pooled +929.79 (414.99) on 3,445.28;
+commits β16 +4.73 (1.91), pooled +2.35 (1.01) on 18.55; PRs β16 +0.89 (0.36),
+pooled +0.51 (0.20) on 3.52; issues β16 +0.04 (0.14), pooled 0.00 (0.08) on
+1.80; PR submission to merge β16 −0.44 (0.35), pooled −0.33 (0.23) on 3.95
+days (App. Fig. A14A, p.82). "For AI assistants, we do not observe significant
+effects on any of these margins" (p.5).
+
+Significant coding estimates beside a marginally insignificant completion
+estimate are **not a test of their difference**. At month 12 the issue upper
+bound (30.7%) lies inside the PR interval (+12.3% to +59.4%).
+
+### Review-bottleneck results (§5, pp.36–40)
+
+- **Time to merge.** "By contrast, AI agents significantly lengthen the review
+  process, by 1.99 days, or 56.1% of the baseline mean of 3.56 days." (p.37).
+  This is **elapsed** time from PR submission to merge, over merged PRs.
+- **Waiting time to a reviewer and active review time.** Agents "lengthen both
+  the amount of time that code is in a backlog, by 1.67 days, or 59.9% of the
+  baseline mean of 2.78 days, and the amount of time in active review, by 2.33
+  days, or 58.5% of the baseline mean of 3.98 days." (p.37). Definitions (Figure
+  7 notes, p.55): backlog time is "the number of days from when a pull request is
+  submitted to its first comment from a human other than its author"; active
+  review is "the number of days from that first comment to merge". **Both are
+  elapsed calendar time.** "Active review" is the authors' label for the period
+  after the first comment, not reviewer labor or hours. Footnote 5: "these
+  baseline means do not sum to the overall time to merge baseline mean, because
+  they are computed over the subset of pull requests that have at least one
+  comment". SEs for these two estimates are not printed; Figure 7C shows month-12
+  confidence intervals as plot elements only.
+- **Change requests.** "the share increases by 1.07 percentage points, or 38.5% of
+  the baseline mean of 2.77%, though this estimate is marginally insignificant"
+  (p.37). The abstract's "receives more requested changes" rests on a marginally
+  insignificant estimate.
+- **Comments.** Share of PRs with a non-author comment: "increases by 4.61
+  percentage points, or 13.1% of the baseline mean of 35.17%, though this
+  estimate is also marginally insignificant" (p.38). Comments per PR: "AI agents
+  increase it by 0.629 comments per PR, or 38.6% of the baseline mean of 1.63."
+  (p.38); its significance is not stated in the text, and whether bot comments
+  are excluded from the comments-per-PR count is not stated (the share measure
+  counts comments "from someone other than the author").
+- **Reviewer participation.** Not reported in this edition.
+- **Backlog size.** Month 12 +0.51 (0.07) on 0.51; pooled +0.23 (0.04) (Figure
+  7B). Defined in the figure notes as "the number of PRs open at the firm when a
+  new PR is added", but in §3.5 (p.26–27) as PRs "unreviewed (i.e., unmerged and
+  have not received a comment)". The definitions differ; the unit is not stated.
+- **PR size.** No significant change (App. Fig. A15).
+- **Calendar.** No noticeable change in meetings; review-related meetings +6.0%
+  for agents, imprecise (App. Fig. A20, p.88).
+- **Review structure (descriptive).** 82.8% of reviews are in code bases the
+  reviewer had worked in, against 17.2% under random assignment; senior
+  engineers do 75.7% of reviewing of senior-authored PRs and 32.8% of
+  junior-authored ones (Figure 6B–C, p.54). Time allocation pre-AI: Jellyfish
+  imputation coding 40.8%, review 17.7%, management 41.5%; Prolific survey
+  (100 engineers) 30.8%, 21.8%, 47.4% (Figure 6A). Descriptive proxies.
+- **Heterogeneity.** In firms in the top tercile of repositories, "time to merge
+  rises by 69.7% — against 25.4% in the bottom tercile — while pull requests per
+  worker rise by 30.0%, against 64.3%" (p.40). The authors read this as
+  consistent with the bottleneck. They say they report each group's last-month
+  effect and "test whether it is equal across groups" (§5.4, pp.39–40); the
+  test results are not readable from the extract.
+- **AI in review.** "as of July 2026, 79.1% of firms had used AI tools in the code
+  review process."; "only 23.3% of all review comments are generated by AI, and
+  only 10.8% of pull requests receive at least one AI-generated comment." (p.39).
+  Descriptive, not an evaluation of AI review.
+
+### Output quality, task size and employment
+
+- **Quality.** "We do not observe a significant change in quality after either
+  tool's adoption." (p.34), measured by Jira bug reports per worker; point
+  estimates are slightly negative. Bug reports are a coarse proxy; code content
+  is not observed (p.10).
+- **Task size.** "We find no evidence of an effect on the average predicted
+  length of each issue." (p.4; App. Fig. A11, p.79). The LLM labels are on a 0–3
+  scale (App. F.2, p.102), but Figure A11 shows baseline means of 5.08–5.11 for
+  that measure; the transformation is not explained (as in the 4 August edition).
+  Validation is against GPT-4o labels (MSE 0.4105, MAE 0.5019; Table A2, p.98).
+- **Employment.** "We cannot attribute significant employment changes to AI,
+  though our estimates are noisy." (p.4). Engineering employment (active in
+  Jellyfish), log points: agents β12 −0.03 (0.07), pooled −0.02 (0.03);
+  assistants β16 0.03 (0.05), pooled 0.02 (0.03) (Figure 5, p.53). "we can only
+  rule out effects outside of −4.7% to 10.7% for assistants, and −15.6% to 10.5%
+  for agents." (p.34). Total LinkedIn employment: agents β12 0.04 (0.03),
+  assistants β16 0.00 (0.03) (App. Fig. A16, p.84). No decline in hiring;
+  assistants show a modest hiring increase; a marginally significant rise in
+  senior separations after agents (p.35). The authors stress short-run, partial
+  equilibrium estimates (p.35).
+
+### Model: mechanism claims versus what is identified
+
+The model (§3) has two perfectly complementary stages, coding and review, a
+bug-detection probability π, a senior-only review share that caps review labor,
+and a waiting time from Little's law. More coding productivity lengthens only
+the wait; a higher bug rate lengthens both the wait and time in review (Lemmas
+1–2, pp.21–22). The authors map the wait and active-review results onto these
+channels: the latter "is consistent with a decline in review productivity, i.e.,
+an increase in the review intensity" (p.5); "Code waits longer for review —
+consistent with a capacity constraint — and spends longer in active review and
+draws more comments — consistent with a decline in code quality." (p.47).
+
+What is identified and what is not:
+
+- **Observed:** reduced-form associations of agent adoption with longer elapsed
+  waiting and post-first-comment time and more comments per PR, under the design
+  limits above.
+- **Model-derived, not observed:** coding productivity +73.7% (d ln = 0.552, SE
+  0.132), review productivity −7.0% (−0.073, SE 0.051, not significant), coding
+  labor −22.7%, review labor +43.4%, code per unit of output +17.3% (0.159, SE
+  0.098, not significant) (Table 5, p.63), estimated by minimum distance from six
+  moments measured as App. G.2 describes (percent changes from the last
+  post-period of the event study, rates from the slope between the first and
+  last post-periods, the bug-rate change in levels; p.108), with SEs that "assume the covariances between the moments are
+  zero". The J test (2.91, p = 0.233) does not reject the queueing restrictions;
+  that is not positive validation. The labor reallocation toward review is
+  inferred, not measured, and the review share input (0.343) averages the
+  Jellyfish imputation, the survey and an external Microsoft survey (App. G.2,
+  p.109).
+- **The "bug rate" is a comment share.** The model's π is measured as the "Share
+  of requests drawing a comment 0.352 → 0.398" (App. G.2), an estimate the text
+  calls marginally insignificant. The paper measures no code defects; its one
+  quality outcome (Jira bug reports) shows no rise. The "decline in code quality"
+  reading is therefore an interpretation of comments and elapsed time, not an
+  identified quality effect.
+- **Alternatives the source itself allows.** Stricter review standards: the model
+  ties senior-only review to complex or consequential changes (p.19), and an
+  interviewee reports "new rules requiring senior engineer approval for
+  AI-generated code" after outages (p.5). Changed review policy, PR batching and
+  coordination could lengthen waits without overloaded reviewers. Unmerged PRs
+  are not in the merge-time means, which select on merging.
+- **Simulations** (§6.3: output +16.1% and employment −13.2% at ε = 2.27;
+  2031 paths +57.8% / −10.3% with fixed review productivity, +341.4% / −76.2% if
+  it keeps pace) are scenario calculations under the model and a METR-based
+  capability trend. The repository adopts none of them.
+
+### Reporting ambiguities
+
+1. Merge-time baseline 7.03 days (4 August) against 3.56 days (19 November) for
+   the same outcome name; not explained.
+2. Text month-12 values for assistants are not printed in the figures, which give
+   month 16.
+3. Agents' issue estimate: "borderline significant" (p.4) and "marginally
+   insignificant" (p.34).
+4. Abstract "receives more requested changes" against a marginally insignificant
+   change-request estimate.
+5. Backlog-size definition differs between §3.5 and Figure 7.
+6. LLM-label scale (0–3) against Figure A11 baselines near 5.
+7. §2.4 (p.16) contains a broken sentence ("firms that adopted the tool prior to
+   that In practice, …"); the meaning of the take-up caveat is incomplete.
+8. Every event-study figure prints "Pooled β = …" beside the month-12 (or
+   month-16) coefficient, but the extract never defines it; the only other uses
+   are "the pooled specification" (p.33, IV test) and "the pooled estimates"
+   (Figure A9 notes). The uses read it as a pooled post-adoption coefficient;
+   whether it averages months 0–12 or includes the binned tail is not stated.
+
+### Limitations
+
+Selected consenting Jellyfish customers, mostly medium-to-large established firms
+(p.12); incomplete adoption and take-up signals; firm, not individual, exposure;
+nonrandom timing correlated with firm size; a pre-trend test result stated in
+the text only for added lines (p = 0.624), with the pre-period coefficients of
+the review (Figure 7A–B), completion and employment event studies plotted from
+month −8 but not inspectable from the text extract, and no pre-period for the
+Figure 7C–D decomposition; month-12 coefficients rest on fewer
+firms observed that long (the authors note estimates "become noisy past that
+time", p.29); outcome-specific sample sizes not reported; endogenous active-worker
+denominators; merge-time means over merged PRs only; elapsed times, not labor;
+no code content, so no direct quality, security or maintainability measure; no
+raw-data access. The interviews (21) motivate mechanisms; they are not prevalence
+estimates.
+
+### Model and source-author interpretation
+
+The authors interpret the pattern as code review becoming the bottleneck, through
+both a capacity constraint (longer waits) and lower code quality (longer active
+review, more comments), and they project that the bottleneck limits long-run
+output gains unless review productivity rises. This review keeps the measured
+associations and treats both channels as the authors' model-based
+interpretation: waiting and post-first-comment times are elapsed, the quality
+channel is proxied by a marginally insignificant comment share, the one quality
+outcome is null, and stricter review standards remain a source-native
+alternative. The statement that AI review does not eliminate the bottleneck
+rests on descriptive uptake data, not a causal test of AI review.
+
+### Repository interpretation and hypothesis bearings (19 November edition)
+
+- **COD-1 / H0-A** (activity gain exceeds accepted useful change): supports,
+  moderate. Agents' PRs +35.7% and commits +36.0% at month 12 against resolved
+  issues +13.7% (interval about −3% to +31%), with PRs merged rising less than
+  PRs opened. Jira resolution remains a completion proxy, not correct useful
+  change; no formal test of the difference. Row `Supports` / `Moderate` stays.
+- **REV-1, review-process component:** supports, moderate. Longer elapsed time to
+  merge, decomposed into a longer wait for a first human comment and a longer
+  time from first comment to merge, plus more comments per PR, after agent
+  adoption. No pre-period information for the decomposition; assistants show no
+  significant change. Row `Supports` / `Moderate` stays.
+- **REV-1, demand/capacity mechanism and quality/ownership consequences:** cannot
+  distinguish, moderate. The queue decomposition matches the model's predictions,
+  but service demand and competent capacity are not measured independently of
+  the queue, the labor shift is model-derived, the quality channel is a comment
+  share, and no ownership measure exists. Row `Cannot distinguish` / `Moderate`
+  stays.
+- **REV-2** (AI assistance, risk-based review, smaller batches): cannot
+  distinguish, weak. AI review uptake is descriptive; no remedy is evaluated. Row
+  stays.
+- **H0-B, ALT-3, ALT-5:** the reading of more change requests as more defects is
+  weaker in this edition (change requests marginally insignificant; bug reports
+  null), which keeps ALT-3 (changed standards or work) live; nonrandom timing, the
+  uninspected review pre-period plots and the decomposition's lack of a
+  pre-period keep ALT-5 live.
+
+The reassessment of COD-1 and REV-1 is in the register's Code and Review cards
+("Assessment after #158 (part 2)") and the
+[#158 part 2 record](../../governance/reviews/issue-158-2026-11-29-part-2-implementation.md).
+No verdict changes in this change.
+
+### What this source does not establish
+
+Active human review hours or reviewer labor rising; code defects rising;
+overloaded or saturated reviewers across firms; the model's labor reallocation;
+ineffective AI review; lost understanding or ownership; burnout; technical debt;
+negative ROI or user harm; any long-run output or employment path. Positive coding
+estimates, the uncertain positive completion estimate, the null quality and
+employment estimates and the assistant differences remain part of the finding.
+
+### Comparison with NBER (P-2026-01)
+
+The comparison table in the history section below was written for the 4 August
+edition and the September NBER revision; its NBER column is unchanged. For the
+Chen–Stratton column, the 19 November edition changes the data period (to August
+2026), the statistic (month 12 in the text) and adds wait/active-review
+decomposition and PRs merged; the design, the firm-month unit, the Jellyfish
+data and the boundaries (no causal active-hours, capacity or ownership measure;
+no user outcome) are unchanged. The edition still cites the May NBER edition,
+"Retrieved 2026-06-19" (p.116), so it is not a comparison with September.
+
+### Uses and protocol outcome
+
+Every use in `Current use` (`README.md`, `report/01_the_illusion.md`,
+`report/02_broken_mechanics.md`, `report/appendices/mechanism-hypotheses.md`,
+`REFERENCES.md`) and the navigation entries (`evidence/primary/README.md`, the
+Faros brief's comparison) was re-audited against this edition; the per-use trace
+is in the [#158 part 2 record](../../governance/reviews/issue-158-2026-11-29-part-2-implementation.md).
+**Protocol outcome: No protocol change.**
+
+## Flow C re-review attempt — 2026-11-29, #158: blocked by access (history)
 
 **Dated note, 2026-11-29.** [#158](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/158)
 attempted the Flow C re-review of this source against the 19 November 2026
@@ -48,7 +441,7 @@ rerun this Flow C re-review. The
 records the attempt. This section supersedes the #146 section below only as the
 latest dated note; the current state is unchanged.
 
-## Flow C state — 2026-11-29, #146 (C1): newer edition not yet reviewed
+## Flow C state — 2026-11-29, #146 (C1): newer edition not yet reviewed (history)
 
 **Dated note, 2026-11-29.** The independent review of the #146 (C1) change
 ([record](../../governance/reviews/issue-146-2026-11-29-c1-independent-review.md),
@@ -204,7 +597,7 @@ preserves the proposal, approval and original review history. This checkpoint
 supersedes the pre-merge audit state below; the live issue records acceptance of
 the subsequent verification-metadata PR.
 
-## Identity, exact version and access
+## 4 August 2026 edition: identity, exact version and access (history)
 
 **P-2026-04** — Fiona Chen and James Stratton, *Artificial Intelligence in the
 Firm: Bottlenecks in Software Production*. Job Market Paper, **4 August 2026**;
@@ -286,7 +679,7 @@ demonstrating flat pre-trends or validated causality. Appendix Figure 1 (p56)
 compares alternative DiD estimators for **agent lines of code only**; it does not
 establish equivalent robustness for all review or completion outcomes.
 
-## Published estimates and reproduced calculations
+## 4 August 2026 edition: published estimates and reproduced calculations (history)
 
 These are **pooled coefficients**, not the larger month-12/month-16 endpoint
 coefficients. Parentheses contain published standard errors in the same units.
@@ -394,7 +787,7 @@ search is not a systematic review of all AI development research. The
 [impact report](../../governance/reviews/issue-87-2026-10-22-source-impact.md)
 preserves the existing positive, null and conflicting evidence packet.
 
-## Model and source-author interpretation
+## 4 August 2026 edition: model and source-author interpretation (history)
 
 Sections 5 and Appendix G model code production and review with coding productivity,
 an incoming bug probability, a review-detection function and firm optimization.

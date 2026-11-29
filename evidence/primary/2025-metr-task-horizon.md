@@ -1,13 +1,107 @@
 +++
 source_ids = ["P-2025-02"]
-evidence_review = "Needs re-review"
-integration_audit = "Needs re-verification"
-last_verified = "—"
+evidence_review = "Reviewed brief"
+integration_audit = "Verified"
+last_verified = "2026-11-29"
 independent_review = "Confirmed"
 current_use = ["README.md", "report/02_broken_mechanics.md", "REFERENCES.md", "report/appendices/mechanism-hypotheses.md"]
 +++
 
 # METR: long-task capability, measurement and verification boundaries
+
+## Re-review completed against the full v4 PDF — 2026-11-29, #158 (part 2)
+
+**Current state (proposed in this change).** Evidence review = **Reviewed
+brief**; Integration audit = **Verified**; Last verified = **2026-11-29**, under
+the [same-PR final verification rule](../../governance/status-model.md#same-pr-final-verification).
+The registry row's source identity (citation cell) is unchanged from the merged
+#158 part 1 state, so the transition gate does not treat this as a changed
+source. The front-matter `independent_review = "Confirmed"` must describe the
+independent review of the head that carries this state and date; if that review
+does not confirm it, the state and date go back to `Needs re-review` /
+`Needs re-verification` / — in a new commit. This section supersedes the
+"Flow C re-review — 2026-11-29, #158" section below as the current state; that
+section's state paragraph and its access limits are history.
+
+**Byte-level copy used.** The maintainer uploaded a full copy of the PDF on
+2026-11-29: SHA256
+`29216eb3af4daa417666757a462ab7c7b5f8c18c188ee5a56e258b04116211f7`,
+6,195,770 bytes, **45 pages**, PDF metadata title *Measuring AI Ability to
+Complete Long Software Tasks*. The side stamp reads "arXiv:2503.14499v4 [cs.AI]
+10 Jul 2026". The printed author list has 26 names and includes **Chris
+Painter**, matching the v4 listing comment. Its text was extracted with
+`pdftotext -layout` (poppler 24.02.0); the extraction supplied with the PDF
+(SHA256 `1340ee69337c95f035e8844454d3fcef9871fac94422d168a89748a7f492b63b`,
+2,117 lines) is byte-identical to a fresh extraction made here. arxiv.org was
+still not reachable, so the copy was identified by its content, not compared
+with the file arXiv serves. The PDF is not redistributed.
+
+**Strings re-checked in the full text.** Every v4 string quoted in the section
+below was found in the extraction, with whitespace normalized; two break across
+lines with a hyphen ("ev-ery seven months", "main-tainers") and one carries a
+footnote marker ("8 runs⁴ per"). The "Time to score" sentences (Appendix C.2,
+p.23) are exact. The v1 statement "149 total / 133 baselined" does **not**
+appear anywhere in v4: neither number occurs in the text, and §2.2 gives "148
+of the 169 tasks have human baselines".
+
+**Appendices H.7–J, read for the first time (pp.40–45).**
+
+- **H.7 "Randomizing file names"** (H.7.1 Methods, H.7.2 Results). One HCAST
+  task (*Local Research TeX*) is modified: a less specific prompt, and folder and
+  file names replaced with random integers and meaningless names. About a
+  hundred agent runs across the two variants. o1's success rate is 34% on the
+  original and 50% on the scrambled variant; baseliner time is 24 and 53
+  minutes. The authors attribute o1's gain to the prompt no longer naming the
+  "AR report" (the file is the "ARA report"), and conclude that "factors that
+  make humans worse at some tasks may indeed improve agent performance". They
+  call it "only one limited example".
+- **H.8 "Correlation in performance between agents."** Per-task success rates
+  correlate across models at 0.71; "excess success rates" (observed minus
+  predicted, over predicted) correlate at 0.38, which the authors read as task
+  factors common across models beyond length (Figures 22–23).
+- **Figures 20–26** (pp.41–45): messiness against task length, success by
+  messiness subset, the two correlation matrices, and the main trend re-plotted
+  (linear axis, all models, frontier fit). Captions only were read; the figures
+  repeat results already recorded.
+- **I "Code."** Code and data for "some of the core figures" are to be
+  supplementary material; the full codebase is not published.
+- **J "Author contributions"** (pp.42 and 45, under a second "Acknowledgments
+  and Disclosure of Funding" heading). Per-author roles; among them "Chris
+  Painter suggested substantial framing and presentation changes", and Nate Rush
+  "led the SWE-Bench and Internal PR experiments and drafted those sections".
+  No funding source is named here either, so project-specific funding stays
+  **not established**.
+
+**Effect on the repository's uses: none.** The horizon definition (abstract,
+§3.1), "approximately every seven months" (abstract) with 207 days, 95% CI
+166–240 (§3.2), and the Appendix C.2 scoring finding are unchanged by anything
+after H.6. H.7 adds a single-task illustration that agent and human difficulty
+can move in opposite directions. That fits the brief's existing point that the
+horizon depends on the task suite and baselining, and no use quotes it. H.8 and
+I–J add no finding that a use relies on.
+
+**One correction to the section below.** It says the v4 PDF "prints no venue
+statement". Page 1 carries the NeurIPS template footer "Preprint. Under
+review." The publication status recorded here still rests on the arXiv journal
+reference and the NeurIPS 2025 proceedings page, so REFERENCES.md's "Conference
+paper" stands. No use depends on the footer.
+
+**Re-audit after this reading.** Every use in the
+[#158 part 1 trace](../../governance/reviews/issue-158-2026-11-29-implementation.md#p-2025-02--per-use-audit-trace)
+(M158-01 to M158-21) was re-checked against the full text; all fit, and only
+the register's E-METR-Horizon version note changes, because it stated the
+earlier `Needs re-review` state. The
+[#158 part 2 record](../../governance/reviews/issue-158-2026-11-29-part-2-implementation.md)
+holds the trace. Matrix rows stay REV-1 (mechanism and consequences)
+`Weakens` / `Weak` and REV-2 `Cannot distinguish` / `Weak` (`metr-horizon`).
+**Protocol outcome: No protocol change.**
+
+Other source: Chen–Stratton's 19 November 2026 edition
+([P-2026-04](2026-chen-stratton-firm-production.md)) cites this paper (Kwa et
+al., 2025, NeurIPS). Its Appendix G.3.2 fits a 129-day doubling to METR's "Time
+Horizon 1.1" measurements for frontier models released from January 2023. That
+is METR's later data, not this paper's 207-day estimate. The repository adopts
+neither.
 
 ## Flow C re-review — 2026-11-29, #158
 
