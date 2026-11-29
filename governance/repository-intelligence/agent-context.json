@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "c0870e20e0efcc7a62f19a24b0bc4b3f71ed892b57386fdbf97b91bba254480b",
+    "digest": "7f118b8256658de864248eeb59b51532eff88e61f5ea9ca8f666f7f443fb6872",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -62,7 +62,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "17dac61424ffcac6dcaf211d20e579d0a0d933d876394a01bbbb03584364a234"
+        "sha256": "c2f6d2094b23936cd11a70c819bd25bf7f75a2b6327af8d78c265de380f2e78e"
       },
       {
         "path": "CITATION.cff",
@@ -302,7 +302,7 @@
       {
         "path": "evidence/primary/2025-metr-task-horizon.md",
         "identity_mode": "content",
-        "sha256": "e0725a1cc802098bdd2573db59cf54176446b73caab09ee6fd2a12cbea3ff1a1"
+        "sha256": "4d4f391b39e60d41823f72d8e4d2e1d5a95595e93b1f4c39fe85851106f606e0"
       },
       {
         "path": "evidence/primary/2025-stray-nav-copilot-longitudinal.md",
@@ -502,7 +502,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "92e8eb4f1957093f21724a94ad45eafa2836c07709c500356e00a1a12db8e503"
+        "sha256": "37241255722518a623789b8525a5704d61732b3ff46075cef23a52e1820977a4"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",

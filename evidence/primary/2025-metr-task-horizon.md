@@ -19,8 +19,9 @@ The state stays **Evidence review = Needs re-review / Integration audit = Needs
 re-verification / Last verified = —** in this change. This change records the v4
 identity in the [Source Registry](../SOURCES.md), and the evidence-state
 transition gate accepts a changed source identity only with those reset states.
-No independent review of the #158 change has taken place. After this change is
-independently `Confirmed` and merged with the source identity in place, a
+The independent review of the #158 change is `Confirmed` (after two correction
+rounds; see `governance/reviews/issue-158-2026-11-29-review-3.md`). After this change is
+merged with the source identity in place, a
 separate final verification PR may set **Reviewed brief / Verified** with its
 date, if every completion gate passes then. The front-matter
 `independent_review = "Confirmed"` still records the earlier reviews of v1 and

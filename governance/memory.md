@@ -31,4 +31,4 @@
 - After this PR merges: post-merge tree check on `main` (V1), close #136 and #145 (maintainer), update the #143 body to the Edition 1 sequence.
 - Then: W2 attribution PR, then #153.
 - #153 next: repeat independent review of the Batch B correction-round-1 head (record `reviews/issue-153-2026-11-29-batch-b-rereview.md`; see [the Batch B record](reviews/issue-153-2026-11-29-batch-b-implementation.md)); then the record-only commit and PR.
-- #158 next: independent review of the #158 head; after merge, a separate final verification PR for P-2025-02; then a full-text route for the 19 November Chen–Stratton PDF and its Flow C re-review (README line 19 first).
+- #158 next: independent review is `Confirmed` (review 3); after merge, a separate final verification PR for P-2025-02; then a full-text route for the 19 November Chen–Stratton PDF and its Flow C re-review (README line 19 first).
