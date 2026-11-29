@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "74c2b5570fe90c305c93092c30aa59b4e31caad3130d91a110ab5f4ca35775d5",
+    "digest": "7e1079b03547be2eb874576953c0770a71e2ba4fd0e8e8369361f49b6fa64de1",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -52,7 +52,7 @@
       {
         "path": "AGENTS.md",
         "identity_mode": "content",
-        "sha256": "600e50cac7ffee4b84894ac89ac297685cbbdfe82f3f18f43b1a9afdf5422e49"
+        "sha256": "7e2d94ed781c18755a61289fb949439a6fd515b92ce0a07dec8cbb4a35eb818f"
       },
       {
         "path": "ARTIFACT_MODEL.md",
@@ -62,7 +62,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "de8553b70c2543ecddaf97ed61e821801a2d665a783570634c1ed9b84f438271"
+        "sha256": "de4dcc30e001c8f82db099ed41ac5da3ea4c67177aea53ab6799d96525174197"
       },
       {
         "path": "CITATION.cff",
@@ -92,7 +92,7 @@
       {
         "path": "README.md",
         "identity_mode": "content",
-        "sha256": "ed0f1c71add5ce858c0bbdb466181dce8b15aa981c286f1e59436bc6b70f8869"
+        "sha256": "6cc88b962339a5d50d505b2b13eeb83cdd749f357f365d3938c5789efeea22f7"
       },
       {
         "path": "REFERENCES.md",
@@ -347,7 +347,7 @@
       {
         "path": "governance/README.md",
         "identity_mode": "content",
-        "sha256": "495e40c4b70c2b68dd4ab8caa60f03692bb80601bf94ae13f1fee77920de0cb2"
+        "sha256": "7100b6deef7d88eb195e4c2ed19c2f14a4c1e1870ca711087e18906a2278c6fc"
       },
       {
         "path": "governance/content-synchronization.md",
@@ -367,7 +367,7 @@
       {
         "path": "governance/hypothesis-evaluation.md",
         "identity_mode": "content",
-        "sha256": "6e23d0d54dd3f7f3a173e1949ba4f45304f37c3ecd2963b384677556c4e2f2eb"
+        "sha256": "ba8cbdf80c77207944cd6ecf404d2781dcaf1f86005fba7bd4a63fa894c2363e"
       },
       {
         "path": "governance/independent-review.md",
@@ -392,7 +392,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "d744e1f7239a7de9f885b8d13292cd8daf3011d7d8f1e82c03616bc60a254bc7"
+        "sha256": "69172a20c630c1df3570c373b3e7e2579f105fd5deef4e789e0719486938d998"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -547,7 +547,12 @@
       {
         "path": "governance/reviews/issue-144-2026-11-28-implementation.md",
         "identity_mode": "content",
-        "sha256": "387689dad8f9284620bd0cb569b3489545812c87634bb8435465bdbe0b07c9d0"
+        "sha256": "da8687b7b213c7bd2f6550e56779b99d3d3447c00fc6942f2da9f361ff13ee6b"
+      },
+      {
+        "path": "governance/reviews/issue-144-2026-11-29-independent-rereview.md",
+        "identity_mode": "content",
+        "sha256": "5f45334e8594ca136eb2b194185658ab269b66663331c4b494316c1b5666d068"
       },
       {
         "path": "governance/reviews/issue-144-2026-11-29-independent-review.md",
@@ -742,7 +747,7 @@
       {
         "path": "governance/status-model.md",
         "identity_mode": "content",
-        "sha256": "e02368189f3cbc13888038a81557d8ce804d774649ff13432d8a730698a11e43"
+        "sha256": "f56a5b43e985e84394f5213d6f29da63854a2796fed9c33a69591d048b1830b1"
       },
       {
         "path": "governance/synchronization-matrix.toml",
@@ -987,7 +992,7 @@
       {
         "path": "governance/work-records/2026-11-28-issue-144-verification-v1-v6.toml",
         "identity_mode": "content",
-        "sha256": "1dcee48cbf5ae0d3241ff2636ee87217f133029663b2e44e5d6342c7aa794b68"
+        "sha256": "f80e9ac9fc9b0b4dc36166c312628f49da876d3a6921ebce82daa4a78ed4d42a"
       },
       {
         "path": "governance/work-records/README.md",
@@ -1042,7 +1047,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "b5034111aa7995fdc8e6f518323db37fac66a61356b30be945ed6a464e79c17b"
+        "sha256": "bc6c3c15b9f3ad94760c17e3e51e729e2291a79c5b682cb7adc34a7a78fd0d56"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -1087,7 +1092,7 @@
       {
         "path": "tests/repository_validator/test_evidence_matrix.py",
         "identity_mode": "content",
-        "sha256": "1d7edfb006e04d92a04a8a3e19b7bdc284344260976cf0af6382b4a25b303131"
+        "sha256": "fd795163d50966652ea0a3f3244c39eb8261923c10677b0d2afcb7f972c2c5e8"
       },
       {
         "path": "tests/repository_validator/test_validator.py",
@@ -1187,7 +1192,7 @@
       {
         "path": "tools/repository_validator/evidence_matrix.py",
         "identity_mode": "content",
-        "sha256": "f1c2bb95542d252f5ad3301e1226f284e29667595393e346805a465ae9e2882a"
+        "sha256": "e245c35fa8bf08537eb9b3ceeb94e12314d7d694c4812342c6d67d52b5bd46c8"
       },
       {
         "path": "tools/repository_validator/evidence_state.py",
@@ -2865,6 +2870,13 @@
     {
       "path": "governance/reviews/issue-144-2026-11-28-implementation.md",
       "title": "Issue #144 implementation assessment — V1–V6",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-144-2026-11-29-independent-rereview.md",
+      "title": "Issue #144 — repeat independent review after correction round 1",
       "instructions": [
         "AGENTS.md"
       ]
