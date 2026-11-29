@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "a722363850396bb3dd6073f60ab5da32c21f045caf14b5e05a1c198e30240595",
+    "digest": "c8f31df8759181750c2c3cad46f3df969b7366f72f5213f992deed58a742094d",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -62,7 +62,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "7b7ac9e7f54f3c1128a8d33826183feffe204ef5217ebd4e17513217e25c6d92"
+        "sha256": "c2f6d2094b23936cd11a70c819bd25bf7f75a2b6327af8d78c265de380f2e78e"
       },
       {
         "path": "CITATION.cff",
@@ -92,12 +92,12 @@
       {
         "path": "README.md",
         "identity_mode": "content",
-        "sha256": "80399d1eaa454bfee0aeeff5cd882a059de0ec685e950b6a86ccce361aa45aad"
+        "sha256": "328040d5a8adde800e531a020aead3622de6b091f8dfb04445ed22f3e5d353d4"
       },
       {
         "path": "REFERENCES.md",
         "identity_mode": "content",
-        "sha256": "fe6347ee767a3e292eb5e6e692e73606b9e05445d9ecc0daaa7e7bd5ab23450b"
+        "sha256": "76b711127604126a526d853f2ac2cffd398ca3baaa648f7ccd0637310d683181"
       },
       {
         "path": "SCOPE.md",
@@ -127,7 +127,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "08377bc97749d3a726acde3d0a8120d815fc8a8fe51de10979a24bea6148c7e9"
+        "sha256": "c7dbcc4553f033d829a04098312a3590473d0a4f6db7cf47e0e8fa9e903862c1"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -302,7 +302,7 @@
       {
         "path": "evidence/primary/2025-metr-task-horizon.md",
         "identity_mode": "content",
-        "sha256": "1e6119c20f53730f7bdb4c7c48cd972913d7749da5914f5ff9436fe69052367b"
+        "sha256": "4d4f391b39e60d41823f72d8e4d2e1d5a95595e93b1f4c39fe85851106f606e0"
       },
       {
         "path": "evidence/primary/2025-stray-nav-copilot-longitudinal.md",
@@ -347,7 +347,7 @@
       {
         "path": "evidence/primary/2026-chen-stratton-firm-production.md",
         "identity_mode": "content",
-        "sha256": "8b537340eda00c77987e512b8545247c295c451f93934d3de4724247a8b2360c"
+        "sha256": "a20c3197256211c603ea02e77ba8ce75bacdfbb0c388669e12a31f34ea031ed0"
       },
       {
         "path": "evidence/primary/2026-crupi-manual-vs-automated-review.md",
@@ -397,7 +397,7 @@
       {
         "path": "evidence/primary/README.md",
         "identity_mode": "content",
-        "sha256": "f21ed31f4a435b9f2fd97714a631f98adc8d05541948fb9a1ecf45d19c877fa4"
+        "sha256": "68c349d5f95443be5b9d1a97fc157de5d2d11543b0f443885320899727646780"
       },
       {
         "path": "evidence/secondary/2023-boeckeler-genai-delivery.md",
@@ -502,7 +502,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "daa817ea9022d7b5cf0e9039617d709b97c202da630a0319fd6f7938d9e59927"
+        "sha256": "8e577adaa75cb92fa3f76792d4ebd11074f3b51a98a18e2e4f2ca9dff42b2086"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -818,6 +818,36 @@
         "path": "governance/reviews/issue-153-2026-11-29-review-4.md",
         "identity_mode": "content",
         "sha256": "13f0c66fd66c47697d2b07eb9031e0759980a0f744230cabdc02e5df4f3f26fc"
+      },
+      {
+        "path": "governance/reviews/issue-158-2026-11-29-implementation.md",
+        "identity_mode": "content",
+        "sha256": "2c702348ef175feb6bdd282116361931d1671cef118982aa4251265eff38d873"
+      },
+      {
+        "path": "governance/reviews/issue-158-2026-11-29-independent-review.md",
+        "identity_mode": "content",
+        "sha256": "24e021f0208a26ca8465cc4140540b91ef108c88627fd744814822fa9c83c96a"
+      },
+      {
+        "path": "governance/reviews/issue-158-2026-11-29-rereview.md",
+        "identity_mode": "content",
+        "sha256": "e0edaf5dc7bba7fd6ec2a6bdc46e6cc8fda73e6c6f07b6bef84c3186d6a3dba6"
+      },
+      {
+        "path": "governance/reviews/issue-158-2026-11-29-review-3.md",
+        "identity_mode": "content",
+        "sha256": "5de9a1b23c3e1abfd2298f233b31454fac0d6dc8802ba0abc35a31e9ab787082"
+      },
+      {
+        "path": "governance/reviews/issue-158-2026-11-29-review-4.md",
+        "identity_mode": "content",
+        "sha256": "e2b5bae9a9c77cbd250e8eb9eef7be2f0ab30faee5ee3f3518f6fe4d83fc3542"
+      },
+      {
+        "path": "governance/reviews/issue-158-2026-11-29-review-5.md",
+        "identity_mode": "content",
+        "sha256": "c5615e8004286e57a458c34f87c9305fd0fb17dad196e363da45f1ab42fc4024"
       },
       {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
@@ -1285,6 +1315,11 @@
         "sha256": "fba6a35331a7e3b58a1bb24f963e61d5e2833994fcc51fd0d3a8ba819bc17f78"
       },
       {
+        "path": "governance/work-records/2026-11-29-issue-158-flow-c.toml",
+        "identity_mode": "content",
+        "sha256": "7957dabdda8c0db1307dc571b91c0db8c35e6284cfcb06b8e756b724d3cd54a7"
+      },
+      {
         "path": "governance/work-records/README.md",
         "identity_mode": "content",
         "sha256": "23b6a23e11c7ef8791537c19f6d4b1161bf68208a0fdce39ace0e4168d1e3540"
@@ -1322,7 +1357,7 @@
       {
         "path": "report/02_broken_mechanics.md",
         "identity_mode": "content",
-        "sha256": "053feebe1afa40fc827058981e6d3653612be6d2f5eef94efbcb8ff6dd6034a6"
+        "sha256": "c05ad63e38e89e73e24b96bd1b962bcf3930959cc6ebd4679790b61858073ee5"
       },
       {
         "path": "report/03_the_aftermath.md",
@@ -1337,7 +1372,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "661716648d0fcfc2559981550b2a6b6b5c6f6b7521a7dbb43cb32e6dcd60a0ed"
+        "sha256": "a535b8445547f03259d94f497776ae34c8051822127c305091edd1f68cdb90e4"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -2032,11 +2067,11 @@
     {
       "id": "P-2025-02",
       "path": "evidence/SOURCES.md",
-      "source": "METR, *Measuring AI Ability to Complete Long Tasks*, arXiv v1 (18 March 2025) (reviewed version, still served at its own URL); later arXiv versions v2 (30 March 2025), v3 (25 February 2026) and v4 (10 July 2026, adds an author) are not yet reviewed (Flow C); author post 19 March with later live-chart data",
+      "source": "METR, *Measuring AI Ability to Complete Long Software Tasks*, arXiv 2503.14499 **v4** (10 July 2026, re-reviewed under #158, current version; adds Chris Painter as listed author); NeurIPS 2025 conference paper; earlier versions v1 (18 March 2025, *…Long Tasks*, reviewed 21 October 2026), v2 (30 March 2025) and v3 (25 February 2026, retitled) retained as history; author post 19 March 2025 with later live-chart data",
       "evidence_review": "Needs re-review",
       "integration_audit": "Needs re-verification",
       "last_verified": "—",
-      "can_support": "Historical v1 benchmark methods/trend and bounded internal-PR scoring evidence; not current-model thresholds, global reliability or production review demand",
+      "can_support": "Historical benchmark methods/trend and bounded internal-PR scoring evidence (unchanged from v1 to v4); not current-model thresholds, global reliability or production review demand",
       "current_use": "`README.md`; `report/02_broken_mechanics.md` Ch5; `report/appendices/mechanism-hypotheses.md`; `REFERENCES.md`",
       "brief_path": "evidence/primary/2025-metr-task-horizon.md"
     },
@@ -3785,6 +3820,48 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-158-2026-11-29-implementation.md",
+      "title": "Issue #158 implementation record — Flow C re-review of P-2025-02 and P-2026-04",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-158-2026-11-29-independent-review.md",
+      "title": "Issue #158 — independent review of the Flow C re-review of P-2025-02 and the blocked re-review of P-2026-04",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-158-2026-11-29-rereview.md",
+      "title": "Issue #158 — independent re-review of correction round 1 (P-2025-02 v1/v4 comparison)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-158-2026-11-29-review-3.md",
+      "title": "Issue #158 — independent review 3 of correction round 2 (P-2025-02 v1/v4 comparison)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-158-2026-11-29-review-4.md",
+      "title": "Issue #158 — independent review 4: status-statement sync after review 3",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-158-2026-11-29-review-5.md",
+      "title": "Issue #158 — independent review 5: completion of the status sync after review 4",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
       "title": "#4 — final source verification after accepted main",
       "instructions": [
@@ -4431,6 +4508,13 @@
     {
       "path": "governance/work-records/2026-11-29-issue-153-phase1-flow-a.toml",
       "title": "governance/work-records/2026-11-29-issue-153-phase1-flow-a.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-11-29-issue-158-flow-c.toml",
+      "title": "governance/work-records/2026-11-29-issue-158-flow-c.toml",
       "instructions": [
         "AGENTS.md"
       ]

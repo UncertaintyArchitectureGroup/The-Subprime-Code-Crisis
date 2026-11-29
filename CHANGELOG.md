@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-11-29 — Flow C re-review of P-2025-02 and attempted re-review of P-2026-04 (#158)
+
+- P-2025-02 (METR task horizon) is re-reviewed against arXiv v4 (10 July 2026), now titled *Measuring AI Ability to Complete Long Software Tasks* and published at NeurIPS 2025. The brief records v1–v4 and what changed: title, publication status, an added author, section and appendix numbering, and the doubling estimate (212 days, 95% CI 171–249, in v1; 207 days, 166–240, in v4; still about seven months). The internal-PR scoring result the repository uses (3.5 and 8 minutes per run; all issues faster to score than to complete) is unchanged, now in Appendix C.2.
+- Every use of P-2025-02 is re-audited. README, Chapter 2, the hypothesis register (E-METR-Horizon, comparison C8, the Review assessment and claim class D1), the primary index and `REFERENCES.md` now name v4 and its locators; no claim wording or strength changes.
+- P-2025-02 keeps `Needs re-review` / `Needs re-verification` / — in this change: the registry now records the v4 identity, and the evidence-state transition gate accepts a changed source identity only with those states. `Reviewed brief` / `Verified` can follow in a separate final verification PR after this change is independently confirmed and merged.
+- P-2026-04 (Chen–Stratton): the re-review against the 19 November 2026 edition stopped because the edition could not be read beyond page 32, which excludes the review-process results, coefficients, standard errors and pre-period plots. The source stays `Needs re-review` / `Needs re-verification` / —; the brief records the attempt; README, chapters 1–2, comparison C2, the register and `REFERENCES.md` keep their 4 August 2026 figures, which remain marked as superseded where #146 marked them.
+- COD-1, COD-2, REV-1 (both parts) and REV-2 keep their verdicts and matrix rows; the Code and Review cards gain a dated assessment after #158 that says so and why. No protocol changed. Independent review `Confirmed` after two correction rounds; still outstanding are full access to the 19 November Chen–Stratton edition, v4 Appendices H.7–J, and the final verification PR for P-2025-02.
+
 ## 2026-11-29 — C1 evidence matrices and verdicts for Code, Review and Test (#146)
 
 - The Code, Review and Test cards in the hypothesis register gain V4 evidence matrices (seven matrices, 60 rows, from 26 sources that were `Verified` when the matrices were written; their current states are listed below) and a dated assessment after #146.

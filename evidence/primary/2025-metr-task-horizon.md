@@ -9,7 +9,137 @@ current_use = ["README.md", "report/02_broken_mechanics.md", "REFERENCES.md", "r
 
 # METR: long-task capability, measurement and verification boundaries
 
-## Flow C state — 2026-11-29, #146 (C1): later arXiv versions not yet reviewed
+## Flow C re-review — 2026-11-29, #158
+
+**Current state.** Under [#158](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/158)
+(Flow C), this brief is re-reviewed against **arXiv v4 (10 July 2026)**, the
+current version, and every use is re-audited (see the
+[#158 implementation record](../../governance/reviews/issue-158-2026-11-29-implementation.md)).
+The state stays **Evidence review = Needs re-review / Integration audit = Needs
+re-verification / Last verified = —** in this change. This change records the v4
+identity in the [Source Registry](../SOURCES.md), and the evidence-state
+transition gate accepts a changed source identity only with those reset states.
+The independent review of the #158 change is `Confirmed` (after two correction
+rounds; see `governance/reviews/issue-158-2026-11-29-review-3.md`). After this change is
+merged with the source identity in place, a
+separate final verification PR may set **Reviewed brief / Verified** with its
+date, if every completion gate passes then. The front-matter
+`independent_review = "Confirmed"` still records the earlier reviews of v1 and
+its uses, not a review of this re-review. This section supersedes the dated
+sections below as the current state.
+
+### Versions and the pinned object
+
+| arXiv version | Date (UTC) | Size | Title printed | Status here |
+| --- | --- | --- | --- | --- |
+| [v1](https://arxiv.org/abs/2503.14499v1) | 18 March 2025 | 27,258 KB | *Measuring AI Ability to Complete Long Tasks* | Reviewed 21 October 2026 (history below) |
+| [v2](https://arxiv.org/pdf/2503.14499v2) | 30 March 2025 | 27,258 KB | *…Long Tasks* | Spot-checked: same title, 212-day estimate, Appendix B.2 scoring sentence, 13-model introduction and 170/169/149 task totals as v1 |
+| [v3](https://arxiv.org/pdf/2503.14499v3) | 25 February 2026 | 6,625 KB | *Measuring AI Ability to Complete Long Software Tasks* | Spot-checked: restructured text; same estimates and scoring sentence as v4; Chris Painter already in the PDF author list |
+| [v4](https://arxiv.org/abs/2503.14499v4) | 10 July 2026 | 6,625 KB | *Measuring AI Ability to Complete Long Software Tasks* | **Pinned current version, reviewed here** |
+
+The arXiv comment for v4 reads "v4: added Chris Painter as listed author,
+consistent with listing in the pdf". The listing now has 26 authors. The arXiv
+journal reference is **NeurIPS 2025**. The
+[NeurIPS 2025 proceedings page](https://proceedings.neurips.cc/paper_files/paper/2025/hash/85069585133c4c168c865e65d72e9775-Abstract-Conference.html)
+lists the paper under the retitled name in *Advances in Neural Information
+Processing Systems 38*, Main Conference Track, with 25 authors (no Chris
+Painter). **Publication status therefore changes** from "preprint; peer-reviewed
+publication not established" (v1 review) to a NeurIPS 2025 conference paper.
+Whether v4's text is identical to the proceedings text was not checked; the
+repository cites v4. The v4 PDF prints no venue statement; its
+"Acknowledgments and Disclosure of Funding" heading follows the NeurIPS format.
+
+### Access route and its limits
+
+`curl` to arxiv.org was refused by the egress proxy (HTTP 403). Every version
+was read with **WebFetch**, which converts the page or PDF to text and answers
+through a helper model. Key v4 strings were confirmed with an exact-string
+prompt (twelve strings, all exact, one with a footnote marker between words);
+this is **not a byte-level comparison**, and no SHA256 or page count was taken
+for v4 because nothing could be downloaded. Quotes over about 125 characters are
+given in part. The v4 HTML conversion ends in Appendix B.2; the v4 PDF
+conversion (119,578 characters) was read in full and ends inside Appendix H.6,
+so Appendices H.7–J (including author contributions) were not reached. Figures
+were not inspected as images. v2 and v3 were spot-checked for the strings
+listed in the table, not re-reviewed in full.
+
+### What changed between v1 and v4
+
+| Item | v1 (reviewed 21 October 2026) | v4 (current) | Effect on repository use |
+| --- | --- | --- | --- |
+| Title | *…Complete Long Tasks* | *…Complete Long **Software** Tasks* | Citation titles updated |
+| Publication | arXiv preprint | NeurIPS 2025 (proceedings page; arXiv journal-ref) | Status updated; no claim strength depends on it |
+| Structure | Methods §§3–4; doubling §4.2; internal PRs §6.4 and App. B2; baseline selection §8.2 | Task suite and baselining §2; time horizon §3 (doubling §3.2, 80% §3.2.1); internal PRs §4 and **App. C.2**; successful-run filtering App. C.1.4; context App. E.3 | Locators updated |
+| 50% doubling time | 212 days, 95% CI 171–249 (§4.2) | "time horizon has doubled every 207 days with a 95% bootstrapped confidence interval 166-240 days" (§3.2); 10,000 hierarchical bootstrap samples | Repository uses say "about seven months"; v4 abstract still says "approximately every seven months". No wording change needed |
+| 80% horizon | "roughly 5x shorter" (§1), "approximately 5x shorter than the 50% horizons" (§8.3); 80% doubling 213 days against 212 (§4.2.1) | §1 still says "roughly 5x shorter"; §3.2.1: "models' 80% time horizons are 4-6x shorter"; "The doubling time in 80% time horizon (204 days) is similar to the doubling time of 50% time horizon (207 days), within margin of error." | Not used numerically in the repository |
+| Models | Introduction 13; summary 11; Table 7 twelve | Introduction and §2.3: 12 frontier (plus 4 near-frontier); Discussion: 11 | Internal discrepancy persists in a different form; no use depends on it |
+| Task counts | §3.1 170 (97/7/66); Table 2 169 with 148 baselined; App. B1 149 total / 133 baselined | Introduction and §2.1: 170 (97 HCAST, 7 RE-Bench, 66 SWAA); §2.2: "148 of the 169 tasks have human baselines", 21 HCAST tasks estimated; the 149/133 statement was not found in the converted text | The 170/169 discrepancy persists; no use depends on a total |
+| Internal-PR scoring | App. B2 p.31: 3.5 minutes (maintainers), 8 minutes (contractors) per run; all issues faster to score than to complete | **Unchanged**, App. C.2 "Time to score": "contractors took an average of 8 minutes per run, while repo maintainers took an average of 3.5 minutes per run."; "all issues being faster to score than to complete" | Finding unchanged; locator updated |
+| Forecast | >1-month horizon "between late 2028 and early 2031" (§1), central late 2029 (§7.1), with omitted trend-change uncertainty | §1: >1 month (167 work hours) horizon "between mid-2028 and mid-2031"; §5: "80% CI width about 2 years, central estimate mid-2029"; the Discussion gives an 80% interval "from mid-2028 to mid-2030". The §1 range does not match the §5 width or the Discussion interval | Not adopted, as before |
+
+### Re-checked findings in v4
+
+- **Definition.** The 50% time horizon is "the time humans typically take to
+  complete tasks that AI models can complete with 50% success rate" (abstract);
+  it is a fitted human-baseline task length at a chosen success level (§3.1).
+  It is not agent elapsed time, a defect rate or required review time.
+- **Trend.** 207-day doubling, 95% CI 166–240 days (§3.2); about seven months
+  in the abstract, "though the trend may have accelerated since 2024"
+  (abstract, as listed on the proceedings page); a fit on 2024 models gives 143 days (§4.1);
+  SWE-bench Verified about 70 days, with different task-time estimation (§4.1).
+- **Runs and baselines.** "We perform 8 runs per agent/task pair", approximate
+  because of infrastructure failures (§2.3, footnote). Over 800 baselines
+  totalling 2,529 hours (§2.2). Baseliners are "skilled professionals"; the
+  authors filter to successful runs (App. C.1.4); "RE-Bench baseliners had
+  access to AI tools, so the human scores on these tasks may be biased upwards."
+  (App. C.1.2); "The human baseliners that determine the length of most tasks
+  have much less context than average employees" (App. E.3).
+- **Messiness.** Controlling for task length, models perform worse on messier
+  tasks; "trends in AI agent performance over time are similar for the lower and
+  higher messiness subsets" (§4; App. B.2, F.2, H.6).
+- **Internal PRs (the counterexample the repository uses).** "We collected five
+  real, recent, uncontaminated issues from an internal repository" (App. C.2);
+  Tables 4–5 list six task IDs because issue 9 is split into 9-1 and 9-2.
+  Maintainers scored solutions "as if they were pull requests", 1.0 meaning the
+  PR could be merged as is. "contractors taking 5-18x longer to fix issues than
+  repo maintainers" (§4); mean scoring 3.5 minutes (maintainers) and 8 minutes
+  (contractors) per run; all issues faster to score than to complete (App. C.2).
+  The authors find agent performance worse than maintainer time-to-complete
+  predicts and consistent with contractor time-to-complete (§4).
+- **Limits stated by the authors.** Automatic scoring, no interaction with other
+  agents, lax resource constraints and further differences from real work
+  (App. B.2); the extrapolation "does not account for future changes in the trend
+  or external validity concerns" (§5).
+
+### Funding and relationships (v4)
+
+Footnotes mark one contributor as affiliated with Anthropic and one with Ohm
+Chip, with work done at METR. The acknowledgments thank draft reviewers and name
+people for graphic design, scoring methodology and publication support; no
+funding source is named in the converted text. Project-specific funding remains
+**not established**, as for v1; METR's organizational disclosures (21 October
+2026 note below) are not backdated into project funding. Relationships imply no
+misconduct.
+
+### Repository interpretation and hypothesis bearings after #158
+
+The content the repository relies on is unchanged in v4: the horizon definition,
+a doubling of about seven months as historical capability progress, the
+dependence on task suite, scaffold, baselining and success level, and the
+internal-PR scoring counterexample. The changes are identity (title,
+publication status, added author), locators and the doubling-time point
+estimate and interval, which no repository use quotes. No current-model
+threshold, forecast date or review-duration inference is adopted.
+
+Register rows, retained: REV-1 (demand/capacity mechanism and quality/ownership
+consequences) `Weakens` / `Weak`; REV-2 `Cannot distinguish` / `Weak`; family
+`metr-horizon`. Reasons: the counterexample is the same five-issue internal
+exercise in one repository, with manual scoring of benchmark submissions rather
+than production assurance; conference publication does not enlarge it. No
+verdict rests on these rows. Legacy H3/H4 and comparison C8 are unchanged in
+substance; their locators now name v4. **Protocol outcome: No protocol change.**
+
+## Flow C state — 2026-11-29, #146 (C1): later arXiv versions not yet reviewed (history)
 
 **Dated note, 2026-11-29.** The repeat independent review of the #146 (C1)
 change ([record](../../governance/reviews/issue-146-2026-11-29-c1-rereview.md),
@@ -144,6 +274,14 @@ record original locators, scope, outcome omissions, all-use checks and placement
 empirical efficacy from a new hypothesis map. This checkpoint supersedes earlier
 integration-state prose for the new use; it does not rewrite prior acceptance.
 
+
+## v1 assessment, 21 October 2026 (history)
+
+The sections from here to the end are the v1 assessment and its review history.
+They are kept unchanged. Where they differ from arXiv v4 (title, publication
+status, section and appendix locators, doubling-time estimate, model and task
+counts), the [#158 re-review](#flow-c-re-review--2026-11-29-158)
+above is current.
 
 ## Identity, original and publication status
 

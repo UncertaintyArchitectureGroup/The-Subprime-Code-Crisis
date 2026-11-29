@@ -51,8 +51,9 @@ A source appearing here is not automatically peer reviewed, independently valida
 
 ### P-2025-02 — Long-task capability measurement
 
-- METR. [*Measuring AI Ability to Complete Long Tasks*](https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/). March 2025.
-- [Pinned arXiv v1 methods, findings and limitations](evidence/primary/2025-metr-task-horizon.md), 18 March 2025. Preprint/original measurement report; no current frontier threshold adopted. Later embedded chart values are not dated to the March post.
+- Kwa, West, Becker et al. (METR). [*Measuring AI Ability to Complete Long Software Tasks*](https://arxiv.org/abs/2503.14499v4). arXiv 2503.14499 v4, 10 July 2026; NeurIPS 2025. First released as *Measuring AI Ability to Complete Long Tasks*, [arXiv v1](https://arxiv.org/abs/2503.14499v1), 18 March 2025.
+- METR. [*Measuring AI Ability to Complete Long Tasks*](https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/). Author post, March 2025.
+- [Pinned arXiv v4 methods, findings and limitations, with v1–v4 version history](evidence/primary/2025-metr-task-horizon.md). Conference paper; the internal-PR scoring result used here is unchanged from v1; no current frontier threshold adopted. Later embedded chart values are not dated to the March post.
 
 ### P-2025-03 — Copilot availability and OSS activity
 
