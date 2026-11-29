@@ -6,9 +6,15 @@ through their owning cluster issue, so a card without a matrix is not by
 itself an error here. This module checks every matrix that is present, and
 rejects a card in which any paragraph, list item or table row names
 ``Plausible — triangulated`` for a hypothesis ID that has no triangulated
-matrix in that card. Whether a stronger verdict was assigned or
-changed in a given change is a base-versus-head question that independent
-review checks; see the playbook.
+matrix in that card.
+
+A card is a section whose heading names at least one hypothesis ID in one of
+the forms the register uses (see ``hypothesis_ids``). Matrix labels and the
+triangulated check use the same ID forms and the same card-membership rule.
+
+Whether a verdict other than ``Open`` was assigned or changed, or a verdict
+was changed to ``Open``, in a given change is a base-versus-head question that
+the author and independent review check; see the playbook.
 """
 
 from __future__ import annotations
@@ -38,8 +44,23 @@ LABEL_RE = re.compile(
     r"(?: \((?P<part>[^()]+)\))? — verdict: (?P<verdict>.+?)\*\*$"
 )
 _HEADING_RE = re.compile(r"^#{1,6}\s+(.+?)\s*#*\s*$")
-# A hypothesis ID token in a card heading, such as H0-B, COD-1 or ALT-6.
-_CARD_ID_RE = re.compile(r"(?<![A-Za-z0-9-])[A-Z][A-Z0-9]*-[A-Z0-9]+(?![A-Za-z0-9-])")
+# The hypothesis ID forms of the register:
+#   H0 and H1 to H5         the thesis and the earlier tests;
+#   H0-A to H0-R            the parts of H0;
+#   COD-1, INTG-2, ALT-6    node, cross-cutting and competing-explanation cards
+#                           (a prefix of two or more capitals, a hyphen, digits);
+#   ALT-6a, ALT-6b          a lower-case suffix names a sub-hypothesis that
+#                           belongs to the card of its base ID (ALT-6).
+# Evidence entries (E-NBER, E-METR-Horizon), Source IDs (P-2026-01),
+# comparisons (C1) and questions (Q1) are not hypothesis IDs.
+_HYPOTHESIS_ID_RE = re.compile(
+    r"(?<![A-Za-z0-9-])(?:H\d+(?:-[A-Z])?|[A-Z]{2,}-\d+[a-z]?)(?![A-Za-z0-9-])"
+)
+# An en-dash range of IDs with one prefix, such as "H1–H5".
+_ID_RANGE_RE = re.compile(
+    r"(?<![A-Za-z0-9-])(?P<prefix>H|[A-Z]{2,}-)(?P<first>\d+)\u2013"
+    r"(?P=prefix)(?P<last>\d+)(?![A-Za-z0-9-])"
+)
 # Any spelling of the triangulated verdict with an em dash, en dash or hyphen,
 # with or without spaces, in any letter case.
 _TRIANGULATED_RE = re.compile(r"plausible\s*[\u2014\u2013-]\s*triangulated", re.IGNORECASE)
@@ -87,8 +108,8 @@ def validate_evidence_matrices(
     used_labels: set[int] = set()
     # hypothesis ID -> [(part or None, label line)]
     seen_matrices: dict[str, list[tuple[str | None, int]]] = {}
-    # (label line, hypothesis ID) of every matrix labelled triangulated
-    triangulated_matrices: list[tuple[int, str]] = []
+    # (label line, IDs it counts for) of every matrix labelled triangulated
+    triangulated_matrices: list[tuple[int, set[str]]] = []
 
     for table in parse_markdown_tables(text):
         if table.headers != MATRIX_HEADERS:
@@ -123,7 +144,12 @@ def validate_evidence_matrices(
             (part.strip() if part else None, label_line)
         )
         if label.group("verdict").strip() == TRIANGULATED:
-            triangulated_matrices.append((label_line, label.group("id")))
+            matrix_ids = {label.group("id")}
+            if part and _HYPOTHESIS_ID_RE.fullmatch(part.strip()) and (
+                _base_id(part.strip()) == label.group("id")
+            ):
+                matrix_ids.add(part.strip())
+            triangulated_matrices.append((label_line, matrix_ids))
 
     for line, label in sorted(labels.items()):
         if line not in used_labels:
@@ -177,8 +203,37 @@ def _duplicate_matrix_issues(
     return issues
 
 
-def _id_pattern(hypothesis_id: str) -> re.Pattern[str]:
-    return re.compile(rf"(?<![A-Za-z0-9-]){re.escape(hypothesis_id)}(?![A-Za-z0-9-])")
+def hypothesis_ids(text: str) -> list[str]:
+    """Return the hypothesis IDs named in ``text``, in order and without repeats.
+
+    An en-dash range such as ``H1–H5`` names every ID in it.
+    """
+    found: list[tuple[int, int, str]] = []
+    for match in _ID_RANGE_RE.finditer(text):
+        first, last = int(match.group("first")), int(match.group("last"))
+        if first < last <= first + 50:
+            for offset, number in enumerate(range(first, last + 1)):
+                found.append((match.start(), offset, f"{match.group('prefix')}{number}"))
+    for match in _HYPOTHESIS_ID_RE.finditer(text):
+        found.append((match.start(), 0, match.group()))
+    ids: list[str] = []
+    for _, _, hypothesis_id in sorted(found):
+        if hypothesis_id not in ids:
+            ids.append(hypothesis_id)
+    return ids
+
+
+def _base_id(hypothesis_id: str) -> str:
+    """``ALT-6a`` -> ``ALT-6``; any other ID is its own base."""
+    if hypothesis_id[-1:].islower():
+        return hypothesis_id[:-1]
+    return hypothesis_id
+
+
+def belongs_to_card(hypothesis_id: str, card_ids: list[str]) -> bool:
+    """Whether ``hypothesis_id`` is one of the card's IDs or a lower-case-suffix
+    sub-hypothesis of one (``ALT-6a`` in the ``ALT-6`` card)."""
+    return hypothesis_id in card_ids or _base_id(hypothesis_id) in card_ids
 
 
 def _text_units(active_lines, label_lines: set[int]) -> list[tuple[int, str]]:
@@ -222,35 +277,41 @@ def _text_units(active_lines, label_lines: set[int]) -> list[tuple[int, str]]:
 def _mentioned_ids(unit: str, card_ids: list[str]) -> list[str]:
     """Return the card's hypothesis IDs that a triangulated mention refers to.
 
-    The IDs named in the sentence that carries the mention; if it names none,
-    the IDs named anywhere in the unit; if the unit names none, every ID in
-    the card heading.
+    The card's IDs (or their lower-case-suffix sub-hypotheses) named in the
+    sentence that carries the mention; if it names none, those named anywhere
+    in the unit; if the unit names none, every ID in the card heading.
     """
     plain = visible_text(unit)
+
+    def named_in(text: str) -> list[str]:
+        return [i for i in hypothesis_ids(text) if belongs_to_card(i, card_ids)]
+
     for sentence in _SENTENCE_SPLIT_RE.split(plain):
         if not _TRIANGULATED_RE.search(sentence):
             continue
-        named = [i for i in card_ids if _id_pattern(i).search(sentence)]
+        named = named_in(sentence)
         if named:
             return named
-    named = [i for i in card_ids if _id_pattern(i).search(plain)]
-    return named or list(card_ids)
+    return named_in(plain) or list(card_ids)
 
 
 def _triangulated_without_matrix(active_lines, headings, matrices, label_lines):
     """Reject a triangulated mention in a card for a hypothesis ID that has no
     matrix labelled with that verdict in the same card.
 
-    A card is a section whose heading names at least one hypothesis ID. Any
+    A card is a section whose heading names at least one hypothesis ID (see
+    ``hypothesis_ids``); it ends at the next heading of any level. Any
     paragraph, list item or table row counts, including a negated mention
     ("no Plausible — triangulated verdict"): the check fails closed. Text
-    outside a card is not checked.
+    outside a card is not checked. A triangulated matrix counts for its label
+    ID and, when its part is a sub-hypothesis ID such as ``ALT-6 (ALT-6a)``,
+    for that ID too.
     """
     issues: list[MatrixIssue] = []
     card_bounds: list[tuple[int, int | None, list[str]]] = []
     for index, (line, title) in enumerate(headings):
         end = headings[index + 1][0] if index + 1 < len(headings) else None
-        card_bounds.append((line, end, _CARD_ID_RE.findall(title)))
+        card_bounds.append((line, end, hypothesis_ids(title)))
 
     def card_for(line: int):
         for start, end, ids in card_bounds:
@@ -267,8 +328,9 @@ def _triangulated_without_matrix(active_lines, headings, matrices, label_lines):
         start, end, card_ids = card
         covered = {
             hypothesis_id
-            for matrix_line, hypothesis_id in matrices
+            for matrix_line, matrix_ids in matrices
             if start < matrix_line and (end is None or matrix_line < end)
+            for hypothesis_id in matrix_ids
         }
         for hypothesis_id in _mentioned_ids(unit, card_ids):
             if hypothesis_id in covered:
@@ -291,9 +353,16 @@ def _validate_matrix(table, label, label_line, headings, source_ids):
     verdict = label.group("verdict").strip()
 
     card = [title for line, title in headings if line < label_line]
-    if not card or not re.search(
-        rf"(?<![A-Za-z0-9-]){re.escape(hypothesis_id)}(?![A-Za-z0-9-])", card[-1]
-    ):
+    if not _HYPOTHESIS_ID_RE.fullmatch(hypothesis_id):
+        issues.append(
+            MatrixIssue(
+                "evidence-matrix-card-mismatch",
+                f"{hypothesis_id} is not a hypothesis ID (forms: H0, H1, H0-A, "
+                "COD-1, ALT-6a)",
+                label_line,
+            )
+        )
+    elif not card or not belongs_to_card(hypothesis_id, hypothesis_ids(card[-1])):
         issues.append(
             MatrixIssue(
                 "evidence-matrix-card-mismatch",

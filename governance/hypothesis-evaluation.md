@@ -325,15 +325,33 @@ values, one matrix per hypothesis or part, and the two-family rule. It also
 rejects a card in which any paragraph, list item or table row names
 `Plausible — triangulated` (with an em dash, en dash or hyphen, in any letter
 case) for a hypothesis ID that has no matrix labelled with that verdict in the
-same card. The ID is the one named in the sentence with the verdict; if that
-sentence names none, every ID named in the paragraph or item; if it names none,
-every ID in the card heading. A matrix for one part of a split verdict counts
-for its ID. Its limits are pinned by a test: a negated mention inside a card
-("no `Plausible — triangulated` verdict") also fails, so write such text outside
-the cards or add the matrix; text under a heading that names no hypothesis ID is
-not checked; and a verdict not written as those words is not detected. It does
-not compare the change with its base, so it cannot tell whether a verdict was
-assigned or changed without a matrix.
+same card. A card is the text from a heading that names a hypothesis ID to the
+next heading of any level. The hypothesis ID forms are those of the register:
+`H0` and `H1` to `H5`; `H0-A` to `H0-R`; two or more capitals, a hyphen and
+digits, such as `COD-1`, `INTG-2` or `ALT-6`; and that form with a lower-case
+suffix, such as `ALT-6a`, which belongs to the card of its base ID (`ALT-6`).
+An en-dash range in a heading, such as `H1–H5`, names every ID in it.
+Evidence entries (`E-NBER`, `E-PENG`), Source IDs (`P-2026-01`), comparisons
+(`C1`) and questions (`Q1`) are not hypothesis IDs, so their sections are not
+cards. Matrix labels use the same forms and the same rule: a matrix labelled
+`H0` belongs under the H0 heading, and one labelled `ALT-6a` or
+`ALT-6 (ALT-6a)` under the ALT-6 heading. The ID a mention refers to is the
+card ID, or its suffixed sub-hypothesis, named in the sentence with the
+verdict; if that sentence names none, every such ID named in the paragraph or
+item; if it names none, every ID in the card heading. A matrix for one part of
+a split verdict counts for its ID, and also for the part when the part is a
+suffixed ID such as `ALT-6 (ALT-6a)`. Its limits are pinned by a test: a
+negated mention inside a card ("no `Plausible — triangulated` verdict") also
+fails, so write such text outside the cards or add the matrix; text under a
+heading that names no hypothesis ID is not checked, including a sub-heading
+inside a card and the H1–H5 table under *Hypotheses and distinguishing
+observations*; a verdict not written as those words is not detected; a colon
+ends a sentence, so in "COD-1: Open. COD-2: Plausible — triangulated." the
+mention is attributed to every ID in the paragraph (this fails closed); and an
+ID named only for contrast in the verdict sentence ("Unlike COD-2, the first
+hypothesis is …") takes the mention, so write the verdict with its own ID. It
+does not compare the change with its base, so it cannot tell whether a verdict
+was assigned or changed without a matrix.
 The author and independent review check that rule against the diff. The
 validator also cannot check that the label matches the prose verdict, or that
 the strength and family judgments are sound; independent review checks those.

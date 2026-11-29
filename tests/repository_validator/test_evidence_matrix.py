@@ -5,6 +5,7 @@ import unittest
 
 from tools.repository_validator.evidence_matrix import (
     HYPOTHESIS_REGISTER,
+    hypothesis_ids,
     validate_evidence_matrices,
 )
 from tools.repository_validator.validator import validate_repository
@@ -28,8 +29,25 @@ def card(verdict: str, rows: str, *, card_id: str = "H0-A", label_id: str = "H0-
     )
 
 
+TRIANGULATED_ROWS = (
+    "| P-2026-01 | Supports | Moderate | nber-marketplace |\n"
+    "| P-2026-04 | Supports | Strong | chen-stratton-firms |\n"
+)
+
+
 def codes(text: str, sources: set[str] | None = SOURCES) -> list[str]:
     return [issue.code for issue in validate_evidence_matrices(text, sources)]
+
+
+def register() -> str:
+    return (REPO_ROOT / HYPOTHESIS_REGISTER).read_text(encoding="utf-8")
+
+
+def inject(text: str, heading: str, addition: str) -> str:
+    """Insert ``addition`` as a paragraph after the first line starting with ``heading``."""
+    lines = text.splitlines()
+    index = next(i for i, line in enumerate(lines) if line.startswith(heading))
+    return "\n".join(lines[: index + 1] + ["", addition, ""] + lines[index + 1 :]) + "\n"
 
 
 class EvidenceMatrixTests(unittest.TestCase):
@@ -284,20 +302,184 @@ class EvidenceMatrixTests(unittest.TestCase):
             "**Verdict: Open.**\n"
         )
         self.assertEqual(codes(negated), ["evidence-matrix-triangulated-missing"])
-        # Limit 2: text outside a card (a heading without a hypothesis ID) is not checked.
+        # Limit 2: text outside a card (a heading without a hypothesis ID) is not
+        # checked, including evidence entries such as E-NBER, comparisons such as
+        # "C1 — P-2026-01" and a sub-heading inside a card.
         outside = (
             "## Common assessment contract\n\n"
             "No full-chain **Plausible — triangulated** verdict is assigned.\n"
         )
         self.assertEqual(codes(outside), [])
+        for heading in (
+            "### E-NBER",
+            "### E-PENG",
+            "### E-Xu",
+            "### C1 — P-2026-01: NBER, coding activity and releases",
+            "### Q1. Does additional work exceed delivery capability?",
+        ):
+            with self.subTest(heading=heading):
+                self.assertEqual(codes(f"{heading}\n\nNo Plausible — triangulated verdict.\n"), [])
+        subheading = "### COD-1 — Example card\n\n#### Assessment\n\nPlausible — triangulated.\n"
+        self.assertEqual(codes(subheading), [])
         # Limit 3: a verdict not spelled as the canonical words is not detected.
         paraphrase = "### COD-1 — Example card\n\nCOD-1 is now triangulated and plausible.\n"
         self.assertEqual(codes(paraphrase), [])
+        # Limit 4: a colon ends a sentence, so "COD-2: Plausible — triangulated."
+        # names no ID in its own sentence and is attributed to every ID in the
+        # unit (fails closed for COD-1 here).
+        colon = (
+            "### Code — COD-1 and COD-2\n\n"
+            "COD-1: Open. COD-2: Plausible — triangulated.\n\n"
+            "**Evidence matrix — COD-2 — verdict: Plausible — triangulated**\n\n"
+            + HEADER
+            + TRIANGULATED_ROWS
+        )
+        issues = validate_evidence_matrices(colon, SOURCES)
+        self.assertEqual([i.code for i in issues], ["evidence-matrix-triangulated-missing"])
+        self.assertIn("COD-1", issues[0].message)
+        # Limit 5: an ID named only for contrast in the verdict sentence takes the
+        # mention, so the hypothesis the sentence describes is not checked.
+        contrast = (
+            "### Code — COD-1 and COD-2\n\n"
+            "Unlike COD-2, the first hypothesis is Plausible — triangulated.\n\n"
+            "**Evidence matrix — COD-2 — verdict: Plausible — triangulated**\n\n"
+            + HEADER
+            + TRIANGULATED_ROWS
+        )
+        self.assertEqual(codes(contrast), [])
 
-    def test_existing_card_without_matrix_and_with_stronger_verdict_passes(self) -> None:
+    def test_existing_card_without_matrix_and_with_other_verdict_passes(self) -> None:
         # Existing cards receive matrices through their owning cluster issue.
         text = "### COD-1 — Example card\n\n**Starting verdict:** COD-1 **Provisional support**.\n"
         self.assertEqual(codes(text), [])
+
+    def test_register_id_forms_are_recognised(self) -> None:
+        cases = {
+            "## H0: separate the premise, mechanism, consequences and remedy": ["H0"],
+            "### H0-B — Complementary constraints": ["H0-B"],
+            "### H0-R — Rebalancing improves the system": ["H0-R"],
+            "## H1–H5 continuity": ["H1", "H2", "H3", "H4", "H5"],
+            "### H3 — Scope and verification demand": ["H3"],
+            "### Code — COD-1 and COD-2": ["COD-1", "COD-2"],
+            "### Integration — INTG-1 and INTG-2": ["INTG-1", "INTG-2"],
+            "### DEBT-1 — Retained obligations": ["DEBT-1"],
+            "### ALT-6 — Net value": ["ALT-6"],
+            "### ALT-6a — Positive net value": ["ALT-6a"],
+            "### E-NBER": [],
+            "### E-PENG": [],
+            "### E-METR-Horizon": [],
+            "### C1 — P-2026-01: NBER, coding activity and releases": [],
+            "### Q1. Does additional work exceed delivery capability?": [],
+        }
+        for heading, expected in cases.items():
+            with self.subTest(heading=heading):
+                self.assertEqual(hypothesis_ids(heading), expected)
+
+    def test_live_register_headings_cover_every_card(self) -> None:
+        headings = [
+            line for line in register().splitlines() if line.startswith("#")
+        ]
+        ids = [i for heading in headings for i in hypothesis_ids(heading)]
+        for expected in ("H0", "H0-A", "H0-R", "H1", "H5", "ALT-6", "COD-1", "BAL-1"):
+            self.assertIn(expected, ids)
+        # No evidence entry (E-NBER), Source ID (P-2026-01), comparison (C1) or
+        # question (Q1) heading is read as a hypothesis ID.
+        self.assertFalse(
+            [i for i in ids if i.startswith(("E-", "P-")) or i[:2] in ("C1", "Q1")]
+        )
+
+    def test_h0_heading_is_a_card(self) -> None:
+        heading = "## H0: separate the premise, mechanism, consequences and remedy"
+        text = f"{heading}\n\n**Whole-thesis verdict:** H0 **Plausible — triangulated**.\n"
+        self.assertEqual(codes(text), ["evidence-matrix-triangulated-missing"])
+        with_matrix = (
+            text
+            + "\n**Evidence matrix — H0 — verdict: Plausible — triangulated**\n\n"
+            + HEADER
+            + TRIANGULATED_ROWS
+        )
+        self.assertEqual(codes(with_matrix), [])
+        # The live register: a whole-thesis verdict under its H0 heading is checked.
+        live = inject(register(), "## H0: ", "H0 is **Plausible — triangulated**.")
+        issues = validate_evidence_matrices(live, None)
+        self.assertEqual([i.code for i in issues], ["evidence-matrix-triangulated-missing"])
+        self.assertTrue(issues[0].message.startswith("H0:"))
+
+    def test_h1_to_h5_headings_are_cards(self) -> None:
+        for number in range(1, 6):
+            with self.subTest(hypothesis=f"H{number}"):
+                text = (
+                    f"### H{number} — Earlier test\n\n"
+                    "Verdict: Plausible — triangulated.\n"
+                )
+                self.assertEqual(codes(text), ["evidence-matrix-triangulated-missing"])
+                with_matrix = (
+                    text
+                    + f"\n**Evidence matrix — H{number} — verdict: Plausible — triangulated**\n\n"
+                    + HEADER
+                    + TRIANGULATED_ROWS
+                )
+                self.assertEqual(codes(with_matrix), [])
+        # A range heading names every ID in it, in both checks.
+        live = inject(register(), "## H1–H5 continuity", "H3 is Plausible — triangulated.")
+        issues = validate_evidence_matrices(live, None)
+        self.assertEqual([i.code for i in issues], ["evidence-matrix-triangulated-missing"])
+        self.assertTrue(issues[0].message.startswith("H3:"))
+        ranged = (
+            "## H1–H5 continuity\n\n"
+            "H3 is Plausible — triangulated.\n\n"
+            "**Evidence matrix — H3 — verdict: Plausible — triangulated**\n\n"
+            + HEADER
+            + TRIANGULATED_ROWS
+        )
+        self.assertEqual(codes(ranged), [])
+
+    def test_lower_case_suffix_ids(self) -> None:
+        mention = "### ALT-6 — Net value\n\nALT-6a is Plausible — triangulated.\n"
+        issues = validate_evidence_matrices(mention, SOURCES)
+        self.assertEqual([i.code for i in issues], ["evidence-matrix-triangulated-missing"])
+        self.assertTrue(issues[0].message.startswith("ALT-6a:"))
+        # The same ID form is accepted by label validation and by the triangulated
+        # check: a matrix labelled ALT-6a, or ALT-6 (ALT-6a), under the ALT-6 heading.
+        for label in ("ALT-6a", "ALT-6 (ALT-6a)"):
+            with self.subTest(label=label):
+                text = (
+                    mention
+                    + f"\n**Evidence matrix — {label} — verdict: Plausible — triangulated**\n\n"
+                    + HEADER
+                    + TRIANGULATED_ROWS
+                )
+                self.assertEqual(codes(text), [])
+        # A matrix for ALT-6b does not cover a mention of ALT-6a.
+        other = (
+            mention
+            + "\n**Evidence matrix — ALT-6b — verdict: Plausible — triangulated**\n\n"
+            + HEADER
+            + TRIANGULATED_ROWS
+        )
+        self.assertEqual(codes(other), ["evidence-matrix-triangulated-missing"])
+        # A card headed with the suffixed ID itself.
+        headed = "### ALT-6a — Positive net value\n\nVerdict: Plausible — triangulated.\n"
+        self.assertEqual(codes(headed), ["evidence-matrix-triangulated-missing"])
+        # A suffixed ID does not belong to another base ID's card.
+        foreign = card(
+            "Open", "| P-2026-01 | Supports | Weak | one |\n", card_id="ALT-5", label_id="ALT-6a"
+        )
+        self.assertEqual(codes(foreign), ["evidence-matrix-card-mismatch"])
+
+    def test_evidence_entries_are_not_cards(self) -> None:
+        for heading in ("### E-NBER", "### E-PENG"):
+            with self.subTest(heading=heading):
+                live = inject(register(), heading, "No **Plausible — triangulated** verdict.")
+                self.assertEqual(codes(live, None), [])
+                # Nor can a matrix be labelled with an evidence-entry ID.
+                text = card(
+                    "Open",
+                    "| P-2026-01 | Supports | Weak | one |\n",
+                    card_id=heading[4:],
+                    label_id=heading[4:],
+                )
+                self.assertEqual(codes(text), ["evidence-matrix-card-mismatch"])
 
     def test_fenced_example_is_ignored(self) -> None:
         text = "```markdown\n" + card("Plausible — triangulated", "| X | Y | Z | W |\n") + "```\n"
