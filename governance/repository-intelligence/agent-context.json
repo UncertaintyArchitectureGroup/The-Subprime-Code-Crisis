@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "75af5080d6f6c64c554382725b407a0e1d63044c13f6099c9e2aff3223cea111",
+    "digest": "f8cd637247add62e1eb09f5ccd6ae2c98caa40e907046e1fb33043ad6a4eb368",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -62,7 +62,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "c2ba606075bc8fd1c2644297446ed07a47c95f7f2263197c768eadb8be364f79"
+        "sha256": "5e387ed4065ad9b4d8697dc03964eea9e22b24d2f1d7f6fa2755b1c3b4e82d3a"
       },
       {
         "path": "CITATION.cff",
@@ -750,6 +750,11 @@
         "sha256": "9777bd042c7a089c68438ad7dca90878e5c66b942d870ce599abeff9c1ee22de"
       },
       {
+        "path": "governance/reviews/issue-146-2026-11-29-c1-implementation.md",
+        "identity_mode": "content",
+        "sha256": "2114f2de4897737a8260a18abcbb4101e2cdd4bbc770ec3815f46d40965c53c1"
+      },
+      {
         "path": "governance/reviews/issue-153-2026-11-29-batch-b-implementation.md",
         "identity_mode": "content",
         "sha256": "801274ae0ee39a9f9977f1b9b7e4459c0adcdefa4adca152c530e8e45df0033e"
@@ -1250,6 +1255,11 @@
         "sha256": "3832c2373e6b05a1a4ca5eb03d6286356e38069e4023a7ea646c079804039dde"
       },
       {
+        "path": "governance/work-records/2026-11-29-issue-146-c1-matrices.toml",
+        "identity_mode": "content",
+        "sha256": "75154b3d232a28b5cd52ce1433ae88b4eed1fb35c137a8919e9fb043dfd0b799"
+      },
+      {
         "path": "governance/work-records/2026-11-29-issue-153-phase1-batch-b.toml",
         "identity_mode": "content",
         "sha256": "49a89a24d41c669cd1922e66a3de9f2cd0907e4112d8ad8ad4bc3d0602a800cf"
@@ -1312,7 +1322,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "bc6c3c15b9f3ad94760c17e3e51e729e2291a79c5b682cb7adc34a7a78fd0d56"
+        "sha256": "bc0befdcb398b00533b0fd6bae116fea7b38c53b0595319f51c1549af31dcf06"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -3662,6 +3672,13 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-146-2026-11-29-c1-implementation.md",
+      "title": "Issue #146 (C1) implementation record — Code, Review and Test matrices and verdicts",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-153-2026-11-29-batch-b-implementation.md",
       "title": "Issue #153 phase 1, Batch B — Flow A implementation record",
       "instructions": [
@@ -4357,6 +4374,13 @@
     {
       "path": "governance/work-records/2026-11-29-issue-145-w2-attribution.toml",
       "title": "governance/work-records/2026-11-29-issue-145-w2-attribution.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-11-29-issue-146-c1-matrices.toml",
+      "title": "governance/work-records/2026-11-29-issue-146-c1-matrices.toml",
       "instructions": [
         "AGENTS.md"
       ]

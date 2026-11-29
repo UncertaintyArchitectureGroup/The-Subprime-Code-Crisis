@@ -1,0 +1,26 @@
+record_version = 1
+title = "Issue #146 (C1): evidence matrices and dated verdicts for COD-1/2, REV-1/2 and TST-1/2"
+primary_flow = "Flow D — Changed repository use, per-cluster rule under #146; hypothesis evaluation method (governance/hypothesis-evaluation.md) for the verdicts"
+human_decision = "Maintainer decisions of 2026-11-28 (research-first replan) and 2026-11-29 (Edition 1 target) on #143 name C1 #146 as the next active issue; #146 acceptance AC-2/AC-3 require matrices and revised or retained verdicts. The REV-1 process-component upgrade and the REV-2 non-split are flagged for maintainer confirmation in governance/reviews/issue-146-2026-11-29-c1-implementation.md."
+# Pre-review placeholder: no independent review has taken place yet. This value
+# changes only after a reviewer who did not produce the work records an outcome.
+independent_review = "Corrections required"
+
+[changelog]
+decision = "Updated"
+reason = "Changes hypothesis verdicts readers rely on: REV-1's review-process component becomes Plausible — triangulated, and seven evidence matrices are added to the Code, Review and Test cards."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "doctrine", "repository-architecture", "reader-navigation", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
+
+[synchronization.non_applicable]
+governance = "No rule, flow, gate or template changes; only a dated review record is added."
+contributor-guidance = "No contributor obligation changes."
+doctrine = "No claim class, boundary or canonical term changes; DOCTRINE.md and GLOSSARY.md are unchanged."
+repository-architecture = "Uses the existing register, matrix format and review-record layers."
+reader-navigation = "No route, section or anchor changes; README.md and chapter navigation are unchanged."
+source-registry = "Not changed in this commit by scope decision; the per-cluster Flow D reset and Current use additions for the 26 matrix sources are recorded as pending under #146 AC-4 in the implementation record."
+evidence = "No evidence brief changes."
+evidence-indexes = "No classification or index changes."
+references = "No bibliography entry changes; all sources are already in REFERENCES.md."
+protocols = "No protocol uses these verdicts; no control, role or threshold changes."

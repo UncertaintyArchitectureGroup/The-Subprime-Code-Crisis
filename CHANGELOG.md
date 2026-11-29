@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-11-29 — C1 evidence matrices and verdicts for Code, Review and Test (#146)
+
+- The Code, Review and Test cards in the hypothesis register gain V4 evidence matrices (seven matrices, 60 rows, from 26 `Verified` sources) and a dated assessment after #146.
+- REV-1's review-process component moves from `Provisional support` to `Plausible — triangulated`: Chen–Stratton and He et al. (enterprise mandate) independently show longer review elapsed time and higher review load with AI or agent adoption, with Faros and the Linux Foundation survey agreeing weakly. Active review labour, capacity, quality and ownership remain unestablished; REV-1's mechanism and consequences part stays `Open`.
+- COD-1 keeps `Provisional support`; COD-2, REV-2, TST-1 and TST-2 stay `Open`, with favourable, null and contrary results listed, including component studies that weaken the tested AI review aids (Crupi et al., Kaufman et al., Cihan et al.).
+- No source brief, registry state, chapter text or protocol changed. Pending independent review and the per-cluster Flow D reset.
+
 ## 2026-11-29 — Phase 1 Flow A intake, Batch B (#153)
 
 - Register 13 #111 candidates routed "Accept for Flow A" and add evidence briefs, index entries and bibliography entries: P-2023-03 (Kazemitabaar et al.), P-2025-13 (Chen et al.), P-2025-14 (Stray et al.), P-2026-07 (Du et al.), P-2026-08 (Crupi et al.), P-2026-09 (Armesto and Kolb), P-2026-10 (Gardella et al.), P-2026-11 (Singh et al.), P-2026-12 (He et al., enterprise mandate), P-2026-13 (Kaufman et al.), P-2026-14 (Balepur et al.), P-2026-15 (Bergh et al.) and P-2026-16 (Linux Foundation Research survey).
