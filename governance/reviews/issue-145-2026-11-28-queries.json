@@ -1,0 +1,698 @@
+{
+  "issue": 145,
+  "date": "2026-11-28",
+  "strategy": "governance/reviews/issue-145-2026-11-28-strategy.md",
+  "strategy_sha256": "d6974dc1cf115d37d1f219d724a52c05fb2fa8544dfad9599c5f616f5589e5fc",
+  "baseline_commit": "d4e91d6ea729ad90f046ad82c5dfd1bf5e69d50d",
+  "searcher": "Primary searcher: Claude agent session (Opus 5.5).",
+  "channels_used": [
+    "WebSearch general web index (standard mode, US index)",
+    "WebSearch general web index (extended mode, US index)",
+    "WebFetch original-page inspection (page text summarised and quoted by a helper model; verbatim wording must be re-checked in Flow A)",
+    "curl original fetch attempt (LinkedIn refused by egress proxy)",
+    "Repository records: TERMINOLOGY_AND_ATTRIBUTION.md, evidence/documentary/terminology-provenance.md, evidence/documentary/project-provenance.md, evidence/ registry, issue-111 reviews"
+  ],
+  "channels_not_used_directly": [
+    "Google Scholar, SSRN and NBER search interfaces (reached only through the web index)",
+    "IEEE Xplore, ACM Digital Library, IEEE Software and ACM Queue site searches",
+    "Web archive (Wayback) snapshots for date verification",
+    "Non-English queries by the primary searcher. The independent reviewer ran one Russian, one German and one Ukrainian query; only the Russian one yielded register entries (R05, R06).",
+    "LinkedIn (refused by the egress proxy)"
+  ],
+  "status_note": "Rank and full result lists were not retained per query; the result titles/URLs displayed were used for screening. Inspected originals are recorded per candidate in the candidates file.",
+  "queries": [
+    {
+      "id": "Q01",
+      "family": "F1",
+      "channel": "WebSearch general web index (standard mode, US index)",
+      "date": "2026-11-28",
+      "text": "\"AI coding\" bottleneck \"delivery\" system 2025"
+    },
+    {
+      "id": "Q02",
+      "family": "F1",
+      "channel": "WebSearch general web index (standard mode, US index)",
+      "date": "2026-11-28",
+      "text": "\"AI productivity paradox\" software engineering Faros 2025"
+    },
+    {
+      "id": "Q03",
+      "family": "F1/must-screen",
+      "channel": "WebSearch general web index (standard mode, US index)",
+      "date": "2026-11-28",
+      "text": "DORA 2025 State of AI-assisted Software Development \"amplifier\" AI Capabilities Model"
+    },
+    {
+      "id": "Q04",
+      "family": "F1",
+      "channel": "WebSearch general web index (standard mode, US index)",
+      "date": "2026-11-28",
+      "text": "\"theory of constraints\" \"AI coding\" bottleneck"
+    },
+    {
+      "id": "Q05",
+      "family": "F1",
+      "channel": "WebSearch general web index (standard mode, US index)",
+      "date": "2026-11-28",
+      "text": "\"Amdahl\" AI \"software development\" coding assistants speedup bottleneck"
+    },
+    {
+      "id": "Q06",
+      "family": "F1",
+      "channel": "WebSearch general web index (standard mode, US index)",
+      "date": "2026-11-28",
+      "text": "\"local optimization\" AI coding developer productivity system",
+      "note": "Results were off-topic (local LLM models); family F1 covered by other queries."
+    },
+    {
+      "id": "Q07",
+      "family": "must-screen",
+      "channel": "WebSearch general web index (standard mode, US index)",
+      "date": "2026-11-28",
+      "text": "DORA 2024 Accelerate State of DevOps report AI adoption \"delivery throughput\" decrease 1.5% stability 7.2% batch size"
+    },
+    {
+      "id": "Q08",
+      "family": "must-screen",
+      "channel": "WebSearch general web index (standard mode, US index)",
+      "date": "2026-11-28",
+      "text": "DORA 2024 report AI \"batch size\" hypothesis \"larger changelists\" \"vacuum hypothesis\""
+    },
+    {
+      "id": "Q09",
+      "family": "F4/must-screen",
+      "channel": "WebSearch general web index (standard mode, US index)",
+      "date": "2026-11-28",
+      "text": "\"productivity J-curve\" Brynjolfsson Rock Syverson intangible capital general purpose technologies"
+    },
+    {
+      "id": "Q10",
+      "family": "F4",
+      "channel": "WebSearch general web index (standard mode, US index)",
+      "date": "2026-11-28",
+      "text": "\"complementary investments\" generative AI software development productivity J-curve coding"
+    },
+    {
+      "id": "Q11",
+      "family": "F6/must-screen",
+      "channel": "WebSearch general web index (standard mode, US index)",
+      "date": "2026-11-28",
+      "text": "Nick Vigier \"subprime code\"",
+      "note": "No relevant result; the original is known from repository record D-2025-05."
+    },
+    {
+      "id": "Q12",
+      "family": "F6/must-screen",
+      "channel": "WebSearch general web index (standard mode, US index)",
+      "date": "2026-11-28",
+      "text": "Richard Ewing \"Subprime Code Crisis\" unverified AI code enterprise"
+    },
+    {
+      "id": "Q13",
+      "family": "F6/must-screen",
+      "channel": "WebSearch general web index (standard mode, US index)",
+      "date": "2026-11-28",
+      "text": "Igor Światowski \"Subprime Code Crisis Has Started\"",
+      "note": "No relevant result."
+    },
+    {
+      "id": "Q14",
+      "family": "F6/must-screen",
+      "channel": "WebSearch general web index (extended mode, US index)",
+      "date": "2026-11-28",
+      "text": "\"Subprime Code\" \"vibe coding could trigger\" next great crisis Vigier",
+      "note": "Extended mode used because standard results were empty; still no readable original."
+    },
+    {
+      "id": "Q15",
+      "family": "F6/must-screen",
+      "channel": "WebSearch general web index (standard mode, US index)",
+      "date": "2026-11-28",
+      "text": "Richard Ewing Built In AI generated code technical debt 2025"
+    },
+    {
+      "id": "Q16",
+      "family": "F6/must-screen",
+      "channel": "WebSearch general web index (standard mode, US index)",
+      "date": "2026-11-28",
+      "text": "Światowski subprime code AI LinkedIn December 2025",
+      "note": "No relevant result."
+    },
+    {
+      "id": "Q17",
+      "family": "F2/must-screen",
+      "channel": "WebSearch general web index (standard mode, US index)",
+      "date": "2026-11-28",
+      "text": "Addy Osmani AI code review bottleneck \"70% problem\" 2025"
+    },
+    {
+      "id": "Q18",
+      "family": "F2/must-screen",
+      "channel": "WebSearch general web index (standard mode, US index)",
+      "date": "2026-11-28",
+      "text": "Gergely Orosz Pragmatic Engineer AI coding code review bottleneck 2025"
+    },
+    {
+      "id": "Q19",
+      "family": "F1/must-screen",
+      "channel": "WebSearch general web index (standard mode, US index)",
+      "date": "2026-11-28",
+      "text": "Kent Beck augmented coding \"theory of constraints\" OR bottleneck AI 2025"
+    },
+    {
+      "id": "Q20",
+      "family": "F3/must-screen",
+      "channel": "WebSearch general web index (standard mode, US index)",
+      "date": "2026-11-28",
+      "text": "Thoughtworks AI-assisted software delivery bottleneck \"coding is not the bottleneck\" 2025"
+    },
+    {
+      "id": "Q21",
+      "family": "F2/must-screen",
+      "channel": "WebSearch general web index (standard mode, US index)",
+      "date": "2026-11-28",
+      "text": "addyo.substack.com \"70% problem\" hard truths AI-assisted coding"
+    },
+    {
+      "id": "Q22",
+      "family": "F2/must-screen",
+      "channel": "WebSearch general web index (standard mode, US index)",
+      "date": "2026-11-28",
+      "text": "Addy Osmani \"code review\" AI \"bottleneck\" essay 2025 addyosmani.com"
+    },
+    {
+      "id": "Q23",
+      "family": "F2",
+      "channel": "WebSearch general web index (standard mode, US index)",
+      "date": "2026-11-28",
+      "text": "\"code review bottleneck\" AI generated code 2025"
+    },
+    {
+      "id": "Q24",
+      "family": "F2",
+      "channel": "WebSearch general web index (standard mode, US index)",
+      "date": "2026-11-28",
+      "text": "\"verification bottleneck\" AI generated code"
+    },
+    {
+      "id": "Q25",
+      "family": "F2",
+      "channel": "WebSearch general web index (standard mode, US index)",
+      "date": "2026-11-28",
+      "text": "\"AI generated code\" \"technical debt\" mechanism accumulation 2025 study"
+    },
+    {
+      "id": "Q26",
+      "family": "F2",
+      "channel": "WebSearch general web index (standard mode, US index)",
+      "date": "2026-11-28",
+      "text": "\"more pull requests\" \"review time\" AI 2025"
+    },
+    {
+      "id": "Q27",
+      "family": "F2/E5",
+      "channel": "WebSearch general web index (standard mode, US index)",
+      "date": "2026-11-28",
+      "text": "Werner Vogels \"verification debt\" re:Invent 2025 keynote renaissance developer"
+    },
+    {
+      "id": "Q28",
+      "family": "F2/E5",
+      "channel": "WebSearch general web index (standard mode, US index)",
+      "date": "2026-11-28",
+      "text": "Margaret-Anne Storey \"cognitive debt\" AI software"
+    },
+    {
+      "id": "Q29",
+      "family": "F3",
+      "channel": "WebSearch general web index (standard mode, US index)",
+      "date": "2026-11-28",
+      "text": "\"software development lifecycle\" \"AI\" \"end-to-end\" productivity gains \"not translate\" coding"
+    },
+    {
+      "id": "Q30",
+      "family": "F3",
+      "channel": "WebSearch general web index (standard mode, US index)",
+      "date": "2026-11-28",
+      "text": "\"value stream\" AI coding assistants bottleneck flow 2025"
+    },
+    {
+      "id": "Q31",
+      "family": "F1/F5",
+      "channel": "WebSearch general web index (standard mode, US index)",
+      "date": "2026-11-28",
+      "text": "\"writing code was never the bottleneck\" AI LLM"
+    },
+    {
+      "id": "Q32",
+      "family": "F1",
+      "channel": "WebSearch general web index (standard mode, US index)",
+      "date": "2026-11-28",
+      "text": "Harness \"State of AI in Software Engineering\" 2025 \"AI velocity paradox\" downstream"
+    },
+    {
+      "id": "Q33",
+      "family": "F4",
+      "channel": "WebSearch general web index (standard mode, US index)",
+      "date": "2026-11-28",
+      "text": "\"Solow paradox\" OR \"productivity paradox\" AI coding assistants J-curve software teams 2025"
+    },
+    {
+      "id": "Q34",
+      "family": "F5",
+      "channel": "WebSearch general web index (standard mode, US index)",
+      "date": "2026-11-28",
+      "text": "DORA 2025 AI adoption positive relationship software delivery throughput improvement AI gains do translate"
+    },
+    {
+      "id": "Q35",
+      "family": "F6",
+      "channel": "WebSearch general web index (standard mode, US index)",
+      "date": "2026-11-28",
+      "text": "\"subprime code\" AI technical debt 2025",
+      "note": "No new pre-cutoff 'subprime code' work located."
+    },
+    {
+      "id": "Q36",
+      "family": "F6",
+      "channel": "WebSearch general web index (standard mode, US index)",
+      "date": "2026-11-28",
+      "text": "\"AI technical debt crisis\" 2025"
+    },
+    {
+      "id": "Q37",
+      "family": "F5",
+      "channel": "WebSearch general web index (standard mode, US index)",
+      "date": "2026-11-28",
+      "text": "AI coding assistants reduce PR cycle time delivery faster data 2025 Jellyfish OR DX OR LinearB"
+    },
+    {
+      "id": "Q38",
+      "family": "F5",
+      "channel": "WebSearch general web index (standard mode, US index)",
+      "date": "2026-11-28",
+      "text": "bottleneck framing AI coding wrong overstated \"not the bottleneck\" critique review capacity 2025"
+    },
+    {
+      "id": "Q39",
+      "family": "F4",
+      "channel": "WebSearch general web index (standard mode, US index)",
+      "date": "2026-11-28",
+      "text": "\"J-curve\" generative AI software engineering coding teams productivity dip complementary"
+    },
+    {
+      "id": "Q40",
+      "family": "F2/must-screen",
+      "channel": "WebSearch general web index (standard mode, US index)",
+      "date": "2026-11-28",
+      "text": "Thoughtworks Technology Radar 2025 \"complacency with AI-generated code\""
+    },
+    {
+      "id": "Q41",
+      "family": "F3",
+      "channel": "WebSearch general web index (standard mode, US index)",
+      "date": "2026-11-28",
+      "text": "McKinsey 2025 AI software development lifecycle \"product development life cycle\" value top performers survey"
+    },
+    {
+      "id": "Q42",
+      "family": "must-screen",
+      "channel": "WebSearch general web index (standard mode, US index)",
+      "date": "2026-11-28",
+      "text": "Kent Beck \"augmented coding\" 2025 tidyfirst bottleneck review \"genie\""
+    },
+    {
+      "id": "Q43",
+      "family": "F3",
+      "channel": "WebSearch general web index (standard mode, US index)",
+      "date": "2026-11-28",
+      "text": "Gene Kim Steve Yegge \"Vibe Coding\" book 2025 FAAFO delivery system DevOps"
+    },
+    {
+      "id": "Q44",
+      "family": "F1/F4",
+      "channel": "WebSearch general web index (extended mode, US index)",
+      "date": "2026-11-28",
+      "text": "\"theory of constraints\" generative AI software development 2024 coding bottleneck Goldratt"
+    },
+    {
+      "id": "Q45",
+      "family": "F4",
+      "channel": "WebSearch general web index (extended mode, US index)",
+      "date": "2026-11-28",
+      "text": "\"Amdahl's law\" \"AI\" coding developer productivity 2025 essay review testing fraction of time"
+    },
+    {
+      "id": "Q46",
+      "family": "F1",
+      "channel": "WebSearch general web index (standard mode, US index)",
+      "date": "2026-11-28",
+      "text": "Colton Voege \"AI is not making engineers 10x\" code review"
+    },
+    {
+      "id": "Q47",
+      "family": "F2/E5",
+      "channel": "WebSearch general web index (standard mode, US index)",
+      "date": "2026-11-28",
+      "text": "Simon Willison \"proven to work\" your job is to deliver code December 2025"
+    },
+    {
+      "id": "Q48",
+      "family": "must-screen",
+      "channel": "WebSearch general web index (standard mode, US index)",
+      "date": "2026-11-28",
+      "text": "martinfowler.com Böckeler 2025 AI coding impact team \"cycle time\" OR \"bottleneck\" OR \"delivery\" exploring gen AI"
+    },
+    {
+      "id": "Q49",
+      "family": "F1",
+      "channel": "WebSearch general web index (standard mode, US index)",
+      "date": "2026-11-28",
+      "text": "Atlassian \"State of Developer Experience\" 2025 AI saves 10 hours lose time organizational inefficiencies"
+    },
+    {
+      "id": "Q50",
+      "family": "F3",
+      "channel": "WebSearch general web index (standard mode, US index)",
+      "date": "2026-11-28",
+      "text": "arXiv 2025 generative AI software engineering \"socio-technical\" bottleneck lifecycle downstream \"code review\" productivity paradox position paper"
+    },
+    {
+      "id": "Q51",
+      "family": "F1",
+      "channel": "WebSearch general web index (standard mode, US index)",
+      "date": "2026-11-28",
+      "text": "\"AI amplifier\" software delivery",
+      "note": "Results were off-topic (audio products)."
+    },
+    {
+      "id": "Q52",
+      "family": "F5",
+      "channel": "WebSearch general web index (standard mode, US index)",
+      "date": "2026-11-28",
+      "text": "\"AI coding\" productivity gains \"do translate\" delivery organizational outcomes evidence"
+    },
+    {
+      "id": "Q53",
+      "family": "F5",
+      "channel": "WebSearch general web index (standard mode, US index)",
+      "date": "2026-11-28",
+      "text": "enterprise randomized controlled trial AI development speed Google 2024 Paradis"
+    },
+    {
+      "id": "Q54",
+      "family": "E5",
+      "channel": "WebSearch general web index (standard mode, US index)",
+      "date": "2026-11-28",
+      "text": "AI-generated code \"code review\" \"knowledge sharing\" OR \"shared understanding\" OR \"collective ownership\" erosion 2025"
+    },
+    {
+      "id": "Q55",
+      "family": "E6",
+      "channel": "WebSearch general web index (standard mode, US index)",
+      "date": "2026-11-28",
+      "text": "AI generated code \"total cost of ownership\" maintenance lifecycle economics 2025 software delivery"
+    },
+    {
+      "id": "Q56",
+      "family": "E4",
+      "channel": "WebSearch general web index (standard mode, US index)",
+      "date": "2026-11-28",
+      "text": "AI coding assistants delivery system hypotheses testable \"would falsify\" OR \"falsifiable\" software engineering productivity 2025"
+    },
+    {
+      "id": "Q57",
+      "family": "PR-4",
+      "channel": "WebSearch general web index (extended mode, US index)",
+      "date": "2026-11-28",
+      "text": "\"AI\" coding \"end-to-end\" \"delivery system\" essay November December 2025 bottleneck review intent requirements operations"
+    }
+  ],
+  "candidate_register": {
+    "title": "Issue 145 R0 Flow E Candidate Register (prior-art landscape)",
+    "cutoff": "Published before 2026-01-05",
+    "status": "Primary screening complete; corrected 2026-11-28 after Independent Search Review outcome 'Corrections required' (round 1), and again after the repeat review's 'Corrections required' (round 2). A further Independent Search Review is pending. No candidate is accepted evidence.",
+    "common_boundaries": [
+      "Accept for Flow A means a candidate for later registration and full review, not evidence acceptance.",
+      "Coverage ratings E1-E6 are screening judgements on the inspected text. 'No' means not found in the text read. 'Not read' means the text could not be read; that is missing measurement, not measured absence.",
+      "Quotations come from WebFetch extracts produced by a helper model. They must be re-checked verbatim against the original during Flow A.",
+      "Dates are displayed or metadata dates, not archived timestamps. 'Earliest located' never means 'first'.",
+      "No inference of copying, influence or intent is made.",
+      "Stop rule reached at 60 candidates; the cap was binding. 18 of the 60 slots went to post-cutoff works and 5 to works of undetermined date after correction (C31, C37, C44, C60, and C02 before its date was found). Objects screened after the cap are listed in screened_beyond_stop_rule. One of them (the Huuck article) was misdated through a syndicated copy and is now R09."
+    ],
+    "file": "governance/reviews/issue-145-2026-11-28-candidates.json",
+    "count": 60,
+    "continuation_file": "governance/reviews/issue-145-2026-11-28-candidates-continuation.json",
+    "continuation_count": 13
+  },
+  "screened_beyond_stop_rule": [
+    {
+      "title": "Your 10x Developer Lives Inside a 1.4x Organisation",
+      "author": "Botha van der Vyver",
+      "url": "https://realcostofsoftware.substack.com/p/solving-the-ai-development-paradox",
+      "date": "2026-11-10",
+      "note": "Post-cutoff; Amdahl and lifecycle-cost argument citing Bain and Faros."
+    },
+    {
+      "title": "Why faster coding isn't making delivery any faster",
+      "author": "Andriana Theodorakopoulou, Red Hat",
+      "url": "https://redhat.com/en/blog/why-faster-coding-isnt-making-delivery-any-faster",
+      "date": "2026-09-07",
+      "note": "Post-cutoff."
+    },
+    {
+      "title": "Shifting bottleneck: how AI is reshaping the SDLC",
+      "author": "Ralf Huuck, DZone",
+      "url": "https://dzone.com/articles/shifting-bottleneck-how-ai-is-reshaping-the-sdlc",
+      "date": "2026-03-10 (DZone copy); original 2025-12-09",
+      "note": "Not post-cutoff as an object. The DZone copy (2026-03-10) is a later syndication: it says it was \"Published at DZone with permission of Ralf Huuck\" and opens with the same sentence as the Logilica original, \"The software development industry has witnessed an unprecedented transformation…\". The original is titled \"The Shifting Bottleneck Conundrum: How AI Is Reshaping the Software Development Lifecycle\" (https://www.logilica.com/blog/the-shifting-bottleneck-conundrum-how-ai-is-reshaping-the-software-development-lifecycle), displayed 2025-12-09. Moved into the register as R09 (issue-145-2026-11-28-candidates-continuation.json). Corrected 2026-11-28 after Independent Search Review correction 2. Wording corrected in round 2: the note had quoted the original's title as its opening sentence; the opening sentence is the one recorded in R09.",
+      "moved_to_register": "R09"
+    },
+    {
+      "title": "AI coding tools shift the bottleneck to review",
+      "author": "Ikeh Akinyemi, LogRocket",
+      "url": "https://blog.logrocket.com/ai-coding-tools-shift-bottleneck-to-review",
+      "date": "2026-01-20",
+      "note": "Post-cutoff."
+    },
+    {
+      "title": "Coding Was Never a Bottleneck",
+      "author": "Archana Rao, Gaurav Savla, O'Reilly Radar",
+      "url": "https://oreilly.com/radar/coding-was-never-a-bottleneck",
+      "date": "2026-07-16",
+      "note": "Post-cutoff."
+    },
+    {
+      "title": "The AI Coding Trap: Why Faster Tasks Don't Mean Faster Delivery",
+      "author": "Devipad Tripathy, Xebia",
+      "url": "https://xebia.com/articles/the-ai-coding-trap-why-faster-tasks-dont-mean-faster-delivery/",
+      "date": "2026-10-08 (updated; original date not shown)",
+      "note": "Post-cutoff as displayed."
+    },
+    {
+      "title": "When AI Makes Coding Fast, Delivery Gets Slow",
+      "author": "Anita Zbieg, Network Perspective",
+      "url": "https://www.networkperspective.io/post/when-ai-makes-coding-fast-delivery-gets-slow",
+      "date": "2026-07-01",
+      "note": "Post-cutoff."
+    },
+    {
+      "title": "The SDLC Is Out of Balance: Beyond the AI Code Review Bottleneck",
+      "author": "unknown (aiadvances.org)",
+      "url": "https://aiadvances.org/the-sdlc-is-out-of-balance-beyond-the-ai-code-review-bottleneck-ca64e0b10b99",
+      "date": "unknown",
+      "note": "Fetch failed (client error); not screened."
+    },
+    {
+      "title": "AI boosts worker productivity - but does that translate to final outputs?",
+      "author": "Brian Eastwood, MIT Sloan",
+      "url": "https://mitsloan.mit.edu/node/52475",
+      "date": "2026-09-02",
+      "note": "Coverage of 'Writing Code vs. Shipping Code', already registered as P-2026-01; post-cutoff."
+    },
+    {
+      "title": "Cognitive debt (blog)",
+      "author": "Margaret-Anne Storey",
+      "url": "https://margaretstorey.com/blog/2026/02/09/cognitive-debt/",
+      "date": "2026-02-09 (from URL path)",
+      "note": "Search result only; post-cutoff; not fetched."
+    }
+  ],
+  "independent_review_queries": {
+    "note": "Queries run by the independent reviewer (Claude Fable 5.2) that located R01-R10, as recorded in issue-145-2026-11-28-independent-search-review.md section 3. The review record gives abbreviated text (shown with an ellipsis); full text and result lists were not retained. The reviewer ran 24 searches in all (6 extended); the German and Ukrainian query texts are not recorded.",
+    "queries": [
+      {
+        "id": "IRQ01",
+        "family": "F1/F3/PR-3",
+        "channel": "WebSearch general web index (extended mode, US index)",
+        "date": "2026-11-28",
+        "text": "\"generative AI\" software \"value stream\" bottleneck \"theory of constraints\" Planview OR \"Mik Kersten\" …",
+        "located": [
+          "R01"
+        ]
+      },
+      {
+        "id": "IRQ02",
+        "family": "F1",
+        "channel": "WebSearch general web index (standard mode, US index)",
+        "date": "2026-11-28",
+        "text": "Thoughtworks Böckeler \"How much faster can coding assistants really make software delivery\"",
+        "located": [
+          "R02",
+          "R04"
+        ],
+        "note": "R02 came from the result list."
+      },
+      {
+        "id": "IRQ03",
+        "family": "F3",
+        "channel": "WebSearch general web index (standard mode, US index)",
+        "date": "2026-11-28",
+        "text": "Bain Technology Report 2024 \"Beyond Code Generation\" …",
+        "located": [
+          "R03"
+        ]
+      },
+      {
+        "id": "IRQ04",
+        "family": "F2/non-English (Russian)",
+        "channel": "WebSearch general web index (standard mode, US index)",
+        "date": "2026-11-28",
+        "text": "ИИ ассистенты кодирования \"узкое место\" код-ревью производительность … habr",
+        "located": [
+          "R05",
+          "R06"
+        ]
+      },
+      {
+        "id": "IRQ05",
+        "family": "F1/F5",
+        "channel": "WebSearch general web index (standard mode, US index)",
+        "date": "2026-11-28",
+        "text": "GitLab 2025 DevSecOps report \"AI paradox\" …",
+        "located": [
+          "R07"
+        ]
+      },
+      {
+        "id": "IRQ06",
+        "family": "F1",
+        "channel": "WebSearch general web index (standard mode, US index)",
+        "date": "2026-11-28",
+        "text": "Nicole Forsgren \"Frictionless\" OR interview 2025 …",
+        "located": [
+          "R08"
+        ]
+      },
+      {
+        "id": "IRQ07",
+        "family": "F1/F3",
+        "channel": "WebSearch general web index (extended mode, US index)",
+        "date": "2026-11-28",
+        "text": "IEEE Software OR \"ACM Queue\" … generative AI developer productivity \"bottleneck\" …",
+        "located": [
+          "R09"
+        ]
+      },
+      {
+        "id": "IRQ08",
+        "family": "F4/E5",
+        "channel": "WebSearch general web index (standard mode, US index)",
+        "date": "2026-11-28",
+        "text": "Bacchelli Bird \"Expectations, Outcomes, and Challenges of Modern Code Review\" …",
+        "located": [
+          "R10"
+        ]
+      }
+    ]
+  },
+  "correction_pass": {
+    "date": "2026-11-28",
+    "searcher": "Primary searcher: Claude agent session (Opus 5.5), correction pass after Independent Search Review outcome 'Corrections required'.",
+    "actions": [
+      {
+        "id": "CQ01",
+        "type": "WebSearch general web index (standard mode, US index)",
+        "text": "\"DevOps Enterprise Summit\" Las Vegas 2023 dates August Kersten \"Generative Value Streams\"",
+        "purpose": "Date R01.",
+        "result": "Event listing gives DevOps Enterprise Summit Las Vegas 2023-10-03 to 2023-10-05 (third-party post title). The talk day is not established."
+      },
+      {
+        "id": "CF01",
+        "type": "WebFetch re-open of originals",
+        "targets": [
+          "R01",
+          "R02",
+          "R03",
+          "R04",
+          "R05",
+          "R06",
+          "R07",
+          "R08",
+          "R09 (Logilica original and DZone copy)",
+          "R10",
+          "C02 announcement",
+          "C03 PDF at offset 110,000",
+          "DOES 2023 Slack archive pages 2023-10-03, 2023-10-04, 2023-10-05"
+        ],
+        "result": "All ten R originals opened. Dates and short quotes recorded in the continuation register. C02 date 2025-04-24 confirmed. C03 extract ends at p.51. Archive pages do not identify Kersten's talk day."
+      },
+      {
+        "id": "CF02",
+        "type": "curl direct PDF download",
+        "targets": [
+          "C03 DORA 2025 PDF"
+        ],
+        "result": "Refused by the egress proxy (HTTP 403). VSM chapter still unread."
+      }
+    ],
+    "round_2": {
+      "date": "2026-11-28",
+      "searcher": "Primary searcher: Claude agent session (Opus 5.5), correction round 2 after the repeat review returned 'Corrections required'.",
+      "actions": [
+        {
+          "id": "CQ02",
+          "type": "WebSearch general web index (standard mode, US index)",
+          "text": "\"Code review in the age of AI\" \"merge button\" GitHub blog",
+          "purpose": "Locate R11.",
+          "result": "Original located. Results also list github.blog paths with 2024 dates in the slug; the 2024-04-11 path serves the same page dated 2025-07-14."
+        },
+        {
+          "id": "CQ03",
+          "type": "WebSearch general web index (standard mode, US index)",
+          "text": "\"Automated Code Review In Practice\" LLM pull request closure knowledge transfer arXiv",
+          "purpose": "Locate R12.",
+          "result": "arXiv 2412.18531 (v1, v2) and ICSE 2025 SEIP listing located."
+        },
+        {
+          "id": "CQ04",
+          "type": "WebSearch general web index (standard mode, US index)",
+          "text": "\"Quo Vadis, Code Review\" Dorner arXiv understanding accountability trust",
+          "purpose": "Locate R13.",
+          "result": "arXiv 2508.06879 v1 PDF and later versions located."
+        },
+        {
+          "id": "CF03",
+          "type": "WebFetch re-open of originals",
+          "targets": [
+            "R11 original, GitHub author page, 2024-04-11 alias path",
+            "R12 abstract (current and v1) and v1 PDF",
+            "R13 abstract (current and v1) and v1 PDF",
+            "C03 DORA 2025 PDF (first 100,000 characters; search for stated hypotheses)",
+            "C05 Faros page, C23, C53 and C54 abstract pages (search for stated hypotheses and designs)"
+          ],
+          "result": "All opened. R11 date 2025-07-14 and quotes confirmed. R12 v1 2024-12-24 and abstract phrases confirmed; body read. R13 v1 2025-08-09 and abstract phrase confirmed; v1 body read. C03 states its own hypotheses (p.38, p.45). C05, C23, C53 and C54 state no hypothesis in the text re-checked. The DORA 2025 VSM chapter was not reached."
+        }
+      ]
+    }
+  },
+  "repeat_review_queries": {
+    "note": "The repeat Independent Search Review (issue-145-2026-11-28-independent-search-rereview.md, section 1 and 4) ran 8 omission searches (4 extended) on E4 and E5 and opened 7 further originals. The review record does not give the query texts, so they are not recorded here and are not counted as recorded queries. R11-R13 come from that review; the primary searcher located each again with CQ02-CQ04.",
+    "count_run": 8,
+    "located": [
+      "R11",
+      "R12",
+      "R13"
+    ]
+  }
+}

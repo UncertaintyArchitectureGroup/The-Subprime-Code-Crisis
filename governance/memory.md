@@ -6,6 +6,8 @@
 - Reason: 37/42 sources `Verified`, but the hypothesis register holds 28 `Open`, 4 `Provisional support`, no triangulated verdicts.
 - #136 post-merge independent review of PR #137 returned **Confirmed** ([record](reviews/issue-136-2026-11-28-independent-review.md)); this close-out PR records it.
 
+- 2026-11-28: R0 #145 Flow E prior-art search complete on branch `issue-145-r0-prior-art` (73 candidates; four independent search reviews, last Confirmed). Thesis and mechanism were public from 2023; no located pre-cutoff work combines all six elements or states E4. Claim wording awaits maintainer (AC-4).
+
 ## Active owners
 
 - #143 owns cross-issue order. Phase 0: [#144](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/144) verification proposal V1–V6 (awaiting maintainer decision; no AGENTS.md edit before approval) and #136 close-out.
