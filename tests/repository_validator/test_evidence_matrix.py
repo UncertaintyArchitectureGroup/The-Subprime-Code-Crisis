@@ -190,13 +190,109 @@ class EvidenceMatrixTests(unittest.TestCase):
         )
         self.assertEqual(codes(text), [])
 
-    def test_triangulated_mention_outside_verdict_paragraph_is_ignored(self) -> None:
+    def test_assessment_paragraph_without_verdict_word_fails(self) -> None:
+        # The register's second convention: "**Assessment after #N, date:**".
         text = (
+            "### COD-1 — Example card\n\n"
+            "**Assessment after #150, 2026-12-01:** COD-1 is now\n"
+            "**Plausible — triangulated** for the bounded proposition.\n"
+        )
+        self.assertEqual(codes(text), ["evidence-matrix-triangulated-missing"])
+
+    def test_plain_paragraph_and_list_item_fail(self) -> None:
+        paragraph = (
+            "### COD-1 — Example card\n\n"
+            "The verdict on 2026-12-01 is Plausible — triangulated.\n"
+        )
+        self.assertEqual(codes(paragraph), ["evidence-matrix-triangulated-missing"])
+        list_item = (
+            "### COD-1 — Example card\n\n"
+            "Assessment on 2026-12-01:\n"
+            "- first point, no verdict;\n"
+            "- COD-1: Plausible — triangulated.\n"
+        )
+        issues = validate_evidence_matrices(list_item, SOURCES)
+        self.assertEqual([i.code for i in issues], ["evidence-matrix-triangulated-missing"])
+        self.assertEqual(issues[0].line, 5)
+
+    def test_hyphen_and_case_variants_fail(self) -> None:
+        for spelling in (
+            "Plausible - triangulated",
+            "Plausible – triangulated",
+            "Plausible—triangulated",
+            "plausible - Triangulated",
+        ):
+            with self.subTest(spelling=spelling):
+                text = f"### COD-1 — Example card\n\nVerdict: {spelling}.\n"
+                self.assertEqual(codes(text), ["evidence-matrix-triangulated-missing"])
+
+    def test_two_id_card_needs_matrix_for_each_triangulated_id(self) -> None:
+        text = (
+            "### Code — COD-1 and COD-2\n\n"
+            "**Assessment after #150, 2026-12-01:** COD-1 and COD-2 are both\n"
+            "**Plausible — triangulated**.\n\n"
+            + "**Evidence matrix — COD-1 — verdict: Plausible — triangulated**\n\n"
+            + HEADER
+            + "| P-2026-01 | Supports | Moderate | nber-marketplace |\n"
+            "| P-2026-04 | Supports | Strong | chen-stratton-firms |\n"
+        )
+        issues = validate_evidence_matrices(text, SOURCES)
+        self.assertEqual([i.code for i in issues], ["evidence-matrix-triangulated-missing"])
+        self.assertIn("COD-2", issues[0].message)
+
+    def test_two_id_card_with_one_triangulated_id_passes(self) -> None:
+        text = (
+            "### Code — COD-1 and COD-2\n\n"
+            "**Assessment, 2026-12-01:** COD-1 is **Plausible — triangulated**;\n"
+            "COD-2 remains **Open**.\n\n"
+            + "**Evidence matrix — COD-1 — verdict: Plausible — triangulated**\n\n"
+            + HEADER
+            + "| P-2026-01 | Supports | Moderate | nber-marketplace |\n"
+            "| P-2026-04 | Supports | Strong | chen-stratton-firms |\n"
+        )
+        self.assertEqual(codes(text), [])
+
+    def test_mention_without_id_covers_every_card_id(self) -> None:
+        text = (
+            "### Code — COD-1 and COD-2\n\n"
+            "Verdict: Plausible — triangulated.\n\n"
+            + "**Evidence matrix — COD-1 — verdict: Plausible — triangulated**\n\n"
+            + HEADER
+            + "| P-2026-01 | Supports | Moderate | nber-marketplace |\n"
+            "| P-2026-04 | Supports | Strong | chen-stratton-firms |\n"
+        )
+        issues = validate_evidence_matrices(text, SOURCES)
+        self.assertEqual([i.code for i in issues], ["evidence-matrix-triangulated-missing"])
+        self.assertIn("COD-2", issues[0].message)
+
+    def test_triangulated_split_part_covers_its_id(self) -> None:
+        text = (
+            "### H0-B — Example card\n\n"
+            "The attenuation premise is Plausible — triangulated.\n\n"
+            "**Evidence matrix — H0-B (attenuation premise) — verdict: Plausible — triangulated**\n\n"
+            + HEADER
+            + "| P-2026-01 | Supports | Moderate | nber-marketplace |\n"
+            "| P-2026-04 | Supports | Strong | chen-stratton-firms |\n"
+        )
+        self.assertEqual(codes(text), [])
+
+    def test_documented_limits(self) -> None:
+        # Limit 1: a negated mention inside a card still fails (fails closed).
+        negated = (
             "### COD-1 — Example card\n\n"
             "**Assessment history:** no **Plausible — triangulated** verdict is assigned.\n\n"
             "**Verdict: Open.**\n"
         )
-        self.assertEqual(codes(text), [])
+        self.assertEqual(codes(negated), ["evidence-matrix-triangulated-missing"])
+        # Limit 2: text outside a card (a heading without a hypothesis ID) is not checked.
+        outside = (
+            "## Common assessment contract\n\n"
+            "No full-chain **Plausible — triangulated** verdict is assigned.\n"
+        )
+        self.assertEqual(codes(outside), [])
+        # Limit 3: a verdict not spelled as the canonical words is not detected.
+        paraphrase = "### COD-1 — Example card\n\nCOD-1 is now triangulated and plausible.\n"
+        self.assertEqual(codes(paraphrase), [])
 
     def test_existing_card_without_matrix_and_with_stronger_verdict_passes(self) -> None:
         # Existing cards receive matrices through their owning cluster issue.

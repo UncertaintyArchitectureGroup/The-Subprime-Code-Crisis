@@ -309,18 +309,31 @@ owning research cluster issue in the live plan
 Until then, an existing card without a matrix is pending application, not a
 defect. From adoption on:
 
-- No verdict stronger than `Open` is assigned or changed without a matrix for
-  that hypothesis in the same change. This includes retaining a stronger verdict
-  in a dated successor assessment.
+- Any assignment of, or change to, a verdict other than `Open` needs a matrix
+  for that hypothesis, or for that part of a split verdict, in the same change.
+  This covers all five verdicts other than `Open` in the table above, and
+  includes retaining such a verdict in a dated successor assessment.
+- A change from any other verdict to `Open` also needs a matrix in the same
+  change, so that the rows that no longer carry the earlier verdict can be
+  inspected. Keeping `Open` on a card that is already `Open` does not by itself
+  need one; that card receives its matrix through its owner above.
 - A `Plausible — triangulated` verdict without a matrix is invalid.
 
 **What the validator checks.** The repository validator checks every matrix
 that is present: registered Source IDs, no repeated Source ID, the allowed
 values, one matrix per hypothesis or part, and the two-family rule. It also
-rejects a card whose verdict paragraph (a paragraph that opens with a bold span
-naming a verdict) names `Plausible — triangulated` while the card has no matrix
-with that verdict. It does not compare the change with its base, so it cannot
-tell whether a stronger verdict was assigned or changed without a matrix.
+rejects a card in which any paragraph, list item or table row names
+`Plausible — triangulated` (with an em dash, en dash or hyphen, in any letter
+case) for a hypothesis ID that has no matrix labelled with that verdict in the
+same card. The ID is the one named in the sentence with the verdict; if that
+sentence names none, every ID named in the paragraph or item; if it names none,
+every ID in the card heading. A matrix for one part of a split verdict counts
+for its ID. Its limits are pinned by a test: a negated mention inside a card
+("no `Plausible — triangulated` verdict") also fails, so write such text outside
+the cards or add the matrix; text under a heading that names no hypothesis ID is
+not checked; and a verdict not written as those words is not detected. It does
+not compare the change with its base, so it cannot tell whether a verdict was
+assigned or changed without a matrix.
 The author and independent review check that rule against the diff. The
 validator also cannot check that the label matches the prose verdict, or that
 the strength and family judgments are sound; independent review checks those.

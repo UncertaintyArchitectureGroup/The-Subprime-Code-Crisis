@@ -4,8 +4,9 @@ The format is defined in governance/hypothesis-evaluation.md#evidence-matrix.
 Every card carries a matrix; cards that existed at adoption receive theirs
 through their owning cluster issue, so a card without a matrix is not by
 itself an error here. This module checks every matrix that is present, and
-rejects a card whose verdict text assigns ``Plausible — triangulated``
-without a triangulated matrix. Whether a stronger verdict was assigned or
+rejects a card in which any paragraph, list item or table row names
+``Plausible — triangulated`` for a hypothesis ID that has no triangulated
+matrix in that card. Whether a stronger verdict was assigned or
 changed in a given change is a base-versus-head question that independent
 review checks; see the playbook.
 """
@@ -39,9 +40,13 @@ LABEL_RE = re.compile(
 _HEADING_RE = re.compile(r"^#{1,6}\s+(.+?)\s*#*\s*$")
 # A hypothesis ID token in a card heading, such as H0-B, COD-1 or ALT-6.
 _CARD_ID_RE = re.compile(r"(?<![A-Za-z0-9-])[A-Z][A-Z0-9]*-[A-Z0-9]+(?![A-Za-z0-9-])")
-# A paragraph that states a verdict opens with a bold span naming it, such as
-# "**Starting #86 verdict, 2026-10-22:**" or "**Verdict: Open.**".
-_VERDICT_PARAGRAPH_RE = re.compile(r"^\*\*(?P<lead>[^*]+)\*\*")
+# Any spelling of the triangulated verdict with an em dash, en dash or hyphen,
+# with or without spaces, in any letter case.
+_TRIANGULATED_RE = re.compile(r"plausible\s*[\u2014\u2013-]\s*triangulated", re.IGNORECASE)
+# A list item starts a new text unit: "- ", "* ", "+ " or "1. ".
+_LIST_ITEM_RE = re.compile(r"^(?:[-*+]|\d+[.)])\s+")
+# Sentence boundary used to find the hypothesis ID that a mention refers to.
+_SENTENCE_SPLIT_RE = re.compile(r"(?<=[.;:!?])\s+")
 
 
 @dataclass(frozen=True)
@@ -82,7 +87,8 @@ def validate_evidence_matrices(
     used_labels: set[int] = set()
     # hypothesis ID -> [(part or None, label line)]
     seen_matrices: dict[str, list[tuple[str | None, int]]] = {}
-    triangulated_matrix_lines: list[int] = []
+    # (label line, hypothesis ID) of every matrix labelled triangulated
+    triangulated_matrices: list[tuple[int, str]] = []
 
     for table in parse_markdown_tables(text):
         if table.headers != MATRIX_HEADERS:
@@ -117,7 +123,7 @@ def validate_evidence_matrices(
             (part.strip() if part else None, label_line)
         )
         if label.group("verdict").strip() == TRIANGULATED:
-            triangulated_matrix_lines.append(label_line)
+            triangulated_matrices.append((label_line, label.group("id")))
 
     for line, label in sorted(labels.items()):
         if line not in used_labels:
@@ -131,7 +137,9 @@ def validate_evidence_matrices(
             )
     issues.extend(_duplicate_matrix_issues(seen_matrices))
     issues.extend(
-        _triangulated_without_matrix(active_lines, headings, triangulated_matrix_lines)
+        _triangulated_without_matrix(
+            active_lines, headings, triangulated_matrices, set(labels)
+        )
     )
     return tuple(issues)
 
@@ -169,63 +177,111 @@ def _duplicate_matrix_issues(
     return issues
 
 
-def _triangulated_without_matrix(active_lines, headings, matrix_lines):
-    """Reject a card verdict paragraph that names a triangulated verdict when
-    the card carries no matrix labelled with that verdict."""
-    issues: list[MatrixIssue] = []
-    card_bounds: list[tuple[int, int | None, str]] = []
-    for index, (line, title) in enumerate(headings):
-        end = headings[index + 1][0] if index + 1 < len(headings) else None
-        card_bounds.append((line, end, title))
+def _id_pattern(hypothesis_id: str) -> re.Pattern[str]:
+    return re.compile(rf"(?<![A-Za-z0-9-]){re.escape(hypothesis_id)}(?![A-Za-z0-9-])")
 
-    def card_for(line: int):
-        for start, end, title in card_bounds:
-            if start < line and (end is None or line < end):
-                return start, end, title
-        return None
 
-    paragraphs: list[tuple[int, str]] = []
+def _text_units(active_lines, label_lines: set[int]) -> list[tuple[int, str]]:
+    """Split active lines into paragraphs, list items and table rows.
+
+    Headings, blank lines and matrix label lines end a unit. A list item or a
+    table row starts a new unit; indented lines after a list item continue it.
+    """
+    units: list[tuple[int, str]] = []
     current: list[str] = []
     start_line = 0
     previous_line = None
+
+    def flush() -> None:
+        if current:
+            units.append((start_line, " ".join(current)))
+        current.clear()
+
     for source_line in active_lines:
         stripped = source_line.text.strip()
         contiguous = previous_line is not None and source_line.line == previous_line + 1
-        if not stripped or _HEADING_RE.match(stripped):
-            if current:
-                paragraphs.append((start_line, " ".join(current)))
-            current = []
-        else:
-            if current and not contiguous:
-                paragraphs.append((start_line, " ".join(current)))
-                current = []
-            if not current:
-                start_line = source_line.line
-            current.append(stripped)
         previous_line = source_line.line
-    if current:
-        paragraphs.append((start_line, " ".join(current)))
-
-    for line, paragraph in paragraphs:
-        lead = _VERDICT_PARAGRAPH_RE.match(paragraph)
-        if not lead or "verdict" not in lead.group("lead").lower():
+        if (
+            not stripped
+            or _HEADING_RE.match(stripped)
+            or source_line.line in label_lines
+        ):
+            flush()
             continue
-        if TRIANGULATED not in visible_text(paragraph):
+        if not contiguous or _LIST_ITEM_RE.match(stripped) or stripped.startswith("|"):
+            flush()
+        if not current:
+            start_line = source_line.line
+        current.append(stripped)
+        if stripped.startswith("|"):
+            flush()
+    flush()
+    return units
+
+
+def _mentioned_ids(unit: str, card_ids: list[str]) -> list[str]:
+    """Return the card's hypothesis IDs that a triangulated mention refers to.
+
+    The IDs named in the sentence that carries the mention; if it names none,
+    the IDs named anywhere in the unit; if the unit names none, every ID in
+    the card heading.
+    """
+    plain = visible_text(unit)
+    for sentence in _SENTENCE_SPLIT_RE.split(plain):
+        if not _TRIANGULATED_RE.search(sentence):
+            continue
+        named = [i for i in card_ids if _id_pattern(i).search(sentence)]
+        if named:
+            return named
+    named = [i for i in card_ids if _id_pattern(i).search(plain)]
+    return named or list(card_ids)
+
+
+def _triangulated_without_matrix(active_lines, headings, matrices, label_lines):
+    """Reject a triangulated mention in a card for a hypothesis ID that has no
+    matrix labelled with that verdict in the same card.
+
+    A card is a section whose heading names at least one hypothesis ID. Any
+    paragraph, list item or table row counts, including a negated mention
+    ("no Plausible — triangulated verdict"): the check fails closed. Text
+    outside a card is not checked.
+    """
+    issues: list[MatrixIssue] = []
+    card_bounds: list[tuple[int, int | None, list[str]]] = []
+    for index, (line, title) in enumerate(headings):
+        end = headings[index + 1][0] if index + 1 < len(headings) else None
+        card_bounds.append((line, end, _CARD_ID_RE.findall(title)))
+
+    def card_for(line: int):
+        for start, end, ids in card_bounds:
+            if start < line and (end is None or line < end):
+                return start, end, ids
+        return None
+
+    for line, unit in _text_units(active_lines, label_lines):
+        if not _TRIANGULATED_RE.search(visible_text(unit)):
             continue
         card = card_for(line)
-        if card is None or not _CARD_ID_RE.search(card[2]):
+        if card is None or not card[2]:
             continue
-        start, end, _ = card
-        if any(start < matrix and (end is None or matrix < end) for matrix in matrix_lines):
-            continue
-        issues.append(
-            MatrixIssue(
-                "evidence-matrix-triangulated-missing",
-                f"verdict {TRIANGULATED} in this card needs an evidence matrix "
-                "with that verdict in the same card",
-                line,
+        start, end, card_ids = card
+        covered = {
+            hypothesis_id
+            for matrix_line, hypothesis_id in matrices
+            if start < matrix_line and (end is None or matrix_line < end)
+        }
+        for hypothesis_id in _mentioned_ids(unit, card_ids):
+            if hypothesis_id in covered:
+                continue
+            issues.append(
+                MatrixIssue(
+                    "evidence-matrix-triangulated-missing",
+                    f"{hypothesis_id}: text in this card names {TRIANGULATED}; "
+                    "it needs an evidence matrix for that ID with that verdict "
+                    "in the same card",
+                    line,
+                )
             )
-        )
     return issues
 
 
