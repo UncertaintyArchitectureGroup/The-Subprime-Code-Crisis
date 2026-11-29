@@ -383,3 +383,21 @@ Run with `PYTHONDONTWRITEBYTECODE=1` on the staged correction tree, base
 | `python3 -m tools.repository_gate --policy-root . --candidate-root . --repo . --base origin/main --head HEAD` | Failed with one issue, the expected one: Verified transition for the 13 IDs requires work record `independent_review = "Confirmed"` |
 
 A passing check does not establish review or verification.
+
+## Correction round 2 (Codex P1, PR #156)
+
+Source: automated Codex review on PR #156 at `95b9e58`, P1, on
+`evidence/primary/2026-bergh-chatgpt-retention-ownership.md`. Confirmed against
+the brief's own recorded values: §4.2.1 reports group × time p = .391, a
+non-significant interaction, and no equivalence test.
+
+- The repository-interpretation paragraph no longer states equal forgetting
+  rates or reduced encoding as established; it records no statistically detected
+  difference in decay over 48 hours, not an equivalence test, and keeps reduced
+  encoding as an interpretation.
+- The §5.1 quote is labelled as the authors' reading of a non-significant
+  interaction.
+- HUM-1 rationale reworded the same way; the direction is unchanged.
+- "Equal decay" summaries in `evidence/SOURCES.md`, `REFERENCES.md` and
+  `evidence/primary/README.md` replaced with "no detected difference in decay".
+- Next: independent review of this delta; then a record-only commit.

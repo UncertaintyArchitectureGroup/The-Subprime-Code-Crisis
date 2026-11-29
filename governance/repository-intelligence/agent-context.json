@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "46a957baa3562155f19de0d2d79da3baa49560a9c136aaf33221f6b1f999ee96",
+    "digest": "6388791e97e0c4a6a665dd4338ac620784a4b8b4ee60ad5e13d759e491a5205f",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -97,7 +97,7 @@
       {
         "path": "REFERENCES.md",
         "identity_mode": "content",
-        "sha256": "63f9a7d6691a3fa2506513eab7b1a33b7e3a2784291f9287f67e71e9fa8a99af"
+        "sha256": "fe6347ee767a3e292eb5e6e692e73606b9e05445d9ecc0daaa7e7bd5ab23450b"
       },
       {
         "path": "SCOPE.md",
@@ -127,7 +127,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "b2141189be40e9d7758c50bdc7831494fdb4eb159ba3087be21c9a3f48bae9b1"
+        "sha256": "a8f39e576e68b2e9a58a8bdc6a29622855c8d1145646991dcbe220dbc5827dd6"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -342,7 +342,7 @@
       {
         "path": "evidence/primary/2026-bergh-chatgpt-retention-ownership.md",
         "identity_mode": "content",
-        "sha256": "fe7a9dda84d9bbfe1d832030fd7ff82814dfa45f1cd5c0d448705ba3778425dc"
+        "sha256": "fe780d4fe82a5c7a909e6fbdd8f795168bd1adb171553b1b3593546186b75d31"
       },
       {
         "path": "evidence/primary/2026-chen-stratton-firm-production.md",
@@ -397,7 +397,7 @@
       {
         "path": "evidence/primary/README.md",
         "identity_mode": "content",
-        "sha256": "19a6e5d4d07dd696601a6127c60f9608baba7a2c30a322fd17db19eb761502e4"
+        "sha256": "f21ed31f4a435b9f2fd97714a631f98adc8d05541948fb9a1ecf45d19c877fa4"
       },
       {
         "path": "evidence/secondary/2023-boeckeler-genai-delivery.md",
@@ -752,7 +752,7 @@
       {
         "path": "governance/reviews/issue-153-2026-11-29-batch-b-implementation.md",
         "identity_mode": "content",
-        "sha256": "957e4cc16a598756b1e8724e9a26fd92e15ab75896b5ccf9412898e1ea437ad9"
+        "sha256": "801274ae0ee39a9f9977f1b9b7e4459c0adcdefa4adca152c530e8e45df0033e"
       },
       {
         "path": "governance/reviews/issue-153-2026-11-29-batch-b-rereview.md",
@@ -1247,7 +1247,7 @@
       {
         "path": "governance/work-records/2026-11-29-issue-153-phase1-batch-b.toml",
         "identity_mode": "content",
-        "sha256": "e5fcda3d46193528e16c97bc20a43967aa94a5208de5bfbacdfd3864437499e7"
+        "sha256": "491f21357533679d866c10b7101571cc165c3893a689117bf7a6ff1302f1a059"
       },
       {
         "path": "governance/work-records/2026-11-29-issue-153-phase1-flow-a.toml",
@@ -2303,7 +2303,7 @@
       "evidence_review": "Reviewed brief",
       "integration_audit": "Verified",
       "last_verified": "2026-11-29",
-      "can_support": "55 novices: higher scores, lower immediate and 48-hour recall and ownership with ChatGPT; equal decay rate; not durable or team ownership",
+      "can_support": "55 novices: higher scores, lower immediate and 48-hour recall and ownership with ChatGPT; no detected difference in decay (p = .391, not an equivalence test); not durable or team ownership",
       "current_use": "`REFERENCES.md`",
       "brief_path": "evidence/primary/2026-bergh-chatgpt-retention-ownership.md"
     },

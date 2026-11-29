@@ -44,7 +44,7 @@ This directory contains evidence briefs for original empirical studies.
 - **P-2026-12** — [He et al.: an enterprise "2×" mandate and review load](2026-he-enterprise-2x-mandate.md). arXiv v3; observational panel; same author family as P-2025-12 and P-2026-02.
 - **P-2026-13** — [Kaufman et al.: judging LLM-generated assertions](2026-kaufman-llm-assertion-judgment.md). Poor accuracy on incorrect assertions; comments no overall help.
 - **P-2026-14** — [Balepur et al.: coding agents and comprehension](2026-balepur-agent-comprehension.md). Randomized; higher initial success, lower comprehension.
-- **P-2026-15** — [Bergh et al.: ChatGPT, recall and ownership](2026-bergh-chatgpt-retention-ownership.md). Higher scores, lower recall, equal decay.
+- **P-2026-15** — [Bergh et al.: ChatGPT, recall and ownership](2026-bergh-chatgpt-retention-ownership.md). Higher scores, lower recall, no detected difference in decay.
 - **P-2026-16** — [Linux Foundation: OSS communities survey](2026-linux-foundation-oss-genai-survey.md). Self-selected survey; reported savings and maintainer burden.
 
 ## Inclusion criteria

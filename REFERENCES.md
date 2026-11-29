@@ -187,7 +187,7 @@ A source appearing here is not automatically peer reviewed, independently valida
 ### P-2026-15 — ChatGPT, recall and ownership in a novice course
 
 - Bergh, Tag, Vassar & Renzella. [*Your Programming Students' Cognition with ChatGPT: Higher Performance, Lower Retention, and Reduced Ownership*](https://arxiv.org/abs/2609.21194v1). arXiv v1, 18 September 2026.
-- Preprint. [Evidence brief](evidence/primary/2026-bergh-chatgpt-retention-ownership.md) records higher scores with lower immediate and 48-hour recall and an equal decay rate.
+- Preprint. [Evidence brief](evidence/primary/2026-bergh-chatgpt-retention-ownership.md) records higher scores with lower immediate and 48-hour recall and no statistically detected difference in decay over 48 hours.
 
 ### P-2026-16 — Linux Foundation survey of OSS communities
 

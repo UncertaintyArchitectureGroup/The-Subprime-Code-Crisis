@@ -77,6 +77,8 @@ Every summary result of §4 (Table 4 unless noted):
   loss of recall information over 48 hours between the groups." Mixed ANOVA group
   F(1,53) = 8.14, p = .006; time p = .169; group × time p = .391. §5.1 (verbatim):
   "This indicates that both groups forgot at the same rate over those 48 hours".
+  (Authors' reading of a non-significant interaction; no equivalence test is
+  reported.)
 - **Cognitive load.** Mental effort: groups equal at Task 1 (p = .953); effort rose
   more in the No AI group at Tasks 2 and 3 (overall LRT pHolm = .047).
   Difficulty, pupil and heart-rate variability: **not significant** (pHolm .591,
@@ -111,9 +113,12 @@ students to explain, retrieve and contribute.
 
 A small, single-site experiment with novices and one tool: higher immediate
 task performance coexisted with lower immediate and 48-hour recall of one's own
-code and lower self-reported ownership, with no difference in the rate of
-forgetting. The deficit is present from the immediate test, so it reflects
-reduced encoding during the task rather than faster loss afterwards. Psychological
+code and lower self-reported ownership. The group × time interaction was not significant
+(p = .391); this is no statistically detected difference in forgetting over 48
+hours, not an equivalence test, and it does not rule out a difference in later
+loss. The authors read it as both groups forgetting "at the same rate". Because
+the deficit is present from the immediate test, reduced encoding during the task
+is a plausible interpretation, not an established mechanism. Psychological
 ownership is a self-report about authorship, not team ownership or the ability
 to diagnose and change a system. Forty-eight hours is short of a durable-retention
 horizon.
@@ -122,7 +127,7 @@ horizon.
 
 | Card | Direction | Why |
 | --- | --- | --- |
-| HUM-1 | Supports (immediate individual component, bounded) | Lower immediate and 48-hour recall (g 0.71 and 0.77) with higher coding scores, in novices with ChatGPT-4.5 versus web search. Decay rates do not differ, so this is reduced acquisition, not demonstrated later loss; no unfamiliar diagnosis or team outcome. |
+| HUM-1 | Supports (immediate individual component, bounded) | Lower immediate and 48-hour recall (g 0.71 and 0.77) with higher coding scores, in novices with ChatGPT-4.5 versus web search. No statistically detected difference in decay over 48 hours (interaction p = .391; not an equivalence test), so the evidence bears on acquisition and does not demonstrate later loss; no unfamiliar diagnosis or team outcome. |
 | COD-1 | Context | Higher task scores and shorter time with assistance (favourable local result); useful accepted change is not the endpoint here. |
 | ALT-1 | Context | Assistance supplied task completion but not the learning function measured here; the setting is a learning exercise, not a delivery team with substitutes. |
 | ALT-5 | Context | Pseudo-random, gender-balanced assignment at one university; 15 of 29 AI users copied the task into ChatGPT; time on task not controlled; low-stakes setting. |

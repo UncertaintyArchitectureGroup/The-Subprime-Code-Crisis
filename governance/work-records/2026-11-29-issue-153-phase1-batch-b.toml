@@ -2,7 +2,7 @@ record_version = 1
 title = "Issue #153 phase 1 Batch B: Flow A registration and briefs for 13 #111 candidates"
 primary_flow = "Flow A — Add source, for P-2023-03, P-2025-13, P-2025-14, P-2026-07, P-2026-08, P-2026-09, P-2026-10, P-2026-11, P-2026-12, P-2026-13, P-2026-14, P-2026-15 and P-2026-16"
 human_decision = "Maintainer decision of 2026-11-29 on #143 names #153 as phase 1 (https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/143#issuecomment-7255882585); that decision scopes phase 1 as the nine R0-accepted objects, then the #111 candidates (Batch B), and #153 lists Batch B as a separate PR under the issue."
-independent_review = "Confirmed"
+independent_review = "Corrections required"
 # Pre-review placeholder: no independent review has taken place. The value is
 # one of the four allowed outcomes, blocks any Verified transition and records
 # no reviewer finding. See governance/reviews/issue-153-2026-11-29-batch-b-implementation.md.
