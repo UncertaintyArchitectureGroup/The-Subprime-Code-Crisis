@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "c53bcb7929bc10dddd7ee80b30d73bd8d27cb2fc4dd9181c5bd96a1303123947",
+    "digest": "76ce9b78e6bd3710bf1dd938db770e977194cf470fb95abde34f2ff4fc00b181",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -392,7 +392,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "2210901d1c9051f0029e9b409bfbab9b414529fc51a94ae1787d40ad655aa8a6"
+        "sha256": "9d6067612cdd524714e1a1dd1dadc0f5125b03fa1aa5bbe4d25ffdde916c2415"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -543,6 +543,11 @@
         "path": "governance/reviews/issue-136-2026-10-24-session-governance-assessment.md",
         "identity_mode": "content",
         "sha256": "aaaea3002565099e3b16cc4a5adb12b840920be40332ce315f709378f5f44085"
+      },
+      {
+        "path": "governance/reviews/issue-136-2026-11-28-independent-review.md",
+        "identity_mode": "content",
+        "sha256": "40f51c6c33f35678ee1c2a43f72ff3c7c5f0eab71d9f4b3eca229ab5de67f1c1"
       },
       {
         "path": "governance/reviews/issue-145-2026-11-28-candidates-continuation.json",
@@ -1018,6 +1023,11 @@
         "path": "governance/work-records/2026-10-24-issue-136-session-checkpoints.toml",
         "identity_mode": "content",
         "sha256": "1d48c5244e773d7cfb20bf991b9a9ed8ccb61179b48b326b12ffb467c00919a4"
+      },
+      {
+        "path": "governance/work-records/2026-11-28-issue-136-independent-review.toml",
+        "identity_mode": "content",
+        "sha256": "7d6e9cfb7be26f19a962f19f2ac22357bdb1c23461a8315dd3370a3db14d46f4"
       },
       {
         "path": "governance/work-records/2026-11-28-issue-145-r0-prior-art.toml",
@@ -2863,6 +2873,13 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-136-2026-11-28-independent-review.md",
+      "title": "Issue #136 — post-merge independent review of PR #137",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-145-2026-11-28-candidates-continuation.json",
       "title": "governance/reviews/issue-145-2026-11-28-candidates-continuation.json",
       "instructions": [
@@ -3523,6 +3540,13 @@
     {
       "path": "governance/work-records/2026-10-24-issue-136-session-checkpoints.toml",
       "title": "governance/work-records/2026-10-24-issue-136-session-checkpoints.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-11-28-issue-136-independent-review.toml",
+      "title": "governance/work-records/2026-11-28-issue-136-independent-review.toml",
       "instructions": [
         "AGENTS.md"
       ]
