@@ -179,3 +179,147 @@ the register is now a changed use for every included source:
 - #92/#93/#94 AC-1 (node inventory with actual baseline) is not changed here; the
   inventories in the cards still record U for local delivery.
 - Edition 1 needs H0–H5 verdicts, which C1 does not set.
+
+## Flow D integration audit (cluster end, same PR)
+
+Added on 2026-11-29 in the verification-proposal commit (item F-1), before
+independent review. This is the author's audit. Nothing in this section states
+that a review has taken place or that any source is verified; it lists the
+proposed state and the trace that the review is asked to check. It replaces the
+*Flow D state* section above as the current state.
+
+**Branch currency.** `git fetch origin` on 2026-11-29: `origin/main` is still
+`abd9428`, the parent of `671a70f` (0 commits behind). No merge was needed.
+
+**Scope.** The 26 Source IDs in the seven matrices, checked by parsing every
+matrix row of the register (26 IDs, 60 rows): D-2025-11, P-2023-01, P-2023-03,
+P-2024-03, P-2025-01, P-2025-02, P-2025-03, P-2025-10, P-2025-11, P-2025-12,
+P-2025-13, P-2025-14, P-2026-01, P-2026-02, P-2026-03, P-2026-04, P-2026-05,
+P-2026-07, P-2026-08, P-2026-09, P-2026-10, P-2026-12, P-2026-13, P-2026-14,
+P-2026-15, P-2026-16. Every assessment sentence that names one of them (by
+author, study or Source ID) was traced; no source outside the matrices is named
+in the new text. The audit covers every use changed during the cluster; #146 has
+no earlier chapter merge, so the changed uses are those of `671a70f` plus this
+commit's register corrections.
+
+### State proposed in this commit, and one deviation from the plan
+
+- **Nine register sources** (P-2023-01, P-2025-01, P-2025-02, P-2025-03,
+  P-2026-01, P-2026-02, P-2026-03, P-2026-04, P-2026-05): `Current use` already
+  lists the register and is unchanged. Proposed `Integration audit = Verified`,
+  `Last verified = 2026-11-29` (from 2026-10-23 or 2026-10-24) in the registry and
+  brief; brief `independent_review = "Confirmed"`, as the
+  [same-PR rule](../status-model.md#same-pr-final-verification) requires of the
+  head under review. Each brief gains a "Cluster-end Flow D proposal" section.
+- **Seventeen sources** (D-2025-11, P-2023-03, P-2024-03, P-2025-10, P-2025-11,
+  P-2025-12, P-2025-13, P-2025-14, P-2026-07, P-2026-08, P-2026-09, P-2026-10,
+  P-2026-12, P-2026-13, P-2026-14, P-2026-15, P-2026-16): `Current use` gains
+  `report/appendices/mechanism-hypotheses.md` in the registry and the brief, and
+  each brief's "Repository locations using the source" lists the new use (its
+  "No report ... use" wording is corrected). **Deviation:** the plan was to
+  propose `Verified / 2026-11-29` for these too. That is not possible in this
+  PR. Their previous `Last verified` is already 2026-11-29 (#153), and the
+  evidence-state transition gate (`validate_transition`) lets a changed verified
+  integration surface stay `Verified` only with a strictly later date. A trial
+  on this head (P-2026-07 with the path added and the date kept) failed with
+  "changed verified integration surface requires Integration audit = Needs
+  re-verification" and "... requires Last verified = —". The seventeen are
+  therefore set to `Integration audit = Needs re-verification`, `Last verified
+  = —`, the Flow D reset, with `Evidence review = Reviewed brief` kept. The brief
+  `independent_review` stays `Confirmed`, the #153 outcome for the source and
+  its earlier use, as for other `Needs re-verification` briefs (for example
+  M-1984-01, S-2025-01); each brief's new "Cluster-end Flow D state" section
+  says it is not a review of the #146 use. Their final `Verified` transition
+  needs this audit to be independently confirmed and a date after 2026-11-29,
+  so it belongs in a later change (a separate final verification PR, or a
+  repeat of the same-PR path on a later date). The alternative, proposing
+  `Last verified = 2026-11-30` here, would need the review to confirm on that
+  date; it is left to the maintainer.
+
+### Register corrections made in this commit
+
+| # | Location | Before | After | Reason |
+| --- | --- | --- | --- | --- |
+| R-1 | COD-2 assessment, Armesto and Kolb | "later platform configurations coincide with more granular backlogs and lower validation issue load" | all agentic configurations have more granular backlogs (5,850 versus 3,200 tasks); only V3/V4 coincide with lower issue load, V1/V2 had higher load | Brief: tasks 5,850 for each of V1–V4 versus 3,200; §6 "Agentic configurations produce more granular backlogs than the traditional baseline"; issue load per 100 tasks 8.63/8.17 (V1/V2) versus 8.03 baseline, 4.19/2.09 (V3/V4). The old sentence tied granularity to the later versions only, which overstated a smaller-change association. |
+| R-2 | REV-1 process component, Chen–Stratton limit | "earlier assistant estimates do not show the same significant increases" | assistant estimates show no significant change in merge elapsed time, formal change requests or comments per PR; only reviewer participation rises, modestly | Brief table: assistants' elapsed days −0.38 (0.97), change requests +0.94 pp (0.55), comments +0.05 (0.07), but workers reviewing +1.76 pp (0.61), about +8.4%, which excludes zero. The old wording implied no significant increase at all. |
+| R-3 | REV-1 process component, Linux Foundation | "the Linux Foundation maintainer survey" | "the Linux Foundation survey's maintainer reports" | Brief: the survey covers contributors and maintainers (n = 234); the review-time item is the maintainer subset (n = 174). |
+| R-4 | COD, REV and TST assessment openings | "sources that are `Verified` ... on this date" | "were `Verified`"; the COD opening adds that this was before the #146 Flow D reset and that the registry shows current states | Seventeen of the sources are reset to `Needs re-verification` by this commit; the date-bound statement stays true only in the past tense. |
+
+No matrix row (direction, strength or family) needed a change.
+
+### Claim-to-source trace
+
+"Brief" means the source's evidence brief, section named. Directions differing
+from the brief's card table are explained under *Sources considered* above.
+
+| Source | Matrix rows | Register statements traced | Brief support | Result |
+| --- | --- | --- | --- | --- |
+| P-2026-01 NBER | COD-1 Supports/Moderate; REV-1 mech. CD/Weak | Commits far more than releases, headline about +240% versus +30%, positive releases; releases of recently contributed-to repositories as a later-stage proxy; outcome populations differ; describes the mechanism without measuring capacity | Figure 1 headlines "30%, 180%, 240% more commits", "30% more releases" (September revision); release definition (Appendix C4); comparison table "outcome populations differ"; complementarity calibration "not a direct estimate of review staffing" | Supported. "Headline" correctly signals the cumulative display, not a compounded estimate. |
+| P-2026-04 Chen–Stratton | COD-1 Supports/Moderate; REV-1 proc. Supports/Moderate; REV-1 mech. CD/Moderate; REV-2 CD/Weak | +23% PRs per active worker-month; +3% resolved issues (about −6% to +12%); no formal test of the difference; 3.45 extra elapsed days on 7.03; more change requests and comments, broader reviewer participation; assistant estimates (R-2); pre-period movements; near-80% AI review take-up; E-CHEN-STRATTON now points to the Review card | Outcome table (+1.22 on 5.34 = 22.8%; +0.12 (0.17) on 3.67, derived −5.8% to +12.4%; +3.45 (1.60) on 7.03; change requests +11.84 pp; comments +0.58; reviewing +4.14 pp); "not a statistical test of their difference"; visual diagnostic on pre-period movement; Figure 14 near-80% take-up, "not a controlled evaluation" | Supported after R-2. |
+| P-2025-11 Faros | COD-1 Supports/Weak; COD-2 CD/Weak; REV-1 proc. Supports/Weak; REV-1 mech. CD/Weak | +98% merged PRs within teams; no significant company-level correlation for throughput, DORA metrics or quality KPIs; review time +91%; average PR size +154%; vendor, descriptive | Directly observed findings (verbatim quotes); card table COD-1 "Supports (weak)", REV-1 "Supports (review-process component)"; capacity not measured | Supported. |
+| P-2026-12 He et al., enterprise | COD-1 Weakens/Weak; COD-2 CD/Weak; REV-1 proc. Supports/Moderate; REV-1 mech. CD/Moderate; REV-2 CD/Weak | Merged-PR re-estimate +0.347 versus +0.354, merge rate 91% to 85%, correctness unmeasured, gate changed; median PR size 35 to 61 lines; one enterprise, proprietary data, staggered DiD; PR volume 3.1×, reviewer pool 1.5×, load about 2.0×; post-mandate review lead +0.181, cycle +0.202 (about +20%, +22%); substantive human review about 39% to 21%; P90 cycle time peaked and receded; no significant effect on rounds or coverage; reverts fell; fix-minus-placebo null, p = 0.78; automated review about 19% to 84% | Footnote 6; "Is it real work?"; design section; §IV-C review load; Table IV; App. C-D; App. E-D; derived exp(0.181) − 1 = 19.8%, exp(0.202) − 1 = 22.4%; strength "moderate for the review-load and coverage observations" | Supported. The 0.3- versus 0.5-point discrepancy stays disclosed in the brief; the register quotes only the reported p. |
+| P-2025-12 He et al., Cursor | COD-1 CD/Weak; REV-1 mech. CD/Weak; TST-1 CD/Weak | Activity and static-structure proxies without an accepted-change endpoint; describes the mechanism without measuring capacity; "quality assurance as a major bottleneck" is the authors' interpretation, testing not measured | Abstract quote; card table COD-1 "correct useful change is not measured", TST-1/REV-1 "Context ... testing and review were not measured" | Supported. |
+| P-2026-02 Agarwal et al. | COD-1 CD/Weak | One author family with the enterprise study; activity and structure proxies | Dependence note in P-2025-12 and P-2026-12 briefs; structural metric table | Supported. |
+| P-2025-03 Xu et al. | COD-1 CD/Weak; REV-1 proc. CD/Weak; REV-1 mech. CD/Weak | Activity, rework proxies without accepted change; core review-count estimate uncertain (p = .086); describes without measuring capacity | Design table (rework = follow-up commits); Table 11 core reviews .0628 (.0366), p = .086; "does not identify review work as the cause" | Supported. |
+| P-2025-10 DORA 2025 | COD-1, COD-2, REV-1 mech., REV-2: all CD/Weak | Adoption associated with higher self-reported throughput and code quality and higher instability; no activity-to-accepted-change contrast; no relationship with friction; verification-cost reading is the authors' conjecture; small batches as moderator, capabilities chapter unread | Directly observed findings (pp. 38–42); p. 40 friction quote "context for REV-1 (verification cost) only"; ALT-1 and REV-2 rows "capabilities chapter unread" | Supported. "Names small batches" rests on the posts and the p. 50 summary, as the brief records. |
+| P-2023-01 Peng et al. | COD-1 CD/Weak | Task experiment with a favourable local task-time result; no candidate-versus-accepted-change comparison | Findings table: completion time 71.17 versus 160.89 minutes; success-rate difference inconclusive | Supported. |
+| P-2025-01 METR 2025 | COD-1 CD/Weak | Task trial with an adverse local result; no accepted-change endpoint | Findings table: adjusted +19% task time with AI allowed (CI +2 to +39%), familiar open-source repositories | Supported. |
+| P-2026-03 METR 2026 update | COD-1 CD/Weak | Uncertain local result; same METR programme as P-2025-01 (one family) | Findings table: −18% and −4% raw time estimates, both intervals cross zero; 10 returning developers | Supported. |
+| P-2025-02 METR horizon | REV-1 mech. Weakens/Weak; REV-2 CD/Weak | Internal scoring exercise faster than implementation weakens equating checking time with doing time; bounds effort claims | Appendix B2 "Time to score": 3.5 and 8 minutes, all issues faster to score than to complete; "not a representative estimate of production ... review" | Supported. |
+| P-2026-05 Shen–Tamkin | COD-1 CD/Weak; REV-1 mech. CD/Weak | Local learning result; individual comprehension adjacent to the ownership gate, no team ownership | Findings table: lower immediate quiz score (d = 0.738), uncertain task time, favourable completion | Supported. |
+| P-2025-13 Chen et al. | COD-1 CD/Weak | Task experiment, local correctness result; no accepted-change endpoint | Card table COD-1 "Context (favourable local result)", 25% → 60% on six tasks | Supported. |
+| P-2026-14 Balepur et al. | COD-1 CD/Weak; REV-1 mech. CD/Weak; REV-2 CD/Weak | Local result; individual comprehension adjacent to ownership; exploratory association of file-by-file acceptance with comprehension (n = 7 versus 6) suggests but does not test a practice | Card table COD-1 and REV-2 rows; HUM-1 row (comprehension, self-rated ownership, no team measure) | Supported. The REV-1 row is the card-prose judgment stated in the register ("adjacent ... measure no team ownership"). |
+| P-2026-15 Bergh et al. | COD-1 CD/Weak; REV-1 mech. CD/Weak | Local learning result; individual comprehension adjacent to ownership, no team ownership | Card table COD-1 "Context"; HUM-1 row; "not durable or team ownership" (registry) | Supported, same judgment as P-2026-14. |
+| P-2026-10 Gardella et al. | COD-1 CD/Weak | Local result on task performance and retention; no delivery endpoint | Card table COD-1 "Context ... no delivery endpoint" | Supported. |
+| P-2023-03 Kazemitabaar et al. | COD-1 CD/Weak | Local result on authoring and learning; no delivery endpoint | Card table COD-1 "Context ... no delivery endpoint" | Supported. |
+| P-2025-14 Stray et al. | COD-1 CD/Weak | No significant commit change at NAV: an absent trigger, not a test | Card table H0-A and COD-1 "Context", "No significant commit-activity change" | Supported. |
+| P-2026-09 Armesto and Kolb | COD-2, REV-1 mech., TST-1, TST-2: all CD/Weak | R-1 sentence; longer validation under tool-centric use; higher validation-stage issue load, how tests were produced not stated; acceptance-criteria validation coinciding with lower issue load in cumulative, non-ablated versions; retrospective, vendor-authored | Tables 3 and 6–9; V3 adds acceptance-criteria validation; "not ablations", provenance not stated; authors lead the platform developer | Supported after R-1. The brief records no test-production data, which is what the TST-1 sentence says. |
+| P-2024-03 Cihan et al. | REV-1 proc. CD/Weak; REV-2 Weakens/Weak | 73.8% of automated comments resolved; average closure 5h52m to 8h20m; one of three projects faster; follows an AI reviewer, not AI-generated demand | Verbatim checks; per-project 6h06m → 3h07m; REV-1 row "not the REV-1 exposure"; REV-2 "weakens a 'lower cost' reading only for elapsed time" | Supported. The weak `Weakens` row is bounded to elapsed time in the register sentence. |
+| P-2026-08 Crupi et al. | REV-2 Weakens/Moderate | ChatGPT-4 Turbo matched 10% of 447 (23% with partial); about 43% of sampled extra comments meaningful; 56% no-issue approvals with fuller context; authors expect higher review cost; complementary role left open | Directly observed findings; derived 45/447, 103/447, 115/269 = 42.8%; §4.2 quote; strength "moderate for the overlap result" | Supported. "56% of changes" is 56% of the 155 PRs that fit the fuller-context prompt. |
+| P-2026-13 Kaufman et al. | REV-1 mech. CD/Weak; REV-2 Weakens/Moderate; TST-1 CD/Weak; TST-2 CD/Weak | About half of incorrect postconditions accepted, controlled single-function task, without overload; comments no overall benefit, longer responses, under-specified comments raised confidence; human checks of generated oracles only indirect for TST-2 | §6.1 49.0% accuracy on incorrect; comment results; response times 94.3 s versus 105.3–114.5 s; confidence 4.25 versus 3.99 against no comment; REV-1/TST-1 rows "Context"; strength "moderate within the task" | Supported. TST-2 is not in the brief's card table; the inclusion is the stated register judgment ("only indirectly"). |
+| P-2026-07 Du et al. | REV-2 CD/Weak; TST-2 Supports/Weak | 94–98% of false alarms eliminated by LLM4PFA, the authors' own technique, at low machine cost; recall 0.75–0.88 below the firm's 90% threshold; human effort unmeasured; one company | Table 2 values; §5.1.1 quote; Table 4 cost; "LLM4PFA is the authors' own earlier technique"; TST-2 row "Supports (narrow, bounded)"; strength "weak for labour or lifecycle value" | Supported. |
+| P-2026-16 Linux Foundation | REV-1 proc. Supports/Weak; REV-1 mech. CD/Weak; REV-2 CD/Weak | Increased review time reported by 64%, 55%, 46% of maintainers (large, medium, small); self-reported; solo maintainers' reduced review time approaches or exceeds an increase; policies and self-reported review time savings are adoption, not evaluation | Directly observed findings (text, n = 174; role quote); time savings 44% for code review and feedback (n = 96); REV-1 row "Supports (weak, self-reported)"; REV-2 "Context" | Supported after R-3. |
+| D-2025-11 GitHub | REV-1 mech. CD/Weak; REV-2 CD/Weak | Vendor commentary asserting the mechanism without measuring capacity; unquantified claim for AI pre-review | Documented content ("roughly a third", no measure); REV-1 and REV-2 rows "Context"; strength "weak context" | Supported. |
+
+CD = `Cannot distinguish`. Independence families were checked against each
+brief's dependence notes: the three Vasilescu-group studies share one family
+(P-2025-12 and P-2026-12 briefs), the two METR productivity studies share one,
+P-2025-13 and P-2026-14 share an author but not data and never both carry
+`Supports`, and every other source has its own data. The REV-1 process
+component's two `Supports`/`Moderate` families (jellyfish-firm-telemetry,
+cmu-vasilescu-group) are distinct, so the two-family rule holds.
+
+### Other surfaces checked
+
+- `README.md`, `REFERENCES.md`, `evidence/README.md`, `report/01`–`03`,
+  `TERMINOLOGY_AND_ATTRIBUTION.md`, `GLOSSARY.md`, `DOCTRINE.md`: searched for
+  COD-1/2, REV-1/2, TST-1/2, "Provisional", "triangulated" and "verdict". No
+  reader-facing summary lists these verdicts. `report/02_broken_mechanics.md`
+  ("the REV-1/REV-2 assessment separates the supported process component from
+  those causal and capability questions") stays accurate under the new verdict.
+  The register's own summaries (*Assessment history*, "No full-chain
+  Plausible — triangulated verdict", the #87 comparison table) were checked; the
+  full-chain statement stays true. No change.
+- `governance/memory.md` "Reason for the replan ... no triangulated verdicts" is
+  dated history of 2026-11-28 and stays; a dated #146 line is added.
+- `REFERENCES.md` entries for the 26 sources: unchanged and still accurate; no
+  bibliography text depends on a verdict.
+- Protocol implications: **No protocol change** for every source; no protocol
+  uses these verdicts.
+
+### Checklist (integration-audit completion checklist)
+
+Met on this head, for independent review: current rules read; source versions
+unchanged from the reviewed briefs; reviewed briefs exist; every changed use
+searched and traced (above); numbers, units and populations checked against
+the briefs; strength and fit checked row by row; source hypothesis comparisons
+match the briefs or the stated deviations; neighbouring report and README text
+assessed; protocol outcome recorded; `Current use` records actual locations for
+all 26; brief and registry match (`evidence_state_check`). Open: independent
+review (`Confirmed` required); the maintainer decision on the REV-1 upgrade and
+the REV-2 non-split; for the seventeen, the final `Verified` transition.
+
+**Expected checks on this head.** Every check passes except the Repository
+Gate, which is expected to fail only because the work record is not
+`Confirmed` while the nine register sources carry a new `Last verified` date.
+F-2 (independent review of this exact head) is next.

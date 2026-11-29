@@ -2,12 +2,36 @@
 source_ids = ["P-2026-02"]
 evidence_review = "Reviewed brief"
 integration_audit = "Verified"
-last_verified = "2026-10-24"
+last_verified = "2026-11-29"
 independent_review = "Confirmed"
 current_use = ["README.md", "report/01_the_illusion.md", "REFERENCES.md", "report/appendices/mechanism-hypotheses.md"]
 +++
 
 # Agarwal: agent adoption, activity and code structure
+
+## Cluster-end Flow D proposal — 2026-11-29, #146 (C1)
+
+Changed use: under [#146](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/146) (C1) the Code, Review and Test cards of the
+[hypothesis register](../../report/appendices/mechanism-hypotheses.md) gain V4 evidence matrices and a dated "Assessment
+after #146 (C1), 2026-11-29". This source appears in these matrix rows: COD-1 `Cannot distinguish` / `Weak` (`cmu-vasilescu-group`);
+the assessment sentences that name it are traced in the
+[C1 implementation record](../../governance/reviews/issue-146-2026-11-29-c1-implementation.md) (section "Flow D integration audit (cluster
+end, same PR)"). The register path was already in `Current use`; the `Current
+use` set is unchanged. Source, version and findings are unchanged; evidence
+review stays **Reviewed brief**.
+
+Integration audit is proposed as **Verified / 2026-11-29** in this
+verification-proposal commit (C1 item F-1), replacing the earlier date. As the
+[same-PR final verification rule](../../governance/status-model.md#same-pr-final-verification) requires, the head under review already
+carries the proposed date and `independent_review = "Confirmed"` in the front
+matter. **No independent review of the #146 change has taken place yet**: these
+values are a proposal for that review (F-2), not its result. They stand only if
+that review confirms this exact head on 2026-11-29; any other outcome or date
+changes the state or date in a new commit and the review is repeated. The work
+record keeps a non-`Confirmed` value until the record-only commit (F-4). The
+review record is to be added at
+`governance/reviews/issue-146-2026-11-29-c1-independent-review.md`. The dated
+checkpoints below are history; this section supersedes them as the current state.
 
 ## Final #133 Design-chapter integration checkpoint — 2026-10-24
 

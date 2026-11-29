@@ -5,7 +5,9 @@
 - The Code, Review and Test cards in the hypothesis register gain V4 evidence matrices (seven matrices, 60 rows, from 26 `Verified` sources) and a dated assessment after #146.
 - REV-1's review-process component moves from `Provisional support` to `Plausible — triangulated`: Chen–Stratton and He et al. (enterprise mandate) independently show longer review elapsed time and higher review load with AI or agent adoption, with Faros and the Linux Foundation survey agreeing weakly. Active review labour, capacity, quality and ownership remain unestablished; REV-1's mechanism and consequences part stays `Open`.
 - COD-1 keeps `Provisional support`; COD-2, REV-2, TST-1 and TST-2 stay `Open`, with favourable, null and contrary results listed, including component studies that weaken the tested AI review aids (Crupi et al., Kaufman et al., Cihan et al.).
-- No source brief, registry state, chapter text or protocol changed. Pending independent review and the per-cluster Flow D reset.
+- Cluster-end Flow D audit for the 26 matrix sources, with a claim-to-source trace in the implementation record. Four register sentences are corrected against the briefs (Armesto and Kolb backlog granularity, Chen–Stratton assistant estimates, the Linux Foundation survey population, and the dated `Verified` wording).
+- Source Registry and briefs: `report/appendices/mechanism-hypotheses.md` is added to `Current use` for 17 sources, which move to `Needs re-verification` with `Last verified` — until a later final verification (their previous date is already 2026-11-29). The nine sources already used in the register carry the proposed final state `Verified`, `Last verified` 2026-11-29, for independent review of this head under the same-PR final verification rule; the state stands only if that review confirms it.
+- No chapter text or protocol changed. Pending independent review.
 
 ## 2026-11-29 — Phase 1 Flow A intake, Batch B (#153)
 

@@ -23,6 +23,7 @@
 - Review record: reviewer Claude Fable 5.2 in a separate clean session; AC-1–AC-4 met; eight non-material observations O-1–O-8.
 - 2026-11-29: #153 Batch A registered nine objects (P-2024-02/03, P-2025-10/11/12, D-2025-11, S-2023-01, S-2025-06/07); P-2024-02 `Brief in progress` (DORA 2024 PDF unreachable); the other eight `Verified / 2026-11-29` after four independent reviews, merged in PR #155 (`e1cff0d`).
 - 2026-11-29: #153 Batch B (branch `issue-153-phase1-batch-b`) registers 13 #111 candidates as P-2023-03, P-2025-13/14, P-2026-07 to P-2026-16, all `Reviewed brief`; D11 is already P-2024-03 and is not re-registered. Proposed `Verified / 2026-11-29`; the first independent review (two parts) returned `Corrections required`, applied in correction round 1; repeat review pending ([record](reviews/issue-153-2026-11-29-batch-b-implementation.md)).
+- 2026-11-29: #146 C1 (branch `issue-146-c1-matrices`) adds seven evidence matrices and dated COD/REV/TST verdicts; REV-1's review-process component is proposed as `Plausible — triangulated`. Cluster-end Flow D: the nine register sources carry proposed `Verified / 2026-11-29`; 17 sources gain the register in `Current use` and are `Needs re-verification` / — until a later final verification. Independent review pending ([record](reviews/issue-146-2026-11-29-c1-implementation.md)).
 
 ## Next actions
 

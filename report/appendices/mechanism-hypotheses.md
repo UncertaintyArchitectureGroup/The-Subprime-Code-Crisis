@@ -1166,9 +1166,10 @@ change size. COD-1 retains its existing **Provisional support**; COD-2 remains
 gaps. #92 continues to own the full Code-node assessment.
 
 **Assessment after #146 (C1), 2026-11-29:** COD-1 retains **Provisional support**;
-COD-2 remains **Open**. The assessment uses only sources that are `Verified` in the
+COD-2 remains **Open**. The assessment uses only sources that were `Verified` in the
 [Source Registry](../../evidence/SOURCES.md) on this date, including the phase 1
-intake (#153); each linked brief owns the figures below. The
+intake (#153), before the #146 per-cluster Flow D reset (the registry shows each
+source's current state); each linked brief owns the figures below. The
 [implementation record](../../governance/reviews/issue-146-2026-11-29-c1-implementation.md)
 lists every source considered and why it was included or left out.
 
@@ -1207,10 +1208,11 @@ proportional gains at comparable quality would weaken it there.
 *COD-2.* No `Verified` source evaluates task selection or a constrained change-size
 intervention against actual practice. Average PR size rose with adoption in Faros
 (+154%) and median PR size in He et al.'s enterprise panel (35 to 61 lines): this
-describes exposure, not the remedy. Armesto and Kolb's later platform
-configurations coincide with more granular backlogs and lower validation issue
-load, but the versions are cumulative, retrospective and vendor-authored, not
-ablations. DORA 2025 names small batches as a moderator, with its capabilities
+describes exposure, not the remedy. Armesto and Kolb's agentic configurations
+all have more granular backlogs than the traditional baseline (5,850 versus 3,200
+tasks), yet only the later ones (V3, V4) coincide with lower validation issue
+load, while the tool-centric ones (V1, V2) had higher load; the versions are
+cumulative, retrospective and vendor-authored, not ablations. DORA 2025 names small batches as a moderator, with its capabilities
 chapter unread. Descriptive adoption is not counted as an evaluation. Next owner:
 [#92](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/92)
 under [#146](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/146).
@@ -1290,7 +1292,7 @@ assessment; no review practice is validated by the new learning result.
 **Assessment after #146 (C1), 2026-11-29:** REV-1 keeps its split, with the same two parts.
 REV-1's review-process component is revised to **Plausible — triangulated**.
 Its demand/capacity mechanism and quality/ownership consequences remain **Open**.
-REV-2 remains **Open**. Only sources that are `Verified` on this date are used;
+REV-2 remains **Open**. Only sources that were `Verified` on this date are used;
 each linked brief owns the figures below, and the
 [implementation record](../../governance/reviews/issue-146-2026-11-29-c1-implementation.md)
 lists every source considered.
@@ -1308,13 +1310,14 @@ AI-labelled PRs had review lead time +0.181 and total cycle time +0.202 (log
 points, about +20% and +22%), and substantive human review fell from about 39% to
 about 21% of PRs. Two weak families agree in direction: Faros's within-team
 telemetry (review time +91%, average PR size +154%) and the Linux Foundation
-maintainer survey (increased review time reported by 64%, 55% and 46% of
+survey's maintainer reports (increased review time reported by 64%, 55% and 46% of
 maintainers on large, medium and small projects; self-reported). Limiting evidence
 narrows the scope without contradicting the association: in He et al. the
 organization-level 90th-percentile cycle time peaked and receded in 2026, and the
 label shows no significant effect on review rounds or human coverage per PR;
-Chen–Stratton's earlier assistant estimates do not show the same significant
-increases, and its pre-period movements limit causal attribution; in the Linux
+Chen–Stratton's assistant estimates show no significant change in merge elapsed
+time, formal change requests or comments per PR (only reviewer participation
+rises, modestly), and its pre-period movements limit causal attribution; in the Linux
 Foundation survey solo maintainers report reduced review time approaching or
 exceeding an increase. Cihan et al.'s rise in average closure time (5h52m to
 8h20m) follows an AI reviewer, not more AI-generated demand, and Xu et al.'s core
@@ -1439,7 +1442,7 @@ under [#146](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-C
 **Starting verdict, 2026-10-22:** TST-1 **Open**; TST-2 **Open**. The register specifies a discriminating test; it has not measured shared-error prevalence, causal deterioration or remedy efficacy. Next owner: [#94](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/94), coordinated with #90.
 
 **Assessment after #146 (C1), 2026-11-29:** TST-1 and TST-2 remain **Open**. Only
-sources that are `Verified` on this date are used; each linked brief owns the
+sources that were `Verified` on this date are used; each linked brief owns the
 figures below, and the
 [implementation record](../../governance/reviews/issue-146-2026-11-29-c1-implementation.md)
 lists every source considered.
