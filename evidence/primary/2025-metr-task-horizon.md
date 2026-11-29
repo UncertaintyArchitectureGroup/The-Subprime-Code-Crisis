@@ -70,11 +70,11 @@ listed in the table, not re-reviewed in full.
 | Publication | arXiv preprint | NeurIPS 2025 (proceedings page; arXiv journal-ref) | Status updated; no claim strength depends on it |
 | Structure | Methods §§3–4; doubling §4.2; internal PRs §6.4 and App. B2; baseline selection §8.2 | Task suite and baselining §2; time horizon §3 (doubling §3.2, 80% §3.2.1); internal PRs §4 and **App. C.2**; successful-run filtering App. C.1.4; context App. E.3 | Locators updated |
 | 50% doubling time | 212 days, 95% CI 171–249 (§4.2) | "time horizon has doubled every 207 days with a 95% bootstrapped confidence interval 166-240 days" (§3.2); 10,000 hierarchical bootstrap samples | Repository uses say "about seven months"; v4 abstract still says "approximately every seven months". No wording change needed |
-| 80% horizon | "substantially shorter", similar trend (p.12) | "models' 80% time horizons are 4-6x shorter"; "The doubling time in 80% time horizon (204 days) is similar to the doubling time of 50% time horizon (207 days), within margin of error." (§3.2.1) | Not used numerically in the repository |
+| 80% horizon | "roughly 5x shorter" (§1), "approximately 5x shorter than the 50% horizons" (§8.3); 80% doubling 213 days against 212 (§4.2.1) | §1 still says "roughly 5x shorter"; §3.2.1: "models' 80% time horizons are 4-6x shorter"; "The doubling time in 80% time horizon (204 days) is similar to the doubling time of 50% time horizon (207 days), within margin of error." | Not used numerically in the repository |
 | Models | Introduction 13; summary 11; Table 7 twelve | Introduction and §2.3: 12 frontier (plus 4 near-frontier); Discussion: 11 | Internal discrepancy persists in a different form; no use depends on it |
 | Task counts | §3.1 170 (97/7/66); Table 2 169 with 148 baselined; App. B1 149 total / 133 baselined | Introduction and §2.1: 170 (97 HCAST, 7 RE-Bench, 66 SWAA); §2.2: "148 of the 169 tasks have human baselines", 21 HCAST tasks estimated; the 149/133 statement was not found in the converted text | The 170/169 discrepancy persists; no use depends on a total |
 | Internal-PR scoring | App. B2 p.31: 3.5 minutes (maintainers), 8 minutes (contractors) per run; all issues faster to score than to complete | **Unchanged**, App. C.2 "Time to score": "contractors took an average of 8 minutes per run, while repo maintainers took an average of 3.5 minutes per run."; "all issues being faster to score than to complete" | Finding unchanged; locator updated |
-| Forecast | Extrapolation with omitted trend-change uncertainty | §1/§5: >1 month (167 work hours) horizon "between mid-2028 and mid-2031", central estimate mid-2029, with stated caveats | Not adopted, as before |
+| Forecast | >1-month horizon "between late 2028 and early 2031" (§1), central late 2029 (§7.1), with omitted trend-change uncertainty | §1: >1 month (167 work hours) horizon "between mid-2028 and mid-2031", central estimate mid-2029; the Discussion gives an 80% interval "from mid-2028 to mid-2030" and §5 a width of "about 2 years", which do not match §1 | Not adopted, as before |
 
 ### Re-checked findings in v4
 
@@ -84,7 +84,7 @@ listed in the table, not re-reviewed in full.
   It is not agent elapsed time, a defect rate or required review time.
 - **Trend.** 207-day doubling, 95% CI 166–240 days (§3.2); about seven months
   in the abstract, "though the trend may have accelerated since 2024"
-  (abstract, as listed on the proceedings page); 2024–2025 models 143 days;
+  (abstract, as listed on the proceedings page); a fit on 2024 models gives 143 days (§4.1);
   SWE-bench Verified about 70 days, with different task-time estimation (§4.1).
 - **Runs and baselines.** "We perform 8 runs per agent/task pair", approximate
   because of infrastructure failures (§2.3, footnote). Over 800 baselines

@@ -76,11 +76,11 @@ What changed from v1 to v4, and whether it reaches a repository use:
 | Publication | Preprint | NeurIPS 2025, Main Conference Track (proceedings page) | Yes: REFERENCES and registry status updated; no claim depends on it |
 | Locators | §§3–4, §4.2, §6.4, App. B2 p.31, §8.2 | §§2–3, §3.2, §4, App. C.2, App. C.1.4, App. E.3 | Yes: locators updated |
 | 50% doubling | 212 days (171–249) | 207 days (166–240); abstract still "approximately every seven months" | No: uses say "about seven months" |
-| 80% horizon | "substantially shorter" | "4-6x shorter"; 204-day doubling | No |
+| 80% horizon | "roughly 5x shorter" (§1, §8.3); 213-day doubling (§4.2.1) | "roughly 5x shorter" (§1) and "4-6x shorter" (§3.2.1); 204-day doubling | No |
 | Model count | 13 / 11 / 12 | 12 (+4 near-frontier) / 11 | No |
 | Task count | 170 / 169 / 149 (133 baselined) | 170 / 169 (148 baselined); 149/133 not found in the converted text | No |
 | Internal-PR scoring | 3.5 / 8 minutes per run; all faster to score than complete (App. B2) | Unchanged (App. C.2), exact strings confirmed | Locator only |
-| Forecast | Extrapolation | >1-month horizon mid-2028 to mid-2031, central mid-2029 | No: no forecast adopted |
+| Forecast | late 2028 to early 2031, central late 2029 (§1, §7.1) | mid-2028 to mid-2031, central mid-2029 (§1); Discussion interval mid-2028 to mid-2030 does not match | No: no forecast adopted |
 
 Conclusion: v3/v4 do not change the content the repository relies on (the
 definition, "about seven months", the dependence on suite, scaffold, baselining
@@ -271,3 +271,15 @@ P-2026-04: checklist not run; re-review blocked at the source-ground-truth step.
 - #158 stays open after this PR; P-2026-04 remains under Flow C.
 - The independent reviewer should re-check the v4 strings and the absence of
   v1's 149/133 statement in the unread tail (Appendices H.7–J).
+
+## Correction round 1 (2026-11-29)
+
+The independent review of ed29482 (`governance/reviews/issue-158-2026-11-29-independent-review.md`) returned Corrections required with three findings in the P-2025-02 brief. None of them reaches a repository use.
+
+1. 80% horizon: the v1 wording is now "roughly 5x shorter" (§1, §8.3) with the 213-day 80% doubling (§4.2.1). v4 is recorded as giving both "roughly 5x" (§1) and "4-6x" (§3.2.1). The implementation table row is corrected too.
+2. Trend bullet: "2024–2025 models 143 days" now reads "a fit on 2024 models gives 143 days (§4.1)".
+3. Forecast row: the v1 dates (late 2028 to early 2031, central late 2029) are given, and the v4 inconsistency between §1 and the Discussion/§5 is recorded. "Not adopted" stands.
+
+Finding 4 (unread Appendices H.7–J) is disclosed. It must be resolved, or accepted by the maintainer, before the final verification PR sets `Reviewed brief`. Finding 5 (two-PR path) is the gate-compatible state and is kept.
+
+Next: independent review of this delta; then a record-only commit.
