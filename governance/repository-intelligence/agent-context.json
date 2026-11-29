@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "7e89ac211a66cec7ee04d78c91bc2f54f8b8e67ff9ae8cd81f4f4cfb7e6fb706",
+    "digest": "fc5ec504622c9a9af7192ceee94d4ff1c6133c5341ed0f9690152edfa809773f",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -695,6 +695,11 @@
         "sha256": "bb096b06282e8f12a92e0a090afad06299fba82cc4e0680306f5481a8b485327"
       },
       {
+        "path": "governance/reviews/issue-153-2026-11-29-rereview.md",
+        "identity_mode": "content",
+        "sha256": "55ae3469532d658ea3b320a746fd284f01eca4a47e8fce123836e9225aeaaf9a"
+      },
+      {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
         "identity_mode": "content",
         "sha256": "9887da42ea614c861d594eb26a8aec57a9bd0458fd8a4ff2365e61c3fa422a33"
@@ -1147,7 +1152,7 @@
       {
         "path": "governance/work-records/2026-11-29-issue-153-phase1-flow-a.toml",
         "identity_mode": "content",
-        "sha256": "ff56b72a141b778157b0dee9545ba4bf21b5022c6db60daa8523dcab78ac6afb"
+        "sha256": "7dddc381230768a24fc29661c274eadeeed3cdcc733d4e14f9ae9dcab3ba14c8"
       },
       {
         "path": "governance/work-records/README.md",
@@ -3327,6 +3332,13 @@
     {
       "path": "governance/reviews/issue-153-2026-11-29-independent-review.md",
       "title": "Issue #153 phase 1, Batch A — independent review of the verification-proposal head",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-153-2026-11-29-rereview.md",
+      "title": "Issue #153 phase 1, Batch A — repeat independent review after correction round 1",
       "instructions": [
         "AGENTS.md"
       ]
