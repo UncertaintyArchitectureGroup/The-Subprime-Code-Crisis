@@ -1,6 +1,6 @@
 # Issue #158 (part 2) implementation record — METR appendices and final verification; Chen–Stratton 19 November edition
 
-Date: 2026-11-30. Owning issue: [#158](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/158)
+Date: 2026-11-29. Owning issue: [#158](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/158)
 (parent [#146](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/146)).
 Live plan: [#143](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/143).
 Branch `issue-158-flow-c-part-2`, from `main` at `c56bd54` (merge of PR #160,
@@ -67,7 +67,7 @@ all fit, no wording change. One sync change: the register's E-METR-Horizon
 version note, which said the state "stays `Needs re-review`", now says the
 appendices were read and points to the registry. Matrix rows retained.
 
-**State.** Registry and brief: Reviewed brief / Verified / **2026-11-30**; brief
+**State.** Registry and brief: Reviewed brief / Verified / **2026-11-29**; brief
 `independent_review = "Confirmed"` on the head under review, per the #153/#146
 pattern. The registry citation cell is unchanged from `main`, so the transition
 gate does not see an identity change (checked; see *Checks*). The work record
@@ -203,7 +203,7 @@ and Review cards. No verdict and no matrix row changes.
 
 ## State and the transition gate
 
-- P-2025-02: Reviewed brief / Verified / 2026-11-30 (proposed, same-PR).
+- P-2025-02: Reviewed brief / Verified / 2026-11-29 (proposed, same-PR).
 - P-2026-04: the registry citation cell changes to the 19 November edition, a
   changed source identity, so the gate requires Needs re-review / Needs
   re-verification / —. Those states are kept in registry and brief, although the
@@ -272,7 +272,6 @@ P-2026-04 (not proposed for `Verified` in this change):
 - Maintainer decision on the conditional REV-1 proposal.
 - Reviewer to confirm that the Chapter 1 and C2 edits do not change a P-2026-01
   use.
-- Dates: the register's "Assessment after #158 (part 2)" paragraphs carry
-  2026-11-29, the date of the maintainer decisions and uploads; the records, the
-  edition notes and the proposed `Last verified` carry 2026-11-30. The reviewer
-  may ask for one date.
+- Dates: every date in this change is 2026-11-29, the date of the maintainer
+  decisions, the uploads and this work. (A first draft used 2026-11-30 for the
+  records and the proposed `Last verified`; that was corrected before review.)

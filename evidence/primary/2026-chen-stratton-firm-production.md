@@ -9,7 +9,7 @@ current_use = ["README.md", "report/01_the_illusion.md", "report/02_broken_mecha
 
 # Chen–Stratton: AI adoption and firm software production
 
-## Flow C re-review against the 19 November 2026 edition — 2026-11-30, #158 (part 2)
+## Flow C re-review against the 19 November 2026 edition — 2026-11-29, #158 (part 2)
 
 **Current state.** This section is the current review of P-2026-04. It
 supersedes the dated sections below, which are history. The registry citation
@@ -356,7 +356,7 @@ rests on descriptive uptake data, not a causal test of AI review.
 
 The reassessment of COD-1 and REV-1 is in the register's Code and Review cards
 ("Assessment after #158 (part 2)") and the
-[#158 part 2 record](../../governance/reviews/issue-158-2026-11-30-part-2-implementation.md).
+[#158 part 2 record](../../governance/reviews/issue-158-2026-11-29-part-2-implementation.md).
 No verdict changes in this change.
 
 ### What this source does not establish
@@ -385,7 +385,7 @@ Every use in `Current use` (`README.md`, `report/01_the_illusion.md`,
 `report/02_broken_mechanics.md`, `report/appendices/mechanism-hypotheses.md`,
 `REFERENCES.md`) and the navigation entries (`evidence/primary/README.md`, the
 Faros brief's comparison) was re-audited against this edition; the per-use trace
-is in the [#158 part 2 record](../../governance/reviews/issue-158-2026-11-30-part-2-implementation.md).
+is in the [#158 part 2 record](../../governance/reviews/issue-158-2026-11-29-part-2-implementation.md).
 **Protocol outcome: No protocol change.**
 
 ## Flow C re-review attempt — 2026-11-29, #158: blocked by access (history)

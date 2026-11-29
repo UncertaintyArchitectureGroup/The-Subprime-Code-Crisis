@@ -217,7 +217,7 @@ standards, coordination and successful adaptation remain alternatives. Next:
 [Review #93](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/93)
 and [Integration #95](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/95).
 
-**Edition note, 2026-11-30 (#158 part 2):** the paragraph above describes
+**Edition note, 2026-11-29 (#158 part 2):** the paragraph above describes
 Chen–Stratton's 4 August 2026 edition. In the current 19 November edition the
 rise in formal change requests is marginally insignificant and reviewer
 participation is not reported; longer merge time, a longer wait for a first
@@ -631,7 +631,7 @@ errors, derived intervals, reporting discrepancies and the NBER comparison; the
 [#87 impact report](../../governance/reviews/issue-87-2026-10-22-source-impact.md)
 maps every affected Code/Review/Integration function, including the unmeasured ones.
 
-**Edition note, 2026-11-30 (#158 part 2):** this entry now describes the 19
+**Edition note, 2026-11-29 (#158 part 2):** this entry now describes the 19
 November 2026 edition, re-reviewed from a maintainer-supplied text extract (see
 the [brief](../../evidence/primary/2026-chen-stratton-firm-production.md)). The
 reviewed 4 August 2026 edition reported, with pooled coefficients, about +30%
@@ -717,7 +717,7 @@ still about seven months; no use here quotes it. The
 [brief](../../evidence/primary/2025-metr-task-horizon.md) records the version
 history and every change. The earlier #146 note, which marked these uses as
 resting on v1 pending re-review, is superseded by this note. Appendices H.7–J,
-unread in the first pass, were read from the full v4 PDF on 2026-11-30 (#158
+unread in the first pass, were read from the full v4 PDF on 2026-11-29 (#158
 part 2); they change nothing used here. The
 [Source Registry](../../evidence/SOURCES.md) records the source's current state.
 No verdict rests on this source.
@@ -1291,7 +1291,7 @@ month-12 coefficients. The reasons the verdict was not raised after #146 (no
 family measures correct accepted change; NBER's outcome populations differ;
 ALT-3 and ALT-5 remain live) are not affected by the new edition, so no change
 is proposed. The source's state stays `Needs re-review` in this change because
-its registry identity changed ([#158 part 2 record](../../governance/reviews/issue-158-2026-11-30-part-2-implementation.md)).
+its registry identity changed ([#158 part 2 record](../../governance/reviews/issue-158-2026-11-29-part-2-implementation.md)).
 
 **Evidence matrix — COD-1 — verdict: Provisional support**
 
@@ -1506,7 +1506,7 @@ has no pre-period at all, the merge-time baseline halved between editions
 without explanation, and the source's state stays `Needs re-review` in this
 change. Whether the component's verdict should change after the source is
 verified is a separate decision, recorded as a proposal for the maintainer in
-the [#158 part 2 record](../../governance/reviews/issue-158-2026-11-30-part-2-implementation.md);
+the [#158 part 2 record](../../governance/reviews/issue-158-2026-11-29-part-2-implementation.md);
 nothing is changed here.
 
 *REV-1, demand/capacity mechanism and quality/ownership consequences.* The row

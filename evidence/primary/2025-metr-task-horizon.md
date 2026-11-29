@@ -2,17 +2,17 @@
 source_ids = ["P-2025-02"]
 evidence_review = "Reviewed brief"
 integration_audit = "Verified"
-last_verified = "2026-11-30"
+last_verified = "2026-11-29"
 independent_review = "Confirmed"
 current_use = ["README.md", "report/02_broken_mechanics.md", "REFERENCES.md", "report/appendices/mechanism-hypotheses.md"]
 +++
 
 # METR: long-task capability, measurement and verification boundaries
 
-## Re-review completed against the full v4 PDF — 2026-11-30, #158 (part 2)
+## Re-review completed against the full v4 PDF — 2026-11-29, #158 (part 2)
 
 **Current state (proposed in this change).** Evidence review = **Reviewed
-brief**; Integration audit = **Verified**; Last verified = **2026-11-30**, under
+brief**; Integration audit = **Verified**; Last verified = **2026-11-29**, under
 the [same-PR final verification rule](../../governance/status-model.md#same-pr-final-verification).
 The registry row's source identity (citation cell) is unchanged from the merged
 #158 part 1 state, so the transition gate does not treat this as a changed
@@ -91,7 +91,7 @@ paper" stands. No use depends on the footer.
 (M158-01 to M158-21) was re-checked against the full text; all fit, and only
 the register's E-METR-Horizon version note changes, because it stated the
 earlier `Needs re-review` state. The
-[#158 part 2 record](../../governance/reviews/issue-158-2026-11-30-part-2-implementation.md)
+[#158 part 2 record](../../governance/reviews/issue-158-2026-11-29-part-2-implementation.md)
 holds the trace. Matrix rows stay REV-1 (mechanism and consequences)
 `Weakens` / `Weak` and REV-2 `Cannot distinguish` / `Weak` (`metr-horizon`).
 **Protocol outcome: No protocol change.**
