@@ -251,8 +251,9 @@ The [issue-workflow playbook](governance/issue-workflow.md) implements this rule
 
 ### One issue, then a plan and approval checkpoint
 
-The live [master plan (#84)](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/84)
-owns the current sequence, dependencies and next proposed issue. Dated audits and
+The live [master plan (#143)](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/143)
+owns the current sequence, dependencies and next proposed issue. It succeeded
+[#84](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/84), which remains the historical record, on 2026-11-28. Dated audits and
 memory link to it; do not maintain a competing live plan. A successor plan needs
 an explicit maintainer decision and a link from the previous owner.
 
@@ -312,7 +313,7 @@ The **selected issue** remains the execution boundary until its whole acceptance
 is completed on actual `main`. Keep a single, inspectable **within-issue task
 plan**: the full list of completed, in-progress, blocked and queued subtasks,
 their dependency/priority order and observable completion conditions. The issue
-is the owner of this execution list; [master plan #84](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/84)
+is the owner of this execution list; [master plan #143](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/143)
 is the sole owner of the **cross-issue** order. Neither PR comments nor memory
 replace these owners. These status words are reporting descriptions, not new
 source states, issue lifecycle states, or approval gates.
@@ -342,7 +343,7 @@ pause or chat/context handoff**:
    blockers and unverified work; the single next subtask; the **full
    status-and-priority-ordered subtask list within that issue**; and what
    remains before the issue can close. Separately show the **current overall
-   issue sequence and priorities from #84**, without inventing a competing
+   issue sequence and priorities from #143**, without inventing a competing
    master plan. Once the issue is truly complete, use the existing
    next-issue approval checkpoint instead of inventing another task inside it.
 

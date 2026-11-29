@@ -2,13 +2,14 @@
 
 ## Snapshot
 
+- 2026-11-29: live master plan is [#143](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/143), successor to #84 (historical) by the maintainer decision of 2026-11-28. [#144](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/144) owns governance rules V1–V6; #133 is closed; its final metadata PR #142 is merged. Entries below are dated history.
 - 2026-10-24: Design [issue #133](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/133) full Chapter 5 content merged through [PR #141](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/pull/141), accepted main `480c01901f81e16e71671b57a36b2b8d907f4f78`, tree `97b8e75d5bbd124cca5ce03b8dc81fb9ea176da5`, identical to independently reviewed head. Postmerge [Main health #40133864628](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/actions/runs/40133864628) Success.
 - **Active #133** now on final source-only Flow D branch `issue-133-final-agarwal-verification`; one narrow metadata PR required to restore accepted use of P-2026-02 after actual-main confirmation. **Do not report issue complete until final PR review, checks, merge and main registry/brief parity.**
 - Historical governance #136 independent-review gap remains separately open.
 
 ## Active owners
 
-- [#133](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/133) owns Chapter5 and final source metadata, #88 editorial umbrella, #84 sole master plan.
+- [#133](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/133) owns Chapter5 and final source metadata, #88 editorial umbrella; #143 live master plan (was #84); #144 governance V1–V6.
 - #126 Code/Review is next **proposed, not selected** editorial issue, then #127→#128→#129→#130→#131→#132. Research #91 and other #89–99 remain separately owned; Quartz site publication #74/PR75 separate.
 
 ## Decisions

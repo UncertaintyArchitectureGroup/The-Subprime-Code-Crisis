@@ -54,8 +54,9 @@ provenance note or framework decision.
 
 The canonical cycle is in
 [AGENTS](../AGENTS.md#one-issue-then-a-plan-and-approval-checkpoint). The live
-[master plan #84](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/84)
-owns sequence and dependencies; dated audits and memory are navigation snapshots.
+[master plan #143](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/143)
+owns sequence and dependencies; #84 remains the historical record. Dated audits
+and memory are navigation snapshots.
 
 Before substantive work, record the selected issue, scope/acceptance and explicit
 maintainer approval. A queued item or approved roadmap is not approval to start
@@ -178,7 +179,7 @@ the owning issue, reconcile completed/partial/open ACs and actual PR/review/chec
 evidence, and maintain its **complete** status-, priority- and
 dependency-ordered subtask list. Present one next actionable subtask **within
 that issue** and the remaining closure conditions. The user-facing closing
-report also shows the separately maintained cross-issue priorities from #84.
+report also shows the separately maintained cross-issue priorities from #143.
 Keep checkpoints and the live plan within the canonical volume limit: about 300
 words per checkpoint, with detail in `governance/reviews/`, and the live master
 plan within two screens.
