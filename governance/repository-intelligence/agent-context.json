@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "edfcc36115dd1dc0867ed17b79f5ca24c6505ee57465b75da8df37070594588f",
+    "digest": "0cd665112a513877537e20cc5c3f8db788a76cb4eb1565f91e825ba4026adb6d",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -835,6 +835,11 @@
         "sha256": "be86d7823b6c4df1a85f9963279d3340953de8ff04ba898d8636bcc5f1fec949"
       },
       {
+        "path": "governance/reviews/issue-158-2026-11-29-part-2-rereview.md",
+        "identity_mode": "content",
+        "sha256": "6604bccac3ad16b987f943d1ae23c0d12cd0c38c73c750acabcbc71e42b46ff2"
+      },
+      {
         "path": "governance/reviews/issue-158-2026-11-29-part-2-review.md",
         "identity_mode": "content",
         "sha256": "bf42ad533fa1e2b9ca77315f204a3d86b84a2c2a85d39650fec6d24897b0a568"
@@ -1327,7 +1332,7 @@
       {
         "path": "governance/work-records/2026-11-29-issue-158-flow-c-part-2.toml",
         "identity_mode": "content",
-        "sha256": "4fe841953b80aff6c77643af205270098828a10976e69e56d64969ff556ee44c"
+        "sha256": "5a0aecfb47436b7addbaf6a51d6894f8c007e82b33418be014af1f2e95d08994"
       },
       {
         "path": "governance/work-records/2026-11-29-issue-158-flow-c.toml",
@@ -3851,6 +3856,13 @@
     {
       "path": "governance/reviews/issue-158-2026-11-29-part-2-implementation.md",
       "title": "Issue #158 (part 2) implementation record — METR appendices and final verification; Chen–Stratton 19 November edition",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-158-2026-11-29-part-2-rereview.md",
+      "title": "Issue #158 (part 2) — independent re-review of correction round 1 (Chen–Stratton wording; REV-1 proposal condition; P-2025-02 proposed final verification)",
       "instructions": [
         "AGENTS.md"
       ]

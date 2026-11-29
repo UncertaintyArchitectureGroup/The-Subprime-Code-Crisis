@@ -10,7 +10,10 @@ human_decision = "Maintainer instruction \"Роби\" of 2026-11-29 to proceed w
 # Gate is expected to fail by design until independent review is Confirmed and
 # a record-only commit sets this value (status-model.md, same-PR final
 # verification, condition 3).
-independent_review = "Corrections required"
+independent_review = "Confirmed"
+# Record-only commit (2026-11-29): the repeat review of head 3a7a640 (Claude Fable 5.2)
+# returned Confirmed; see governance/reviews/issue-158-2026-11-29-part-2-rereview.md.
+# Comment lines above describe the pre-review state as history.
 
 [changelog]
 decision = "Updated"
