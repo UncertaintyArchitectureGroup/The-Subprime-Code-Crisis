@@ -262,13 +262,13 @@ hypothesis receives a new verdict merely because this method was adopted.
 
 ### Evidence matrix
 
-A hypothesis card in the [register](../report/appendices/mechanism-hypotheses.md)
-may carry an evidence matrix. It makes the verdict inspectable. It does not
+Every hypothesis card in the [register](../report/appendices/mechanism-hypotheses.md)
+carries an evidence matrix. It makes the verdict inspectable. It does not
 replace the rationale next to the verdict. Use the
 [matrix template](templates.md#hypothesis-evidence-matrix). A label line names
 the hypothesis ID and repeats its current verdict. A table with exactly these
 columns follows it: `Source`, `Direction`, `Strength`, `Independence family`.
-Write one row per source and hypothesis.
+Write one row per source: a Source ID appears at most once in a matrix.
 
 - **Source:** one registered Source ID from `evidence/SOURCES.md`.
 - **Direction:** `Supports`, `Weakens`, `Contradicts` or `Cannot distinguish`,
@@ -280,13 +280,50 @@ Write one row per source and hypothesis.
 
 The verdict in the label must be the card's current verdict, from the table
 above. A `Plausible — triangulated` verdict needs `Supports` rows from at least
-two distinct independence families. The repository validator checks every
-matrix that is present: registered Source IDs, the allowed values and that
-triangulation rule. It cannot check that the label matches the prose verdict,
-or that the strength and family judgments are sound; independent review checks
-those. `Supported within scope` is not held to the two-family rule, because one
-rigorous study can support its own bounded finding. A matrix is optional; cards
-receive one through their owning research work, not because the format exists.
+two distinct independence families. `Supported within scope` is not held to the
+two-family rule, because one rigorous study can support its own bounded finding.
+
+**One matrix per hypothesis, or one per part of a split verdict.** A card whose
+heading names several hypothesis IDs carries one matrix for each ID. A hypothesis
+has one matrix. When the card gives one hypothesis different verdicts for
+different parts, as H0-B does today, it carries one matrix for each part instead.
+Each such label names the part in parentheses after the ID and gives that part's
+canonical verdict, for example
+`**Evidence matrix — H0-B (attenuation premise) — verdict: Provisional support**`
+and `**Evidence matrix — H0-B (capacity mechanism) — verdict: Open**`. Do not
+mix a matrix without a part and a matrix with a part for the same ID, and do not
+repeat a part.
+
+**Application.** Adopting this rule reassesses nothing and does not add matrices
+by itself. Cards that exist at adoption receive their matrices through their
+owning research cluster issue in the live plan
+[#143](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/143):
+
+| Cards | Owner |
+| --- | --- |
+| COD, REV, TST | [#146](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/146) (C1) |
+| INT, REQ, DES | [#147](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/147) (C2) |
+| INTG, DEP, OPS | [#148](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/148) (C3) |
+| VAL, ECO; H0-A to H0-R; the cross-cutting MKT, HUM, DEBT and BAL cards and the ALT competing explanations | [#149](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/149) (C4), unless #143 assigns a card to an earlier cluster |
+
+Until then, an existing card without a matrix is pending application, not a
+defect. From adoption on:
+
+- No verdict stronger than `Open` is assigned or changed without a matrix for
+  that hypothesis in the same change. This includes retaining a stronger verdict
+  in a dated successor assessment.
+- A `Plausible — triangulated` verdict without a matrix is invalid.
+
+**What the validator checks.** The repository validator checks every matrix
+that is present: registered Source IDs, no repeated Source ID, the allowed
+values, one matrix per hypothesis or part, and the two-family rule. It also
+rejects a card whose verdict paragraph (a paragraph that opens with a bold span
+naming a verdict) names `Plausible — triangulated` while the card has no matrix
+with that verdict. It does not compare the change with its base, so it cannot
+tell whether a stronger verdict was assigned or changed without a matrix.
+The author and independent review check that rule against the diff. The
+validator also cannot check that the label matches the prose verdict, or that
+the strength and family judgments are sound; independent review checks those.
 
 ## Integrate and hand off through existing flows
 

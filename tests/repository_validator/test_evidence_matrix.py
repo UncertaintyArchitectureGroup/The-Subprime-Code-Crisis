@@ -118,6 +118,91 @@ class EvidenceMatrixTests(unittest.TestCase):
     def test_empty_matrix_fails(self) -> None:
         self.assertEqual(codes(card("Open", "")), ["evidence-matrix-empty"])
 
+    def test_repeated_source_in_one_matrix_fails(self) -> None:
+        text = card(
+            "Plausible — triangulated",
+            "| P-2026-01 | Supports | Moderate | nber-marketplace |\n"
+            "| P-2026-01 | Supports | Strong | other-family |\n",
+        )
+        self.assertEqual(
+            sorted(codes(text)),
+            ["evidence-matrix-source-repeated", "evidence-matrix-triangulation"],
+        )
+
+    def test_second_matrix_for_same_hypothesis_fails(self) -> None:
+        text = (
+            card("Open", "| P-2026-01 | Supports | Weak | one |\n")
+            + "\n**Evidence matrix — H0-A — verdict: Provisional support**\n\n"
+            + HEADER
+            + "| P-2026-04 | Supports | Moderate | two |\n"
+        )
+        self.assertEqual(codes(text), ["evidence-matrix-duplicate"])
+
+    def test_split_verdict_with_distinct_parts_passes(self) -> None:
+        text = (
+            "### H0-B — Example card\n\n"
+            "**Evidence matrix — H0-B (attenuation premise) — verdict: Provisional support**\n\n"
+            + HEADER
+            + "| P-2026-01 | Supports | Moderate | nber-marketplace |\n\n"
+            "**Evidence matrix — H0-B (capacity mechanism) — verdict: Open**\n\n"
+            + HEADER
+            + "| P-2026-04 | Cannot distinguish | Weak | chen-stratton-firms |\n"
+        )
+        self.assertEqual(codes(text), [])
+
+    def test_split_verdict_with_repeated_part_fails(self) -> None:
+        text = (
+            "### H0-B — Example card\n\n"
+            "**Evidence matrix — H0-B (premise) — verdict: Provisional support**\n\n"
+            + HEADER
+            + "| P-2026-01 | Supports | Moderate | one |\n\n"
+            "**Evidence matrix — H0-B (premise) — verdict: Open**\n\n"
+            + HEADER
+            + "| P-2026-04 | Supports | Weak | two |\n"
+        )
+        self.assertEqual(codes(text), ["evidence-matrix-duplicate"])
+
+    def test_split_part_mixed_with_unscoped_matrix_fails(self) -> None:
+        text = (
+            card("Open", "| P-2026-01 | Supports | Weak | one |\n")
+            + "\n**Evidence matrix — H0-A (premise) — verdict: Open**\n\n"
+            + HEADER
+            + "| P-2026-04 | Supports | Weak | two |\n"
+        )
+        self.assertEqual(codes(text), ["evidence-matrix-duplicate"])
+
+    def test_triangulated_verdict_without_matrix_fails(self) -> None:
+        text = (
+            "### COD-1 — Example card\n\n"
+            "**Assessment verdict, 2026-12-01:** COD-1 **Plausible — triangulated**\n"
+            "for the bounded proposition.\n"
+        )
+        self.assertEqual(codes(text), ["evidence-matrix-triangulated-missing"])
+
+    def test_triangulated_verdict_with_matrix_passes(self) -> None:
+        text = (
+            "### COD-1 — Example card\n\n"
+            "**Verdict:** **Plausible — triangulated**.\n\n"
+            "**Evidence matrix — COD-1 — verdict: Plausible — triangulated**\n\n"
+            + HEADER
+            + "| P-2026-01 | Supports | Moderate | nber-marketplace |\n"
+            "| P-2026-04 | Supports | Strong | chen-stratton-firms |\n"
+        )
+        self.assertEqual(codes(text), [])
+
+    def test_triangulated_mention_outside_verdict_paragraph_is_ignored(self) -> None:
+        text = (
+            "### COD-1 — Example card\n\n"
+            "**Assessment history:** no **Plausible — triangulated** verdict is assigned.\n\n"
+            "**Verdict: Open.**\n"
+        )
+        self.assertEqual(codes(text), [])
+
+    def test_existing_card_without_matrix_and_with_stronger_verdict_passes(self) -> None:
+        # Existing cards receive matrices through their owning cluster issue.
+        text = "### COD-1 — Example card\n\n**Starting verdict:** COD-1 **Provisional support**.\n"
+        self.assertEqual(codes(text), [])
+
     def test_fenced_example_is_ignored(self) -> None:
         text = "```markdown\n" + card("Plausible — triangulated", "| X | Y | Z | W |\n") + "```\n"
         self.assertEqual(codes(text), [])

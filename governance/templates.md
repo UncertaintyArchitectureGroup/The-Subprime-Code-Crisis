@@ -100,9 +100,10 @@ sets out the full interpretation rules.
 
 ## Hypothesis evidence matrix
 
-Use this inside a hypothesis card in the existing register, following the
-[matrix format](hypothesis-evaluation.md#evidence-matrix). Do not create a
-second register.
+Every hypothesis card in the existing register carries one, following the
+[matrix format](hypothesis-evaluation.md#evidence-matrix). Existing cards
+receive theirs through their owning cluster issue. Do not create a second
+register.
 
 ```markdown
 **Evidence matrix — <hypothesis ID> — verdict: <current verdict>**
@@ -113,8 +114,10 @@ second register.
 ```
 
 The label's hypothesis ID must appear in the card heading. The verdict must be
-one of the six canonical verdicts and match the card's prose verdict. The matrix
-does not change source status or a verdict.
+one of the six canonical verdicts and match the card's prose verdict. Write one
+row per source. For a split verdict, write one matrix per part and name the part
+after the ID: `**Evidence matrix — <hypothesis ID> (<part>) — verdict: <verdict for that part>**`.
+The matrix does not change source status or a verdict.
 
 ## Post-merge plan checkpoint
 

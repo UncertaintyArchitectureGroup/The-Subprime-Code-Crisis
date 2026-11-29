@@ -73,6 +73,11 @@ Use them with the [comparison method](../../governance/hypothesis-evaluation.md#
 and [source-to-hypothesis comparison record](../../governance/templates.md#source-hypothesis-comparison)
 to ask which explanation a result can actually distinguish.
 
+Each card carries an [evidence matrix](../../governance/hypothesis-evaluation.md#evidence-matrix)
+of sources, direction, strength and independence family. Cards written before
+that rule receive their matrices through the owning cluster issue; until then,
+the verdict rationale in the card is the record.
+
 ## Common assessment contract
 
 These are the rules for reading and testing every card. The
