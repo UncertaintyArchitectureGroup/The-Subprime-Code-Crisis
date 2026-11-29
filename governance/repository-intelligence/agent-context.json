@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "33eeb0b69d7539c6437525dbe94973f13281ff09a742ea9d2512ab20a914f228",
+    "digest": "74c2b5570fe90c305c93092c30aa59b4e31caad3130d91a110ab5f4ca35775d5",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -52,7 +52,7 @@
       {
         "path": "AGENTS.md",
         "identity_mode": "content",
-        "sha256": "7d7f75bbfb86c0a80d57d74716fd9f0eed83314ecb25f7376e6e1ff04b55c58d"
+        "sha256": "600e50cac7ffee4b84894ac89ac297685cbbdfe82f3f18f43b1a9afdf5422e49"
       },
       {
         "path": "ARTIFACT_MODEL.md",
@@ -62,7 +62,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "cbfe43eb7a757e2118643410cf311c33ce10562e9fde0c8a866d29543318fd4d"
+        "sha256": "de8553b70c2543ecddaf97ed61e821801a2d665a783570634c1ed9b84f438271"
       },
       {
         "path": "CITATION.cff",
@@ -72,7 +72,7 @@
       {
         "path": "CONTRIBUTING.md",
         "identity_mode": "content",
-        "sha256": "21ef801750d2963441dce5a56a4074813671d7111238db16823e99b11feccf7e"
+        "sha256": "210f8febca0873aa05d2dc03a628872852755fb6676c6f478cc3df0fbe83dec2"
       },
       {
         "path": "DOCTRINE.md",
@@ -347,7 +347,7 @@
       {
         "path": "governance/README.md",
         "identity_mode": "content",
-        "sha256": "121b3dc445c32f65e2c38d771813adfce0554eeb3f15edaf5d162a5f0721ba99"
+        "sha256": "495e40c4b70c2b68dd4ab8caa60f03692bb80601bf94ae13f1fee77920de0cb2"
       },
       {
         "path": "governance/content-synchronization.md",
@@ -367,7 +367,7 @@
       {
         "path": "governance/hypothesis-evaluation.md",
         "identity_mode": "content",
-        "sha256": "bd6ed865a681f219f11dcf27fa7b6a5ca043ecb1000230d6955c1b8321ee2062"
+        "sha256": "6e23d0d54dd3f7f3a173e1949ba4f45304f37c3ecd2963b384677556c4e2f2eb"
       },
       {
         "path": "governance/independent-review.md",
@@ -387,12 +387,12 @@
       {
         "path": "governance/issue-workflow.md",
         "identity_mode": "content",
-        "sha256": "110440a097b4ad0838d18e1550c2ba50b1e2271e2fcb59df3693cd79944f74e9"
+        "sha256": "8211471bc4038244b8b21e2526664684c33a3395696f654d52a2604349bea62e"
       },
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "274e82d4e91ed596f430278702a46ecc9a5ff91add7c322db1eed6ac9434d47f"
+        "sha256": "d744e1f7239a7de9f885b8d13292cd8daf3011d7d8f1e82c03616bc60a254bc7"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -547,7 +547,12 @@
       {
         "path": "governance/reviews/issue-144-2026-11-28-implementation.md",
         "identity_mode": "content",
-        "sha256": "78f85ed2016b466879b8142cb610e8ccebbe1f2b08b9813fe837032505ad5a1b"
+        "sha256": "387689dad8f9284620bd0cb569b3489545812c87634bb8435465bdbe0b07c9d0"
+      },
+      {
+        "path": "governance/reviews/issue-144-2026-11-29-independent-review.md",
+        "identity_mode": "content",
+        "sha256": "960d391deb04a64e80f17c39db604c9ebf7a5d9f1460f65d3842e6c09b911149"
       },
       {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
@@ -737,7 +742,7 @@
       {
         "path": "governance/status-model.md",
         "identity_mode": "content",
-        "sha256": "b97193a777bcc6b335dbd0765daedf0edab4d910df40f158f4726786d9b51004"
+        "sha256": "e02368189f3cbc13888038a81557d8ce804d774649ff13432d8a730698a11e43"
       },
       {
         "path": "governance/synchronization-matrix.toml",
@@ -747,7 +752,7 @@
       {
         "path": "governance/templates.md",
         "identity_mode": "content",
-        "sha256": "15fd09eea7509c8a82d5c4de5304403181017e8161aff82a1d173c8e60328205"
+        "sha256": "d779f5163821f1bf2aa25d45b04c74aacb6a24370d2fe0834a355417b1dbe7c0"
       },
       {
         "path": "governance/work-records/2026-08-04-evidence-state-integrity.toml",
@@ -982,7 +987,7 @@
       {
         "path": "governance/work-records/2026-11-28-issue-144-verification-v1-v6.toml",
         "identity_mode": "content",
-        "sha256": "ab4af71c6900b03c07578c8f328017117980468af1ac60a3d124c0b3a214fcd9"
+        "sha256": "1dcee48cbf5ae0d3241ff2636ee87217f133029663b2e44e5d6342c7aa794b68"
       },
       {
         "path": "governance/work-records/README.md",
@@ -1037,7 +1042,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "7791e5252fa0da43d8186a4a4553622c0a249a4af139f2821b04050efd623c59"
+        "sha256": "b5034111aa7995fdc8e6f518323db37fac66a61356b30be945ed6a464e79c17b"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -1055,9 +1060,19 @@
         "sha256": "3f39181bd9c301d0c09667eb63d562c134cea13bace44bfa318f60d5e83b26e7"
       },
       {
+        "path": "tests/.gitignore",
+        "identity_mode": "content",
+        "sha256": "862263fa1f46c20f0d1e4dac5ffcc75abd55c08211b2c3864c5f8764b9d87793"
+      },
+      {
         "path": "tests/__init__.py",
         "identity_mode": "content",
         "sha256": "7de89de3c06a319901184f6398687ce8dc2ab57b7c6189084dfd9880d87a6a7e"
+      },
+      {
+        "path": "tests/registry_fixture.py",
+        "identity_mode": "content",
+        "sha256": "7b54c689c1a89af2186c7094c725c9853f15aad4fde6add733d6b20a3ec72bbe"
       },
       {
         "path": "tests/repository_validator/__init__.py",
@@ -1072,7 +1087,7 @@
       {
         "path": "tests/repository_validator/test_evidence_matrix.py",
         "identity_mode": "content",
-        "sha256": "49363a7097e5bd7e168fc5c64586d291590cea6181794a67581ed62265457335"
+        "sha256": "1d7edfb006e04d92a04a8a3e19b7bdc284344260976cf0af6382b4a25b303131"
       },
       {
         "path": "tests/repository_validator/test_validator.py",
@@ -1082,12 +1097,12 @@
       {
         "path": "tests/test_evidence_state_integrity.py",
         "identity_mode": "content",
-        "sha256": "d3419ce175338787718eed1380ba0f4d87af63f19f8165e904d2e64e27ce9320"
+        "sha256": "a7eaadd36e37270932f3fef76917f1d3e9f744fda554771dda50547626252e4c"
       },
       {
         "path": "tests/test_merge_tree_check.py",
         "identity_mode": "content",
-        "sha256": "5d24c5fbad4dddd3e7e8b4511c91d505ff0a0b31ec7d0278dce751c925f7d644"
+        "sha256": "85a26200a0838dff1ebd7d32efe9682d3c76e02dc5b05032d5ee2993b1043a9a"
       },
       {
         "path": "tests/test_pr_governance_contract.py",
@@ -1097,7 +1112,7 @@
       {
         "path": "tests/test_repository_gate.py",
         "identity_mode": "content",
-        "sha256": "d8c58b415ea13bb141bfbf0695511c427407b080ef09096b4289ac60bafa1cad"
+        "sha256": "f31be935c91676677792d7deb7f8d7156642a76fd79c8c71624e66e4121597fe"
       },
       {
         "path": "tests/test_repository_intelligence.py",
@@ -1108,6 +1123,11 @@
         "path": "tests/test_tco_sensitivity.py",
         "identity_mode": "content",
         "sha256": "47ad65b8fea4a4781bc501b6b72659a7c0ae34819a8dd235c9a9d1badaecd5a2"
+      },
+      {
+        "path": "tools/.gitignore",
+        "identity_mode": "content",
+        "sha256": "862263fa1f46c20f0d1e4dac5ffcc75abd55c08211b2c3864c5f8764b9d87793"
       },
       {
         "path": "tools/RI-LICENSE.md",
@@ -1137,12 +1157,12 @@
       {
         "path": "tools/merge_tree_check.py",
         "identity_mode": "content",
-        "sha256": "0784c61410059296bc85b74df041434f8343a91a7dc7f9a97c98a1b467d79a7e"
+        "sha256": "c3524be434b6d82fc1d5458df510e696ea93e6a3dbf60e0e646810793f2544a4"
       },
       {
         "path": "tools/repository_gate.py",
         "identity_mode": "content",
-        "sha256": "7ea9b3a50d4dba628de1c62384610dc09ca764c28dcbf2ad1750c54700ada425"
+        "sha256": "512399fbc04691db413bb0d03f593760164bd075df97729553be1c0d8c2beefc"
       },
       {
         "path": "tools/repository_intelligence.py",
@@ -1167,12 +1187,12 @@
       {
         "path": "tools/repository_validator/evidence_matrix.py",
         "identity_mode": "content",
-        "sha256": "fbac56f6ab0d02d7817f4feb4a7191d74f37745f9898da0ee1aeaec879e29b44"
+        "sha256": "f1c2bb95542d252f5ad3301e1226f284e29667595393e346805a465ae9e2882a"
       },
       {
         "path": "tools/repository_validator/evidence_state.py",
         "identity_mode": "content",
-        "sha256": "12ab33363e1b699d991abe44a413fe8ec2e7f8e32a199996cd401fbf957fd3e6"
+        "sha256": "824fb4a2f48c896d40116e784a514db047edca4f5749c46d30007479aa341fa8"
       },
       {
         "path": "tools/repository_validator/markdown.py",
@@ -2850,6 +2870,13 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-144-2026-11-29-independent-review.md",
+      "title": "Issue #144 — independent review of the V1–V6 implementation",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
       "title": "#4 — final source verification after accepted main",
       "instructions": [
@@ -3557,8 +3584,22 @@
       ]
     },
     {
+      "path": "tests/.gitignore",
+      "title": "tests/.gitignore",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "tests/__init__.py",
       "title": "tests/__init__.py",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "tests/registry_fixture.py",
+      "title": "tests/registry_fixture.py",
       "instructions": [
         "AGENTS.md"
       ]
@@ -3629,6 +3670,13 @@
     {
       "path": "tests/test_tco_sensitivity.py",
       "title": "tests/test_tco_sensitivity.py",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "tools/.gitignore",
+      "title": "tools/.gitignore",
       "instructions": [
         "AGENTS.md"
       ]
