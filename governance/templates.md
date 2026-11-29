@@ -98,6 +98,27 @@ that fits several explanations may favor one for a stated reason; a statisticall
 nonsignificant difference alone does not establish equivalence. The method above
 sets out the full interpretation rules.
 
+## Hypothesis evidence matrix
+
+Every hypothesis card in the existing register carries one, following the
+[matrix format](hypothesis-evaluation.md#evidence-matrix). Existing cards
+receive theirs through their owning cluster issue. Do not create a second
+register.
+
+```markdown
+**Evidence matrix — <hypothesis ID> — verdict: <current verdict>**
+
+| Source | Direction | Strength | Independence family |
+| --- | --- | --- | --- |
+| <Source ID> | Supports / Weakens / Contradicts / Cannot distinguish | Strong / Moderate / Weak | <lowercase-hyphenated-label> |
+```
+
+The label's hypothesis ID must appear in the card heading. The verdict must be
+one of the six canonical verdicts and match the card's prose verdict. Write one
+row per source. For a split verdict, write one matrix per part and name the part
+after the ID: `**Evidence matrix — <hypothesis ID> (<part>) — verdict: <verdict for that part>**`.
+The matrix does not change source status or a verdict.
+
 ## Post-merge plan checkpoint
 
 ```markdown
@@ -149,8 +170,12 @@ continues to cover routine completion steps within the current issue.
 
 - Primary agent or reviewer:
 - Independent reviewer:
+- Reviewer model ID and session:
+- Access to the author's notes or session: None | <describe>
 - Flow reviewed:
 - Materials independently checked:
+- Originals opened by the reviewer (exact version and location; unopened originals):
+- Numbers recomputed (script or method; where not possible, why):
 - Applicable rival selection, predictions/results and diagnostic conclusions checked:
 - Outcome: Confirmed | Corrections required | Unresolved disagreement | Review unavailable
 - Discrepancies found:

@@ -13,8 +13,8 @@ extension of [AGENTS](../AGENTS.md#sdlc-hypotheses-and-complete-node-outcomes). 
 for relevant source assessments/searches. It runs inside the existing source and
 governance procedures, not as a new source flow.
 The [hypothesis register](../report/appendices/mechanism-hypotheses.md) owns the
-research content; [master plan #84](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/84)
-records the order of work. This is a method for testing the thesis and proposed
+research content; [live master plan #143](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/143)
+(successor to #84, now historical) records the order of work. This is a method for testing the thesis and proposed
 controls; adopting the method does not establish that either is correct.
 
 ## Start with a thesis and a discriminating question
@@ -260,6 +260,102 @@ a compulsory ladder. They do not replace claim classes, `Evidence review`,
 `Integration audit`, `Last verified` or independent-review outcomes. No existing
 hypothesis receives a new verdict merely because this method was adopted.
 
+### Evidence matrix
+
+Every hypothesis card in the [register](../report/appendices/mechanism-hypotheses.md)
+carries an evidence matrix. It makes the verdict inspectable. It does not
+replace the rationale next to the verdict. Use the
+[matrix template](templates.md#hypothesis-evidence-matrix). A label line names
+the hypothesis ID and repeats its current verdict. A table with exactly these
+columns follows it: `Source`, `Direction`, `Strength`, `Independence family`.
+Write one row per source: a Source ID appears at most once in a matrix.
+
+- **Source:** one registered Source ID from `evidence/SOURCES.md`.
+- **Direction:** `Supports`, `Weakens`, `Contradicts` or `Cannot distinguish`,
+  as in the [comparison method](#compare-explanations).
+- **Strength:** `Strong`, `Moderate` or `Weak`, judged from design, fit and
+  uncertainty for this hypothesis.
+- **Independence family:** a short lowercase hyphenated label. Rows that share
+  data, analysis, a version line or the author's own essays share one label.
+
+The verdict in the label must be the card's current verdict, from the table
+above. A `Plausible — triangulated` verdict needs `Supports` rows from at least
+two distinct independence families. `Supported within scope` is not held to the
+two-family rule, because one rigorous study can support its own bounded finding.
+
+**One matrix per hypothesis, or one per part of a split verdict.** A card whose
+heading names several hypothesis IDs carries one matrix for each ID. A hypothesis
+has one matrix. When the card gives one hypothesis different verdicts for
+different parts, as H0-B does today, it carries one matrix for each part instead.
+Each such label names the part in parentheses after the ID and gives that part's
+canonical verdict, for example
+`**Evidence matrix — H0-B (attenuation premise) — verdict: Provisional support**`
+and `**Evidence matrix — H0-B (capacity mechanism) — verdict: Open**`. Do not
+mix a matrix without a part and a matrix with a part for the same ID, and do not
+repeat a part.
+
+**Application.** Adopting this rule reassesses nothing and does not add matrices
+by itself. Cards that exist at adoption receive their matrices through their
+owning research cluster issue in the live plan
+[#143](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/143):
+
+| Cards | Owner |
+| --- | --- |
+| COD, REV, TST | [#146](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/146) (C1) |
+| INT, REQ, DES | [#147](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/147) (C2) |
+| INTG, DEP, OPS | [#148](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/148) (C3) |
+| VAL, ECO; H0-A to H0-R; the cross-cutting MKT, HUM, DEBT and BAL cards and the ALT competing explanations | [#149](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/149) (C4), unless #143 assigns a card to an earlier cluster |
+
+Until then, an existing card without a matrix is pending application, not a
+defect. From adoption on:
+
+- Any assignment of, or change to, a verdict other than `Open` needs a matrix
+  for that hypothesis, or for that part of a split verdict, in the same change.
+  This covers all five verdicts other than `Open` in the table above, and
+  includes retaining such a verdict in a dated successor assessment.
+- A change from any other verdict to `Open` also needs a matrix in the same
+  change, so that the rows that no longer carry the earlier verdict can be
+  inspected. Keeping `Open` on a card that is already `Open` does not by itself
+  need one; that card receives its matrix through its owner above.
+- A `Plausible — triangulated` verdict without a matrix is invalid.
+
+**What the validator checks.** The repository validator checks every matrix
+that is present: registered Source IDs, no repeated Source ID, the allowed
+values, one matrix per hypothesis or part, and the two-family rule. It also
+rejects a card in which any paragraph, list item or table row names
+`Plausible — triangulated` (with an em dash, en dash or hyphen, in any letter
+case) for a hypothesis ID that has no matrix labelled with that verdict in the
+same card. A card is the text from a heading that names a hypothesis ID to the
+next heading of any level. The hypothesis ID forms are those of the register:
+`H0` and `H1` to `H5`; `H0-A` to `H0-R`; two or more capitals, a hyphen and
+digits, such as `COD-1`, `INTG-2` or `ALT-6`; and that form with a lower-case
+suffix, such as `ALT-6a`, which belongs to the card of its base ID (`ALT-6`).
+An en-dash range in a heading, such as `H1–H5`, names every ID in it.
+Evidence entries (`E-NBER`, `E-PENG`), Source IDs (`P-2026-01`), comparisons
+(`C1`) and questions (`Q1`) are not hypothesis IDs, so their sections are not
+cards. Matrix labels use the same forms and the same rule: a matrix labelled
+`H0` belongs under the H0 heading, and one labelled `ALT-6a` or
+`ALT-6 (ALT-6a)` under the ALT-6 heading. The ID a mention refers to is the
+card ID, or its suffixed sub-hypothesis, named in the sentence with the
+verdict; if that sentence names none, every such ID named in the paragraph or
+item; if it names none, every ID in the card heading. A matrix for one part of
+a split verdict counts for its ID, and also for the part when the part is a
+suffixed ID such as `ALT-6 (ALT-6a)`. Its limits are pinned by a test: a
+negated mention inside a card ("no `Plausible — triangulated` verdict") also
+fails, so write such text outside the cards or add the matrix; text under a
+heading that names no hypothesis ID is not checked, including a sub-heading
+inside a card and the H1–H5 table under *Hypotheses and distinguishing
+observations*; a verdict not written as those words is not detected; a colon
+ends a sentence, so in "COD-1: Open. COD-2: Plausible — triangulated." the
+mention is attributed to every ID in the paragraph (this fails closed); and an
+ID named only for contrast in the verdict sentence ("Unlike COD-2, the first
+hypothesis is …") takes the mention, so write the verdict with its own ID. It
+does not compare the change with its base, so it cannot tell whether a verdict
+was assigned or changed without a matrix.
+The author and independent review check that rule against the diff. The
+validator also cannot check that the label matches the prose verdict, or that
+the strength and family judgments are sound; independent review checks those.
+
 ## Integrate and hand off through existing flows
 
 Use Flow E for a defined search; route accepted new or changed sources through A
@@ -275,3 +371,5 @@ mixed or rejected. Complete all applicable procedural acceptance, then follow th
 [one-issue plan checkpoint](issue-workflow.md#one-issue-execution-and-plan-checkpoint).
 No requirement to prove every hypothesis or finish every node blocks an otherwise
 accepted first readable edition; the master plan records the selected release scope.
+The [edition criterion](content-synchronization.md#edition-release-check) still
+applies: such hypotheses are labelled open in the edition.

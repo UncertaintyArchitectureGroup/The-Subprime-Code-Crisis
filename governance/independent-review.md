@@ -4,7 +4,13 @@ This playbook is a mandatory procedural extension of [`AGENTS.md`](../AGENTS.md)
 
 ## Reviewer independence
 
-The reviewer must be a second agent or reviewer who did not produce the work. The reviewer must independently test the work and must not merely summarize or endorse the primary reviewer's notes. The same reviewer may satisfy Flow E's Independent Search Review and repository-wide Independent Review only when that review covers the complete Flow E output and all requirements below.
+The reviewer must be a second agent or reviewer who did not produce the work. The reviewer must independently test the work and must not merely summarize or endorse the primary reviewer's notes. A different model in a clean session, with no access to the author's notes, qualifies as an independent reviewer. The same reviewer may satisfy Flow E's Independent Search Review and repository-wide Independent Review only when that review covers the complete Flow E output and all requirements below.
+
+## Reviewer standard
+
+- The reviewer opens the originals itself. It does not rely on the author's quotes, briefs or summaries. An original that cannot be opened stays unresolved; it is not validated.
+- The reviewer recomputes numbers by script where possible, and records the script or method. Where a script is not possible, it records why and how it checked the number.
+- The review record names the reviewer's model ID and session.
 
 ## Materials to inspect
 
@@ -58,7 +64,7 @@ For `Review unavailable`, disclose the missing review and escalate. Work must no
 
 ## Required metadata
 
-Use the [independent review record](templates.md#independent-review-record) and record the primary reviewer, independent reviewer, flow, materials independently checked, outcome, discrepancies, corrections, human decision required, and review date.
+Use the [independent review record](templates.md#independent-review-record) and record the primary reviewer, independent reviewer, reviewer model ID and session, author-notes access, originals opened, numbers recomputed, flow, materials independently checked, outcome, discrepancies, corrections, human decision required, and review date.
 
 ## Relationship to verification
 

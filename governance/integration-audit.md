@@ -178,7 +178,11 @@ After approved corrections:
 
 When any defect remains, set `Integration audit = Corrections required` and `Last verified = —`, document the defect and affected locations, complete approved corrections, repeat all affected checks, and repeat independent review. Do not infer correction from a changed citation or plausible text.
 
-Only after all corrections are merged, the independent-review outcome is `Confirmed`, and the checklist below passes may the registry and brief be synchronized to `Integration audit = Verified` with the same `Last verified = YYYY-MM-DD`. Verification must describe the completed default-branch state.
+Only after all corrections are merged, the independent-review outcome is `Confirmed`, and the checklist below passes may the registry and brief be synchronized to `Integration audit = Verified` with the same `Last verified = YYYY-MM-DD`. Verification must describe the completed default-branch state. Under [same-PR final verification](status-model.md#same-pr-final-verification), the confirmed head whose tree becomes the merge tree is that state.
+
+### Cluster or edition audit
+
+When a cluster or edition issue uses the [per-cluster Flow D rule](status-model.md#flow-d--changed-repository-content), run one audit per source at the cluster's end. It must cover every use of that source changed during the cluster, in every chapter, against the final cluster state. A chapter that merged earlier in the cluster is not exempt. The checklist below applies once, to that end audit.
 
 ## Completion checklist
 

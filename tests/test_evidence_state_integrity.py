@@ -238,6 +238,55 @@ class EvidenceStateIntegrityTests(unittest.TestCase):
             errors,
         )
 
+    def test_changed_integration_surface_accepts_same_pr_reverification(self) -> None:
+        errors = validate_transition(
+            record(current_use="`README.md`"),
+            record(
+                current_use="`README.md`; `report/01_the_illusion.md`",
+                verified="2026-11-28",
+            ),
+        )
+        self.assertEqual(errors, ())
+
+    def test_changed_integration_surface_rejects_kept_date(self) -> None:
+        errors = validate_transition(
+            record(current_use="`README.md`"),
+            record(
+                current_use="`README.md`; `report/01_the_illusion.md`",
+                verified="2026-07-27",
+            ),
+        )
+        self.assertIn(
+            "changed verified integration surface requires Last verified = —",
+            errors,
+        )
+
+    def test_changed_integration_surface_rejects_earlier_date(self) -> None:
+        errors = validate_transition(
+            record(current_use="`README.md`"),
+            record(
+                current_use="`README.md`; `report/01_the_illusion.md`",
+                verified="2020-01-01",
+            ),
+        )
+        self.assertIn(
+            "changed verified integration surface requires Integration audit = Needs re-verification",
+            errors,
+        )
+
+    def test_changed_integration_surface_rejects_invalid_date(self) -> None:
+        errors = validate_transition(
+            record(current_use="`README.md`"),
+            record(
+                current_use="`README.md`; `report/01_the_illusion.md`",
+                verified="2026-13-40",
+            ),
+        )
+        self.assertIn(
+            "changed verified integration surface requires Last verified = —",
+            errors,
+        )
+
     def test_changed_integration_surface_accepts_full_reset(self) -> None:
         errors = validate_transition(
             record(current_use="`README.md`"),

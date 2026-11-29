@@ -6,6 +6,7 @@ from pathlib import Path
 import re
 
 from .contract import RepositoryContract, load_contract
+from .evidence_matrix import HYPOTHESIS_REGISTER, validate_evidence_matrices
 from .markdown import (
     extract_headings,
     heading_lines,
@@ -52,6 +53,7 @@ class RepositoryValidator:
         issues.extend(self._validate_required_headings())
         issues.extend(self._validate_status_model())
         issues.extend(self._validate_source_registry())
+        issues.extend(self._validate_evidence_matrices())
         unique = {
             (issue.path, issue.code, issue.message, issue.line): issue
             for issue in issues
@@ -237,6 +239,31 @@ class RepositoryValidator:
             else:
                 seen[record.source_id] = record.line
         return issues
+
+    def _validate_evidence_matrices(self) -> list[Issue]:
+        path = self._path(HYPOTHESIS_REGISTER)
+        if not path.is_file():
+            return []
+        source_ids: set[str] | None = None
+        registry_path = self._path(self.contract.source_registry)
+        if registry_path.is_file():
+            try:
+                records = parse_source_registry(
+                    registry_path.read_text(encoding="utf-8"),
+                    self.contract.registry.required_columns,
+                    self.contract.registry.sections,
+                    self.contract.registry.source_id_pattern,
+                )
+            except RegistryParseError:
+                source_ids = None
+            else:
+                source_ids = {record.source_id for record in records}
+        return [
+            Issue(HYPOTHESIS_REGISTER, issue.code, issue.message, issue.line)
+            for issue in validate_evidence_matrices(
+                path.read_text(encoding="utf-8"), source_ids
+            )
+        ]
 
     def _validate_source_record(self, record: SourceRecord) -> list[Issue]:
         relative = self.contract.source_registry

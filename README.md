@@ -42,7 +42,7 @@ Then decide whether to **continue the current approach, address a specific const
 | What should my team do? | [Team measurement and decision guide](protocols/02_operational_defense.md); for budget and policy decisions, [organizational guide](protocols/04_systemic_cure.md) |
 | Can I inspect the evidence or challenge the explanation? | [Nine-study comparison](report/appendices/mechanism-hypotheses.md#nine-source-comparison), [other explanations](report/appendices/mechanism-hypotheses.md#competing-explanations), and [Source Registry](evidence/SOURCES.md) |
 
-The [Repository Map](#repository-map) below contains the full library, appendices, contribution guidance and [live work plan](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/84). For specific management examples, see [what the records actually show](report/01_the_illusion.md#what-management-records-actually-show).
+The [Repository Map](#repository-map) below contains the full library, appendices, contribution guidance and [live work plan](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/143). For specific management examples, see [what the records actually show](report/01_the_illusion.md#what-management-records-actually-show).
 
 ## Key Takeaways
 
@@ -67,7 +67,7 @@ For corrections or evidence, use [Issues](https://github.com/UncertaintyArchitec
 | **Protocols** | Adaptable controls for engineers, teams, public evidence, and organizations | [Operational Protocols](protocols/README.md) |
 | **Scope and Doctrine** | Subject boundaries, evidence principles, claim boundaries, and reasoning rules | [Scope](SCOPE.md) and [Doctrine](DOCTRINE.md) |
 | **Artifact Model and Glossary** | How the documents fit together and what recurring terms mean | [Artifact Model](ARTIFACT_MODEL.md) and [Glossary](GLOSSARY.md) |
-| **Governance and work plan** | Workflows, approval, source states, verification, synchronization, independent review and current priorities | [`AGENTS.md`](AGENTS.md), [governance playbooks](governance/README.md), and [live plan #84](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/84) |
+| **Governance and work plan** | Workflows, approval, source states, verification, synchronization, independent review and current priorities | [`AGENTS.md`](AGENTS.md), [governance playbooks](governance/README.md), and [live plan #143](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/143) (successor to #84, now historical) |
 | **Citation and attribution** | Repository citation metadata, terminology provenance, and attribution boundaries | [`CITATION.cff`](CITATION.cff) and [Terminology & Attribution](TERMINOLOGY_AND_ATTRIBUTION.md) |
 | **History and review records** | Material evolution, dated assessments and inspectable work records | [Changelog](CHANGELOG.md), [dated reviews](governance/reviews/), and [work records](governance/work-records/) |
 

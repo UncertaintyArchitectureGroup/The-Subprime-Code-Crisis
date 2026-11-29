@@ -2,17 +2,17 @@
 
 ## Snapshot
 
-- 2026-11-28: maintainer approved a **research-first replan**. Live cross-issue plan is now [#143](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/143); [#84](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/84) is history.
-- Reason: 37/42 sources `Verified`, but the hypothesis register holds 28 `Open`, 4 `Provisional support`, no triangulated verdicts.
-- #136 post-merge independent review of PR #137 returned **Confirmed** ([record](reviews/issue-136-2026-11-28-independent-review.md)); this close-out PR records it.
-
-- 2026-11-28: R0 #145 Flow E prior-art search complete on branch `issue-145-r0-prior-art` (73 candidates; four independent search reviews, last Confirmed). Thesis and mechanism were public from 2023; no located pre-cutoff work combines all six elements or states E4. Claim wording awaits maintainer (AC-4).
+- 2026-11-29: live master plan is [#143](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/143), successor to #84 (historical) by the maintainer decision of 2026-11-28. [#144](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/144) owns governance rules V1–V6 (this PR). #133 is closed; its final metadata PR #142 is merged. Entries below are dated history.
+- Reason for the replan: 37/42 sources `Verified`, but the hypothesis register holds 28 `Open`, 4 `Provisional support`, no triangulated verdicts.
+- 2026-11-29: #136 close-out PR #150 merged (independent review of PR #137 **Confirmed**, [record](reviews/issue-136-2026-11-28-independent-review.md)).
+- 2026-11-29: R0 #145 prior-art search merged through PR #151 (73 candidates; four independent search reviews, last Confirmed). Thesis and mechanism were public from 2023; no located pre-cutoff work combines all six elements or states E4. Maintainer chose claim wording **W2** (contribution as decomposition) on 2026-11-29.
+- 2026-10-24: Design [issue #133](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/133) full Chapter 5 content merged through [PR #141](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/pull/141), accepted main `480c01901f81e16e71671b57a36b2b8d907f4f78`, tree `97b8e75d5bbd124cca5ce03b8dc81fb9ea176da5`, identical to independently reviewed head. Postmerge [Main health #40133864628](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/actions/runs/40133864628) Success.
 
 ## Active owners
 
-- #143 owns cross-issue order. Phase 0: [#144](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/144) verification proposal V1–V6 (awaiting maintainer decision; no AGENTS.md edit before approval) and #136 close-out.
-- Next proposed: R0 prior-art search [#145](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/145), then Flow A intake, clusters C1 #146 (#92–#94), C2 #147 (#89–#91), C3 #148 (#95–#97, #49), C4 #149 (#98, #99).
-- Paused: editorial #126–#131 until cluster verdicts; site #74/PR #75.
+- #143 owns cross-issue order; #144 governance V1–V6; #88 editorial umbrella.
+- Next: apply W2 to `TERMINOLOGY_AND_ATTRIBUTION.md`, then phase 1 Flow A intake [#153](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/153), then clusters C1 #146 (#92–#94), C2 #147 (#89–#91), C3 #148 (#95–#97, #49), C4 #149 (#98, #99).
+- Edition 1 target (maintainer, 2026-11-29): chapters 1–5 with W2 attribution, register with matrices and verdicts for H0–H5 and review, team diagnostic. Chapters 6–17 (#126–#132) move to Edition 2. Site #74/PR #75 paused until then.
 
 ## Decisions
 
@@ -25,5 +25,5 @@
 
 ## Next actions
 
-- Maintainer: review/merge this PR, then close #136 and decide #144.
-- After #144: select R0 #145.
+- After this PR merges: post-merge tree check on `main` (V1), close #136 and #145 (maintainer), update the #143 body to the Edition 1 sequence.
+- Then: W2 attribution PR, then #153.

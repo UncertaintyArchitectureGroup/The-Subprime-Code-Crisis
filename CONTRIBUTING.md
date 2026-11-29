@@ -110,7 +110,7 @@ comment. A source/research impact report and required maintainer decision preced
 substantive integration; source flows and independent review still apply.
 
 Follow the [one-issue cycle](governance/issue-workflow.md#one-issue-execution-and-plan-checkpoint)
-and [live master plan #84](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/84):
+and [live master plan #143](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/143) (successor to #84, now historical):
 complete the approved issue through all necessary PRs, independent review, main
 merge and acceptance. Then reread/revise the plan, present its current sequence
 and one next issue/scope, and wait for explicit approval before starting it.
@@ -121,7 +121,8 @@ After each meaningful subtask and at each deliberate session handoff, update the
 **active issue itself** with actual progress/AC evidence and the **full ordered
 subtask list**, showing done, active, blocked and remaining work with priorities
 and dependencies. The closing user report must identify the **next step in the
-same issue**, remaining acceptance and the current project issue order from #84.
+same issue**, remaining acceptance and the current project issue order from #143.
+Keep each checkpoint to about 300 words, with detail in `governance/reviews/`.
 Ask before material scope or priority changes, not before routine approved steps;
 see [the canonical checkpoint rule](AGENTS.md#within-issue-checkpoints-and-end-of-session-reporting).
 
@@ -175,7 +176,7 @@ For source-related work:
 11. complete the content synchronization assessment and changelog decision;
 12. pass independent review;
 13. resolve all corrections;
-14. mark integration `Verified` only when the independent-review outcome is `Confirmed` and all required corrections exist on the default branch.
+14. mark integration `Verified` only when the independent-review outcome is `Confirmed` and all required corrections exist on the default branch, or in the reviewed PR head under the [same-PR final verification rule](governance/status-model.md#same-pr-final-verification).
 
 Do not add a citation directly to the report without registering the source.
 
@@ -254,8 +255,9 @@ For substantial source work, prefer separate PRs for:
 1. registration and evidence brief;
 2. report integration and corrections;
 3. README or protocol changes, only when required and approved;
-4. independent-review corrections, when required;
-5. final verification-status update after the complete state exists on the default branch.
+4. independent-review corrections, when required.
+
+The final verification-status update may stay in the content PR when the reviewed head tree becomes the merge tree; otherwise it is a separate PR after the complete state exists on the default branch. See the [same-PR final verification rule](governance/status-model.md#same-pr-final-verification).
 
 ## License and conduct
 

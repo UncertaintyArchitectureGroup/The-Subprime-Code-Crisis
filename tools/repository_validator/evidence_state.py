@@ -205,6 +205,25 @@ def validate_brief_state(
     return tuple(errors)
 
 
+_ISO_DATE_RE = re.compile(r"^[0-9]{4}-[0-9]{2}-[0-9]{2}$")
+
+
+def _parse_date(value: str) -> date | None:
+    if not _ISO_DATE_RE.fullmatch(value):
+        return None
+    try:
+        return date.fromisoformat(value)
+    except ValueError:
+        return None
+
+
+def _is_later_date(new_value: str, old_value: str) -> bool:
+    """True when ``new_value`` is a valid date strictly after ``old_value``."""
+    new_date = _parse_date(new_value)
+    old_date = _parse_date(old_value)
+    return new_date is not None and old_date is not None and new_date > old_date
+
+
 def validate_transition(old: SourceRecord, new: SourceRecord) -> tuple[str, ...]:
     errors: list[str] = []
 
@@ -226,7 +245,18 @@ def validate_transition(old: SourceRecord, new: SourceRecord) -> tuple[str, ...]
         != set(registry_current_use_paths(new_current_use))
         or old.brief_link != new.brief_link
     )
-    if old.integration_audit == "Verified" and integration_surface_changed:
+    # Same-PR final verification (status-model.md): a changed surface may stay
+    # Verified only when this change records a valid verification date that is
+    # strictly later than the previous one. This is a consistency check, not
+    # proof of review.
+    reverified_in_change = new.integration_audit == "Verified" and _is_later_date(
+        new.last_verified, old.last_verified
+    )
+    if (
+        old.integration_audit == "Verified"
+        and integration_surface_changed
+        and not reverified_in_change
+    ):
         if new.integration_audit != "Needs re-verification":
             errors.append(
                 "changed verified integration surface requires Integration audit = Needs re-verification"
