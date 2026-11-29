@@ -31,6 +31,22 @@ This directory contains evidence briefs for original empirical studies.
 - **P-2025-11** — [Faros AI: team gains not seen at company level](2025-faros-ai-productivity-paradox.md). Report page only; vendor-customer telemetry, within-team comparisons, no causal identification.
 - **P-2025-12** — [He et al.: Cursor adoption, transient velocity and persistent complexity](2025-he-cursor-velocity-quality.md). arXiv v3, MSR '26; matched DiD and GMM in OSS; same author family as P-2026-02.
 
+## Phase 1 Flow A intake, Batch B — issue #153
+
+- **P-2023-03** — [Kazemitabaar et al.: Codex for young novices](2023-kazemitabaar-novice-code-generators.md). Assisted authoring gains; unaided and one-week differences not significant, not equivalence.
+- **P-2025-13** — [Chen et al.: an agent versus a copilot](2025-chen-agent-vs-copilot.md). 20 participants; 35-point correctness gain, lower user effort, comparable total time; tool-developer affiliation.
+- **P-2025-14** — [Stray et al.: Copilot at NAV](2025-stray-nav-copilot-longitudinal.md). No significant commit-activity change; adopters already more active.
+- **P-2026-07** — [Du et al.: LLM filtering of static-analysis alarms](2026-du-llm-static-false-positives.md). Large false-alarm reduction with missed true bugs; one firm, author/employer conflicts.
+- **P-2026-08** — [Crupi et al.: human and ChatGPT review recommendations](2026-crupi-manual-vs-automated-review.md). Low overlap; some meaningful extra comments.
+- **P-2026-09** — [Armesto and Kolb: orchestrated agentic delivery](2026-armesto-orchestrated-delivery.md). Retrospective, vendor-authored, descriptive; modelled effort.
+- **P-2026-10** — [Gardella et al.: Copilot versus a human pair](2026-gardella-pair-programming-retention.md). Higher performance, lower workload; imprecise one-week retest.
+- **P-2026-11** — [Singh et al.: deferred AI hints](2026-singh-deferred-ai-hints.md). Better hints at more time; no significant learning difference.
+- **P-2026-12** — [He et al.: an enterprise "2×" mandate and review load](2026-he-enterprise-2x-mandate.md). arXiv v3; observational panel; same author family as P-2025-12 and P-2026-02.
+- **P-2026-13** — [Kaufman et al.: judging LLM-generated assertions](2026-kaufman-llm-assertion-judgment.md). Poor accuracy on incorrect assertions; comments no overall help.
+- **P-2026-14** — [Balepur et al.: coding agents and comprehension](2026-balepur-agent-comprehension.md). Randomized; higher initial success, lower comprehension.
+- **P-2026-15** — [Bergh et al.: ChatGPT, recall and ownership](2026-bergh-chatgpt-retention-ownership.md). Higher scores, lower recall, equal decay.
+- **P-2026-16** — [Linux Foundation: OSS communities survey](2026-linux-foundation-oss-genai-survey.md). Self-selected survey; reported savings and maintainer burden.
+
 ## Inclusion criteria
 
 Eligible materials include:

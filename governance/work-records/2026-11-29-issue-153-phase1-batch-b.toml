@@ -1,0 +1,23 @@
+record_version = 1
+title = "Issue #153 phase 1 Batch B: Flow A registration and briefs for 13 #111 candidates"
+primary_flow = "Flow A — Add source, for P-2023-03, P-2025-13, P-2025-14, P-2026-07, P-2026-08, P-2026-09, P-2026-10, P-2026-11, P-2026-12, P-2026-13, P-2026-14, P-2026-15 and P-2026-16"
+human_decision = "Maintainer decision of 2026-11-29 on #143 names #153 as phase 1 (https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/143#issuecomment-7255882585); Batch B (the #111 candidates) approved by the maintainer on 2026-11-29 after Batch A merged in PR #155, as relayed by the coordinating session."
+independent_review = "Corrections required"
+# Pre-review placeholder: no independent review has taken place. The value is
+# one of the four allowed outcomes, blocks any Verified transition and records
+# no reviewer finding. See governance/reviews/issue-153-2026-11-29-batch-b-implementation.md.
+
+[changelog]
+decision = "Updated"
+reason = "Registers 13 new sources with evidence briefs, index and bibliography entries, which changes the evidence library readers and contributors use. No report claim, verdict, protocol, map or attribution text changes."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "doctrine", "repository-architecture", "reader-navigation", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
+
+[synchronization.non_applicable]
+contributor-guidance = "No rule, obligation or template changes; the existing Flow A procedure is applied."
+doctrine = "No term, claim class, claim boundary or attribution text changes; DOCTRINE.md, GLOSSARY.md and TERMINOLOGY_AND_ATTRIBUTION.md are unchanged."
+repository-architecture = "Uses the existing registry, brief and review-record layers."
+reader-navigation = "README.md and report navigation are unchanged; the only reader entry point changed is REFERENCES.md (bibliography entries)."
+report = "None of the 13 is used in the report; no hypothesis card, verdict, matrix or claim changes."
+protocols = "No protocol uses these sources; protocol outcome No protocol change for all 13."

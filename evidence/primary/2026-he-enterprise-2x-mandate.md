@@ -1,0 +1,225 @@
++++
+source_ids = ["P-2026-12"]
+evidence_review = "Reviewed brief"
+integration_audit = "In progress"
+last_verified = "—"
+independent_review = "Corrections required"
+current_use = ["REFERENCES.md"]
++++
+
+# He et al.: an enterprise "2×" mandate, AI adoption and review load
+
+## Current state — 2026-11-29, #153 Batch B
+
+Registered and briefed under Flow A in [#153](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/153)
+Batch B (#111 candidate D03, routed "Accept for Flow A" in the
+[#111 Candidate Register](../../governance/reviews/issue-111-2026-10-23-candidates.json)).
+Evidence review is **Reviewed brief**; integration audit is **In progress**;
+`Last verified` is `—`. No independent review has taken place. The front-matter
+value `independent_review = "Corrections required"` is a pre-review placeholder:
+it blocks any `Verified` transition and records no reviewer finding. See the
+[Batch B implementation record](../../governance/reviews/issue-153-2026-11-29-batch-b-implementation.md).
+
+## Citation, version and access
+
+Hao He, Shyam Agarwal, Yegor Denisov-Blanch, Pavel Azaletskiy, Sanmi Koyejo and
+Bogdan Vasilescu. *AI Writes Faster Than Humans Can Review: A Longitudinal Study
+of an Enterprise "2×" Mandate*. [arXiv:2607.01904v3](https://arxiv.org/abs/2607.01904v3),
+11 November 2026 (first submitted 3 July 2026; the abstract page read here does
+not list the v1 and v2 dates separately). No comment, journal reference or
+publisher DOI is listed; publication state is preprint.
+
+**P-2026-12; primary empirical research; observational longitudinal case study.**
+Reviewed object: arXiv **v3**, the current version. The #111 screen read **v1**
+(2 July 2026 per the Candidate Register); what changed between versions is not
+stated and v1 was not reopened. Read on 2026-11-29 through WebFetch (abstract
+page and v3 HTML, three passes; helper-model text conversion; quotes and numbers
+confirmed by exact-string prompts; figures and supplementary appendices not
+inspected as images; direct download refused by the egress proxy).
+
+## Research question, design and population
+
+Three research questions (§I): how much and how fast PR throughput rose after the
+mandate and what produced it (RQ1); whether the gain is uniform across developers,
+codebases and model generations (RQ2); how the organization absorbed the added
+throughput and at what cost to review and quality (RQ3). Setting (§III-A): one
+mid-sized B2B SaaS company that provided uncapped commercial AI coding tools; in
+June 2025 its CTO set a "2×" goal measured as merged PRs per engineer per month.
+Panel: January 2024 to April 2026; 802 developers, 196,212 non-bot PRs, 364
+active repositories; estimation sample "the 564 developers with at least three
+active months (451 adopters and 113 never-adopters)" (§III-B). Adoption is each
+developer's first observed use of Cursor or Claude Code in usage telemetry.
+Design: staggered difference-in-differences with developer fixed effects and
+several estimators (two-way fixed effects; calendar-month fixed effects, the
+authors' preferred variant; Callaway–Sant'Anna; Borusyak imputation; Poisson;
+an accumulated-use model). The authors treat the mandate as a catalyst and do not
+estimate a separate causal mandate effect. Footnote 1: "The company's role was
+limited to data sharing; it did not participate in the analysis or writing".
+
+## Directly observed and model-estimated findings
+
+Every summary result of §IV, favourable, null and adverse:
+
+- **Throughput (RQ1).** Abstract (verbatim): "the company eventually reached the
+  target, but only in the tenth month"; "PR throughput barely changed at the
+  mandate date"; throughput "increased by about 12% when each developer started
+  using AI" (partial quote). §I: "the gain follows each developer's own AI
+  adoption". §IV-A: mean PRs per active developer rose from 21.2 in the
+  pre-mandate baseline to 44.3 in April 2026 (2.09×); Table VIII prints 43.4 for
+  April 2026 (source-internal discrepancy, not explained). Table I: pooled
+  adoption coefficient +0.354\*\*\*, mandate-date term +0.093\*. Table II
+  (baseline model): adoption jump +0.143, accumulated-use slope +0.041 per unit,
+  total about +0.54. Preferred calendar-fixed-effects model: total +0.38; §IV-A
+  (verbatim): "We take this more conservative $1.46 \times$ as our main
+  estimate." Estimator sensitivity (Table VII): +Month FE +0.201\*\*\*, dropping
+  never-adopters +0.369\*\*\*, Borusyak +0.132 (p < 0.10), Callaway–Sant'Anna
+  +0.162 (**not significant**). §V-C states the range as "(+0.13 to +0.35 across
+  estimators, Suppl. D-D)"; a label-based adoption definition gives +0.410.
+- **Is it real work? (§IV-A, App. E, as extracted).** Median PR size rose from 35
+  to 61 lines; the share of PRs of ten lines or fewer fell from 31% to 22%; feature,
+  fix and maintenance PRs all grew. The authors read this as evidence against
+  PR splitting, not as evidence of the value of the code.
+- **Heterogeneity (RQ2, Table III, as extracted).** Gains in every seniority tier
+  (IC +0.235 to management +0.619; principal n = 16, management n = 42), with no
+  significant differences among the IC, senior, staff and principal tiers. Newer
+  (2022+) repositories +0.364\*\*\*; legacy repositories +0.117, **not
+  significant**. Model releases: §IV-B (verbatim) "the gain cannot be attributed
+  to particular model releases".
+- **Review load (RQ3, §IV-C).** "so the load per reviewer roughly doubled (2.0×)"
+  (PR volume 3.1×, reviewer pool 1.5×). Abstract (verbatim): "The cost of AI
+  adoption fell on code review, where load per reviewer doubled" and "automated
+  review exceeded human review in coverage within months of the mandate". Share
+  of PRs with any human review "fell from 89% to 68%"; automated AI review
+  "increased from ~19% to ~84%"; substantive human review "fell from ~39% to ~21%
+  of PRs".
+- **Per-PR effects of the created-by-ai label (Table IV, pooled / post-mandate).**
+  Comments +0.073\*\*\* / +0.083\*\*\*; review lead time +0.140\*\*\* /
+  +0.181\*\*\*; total cycle time +0.154\*\*\* / +0.202\*\*\*; review rounds −0.014 /
+  −0.007 and human coverage −0.016 / −0.002 (**not significant**); P(merged)
+  +0.006 / +0.011 (p < 0.10); P(revert) −0.059\*\*\* / −0.067\*\*\* (fewer reverts).
+- **Short-horizon quality proxies (Table I; App. E-D).** Developer-level revert
+  rate: adoption −0.004 (p < 0.10), mandate +0.003 (not significant), so no
+  increase. Follow-up fixes: AI-labelled PRs were followed by a fix within 7 days
+  5.3 percentage points more often (base 45.5%), against a placebo outcome gap of
+  4.8 points; §App. E-D (verbatim) "The fix-minus-placebo difference is 0.3
+  percentage points (p=0.78)"; 14 days 0.6 points (p = 0.63). The authors call
+  this suggestive only.
+- **Organization-level cycle time (App. C-D, as extracted).** The 90th-percentile
+  cycle time peaked near 66 hours and receded in 2026; the substantive-review
+  queue stayed slower (about 73 hours in 2026 versus about 63 hours before the
+  ramp).
+- §V (verbatim): "a near-doubling is attainable under favorable conditions and
+  over a long enough horizon".
+
+## Derived calculations
+
+Recomputed by script: 44.3 / 21.2 = **2.09** (43.4 / 21.2 = 2.05, so the Table
+VIII value would not give 2.09); exp(0.38) = **1.46**; exp(0.354) − 1 = **42.5%**;
+exp(0.093) − 1 = **9.7%**; exp(0.54) = **1.72**; exp(0.11) − 1 = **11.6%**
+(the abstract's "about 12%" matches the calendar-FE adoption jump, while the
+baseline jump +0.143 gives 15.4%); exp(0.181) − 1 = **19.8%** and exp(0.202) − 1
+= **22.4%** (post-mandate review lead and cycle time of AI-labelled PRs);
+3.1 / 1.5 = **2.07** (load per reviewer); 451 + 113 = 564. **Source-internal
+discrepancy:** 5.3 − 4.8 = **0.5** points, not the stated 0.3-point
+fix-minus-placebo difference; not resolved here and not adopted. The paper's
+microdata are proprietary, so no estimate can be reproduced.
+
+## Source-author interpretation
+
+AI adoption, not the mandate date, drove the throughput gain; a near-doubling is
+attainable under favourable conditions and a long horizon; the cost fell on
+review, which the organization absorbed by automating review coverage while
+substantive human review thinned. The authors read their estimates as an upper
+bound for less AI-forward settings.
+
+## Repository interpretation
+
+One firm, observational: merged-PR throughput per developer rose with each
+developer's own AI adoption (main estimate 1.46×; direction robust, size
+estimator-dependent, one estimator not significant). Because the counted output
+is merged PRs, the gain passed through the review gate in count terms. What
+changed at that gate is the composition of review: load per human reviewer about
+doubled, automated review replaced much human coverage, substantive human review
+roughly halved and AI-labelled PRs waited longer. Short-horizon quality proxies
+(reverts, follow-up fixes, merge rate) did not show harm, and reverts fell. The
+source does not measure defect detection, escaped defects, incidents,
+maintainability, understanding, ownership, active review effort or user value,
+so neither a preserved nor a lost review function is established.
+
+## Hypothesis cards this source bears on (AC-2)
+
+| Card | Direction | Why |
+| --- | --- | --- |
+| REV-1 | Mixed (review-process component supported; quality proxies not worse) | Load per reviewer 2.0×, substantive human review ~39% → ~21%, AI-labelled PRs' review lead +0.181 and cycle time +0.202 post-mandate (§IV-C, Table IV) fit the waiting and thinner-review part. Against harm within the horizon: reverts fell, the fix-minus-placebo difference is null (p = 0.78), merge probability did not fall, and the P90 cycle time receded in 2026. Ownership and detection are unmeasured. |
+| H0-B | Context | Accepted work grew (merged PRs) and review was absorbed by automation; useful delivery, release and user outcomes are not measured, so attenuation of useful outcomes is neither shown nor refuted. |
+| H0-A | Context | Merged PRs are already downstream of review; the source compares no implementation-stage gain with gains at release or operation. |
+| ALT-1 | Context (partly consistent) | Automated review supplied coverage while short-horizon quality proxies held, which fits functional substitution in part; the substitute's detection and ownership functions were not observed (`AGENTS.md`: fewer manual steps alone are insufficient). |
+| REV-2 | Context | Automated AI review was adopted, not evaluated as a specified remedy against a comparator. |
+| ALT-5 | Context | Adoption not randomized; estimator range +0.13 to +0.35 with Callaway–Sant'Anna not significant; label-based adoption differs; one AI-forward firm, read by the authors as an upper bound; model releases not separable from calendar trends. |
+| ALT-6a | Context | No value or cost outcome; per-developer Claude Code spend rose about 20× over the window (as extracted), unpriced against benefits. |
+
+**Source hypothesis comparison.** The thesis predicts that faster production
+raises review demand and, without adaptation, waiting, thinner review or
+quality loss; ALT-1 predicts that capacity or substitutes absorb the demand
+without loss. The source shows higher demand, partly automated substitution,
+longer waits for AI-labelled PRs and no short-horizon quality proxy harm. It
+cannot discriminate between "review function preserved by automation" and
+"review function weakened but not yet visible", because detection, escaped
+defects and ownership were not measured and the horizon is short. Strength if
+used: moderate for the review-load and coverage observations (large panel,
+within-firm), weak for any quality conclusion.
+
+**Dependence.** Hao He, Shyam Agarwal and Bogdan Vasilescu also wrote
+[P-2025-12](2025-he-cursor-velocity-quality.md) and
+[P-2026-02](2026-agarwal-agent-adoption.md). This study uses separate,
+proprietary enterprise data, so its data are not shared with those OSS panels,
+but the three share authors, research group and measurement approach; a matrix
+should record them as one author family and not count them as independent
+confirmations of each other's framing.
+
+## What the source does not establish
+
+A causal mandate effect; that the gain generalizes to other firms or legacy
+codebases; the value of the added PRs; defect detection, incidents,
+maintainability, review effort in hours, understanding or ownership; that
+automated review preserves the human review function; effects of particular
+model releases.
+
+## Limitations, conflicts and external validity
+
+Observational staggered adoption with a flat pre-trend but no randomization;
+accumulated-use slopes are associational; the created-by-ai label is not
+randomized and may select safer changes; merge, revert and fix rates are
+short-horizon proxies; bots are a large share of review rows; late in the window
+auto-approval biases per-PR latency estimates toward zero; one AI-forward
+company with uncapped budgets and a public target; proprietary data (code is
+public). Affiliations: Carnegie Mellon University, Stanford University and an
+independent researcher; Hao He is now at Microsoft (work done at CMU). No
+funding or acknowledgements statement appears in the text read. No company
+employee is an author.
+
+## Repository locations using the source
+
+- `REFERENCES.md`: bibliography entry added in #153 Batch B. No report, README,
+  map, protocol or attribution use.
+
+## Repository integration audit
+
+- Source ID and exact version: P-2026-12, arXiv v3 (2026-11-11), read 2026-11-29.
+- Search on 2026-11-29: ID, "2607.01904", "Mandate", "2×", author names,
+  "196,212", "802 developers" across `report/`, `README.md`, `protocols/`,
+  `REFERENCES.md`, `evidence/`, `TERMINOLOGY_AND_ATTRIBUTION.md`, `GLOSSARY.md`,
+  `DOCTRINE.md`. "Mandate" occurs only in unrelated report text; the #111 review
+  records mention the candidate as history, not as a use.
+- Trace and script: [Batch B implementation record](../../governance/reviews/issue-153-2026-11-29-batch-b-implementation.md).
+- Protocol outcome: **No protocol change**.
+- Integration status: **In progress**; Last verified —.
+
+## Independent review
+
+- Primary agent: #153 Batch B implementer (Claude, this session).
+- Independent reviewer: to be arranged (proposed: Claude Fable 5.2, in a clean
+  session without the author's notes).
+- Outcome: none yet; the front-matter value is a pre-review placeholder.
+- Review record: —
+- Review date: —

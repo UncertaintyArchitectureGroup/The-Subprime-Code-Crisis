@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "31c38a8087bdc80d371864568f5656e1e60e4c140c6ac1005b16c846db8bd560",
+    "digest": "94379f97e0cb956087392676b507847c8e9194209dc17b8729acff8a1ca001dc",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -62,7 +62,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "bed5bc0dc22ea5766b5e6033d92129f51633fd6baf048d1f81a3de7af86ba914"
+        "sha256": "65f1eff0d7f6506cb8ae86a7fe2b2fe6b7b24492f1625e39a0b8cc0702d6fb50"
       },
       {
         "path": "CITATION.cff",
@@ -97,7 +97,7 @@
       {
         "path": "REFERENCES.md",
         "identity_mode": "content",
-        "sha256": "b3712be93318bb9949f1bc70bcfa92bd5076a9d77a522dc7c20705be6ea13faf"
+        "sha256": "500e89dcd66d8bb3b6bf13e66494d6ab40840c4b2db6965335f6fa01c8dcfa32"
       },
       {
         "path": "SCOPE.md",
@@ -127,7 +127,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "cdf5fb2063a0a9f3a051f3ae5f2305e054dca660960daee0b5307a07b6ff30ce"
+        "sha256": "95aa81168e0eaa05dc8c8a9fd0e3b17cbc830ed98fe7d1d3fb7a8ace36cc5f23"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -220,6 +220,11 @@
         "sha256": "0ff34e0f3717d8b2cedbe4e45f45e10a81db0f4fb919aa1537a02f3147d754bb"
       },
       {
+        "path": "evidence/primary/2023-kazemitabaar-novice-code-generators.md",
+        "identity_mode": "content",
+        "sha256": "e5ad54cda9919acd676852eb987d7064baca6d4ab93415ecc69095dfd4fa0853"
+      },
+      {
         "path": "evidence/primary/2023-mckinsey-developer-task-study.md",
         "identity_mode": "content",
         "sha256": "2bd13aed8fd6e58e8ee36dd3a0984bfc31aa1f7c41ff2dc133303b581ae545c3"
@@ -238,6 +243,11 @@
         "path": "evidence/primary/2024-stackoverflow-ai-attitudes.md",
         "identity_mode": "content",
         "sha256": "b4f50edcca331d5b318ff91c89799635ea5e0034682ee2dced7d92e3efba5c0e"
+      },
+      {
+        "path": "evidence/primary/2025-chen-agent-vs-copilot.md",
+        "identity_mode": "content",
+        "sha256": "087403b85f85365809834b6a2f3b19063a0b9e73fdd39c51650925ace0f52322"
       },
       {
         "path": "evidence/primary/2025-cloudzero-ai-budget-intentions.md",
@@ -295,6 +305,11 @@
         "sha256": "d0ed34fe60fcce88cd1a6d869e0077ae4daa3c6df592c934a2be0e79d981a795"
       },
       {
+        "path": "evidence/primary/2025-stray-nav-copilot-longitudinal.md",
+        "identity_mode": "content",
+        "sha256": "59eae7b1dc1e0a9c5b1c100ffc227782313a61d61560156c075e78bee784ef5b"
+      },
+      {
         "path": "evidence/primary/2025-xu-copilot-oss-activity.md",
         "identity_mode": "content",
         "sha256": "36354be0835a612eb83d6ad9a357bc995a50e046f0409c62411edd71d41cb1e7"
@@ -315,14 +330,64 @@
         "sha256": "8116d8cc7835972aa4b579d562ecc48298e8d929ce67ccf688312f68e851662e"
       },
       {
+        "path": "evidence/primary/2026-armesto-orchestrated-delivery.md",
+        "identity_mode": "content",
+        "sha256": "ca2d8f2a61daf9aa452e9d0237292431a341b0339434f93df2794bb51e851c54"
+      },
+      {
+        "path": "evidence/primary/2026-balepur-agent-comprehension.md",
+        "identity_mode": "content",
+        "sha256": "df488307e85090591fdca5ca63c743f82532e3b89362e3c84a2cfb672c742129"
+      },
+      {
+        "path": "evidence/primary/2026-bergh-chatgpt-retention-ownership.md",
+        "identity_mode": "content",
+        "sha256": "055c7ea4f9403fab58246b27fd831354573ddab68c7236cd66ce8ac64c534975"
+      },
+      {
         "path": "evidence/primary/2026-chen-stratton-firm-production.md",
         "identity_mode": "content",
         "sha256": "ce0ac4709d22582e41487bed602466a9409bc8e22980a0f0c42e2f1e252b247e"
       },
       {
+        "path": "evidence/primary/2026-crupi-manual-vs-automated-review.md",
+        "identity_mode": "content",
+        "sha256": "a90c31dac4d900312ac7bddfaa9f2ccb2f7958fbd4287bbe14e03b6f0df86816"
+      },
+      {
+        "path": "evidence/primary/2026-du-llm-static-false-positives.md",
+        "identity_mode": "content",
+        "sha256": "b3d4c5f59bb713b39376b5dd719b817dadf02d25a69bf045706fd5b3ec439380"
+      },
+      {
+        "path": "evidence/primary/2026-gardella-pair-programming-retention.md",
+        "identity_mode": "content",
+        "sha256": "69af89729f5cb8f9c9aeae5fd6b8d32896540ecde937f6beb0551cd0c0c253c7"
+      },
+      {
+        "path": "evidence/primary/2026-he-enterprise-2x-mandate.md",
+        "identity_mode": "content",
+        "sha256": "50308d2f55ef72e9851ca605d357901ca4c816d437d49f24e674cdf65fc7d6df"
+      },
+      {
+        "path": "evidence/primary/2026-kaufman-llm-assertion-judgment.md",
+        "identity_mode": "content",
+        "sha256": "605558b22687542919fb1963cc66480b0ab99b8fdbb758cfbc0a2f238ab12e51"
+      },
+      {
+        "path": "evidence/primary/2026-linux-foundation-oss-genai-survey.md",
+        "identity_mode": "content",
+        "sha256": "5c7a9e9d1d5affcb3e673004f6d70a05d7867db834c098cada1c7838159a2976"
+      },
+      {
         "path": "evidence/primary/2026-metr-productivity-design-update.md",
         "identity_mode": "content",
         "sha256": "ec81ba89ba557f15b0d304373a193be93858ce7115f860a538e3e57618d2ce59"
+      },
+      {
+        "path": "evidence/primary/2026-singh-deferred-ai-hints.md",
+        "identity_mode": "content",
+        "sha256": "b72024df4043b28251db23d151b1459a02f84a2a12796fe4b072ce93400d4308"
       },
       {
         "path": "evidence/primary/2026-writing-code-vs-shipping-code.md",
@@ -332,7 +397,7 @@
       {
         "path": "evidence/primary/README.md",
         "identity_mode": "content",
-        "sha256": "55388369e280df718c7b1b668c2d1e2d90934793aa8f2ae099bbdd939c0b7a06"
+        "sha256": "19a6e5d4d07dd696601a6127c60f9608baba7a2c30a322fd17db19eb761502e4"
       },
       {
         "path": "evidence/secondary/2023-boeckeler-genai-delivery.md",
@@ -437,7 +502,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "ec4ea5cbf1b3a969015bc383aa6feae835d6be99aad5838cf38e8386026e4a24"
+        "sha256": "8b1ad9037227d172da9c04c0885a73063051ec3a85211dc672c370847df0777e"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -683,6 +748,11 @@
         "path": "governance/reviews/issue-145-2026-11-29-w2-review-3.md",
         "identity_mode": "content",
         "sha256": "9777bd042c7a089c68438ad7dca90878e5c66b942d870ce599abeff9c1ee22de"
+      },
+      {
+        "path": "governance/reviews/issue-153-2026-11-29-batch-b-implementation.md",
+        "identity_mode": "content",
+        "sha256": "1463aa18ee77aea7c8a5387e981293106224c3db1731ed7831ce4e5467558149"
       },
       {
         "path": "governance/reviews/issue-153-2026-11-29-implementation.md",
@@ -1158,6 +1228,11 @@
         "path": "governance/work-records/2026-11-29-issue-145-w2-attribution.toml",
         "identity_mode": "content",
         "sha256": "3832c2373e6b05a1a4ca5eb03d6286356e38069e4023a7ea646c079804039dde"
+      },
+      {
+        "path": "governance/work-records/2026-11-29-issue-153-phase1-batch-b.toml",
+        "identity_mode": "content",
+        "sha256": "a6b26167edfc29ba099f64f0dd27333455114302367f487694b9d1e8767ad777"
       },
       {
         "path": "governance/work-records/2026-11-29-issue-153-phase1-flow-a.toml",
@@ -2086,6 +2161,149 @@
       "brief_path": "evidence/primary/2025-he-cursor-velocity-quality.md"
     },
     {
+      "id": "P-2023-03",
+      "path": "evidence/SOURCES.md",
+      "source": "Kazemitabaar, Chow, Ma, Ericson, Weintrop & Grossman, [*Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming*](https://arxiv.org/abs/2302.07427v2), arXiv v2, 21 February 2023 (v1 15 February); CHI '23 per arXiv, ACM version not checked",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "In progress",
+      "last_verified": "—",
+      "can_support": "Young novices (n = 69): large assisted authoring gains; unaided modification, immediate and one-week tests not significantly different; not equivalence or professional skill",
+      "current_use": "`REFERENCES.md`",
+      "brief_path": "evidence/primary/2023-kazemitabaar-novice-code-generators.md"
+    },
+    {
+      "id": "P-2025-13",
+      "path": "evidence/SOURCES.md",
+      "source": "Chen, Talwalkar, Brennan & Neubig, [*Code with Me or for Me?*](https://arxiv.org/abs/2507.08149v2), arXiv v2, 13 September 2025 (submitted 10 July); preprint",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "In progress",
+      "last_verified": "—",
+      "can_support": "20-person study: agent raised correct completion 25% to 60% (35 points) and cut user effort, total time comparable; tool-developer affiliation",
+      "current_use": "`REFERENCES.md`",
+      "brief_path": "evidence/primary/2025-chen-agent-vs-copilot.md"
+    },
+    {
+      "id": "P-2025-14",
+      "path": "evidence/SOURCES.md",
+      "source": "Stray, Brandtzæg, Wivestad, Barbala & Moe, [*Developer Productivity With and Without GitHub Copilot*](https://arxiv.org/abs/2509.20353v2), arXiv v2, 28 January 2026 (v1 24 September 2025); HICSS-59 per arXiv",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "In progress",
+      "last_verified": "—",
+      "can_support": "One public-sector case, 39 developers: no significant commit-activity change, adopters already more active; not equivalence or delivery",
+      "current_use": "`REFERENCES.md`",
+      "brief_path": "evidence/primary/2025-stray-nav-copilot-longitudinal.md"
+    },
+    {
+      "id": "P-2026-07",
+      "path": "evidence/SOURCES.md",
+      "source": "Du et al., [*Reducing False Positives in Static Bug Detection with LLMs*](https://arxiv.org/abs/2601.18844v1), arXiv v1, 26 January 2026; preprint",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "In progress",
+      "last_verified": "—",
+      "can_support": "One firm's alarm triage: hybrid LLM filtering removed 94–98% of false alarms with recall 0.75–0.88; interview-based manual time; author/employer conflicts",
+      "current_use": "`REFERENCES.md`",
+      "brief_path": "evidence/primary/2026-du-llm-static-false-positives.md"
+    },
+    {
+      "id": "P-2026-08",
+      "path": "evidence/SOURCES.md",
+      "source": "Crupi, Tufano & Bavota, [*Studying Quality Improvements Recommended via Manual and Automated Code Review*](https://arxiv.org/abs/2602.11925v1), arXiv v1, 12 February 2026; ICPC '26 per manuscript, not checked",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "In progress",
+      "last_verified": "—",
+      "can_support": "Retrospective OSS comparison: ChatGPT matched 10% (23% with partial) of 447 human recommendations; ~43% of sampled extra comments meaningful",
+      "current_use": "`REFERENCES.md`",
+      "brief_path": "evidence/primary/2026-crupi-manual-vs-automated-review.md"
+    },
+    {
+      "id": "P-2026-09",
+      "path": "evidence/SOURCES.md",
+      "source": "Armesto & Kolb, [*Orchestrating Human-AI Software Delivery*](https://arxiv.org/abs/2603.20028v1), arXiv v1, 20 March 2026; preprint by the platform developer",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "In progress",
+      "last_verified": "—",
+      "can_support": "Retrospective descriptive record, one firm: tool-centric agent use lengthened validation; orchestrated versions shorter with fewer issues; effort modelled, not causal",
+      "current_use": "`REFERENCES.md`",
+      "brief_path": "evidence/primary/2026-armesto-orchestrated-delivery.md"
+    },
+    {
+      "id": "P-2026-10",
+      "path": "evidence/SOURCES.md",
+      "source": "Gardella, Prather, Leinonen, Denny, Pettit & Riggs, [*Fast and Forgettable*](https://arxiv.org/abs/2604.18538v1), arXiv v1, 20 April 2026; preprint",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "In progress",
+      "last_verified": "—",
+      "can_support": "22 novices, Copilot versus a human pair: higher performance and lower workload; one-week retest difference imprecise (absolute ns, decrement marginal)",
+      "current_use": "`REFERENCES.md`",
+      "brief_path": "evidence/primary/2026-gardella-pair-programming-retention.md"
+    },
+    {
+      "id": "P-2026-11",
+      "path": "evidence/SOURCES.md",
+      "source": "Singh, Brooks, Li, Kim & Wang, [*Hint-Writing with Deferred AI Assistance*](https://arxiv.org/abs/2604.19931v1), arXiv v1, 21 April 2026; preprint",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "In progress",
+      "last_verified": "—",
+      "can_support": "One course: deferred AI improved hint quality versus no AI at more time; no significant learning difference after attrition and matching",
+      "current_use": "`REFERENCES.md`",
+      "brief_path": "evidence/primary/2026-singh-deferred-ai-hints.md"
+    },
+    {
+      "id": "P-2026-12",
+      "path": "evidence/SOURCES.md",
+      "source": "He, Agarwal, Denisov-Blanch, Azaletskiy, Koyejo & Vasilescu, [*AI Writes Faster Than Humans Can Review*](https://arxiv.org/abs/2607.01904v3), arXiv v3, 11 November 2026 (submitted 3 July); preprint",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "In progress",
+      "last_verified": "—",
+      "can_support": "One firm's observational panel: 1.46× merged PRs with AI adoption, review load per reviewer 2×, automated review replacing human coverage; short-horizon quality proxies not worse; same author family as P-2025-12/P-2026-02",
+      "current_use": "`REFERENCES.md`",
+      "brief_path": "evidence/primary/2026-he-enterprise-2x-mandate.md"
+    },
+    {
+      "id": "P-2026-13",
+      "path": "evidence/SOURCES.md",
+      "source": "Kaufman, Brun, Murali & Endres, [*Programmers Are Poor and Overconfident Judges of LLM-Generated Assertions*](https://arxiv.org/abs/2607.08885v1), arXiv v1, 9 July 2026; preprint",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "In progress",
+      "last_verified": "—",
+      "can_support": "Controlled task, 86 programmers: 49% accuracy on incorrect assertions; generated comments no overall benefit, under-specified ones harmful",
+      "current_use": "`REFERENCES.md`",
+      "brief_path": "evidence/primary/2026-kaufman-llm-assertion-judgment.md"
+    },
+    {
+      "id": "P-2026-14",
+      "path": "evidence/SOURCES.md",
+      "source": "Balepur, Baumler, Chen, Choi, Rudinger & Boyd-Graber, [*(Im)Paired Programming*](https://arxiv.org/abs/2607.26375v1), arXiv v1, 29 July 2026; preprint; group means read only from text and captions",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "In progress",
+      "last_verified": "—",
+      "can_support": "Randomized, 54 students: editing agent raised initial success, lowered comprehension; extension with chatbot not better after adjustment",
+      "current_use": "`REFERENCES.md`",
+      "brief_path": "evidence/primary/2026-balepur-agent-comprehension.md"
+    },
+    {
+      "id": "P-2026-15",
+      "path": "evidence/SOURCES.md",
+      "source": "Bergh, Tag, Vassar & Renzella, [*Your Programming Students' Cognition with ChatGPT*](https://arxiv.org/abs/2609.21194v1), arXiv v1, 18 September 2026; preprint",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "In progress",
+      "last_verified": "—",
+      "can_support": "55 novices: higher scores, lower immediate and 48-hour recall and ownership with ChatGPT; equal decay rate; not durable or team ownership",
+      "current_use": "`REFERENCES.md`",
+      "brief_path": "evidence/primary/2026-bergh-chatgpt-retention-ownership.md"
+    },
+    {
+      "id": "P-2026-16",
+      "path": "evidence/SOURCES.md",
+      "source": "Boysel & Lai / Linux Foundation Research, [*Navigating Open Source Software Development in the Generative AI Era*](https://www.linuxfoundation.org/research/oss-development-gen-ai-era-2026?hsLang=en), October 2026, DOI 10.70828/BUHS3754; institutional survey report",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "In progress",
+      "last_verified": "—",
+      "can_support": "Self-selected survey (234): self-reported time savings alongside maintainer reports of longer review and low-quality and/or AI-generated PRs; not observed times",
+      "current_use": "`REFERENCES.md`",
+      "brief_path": "evidence/primary/2026-linux-foundation-oss-genai-survey.md"
+    },
+    {
       "id": "D-2022-01",
       "path": "evidence/SOURCES.md",
       "source": "Eirini Kalliamvakou / GitHub, Research: quantifying GitHub Copilot’s impact on developer productivity and happiness; publication/version qualifications in brief",
@@ -2682,6 +2900,13 @@
       ]
     },
     {
+      "path": "evidence/primary/2023-kazemitabaar-novice-code-generators.md",
+      "title": "Kazemitabaar et al.: Codex for young novices, with a one-week retention test",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "evidence/primary/2023-mckinsey-developer-task-study.md",
       "title": "McKinsey: task gains and the work needed to use them",
       "instructions": [
@@ -2705,6 +2930,13 @@
     {
       "path": "evidence/primary/2024-stackoverflow-ai-attitudes.md",
       "title": "Stack Overflow: reported AI attitudes in 2024",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "evidence/primary/2025-chen-agent-vs-copilot.md",
+      "title": "Chen et al.: a coding agent versus a copilot in a 20-person study",
       "instructions": [
         "AGENTS.md"
       ]
@@ -2787,6 +3019,13 @@
       ]
     },
     {
+      "path": "evidence/primary/2025-stray-nav-copilot-longitudinal.md",
+      "title": "Stray et al.: Copilot users and non-users at NAV over two years",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "evidence/primary/2025-xu-copilot-oss-activity.md",
       "title": "Xu: Copilot availability and open-source activity",
       "instructions": [
@@ -2815,6 +3054,27 @@
       ]
     },
     {
+      "path": "evidence/primary/2026-armesto-orchestrated-delivery.md",
+      "title": "Armesto and Kolb: tool-centric versus orchestrated agentic delivery in three modernization programs",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "evidence/primary/2026-balepur-agent-comprehension.md",
+      "title": "Balepur et al.: a code-editing agent versus a restricted chatbot, and code comprehension",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "evidence/primary/2026-bergh-chatgpt-retention-ownership.md",
+      "title": "Bergh et al.: ChatGPT, novice coding scores, recall and ownership",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "evidence/primary/2026-chen-stratton-firm-production.md",
       "title": "Chen–Stratton: AI adoption and firm software production",
       "instructions": [
@@ -2822,8 +3082,57 @@
       ]
     },
     {
+      "path": "evidence/primary/2026-crupi-manual-vs-automated-review.md",
+      "title": "Crupi et al.: what human and ChatGPT reviewers recommend on the same changes",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "evidence/primary/2026-du-llm-static-false-positives.md",
+      "title": "Du et al.: LLMs filtering static-analysis false alarms at Tencent",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "evidence/primary/2026-gardella-pair-programming-retention.md",
+      "title": "Gardella et al.: Copilot versus a human pair partner, and a one-week retest",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "evidence/primary/2026-he-enterprise-2x-mandate.md",
+      "title": "He et al.: an enterprise \"2×\" mandate, AI adoption and review load",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "evidence/primary/2026-kaufman-llm-assertion-judgment.md",
+      "title": "Kaufman et al.: programmers judging LLM-generated assertions, with and without comments",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "evidence/primary/2026-linux-foundation-oss-genai-survey.md",
+      "title": "Linux Foundation Research: open source maintainers and contributors in the generative AI era",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "evidence/primary/2026-metr-productivity-design-update.md",
       "title": "METR: follow-up selection and measurement limits",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "evidence/primary/2026-singh-deferred-ai-hints.md",
+      "title": "Singh et al.: deferred AI assistance in a hint-writing exercise",
       "instructions": [
         "AGENTS.md"
       ]
@@ -3328,6 +3637,13 @@
     {
       "path": "governance/reviews/issue-145-2026-11-29-w2-review-3.md",
       "title": "Issue #145 AC-4 — third review: check of the one open item of the re-review",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-153-2026-11-29-batch-b-implementation.md",
+      "title": "Issue #153 phase 1, Batch B — Flow A implementation record",
       "instructions": [
         "AGENTS.md"
       ]
@@ -3993,6 +4309,13 @@
     {
       "path": "governance/work-records/2026-11-29-issue-145-w2-attribution.toml",
       "title": "governance/work-records/2026-11-29-issue-145-w2-attribution.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-11-29-issue-153-phase1-batch-b.toml",
+      "title": "governance/work-records/2026-11-29-issue-153-phase1-batch-b.toml",
       "instructions": [
         "AGENTS.md"
       ]

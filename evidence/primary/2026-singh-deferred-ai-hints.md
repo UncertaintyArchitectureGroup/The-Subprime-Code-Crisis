@@ -1,0 +1,151 @@
++++
+source_ids = ["P-2026-11"]
+evidence_review = "Reviewed brief"
+integration_audit = "In progress"
+last_verified = "—"
+independent_review = "Corrections required"
+current_use = ["REFERENCES.md"]
++++
+
+# Singh et al.: deferred AI assistance in a hint-writing exercise
+
+## Current state — 2026-11-29, #153 Batch B
+
+Registered and briefed under Flow A in [#153](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/153)
+Batch B (#111 candidate D39, routed "Accept for Flow A" in the
+[#111 Candidate Register continuation](../../governance/reviews/issue-111-2026-10-23-candidates-continuation.json)).
+Evidence review is **Reviewed brief**; integration audit is **In progress**;
+`Last verified` is `—`. No independent review has taken place. The front-matter
+value `independent_review = "Corrections required"` is a pre-review placeholder:
+it blocks any `Verified` transition and records no reviewer finding. See the
+[Batch B implementation record](../../governance/reviews/issue-153-2026-11-29-batch-b-implementation.md).
+
+## Citation, version and access
+
+Anjali Singh, Christopher Brooks, Warren Li, Juho Kim and Xu Wang. *Hint-Writing
+with Deferred AI Assistance: Fostering Critical Engagement in Data Science
+Education*. [arXiv:2604.19931v1](https://arxiv.org/abs/2604.19931v1), 21 April
+2026, the only version listed. No comment, journal reference or venue; preprint.
+
+**P-2026-11; primary empirical research; randomized classroom experiment.**
+Reviewed object: arXiv **v1**. Read on 2026-11-29 through WebFetch (abstract page
+and v1 HTML, two passes; quotes confirmed by exact-string prompts; Figures 5–6,
+which carry perception distributions, not read).
+
+## Research question, design and population
+
+The paper's RQ1 is learning outcomes, RQ2 hint quality and RQ3 student
+perceptions. Setting: an online graduate-level Python data-manipulation course at
+the University of Michigan, September 2023 offering, four weeks. 101 enrolled; 97
+took part in Week 1 and were randomized: Baseline (no AI) 30, AI-assistance
+(on-demand GPT-4 hint button) 39, Deferred AI-assistance (write a hint first, then
+see a GPT-4 hint, then revise) 28. Task: write hints for buggy code, worth 5% of
+the grade for completion. Post-test: completed by 62 (20 / 27 / 15) because "a
+printing mistake in the syllabus caused some to infer that it was optional"
+(partial quote); "we adopted a conservative approach and used propensity score
+matching" (partial quote), giving 20 / 20 / 15 = 55. Pre-test (ten introductory
+items) and post-test (six items, maximum 10) are not isomorphic. Hint quality:
+two-level rubric, κ = 0.78.
+
+## Directly observed findings
+
+Every summary result of §4:
+
+- **Learning (null).** Matched post-test means (Table 2): Baseline 5.70 (SD 1.81),
+  AI-assistance 4.75 (1.65), Deferred 5.67 (1.84); "the difference in post-test
+  scores of students between conditions was not statistically significant (p =
+  0.18)" (partial quote). §1 (verbatim): "Across conditions, we found no
+  significant differences in the learning outcomes." Matched pre-test p = 0.82;
+  full-sample pre-test differences marginal (p = 0.09), AI-assistance lowest.
+- **Hint quality (favourable to deferral).** Mixed model versus Baseline: "students
+  in the Deferred AI-assistance condition (β̂=1.096, SE=0.37, p=0.003)" (partial
+  quote); AI-assistance β = 0.75, SE 0.34, p = 0.03; Tukey: Deferred versus Baseline
+  p = 0.01, AI-assistance versus Baseline p = 0.08. Abstract (verbatim, partial):
+  "deferring AI assistance leads to the highest-quality hints". **Deferred versus
+  on-demand overall quality is not reported**; for the Level 1 score only Deferred
+  versus Baseline is significant (p = 0.03): "There was no significant difference
+  between the other two pairs of conditions."
+- **Qualitative (as extracted).** Hints identifying no mistakes: about 45%
+  Baseline, 25% AI-assistance, 12.5% Deferred. In the on-demand condition about
+  17% of hints showed negative GPT influence and about 20% of students never viewed
+  the GPT hint; in the Deferred condition about 52% improved their hint and about
+  39% made revisions that partly hurt quality.
+- **Time (adverse cost).** Week 1 median time: Deferred 27.68 min versus 11.13
+  (Baseline) and 11.60 (AI-assistance), p = 0.02; Week 2 not significant (p = 0.35).
+- **Perceptions.** Generally positive; the Deferred condition was perceived less
+  positively (figure values not read).
+
+## Derived calculations
+
+Recomputed by script: 30 + 39 + 28 = 97; 20 + 27 + 15 = 62; 97 − 62 = 35 missing
+post-tests; 20 + 20 + 15 = 55 matched. No effect sizes are reported and none can be
+computed from the text beyond the Table 2 means and SDs.
+
+## Source-author interpretation
+
+Offering AI assistance after an independent attempt yields better hints and error
+identification and is a scalable way to reduce over-reliance; no learning-outcome
+difference was found.
+
+## Repository interpretation
+
+A named intervention (deferral) improved the quality of a student work product
+against no AI, at more than twice the Week 1 time. It did not show a learning
+advantage: the post-test difference is non-significant after heavy, non-random
+attrition and matching, with non-isomorphic tests. Its advantage over on-demand AI
+was not tested for overall quality. Better immediate artifacts are not durable
+capability.
+
+## Hypothesis cards this source bears on (AC-2)
+
+| Card | Direction | Why |
+| --- | --- | --- |
+| HUM-1 | Context (null, imprecise) | No significant post-test difference across conditions (p = 0.18), with the on-demand AI group's mean lowest; 35 of 97 post-tests missing; non-isomorphic tests; not equivalence. |
+| HUM-1 (remedy) | Mixed | The specified substitute (deferral) improved hint quality versus no AI (p = 0.003) but showed no learning advantage, no tested advantage over on-demand AI and more time on task. |
+| ALT-6b | Context (partly consistent) | The remedy's added value over unchanged assisted practice is not shown, and it costs more time; the comparison needed for ALT-6b (deferred versus on-demand) is reported only for one sub-score. |
+| ALT-5 | Context | One course, one institution, 2023 models, attrition and post-hoc matching. |
+
+**Source hypothesis comparison.** The remedy account predicts better learning with
+deferral than with on-demand AI; ALT-6b predicts no meaningful added benefit
+relative to cost. The source shows better artifacts but no learning difference and
+more time, which does not discriminate on learning and leans toward insufficient
+demonstrated added value. Strength if used: weak.
+
+## What the source does not establish
+
+Learning gains or equivalence; superiority of deferral over on-demand AI in overall
+hint quality; effects outside a graduate data-science course; effects with current
+models.
+
+## Limitations, conflicts and external validity
+
+§5: GPT hint quality varied; 35 missing post-tests; Deferred students spent more
+time, which may confound quality; one course at one institution; 2023-era LLMs.
+Affiliations: University of Texas at Austin, University of Michigan, Learning Data
+Insights and KAIST. No acknowledgements, funding or ethics statement appears in the
+HTML text (an honor code is mentioned in §3.1). No conflict is evident.
+
+## Repository locations using the source
+
+- `REFERENCES.md`: bibliography entry added in #153 Batch B. No report, README,
+  map, protocol or attribution use.
+
+## Repository integration audit
+
+- Source ID and exact version: P-2026-11, arXiv v1 (2026-04-21), read 2026-11-29.
+- Search on 2026-11-29: ID, "2604.19931", "Hint-Writing", "deferred AI", author
+  names across `report/`, `README.md`, `protocols/`, `REFERENCES.md`, `evidence/`,
+  `TERMINOLOGY_AND_ATTRIBUTION.md`, `GLOSSARY.md`, `DOCTRINE.md`. "Deferred" occurs
+  only in unrelated senses; only the #111 review records mention the study.
+- Trace and script: [Batch B implementation record](../../governance/reviews/issue-153-2026-11-29-batch-b-implementation.md).
+- Protocol outcome: **No protocol change**.
+- Integration status: **In progress**; Last verified —.
+
+## Independent review
+
+- Primary agent: #153 Batch B implementer (Claude, this session).
+- Independent reviewer: to be arranged (proposed: Claude Fable 5.2, in a clean
+  session without the author's notes).
+- Outcome: none yet; the front-matter value is a pre-review placeholder.
+- Review record: —
+- Review date: —

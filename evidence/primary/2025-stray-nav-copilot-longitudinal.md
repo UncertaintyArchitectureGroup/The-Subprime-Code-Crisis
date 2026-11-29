@@ -1,0 +1,158 @@
++++
+source_ids = ["P-2025-14"]
+evidence_review = "Reviewed brief"
+integration_audit = "In progress"
+last_verified = "—"
+independent_review = "Corrections required"
+current_use = ["REFERENCES.md"]
++++
+
+# Stray et al.: Copilot users and non-users at NAV over two years
+
+## Current state — 2026-11-29, #153 Batch B
+
+Registered and briefed under Flow A in [#153](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/153)
+Batch B (#111 candidate D19, routed "Accept for Flow A" in the
+[#111 Candidate Register](../../governance/reviews/issue-111-2026-10-23-candidates.json)).
+Evidence review is **Reviewed brief**; integration audit is **In progress**;
+`Last verified` is `—`. No independent review has taken place. The front-matter
+value `independent_review = "Corrections required"` is a pre-review placeholder:
+it blocks any `Verified` transition and records no reviewer finding. See the
+[Batch B implementation record](../../governance/reviews/issue-153-2026-11-29-batch-b-implementation.md).
+
+## Citation, version and access
+
+Viktoria Stray, Elias Goldmann Brandtzæg, Viggo Tellefsen Wivestad, Astri Barbala
+and Nils Brede Moe. *Developer Productivity With and Without GitHub Copilot: A
+Longitudinal Mixed-Methods Case Study*. [arXiv:2509.20353v2](https://arxiv.org/abs/2509.20353v2),
+28 January 2026 (v1 24 September 2025). arXiv journal reference: Proceedings of
+the 59th Hawaii International Conference on System Sciences (HICSS-59), 2026,
+pp. 7413–7422; related DOI 10.24251/HICSS.2026.880 (proceedings version not opened).
+
+**P-2025-14; primary empirical research; longitudinal mixed-methods case study.**
+Reviewed object: arXiv **v2** (the version #111 screened). What changed from v1 is
+not stated and v1 was not compared. Read on 2026-11-29 through WebFetch (abstract
+page and v2 HTML, two passes; quotes confirmed by exact-string prompts; figures,
+which carry the plotted series, not inspected).
+
+## Research question, design and population
+
+RQ1 (verbatim): "How does Copilot adoption influence GitHub activity?" RQ2: how
+perceived productivity relates to commit activity among Copilot users. Setting:
+NAV IT, the technology division of a large Norwegian public-sector
+organization (nearly 1,000 employees, as extracted); 100 developers volunteered for Copilot
+licences in September 2023, 250 users by May 2025. Sample: 63 survey respondents
+shared their GitHub usernames; after cleaning (including excluding fewer than one
+commit per week) **39 developers: 25 Copilot users and 14 non-users**. Data: 105
+weeks; 703 repositories; 37,974 commits reduced to **26,317 non-merge commits**
+(duplicates removed, 95th-percentile trimming, zero-filled inactive weeks; 4,095
+developer-weeks); a survey (March–April 2024) and 13 interviews (November–December
+2023). The organizational launch date is the adoption point; no individual
+adoption dates. Methods: Mann–Whitney U tests, Spearman correlations, Bonferroni
+correction over six tests (α = 0.0083). No difference-in-differences or
+time-series model.
+
+## Directly observed findings
+
+Every summary result of §4:
+
+- **No measured activity change (null).** Abstract (verbatim): "We did not find
+  any statistically significant changes in commit-based activity for Copilot
+  users" (partial quote). No spike in activity after the launch in either group
+  (as extracted).
+- **Pre-existing difference (selection).** §4.1 (verbatim): "Copilot users were
+  significantly more active than non-users", both before and after adoption
+  (p < 0.00555); users committed more than twice as often (as extracted).
+- **Small volume shifts.** Users' insertions "ticked up slightly (to 200/week)"
+  (partial quote; from 188), deletions fell (105 to 98, as extracted), "yielding an
+  increase in net lines of code (+16 net lines as average weekly)" (partial quote);
+  the authors call the shifts relatively small.
+- **Code quality (null).** §4.1 (verbatim): "It is important to note that we found
+  no evidence of any negative impact on code quality metrics from Copilot
+  adoption."
+- **Perception versus activity (null correlation).** The strongest correlation was
+  for commit count, ρ ≈ 0.17, p = 0.40; none of the six activity metrics correlated
+  significantly with perceived productivity change. No Copilot user reported a
+  productivity decrease in the survey; most answered between no change and a slight
+  increase. Abstract (verbatim): "This suggests a discrepancy between changes in
+  commit-based metrics and the subjective experience of productivity."
+- **Interviews.** Users described faster solutions and less time stuck, mainly
+  on routine tasks; no interviewee reported degraded quality; concerns were hidden
+  mistakes and subtle bugs (as extracted).
+
+## Derived calculations
+
+Recomputed by script: 25 + 14 = 39; 105 weeks × 39 = 4,095 developer-weeks.
+From the extracted weekly means, users' net lines are 188 − 105 = 83 before and
+200 − 98 = 102 after, a difference of 19, not the stated +16; the paper's
+averaging may differ from this subtraction, so the +16 is quoted, not recomputed.
+
+## Source-author interpretation
+
+Adopters were already more active before adoption (§5.1, verbatim: "Copilot
+adopters were already among the more active and productive developers prior to
+adoption."), adoption did not measurably change commit-based output, and developers
+nonetheless perceived gains; productivity measures need to go beyond output counts.
+
+## Repository interpretation
+
+A public-sector case where commit-based activity of 25 self-selected Copilot users
+did not change significantly after adoption, while users perceived gains and
+already differed from non-users beforehand. This is an absent trigger for the
+thesis's volume mechanism in this setting (no activity increase), not a test of
+downstream harm. A non-significant change is not equivalence, and commits are not
+useful delivery.
+
+## Hypothesis cards this source bears on (AC-2)
+
+| Card | Direction | Why |
+| --- | --- | --- |
+| ALT-5 | Supports (within scope) | Users were significantly more active than non-users both before and after adoption, which the authors read as self-selection. |
+| H0-A | Context | No significant commit-activity change, so no implementation-stage gain is observed to compare with downstream stages; no delivery measure. |
+| COD-1 | Context | Commit and line counts only; no accepted useful change. |
+| ALT-3 | Context (consistent) | Perceived gains with unchanged commit metrics fit the view that activity counts miss parts of the work. |
+| H0-B | Context | Absent trigger: no measured increase in admitted work, so attenuation is not tested. |
+
+**Source hypothesis comparison.** The thesis expects activity gains that may not
+reach delivery; a null activity effect means the premise is absent here rather than
+contradicted downstream. ALT-5 is supported by the pre-adoption gap. Strength if
+used: weak (39 developers, descriptive tests, early adoption).
+
+## What the source does not establish
+
+That Copilot has no effect (no equivalence margin); delivery, quality in production,
+review or user outcomes; causal attribution; generalization beyond NAV.
+
+## Limitations, conflicts and external validity
+
+Small self-selected sample from one organization; early adoption window;
+self-reported perceptions; commit metrics only; trimming and zero-filling choices;
+findings partly reported in earlier papers from the same NAV research programme, so
+those are not independent confirmations. Funding: "This work was supported by the
+Research Council of Norway through the projects TransformIT" (partial quote; also
+Kairos). Affiliations: University of Oslo and SINTEF. No conflict is evident.
+
+## Repository locations using the source
+
+- `REFERENCES.md`: bibliography entry added in #153 Batch B. No report, README,
+  map, protocol or attribution use.
+
+## Repository integration audit
+
+- Source ID and exact version: P-2025-14, arXiv v2 (2026-01-28), read 2026-11-29.
+- Search on 2026-11-29: ID, "2509.20353", "Stray", "Wivestad", "NAV", title
+  fragments across `report/`, `README.md`, `protocols/`, `REFERENCES.md`,
+  `evidence/`, `TERMINOLOGY_AND_ATTRIBUTION.md`, `GLOSSARY.md`, `DOCTRINE.md`.
+  Only the #111 review records mention it.
+- Trace and script: [Batch B implementation record](../../governance/reviews/issue-153-2026-11-29-batch-b-implementation.md).
+- Protocol outcome: **No protocol change**.
+- Integration status: **In progress**; Last verified —.
+
+## Independent review
+
+- Primary agent: #153 Batch B implementer (Claude, this session).
+- Independent reviewer: to be arranged (proposed: Claude Fable 5.2, in a clean
+  session without the author's notes).
+- Outcome: none yet; the front-matter value is a pre-review placeholder.
+- Review record: —
+- Review date: —
