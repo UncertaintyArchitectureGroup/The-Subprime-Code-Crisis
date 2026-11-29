@@ -1,21 +1,22 @@
 from __future__ import annotations
 
+from contextlib import redirect_stdout
 from dataclasses import replace
+import io
 from pathlib import Path
 import shutil
 import subprocess
 from tempfile import TemporaryDirectory
 import unittest
 
-from tools.merge_tree_check import check, introduced_verifications
+from tests.registry_fixture import TARGET_ID, registry_text
+from tools.merge_tree_check import check, introduced_verifications, main
 from tools.repository_validator.registry import SourceRecord
 
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 REGISTRY = "evidence/SOURCES.md"
 CONTRACT = "governance/repository-contract.toml"
-OLD_ROW = "| Needs re-verification | — |"
-TARGET_ID = "S-2025-01"
 
 
 def record(**changes) -> SourceRecord:
@@ -56,16 +57,9 @@ def git(repo: Path, *args: str) -> str:
 
 
 def verify_target(repo: Path) -> None:
-    path = repo / REGISTRY
-    lines = path.read_text(encoding="utf-8").splitlines(keepends=True)
-    for index, line in enumerate(lines):
-        if f"**{TARGET_ID}**" in line:
-            assert OLD_ROW in line
-            lines[index] = line.replace(OLD_ROW, "| Verified | 2026-11-28 |", 1)
-            break
-    else:  # pragma: no cover - fixture guard
-        raise AssertionError(f"{TARGET_ID} row not found")
-    path.write_text("".join(lines), encoding="utf-8")
+    (repo / REGISTRY).write_text(
+        registry_text({TARGET_ID: ("Verified", "2026-11-28")}), encoding="utf-8"
+    )
 
 
 class MergeTreeCheckTests(unittest.TestCase):
@@ -73,10 +67,11 @@ class MergeTreeCheckTests(unittest.TestCase):
         self._tmp = TemporaryDirectory()
         self.repo = Path(self._tmp.name)
         git(self.repo, "init", "-q", "-b", "main")
-        for relative in (REGISTRY, CONTRACT):
-            target = self.repo / relative
-            target.parent.mkdir(parents=True, exist_ok=True)
-            shutil.copyfile(REPO_ROOT / relative, target)
+        # A synthetic registry keeps the fixture independent of live states.
+        (self.repo / REGISTRY).parent.mkdir(parents=True, exist_ok=True)
+        (self.repo / REGISTRY).write_text(registry_text(), encoding="utf-8")
+        (self.repo / CONTRACT).parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(REPO_ROOT / CONTRACT, self.repo / CONTRACT)
         git(self.repo, "add", ".")
         git(self.repo, "commit", "-q", "-m", "base")
 
@@ -137,7 +132,8 @@ class MergeTreeCheckTests(unittest.TestCase):
         self.assertEqual(result.errors, ())
         self.assertEqual(len(result.warnings), 1)
         self.assertIn(TARGET_ID, result.warnings[0])
-        self.assertIn("two-PR path", result.warnings[0])
+        self.assertIn("does not stand", result.warnings[0])
+        self.assertTrue(result.warnings[0].startswith("Single-parent commit"))
 
     def test_single_parent_without_verification_is_quiet(self) -> None:
         self._advance_main()
@@ -148,6 +144,65 @@ class MergeTreeCheckTests(unittest.TestCase):
     def test_root_commit_has_nothing_to_compare(self) -> None:
         result = self._run()
         self.assertEqual(result.errors, ())
+
+    def test_octopus_merge_is_not_called_single_parent(self) -> None:
+        git(self.repo, "checkout", "-q", "-b", "one")
+        verify_target(self.repo)
+        self._commit_all("verify")
+        git(self.repo, "checkout", "-q", "main")
+        git(self.repo, "checkout", "-q", "-b", "two")
+        (self.repo / "two.md").write_text("two\n", encoding="utf-8")
+        self._commit_all("two")
+        git(self.repo, "checkout", "-q", "main")
+        (self.repo / "three.md").write_text("three\n", encoding="utf-8")
+        self._commit_all("three")
+        git(self.repo, "merge", "-q", "--no-ff", "-m", "Octopus", "one", "two")
+        result = self._run()
+        self.assertEqual(result.errors, ())
+        self.assertEqual(len(result.warnings), 1)
+        self.assertTrue(result.warnings[0].startswith("Merge commit with 3 parents"))
+        self.assertNotIn("Single-parent", result.warnings[0])
+
+    def _main(self, *args: str) -> tuple[int, str]:
+        output = io.StringIO()
+        with redirect_stdout(output):
+            code = main(["--repo", str(self.repo), *args])
+        return code, output.getvalue()
+
+    def test_main_returns_zero_on_pass(self) -> None:
+        self._feature(verify=True)
+        self._merge()
+        code, output = self._main()
+        self.assertEqual(code, 0)
+        self.assertIn("Merge tree check passed.", output)
+
+    def test_main_returns_one_on_failure(self) -> None:
+        self._feature(verify=True)
+        self._advance_main()
+        self._merge()
+        code, output = self._main()
+        self.assertEqual(code, 1)
+        self.assertIn("::error::", output)
+        self.assertIn(TARGET_ID, output)
+
+    def test_main_returns_zero_with_warning_for_single_parent(self) -> None:
+        verify_target(self.repo)
+        self._commit_all("squash-merged content PR")
+        code, output = self._main()
+        self.assertEqual(code, 0)
+        self.assertIn("::warning::", output)
+
+    def test_main_returns_two_for_unknown_commit(self) -> None:
+        code, output = self._main("--commit", "0" * 40)
+        self.assertEqual(code, 2)
+        self.assertIn("::error::merge tree check could not run", output)
+
+    def test_main_returns_two_for_unparseable_registry(self) -> None:
+        (self.repo / REGISTRY).write_text("# Source Registry\n", encoding="utf-8")
+        self._commit_all("broken registry")
+        code, output = self._main()
+        self.assertEqual(code, 2)
+        self.assertIn("could not run", output)
 
 
 class IntroducedVerificationTests(unittest.TestCase):

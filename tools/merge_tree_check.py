@@ -7,8 +7,10 @@ parents, compare the merge tree with the tree of the merged PR head
 parent fails the check. The next PR must revert those states.
 
 A commit with one parent (squash, rebase, fast-forward or direct push) does
-not show the reviewed PR head. The check cannot decide; it prints a warning
-for any ``Verified`` transition, and the two-PR path stays the rule there.
+not show the reviewed PR head. The check cannot compare; it prints a warning
+for any ``Verified`` transition. A same-PR transition carried by such a
+commit does not stand, and the next PR reverts it (status-model.md).
+A commit with three or more parents is reported the same way.
 
 A passing check does not establish review, verification or completion.
 """
@@ -116,16 +118,22 @@ def check(repo: Path, commit: str, contract_path: Path) -> Result:
     listed = ", ".join(introduced)
 
     if len(commit_parents) != 2:
+        if len(commit_parents) == 1:
+            kind = "Single-parent commit (squash, rebase, fast-forward or direct push)"
+        else:
+            kind = f"Merge commit with {len(commit_parents)} parents"
         if not introduced:
-            return Result((), (), ("Single-parent commit; no Verified transition.",))
+            return Result((), (), (f"{kind}; no Verified transition.",))
         return Result(
             (),
             (
-                "Single-parent commit (squash, rebase, fast-forward or direct push): "
-                "the reviewed PR head tree cannot be compared. Same-PR final "
-                "verification is not established for: "
+                kind
+                + ": the reviewed PR head tree cannot be compared for: "
                 + listed
-                + ". The two-PR path applies.",
+                + ". A same-PR Verified transition carried by this commit does not "
+                "stand; the next PR reverts it to Integration audit = "
+                "Needs re-verification and Last verified = —. A transition from a "
+                "separate final verification PR is not compared either.",
             ),
             (),
         )
