@@ -35,6 +35,7 @@ Each brief should include:
 - [`project-provenance.md`](project-provenance.md) — author-reported continuity across the January/February DOU records and the GitHub object-creation timestamp; historical public opening and repository-link insertion remain unestablished.
 
 - [Microsoft FY25Q2 AI-business run rate](2025-microsoft-fy25q2-ai-run-rate.md) —29 January 2025 issuer statement; overall AI business, not Copilot revenue or customer ROI.
+- [GitHub on code review and ownership](2025-github-code-review-ownership.md) — D-2025-11, 14 July 2025 vendor post; review as quality gate and shared ownership, unquantified interview basis (#153).
 
 The canonical source identities and statuses are maintained in [`../SOURCES.md`](../SOURCES.md).
 

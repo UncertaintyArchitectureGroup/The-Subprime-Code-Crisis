@@ -1,0 +1,138 @@
++++
+source_ids = ["P-2024-03"]
+evidence_review = "Reviewed brief"
+integration_audit = "In progress"
+last_verified = "—"
+independent_review = "Corrections required"
+current_use = ["REFERENCES.md"]
++++
+
+# Cihan et al.: an LLM review tool in one company
+
+## Current state — 2026-11-29, #153
+
+Registered and briefed under Flow A in [#153](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/153)
+(R0 candidate R12 from [#145](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/145)).
+Evidence review is **Reviewed brief**; integration audit is **In progress / —**.
+No independent review has taken place yet; the front-matter value
+`Corrections required` is a schema placeholder that records no reviewer finding.
+See the [implementation record](../../governance/reviews/issue-153-2026-11-29-implementation.md).
+
+## Citation, version and access
+
+Umut Cihan, Vahid Haratian, Arda İçöz, Mert Kaan Gül, Ömercan Devran, Emircan
+Furkan Bayendur, Baykal Mehmet Uçar and Eray Tüzün.
+*Automated Code Review In Practice*.
+[arXiv:2412.18531v2](https://arxiv.org/abs/2412.18531v2), 28 December 2024
+(v1: 24 December 2024). arXiv comment: to be presented at ICSE 2025, Software
+Engineering in Practice (SEIP) track. No journal reference is listed on arXiv.
+
+**P-2024-03; primary empirical research; industrial case study.** Reviewed
+object: arXiv **v2**, the current version (R0 read v1). The ICSE-SEIP proceedings
+version was not opened, so acceptance and equivalence to the published paper are
+not independently confirmed here. Read on 2026-11-29 through WebFetch (abstract
+page and v2 PDF; helper-model text conversion; quotes confirmed by exact-string
+prompts; figures not inspected; direct download refused by the egress proxy).
+
+## Research question, design and population
+
+Four research questions (§III-B): usefulness of LLM-based automated reviews (RQ1),
+effect on the pace of pull-request closure (RQ2), effect on the volume of human
+review activity (RQ3) and developer perceptions (RQ4). Setting: Beko, one
+company; about 238 practitioners had tool access across ten projects; three focus
+projects were analysed. The tool is Qodo PR Agent, deployed as "CodeReviewBot";
+the paper names GPT-4-32K in §III-A and §VI-C but GPT-4 Turbo in §I (a
+source-internal inconsistency). Data: 4,335 pull requests, of which 1,568 were
+created after adoption; a per-PR survey (38 PRs rated, ten authors responding)
+and a general survey (23 responses). Comparison: closure time before versus after
+tool introduction, independent-samples t-test; no adjustment for PR size or other
+confounders is described; an outlier threshold covering 93% of PRs and a
+main-branch filter were applied.
+
+## Directly observed findings (verbatim checks against the abstract)
+
+- "73.8% of automated comments were resolved".
+- "the average pull request closure duration increased from five hours 52
+  minutes to eight hours 20 minutes" (reported p < 0.001).
+- Drawbacks included "faulty reviews, unnecessary corrections, and irrelevant comments".
+- Background framing: "Code review is a widespread practice to improve software
+  quality and transfer knowledge".
+- Per project (§IV-C.3, as extracted): 2h48m → 4h38m, 6h06m → 3h07m and
+  20h22m → 30h51m. Human comments per PR 0.31 → 0.28, reported not significant;
+  by project up, down and unchanged (§IV-C.4).
+- Tool cost: about 3,937 tokens and $0.48 per pull request (§V-A).
+
+## Derived calculations
+
+Recomputed by script (inputs as reported; minutes): overall closure time
+352 → 500 min, **+42.0%**; project 1 **+65.5%**; project 2 **−48.9%**; project 3
+**+51.5%**; human comments per PR **−9.7%**; post-adoption share of PRs
+1,568 / 4,335 = **36.2%**. These are descriptive before/after differences, not
+causal effects.
+
+## Source-author interpretation
+
+Automated review "can positively impact software development", with unintended
+effects and disadvantages (§VII). The authors treat the closure-time rise as an
+effect of addressing the bot's comments and note seasonality as a threat.
+
+## Repository interpretation
+
+One firm's before/after observation that an AI reviewer was used (most comments
+resolved) while PR closure took longer on average and human comment volume did
+not measurably change. The direction differs across the three projects. It
+concerns AI as **reviewer**; the paper does not say whether the reviewed code was
+written with AI assistance. Its quality/knowledge-transfer statement is a
+background definition of review, not a measured outcome.
+
+## Hypothesis cards this source bears on (AC-2)
+
+| Card | Direction | Why |
+| --- | --- | --- |
+| REV-2 | Mixed | The specified remedy includes "appropriate AI assistance" in review. Here AI comments were mostly resolved (a usefulness proxy), but average closure time rose ~42% and per-project results diverge; defect detection and ownership were not measured. |
+| REV-1 | Context | Elapsed closure time rose without a change in admitted demand being measured; this is not the REV-1 exposure (AI-generated change volume). |
+| ALT-6b | Supports (weak) | A review add-on brought extra closure time and false or irrelevant comments; benefit relative to its full cost is unquantified, which fits the "too little incremental value" question without settling it. |
+| ALT-5 | Context | Single firm, unadjusted before/after design; seasonality and concurrent changes cannot be excluded. |
+
+**Source hypothesis comparison.** REV-2 predicts preserved detection and ownership
+at lower total review-path cost; the elapsed-time rise weakens a "lower cost"
+reading only for elapsed time, not active labour, and the study measured neither
+detection nor ownership. ALT-2 (transitional adaptation) is not testable: no
+later period. Strength if used: weak (one firm, unadjusted, short horizon).
+
+## What the source does not establish
+
+Causal effect of the tool; defect detection, security or ownership outcomes;
+effects on AI-generated code; generalization to other tools, models or firms;
+peer-review acceptance of this exact text.
+
+## Limitations, conflicts and external validity
+
+Four authors work at Beko; the paper states that "Some authors of this paper are
+part of Beko's software development organization" and that one is in a managerial
+position (§VI-B), mitigated by non-practitioner authors writing results. The v2
+acknowledgements name support from the ITEA4 GENIUS project (R0 recorded no
+funding statement in v1; this difference was not reconciled). Small surveys,
+no response rates, one company, summer seasonality, late-2024 GPT-4-class tool.
+
+## Repository locations using the source
+
+- `REFERENCES.md`: bibliography entry added in #153. No report, README, map,
+  protocol or attribution use.
+
+## Repository integration audit
+
+- Source ID and exact version: P-2024-03, arXiv v2 (2024-12-28), read 2026-11-29.
+- Search on 2026-11-29: ID, "Cihan", "2412.18531", "Qodo", "CodeReviewBot", "Beko",
+  the closure times and 73.8% across `report/`, `README.md`, `protocols/`,
+  `REFERENCES.md`, `evidence/`, `TERMINOLOGY_AND_ATTRIBUTION.md`. Only #111 and R0
+  review records mention it.
+- Trace and script: [implementation record](../../governance/reviews/issue-153-2026-11-29-implementation.md).
+- Protocol outcome: **No protocol change**.
+- Integration status: **In progress**, pending independent review. Last verified: —.
+
+## Independent review
+
+- Primary agent: #153 implementer (Claude, this session).
+- Independent reviewer: not yet assigned. Outcome: none yet (schema placeholder).
+- Review date: —.

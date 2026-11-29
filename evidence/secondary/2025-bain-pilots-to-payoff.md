@@ -1,0 +1,125 @@
++++
+source_ids = ["S-2025-06"]
+evidence_review = "Reviewed brief"
+integration_audit = "In progress"
+last_verified = "—"
+independent_review = "Corrections required"
+current_use = ["TERMINOLOGY_AND_ATTRIBUTION.md", "REFERENCES.md"]
++++
+
+# Bain 2025: coding gains, whole-lifecycle argument and returns
+
+## Current state — 2026-11-29, #153
+
+Registered and briefed under Flow A in [#153](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/153)
+(R0 candidate C29 from [#145](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/145)).
+Evidence review is **Reviewed brief**; integration audit is **In progress / —**.
+No independent review has taken place yet; the front-matter value
+`Corrections required` is a schema placeholder that records no reviewer finding.
+See the [implementation record](../../governance/reviews/issue-153-2026-11-29-implementation.md).
+
+## Citation, version and access
+
+Purna Doddapaneni, Bill Radzevych, Steven Breeden, Bharat Bansal and Tanvee Rao /
+Bain & Company,
+[*From Pilots to Payoff: Generative AI in Software Development*](https://www.bain.com/insights/from-pilots-to-payoff-generative-ai-in-software-development-technology-report-2025/),
+a chapter of Bain's *Technology Report 2025*, published **23 September 2025**
+(page metadata gives the same modified date).
+
+**S-2025-06; secondary evidence (consultancy industry report).** Not peer
+reviewed. R0 read a Mexican-Spanish locale copy; this review read the canonical
+English URL on 2026-11-29 through WebFetch (helper-model text conversion; quotes
+confirmed by exact-string prompts; figure images not readable; direct download
+refused by the egress proxy). An earlier same-entity Bain piece of 2024-09-25
+(R0 R03, context only) is not registered.
+
+## Purpose, scope and method
+
+Advice to technology executives on getting returns from generative AI in
+software development. There is no methodology section. The only stated basis is
+the Figure 1 note: "industry experience" from software-as-a-service developer-team
+surveys, with teams of about 2,000 to 20,000 full-time equivalents; the number
+of teams or companies is not stated. Figure 2 is marked illustrative.
+
+## Documented statements (verbatim checks)
+
+- "Teams using AI assistants see 10% to 15% productivity boosts, but often the
+  time saved isn't redirected toward higher-value work." No basis is given for
+  the 10–15% figure.
+- "So even those modest gains don't translate into positive returns."
+- Writing and testing code "only accounts for about 25% to 35% of the time from
+  initial idea to product launch" (Figure 1 basis above).
+- "If AI speeds up coding, then code review, integration, and release must speed
+  up as well to avoid bottlenecks."
+- "Real value comes from applying generative AI across the entire software
+  development life cycle, not just coding".
+- The goal is "ensuring that efficiency gains become business gains".
+- Further unsourced claims: two in three software firms have rolled out
+  generative AI tools; three in four say changing how people work is hardest;
+  some report 25–30% gains with end-to-end process change.
+
+## Derived findings
+
+None. The figures have no stated denominators.
+
+## Source-author interpretation
+
+Gains confined to coding are small and do not reach returns unless review,
+integration and release also speed up and freed time is redeployed; returns
+need lifecycle-wide adoption and operating-model change.
+
+## Repository interpretation
+
+A dated statement of the whole-system thesis, the downstream-bottleneck mechanism
+and a returns endpoint, covering the full lifecycle (R0: E1, E2, E3 and E6 Yes).
+Its numbers are consultancy estimates with opaque basis and are **not adopted**
+as findings. It is useful as prior art and as a statement of the remedy claim
+that H0-R and ALT-6b test, not as evidence for either.
+
+## Hypothesis cards this source bears on (AC-2)
+
+| Card | Direction | Why |
+| --- | --- | --- |
+| H0-A | Context | Claims modest coding gains (10–15%) and coding as 25–35% of idea-to-launch time; basis not inspectable. |
+| H0-B | Context | States that review, integration and release must keep pace; no observation. |
+| ECO-1 | Context | Asserts that modest gains "don't translate into positive returns"; no returns data shown. |
+| H0-R / BAL-1 | Context | Recommends lifecycle-wide adoption and process change, claiming 25–30% gains for some firms; untested, unsourced. |
+| ALT-6b | Context | The remedy claim that ALT-6b would test; no comparator. |
+
+**Source hypothesis comparison.** No rival can be discriminated: no inspectable
+data. Strength if used in a matrix: weak context.
+
+## What the source does not establish
+
+Any measured productivity or return; that review or integration is the
+constraint; that lifecycle-wide adoption raises returns; population or sample.
+
+## Limitations, conflicts and external validity
+
+Bain sells AI-transformation consulting; the report advises buying that kind of
+change (commercial context, not alleged misconduct). No funding or method
+statement. Undisclosed sample; claims mix client experience and forecasts.
+
+## Repository locations using the source
+
+- `REFERENCES.md`: bibliography entry added in #153.
+- `TERMINOLOGY_AND_ATTRIBUTION.md`, "Prior statements of the thesis and
+  mechanism": names Bain among organizations whose statements the R0 search
+  located, citing the R0 record. Organization-level mention only; it also covers
+  the 2024 Bain piece (R03), which is not registered.
+
+## Repository integration audit
+
+- Source ID and exact version: S-2025-06, English page of 2025-09-23, read 2026-11-29.
+- Search on 2026-11-29: ID, "Bain", "Pilots to Payoff", "10% to 15%", "25% to 35%"
+  across `report/`, `README.md`, `protocols/`, `REFERENCES.md`, `evidence/`,
+  `TERMINOLOGY_AND_ATTRIBUTION.md`, `GLOSSARY.md`. No report, README, map or protocol use.
+- Trace: [implementation record](../../governance/reviews/issue-153-2026-11-29-implementation.md).
+- Protocol outcome: **No protocol change**.
+- Integration status: **In progress**, pending independent review. Last verified: —.
+
+## Independent review
+
+- Primary agent: #153 implementer (Claude, this session).
+- Independent reviewer: not yet assigned. Outcome: none yet (schema placeholder).
+- Review date: —.

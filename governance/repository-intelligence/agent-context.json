@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "113c1ae4b83f74b1ddf28f58e6166fbabcd7dd0a8e3963cec8e76f1b74b95ccd",
+    "digest": "a24d27a3d09e80bc61cb16694ad72ac714880a9c550e9ea64a66d2c4d636d03c",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -62,7 +62,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "6c2f072a90ebb9ca53a36049290ed3371efcad0640d4a6f51b75db70e67f8203"
+        "sha256": "70e446d1afaeb982768fac4ae845caccd5a6b857aa6a069c9c8382f4950acee2"
       },
       {
         "path": "CITATION.cff",
@@ -97,7 +97,7 @@
       {
         "path": "REFERENCES.md",
         "identity_mode": "content",
-        "sha256": "b98f492ac0bced2c59684d5edc3428c9454e1c8e4175b80432261240e259901b"
+        "sha256": "b3712be93318bb9949f1bc70bcfa92bd5076a9d77a522dc7c20705be6ea13faf"
       },
       {
         "path": "SCOPE.md",
@@ -127,7 +127,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "56e26d30bea1a225ddbaeaab3665ec3af84b1447173ebffb90b7ae4b813eee74"
+        "sha256": "3e1902d89cac22dc25c4ed3994664a2ab3e36137de016e0ee40b0225e90b9565"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -175,6 +175,11 @@
         "sha256": "87a7183eca9b0998894717e2defb2806d1fa35b772926474d5ee7116a1f51b20"
       },
       {
+        "path": "evidence/documentary/2025-github-code-review-ownership.md",
+        "identity_mode": "content",
+        "sha256": "070369ff61daac49a969974a7b9adbcc0dc97117c0529a219c16cad05e2cd897"
+      },
+      {
         "path": "evidence/documentary/2025-microsoft-fy25q2-ai-run-rate.md",
         "identity_mode": "content",
         "sha256": "662c5a875f61fa524f967a793f1063b51dd6552cf32eedf36d34ca7ff6784d59"
@@ -187,7 +192,7 @@
       {
         "path": "evidence/documentary/README.md",
         "identity_mode": "content",
-        "sha256": "1fe320a47e18db8a1e47db1ee6be984570d9937503a846a76d134b9e0f214fec"
+        "sha256": "647224aa582f93c2fd6854cddaf80dce2d902ce7ba4bbeb25b9450d7e686a679"
       },
       {
         "path": "evidence/documentary/project-provenance.md",
@@ -220,6 +225,16 @@
         "sha256": "2bd13aed8fd6e58e8ee36dd3a0984bfc31aa1f7c41ff2dc133303b581ae545c3"
       },
       {
+        "path": "evidence/primary/2024-cihan-automated-code-review.md",
+        "identity_mode": "content",
+        "sha256": "b39f4291519388cc88bc9131b3096cc90cf311281a6c163e688c68d5ccb89326"
+      },
+      {
+        "path": "evidence/primary/2024-dora-accelerate-state-of-devops.md",
+        "identity_mode": "content",
+        "sha256": "3eb8a0f6c557d3078b38f0527fdd7412f3230c7f137daa3051dc514249f7d387"
+      },
+      {
         "path": "evidence/primary/2024-stackoverflow-ai-attitudes.md",
         "identity_mode": "content",
         "sha256": "b4f50edcca331d5b318ff91c89799635ea5e0034682ee2dced7d92e3efba5c0e"
@@ -235,6 +250,16 @@
         "sha256": "85f31ba25e0d44e952364e2e453877ac544eac5c13ac12585f214cd56906efa6"
       },
       {
+        "path": "evidence/primary/2025-dora-ai-assisted-development.md",
+        "identity_mode": "content",
+        "sha256": "5596ad4a1ed7f4cb2c8acdf7f6cf32da2ee59e2be3f7b2ad92c378744b7e3220"
+      },
+      {
+        "path": "evidence/primary/2025-faros-ai-productivity-paradox.md",
+        "identity_mode": "content",
+        "sha256": "b53879e35d5c449961c83001c4a5de513a2f2f6daa996fade0b272184a22d1cf"
+      },
+      {
         "path": "evidence/primary/2025-gitclear-code-quality.md",
         "identity_mode": "content",
         "sha256": "dcfb508750adf5526ffbfcb763afb69dbe8351ecfe69ed230b18b2fe24a17c89"
@@ -243,6 +268,11 @@
         "path": "evidence/primary/2025-gitclear-developer-output.md",
         "identity_mode": "content",
         "sha256": "f7fb46aa3b73998a9873fd8d966e30f060c4f55b7001483c87c045692aca1518"
+      },
+      {
+        "path": "evidence/primary/2025-he-cursor-velocity-quality.md",
+        "identity_mode": "content",
+        "sha256": "fdb465411f79820ac580347c6f1acbf7a95080a9c057f70639b5ff18fd70de0d"
       },
       {
         "path": "evidence/primary/2025-mckinsey-ai-adoption-value.md",
@@ -302,7 +332,17 @@
       {
         "path": "evidence/primary/README.md",
         "identity_mode": "content",
-        "sha256": "841f9fee788ae478a8bbe4c51e36247843b41566c85742bb8b811bf4dc95d703"
+        "sha256": "55388369e280df718c7b1b668c2d1e2d90934793aa8f2ae099bbdd939c0b7a06"
+      },
+      {
+        "path": "evidence/secondary/2023-boeckeler-genai-delivery.md",
+        "identity_mode": "content",
+        "sha256": "33c685587b4d2ea46d956ae4906545bffca98f4139c3f3341ce038bf3277dfd4"
+      },
+      {
+        "path": "evidence/secondary/2025-bain-pilots-to-payoff.md",
+        "identity_mode": "content",
+        "sha256": "9a5668a4a3f9be342507f1e19d8f5621a748a2a9804c9ddecc1ae6907a571162"
       },
       {
         "path": "evidence/secondary/2025-banandre-mckinsey-summary.md",
@@ -313,6 +353,11 @@
         "path": "evidence/secondary/2025-deloitte-legacy-citation.md",
         "identity_mode": "content",
         "sha256": "05df36bb4c268f4a3e2d258838bc85c9c111481e444e7bfec5081be3183ba73f"
+      },
+      {
+        "path": "evidence/secondary/2025-patzak-ai-assistant-measurement.md",
+        "identity_mode": "content",
+        "sha256": "d4f426a15e6e098e2764bdccf7c17ea17f2a76de621b7e5eac37607561a6c056"
       },
       {
         "path": "evidence/secondary/2025-softwareseni-review-synthesis.md",
@@ -342,7 +387,7 @@
       {
         "path": "evidence/secondary/README.md",
         "identity_mode": "content",
-        "sha256": "f25f867b5002a27b480f0139b4ece7aa51cc19b4a3c81cfa934bbd0bde7d4bfc"
+        "sha256": "5be6a6acfa125860192e7a6d82f8317e6a0e719cadff636206a81b9e87b2a6aa"
       },
       {
         "path": "governance/README.md",
@@ -392,7 +437,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "fb4f39c7bf80f3ef8060af18bd94d2db1eb9c83ec3492b79b67c794049581ce7"
+        "sha256": "dca30cccb04f8eef09304d6ba0a8f73355e8038b78d59a85909d622fde302323"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -638,6 +683,11 @@
         "path": "governance/reviews/issue-145-2026-11-29-w2-review-3.md",
         "identity_mode": "content",
         "sha256": "9777bd042c7a089c68438ad7dca90878e5c66b942d870ce599abeff9c1ee22de"
+      },
+      {
+        "path": "governance/reviews/issue-153-2026-11-29-implementation.md",
+        "identity_mode": "content",
+        "sha256": "44183b2786ea4f48ee1c387b68984a00b16e9a83ba490e93e35642f891b443b5"
       },
       {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
@@ -1088,6 +1138,11 @@
         "path": "governance/work-records/2026-11-29-issue-145-w2-attribution.toml",
         "identity_mode": "content",
         "sha256": "3832c2373e6b05a1a4ca5eb03d6286356e38069e4023a7ea646c079804039dde"
+      },
+      {
+        "path": "governance/work-records/2026-11-29-issue-153-phase1-flow-a.toml",
+        "identity_mode": "content",
+        "sha256": "730871030eae02a0a39104781e90c2bf9797fd03448f0e0dc6221d360bd58bfb"
       },
       {
         "path": "governance/work-records/README.md",
@@ -1956,6 +2011,61 @@
       "brief_path": "evidence/primary/2024-stackoverflow-ai-attitudes.md"
     },
     {
+      "id": "P-2024-02",
+      "path": "evidence/SOURCES.md",
+      "source": "DORA / Google Cloud, *Accelerate State of DevOps Report 2024* (latest v.2024.3) with the 2024-10-22 announcement; report text unread, announcement read",
+      "evidence_review": "Brief in progress",
+      "integration_audit": "Not started",
+      "last_verified": "—",
+      "can_support": "Pending: announced survey associations only; no method, sample or uncertainty reviewed; no number adopted",
+      "current_use": "`TERMINOLOGY_AND_ATTRIBUTION.md`; `REFERENCES.md`",
+      "brief_path": "evidence/primary/2024-dora-accelerate-state-of-devops.md"
+    },
+    {
+      "id": "P-2024-03",
+      "path": "evidence/SOURCES.md",
+      "source": "Cihan et al., [*Automated Code Review In Practice*](https://arxiv.org/abs/2412.18531v2), arXiv v2, 28 December 2024 (v1 24 December); ICSE 2025 SEIP per arXiv comment, published version not checked",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "In progress",
+      "last_verified": "—",
+      "can_support": "One firm's unadjusted before/after observations of an LLM review tool: comment resolution, longer average PR closure, diverging projects; no detection or ownership measure",
+      "current_use": "`REFERENCES.md`",
+      "brief_path": "evidence/primary/2024-cihan-automated-code-review.md"
+    },
+    {
+      "id": "P-2025-10",
+      "path": "evidence/SOURCES.md",
+      "source": "DORA / Google Cloud, *State of AI-assisted Software Development 2025* (v. 2025.2), with announcement (2025-09-23) and AI Capabilities Model post (2025-12-10); pp. 1–51 read, VSM chapter held",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "In progress",
+      "last_verified": "—",
+      "can_support": "Cross-sectional survey associations of AI adoption with higher throughput and instability, and DORA's capability interpretation; not causal, magnitudes not adopted",
+      "current_use": "`TERMINOLOGY_AND_ATTRIBUTION.md`; `REFERENCES.md`",
+      "brief_path": "evidence/primary/2025-dora-ai-assisted-development.md"
+    },
+    {
+      "id": "P-2025-11",
+      "path": "evidence/SOURCES.md",
+      "source": "Faros AI, *The AI Productivity Paradox Report 2025* (report page, 2025-07-23; data as of June 2025); full report not read",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "In progress",
+      "last_verified": "—",
+      "can_support": "Vendor-customer telemetry: within-team activity, PR size and review-time increases with adoption, no significant company-level correlation; not causal",
+      "current_use": "`TERMINOLOGY_AND_ATTRIBUTION.md`; `REFERENCES.md`",
+      "brief_path": "evidence/primary/2025-faros-ai-productivity-paradox.md"
+    },
+    {
+      "id": "P-2025-12",
+      "path": "evidence/SOURCES.md",
+      "source": "He, Miller, Agarwal, Kästner & Vasilescu, [*Speed at the Cost of Quality*](https://arxiv.org/abs/2511.04427v3), arXiv v3, 26 January 2026 (v1 6 November 2025); MSR '26",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "In progress",
+      "last_verified": "—",
+      "can_support": "OSS matched DiD: transient velocity gain, persistent warning/complexity increases, GMM-estimated later slowdown; same author family as P-2026-02",
+      "current_use": "`REFERENCES.md`",
+      "brief_path": "evidence/primary/2025-he-cursor-velocity-quality.md"
+    },
+    {
       "id": "D-2022-01",
       "path": "evidence/SOURCES.md",
       "source": "Eirini Kalliamvakou / GitHub, Research: quantifying GitHub Copilot’s impact on developer productivity and happiness; publication/version qualifications in brief",
@@ -2132,6 +2242,17 @@
       "brief_path": "evidence/documentary/2025-microsoft-fy25q2-ai-run-rate.md"
     },
     {
+      "id": "D-2025-11",
+      "path": "evidence/SOURCES.md",
+      "source": "Elle Shwer / GitHub, [*Code review in the age of AI: Why developers will always own the merge button*](https://github.blog/ai-and-ml/generative-ai/code-review-in-the-age-of-ai-why-developers-will-always-own-the-merge-button/) (2025-07-14)",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "In progress",
+      "last_verified": "—",
+      "can_support": "Vendor statement that review keeps quality and knowledge/ownership functions with AI reviewers; unquantified interview basis",
+      "current_use": "`REFERENCES.md`",
+      "brief_path": "evidence/documentary/2025-github-code-review-ownership.md"
+    },
+    {
       "id": "S-2025-01",
       "path": "evidence/SOURCES.md",
       "source": "Deloitte enterprise-survey series, legacy moving URL (retired citation)",
@@ -2207,6 +2328,39 @@
       "can_support": "Personal engineering-risk commentary; no measured prevalence, effect size or organizational endorsement",
       "current_use": "`README.md`; `report/01_the_illusion.md` market-commentary box; `protocols/04_systemic_cure.md` indirect scenario-boundary clarification; `REFERENCES.md`",
       "brief_path": "evidence/secondary/2026-horn-engineering-commentary.md"
+    },
+    {
+      "id": "S-2023-01",
+      "path": "evidence/SOURCES.md",
+      "source": "Birgitta Böckeler / Thoughtworks, [*Three things GenAI will not change about software delivery*](https://www.thoughtworks.com/insights/blog/generative-ai/three-things-GenAI-will-not-change-about-software-delivery) (2023-11-29)",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "In progress",
+      "last_verified": "—",
+      "can_support": "Dated practitioner statement of the delivery-system argument and bottleneck shift; no data",
+      "current_use": "`TERMINOLOGY_AND_ATTRIBUTION.md`; `REFERENCES.md`",
+      "brief_path": "evidence/secondary/2023-boeckeler-genai-delivery.md"
+    },
+    {
+      "id": "S-2025-06",
+      "path": "evidence/SOURCES.md",
+      "source": "Doddapaneni, Radzevych, Breeden, Bansal & Rao / Bain, [*From Pilots to Payoff*](https://www.bain.com/insights/from-pilots-to-payoff-generative-ai-in-software-development-technology-report-2025/), Technology Report 2025 (2025-09-23)",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "In progress",
+      "last_verified": "—",
+      "can_support": "Consultancy statement of whole-lifecycle and returns argument; figures with opaque basis, not adopted",
+      "current_use": "`TERMINOLOGY_AND_ATTRIBUTION.md`; `REFERENCES.md`",
+      "brief_path": "evidence/secondary/2025-bain-pilots-to-payoff.md"
+    },
+    {
+      "id": "S-2025-07",
+      "path": "evidence/SOURCES.md",
+      "source": "Matthias Patzak / AWS, [*Measuring the impact of AI assistants on software development*](https://aws.amazon.com/blogs/enterprise-strategy/measuring-the-impact-of-ai-assistants-on-software-development) (2025-10-29; modified 2025-11-05)",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "In progress",
+      "last_verified": "—",
+      "can_support": "Vendor-executive argument and proposed delivery-cost and value metrics; no data",
+      "current_use": "`TERMINOLOGY_AND_ATTRIBUTION.md`; `REFERENCES.md`",
+      "brief_path": "evidence/secondary/2025-patzak-ai-assistant-measurement.md"
     },
     {
       "id": "M-1984-01",
@@ -2445,6 +2599,13 @@
       ]
     },
     {
+      "path": "evidence/documentary/2025-github-code-review-ownership.md",
+      "title": "GitHub: code review as quality gate and ownership, stated by a vendor",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "evidence/documentary/2025-microsoft-fy25q2-ai-run-rate.md",
       "title": "Microsoft: FY25Q2 AI-business run rate",
       "instructions": [
@@ -2508,6 +2669,20 @@
       ]
     },
     {
+      "path": "evidence/primary/2024-cihan-automated-code-review.md",
+      "title": "Cihan et al.: an LLM review tool in one company",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "evidence/primary/2024-dora-accelerate-state-of-devops.md",
+      "title": "DORA 2024: announced AI-adoption estimates; report not yet read",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "evidence/primary/2024-stackoverflow-ai-attitudes.md",
       "title": "Stack Overflow: reported AI attitudes in 2024",
       "instructions": [
@@ -2529,6 +2704,20 @@
       ]
     },
     {
+      "path": "evidence/primary/2025-dora-ai-assisted-development.md",
+      "title": "DORA 2025: AI adoption, throughput, instability and capabilities",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "evidence/primary/2025-faros-ai-productivity-paradox.md",
+      "title": "Faros AI: team telemetry gains that do not appear at company level",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "evidence/primary/2025-gitclear-code-quality.md",
       "title": "GitClear: historical code-change and clone signals",
       "instructions": [
@@ -2538,6 +2727,13 @@
     {
       "path": "evidence/primary/2025-gitclear-developer-output.md",
       "title": "GitClear: separate developer-output measures",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "evidence/primary/2025-he-cursor-velocity-quality.md",
+      "title": "He et al.: Cursor adoption, transient velocity and persistent complexity",
       "instructions": [
         "AGENTS.md"
       ]
@@ -2627,6 +2823,20 @@
       ]
     },
     {
+      "path": "evidence/secondary/2023-boeckeler-genai-delivery.md",
+      "title": "Böckeler: a 2023 practitioner statement of the delivery-system argument",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "evidence/secondary/2025-bain-pilots-to-payoff.md",
+      "title": "Bain 2025: coding gains, whole-lifecycle argument and returns",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "evidence/secondary/2025-banandre-mckinsey-summary.md",
       "title": "Banandre: retired derivative of the McKinsey survey",
       "instructions": [
@@ -2636,6 +2846,13 @@
     {
       "path": "evidence/secondary/2025-deloitte-legacy-citation.md",
       "title": "Deloitte: disposition of the moving legacy citation",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "evidence/secondary/2025-patzak-ai-assistant-measurement.md",
+      "title": "Patzak / AWS: measure the delivery system, not coding speed",
       "instructions": [
         "AGENTS.md"
       ]
@@ -3091,6 +3308,13 @@
     {
       "path": "governance/reviews/issue-145-2026-11-29-w2-review-3.md",
       "title": "Issue #145 AC-4 — third review: check of the one open item of the re-review",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-153-2026-11-29-implementation.md",
+      "title": "Issue #153 phase 1, Batch A — Flow A implementation record",
       "instructions": [
         "AGENTS.md"
       ]
@@ -3721,6 +3945,13 @@
     {
       "path": "governance/work-records/2026-11-29-issue-145-w2-attribution.toml",
       "title": "governance/work-records/2026-11-29-issue-145-w2-attribution.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-11-29-issue-153-phase1-flow-a.toml",
+      "title": "governance/work-records/2026-11-29-issue-153-phase1-flow-a.toml",
       "instructions": [
         "AGENTS.md"
       ]

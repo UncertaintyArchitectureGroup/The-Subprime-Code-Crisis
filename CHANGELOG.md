@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-11-29 — Phase 1 Flow A intake, Batch A (#153)
+
+- Register nine R0-accepted objects (#145) and add evidence briefs, index entries and bibliography entries: S-2023-01 (Böckeler/Thoughtworks), P-2024-02 (DORA 2024), P-2024-03 (Cihan et al.), D-2025-11 (GitHub on code review), P-2025-11 (Faros AI), S-2025-06 (Bain), P-2025-10 (DORA 2025 with the AI Capabilities Model post, one object), S-2025-07 (Patzak/AWS) and P-2025-12 (He et al.).
+- Each brief records the version read, the access route and its limits, re-checked quotes, recomputed numbers where possible, and the hypothesis cards it bears on with a direction, for the C1–C4 evidence matrices.
+- P-2024-02 stays `Brief in progress`: the DORA 2024 report could not be opened and only its announcement is recorded. P-2025-10 is reviewed for pages 1–51 and both posts; the value stream management chapter stays held.
+- Integration audits are `In progress`, pending independent review; no source is `Verified` in this change. No report claim, hypothesis card, verdict, evidence matrix, protocol or map changed.
+
 ## 2026-11-29 — Contribution wording after the prior-art search (#145)
 
 - `TERMINOLOGY_AND_ATTRIBUTION.md` gains a section on prior statements of the thesis and mechanism, from the bounded R0 search (#145): public statements from at least 2023 that AI coding gains do not reach end-to-end delivery, and no located earlier work that decomposes the thesis into separately testable hypotheses per delivery function.

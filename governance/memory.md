@@ -21,9 +21,10 @@
 ## Evidence
 
 - Review record: reviewer Claude Fable 5.2 in a separate clean session; AC-1–AC-4 met; eight non-material observations O-1–O-8.
-- DORA 2024/2025 and Faros 2025 are not registered; #111 left 14 proposed Flow A candidates.
+- 2026-11-29: #153 Batch A registered nine objects (P-2024-02/03, P-2025-10/11/12, D-2025-11, S-2023-01, S-2025-06/07); P-2024-02 `Brief in progress` (DORA 2024 PDF unreachable); others `Reviewed brief / In progress`, awaiting independent review. #111 left 14 proposed Flow A candidates (Batch B).
 
 ## Next actions
 
 - After this PR merges: post-merge tree check on `main` (V1), close #136 and #145 (maintainer), update the #143 body to the Edition 1 sequence.
 - Then: W2 attribution PR, then #153.
+- #153 next: independent review of Batch A after the verification-proposal commit F-1 in [the implementation record](reviews/issue-153-2026-11-29-implementation.md); then Batch B.

@@ -1,0 +1,141 @@
++++
+source_ids = ["P-2025-11"]
+evidence_review = "Reviewed brief"
+integration_audit = "In progress"
+last_verified = "—"
+independent_review = "Corrections required"
+current_use = ["TERMINOLOGY_AND_ATTRIBUTION.md", "REFERENCES.md"]
++++
+
+# Faros AI: team telemetry gains that do not appear at company level
+
+## Current state — 2026-11-29, #153
+
+Registered and briefed under Flow A in [#153](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/153)
+(R0 candidate C05 from [#145](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/145)).
+Evidence review is **Reviewed brief** for the published report page only (access
+boundary below); integration audit is **In progress / —**. No independent review
+has taken place yet; the front-matter value `Corrections required` is a schema
+placeholder that records no reviewer finding. See the
+[implementation record](../../governance/reviews/issue-153-2026-11-29-implementation.md).
+
+## Citation, version and access
+
+Faros AI (byline "Faros Research"),
+[*The AI Productivity Paradox Report 2025*](https://www.faros.ai/blog/ai-productivity-paradox-report-2025),
+report page dated **23 July 2025**; no update date shown; the page says the
+analysis reflects data as of June 2025.
+
+**P-2025-11; primary empirical research (vendor telemetry analysis).** Not peer
+reviewed. The reviewed object is the published report page, which carries the
+findings and a methodology summary. The linked full report
+(faros.ai/ai-productivity-paradox, which links on to a go.faros.ai page) was not
+read: the landing page shows only a cover and summary, and the onward page could
+not be fetched (robots.txt unreachable); no form was submitted. Read on
+2026-11-29 through WebFetch (helper-model text conversion; quotes confirmed by
+exact-string prompts; direct download refused by the egress proxy). Like
+[GitClear](2025-gitclear-code-quality.md), this is a vendor analysing its own
+customers' data; only the summary method is inspectable.
+
+## Method as stated on the page
+
+Telemetry and workflow data from **over 10,000 developers across 1,255 teams**
+in several companies (company count not stated); sources include task
+management, IDEs, static analysis, CI/CD, version control, incident management
+and HR metadata; up to two years per company, aggregated by quarter. Spearman
+rank correlations with metrics standardized per company; only metrics with data
+from at least six companies and p < 0.05 are reported. Team comparison: percent
+change between each team's two lowest-adoption and two highest-adoption quarters.
+Outliers and metrics with insufficient history are excluded.
+
+## Directly observed findings
+
+High-adoption teams versus their own lower-adoption quarters: tasks completed
+**+21%**, pull requests merged **+98%**, PR review time **+91%** (per team);
+tasks touched per day +9% and PRs per day +47% (per developer). Associated with
+AI adoption: bugs per developer **+9%**, average PR size **+154%**. At company
+level (verbatim): "we observed no significant correlation between AI adoption
+and improvements at the company level", for throughput, DORA metrics or quality
+KPIs; only a "modest correlation" with fewer code smells and higher test coverage.
+
+## Derived findings
+
+None. The page gives no counts behind the percentages, so none was recomputed.
+
+## Source-author interpretation
+
+Verbatim: "the gains observed in team behavior do not scale when aggregated", "a
+system moves only as fast as its slowest link" (Amdahl's law), and coding gains
+evaporate when review, testing and release pipelines cannot keep pace (quoted in
+part: "AI-driven coding gains evaporate when review bottlenecks, brittle
+testing,"). The page says companies "are not seeing measurable improvement in
+delivery velocity or business outcomes".
+
+## Repository interpretation
+
+Within-team telemetry in one vendor's customer base shows more merged PRs, much
+larger PRs and longer review time with higher adoption, while company-level
+outcomes show no significant correlation. This is the pattern H0-B and REV-1
+predict, observed descriptively. It does not identify a review-capacity
+mechanism: the team comparison is a within-team before/after on adoption
+quarters, without a concurrent control, and "no significant correlation" is
+not evidence of no effect. The bottleneck explanation is the authors'.
+
+## Hypothesis cards this source bears on (AC-2)
+
+| Card | Direction | Why |
+| --- | --- | --- |
+| H0-A | Supports (bounded) | Team activity gains (+98% merged PRs) with no significant company-level improvement. |
+| H0-B | Supports (descriptive) | Attenuation from team to company level, with review time rising; capacity not measured. |
+| REV-1 | Supports (review-process component) | +91% review time and +154% PR size with adoption; active labour, quality and ownership not measured. |
+| COD-1 | Supports (weak) | More merged PRs and +9% bugs per developer; correct useful change not measured. |
+| ALT-5 | Cannot distinguish | Within-team quarter comparisons are confounded with time, tool and team changes; vendor customer selection. |
+| ALT-3 | Cannot distinguish | Larger PRs and changed counting could explain part of the activity change. |
+| ALT-2 | Context | Up to two years of data; adoption above 60% weekly active users only in the last two to three quarters, so later adaptation is outside the window. |
+
+**Source hypothesis comparison.** Compared with [Chen–Stratton](2026-chen-stratton-firm-production.md)
+(firm telemetry, also longer review elapsed time) and [NBER P-2026-01](2026-writing-code-vs-shipping-code.md),
+the direction matches; data families differ (Faros customers versus Jellyfish
+customers versus marketplace data), so the matrix may count it as a separate
+family but only with weak strength given the inspectable method.
+
+## What the source does not establish
+
+A causal effect of AI; that review is the binding constraint; absence of a
+company-level effect; quality effects beyond the listed proxies; business value.
+
+## Limitations, conflicts and external validity
+
+Faros AI sells engineering-intelligence and AI-ROI analytics; the report promotes
+those products (documented commercial interest, not alleged misconduct). Funding
+not stated. One vendor's customers; selection rule reports only significant
+metrics (p < 0.05, at least six companies), which favours larger effects; June
+2025 tools; full report unread.
+
+## Repository locations using the source
+
+- `REFERENCES.md`: bibliography entry added in #153.
+- `TERMINOLOGY_AND_ATTRIBUTION.md`, "Prior statements of the thesis and
+  mechanism": names Faros AI among organizations whose statements the R0 search
+  located, citing the R0 record. Organization-level mention only; matches the source.
+- Mentions without use (inspected, no change): the [SoftwareSeni brief](../secondary/2025-softwareseni-review-synthesis.md)
+  and its `REFERENCES.md` note say no Faros result is adopted through that source;
+  this remains true. That brief lists a 91% review-time example as the article's
+  secondary claim; it matches this source's figure but is not adopted there.
+
+## Repository integration audit
+
+- Source ID and exact version: P-2025-11, report page dated 2025-07-23, read 2026-11-29.
+- Search on 2026-11-29: ID, "Faros", "Productivity Paradox", "1,255", "91%",
+  "98%", "154%" across `report/`, `README.md`, `protocols/`, `REFERENCES.md`,
+  `evidence/`, `TERMINOLOGY_AND_ATTRIBUTION.md`, `GLOSSARY.md`. No report,
+  README, map or protocol use; no Faros number is used in report, README or protocol text.
+- Trace: [implementation record](../../governance/reviews/issue-153-2026-11-29-implementation.md).
+- Protocol outcome: **No protocol change**.
+- Integration status: **In progress**, pending independent review. Last verified: —.
+
+## Independent review
+
+- Primary agent: #153 implementer (Claude, this session).
+- Independent reviewer: not yet assigned. Outcome: none yet (schema placeholder).
+- Review date: —.
