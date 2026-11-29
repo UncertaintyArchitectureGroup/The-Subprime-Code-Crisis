@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "e8409aaa7f5b83b4ea6680af41b57da5bac650a8d16c497e471d1f08f007dec7",
+    "digest": "f680a455e1205188a3c27656e96055287d8a1a930608a5c3887608c208576440",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -302,7 +302,7 @@
       {
         "path": "evidence/primary/2025-metr-task-horizon.md",
         "identity_mode": "content",
-        "sha256": "51af049f14cf656ad2d428420e0c1732326785d5c7ad113b74741da7fcd7d7e2"
+        "sha256": "e0725a1cc802098bdd2573db59cf54176446b73caab09ee6fd2a12cbea3ff1a1"
       },
       {
         "path": "evidence/primary/2025-stray-nav-copilot-longitudinal.md",
@@ -822,12 +822,17 @@
       {
         "path": "governance/reviews/issue-158-2026-11-29-implementation.md",
         "identity_mode": "content",
-        "sha256": "907b5b1c5cd2bcb84cced5ff339a1f849a2fa5b2ac38f042df488daf84936c1b"
+        "sha256": "137538705fe8ae966df1fbd59daa988cdbaf85329939c17c55afb4c3831dc536"
       },
       {
         "path": "governance/reviews/issue-158-2026-11-29-independent-review.md",
         "identity_mode": "content",
         "sha256": "24e021f0208a26ca8465cc4140540b91ef108c88627fd744814822fa9c83c96a"
+      },
+      {
+        "path": "governance/reviews/issue-158-2026-11-29-rereview.md",
+        "identity_mode": "content",
+        "sha256": "e0edaf5dc7bba7fd6ec2a6bdc46e6cc8fda73e6c6f07b6bef84c3186d6a3dba6"
       },
       {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
@@ -3809,6 +3814,13 @@
     {
       "path": "governance/reviews/issue-158-2026-11-29-independent-review.md",
       "title": "Issue #158 — independent review of the Flow C re-review of P-2025-02 and the blocked re-review of P-2026-04",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-158-2026-11-29-rereview.md",
+      "title": "Issue #158 — independent re-review of correction round 1 (P-2025-02 v1/v4 comparison)",
       "instructions": [
         "AGENTS.md"
       ]
