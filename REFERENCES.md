@@ -104,6 +104,31 @@ A source appearing here is not automatically peer reviewed, independently valida
 - Stack Overflow. [2024 Developer Survey: AI](https://survey.stackoverflow.co/2024/ai) and [methods](https://survey.stackoverflow.co/2024/methodology); fielded 19 May–20 June 2024.
 - [Primary survey brief](evidence/primary/2024-stackoverflow-ai-attitudes.md). Question-specific self-reports; 69.6% of 28,142 professional-developer answers report no current-job threat, not a rising fear/overtime effect.
 
+### P-2024-02 — DORA 2024 (report not yet read)
+
+- DORA / Google Cloud. *Accelerate State of DevOps Report 2024*, latest v.2024.3 per the [errata page](https://dora.dev/research/2024/errata/); [announcement](https://cloud.google.com/blog/products/devops-sre/announcing-the-2024-dora-report), 22 October 2024.
+- Survey report; not peer reviewed. Only the announcement was read on 2026-11-29; the report PDF could not be opened. [Brief in progress](evidence/primary/2024-dora-accelerate-state-of-devops.md); no number is adopted. Processing states are in the registry.
+
+### P-2024-03 — An LLM code-review tool in one company
+
+- Cihan, Haratian, İçöz, Gül, Devran, Bayendur, Uçar & Tüzün. [*Automated Code Review In Practice*](https://arxiv.org/abs/2412.18531v2). arXiv v2, 28 December 2024 (v1: 24 December).
+- Industrial case study; arXiv comment says ICSE 2025 SEIP, published version not checked here. [Evidence brief](evidence/primary/2024-cihan-automated-code-review.md) records the unadjusted before/after design, author-employer conflict and project divergence.
+
+### P-2025-10 — DORA 2025: AI-assisted software development
+
+- DORA / Google Cloud. [*State of AI-assisted Software Development 2025*](https://services.google.com/fh/files/misc/2025_state_of_ai_assisted_software_development.pdf), v. 2025.2; [announcement](https://cloud.google.com/blog/products/ai-machine-learning/announcing-the-2025-dora-report), 23 September 2025; [AI Capabilities Model post](https://cloud.google.com/blog/products/ai-machine-learning/from-adoption-to-impact-putting-the-dora-ai-capabilities-model-to-work), 10 December 2025.
+- Survey report; not peer reviewed. Pages 1–51 read; the value stream management chapter and later pages are unread. [Evidence brief](evidence/primary/2025-dora-ai-assisted-development.md) records cross-sectional associations and DORA's interpretation.
+
+### P-2025-11 — Faros AI telemetry report
+
+- Faros AI. [*The AI Productivity Paradox Report 2025*](https://www.faros.ai/blog/ai-productivity-paradox-report-2025). 23 July 2025; data as of June 2025.
+- Vendor analysis of customer telemetry; not peer reviewed. Report page read; full report not read. [Evidence brief](evidence/primary/2025-faros-ai-productivity-paradox.md) records within-team comparisons and the company-level null correlation.
+
+### P-2025-12 — Cursor adoption in open-source projects
+
+- He, Miller, Agarwal, Kästner & Vasilescu. [*Speed at the Cost of Quality: How Cursor AI Increases Short-Term Velocity and Long-Term Complexity in Open-Source Projects*](https://arxiv.org/abs/2511.04427v3). arXiv v3, 26 January 2026 (v1: 6 November 2025); MSR '26 per arXiv.
+- [Evidence brief](evidence/primary/2025-he-cursor-velocity-quality.md) records the matched DiD and GMM estimates, a source-internal complexity-percentage discrepancy and shared authorship with P-2026-02.
+
 ## Primary documentary sources
 
 ### D-2022-01 — GitHub: the scope of its Copilot productivity claim
@@ -165,6 +190,11 @@ A source appearing here is not automatically peer reviewed, independently valida
 - Microsoft. [FY25Q2 earnings release](https://www.microsoft.com/en-us/investor/earnings/fy-2025-q2/press-release-webcast), 29 January 2025; quarter ended 31 December 2024.
 - [Documentary brief](evidence/documentary/2025-microsoft-fy25q2-ai-run-rate.md). Satya Nadella's overall AI-business annual run rate above$13 billion; not Copilot revenue, annual recognized receipts or customer ROI.
 
+### D-2025-11 — GitHub: what code review is still for
+
+- Elle Shwer / GitHub. [*Code review in the age of AI: Why developers will always own the merge button*](https://github.blog/ai-and-ml/generative-ai/code-review-in-the-age-of-ai-why-developers-will-always-own-the-merge-button/). GitHub Blog, 14 July 2025.
+- Vendor post promoting Copilot code review. [Documentary brief](evidence/documentary/2025-github-code-review-ownership.md): review as quality gate and shared ownership; unquantified interview basis.
+
 ## Secondary evidence and industry context
 
 ### S-2025-01 — Retired moving Deloitte series citation
@@ -201,6 +231,21 @@ A source appearing here is not automatically peer reviewed, independently valida
 
 - Techno Diaries. [*Post-Copilot Burnout: Are AI Assistants Making Senior Developers the New Bottleneck?*](https://technodiaries.medium.com/post-copilot-burnout-are-ai-assistants-making-senior-developers-the-new-bottleneck-1689e20364f1), 29 October 2025.
 - [Secondary brief](evidence/secondary/2025-technodiaries-review-anecdote.md). Public introduction's single first-person account; member-only remainder unavailable. No population estimate or independently checked logs.
+
+### S-2023-01 — Three things GenAI will not change
+
+- Birgitta Böckeler / Thoughtworks. [*Three things GenAI will not change about software delivery*](https://www.thoughtworks.com/insights/blog/generative-ai/three-things-GenAI-will-not-change-about-software-delivery). 29 November 2023.
+- [Secondary brief](evidence/secondary/2023-boeckeler-genai-delivery.md). Practitioner essay; prior statement of the delivery-system argument, not empirical evidence.
+
+### S-2025-06 — Bain: from pilots to payoff
+
+- Doddapaneni, Radzevych, Breeden, Bansal & Rao / Bain & Company. [*From Pilots to Payoff: Generative AI in Software Development*](https://www.bain.com/insights/from-pilots-to-payoff-generative-ai-in-software-development-technology-report-2025/). Technology Report 2025, 23 September 2025.
+- [Secondary brief](evidence/secondary/2025-bain-pilots-to-payoff.md). Consultancy argument; its figures have no inspectable basis and are not adopted.
+
+### S-2025-07 — AWS: measuring AI assistants' impact
+
+- Matthias Patzak / AWS. [*Measuring the impact of AI assistants on software development*](https://aws.amazon.com/blogs/enterprise-strategy/measuring-the-impact-of-ai-assistants-on-software-development). 29 October 2025 (modified 5 November 2025).
+- [Secondary brief](evidence/secondary/2025-patzak-ai-assistant-measurement.md). Vendor-executive argument and proposed metrics; no data.
 
 ## Theory and methodology
 

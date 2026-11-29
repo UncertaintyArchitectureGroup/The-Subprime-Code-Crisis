@@ -23,6 +23,14 @@ This directory contains evidence briefs for original empirical studies.
 - [Deloitte January 2025 Q4 report](2025-deloitte-genai-q4.md) — AI-active leaders, selected advanced initiatives and near-term expectations; positive returns alongside scaling limits.
 - [Stack Overflow 2024 AI attitudes](2024-stackoverflow-ai-attitudes.md) — exact questions/subsamples; not measured productivity, rising fear or overtime.
 
+## Phase 1 Flow A intake — issue #153
+
+- **P-2024-02** — [DORA 2024: announced AI-adoption estimates](2024-dora-accelerate-state-of-devops.md). Brief in progress: the report PDF could not be opened; only the announcement is recorded and no number is adopted.
+- **P-2024-03** — [Cihan et al.: an LLM review tool in one company](2024-cihan-automated-code-review.md). arXiv v2; unadjusted before/after closure times that diverge by project; AI as reviewer, not AI-written code.
+- **P-2025-10** — [DORA 2025: AI adoption, throughput, instability and capabilities](2025-dora-ai-assisted-development.md). v. 2025.2 pp. 1–51 with two first-party posts as one object; cross-sectional associations; VSM chapter held.
+- **P-2025-11** — [Faros AI: team gains not seen at company level](2025-faros-ai-productivity-paradox.md). Report page only; vendor-customer telemetry, within-team comparisons, no causal identification.
+- **P-2025-12** — [He et al.: Cursor adoption, transient velocity and persistent complexity](2025-he-cursor-velocity-quality.md). arXiv v3, MSR '26; matched DiD and GMM in OSS; same author family as P-2026-02.
+
 ## Inclusion criteria
 
 Eligible materials include:

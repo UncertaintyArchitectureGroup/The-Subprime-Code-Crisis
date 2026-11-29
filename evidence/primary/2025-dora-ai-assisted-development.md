@@ -1,0 +1,211 @@
++++
+source_ids = ["P-2025-10"]
+evidence_review = "Reviewed brief"
+integration_audit = "Verified"
+last_verified = "2026-11-29"
+independent_review = "Confirmed"
+current_use = ["TERMINOLOGY_AND_ATTRIBUTION.md", "REFERENCES.md"]
++++
+
+# DORA 2025: AI adoption, throughput, instability and capabilities
+
+## Current state — 2026-11-29, #153
+
+Registered and briefed under Flow A in [#153](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/153)
+(R0 candidates C03 and C04 from [#145](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/145),
+registered as **one object**). Evidence review is **Reviewed brief** for the
+pages read (access boundary below); the value stream management (VSM) chapter
+remains **held**, as #153 records. Integration audit is proposed as **Verified / 2026-11-29** in this
+verification-proposal commit (implementation record item F-1). As the
+[same-PR final verification rule](../../governance/status-model.md#same-pr-final-verification)
+requires, the head under review already carries the proposed state, the proposed
+date and `independent_review = "Confirmed"` in the front matter. **No independent
+review has taken place yet**: these values are a proposal for the named review
+below (F-2), not its result. They stand only if that review confirms this exact
+head on 2026-11-29; any other outcome or date changes the state or date in a new commit
+and the review is repeated. The work record keeps a non-`Confirmed` value until
+the record-only commit (F-4). See the
+[implementation record](../../governance/reviews/issue-153-2026-11-29-implementation.md).
+
+## Citation, version and access
+
+DORA / Google Cloud,
+[*State of AI-assisted Software Development 2025*](https://services.google.com/fh/files/misc/2025_state_of_ai_assisted_software_development.pdf),
+PDF stamped **v. 2025.2**; the PDF carries no date. Announced by Nathen Harvey and
+Derek DeBellis in
+[*Announcing the 2025 DORA report*](https://cloud.google.com/blog/products/ai-machine-learning/announcing-the-2025-dora-report),
+Google Cloud Blog, **23 September 2025**. Companion post: Nathen Harvey and
+Allison Park,
+[*From adoption to impact: Putting the DORA AI Capabilities Model to work*](https://cloud.google.com/blog/products/ai-machine-learning/from-adoption-to-impact-putting-the-dora-ai-capabilities-model-to-work),
+displayed date and `datePublished` **10 December 2025** (R0 recorded 2025-12-09;
+the page read here shows 10 December).
+
+**P-2025-10; primary empirical research (survey) with first-party companion
+posts.** Not peer reviewed. **One object, not two:** the companion post reports
+the capabilities model estimated "From the same set of respondents" as the
+report, carries no new data, and summarizes the report's own capabilities-model
+chapter. The registry precedent registers a study with its first-party author
+report as one object ([P-2025-01](2025-metr-experienced-developer-productivity.md))
+and registers a separate object only for a new study or dataset
+([P-2026-03](2026-metr-productivity-design-update.md)). R0 routed them as one
+object. The separate "DORA AI Capabilities Model report" that the companion post
+links was not read and is not part of this registration.
+
+**Access boundary.** Both blog posts were retrieved as raw HTML through the proxy
+and parsed by script; quotes from them are byte-checked. The report PDF could not
+be downloaded (egress proxy refused the host). Through WebFetch its text
+conversion is 117,615 characters and ends inside **p. 51** (first capability of
+the capabilities-model chapter); quotes from it were confirmed by exact-string
+prompts against that conversion (helper model; no byte-level copy). **Unread:**
+everything after p. 51, including the rest of the capabilities chapter, the VSM
+chapter (about p. 73), the methodology chapter and the appendix (from p. 138).
+
+## Research question, design and population (pages read)
+
+A global survey of "nearly 5,000" technology professionals fielded 13 June to
+21 July 2025, with more than 100 hours of qualitative data. AI adoption is
+measured by a factor built with exploratory factor analysis; seven team profiles
+come from cluster analysis; estimates are reported with 89% credible intervals.
+Ten outcomes (p. 37): organizational performance, delivery throughput, friction,
+team performance, delivery instability, product performance, individual
+effectiveness, valuable work, burnout and code quality. Throughput is "how many
+changes can move through the system over a period of time"; instability "how well
+the software deployments go", with change fail rate and rework rate named (p. 13;
+the extracted layout of the third factors is unclear). Full estimation details
+are in the unread methodology chapter.
+
+## Directly observed findings (survey associations)
+
+- "Ninety percent of this year's survey respondents report using AI at work"
+  (p. 24); more than 80% perceive higher productivity (p. 30); 30% report little or
+  no trust in the code generated by AI (p. 4; p. 31 frames it as AI-generated output).
+- Associations with AI adoption (pp. 38–42): higher organizational performance,
+  throughput, team performance, product performance, individual effectiveness,
+  valuable work and code quality; **increased delivery instability**; no
+  relationship with friction or burnout. Throughput's relationship "has turned
+  from negative to positive" relative to 2024 (p. 42).
+- p. 45: no detected impact of AI on developers' sense of meaningful work.
+- Effect sizes and intervals are in figures not inspected here; none is adopted.
+
+## Source-author interpretation (verbatim checks)
+
+- p. 3: "AI's primary role in software development is that of an amplifier."
+- p. 3: "Without this foundation, AI creates localized pockets of productivity
+  that are often lost to downstream chaos."
+- p. 35: "Widespread adoption doesn't automatically equal widespread value."
+- p. 40, Friction subsection (part of a longer sentence): as one possible reason why
+  AI adoption shows no relationship with friction, the authors suggest that "an
+  increase in change volume without a corresponding set of evolved guardrails,
+  roles, and "golden paths"" could increase verification and coordination costs,
+  which may cancel individual gains; the next sentence is "However, we don't
+  believe the story of friction is purely systemic." This is DORA's conjecture
+  about friction, not a finding about instability; it is context for REV-1
+  (verification cost) only.
+- p. 42: the throughput reversal suggests "people, teams, and tools have adapted";
+  the authors say the survey cannot explain why instability did not reverse.
+- p. 5: "VSM acts as a force multiplier for AI investments."
+- Announcement blog: "AI accelerates software development, but that acceleration
+  can expose weaknesses downstream."
+- Announcement blog (not the report): "Without robust control systems, like
+  strong automated testing, mature version control practices, and fast feedback
+  loops, an increase in change volume leads to instability." The report's own
+  instability discussion (pp. 41–42) does not use this sentence.
+- Companion blog: seven capabilities, "Clear and communicated AI stance",
+  "Healthy data ecosystems", "AI-accessible internal data", "Strong version control
+  practices", "Working in small batches", "User-centric focus" and "Quality
+  internal platforms", described as "proven to amplify the positive impact of AI
+  on organizational performance". On platforms: "It prevents individual
+  productivity gains from being lost to downstream bottlenecks." On VSM: AI gains
+  should not create "local optimizations that pile up work downstream".
+
+The report text read uses "associated with", "relationship" and "estimate", and
+calls the survey "a snapshot, not a video of a dynamic process" (p. 36). "Proven
+to amplify" in the companion post is stronger than the cross-sectional design
+supports; this brief records it as source-author interpretation.
+
+## Derived findings
+
+None. No numbers behind the figures were read, so nothing was recomputed.
+
+## Repository interpretation
+
+Large-sample cross-sectional survey associations: in 2025, higher AI adoption
+goes with higher self-reported throughput and product performance but also higher
+delivery instability. DORA's own interpretation is the whole-system argument
+(amplifier, downstream loss) and a set of capabilities said to moderate AI's
+association (small batches, platforms, VSM); within the pages read only the
+AI-stance capability has a moderation result (p. 51), and the change-volume
+account of instability is stated in the announcement post, not in the report
+pages read. The positive throughput association weakens a strong claim that
+AI gains do not reach delivery; the instability association fits a downstream-cost
+claim. Neither is causal, and the moderation results are not intervention tests.
+
+## Hypothesis cards this source bears on (AC-2)
+
+| Card | Direction | Why |
+| --- | --- | --- |
+| H0-A | Mixed | Positive associations with throughput and product performance alongside higher instability; whole-system capacity ratio not measured. |
+| H0-B | Mixed | Throughput now positive weakens strong attenuation; the instability association (pp. 38–42) and the authors' "downstream chaos" reading (p. 3) support a partial loss. Associations only. |
+| DEP-1 / OPS-1 | Supports (weak) | Instability (change fail and rework rates) rises with adoption (pp. 38–42); self-reported, cross-sectional. The change-volume explanation is the announcement post's, not a report finding. |
+| ALT-2 | Supports (weak) | The authors read the 2024→2025 throughput reversal as adaptation; separate annual samples cannot show within-team adaptation. |
+| ALT-1 | Context | Within pp. 1–51 only the AI-stance capability has a moderation result (p. 51). Platforms, small batches and version control as moderators rest on the two posts and the p. 50 summary sentence ("shown to amplify the benefits of AI adoption"), with the capabilities chapter unread; no direction is assigned until that chapter is read. |
+| REV-2 / INTG-2 / DEP-2 / BAL-1 | Context | Small batches, platforms and VSM are proposed remedies, as moderators asserted in the posts and the p. 50 summary (chapter unread); any moderation estimates would not be tests of a specified intervention against a comparator. |
+| VAL-1 | Context | User-centric focus is said to amplify AI's benefit to team performance; user-task outcomes not measured. |
+| HUM-2 | Weakens (weak) | No relationship with burnout in this survey; one cross-sectional self-report measure. |
+| ALT-5 | Cannot distinguish | Self-selected respondents and adoption; no assignment. |
+
+**Source hypothesis comparison.** The same pattern (activity up, instability up)
+is predicted by H0-B and by ALT-2 (early instability while teams adapt); a
+cross-sectional survey cannot tell them apart. Same entity as P-2024-02: the two
+DORA reports share a programme and method and form **one independence family**.
+
+## What the source does not establish
+
+Causal effects of AI adoption; magnitudes adopted in this repository; that the
+capabilities cause better outcomes; review load or ownership outcomes; anything in
+the unread chapters, including VSM.
+
+## Limitations, conflicts and external validity
+
+DORA is a Google Cloud research programme; Google sells AI coding tools, and the
+report lists platinum and gold sponsors (names not in the extract). No funding
+statement was found in the pages read. Self-selected respondents, self-reported
+outcomes, cross-sectional associations, 2025 tools. Partial read (pp. 1–51).
+
+## Repository locations using the source
+
+- `REFERENCES.md`: bibliography entry added in #153.
+- `TERMINOLOGY_AND_ATTRIBUTION.md`, "Prior statements of the thesis and
+  mechanism": names DORA among organizations whose statements the R0 search
+  located, citing the R0 record. Organization-level mention only; matches the source.
+  Since F-3 (as corrected in correction round 1) the same sentence also names
+  P-2025-10 among the five sources with reviewed evidence briefs, with a link to the
+  Source Registry; the path and the `Current use` set are unchanged.
+- Mention without use (inspected, no change): the SoftwareSeni brief and its
+  `REFERENCES.md` note say no DORA result is adopted through that source.
+
+## Repository integration audit
+
+- Source ID and exact version: P-2025-10, report v. 2025.2 (pp. 1–51 read),
+  blogs of 2025-09-23 and 2025-12-10, read 2026-11-29.
+- Search on 2026-11-29: ID, "DORA", "State of AI-assisted", "amplifier",
+  "Capabilities Model", "value stream", "instability" across `report/`,
+  `README.md`, `protocols/`, `REFERENCES.md`, `evidence/`,
+  `TERMINOLOGY_AND_ATTRIBUTION.md`, `GLOSSARY.md`. No report, README, map or
+  protocol use of this report.
+- Trace: [implementation record](../../governance/reviews/issue-153-2026-11-29-implementation.md).
+- Protocol outcome: **No protocol change**.
+- Integration status: proposed **Verified**, Last verified
+  2026-11-29, pending the independent review below; not yet confirmed.
+
+## Independent review
+
+- Primary agent: #153 implementer (Claude, this session).
+- Proposed independent reviewer: Claude Fable 5.2, in a clean session without the
+  author's notes, opening the originals and recomputing numbers (item F-2).
+- Proposed outcome under review: `Confirmed` on 2026-11-29 for the
+  verification-proposal head, the value the front matter carries. This is a
+  proposal pending that review, not a review result.
+- Review record: to be added at
+  `governance/reviews/issue-153-2026-11-29-independent-review.md`.
+- Review date: — (pending).

@@ -1,0 +1,41 @@
+record_version = 1
+title = "Issue #153 phase 1 Batch A: Flow A registration and briefs for nine R0-accepted objects"
+primary_flow = "Flow A — Add source, for S-2023-01, P-2024-02, P-2024-03, D-2025-11, P-2025-11, S-2025-06, P-2025-10, S-2025-07 and P-2025-12"
+human_decision = "Maintainer decision of 2026-11-29 on #143 names #153 as phase 1 (nine R0-accepted objects first): https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/143#issuecomment-7255882585. Scope and holds (DORA 2025 VSM chapter, R01) as written in the #153 body."
+independent_review = "Confirmed"
+# Correction round 2 (2026-11-29): the repeat review confirmed head bf92f4d and
+# the record-only commit set Confirmed. An automated review finding (Codex, P1)
+# on P-2025-12 then required a content change to that brief, so the delta needs
+# a repeat independent review. Until it confirms the new head, this record is
+# non-Confirmed and the Repository Gate is expected to fail on this head.
+# Pre-review placeholder: no independent review has taken place. The value is
+# one of the four allowed outcomes, blocks any Verified transition and records
+# no reviewer finding. See governance/reviews/issue-153-2026-11-29-implementation.md,
+# section "What must happen before the final Verified state (V1)".
+# Verification-proposal commit (F-1, 2026-11-29): the eight Reviewed brief
+# sources carry the proposed Verified / 2026-11-29 state and the briefs say
+# independent_review = "Confirmed", as the same-PR rule requires of the head
+# under review. This record stays non-Confirmed until the record-only commit
+# (F-4), so the Repository Gate is expected to fail on this head by design.
+
+[changelog]
+decision = "Updated"
+reason = "Registers nine new sources with evidence briefs, index and bibliography entries, which changes the evidence library readers and contributors use. The verification-proposal commit (F-1) proposes Verified / 2026-11-29 for eight of them, pending independent review, and synchronizes the prior-statements clause in TERMINOLOGY_AND_ATTRIBUTION.md (F-3), an attribution-boundary surface. No report claim, verdict, protocol or map changes."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "doctrine", "repository-architecture", "reader-navigation", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
+
+# doctrine is applicable: TERMINOLOGY_AND_ATTRIBUTION.md changes in F-3. The
+# clause "cited from the R0 record until they complete Flow A" would no longer
+# describe the repository once five of the cited sources are Verified; it is
+# replaced with the wording proposed in implementation record item F-3. This is
+# exact synchronization of the maintainer-approved W2 text (#145): no term, claim
+# class, claim boundary or contribution wording changes, and the five Current
+# use sets are unchanged. See the implementation record, "Verification proposal
+# (F-1, F-3)".
+[synchronization.non_applicable]
+contributor-guidance = "No rule, obligation or template changes; the existing Flow A procedure is applied."
+repository-architecture = "Uses the existing registry, brief and review-record layers."
+reader-navigation = "README.md and report navigation are unchanged; the reader entry points changed are REFERENCES.md (bibliography entries) and one sentence of TERMINOLOGY_AND_ATTRIBUTION.md, which gains a link to the Source Registry (F-3) without changing any route."
+report = "None of the nine is used in the report; no hypothesis card, verdict, matrix or claim changes."
+protocols = "No protocol uses these sources; protocol outcome No protocol change for all nine."
