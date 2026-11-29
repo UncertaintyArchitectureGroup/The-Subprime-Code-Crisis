@@ -411,7 +411,7 @@ Every completed Flow A–E and every substantive repository change requires revi
 
 **Edition criterion.** Every load-bearing claim in a released edition maps to a hypothesis verdict of at least `Provisional support`, or is explicitly labelled open. The [edition release check](governance/content-synchronization.md#edition-release-check) defines the mapping and its record.
 
-A source may be marked `Verified` only after every item in the [integration-audit completion checklist](governance/integration-audit.md#completion-checklist) and [independent-review gate](governance/independent-review.md#relationship-to-verification) passes, all corrections are merged, the brief and registry match, and no unresolved correction or human decision remains. Final verification status must reflect the completed, independently confirmed default-branch state. Under the [same-PR rule](governance/status-model.md#same-pr-final-verification), the confirmed head whose tree becomes the merge tree is that state; the post-merge tree check decides whether the transition stands.
+A source may be marked `Verified` only after every item in the [integration-audit completion checklist](governance/integration-audit.md#completion-checklist) and [independent-review gate](governance/independent-review.md#relationship-to-verification) passes, all corrections are merged, the brief and registry match, and no unresolved correction or human decision remains. Final verification status must reflect the completed, independently confirmed default-branch state. Under the [same-PR rule](governance/status-model.md#same-pr-final-verification), the confirmed head whose tree becomes the merge tree is that state. A failed post-merge tree check, or a merge that the check cannot compare, means the transition does not stand; a passing check establishes nothing more.
 
 ## PR and implementation rules
 
@@ -422,7 +422,7 @@ A source may be marked `Verified` only after every item in the [integration-audi
 - A passing Repository Gate does not establish maintainer approval, evidence review, integration verification, independent confirmation, completion, or readiness for merge.
 - For substantial source work, prefer separate PRs for registration/brief, integration/corrections, separately approved README or protocol changes, and independent-review corrections.
 - Set `Integration audit = Verified` either in the content PR under the [same-PR final verification rule](governance/status-model.md#same-pr-final-verification), or in a separate final verification PR after the default branch reflects the completed and independently confirmed state. Use the separate PR when the merge will not be a merge commit of the reviewed head.
-- When Main health's post-merge tree check fails, the next PR must revert each listed source to `Needs re-verification` and `Last verified = —`.
+- The post-merge tree check applies to every merge commit that introduces a `Verified` transition, including a separate final verification PR, so that PR must also be up to date with `main`. When the check fails, or a same-PR `Verified` transition arrives in a one-parent commit, the next PR must revert each affected source to `Needs re-verification` and `Last verified = —`.
 - Use the [PR completion summary](governance/templates.md#pr-completion-summary). A PR must disclose unresolved decisions and independent review status; it must not be described as complete or ready for merge when review is not `Confirmed`.
 - Follow `CONTRIBUTING.md` for contributor mechanics. It cannot override this file.
 
