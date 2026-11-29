@@ -2,7 +2,7 @@ record_version = 1
 title = "Issue #145 AC-4: apply the maintainer-approved W2 contribution wording"
 primary_flow = "Application of a maintainer decision from Flow E (#145, AC-4); no new search"
 human_decision = "Maintainer chose wording W2 (contribution as decomposition) on 2026-11-29 over W1 and W3, recorded at https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/145#issuecomment-7253014917."
-independent_review = "Corrections required"
+independent_review = "Confirmed"
 
 [changelog]
 decision = "Updated"
