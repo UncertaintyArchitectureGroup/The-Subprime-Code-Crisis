@@ -373,3 +373,82 @@ independent review". Observations 1–6 and 8 are not applied in this round.
 
 Next: repeat independent review of the new head (may be limited to the delta
 `8e48c5c..HEAD`).
+
+## Correction round 2 (Codex P1)
+
+Added on 2026-11-29 after the [repeat review](issue-153-2026-11-29-rereview.md)
+confirmed head `bf92f4d` and the record-only commit `63b8744` set the work record
+to `Confirmed`. An automated Codex review (priority P1) on PR #155 reported that
+the P-2025-12 brief kept only the adverse GMM estimates of §4.2 and omitted the
+null and codebase-size results that limit an increased-volume-to-debt reading,
+especially the H0-D `Supports` row (`AGENTS.md`: limiting evidence remains
+visible). This is a content change after review, so the record-only exception no
+longer applies: the work record returns to `independent_review = "Corrections required"`
+and the delta `63b8744..HEAD` needs a repeat independent review.
+
+**Check against the original.** arXiv v3 HTML, §4.2 "Velocity & Quality
+Interactions" and Table 3, read on 2026-11-29 through WebFetch (direct download
+refused by the egress proxy; helper-model conversion; each quote and table value
+confirmed as exact by an exact-string prompt). Every part of the finding holds:
+
+- "An increase in development velocity does not produce a significant effect on
+  static analysis warnings and code complexity." Table 3 main effects: L → W
+  −0.000 (0.015), L → C −0.006 (0.016), no stars.
+- "Cursor adoption does not have a significant effect on static analysis
+  warnings." Table 3: Cursor in L → W −0.011 (0.033), no stars.
+- "Notably, increases in codebase size are a major determinant of increases in
+  static analysis warnings and code complexity, and absorb most variance in the
+  two outcome variables." Table 3: lines of code 0.845\*\*\* (0.073) and
+  0.852\*\*\* (0.059).
+- Also recorded, as it qualifies the finding: "However, even with strong
+  controls for codebase size dynamics, the adoption of Cursor still has a
+  significant effect on code complexity, leading to a 9% baseline increase on
+  average compared to projects in similar dynamics but not using Cursor."
+  Table 3: Cursor in L → C 0.086\*\* (0.030); exp(0.086) − 1 = 8.98% (script).
+
+The 64.5% / 50.3% sentence and the ∼5x / ∼3x sentence were re-confirmed
+verbatim. The 64.5% and 50.3% figures could not be reproduced from the printed
+coefficients (−0.718, −0.588) with 1 − 2^β or 1 − e^β; §4.2 does not state the
+transformation, so the brief quotes them and says they were not recomputed.
+
+**What changed** (only `evidence/primary/2025-he-cursor-velocity-quality.md`;
+no other brief):
+
+- "Directly observed and model-estimated findings": the GMM bullet now quotes the
+  slowdown sentences and gives the Table 3 main effects; a new bullet records the
+  null and control results above with Table 3 values, observations and Sargan /
+  AR(2) p-values; the §4.2 summary sentence is quoted.
+- "Derived calculations": the 8.98% recomputation, the non-reproduced 64.5% /
+  50.3%, and a note that the Table 2 averages and Table 3 adoption coefficients
+  come from different models and are not directly comparable.
+- "Repository interpretation": a paragraph stating that velocity has no
+  significant effect on either proxy, that size absorbs most variance, that the
+  warnings rise has no significant direct adoption effect with size controlled,
+  that only complexity keeps a ~9% direct effect, and that the source does not
+  separate how much size growth is due to adoption.
+- Card rows: COD-1 `Supports` → `Mixed (bounded)`; DEBT-1 `Supports (proxy)` →
+  `Mixed (proxy, model-dependent)`; H0-D `Supports (proxy, model-dependent)` →
+  `Context (proxy, model-dependent)`, because the downstream cost is a modelled
+  velocity loss from proxies that are mostly tied to codebase size; ALT-3
+  `Cannot distinguish` → `Partly consistent (warnings)`; ALT-2 (direction
+  unchanged) and ALT-5 (unchanged) gain the size-control note. H0-A and
+  TST-1 / REV-1 are unchanged.
+- "What the source does not establish": adds that velocity raising either proxy,
+  and adoption raising warnings beyond codebase growth, are not established.
+- "Current state", "Repository integration audit" and "Independent review":
+  now state the review history (first review `Corrections required` at
+  `8e48c5c`, repeat review `Confirmed` at `bf92f4d`), that this brief changed
+  afterwards, and that the proposed `Verified / 2026-11-29` stands only if a
+  repeat review confirms the new head on 2026-11-29.
+
+**Unchanged, with reasons.** Front matter (the proposed state, date and
+`independent_review = "Confirmed"` stay, as the same-PR rule requires of the head
+under review). `evidence/SOURCES.md` row (its summary "GMM-estimated later
+slowdown" remains accurate). `CHANGELOG.md`: the #153 entry does not describe
+this source's findings or card directions, so nothing in it is wrong; no hypothesis
+card, verdict, matrix, report claim, protocol or map changes. The other eight
+briefs are untouched; their "Current state" wording is outside this round.
+
+Next: repeat independent review of the delta `63b8744..HEAD`. If it confirms on
+2026-11-29, a record-only commit sets the work record to `Confirmed`; otherwise
+state or date changes in a new commit.

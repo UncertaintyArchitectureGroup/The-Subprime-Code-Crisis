@@ -17,12 +17,15 @@ Evidence review is **Reviewed brief**; integration audit is proposed as **Verifi
 verification-proposal commit (implementation record item F-1). As the
 [same-PR final verification rule](../../governance/status-model.md#same-pr-final-verification)
 requires, the head under review already carries the proposed state, the proposed
-date and `independent_review = "Confirmed"` in the front matter. **No independent
-review has taken place yet**: these values are a proposal for the named review
-below (F-2), not its result. They stand only if that review confirms this exact
-head on 2026-11-29; any other outcome or date changes the state or date in a new commit
-and the review is repeated. The work record keeps a non-`Confirmed` value until
-the record-only commit (F-4). See the
+date and `independent_review = "Confirmed"` in the front matter. These values are
+a proposal, not a review result. The first independent review (head `8e48c5c`)
+returned `Corrections required`; the repeat review confirmed head `bf92f4d`. After
+that, this brief was changed in **correction round 2** (an automated review
+finding on §4.2: the null and codebase-size results were missing), so that
+confirmation does not cover the current head. The proposed state and date stand
+only if a repeat review confirms the new head on 2026-11-29; any other outcome or
+date changes the state or date in a new commit and the review is repeated. The
+work record keeps a non-`Confirmed` value until the record-only commit. See the
 [implementation record](../../governance/reviews/issue-153-2026-11-29-implementation.md).
 
 ## Citation, version and access
@@ -66,14 +69,48 @@ Estimates are intent-to-treat on observable adoption; usage intensity is unknown
   **+41.64% (±7.62%)**; duplicate-line density +7.03%, not significant.
 - By month (§4.1.1): significant velocity gains only in the first two months
   (commits +55.4% and +14.5%; lines added +281.3% and +48.4%).
-- GMM (§4.2, Table 3): a 100% increase in complexity and in warnings is estimated
-  to lower lines added by 64.5% and 50.3%; the authors state the velocity gain
-  would be cancelled by about a 5× rise in warnings or 3× in complexity.
+- GMM (§4.2, Table 3), quality to later velocity (verbatim): "A 100% increase in
+  code complexity and static analysis warnings causes a 64.5% and 50.3% decrease
+  in development velocity as measured by lines added, respectively."; "the
+  velocity gain from Cursor adoption would be fully cancelled out by a ∼5x
+  increase in static analysis warnings or a ∼3x increase in code complexity,
+  according to the dynamic panel GMM estimations." Table 3 main effects:
+  complexity → next-period lines added **−0.718\*\*\*** (0.098); warnings →
+  next-period lines added **−0.588\*\*\*** (0.092).
+- GMM (§4.2, Table 3), velocity and adoption to quality — **null and control
+  results** (verbatim): "An increase in development velocity does not produce a
+  significant effect on static analysis warnings and code complexity." "Cursor
+  adoption does not have a significant effect on static analysis warnings."
+  "Notably, increases in codebase size are a major determinant of increases in
+  static analysis warnings and code complexity, and absorb most variance in the
+  two outcome variables." "However, even with strong controls for codebase size
+  dynamics, the adoption of Cursor still has a significant effect on code
+  complexity, leading to a 9% baseline increase on average compared to projects
+  in similar dynamics but not using Cursor." Table 3 (L = lines added, W =
+  warnings, C = complexity; standard errors in parentheses; \*\*\*p<0.001,
+  \*\*p<0.05): main effect L → W **−0.000** (0.015) and L → C **−0.006** (0.016),
+  both not significant; Cursor in L → W **−0.011** (0.033), not significant, and
+  in L → C **0.086\*\*** (0.030); lines of code (codebase size) in L → W
+  **0.845\*\*\*** (0.073) and in L → C **0.852\*\*\*** (0.059). 14,755
+  observations per model; Sargan p 0.248 / 0.141 / 0.633 / 0.639, AR(2) p
+  0.734 / 0.438 / 0.393 / 0.330.
+- §4.2 summary (verbatim): "To summarize, the dynamic panel GMM models suggest
+  that: (1) The adoption of Cursor leads to an inherently more complex codebase;
+  and (2) The accumulation of static analysis warnings and code complexity
+  decreases development velocity in the future."
 
 ## Derived calculations
 
 Recomputed by script: exp(0.3481) − 1 = **41.64%** and exp(0.2644) − 1 =
 **30.26%**, matching Table 2. Control-to-treated ratio 1,380 / 806 = 1.71.
+Table 3 Cursor coefficient on complexity: exp(0.086) − 1 = **8.98%**, matching
+the "9% baseline increase" in §4.2. The 64.5% and 50.3% figures were not
+reproduced from the printed coefficients −0.718 and −0.588 with the simple
+transformations tried (1 − 2^β, 1 − e^β); §4.2 does not state the transformation,
+so they are quoted, not recomputed. The Table 2 averages (+41.64% complexity,
++30.26% warnings) and the Table 3 adoption coefficients come from different
+models with different controls; they are not directly comparable and are not
+reconciled here.
 
 **Source-internal discrepancy:** §5.1.2 cites a 25.1% complexity increase
 "(Table 2)" and §5.2 a 25% increase "(Table 3)", while Table 2 and §4.1.2 give
@@ -95,17 +132,28 @@ the causal path from complexity to slowdown rests on GMM assumptions. Static
 metrics are proxies for maintainability, not measured defects, review labour,
 understanding or cost.
 
+The same GMM models limit a volume-to-debt reading. Higher development velocity
+(lines added) has no significant effect on warnings or complexity; codebase-size
+growth absorbs most variance in both; and with size controlled, adoption has no
+significant direct effect on warnings. Only complexity keeps a direct adoption
+effect, about 9% in that model (the 41.64% Table 2 average comes from a different
+model and is not directly comparable). The warnings rise is therefore mainly associated with larger codebases,
+not shown to be a per-change quality loss caused by added volume; the source does
+not separate how much of the size growth is due to adoption. The slowdown link
+(quality proxies to later lines added) is a separate model estimate and does not
+remove these limits.
+
 ## Hypothesis cards this source bears on (AC-2)
 
 | Card | Direction | Why |
 | --- | --- | --- |
 | H0-A | Supports (bounded) | Short-run activity gains without matching persistent velocity, in OSS with one tool. |
-| COD-1 | Supports | Large transient activity gain alongside persistent quality-proxy increases; correct useful change not measured. |
-| DEBT-1 | Supports (proxy) | Persistent warnings and complexity, and a model estimate that they lower later velocity: retained obligations with a future change cost, measured by proxies. |
-| H0-D | Supports (proxy, model-dependent) | Downstream cost of a persistent mismatch, via GMM; no TCO, incidents or human outcomes. |
-| ALT-2 | Weakens (within scope) | Quality proxies persist through the observed window rather than recovering; the window is short (≤ ~20 months). |
-| ALT-3 | Cannot distinguish | Lines added may reflect scope or counting changes; commits show no overall effect. |
-| ALT-5 | Context | Matched DiD reduces but does not remove selection; adoption is observed via config files; other AI tools may contaminate controls. |
+| COD-1 | Mixed (bounded) | A large transient activity gain supports the activity premise, but correct useful change is not measured, and in GMM added lines have no significant effect on warnings or complexity (§4.2, Table 3), so the quality-proxy rise is not shown to be lower-quality output per unit of activity. |
+| DEBT-1 | Mixed (proxy, model-dependent) | Persistent complexity with a direct adoption effect of about 9% after size controls, and a GMM estimate that warnings and complexity lower later velocity, support a retained-obligation reading by proxy. Against it: the direct adoption effect on warnings is not significant, codebase-size growth absorbs most variance in both proxies, and velocity has no significant effect on either (§4.2). |
+| H0-D | Context (proxy, model-dependent) | The downstream cost is a modelled future-velocity loss from quality proxies, not a measured outcome (no TCO, incidents or human outcomes). The proxy rise is mostly tied to codebase size, the warnings rise has no significant direct adoption effect, and only complexity keeps a ~9% direct effect (§4.2), so the source does not show a persistent-mismatch cost beyond added scope. |
+| ALT-2 | Weakens (within scope) | Quality proxies persist through the observed window rather than recovering; the window is short (≤ ~20 months). Persistence is mostly tied to codebase size (§4.2). |
+| ALT-3 | Partly consistent (warnings) | Lines added may reflect scope or counting changes, and commits show no overall effect. Codebase-size growth absorbing most variance in warnings and complexity, with no significant direct adoption effect on warnings (§4.2), fits an added-scope explanation of the warnings rise; it does not explain the ~9% complexity effect. |
+| ALT-5 | Context | Matched DiD reduces but does not remove selection; adoption is observed via config files; other AI tools may contaminate controls. The GMM models add codebase-size controls; the direct complexity effect survives them, the warnings effect does not. |
 | TST-1 / REV-1 | Context | "Quality assurance as a bottleneck" is an interpretation; testing and review were not measured. |
 
 **Dependence.** Shyam Agarwal, Hao He and Bogdan Vasilescu also wrote
@@ -118,7 +166,9 @@ independence family**; they do not triangulate each other.
 
 Effects in proprietary or enterprise code; effects of other tools or later
 models; defect or incident rates; review effort; that complexity causes slowdown
-beyond the GMM assumptions; user value or cost.
+beyond the GMM assumptions; that higher development velocity raises warnings or
+complexity (the GMM estimates are null, §4.2); that adoption raises warnings
+beyond codebase growth (null with size controls, §4.2); user value or cost.
 
 ## Limitations, conflicts and external validity
 
@@ -144,7 +194,8 @@ Mellon University.
 - Trace and script: [implementation record](../../governance/reviews/issue-153-2026-11-29-implementation.md).
 - Protocol outcome: **No protocol change**.
 - Integration status: proposed **Verified**, Last verified
-  2026-11-29, pending the independent review below; not yet confirmed.
+  2026-11-29, pending a repeat independent review of the correction-round-2
+  head; not confirmed for that head.
 
 ## Independent review
 
@@ -154,6 +205,10 @@ Mellon University.
 - Proposed outcome under review: `Confirmed` on 2026-11-29 for the
   verification-proposal head, the value the front matter carries. This is a
   proposal pending that review, not a review result.
-- Review record: to be added at
-  `governance/reviews/issue-153-2026-11-29-independent-review.md`.
-- Review date: — (pending).
+- Review records: [first review](../../governance/reviews/issue-153-2026-11-29-independent-review.md)
+  of `8e48c5c` (`Corrections required`, no correction to this brief) and
+  [repeat review](../../governance/reviews/issue-153-2026-11-29-rereview.md) of
+  `bf92f4d` (`Confirmed`). This brief changed afterwards in correction round 2
+  (§4.2 null and codebase-size results; card directions for COD-1, DEBT-1, H0-D,
+  ALT-2, ALT-3 and ALT-5), so a repeat review of the new head is required.
+- Review date of the current head: — (pending).

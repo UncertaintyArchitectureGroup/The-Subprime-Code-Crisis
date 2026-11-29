@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "fc5ec504622c9a9af7192ceee94d4ff1c6133c5341ed0f9690152edfa809773f",
+    "digest": "518c020da08fa647ba25e1be6fcac257351855c803e29b4615d065235b4578d5",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -272,7 +272,7 @@
       {
         "path": "evidence/primary/2025-he-cursor-velocity-quality.md",
         "identity_mode": "content",
-        "sha256": "f033ba34c6172e56135e88487c4567bdb7bd2509bb04c21ef33033beab6edd43"
+        "sha256": "ca4c0f79177cffb37f96cb9543cb6281e265acec6e76e2506fbee4ab8ce07be5"
       },
       {
         "path": "evidence/primary/2025-mckinsey-ai-adoption-value.md",
@@ -687,7 +687,7 @@
       {
         "path": "governance/reviews/issue-153-2026-11-29-implementation.md",
         "identity_mode": "content",
-        "sha256": "d6d7c6d4bfb34d118a000928a63d2d720a356f6cfd7f03604d513da589708ad1"
+        "sha256": "73ed155978e742256892f785b89b06a10a9176d618da1b97a3e0a057b52e39ab"
       },
       {
         "path": "governance/reviews/issue-153-2026-11-29-independent-review.md",
@@ -1152,7 +1152,7 @@
       {
         "path": "governance/work-records/2026-11-29-issue-153-phase1-flow-a.toml",
         "identity_mode": "content",
-        "sha256": "7dddc381230768a24fc29661c274eadeeed3cdcc733d4e14f9ae9dcab3ba14c8"
+        "sha256": "ba83c07f8049c407023cbd9ecb25ccb8944d80048a4a18ee69a6b036afeb869c"
       },
       {
         "path": "governance/work-records/README.md",
