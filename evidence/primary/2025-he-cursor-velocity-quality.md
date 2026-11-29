@@ -40,7 +40,7 @@ Rio de Janeiro, 13–14 April 2026; related DOI 10.1145/3793302.3793349.
 **P-2025-12; primary empirical research.** Reviewed object: arXiv **v3**, the
 current version (R0 read v2). The ACM version was not opened; equivalence is not
 confirmed. What changed between versions is not stated on arXiv and was not
-compared. Read on 2026-11-29 through WebFetch (abstract page and v3 PDF;
+compared. Read on 2026-11-29 through WebFetch (abstract page and v3 PDF; §4.2 and Table 3 re-read from the v3 HTML page in correction round 2;
 helper-model text conversion; quotes and table values confirmed by exact-string
 prompts; direct download refused by the egress proxy). Replication package:
 Zenodo 10.5281/zenodo.18368661 (not opened).
@@ -69,6 +69,12 @@ Estimates are intent-to-treat on observable adoption; usage intensity is unknown
   **+41.64% (±7.62%)**; duplicate-line density +7.03%, not significant.
 - By month (§4.1.1): significant velocity gains only in the first two months
   (commits +55.4% and +14.5%; lines added +281.3% and +48.4%).
+- GMM (§4.2, Table 3), adoption to velocity (verbatim): "The adoption of Cursor
+  results in a 1.84x baseline increase in lines added post adoption." Table 3
+  Cursor coefficient in the two velocity models: **1.044\*\*\*** (0.124) and
+  **1.048\*\*\*** (0.124). This is the "velocity gain from Cursor adoption"
+  referred to in the next bullet; it is a GMM baseline estimate, not the DiD
+  monthly estimates above.
 - GMM (§4.2, Table 3), quality to later velocity (verbatim): "A 100% increase in
   code complexity and static analysis warnings causes a 64.5% and 50.3% decrease
   in development velocity as measured by lines added, respectively."; "the
@@ -103,7 +109,11 @@ Estimates are intent-to-treat on observable adoption; usage intensity is unknown
 
 Recomputed by script: exp(0.3481) − 1 = **41.64%** and exp(0.2644) − 1 =
 **30.26%**, matching Table 2. Control-to-treated ratio 1,380 / 806 = 1.71.
-Table 3 Cursor coefficient on complexity: exp(0.086) − 1 = **8.98%**, matching
+Table 3 Cursor coefficient in the velocity models: exp(1.044) = **2.84** and
+exp(1.048) = **2.85**, so exp(β) − 1 = **1.84** to **1.85**, matching the
+"1.84x baseline increase" read as an increase of 1.84 times the baseline; this
+GMM estimate is not reconciled with the DiD month-by-month gains (§4.1.1) and the
+two are not compared here. Table 3 Cursor coefficient on complexity: exp(0.086) − 1 = **8.98%**, matching
 the "9% baseline increase" in §4.2. The 64.5% and 50.3% figures were not
 reproduced from the printed coefficients −0.718 and −0.588 with the simple
 transformations tried (1 − 2^β, 1 − e^β); §4.2 does not state the transformation,
@@ -125,7 +135,9 @@ assurance is a bottleneck that should be addressed alongside adoption.
 
 ## Repository interpretation
 
-An observational quasi-experimental estimate in OSS: activity rises briefly,
+An observational quasi-experimental estimate in OSS: activity rises briefly in
+the DiD estimates, while the GMM models estimate a 1.84x baseline increase in
+lines added after adoption,
 static-quality proxies rise persistently, and a model-based estimate links those
 proxies to later activity loss. The persistence finding is the strongest part;
 the causal path from complexity to slowdown rests on GMM assumptions. Static
@@ -147,7 +159,7 @@ remove these limits.
 
 | Card | Direction | Why |
 | --- | --- | --- |
-| H0-A | Supports (bounded) | Short-run activity gains without matching persistent velocity, in OSS with one tool. |
+| H0-A | Supports (bounded) | Short-run activity gains without matching persistent velocity in the DiD estimates, in OSS with one tool; the GMM models estimate a 1.84x baseline lines-added increase that, by the authors' estimate, a ∼5x warnings or ∼3x complexity increase would cancel. |
 | COD-1 | Mixed (bounded) | A large transient activity gain supports the activity premise, but correct useful change is not measured, and in GMM added lines have no significant effect on warnings or complexity (§4.2, Table 3), so the quality-proxy rise is not shown to be lower-quality output per unit of activity. |
 | DEBT-1 | Mixed (proxy, model-dependent) | Persistent complexity with a direct adoption effect of about 9% after size controls, and a GMM estimate that warnings and complexity lower later velocity, support a retained-obligation reading by proxy. Against it: the direct adoption effect on warnings is not significant, codebase-size growth absorbs most variance in both proxies, and velocity has no significant effect on either (§4.2). |
 | H0-D | Context (proxy, model-dependent) | The downstream cost is a modelled future-velocity loss from quality proxies, not a measured outcome (no TCO, incidents or human outcomes). The proxy rise is mostly tied to codebase size, the warnings rise has no significant direct adoption effect, and only complexity keeps a ~9% direct effect (§4.2), so the source does not show a persistent-mismatch cost beyond added scope. |

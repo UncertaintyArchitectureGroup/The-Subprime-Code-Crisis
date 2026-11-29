@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "518c020da08fa647ba25e1be6fcac257351855c803e29b4615d065235b4578d5",
+    "digest": "11829daeefb4a4158a26c63594bfc7b27fb684a37beca52a045829b207a4157f",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -272,7 +272,7 @@
       {
         "path": "evidence/primary/2025-he-cursor-velocity-quality.md",
         "identity_mode": "content",
-        "sha256": "ca4c0f79177cffb37f96cb9543cb6281e265acec6e76e2506fbee4ab8ce07be5"
+        "sha256": "f1bcebe8b2a5afa0e203a5b00d6b57bde58177731231512fa39cce532901d8c1"
       },
       {
         "path": "evidence/primary/2025-mckinsey-ai-adoption-value.md",
@@ -687,7 +687,7 @@
       {
         "path": "governance/reviews/issue-153-2026-11-29-implementation.md",
         "identity_mode": "content",
-        "sha256": "73ed155978e742256892f785b89b06a10a9176d618da1b97a3e0a057b52e39ab"
+        "sha256": "9d77fd5d7b358de1bf1a4831693a0f5552d28caaae51ad5519436dc5c6bc7e29"
       },
       {
         "path": "governance/reviews/issue-153-2026-11-29-independent-review.md",
@@ -698,6 +698,11 @@
         "path": "governance/reviews/issue-153-2026-11-29-rereview.md",
         "identity_mode": "content",
         "sha256": "55ae3469532d658ea3b320a746fd284f01eca4a47e8fce123836e9225aeaaf9a"
+      },
+      {
+        "path": "governance/reviews/issue-153-2026-11-29-review-3.md",
+        "identity_mode": "content",
+        "sha256": "1b17b39be88b054912194d24db4f07256299d31ad620e876c33d9abbf025294e"
       },
       {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
@@ -3339,6 +3344,13 @@
     {
       "path": "governance/reviews/issue-153-2026-11-29-rereview.md",
       "title": "Issue #153 phase 1, Batch A — repeat independent review after correction round 1",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-153-2026-11-29-review-3.md",
+      "title": "Issue #153 phase 1, Batch A — third independent review, after correction round 2",
       "instructions": [
         "AGENTS.md"
       ]

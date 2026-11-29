@@ -452,3 +452,19 @@ briefs are untouched; their "Current state" wording is outside this round.
 Next: repeat independent review of the delta `63b8744..HEAD`. If it confirms on
 2026-11-29, a record-only commit sets the work record to `Confirmed`; otherwise
 state or date changes in a new commit.
+
+## Correction round 3 (review 3, C-1)
+
+Source: `issue-153-2026-11-29-review-3.md` at `a08513e`, Corrections required, one item.
+
+- C-1: the He et al. brief omitted the §4.2 result favourable to adoption. Added the
+  verbatim sentence "The adoption of Cursor results in a 1.84x baseline increase in
+  lines added post adoption." with the Table 3 Cursor coefficients in the two
+  velocity models (1.044\*\*\* and 1.048\*\*\*, SE 0.124), the recomputation
+  (exp(β) − 1 = 1.84 to 1.85) and a note that this GMM estimate is not reconciled
+  with the DiD monthly estimates. The repository-interpretation paragraph and the
+  H0-A row now name it. No card direction changes.
+- Observation applied: the access line now says §4.2 and Table 3 were re-read from
+  the v3 HTML page in round 2.
+- Next: a repeat independent review of `a08513e..HEAD` on 2026-11-29; if
+  Confirmed, a record-only commit sets the work record to Confirmed.
