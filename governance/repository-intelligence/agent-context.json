@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "8cb8f913a22286778ab43d489c40af4a470fa44cb895e525004a67d46bbc57cc",
+    "digest": "c2a792cdf1a7a24b885fc1a3c7d24af86dd5fd91720ee0251d99d95f18992bc5",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -107,7 +107,7 @@
       {
         "path": "TERMINOLOGY_AND_ATTRIBUTION.md",
         "identity_mode": "content",
-        "sha256": "2e2eb688a66c75d873dc1a7fcf47cf0dfd5c3b823ebb98bb4199413527cf7836"
+        "sha256": "2ccf737a64edd94b8d6d1ec7c6dc6f1ce385f9d2b3f92fb8bbcd21202e88048b"
       },
       {
         "path": "assets/Pasted image 20260209153307.png",
@@ -625,6 +625,11 @@
         "sha256": "d6974dc1cf115d37d1f219d724a52c05fb2fa8544dfad9599c5f616f5589e5fc"
       },
       {
+        "path": "governance/reviews/issue-145-2026-11-29-w2-independent-review.md",
+        "identity_mode": "content",
+        "sha256": "682dcd6f41281fd26a707453f015e00f1a53c84f44e3966fa976e9566df96967"
+      },
+      {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
         "identity_mode": "content",
         "sha256": "9887da42ea614c861d594eb26a8aec57a9bd0458fd8a4ff2365e61c3fa422a33"
@@ -1072,7 +1077,7 @@
       {
         "path": "governance/work-records/2026-11-29-issue-145-w2-attribution.toml",
         "identity_mode": "content",
-        "sha256": "de768e1334eabf43b7eb3490f167b53cff118ccb462c1f07367e9b5eb22a5936"
+        "sha256": "69d31a48462ec7085a92b2d45a23f9976f7a39cfe3075e69785c748a2ab19659"
       },
       {
         "path": "governance/work-records/README.md",
@@ -3055,6 +3060,13 @@
     {
       "path": "governance/reviews/issue-145-2026-11-28-strategy.md",
       "title": "Issue #145 R0 — Flow E search strategy (frozen before screening)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-145-2026-11-29-w2-independent-review.md",
+      "title": "Issue #145 AC-4 — independent review of the W2 contribution wording",
       "instructions": [
         "AGENTS.md"
       ]

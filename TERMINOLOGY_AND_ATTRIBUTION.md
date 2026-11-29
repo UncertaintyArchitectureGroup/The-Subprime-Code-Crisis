@@ -69,11 +69,13 @@ The detailed source review and limitations are maintained in [`evidence/document
 
 A bounded Flow E prior-art search ([#145](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/145), [discovery report](governance/reviews/issue-145-2026-11-28-discovery-report.md)) was run on 2026-11-28: 69 recorded queries, mostly in English, 73 candidates, four independent search reviews, the last Confirmed. Its cutoff is 2026-01-05, the date of the January precursor article.
 
-It located public statements, from at least 2023, that AI coding gains do not reach end-to-end delivery and that the constraint moves downstream to review, testing and release. They grow dense from mid-2025 and include Planview, Thoughtworks, Faros AI, Bain, AWS and DORA. It located no earlier work that combines the framework's elements and states separately testable hypotheses for each delivery function with weakening observations. These are search results, not empirical evidence for the thesis; the sources are cited from the R0 record until they complete Flow A.
+It located public statements, from at least 2023, that AI coding gains do not reach end-to-end delivery and that speeding up coding alone leaves the constraint elsewhere in the delivery system. They grow dense from mid-2025 and include Planview, Thoughtworks, Faros AI, Bain, AWS and DORA. It located no earlier work that combines the framework's elements and states separately testable hypotheses for each delivery function with weakening observations. These are search results, not empirical evidence for the thesis; the sources are cited from the R0 record until they complete Flow A.
 
 The maintainer-approved wording (2026-11-29) for the project's contribution is:
 
 > That AI coding gains are absorbed downstream has been stated publicly since at least 2023. This project's contribution is narrower: it combines these elements in one framework and adds separately testable hypotheses for each delivery function, with stated weakening observations. We located no earlier work that does this.
+
+"Earlier" here means before the 2026-01-05 cutoff. The January precursor article itself states no hypotheses or weakening observations; the decomposition appears in the hypothesis register from 2026-10-22, and works published between those dates were not searched.
 
 Do not describe the repository as the first to state the whole-system thesis or its mechanism. "Located no earlier work" carries the limits of the search above.
 
@@ -89,7 +91,7 @@ The contribution of this repository is not the phrase by itself, and not the who
 6. proposes operational protocols for engineers, teams, public evidence, and organizational control; and
 7. decomposes the thesis into separately testable hypotheses for each delivery function, each with stated weakening observations, in the [hypothesis register](report/appendices/mechanism-hypotheses.md).
 
-Those arguments, mechanisms, evidence integrations, maps, and protocols should be attributed to this repository and its contributors when reused.
+This repository's formulation of those arguments and mechanisms, its hypothesis decomposition, evidence integrations, maps, and protocols should be attributed to this repository and its contributors when reused. The general whole-system thesis and its mechanism are not attributed to this repository alone.
 
 ## Attribution guidance
 

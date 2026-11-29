@@ -13,7 +13,7 @@ assessed_surfaces = ["governance", "history", "contributor-guidance", "reader-na
 
 [synchronization.non_applicable]
 source-registry = "No source is registered or changes state; R0 sources are cited from the R0 record until Flow A (#153)."
-evidence = "No evidence brief changes."
+evidence = "No evidence brief changes. Disclosed residual: evidence/documentary/terminology-provenance.md (Repository interpretation) still states the earlier contribution wording, including the mechanism of bottleneck migration; aligning it is an evidence-brief change under its own flow and state rules, recorded as a follow-up on #143 and not made here."
 evidence-indexes = "No index changes."
 references = "No bibliography change; R0 sources enter REFERENCES.md through Flow A."
 protocols = "No protocol change."
