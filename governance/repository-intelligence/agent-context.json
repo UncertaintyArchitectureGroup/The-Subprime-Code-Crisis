@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "7bd26b00d8d9198cad511a8030177c13d343b9c3bd5c59d3b42e91da1cf3e7fc",
+    "digest": "edfcc36115dd1dc0867ed17b79f5ca24c6505ee57465b75da8df37070594588f",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -92,7 +92,7 @@
       {
         "path": "README.md",
         "identity_mode": "content",
-        "sha256": "098ed904f327ed8ac5b0763301b376ddd9e829179cb0a156a1dda1329c626d33"
+        "sha256": "37ef3550650eee7b7065133d93d51b622d55d73c4f57a7d047b05d25b47cbb44"
       },
       {
         "path": "REFERENCES.md",
@@ -127,7 +127,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "63619b25be9a5db44e303c6c0f5fccaaadc519995919f878e27914c9722978c6"
+        "sha256": "759d6f72f6defc81c6a06ede47b7add660728bb7f8261c770765fe0f2cadf3b8"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -347,7 +347,7 @@
       {
         "path": "evidence/primary/2026-chen-stratton-firm-production.md",
         "identity_mode": "content",
-        "sha256": "fd480d0db46b5543f35444b1f61ae67af2127362cd7fbef12f11a9c86ff13bbf"
+        "sha256": "cd3f9b8d969dd16c3bb86eb9b1991d4423324d5b8dd23b4d9e7a5b57a7e99690"
       },
       {
         "path": "evidence/primary/2026-crupi-manual-vs-automated-review.md",
@@ -832,7 +832,12 @@
       {
         "path": "governance/reviews/issue-158-2026-11-29-part-2-implementation.md",
         "identity_mode": "content",
-        "sha256": "96ddfe56143524cf26361f84557cccd1087f824590dd32f52783d447627702cb"
+        "sha256": "be86d7823b6c4df1a85f9963279d3340953de8ff04ba898d8636bcc5f1fec949"
+      },
+      {
+        "path": "governance/reviews/issue-158-2026-11-29-part-2-review.md",
+        "identity_mode": "content",
+        "sha256": "bf42ad533fa1e2b9ca77315f204a3d86b84a2c2a85d39650fec6d24897b0a568"
       },
       {
         "path": "governance/reviews/issue-158-2026-11-29-rereview.md",
@@ -1322,7 +1327,7 @@
       {
         "path": "governance/work-records/2026-11-29-issue-158-flow-c-part-2.toml",
         "identity_mode": "content",
-        "sha256": "5b4943693e43c47b7f3303f40c4e382e6c91aad687e34cd3b63f5a881e7aa67b"
+        "sha256": "4fe841953b80aff6c77643af205270098828a10976e69e56d64969ff556ee44c"
       },
       {
         "path": "governance/work-records/2026-11-29-issue-158-flow-c.toml",
@@ -1362,7 +1367,7 @@
       {
         "path": "report/01_the_illusion.md",
         "identity_mode": "content",
-        "sha256": "52e194dd4f790a04e6bec119639afd97918095102d3d30c74fe4e4579138d9b4"
+        "sha256": "ec350ace02e617600d7bc4bb397bd3938ea0e5d197942f2fa4013af78195834d"
       },
       {
         "path": "report/02_broken_mechanics.md",
@@ -1382,7 +1387,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "4e539bbc2b4b5a3ca96b05e0ba26a520180464fa81042b09473861a67cba7d59"
+        "sha256": "8a816d807819d4d9ba59e59f723f6b6ce3c58323c5fb03f408e49c6d2350fadf"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -2037,7 +2042,7 @@
       "evidence_review": "Needs re-review",
       "integration_audit": "Needs re-verification",
       "last_verified": "—",
-      "can_support": "Firm-level coding, uncertain tracked completion and review-process estimates (elapsed waiting and post-first-comment time, comments); observational adoption, pre-trend check reported only for added lines; no measured ownership or active review labor",
+      "can_support": "Firm-level coding, uncertain tracked completion and review-process estimates (elapsed waiting and post-first-comment time, comments); observational adoption, pre-trend result stated only for added lines, review event-study plots not yet inspected; no measured ownership or active review labor",
       "current_use": "`README.md`; `report/01_the_illusion.md`; `report/02_broken_mechanics.md`; `report/appendices/mechanism-hypotheses.md`; `REFERENCES.md`",
       "brief_path": "evidence/primary/2026-chen-stratton-firm-production.md"
     },
@@ -3846,6 +3851,13 @@
     {
       "path": "governance/reviews/issue-158-2026-11-29-part-2-implementation.md",
       "title": "Issue #158 (part 2) implementation record — METR appendices and final verification; Chen–Stratton 19 November edition",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-158-2026-11-29-part-2-review.md",
+      "title": "Issue #158 (part 2) — independent review: METR appendices and proposed final verification; Chen–Stratton 19 November 2026 edition",
       "instructions": [
         "AGENTS.md"
       ]

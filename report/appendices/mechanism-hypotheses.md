@@ -601,7 +601,7 @@ the May attachment as history; this assessment uses September.
 months after agent adoption the authors report about **36% more PRs opened and
 36% more commits per active worker-month**; the 44% added-lines estimate is
 marginally insignificant. Resolved Jira issues rise an estimated **13.7%, with an
-approximate 95% interval of −3% to +31%** (pooled over the post-adoption months:
+approximate 95% interval of −3% to +31%** (pooled post-adoption coefficients:
 PRs about +16%, issues about +6%, interval −3% to +16%). PRs merged rise less than
 PRs opened. These are different outcomes, not a loss funnel or evidence of zero
 completion gain; a formal test of their difference is not supplied. Jira
@@ -618,8 +618,10 @@ participation is not reported; Jira bug reports show no significant change.
 These are elapsed-time and process observations, not active labor, actual
 defects, quality effectiveness or demonstrated ownership. Assistant estimates do
 not show significant changes on these review margins. Adoption is observational
-and earlier among larger firms; the edition reports a pre-trend check only for
-added lines, and none for review outcomes. The source's model reads the waits as
+and earlier among larger firms; the text states a pre-trend test result only for
+added lines (p = 0.624); the merge-time and backlog event studies (Figure 7A–B)
+plot pre-period coefficients from month −8 that could not be inspected from the
+text extract, and only the Figure 7C–D decomposition has no pre-period. The source's model reads the waits as
 a capacity constraint and the longer post-comment time as lower code quality; it
 measures that quality channel by the share of PRs drawing a comment, and it does
 not identify review saturation or prove that AI review is ineffective.
@@ -1281,12 +1283,13 @@ extract; see [E-CHEN-STRATTON](#e-chen-stratton)). Twelve months after agent
 adoption, PRs opened rise about 36% and commits about 36% per active
 worker-month, while resolved Jira issues rise a marginally insignificant 13.7%
 (approximate interval −3% to +31%) and PRs merged rise less than PRs opened;
-pooled over the post-adoption months the contrast is about +16% PRs against +6%
+the pooled post-adoption coefficients give about +16% PRs against +6%
 issues. Jira bug reports show no significant change. The row stays `Supports` /
 `Moderate`: the contrast still compares activity with a later-stage completion
 proxy, not correct accepted useful change; the edition supplies no test of the
-difference (the month-12 issue upper bound lies inside the PR interval); its
-pre-trend check covers added lines only; and the estimand changed from pooled to
+difference (the month-12 issue upper bound lies inside the PR interval); the text
+states a pre-trend result only for added lines (the completion event study's
+pre-period coefficients are plotted but could not be inspected from the extract); and the estimand changed from pooled to
 month-12 coefficients. The reasons the verdict was not raised after #146 (no
 family measures correct accepted change; NBER's outcome populations differ;
 ALT-3 and ALT-5 remain live) are not affected by the new edition, so no change
@@ -1501,8 +1504,9 @@ reviewer participation is no longer reported. Assistants show no significant
 change on these margins. The row stays `Supports` / `Moderate`. The new
 decomposition gives direct elapsed-time evidence that waiting, not only
 post-review iteration, lengthens, which fits the component's scope. Against it:
-the edition reports no pre-trend check for any review outcome, the decomposition
-has no pre-period at all, the merge-time baseline halved between editions
+the text states a pre-trend result only for added lines, the merge-time event
+study's pre-period coefficients (Figure 7A, from month −8) could not be inspected
+from the text extract, the decomposition has no pre-period at all, the merge-time baseline halved between editions
 without explanation, and the source's state stays `Needs re-review` in this
 change. Whether the component's verdict should change after the source is
 verified is a separate decision, recorded as a proposal for the maintainer in

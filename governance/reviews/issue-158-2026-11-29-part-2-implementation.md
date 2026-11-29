@@ -166,8 +166,9 @@ and Review cards. No verdict and no matrix row changes.
   activity/completion contrast in point estimates (PRs +35.7% vs issues +13.7% at
   month 12), but the reasons the verdict was not raised after #146 remain: Jira
   resolution is not correct accepted useful change, no difference test (the issue
-  upper bound lies inside the PR interval), pre-trend evidence only for added
-  lines, ALT-3/ALT-5 live. The verdict-table definition of a stronger verdict is
+  upper bound lies inside the PR interval), a pre-trend result stated in the
+  text only for added lines (the completion event study's pre-period
+  coefficients are plotted but not inspected from the extract), ALT-3/ALT-5 live. The verdict-table definition of a stronger verdict is
   not met. **No proposal.**
 - **REV-1 review-process component (Provisional support, retained).** Scope:
   review elapsed time is longer with AI or agent adoption (association). The new
@@ -175,17 +176,21 @@ and Review cards. No verdict and no matrix row changes.
   first comment to merge). Two independent `Supports` / `Moderate` families
   (`jellyfish-firm-telemetry`, `cmu-vasilescu-group`) converge on elapsed review
   time. Why not now: (1) P-2026-04 stays `Needs re-review` in this change, and
-  the #146 practice uses only `Verified` sources for verdicts; (2) this edition
-  reports no pre-trend check for any review outcome, Figure 7C–D has no
-  pre-period, and the plots cannot be inspected from a text extract; the 4 August
+  the #146 practice uses only `Verified` sources for verdicts; (2) a pre-trend test
+  result is stated in the text only for added lines (p = 0.624); the review
+  outcomes' event-study pre-period coefficients are shown in Figure 7A–B (from
+  month −8) but could not be inspected from the text extract; only the
+  Figure 7C–D decomposition has no pre-period; the 4 August
   plots showed pre-period movement in merge latency; (3) the merge-time baseline
   halved between editions without explanation; (4) SEs for the decomposition are
   not printed.
 
   **Conditional proposal for the maintainer (not implemented).** After (a) the
   19 November PDF's Figure 7A and the review event-study plots are inspected for
-  pre-period movement, and (b) P-2026-04 is restored to Reviewed brief /
-  Verified, consider moving REV-1's review-process component to **Plausible —
+  pre-period movement, and (b) both moderate families' sources, P-2026-04 (Chen–Stratton)
+  and P-2026-12 (He et al., currently Needs re-verification), are Reviewed
+  brief / Verified (the #146 practice uses only `Verified` sources for
+  verdicts), consider moving REV-1's review-process component to **Plausible —
   triangulated**, with its scope narrowed explicitly to *longer review elapsed
   time (including waiting for a first reviewer comment) associated with AI or
   agent adoption in the observed settings*. Rationale: two independent moderate
@@ -275,3 +280,29 @@ P-2026-04 (not proposed for `Verified` in this change):
 - Dates: every date in this change is 2026-11-29, the date of the maintainer
   decisions, the uploads and this work. (A first draft used 2026-11-30 for the
   records and the proposed `Last verified`; that was corrected before review.)
+
+## Correction round 1 (2026-11-29)
+
+The [independent review](issue-158-2026-11-29-part-2-review.md) of head
+`8aff2a6` returned `Corrections required` (findings 4–8 and an addition under
+finding 9). Every correction is applied in one commit, which also adds the review
+record unchanged. Every statement below was re-checked against the text extract
+(SHA256 `dbd7eea4…e0fb32e`). No number, state, verdict or matrix row changes, and
+no P-2025-02 file changes.
+
+| Finding | Fix |
+| --- | --- |
+| 4 — pre-period wording presented an access limit as a property of the paper | p.30: the authors assess parallel trends "by examining pre-period coefficients, displayed in the results"; Figures 4A–B, 5, 7A and 7B (pp.52–53, 55) and A12 (p.80) have event-time axes from month −8. Each use now says that a pre-trend test result is stated in the text only for added lines (p = 0.624, §4.4 p.32); that the review event studies' pre-period coefficients (Figure 7A–B, from month −8) are plotted but could not be inspected from the text extract; and that only the Figure 7C–D decomposition has no pre-period. Changed: chapter 1 l.42 and l.408; README l.19 and evidence-table row; `evidence/SOURCES.md` scope cell; register E-CHEN-STRATTON, the Code card and Review card "Assessment after #158 (part 2)" paragraphs; the brief's identification paragraph, *Limitations* and ALT-5 bearing; this record's COD-1 and REV-1 reasons. C2's ALT-5 row is unchanged, as the review allows. |
+| 5 — "much smaller" | Chapter 1 l.42: "much smaller and statistically uncertain" → "smaller and statistically uncertain". |
+| 6 — "averaged over the post-adoption months" | The extract prints "Pooled β = …" beside each event study and does not define it. Uses now name it as the paper does: README l.19 and chapter 1 l.42 "about 31% averaged over the post-adoption months" → "pooled post-adoption coefficient … about 31%"; chapter 1 l.404 and register Code card "averaged/pooled over the post-adoption months the contrast is" → "the pooled post-adoption coefficients give"; chapter 1 l.406 "pooled over the post-adoption months, +1.09 days" → "pooled post-adoption coefficient, +1.09 days"; register E-CHEN-STRATTON "pooled over the post-adoption months:" → "pooled post-adoption coefficients:". Brief: the units note says the statistic is printed as "Pooled β" and not defined; *Reporting ambiguities* gains item 8 (other uses of "pooled": "the pooled specification", p.33; "the pooled estimates", Figure A9 notes; whether it averages months 0–12 or includes the binned tail is not stated). |
+| 7 — bug-report locator | Chapter 1 l.406 locator now reads "Figure 7, p55; §4.5, p34; App. Figure A12, p80; source measures" (§4.5 bug-report paragraph on p.34; Figure A12B, p.80). |
+| 8a — tercile test | Brief heterogeneity bullet: "whether the tercile difference is statistically tested is not given in the text" → the authors say they report each group's last-month effect and "test whether it is equal across groups" (§5.4, pp.39–40); the test results are not readable from the extract. |
+| 8b — moments | Brief *Model*: "six month-12 moments" → six moments measured as App. G.2 describes (p.108): percent changes from the last post-period of the event study, rates from the slope between the first and last post-periods, the bug-rate change in levels. |
+| 9 — REV-1 proposal | Condition (b) now requires both moderate families' sources, P-2026-04 and P-2026-12 (He et al., `Needs re-verification` / — in the registry), to be Reviewed brief / Verified, keeping the #146 practice. The proposal is otherwise unchanged and still not implemented. |
+
+The *Per-use audit trace* table above keeps the "Action (after)" text written before
+review. For CS-01, CS-02, CS-03, CS-05, CS-06, CS-07, CS-12 and CS-25, the wording
+in this round replaces the quoted pre-period, "averaged over" and locator text.
+The work record keeps `independent_review = "Corrections required"`.
+
+Next: independent review of this delta; then a record-only commit.
