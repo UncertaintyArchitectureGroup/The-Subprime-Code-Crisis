@@ -16,7 +16,7 @@ are not canonical until merged.
 | V1 | Final `Verified` transition in the content PR when the reviewed head tree becomes the merge tree; post-merge tree check on push to `main`; the next PR reverts on mismatch | `governance/status-model.md` — new section *Same-PR final verification*, plus one sentence under *Transition rules*. `AGENTS.md` — *Canonical source state model* (summary and changed-surface sentence), *Completion and verification gates* (last paragraph), *PR and implementation rules* (separate-PR bullet, `Verified` bullet, revert bullet). `governance/integration-audit.md` — *Correction handling and verification completion*. `CONTRIBUTING.md` — source steps item 14 and the separate-PR list. Tool: `tools/merge_tree_check.py`; tests: `tests/test_merge_tree_check.py`. CI: new `post-merge-tree` job in `.github/workflows/main-health.yml`. Transition gate: `tools/repository_validator/evidence_state.py` `validate_transition`; tests in `tests/test_evidence_state_integrity.py` |
 | V2 | Flow D per research cluster or edition: reset once at the start, verify once at the end | `governance/status-model.md` — *Flow D — changed repository content*, paragraph *Per cluster or edition*. `governance/integration-audit.md` — new subsection *Cluster or edition audit*. `AGENTS.md` — Flow D row (completion column) and *Short flow rules* Flow D |
 | V3 | Reviewer opens originals, recomputes numbers by script where possible, records model ID and session; a different model in a clean session without the author's notes qualifies | `governance/independent-review.md` — *Reviewer independence* (qualifying sentence), new section *Reviewer standard*, *Required metadata*. `governance/templates.md` — *Independent review record* gains four fields. `AGENTS.md` unchanged for V3: its completion gate already defers to the playbook |
-| V4 | An evidence matrix inside each hypothesis card in the existing register. Implemented as a staged application: every card carries a matrix; existing cards receive theirs through their owning cluster issue (#146–#149); any assignment of, or change to, a verdict other than `Open` needs one, and so does a change to `Open`; a triangulated verdict without one is invalid (see Correction rounds 1 and 2) | `governance/hypothesis-evaluation.md` — new subsection *Evidence matrix* under *Judge evidence by fit and independence*. `governance/templates.md` — new section *Hypothesis evidence matrix*. Validator: `tools/repository_validator/evidence_matrix.py`, wired into `tools/repository_validator/validator.py`; tests: `tests/repository_validator/test_evidence_matrix.py`. `governance/README.md` — validator check list |
+| V4 | An evidence matrix inside each hypothesis card in the existing register. Implemented as a staged application: every card carries a matrix; existing cards receive theirs through their owning cluster issue (#146–#149); any assignment of, or change to, a verdict other than `Open` needs one, and so does a change to `Open`; a triangulated verdict without one is invalid (see Correction rounds 1 to 3) | `governance/hypothesis-evaluation.md` — new subsection *Evidence matrix* under *Judge evidence by fit and independence*. `governance/templates.md` — new section *Hypothesis evidence matrix*. Validator: `tools/repository_validator/evidence_matrix.py`, wired into `tools/repository_validator/validator.py`; tests: `tests/repository_validator/test_evidence_matrix.py`. `governance/README.md` — validator check list |
 | V5 | Checkpoints about 300 words or fewer, detail in `governance/reviews/`; live plan within two screens | `AGENTS.md` — *Within-issue checkpoints and end-of-session reporting* (new paragraph). `governance/issue-workflow.md` — *Within-issue session checkpoint*. `CONTRIBUTING.md` — checkpoint paragraph |
 | V6 | Every load-bearing claim in a released edition maps to a verdict of at least `Provisional support` or is labelled open | `AGENTS.md` — *Completion and verification gates*, paragraph *Edition criterion*. `governance/content-synchronization.md` — new section *Edition release check*. `governance/hypothesis-evaluation.md` — last paragraph cross-reference |
 
@@ -161,6 +161,39 @@ are not required corrections and stay as the review records them.
 ### Checks after correction round 2
 
 Commands run at the corrected head. Results are in the PR record.
+
+- `python3 -m unittest discover -s tests -p 'test_*.py'`
+- `python3 -m tools.repository_validator`
+- `python3 -m tools.evidence_state_check`
+- `python3 -m tools.repository_gate --policy-root . --candidate-root . --repo . --base main --head HEAD`
+- The same gate with `main`'s policy from a temporary worktree of `main`, removed afterwards.
+- Repository Intelligence rebuild and `verify`.
+
+This section does not establish independent review, verification or merge
+readiness.
+
+## Correction round 3
+
+Source: [third independent review](issue-144-2026-11-29-independent-review-3.md)
+of head `56dec4f`, outcome `Corrections required`, committed unedited. The work
+record stays at `independent_review = "Corrections required"`; it changes only
+after a repeated independent review of the delta from `56dec4f`. The primary
+agent cannot confirm its own corrections. Edit above this section: the V4 row of
+the mapping table now points to Correction rounds 1 to 3.
+
+| # | Correction | Change |
+| --- | --- | --- |
+| 1 | The triangulated check recognises a card only by a hyphenated upper-case ID | Option (a), which the review prefers. `tools/repository_validator/evidence_matrix.py`: `_CARD_ID_RE` is replaced by `hypothesis_ids`, derived from the register's actual headings. Forms: `H0` and `H1` to `H5`; `H0-A` to `H0-R`; two or more capitals, a hyphen and digits (`COD-1`, `INTG-2`, `DEBT-1`, `ALT-6`); and that form with a lower-case suffix (`ALT-6a`), which belongs to the card of its base ID. An en-dash range in a heading (`## H1–H5 continuity`) names every ID in it. `E-` evidence entries, Source IDs (`P-2026-01`), comparisons (`C1`) and questions (`Q1`) do not match, so `### E-NBER` and `### E-PENG` are no longer cards. **Structural signal considered:** the cards sit under several level-2 sections (*H0*, *Competing explanations*, *Node functions, outcomes and tests*, *Cross-cutting mechanisms*, *H1–H5 continuity*), two of which are themselves cards. A list of section titles would break silently on a rename and would still need the ID to attribute a mention, so the ID form is used and the `E-` exclusion follows from it (one capital before the hyphen). **One rule for both checks:** matrix label validation now uses the same forms and `belongs_to_card`: a label `H0` under the H0 heading is accepted, as before; a label `ALT-6a` under `ALT-6` is now accepted (it was a card mismatch); a label that is not a hypothesis ID form, such as `E-NBER`, is a card mismatch. The triangulated check attributes a mention to card IDs or their suffixed sub-hypotheses, and a triangulated matrix `ALT-6 (ALT-6a)` counts for `ALT-6` and `ALT-6a`. Module docstring corrected: "a stronger verdict" replaced with the six-verdict rule; the test name with "stronger" is renamed. New tests: the ID forms of every heading type; every live hypothesis heading recognised and no evidence, Source, comparison or question heading; `H0` heading (synthetic and live register); `H1`–`H5` headings and the range heading (synthetic and live); `ALT-6a` mention, label, split label, a non-covering `ALT-6b` matrix, a suffixed heading, and a suffixed ID under another card; `E-NBER` and `E-PENG` in the live register not treated as cards and not usable as labels. `test_documented_limits` now pins evidence-entry, comparison, question and sub-heading sections as outside cards, and the two observations below. `governance/hypothesis-evaluation.md` *What the validator checks*, `governance/README.md` and the CHANGELOG V4 entry state the ID forms, the shared rule and the limits. The live register passes unchanged |
+| Obs. | Colon split and contrast sentences | Documented as limits in the same three texts and pinned by `test_documented_limits`: a colon ends a sentence, so "COD-1: Open. COD-2: Plausible — triangulated." is attributed to every ID in the paragraph (fails closed); an ID named only for contrast in the verdict sentence takes the mention. Behaviour unchanged |
+
+Not changed: sub-headings still end a card (now named as a limit); empty
+matrices; the pointer from condition 1; and the repeat review's open
+observations. These are not required corrections.
+
+### Checks after correction round 3
+
+Commands run at the corrected head with `PYTHONDONTWRITEBYTECODE=1`. Results
+are in the PR record.
 
 - `python3 -m unittest discover -s tests -p 'test_*.py'`
 - `python3 -m tools.repository_validator`
