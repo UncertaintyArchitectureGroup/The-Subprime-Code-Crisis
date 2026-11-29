@@ -17,8 +17,8 @@ state that anything is reviewed, verified, merged or ready for merge.
 - Active issue and live master plan: #153; #143.
 - Maintainer approval: phase 1 is #153 (decision of 2026-11-29 on #143,
   [comment](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/143#issuecomment-7255882585));
-  maintainer approval of this phase (Batch B) on 2026-11-29, as relayed to this
-  implementer by the coordinating session; its link is to be added to the PR record.
+  that decision scopes phase 1 as "nine R0-accepted objects, then the #111
+  candidates", and the #153 body lists Batch B as a separate PR under the issue.
 - Selected primary flow: **Flow A — Add source**, for 13 objects.
 - Files in scope: 13 new briefs under `evidence/primary/`; `evidence/SOURCES.md`;
   `evidence/primary/README.md`; `REFERENCES.md`; `CHANGELOG.md`;

@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "c79a6f55cd87de8f720c65a649447a6a9a2d6042a431bd0a912b99c2d9d8f6ba",
+    "digest": "f25cb8c6eeb71081ab65884542c06c01488bf0e0f7baf15748b3b9f3b599b523",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -752,7 +752,7 @@
       {
         "path": "governance/reviews/issue-153-2026-11-29-batch-b-implementation.md",
         "identity_mode": "content",
-        "sha256": "4df908cd6353df56a91c5acfab6df09c1f11c8272a9ed19daa7d29a8c02193d4"
+        "sha256": "e42ee7558ec35d71115591a561a8e4311ddd7a0eddacdf5bfc4f3c99a1d414f6"
       },
       {
         "path": "governance/reviews/issue-153-2026-11-29-implementation.md",
@@ -1232,7 +1232,7 @@
       {
         "path": "governance/work-records/2026-11-29-issue-153-phase1-batch-b.toml",
         "identity_mode": "content",
-        "sha256": "e3173c835bcf95f380027ffe729256b4fde2c9921de9405141208144fc11728f"
+        "sha256": "87985819c3adc2e39b93c6491b3f0303d4d9d21f942d18797d908d7b1e1a43e8"
       },
       {
         "path": "governance/work-records/2026-11-29-issue-153-phase1-flow-a.toml",
