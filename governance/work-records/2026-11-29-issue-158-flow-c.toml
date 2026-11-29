@@ -2,16 +2,14 @@ record_version = 1
 title = "Issue #158: Flow C re-review of P-2025-02 (METR task horizon, arXiv v4) and attempted re-review of P-2026-04 (Chen–Stratton, 19 November 2026 edition)"
 primary_flow = "Flow C — Changed source, for P-2025-02 (re-reviewed against arXiv v4, complete re-audit of every use; the registry identity changes to v4, so the state stays Needs re-review / Needs re-verification / — as the evidence-state transition gate requires, and Reviewed brief / Verified is left to a separate final verification PR after merge) and P-2026-04 (re-review started and stopped: the 19 November 2026 edition could not be read beyond page 32, so the source stays Needs re-review / Needs re-verification / — and no use changes); hypothesis evaluation method (governance/hypothesis-evaluation.md) for the retained COD and REV verdicts"
 human_decision = "Maintainer instruction \"Роби\" of 2026-11-29 to proceed with #158 (Flow C re-review of P-2026-04 and P-2025-02, raised as an escalation by the #146 independent reviews); Edition 1 direction of 2026-11-29 on #143 (https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/143#issuecomment-7255882585). Every COD and REV verdict and matrix row is retained, so no verdict change awaits approval. Stopping P-2026-04 at an access blocker is the conservative default and needs no approval."
-# Pre-review placeholder (2026-11-29). No independent review of the #158 head
-# has taken place. This change introduces no Verified transition: the same-PR
-# final verification path was planned for P-2025-02 but is not available
-# because the change also updates the registry source identity (the
-# evidence-state transition gate then requires Needs re-review / Needs
-# re-verification / —). This value stays non-Confirmed until the record-only
-# commit adds the review record.
+# This change introduces no Verified transition: the same-PR final
+# verification path was planned for P-2025-02 but is not available because the
+# change also updates the registry source identity (the evidence-state
+# transition gate then requires Needs re-review / Needs re-verification / —).
+# Before review this value was the "Corrections required" placeholder.
 independent_review = "Confirmed"
 # Record-only commit (2026-11-29): review 3 of head d33943f (Claude Fable 5.2) returned
-# Confirmed; see governance/reviews/issue-158-2026-11-29-review-3.md. Earlier rounds below.
+# Confirmed; see governance/reviews/issue-158-2026-11-29-review-3.md. Status statements synced after a Codex finding on PR #160 (review 4 and 5).
 
 [changelog]
 decision = "Updated"

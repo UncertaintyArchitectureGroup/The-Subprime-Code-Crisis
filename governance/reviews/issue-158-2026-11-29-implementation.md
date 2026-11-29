@@ -292,3 +292,7 @@ The repeat review of dc307ea (`governance/reviews/issue-158-2026-11-29-rereview.
 7. In this record, §8.3's wording is quoted as "approximately 5x shorter", separately from §1's "roughly 5x shorter".
 
 Next: independent review of this delta; then a record-only commit.
+
+## Closing note (2026-11-29)
+
+Review 3 (`issue-158-2026-11-29-review-3.md`) confirmed head d33943f. A Codex finding on PR #160 then showed that status statements still said review was pending. They were synced in 6e0367d and its follow-up, and checked in review 4 and its repeat. Earlier "pending" and "Next:" lines in this record are dated history.

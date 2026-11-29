@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "7f118b8256658de864248eeb59b51532eff88e61f5ea9ca8f666f7f443fb6872",
+    "digest": "a810411f63068e9f76978a3edbe25245d85af1a2516d3639f79277ddb7c6dda7",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -502,7 +502,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "37241255722518a623789b8525a5704d61732b3ff46075cef23a52e1820977a4"
+        "sha256": "8e577adaa75cb92fa3f76792d4ebd11074f3b51a98a18e2e4f2ca9dff42b2086"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -822,7 +822,7 @@
       {
         "path": "governance/reviews/issue-158-2026-11-29-implementation.md",
         "identity_mode": "content",
-        "sha256": "137538705fe8ae966df1fbd59daa988cdbaf85329939c17c55afb4c3831dc536"
+        "sha256": "2c702348ef175feb6bdd282116361931d1671cef118982aa4251265eff38d873"
       },
       {
         "path": "governance/reviews/issue-158-2026-11-29-independent-review.md",
@@ -838,6 +838,11 @@
         "path": "governance/reviews/issue-158-2026-11-29-review-3.md",
         "identity_mode": "content",
         "sha256": "5de9a1b23c3e1abfd2298f233b31454fac0d6dc8802ba0abc35a31e9ab787082"
+      },
+      {
+        "path": "governance/reviews/issue-158-2026-11-29-review-4.md",
+        "identity_mode": "content",
+        "sha256": "e2b5bae9a9c77cbd250e8eb9eef7be2f0ab30faee5ee3f3518f6fe4d83fc3542"
       },
       {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
@@ -1307,7 +1312,7 @@
       {
         "path": "governance/work-records/2026-11-29-issue-158-flow-c.toml",
         "identity_mode": "content",
-        "sha256": "344456e36c29d756eb394e2b177d76bc2d32eaa32847c58342cd08e821e51d0a"
+        "sha256": "7957dabdda8c0db1307dc571b91c0db8c35e6284cfcb06b8e756b724d3cd54a7"
       },
       {
         "path": "governance/work-records/README.md",
@@ -3833,6 +3838,13 @@
     {
       "path": "governance/reviews/issue-158-2026-11-29-review-3.md",
       "title": "Issue #158 — independent review 3 of correction round 2 (P-2025-02 v1/v4 comparison)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-158-2026-11-29-review-4.md",
+      "title": "Issue #158 — independent review 4: status-statement sync after review 3",
       "instructions": [
         "AGENTS.md"
       ]
