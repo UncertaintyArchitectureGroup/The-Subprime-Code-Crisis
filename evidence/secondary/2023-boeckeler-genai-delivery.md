@@ -1,9 +1,9 @@
 +++
 source_ids = ["S-2023-01"]
 evidence_review = "Reviewed brief"
-integration_audit = "In progress"
-last_verified = "—"
-independent_review = "Corrections required"
+integration_audit = "Verified"
+last_verified = "2026-11-29"
+independent_review = "Confirmed"
 current_use = ["TERMINOLOGY_AND_ATTRIBUTION.md", "REFERENCES.md"]
 +++
 
@@ -13,12 +13,17 @@ current_use = ["TERMINOLOGY_AND_ATTRIBUTION.md", "REFERENCES.md"]
 
 Registered and briefed under Flow A in [#153](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/153)
 (phase 1, Batch A; R0 candidate R02 from [#145](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/145)).
-Evidence review is **Reviewed brief**; integration audit is **In progress / —**.
-No independent review has taken place yet. The front-matter value
-`Corrections required` is a placeholder required by the four-value schema; it
-records no reviewer finding and keeps any `Verified` transition blocked. The
-[implementation record](../../governance/reviews/issue-153-2026-11-29-implementation.md)
-lists what the review and the final state change must do.
+Evidence review is **Reviewed brief**; integration audit is proposed as **Verified / 2026-11-29** in this
+verification-proposal commit (implementation record item F-1). As the
+[same-PR final verification rule](../../governance/status-model.md#same-pr-final-verification)
+requires, the head under review already carries the proposed state, the proposed
+date and `independent_review = "Confirmed"` in the front matter. **No independent
+review has taken place yet**: these values are a proposal for the named review
+below (F-2), not its result. They stand only if that review confirms this exact
+head on 2026-11-29; any other outcome or date changes the state or date in a new commit
+and the review is repeated. The work record keeps a non-`Confirmed` value until
+the record-only commit (F-4). See the
+[implementation record](../../governance/reviews/issue-153-2026-11-29-implementation.md).
 
 ## Citation, version and access
 
@@ -117,6 +122,8 @@ later tools are outside its scope. No funding statement is given.
   mechanism": names Thoughtworks among organizations whose public statements the
   R0 search located, and cites the R0 record. Organization-level mention only; no
   finding or number from this source is attributed.
+  Since F-3 the same sentence also names S-2023-01 with a link to the Source
+  Registry; the path and the `Current use` set are unchanged.
 
 ## Repository integration audit
 
@@ -130,12 +137,17 @@ later tools are outside its scope. No funding statement is given.
   organization-level mention above, which matches the source.
 - Numeric checks: none used.
 - Protocol outcome: **No protocol change**.
-- Corrections required: none found by the author. Integration status:
-  **In progress**, pending independent review. Last verified: —.
+- Corrections required: none found by the author. Integration status: proposed **Verified**, Last verified
+  2026-11-29, pending the independent review below; not yet confirmed.
 
 ## Independent review
 
 - Primary agent: #153 implementer (Claude, this session).
-- Independent reviewer: not yet assigned. Outcome: none yet (schema placeholder
-  `Corrections required`, see the current-state note).
-- Review date: —.
+- Proposed independent reviewer: Claude Fable 5.2, in a clean session without the
+  author's notes, opening the originals and recomputing numbers (item F-2).
+- Proposed outcome under review: `Confirmed` on 2026-11-29 for the
+  verification-proposal head, the value the front matter carries. This is a
+  proposal pending that review, not a review result.
+- Review record: to be added at
+  `governance/reviews/issue-153-2026-11-29-independent-review.md`.
+- Review date: — (pending).

@@ -5,7 +5,9 @@
 - Register nine R0-accepted objects (#145) and add evidence briefs, index entries and bibliography entries: S-2023-01 (Böckeler/Thoughtworks), P-2024-02 (DORA 2024), P-2024-03 (Cihan et al.), D-2025-11 (GitHub on code review), P-2025-11 (Faros AI), S-2025-06 (Bain), P-2025-10 (DORA 2025 with the AI Capabilities Model post, one object), S-2025-07 (Patzak/AWS) and P-2025-12 (He et al.).
 - Each brief records the version read, the access route and its limits, re-checked quotes, recomputed numbers where possible, and the hypothesis cards it bears on with a direction, for the C1–C4 evidence matrices.
 - P-2024-02 stays `Brief in progress`: the DORA 2024 report could not be opened and only its announcement is recorded. P-2025-10 is reviewed for pages 1–51 and both posts; the value stream management chapter stays held.
-- Integration audits are `In progress`, pending independent review; no source is `Verified` in this change. No report claim, hypothesis card, verdict, evidence matrix, protocol or map changed.
+- The eight `Reviewed brief` sources carry the proposed final state `Verified`, `Last verified` 2026-11-29, for independent review of this head under the same-PR final verification rule. The state stands only if that review confirms it; P-2024-02 stays `Brief in progress` / `Not started`.
+- `TERMINOLOGY_AND_ATTRIBUTION.md`, prior statements: the clause saying the sources are cited from the R0 record "until they complete Flow A" is replaced by one naming the five sources registered in #153 (S-2023-01, P-2025-11, S-2025-06, S-2025-07, P-2025-10) with a link to the Source Registry. This synchronizes the approved wording (#145, W2) with the new registry state; the contribution wording is unchanged.
+- No report claim, hypothesis card, verdict, evidence matrix, protocol or map changed.
 
 ## 2026-11-29 — Contribution wording after the prior-art search (#145)
 

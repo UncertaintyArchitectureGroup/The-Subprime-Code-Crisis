@@ -229,3 +229,75 @@ P-2025-12) is:
 
 AC status at this commit: AC-1 met for eight objects, not for P-2024-02; AC-2 met
 (provisional for P-2024-02); AC-3 and AC-4 open.
+
+## Verification proposal (F-1, F-3)
+
+Added on 2026-11-29 in the verification-proposal commit, before independent
+review. D = **2026-11-29**. Nothing in this section states that a review has
+taken place or that any source is verified; it lists the proposed state that the
+named review is asked to confirm.
+
+**Branch currency.** `git fetch origin` on 2026-11-29: `origin/main` is still
+`1aa652e`, an ancestor of this branch (0 commits behind). No merge was needed.
+
+**F-1, exactly what changed** (the eight `Reviewed brief` sources S-2023-01,
+P-2024-03, D-2025-11, P-2025-11, S-2025-06, P-2025-10, S-2025-07, P-2025-12):
+
+- `evidence/SOURCES.md`: each of the eight rows changes `Integration audit` from
+  `In progress` to `Verified` and `Last verified` from `—` to `2026-11-29`. No
+  other column changes; `Current use` sets are unchanged.
+- Each of the eight briefs, front matter: `integration_audit = "Verified"`,
+  `last_verified = "2026-11-29"`, `independent_review = "Confirmed"`. The
+  `current_use` arrays are unchanged.
+- Each of the eight briefs, prose: "Current state" states the proposed
+  `Verified / 2026-11-29` state, that no independent review has yet taken place
+  and that the values stand only if the review confirms this exact head on
+  2026-11-29; "Repository integration audit" states the integration status as
+  proposed `Verified`, Last verified 2026-11-29, not yet confirmed; "Independent
+  review" names the proposed reviewer (Claude Fable 5.2, clean session without
+  the author's notes), the proposed outcome as pending, and the future record path
+  `governance/reviews/issue-153-2026-11-29-independent-review.md`, with review
+  date `—` (pending).
+- The five briefs whose `Current use` includes `TERMINOLOGY_AND_ATTRIBUTION.md`
+  (S-2023-01, P-2025-11, S-2025-06, P-2025-10, S-2025-07) add one sentence to
+  "Repository locations using the source" saying that after F-3 the same
+  sentence also names that ID and links the Source Registry.
+- **Unchanged:** P-2024-02 stays `Brief in progress / Not started / —` in the
+  registry and its brief. The work record keeps
+  `independent_review = "Corrections required"` (pre-review placeholder), with a
+  comment explaining that the Repository Gate is expected to fail on this head.
+
+**F-3, exactly what changed.** In `TERMINOLOGY_AND_ATTRIBUTION.md`, "Prior
+statements of the thesis and mechanism", the clause "the sources are cited from
+the R0 record until they complete Flow A." is replaced by "these are cited from
+the R0 record; the ones registered in #153 have evidence briefs in the
+[Source Registry](evidence/SOURCES.md) (S-2023-01, P-2025-11, S-2025-06,
+S-2025-07, P-2025-10)." (link relative to the repository root, as proposed above).
+
+- **Classification: synchronization.** The maintainer approved the W2 text in
+  #145 ([decision](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/145#issuecomment-7253014917)).
+  Its closing clause described a condition ("until they complete Flow A") that
+  this commit proposes to satisfy for five of the cited sources; leaving it
+  would make the attribution surface describe a state the repository no longer
+  has. The replacement records the new registry state only. It changes no term,
+  claim class, claim boundary, organization list or contribution wording, and
+  adds no finding or number from any source. This is the "exact synchronization
+  of already-approved text or metadata" case in `AGENTS.md`; the reviewer is
+  asked to check that classification.
+- **Observation for the reviewer.** P-2024-02 (DORA 2024) is also registered in
+  #153 and has a brief, at `Brief in progress`; the new sentence lists only the
+  five `Reviewed brief` sources it cites. DORA remains covered at organization
+  level by P-2025-10. The wording is applied as proposed; a reviewer may ask for
+  "reviewed evidence briefs" or for P-2024-02 to be named.
+- **Synchronization records.** Work record: `doctrine` moves from
+  non-applicable to applicable (comment gives the reason above);
+  `reader-navigation` reason updated for the new link; changelog reason updated.
+  `CHANGELOG.md` #153 entry: the "no source is `Verified`" bullet is replaced by
+  the proposed-state bullet and an F-3 bullet. `GLOSSARY.md`, `DOCTRINE.md`,
+  report, protocols and maps are unchanged.
+- Content synchronization assessment status: updated for this commit.
+
+**Expected checks on this head.** Every check passes except the Repository Gate,
+which is expected to fail only with the Verified-without-`Confirmed` message for
+the eight IDs (status model, "Automated consistency checks"). Results are in the
+commit report; F-2 (independent review of this exact head) is next.

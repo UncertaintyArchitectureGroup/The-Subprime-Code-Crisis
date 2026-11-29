@@ -1,9 +1,9 @@
 +++
 source_ids = ["P-2025-10"]
 evidence_review = "Reviewed brief"
-integration_audit = "In progress"
-last_verified = "—"
-independent_review = "Corrections required"
+integration_audit = "Verified"
+last_verified = "2026-11-29"
+independent_review = "Confirmed"
 current_use = ["TERMINOLOGY_AND_ATTRIBUTION.md", "REFERENCES.md"]
 +++
 
@@ -15,10 +15,17 @@ Registered and briefed under Flow A in [#153](https://github.com/UncertaintyArch
 (R0 candidates C03 and C04 from [#145](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/145),
 registered as **one object**). Evidence review is **Reviewed brief** for the
 pages read (access boundary below); the value stream management (VSM) chapter
-remains **held**, as #153 records. Integration audit is **In progress / —**. No
-independent review has taken place yet; the front-matter value
-`Corrections required` is a schema placeholder that records no reviewer finding.
-See the [implementation record](../../governance/reviews/issue-153-2026-11-29-implementation.md).
+remains **held**, as #153 records. Integration audit is proposed as **Verified / 2026-11-29** in this
+verification-proposal commit (implementation record item F-1). As the
+[same-PR final verification rule](../../governance/status-model.md#same-pr-final-verification)
+requires, the head under review already carries the proposed state, the proposed
+date and `independent_review = "Confirmed"` in the front matter. **No independent
+review has taken place yet**: these values are a proposal for the named review
+below (F-2), not its result. They stand only if that review confirms this exact
+head on 2026-11-29; any other outcome or date changes the state or date in a new commit
+and the review is repeated. The work record keeps a non-`Confirmed` value until
+the record-only commit (F-4). See the
+[implementation record](../../governance/reviews/issue-153-2026-11-29-implementation.md).
 
 ## Citation, version and access
 
@@ -158,6 +165,8 @@ outcomes, cross-sectional associations, 2025 tools. Partial read (pp. 1–51).
 - `TERMINOLOGY_AND_ATTRIBUTION.md`, "Prior statements of the thesis and
   mechanism": names DORA among organizations whose statements the R0 search
   located, citing the R0 record. Organization-level mention only; matches the source.
+  Since F-3 the same sentence also names P-2025-10 with a link to the Source
+  Registry; the path and the `Current use` set are unchanged.
 - Mention without use (inspected, no change): the SoftwareSeni brief and its
   `REFERENCES.md` note say no DORA result is adopted through that source.
 
@@ -172,10 +181,17 @@ outcomes, cross-sectional associations, 2025 tools. Partial read (pp. 1–51).
   protocol use of this report.
 - Trace: [implementation record](../../governance/reviews/issue-153-2026-11-29-implementation.md).
 - Protocol outcome: **No protocol change**.
-- Integration status: **In progress**, pending independent review. Last verified: —.
+- Integration status: proposed **Verified**, Last verified
+  2026-11-29, pending the independent review below; not yet confirmed.
 
 ## Independent review
 
 - Primary agent: #153 implementer (Claude, this session).
-- Independent reviewer: not yet assigned. Outcome: none yet (schema placeholder).
-- Review date: —.
+- Proposed independent reviewer: Claude Fable 5.2, in a clean session without the
+  author's notes, opening the originals and recomputing numbers (item F-2).
+- Proposed outcome under review: `Confirmed` on 2026-11-29 for the
+  verification-proposal head, the value the front matter carries. This is a
+  proposal pending that review, not a review result.
+- Review record: to be added at
+  `governance/reviews/issue-153-2026-11-29-independent-review.md`.
+- Review date: — (pending).
