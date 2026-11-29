@@ -226,7 +226,17 @@ def validate_transition(old: SourceRecord, new: SourceRecord) -> tuple[str, ...]
         != set(registry_current_use_paths(new_current_use))
         or old.brief_link != new.brief_link
     )
-    if old.integration_audit == "Verified" and integration_surface_changed:
+    # Same-PR final verification (status-model.md): a changed surface may stay
+    # Verified only when this change records a new verification date.
+    reverified_in_change = (
+        new.integration_audit == "Verified"
+        and new.last_verified not in {"—", old.last_verified}
+    )
+    if (
+        old.integration_audit == "Verified"
+        and integration_surface_changed
+        and not reverified_in_change
+    ):
         if new.integration_audit != "Needs re-verification":
             errors.append(
                 "changed verified integration surface requires Integration audit = Needs re-verification"

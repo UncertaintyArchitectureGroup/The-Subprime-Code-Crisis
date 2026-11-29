@@ -1,0 +1,127 @@
+from __future__ import annotations
+
+from pathlib import Path
+import unittest
+
+from tools.repository_validator.evidence_matrix import (
+    HYPOTHESIS_REGISTER,
+    validate_evidence_matrices,
+)
+from tools.repository_validator.validator import validate_repository
+
+
+REPO_ROOT = Path(__file__).resolve().parents[2]
+SOURCES = {"P-2026-01", "P-2026-04", "P-2025-03"}
+HEADER = (
+    "| Source | Direction | Strength | Independence family |\n"
+    "| --- | --- | --- | --- |\n"
+)
+
+
+def card(verdict: str, rows: str, *, card_id: str = "H0-A", label_id: str = "H0-A") -> str:
+    return (
+        f"### {card_id} — Example card\n\n"
+        "Prose verdict text.\n\n"
+        f"**Evidence matrix — {label_id} — verdict: {verdict}**\n\n"
+        + HEADER
+        + rows
+    )
+
+
+def codes(text: str, sources: set[str] | None = SOURCES) -> list[str]:
+    return [issue.code for issue in validate_evidence_matrices(text, sources)]
+
+
+class EvidenceMatrixTests(unittest.TestCase):
+    def test_current_repository_passes(self) -> None:
+        self.assertEqual(validate_repository(REPO_ROOT), ())
+        text = (REPO_ROOT / HYPOTHESIS_REGISTER).read_text(encoding="utf-8")
+        self.assertEqual(codes(text, None), [])
+
+    def test_register_without_matrix_passes(self) -> None:
+        self.assertEqual(codes("### H0-A — Card\n\nNo matrix yet.\n"), [])
+
+    def test_valid_provisional_matrix_passes(self) -> None:
+        text = card(
+            "Provisional support",
+            "| P-2026-01 | Supports | Moderate | nber-marketplace |\n",
+        )
+        self.assertEqual(codes(text), [])
+
+    def test_triangulated_with_two_supporting_families_passes(self) -> None:
+        text = card(
+            "Plausible — triangulated",
+            "| `P-2026-01` | Supports | Moderate | nber-marketplace |\n"
+            "| P-2026-04 | Supports | Strong | chen-stratton-firms |\n",
+        )
+        self.assertEqual(codes(text), [])
+
+    def test_triangulated_with_one_family_fails(self) -> None:
+        text = card(
+            "Plausible — triangulated",
+            "| P-2026-01 | Supports | Moderate | nber-marketplace |\n"
+            "| P-2026-04 | Supports | Strong | nber-marketplace |\n",
+        )
+        self.assertEqual(codes(text), ["evidence-matrix-triangulation"])
+
+    def test_triangulated_with_opposite_directions_fails(self) -> None:
+        text = card(
+            "Plausible — triangulated",
+            "| P-2026-01 | Supports | Moderate | nber-marketplace |\n"
+            "| P-2026-04 | Weakens | Strong | chen-stratton-firms |\n",
+        )
+        self.assertEqual(codes(text), ["evidence-matrix-triangulation"])
+
+    def test_unknown_source_fails(self) -> None:
+        text = card("Open", "| P-2099-99 | Supports | Weak | other |\n")
+        self.assertEqual(codes(text), ["evidence-matrix-source-unknown"])
+
+    def test_vocabularies_are_enforced(self) -> None:
+        text = card("Likely", "| P-2026-01 | Confirms | Huge | Not A Label |\n")
+        self.assertEqual(
+            sorted(codes(text)),
+            sorted(
+                [
+                    "evidence-matrix-verdict-invalid",
+                    "evidence-matrix-direction-invalid",
+                    "evidence-matrix-strength-invalid",
+                    "evidence-matrix-family-invalid",
+                ]
+            ),
+        )
+
+    def test_issue_line_points_to_row(self) -> None:
+        text = card(
+            "Open",
+            "| P-2026-01 | Supports | Weak | one |\n| P-2099-99 | Supports | Weak | two |\n",
+        )
+        issues = validate_evidence_matrices(text, SOURCES)
+        self.assertEqual(len(issues), 1)
+        self.assertEqual(text.splitlines()[issues[0].line - 1].split("|")[1].strip(), "P-2099-99")
+
+    def test_label_must_match_card_heading(self) -> None:
+        text = card(
+            "Open",
+            "| P-2026-01 | Supports | Weak | one |\n",
+            label_id="H0-B",
+        )
+        self.assertEqual(codes(text), ["evidence-matrix-card-mismatch"])
+
+    def test_matrix_without_label_fails(self) -> None:
+        text = "### H0-A — Card\n\n" + HEADER + "| P-2026-01 | Supports | Weak | one |\n"
+        self.assertEqual(codes(text), ["evidence-matrix-label-missing"])
+
+    def test_label_without_matrix_fails(self) -> None:
+        text = "### H0-A — Card\n\n**Evidence matrix — H0-A — verdict: Open**\n\nProse.\n"
+        self.assertEqual(codes(text), ["evidence-matrix-table-missing"])
+
+    def test_empty_matrix_fails(self) -> None:
+        self.assertEqual(codes(card("Open", "")), ["evidence-matrix-empty"])
+
+    def test_fenced_example_is_ignored(self) -> None:
+        text = "```markdown\n" + card("Plausible — triangulated", "| X | Y | Z | W |\n") + "```\n"
+        self.assertEqual(codes(text), [])
+
+
+if __name__ == "__main__":
+    unittest.main()

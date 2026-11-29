@@ -121,6 +121,18 @@ Inspect:
 - `CITATION.cff` when repository identity metadata changes;
 - changelog.
 
+## Edition release check
+
+This check implements the canonical [edition criterion](../AGENTS.md#completion-and-verification-gates). Run it before an edition of the report is released.
+
+1. List every load-bearing claim in the edition: Key Takeaways, chapter conclusions, Claim confidence map entries, and claims carried by maps or diagrams.
+2. Map each claim to its hypothesis ID and current verdict in the [hypothesis register](../report/appendices/mechanism-hypotheses.md).
+3. A claim passes when its verdict is `Provisional support`, `Plausible — triangulated` or `Supported within scope`.
+4. Every other claim must be explicitly labelled open in the edition text, with its current verdict.
+5. Record the mapping in the edition's dated `governance/reviews/` artifact.
+
+The check does not change a claim, a verdict or a source state. Do not raise a verdict to pass it; label the claim open or narrow it through the normal approval gates.
+
 ## Changelog decision
 
 Update [`CHANGELOG.md`](../CHANGELOG.md) in the same PR when a change proposed for merge would materially affect:

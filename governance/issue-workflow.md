@@ -179,6 +179,9 @@ evidence, and maintain its **complete** status-, priority- and
 dependency-ordered subtask list. Present one next actionable subtask **within
 that issue** and the remaining closure conditions. The user-facing closing
 report also shows the separately maintained cross-issue priorities from #84.
+Keep checkpoints and the live plan within the canonical volume limit: about 300
+words per checkpoint, with detail in `governance/reviews/`, and the live master
+plan within two screens.
 A substantive plan or priority-commitment change needs the maintainer's
 decision; a routine in-scope reorder needs a recorded reason, not repeat approval.
 At unexpected interruption, recover from live state without fabricating a

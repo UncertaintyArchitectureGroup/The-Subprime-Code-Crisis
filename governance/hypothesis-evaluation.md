@@ -260,6 +260,34 @@ a compulsory ladder. They do not replace claim classes, `Evidence review`,
 `Integration audit`, `Last verified` or independent-review outcomes. No existing
 hypothesis receives a new verdict merely because this method was adopted.
 
+### Evidence matrix
+
+A hypothesis card in the [register](../report/appendices/mechanism-hypotheses.md)
+may carry an evidence matrix. It makes the verdict inspectable. It does not
+replace the rationale next to the verdict. Use the
+[matrix template](templates.md#hypothesis-evidence-matrix). A label line names
+the hypothesis ID and repeats its current verdict. A table with exactly these
+columns follows it: `Source`, `Direction`, `Strength`, `Independence family`.
+Write one row per source and hypothesis.
+
+- **Source:** one registered Source ID from `evidence/SOURCES.md`.
+- **Direction:** `Supports`, `Weakens`, `Contradicts` or `Cannot distinguish`,
+  as in the [comparison method](#compare-explanations).
+- **Strength:** `Strong`, `Moderate` or `Weak`, judged from design, fit and
+  uncertainty for this hypothesis.
+- **Independence family:** a short lowercase hyphenated label. Rows that share
+  data, analysis, a version line or the author's own essays share one label.
+
+The verdict in the label must be the card's current verdict, from the table
+above. A `Plausible — triangulated` verdict needs `Supports` rows from at least
+two distinct independence families. The repository validator checks every
+matrix that is present: registered Source IDs, the allowed values and that
+triangulation rule. It cannot check that the label matches the prose verdict,
+or that the strength and family judgments are sound; independent review checks
+those. `Supported within scope` is not held to the two-family rule, because one
+rigorous study can support its own bounded finding. A matrix is optional; cards
+receive one through their owning research work, not because the format exists.
+
 ## Integrate and hand off through existing flows
 
 Use Flow E for a defined search; route accepted new or changed sources through A
@@ -275,3 +303,5 @@ mixed or rejected. Complete all applicable procedural acceptance, then follow th
 [one-issue plan checkpoint](issue-workflow.md#one-issue-execution-and-plan-checkpoint).
 No requirement to prove every hypothesis or finish every node blocks an otherwise
 accepted first readable edition; the master plan records the selected release scope.
+The [edition criterion](content-synchronization.md#edition-release-check) still
+applies: such hypotheses are labelled open in the edition.

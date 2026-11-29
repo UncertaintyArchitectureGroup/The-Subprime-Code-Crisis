@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-11-28 — Verification and review rules V1–V6 (#144)
+
+- **V1:** allow the final `Verified` transition and its `Last verified` date in the content PR when the reviewed head tree becomes the merge tree. A new Main health job runs `tools/merge_tree_check.py` on push to `main`; a merge whose tree differs from its PR head fails any `Verified` transition it introduced, and the next PR reverts those states. Squash, rebase and fast-forward merges only warn; the two-PR path remains their route. The transition gate accepts a changed verified surface only with a new verification date.
+- **V2:** a research cluster or edition issue may reset a source once at its start and verify it once at its end under Flow D.
+- **V3:** the independent reviewer opens the originals, recomputes numbers by script where possible and records model ID and session. A different model in a clean session without the author's notes qualifies. The review-record template gains these fields.
+- **V4:** define an optional hypothesis evidence matrix (source, direction, strength, independence family) and validate any matrix present, including the two-family rule for `Plausible — triangulated`. No matrix is added to existing cards.
+- **V5:** checkpoints about 300 words or fewer, with detail in `governance/reviews/`; the live master plan stays within two screens.
+- **V6:** every load-bearing claim in a released edition maps to a verdict of at least `Provisional support` or is labelled open.
+- No source state, `Last verified` date, report text, hypothesis verdict or protocol changed. No existing `Verified` state is reset.
+
 ## 2026-10-24 — Design Chapter 5 and source-use audit (#133)
 
 - Add a complete Chapter 5 on architectural alternatives, interfaces and invariants, reliability/security/operation trade-offs, shared system understanding, competent ownership, later changeability and justified cost within the existing Part 1 reader path.

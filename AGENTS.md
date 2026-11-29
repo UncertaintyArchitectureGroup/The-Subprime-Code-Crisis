@@ -208,11 +208,11 @@ another registry, source Flow, approval layer or requirement for a favorable res
 
 Every source has separate `Evidence review` and `Integration audit` states. Allowed statuses, transitions, reset behavior, and `Last verified` rules are defined once in the mandatory [`status-model.md`](governance/status-model.md).
 
-In summary, full processing requires `Evidence review = Reviewed brief` and `Integration audit = Verified`. `Last verified` contains a date only when integration is `Verified`; otherwise it is `—`. `Verified` is prohibited unless every correction is merged, every completion gate passes, and independent review is `Confirmed`. A brief, citation, corrected paragraph, completed or merged PR, or plausible result cannot establish verification by inference.
+In summary, full processing requires `Evidence review = Reviewed brief` and `Integration audit = Verified`. `Last verified` contains a date only when integration is `Verified`; otherwise it is `—`. `Verified` is prohibited unless every correction is merged, every completion gate passes, and independent review is `Confirmed`. The final `Verified` transition and its date may be made inside the content PR when the reviewed head tree becomes the merge tree; the [same-PR final verification rule](governance/status-model.md#same-pr-final-verification) defines this, its post-merge check and its limits. A brief, citation, corrected paragraph, completed or merged PR, or plausible result cannot establish verification by inference.
 
 Every reviewed evidence brief must begin with canonical TOML front matter declaring its Source IDs, evidence-review state, integration-audit state, `Last verified`, independent-review outcome, and machine-readable `Current use` paths. The registry and brief state must remain synchronized. `Verified` front matter requires `Evidence review = Reviewed brief`, `independent_review = Confirmed`, and a valid verification date; every non-`Verified` brief must use `Last verified = —`. Machine-readable `Current use` paths must exist in the repository and must be enclosed in backticks in `evidence/SOURCES.md`.
 
-A changed source identity requires `Needs re-review`, `Needs re-verification`, and `Last verified = —`. A changed verified integration surface—including an added or removed machine-readable `Current use` path or a changed reviewed-brief link—requires `Integration audit = Needs re-verification` and `Last verified = —` before the changed state may be accepted.
+A changed source identity requires `Needs re-review`, `Needs re-verification`, and `Last verified = —`. A changed verified integration surface—including an added or removed machine-readable `Current use` path or a changed reviewed-brief link—requires `Integration audit = Needs re-verification` and `Last verified = —` before the changed state may be accepted, unless the same change completes the final `Verified` transition with a new date under the same-PR rule.
 
 ## Flow selection table
 
@@ -223,7 +223,7 @@ Select exactly one primary flow before editing. Cross-cutting governance work fo
 | **A — Add source** | Evidence object is not registered | Yes | Yes, repository-wide | Yes | Yes | [status](governance/status-model.md), [evidence review](governance/evidence-review.md), [integration audit](governance/integration-audit.md), [independent review](governance/independent-review.md), [templates](governance/templates.md) | `Reviewed brief` + `Verified`, only after corrections are merged and review is `Confirmed` |
 | **B — Legacy source** | Registered/cited source lacks a current reviewed brief or completed audit | If no current reviewed brief | Yes, every use | Yes | Yes | [status](governance/status-model.md), [evidence review](governance/evidence-review.md) when required, [integration audit](governance/integration-audit.md), [independent review](governance/independent-review.md), [templates](governance/templates.md) | `Reviewed brief` + `Verified`, only after corrections are merged and confirmed |
 | **C — Changed source** | Source changes, is corrected, retracted, superseded, or becomes peer reviewed | Re-review | Re-verification, complete audit | Yes | Yes | [status](governance/status-model.md), [evidence review](governance/evidence-review.md), [integration audit](governance/integration-audit.md), [independent review](governance/independent-review.md), [templates](governance/templates.md) | Restore `Reviewed brief` + `Verified` only after the new version is fully processed and confirmed |
-| **D — Changed repository use** | Source unchanged, but a relying claim, summary, calculation, diagram, map, or protocol changes materially | No, unless brief is inadequate | Re-verification of affected source | Yes | Yes | [status](governance/status-model.md), [integration audit](governance/integration-audit.md), [independent review](governance/independent-review.md), [templates](governance/templates.md) | Restore `Verified` only after changed repository state is checked, merged, and confirmed |
+| **D — Changed repository use** | Source unchanged, but a relying claim, summary, calculation, diagram, map, or protocol changes materially | No, unless brief is inadequate | Re-verification of affected source | Yes | Yes | [status](governance/status-model.md), [integration audit](governance/integration-audit.md), [independent review](governance/independent-review.md), [templates](governance/templates.md) | Restore `Verified` only after changed repository state is checked, merged, and confirmed; a cluster or edition issue may reset once at its start and verify once at its end |
 | **E — Discover evidence** | Defined claim, gap, uncertainty, contradiction, replication, landscape, or freshness search | No; accepted items route onward | No; accepted items route onward | Yes, Independent Search Review | Yes, if disagreement/unavailable or later substance | [discovery](governance/evidence-discovery.md), [independent review](governance/independent-review.md), [templates](governance/templates.md) | Complete only when the full discovery checklist passes and Independent Search Review is `Confirmed` |
 
 ### Short flow rules
@@ -231,7 +231,7 @@ Select exactly one primary flow before editing. Cross-cutting governance work fo
 - **Flow A:** Register and classify before review. Initialize the states exactly as required by the status model; then complete evidence review, repository-wide audit, synchronization, and independent review.
 - **Flow B:** Confirm/correct identity, class, canonical link, publication status, and proposed `Current use`; never create a duplicate entry. Review the evidence if needed, audit every use, correct all implications, synchronize, and obtain confirmation.
 - **Flow C:** Immediately reset both dimensions and `Last verified`, preserve version history, then rerun complete evidence review and integration audit. Do not restore final states early.
-- **Flow D:** Keep `Reviewed brief` unless inadequate; reset integration and `Last verified`, audit the affected source against changed repository state, and restore `Verified` only after merge and confirmation.
+- **Flow D:** Keep `Reviewed brief` unless inadequate; reset integration and `Last verified`, audit the affected source against changed repository state, and restore `Verified` only after merge and confirmation. A research cluster or edition issue may reset a source once at its start and verify it once at its end, instead of once per chapter; see the [status model](governance/status-model.md#flow-d--changed-repository-content).
 - **Flow E:** Discovery is not acceptance. It must not directly change report claims, protocols, source statuses, confidence classifications, or maps. Every accepted new object routes to Flow A; every changed, corrected, peer-reviewed, retracted, or superseding registered object routes to Flow C. Notes, abstracts, summaries, and Candidate Register entries cannot substitute for registration, review, a brief, audit, or verification.
 
 ## Issue intake and task lifecycle
@@ -346,6 +346,10 @@ pause or chat/context handoff**:
    master plan. Once the issue is truly complete, use the existing
    next-issue approval checkpoint instead of inventing another task inside it.
 
+Keep each checkpoint to about 300 words or fewer. Put detail in a dated
+`governance/reviews/` artifact and link it. The live master plan stays within two
+screens; move dated history and detail to linked records without deleting them.
+
 Unexpected chat loss may prevent a closing checkpoint. At resumption, reconstruct
 it from live issue/PR/default-branch evidence and report the last verified point
 and remaining steps before continuing. Never claim a review, test, merge or
@@ -405,7 +409,9 @@ Every completed Flow A–E and every substantive repository change requires revi
 - When unresolved integration problems remain, use `Integration audit = Corrections required` and `Last verified = —`.
 - A merged PR alone does not establish review, integration verification, or Flow completion.
 
-A source may be marked `Verified` only after every item in the [integration-audit completion checklist](governance/integration-audit.md#completion-checklist) and [independent-review gate](governance/independent-review.md#relationship-to-verification) passes, all corrections are merged, the brief and registry match, and no unresolved correction or human decision remains. Final verification status must reflect the completed, independently confirmed default-branch state.
+**Edition criterion.** Every load-bearing claim in a released edition maps to a hypothesis verdict of at least `Provisional support`, or is explicitly labelled open. The [edition release check](governance/content-synchronization.md#edition-release-check) defines the mapping and its record.
+
+A source may be marked `Verified` only after every item in the [integration-audit completion checklist](governance/integration-audit.md#completion-checklist) and [independent-review gate](governance/independent-review.md#relationship-to-verification) passes, all corrections are merged, the brief and registry match, and no unresolved correction or human decision remains. Final verification status must reflect the completed, independently confirmed default-branch state. Under the [same-PR rule](governance/status-model.md#same-pr-final-verification), the confirmed head whose tree becomes the merge tree is that state; the post-merge tree check decides whether the transition stands.
 
 ## PR and implementation rules
 
@@ -414,8 +420,9 @@ A source may be marked `Verified` only after every item in the [integration-audi
 - The work record must declare the applicable flow or approved procedure, human-decision reference, independent-review outcome, changelog decision, and all synchronization surfaces required by the trusted changed-path classifier. The PR body remains the human-readable review surface; the work record is only the machine-readable declaration.
 - The trusted `Repository Gate` checks changed-path classification, required synchronization surfaces, the changelog decision, the work-record shape, and protected deletions or renames. After the bootstrap workflow is merged to the default branch, branch rules must require the status check named `Repository Gate`.
 - A passing Repository Gate does not establish maintainer approval, evidence review, integration verification, independent confirmation, completion, or readiness for merge.
-- For substantial source work, prefer separate PRs for registration/brief, integration/corrections, separately approved README or protocol changes, independent-review corrections, and final default-branch verification status.
-- Do not set `Integration audit = Verified` until the default branch reflects the completed and independently confirmed state.
+- For substantial source work, prefer separate PRs for registration/brief, integration/corrections, separately approved README or protocol changes, and independent-review corrections.
+- Set `Integration audit = Verified` either in the content PR under the [same-PR final verification rule](governance/status-model.md#same-pr-final-verification), or in a separate final verification PR after the default branch reflects the completed and independently confirmed state. Use the separate PR when the merge will not be a merge commit of the reviewed head.
+- When Main health's post-merge tree check fails, the next PR must revert each listed source to `Needs re-verification` and `Last verified = —`.
 - Use the [PR completion summary](governance/templates.md#pr-completion-summary). A PR must disclose unresolved decisions and independent review status; it must not be described as complete or ready for merge when review is not `Confirmed`.
 - Follow `CONTRIBUTING.md` for contributor mechanics. It cannot override this file.
 

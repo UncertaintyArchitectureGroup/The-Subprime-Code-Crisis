@@ -23,8 +23,9 @@ The Python 3.11+ standard-library validator under [`tools/repository_validator/`
 - exact Evidence review and Integration audit enums across supported Markdown list markers, with exactly one active canonical heading for each status dimension;
 - every configured Source Registry section and its table schema, including the zero-row dataset section, while allowing ordinary explanatory prose around the table;
 - Source ID uniqueness, ASCII format, class placement, and `DS-YYYY-NN` dataset IDs;
-- `Last verified` ASCII-date invariants; and
-- local evidence-brief links for sources marked `Reviewed brief`, including the configured evidence class, exclusion of class-index `README.md` files, non-empty active content, and the exact Source ID.
+- `Last verified` ASCII-date invariants;
+- local evidence-brief links for sources marked `Reviewed brief`, including the configured evidence class, exclusion of class-index `README.md` files, non-empty active content, and the exact Source ID; and
+- any [evidence matrix](hypothesis-evaluation.md#evidence-matrix) present in a hypothesis card: registered Source IDs, allowed values and the two-family rule for `Plausible — triangulated`.
 
 Fenced code, multiline HTML comments, and indented code are treated as inactive Markdown and cannot satisfy required headings, status enums, Source Registry tables, or evidence-brief identity checks.
 
@@ -37,7 +38,7 @@ python3 -m unittest discover -s tests -p 'test_*.py' -v
 
 The [`Main health`](../.github/workflows/main-health.yml) workflow runs these checks on pull requests, pushes to `main`, and manual dispatch. In this baseline phase it is diagnostic and non-blocking: it is not a required status check and does not establish governance completion, independent review, or source verification.
 
-On a pull request, Main health executes the validator version proposed by that pull request. It is therefore a validator self-test, not tamper-resistant enforcement. On `main`, it checks the merged canonical version. The trusted [`Repository Gate`](../.github/workflows/repository-gate.yml) uses the base-branch implementation and synchronization matrix to enforce the governed PR record, changed-path classification, changelog decision, required synchronization surfaces, and protected deletion rules.
+On a pull request, Main health executes the validator version proposed by that pull request. It is therefore a validator self-test, not tamper-resistant enforcement. On `main`, it checks the merged canonical version. On push to `main`, it also runs the post-merge tree check for [same-PR final verification](status-model.md#same-pr-final-verification). The trusted [`Repository Gate`](../.github/workflows/repository-gate.yml) uses the base-branch implementation and synchronization matrix to enforce the governed PR record, changed-path classification, changelog decision, required synchronization surfaces, and protected deletion rules.
 
 | Flow | Required playbooks |
 | --- | --- |
@@ -78,7 +79,7 @@ On a pull request, Main health executes the validator version proposed by that p
 - [Independent review](independent-review.md): reviewer independence, allowed outcomes, correction loop, escalation, and verification gate.
 - [Content synchronization](content-synchronization.md): affected-surface assessment, explicit non-applicability, and changelog decision for substantive changes.
 - [PR process and synchronization](pr-process-and-synchronization.md): human-readable PR record, machine-readable work record, path classification, changelog decision, protected deletions, and trusted Repository Gate.
-- [Status model](status-model.md): allowed states, transitions, resets, and `Last verified`.
+- [Status model](status-model.md): allowed states, transitions, resets, `Last verified`, same-PR final verification and per-cluster Flow D.
 - [Templates](templates.md): mandatory records used by the applicable procedures.
 - [Executable repository contract](repository-contract.toml): machine-readable structural invariants consumed by the repository validator.
 
