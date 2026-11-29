@@ -34,11 +34,11 @@ A valid comparison also needs the effort and quality of manual implementation an
 
 ### Measurement Box: What METR Task Horizon Means
 
-[METR's pinned March 2025 paper v1](../evidence/primary/2025-metr-task-horizon.md), §§3–4, defines a **50% task-completion horizon**: a fitted task length, in relevant human-baseline time, at which that agent/scaffold is predicted to succeed at the chosen benchmark threshold. It is not a claim that every software change succeeds half the time, that an agent runs for that duration, or that a human must spend the same duration reviewing its output.
+[METR's long-task paper, pinned at arXiv v4 (10 July 2026; first released March 2025)](../evidence/primary/2025-metr-task-horizon.md), §§2–3, defines a **50% task-completion horizon**: a fitted task length, in relevant human-baseline time, at which that agent/scaffold is predicted to succeed at the chosen benchmark threshold. It is not a claim that every software change succeeds half the time, that an agent runs for that duration, or that a human must spend the same duration reviewing its output.
 
 The paper reports historical capability progress with a doubling estimate of about **seven months**; that is neither measured code-volume inflation nor exponential liability. Results depend on task distribution, scaffolding, baselining and success level. The March-dated blog now embeds later benchmark data, so later model points cannot be attributed to the original publication date. This report withdraws the unpinned GPT-5.2/6–7-hour threshold instead of treating it as current evidence.
 
-**Bounded counterevidence:** In the paper's small internal-PR experiment, scoring each issue took less time than completing it. This is manual benchmark assessment, not comprehensive production verification, but it contradicts equating task duration with required review time.
+**Bounded counterevidence:** In the paper's small internal-PR experiment (v4 Appendix C.2; unchanged from v1), scoring each issue took less time than completing it. This is manual benchmark assessment, not comprehensive production verification, but it contradicts equating task duration with required review time.
 
 **Hypothesis to test:** Expanding what an agent does autonomously could require more checking, require less because its output or tools improve, or change which tasks are attempted. Against a suitable comparison workflow, measure checking and rework separately from total human effort, quality and delivered outcomes. Implementation savings can outweigh added checking even when the need for checking rises. The benchmark horizon alone cannot tell us which result occurs; [H3 in the claim graph](appendices/mechanism-hypotheses.md) states the missing test.
 
@@ -90,7 +90,7 @@ Alongside completion, quality and total effort, test whether the proposed workfl
 * **Shen and Tamkin (arXiv v2, 1 February 2026):** [How AI Impacts Skill Formation](https://arxiv.org/abs/2601.20245v2) and [source brief](../evidence/primary/2026-ai-impacts-skill-formation.md) — randomized unfamiliar-library tasks and immediate individual assessment; no delayed retention or collective-ownership result.
 * **Chen and Stratton (August 2026):** [Firm evidence in Chapter 1](01_the_illusion.md#firm-evidence-the-work-around-code-changes-too) and [source brief](../evidence/primary/2026-chen-stratton-firm-production.md) — observed review-process measures, with identification and outcome limits; not measured review capacity or lost ownership.
 *   **GitClear developer output:** [Evidence brief](../evidence/primary/2025-gitclear-developer-output.md) — selected output comparisons and aggregation/window limits; not a staffing or review-time estimate.
-* **METR (March 2025):** [Pinned v1 definition and review boundary](../evidence/primary/2025-metr-task-horizon.md) — historical benchmark methods, limitations and bounded scoring evidence; no current-model threshold adopted.
+* **METR (March 2025; arXiv v4, July 2026):** [Pinned v4 definition and review boundary](../evidence/primary/2025-metr-task-horizon.md) — historical benchmark methods, limitations and bounded scoring evidence; no current-model threshold adopted.
 
 ---
 

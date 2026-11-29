@@ -677,8 +677,9 @@ final proceedings text remains unverified.
 
 ### E-METR-Horizon
 
-[P-2025-02 — arXiv v1, 18 March 2025](../../evidence/primary/2025-metr-task-horizon.md),
-§§3–4, 6.4, 8.2 and Appendix B.2, “Time to score.” Task horizon is fitted
+[P-2025-02 — arXiv v4, 10 July 2026 (first released as v1, 18 March 2025)](../../evidence/primary/2025-metr-task-horizon.md),
+v4 §§2–4 and Appendices C.1.4, C.2 “Time to score” and E.3 (v1: §§3–4, 6.4,
+8.2 and Appendix B.2). Task horizon is fitted
 human-baseline task length at a chosen success level, not required review time.
 A small internal-PR exercise found manual scoring faster than implementation:
 useful counterevidence against equating those durations. It does not estimate
@@ -686,12 +687,19 @@ complete production assurance or ownership. The historical version, scaffold/tim
 limits and internal count discrepancies remain explicit. It constrains REV-1/2
 and legacy H3/H4 without validating a remedy.
 
-**Version note, 2026-11-29 (#146):** this entry, and every use of the source in
-the Review assessment after #146, rests on the reviewed **arXiv v1** (18 March
-2025), which is still served at its own URL. arXiv lists later versions v2 (30
-March 2025), v3 (25 February 2026) and v4 (10 July 2026), which have not been
-reviewed. The source is `Needs re-review` pending a Flow C re-review (see the
-[brief](../../evidence/primary/2025-metr-task-horizon.md)); no verdict rests on it.
+**Version note, 2026-11-29 (#158):** the source is re-reviewed against **arXiv
+v4** (10 July 2026), retitled *Measuring AI Ability to Complete Long Software
+Tasks* and published at NeurIPS 2025. The content this entry and the Review
+assessment use is unchanged from v1: the horizon definition and the internal-PR
+scoring result (mean 3.5 minutes per run for maintainers, 8 for contractors; all
+issues faster to score than to complete), now in v4 Appendix C.2. The doubling
+estimate moves from 212 days (95% CI 171–249) in v1 to 207 days (166–240) in v4,
+still about seven months; no use here quotes it. The
+[brief](../../evidence/primary/2025-metr-task-horizon.md) records the version
+history and every change. The earlier #146 note, which marked these uses as
+resting on v1 pending re-review, is superseded by this note. The source's
+registry state stays `Needs re-review` until a separate final verification
+after this re-review is confirmed and merged. No verdict rests on this source.
 
 ### E-SHEN-TAMKIN
 
@@ -783,7 +791,7 @@ remain separate instead of being averaged into one score.
 | P-2026-03 | METR research update, 24 February 2026 | Opening estimates; study details; participation/task-selection and time-attribution discussion | [Brief](../../evidence/primary/2026-metr-productivity-design-update.md) |
 | P-2025-03 | Xu et al., arXiv 2510.10165v3, 28 January 2026 | §§3.1–3.4; Table 5 p.16; Tables 11–14 p.29 | [Brief](../../evidence/primary/2025-xu-copilot-oss-activity.md) |
 | P-2026-02 | Agarwal et al., arXiv 2601.13597v2, 27 January 2026 | §3; Table 2 p.3; Figure 2/§4 p.4 | [Brief](../../evidence/primary/2026-agarwal-agent-adoption.md) |
-| P-2025-02 | METR task horizon, arXiv 2503.14499v1, 18 March 2025 | §4.2 p.10; §6.4 and Appendix B.2 pp.29–31, especially “Time to score” p.31 | [Brief](../../evidence/primary/2025-metr-task-horizon.md) |
+| P-2025-02 | METR task horizon, arXiv 2503.14499v1, 18 March 2025 (current v4, 10 July 2026, re-reviewed under #158; results used unchanged) | §4.2 p.10; §6.4 and Appendix B.2 pp.29–31, especially “Time to score” p.31 (v4: §3.2; §4 and Appendix C.2) | [Brief](../../evidence/primary/2025-metr-task-horizon.md) |
 | P-2026-05 | Shen–Tamkin, arXiv 2601.20245v2, 1 February 2026 | §§4–6; Table 1 p.7; results p.9; Figure 6 p.10 | [Brief](../../evidence/primary/2026-ai-impacts-skill-formation.md) |
 
 The nine entries were Reviewed brief / Verified / 2026-10-22 at the baseline.
@@ -928,7 +936,7 @@ The May PDF supplied with the task is the 97-page May edition, not the accepted 
 
 [Accepted-version source card](../../evidence/primary/2025-metr-task-horizon.md) · [Existing coverage](#e-metr-horizon)
 
-**Source observation and scope.** Historical benchmark v1 fits success against human-baseline task duration, with selected suites, scaffolds and context. The fitted 50% horizon is not time spent by the agent or reviewer. Appendix B.2's small internal-task exercise reports average scoring of 3.5 minutes for maintainers and 8 for contractors; scoring was quicker than completion for each issue. [Original v1, §4.2 and Appendix B.2, p.31](https://arxiv.org/pdf/2503.14499v1).
+**Source observation and scope.** Historical benchmark v1 fits success against human-baseline task duration, with selected suites, scaffolds and context. The fitted 50% horizon is not time spent by the agent or reviewer. Appendix B.2's small internal-task exercise reports average scoring of 3.5 minutes for maintainers and 8 for contractors; scoring was quicker than completion for each issue. [Original v1, §4.2 and Appendix B.2, p.31](https://arxiv.org/pdf/2503.14499v1); unchanged in the current [v4](https://arxiv.org/abs/2503.14499v4), §3.2 and Appendix C.2 (re-reviewed under #158).
 
 | Explanation and prediction | Comparison with the finding | What would separate the accounts |
 |---|---|---|
@@ -1237,6 +1245,14 @@ chapter unread. Descriptive adoption is not counted as an evaluation. Next owner
 [#92](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/92)
 under [#146](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/146).
 
+**Assessment after #158, 2026-11-29:** COD-1 and COD-2 and their matrix rows are
+retained unchanged. COD-1 is not reassessed against Chen–Stratton's 19 November
+2026 edition: that edition could not be read beyond page 32, so its estimates
+were not re-reviewed (see the
+[#158 record](../../governance/reviews/issue-158-2026-11-29-implementation.md)).
+The Chen–Stratton row still describes the 4 August 2026 edition, superseded and
+pending Flow C re-review.
+
 **Evidence matrix — COD-1 — verdict: Provisional support**
 
 | Source | Direction | Strength | Independence family |
@@ -1371,9 +1387,8 @@ short-horizon proxies show no harm (reverts fell; the fix-minus-placebo
 difference is null, p = 0.78) while automated review replaced much human coverage;
 the source cannot tell a function preserved by automation from one weakened but
 not yet visible. METR's internal scoring exercise, where scoring was faster than
-implementation, weakens equating checking time with doing time (arXiv v1;
-later versions not yet reviewed, pending Flow C re-review,
-[version note](#e-metr-horizon)). Kaufman et al.
+implementation, weakens equating checking time with doing time (arXiv v1,
+unchanged in the current v4, Appendix C.2; [version note](#e-metr-horizon)). Kaufman et al.
 find that programmers accepted about half of incorrect LLM-generated
 postconditions without any overload, so a quality gap can arise without the
 demand mechanism. Individual comprehension results (Shen–Tamkin, Bergh et al.,
@@ -1411,9 +1426,22 @@ near-80% firm take-up of AI review tools in Chen–Stratton (4 August 2026 editi
 superseded, pending Flow C re-review), small batches as DORA moderators, Linux
 Foundation policies and self-reported review time savings, and GitHub's "roughly
 a third" claim, which has no stated basis. METR's scoring counterexample bounds effort claims
-(arXiv v1, pending Flow C re-review; [version note](#e-metr-horizon)).
+(arXiv v1, unchanged in the current v4; [version note](#e-metr-horizon)).
 Next owner: [#93](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/93)
 under [#146](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/146).
+
+**Assessment after #158, 2026-11-29:** every Review verdict and matrix row is
+retained. METR's task-horizon paper (P-2025-02) is re-reviewed against arXiv v4
+under Flow C; the internal-PR scoring result these rows use is unchanged (v4
+Appendix C.2), and conference publication does not enlarge a five-issue,
+one-repository exercise, so REV-1 (mechanism and consequences) `Weakens` /
+`Weak` and REV-2 `Cannot distinguish` / `Weak` stand. Chen–Stratton (P-2026-04)
+is **not** reassessed: its 19 November 2026 edition could not be read beyond
+page 32, which excludes the review-process section, its coefficients and
+standard errors and the pre-period plots (see the
+[#158 record](../../governance/reviews/issue-158-2026-11-29-implementation.md)).
+Its rows still describe the 4 August 2026 edition, superseded and pending Flow C
+re-review, and no verdict is raised on them.
 
 **Evidence matrix — REV-1 (review-process component) — verdict: Provisional support**
 
@@ -1835,7 +1863,7 @@ records this expansion and changed-source-use assessment.
 | F1 / empirical estimates | [NBER September revision](../../evidence/primary/2026-writing-code-vs-shipping-code.md): positive coding/release estimates and broad cross-outcome attenuation; observational, selected and specification-sensitive | Motivate a downstream comparison, not identify review overload or general productivity decline |
 | M1 / source model result | NBER's hierarchical calibration with assumed technology and allocation | Model-dependent complementarity interpretation, not measured review capacity or a replacement ratio |
 | F2 / separate descriptive observations | NBER marketplace entry and early usage proxies; modest Android usage growth, heterogeneous platform results | Compare production, discovery/demand, selection and lag explanations; no identified AI-to-value causal path |
-| D1 / measurement definition | [METR v1](../../evidence/primary/2025-metr-task-horizon.md): fitted horizon at a chosen success level in human-time units | Describe benchmark capability; no global reliability or required review duration |
+| D1 / measurement definition | [METR, arXiv v4 (definition unchanged from v1)](../../evidence/primary/2025-metr-task-horizon.md): fitted horizon at a chosen success level in human-time units | Describe benchmark capability; no global reliability or required review duration |
 | F3 / bounded contrary evidence | METR's small internal-PR exercise: scoring faster than implementation | Refutes equating task duration and verification time; does not identify complete production-review cost |
 | A1 / repository model assumption | A defined admission boundary, comparable work/risk and independently estimated verification demand | Separate generated candidates from work actually admitted to the stage |
 | A2 / repository model assumption | Effective capacity at required quality depends on available time, skill, context, tools and duties; arrivals/service vary | Test local workload, utilization and delays without inferring saturation from headcount or the queue itself |

@@ -1,0 +1,26 @@
+record_version = 1
+title = "Issue #158: Flow C re-review of P-2025-02 (METR task horizon, arXiv v4) and attempted re-review of P-2026-04 (Chen–Stratton, 19 November 2026 edition)"
+primary_flow = "Flow C — Changed source, for P-2025-02 (re-reviewed against arXiv v4, complete re-audit of every use; the registry identity changes to v4, so the state stays Needs re-review / Needs re-verification / — as the evidence-state transition gate requires, and Reviewed brief / Verified is left to a separate final verification PR after merge) and P-2026-04 (re-review started and stopped: the 19 November 2026 edition could not be read beyond page 32, so the source stays Needs re-review / Needs re-verification / — and no use changes); hypothesis evaluation method (governance/hypothesis-evaluation.md) for the retained COD and REV verdicts"
+human_decision = "Maintainer instruction \"Роби\" of 2026-11-29 to proceed with #158 (Flow C re-review of P-2026-04 and P-2025-02, raised as an escalation by the #146 independent reviews); Edition 1 direction of 2026-11-29 on #143 (https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/143#issuecomment-7255882585). Every COD and REV verdict and matrix row is retained, so no verdict change awaits approval. Stopping P-2026-04 at an access blocker is the conservative default and needs no approval."
+# Pre-review placeholder (2026-11-29). No independent review of the #158 head
+# has taken place. This change introduces no Verified transition: the same-PR
+# final verification path was planned for P-2025-02 but is not available
+# because the change also updates the registry source identity (the
+# evidence-state transition gate then requires Needs re-review / Needs
+# re-verification / —). This value stays non-Confirmed until the record-only
+# commit adds the review record.
+independent_review = "Corrections required"
+
+[changelog]
+decision = "Updated"
+reason = "Changes a source state readers see in the Source Registry: P-2025-02 is re-reviewed against arXiv v4 (retitled, NeurIPS 2025) and stays Needs re-review / Needs re-verification / — until a separate final verification PR, as the transition gate requires when the source identity changes; its citations in README, Chapter 2, the register, the primary index and REFERENCES.md now name v4. P-2026-04's re-review is recorded as blocked by access; its state and uses are unchanged."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "doctrine", "repository-architecture", "reader-navigation", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
+
+[synchronization.non_applicable]
+governance = "No rule, flow, gate or template changes; only a dated review record and a dated handoff line in governance/memory.md are added."
+contributor-guidance = "No rule, obligation or template changes; the existing Flow C procedure is applied."
+doctrine = "No term, claim class, claim boundary or attribution text changes; DOCTRINE.md and GLOSSARY.md are unchanged."
+repository-architecture = "Uses the existing registry, brief, register and review-record layers."
+protocols = "No protocol relies on either source; protocol outcome No protocol change for both."

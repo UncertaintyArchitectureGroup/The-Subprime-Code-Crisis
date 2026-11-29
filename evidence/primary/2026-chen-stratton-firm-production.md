@@ -9,6 +9,45 @@ current_use = ["README.md", "report/01_the_illusion.md", "report/02_broken_mecha
 
 # Chen–Stratton: AI adoption and firm software production
 
+## Flow C re-review attempt — 2026-11-29, #158: blocked by access
+
+**Dated note, 2026-11-29.** [#158](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/158)
+attempted the Flow C re-review of this source against the 19 November 2026
+edition and **stopped**. The state stays **Evidence review = Needs re-review /
+Integration audit = Needs re-verification / Last verified = —**; nothing in
+this brief's reviewed content or in any repository use changes.
+
+*Access.* `curl` to `fion.ac` was refused by the egress proxy (HTTP 403).
+WebFetch's text conversion of `https://fion.ac/jellyfish.pdf` ends at about
+94,700 characters, part-way through §4.4 (robustness, printed page 32). It
+therefore does not reach §5 (the review-bottleneck results), the figures with
+coefficients, standard errors and pre-period estimates, or the appendices.
+Neither author page links another copy. The repository's uses rest mainly on
+exactly those parts: the review-process estimates, their intervals and the
+pre-period movement. A re-review from pages 1–32 alone would have to fill them
+from the introduction's summary percentages, which the rule forbids.
+
+*Observed on pages 1–32, to identify the change only (not reviewed, not used).*
+Title page "Current: November 19, 2026", "First: January 7, 2026"; abstract
+"for 720,542 workers at 655 firms", "covering 445M work events"; data "between
+January 2021 and August 2026" (§2.1.1). The structure differs from the 4 August
+edition: the model is now §3 and the effects §4. The reported estimand also
+differs: §4.2 says "the estimates we report in the text are the coefficients
+twelve months after adoption", not the pooled coefficients this brief records
+(for example agents' PRs opened +1.73 per worker-month on a 4.83 baseline,
+35.7%, §4.3). The introduction states agents' submission-to-merge time
+"increases by 56.1%", but the baseline, coefficient and standard error behind
+it are in §5, which was not reached. So the 4 August and 19 November figures
+are not directly comparable without the full text.
+
+*Next step.* Obtain the full 19 November PDF through a route that yields the
+whole document (for example a maintainer-supplied copy, or a read-only
+GitHub-hosted access check with a recorded SHA256, as #110 did for NBER), then
+rerun this Flow C re-review. The
+[#158 implementation record](../../governance/reviews/issue-158-2026-11-29-implementation.md)
+records the attempt. This section supersedes the #146 section below only as the
+latest dated note; the current state is unchanged.
+
 ## Flow C state — 2026-11-29, #146 (C1): newer edition not yet reviewed
 
 **Dated note, 2026-11-29.** The independent review of the #146 (C1) change
