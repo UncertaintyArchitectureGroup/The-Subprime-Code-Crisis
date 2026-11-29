@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "d3d556a122765124e4441817c11a15dcee0676b57ae9044b63e5306e994677dd",
+    "digest": "a722363850396bb3dd6073f60ab5da32c21f045caf14b5e05a1c198e30240595",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -765,6 +765,11 @@
         "sha256": "a346a9a6f3a2ad214d28a2f5a70f7c5a8c669bbd2a52333aaace5114184d6114"
       },
       {
+        "path": "governance/reviews/issue-146-2026-11-29-c1-review-3.md",
+        "identity_mode": "content",
+        "sha256": "1d18bfb71b7989c381180159a0f633d7aa434fd8c3837eeab0ab8f7f746ca891"
+      },
+      {
         "path": "governance/reviews/issue-153-2026-11-29-batch-b-implementation.md",
         "identity_mode": "content",
         "sha256": "801274ae0ee39a9f9977f1b9b7e4459c0adcdefa4adca152c530e8e45df0033e"
@@ -1267,7 +1272,7 @@
       {
         "path": "governance/work-records/2026-11-29-issue-146-c1-matrices.toml",
         "identity_mode": "content",
-        "sha256": "acd01aa0c1a1b14d792630f3e52f8ddb0a6006954634c5ec532d974a50ef808c"
+        "sha256": "c594cdf90c5b097282af03431ed9e8e598386b6dc63a7bbcf0b5cc6493f96dd9"
       },
       {
         "path": "governance/work-records/2026-11-29-issue-153-phase1-batch-b.toml",
@@ -3698,6 +3703,13 @@
     {
       "path": "governance/reviews/issue-146-2026-11-29-c1-rereview.md",
       "title": "Issue #146 (C1) — repeat independent review of the correction-round-1 head",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-146-2026-11-29-c1-review-3.md",
+      "title": "Issue #146 (C1) — third independent review, of the correction-round-2 head",
       "instructions": [
         "AGENTS.md"
       ]

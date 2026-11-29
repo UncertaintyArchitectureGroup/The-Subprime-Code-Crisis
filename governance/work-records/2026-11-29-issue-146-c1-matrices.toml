@@ -21,7 +21,10 @@ human_decision = "Maintainer decisions of 2026-11-28 (research-first replan) and
 # stays "Corrections required" until an independent review of the new head
 # records an outcome; only the record-only commit (F-4) may change it, so the
 # Repository Gate is expected to fail on this head by design.
-independent_review = "Corrections required"
+independent_review = "Confirmed"
+# Record-only commit (F-4, 2026-11-29): review 3 of head 1e81a98 (Claude Fable 5.2)
+# returned Confirmed; see governance/reviews/issue-146-2026-11-29-c1-review-3.md.
+# Comment lines below are the dated history of earlier rounds.
 
 [changelog]
 decision = "Updated"
