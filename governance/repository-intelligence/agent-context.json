@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "c8f31df8759181750c2c3cad46f3df969b7366f72f5213f992deed58a742094d",
+    "digest": "5d8795d98da7e7567aab94f56bfc870121c044f919b8f080382cea43e604dd77",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -62,7 +62,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "c2f6d2094b23936cd11a70c819bd25bf7f75a2b6327af8d78c265de380f2e78e"
+        "sha256": "36e520efe9d4a1af23cf33e184ebce5e0f8a972c5a1fceea02deaaad3a7d53cb"
       },
       {
         "path": "CITATION.cff",
@@ -92,12 +92,12 @@
       {
         "path": "README.md",
         "identity_mode": "content",
-        "sha256": "328040d5a8adde800e531a020aead3622de6b091f8dfb04445ed22f3e5d353d4"
+        "sha256": "098ed904f327ed8ac5b0763301b376ddd9e829179cb0a156a1dda1329c626d33"
       },
       {
         "path": "REFERENCES.md",
         "identity_mode": "content",
-        "sha256": "76b711127604126a526d853f2ac2cffd398ca3baaa648f7ccd0637310d683181"
+        "sha256": "afdaf884e3f210833a246b9e12fe035874a16ca0b9fce8bee6fe45992da19c00"
       },
       {
         "path": "SCOPE.md",
@@ -127,7 +127,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "c7dbcc4553f033d829a04098312a3590473d0a4f6db7cf47e0e8fa9e903862c1"
+        "sha256": "307f7b26b9a9da84857c5a5fcc96c5382828eb7731ba40a95006e3b7068f2f07"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -302,7 +302,7 @@
       {
         "path": "evidence/primary/2025-metr-task-horizon.md",
         "identity_mode": "content",
-        "sha256": "4d4f391b39e60d41823f72d8e4d2e1d5a95595e93b1f4c39fe85851106f606e0"
+        "sha256": "7ef08cf58d60cfa0bb817ff96c2a38bf35d2d496b376569dbf38091bb3c17936"
       },
       {
         "path": "evidence/primary/2025-stray-nav-copilot-longitudinal.md",
@@ -347,7 +347,7 @@
       {
         "path": "evidence/primary/2026-chen-stratton-firm-production.md",
         "identity_mode": "content",
-        "sha256": "a20c3197256211c603ea02e77ba8ce75bacdfbb0c388669e12a31f34ea031ed0"
+        "sha256": "10ff60a73451d2ef961ff7db144ecc6291612a6c604959ec5de513fe583b0d52"
       },
       {
         "path": "evidence/primary/2026-crupi-manual-vs-automated-review.md",
@@ -397,7 +397,7 @@
       {
         "path": "evidence/primary/README.md",
         "identity_mode": "content",
-        "sha256": "68c349d5f95443be5b9d1a97fc157de5d2d11543b0f443885320899727646780"
+        "sha256": "74a532b9290eec501fc5f8c5ff54e3b9df114470d0bb79e5bf661620bae28271"
       },
       {
         "path": "evidence/secondary/2023-boeckeler-genai-delivery.md",
@@ -502,7 +502,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "8e577adaa75cb92fa3f76792d4ebd11074f3b51a98a18e2e4f2ca9dff42b2086"
+        "sha256": "c26286b8e991ca92a147071a00eeacb2bfd1b2bf7f4a596d5bec811e7cbb66b6"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -848,6 +848,11 @@
         "path": "governance/reviews/issue-158-2026-11-29-review-5.md",
         "identity_mode": "content",
         "sha256": "c5615e8004286e57a458c34f87c9305fd0fb17dad196e363da45f1ab42fc4024"
+      },
+      {
+        "path": "governance/reviews/issue-158-2026-11-30-part-2-implementation.md",
+        "identity_mode": "content",
+        "sha256": "dda1ce0cc89232aaaf00f60dda49cd7e5a451d2c6b7ba49157ac0fe2ee9a9c29"
       },
       {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
@@ -1320,6 +1325,11 @@
         "sha256": "7957dabdda8c0db1307dc571b91c0db8c35e6284cfcb06b8e756b724d3cd54a7"
       },
       {
+        "path": "governance/work-records/2026-11-30-issue-158-flow-c-part-2.toml",
+        "identity_mode": "content",
+        "sha256": "e09adf3e5962f8410b2b016dcb279d5c9b2477456cd2106c0e966006c30e46b7"
+      },
+      {
         "path": "governance/work-records/README.md",
         "identity_mode": "content",
         "sha256": "23b6a23e11c7ef8791537c19f6d4b1161bf68208a0fdce39ace0e4168d1e3540"
@@ -1352,12 +1362,12 @@
       {
         "path": "report/01_the_illusion.md",
         "identity_mode": "content",
-        "sha256": "6e9b7da80c232599da362c0010f24a3cd85c14e47c59c148e933d352164f35c5"
+        "sha256": "52e194dd4f790a04e6bec119639afd97918095102d3d30c74fe4e4579138d9b4"
       },
       {
         "path": "report/02_broken_mechanics.md",
         "identity_mode": "content",
-        "sha256": "c05ad63e38e89e73e24b96bd1b962bcf3930959cc6ebd4679790b61858073ee5"
+        "sha256": "0b83a9adf7c4298c4020d773ac6a7a01c489eed9b41c20d10000ea03aec3c850"
       },
       {
         "path": "report/03_the_aftermath.md",
@@ -1372,7 +1382,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "a535b8445547f03259d94f497776ae34c8051822127c305091edd1f68cdb90e4"
+        "sha256": "b695232fcde19f4200f68647dde82ba5f8747edfd2fcbc0a65538845bfb0b79c"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -2023,11 +2033,11 @@
     {
       "id": "P-2026-04",
       "path": "evidence/SOURCES.md",
-      "source": "Chen & Stratton, [*Artificial Intelligence in the Firm: Bottlenecks in Software Production*](https://fion.ac/jellyfish.pdf), Job Market Paper, 4 August 2026 (reviewed edition); first version 7 January 2026; a 19 November 2026 edition at the same URL is not yet reviewed (Flow C)",
+      "source": "Chen & Stratton, [*Artificial Intelligence in the Firm: Bottlenecks in Software Production*](https://fion.ac/jellyfish.pdf), Job Market Paper, **19 November 2026 edition** (current at the URL; re-reviewed under #158 from a maintainer-supplied text extract, SHA256 dbd7eea4…e0fb32e); first version 7 January 2026; the 4 August 2026 edition (reviewed 22 October 2026) retained as history",
       "evidence_review": "Needs re-review",
       "integration_audit": "Needs re-verification",
       "last_verified": "—",
-      "can_support": "Firm-level coding, uncertain tracked completion and review-process estimates; observational adoption and pre-period movements; no measured ownership or active review labor",
+      "can_support": "Firm-level coding, uncertain tracked completion and review-process estimates (elapsed waiting and post-first-comment time, comments); observational adoption, pre-trend check reported only for added lines; no measured ownership or active review labor",
       "current_use": "`README.md`; `report/01_the_illusion.md`; `report/02_broken_mechanics.md`; `report/appendices/mechanism-hypotheses.md`; `REFERENCES.md`",
       "brief_path": "evidence/primary/2026-chen-stratton-firm-production.md"
     },
@@ -2068,9 +2078,9 @@
       "id": "P-2025-02",
       "path": "evidence/SOURCES.md",
       "source": "METR, *Measuring AI Ability to Complete Long Software Tasks*, arXiv 2503.14499 **v4** (10 July 2026, re-reviewed under #158, current version; adds Chris Painter as listed author); NeurIPS 2025 conference paper; earlier versions v1 (18 March 2025, *…Long Tasks*, reviewed 21 October 2026), v2 (30 March 2025) and v3 (25 February 2026, retitled) retained as history; author post 19 March 2025 with later live-chart data",
-      "evidence_review": "Needs re-review",
-      "integration_audit": "Needs re-verification",
-      "last_verified": "—",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "Verified",
+      "last_verified": "2026-11-30",
       "can_support": "Historical benchmark methods/trend and bounded internal-PR scoring evidence (unchanged from v1 to v4); not current-model thresholds, global reliability or production review demand",
       "current_use": "`README.md`; `report/02_broken_mechanics.md` Ch5; `report/appendices/mechanism-hypotheses.md`; `REFERENCES.md`",
       "brief_path": "evidence/primary/2025-metr-task-horizon.md"
@@ -3862,6 +3872,13 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-158-2026-11-30-part-2-implementation.md",
+      "title": "Issue #158 (part 2) implementation record — METR appendices and final verification; Chen–Stratton 19 November edition",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
       "title": "#4 — final source verification after accepted main",
       "instructions": [
@@ -4515,6 +4532,13 @@
     {
       "path": "governance/work-records/2026-11-29-issue-158-flow-c.toml",
       "title": "governance/work-records/2026-11-29-issue-158-flow-c.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-11-30-issue-158-flow-c-part-2.toml",
+      "title": "governance/work-records/2026-11-30-issue-158-flow-c-part-2.toml",
       "instructions": [
         "AGENTS.md"
       ]

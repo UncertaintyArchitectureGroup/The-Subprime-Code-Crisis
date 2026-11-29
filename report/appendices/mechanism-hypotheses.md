@@ -217,6 +217,13 @@ standards, coordination and successful adaptation remain alternatives. Next:
 [Review #93](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/93)
 and [Integration #95](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/95).
 
+**Edition note, 2026-11-30 (#158 part 2):** the paragraph above describes
+Chen–Stratton's 4 August 2026 edition. In the current 19 November edition the
+rise in formal change requests is marginally insignificant and reviewer
+participation is not reported; longer merge time, a longer wait for a first
+reviewer comment, a longer time after it and more comments per PR are reported
+([E-CHEN-STRATTON](#e-chen-stratton)). The split verdict above is unchanged.
+
 ### H0-C — Local targets sustain the mismatch
 
 **Prediction:** decisions driven by coding or AI-usage targets, without checking
@@ -588,39 +595,51 @@ the May attachment as history; this assessment uses September.
 
 ### E-CHEN-STRATTON
 
-[P-2026-04 — Chen–Stratton, 4 August 2026 working paper](../../evidence/primary/2026-chen-stratton-firm-production.md),
-§§2–4 and Figures 6–7/11–13, pp39–40/44–46. In selected Jellyfish firms,
-pooled agent-adoption estimates are about **30% more added lines and 23% more PRs
-per active worker-month**. Resolved Jira issues have an approximately **3% positive
-estimate, with an approximate 95% interval of −6% to +12%**. These are different
-outcomes, not a loss funnel or evidence of zero completion gain; a formal test of
-their difference is not supplied. Jira resolution is the authors' completion
-proxy, not an independent deployment or user-benefit audit.
+[P-2026-04 — Chen–Stratton, 19 November 2026 edition of the working paper](../../evidence/primary/2026-chen-stratton-firm-production.md),
+§§4–5, Figures 3–4 and 7 and Appendix Figures A12–A13 (printed pp.29–40, 51–52,
+55, 80–81). In 655 selected Jellyfish firms (January 2021–August 2026), twelve
+months after agent adoption the authors report about **36% more PRs opened and
+36% more commits per active worker-month**; the 44% added-lines estimate is
+marginally insignificant. Resolved Jira issues rise an estimated **13.7%, with an
+approximate 95% interval of −3% to +31%** (pooled over the post-adoption months:
+PRs about +16%, issues about +6%, interval −3% to +16%). PRs merged rise less than
+PRs opened. These are different outcomes, not a loss funnel or evidence of zero
+completion gain; a formal test of their difference is not supplied. Jira
+resolution is the authors' completion proxy, not an independent deployment or
+user-benefit audit.
 
-The agent review path has **3.45 additional elapsed days to merge from a 7.03-day
-baseline**, more formal change requests/comments and broader reviewer participation.
-These are direct process observations, not active labor, actual defects, quality
-effectiveness or demonstrated ownership. Earlier assistant estimates do not show
-the same significant merge-time, change-request and comment increases. Adoption is
-observational; visible pre-period movements and incomplete exposure/coverage limit
-causal attribution. The source's two-stage model interprets these patterns but
-does not identify review saturation or prove that AI review is ineffective.
+The agent review path has **1.99 additional elapsed days from PR submission to
+merge on a 3.56-day baseline** at month 12 (56.1%; pooled +1.09 days, about
+31%). Among PRs with a comment, both the wait for a first human comment (+59.9%)
+and the time from that comment to merge (+58.5%, which the authors call "active
+review") lengthen, and comments per PR rise 38.6%. Formal change requests and the
+share of PRs with a comment rise by marginally insignificant amounts; reviewer
+participation is not reported; Jira bug reports show no significant change.
+These are elapsed-time and process observations, not active labor, actual
+defects, quality effectiveness or demonstrated ownership. Assistant estimates do
+not show significant changes on these review margins. Adoption is observational
+and earlier among larger firms; the edition reports a pre-trend check only for
+added lines, and none for review outcomes. The source's model reads the waits as
+a capacity constraint and the longer post-comment time as lower code quality; it
+measures that quality channel by the share of PRs drawing a comment, and it does
+not identify review saturation or prove that AI review is ineffective.
 
 This extends H0-A/H0-B/COD-1's bounded premise and gives REV-1 provisional process
 support (current verdict in the [Review card](#review--rev-1-and-rev-2)). The causal demand/capacity mechanism, quality/ownership consequences,
-INTG-1/2 and remedies remain Open. The brief records exact coefficients, uncertainty,
-source-reporting discrepancies and the NBER comparison; the [#87 impact report](../../governance/reviews/issue-87-2026-10-22-source-impact.md)
+INTG-1/2 and remedies remain Open. The brief records coefficients, standard
+errors, derived intervals, reporting discrepancies and the NBER comparison; the
+[#87 impact report](../../governance/reviews/issue-87-2026-10-22-source-impact.md)
 maps every affected Code/Review/Integration function, including the unmeasured ones.
 
-**Edition note, 2026-11-29 (#146):** every figure in this entry, and every
-Chen–Stratton figure in the Code and Review assessments after #146, is from the
-reviewed **4 August 2026 edition**. That edition is superseded at the same URL
-by a **19 November 2026 edition** with a different sample and different headline
-estimates, which has not been reviewed. The source is
-`Needs re-review` pending a Flow C re-review (see the
-[brief](../../evidence/primary/2026-chen-stratton-firm-production.md)); the
-August figures are not current figures for the source, and no verdict is raised
-on them.
+**Edition note, 2026-11-30 (#158 part 2):** this entry now describes the 19
+November 2026 edition, re-reviewed from a maintainer-supplied text extract (see
+the [brief](../../evidence/primary/2026-chen-stratton-firm-production.md)). The
+reviewed 4 August 2026 edition reported, with pooled coefficients, about +30%
+added lines and +23% PRs, about +3% resolved issues (−6% to +12%), 3.45
+additional elapsed days to merge on a 7.03-day baseline, more formal change
+requests and comments and broader reviewer participation. Dated assessments in
+the cards that quote those figures (after #87 and #146) describe that edition and
+are history. The #146 edition note on this entry is superseded.
 
 ### E-PENG
 
@@ -697,9 +716,11 @@ estimate moves from 212 days (95% CI 171–249) in v1 to 207 days (166–240) in
 still about seven months; no use here quotes it. The
 [brief](../../evidence/primary/2025-metr-task-horizon.md) records the version
 history and every change. The earlier #146 note, which marked these uses as
-resting on v1 pending re-review, is superseded by this note. The source's
-registry state stays `Needs re-review` until a separate final verification
-after this re-review is confirmed and merged. No verdict rests on this source.
+resting on v1 pending re-review, is superseded by this note. Appendices H.7–J,
+unread in the first pass, were read from the full v4 PDF on 2026-11-30 (#158
+part 2); they change nothing used here. The
+[Source Registry](../../evidence/SOURCES.md) records the source's current state.
+No verdict rests on this source.
 
 ### E-SHEN-TAMKIN
 
@@ -785,7 +806,7 @@ remain separate instead of being averaged into one score.
 | Source ID | Accepted object reused | Original result locations used | Existing brief under `evidence/primary/` |
 |---|---|---|---|
 | P-2026-01 | NBER WP35275, September 2026 revision | Table 6; §6.2 and Table 7; §6.3; marketplace discussion; Table OA-8 | [Brief](../../evidence/primary/2026-writing-code-vs-shipping-code.md) |
-| P-2026-04 | Chen–Stratton, 4 August 2026 working paper | §§2–3; Figures 6–7, 11–13, physical PDF pp.39–40, 44–46 | [Brief](../../evidence/primary/2026-chen-stratton-firm-production.md) |
+| P-2026-04 | Chen–Stratton, 19 November 2026 edition (#158 part 2; the 4 August 2026 edition used when this comparison was prepared is history) | §§4.2–4.5, §5.2; Figures 3–4 and 7, App. Figures A12–A14, printed pp.29–38, 51–52, 55, 80–82 (4 August: §§2–3; Figures 6–7, 11–13, pp.39–40, 44–46) | [Brief](../../evidence/primary/2026-chen-stratton-firm-production.md) |
 | P-2023-01 | Peng et al., arXiv 2302.06590v1, 13 February 2023 | Study Design; Results around Figure 6; Discussion | [Brief](../../evidence/primary/2023-copilot-task-productivity.md) |
 | P-2025-01 | METR productivity, arXiv 2507.09089v2, 25 July 2025 | §§2–3, Figure 1; Appendix C.3.4/D; interval provenance retained from the accepted brief | [Brief](../../evidence/primary/2025-metr-experienced-developer-productivity.md) |
 | P-2026-03 | METR research update, 24 February 2026 | Opening estimates; study details; participation/task-selection and time-attribution discussion | [Brief](../../evidence/primary/2026-metr-productivity-design-update.md) |
@@ -836,18 +857,18 @@ The May PDF supplied with the task is the 97-page May edition, not the accepted 
 
 ### C2 — P-2026-04: Chen–Stratton, firm output and review
 
-[Accepted-version source card](../../evidence/primary/2026-chen-stratton-firm-production.md) · [Existing coverage](#e-chen-stratton)
+[Current-edition source card](../../evidence/primary/2026-chen-stratton-firm-production.md) · [Existing coverage](#e-chen-stratton)
 
-**Source observation and scope.** The source covers 718 selected firms overall; outcome-specific regression firm counts are not reported. The adoption analysis uses firm-month observations. Coding and tracked-completion totals are divided by active Jellyfish workers in each firm-month, not by labor-hours. On this per-active-worker-month basis, agents' pooled coefficients imply about +29.8% added lines, +20.2% commits and an uncertain +3.3% resolved issues; a derived normal interval for resolved issues is roughly −6% to +12%. Submission-to-merge elapsed time rises 3.45 days (SE 1.60) on a 7.03-day baseline. Formal change requests, comments and reviewer participation also rise. Figures 6–7 and 11–13, pp.39–40/44–46. [Original](https://fion.ac/jellyfish.pdf).
+**Source observation and scope.** The 19 November 2026 edition covers 655 selected firms overall; outcome-specific regression firm counts are not reported. The adoption analysis uses firm-month observations. Coding and tracked-completion totals are divided by active Jellyfish workers in each firm-month, not by labor-hours. On this basis, twelve months after agent adoption, the authors report +35.7% PRs opened, +36.0% commits and a marginally insignificant +13.7% resolved issues (they rule out more than +30.7%); PRs merged rise +26.0%. Submission-to-merge elapsed time rises 1.99 days (SE 0.64) on a 3.56-day baseline (pooled +1.09 days, SE 0.35). Among PRs with a comment, waiting for a first human comment and the time from that comment to merge both lengthen; comments per PR rise; formal change requests rise by a marginally insignificant amount; reviewer participation is not reported; Jira bug reports do not rise significantly. Figures 3–4 and 7 and App. Figures A12–A13, pp.51–52, 55, 80–81. [Original](https://fion.ac/jellyfish.pdf). This comparison was prepared with the 4 August 2026 edition (pooled +29.8% lines, +20.2% commits, +3.3% issues, +3.45 days on 7.03); the [brief](../../evidence/primary/2026-chen-stratton-firm-production.md) keeps that edition as history.
 
 | Explanation and prediction | Comparison with the finding | What would separate the accounts |
 |---|---|---|
-| H0-B/REV-1: complementary review work constrains translation | This packet's most direct review-process evidence, beyond a coding/release count gap. The joint pattern makes a review-related explanation worth testing. | Independently measured service demand/capability and mediation between exposure, review effort/waiting and accepted useful completion. |
-| ALT-3: changed work or review standards explain the process | Still possible. More change requests need not mean more defects; comparable PR size would not establish comparable difficulty or correctness. | Task/risk/standard-adjusted completion, handling of never-merged PRs and active effort by role. |
-| ALT-2/1: participation or automation absorbs additional work | More reviewers may be an adaptation, not simply evidence that adaptation failed. Adequate ownership and a settled long-run workflow were not tested. | Within-team trajectories, actual substitutions and all relevant outcomes before/after the adaptation. |
-| ALT-5: adoption selection or pre-existing changes | Material pre-period movement and nonrandom adoption prevent treating all changes as identified AI effects. | Credible timing/assignment checks across review and completion, not just coding. |
+| H0-B/REV-1: complementary review work constrains translation | This packet's most direct review-process evidence, beyond a coding/release count gap: longer waits before a first reviewer comment and longer time after it. The joint pattern makes a review-related explanation worth testing. | Independently measured service demand/capability and mediation between exposure, review effort/waiting and accepted useful completion. |
+| ALT-3: changed work or review standards explain the process | Still possible. More comments and longer post-comment time need not mean more defects; the change-request rise is marginally insignificant and Jira bug reports do not rise; comparable PR size would not establish comparable difficulty or correctness. | Task/risk/standard-adjusted completion, handling of never-merged PRs and active effort by role. |
+| ALT-2/1: reallocation or automation absorbs additional work | The model infers a shift of labor toward review; that is a model estimate, not an observed adaptation. Adequate ownership and a settled long-run workflow were not tested. | Within-team trajectories, actual substitutions and all relevant outcomes before/after the adaptation. |
+| ALT-5: adoption selection or pre-existing changes | Nonrandom adoption (larger firms earlier); a pre-trend check is reported only for added lines, and the review decomposition shows no pre-period at all. The 4 August edition's plots showed pre-period movement. | Credible timing/assignment checks across review and completion, not just coding. |
 
-**Coverage and conclusion.** The coding estimates and review observations support further investigation; significance of one estimate and nonsignificance of another do not test their difference. ALT-4 is outside these process outcomes. H0-C, persistent H0-D, complete ownership, ALT-6a and the added value of an H0-R remedy remain unanswered. Next: Q1, [#93](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/93)/#95. Do not rename elapsed days “reviewer-hours.”
+**Coverage and conclusion.** The coding estimates and review observations support further investigation; significance of one estimate and nonsignificance of another do not test their difference. ALT-4 is outside these process outcomes. H0-C, persistent H0-D, complete ownership, ALT-6a and the added value of an H0-R remedy remain unanswered. Next: Q1, [#93](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/93)/#95. Do not rename elapsed days, including the authors' "active review" period, "reviewer-hours."
 
 <a id="comparison-c3"></a>
 
@@ -1253,6 +1274,25 @@ were not re-reviewed (see the
 The Chen–Stratton row still describes the 4 August 2026 edition, superseded and
 pending Flow C re-review.
 
+**Assessment after #158 (part 2), 2026-11-29:** COD-1 retains **Provisional
+support**; COD-2 remains **Open**; every matrix row is retained. Chen–Stratton is
+now assessed against its 19 November 2026 edition (maintainer-supplied text
+extract; see [E-CHEN-STRATTON](#e-chen-stratton)). Twelve months after agent
+adoption, PRs opened rise about 36% and commits about 36% per active
+worker-month, while resolved Jira issues rise a marginally insignificant 13.7%
+(approximate interval −3% to +31%) and PRs merged rise less than PRs opened;
+pooled over the post-adoption months the contrast is about +16% PRs against +6%
+issues. Jira bug reports show no significant change. The row stays `Supports` /
+`Moderate`: the contrast still compares activity with a later-stage completion
+proxy, not correct accepted useful change; the edition supplies no test of the
+difference (the month-12 issue upper bound lies inside the PR interval); its
+pre-trend check covers added lines only; and the estimand changed from pooled to
+month-12 coefficients. The reasons the verdict was not raised after #146 (no
+family measures correct accepted change; NBER's outcome populations differ;
+ALT-3 and ALT-5 remain live) are not affected by the new edition, so no change
+is proposed. The source's state stays `Needs re-review` in this change because
+its registry identity changed ([#158 part 2 record](../../governance/reviews/issue-158-2026-11-30-part-2-implementation.md)).
+
 **Evidence matrix — COD-1 — verdict: Provisional support**
 
 | Source | Direction | Strength | Independence family |
@@ -1442,6 +1482,48 @@ standard errors and the pre-period plots (see the
 [#158 record](../../governance/reviews/issue-158-2026-11-29-implementation.md)).
 Its rows still describe the 4 August 2026 edition, superseded and pending Flow C
 re-review, and no verdict is raised on them.
+
+**Assessment after #158 (part 2), 2026-11-29:** every Review verdict and matrix
+row is retained. REV-1's review-process component keeps **Provisional support**;
+its demand/capacity mechanism and quality/ownership consequences stay **Open**;
+REV-2 stays **Open**. Chen–Stratton is now assessed against its 19 November 2026
+edition (maintainer-supplied text extract; see [E-CHEN-STRATTON](#e-chen-stratton)).
+
+*REV-1, review-process component.* With agent adoption, PR submission-to-merge
+elapsed time rises 1.99 days (SE 0.64) on a 3.56-day baseline at month 12,
+about +21% to +91% (pooled +1.09 days, SE 0.35, about +11% to +50%). Among PRs
+with a comment, the wait for a first human comment rises 1.67 days (59.9%) and
+the time from that comment to merge 2.33 days (58.5%); both are elapsed time,
+the second called "active review" by the authors, and their SEs are not
+printed. Comments per PR rise 38.6%; formal change requests (+1.07 pp on 2.77%)
+and the share of PRs with a comment rise by marginally insignificant amounts;
+reviewer participation is no longer reported. Assistants show no significant
+change on these margins. The row stays `Supports` / `Moderate`. The new
+decomposition gives direct elapsed-time evidence that waiting, not only
+post-review iteration, lengthens, which fits the component's scope. Against it:
+the edition reports no pre-trend check for any review outcome, the decomposition
+has no pre-period at all, the merge-time baseline halved between editions
+without explanation, and the source's state stays `Needs re-review` in this
+change. Whether the component's verdict should change after the source is
+verified is a separate decision, recorded as a proposal for the maintainer in
+the [#158 part 2 record](../../governance/reviews/issue-158-2026-11-30-part-2-implementation.md);
+nothing is changed here.
+
+*REV-1, demand/capacity mechanism and quality/ownership consequences.* The row
+stays `Cannot distinguish` / `Moderate`. The source's model reads longer waits as
+a capacity constraint and longer post-comment time as lower code quality, and its
+minimum-distance estimates infer a shift of labor toward review (+43.4%) and a
+non-significant fall in review productivity (−7.0%). Those are model-derived:
+service demand and competent capacity are not measured independently of the
+queue, the model's bug rate is the share of PRs drawing a comment, Jira bug
+reports do not rise, stricter review standards remain a source-native
+alternative, and no ownership outcome is measured.
+
+*REV-2.* The row stays `Cannot distinguish` / `Weak`: 79.1% of firms had used AI
+review tools by July 2026, and 23.3% of comments and 10.8% of PRs involve AI;
+this is descriptive uptake, not an evaluation of the specified remedy. The METR
+rows are unchanged; that source's v4 appendices H.7–J, read in #158 part 2,
+change nothing used here.
 
 **Evidence matrix — REV-1 (review-process component) — verdict: Provisional support**
 

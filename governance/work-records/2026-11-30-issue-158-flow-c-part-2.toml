@@ -1,0 +1,24 @@
+record_version = 1
+title = "Issue #158 (part 2): P-2025-02 re-review completed with Appendices H.7–J and same-PR final verification; P-2026-04 Flow C re-review against the 19 November 2026 edition"
+primary_flow = "Flow C — Changed source, for P-2025-02 (re-review completed against the full maintainer-supplied arXiv v4 PDF, including Appendices H.7–J; source identity unchanged from main, so Reviewed brief / Verified / 2026-11-30 is proposed under same-PR final verification) and P-2026-04 (full re-review against the 19 November 2026 edition from a maintainer-supplied text extract and complete re-audit of every use; the registry citation changes to that edition, so the state stays Needs re-review / Needs re-verification / — as the evidence-state transition gate requires); hypothesis evaluation method (governance/hypothesis-evaluation.md) for the COD-1 and REV-1 reassessment (AC-3), with every verdict and matrix row retained"
+human_decision = "Maintainer instruction \"Роби\" of 2026-11-29 to proceed with #158; the maintainer's answer \"Ні, спершу дочитати\" (2026-11-29) to the decision card on whether P-2025-02 could be verified before Appendices H.7–J were read: the appendices must be read before verification; the maintainer's uploads of 2026-11-29 (full arXiv v4 PDF of P-2025-02, SHA256 29216eb3af4daa417666757a462ab7c7b5f8c18c188ee5a56e258b04116211f7, and a text extract of the 19 November 2026 Chen–Stratton edition, SHA256 dbd7eea48b51c6f2b89612e0459b3c7013ad024110c2a06d4f43318b7e0fb32e). No verdict changes; a conditional proposal on REV-1's review-process component is recorded for the maintainer in governance/reviews/issue-158-2026-11-30-part-2-implementation.md and is not implemented."
+# Pre-review placeholder. This change introduces a Verified transition
+# (P-2025-02 -> Verified / 2026-11-30), so the Repository Gate is expected to
+# fail on this head by design until independent review is Confirmed and a
+# record-only commit sets this value (status-model.md, same-PR final
+# verification, condition 3).
+independent_review = "Corrections required"
+
+[changelog]
+decision = "Updated"
+reason = "Changes source states and report figures readers see: P-2025-02 is proposed Reviewed brief / Verified / 2026-11-30 after its last unread appendices were read; P-2026-04 is re-reviewed against the 19 November 2026 edition, and README, chapters 1–2, the hypothesis register (E-CHEN-STRATTON, C2, Code and Review assessments), REFERENCES.md, the primary index and the registry now cite that edition's figures."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "doctrine", "repository-architecture", "reader-navigation", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
+
+[synchronization.non_applicable]
+governance = "No rule, flow, gate or template changes; only dated review records and a dated handoff entry in governance/memory.md are added."
+contributor-guidance = "No rule, obligation or template changes; the existing Flow C procedure is applied."
+doctrine = "No term, claim class, claim boundary or attribution text changes; DOCTRINE.md and GLOSSARY.md are unchanged."
+repository-architecture = "Uses the existing registry, brief, register and review-record layers."
+protocols = "No protocol relies on either source; protocol outcome No protocol change for both."
