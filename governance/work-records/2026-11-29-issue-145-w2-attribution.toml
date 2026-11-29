@@ -1,0 +1,20 @@
+record_version = 1
+title = "Issue #145 AC-4: apply the maintainer-approved W2 contribution wording"
+primary_flow = "Application of a maintainer decision from Flow E (#145, AC-4); no new search"
+human_decision = "Maintainer chose wording W2 (contribution as decomposition) on 2026-11-29 over W1 and W3, recorded at https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/145#issuecomment-7253014917."
+independent_review = "Confirmed"
+
+[changelog]
+decision = "Updated"
+reason = "Changes the project's public contribution and attribution statement: the whole-system thesis and mechanism are acknowledged as stated by earlier works, and the contribution is bounded to the decomposition into separately testable hypotheses."
+
+[synchronization]
+assessed_surfaces = ["governance", "history", "contributor-guidance", "reader-navigation", "doctrine", "repository-architecture", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
+
+[synchronization.non_applicable]
+source-registry = "No source is registered or changes state; R0 sources are cited from the R0 record until Flow A (#153)."
+evidence = "No evidence brief changes. Disclosed residual: evidence/documentary/terminology-provenance.md (Repository interpretation) still states the earlier contribution wording, including the mechanism of bottleneck migration; aligning it is an evidence-brief change under its own flow and state rules, recorded as a follow-up on #143 and not made here."
+evidence-indexes = "No index changes."
+references = "No bibliography change; R0 sources enter REFERENCES.md through Flow A."
+protocols = "No protocol change."
+repository-architecture = "No artifact boundary or route change."

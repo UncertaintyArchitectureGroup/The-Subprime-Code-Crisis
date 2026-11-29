@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "720d728a2a6425ae3cb61228d4a1b630a6201ebf114e658787094a8ff72c258b",
+    "digest": "113c1ae4b83f74b1ddf28f58e6166fbabcd7dd0a8e3963cec8e76f1b74b95ccd",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -62,7 +62,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "d298292c5f1499506c5011b2e51beef80f3d214b7d690f95ed78cfc644fed1df"
+        "sha256": "6c2f072a90ebb9ca53a36049290ed3371efcad0640d4a6f51b75db70e67f8203"
       },
       {
         "path": "CITATION.cff",
@@ -92,7 +92,7 @@
       {
         "path": "README.md",
         "identity_mode": "content",
-        "sha256": "6cc88b962339a5d50d505b2b13eeb83cdd749f357f365d3938c5789efeea22f7"
+        "sha256": "80399d1eaa454bfee0aeeff5cd882a059de0ec685e950b6a86ccce361aa45aad"
       },
       {
         "path": "REFERENCES.md",
@@ -107,7 +107,7 @@
       {
         "path": "TERMINOLOGY_AND_ATTRIBUTION.md",
         "identity_mode": "content",
-        "sha256": "09dbe41609c2399c64fbccdf092a25f1517d8dd8e5d879a491d08a1a640ef290"
+        "sha256": "2ccf737a64edd94b8d6d1ec7c6dc6f1ce385f9d2b3f92fb8bbcd21202e88048b"
       },
       {
         "path": "assets/Pasted image 20260209153307.png",
@@ -625,6 +625,21 @@
         "sha256": "d6974dc1cf115d37d1f219d724a52c05fb2fa8544dfad9599c5f616f5589e5fc"
       },
       {
+        "path": "governance/reviews/issue-145-2026-11-29-w2-independent-review.md",
+        "identity_mode": "content",
+        "sha256": "682dcd6f41281fd26a707453f015e00f1a53c84f44e3966fa976e9566df96967"
+      },
+      {
+        "path": "governance/reviews/issue-145-2026-11-29-w2-rereview.md",
+        "identity_mode": "content",
+        "sha256": "cc0068922feaeb8e61fefa59a8f7c0eaeca98e7046c9633cdadd44c5cd05c5b5"
+      },
+      {
+        "path": "governance/reviews/issue-145-2026-11-29-w2-review-3.md",
+        "identity_mode": "content",
+        "sha256": "9777bd042c7a089c68438ad7dca90878e5c66b942d870ce599abeff9c1ee22de"
+      },
+      {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
         "identity_mode": "content",
         "sha256": "9887da42ea614c861d594eb26a8aec57a9bd0458fd8a4ff2365e61c3fa422a33"
@@ -1068,6 +1083,11 @@
         "path": "governance/work-records/2026-11-28-issue-145-r0-prior-art.toml",
         "identity_mode": "content",
         "sha256": "17b074bb11d53d86f3f00d75f620ef79ad3347d0394a46e7b1c0e7e29df89d60"
+      },
+      {
+        "path": "governance/work-records/2026-11-29-issue-145-w2-attribution.toml",
+        "identity_mode": "content",
+        "sha256": "3832c2373e6b05a1a4ca5eb03d6286356e38069e4023a7ea646c079804039dde"
       },
       {
         "path": "governance/work-records/README.md",
@@ -3055,6 +3075,27 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-145-2026-11-29-w2-independent-review.md",
+      "title": "Issue #145 AC-4 — independent review of the W2 contribution wording",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-145-2026-11-29-w2-rereview.md",
+      "title": "Issue #145 AC-4 — re-review of the corrections to the W2 contribution wording",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-145-2026-11-29-w2-review-3.md",
+      "title": "Issue #145 AC-4 — third review: check of the one open item of the re-review",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
       "title": "#4 — final source verification after accepted main",
       "instructions": [
@@ -3673,6 +3714,13 @@
     {
       "path": "governance/work-records/2026-11-28-issue-145-r0-prior-art.toml",
       "title": "governance/work-records/2026-11-28-issue-145-r0-prior-art.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-11-29-issue-145-w2-attribution.toml",
+      "title": "governance/work-records/2026-11-29-issue-145-w2-attribution.toml",
       "instructions": [
         "AGENTS.md"
       ]
