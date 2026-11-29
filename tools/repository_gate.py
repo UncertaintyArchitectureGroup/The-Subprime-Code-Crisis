@@ -8,6 +8,17 @@ import subprocess
 import sys
 import tomllib
 
+if __package__ in (None, ""):
+    # Run as a script (trusted/tools/repository_gate.py): import the trusted
+    # checkout's own package, never the candidate's.
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
+from tools.repository_validator.contract import load_contract  # noqa: E402
+from tools.repository_validator.registry import (  # noqa: E402
+    RegistryParseError,
+    parse_source_registry,
+)
+
 
 INDEPENDENT_REVIEW_STATUSES = (
     "Confirmed",
@@ -16,6 +27,8 @@ INDEPENDENT_REVIEW_STATUSES = (
     "Review unavailable",
 )
 WORK_RECORD_PREFIX = "governance/work-records/"
+CONTRACT_PATH = "governance/repository-contract.toml"
+VERIFIED = "Verified"
 
 
 class GateError(ValueError):
@@ -201,6 +214,57 @@ def load_work_record(path: Path, allowed_surfaces: tuple[str, ...]) -> dict:
     return data
 
 
+def _registry_records(text: str, contract):
+    return parse_source_registry(
+        text,
+        contract.registry.required_columns,
+        contract.registry.sections,
+        contract.registry.source_id_pattern,
+    )
+
+
+def introduced_verified_transitions(
+    policy_root: Path, candidate_root: Path, repo: Path, base: str
+) -> tuple[str, ...]:
+    """Return Source IDs whose ``Verified`` state or ``Last verified`` date is
+    new in the candidate registry relative to ``base``.
+
+    The contract comes from the trusted policy root. A registry missing at the
+    base counts as empty; a registry that cannot be parsed fails closed.
+    """
+    contract = load_contract(policy_root / CONTRACT_PATH)
+    registry_path = contract.source_registry
+    candidate_registry = candidate_root / registry_path
+    if not candidate_registry.is_file():
+        return ()
+    try:
+        new_records = _registry_records(
+            candidate_registry.read_text(encoding="utf-8"), contract
+        )
+        try:
+            base_text = _git(repo, "show", f"{base}:{registry_path}")
+        except GateError:
+            base_text = None
+        old_records = (
+            _registry_records(base_text, contract) if base_text is not None else ()
+        )
+    except RegistryParseError as exc:
+        raise GateError(f"cannot compare Verified transitions: {exc}") from exc
+    old = {record.source_id: record for record in old_records}
+    introduced = []
+    for record in new_records:
+        if record.integration_audit != VERIFIED:
+            continue
+        before = old.get(record.source_id)
+        if (
+            before is None
+            or before.integration_audit != VERIFIED
+            or before.last_verified != record.last_verified
+        ):
+            introduced.append(record.source_id)
+    return tuple(sorted(introduced))
+
+
 def validate(
     policy_root: Path,
     candidate_root: Path,
@@ -261,6 +325,22 @@ def validate(
             "work record omits required synchronization surfaces: "
             + ", ".join(sorted(missing))
         )
+
+    # Consistency check, not proof of review: a PR that introduces a Verified
+    # transition must declare a Confirmed independent review.
+    try:
+        introduced = introduced_verified_transitions(
+            policy_root, candidate_root, repo, base
+        )
+    except (GateError, OSError, UnicodeError, tomllib.TOMLDecodeError, ValueError) as exc:
+        errors.append(str(exc))
+    else:
+        if introduced and record["independent_review"] != "Confirmed":
+            errors.append(
+                "Verified transition introduced for "
+                + ", ".join(introduced)
+                + ' requires work record independent_review = "Confirmed"'
+            )
 
     decision = record["changelog"]["decision"]
     changelog_changed = any(change.path == "CHANGELOG.md" for change in changes)

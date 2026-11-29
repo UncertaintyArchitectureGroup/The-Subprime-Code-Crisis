@@ -6,9 +6,11 @@ import shutil
 import subprocess
 import unittest
 
+from tests.registry_fixture import TARGET_ID, registry_text
 from tools.repository_gate import (
     GateError,
     classify,
+    introduced_verified_transitions,
     load_matrix,
     load_work_record,
     validate,
@@ -17,6 +19,7 @@ from tools.repository_gate import (
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 MATRIX = REPO_ROOT / "governance/synchronization-matrix.toml"
+CONTRACT = REPO_ROOT / "governance/repository-contract.toml"
 
 
 def run_git(repo: Path, *args: str) -> str:
@@ -71,6 +74,7 @@ class GitFixture:
         self.repo.mkdir()
         (self.policy / "governance").mkdir(parents=True)
         shutil.copyfile(MATRIX, self.policy / "governance/synchronization-matrix.toml")
+        shutil.copyfile(CONTRACT, self.policy / "governance/repository-contract.toml")
         run_git(self.repo, "init")
         run_git(self.repo, "config", "user.name", "Repository Gate Test")
         run_git(self.repo, "config", "user.email", "gate@example.invalid")
@@ -258,6 +262,95 @@ assessed_surfaces = ["history"]
                 errors,
             )
 
+    def _verified_transition_fixture(self, directory: str, review: str):
+        fixture = GitFixture(Path(directory))
+        registry = fixture.repo / "evidence/SOURCES.md"
+        registry.parent.mkdir(parents=True, exist_ok=True)
+        registry.write_text(registry_text(), encoding="utf-8")
+        fixture.base = fixture.commit("registry base")
+        registry.write_text(
+            registry_text({TARGET_ID: ("Verified", "2026-11-29")}), encoding="utf-8"
+        )
+        write_record(
+            fixture.repo,
+            assessed=("governance", "contributor-guidance", "source-registry", "evidence-indexes", "history"),
+            independent_review=review,
+        )
+        (fixture.repo / "CHANGELOG.md").write_text("# Changelog\n\nVerified.\n", encoding="utf-8")
+        return fixture, fixture.commit()
+
+    def test_verified_transition_requires_confirmed_review(self) -> None:
+        for review in ("Review unavailable", "Corrections required", "Unresolved disagreement"):
+            with self.subTest(review=review), TemporaryDirectory() as directory:
+                fixture, head = self._verified_transition_fixture(directory, review)
+                errors = fixture.validate(head)
+                self.assertEqual(
+                    errors,
+                    (
+                        f"Verified transition introduced for {TARGET_ID} requires "
+                        'work record independent_review = "Confirmed"',
+                    ),
+                )
+
+    def test_verified_transition_with_confirmed_review_passes(self) -> None:
+        with TemporaryDirectory() as directory:
+            fixture, head = self._verified_transition_fixture(directory, "Confirmed")
+            self.assertEqual(fixture.validate(head), ())
+
+    def test_new_verified_date_counts_as_transition(self) -> None:
+        with TemporaryDirectory() as directory:
+            fixture = GitFixture(Path(directory))
+            registry = fixture.repo / "evidence/SOURCES.md"
+            registry.parent.mkdir(parents=True, exist_ok=True)
+            registry.write_text(registry_text(), encoding="utf-8")
+            fixture.base = fixture.commit("registry base")
+            registry.write_text(
+                registry_text({"P-2026-01": ("Verified", "2026-11-29")}), encoding="utf-8"
+            )
+            fixture.commit()
+            self.assertEqual(
+                introduced_verified_transitions(
+                    fixture.policy, fixture.repo, fixture.repo, fixture.base
+                ),
+                ("P-2026-01",),
+            )
+
+    def test_unchanged_and_reset_states_are_not_transitions(self) -> None:
+        with TemporaryDirectory() as directory:
+            fixture = GitFixture(Path(directory))
+            registry = fixture.repo / "evidence/SOURCES.md"
+            registry.parent.mkdir(parents=True, exist_ok=True)
+            registry.write_text(registry_text(), encoding="utf-8")
+            fixture.base = fixture.commit("registry base")
+            registry.write_text(
+                registry_text({"P-2026-01": ("Needs re-verification", "—")}),
+                encoding="utf-8",
+            )
+            fixture.commit()
+            self.assertEqual(
+                introduced_verified_transitions(
+                    fixture.policy, fixture.repo, fixture.repo, fixture.base
+                ),
+                (),
+            )
+
+    def test_unparseable_registry_fails_closed(self) -> None:
+        with TemporaryDirectory() as directory:
+            fixture = GitFixture(Path(directory))
+            registry = fixture.repo / "evidence/SOURCES.md"
+            registry.parent.mkdir(parents=True, exist_ok=True)
+            registry.write_text("# Source Registry\n\nNo sections.\n", encoding="utf-8")
+            write_record(
+                fixture.repo,
+                assessed=("governance", "contributor-guidance", "source-registry", "evidence-indexes", "history"),
+            )
+            (fixture.repo / "CHANGELOG.md").write_text("# Changelog\n\nBroken.\n", encoding="utf-8")
+            errors = fixture.validate(fixture.commit())
+            self.assertTrue(
+                any(error.startswith("cannot compare Verified transitions") for error in errors),
+                errors,
+            )
+
     def test_malformed_matrix_fails_closed(self) -> None:
         with TemporaryDirectory() as directory:
             path = Path(directory) / "matrix.toml"
@@ -273,6 +366,18 @@ assessed_surfaces = ["history"]
             stderr=subprocess.PIPE,
             text=True,
         )
+        self.assertEqual(result.returncode, 0, result.stderr)
+
+    def test_gate_script_runs_as_trusted_script_outside_repo(self) -> None:
+        with TemporaryDirectory() as directory:
+            result = subprocess.run(
+                ["python3", str(REPO_ROOT / "tools/repository_gate.py"), "--help"],
+                check=False,
+                cwd=directory,
+                stdout=subprocess.PIPE,
+                stderr=subprocess.PIPE,
+                text=True,
+            )
         self.assertEqual(result.returncode, 0, result.stderr)
 
 

@@ -25,7 +25,7 @@ The Python 3.11+ standard-library validator under [`tools/repository_validator/`
 - Source ID uniqueness, ASCII format, class placement, and `DS-YYYY-NN` dataset IDs;
 - `Last verified` ASCII-date invariants;
 - local evidence-brief links for sources marked `Reviewed brief`, including the configured evidence class, exclusion of class-index `README.md` files, non-empty active content, and the exact Source ID; and
-- any [evidence matrix](hypothesis-evaluation.md#evidence-matrix) present in a hypothesis card: registered Source IDs, allowed values and the two-family rule for `Plausible — triangulated`.
+- every [evidence matrix](hypothesis-evaluation.md#evidence-matrix) present in a hypothesis card: registered Source IDs, no repeated Source ID, allowed values, one matrix per hypothesis or verdict part, and the two-family rule for `Plausible — triangulated`; and no card verdict of `Plausible — triangulated` without such a matrix.
 
 Fenced code, multiline HTML comments, and indented code are treated as inactive Markdown and cannot satisfy required headings, status enums, Source Registry tables, or evidence-brief identity checks.
 
@@ -38,7 +38,7 @@ python3 -m unittest discover -s tests -p 'test_*.py' -v
 
 The [`Main health`](../.github/workflows/main-health.yml) workflow runs these checks on pull requests, pushes to `main`, and manual dispatch. In this baseline phase it is diagnostic and non-blocking: it is not a required status check and does not establish governance completion, independent review, or source verification.
 
-On a pull request, Main health executes the validator version proposed by that pull request. It is therefore a validator self-test, not tamper-resistant enforcement. On `main`, it checks the merged canonical version. On push to `main`, it also runs the post-merge tree check for [same-PR final verification](status-model.md#same-pr-final-verification). The trusted [`Repository Gate`](../.github/workflows/repository-gate.yml) uses the base-branch implementation and synchronization matrix to enforce the governed PR record, changed-path classification, changelog decision, required synchronization surfaces, and protected deletion rules.
+On a pull request, Main health executes the validator version proposed by that pull request. It is therefore a validator self-test, not tamper-resistant enforcement. On `main`, it checks the merged canonical version. On push to `main`, it also runs the post-merge tree check for [same-PR final verification](status-model.md#same-pr-final-verification). The trusted [`Repository Gate`](../.github/workflows/repository-gate.yml) uses the base-branch implementation and synchronization matrix to enforce the governed PR record, changed-path classification, changelog decision, required synchronization surfaces, protected deletion rules, and `independent_review = "Confirmed"` in the work record of any PR that introduces a `Verified` transition.
 
 | Flow | Required playbooks |
 | --- | --- |
