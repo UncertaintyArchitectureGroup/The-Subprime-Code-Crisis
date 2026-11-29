@@ -154,9 +154,18 @@ HTML text (an honor code is mentioned in §3.1). No conflict is evident.
 - Primary agent: #153 Batch B implementer (Claude, this session).
 - Proposed independent reviewer: Claude Fable 5.2, in a clean session without the
   author's notes, opening the originals and recomputing numbers (item F-2).
-- Proposed outcome under review: `Confirmed` on 2026-11-29 for the
-  verification-proposal head, the value the front matter carries. This is a
+- Proposed outcome under review: `Confirmed` on 2026-11-29 for the corrected head
+  (correction round 1) under repeat review, the value the front matter carries. This is a
   proposal pending that review, not a review result.
-- Review record: to be added at
-  `governance/reviews/issue-153-2026-11-29-batch-b-independent-review.md`.
-- Review date: — (pending).
+- Review records: the first independent review (Claude Fable 5.2, 2026-11-29,
+  head `37153f9`) is recorded in two parts, [part 2](../../governance/reviews/issue-153-2026-11-29-batch-b-review-part-2.md)
+  (`governance/reviews/issue-153-2026-11-29-batch-b-review-part-2.md`, the six
+  sources P-2026-11 to P-2026-16, which include this one); the other seven sources
+  are in [part 1](../../governance/reviews/issue-153-2026-11-29-batch-b-review-part-1.md)
+  (`governance/reviews/issue-153-2026-11-29-batch-b-review-part-1.md`). Its outcome was `Corrections
+  required`; the corrections are applied in correction round 1 of the
+  [implementation record](../../governance/reviews/issue-153-2026-11-29-batch-b-implementation.md).
+  The repeat review of the corrected head is to be recorded at
+  `governance/reviews/issue-153-2026-11-29-batch-b-rereview.md` (not yet written).
+- Review date: — (repeat review pending; the first review on 2026-11-29 did not
+  confirm head `37153f9`).

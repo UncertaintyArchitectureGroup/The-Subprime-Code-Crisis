@@ -90,7 +90,7 @@ arXiv ID, title fragment, first author and organization.
 | D21 | P-2023-03, `evidence/primary/2023-kazemitabaar-novice-code-generators.md` | arXiv v2, 2023-02-21 | Abstract page; whole v2 HTML in two parts; Figures 10–11 not seen | Abstract (two); §5.2.2; §6 RQ1 and RQ4; §7 (two); §8; acknowledgements | Reviewed brief / In progress / — |
 | D23 | P-2026-16, `evidence/primary/2026-linux-foundation-oss-genai-survey.md` | October 2026 PDF linked from the report page | Report page; PDF text, two passes; charts and logos not seen; announcement not opened | p. 9 25% sentence; Figure 2 label; cover; p. 6 64%; p. 15 71%; p. 29 sample, distribution, margin, AI disclosure; Figure 18/19 n labels | Reviewed brief / In progress / — |
 | D24 | P-2026-09, `evidence/primary/2026-armesto-orchestrated-delivery.md` | arXiv v1, 2026-03-20 | Abstract page; v1 HTML, two passes; figures captions only | Abstract (three); §1; §3.3; §4.4; §4.5; §6; §7; Table 3 rows | Reviewed brief / In progress / — |
-| D27 | P-2026-14, `evidence/primary/2026-balepur-agent-comprehension.md` | arXiv v1, 2026-07-29 | Abstract page; v1 HTML to character 100,000 of 101,892; **group means and most statistics are in figures, not read** | Abstract; §3 recruitment, exclusion and assignment; §4.1 (two); §4.3; Figure 1 caption (in parts); extension sentence; §5; funding (partial) | Reviewed brief / In progress / — |
+| D27 | P-2026-14, `evidence/primary/2026-balepur-agent-comprehension.md` | arXiv v1, 2026-07-29 | Abstract page; v1 HTML to character 100,000 of 101,892; in correction round 1, the v1 PDF (0–100,000 and the tail of 111,188) with Appendix A (Tables 5–8, Figure 9 path model); **Figure 4 main-outcome group means and intervals are figure-only, not read** | Abstract; §3 recruitment, exclusion and assignment; §4.1 (two); §4.3 (two); Figure 1, 4, 5, 6 captions (in parts); extension sentence; §5 (two, including "n=27"); funding (partial) | Reviewed brief / In progress / — |
 | D39 | P-2026-11, `evidence/primary/2026-singh-deferred-ai-hints.md` | arXiv v1, 2026-04-21 | Abstract page; v1 HTML, two passes; Figures 5–6 not seen | Abstract; §1; §4 post-test, attrition, matching, β sentence and Level 1 sentence | Reviewed brief / In progress / — |
 
 ### Differences from the #111 record found in this review
@@ -120,7 +120,9 @@ arXiv ID, title fragment, first author and organization.
 - D21: retention authoring is "9.0% higher" in text while 59.1 − 49.8 = 9.3.
 - D23: the DOI is on the report page, not in the PDF text; the time-savings item
   (Figure 19) and non-adopter item (Figure 18) both print n = 96.
-- D27: per-condition counts and group means are not in the text read.
+- D27: per-condition counts are not stated; the Figure 4 main-outcome group means
+  are figure-only (not read). Appendix A (PDF) prints Table 7 by question and file
+  type and the Figure 9 path model (correction round 1).
 - D39: deferred versus on-demand overall hint quality is not reported.
 
 ## Decisions and judgment calls
@@ -210,7 +212,9 @@ D39: 30+39+28 = 97; 20+27+15 = 62; 97-62 = 35; 20+20+15 = 55
 ```
 
 Not reproducible: every model estimate (no microdata opened or available); D27
-group means (figures only); D23 counts (percentages only).
+Figure 4 main-outcome group means (figure-only; the Appendix A Table 7 Δ values and
+the Figure 9 path sums are rechecked in correction round 1); D23 counts
+(percentages only).
 
 ## Content synchronization assessment
 
@@ -242,9 +246,14 @@ requires the head under review to carry the proposed state:
   Repository Gate is expected to fail on that head only with the
   Verified-without-`Confirmed` message.
 - **F-2, independent review** of that exact head by Claude Fable 5.2 in a clean
-  session, opening the originals and recomputing numbers; record at
-  `governance/reviews/issue-153-2026-11-29-batch-b-independent-review.md`. Any other
-  outcome or date changes state or date in a new commit and the review repeats.
+  session, opening the originals and recomputing numbers. Planned record name
+  `issue-153-2026-11-29-batch-b-independent-review.md`; the review was instead
+  recorded in two parts, `governance/reviews/issue-153-2026-11-29-batch-b-review-part-1.md`
+  and `governance/reviews/issue-153-2026-11-29-batch-b-review-part-2.md` (outcome
+  `Corrections required`; see correction round 1), and the repeat review is to be
+  recorded at `governance/reviews/issue-153-2026-11-29-batch-b-rereview.md`. Any
+  other outcome or date changes state or date in a new commit and the review
+  repeats.
 - **F-3** (attribution clause, Batch A) has no Batch B equivalent: no attribution
   surface names these sources.
 - **F-4, record-only commit after `Confirmed`**: add the review record, set the work
@@ -283,9 +292,10 @@ P-2026-14 (figure-only statistics, judgment call 2).
   only if the review confirms this exact head on 2026-11-29; "Repository
   integration audit" states the proposed status, not yet confirmed; "Independent
   review" names the proposed reviewer (Claude Fable 5.2, clean session without the
-  author's notes), the proposed outcome as pending and the future record path
-  `governance/reviews/issue-153-2026-11-29-batch-b-independent-review.md`, with
-  review date `—` (pending).
+  author's notes), the proposed outcome as pending and a future record path, with
+  review date `—` (pending). (The path named in that commit,
+  `issue-153-2026-11-29-batch-b-independent-review.md`, was never used; correction
+  round 1 points every brief at the two review parts and the repeat-review path.)
 - `CHANGELOG.md` Batch B entry, `governance/memory.md` Batch B line and the work
   record's changelog reason and comment state the proposal. The work record keeps
   `independent_review = "Corrections required"`.
@@ -295,3 +305,81 @@ P-2026-14 (figure-only statistics, judgment call 2).
 **Expected checks on this head.** Every check passes except the Repository Gate,
 which is expected to fail only with the Verified-without-`Confirmed` message for
 the 13 IDs. F-2 (independent review of this exact head) is next.
+
+## Correction round 1
+
+Added on 2026-11-29 after the first independent review of head `37153f9`
+(Claude Fable 5.2), recorded in two parts:
+[part 1](issue-153-2026-11-29-batch-b-review-part-1.md) (P-2023-03, P-2025-13,
+P-2025-14, P-2026-07 to P-2026-10) and
+[part 2](issue-153-2026-11-29-batch-b-review-part-2.md) (P-2026-11 to
+P-2026-16). Both returned `Corrections required`. This round adds both records
+unchanged and applies every numbered correction in one commit that is not
+record-only. Each correction was checked against the original through WebFetch
+on 2026-11-29 before it was written (same access route and limits as above:
+helper-model text conversion, exact-string prompts, no byte comparison, no
+figure image). The repeat review of the new head is to be recorded at
+`governance/reviews/issue-153-2026-11-29-batch-b-rereview.md`.
+
+The proposed state is kept for all 13 sources (`Reviewed brief` / `Verified` /
+2026-11-29, brief front matter `independent_review = "Confirmed"`), as a proposal
+for the repeat review of this head. The work record stays `Corrections required`,
+so the Repository Gate is still expected to fail only with the
+Verified-without-`Confirmed` message. No report text, verdict, matrix, protocol,
+map or `TERMINOLOGY_AND_ATTRIBUTION.md` text changed. No card direction changed
+except P-2026-14 COD-1 (part 2, correction 6).
+
+### Part 1 corrections
+
+| No. | Source, file | What changed |
+| --- | --- | --- |
+| 1 | P-2023-03 brief, "Prior competency" | Abstract quote completed ("… if they had prior access to Codex."); §5.3 Codex-High (n = 16) versus Baseline-High (n = 18) on retention, low groups similar except training authoring; exploratory; statistics in Figure 10 only. |
+| 2 | P-2023-03 brief, ALT-5 row | "grading by the first authors" replaced: §4.4 "two independent researchers graded each submitted solution", full agreement on 79%; graders not named; blinding of correctness grading not stated. Experimenter assistance kept (first three authors, §4.1). |
+| 3 | P-2023-03 brief, findings | Added immediate multiple-choice loops 50.2% versus 33.8%, p = .041; retention loops 40.6% versus 24.7%, p = .04, and arrays 30.9% versus 16.7%, p = .047; retention modification errors 0.81 versus 0.57, p = .229. Changed from the reviewer's wording in one respect: the paper says of the retention subtopics that "neither of these differences reached statistical significance" (topic-level Bonferroni α .01), so they are recorded as favouring Codex in direction and as not significant by the paper's rule. |
+| 4 | P-2025-13 brief, findings, interpretation, HUM-1 row | Added §5.1 / Table 3: OpenHands rated more competent than a human programmer (F1, p = 0.002) while participants "would still often prefer to use GitHub Copilot" (F2, p = 0.04); F2 is worded in opposite directions in Table 3 and Appendix C.2, the prose gives the reading. Reflected in the repository interpretation and the HUM-1 rationale (direction unchanged). |
+| 4a | P-2025-13 brief, effort bullet, derived calculations, interpretation, ALT-1 row; `evidence/SOURCES.md` | Effort measured only for correct solutions (Figure 4 caption quoted); the 25.1 and 12.5 minute means come from different subsets (25% and 60% of sessions). "took less of their own time" and the registry's "cut user effort" now say "among correct solutions" / "on correct solutions". |
+| 5 | P-2025-14 brief, quality bullet, "does not establish" | Bullet retitled "stated, not measured in the text"; adds the "structural metrics (e.g., function complexity, average module size) remained virtually unchanged" sentence, that §3 describes no collection of such metrics and that no value or test is reported; "not a measured null". |
+| 6 | P-2025-14 brief, volume bullet | Added non-users: about 80 additions and 40 deletions per week before, "a small decline in both additions (70) and deletions (30)" after, roughly flat net; symbol lost in the conversion, marked as extracted. |
+| 7 | P-2026-07 brief, TST-2 row; `evidence/SOURCES.md` | 94–98% and recall 0.75–0.88 attributed to LLM4PFA; both hybrid techniques span FPR_R 0.84–0.98 and recall 0.65–0.88 (Table 2 re-read); abstract wording kept as the source's. |
+| 8 | P-2026-09 brief, design, limitations, H0-B row | States that the paper does not say any program was delivered by a traditional team or re-executed per version; the 15 cells are a retrospective benchmark from records and recall without cell-level provenance. The H0-B row keeps `Supports (weak, descriptive)` and now states that the baseline's provenance is unstated. |
+| 9 | P-2026-09 brief, findings, derived calculations | Added task totals (3,200; 5,850) and absolute validation issues (257 / 505 / 478 / 245 / 122) with changes from the baseline (V1 +96.5%, V2 +86.0%, V3 −4.7%, V4 −52.5%) beside the per-100-task changes, recomputed from Tables 6–8. |
+| Shared | `CHANGELOG.md`; pointer | Batch B entry now says the briefs record every summary result after correction round 1 and that the first review is recorded in two parts; pointer fixed as under part 2, correction 14. |
+
+### Part 2 corrections
+
+| No. | Source, file | What changed |
+| --- | --- | --- |
+| 1 | P-2026-12 brief, design, throughput, interpretation, H0-A and H0-B rows; `evidence/SOURCES.md` | Outcome stated as PRs authored per developer-month (§III-C, footnote 3); mandate metric merged PRs per engineer; 196,212 are all non-bot PRs. New bullet with footnote 6 (authored PRs per active developer; 2.31× on merged PRs per engineer with zero-output months; Eq. 1 on merged PRs +0.347 versus +0.354; merge rate 91% → 85%; 1.46× not re-estimated on merged PRs). "merged-PR throughput" → authored-PR throughput; the sentence "Because the counted output is merged PRs, the gain passed through the review gate in count terms" deleted and replaced by the merged-PR re-estimate and merge-rate drift. H0-A and H0-B rationales rewritten on authored PRs (directions unchanged). Registry: "1.46× authored PRs with AI adoption (main estimate)". |
+| 2 | P-2026-12 brief, findings | Added the working-days result (abstract "at most one-fifth"; §IV-A one active day more, 14.1 to 15.2; about a third of the adoption jump, a fifth of the total gain; upper bound) and the four missing Table I rows with both columns, including Merge Rate +0.006 / −0.013\*. The repository interpretation no longer lists merge rate among proxies that showed no harm. |
+| 3 | P-2026-12 brief, REV-1 row | "merge probability did not fall" replaced by the two results kept apart: per-PR label P(merged) +0.006 / +0.011 (p < 0.10); developer-level merge rate −0.013\* after the mandate (91% → 85%); §IV-C "essentially flat" and "says little about quality". Direction unchanged. |
+| 4 | P-2026-12 brief, throughput bullet and ALT-5 row | Noted that Table VII's drop-never-adopters estimate +0.369 lies outside the quoted "+0.13 to +0.35" range (source-internal). |
+| 5 | P-2026-14 brief, access, design, findings, derived calculations, interpretation; this record (D27 row, differences, "Not reproducible") | Read the v1 PDF Appendix A. Added Table 7 by question type (including change Δ −0.009, p = 0.916) and by file type (CSS p = 0.061), the Figure 9 path model (direct 0.065, p = .608; via initial accuracy +0.177, p = .006; via comprehension −0.204, p = .003; total 0.038, p = .712), Tables 5–6 (lines 124.89 versus 83.08, and other readability metrics) and Table 8. "(null after adjustment)" and "the apparent extension advantage disappears" replaced by the printed values, with the three differing descriptions (Figure 1 caption, Figure 4 caption, §4.3). States what remains unread: the Figure 4 means and intervals (background, initial accuracy, time, extension), the Figure 9 panel (a) standardized coefficients, and the cells missing from the Table 5–6 conversion; a Figure 4 magnitude must not be used until the figure is read. The Table 7 agent column was legible in this conversion (stacked; matched by order and consistent with each Δ). Decision: the brief is complete except for figure-only means, so the `Verified` proposal is kept with that limit stated. |
+| 6 | P-2026-14 brief, COD-1 row | `Supports (weak, bounded)` → `Context`: the initial gain is in rubric-scored correct completion and the extension comparison is a different task with a different tool. |
+| 7 | P-2026-14 brief, findings, limitations, HUM-1 row | Added Figure 5 caption (agents equalize users regardless of background), Figure 6 caption (adjusted R² 0.40 → 0.42), all Table 3 rows from the HTML (ownership 2.5 versus 3.7, mental effort 1.9 versus 3.7, ease of extension 3.1 versus 3.2, preferences including agent 4.2 versus 3.9) and the prompt counts (initial 5.8 versus 11.6). §5 "n=27" stated as the §5 interaction-analysis sample (by implication the agent group); "all analyses are exploratory" refers to §5; limitations line adjusted. HUM-1 rationale adds the ownership row (direction unchanged). |
+| 8 | P-2026-14, `evidence/SOURCES.md` and `REFERENCES.md` | Registry: "main-outcome group means are figure-only and not read". Bibliography note aligned ("the appendix values and the figure-only main-outcome means (not read)"). |
+| 9 | P-2026-13 brief, findings, interpretation, REV-2 and ALT-6b rows; `evidence/SOURCES.md` | OR 0.58 stated as relative to exact comments; against no comment 54.3% versus 62.7%, no test; confidence 4.25 versus 3.99 relative to no comment. Registry: "under-specified ones less accurate than exact ones". |
+| 10 | P-2026-13 brief, findings, interpretation, ALT-6b row | Added response time by comment condition (p = 0.022; 94.3 s no comment to 114.5 s exact) and the two less favourable exploratory patterns (implications OR 0.69, p = 0.05; element-property OR 0.66, p = 0.07). |
+| 11 | P-2026-16 brief, review-time bullet and REV-1 row | "52% of maintainers overall" removed (chart-only, row assignment not confirmed); REV-1 rests on the text values 64%, 55%, 46%. |
+| 12 | P-2026-16 brief, review-time bullet and REV-1 row | Added the "Reduced review time" category (shares chart-only), the solo-maintainer and lead/co-maintainer sentences. Registry row not changed. |
+| 13 | P-2026-16 brief, findings | Added the executive-summary 25%–40% maintainer savings sentence, the Figure 20 by-role reductions (−26% / −7%, −25% / −12%, −58% / −49%), the 79% and 83% low- and moderate-complexity shares, and that the five other Figure 8 rows are chart-only and not read; the 40% upper end is not traced to a printed value. "Every key finding" changed to "Every key finding stated in text … chart-only values are named and not recorded". |
+| 14 | All 13 briefs | "Review record" line now names both parts precisely, the part holding the source, the correction round and the repeat-review path `governance/reviews/issue-153-2026-11-29-batch-b-rereview.md`; review date says the repeat review is pending. The "Proposed outcome" line names the corrected head. The same pointer is fixed in F-2 and the F-1 section of this record. |
+
+Also updated for accuracy: the work-record comment (the value stays
+`Corrections required`), the `governance/memory.md` Batch B lines, and
+Repository Intelligence (rebuilt).
+
+### Checks on the correction head
+
+Run with `PYTHONDONTWRITEBYTECODE=1` on the staged correction tree, base
+`origin/main` `e1cff0d`:
+
+| Command | Result |
+| --- | --- |
+| `python3 -m unittest discover -s tests -p 'test_*.py'` | 190 tests, OK |
+| `python3 -m tools.repository_validator` | Repository contract passed |
+| `python3 -m tools.evidence_state_check` | Evidence-state integrity passed |
+| `PYTHONPATH=. python3 tools/evidence_transition_gate.py --policy-root . --candidate-root . --repo . --base origin/main` | Evidence-state transitions passed |
+| `python3 tools/repository_intelligence.py --config governance/repository-intelligence-config.json verify` | Fresh after rebuild |
+| `python3 -m tools.repository_gate --policy-root . --candidate-root . --repo . --base origin/main --head HEAD` | Failed with one issue, the expected one: Verified transition for the 13 IDs requires work record `independent_review = "Confirmed"` |
+
+A passing check does not establish review or verification.

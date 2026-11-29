@@ -22,10 +22,10 @@
 
 - Review record: reviewer Claude Fable 5.2 in a separate clean session; AC-1–AC-4 met; eight non-material observations O-1–O-8.
 - 2026-11-29: #153 Batch A registered nine objects (P-2024-02/03, P-2025-10/11/12, D-2025-11, S-2023-01, S-2025-06/07); P-2024-02 `Brief in progress` (DORA 2024 PDF unreachable); the other eight `Verified / 2026-11-29` after four independent reviews, merged in PR #155 (`e1cff0d`).
-- 2026-11-29: #153 Batch B (branch `issue-153-phase1-batch-b`) registers 13 #111 candidates as P-2023-03, P-2025-13/14, P-2026-07 to P-2026-16, all `Reviewed brief`; D11 is already P-2024-03 and is not re-registered. The verification-proposal head carries proposed `Verified / 2026-11-29`; independent review pending ([record](reviews/issue-153-2026-11-29-batch-b-implementation.md)).
+- 2026-11-29: #153 Batch B (branch `issue-153-phase1-batch-b`) registers 13 #111 candidates as P-2023-03, P-2025-13/14, P-2026-07 to P-2026-16, all `Reviewed brief`; D11 is already P-2024-03 and is not re-registered. Proposed `Verified / 2026-11-29`; the first independent review (two parts) returned `Corrections required`, applied in correction round 1; repeat review pending ([record](reviews/issue-153-2026-11-29-batch-b-implementation.md)).
 
 ## Next actions
 
 - After this PR merges: post-merge tree check on `main` (V1), close #136 and #145 (maintainer), update the #143 body to the Edition 1 sequence.
 - Then: W2 attribution PR, then #153.
-- #153 next: independent review of the Batch B verification-proposal head (F-2 in [the Batch B record](reviews/issue-153-2026-11-29-batch-b-implementation.md)); then the record-only commit and PR.
+- #153 next: repeat independent review of the Batch B correction-round-1 head (record `reviews/issue-153-2026-11-29-batch-b-rereview.md`; see [the Batch B record](reviews/issue-153-2026-11-29-batch-b-implementation.md)); then the record-only commit and PR.

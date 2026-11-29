@@ -54,6 +54,14 @@ Angular to React). Five configurations: a traditional baseline, then V1
 task board, acceptance-criteria validation) and V4 (repository and PR workflows,
 code review, monitoring, hybrid human–agent execution) of the authors' platform,
 Chiron; 15 project-version cells, successive and dependent, no significance tests.
+**Provenance of the cells is not stated.** The paper does not say whether any of the
+three programs was actually delivered by a traditional team, or whether a program
+was executed again under each platform version; Table 2 gives a traditional
+duration per project without saying how it was obtained. It states only that the
+benchmark "was compiled retrospectively from engineering records and practitioner
+recall", that "The versions are not independent replications" and that the source
+manuscript "did not contain a cell-level provenance matrix" (partial quotes). The
+15 cells are therefore a retrospective benchmark, not 15 observed deliveries.
 Observed: stage durations (analysis, planning, implementation, validation; deployment
 excluded), task counts, validation-stage issues and first-release coverage. Abstract
 (verbatim): "The benchmark was assembled retrospectively from engineering records
@@ -72,6 +80,13 @@ Every summary result of §4:
 - **Contrasts (Table 4).** Traditional → V4: 3.87× faster, issue load −74.0%,
   coverage +13.4 points; modelled effort −78.5% (raw) and −87.1% (senior-equivalent).
   V1 → V4: 3.08× faster, issue load −75.8%, coverage +37.9 points.
+- **Absolute counts (Tables 6–8, summed).** Tasks: 3,200 (traditional) and 5,850
+  for each of V1–V4 (Bank 400 → 800, ACAS 2,500 → 4,500, Mortgage 300 → 550).
+  Validation issues: 257 (traditional), 505 (V1), 478 (V2), 245 (V3), 122 (V4).
+  Against the baseline in absolute terms: V1 +96.5%, V2 +86.0%, V3 −4.7%, V4
+  −52.5% (per 100 tasks: +7.5%, +1.7%, −47.8%, −74.0%). Because the task
+  denominator rises by 83%, the normalized loads understate the V1/V2 increase
+  and overstate the V4 reduction.
 - **Adverse results for tool-centric use (Tables 3, 6–9).** V1 and V2 had higher
   validation issue loads than the baseline at portfolio level (8.63, 8.17 versus
   8.03), lower coverage in every project, and longer validation stages in every
@@ -94,7 +109,12 @@ Recomputed by script from the per-project values: summed weeks, raw and
 senior-equivalent days (5 days × headcount or SEE × weeks), issue load and
 task-weighted coverage reproduce every Table 3 row exactly. 36.0 / 9.3 = **3.87**;
 28.6 / 9.3 = **3.08**; 90.5 − 77.0 = 13.5 points from rounded values (stated
-13.4, rounding); containment 1 − 122 / 251 = **51.4%**.
+13.4, rounding); containment 1 − 122 / 251 = **51.4%**. From Tables 6–8: task
+totals 400 + 2,500 + 300 = 3,200 and 800 + 4,500 + 550 = 5,850 (+82.8%);
+validation issues 35 + 200 + 22 = 257, 80 + 380 + 45 = 505, 76 + 360 + 42 = 478,
+40 + 180 + 25 = 245, 20 + 90 + 12 = 122; 257 / 32.00 = 8.03 and 122 / 58.50 = 2.09
+per 100 tasks, matching Table 3; absolute changes 505 / 257 − 1 = +96.5%,
+478 / 257 − 1 = +86.0%, 245 / 257 − 1 = −4.7%, 122 / 257 − 1 = −52.5%.
 
 ## Source-author interpretation
 
@@ -119,7 +139,7 @@ measured labour. No post-release defects, maintenance or lifecycle cost.
 
 | Card | Direction | Why |
 | --- | --- | --- |
-| H0-B | Supports (weak, descriptive) | In V1/V2, faster implementation coincided with longer validation in all three projects and higher issue load at portfolio level (Tables 3, 6–9): a downstream-constraint pattern. Available capability and required work were not measured independently, and useful delivery is not measured; retrospective, recalled, no tests, authors' own platform. |
+| H0-B | Supports (weak, descriptive) | In V1/V2, faster implementation coincided with longer validation in all three projects and higher issue load at portfolio level (Tables 3, 6–9; in absolute terms validation issues rose from 257 to 505 and 478 while tasks rose from 3,200 to 5,850): a downstream-constraint pattern. The baseline's provenance is unstated: the paper does not say that any program was delivered by a traditional team or re-executed under each version, and the cells come from records and recall with no cell-level provenance. Available capability and required work were not measured independently, and useful delivery is not measured; retrospective, recalled, no tests, authors' own platform. |
 | H0-R | Context (consistent, not a test) | V3/V4, which changed planning, validation and review workflows, coincide with shorter stages and lower validation issue load than both tool-centric use and the baseline. H0-R requires a predefined change aimed at an independently identified constraint and warns against inferring the constraint from success; the versions were not specified in advance as such a test and are not ablations, so no component is identified. |
 | BAL-1 | Context (consistent, not a test) | Same observation framed as improving the constraint rather than local output; confounded with time, learning and backlog granularity. |
 | ALT-2 | Context | The V1→V4 sequence could reflect transitional adaptation as much as the specified workflow change; the design cannot separate them. |
@@ -142,7 +162,9 @@ independent replication.
 
 ## Limitations, conflicts and external validity
 
-§6: retrospective records and recall without cell-level provenance; one
+§6: retrospective records and recall without cell-level provenance, and no
+statement that a traditional delivery or a per-version re-execution was observed;
+one
 organization; cumulative versions, not ablations; changing backlog granularity;
 issue load counts escapes to validation, not total defects; coverage measured at
 handoff; modelled effort depends on staffing and junior weights; descriptive only.
@@ -173,9 +195,18 @@ statement appears.
 - Primary agent: #153 Batch B implementer (Claude, this session).
 - Proposed independent reviewer: Claude Fable 5.2, in a clean session without the
   author's notes, opening the originals and recomputing numbers (item F-2).
-- Proposed outcome under review: `Confirmed` on 2026-11-29 for the
-  verification-proposal head, the value the front matter carries. This is a
+- Proposed outcome under review: `Confirmed` on 2026-11-29 for the corrected head
+  (correction round 1) under repeat review, the value the front matter carries. This is a
   proposal pending that review, not a review result.
-- Review record: to be added at
-  `governance/reviews/issue-153-2026-11-29-batch-b-independent-review.md`.
-- Review date: — (pending).
+- Review records: the first independent review (Claude Fable 5.2, 2026-11-29,
+  head `37153f9`) is recorded in two parts, [part 1](../../governance/reviews/issue-153-2026-11-29-batch-b-review-part-1.md)
+  (`governance/reviews/issue-153-2026-11-29-batch-b-review-part-1.md`, the seven
+  sources P-2023-03, P-2025-13, P-2025-14 and P-2026-07 to P-2026-10, which include
+  this one); the other six sources are in [part 2](../../governance/reviews/issue-153-2026-11-29-batch-b-review-part-2.md)
+  (`governance/reviews/issue-153-2026-11-29-batch-b-review-part-2.md`). Its outcome was `Corrections
+  required`; the corrections are applied in correction round 1 of the
+  [implementation record](../../governance/reviews/issue-153-2026-11-29-batch-b-implementation.md).
+  The repeat review of the corrected head is to be recorded at
+  `governance/reviews/issue-153-2026-11-29-batch-b-rereview.md` (not yet written).
+- Review date: — (repeat review pending; the first review on 2026-11-29 did not
+  confirm head `37153f9`).

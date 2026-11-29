@@ -73,10 +73,21 @@ Every summary result of §4:
 - **Small volume shifts.** Users' insertions "ticked up slightly (to 200/week)"
   (partial quote; from 188), deletions fell (105 to 98, as extracted), "yielding an
   increase in net lines of code (+16 net lines as average weekly)" (partial quote);
-  the authors call the shifts relatively small.
-- **Code quality (null).** §4.1 (verbatim): "It is important to note that we found
-  no evidence of any negative impact on code quality metrics from Copilot
-  adoption."
+  the authors call the shifts relatively small. Comparison group (as extracted):
+  non-users averaged about 80 additions and 40 deletions per week before the launch
+  ("compared to non-users' 80 additions and 40 deletions") and "showed a small
+  decline in both additions (70) and deletions (30) in the same period" after, "a
+  roughly flat net change" (the symbol before 70 and 30 is lost in the HTML
+  conversion, so the values are read as about 70 and about 30).
+- **Code quality (stated, not measured in the text).** §4.1 (verbatim): "It is
+  important to note that we found no evidence of any negative impact on code
+  quality metrics from Copilot adoption." The next sentence gives its only basis: "The structural metrics (e.g.,
+  function complexity, average module size) remained virtually unchanged"
+  (partial quote; it continues that they showed no significant differences
+  between users and non-users). The method section (§3) describes only commit
+  data (lines changed, commit frequency) and no collection of structural metrics,
+  and no value or test for them is reported. This is an unsupported statement in
+  the paper, **not a measured null**.
 - **Perception versus activity (null correlation).** The strongest correlation was
   for commit count, ρ ≈ 0.17, p = 0.40; none of the six activity metrics correlated
   significantly with perceived productivity change. No Copilot user reported a
@@ -127,8 +138,10 @@ used: weak (39 developers, descriptive tests, early adoption).
 
 ## What the source does not establish
 
-That Copilot has no effect (no equivalence margin); delivery, quality in production,
-review or user outcomes; causal attribution; generalization beyond NAV.
+That Copilot has no effect (no equivalence margin); any code-quality result (the
+"structural metrics" statement has no described method, values or test); delivery,
+quality in production, review or user outcomes; causal attribution;
+generalization beyond NAV.
 
 ## Limitations, conflicts and external validity
 
@@ -161,9 +174,18 @@ Kairos). Affiliations: University of Oslo and SINTEF. No conflict is evident.
 - Primary agent: #153 Batch B implementer (Claude, this session).
 - Proposed independent reviewer: Claude Fable 5.2, in a clean session without the
   author's notes, opening the originals and recomputing numbers (item F-2).
-- Proposed outcome under review: `Confirmed` on 2026-11-29 for the
-  verification-proposal head, the value the front matter carries. This is a
+- Proposed outcome under review: `Confirmed` on 2026-11-29 for the corrected head
+  (correction round 1) under repeat review, the value the front matter carries. This is a
   proposal pending that review, not a review result.
-- Review record: to be added at
-  `governance/reviews/issue-153-2026-11-29-batch-b-independent-review.md`.
-- Review date: — (pending).
+- Review records: the first independent review (Claude Fable 5.2, 2026-11-29,
+  head `37153f9`) is recorded in two parts, [part 1](../../governance/reviews/issue-153-2026-11-29-batch-b-review-part-1.md)
+  (`governance/reviews/issue-153-2026-11-29-batch-b-review-part-1.md`, the seven
+  sources P-2023-03, P-2025-13, P-2025-14 and P-2026-07 to P-2026-10, which include
+  this one); the other six sources are in [part 2](../../governance/reviews/issue-153-2026-11-29-batch-b-review-part-2.md)
+  (`governance/reviews/issue-153-2026-11-29-batch-b-review-part-2.md`). Its outcome was `Corrections
+  required`; the corrections are applied in correction round 1 of the
+  [implementation record](../../governance/reviews/issue-153-2026-11-29-batch-b-implementation.md).
+  The repeat review of the corrected head is to be recorded at
+  `governance/reviews/issue-153-2026-11-29-batch-b-rereview.md` (not yet written).
+- Review date: — (repeat review pending; the first review on 2026-11-29 did not
+  confirm head `37153f9`).

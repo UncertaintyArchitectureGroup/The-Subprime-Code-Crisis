@@ -59,9 +59,14 @@ developer's first observed use of Cursor or Claude Code in usage telemetry.
 Design: staggered difference-in-differences with developer fixed effects and
 several estimators (two-way fixed effects; calendar-month fixed effects, the
 authors' preferred variant; Callaway–Sant'Anna; Borusyak imputation; Poisson;
-an accumulated-use model). The authors treat the mandate as a catalyst and do not
-estimate a separate causal mandate effect. Footnote 1: "The company's role was
-limited to data sharing; it did not participate in the analysis or writing".
+an accumulated-use model). **Outcome:** the dependent variable is "the number of
+PRs authored by developer i in month t" (§III-C); footnote 3: "We count *authored*
+PRs because whether a PR merges also depends on its reviewers." The mandate's own
+metric is merged PRs per engineer (footnote 3: "The mandate's metric is *merged*
+PRs."). The 196,212 PRs are all non-bot PRs, not merged PRs only. The authors
+treat the mandate as a catalyst and do not estimate a separate causal mandate
+effect. Footnote 1: "The company's role was limited to data sharing; it did not
+participate in the analysis or writing".
 
 ## Directly observed and model-estimated findings
 
@@ -81,7 +86,26 @@ Every summary result of §IV, favourable, null and adverse:
   estimate." Estimator sensitivity (Table VII): +Month FE +0.201\*\*\*, dropping
   never-adopters +0.369\*\*\*, Borusyak +0.132 (p < 0.10), Callaway–Sant'Anna
   +0.162 (**not significant**). §V-C states the range as "(+0.13 to +0.35 across
-  estimators, Suppl. D-D)"; a label-based adoption definition gives +0.410.
+  estimators, Suppl. D-D)"; Table VII's drop-never-adopters estimate (+0.369) lies
+  outside that quoted range (source-internal; not resolved here). A label-based
+  adoption definition gives +0.410.
+- **Authored versus merged PRs (footnote 6).** The 21.2 → 44.3 figures, the Table I
+  coefficient and the 1.46× estimate are authored-PR results. Footnote 6
+  (verbatim, in parts): "This counts authored PRs per *active* developer"; "On the
+  mandate's own metric, merged PRs per *engineer* with zero-output months
+  included, the increase is larger" "(2.31×, Suppl. D-D)"; "Re-estimating Eq. 1 on
+  merged PRs barely changes the adoption coefficient (+0.354 to +0.347)," "since
+  the merge rate drifts down only slightly (from 91% to 85%)." The paper reports
+  no merged-PR re-estimate of the calendar-fixed-effects 1.46× model; the 2.31× is
+  a raw per-engineer ratio, not a model estimate.
+- **Working days (abstract; §IV-A; App. E-C).** Abstract (verbatim): "extra
+  working days account for at most one-fifth of the throughput increase". §IV-A
+  (verbatim): "Developers gain about one active day per month (14.1 to 15.2), and
+  off-hours activity rises from 7% to 11%"; "extra days account for about a third
+  of the adoption jump and only a fifth of the total gain at April 2026 usage";
+  "Because every added PR adds a timestamp, even that share is an upper bound."
+  The decomposition (App. E-C, as extracted) models PRs per active day with
+  log(active days) as an offset.
 - **Is it real work? (§IV-A, App. E, as extracted).** Median PR size rose from 35
   to 61 lines; the share of PRs of ten lines or fewer fell from 31% to 22%; feature,
   fix and maintenance PRs all grew. The authors read this as evidence against
@@ -106,7 +130,14 @@ Every summary result of §IV, favourable, null and adverse:
   +0.006 / +0.011 (p < 0.10); P(revert) −0.059\*\*\* / −0.067\*\*\* (fewer reverts).
 - **Short-horizon quality proxies (Table I; App. E-D).** Developer-level revert
   rate: adoption −0.004 (p < 0.10), mandate +0.003 (not significant), so no
-  increase. Follow-up fixes: AI-labelled PRs were followed by a fix within 7 days
+  increase. The other Table I rows (adoption / post-mandate): log(1+Avg PR Size)
+  +0.317\*\*\* / +0.286\*\*\*; log(1+Avg Review Time) +0.111\* / −0.029;
+  log(1+Avg Review Comments) +0.037 (p < 0.10) / +0.340\*\*\*; **Merge Rate
+  +0.006 / −0.013\*** (a small but significant post-mandate fall in the
+  developer-level merge rate; footnote 6: 91% → 85%). §IV-C nevertheless says
+  "The merge rate stayed essentially flat" and adds (verbatim) "The merge rate says
+  little about quality, however, since once review becomes lenient or automated,
+  the gate itself has changed." Follow-up fixes: AI-labelled PRs were followed by a fix within 7 days
   5.3 percentage points more often (base 45.5%), against a placebo outcome gap of
   4.8 points; §App. E-D (verbatim) "The fix-minus-placebo difference is 0.3
   percentage points (p=0.78)"; 14 days 0.6 points (p = 0.63). The authors call
@@ -141,14 +172,18 @@ bound for less AI-forward settings.
 
 ## Repository interpretation
 
-One firm, observational: merged-PR throughput per developer rose with each
+One firm, observational: authored-PR throughput per developer rose with each
 developer's own AI adoption (main estimate 1.46×; direction robust, size
-estimator-dependent, one estimator not significant). Because the counted output
-is merged PRs, the gain passed through the review gate in count terms. What
-changed at that gate is the composition of review: load per human reviewer about
+estimator-dependent, one estimator not significant). On merged PRs the pooled
+Eq. 1 coefficient is nearly unchanged (+0.347 versus +0.354) while the merge rate
+drifted from 91% to 85%; the 1.46× main estimate was not re-estimated on merged
+PRs. Extra working days account, by the authors' upper bound, for at most a fifth
+of the total gain. What changed at the review gate is the composition of review: load per human reviewer about
 doubled, automated review replaced much human coverage, substantive human review
 roughly halved and AI-labelled PRs waited longer. Short-horizon quality proxies
-(reverts, follow-up fixes, merge rate) did not show harm, and reverts fell. The
+(reverts, follow-up fixes) did not show harm, and reverts fell; the developer-level
+merge rate fell slightly after the mandate (−0.013\*), which the authors say "says
+little about quality". The
 source does not measure defect detection, escaped defects, incidents,
 maintainability, understanding, ownership, active review effort or user value,
 so neither a preserved nor a lost review function is established.
@@ -157,12 +192,12 @@ so neither a preserved nor a lost review function is established.
 
 | Card | Direction | Why |
 | --- | --- | --- |
-| REV-1 | Mixed (review-process component supported; quality proxies not worse) | Load per reviewer 2.0×, substantive human review ~39% → ~21%, AI-labelled PRs' review lead +0.181 and cycle time +0.202 post-mandate (§IV-C, Table IV) fit the waiting and thinner-review part. Against harm within the horizon: reverts fell, the fix-minus-placebo difference is null (p = 0.78), merge probability did not fall, and the P90 cycle time receded in 2026. Ownership and detection are unmeasured. |
-| H0-B | Context | Accepted work grew (merged PRs) and review was absorbed by automation; useful delivery, release and user outcomes are not measured, so attenuation of useful outcomes is neither shown nor refuted. |
-| H0-A | Context | Merged PRs are already downstream of review; the source compares no implementation-stage gain with gains at release or operation. |
+| REV-1 | Mixed (review-process component supported; quality proxies not worse) | Load per reviewer 2.0×, substantive human review ~39% → ~21%, AI-labelled PRs' review lead +0.181 and cycle time +0.202 post-mandate (§IV-C, Table IV) fit the waiting and thinner-review part. Against harm within the horizon: reverts fell, the fix-minus-placebo difference is null (p = 0.78), and the P90 cycle time receded in 2026. Merge results, kept apart: the per-PR created-by-ai label estimate of P(merged) is +0.006 / +0.011 (p < 0.10; Table IV), while the developer-level merge rate fell after the mandate (−0.013\*, Table I; 91% → 85%, footnote 6); §IV-C calls the merge rate "essentially flat" and says it "says little about quality" because the gate changed. Ownership and detection are unmeasured. |
+| H0-B | Context | Authored PRs grew (the pooled coefficient is nearly unchanged on merged PRs, +0.347, with the merge rate drifting from 91% to 85%) and review was absorbed by automation; useful delivery, release and user outcomes are not measured, so attenuation of useful outcomes is neither shown nor refuted. |
+| H0-A | Context | The outcome is authored PRs, an implementation-stage count; the merged-PR re-estimate (+0.347 versus +0.354) shows the count largely survives the merge gate, but the source compares no implementation-stage gain with gains at release or operation. |
 | ALT-1 | Context (partly consistent) | Automated review supplied coverage while short-horizon quality proxies held, which fits functional substitution in part; the substitute's detection and ownership functions were not observed (`AGENTS.md`: fewer manual steps alone are insufficient). |
 | REV-2 | Context | Automated AI review was adopted, not evaluated as a specified remedy against a comparator. |
-| ALT-5 | Context | Adoption not randomized; estimator range +0.13 to +0.35 with Callaway–Sant'Anna not significant; label-based adoption differs; one AI-forward firm, read by the authors as an upper bound; model releases not separable from calendar trends. |
+| ALT-5 | Context | Adoption not randomized; estimator range +0.13 to +0.35 as the source states it (Table VII's drop-never-adopters +0.369 lies outside it) with Callaway–Sant'Anna not significant; label-based adoption differs; one AI-forward firm, read by the authors as an upper bound; model releases not separable from calendar trends. |
 | ALT-6a | Context | No value or cost outcome; per-developer Claude Code spend rose about 20× over the window (as extracted), unpriced against benefits. |
 
 **Source hypothesis comparison.** The thesis predicts that faster production
@@ -228,9 +263,18 @@ employee is an author.
 - Primary agent: #153 Batch B implementer (Claude, this session).
 - Proposed independent reviewer: Claude Fable 5.2, in a clean session without the
   author's notes, opening the originals and recomputing numbers (item F-2).
-- Proposed outcome under review: `Confirmed` on 2026-11-29 for the
-  verification-proposal head, the value the front matter carries. This is a
+- Proposed outcome under review: `Confirmed` on 2026-11-29 for the corrected head
+  (correction round 1) under repeat review, the value the front matter carries. This is a
   proposal pending that review, not a review result.
-- Review record: to be added at
-  `governance/reviews/issue-153-2026-11-29-batch-b-independent-review.md`.
-- Review date: — (pending).
+- Review records: the first independent review (Claude Fable 5.2, 2026-11-29,
+  head `37153f9`) is recorded in two parts, [part 2](../../governance/reviews/issue-153-2026-11-29-batch-b-review-part-2.md)
+  (`governance/reviews/issue-153-2026-11-29-batch-b-review-part-2.md`, the six
+  sources P-2026-11 to P-2026-16, which include this one); the other seven sources
+  are in [part 1](../../governance/reviews/issue-153-2026-11-29-batch-b-review-part-1.md)
+  (`governance/reviews/issue-153-2026-11-29-batch-b-review-part-1.md`). Its outcome was `Corrections
+  required`; the corrections are applied in correction round 1 of the
+  [implementation record](../../governance/reviews/issue-153-2026-11-29-batch-b-implementation.md).
+  The repeat review of the corrected head is to be recorded at
+  `governance/reviews/issue-153-2026-11-29-batch-b-rereview.md` (not yet written).
+- Review date: — (repeat review pending; the first review on 2026-11-29 did not
+  confirm head `37153f9`).

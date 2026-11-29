@@ -58,7 +58,8 @@ respondent estimates, not observed project data.
 
 ## Directly observed findings
 
-Every key finding, with its denominator:
+Every key finding stated in text, with its denominator; chart-only values are
+named and not recorded:
 
 - **Low-quality / AI-generated PRs (adverse).** p. 9 (verbatim): "On average, 25%
   of incoming PRs are estimated to be AI-generated low-quality contributions";
@@ -66,10 +67,19 @@ Every key finding, with its denominator:
   PRs that are low-quality and/or AI-generated", so the item combines the two.
   Means by project size: large 31%, medium 20%, small 23%. Cover: "1 in 4
   incoming contributions are AI slop".
-- **Review time (adverse).** Figure 1 (p. 9, n = 174): increased review time
-  reported by 52% of maintainers overall, 64% on large, 55% on medium and 46% on
-  small projects; p. 6 (verbatim): "64% of maintainers on these projects report
-  extended review periods" (partial quote, large projects).
+- **Review time (mixed; adverse on larger projects).** Figure 1 (p. 9, n = 174) has
+  two categories, "Increased review time" and "Reduced review time", and rows for
+  all maintainers, project sizes and roles. The text states the increased-review
+  share by project size (verbatim): "large projects see a markedly higher
+  increased-review share (64%) than small (46%) or medium (55%) projects"; p. 6
+  (verbatim): "64% of maintainers on these projects report extended review
+  periods" (partial quote, large projects). The all-maintainers share and every
+  reduced-review-time share are **chart-only** (14 unaligned chart numbers in the
+  conversion; row assignment not confirmed) and are not recorded. Roles
+  (verbatim): "Solo maintainers stand out as the only role where reduced review
+  time approaches or exceeds the share reporting an increase"; "Lead and
+  co-maintainers bear the heaviest burden, reporting the highest rates of
+  increased review time (Figure 1)."
 - **Top concerns (Table 1, p. 8, n = 133).** Large projects: maintainer burnout
   first (63%); small and medium: contribution quality first (51%, 50%).
 - **Volume (Figure 3, n = 111).** 59% of maintainers report increased contribution
@@ -87,7 +97,23 @@ Every key finding, with its denominator:
   respondents = 96."): estimated time reductions of 52% for code authoring, 44%
   for code review and feedback, 20% for technical discussion and 19% for
   discussion on proposals; for high-complexity tasks 64% save time and 21% need
-  more (n = 136); 66% reinvest saved time in technical debt (n = 139).
+  more (n = 136); low- and moderate-complexity tasks (verbatim): "Generative AI
+  saves time most reliably for low [79% save time] and moderate [83% save time]
+  complexity tasks"; 66% reinvest saved time in technical debt (n = 139).
+  Executive summary (p. 6, verbatim, in parts): "Maintainers specifically benefit
+  from highly efficient technical discussions and proposal reviews," "saving
+  between 25% and 40% of their time". By role (p. 24, Figure 20, n = 96,
+  verbatim, in parts): maintainers versus contributors "discussion on proposals
+  (−26% vs. −7%)" and "technical discussion (−25% vs. −12%)"; contributors versus
+  maintainers "code authoring (−58% vs. −49%)", "meaning the pooled −52% figure is
+  largely contributor-driven". The text read gives no maintainer value of 40%, so
+  the upper end of the executive summary's range is not traced to a printed
+  figure.
+- **Perceived effects (Figure 8, chart-only rows).** Figure 8 also has rows for
+  lower maintenance burden, improved security, improved code quality, increased
+  sustainability and increased innovation; their values are chart-only and were
+  not read. Only the barrier-to-entry and community-trust rows are stated in text
+  (above).
 - **AI use in preparing the report (p. 29).** LF Research uses generative AI for
   tasks including synthesizing data and supporting drafting; "All AI-generated
   content is reviewed and revised as needed."
@@ -121,7 +147,7 @@ and adverse reports can be true for different respondents and tasks.
 
 | Card | Direction | Why |
 | --- | --- | --- |
-| REV-1 | Supports (weak, self-reported) | 52% of maintainers (n = 174) report increased review time, more among large projects (64%), with 59% reporting higher volume and about a quarter of incoming PRs estimated low-quality and/or AI-generated; no observed waiting, quality or capacity measures. |
+| REV-1 | Supports (weak, self-reported) | Increased review time is reported by 64% of maintainers on large, 55% on medium and 46% on small projects (text, n = 174), with lead and co-maintainers reporting the highest rates, 59% reporting higher volume and about a quarter of incoming PRs estimated low-quality and/or AI-generated. Against: Figure 1 also has a "Reduced review time" category (shares chart-only, not read), and for solo maintainers reduced review time "approaches or exceeds" an increase; maintainers report 25–26% savings on technical discussion and proposals. No observed waiting, quality or capacity measures. |
 | ALT-6a | Context | Contributors and maintainers report large time savings (19–52%, n = 96), including 44% in code review and feedback; self-estimated, not netted against maintainer burden. |
 | HUM-2 | Context | Burnout is the top concern for large-project maintainers (63%, n = 133); a concern ranking, not measured exhaustion. |
 | REV-2 | Context | Policies and verification practices are described, not evaluated. |
@@ -173,9 +199,18 @@ in Figure 17 (as extracted).
 - Primary agent: #153 Batch B implementer (Claude, this session).
 - Proposed independent reviewer: Claude Fable 5.2, in a clean session without the
   author's notes, opening the originals and recomputing numbers (item F-2).
-- Proposed outcome under review: `Confirmed` on 2026-11-29 for the
-  verification-proposal head, the value the front matter carries. This is a
+- Proposed outcome under review: `Confirmed` on 2026-11-29 for the corrected head
+  (correction round 1) under repeat review, the value the front matter carries. This is a
   proposal pending that review, not a review result.
-- Review record: to be added at
-  `governance/reviews/issue-153-2026-11-29-batch-b-independent-review.md`.
-- Review date: — (pending).
+- Review records: the first independent review (Claude Fable 5.2, 2026-11-29,
+  head `37153f9`) is recorded in two parts, [part 2](../../governance/reviews/issue-153-2026-11-29-batch-b-review-part-2.md)
+  (`governance/reviews/issue-153-2026-11-29-batch-b-review-part-2.md`, the six
+  sources P-2026-11 to P-2026-16, which include this one); the other seven sources
+  are in [part 1](../../governance/reviews/issue-153-2026-11-29-batch-b-review-part-1.md)
+  (`governance/reviews/issue-153-2026-11-29-batch-b-review-part-1.md`). Its outcome was `Corrections
+  required`; the corrections are applied in correction round 1 of the
+  [implementation record](../../governance/reviews/issue-153-2026-11-29-batch-b-implementation.md).
+  The repeat review of the corrected head is to be recorded at
+  `governance/reviews/issue-153-2026-11-29-batch-b-rereview.md` (not yet written).
+- Review date: — (repeat review pending; the first review on 2026-11-29 did not
+  confirm head `37153f9`).

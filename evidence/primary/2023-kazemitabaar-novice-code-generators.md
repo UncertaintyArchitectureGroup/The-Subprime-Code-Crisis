@@ -73,16 +73,28 @@ Every summary result of §5 (Codex versus Baseline):
   26.5% of authoring tasks.
 - **Immediate post-test (null).** Authoring 61.3% versus 62.9% (p = .838);
   modification 59.7% versus 59.3% (p = .953); multiple-choice 49.3% versus 42.0%
-  (p = .228; arrays subtopic p = .007).
+  (p = .228; arrays subtopic p = .007; loops subtopic 50.2% versus 33.8%,
+  t(58) = 2.08, p = .041, which the paper says "did not reach statistical
+  significance", consistent with its Bonferroni-adjusted topic-level α of .01).
 - **Retention post-test (favourable direction, not significant).** Authoring:
   "scored 9.0% higher on authoring tasks (Codex: M=59.1%, SD=34.8%; Baseline:
   M=49.8%, SD=32.4%" (partial quote), t(67) = 1.13, p = .262; modification 47.5%
-  versus 34.8%, p = .092; multiple-choice 44.1% versus 34.6%, p = .129. Adverse
+  versus 34.8%, p = .092; multiple-choice 44.1% versus 34.6%, p = .129, with
+  subtopics loops 40.6% versus 24.7% (t(58) = 2.09, p = .04) and arrays 30.9% versus
+  16.7% (t(39) = 2.02, p = .047), both favouring Codex, which the paper says
+  "neither of these differences reached statistical significance" (topic-level
+  α .01). Modification errors: 0.81 versus 0.57 per task, p = .229, "slightly
+  higher" with Codex, not significant. Adverse
   detail: more errors per authoring task with Codex (1.58 versus 0.99, p = .042),
   alongside fewer skipped tasks (14% versus 33%, p < .001).
-- **Prior competency.** Abstract (verbatim): "learners with higher Scratch pre-test
-  scores performed significantly better on retention post-tests" (partial quote);
-  subgroup statistics are in Figure 10 only.
+- **Prior competency (Codex-by-competency, exploratory).** Abstract (verbatim, in
+  parts): "learners with higher Scratch pre-test scores performed significantly
+  better on retention post-tests," "if they had prior access to Codex." §5.3: the
+  Codex-High group (n = 16) "performed significantly better than the Baseline-High
+  group on multiple measures during the retention post-tests" (Baseline-High
+  n = 18); the low-pre-test groups (Codex-Low n = 17, Baseline-Low n = 18) "had
+  nearly similar performance levels" except on training-phase authoring. Subgroup
+  test statistics are in Figure 10 only (not read).
 - **Perceptions.** Less stress (p = .056, not significant); more eagerness to
   continue (p = .025).
 - Abstract (verbatim, partial): learners "performed slightly better on the
@@ -120,7 +132,7 @@ developers, durable skill or team ownership.
 | COD-1 | Context | Large assisted authoring gains; no delivery endpoint. |
 | ALT-1 | Partly consistent | A structured practice design plus generator access appears to supply the learning function measured here; the structure is part of the treatment. |
 | ALT-6b | Context | No remedy is compared with unchanged assisted practice. |
-| ALT-5 | Context | Matched random assignment, but 21 of 90 dropped out, remote sessions, experimenter assistance and grading by the first authors. |
+| ALT-5 | Context | Matched random assignment, but 21 of 90 dropped out, remote sessions and experimenter assistance (the first three authors, §4.1). §4.4: "two independent researchers graded each submitted solution", fully agreeing on 79% of submissions; the graders are not named and §4.4 does not state that correctness grading was blind to condition. |
 
 **Source hypothesis comparison.** HUM-1 predicts lower later independent
 performance after assisted practice; ALT-1 predicts adequate retained capability
@@ -168,9 +180,18 @@ arXiv text. No conflict is evident.
 - Primary agent: #153 Batch B implementer (Claude, this session).
 - Proposed independent reviewer: Claude Fable 5.2, in a clean session without the
   author's notes, opening the originals and recomputing numbers (item F-2).
-- Proposed outcome under review: `Confirmed` on 2026-11-29 for the
-  verification-proposal head, the value the front matter carries. This is a
+- Proposed outcome under review: `Confirmed` on 2026-11-29 for the corrected head
+  (correction round 1) under repeat review, the value the front matter carries. This is a
   proposal pending that review, not a review result.
-- Review record: to be added at
-  `governance/reviews/issue-153-2026-11-29-batch-b-independent-review.md`.
-- Review date: — (pending).
+- Review records: the first independent review (Claude Fable 5.2, 2026-11-29,
+  head `37153f9`) is recorded in two parts, [part 1](../../governance/reviews/issue-153-2026-11-29-batch-b-review-part-1.md)
+  (`governance/reviews/issue-153-2026-11-29-batch-b-review-part-1.md`, the seven
+  sources P-2023-03, P-2025-13, P-2025-14 and P-2026-07 to P-2026-10, which include
+  this one); the other six sources are in [part 2](../../governance/reviews/issue-153-2026-11-29-batch-b-review-part-2.md)
+  (`governance/reviews/issue-153-2026-11-29-batch-b-review-part-2.md`). Its outcome was `Corrections
+  required`; the corrections are applied in correction round 1 of the
+  [implementation record](../../governance/reviews/issue-153-2026-11-29-batch-b-implementation.md).
+  The repeat review of the corrected head is to be recorded at
+  `governance/reviews/issue-153-2026-11-29-batch-b-rereview.md` (not yet written).
+- Review date: — (repeat review pending; the first review on 2026-11-29 did not
+  confirm head `37153f9`).

@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "f25cb8c6eeb71081ab65884542c06c01488bf0e0f7baf15748b3b9f3b599b523",
+    "digest": "590fc5896d5df5ffd8e227fa27f13472a1fadd8fa7629db7256b365e28635b74",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -62,7 +62,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "d439bec302daafecbe6929fb21fc6dca42431f39ddee94c592013796018ffd69"
+        "sha256": "c2ba606075bc8fd1c2644297446ed07a47c95f7f2263197c768eadb8be364f79"
       },
       {
         "path": "CITATION.cff",
@@ -97,7 +97,7 @@
       {
         "path": "REFERENCES.md",
         "identity_mode": "content",
-        "sha256": "500e89dcd66d8bb3b6bf13e66494d6ab40840c4b2db6965335f6fa01c8dcfa32"
+        "sha256": "63f9a7d6691a3fa2506513eab7b1a33b7e3a2784291f9287f67e71e9fa8a99af"
       },
       {
         "path": "SCOPE.md",
@@ -127,7 +127,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "7be21cee2f73055108bf3181045c201c70a23713bb3f54aca15fbb12cad8c002"
+        "sha256": "b2141189be40e9d7758c50bdc7831494fdb4eb159ba3087be21c9a3f48bae9b1"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -222,7 +222,7 @@
       {
         "path": "evidence/primary/2023-kazemitabaar-novice-code-generators.md",
         "identity_mode": "content",
-        "sha256": "e283a93d48de76f4acd1d7867cb5adc396adaf95d9271b6f793332ef37d3847a"
+        "sha256": "17937c9c76db691c9b6d2d70d6fc117a3d83d48b417a259032b0ae3f8ee1f1a4"
       },
       {
         "path": "evidence/primary/2023-mckinsey-developer-task-study.md",
@@ -247,7 +247,7 @@
       {
         "path": "evidence/primary/2025-chen-agent-vs-copilot.md",
         "identity_mode": "content",
-        "sha256": "57993857bab5c018bd8c7038b0a4a12b83e411ac65eba7567e77dac55d3c3b7e"
+        "sha256": "f5f641e2ee59f8438ff09610342852297042bd5ac8e10f4ca1db6ffe44189f34"
       },
       {
         "path": "evidence/primary/2025-cloudzero-ai-budget-intentions.md",
@@ -307,7 +307,7 @@
       {
         "path": "evidence/primary/2025-stray-nav-copilot-longitudinal.md",
         "identity_mode": "content",
-        "sha256": "69e833d34b831d3cc419ebd3bb44efd4c918c36ddb7702abf3d84a9baf1ef3e6"
+        "sha256": "4c53e734e42830c4d1f6ad275fc476509b8636477e8bd5061b3a1b47682e4ef8"
       },
       {
         "path": "evidence/primary/2025-xu-copilot-oss-activity.md",
@@ -332,17 +332,17 @@
       {
         "path": "evidence/primary/2026-armesto-orchestrated-delivery.md",
         "identity_mode": "content",
-        "sha256": "3da0f7b56c3aad42739fe664626c5702925e09ac6b9c9cba46b6e669ed281cb5"
+        "sha256": "f332e550f165b03a4c58818575483caa1fd96e1f45c93d8effc3bb053f325830"
       },
       {
         "path": "evidence/primary/2026-balepur-agent-comprehension.md",
         "identity_mode": "content",
-        "sha256": "56367cc2d7ee73a0c4bfec034923ee7df1e07a73d7b12bcabfbf44cb966d3276"
+        "sha256": "7d1287b95f5ab05f0af288c38a30fa6cfc61b4a20a39290494065fa9354ae022"
       },
       {
         "path": "evidence/primary/2026-bergh-chatgpt-retention-ownership.md",
         "identity_mode": "content",
-        "sha256": "cd781cf4567084898aec3b09dfdc23973e8ff70bc2a966fe43a4980f703ea0f2"
+        "sha256": "fe7a9dda84d9bbfe1d832030fd7ff82814dfa45f1cd5c0d448705ba3778425dc"
       },
       {
         "path": "evidence/primary/2026-chen-stratton-firm-production.md",
@@ -352,32 +352,32 @@
       {
         "path": "evidence/primary/2026-crupi-manual-vs-automated-review.md",
         "identity_mode": "content",
-        "sha256": "8a7189e8deec700a6869da830a320515a63190cafaa500e6ea8d6345f14719cd"
+        "sha256": "77199f3d549a90f4240cc1a1eedee258250f0f757d70e0710da7e4e2e7d43037"
       },
       {
         "path": "evidence/primary/2026-du-llm-static-false-positives.md",
         "identity_mode": "content",
-        "sha256": "6d4fdf7df5ba2372636b46bc413ac3980ff332729fda1d5d766192e6ee93a5c6"
+        "sha256": "70490a9d8c9fdd3b193c17c80d00a3c60d4c886030182a84206c5482c2eb7419"
       },
       {
         "path": "evidence/primary/2026-gardella-pair-programming-retention.md",
         "identity_mode": "content",
-        "sha256": "034773168ac73d111c3364e943bc0baee4e9894dcfc8130a297783fc8552a780"
+        "sha256": "003a6f3ad57d5ff19f22bbeff016e20db01dff64c051c6999335f001158957e1"
       },
       {
         "path": "evidence/primary/2026-he-enterprise-2x-mandate.md",
         "identity_mode": "content",
-        "sha256": "ec1412b04a15a67537bafbcad0c1f7a3863593931dd6127868fd233474878162"
+        "sha256": "c71c89e2d850a0ff1474dff64dfff22287cfadf4801e239c0b377588adaac3bd"
       },
       {
         "path": "evidence/primary/2026-kaufman-llm-assertion-judgment.md",
         "identity_mode": "content",
-        "sha256": "29da8c4f4dd9aa78225d5ad1187d9ec43612f974ce2302e095a51e7c12c253be"
+        "sha256": "54b46860d4f78c0e6ec5aa4064a61ac1429c63ffcac7ef3d90da899841a84614"
       },
       {
         "path": "evidence/primary/2026-linux-foundation-oss-genai-survey.md",
         "identity_mode": "content",
-        "sha256": "96783e65c48551bb6c51eafebb1688af18d8112cb3a9d7dbed38375e0578a723"
+        "sha256": "3c3167158412fa52335ba6e69ac787aaabcc94a786577e1b4aeca8bcf986b452"
       },
       {
         "path": "evidence/primary/2026-metr-productivity-design-update.md",
@@ -387,7 +387,7 @@
       {
         "path": "evidence/primary/2026-singh-deferred-ai-hints.md",
         "identity_mode": "content",
-        "sha256": "a61cc26865bc3350ced3c62dfa564eb62fa6d068938e55dffe8ba2f5780ef9c0"
+        "sha256": "6013ad86c8ece425752a5e8d91d1c3384ca32d86d931a7fbf6c6347186ead1a4"
       },
       {
         "path": "evidence/primary/2026-writing-code-vs-shipping-code.md",
@@ -502,7 +502,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "689e471028446eadc2fd24716ec2d729a05b2c418117d4c0146737ccf2ddc306"
+        "sha256": "e771ea4f7cca2b55d509bc55015c373aee656d0a72a6ac178cfba8760c619485"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -752,7 +752,17 @@
       {
         "path": "governance/reviews/issue-153-2026-11-29-batch-b-implementation.md",
         "identity_mode": "content",
-        "sha256": "e42ee7558ec35d71115591a561a8e4311ddd7a0eddacdf5bfc4f3c99a1d414f6"
+        "sha256": "957e4cc16a598756b1e8724e9a26fd92e15ab75896b5ccf9412898e1ea437ad9"
+      },
+      {
+        "path": "governance/reviews/issue-153-2026-11-29-batch-b-review-part-1.md",
+        "identity_mode": "content",
+        "sha256": "24815956ef74a4182749e26f9c4b8380ea697ca9cee9b97dc616e3676399d8ac"
+      },
+      {
+        "path": "governance/reviews/issue-153-2026-11-29-batch-b-review-part-2.md",
+        "identity_mode": "content",
+        "sha256": "75ec8df62d6ad97c1fa26e0a562e1bc1bc38208aabf300d6ea59c348fd7863eb"
       },
       {
         "path": "governance/reviews/issue-153-2026-11-29-implementation.md",
@@ -1232,7 +1242,7 @@
       {
         "path": "governance/work-records/2026-11-29-issue-153-phase1-batch-b.toml",
         "identity_mode": "content",
-        "sha256": "87985819c3adc2e39b93c6491b3f0303d4d9d21f942d18797d908d7b1e1a43e8"
+        "sha256": "491f21357533679d866c10b7101571cc165c3893a689117bf7a6ff1302f1a059"
       },
       {
         "path": "governance/work-records/2026-11-29-issue-153-phase1-flow-a.toml",
@@ -2178,7 +2188,7 @@
       "evidence_review": "Reviewed brief",
       "integration_audit": "Verified",
       "last_verified": "2026-11-29",
-      "can_support": "20-person study: agent raised correct completion 25% to 60% (35 points) and cut user effort, total time comparable; tool-developer affiliation",
+      "can_support": "20-person study: agent raised correct completion 25% to 60% (35 points) and cut user effort on correct solutions, total time comparable; tool-developer affiliation",
       "current_use": "`REFERENCES.md`",
       "brief_path": "evidence/primary/2025-chen-agent-vs-copilot.md"
     },
@@ -2200,7 +2210,7 @@
       "evidence_review": "Reviewed brief",
       "integration_audit": "Verified",
       "last_verified": "2026-11-29",
-      "can_support": "One firm's alarm triage: hybrid LLM filtering removed 94–98% of false alarms with recall 0.75–0.88; interview-based manual time; author/employer conflicts",
+      "can_support": "One firm's alarm triage: hybrid LLM filtering (LLM4PFA) removed 94–98% of false alarms with recall 0.75–0.88 (both hybrid techniques: 0.84–0.98, recall 0.65–0.88); interview-based manual time; author/employer conflicts",
       "current_use": "`REFERENCES.md`",
       "brief_path": "evidence/primary/2026-du-llm-static-false-positives.md"
     },
@@ -2255,7 +2265,7 @@
       "evidence_review": "Reviewed brief",
       "integration_audit": "Verified",
       "last_verified": "2026-11-29",
-      "can_support": "One firm's observational panel: 1.46× merged PRs with AI adoption, review load per reviewer 2×, automated review replacing human coverage; short-horizon quality proxies not worse; same author family as P-2025-12/P-2026-02",
+      "can_support": "One firm's observational panel: 1.46× authored PRs with AI adoption (main estimate), review load per reviewer 2×, automated review replacing human coverage; short-horizon quality proxies not worse; same author family as P-2025-12/P-2026-02",
       "current_use": "`REFERENCES.md`",
       "brief_path": "evidence/primary/2026-he-enterprise-2x-mandate.md"
     },
@@ -2266,14 +2276,14 @@
       "evidence_review": "Reviewed brief",
       "integration_audit": "Verified",
       "last_verified": "2026-11-29",
-      "can_support": "Controlled task, 86 programmers: 49% accuracy on incorrect assertions; generated comments no overall benefit, under-specified ones harmful",
+      "can_support": "Controlled task, 86 programmers: 49% accuracy on incorrect assertions; generated comments no overall benefit, under-specified ones less accurate than exact ones",
       "current_use": "`REFERENCES.md`",
       "brief_path": "evidence/primary/2026-kaufman-llm-assertion-judgment.md"
     },
     {
       "id": "P-2026-14",
       "path": "evidence/SOURCES.md",
-      "source": "Balepur, Baumler, Chen, Choi, Rudinger & Boyd-Graber, [*(Im)Paired Programming*](https://arxiv.org/abs/2607.26375v1), arXiv v1, 29 July 2026; preprint; group means read only from text and captions",
+      "source": "Balepur, Baumler, Chen, Choi, Rudinger & Boyd-Graber, [*(Im)Paired Programming*](https://arxiv.org/abs/2607.26375v1), arXiv v1, 29 July 2026; preprint; main-outcome group means are figure-only and not read",
       "evidence_review": "Reviewed brief",
       "integration_audit": "Verified",
       "last_verified": "2026-11-29",
@@ -3644,6 +3654,20 @@
     {
       "path": "governance/reviews/issue-153-2026-11-29-batch-b-implementation.md",
       "title": "Issue #153 phase 1, Batch B — Flow A implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-153-2026-11-29-batch-b-review-part-1.md",
+      "title": "Issue #153 phase 1, Batch B — independent review, part 1 (seven sources)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-153-2026-11-29-batch-b-review-part-2.md",
+      "title": "Issue #153 phase 1, Batch B — independent review, part 2 (P-2026-11 to P-2026-16)",
       "instructions": [
         "AGENTS.md"
       ]

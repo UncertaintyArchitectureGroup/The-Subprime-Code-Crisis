@@ -182,7 +182,7 @@ A source appearing here is not automatically peer reviewed, independently valida
 ### P-2026-14 — Coding agents and code comprehension
 
 - Balepur, Baumler, Chen, Choi, Rudinger & Boyd-Graber. [*(Im)Paired Programming: Coding Agents Improve Productivity but Harm Understanding*](https://arxiv.org/abs/2607.26375v1). arXiv v1, 29 July 2026.
-- Preprint. [Evidence brief](evidence/primary/2026-balepur-agent-comprehension.md) records the comprehension result, the chatbot comparator and the figure-only statistics.
+- Preprint. [Evidence brief](evidence/primary/2026-balepur-agent-comprehension.md) records the comprehension result, the chatbot comparator, the appendix values and the figure-only main-outcome means (not read).
 
 ### P-2026-15 — ChatGPT, recall and ownership in a novice course
 

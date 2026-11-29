@@ -11,6 +11,12 @@ independent_review = "Corrections required"
 # independent_review = "Confirmed", as the same-PR rule requires of the head
 # under review. This record stays non-Confirmed until the record-only commit
 # (F-4), so the Repository Gate is expected to fail on this head by design.
+# Correction round 1 (2026-11-29): the first independent review of head 37153f9
+# (Claude Fable 5.2), recorded in governance/reviews/issue-153-2026-11-29-batch-b-review-part-1.md
+# and governance/reviews/issue-153-2026-11-29-batch-b-review-part-2.md, returned
+# Corrections required. This value is now that reviewer outcome as well; the
+# corrections are applied in a new commit and the repeat review is to be
+# recorded at governance/reviews/issue-153-2026-11-29-batch-b-rereview.md.
 
 [changelog]
 decision = "Updated"

@@ -83,14 +83,25 @@ Every summary result of §6:
   was not supported.
 - **Under-specified comments (adverse).** Abstract (verbatim): "low-quality
   explanations could impair specification assessment accuracy (p = 0.037, OR =
-  0.58)" (under-specified versus exact). Confidence was higher with under-specified
-  comments than with none (about 4.25 versus 3.99, p = 0.005, as extracted). §6.2
+  0.58)" (under-specified versus **exact** comments, the reference category).
+  Against **no comment**, accuracy was 54.3% (under-specified) versus 62.7% (no
+  comment), described as "Anecdotally" lower, with **no test reported**. Confidence
+  was higher with under-specified comments than with **no comment** (about 4.25
+  versus 3.99, p = 0.005, as extracted). §6.2
   (verbatim): "Thus, under-specified comments may have increased perceived
   understanding without improving actual comprehension."
+- **Response time by comment condition (cost).** Comment condition affected
+  response time (p = 0.022; estimated marginal means, as extracted): no comment
+  94.3 s, exact 114.5 s, under-specified 111.8 s, over-specified 109.6 s,
+  incorrect 105.3 s. §6 (verbatim): "Participants took the longest time to respond
+  when looking at exact comments." Every comment condition took longer than no
+  comment, without an overall accuracy gain.
 - **Features (RQ3, exploratory, partly favourable).** Completeness ratings tracked
   mutation-based completeness (ρ = 0.18, p < 0.001) and correct postconditions were
   rated more complete; type checks and arithmetic equalities were judged more
-  accurately (OR about 2.1). Experience, Python expertise and LLM use did not
+  accurately (OR about 2.1). Less favourable: implications (OR 0.69, p = 0.05) and
+  element-property assertions (OR 0.66, p = 0.07) "were associated with decreased
+  performance" (as extracted). Experience, Python expertise and LLM use did not
   predict accuracy (as extracted).
 - **Think-aloud (RQ4).** Responses relying on intuition (12 of 50) were wrong 7
   times (as extracted).
@@ -114,7 +125,11 @@ artifacts capture intent.
 
 In a controlled, small-function task, people reviewing LLM-generated specifications
 accepted about half of the incorrect ones, and generated natural-language comments
-did not improve this; vague comments lowered accuracy while raising confidence.
+did not improve this, and every comment condition lengthened responses (94.3 s
+with no comment to 114.5 s with exact comments). Under-specified comments were
+less accurate than exact ones (OR 0.58) and raised confidence relative to no
+comment (4.25 versus 3.99); against no comment their accuracy was lower (54.3%
+versus 62.7%) but untested.
 This is direct evidence against one specific proposed review aid (generated
 explanations) in this setting, and a reminder that a human approval of generated
 artifacts does not establish that errors were detected. It is not production
@@ -124,8 +139,8 @@ review, multi-function code or current models.
 
 | Card | Direction | Why |
 | --- | --- | --- |
-| REV-2 | Weakens (within scope) | One component of "appropriate AI assistance" in review, generated explanations, gave no overall accuracy benefit and under-specified explanations reduced accuracy (OR 0.58) while raising confidence. Controlled task; other assistance forms are untested. |
-| ALT-6b | Supports (within scope) | For the specified aid (generated comments), no meaningful added benefit in judgment accuracy, with a harm for under-specified comments. |
+| REV-2 | Weakens (within scope) | One component of "appropriate AI assistance" in review, generated explanations, gave no overall accuracy benefit; under-specified explanations were less accurate than exact ones (OR 0.58) and raised confidence relative to no comment (4.25 versus 3.99, p = 0.005); against no comment, accuracy 54.3% versus 62.7%, no test reported. Controlled task; other assistance forms are untested. |
+| ALT-6b | Supports (within scope) | For the specified aid (generated comments), no meaningful added benefit in judgment accuracy, at a time cost (response time p = 0.022; 94.3 s with no comment versus 105.3–114.5 s with comments). Under-specified comments were less accurate than exact ones (OR 0.58) and raised confidence relative to no comment; their accuracy against no comment (54.3% versus 62.7%) was not tested. |
 | REV-1 | Context | Not a demand/capacity test; it shows that human checking of generated specifications misses about half of incorrect ones even without overload. |
 | TST-1 | Context | Incorrect generated postconditions were frequently accepted; joint code/test generation and missed violations in delivered code were not studied. |
 | HUM-1 | Context | Judgment accuracy, not learning or retention. |
@@ -173,9 +188,18 @@ and University of Wisconsin–Madison. No conflict is evident.
 - Primary agent: #153 Batch B implementer (Claude, this session).
 - Proposed independent reviewer: Claude Fable 5.2, in a clean session without the
   author's notes, opening the originals and recomputing numbers (item F-2).
-- Proposed outcome under review: `Confirmed` on 2026-11-29 for the
-  verification-proposal head, the value the front matter carries. This is a
+- Proposed outcome under review: `Confirmed` on 2026-11-29 for the corrected head
+  (correction round 1) under repeat review, the value the front matter carries. This is a
   proposal pending that review, not a review result.
-- Review record: to be added at
-  `governance/reviews/issue-153-2026-11-29-batch-b-independent-review.md`.
-- Review date: — (pending).
+- Review records: the first independent review (Claude Fable 5.2, 2026-11-29,
+  head `37153f9`) is recorded in two parts, [part 2](../../governance/reviews/issue-153-2026-11-29-batch-b-review-part-2.md)
+  (`governance/reviews/issue-153-2026-11-29-batch-b-review-part-2.md`, the six
+  sources P-2026-11 to P-2026-16, which include this one); the other seven sources
+  are in [part 1](../../governance/reviews/issue-153-2026-11-29-batch-b-review-part-1.md)
+  (`governance/reviews/issue-153-2026-11-29-batch-b-review-part-1.md`). Its outcome was `Corrections
+  required`; the corrections are applied in correction round 1 of the
+  [implementation record](../../governance/reviews/issue-153-2026-11-29-batch-b-implementation.md).
+  The repeat review of the corrected head is to be recorded at
+  `governance/reviews/issue-153-2026-11-29-batch-b-rereview.md` (not yet written).
+- Review date: — (repeat review pending; the first review on 2026-11-29 did not
+  confirm head `37153f9`).

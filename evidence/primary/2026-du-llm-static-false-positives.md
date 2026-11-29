@@ -118,7 +118,7 @@ company-controlled data.
 
 | Card | Direction | Why |
 | --- | --- | --- |
-| TST-2 | Supports (narrow, bounded) | Hybrid filtering eliminated 94–98% of false alarms (Table 2), cutting false-alarm burden at low machine cost; but recall 0.75–0.88 means missed true bugs, below the 90% threshold (§5.1.1), and human effort was not measured. |
+| TST-2 | Supports (narrow, bounded) | The better hybrid technique, LLM4PFA, eliminated 94–98% of false alarms with recall 0.75–0.88 (Table 2); across both hybrid techniques FPR_R is 0.84–0.98 and recall 0.65–0.88 (LLM4SA 0.84–0.96 and 0.65–0.86). The abstract's "94–98% … with high recall" is the source's wording. This cuts false-alarm burden at low machine cost; but recall below 0.90 means missed true bugs, below the 90% threshold (§5.1.1), and human effort was not measured. |
 | ALT-1 | Partly consistent (narrow) | Automated triage supplies part of the alarm-review function; the missed true bugs show the substitute is incomplete. |
 | REV-2 | Context | Alarm triage is adjacent to review; no review-path cost or ownership outcome. |
 | ALT-6b | Context | Net value depends on the cost of missed true bugs, which is not valued. |
@@ -169,9 +169,18 @@ text read.
 - Primary agent: #153 Batch B implementer (Claude, this session).
 - Proposed independent reviewer: Claude Fable 5.2, in a clean session without the
   author's notes, opening the originals and recomputing numbers (item F-2).
-- Proposed outcome under review: `Confirmed` on 2026-11-29 for the
-  verification-proposal head, the value the front matter carries. This is a
+- Proposed outcome under review: `Confirmed` on 2026-11-29 for the corrected head
+  (correction round 1) under repeat review, the value the front matter carries. This is a
   proposal pending that review, not a review result.
-- Review record: to be added at
-  `governance/reviews/issue-153-2026-11-29-batch-b-independent-review.md`.
-- Review date: — (pending).
+- Review records: the first independent review (Claude Fable 5.2, 2026-11-29,
+  head `37153f9`) is recorded in two parts, [part 1](../../governance/reviews/issue-153-2026-11-29-batch-b-review-part-1.md)
+  (`governance/reviews/issue-153-2026-11-29-batch-b-review-part-1.md`, the seven
+  sources P-2023-03, P-2025-13, P-2025-14 and P-2026-07 to P-2026-10, which include
+  this one); the other six sources are in [part 2](../../governance/reviews/issue-153-2026-11-29-batch-b-review-part-2.md)
+  (`governance/reviews/issue-153-2026-11-29-batch-b-review-part-2.md`). Its outcome was `Corrections
+  required`; the corrections are applied in correction round 1 of the
+  [implementation record](../../governance/reviews/issue-153-2026-11-29-batch-b-implementation.md).
+  The repeat review of the corrected head is to be recorded at
+  `governance/reviews/issue-153-2026-11-29-batch-b-rereview.md` (not yet written).
+- Review date: — (repeat review pending; the first review on 2026-11-29 did not
+  confirm head `37153f9`).

@@ -36,11 +36,19 @@ Productivity but Harm Understanding*. [arXiv:2607.26375v1](https://arxiv.org/abs
 preprint.
 
 **P-2026-14; primary empirical research; randomized between-subjects user study.**
-Reviewed object: arXiv **v1**. Read on 2026-11-29 through WebFetch (abstract page
-and v1 HTML, three passes covering characters 0–100,000 of 101,892; quotes
-confirmed by exact-string prompts). **Group means, intervals and most test
-statistics are plotted in figures that were not read**; only those stated in text,
-captions and tables are recorded here.
+Reviewed object: arXiv **v1**. Read on 2026-11-29 through WebFetch (abstract page;
+v1 HTML, three passes covering characters 0–100,000 of 101,892, whose conversion
+ends in the reference list; in correction round 1, the v1 PDF at
+`arxiv.org/pdf/2607.26375v1`, characters 0–100,000 and the tail of 111,188, which
+carries Appendix A; quotes confirmed by exact-string prompts). Recorded here: the
+values printed in text, captions and tables, including the appendix Tables 5–8
+and the Figure 9 path-model values. **Not read:** the Figure 4 group means and
+intervals for background ability, initial accuracy, time and extension accuracy
+(figure-only; no image was seen); the Figure 9 panel (a) standardized coefficients
+(not legible in the conversion); the number-of-functions column of Tables 5 and 6
+and the entropy row of Table 6 (missing from the conversion). Table 3 is garbled in
+the PDF conversion and was read from the HTML. A magnitude for any Figure 4 outcome
+must not be used in the repository until the figure is read.
 
 ## Research question, design and population
 
@@ -53,7 +61,13 @@ changes the user's code (Aider-based, as extracted); chatbot: gives short snippe
 only (as extracted). Stages: a background quiz; an initial website task (50
 minutes, rubric-scored with an LLM, as extracted); twelve comprehension questions
 about the user's own code; an extension task in which "All users finish this task
-with the chatbot." Per-condition counts are not stated in the text read.
+with the chatbot." The paper does not state how many users were assigned to each
+condition. §5 (verbatim): "Our sample size (n=27) matches Shen and Tamkin (2026) but
+is still moderate, so all analyses are exploratory." §5 studies the agent workflow
+("We study steps of our agent workflow", partial quote), so n = 27 is the sample of
+the §5 interaction analyses (by implication the agent group; not stated
+explicitly), and "all analyses are exploratory" refers to §5, not to the main
+comparison.
 
 ## Directly observed findings
 
@@ -61,33 +75,83 @@ Every summary result available in text, captions and tables:
 
 - **Initial task (favourable to the agent).** §4.1 (verbatim): "Agents users finish
   the initial task more accurately/quickly than chatbot users" (no statistics in
-  the text).
+  the text; group means in Figure 4 only, not read). Figure 5 caption (verbatim, in
+  parts): "BG ability only predicts initial task accuracy in chatbot users," "with
+  agents equalizing users regardless of BG" (favourable to the agent); the same
+  caption: "BG strongly predicts comprehension across groups" and "BG weakly
+  predicts extension accuracy (Adj. R^2 = 0.05)." Prompt counts (§3.5, as
+  extracted): initial task 5.8 ± 0.4 prompts (agent) versus 11.6 ± 2.5 messages
+  (chatbot); extension task, both groups with the chatbot, 6.8 ± 0.9 versus
+  4.7 ± 0.6.
 - **Comprehension (adverse).** Abstract (verbatim): "While agents aid initial task
   completion, they harm users’ code comprehension". Figure 1 caption (verbatim,
   in parts): "Relative to chatbots, agents initially help users complete the task
   but largely harm comprehension" "(Cohen, 2013, p<0.002, Cohen's d>0.80)." §4.3
   (verbatim): "The regression also reveals that agent users still have
   significantly lower comprehension" (partial quote), after controlling for
-  initial accuracy.
-- **Extension (null after adjustment).** §4.1 (verbatim): "these gains do not
-  largely transfer to the extension task." Figure 1 caption (verbatim, in parts):
-  "Agent users can better extend their code without agents, but this reverses when
-  controlling for initial task accuracy," "suggesting gains are driven by initial
-  success over improved understanding."
+  initial accuracy. Figure 6 caption (verbatim): "Initial accuracy barely improves
+  adjusted R^2 (0.40 → 0.42), so comprehension is distinct from task completion."
+- **Comprehension by question and file type (Appendix A, Table 7, PDF, as
+  extracted; agent / chatbot mean, Δ, p, d).** Select names and IDs 0.701 / 0.793,
+  Δ −0.093, p = 0.035, d 0.592; identify own code 0.593 / 0.960, Δ −0.367,
+  p = 0.000 (as printed), d 1.873; purpose 0.630 / 0.860, Δ −0.230, p = 0.004,
+  d 0.826; **change 0.741 / 0.750, Δ −0.009, p = 0.916, d 0.030 (null)**. By file:
+  HTML Δ −0.203, p = 0.010; CSS Δ −0.127, p = 0.061 (not significant at .05);
+  JavaScript Δ −0.309, p = 0.000 (d is printed with a negative sign for file types
+  and a positive sign for question types). The conversion stacks the agent column,
+  so agent values were matched to rows by order; each matches its printed Δ.
+  Figure 4 caption (verbatim): "Appendix A.9.2 shows poor comprehension persists
+  for 3/4 question types (all but change questions)."
+- **Extension (similar accuracy; offsetting paths).** §4.1 (verbatim): "these gains
+  do not largely transfer to the extension task." Figure 1 caption (verbatim, in
+  parts): "Agent users can better extend their code without agents, but this
+  reverses when controlling for initial task accuracy," "suggesting gains are
+  driven by initial success over improved understanding." Figure 9 path model
+  (Appendix A, unstandardized, as extracted), group → extension accuracy: direct
+  0.065 (SE 0.127, p = .608); indirect through initial accuracy +0.177 (p = .006);
+  indirect through comprehension −0.204 (p = .003); total indirect −0.027
+  (p = .810); **total effect 0.038 (SE 0.103, p = .712)**. The source describes the
+  raw extension result in three ways: the Figure 1 caption says agent users "can
+  better extend", the Figure 4 caption says agent users are more accurate in the
+  initial task "but not when extending code without agents", and §4.3 speaks of
+  "similar extension accuracy over ai groups" (partial quote). The printed total
+  effect is small and not significant; the group means are in Figure 4 only, not
+  read.
+- **Code produced (Appendix A, Tables 5–6, JavaScript file, as extracted).** Initial
+  task: lines 124.89 ± 3.61 (agent) versus 83.08 ± 5.27 (chatbot); volume 3929.71
+  versus 2786.78; entropy 5.40 versus 5.21; comment-line proportion 0.13 versus
+  0.07. Extension task: lines 144.79 versus 103.56; volume 4870.47 versus 3765.15;
+  comment-line proportion 0.12 versus 0.07.
 - **Interaction patterns (exploratory, Tables 1–2, as extracted).** Mean
   comprehension 0.654 for users who copied the criteria into the prompt (n = 25)
   versus 0.743 for users who turned criteria into code-level instructions (n = 9);
   0.615 for users who auto-accepted edits (n = 6) versus 0.777 for those accepting
   file by file (n = 7). §5 (verbatim): "so all analyses are exploratory." (partial
   quote).
-- **Perceptions (Table 3, as extracted).** "I understand how my code works": agent
-  3.3 ± 0.3 versus chatbot 4.2 ± 0.2; agent users still rated the agent more useful
-  and easier.
+- **Perceptions (Table 3, HTML, as extracted; 1–5 agreement, agent versus
+  chatbot).** Helpful 4.7 ± 0.2 versus 3.3 ± 0.2; "took mental effort" 1.9 ± 0.2
+  versus 3.7 ± 0.2; reviewed responses 3.2 ± 0.3 versus 4.0 ± 0.2; "The code I
+  submitted feels like my own" **2.5 ± 0.2 versus 3.7 ± 0.2** (lower ownership with
+  the agent); "I understand how my code works" 3.3 ± 0.3 versus 4.2 ± 0.2; "I could
+  easily extend my code" 3.1 ± 0.3 versus 3.2 ± 0.2 (similar); prefer no AI 1.4
+  versus 1.9; prefer the chatbot 3.2 versus 2.7; **prefer the agent 4.2 versus 3.9**
+  (both groups favour the agent); prefer switching 4.6 versus 4.1. No tests for
+  these rows are reported in the text read.
+- **Perceived versus measured (Appendix A, Table 8, as extracted).** Perceived
+  comprehension against measured comprehension: adjusted R² 0.327, p < .001;
+  perceived modifiability against extension accuracy: adjusted R² 0.203,
+  p < .001.
 
 ## Derived calculations
 
-59 − 5 = 54. No group means are available in the text, so no effect size can be
-recomputed; the caption's "d > 0.80" is a bound, not a value. The regression R²
+59 − 5 = 54. The Figure 4 main-outcome means are figure-only and not read, so no
+main-outcome effect size can be recomputed; the Figure 1 caption's "d > 0.80" is a
+bound, not a value. From Appendix A: the Table 7 Δ values equal agent minus chatbot
+means within rounding (0.701 − 0.793 = −0.092, printed −0.093; −0.367; −0.230;
+−0.009; 0.691 − 0.895 = −0.204, printed −0.203; −0.128, printed −0.127; −0.309);
+Figure 9: 0.065 + 0.177 − 0.204 = **0.038**, the printed total effect, and
+0.177 − 0.204 = −0.027, the printed total indirect effect; Table 5 lines
+124.89 / 83.08 = 1.50. The regression R²
 values for the extension model differ between §4.3 and the Figure 7 caption (as
 extracted; not re-checked verbatim) and are not adopted.
 
@@ -100,8 +164,11 @@ prompting, encourage active review of edits and produce readable code.
 
 A randomized, short, single-task study with CS students: the editing agent raised
 initial task success and lowered comprehension of the resulting code by a large
-margin, and the apparent extension advantage disappears once initial success is
-controlled. The comparator is a restricted chatbot, not unassisted work, and the
+margin on three of four question types (change questions: Δ −0.009, p = 0.916). On
+the extension task the total group effect is 0.038 (p = .712): a positive path
+through initial accuracy (+0.177) and a negative path through comprehension
+(−0.204) offset each other. Agent users also rated the code less their own (2.5
+versus 3.7) yet preferred the agent. The comparator is a restricted chatbot, not unassisted work, and the
 extension stage gave everyone the chatbot, so it is not an unaided capability test.
 Users who reviewed edits file by file comprehended more, an exploratory association
 that suggests, but does not test, a review-based remedy.
@@ -110,8 +177,8 @@ that suggests, but does not test, a review-based remedy.
 
 | Card | Direction | Why |
 | --- | --- | --- |
-| HUM-1 | Supports (immediate individual component, bounded) | Randomized agent use lowered comprehension of one's own code (caption: p < 0.002, d > 0.80) while raising initial completion; no delayed, unaided or team measure. |
-| COD-1 | Supports (weak, bounded) | Initial task gains did not largely carry into extending the same code once initial accuracy is controlled (§4.1, Figure 1 caption): a local gap between produced and maintainable change. |
+| HUM-1 | Supports (immediate individual component, bounded) | Randomized agent use lowered comprehension of one's own code (caption: p < 0.002, d > 0.80) while raising initial completion; self-rated ownership was also lower ("feels like my own" 2.5 versus 3.7, Table 3, no test reported); no delayed, unaided or team measure. |
+| COD-1 | Context | The initial gain is in rubric-scored correct completion, not in coding activity, and the extension comparison is a different task done with a different tool (the restricted chatbot for both groups), where accuracy was similar (total effect 0.038, p = .712). That is not a comparison of candidate activity with correct, accepted change. |
 | ALT-1 | Weakens (within scope) | The agent supplied task completion but not the understanding needed to explain and extend the code. |
 | REV-2 | Context | File-by-file acceptance of agent edits is associated with higher comprehension (n = 7 versus 6), exploratory and not randomized. |
 | ALT-5 | Context | CS students at two US colleges, LLM-scored rubrics and LLM-generated questions (checked by the authors, as extracted), one agent setup. |
@@ -137,8 +204,9 @@ comprehension.
 
 As stated by the authors (as extracted): one population (CS students), website-style
 tasks, LLM-based scoring and LLM-generated questions checked by the authors, one
-agent setup rather than users' own tools, moderate samples and exploratory
-analyses. Funding: "This material is based upon work supported by the National
+agent setup rather than users' own tools. The §5 sentence "Our sample size (n=27)
+… is still moderate, so all analyses are exploratory" concerns the §5 interaction
+analyses; the main comparison is not labelled exploratory. Funding: "This material is based upon work supported by the National
 Science Foundation" (partial quote; grant numbers IIS-2339746, IIS-2403436 and
 DGE-2236417 as extracted, not re-checked verbatim). Affiliations: University of Maryland, New York University and
 Carnegie Mellon University. No conflict statement was seen.
@@ -165,9 +233,18 @@ Carnegie Mellon University. No conflict statement was seen.
 - Primary agent: #153 Batch B implementer (Claude, this session).
 - Proposed independent reviewer: Claude Fable 5.2, in a clean session without the
   author's notes, opening the originals and recomputing numbers (item F-2).
-- Proposed outcome under review: `Confirmed` on 2026-11-29 for the
-  verification-proposal head, the value the front matter carries. This is a
+- Proposed outcome under review: `Confirmed` on 2026-11-29 for the corrected head
+  (correction round 1) under repeat review, the value the front matter carries. This is a
   proposal pending that review, not a review result.
-- Review record: to be added at
-  `governance/reviews/issue-153-2026-11-29-batch-b-independent-review.md`.
-- Review date: — (pending).
+- Review records: the first independent review (Claude Fable 5.2, 2026-11-29,
+  head `37153f9`) is recorded in two parts, [part 2](../../governance/reviews/issue-153-2026-11-29-batch-b-review-part-2.md)
+  (`governance/reviews/issue-153-2026-11-29-batch-b-review-part-2.md`, the six
+  sources P-2026-11 to P-2026-16, which include this one); the other seven sources
+  are in [part 1](../../governance/reviews/issue-153-2026-11-29-batch-b-review-part-1.md)
+  (`governance/reviews/issue-153-2026-11-29-batch-b-review-part-1.md`). Its outcome was `Corrections
+  required`; the corrections are applied in correction round 1 of the
+  [implementation record](../../governance/reviews/issue-153-2026-11-29-batch-b-implementation.md).
+  The repeat review of the corrected head is to be recorded at
+  `governance/reviews/issue-153-2026-11-29-batch-b-rereview.md` (not yet written).
+- Review date: — (repeat review pending; the first review on 2026-11-29 did not
+  confirm head `37153f9`).

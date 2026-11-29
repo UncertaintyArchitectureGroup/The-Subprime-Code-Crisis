@@ -67,7 +67,11 @@ Every summary result of §4–§5:
   and agents 60%. Reported p = 0.02 (as extracted).
 - **User effort (favourable, with a caveat).** "We find a significant difference in
   user effort between the time spent using copilots and agents (p=0.01)": 25.1 min
-  (SE 6.22) for copilots versus 12.5 min (SE 2.8) for agents. Including the agent's
+  (SE 6.22) for copilots versus 12.5 min (SE 2.8) for agents. Effort covers correct
+  solutions only: Figure 4 caption (verbatim, in parts) "user effort spent to build
+  a correct solution" "(i.e., excluding incomplete or incorrect solutions)." With
+  25% and 60% correct, the two means come from different, small subsets of the 20
+  participants' sessions. Including the agent's
   own action time, "the total amount would be comparable—on average 27.9 minutes."
   §5.2: this "did not necessarily translate into reduced total completion
   time—only reduced user effort" (partial quote).
@@ -77,6 +81,13 @@ Every summary result of §4–§5:
   leaned toward the copilot, not significant (p = 0.07). "Agents were
   significantly preferred over copilots in only 2 out of 6 comparisons" (partial
   quote). A participant: "OpenHands felt a little hard to control".
+- **Future use and competence (§5.1, Table 3; mixed).** §5.1 (verbatim, in
+  parts): "OpenHands is perceived as being significantly more competent than other
+  human programmers" "(F1; p = 0.002)", while "study participants would still often
+  prefer to use GitHub Copilot (F2; p = 0.04)." The F2 item is worded in opposite
+  directions in Table 3 ("Moving forward, I would continue to use OpenHands over
+  Github Copilot") and Appendix C.2 ("… Github Copilot over OpenHands"); the prose
+  gives the reading used here (a preference for the copilot, adverse to the agent).
 - **Interaction (RQ3).** "Agentic workflows are more AI-driven than copilot
   workflows" (partial quote), with human effort largely spent overseeing agent
   actions in debugging; agents also handled environment setup.
@@ -84,7 +95,9 @@ Every summary result of §4–§5:
 ## Derived calculations
 
 60% − 25% = **35 percentage points**; as a relative change this is +140%, so the
-paper's "35% increase" is a percentage-point difference. Counts per condition are
+paper's "35% increase" is a percentage-point difference. The 25.1 versus 12.5
+minute effort means are conditional on a correct solution (25% versus 60% of
+sessions), so their ratio is not an effort effect over all sessions. Counts per condition are
 not reported. User-effort and total-time comparisons use different measures and
 are not combined.
 
@@ -97,8 +110,11 @@ workflows and more transparent, appropriately proactive designs.
 ## Repository interpretation
 
 A small, short study on selected tasks: an agent let novice agent users complete
-more tasks correctly than a copilot and took less of their own time, while total
-elapsed time was similar and understanding of outputs leaned the other way. It is
+more tasks correctly than a copilot and, among correct solutions only, took less
+of their own time, while total elapsed time was similar and understanding of
+outputs leaned the other way. Participants rated the agent more competent than a
+human programmer yet would still often prefer to keep using the copilot
+(p = 0.04). It is
 a favourable bounded result for automation of implementation work; it does not
 measure review, verification effort by others, retained understanding or later
 maintenance. Three of four authors are affiliated with All Hands AI, which develops
@@ -109,8 +125,8 @@ OpenHands.
 | Card | Direction | Why |
 | --- | --- | --- |
 | COD-1 | Context (favourable local result) | Correct completion 25% → 60% with the agent (35 points) on six selected tasks; correctness here is the task outcome, not a delivery endpoint, so the card's activity-versus-useful-change gap is not tested. |
-| ALT-1 | Supports (weak, bounded) | The agent supplied implementation, setup and some debugging functions with less user effort; verification by others and retained understanding were not observed. |
-| HUM-1 | Context | Only perceived understanding of outputs (leaning to the copilot, p = 0.07); no learning or retention test. |
+| ALT-1 | Supports (weak, bounded) | The agent supplied implementation, setup and some debugging functions with less user effort among correct solutions (effort measured only for correct solutions, 25% versus 60% of sessions); verification by others and retained understanding were not observed. |
+| HUM-1 | Context | Only perceived understanding of outputs (leaning to the copilot, p = 0.07) and a stated preference to keep using the copilot (F2, p = 0.04, item wording reversed between Table 3 and Appendix C); no learning or retention test. |
 | ALT-6a | Context | No cost or value outcome beyond user minutes; total elapsed time comparable. |
 | ALT-5 | Context | 20 students, novice agent users, tasks selected to be unsolvable by the agent alone, tool-developer affiliation. |
 
@@ -158,9 +174,18 @@ affiliation is a disclosed relationship, not alleged influence.
 - Primary agent: #153 Batch B implementer (Claude, this session).
 - Proposed independent reviewer: Claude Fable 5.2, in a clean session without the
   author's notes, opening the originals and recomputing numbers (item F-2).
-- Proposed outcome under review: `Confirmed` on 2026-11-29 for the
-  verification-proposal head, the value the front matter carries. This is a
+- Proposed outcome under review: `Confirmed` on 2026-11-29 for the corrected head
+  (correction round 1) under repeat review, the value the front matter carries. This is a
   proposal pending that review, not a review result.
-- Review record: to be added at
-  `governance/reviews/issue-153-2026-11-29-batch-b-independent-review.md`.
-- Review date: — (pending).
+- Review records: the first independent review (Claude Fable 5.2, 2026-11-29,
+  head `37153f9`) is recorded in two parts, [part 1](../../governance/reviews/issue-153-2026-11-29-batch-b-review-part-1.md)
+  (`governance/reviews/issue-153-2026-11-29-batch-b-review-part-1.md`, the seven
+  sources P-2023-03, P-2025-13, P-2025-14 and P-2026-07 to P-2026-10, which include
+  this one); the other six sources are in [part 2](../../governance/reviews/issue-153-2026-11-29-batch-b-review-part-2.md)
+  (`governance/reviews/issue-153-2026-11-29-batch-b-review-part-2.md`). Its outcome was `Corrections
+  required`; the corrections are applied in correction round 1 of the
+  [implementation record](../../governance/reviews/issue-153-2026-11-29-batch-b-implementation.md).
+  The repeat review of the corrected head is to be recorded at
+  `governance/reviews/issue-153-2026-11-29-batch-b-rereview.md` (not yet written).
+- Review date: — (repeat review pending; the first review on 2026-11-29 did not
+  confirm head `37153f9`).
