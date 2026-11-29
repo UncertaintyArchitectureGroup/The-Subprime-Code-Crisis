@@ -2,3 +2,5 @@
 /.obsidian/**
 /Input/**
 /temp/**
+__pycache__/
+*.pyc
