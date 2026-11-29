@@ -1,13 +1,59 @@
 +++
 source_ids = ["P-2026-12"]
 evidence_review = "Reviewed brief"
-integration_audit = "Verified"
-last_verified = "2026-11-29"
+integration_audit = "Needs re-verification"
+last_verified = "—"
 independent_review = "Confirmed"
-current_use = ["REFERENCES.md"]
+current_use = ["REFERENCES.md", "report/appendices/mechanism-hypotheses.md"]
 +++
 
 # He et al.: an enterprise "2×" mandate, AI adoption and review load
+
+## Cluster-end Flow D state — 2026-11-29, #146 (C1)
+
+New use: under [#146](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/146) (C1) the Code, Review and Test cards of the
+[hypothesis register](../../report/appendices/mechanism-hypotheses.md) gain V4 evidence matrices and a dated "Assessment
+after #146 (C1), 2026-11-29". This source appears in these matrix rows: COD-1 `Weakens` / `Weak` (`cmu-vasilescu-group`); COD-2 `Cannot distinguish` / `Weak` (`cmu-vasilescu-group`); REV-1 (review-process component) `Supports` / `Moderate` (`cmu-vasilescu-group`); REV-1 (mechanism and consequences) `Cannot distinguish` / `Moderate` (`cmu-vasilescu-group`); REV-2 `Cannot distinguish` / `Weak` (`cmu-vasilescu-group`);
+the assessment sentences that name it are traced in the
+[C1 implementation record](../../governance/reviews/issue-146-2026-11-29-c1-implementation.md) (section "Flow D integration audit (cluster
+end, same PR)"). `report/appendices/mechanism-hypotheses.md` is added to
+`Current use` here and in the [Source Registry](../SOURCES.md). Source, version
+and findings are unchanged; evidence review stays **Reviewed brief**.
+
+Integration audit is **Needs re-verification**, `Last verified` —. The added
+`Current use` path changes this source's verified integration surface. Its
+previous verification date (2026-11-29, #153) is the date of this
+change, so this PR
+cannot carry a same-PR `Verified` transition: the evidence-state transition
+gate accepts a changed surface that stays `Verified` only with a strictly later
+date. The cluster-end audit of the new use is complete for independent review;
+the final `Verified` transition and its date follow that review in a later
+change. The front-matter `independent_review = "Confirmed"` records the #153
+review of this source and its earlier use; it is not a review of the #146 use.
+The #153 sections below are history: where they state `Verified / 2026-11-29`
+or `REFERENCES.md` as the only use, this section supersedes them.
+
+**Design note, 2026-11-29 (#146 independent review, finding 3).** The review-load
+and review-share figures under "Review load (RQ3, §IV-C)" below — PR volume 3.1×,
+reviewer pool 1.5×, load per reviewer about 2.0×, any human review 89% → 68%,
+automated AI review about 19% → 84%, substantive human review about 39% → 21% —
+are organization-wide before/after series against the January–April 2025
+baseline. The paper (v3, §III-C "Analysis Approach", paragraph "Downstream
+models"; the figures themselves are in §IV-C; quoted from the #146 independent
+review's reading of v3, and the §III-C locator checked by the author against the
+[v3 HTML](https://arxiv.org/html/2607.01904v3) on 2026-11-29 after the repeat
+review, finding N-3) states that "Trends in review supply across the organization
+form a single time series, so we report them descriptively rather than model
+them". They are not difference-in-differences estimates; the staggered
+difference-in-differences design applies to authored PRs per developer (Table I).
+PR volume is total volume, not volume attributed to AI. The Table IV estimates
+(review lead time, total cycle time, comments, rounds, coverage, merge, revert)
+are per-PR regressions on the non-randomized `created-by-ai` label. The strength
+note "moderate for the review-load and coverage observations (large panel,
+within-firm)" below is read accordingly: the register's `Moderate` row for the
+REV-1 review-process component rests on the Table IV per-PR estimates; the load
+and coverage series are one firm's descriptive observations and are not counted
+as a modelled estimate.
 
 ## Current state — 2026-11-29, #153 Batch B
 
@@ -242,8 +288,11 @@ employee is an author.
 
 ## Repository locations using the source
 
-- `REFERENCES.md`: bibliography entry added in #153 Batch B. No report, README,
-  map, protocol or attribution use.
+- `REFERENCES.md`: bibliography entry added in #153 Batch B. No README, map, protocol or attribution use.
+- `report/appendices/mechanism-hypotheses.md` (new in #146 C1, 2026-11-29): rows in the
+  Code, Review and Test evidence matrices (COD-1 `Weakens` / `Weak` (`cmu-vasilescu-group`); COD-2 `Cannot distinguish` / `Weak` (`cmu-vasilescu-group`); REV-1 (review-process component) `Supports` / `Moderate` (`cmu-vasilescu-group`); REV-1 (mechanism and consequences) `Cannot distinguish` / `Moderate` (`cmu-vasilescu-group`); REV-2 `Cannot distinguish` / `Weak` (`cmu-vasilescu-group`)) and the
+  assessment sentences that name this source; see the
+  [C1 implementation record](../../governance/reviews/issue-146-2026-11-29-c1-implementation.md).
 
 ## Repository integration audit
 

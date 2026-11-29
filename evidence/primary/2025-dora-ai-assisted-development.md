@@ -1,13 +1,37 @@
 +++
 source_ids = ["P-2025-10"]
 evidence_review = "Reviewed brief"
-integration_audit = "Verified"
-last_verified = "2026-11-29"
+integration_audit = "Needs re-verification"
+last_verified = "—"
 independent_review = "Confirmed"
-current_use = ["TERMINOLOGY_AND_ATTRIBUTION.md", "REFERENCES.md"]
+current_use = ["TERMINOLOGY_AND_ATTRIBUTION.md", "REFERENCES.md", "report/appendices/mechanism-hypotheses.md"]
 +++
 
 # DORA 2025: AI adoption, throughput, instability and capabilities
+
+## Cluster-end Flow D state — 2026-11-29, #146 (C1)
+
+New use: under [#146](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/146) (C1) the Code, Review and Test cards of the
+[hypothesis register](../../report/appendices/mechanism-hypotheses.md) gain V4 evidence matrices and a dated "Assessment
+after #146 (C1), 2026-11-29". This source appears in these matrix rows: COD-1 `Cannot distinguish` / `Weak` (`dora-survey`); COD-2 `Cannot distinguish` / `Weak` (`dora-survey`); REV-1 (mechanism and consequences) `Cannot distinguish` / `Weak` (`dora-survey`); REV-2 `Cannot distinguish` / `Weak` (`dora-survey`);
+the assessment sentences that name it are traced in the
+[C1 implementation record](../../governance/reviews/issue-146-2026-11-29-c1-implementation.md) (section "Flow D integration audit (cluster
+end, same PR)"). `report/appendices/mechanism-hypotheses.md` is added to
+`Current use` here and in the [Source Registry](../SOURCES.md). Source, version
+and findings are unchanged; evidence review stays **Reviewed brief**.
+
+Integration audit is **Needs re-verification**, `Last verified` —. The added
+`Current use` path changes this source's verified integration surface. Its
+previous verification date (2026-11-29, #153) is the date of this
+change, so this PR
+cannot carry a same-PR `Verified` transition: the evidence-state transition
+gate accepts a changed surface that stays `Verified` only with a strictly later
+date. The cluster-end audit of the new use is complete for independent review;
+the final `Verified` transition and its date follow that review in a later
+change. The front-matter `independent_review = "Confirmed"` records the #153
+review of this source and its earlier use; it is not a review of the #146 use.
+The #153 sections below are history: where they state `Verified / 2026-11-29`
+or `REFERENCES.md` as the only use, this section supersedes them.
 
 ## Current state — 2026-11-29, #153
 
@@ -183,6 +207,10 @@ outcomes, cross-sectional associations, 2025 tools. Partial read (pp. 1–51).
   Source Registry; the path and the `Current use` set are unchanged.
 - Mention without use (inspected, no change): the SoftwareSeni brief and its
   `REFERENCES.md` note say no DORA result is adopted through that source.
+- `report/appendices/mechanism-hypotheses.md` (new in #146 C1, 2026-11-29): rows in the
+  Code, Review and Test evidence matrices (COD-1 `Cannot distinguish` / `Weak` (`dora-survey`); COD-2 `Cannot distinguish` / `Weak` (`dora-survey`); REV-1 (mechanism and consequences) `Cannot distinguish` / `Weak` (`dora-survey`); REV-2 `Cannot distinguish` / `Weak` (`dora-survey`)) and the
+  assessment sentences that name this source; see the
+  [C1 implementation record](../../governance/reviews/issue-146-2026-11-29-c1-implementation.md).
 
 ## Repository integration audit
 

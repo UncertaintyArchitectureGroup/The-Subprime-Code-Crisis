@@ -126,8 +126,10 @@ evidence test and verdicts.
 **Assessment history:** the starting #86 assessment on 2026-10-22 mapped existing
 reviewed evidence; #87 adds the reviewed Chen–Stratton firm study and the explicitly
 dated successor assessments below; #4 adds the reviewed Shen–Tamkin skill-formation
-study and a bounded immediate individual-learning assessment. These are not
-systematic searches of every node.
+study and a bounded immediate individual-learning assessment; #146 (C1) adds
+evidence matrices and a dated assessment to the Code, Review and Test cards on
+2026-11-29, which retains every earlier verdict in those cards and assigns no
+triangulated verdict. These are not systematic searches of every node.
 No full-chain **Plausible — triangulated** verdict
 is assigned. Independent macro/micro evidence can justify that verdict when it
 fits the same scoped proposition, methods and contrary evidence have been assessed,
@@ -605,10 +607,20 @@ causal attribution. The source's two-stage model interprets these patterns but
 does not identify review saturation or prove that AI review is ineffective.
 
 This extends H0-A/H0-B/COD-1's bounded premise and gives REV-1 provisional process
-support. The causal demand/capacity mechanism, quality/ownership consequences,
+support (current verdict in the [Review card](#review--rev-1-and-rev-2)). The causal demand/capacity mechanism, quality/ownership consequences,
 INTG-1/2 and remedies remain Open. The brief records exact coefficients, uncertainty,
 source-reporting discrepancies and the NBER comparison; the [#87 impact report](../../governance/reviews/issue-87-2026-10-22-source-impact.md)
 maps every affected Code/Review/Integration function, including the unmeasured ones.
+
+**Edition note, 2026-11-29 (#146):** every figure in this entry, and every
+Chen–Stratton figure in the Code and Review assessments after #146, is from the
+reviewed **4 August 2026 edition**. That edition is superseded at the same URL
+by a **19 November 2026 edition** with a different sample and different headline
+estimates, which has not been reviewed. The source is
+`Needs re-review` pending a Flow C re-review (see the
+[brief](../../evidence/primary/2026-chen-stratton-firm-production.md)); the
+August figures are not current figures for the source, and no verdict is raised
+on them.
 
 ### E-PENG
 
@@ -673,6 +685,13 @@ useful counterevidence against equating those durations. It does not estimate
 complete production assurance or ownership. The historical version, scaffold/time
 limits and internal count discrepancies remain explicit. It constrains REV-1/2
 and legacy H3/H4 without validating a remedy.
+
+**Version note, 2026-11-29 (#146):** this entry, and every use of the source in
+the Review assessment after #146, rests on the reviewed **arXiv v1** (18 March
+2025), which is still served at its own URL. arXiv lists later versions v2 (30
+March 2025), v3 (25 February 2026) and v4 (10 July 2026), which have not been
+reviewed. The source is `Needs re-review` pending a Flow C re-review (see the
+[brief](../../evidence/primary/2025-metr-task-horizon.md)); no verdict rests on it.
 
 ### E-SHEN-TAMKIN
 
@@ -1163,6 +1182,93 @@ change size. COD-1 retains its existing **Provisional support**; COD-2 remains
 **Open**. Durable understanding and maintainable team handoff remain separate
 gaps. #92 continues to own the full Code-node assessment.
 
+**Assessment after #146 (C1), 2026-11-29:** COD-1 retains **Provisional support**;
+COD-2 remains **Open**. The assessment uses only sources that were `Verified` in the
+[Source Registry](../../evidence/SOURCES.md) on this date, including the phase 1
+intake (#153), before the #146 per-cluster Flow D reset (the registry shows each
+source's current state); each linked brief owns the figures below. The
+[implementation record](../../governance/reviews/issue-146-2026-11-29-c1-implementation.md)
+lists every source considered and why it was included or left out.
+
+*COD-1.* Two independent observational families carry the support. NBER's
+selected public-GitHub cohorts show commits rising far more than releases
+(headline about +240% versus +30%), with positive releases. Chen–Stratton's
+Jellyfish firm telemetry, in the reviewed 4 August 2026 edition, shows about
++23% PRs per active worker-month with agent adoption against an uncertain +3%
+resolved-issue estimate (about −6% to +12%); that edition is superseded by a
+19 November 2026 edition, not yet reviewed, with different estimates, pending
+Flow C re-review ([edition note](#e-chen-stratton)).
+Faros's vendor telemetry adds a third, weak and descriptive family: within-team
+gains (+98% merged PRs) with no significant company-level correlation for
+throughput, DORA metrics or quality KPIs. The verdict is not raised. Neither
+moderate family measures correct, accepted useful change: releases of recently
+contributed-to repositories and resolved Jira issues are later-stage output
+proxies, NBER's outcome populations differ, and Chen–Stratton supplies no formal
+test of the difference. Against the claim at an acceptance boundary, He et al.'s
+enterprise panel finds the adoption coefficient nearly unchanged when re-estimated
+on merged PRs (+0.347 versus +0.354, with the merge rate drifting from 91% to 85%);
+correctness was not measured there and the merge gate itself changed as automated
+review grew. The task experiments — Peng; METR's 2025 trial and its 2026 update;
+Chen et al.; Balepur et al.; Shen–Tamkin; Bergh et al.; Gardella et al.;
+Kazemitabaar et al. — report favourable, adverse or uncertain local results on
+task time, correctness or learning. None compares candidate activity with accepted
+change, so they cannot distinguish COD-1; they stay visible as local evidence, not
+as an overall productivity verdict. Stray et al. find no significant commit change
+at NAV, an absent trigger rather than a test. He et al.'s Cursor panel, Agarwal
+et al. (one author family with the enterprise study) and Xu et al. report activity,
+rework or static-structure proxies without an accepted-change endpoint. DORA 2025
+associates adoption with higher self-reported throughput and code quality and with
+higher instability; it has no activity-to-accepted-change contrast. Rivals: ALT-3
+(scope, experimentation, counting) and ALT-5 (selection, calendar) remain live for
+every supporting row; ALT-1/2 fit where merged or released counts keep pace. A
+comparison of candidate activity with an independently assessed correct and
+accepted change measure in two independent settings would test the claim directly;
+proportional gains at comparable quality would weaken it there.
+
+*COD-2.* No `Verified` source evaluates task selection or a constrained change-size
+intervention against actual practice. Average PR size rose with adoption in Faros
+(+154%) and median PR size in He et al.'s enterprise panel (35 to 61 lines): this
+describes exposure, not the remedy. Armesto and Kolb's agentic configurations
+all have more granular backlogs than the traditional baseline (5,850 versus 3,200
+tasks), yet only the later ones (V3, V4) coincide with lower validation issue
+load, while the tool-centric ones (V1, V2) had higher load; the versions are
+cumulative, retrospective and vendor-authored, not ablations. DORA 2025 names small batches as a moderator, with its capabilities
+chapter unread. Descriptive adoption is not counted as an evaluation. Next owner:
+[#92](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/92)
+under [#146](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/146).
+
+**Evidence matrix — COD-1 — verdict: Provisional support**
+
+| Source | Direction | Strength | Independence family |
+| --- | --- | --- | --- |
+| P-2026-01 | Supports | Moderate | nber-github-cohorts |
+| P-2026-04 | Supports | Moderate | jellyfish-firm-telemetry |
+| P-2025-11 | Supports | Weak | faros-vendor-telemetry |
+| P-2026-12 | Weakens | Weak | cmu-vasilescu-group |
+| P-2025-12 | Cannot distinguish | Weak | cmu-vasilescu-group |
+| P-2026-02 | Cannot distinguish | Weak | cmu-vasilescu-group |
+| P-2025-03 | Cannot distinguish | Weak | xu-oss-did |
+| P-2025-10 | Cannot distinguish | Weak | dora-survey |
+| P-2023-01 | Cannot distinguish | Weak | github-copilot-rct |
+| P-2025-01 | Cannot distinguish | Weak | metr-productivity |
+| P-2026-03 | Cannot distinguish | Weak | metr-productivity |
+| P-2025-14 | Cannot distinguish | Weak | stray-nav-case |
+| P-2025-13 | Cannot distinguish | Weak | openhands-agent-study |
+| P-2026-14 | Cannot distinguish | Weak | balepur-comprehension-rct |
+| P-2026-05 | Cannot distinguish | Weak | shen-tamkin-rct |
+| P-2026-15 | Cannot distinguish | Weak | bergh-novice-rct |
+| P-2026-10 | Cannot distinguish | Weak | gardella-pairing-study |
+| P-2023-03 | Cannot distinguish | Weak | kazemitabaar-novice-rct |
+
+**Evidence matrix — COD-2 — verdict: Open**
+
+| Source | Direction | Strength | Independence family |
+| --- | --- | --- | --- |
+| P-2026-09 | Cannot distinguish | Weak | armesto-chiron-vendor |
+| P-2026-12 | Cannot distinguish | Weak | cmu-vasilescu-group |
+| P-2025-11 | Cannot distinguish | Weak | faros-vendor-telemetry |
+| P-2025-10 | Cannot distinguish | Weak | dora-survey |
+
 ### Review — REV-1 and REV-2
 
 **Boundary and comparison:** an admitted change receives a quality decision and a knowledgeable team takes responsibility for it. Compare similar risk/scope and reviewer familiarity under actual review practice, including existing automation. Measure admitted service demand and quality-preserving capacity independently of queue length. Follow through review, a delayed capability check and a defined post-release defect/recovery window.
@@ -1203,6 +1309,159 @@ Open for the specified demand/capacity mechanism and quality/ownership
 consequences**. REV-2 remains **Open**. #93 retains the full quality and ownership
 assessment; no review practice is validated by the new learning result.
 
+**Assessment after #146 (C1), 2026-11-29:** REV-1 keeps its split, with the same two parts.
+REV-1's review-process component retains **Provisional support**.
+Its demand/capacity mechanism and quality/ownership consequences remain **Open**.
+REV-2 remains **Open**. Only sources that were `Verified` on this date are used;
+each linked brief owns the figures below, and the
+[implementation record](../../governance/reviews/issue-146-2026-11-29-c1-implementation.md)
+lists every source considered.
+
+*REV-1, review-process component.* Scope: in the observed settings, review
+elapsed time is longer with AI or agent adoption; this is an association, not a
+volume-linked or causal relation. Two independent moderate families bear on it,
+but they share only one measure, review elapsed time. Chen–Stratton (Jellyfish
+firm telemetry; figures from the reviewed 4 August 2026 edition, superseded by a
+19 November 2026 edition pending Flow C re-review, see the
+[edition note](#e-chen-stratton)) reports, with agent adoption, 3.45 additional
+elapsed days from submission to merge on a 7.03-day baseline (approximate 95%
+interval +0.31 to +6.59 days, as the brief records it), with more formal change
+requests and comments per PR and a larger share of workers reviewing at least
+one PR. That share measures participation, not load per reviewer. Its agent
+plots for merge latency, change requests and reviewer participation show
+pre-period estimates below zero that rise toward the reference period, and no
+pretrend test is reported. He et al. (one enterprise, separate proprietary data)
+estimate, post-mandate, review lead time +0.181 and total cycle time +0.202 (log
+points, about +20% and +22%) for AI-labelled PRs against other PRs; this
+Table IV estimate is a per-PR regression on a non-randomized label. He et al.
+alone report per-reviewer load: organization-wide PR volume 3.1× against a
+reviewer pool 1.5× over a January–April 2025 baseline, so load per reviewer
+about 2.0×, and substantive human review falling from about 39% to about 21% of
+PRs. These load and coverage figures are descriptive organization-level series: the
+authors "report them descriptively rather than model them". PR volume is total
+volume, not volume attributed to AI. Per-reviewer load therefore rests on
+one family and one descriptive series. Two weak families agree in direction:
+Faros's within-team telemetry (review time +91%, average PR size +154%) and the
+Linux Foundation survey's maintainer reports (increased review time reported by
+64%, 55% and 46% of maintainers on large, medium and small projects;
+self-reported). Limiting evidence: in He et al. the organization-level
+90th-percentile cycle time peaked and receded in 2026, and the label shows no
+significant effect on review rounds or human coverage per PR; Chen–Stratton's
+assistant estimates show no significant change in merge elapsed time, formal
+change requests or comments per PR (only reviewer participation rises,
+modestly); in the Linux Foundation survey solo maintainers report reduced review
+time approaching or exceeding an increase. Cihan et al.'s rise in average
+closure time (5h52m to 8h20m) follows an AI reviewer, not more AI-generated
+demand, and Xu et al.'s core review-count estimate is uncertain (p = .086);
+neither distinguishes the claim. The verdict is not raised: only elapsed time is
+measured by both moderate families, one of them is cited from a superseded
+edition, and the pre-period movement limits attribution. A later upgrade limited
+to review elapsed time could be considered after the Flow C re-review of
+Chen–Stratton. This verdict covers elapsed waiting and process observations
+only. It does not establish active review labour, a capacity shortfall, lost
+quality or lost ownership. It would be weakened by comparable settings in which
+AI or agent adoption leaves review elapsed time unchanged, or by evidence that
+the patterns come from selection or pre-existing trends (ALT-5).
+
+*REV-1, demand/capacity mechanism and quality/ownership consequences.* No
+`Verified` source independently estimates service demand and available competent
+review time, measures active review effort, escaped defects or team
+explanation/recovery, or links them to the observed waiting. He et al.'s
+short-horizon proxies show no harm (reverts fell; the fix-minus-placebo
+difference is null, p = 0.78) while automated review replaced much human coverage;
+the source cannot tell a function preserved by automation from one weakened but
+not yet visible. METR's internal scoring exercise, where scoring was faster than
+implementation, weakens equating checking time with doing time (arXiv v1;
+later versions not yet reviewed, pending Flow C re-review,
+[version note](#e-metr-horizon)). Kaufman et al.
+find that programmers accepted about half of incorrect LLM-generated
+postconditions without any overload, so a quality gap can arise without the
+demand mechanism. Individual comprehension results (Shen–Tamkin, Bergh et al.,
+Balepur et al.) are adjacent to the ownership gate and measure no team ownership.
+NBER, Faros, Xu et al., the Linux Foundation survey, He et al.'s Cursor panel,
+DORA 2025 (no relationship with friction; its verification-cost reading is an
+authors' conjecture), Armesto and Kolb (longer validation under tool-centric use,
+retrospective and vendor-authored) and GitHub's vendor commentary describe or
+assert the mechanism without measuring capacity. ALT-1 (automation or added
+reviewers absorb the load) and ALT-2 (transitional adaptation, compatible with
+the receding cycle time) remain undistinguished from the thesis.
+
+*REV-2.* Three independent studies now test components of "appropriate AI
+assistance" and point against them as tested. Crupi et al.: ChatGPT-4 Turbo
+reproduced 10% of 447 human review recommendations (23% with partial matches),
+about 43% of sampled extra comments were meaningful, and with fuller context it
+approved 56% of changes with no issues; the authors expect it to increase review
+cost. Kaufman et al. (a controlled single-function task, so weak for production
+review): generated comments gave no overall accuracy benefit in
+judging assertions, lengthened responses, and under-specified comments raised
+confidence. Cihan et al.: with an LLM reviewer, 73.8% of automated comments were
+resolved but average closure time rose, with one of three projects faster. These
+weaken the narrower claim that the tested aids preserve detection at lower cost,
+and fit ALT-6b for those aids. None evaluates the specified combination of AI
+assistance, risk-based review and smaller batches against actual practice, or
+measures escaped defects or ownership, and Crupi et al. leave a complementary role
+open; a weakened verdict for the AI-assistance component was considered and not
+assigned for those reasons. The tested aids did not deliver as tested. A split
+REV-2 verdict is a possible future refinement, not a pending decision. Balepur et al.'s exploratory association between
+file-by-file acceptance of agent edits and comprehension (n = 7 versus 6)
+suggests, but does not test, a review practice. Du et al.'s automated triage of
+static-analysis alarms is adjacent (see TST-2). Adoption without evaluation is not
+counted as support: automated review coverage in He et al. (about 19% to 84%),
+near-80% firm take-up of AI review tools in Chen–Stratton (4 August 2026 edition,
+superseded, pending Flow C re-review), small batches as DORA moderators, Linux
+Foundation policies and self-reported review time savings, and GitHub's "roughly
+a third" claim, which has no stated basis. METR's scoring counterexample bounds effort claims
+(arXiv v1, pending Flow C re-review; [version note](#e-metr-horizon)).
+Next owner: [#93](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/93)
+under [#146](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/146).
+
+**Evidence matrix — REV-1 (review-process component) — verdict: Provisional support**
+
+| Source | Direction | Strength | Independence family |
+| --- | --- | --- | --- |
+| P-2026-04 | Supports | Moderate | jellyfish-firm-telemetry |
+| P-2026-12 | Supports | Moderate | cmu-vasilescu-group |
+| P-2025-11 | Supports | Weak | faros-vendor-telemetry |
+| P-2026-16 | Supports | Weak | linux-foundation-survey |
+| P-2024-03 | Cannot distinguish | Weak | beko-case-study |
+| P-2025-03 | Cannot distinguish | Weak | xu-oss-did |
+
+**Evidence matrix — REV-1 (demand/capacity mechanism and quality/ownership consequences) — verdict: Open**
+
+| Source | Direction | Strength | Independence family |
+| --- | --- | --- | --- |
+| P-2026-04 | Cannot distinguish | Moderate | jellyfish-firm-telemetry |
+| P-2026-12 | Cannot distinguish | Moderate | cmu-vasilescu-group |
+| P-2025-02 | Weakens | Weak | metr-horizon |
+| P-2026-13 | Cannot distinguish | Weak | kaufman-assertion-study |
+| P-2026-01 | Cannot distinguish | Weak | nber-github-cohorts |
+| P-2025-11 | Cannot distinguish | Weak | faros-vendor-telemetry |
+| P-2026-16 | Cannot distinguish | Weak | linux-foundation-survey |
+| P-2025-03 | Cannot distinguish | Weak | xu-oss-did |
+| P-2025-12 | Cannot distinguish | Weak | cmu-vasilescu-group |
+| P-2025-10 | Cannot distinguish | Weak | dora-survey |
+| P-2026-09 | Cannot distinguish | Weak | armesto-chiron-vendor |
+| P-2026-05 | Cannot distinguish | Weak | shen-tamkin-rct |
+| P-2026-15 | Cannot distinguish | Weak | bergh-novice-rct |
+| P-2026-14 | Cannot distinguish | Weak | balepur-comprehension-rct |
+| D-2025-11 | Cannot distinguish | Weak | github-vendor-commentary |
+
+**Evidence matrix — REV-2 — verdict: Open**
+
+| Source | Direction | Strength | Independence family |
+| --- | --- | --- | --- |
+| P-2026-08 | Weakens | Moderate | usi-review-comparison |
+| P-2026-13 | Weakens | Weak | kaufman-assertion-study |
+| P-2024-03 | Weakens | Weak | beko-case-study |
+| P-2026-14 | Cannot distinguish | Weak | balepur-comprehension-rct |
+| P-2026-07 | Cannot distinguish | Weak | tencent-alarm-triage |
+| P-2026-12 | Cannot distinguish | Weak | cmu-vasilescu-group |
+| P-2026-04 | Cannot distinguish | Weak | jellyfish-firm-telemetry |
+| P-2025-10 | Cannot distinguish | Weak | dora-survey |
+| P-2026-16 | Cannot distinguish | Weak | linux-foundation-survey |
+| P-2025-02 | Cannot distinguish | Weak | metr-horizon |
+| D-2025-11 | Cannot distinguish | Weak | github-vendor-commentary |
+
 ### Test — TST-1 and TST-2
 
 **Boundary and comparison:** candidate behavior receives reproducible evidence against defined expectations and failure boundaries. Compare equivalent tasks with jointly generated code/tests against the stated baseline using independently grounded requirements/checks. Follow through acceptance, regression and a stated field-defect window; keep test creation, execution and triage effort separate.
@@ -1221,6 +1480,57 @@ assessment; no review practice is validated by the new learning result.
 **Critical outcomes and decision:** test/domain and accountable release owners agree semantic, reliability and security floors. They accept coverage/cost tradeoffs with explicit residual uncertainty. The intended downstream gains are fewer consequential failures, easier safe change and lower lifecycle burden, not more test artifacts.
 
 **Starting verdict, 2026-10-22:** TST-1 **Open**; TST-2 **Open**. The register specifies a discriminating test; it has not measured shared-error prevalence, causal deterioration or remedy efficacy. Next owner: [#94](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/94), coordinated with #90.
+
+**Assessment after #146 (C1), 2026-11-29:** TST-1 and TST-2 remain **Open**. Only
+sources that were `Verified` on this date are used; each linked brief owns the
+figures below, and the
+[implementation record](../../governance/reviews/issue-146-2026-11-29-c1-implementation.md)
+lists every source considered.
+
+*TST-1.* No `Verified` source observes joint generation of code and tests or
+compares missed requirement violations against independently grounded checks.
+Kaufman et al. find that programmers accepted about half of incorrect
+LLM-generated postconditions in a controlled single-function task: a human check
+of generated specifications can miss errors, but shared-assumption exposure in
+delivered code was not studied. He et al.'s "quality assurance as a major
+bottleneck" for Cursor adopters is the authors' interpretation; testing was not
+measured. Armesto and Kolb's higher validation-stage issue load under
+tool-centric agent use is retrospective and vendor-authored and does not say how
+tests were produced. The logical possibility of a shared error still does not
+establish its prevalence or an AI-caused increase.
+
+*TST-2.* Du et al. support one narrow part. At Tencent, LLM-plus-static-analysis
+triage eliminated 94–98% of false alarms with the better hybrid technique
+(LLM4PFA, the authors' own) at low machine cost, but recall on true bugs was
+0.75–0.88, below the firm's 90% threshold, and human effort was not measured.
+Lower false-alarm burden with lost true detections meets the card's weakening
+condition in part (worse relevant detection), so the study does not show better
+assurance per total effort. Provisional support was considered and not assigned:
+one company's data, the authors' own technique, unmeasured human effort, and a
+detection loss whose acceptability the source leaves to the owner. Kaufman et al.
+bear on oracle independence only indirectly, through humans checking generated
+oracles. Armesto and Kolb's acceptance-criteria validation coincides with lower
+issue load in cumulative, non-ablated platform versions. ALT-1 (automated triage
+supplies part of the alarm-review function) is partly consistent; ALT-6b is
+undecided because the cost of missed true bugs is not valued. Next owner:
+[#94](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/94)
+under [#146](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/146).
+
+**Evidence matrix — TST-1 — verdict: Open**
+
+| Source | Direction | Strength | Independence family |
+| --- | --- | --- | --- |
+| P-2026-13 | Cannot distinguish | Weak | kaufman-assertion-study |
+| P-2025-12 | Cannot distinguish | Weak | cmu-vasilescu-group |
+| P-2026-09 | Cannot distinguish | Weak | armesto-chiron-vendor |
+
+**Evidence matrix — TST-2 — verdict: Open**
+
+| Source | Direction | Strength | Independence family |
+| --- | --- | --- | --- |
+| P-2026-07 | Supports | Weak | tencent-alarm-triage |
+| P-2026-13 | Cannot distinguish | Weak | kaufman-assertion-study |
+| P-2026-09 | Cannot distinguish | Weak | armesto-chiron-vendor |
 
 ### Integration — INTG-1 and INTG-2
 

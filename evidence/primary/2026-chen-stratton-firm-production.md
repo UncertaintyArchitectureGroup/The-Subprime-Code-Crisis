@@ -1,13 +1,60 @@
 +++
 source_ids = ["P-2026-04"]
-evidence_review = "Reviewed brief"
-integration_audit = "Verified"
-last_verified = "2026-10-24"
+evidence_review = "Needs re-review"
+integration_audit = "Needs re-verification"
+last_verified = "—"
 independent_review = "Confirmed"
 current_use = ["README.md", "report/01_the_illusion.md", "report/02_broken_mechanics.md", "report/appendices/mechanism-hypotheses.md", "REFERENCES.md"]
 +++
 
 # Chen–Stratton: AI adoption and firm software production
+
+## Flow C state — 2026-11-29, #146 (C1): newer edition not yet reviewed
+
+**Dated note, 2026-11-29.** The independent review of the #146 (C1) change
+([record](../../governance/reviews/issue-146-2026-11-29-c1-independent-review.md),
+finding 1) found that the canonical URL (`https://fion.ac/jellyfish.pdf`) now
+serves a later edition: title page "Current: November 19, 2026", "First: January
+7, 2026", "Job Market Paper". Its figures differ materially from the 4 August
+2026 edition reviewed in this brief: 655 firms, 720,542 workers and data from
+January 2021 to August 2026 (this brief: 718 firms, 725,938 workers, data to
+March 2026); with agents, pull requests opened +35.7%, issues +13.7% (called
+"borderline significant"), epics +18.0%, and time from review submission to
+merge +56.1%. These figures come from the reviewer's helper-model text
+conversion of pages 1–32 only; the new edition's review-process section,
+coefficients, standard errors and pre-period plots were not reached. **The 19
+November edition has not been reviewed.** Nothing in this brief or in the
+repository is based on it, and its figures are recorded here only to identify
+the change. The 4 August edition (SHA256 below) is no longer served at the URL.
+
+This is a Flow C trigger (changed or superseded source). Under the
+[status model](../../governance/status-model.md#flow-c--changed-or-superseded-source)
+the source is set to **Evidence review = Needs re-review**, **Integration audit
+= Needs re-verification**, **Last verified = —** here and in the
+[Source Registry](../SOURCES.md). The `Verified` / 2026-11-29 proposal that the
+#146 verification-proposal commit (F-1) made for this source is **withdrawn**.
+The statement in that commit's section that "Source, version and findings are
+unchanged" is **withdrawn**: the source version changed. The front-matter
+`independent_review = "Confirmed"` records the earlier reviews of the 4 August
+edition and its earlier uses; it is not a review of the 19 November edition or
+of the #146 use.
+
+Repository use while re-review is pending: the
+[hypothesis register](../../report/appendices/mechanism-hypotheses.md) keeps
+this source's #146 matrix rows (COD-1 `Supports` / `Moderate`; REV-1
+(review-process component) `Supports` / `Moderate`; REV-1 (mechanism and
+consequences) `Cannot distinguish` / `Moderate`; REV-2 `Cannot distinguish` /
+`Weak`; all `jellyfish-firm-telemetry`). They describe the reviewed 4 August
+edition, and the register marks its Chen–Stratton figures as from that edition,
+superseded by the 19 November edition pending Flow C re-review. No verdict is
+raised on this source, and no figure from the new edition is used. The other
+uses in `Current use` (`README.md`, `report/01_the_illusion.md`,
+`report/02_broken_mechanics.md`, `REFERENCES.md`) also fall under this Flow C
+re-review. Follow-up: Flow C re-review of P-2026-04 against the 19 November
+edition (new brief version, then a complete re-audit of every use), recorded in
+the [C1 implementation record](../../governance/reviews/issue-146-2026-11-29-c1-implementation.md).
+The dated checkpoints below are history; this section supersedes them as the
+current state.
 
 ## Final #124 changed-use integration checkpoint — 2026-10-24
 

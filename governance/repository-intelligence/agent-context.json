@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "75af5080d6f6c64c554382725b407a0e1d63044c13f6099c9e2aff3223cea111",
+    "digest": "a722363850396bb3dd6073f60ab5da32c21f045caf14b5e05a1c198e30240595",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -62,7 +62,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "c2ba606075bc8fd1c2644297446ed07a47c95f7f2263197c768eadb8be364f79"
+        "sha256": "7b7ac9e7f54f3c1128a8d33826183feffe204ef5217ebd4e17513217e25c6d92"
       },
       {
         "path": "CITATION.cff",
@@ -127,7 +127,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "a8f39e576e68b2e9a58a8bdc6a29622855c8d1145646991dcbe220dbc5827dd6"
+        "sha256": "08377bc97749d3a726acde3d0a8120d815fc8a8fe51de10979a24bea6148c7e9"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -177,7 +177,7 @@
       {
         "path": "evidence/documentary/2025-github-code-review-ownership.md",
         "identity_mode": "content",
-        "sha256": "2e9f3663fdb92f5716dd7e44daf408ec4b0043be32665a41dd95da6bcb9ca124"
+        "sha256": "6db39c7741b85c53265c89097cf02dd2d4c78cf5a9f8d81b7ac604351eba0f61"
       },
       {
         "path": "evidence/documentary/2025-microsoft-fy25q2-ai-run-rate.md",
@@ -217,12 +217,12 @@
       {
         "path": "evidence/primary/2023-copilot-task-productivity.md",
         "identity_mode": "content",
-        "sha256": "0ff34e0f3717d8b2cedbe4e45f45e10a81db0f4fb919aa1537a02f3147d754bb"
+        "sha256": "e781ef727858f9b5c46c9f1191c5d69e069337a5625b6cec3c04f2000993a16b"
       },
       {
         "path": "evidence/primary/2023-kazemitabaar-novice-code-generators.md",
         "identity_mode": "content",
-        "sha256": "17937c9c76db691c9b6d2d70d6fc117a3d83d48b417a259032b0ae3f8ee1f1a4"
+        "sha256": "d6699fdd30141d22c7602a96c20dca876fec642e4f3766c38370202f5d027b2a"
       },
       {
         "path": "evidence/primary/2023-mckinsey-developer-task-study.md",
@@ -232,7 +232,7 @@
       {
         "path": "evidence/primary/2024-cihan-automated-code-review.md",
         "identity_mode": "content",
-        "sha256": "9bd44be959d26da4629b5751c14a11180f38f87f315bfa51a1b430e2ed8654f0"
+        "sha256": "35fb87c95d784e06c792df8e8142cc3894f7059a24bc6e3926b7c9c0ecf373ba"
       },
       {
         "path": "evidence/primary/2024-dora-accelerate-state-of-devops.md",
@@ -247,7 +247,7 @@
       {
         "path": "evidence/primary/2025-chen-agent-vs-copilot.md",
         "identity_mode": "content",
-        "sha256": "f5f641e2ee59f8438ff09610342852297042bd5ac8e10f4ca1db6ffe44189f34"
+        "sha256": "3f56c05e58310400ea85e479f2b6f5577b119296c79a633ce79add93e1125f2f"
       },
       {
         "path": "evidence/primary/2025-cloudzero-ai-budget-intentions.md",
@@ -262,12 +262,12 @@
       {
         "path": "evidence/primary/2025-dora-ai-assisted-development.md",
         "identity_mode": "content",
-        "sha256": "f6b0285cb3629095ca34f60e3a298aed1c287e6ed1ac7eae671de8040f25bf54"
+        "sha256": "2668db34b609af84169c1881737b03ec56adbe4e61892b8aaa150354d554aa12"
       },
       {
         "path": "evidence/primary/2025-faros-ai-productivity-paradox.md",
         "identity_mode": "content",
-        "sha256": "f0dc7faf877ece34f866fe8fa6dbc4e12bccad6c65c8ff62fb7ab93ab6dde2e8"
+        "sha256": "3b27dd7e874629d5b40504e64b46029e51053b266a7b601cb3860a895cced5cc"
       },
       {
         "path": "evidence/primary/2025-gitclear-code-quality.md",
@@ -282,7 +282,7 @@
       {
         "path": "evidence/primary/2025-he-cursor-velocity-quality.md",
         "identity_mode": "content",
-        "sha256": "f1bcebe8b2a5afa0e203a5b00d6b57bde58177731231512fa39cce532901d8c1"
+        "sha256": "479bc2fa96d2a25723ff946af556948d96e20559a68c59c01ca46b88b17bfeeb"
       },
       {
         "path": "evidence/primary/2025-mckinsey-ai-adoption-value.md",
@@ -297,32 +297,32 @@
       {
         "path": "evidence/primary/2025-metr-experienced-developer-productivity.md",
         "identity_mode": "content",
-        "sha256": "20e4cf88b4c770fe20d4b78d9aa47a5d3fca62bd08cb2ba168b7feedf89fd134"
+        "sha256": "ed72002c5b956d763061bdd1eaabc62f36282fa235f80eb18e4c18deda61d12d"
       },
       {
         "path": "evidence/primary/2025-metr-task-horizon.md",
         "identity_mode": "content",
-        "sha256": "d0ed34fe60fcce88cd1a6d869e0077ae4daa3c6df592c934a2be0e79d981a795"
+        "sha256": "1e6119c20f53730f7bdb4c7c48cd972913d7749da5914f5ff9436fe69052367b"
       },
       {
         "path": "evidence/primary/2025-stray-nav-copilot-longitudinal.md",
         "identity_mode": "content",
-        "sha256": "4c53e734e42830c4d1f6ad275fc476509b8636477e8bd5061b3a1b47682e4ef8"
+        "sha256": "db184150a1758e09661db38da4d3272144475570d91c3ca8541ba733fa0b050e"
       },
       {
         "path": "evidence/primary/2025-xu-copilot-oss-activity.md",
         "identity_mode": "content",
-        "sha256": "36354be0835a612eb83d6ad9a357bc995a50e046f0409c62411edd71d41cb1e7"
+        "sha256": "2627d3df800da3259dff97b78f54de21ff4690384cade3fcc66ae9f5a8829fc4"
       },
       {
         "path": "evidence/primary/2026-agarwal-agent-adoption.md",
         "identity_mode": "content",
-        "sha256": "762cd8b208c159bd4e924b2d9965ed544cf3a331d6e83f236343e0e457185efb"
+        "sha256": "d4ce994e9220b5b87d53ab4cb7fd37ec62629c716f4a2165f0c66d1504e95304"
       },
       {
         "path": "evidence/primary/2026-ai-impacts-skill-formation.md",
         "identity_mode": "content",
-        "sha256": "b5422a0625b121b9672544ce22c538f8dac356c58b8b7474d62ba3c57612f1e4"
+        "sha256": "8fc2d5be818a92bbecdc5df383118088c736cdff5f8fa3e365edc4c1b5fc5b36"
       },
       {
         "path": "evidence/primary/2026-anthropic-employment-and-organization.md",
@@ -332,57 +332,57 @@
       {
         "path": "evidence/primary/2026-armesto-orchestrated-delivery.md",
         "identity_mode": "content",
-        "sha256": "f332e550f165b03a4c58818575483caa1fd96e1f45c93d8effc3bb053f325830"
+        "sha256": "fc38303ac95b91bf8f915e008d3ad37a0a0ef2e2d59253ce7574a66954493896"
       },
       {
         "path": "evidence/primary/2026-balepur-agent-comprehension.md",
         "identity_mode": "content",
-        "sha256": "7d1287b95f5ab05f0af288c38a30fa6cfc61b4a20a39290494065fa9354ae022"
+        "sha256": "f823bf0943b13cb9a53b49291d0716ee970585bf64a9dad2e34bb86fa5751672"
       },
       {
         "path": "evidence/primary/2026-bergh-chatgpt-retention-ownership.md",
         "identity_mode": "content",
-        "sha256": "fe780d4fe82a5c7a909e6fbdd8f795168bd1adb171553b1b3593546186b75d31"
+        "sha256": "661d189fe2188269e26d603c7426577e9a93469f50e8f72d06acf6438d4c81ea"
       },
       {
         "path": "evidence/primary/2026-chen-stratton-firm-production.md",
         "identity_mode": "content",
-        "sha256": "ce0ac4709d22582e41487bed602466a9409bc8e22980a0f0c42e2f1e252b247e"
+        "sha256": "8b537340eda00c77987e512b8545247c295c451f93934d3de4724247a8b2360c"
       },
       {
         "path": "evidence/primary/2026-crupi-manual-vs-automated-review.md",
         "identity_mode": "content",
-        "sha256": "77199f3d549a90f4240cc1a1eedee258250f0f757d70e0710da7e4e2e7d43037"
+        "sha256": "4acfa3fa29ae04791f0449f9adff97d02d5c373e060e8934f79ac21953e67256"
       },
       {
         "path": "evidence/primary/2026-du-llm-static-false-positives.md",
         "identity_mode": "content",
-        "sha256": "70490a9d8c9fdd3b193c17c80d00a3c60d4c886030182a84206c5482c2eb7419"
+        "sha256": "87ced6f21f08d066c01d1c29680b3615a2b2077401db8ca7195fad95a9aca14b"
       },
       {
         "path": "evidence/primary/2026-gardella-pair-programming-retention.md",
         "identity_mode": "content",
-        "sha256": "003a6f3ad57d5ff19f22bbeff016e20db01dff64c051c6999335f001158957e1"
+        "sha256": "0917ad85b48781e9196dbded5c73ae39e29729424cc128a87f08fb2fb7c67e9c"
       },
       {
         "path": "evidence/primary/2026-he-enterprise-2x-mandate.md",
         "identity_mode": "content",
-        "sha256": "c71c89e2d850a0ff1474dff64dfff22287cfadf4801e239c0b377588adaac3bd"
+        "sha256": "2200556ac8e873a348b6fe3805f34f3e6a10fbb47e71098311083a47b34dcd11"
       },
       {
         "path": "evidence/primary/2026-kaufman-llm-assertion-judgment.md",
         "identity_mode": "content",
-        "sha256": "54b46860d4f78c0e6ec5aa4064a61ac1429c63ffcac7ef3d90da899841a84614"
+        "sha256": "6fd70b1fa32ec9b773533ecc3e126df453e45fa53ce8261b27936df53d818c07"
       },
       {
         "path": "evidence/primary/2026-linux-foundation-oss-genai-survey.md",
         "identity_mode": "content",
-        "sha256": "3c3167158412fa52335ba6e69ac787aaabcc94a786577e1b4aeca8bcf986b452"
+        "sha256": "5825f62ad811d3e29183817b0fce56cf144d52b1be2f519c136acab1827808c0"
       },
       {
         "path": "evidence/primary/2026-metr-productivity-design-update.md",
         "identity_mode": "content",
-        "sha256": "ec81ba89ba557f15b0d304373a193be93858ce7115f860a538e3e57618d2ce59"
+        "sha256": "da20df1f7694ba85c9c7c3b06d7e81ea8f91f7b6788c6ae0795357d20b5e0ff4"
       },
       {
         "path": "evidence/primary/2026-singh-deferred-ai-hints.md",
@@ -392,7 +392,7 @@
       {
         "path": "evidence/primary/2026-writing-code-vs-shipping-code.md",
         "identity_mode": "content",
-        "sha256": "a513739805567d33f64b337cc263e02b9d7d3ecb165b062f9bf54bdd6da3f646"
+        "sha256": "6a096b088de2405a2423bb1821a0bcff6de8200ae9ab8ff6db1d6fd725f8c9a9"
       },
       {
         "path": "evidence/primary/README.md",
@@ -502,7 +502,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "e771ea4f7cca2b55d509bc55015c373aee656d0a72a6ac178cfba8760c619485"
+        "sha256": "daa817ea9022d7b5cf0e9039617d709b97c202da630a0319fd6f7938d9e59927"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -748,6 +748,26 @@
         "path": "governance/reviews/issue-145-2026-11-29-w2-review-3.md",
         "identity_mode": "content",
         "sha256": "9777bd042c7a089c68438ad7dca90878e5c66b942d870ce599abeff9c1ee22de"
+      },
+      {
+        "path": "governance/reviews/issue-146-2026-11-29-c1-implementation.md",
+        "identity_mode": "content",
+        "sha256": "30c1c467ee85e701190599c9429ea7a9ee5c9dfb0e5f8b21b64e8e46fa4bac9c"
+      },
+      {
+        "path": "governance/reviews/issue-146-2026-11-29-c1-independent-review.md",
+        "identity_mode": "content",
+        "sha256": "7cfec15b84e856c4f45e85650f9c19e968d6aabbf6448c52a86aaee78eade481"
+      },
+      {
+        "path": "governance/reviews/issue-146-2026-11-29-c1-rereview.md",
+        "identity_mode": "content",
+        "sha256": "a346a9a6f3a2ad214d28a2f5a70f7c5a8c669bbd2a52333aaace5114184d6114"
+      },
+      {
+        "path": "governance/reviews/issue-146-2026-11-29-c1-review-3.md",
+        "identity_mode": "content",
+        "sha256": "1d18bfb71b7989c381180159a0f633d7aa434fd8c3837eeab0ab8f7f746ca891"
       },
       {
         "path": "governance/reviews/issue-153-2026-11-29-batch-b-implementation.md",
@@ -1250,6 +1270,11 @@
         "sha256": "3832c2373e6b05a1a4ca5eb03d6286356e38069e4023a7ea646c079804039dde"
       },
       {
+        "path": "governance/work-records/2026-11-29-issue-146-c1-matrices.toml",
+        "identity_mode": "content",
+        "sha256": "c594cdf90c5b097282af03431ed9e8e598386b6dc63a7bbcf0b5cc6493f96dd9"
+      },
+      {
         "path": "governance/work-records/2026-11-29-issue-153-phase1-batch-b.toml",
         "identity_mode": "content",
         "sha256": "49a89a24d41c669cd1922e66a3de9f2cd0907e4112d8ad8ad4bc3d0602a800cf"
@@ -1312,7 +1337,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "bc6c3c15b9f3ad94760c17e3e51e729e2291a79c5b682cb7adc34a7a78fd0d56"
+        "sha256": "661716648d0fcfc2559981550b2a6b6b5c6f6b7521a7dbb43cb32e6dcd60a0ed"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -1955,7 +1980,7 @@
       "source": "Shen & Tamkin, [*How AI Impacts Skill Formation*](https://arxiv.org/abs/2601.20245v2), arXiv v2, submitted 1 February 2026; v1 28 January 2026; reviewed object is a preprint",
       "evidence_review": "Reviewed brief",
       "integration_audit": "Verified",
-      "last_verified": "2026-10-23",
+      "last_verified": "2026-11-29",
       "can_support": "Immediate individual learning and task-completion observations in a randomized unfamiliar-library task; percentage/sample-reporting limits; no measured durable skill or shared ownership",
       "current_use": "`README.md`, `report/02_broken_mechanics.md`, `report/appendices/mechanism-hypotheses.md`, `REFERENCES.md`",
       "brief_path": "evidence/primary/2026-ai-impacts-skill-formation.md"
@@ -1963,10 +1988,10 @@
     {
       "id": "P-2026-04",
       "path": "evidence/SOURCES.md",
-      "source": "Chen & Stratton, [*Artificial Intelligence in the Firm: Bottlenecks in Software Production*](https://fion.ac/jellyfish.pdf), Job Market Paper, 4 August 2026; first version 7 January 2026",
-      "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-10-24",
+      "source": "Chen & Stratton, [*Artificial Intelligence in the Firm: Bottlenecks in Software Production*](https://fion.ac/jellyfish.pdf), Job Market Paper, 4 August 2026 (reviewed edition); first version 7 January 2026; a 19 November 2026 edition at the same URL is not yet reviewed (Flow C)",
+      "evidence_review": "Needs re-review",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "Firm-level coding, uncertain tracked completion and review-process estimates; observational adoption and pre-period movements; no measured ownership or active review labor",
       "current_use": "`README.md`; `report/01_the_illusion.md`; `report/02_broken_mechanics.md`; `report/appendices/mechanism-hypotheses.md`; `REFERENCES.md`",
       "brief_path": "evidence/primary/2026-chen-stratton-firm-production.md"
@@ -1977,7 +2002,7 @@
       "source": "Demirer, Musolff & Yang, *Writing Code vs. Shipping Code*, NBER WP35275, May 2026 revised September 2026; original PDF pinned, May history retained",
       "evidence_review": "Reviewed brief",
       "integration_audit": "Verified",
-      "last_verified": "2026-10-24",
+      "last_verified": "2026-11-29",
       "can_support": "September observational outcome estimates, positive releases, calibrated model and separate marketplace proxies; no identified universal bottleneck",
       "current_use": "`README.md`; `report/01_the_illusion.md` Ch1 synthesis; `report/02_broken_mechanics.md` Ch7 cross-reference; `report/appendices/mechanism-hypotheses.md`; `REFERENCES.md`; `evidence/primary/2026-chen-stratton-firm-production.md` (bounded comparison)",
       "brief_path": "evidence/primary/2026-writing-code-vs-shipping-code.md"
@@ -1988,7 +2013,7 @@
       "source": "METR, *Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity*",
       "evidence_review": "Reviewed brief",
       "integration_audit": "Verified",
-      "last_verified": "2026-10-23",
+      "last_verified": "2026-11-29",
       "can_support": "Randomized task-time effect for experienced contributors in familiar mature open-source repositories with early-2025 tools; not a universal seniority effect",
       "current_use": "`README.md` Evidence Map and outcome boundary; `report/01_the_illusion.md` Chapter 1 and references; `report/03_the_aftermath.md` Chapter 8 opening; `REFERENCES.md`; `evidence/primary/2023-copilot-task-productivity.md` (comparison boundary); `evidence/primary/2026-metr-productivity-design-update.md` (historical result); `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2025-metr-experienced-developer-productivity.md"
@@ -1999,7 +2024,7 @@
       "source": "METR, *We are Changing our Developer Productivity Experiment Design* (2026-02-24)",
       "evidence_review": "Reviewed brief",
       "integration_audit": "Verified",
-      "last_verified": "2026-10-23",
+      "last_verified": "2026-11-29",
       "can_support": "Follow-up experiment and first-party account of selection and measurement limits; not a reliable estimate of current productivity magnitude",
       "current_use": "`README.md` Evidence Map; `report/01_the_illusion.md` Chapter 1 and references; `report/03_the_aftermath.md` Chapter 8 opening; `REFERENCES.md`; `evidence/primary/2025-metr-experienced-developer-productivity.md` (interval restatement and temporal update); `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2026-metr-productivity-design-update.md"
@@ -2007,10 +2032,10 @@
     {
       "id": "P-2025-02",
       "path": "evidence/SOURCES.md",
-      "source": "METR, *Measuring AI Ability to Complete Long Tasks*, arXiv v1 (18 March 2025); author post 19 March with later live-chart data",
-      "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-10-23",
+      "source": "METR, *Measuring AI Ability to Complete Long Tasks*, arXiv v1 (18 March 2025) (reviewed version, still served at its own URL); later arXiv versions v2 (30 March 2025), v3 (25 February 2026) and v4 (10 July 2026, adds an author) are not yet reviewed (Flow C); author post 19 March with later live-chart data",
+      "evidence_review": "Needs re-review",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "Historical v1 benchmark methods/trend and bounded internal-PR scoring evidence; not current-model thresholds, global reliability or production review demand",
       "current_use": "`README.md`; `report/02_broken_mechanics.md` Ch5; `report/appendices/mechanism-hypotheses.md`; `REFERENCES.md`",
       "brief_path": "evidence/primary/2025-metr-task-horizon.md"
@@ -2021,7 +2046,7 @@
       "source": "Xu et al., *AI-Assisted Programming Decreases the Productivity of Experienced Developers*",
       "evidence_review": "Reviewed brief",
       "integration_audit": "Verified",
-      "last_verified": "2026-10-23",
+      "last_verified": "2026-11-29",
       "can_support": "Language-availability DiD estimates of OSS project/contributor activity and rework/review-count proxies; not seniority, review hours or net delivery loss",
       "current_use": "`README.md` Evidence Map; `report/01_the_illusion.md` Ch1/Ch4 and references; `REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2025-xu-copilot-oss-activity.md"
@@ -2032,7 +2057,7 @@
       "source": "Agarwal et al., *AI IDEs or Autonomous Agents? Measuring the Impact of Coding Agents*",
       "evidence_review": "Reviewed brief",
       "integration_audit": "Verified",
-      "last_verified": "2026-10-24",
+      "last_verified": "2026-11-29",
       "can_support": "Repository-month activity and static-metric estimates by observable adoption history; not per-feature debt, human cognitive load or functional correctness",
       "current_use": "`README.md` Evidence Map; `report/01_the_illusion.md` Ch1/Ch4/Ch5 and references; `REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2026-agarwal-agent-adoption.md"
@@ -2043,7 +2068,7 @@
       "source": "Peng et al., *The Impact of AI on Developer Productivity*",
       "evidence_review": "Reviewed brief",
       "integration_audit": "Verified",
-      "last_verified": "2026-10-23",
+      "last_verified": "2026-11-29",
       "can_support": "Reduced completion time conditional on completing a standardized JavaScript task; not enterprise throughput or a universal experience effect",
       "current_use": "`README.md` task-acceleration claim and Evidence Map; `report/01_the_illusion.md` Chapter 1 and references; `report/03_the_aftermath.md` Chapter 8 opening; `REFERENCES.md`; `evidence/primary/2025-metr-experienced-developer-productivity.md` (cross-study interpretation); `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2023-copilot-task-productivity.md"
@@ -2141,10 +2166,10 @@
       "path": "evidence/SOURCES.md",
       "source": "Cihan et al., [*Automated Code Review In Practice*](https://arxiv.org/abs/2412.18531v2), arXiv v2, 28 December 2024 (v1 24 December); ICSE 2025 SEIP per arXiv comment, published version not checked",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-11-29",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "One firm's unadjusted before/after observations of an LLM review tool: comment resolution, longer average PR closure, diverging projects; no detection or ownership measure",
-      "current_use": "`REFERENCES.md`",
+      "current_use": "`REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2024-cihan-automated-code-review.md"
     },
     {
@@ -2152,10 +2177,10 @@
       "path": "evidence/SOURCES.md",
       "source": "DORA / Google Cloud, *State of AI-assisted Software Development 2025* (v. 2025.2), with announcement (2025-09-23) and AI Capabilities Model post (2025-12-10); pp. 1–51 read, VSM chapter held",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-11-29",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "Cross-sectional survey associations of AI adoption with higher throughput and instability, and DORA's capability interpretation; not causal, magnitudes not adopted",
-      "current_use": "`TERMINOLOGY_AND_ATTRIBUTION.md`; `REFERENCES.md`",
+      "current_use": "`TERMINOLOGY_AND_ATTRIBUTION.md`; `REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2025-dora-ai-assisted-development.md"
     },
     {
@@ -2163,10 +2188,10 @@
       "path": "evidence/SOURCES.md",
       "source": "Faros AI, *The AI Productivity Paradox Report 2025* (report page, 2025-07-23; data as of June 2025); full report not read",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-11-29",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "Vendor-customer telemetry: within-team activity, PR size and review-time increases with adoption, no significant company-level correlation; not causal",
-      "current_use": "`TERMINOLOGY_AND_ATTRIBUTION.md`; `REFERENCES.md`",
+      "current_use": "`TERMINOLOGY_AND_ATTRIBUTION.md`; `REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2025-faros-ai-productivity-paradox.md"
     },
     {
@@ -2174,10 +2199,10 @@
       "path": "evidence/SOURCES.md",
       "source": "He, Miller, Agarwal, Kästner & Vasilescu, [*Speed at the Cost of Quality*](https://arxiv.org/abs/2511.04427v3), arXiv v3, 26 January 2026 (v1 6 November 2025); MSR '26",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-11-29",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "OSS matched DiD: transient velocity gain, persistent warning/complexity increases, GMM-estimated later slowdown; same author family as P-2026-02",
-      "current_use": "`REFERENCES.md`",
+      "current_use": "`REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2025-he-cursor-velocity-quality.md"
     },
     {
@@ -2185,10 +2210,10 @@
       "path": "evidence/SOURCES.md",
       "source": "Kazemitabaar, Chow, Ma, Ericson, Weintrop & Grossman, [*Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming*](https://arxiv.org/abs/2302.07427v2), arXiv v2, 21 February 2023 (v1 15 February); CHI '23 per arXiv, ACM version not checked",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-11-29",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "Young novices (n = 69): large assisted authoring gains; unaided modification, immediate and one-week tests not significantly different; not equivalence or professional skill",
-      "current_use": "`REFERENCES.md`",
+      "current_use": "`REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2023-kazemitabaar-novice-code-generators.md"
     },
     {
@@ -2196,10 +2221,10 @@
       "path": "evidence/SOURCES.md",
       "source": "Chen, Talwalkar, Brennan & Neubig, [*Code with Me or for Me?*](https://arxiv.org/abs/2507.08149v2), arXiv v2, 13 September 2025 (submitted 10 July); preprint",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-11-29",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "20-person study: agent raised correct completion 25% to 60% (35 points) and cut user effort on correct solutions, total time comparable; tool-developer affiliation",
-      "current_use": "`REFERENCES.md`",
+      "current_use": "`REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2025-chen-agent-vs-copilot.md"
     },
     {
@@ -2207,10 +2232,10 @@
       "path": "evidence/SOURCES.md",
       "source": "Stray, Brandtzæg, Wivestad, Barbala & Moe, [*Developer Productivity With and Without GitHub Copilot*](https://arxiv.org/abs/2509.20353v2), arXiv v2, 28 January 2026 (v1 24 September 2025); HICSS-59 per arXiv",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-11-29",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "One public-sector case, 39 developers: no significant commit-activity change, adopters already more active; not equivalence or delivery",
-      "current_use": "`REFERENCES.md`",
+      "current_use": "`REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2025-stray-nav-copilot-longitudinal.md"
     },
     {
@@ -2218,10 +2243,10 @@
       "path": "evidence/SOURCES.md",
       "source": "Du et al., [*Reducing False Positives in Static Bug Detection with LLMs*](https://arxiv.org/abs/2601.18844v1), arXiv v1, 26 January 2026; preprint",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-11-29",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "One firm's alarm triage: hybrid LLM filtering (LLM4PFA) removed 94–98% of false alarms with recall 0.75–0.88 (both hybrid techniques: 0.84–0.98, recall 0.65–0.88); interview-based manual time; author/employer conflicts",
-      "current_use": "`REFERENCES.md`",
+      "current_use": "`REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2026-du-llm-static-false-positives.md"
     },
     {
@@ -2229,10 +2254,10 @@
       "path": "evidence/SOURCES.md",
       "source": "Crupi, Tufano & Bavota, [*Studying Quality Improvements Recommended via Manual and Automated Code Review*](https://arxiv.org/abs/2602.11925v1), arXiv v1, 12 February 2026; ICPC '26 per manuscript, not checked",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-11-29",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "Retrospective OSS comparison: ChatGPT matched 10% (23% with partial) of 447 human recommendations; ~43% of sampled extra comments meaningful",
-      "current_use": "`REFERENCES.md`",
+      "current_use": "`REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2026-crupi-manual-vs-automated-review.md"
     },
     {
@@ -2240,10 +2265,10 @@
       "path": "evidence/SOURCES.md",
       "source": "Armesto & Kolb, [*Orchestrating Human-AI Software Delivery*](https://arxiv.org/abs/2603.20028v1), arXiv v1, 20 March 2026; preprint by the platform developer",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-11-29",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "Retrospective descriptive record, one firm: tool-centric agent use lengthened validation; orchestrated versions shorter with fewer issues; effort modelled, not causal",
-      "current_use": "`REFERENCES.md`",
+      "current_use": "`REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2026-armesto-orchestrated-delivery.md"
     },
     {
@@ -2251,10 +2276,10 @@
       "path": "evidence/SOURCES.md",
       "source": "Gardella, Prather, Leinonen, Denny, Pettit & Riggs, [*Fast and Forgettable*](https://arxiv.org/abs/2604.18538v1), arXiv v1, 20 April 2026; preprint",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-11-29",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "22 novices, Copilot versus a human pair: higher performance and lower workload; one-week retest difference imprecise (absolute ns, decrement marginal)",
-      "current_use": "`REFERENCES.md`",
+      "current_use": "`REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2026-gardella-pair-programming-retention.md"
     },
     {
@@ -2273,10 +2298,10 @@
       "path": "evidence/SOURCES.md",
       "source": "He, Agarwal, Denisov-Blanch, Azaletskiy, Koyejo & Vasilescu, [*AI Writes Faster Than Humans Can Review*](https://arxiv.org/abs/2607.01904v3), arXiv v3, 11 November 2026 (submitted 3 July); preprint",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-11-29",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "One firm's observational panel: 1.46× authored PRs with AI adoption (main estimate), review load per reviewer 2×, automated review replacing human coverage; short-horizon quality proxies not worse; same author family as P-2025-12/P-2026-02",
-      "current_use": "`REFERENCES.md`",
+      "current_use": "`REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2026-he-enterprise-2x-mandate.md"
     },
     {
@@ -2284,10 +2309,10 @@
       "path": "evidence/SOURCES.md",
       "source": "Kaufman, Brun, Murali & Endres, [*Programmers Are Poor and Overconfident Judges of LLM-Generated Assertions*](https://arxiv.org/abs/2607.08885v1), arXiv v1, 9 July 2026; preprint",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-11-29",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "Controlled task, 86 programmers: 49% accuracy on incorrect assertions; generated comments no overall benefit, under-specified ones less accurate than exact ones",
-      "current_use": "`REFERENCES.md`",
+      "current_use": "`REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2026-kaufman-llm-assertion-judgment.md"
     },
     {
@@ -2295,10 +2320,10 @@
       "path": "evidence/SOURCES.md",
       "source": "Balepur, Baumler, Chen, Choi, Rudinger & Boyd-Graber, [*(Im)Paired Programming*](https://arxiv.org/abs/2607.26375v1), arXiv v1, 29 July 2026; preprint; main-outcome group means are figure-only and not read",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-11-29",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "Randomized, 54 students: editing agent raised initial success, lowered comprehension; extension with chatbot not better after adjustment",
-      "current_use": "`REFERENCES.md`",
+      "current_use": "`REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2026-balepur-agent-comprehension.md"
     },
     {
@@ -2306,10 +2331,10 @@
       "path": "evidence/SOURCES.md",
       "source": "Bergh, Tag, Vassar & Renzella, [*Your Programming Students' Cognition with ChatGPT*](https://arxiv.org/abs/2609.21194v1), arXiv v1, 18 September 2026; preprint",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-11-29",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "55 novices: higher scores, lower immediate and 48-hour recall and ownership with ChatGPT; no detected difference in decay (p = .391, not an equivalence test); not durable or team ownership",
-      "current_use": "`REFERENCES.md`",
+      "current_use": "`REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2026-bergh-chatgpt-retention-ownership.md"
     },
     {
@@ -2317,10 +2342,10 @@
       "path": "evidence/SOURCES.md",
       "source": "Boysel & Lai / Linux Foundation Research, [*Navigating Open Source Software Development in the Generative AI Era*](https://www.linuxfoundation.org/research/oss-development-gen-ai-era-2026?hsLang=en), October 2026, DOI 10.70828/BUHS3754; institutional survey report",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-11-29",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "Self-selected survey (234): self-reported time savings alongside maintainer reports of longer review and low-quality and/or AI-generated PRs; not observed times",
-      "current_use": "`REFERENCES.md`",
+      "current_use": "`REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2026-linux-foundation-oss-genai-survey.md"
     },
     {
@@ -2504,10 +2529,10 @@
       "path": "evidence/SOURCES.md",
       "source": "Elle Shwer / GitHub, [*Code review in the age of AI: Why developers will always own the merge button*](https://github.blog/ai-and-ml/generative-ai/code-review-in-the-age-of-ai-why-developers-will-always-own-the-merge-button/) (2025-07-14)",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-11-29",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "Vendor statement that review keeps quality and knowledge/ownership functions with AI reviewers; unquantified interview basis",
-      "current_use": "`REFERENCES.md`",
+      "current_use": "`REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/documentary/2025-github-code-review-ownership.md"
     },
     {
@@ -3662,6 +3687,34 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-146-2026-11-29-c1-implementation.md",
+      "title": "Issue #146 (C1) implementation record — Code, Review and Test matrices and verdicts",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-146-2026-11-29-c1-independent-review.md",
+      "title": "Issue #146 (C1) — independent review of the Code, Review and Test matrices, verdicts and Flow D state",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-146-2026-11-29-c1-rereview.md",
+      "title": "Issue #146 (C1) — repeat independent review of the correction-round-1 head",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-146-2026-11-29-c1-review-3.md",
+      "title": "Issue #146 (C1) — third independent review, of the correction-round-2 head",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-153-2026-11-29-batch-b-implementation.md",
       "title": "Issue #153 phase 1, Batch B — Flow A implementation record",
       "instructions": [
@@ -4357,6 +4410,13 @@
     {
       "path": "governance/work-records/2026-11-29-issue-145-w2-attribution.toml",
       "title": "governance/work-records/2026-11-29-issue-145-w2-attribution.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-11-29-issue-146-c1-matrices.toml",
+      "title": "governance/work-records/2026-11-29-issue-146-c1-matrices.toml",
       "instructions": [
         "AGENTS.md"
       ]

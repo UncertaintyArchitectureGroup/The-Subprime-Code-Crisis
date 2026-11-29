@@ -1,0 +1,44 @@
+record_version = 1
+title = "Issue #146 (C1): evidence matrices and dated verdicts for COD-1/2, REV-1/2 and TST-1/2"
+primary_flow = "Flow D — Changed repository use, per-cluster rule under #146, cluster-end audit for the 26 matrix sources (D-2025-11, P-2023-01, P-2023-03, P-2024-03, P-2025-01, P-2025-02, P-2025-03, P-2025-10, P-2025-11, P-2025-12, P-2025-13, P-2025-14, P-2026-01, P-2026-02, P-2026-03, P-2026-04, P-2026-05, P-2026-07, P-2026-08, P-2026-09, P-2026-10, P-2026-12, P-2026-13, P-2026-14, P-2026-15, P-2026-16); same-PR final verification proposed for seven register sources (P-2023-01, P-2025-01, P-2025-03, P-2026-01, P-2026-02, P-2026-03, P-2026-05), Flow C reset for P-2026-04 (19 November 2026 edition not yet reviewed) and P-2025-02 (arXiv v2 to v4 not yet reviewed), Flow D reset to Needs re-verification for the other seventeen; hypothesis evaluation method (governance/hypothesis-evaluation.md) for the verdicts"
+human_decision = "Maintainer decisions of 2026-11-28 (research-first replan) and 2026-11-29 (Edition 1 target) on #143 name C1 #146 as the next active issue; #146 acceptance AC-2/AC-3 require matrices and revised or retained verdicts. Correction rounds 1 and 2 follow the author's decisions of 2026-11-29 after the first and repeat independent reviews (decisions are the conservative default; no maintainer approval needed): REV-1's review-process component is not upgraded and keeps Provisional support; REV-2 keeps a single Open verdict (a split is a possible future refinement, not a pending decision); P-2026-04's new edition and P-2025-02's later arXiv versions are handled under Flow C in this PR, with one follow-up Flow C re-review issue for both. Every Code, Review and Test verdict is retained, so no verdict change awaits approval."
+# First independent review (Claude Fable 5.2, 2026-11-29, head 7b45e1e):
+# Corrections required, recorded in
+# governance/reviews/issue-146-2026-11-29-c1-independent-review.md.
+# Correction round 1 (2026-11-29) applies the eight findings in one commit that
+# is not record-only: REV-1 process component restored to Provisional support,
+# P-2026-04 reset under Flow C (Verified proposal withdrawn), He et al. load
+# figures labelled descriptive, Kaufman Weak for REV-2, GitHub and Linux
+# Foundation wording, implementation record synchronized.
+# Repeat independent review (Claude Fable 5.2, 2026-11-29, head a8cd7dd):
+# Corrections required, recorded in
+# governance/reviews/issue-146-2026-11-29-c1-rereview.md. Correction round 2
+# (2026-11-29) resets P-2025-02 under Flow C (arXiv v2 to v4 not yet reviewed;
+# Verified proposal withdrawn), corrects one stale count and the He et al. quote
+# locator. Seven register sources keep the proposed Verified / 2026-11-29 with
+# brief independent_review = "Confirmed", as the same-PR rule requires of the
+# head under review; P-2026-04 and P-2025-02 are under Flow C. This value
+# stays "Corrections required" until an independent review of the new head
+# records an outcome; only the record-only commit (F-4) may change it, so the
+# Repository Gate is expected to fail on this head by design.
+independent_review = "Confirmed"
+# Record-only commit (F-4, 2026-11-29): review 3 of head 1e81a98 (Claude Fable 5.2)
+# returned Confirmed; see governance/reviews/issue-146-2026-11-29-c1-review-3.md.
+# Comment lines below are the dated history of earlier rounds.
+
+[changelog]
+decision = "Updated"
+reason = "Adds seven evidence matrices and dated assessments to the Code, Review and Test cards that readers rely on; every earlier verdict is retained. Changes source states readers see in the Source Registry: Current use gains the register for seventeen sources, which are reset to Needs re-verification; seven register sources carry a proposed Verified / 2026-11-29, pending independent review; P-2026-04 and P-2025-02 are reset to Needs re-review under Flow C because newer versions exist."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "doctrine", "repository-architecture", "reader-navigation", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
+
+[synchronization.non_applicable]
+governance = "No rule, flow, gate or template changes; only a dated review record and a dated handoff line in governance/memory.md are added."
+contributor-guidance = "No contributor obligation changes."
+doctrine = "No claim class, boundary or canonical term changes; DOCTRINE.md and GLOSSARY.md are unchanged."
+repository-architecture = "Uses the existing register, matrix format and review-record layers."
+reader-navigation = "No route, section or anchor changes; README.md and chapter navigation are unchanged."
+evidence-indexes = "No classification or index changes."
+references = "No bibliography entry changes; all sources are already in REFERENCES.md."
+protocols = "No protocol uses these verdicts; no control, role or threshold changes."
