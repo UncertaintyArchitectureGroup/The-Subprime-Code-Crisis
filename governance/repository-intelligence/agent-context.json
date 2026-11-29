@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "a810411f63068e9f76978a3edbe25245d85af1a2516d3639f79277ddb7c6dda7",
+    "digest": "c8f31df8759181750c2c3cad46f3df969b7366f72f5213f992deed58a742094d",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -843,6 +843,11 @@
         "path": "governance/reviews/issue-158-2026-11-29-review-4.md",
         "identity_mode": "content",
         "sha256": "e2b5bae9a9c77cbd250e8eb9eef7be2f0ab30faee5ee3f3518f6fe4d83fc3542"
+      },
+      {
+        "path": "governance/reviews/issue-158-2026-11-29-review-5.md",
+        "identity_mode": "content",
+        "sha256": "c5615e8004286e57a458c34f87c9305fd0fb17dad196e363da45f1ab42fc4024"
       },
       {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
@@ -3845,6 +3850,13 @@
     {
       "path": "governance/reviews/issue-158-2026-11-29-review-4.md",
       "title": "Issue #158 — independent review 4: status-statement sync after review 3",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-158-2026-11-29-review-5.md",
+      "title": "Issue #158 — independent review 5: completion of the status sync after review 4",
       "instructions": [
         "AGENTS.md"
       ]
