@@ -21,7 +21,7 @@
 ## Evidence
 
 - Review record: reviewer Claude Fable 5.2 in a separate clean session; AC-1–AC-4 met; eight non-material observations O-1–O-8.
-- 2026-11-29: #153 Batch A registered nine objects (P-2024-02/03, P-2025-10/11/12, D-2025-11, S-2023-01, S-2025-06/07); P-2024-02 `Brief in progress` (DORA 2024 PDF unreachable); others `Reviewed brief / In progress`, awaiting independent review. #111 left 14 proposed Flow A candidates (Batch B).
+- 2026-11-29: #153 Batch A registered nine objects (P-2024-02/03, P-2025-10/11/12, D-2025-11, S-2023-01, S-2025-06/07); P-2024-02 `Brief in progress` (DORA 2024 PDF unreachable); others `Reviewed brief` with proposed `Verified / 2026-11-29` on the verification-proposal head; first independent review returned `Corrections required`, corrections applied in correction round 1, repeat review pending. #111 left 14 proposed Flow A candidates (Batch B).
 
 ## Next actions
 

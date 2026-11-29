@@ -51,8 +51,9 @@ projects were analysed. The tool is Qodo PR Agent, deployed as "CodeReviewBot";
 the paper names GPT-4-32K in §III-A and §VI-C but GPT-4 Turbo in §I (a
 source-internal inconsistency). Data: 4,335 pull requests, of which 1,568 were
 created after adoption; a per-PR survey (38 PRs rated, ten authors responding)
-and a general survey (23 responses). Comparison: closure time before versus after
-tool introduction, independent-samples t-test; no adjustment for PR size or other
+and a general survey (22 respondents used: 23 responses received, one without
+consent to inclusion in published results, §IV-B; the abstract says 22).
+Comparison: closure time before versus after tool introduction, independent-samples t-test; no adjustment for PR size or other
 confounders is described; an outlier threshold covering 93% of PRs and a
 main-branch filter were applied.
 

@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "3e8f52360b7ed9f00cd3a4f1aaf3be69923bc3d0f25e4e9989433853b6b34191",
+    "digest": "7e89ac211a66cec7ee04d78c91bc2f54f8b8e67ff9ae8cd81f4f4cfb7e6fb706",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -62,7 +62,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "78743adc20d835a34e0e1f53ccca746f5d8373ec532094852e0b40784250091c"
+        "sha256": "bed5bc0dc22ea5766b5e6033d92129f51633fd6baf048d1f81a3de7af86ba914"
       },
       {
         "path": "CITATION.cff",
@@ -107,7 +107,7 @@
       {
         "path": "TERMINOLOGY_AND_ATTRIBUTION.md",
         "identity_mode": "content",
-        "sha256": "2f471c8f0e71ddca18c11d66abfe434acdf2fc3b39e779f909c34b628949a5cf"
+        "sha256": "bfd3a3dcf4e69ce78331a3d9fb5890bc3b3659669f3d158804f4dba019edc12f"
       },
       {
         "path": "assets/Pasted image 20260209153307.png",
@@ -227,12 +227,12 @@
       {
         "path": "evidence/primary/2024-cihan-automated-code-review.md",
         "identity_mode": "content",
-        "sha256": "fdb6dee52f16260623e9622a72d17463aa41c480f225d5057dfe90eb0af01428"
+        "sha256": "9bd44be959d26da4629b5751c14a11180f38f87f315bfa51a1b430e2ed8654f0"
       },
       {
         "path": "evidence/primary/2024-dora-accelerate-state-of-devops.md",
         "identity_mode": "content",
-        "sha256": "3eb8a0f6c557d3078b38f0527fdd7412f3230c7f137daa3051dc514249f7d387"
+        "sha256": "1616f9fd344a02db5900531a85ee71be80ba8472fcb087f0d78caabddbff24c3"
       },
       {
         "path": "evidence/primary/2024-stackoverflow-ai-attitudes.md",
@@ -252,12 +252,12 @@
       {
         "path": "evidence/primary/2025-dora-ai-assisted-development.md",
         "identity_mode": "content",
-        "sha256": "9a0c310e2255ffe9cdde79ba8257b83a5d1a4380ea015452d0ae9e78200a0234"
+        "sha256": "f6b0285cb3629095ca34f60e3a298aed1c287e6ed1ac7eae671de8040f25bf54"
       },
       {
         "path": "evidence/primary/2025-faros-ai-productivity-paradox.md",
         "identity_mode": "content",
-        "sha256": "0ba17b1b20b69a32779ed37bf875ea70e259554af720c1d9a7a6a06d9fcfe82c"
+        "sha256": "f0dc7faf877ece34f866fe8fa6dbc4e12bccad6c65c8ff62fb7ab93ab6dde2e8"
       },
       {
         "path": "evidence/primary/2025-gitclear-code-quality.md",
@@ -337,12 +337,12 @@
       {
         "path": "evidence/secondary/2023-boeckeler-genai-delivery.md",
         "identity_mode": "content",
-        "sha256": "f453f4d8cfb2d1cf8165511d2ad9b6ccf679f586f203830b7120ea05e4d54f72"
+        "sha256": "1524c278016f120309dd66a443c3db12869db27b8cd01ff4aa2da57a0393da92"
       },
       {
         "path": "evidence/secondary/2025-bain-pilots-to-payoff.md",
         "identity_mode": "content",
-        "sha256": "9b728d53b2ecf17c5b5d545fcaf90e7214fa26aee123cb8ba76ffb5e91deeec9"
+        "sha256": "fb722c3da24e51a246b4c682b23df154685ca5b940ac7c49dfeb427e60b0d7a9"
       },
       {
         "path": "evidence/secondary/2025-banandre-mckinsey-summary.md",
@@ -357,7 +357,7 @@
       {
         "path": "evidence/secondary/2025-patzak-ai-assistant-measurement.md",
         "identity_mode": "content",
-        "sha256": "17c8c9811c475e299834d9d92be2b98d4a0a3ce844154bf5d9eecc70b63e3f89"
+        "sha256": "653a9d4d467b5dca2e7e46e5a56ba78f02fe87c69acdc78644b3800c236bd9aa"
       },
       {
         "path": "evidence/secondary/2025-softwareseni-review-synthesis.md",
@@ -437,7 +437,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "dca30cccb04f8eef09304d6ba0a8f73355e8038b78d59a85909d622fde302323"
+        "sha256": "ec4ea5cbf1b3a969015bc383aa6feae835d6be99aad5838cf38e8386026e4a24"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -687,7 +687,12 @@
       {
         "path": "governance/reviews/issue-153-2026-11-29-implementation.md",
         "identity_mode": "content",
-        "sha256": "9e3313cc95d617f710d2b4b2de4d9e1bb1b43b386382de6d8201a4c02d53557b"
+        "sha256": "d6d7c6d4bfb34d118a000928a63d2d720a356f6cfd7f03604d513da589708ad1"
+      },
+      {
+        "path": "governance/reviews/issue-153-2026-11-29-independent-review.md",
+        "identity_mode": "content",
+        "sha256": "bb096b06282e8f12a92e0a090afad06299fba82cc4e0680306f5481a8b485327"
       },
       {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
@@ -3315,6 +3320,13 @@
     {
       "path": "governance/reviews/issue-153-2026-11-29-implementation.md",
       "title": "Issue #153 phase 1, Batch A — Flow A implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-153-2026-11-29-independent-review.md",
+      "title": "Issue #153 phase 1, Batch A — independent review of the verification-proposal head",
       "instructions": [
         "AGENTS.md"
       ]

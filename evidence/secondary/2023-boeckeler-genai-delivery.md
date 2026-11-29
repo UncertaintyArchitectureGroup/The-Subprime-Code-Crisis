@@ -122,8 +122,9 @@ later tools are outside its scope. No funding statement is given.
   mechanism": names Thoughtworks among organizations whose public statements the
   R0 search located, and cites the R0 record. Organization-level mention only; no
   finding or number from this source is attributed.
-  Since F-3 the same sentence also names S-2023-01 with a link to the Source
-  Registry; the path and the `Current use` set are unchanged.
+  Since F-3 (as corrected in correction round 1) the same sentence also names
+  S-2023-01 among the five sources with reviewed evidence briefs, with a link to the
+  Source Registry; the path and the `Current use` set are unchanged.
 
 ## Repository integration audit
 

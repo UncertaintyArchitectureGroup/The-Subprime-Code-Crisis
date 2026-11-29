@@ -107,8 +107,9 @@ anecdotal. No funding statement beyond authorship by an AWS employee.
   mechanism": names AWS among organizations whose statements the R0 search
   located, citing the R0 record. Organization-level mention only; it also covers
   the later Patzak post (C19), which is not registered.
-  Since F-3 the same sentence also names S-2025-07 with a link to the Source
-  Registry; the path and the `Current use` set are unchanged.
+  Since F-3 (as corrected in correction round 1) the same sentence also names
+  S-2025-07 among the five sources with reviewed evidence briefs, with a link to the
+  Source Registry; the path and the `Current use` set are unchanged.
 
 ## Repository integration audit
 

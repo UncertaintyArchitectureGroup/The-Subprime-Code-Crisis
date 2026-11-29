@@ -93,13 +93,23 @@ are in the unread methodology chapter.
 - p. 3: "Without this foundation, AI creates localized pockets of productivity
   that are often lost to downstream chaos."
 - p. 35: "Widespread adoption doesn't automatically equal widespread value."
-- p. 40 (part of a longer sentence): instability may follow "an increase in change
-  volume without a corresponding set of evolved guardrails, roles, and "golden paths"".
+- p. 40, Friction subsection (part of a longer sentence): as one possible reason why
+  AI adoption shows no relationship with friction, the authors suggest that "an
+  increase in change volume without a corresponding set of evolved guardrails,
+  roles, and "golden paths"" could increase verification and coordination costs,
+  which may cancel individual gains; the next sentence is "However, we don't
+  believe the story of friction is purely systemic." This is DORA's conjecture
+  about friction, not a finding about instability; it is context for REV-1
+  (verification cost) only.
 - p. 42: the throughput reversal suggests "people, teams, and tools have adapted";
   the authors say the survey cannot explain why instability did not reverse.
 - p. 5: "VSM acts as a force multiplier for AI investments."
 - Announcement blog: "AI accelerates software development, but that acceleration
   can expose weaknesses downstream."
+- Announcement blog (not the report): "Without robust control systems, like
+  strong automated testing, mature version control practices, and fast feedback
+  loops, an increase in change volume leads to instability." The report's own
+  instability discussion (pp. 41–42) does not use this sentence.
 - Companion blog: seven capabilities, "Clear and communicated AI stance",
   "Healthy data ecosystems", "AI-accessible internal data", "Strong version control
   practices", "Working in small batches", "User-centric focus" and "Quality
@@ -122,8 +132,11 @@ None. No numbers behind the figures were read, so nothing was recomputed.
 Large-sample cross-sectional survey associations: in 2025, higher AI adoption
 goes with higher self-reported throughput and product performance but also higher
 delivery instability. DORA's own interpretation is the whole-system argument
-(amplifier, downstream loss) and a set of moderating capabilities (small batches,
-platforms, VSM). The positive throughput association weakens a strong claim that
+(amplifier, downstream loss) and a set of capabilities said to moderate AI's
+association (small batches, platforms, VSM); within the pages read only the
+AI-stance capability has a moderation result (p. 51), and the change-volume
+account of instability is stated in the announcement post, not in the report
+pages read. The positive throughput association weakens a strong claim that
 AI gains do not reach delivery; the instability association fits a downstream-cost
 claim. Neither is causal, and the moderation results are not intervention tests.
 
@@ -132,11 +145,11 @@ claim. Neither is causal, and the moderation results are not intervention tests.
 | Card | Direction | Why |
 | --- | --- | --- |
 | H0-A | Mixed | Positive associations with throughput and product performance alongside higher instability; whole-system capacity ratio not measured. |
-| H0-B | Mixed | Throughput now positive weakens strong attenuation; instability and the authors' "downstream chaos" reading support a partial loss. Associations only. |
-| DEP-1 / OPS-1 | Supports (weak) | Instability (change fail and rework rates) rises with adoption; self-reported, cross-sectional. |
+| H0-B | Mixed | Throughput now positive weakens strong attenuation; the instability association (pp. 38–42) and the authors' "downstream chaos" reading (p. 3) support a partial loss. Associations only. |
+| DEP-1 / OPS-1 | Supports (weak) | Instability (change fail and rework rates) rises with adoption (pp. 38–42); self-reported, cross-sectional. The change-volume explanation is the announcement post's, not a report finding. |
 | ALT-2 | Supports (weak) | The authors read the 2024→2025 throughput reversal as adaptation; separate annual samples cannot show within-team adaptation. |
-| ALT-1 | Supports (conditional) | Capabilities (platforms, small batches, version control) moderate AI's association with outcomes: some settings already absorb the work. |
-| REV-2 / INTG-2 / DEP-2 / BAL-1 | Context | Small batches, platforms and VSM are proposed remedies; moderation estimates are not tests of a specified intervention against a comparator. |
+| ALT-1 | Context | Within pp. 1–51 only the AI-stance capability has a moderation result (p. 51). Platforms, small batches and version control as moderators rest on the two posts and the p. 50 summary sentence ("shown to amplify the benefits of AI adoption"), with the capabilities chapter unread; no direction is assigned until that chapter is read. |
+| REV-2 / INTG-2 / DEP-2 / BAL-1 | Context | Small batches, platforms and VSM are proposed remedies, as moderators asserted in the posts and the p. 50 summary (chapter unread); any moderation estimates would not be tests of a specified intervention against a comparator. |
 | VAL-1 | Context | User-centric focus is said to amplify AI's benefit to team performance; user-task outcomes not measured. |
 | HUM-2 | Weakens (weak) | No relationship with burnout in this survey; one cross-sectional self-report measure. |
 | ALT-5 | Cannot distinguish | Self-selected respondents and adoption; no assignment. |
@@ -165,8 +178,9 @@ outcomes, cross-sectional associations, 2025 tools. Partial read (pp. 1–51).
 - `TERMINOLOGY_AND_ATTRIBUTION.md`, "Prior statements of the thesis and
   mechanism": names DORA among organizations whose statements the R0 search
   located, citing the R0 record. Organization-level mention only; matches the source.
-  Since F-3 the same sentence also names P-2025-10 with a link to the Source
-  Registry; the path and the `Current use` set are unchanged.
+  Since F-3 (as corrected in correction round 1) the same sentence also names
+  P-2025-10 among the five sources with reviewed evidence briefs, with a link to the
+  Source Registry; the path and the `Current use` set are unchanged.
 - Mention without use (inspected, no change): the SoftwareSeni brief and its
   `REFERENCES.md` note say no DORA result is adopted through that source.
 

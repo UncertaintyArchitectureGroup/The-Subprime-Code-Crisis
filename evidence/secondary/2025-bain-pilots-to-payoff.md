@@ -114,8 +114,9 @@ statement. Undisclosed sample; claims mix client experience and forecasts.
   mechanism": names Bain among organizations whose statements the R0 search
   located, citing the R0 record. Organization-level mention only; it also covers
   the 2024 Bain piece (R03), which is not registered.
-  Since F-3 the same sentence also names S-2025-06 with a link to the Source
-  Registry; the path and the `Current use` set are unchanged.
+  Since F-3 (as corrected in correction round 1) the same sentence also names
+  S-2025-06 among the five sources with reviewed evidence briefs, with a link to the
+  Source Registry; the path and the `Current use` set are unchanged.
 
 ## Repository integration audit
 

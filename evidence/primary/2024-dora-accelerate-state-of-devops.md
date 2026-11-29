@@ -90,7 +90,10 @@ lists sponsors. Survey, self-report, 2024 tools.
 
 - `REFERENCES.md`: bibliography entry added in #153, marked as not fully reviewed.
 - `TERMINOLOGY_AND_ATTRIBUTION.md`: names DORA among organizations located by R0
-  (organization-level; the DORA 2025 report also supports that mention).
+  (organization-level; the DORA 2025 report also supports that mention). Since
+  F-3 (as corrected in correction round 1) the same sentence also names P-2024-02
+  as registered with its brief in progress; the path and the `Current use` set
+  are unchanged.
 
 ## Repository integration audit
 

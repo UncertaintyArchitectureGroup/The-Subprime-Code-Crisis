@@ -273,6 +273,12 @@ the R0 record until they complete Flow A." is replaced by "these are cited from
 the R0 record; the ones registered in #153 have evidence briefs in the
 [Source Registry](evidence/SOURCES.md) (S-2023-01, P-2025-11, S-2025-06,
 S-2025-07, P-2025-10)." (link relative to the repository root, as proposed above).
+**Corrected in correction round 1** (below): the sentence now reads "These are
+search results, not empirical evidence for the thesis. They are cited from the R0
+record; five were registered in #153 with reviewed evidence briefs in the
+[Source Registry](evidence/SOURCES.md) (S-2023-01, P-2025-11, S-2025-06,
+S-2025-07, P-2025-10), and the DORA 2024 report (P-2024-02) is registered with
+its brief in progress."
 
 - **Classification: synchronization.** The maintainer approved the W2 text in
   #145 ([decision](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/145#issuecomment-7253014917)).
@@ -301,3 +307,69 @@ S-2025-07, P-2025-10)." (link relative to the repository root, as proposed above
 which is expected to fail only with the Verified-without-`Confirmed` message for
 the eight IDs (status model, "Automated consistency checks"). Results are in the
 commit report; F-2 (independent review of this exact head) is next.
+
+## Correction round 1
+
+Added on 2026-11-29 after the
+[independent review](issue-153-2026-11-29-independent-review.md) of head
+`8e48c5c` returned `Corrections required` with five corrections. The review
+record is committed unchanged in this commit. Each correction was checked
+against the original by the author before editing (WebFetch; report PDF text,
+announcement post, Faros page, Cihan et al. v2 PDF). Only the five corrections
+and observation 7 are applied; nothing else changed. The proposed
+`Verified / 2026-11-29` state is kept, for a repeat review of the new head on
+2026-11-29; if that review does not confirm on that day, state or date changes in
+a new commit. The work record keeps `independent_review = "Corrections required"`.
+
+1. **P-2025-10, p. 40 bullet** (`evidence/primary/2025-dora-ai-assisted-development.md`).
+   Reworded to its Friction context: the change-volume phrase is offered as a
+   reason why AI adoption shows no relationship with friction ("could increase
+   verification and coordination costs"), followed by "However, we don't believe
+   the story of friction is purely systemic."; marked as DORA's conjecture and as
+   context for REV-1 only. The change-volume-to-instability statement is added as
+   a separate bullet quoted from the announcement post ("Without robust control
+   systems, … an increase in change volume leads to instability.") and labelled
+   as the post. Repository-interpretation paragraph: now says only the AI-stance
+   capability has a moderation result in the pages read and that the
+   change-volume account of instability is the post's. H0-B and DEP-1 / OPS-1
+   rows: directions unchanged (they rest on the pp. 38–42 associations and p. 3,
+   now cited); the DEP-1 / OPS-1 row states that the change-volume explanation is
+   the post's.
+2. **P-2025-10, ALT-1 row** (same file). Changed from `Supports (conditional)` to
+   `Context`, stating that within pp. 1–51 only the AI-stance capability has a
+   moderation result (p. 51) and that platforms, small batches and version
+   control as moderators rest on the two posts and the p. 50 summary sentence
+   ("shown to amplify the benefits of AI adoption"), with the chapter unread. The
+   remedy `Context` row (REV-2 / INTG-2 / DEP-2 / BAL-1) reworded the same way.
+3. **P-2025-11, "Directly observed findings"**
+   (`evidence/primary/2025-faros-ai-productivity-paradox.md`). The "(per team)"
+   and "(per developer)" labels are removed. The findings now quote the page's
+   subjects: "Developers on teams with high AI adoption complete 21% more tasks
+   and merge 98% more pull requests"; "PR review time increases 91%" (no further
+   unit on the page); "Developers on teams with high AI adoption touch 9% more
+   tasks and 47% more pull requests per day", under "Engineers juggle more
+   workstreams per day", stated as pull requests touched (context switching),
+   not produced. The team comparison rule is kept and attributed to the method
+   summary. Card rows unchanged.
+4. **P-2024-03, survey count** (`evidence/primary/2024-cihan-automated-code-review.md`).
+   "a general survey (23 responses)" becomes 22 respondents used (23 received,
+   one without consent to inclusion in published results, §IV-B; the abstract
+   says 22).
+5. **F-3 sentence** (`TERMINOLOGY_AND_ATTRIBUTION.md`). Replaced with the
+   review record's example wording (quoted under "F-3, exactly what changed"
+   above): two sentences, no double "these", "reviewed evidence briefs" for the
+   five, and P-2024-02 named as registered with its brief in progress. Aligned:
+   the `CHANGELOG.md` #153 F-3 bullet; the F-3 text in this record; the
+   "Repository locations using the source" sentence in the five briefs
+   (S-2023-01, P-2025-11, S-2025-06, S-2025-07, P-2025-10) and in the P-2024-02
+   brief. `Current use` sets and P-2024-02's state (`Brief in progress` /
+   `Not started` / `—`) are unchanged. The maintainer's confirmation of the F-3
+   edit is still not recorded; it remains an open maintainer decision.
+
+Observation 7: `governance/memory.md`, #153 line, now states the proposed
+`Verified / 2026-11-29` state, the `Corrections required` outcome and the
+pending repeat review, in place of "`Reviewed brief / In progress`, awaiting
+independent review". Observations 1–6 and 8 are not applied in this round.
+
+Next: repeat independent review of the new head (may be limited to the delta
+`8e48c5c..HEAD`).

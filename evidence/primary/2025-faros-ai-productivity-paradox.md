@@ -57,10 +57,16 @@ Outliers and metrics with insufficient history are excluded.
 
 ## Directly observed findings
 
-High-adoption teams versus their own lower-adoption quarters: tasks completed
-**+21%**, pull requests merged **+98%**, PR review time **+91%** (per team);
-tasks touched per day +9% and PRs per day +47% (per developer). Associated with
-AI adoption: bugs per developer **+9%**, average PR size **+154%**. At company
+In the page's own wording: "Developers on teams with high AI adoption complete
+21% more tasks and merge 98% more pull requests"; "PR review time increases 91%"
+(the page gives no unit or subject beyond this). Under the heading "Engineers
+juggle more workstreams per day": "Developers on teams with high AI adoption touch
+9% more tasks and 47% more pull requests per day" — pull requests a developer
+touches, a measure of context switching, not pull requests produced. The
+comparison rule is from the method summary, not from these sentences: for each
+team, the percent change between its two lowest-adoption and two highest-adoption
+quarters. "AI adoption is consistently associated with a 9% increase in bugs per
+developer and a 154% increase in average PR size." At company
 level (verbatim): "we observed no significant correlation between AI adoption
 and improvements at the company level", for throughput, DORA metrics or quality
 KPIs; only a "modest correlation" with fewer code smells and higher test coverage.
@@ -125,8 +131,9 @@ metrics (p < 0.05, at least six companies), which favours larger effects; June
 - `TERMINOLOGY_AND_ATTRIBUTION.md`, "Prior statements of the thesis and
   mechanism": names Faros AI among organizations whose statements the R0 search
   located, citing the R0 record. Organization-level mention only; matches the source.
-  Since F-3 the same sentence also names P-2025-11 with a link to the Source
-  Registry; the path and the `Current use` set are unchanged.
+  Since F-3 (as corrected in correction round 1) the same sentence also names
+  P-2025-11 among the five sources with reviewed evidence briefs, with a link to the
+  Source Registry; the path and the `Current use` set are unchanged.
 - Mentions without use (inspected, no change): the [SoftwareSeni brief](../secondary/2025-softwareseni-review-synthesis.md)
   and its `REFERENCES.md` note say no Faros result is adopted through that source;
   this remains true. That brief lists a 91% review-time example as the article's
