@@ -278,3 +278,119 @@ Recorded in the handoff report (all with `PYTHONDONTWRITEBYTECODE=1`).
 
 - Independent review of this head; then the record-only commit.
 - Maintainer: note that the conditional REV-1 proposal is not advanced.
+
+## Inventory addition (2026-11-30)
+
+Scope: the maintainer asked that every chart in the paper be analysed, not only
+the event studies the uses rely on. Same branch and PDF (SHA256
+`56cdeb6d…c6bb9`); the PDF stayed untrusted data (`pdftocairo -svg`, parsed by
+scripts kept outside the upload directory and run with `python3 -I`; nothing
+in the upload was executed). This is still the author's record before
+independent review.
+
+**What was added.** The brief has a new section,
+[*Figure and table inventory (19 November 2026 edition, PDF read 2026-11-30)*](../../evidence/primary/2026-chen-stratton-firm-production.md#figure-and-table-inventory-19-november-2026-edition-pdf-read-2026-11-30),
+with one row for each of main Figures 1–10, Tables 1–6, App. Figures A1–A28 and
+Tables A1–A2 (46 rows): page, what it shows, the key reading, and repository
+relevance. Descriptive figures (2, 6, 8, A4–A6) and model or simulation output
+(Figures 9–10, Table 5; Table 6 is external input) are labelled as such.
+Readings were validated against printed values (for example A28A reproduces the
+text's 69.7% / 25.4% merge-time and 30.0% / 64.3% PR figures to ±0.1 point;
+A15A and A16C reproduce β ± 1.96 SE). The rows for Figures 3, 4, 5 and 7 and
+App. Figures A12, A13, A14A and A16A–B agree with the existing pre-period and
+estimates tables; nothing in them changed.
+
+**Most important new readings.**
+
+1. **App. Figure A6 (p.74), raw descriptives:** agent adopters' average of firm
+   means for days from PR open to merge is 2.49 in the eight pre-adoption months
+   and 2.36 in months 1–12 (median 2.21 → 2.15; p90 4.29 → 3.83); comments per
+   PR rise 1.48 → 2.16. The +1.99-day estimate is therefore a contrast with
+   not-yet-adopting firms, of which few remain by mid-2026 (Figure 2B: about 98%
+   of sample firms have adopted agents). The A6 pre-period mean (2.49) also
+   differs from Figure 7A's baseline (3.56), unexplained.
+2. **App. Figure A14D (p.82):** with assistants, the share of PRs with a
+   non-author comment falls 5.7 pp (−15.6%), interval about −9.1 to −2.3,
+   excluding zero; comments per PR −9.4% and both waiting components are
+   imprecise.
+3. **Figure 8B (p.56):** the bars plot about 24.7% of review comments as AI and
+   13.2% of PRs with an AI comment, against the text's 23.3% and 10.8%.
+4. **App. Figures A21–A28 (heterogeneity):** in A28 the bottom and top
+   repository terciles' intervals overlap for both merge time and PRs; the
+   equality tests the text mentions are not reported. With agents, merge time
+   rises about equally across take-up terciles (+54%, +71%, +60%; A24), firm
+   sizes and industries (A26), junior and senior ICs (+42%, +57%; A22B) and
+   software areas (A22C), while PRs rise with take-up (+21%, +42%, +67%). In the
+   baseline-activity split (A22A) no tercile's merge-time interval excludes
+   zero.
+5. **App. Figure A19D:** the marginally significant rise in agent-firm senior
+   separations (β12 +0.13, SE 0.07) follows pre-period coefficients that are all
+   negative, three of seven intervals excluding zero.
+6. **App. Figure A10:** the task-size label moves from about 4.4 to 6.2 (axis:
+   hours) across 0–30 completion days, so the A11 task-size null is weak.
+7. **App. Figure A7:** the alternative estimators (BJS, dCDH, CS, SA), the
+   never-adopter comparison, the balanced panel and firm totals all re-estimate
+   **lines of code only**; their month-12 points are larger than the main TWFE
+   estimate and their pre-periods flat. The TWFE series plotted in A7A (about
+   +3,800 at month 12) is not the main +2,114, unexplained. No robustness check
+   exists for merge time.
+8. **App. Figure A20:** calendar code-review events +6.0% (interval about −11.6%
+   to +23.6%) with agents; overall and management meetings flat; non-work
+   events +4.3% (interval excludes zero).
+
+### (a) Readings that qualify a current use: corrections (old → new)
+
+| ID | Location | Old | New |
+| --- | --- | --- | --- |
+| I-01 | `README.md` l.19 | "…so part of the increase may continue an existing trend; the text reports a pre-trend test only for added lines." | "…so part of the increase may continue an existing trend; the increase is also relative to not-yet-adopting firms, since adopters' own average merge time does not rise in the paper's raw before-and-after descriptives; the text reports a pre-trend test only for added lines." |
+| I-02 | `README.md` evidence table, Chen–Stratton row | "the merge-time event study drifts upward before adoption, while backlog size is flat, and a pre-trend test is reported only for added lines;" | "the merge-time event study drifts upward before adoption, while backlog size is flat, adopters' raw average merge time does not rise after adoption (the increase is relative to not-yet-adopters), and a pre-trend test is reported only for added lines;" |
+| I-03 | `report/01_the_illusion.md` l.42 | "…so part of the measured increase may continue an existing trend; the text reports a pre-trend test only for added lines." | "…so part of the measured increase may continue an existing trend. The increase is also relative to not-yet-adopting firms: in the paper's raw descriptives, adopters' own average merge time is slightly lower after adoption than before (2.36 against 2.49 days). The text reports a pre-trend test only for added lines." |
+| I-04 | `report/01_the_illusion.md` l.408 | (no statement on raw descriptives) | Added after "The 4 August 2026 edition showed similar pre-period movements.": "The month-12 estimate is a contrast with not-yet-adopting firms, few of which remain by mid-2026: in the raw firm-level descriptives, adopters' average merge time in months 1–12 after agent adoption is slightly below the eight months before (2.36 against 2.49 days; median 2.15 against 2.21), while comments per PR rise (1.48 to 2.16) ([App. Figures A6 and 2B …; figure inventory])." |
+| I-05 | Register E-CHEN-STRATTON | "Assistant estimates do not show significant changes on these review margins." | "Assistant estimates do not show significant increases on these review margins; the share of their PRs with a comment falls (−5.7 pp, interval excluding zero; App. Figure A14D)." |
+| I-06 | Register E-CHEN-STRATTON | (after "…part of the increase may therefore continue an existing trend.") | Added: "The increase is also relative to not-yet-adopting firms, few of which remain by mid-2026 (Figure 2B): in the raw descriptives, adopters' own average merge time is slightly lower after adoption than before (2.36 against 2.49 days; App. Figure A6)." |
+| I-07 | Register Review card, "Assessment after #158 (part 2)" | "Assistants show no significant change on these margins." | "Assistants show no significant increase on these margins (their share of PRs with a comment falls, App. Figure A14D, read 2026-11-30)." |
+| I-08 | Register Review card, REV-2 | "…and 23.3% of comments and 10.8% of PRs involve AI;" | "…and the text reports 23.3% of comments and 10.8% of PRs involving AI (Figure 8B plots about 24.7% and 13.2%; the source does not reconcile them);" |
+| I-09 | Register C2, ALT-5 row | (no statement on raw descriptives) | Added: "Adopters' own average merge time does not rise in the raw descriptives (App. Figure A6: 2.49 to 2.36 days), so the merge-time estimate is a contrast with not-yet-adopters, few of whom remain by mid-2026 (Figure 2B)." |
+| I-10 | Register Review card, update after the final verification | — | Added a dated *Inventory addition, 2026-11-30* note (three corrections; A24 noted as bearing on the mechanism and not used; verdicts and rows retained; REV-1 process row strength a follow-up for #146) |
+| I-11 | `evidence/SOURCES.md` P-2026-04 scope cell (not the citation cell) | "…upward pre-adoption drift in the merge-time event study (Figure 7A) and a flat backlog pre-period;" | "…upward pre-adoption drift in the merge-time event study (Figure 7A), a merge-time increase relative to not-yet-adopters (adopters' raw average does not rise, App. Figure A6) and a flat backlog pre-period;" |
+| I-12 | Brief | Plots bullet "A21–A28 and A7 were not read point by point"; heterogeneity bullet "figures were not read point by point"; AI-in-review, calendar, task-size and employment bullets; ambiguities 1–8; *Limitations*; REV-1 and ALT-5 bearings ("assistants show no significant change") | Inventory section; heterogeneity intervals overlap (A28); Figure 8B values; A20 interval; A10 compression; A19D pre-period; ambiguity 6 extended and 9–12 added (merge-time baseline against raw means; Figure 8B against text; take-up 35.30% against 0.326; A7A TWFE); *Limitations* and bearings name the raw descriptives, the thin late comparison group and the lines-only robustness; current-state and uses paragraphs point to this addition |
+
+**Claim strength.** No use now implies that adopters' merge times rose in
+absolute terms; each merge-time use that states the design limit says the
+increase is relative to not-yet-adopting firms. The raw descriptives are not
+presented as refuting the estimate (raw means do not remove calendar-time
+changes). The statement "Assistant estimates do not show significant increases
+in merge latency, waiting, change requests or comments" in chapter 1 l.408 was
+already accurate and is unchanged. The dated #146 paragraph that describes the
+4 August edition ("only reviewer participation rises") is history and is
+unchanged.
+
+**Unchanged after re-check:** README's "about 56% longer elapsed time" and
+chapter 1's "+1.99 days from a 3.56-day baseline" (printed estimates, now
+qualified beside them), chapter 2 l.16, l.91, l.127 and l.154, `REFERENCES.md`,
+`evidence/primary/README.md`, the Faros brief's comparison, the REV-1 mechanism
+sentence (+43.4% and −7.0%, consistent with Table 5 and the text), and every
+other sentence in the part 2 trace (CS-01 to CS-29). `Current use` is unchanged.
+
+### (b) Readings that bear on cards not using them: follow-ups (not applied)
+
+No row, use or verdict is added for these; each new use needs its own review.
+
+| Figure | Card | What it would add | Owner |
+| --- | --- | --- | --- |
+| A6, A24, Figure 2B (with 7A) | REV-1 process (row `Supports` / `Moderate`) | Whether the raw non-rise, the equal merge-time rise across take-up terciles and the thin late comparison group, together with the 7A drift, call for `Weak` or a narrower row | C1 #146 |
+| A21–A28 | REV-1 demand/capacity mechanism; ALT-5 | Merge time rises about equally across take-up, firm size, industry, seniority and area, while PRs rise with take-up and, in A28, fall with codebase complexity; intervals overlap and the equality tests are not reported | C1 #146 |
+| Figure 8 (both panels), A14C–D | REV-2 | AI-review take-up series; assistant effects on review intensity | C1 #146 |
+| A15 | COD-2 (batch/PR size) | Lines added per PR: no significant change with either tool; agents drift negative after adoption | C1 #146 |
+| A10, A11, Table A2 | COD-1 / COD-2 (task size) | Compressed task-size label; agents' LLM-label pre-period drift | C1 #146 |
+| A20 | REV-1 mechanism; HUM | No measured rise in review-titled meetings or overall meetings (192 firms) | C1 #146 / C4 #149 |
+| Figure 6B–C, A17–A19, A22B | HUM (seniority, ownership, attrition) | Who reviews whom; junior and senior employment trends; senior separations after agents with a negative pre-period; merge time rising for junior and senior ICs alike | C4 #149 |
+| A7 | REV-1 revisit condition | Trend-robust estimators exist only for lines of code; any revisit needs a merge-time equivalent | C1 #146 |
+
+### State after the inventory addition
+
+Unchanged: P-2026-04 stays proposed **Reviewed brief / Verified / 2026-11-30**
+in the registry and brief; the registry citation cell is byte-identical to
+`main` (only the scope cell changed); this record keeps
+`independent_review = "Corrections required"`. No verdict, matrix row or
+protocol changed. Checks are recorded in the handoff report.

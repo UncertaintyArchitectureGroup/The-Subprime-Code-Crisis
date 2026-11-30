@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "0bf9fee286135eeccfe69d8dbb4002f6ad01053ba7e202778b35bb5e3073527a",
+    "digest": "ed971ca9995f6ea10a74a042c5c9daf37b69cad4c1655c5e0e4e11a5f6708308",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -62,7 +62,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "b682d1e87bb72b3ff153a592bad6aeac1b108749fe4a21e8230990e08ee5b7ab"
+        "sha256": "bbf9063bb22fbfa1208c58729ddea63475aa1616316158c5e9efdac0fedebe21"
       },
       {
         "path": "CITATION.cff",
@@ -92,7 +92,7 @@
       {
         "path": "README.md",
         "identity_mode": "content",
-        "sha256": "1dd14b2c19464e3fbc66515b130cc67dc864c48f2b6a70618fcbcde5e696799e"
+        "sha256": "9c358da7e90dee6fca3c616c3b0ae249a06563507273d50e734ebb2f8dcff30c"
       },
       {
         "path": "REFERENCES.md",
@@ -127,7 +127,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "78251babd5548fd9df2e0d0cc7a8e2235b186696e0567999c910a7c22c53a681"
+        "sha256": "09056254112c9cc2c7f773a0c325e71f250e08c67e475e59af219a50bd27b260"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -347,7 +347,7 @@
       {
         "path": "evidence/primary/2026-chen-stratton-firm-production.md",
         "identity_mode": "content",
-        "sha256": "8fcc4c87e54041cfe8f74d8fd5c7dc132781bd505528459f7b321d8aa9908beb"
+        "sha256": "085ce4e841d59791b9b4cdda843f65972db91419e2acdc23779c5e0ce796eb90"
       },
       {
         "path": "evidence/primary/2026-crupi-manual-vs-automated-review.md",
@@ -892,7 +892,7 @@
       {
         "path": "governance/reviews/issue-158-2026-11-30-chen-stratton-final-implementation.md",
         "identity_mode": "content",
-        "sha256": "9bf62e32426933082b57f1b57a365d824c4a138e74f2000e3a8ca0c9abfdee1b"
+        "sha256": "6b137c3c0960d3a856384d7a0cddd5526a379fbc623bf1b534fe45c0c9cf545a"
       },
       {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
@@ -1377,7 +1377,7 @@
       {
         "path": "governance/work-records/2026-11-30-issue-158-chen-stratton-final.toml",
         "identity_mode": "content",
-        "sha256": "b121f24f1c5d4a5b251c838176404711a38191ca8ce2543ce2a910b94608379b"
+        "sha256": "91863b4e3c9100ab4bb06bfcfb16e1b6ed5944aa2d75225709d6073756a5809c"
       },
       {
         "path": "governance/work-records/README.md",
@@ -1412,7 +1412,7 @@
       {
         "path": "report/01_the_illusion.md",
         "identity_mode": "content",
-        "sha256": "cc676a6b2843483a57e56b016a18b2484c23536bc4cf3cd740714395aca1c42e"
+        "sha256": "385c7a6af94d72b295380764a4aebf76ef9bb7711ce2e068263f3c83a7234024"
       },
       {
         "path": "report/02_broken_mechanics.md",
@@ -1432,7 +1432,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "affa50d6940ee8f152f97a906538ac7cade39c9e648218c9b234944c87e06575"
+        "sha256": "50b69af1125826ce0cf3f2d8a95a7903dfd42e5bb284430c2bb211b4460e1d36"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -2087,7 +2087,7 @@
       "evidence_review": "Reviewed brief",
       "integration_audit": "Verified",
       "last_verified": "2026-11-30",
-      "can_support": "Firm-level coding, uncertain tracked completion and review-process estimates (elapsed waiting and post-first-comment time, comments); observational adoption, pre-trend test stated only for added lines, upward pre-adoption drift in the merge-time event study (Figure 7A) and a flat backlog pre-period; no measured ownership or active review labor",
+      "can_support": "Firm-level coding, uncertain tracked completion and review-process estimates (elapsed waiting and post-first-comment time, comments); observational adoption, pre-trend test stated only for added lines, upward pre-adoption drift in the merge-time event study (Figure 7A), a merge-time increase relative to not-yet-adopters (adopters' raw average does not rise, App. Figure A6) and a flat backlog pre-period; no measured ownership or active review labor",
       "current_use": "`README.md`; `report/01_the_illusion.md`; `report/02_broken_mechanics.md`; `report/appendices/mechanism-hypotheses.md`; `REFERENCES.md`",
       "brief_path": "evidence/primary/2026-chen-stratton-firm-production.md"
     },
