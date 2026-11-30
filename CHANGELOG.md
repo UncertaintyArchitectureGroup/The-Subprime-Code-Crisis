@@ -2,7 +2,7 @@
 
 ## 2026-11-30 — #54: pilot design removed from the report
 
-- The maintainer stated that the work prepares an analysis and a report, not a pilot. The *Pilot design for #54: modules P and B* subsection added by #172 is removed from the hypothesis register, and the routing lines in the C1 cards and the gap map no longer name a #54 pilot or a partner team; they name primary data or a new published study. The pre-existing *Proposed measurement handoff to #54* section is unchanged. The #172 work record and review records stay as history. No data, source or verdict changed.
+- The maintainer stated that the work prepares an analysis and a report, not a pilot. The *Pilot design for #54: modules P and B* subsection added by #172 is removed from the hypothesis register, and the routing lines in the C1 cards and the gap map no longer name a #54 pilot or a partner team; they name primary data or a new published study. The routing rule in `governance/hypothesis-evaluation.md` is reworded the same way, and the 2026-11-28 "#54 pilot after C1" default in `governance/memory.md` is marked superseded. The pre-existing *Proposed measurement handoff to #54* section is unchanged. The #172 work record and review records stay as history. No data, source or verdict changed.
 
 ## 2026-11-30 — #54: pilot design for modules P and B
 

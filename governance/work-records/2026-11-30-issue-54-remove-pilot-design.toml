@@ -1,7 +1,7 @@
 record_version = 1
 title = "Issue #54: remove the pilot design (modules P and B) from the hypothesis register"
-primary_flow = "Maintainer-directed governance change procedure; no Flow A-E. Removes a research design; no data, source or verdict"
-human_decision = "On 2026-11-30 the maintainer stated in the project thread that the work prepares an analysis and a report, not a pilot, after #172 had been merged. This change removes the pilot design subsection added by #172 and the #54-pilot and partner-team routing wording added earlier the same day."
+primary_flow = "Maintainer-directed governance change procedure; no Flow A-E. Removes a research design; no data, source or verdict changed"
+human_decision = "On 2026-11-30 the maintainer stated in the project thread that the work prepares an analysis and a report, not a pilot, after #172 had been merged. This change removes the pilot design subsection added by #172 and the #54-pilot and partner-team routing wording added earlier the same day, in the cards and in the routing rule of governance/hypothesis-evaluation.md."
 independent_review = "Review unavailable"
 
 [changelog]
@@ -12,7 +12,7 @@ reason = "Records the removal of the #54 pilot design from the hypothesis regist
 assessed_surfaces = ["governance", "contributor-guidance", "history", "reader-navigation", "doctrine", "repository-architecture", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
 
 [synchronization.non_applicable]
-governance = "No rule changes."
+governance = "No rule changes: the None-available routing rule in hypothesis-evaluation.md is reworded to match the cards, and a superseded memory default is marked; the rule itself is unchanged."
 contributor-guidance = "No contributor rule changes."
 reader-navigation = "Only a subsection is removed; no navigation links pointed to it."
 doctrine = "No principle, claim class or canonical term changed."
