@@ -2,9 +2,12 @@ record_version = 1
 title = "Issue #163 Phase 2a: source strength (M6), mechanism tests and system links (M7, M12), node output (M11), review scope and limits (M4, M9)"
 primary_flow = "Maintainer-approved governance change procedure (#163 Phase 2, method texts); no Flow A-E"
 human_decision = "Maintainer approved all of M1-M12 as recommended on 2026-11-30 (decision card in the maintainer's Claude project, recorded on #163: https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/163#issuecomment-7276541437). Phase 2 is split: this PR (2a) adds the method and review texts and templates for M4, M6, M7, M9, M11 and the M12 format; Phase 2b adds M5 with validator support, the per-cluster Summary of Findings table, a Flow A check of any method source the rubric cites, and migrates the C1 cards, including their M11 output and the first system model. The split keeps each PR reviewable; it changes no approved content."
-independent_review = "Review unavailable"
-# Placeholder on the head under review; only the record-only commit after an
-# independent review may change it. No Verified transition in this PR.
+independent_review = "Confirmed"
+# Record-only commit (2026-11-30): review 3 of head b5d31ca (claude-fable-5-2)
+# returned Confirmed; see governance/reviews/issue-163-2026-11-30-phase2a-review-3.md
+# (reviews 1 and 2 are -review-1.md and -review-2.md). The maintainer decision
+# allowing the third round is recorded on #163. Before this commit the value
+# was the placeholder "Review unavailable".
 # First independent review (claude-fable-5-2, 2026-11-30, head 4fffc52):
 # Corrections required (unregistered method citation; no pending-application
 # clause; non-exhaustive strength derivation; maintainer acceptance read as a
