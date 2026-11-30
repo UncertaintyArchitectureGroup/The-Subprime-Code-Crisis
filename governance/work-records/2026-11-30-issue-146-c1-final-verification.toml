@@ -13,6 +13,9 @@ human_decision = "Maintainer Edition 1 direction on #143 of 2026-11-29 (https://
 independent_review = "Corrections required"
 # Correction round 1 (2026-11-30): two Codex P1 findings on PR #164; value reset
 # until the repeat review confirms the corrected head.
+# Correction round 2 (2026-11-30): the repeat review returned Corrections required
+# (F-1 P-2025-13 Current use, F-2 P-2026-09 version labels); value kept until a
+# further review confirms the corrected head.
 # Record-only commit (2026-11-30): the independent review of head db24adc (Claude Fable 5.2)
 # returned Confirmed; see governance/reviews/issue-146-2026-11-30-final-verification-review.md.
 # Comment lines above describe the pre-review state as history.
@@ -32,5 +35,4 @@ repository-architecture = "Uses the existing registry, brief and review-record l
 reader-navigation = "No route, section or anchor that any file links to changes; README.md and chapter navigation are unchanged."
 evidence-indexes = "No classification or index entry changes; the primary and documentary indexes carry no source states."
 references = "No bibliography entry changes; the REFERENCES.md lines for the seventeen are unchanged since PR #159."
-report = "No report text changes; the register's rows and sentences for the seventeen are unchanged since PR #159 and are audited, not edited."
 protocols = "No protocol relies on these sources; protocol outcome No protocol change for every source."

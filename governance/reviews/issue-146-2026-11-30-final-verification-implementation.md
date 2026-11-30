@@ -187,3 +187,46 @@ A Codex P1 finding on PR #164 (comment 4736521708) pointed out that the DORA 202
 A second Codex P1 finding (comment 4736521695) is that the first review checked nine sources' register claims against briefs rather than originals, contrary to `governance/independent-review.md`. The repeat review must open the originals for those claims.
 
 Next: independent review of this head, covering the corrected P-2025-10 surface and the original-source checks for all 17 sources; then a record-only commit.
+
+## Correction round 2 (2026-11-30)
+
+The repeat independent review of head `df087c3`
+([record](issue-146-2026-11-30-final-verification-rereview.md), Claude Fable 5.2)
+returned **Corrections required** with two findings. It found no discrepancy for
+the other fifteen sources and confirmed the corrected P-2025-10 surface.
+
+- **F-1 (P-2025-13, Chen et al.): an unlisted use.** The Balepur et al. brief's
+  Dependence paragraph states that P-2025-13 "found a correctness gain for an agent
+  over a copilot". Fix, following the P-2025-10 pattern of round 1:
+  `evidence/primary/2026-balepur-agent-comprehension.md` is added to P-2025-13's
+  `Current use` in `evidence/SOURCES.md` and the brief front matter, and the brief's
+  "Repository locations" section traces it (§4.1, 25% copilot versus 60% agent,
+  p = 0.02; Chen is first author). P-2025-13 keeps the proposed `Verified` /
+  2026-11-30. Observation O-4 is also taken: the registry's "Can support" cell now
+  says the paper's printed order is ambiguous and is read as the stated increase
+  requires. The citation cell is unchanged.
+- **F-2 (P-2026-09, Armesto and Kolb): version labels.** The source calls only V1
+  "tool-centric"; V2 is "CLI-orchestrated delivery pipelines", with longer
+  validation and a higher issue load than the baseline (8.17 versus 8.03). Fix:
+  - register COD-2: "the tool-centric ones (V1, V2) had higher load" → "V1
+    (tool-centric agent use) and V2 (CLI-orchestrated pipelines) had higher load";
+  - register REV-1: "longer validation under tool-centric use" → "longer validation
+    in V1 and V2, the tool-centric and CLI-orchestrated configurations";
+  - register TST-1: "higher validation-stage issue load under tool-centric agent
+    use" → "higher validation-stage issue load in V1 (tool-centric agent use) and V2
+    (CLI-orchestrated pipelines)";
+  - registry support limit: "tool-centric agent use lengthened validation;
+    orchestrated versions shorter with fewer issues" → "V1 (tool-centric) and V2
+    (CLI-orchestrated) lengthened validation with higher issue load; V3 and V4
+    shorter with fewer issues";
+  - brief: title, the "Adverse results" heading, the repository interpretation and
+    the H0-R row no longer group V1 and V2 as tool-centric; a dated correction note
+    is added to its first section. The front matter is unchanged.
+  No figure, matrix direction or strength changes: all four P-2026-09 rows stay
+  `Cannot distinguish` / `Weak`. The registry citation cell is unchanged.
+- Consequent edits: `CHANGELOG.md` records the round; the work record no longer
+  lists `report` as non-applicable, because three register sentences change, and it
+  keeps `independent_review = "Corrections required"`. Observations O-1 to O-3 are
+  not acted on in this round.
+
+Next: independent review of this delta; then a record-only commit.

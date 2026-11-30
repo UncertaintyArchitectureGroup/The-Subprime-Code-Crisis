@@ -7,7 +7,7 @@ independent_review = "Confirmed"
 current_use = ["REFERENCES.md", "report/appendices/mechanism-hypotheses.md"]
 +++
 
-# Armesto and Kolb: tool-centric versus orchestrated agentic delivery in three modernization programs
+# Armesto and Kolb: four successive agentic delivery configurations in three modernization programs
 
 ## Final verification proposal — 2026-11-30, #146 (C1)
 
@@ -33,6 +33,11 @@ confirmed; that review did not verify this source. The final audit against
 every use, this brief, the registry row and `Current use` are unchanged since
 #159, and no sentence that names this source changed on `main` after #159.
 Version check on 2026-11-30 (WebFetch, helper-model reading): the arXiv submission history lists v1 (20 March 2026) only.
+Correction round 2 (2026-11-30, PR #164, repeat independent review F-2): the source
+calls only V1 "tool-centric" and describes V2 as CLI-orchestrated pipelines, so the
+register's COD-2, REV-1 and TST-1 sentences, the registry support limit and this
+brief's title and summary lines now name V1 and V2 separately instead of grouping
+both as tool-centric. Figures, matrix directions and strengths are unchanged.
 
 As the [same-PR final verification rule](../../governance/status-model.md#same-pr-final-verification)
 requires, this head already carries the proposed state, the proposed date and
@@ -127,7 +132,7 @@ Every summary result of §4:
   −52.5% (per 100 tasks: +7.5%, +1.7%, −47.8%, −74.0%). Because the task
   denominator rises by 83%, the normalized loads understate the V1/V2 increase
   and overstate the V4 reduction.
-- **Adverse results for tool-centric use (Tables 3, 6–9).** V1 and V2 had higher
+- **Adverse results for V1 (tool-centric) and V2 (CLI-orchestrated) (Tables 3, 6–9).** V1 and V2 had higher
   validation issue loads than the baseline at portfolio level (8.63, 8.17 versus
   8.03), lower coverage in every project, and longer validation stages in every
   project (Bank 3.0 versus 2.0 weeks; ACAS 7.0 versus 4.0; Mortgage 2.0 versus 1.5),
@@ -166,7 +171,8 @@ contribution of any single foundation model, prompt, tool, or workflow feature."
 ## Repository interpretation
 
 A vendor-authored, retrospective, descriptive record with a pattern directly
-relevant to the thesis: tool-centric agent use (V1/V2) shortened implementation but
+relevant to the thesis: the first two agentic configurations, V1 (tool-centric agent
+use) and V2 (CLI-orchestrated pipelines), shortened implementation but
 lengthened validation and raised validation-stage issue load relative to the
 traditional baseline, while later configurations that added shared planning,
 acceptance-criteria validation and review workflows shortened every stage and lowered
@@ -180,7 +186,7 @@ measured labour. No post-release defects, maintenance or lifecycle cost.
 | Card | Direction | Why |
 | --- | --- | --- |
 | H0-B | Supports (weak, descriptive) | In V1/V2, faster implementation coincided with longer validation in all three projects and higher issue load at portfolio level (Tables 3, 6–9; in absolute terms validation issues rose from 257 to 505 and 478 while tasks rose from 3,200 to 5,850): a downstream-constraint pattern. The baseline's provenance is unstated: the paper does not say that any program was delivered by a traditional team or re-executed under each version, and the cells come from records and recall with no cell-level provenance. Available capability and required work were not measured independently, and useful delivery is not measured; retrospective, recalled, no tests, authors' own platform. |
-| H0-R | Context (consistent, not a test) | V3/V4, which changed planning, validation and review workflows, coincide with shorter stages and lower validation issue load than both tool-centric use and the baseline. H0-R requires a predefined change aimed at an independently identified constraint and warns against inferring the constraint from success; the versions were not specified in advance as such a test and are not ablations, so no component is identified. |
+| H0-R | Context (consistent, not a test) | V3/V4, which changed planning, validation and review workflows, coincide with shorter stages and lower validation issue load than both V1/V2 and the baseline. H0-R requires a predefined change aimed at an independently identified constraint and warns against inferring the constraint from success; the versions were not specified in advance as such a test and are not ablations, so no component is identified. |
 | BAL-1 | Context (consistent, not a test) | Same observation framed as improving the constraint rather than local output; confounded with time, learning and backlog granularity. |
 | ALT-2 | Context | The V1→V4 sequence could reflect transitional adaptation as much as the specified workflow change; the design cannot separate them. |
 | ALT-5 | Context | One firm, three dependent programs, authors who lead the platform developer, recall-based data without a provenance matrix. |

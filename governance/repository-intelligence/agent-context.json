@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "075fa0789bdaea8eec05995117cd4b37429e8fc06356c64523b763bca2b8c2be",
+    "digest": "71350f60ed36ab6347ebe19e454a9b81c7c7e44bb9ad84b6de7a4de46510bf95",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -62,7 +62,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "5297a1a2e4d656f166687796c5fbc59be695af356c23bbf61896a733958cdd1d"
+        "sha256": "3ce03deaa7f679e5206456aba358879badb3f82595e12c97b2c33cdcdf308c20"
       },
       {
         "path": "CITATION.cff",
@@ -127,7 +127,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "20754cd39f9ac629632d43b5f7ee825db5ee81fac610be14cd9303ac69d9021b"
+        "sha256": "e063e070358d834b2819f99241ee79174e2dbcbabdde7f48c38635ba9cd2b3b4"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -247,7 +247,7 @@
       {
         "path": "evidence/primary/2025-chen-agent-vs-copilot.md",
         "identity_mode": "content",
-        "sha256": "fa945d3c409bb95820f52f28ff6220cc168840c4add29d68e8666974a21edf89"
+        "sha256": "7e0456fcb333c9a94797e15920ab0f5399a2a57f0f37588df8564f168c032e7e"
       },
       {
         "path": "evidence/primary/2025-cloudzero-ai-budget-intentions.md",
@@ -332,7 +332,7 @@
       {
         "path": "evidence/primary/2026-armesto-orchestrated-delivery.md",
         "identity_mode": "content",
-        "sha256": "e08ff4ef76180f7408488b931899f935eea6ddd1983ce1af9ec806334544e6c3"
+        "sha256": "7221ee58fae485c94f445ffde4c50a278e01ef395005063cb11f29cc5faf43ff"
       },
       {
         "path": "evidence/primary/2026-balepur-agent-comprehension.md",
@@ -772,7 +772,12 @@
       {
         "path": "governance/reviews/issue-146-2026-11-30-final-verification-implementation.md",
         "identity_mode": "content",
-        "sha256": "4410f8096beac68040d7ba923cc25be8e3584239b25c64f427ab1fde3c63d1de"
+        "sha256": "e1477e3ea21d626ab8f7dc4409da15813df06a8f7a0ca964e53d01b94640e6e9"
+      },
+      {
+        "path": "governance/reviews/issue-146-2026-11-30-final-verification-rereview.md",
+        "identity_mode": "content",
+        "sha256": "7f73ea38e663a5fc28c00786740df50187b0d477ffa726eff266f2794f8366de"
       },
       {
         "path": "governance/reviews/issue-146-2026-11-30-final-verification-review.md",
@@ -1352,7 +1357,7 @@
       {
         "path": "governance/work-records/2026-11-30-issue-146-c1-final-verification.toml",
         "identity_mode": "content",
-        "sha256": "1c7a06985330b23b8868cd742d1c06feda48c70892fe4d69353f7375fa7acaca"
+        "sha256": "c5abc36ab641e1efe4fd949a37c19ec9d744261f3289be2347fdef52e84ca83b"
       },
       {
         "path": "governance/work-records/README.md",
@@ -1407,7 +1412,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "8a816d807819d4d9ba59e59f723f6b6ce3c58323c5fb03f408e49c6d2350fadf"
+        "sha256": "e7fc829066d1c54004880d2190ad3d34a730e9ac2eeab237f760f9e99ab288a8"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -2293,8 +2298,8 @@
       "evidence_review": "Reviewed brief",
       "integration_audit": "Verified",
       "last_verified": "2026-11-30",
-      "can_support": "20-person study: agent raised correct completion 25% to 60% (35 points) and cut user effort on correct solutions, total time comparable; tool-developer affiliation",
-      "current_use": "`REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
+      "can_support": "20-person study: agent raised correct completion 25% to 60% (35 points; the paper's printed order is ambiguous, read as the stated increase requires) and cut user effort on correct solutions, total time comparable; tool-developer affiliation",
+      "current_use": "`REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`; `evidence/primary/2026-balepur-agent-comprehension.md`",
       "brief_path": "evidence/primary/2025-chen-agent-vs-copilot.md"
     },
     {
@@ -2337,7 +2342,7 @@
       "evidence_review": "Reviewed brief",
       "integration_audit": "Verified",
       "last_verified": "2026-11-30",
-      "can_support": "Retrospective descriptive record, one firm: tool-centric agent use lengthened validation; orchestrated versions shorter with fewer issues; effort modelled, not causal",
+      "can_support": "Retrospective descriptive record, one firm: V1 (tool-centric) and V2 (CLI-orchestrated) lengthened validation with higher issue load; V3 and V4 shorter with fewer issues; effort modelled, not causal",
       "current_use": "`REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2026-armesto-orchestrated-delivery.md"
     },
@@ -3170,7 +3175,7 @@
     },
     {
       "path": "evidence/primary/2026-armesto-orchestrated-delivery.md",
-      "title": "Armesto and Kolb: tool-centric versus orchestrated agentic delivery in three modernization programs",
+      "title": "Armesto and Kolb: four successive agentic delivery configurations in three modernization programs",
       "instructions": [
         "AGENTS.md"
       ]
@@ -3787,6 +3792,13 @@
     {
       "path": "governance/reviews/issue-146-2026-11-30-final-verification-implementation.md",
       "title": "Issue #146 (C1) final verification — implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-146-2026-11-30-final-verification-rereview.md",
+      "title": "Issue #146 (C1) final verification — repeat independent review",
       "instructions": [
         "AGENTS.md"
       ]

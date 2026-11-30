@@ -4,7 +4,7 @@ evidence_review = "Reviewed brief"
 integration_audit = "Verified"
 last_verified = "2026-11-30"
 independent_review = "Confirmed"
-current_use = ["REFERENCES.md", "report/appendices/mechanism-hypotheses.md"]
+current_use = ["REFERENCES.md", "report/appendices/mechanism-hypotheses.md", "evidence/primary/2026-balepur-agent-comprehension.md"]
 +++
 
 # Chen et al.: a coding agent versus a copilot in a 20-person study
@@ -198,6 +198,13 @@ affiliation is a disclosed relationship, not alleged influence.
   Code, Review and Test evidence matrices (COD-1 `Cannot distinguish` / `Weak` (`openhands-agent-study`)) and the
   assessment sentences that name this source; see the
   [C1 implementation record](../../governance/reviews/issue-146-2026-11-29-c1-implementation.md).
+
+- `evidence/primary/2026-balepur-agent-comprehension.md` (added to `Current use`
+  2026-11-30, PR #164 correction round 2, after the repeat independent review's F-1):
+  the Balepur et al. brief's Dependence paragraph says Valerie Chen is first author of
+  this source, "which found a correctness gain for an agent over a copilot". This
+  matches §4.1 (25% correct with the copilot versus 60% with the agent, p = 0.02, read
+  as described above) and the author list, on which Chen is first author.
 
 ## Repository integration audit
 
