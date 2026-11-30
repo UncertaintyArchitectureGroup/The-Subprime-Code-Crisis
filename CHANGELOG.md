@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-11-30 — #163 Phase 2a: source strength, mechanism tests, node output, system model and review limits
+
+- Maintainer decision of 2026-11-30 on #163 (M1–M12 approved). This PR implements the method texts of Phase 2: M4, M6, M7, M9, M11 and the M12 format. M5 (direction plus certainty verdicts, with validator support) and the migration of the C1 cards follow in Phase 2b.
+- M6: `governance/hypothesis-evaluation.md` adds a source strength rubric (study risk-of-bias items, the Garousi checklist for grey and vendor literature, and fit per hypothesis), and a source strength checklist template. New or changed matrix rows derive `Strength` from it; existing rows keep theirs until their cluster reassesses them.
+- M7 and M12: each hypothesis card states context–mechanism–outcome, the strongest test type the evidence gives (hoop, smoking gun, doubly decisive, straw in the wind, none available) and its system links. `None available` routes the hypothesis to primary data or a rewrite. The register keeps one system model (template added).
+- M11: every node card ends with verdicts by function, detection metrics and intervention candidates, for the per-node playbook (#165).
+- M4 and M9: `governance/independent-review.md` sets a full check of load-bearing uses plus a sample of about one in five others, a review order (verdicts first, metadata last), a two-round limit after which the maintainer decides, and a per-cluster check of verdicts by a human or a non-Claude model. `AGENTS.md` names the round limit.
+- Follow-ups from the Phase 1 review: the integration audit and independent review records gain `Verification ID` fields, and `governance/status-model.md` states the limit of the base-only reuse check.
+- No source state, brief, report text, matrix row or verdict changed.
+
 ## 2026-11-30 — #163 Phase 1: verification events (M1) and a non-resetting hypothesis register (M2)
 
 - Maintainer decision of 2026-11-30 on #163 (M1–M12 approved). This PR implements Phase 1 only.

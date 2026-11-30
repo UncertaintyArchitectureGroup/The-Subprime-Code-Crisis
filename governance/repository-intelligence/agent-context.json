@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "0f98b8ddc0fb1af45d18fcc8f12a5ff2c20716d956d20e1e296868e241d786f8",
+    "digest": "fd3dbb8b9aed45d4e80c4952f16b07adacc60cd9228c5841407832e42d83a2a8",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -52,7 +52,7 @@
       {
         "path": "AGENTS.md",
         "identity_mode": "content",
-        "sha256": "a04fbcb1d63c93818a73a1e9f1f04417c55a97863b9074b3bb24dbbe00c9c537"
+        "sha256": "85d06beb4f500b2f15c326ffc02e45af73dc31de2b42e0485800c9335798340a"
       },
       {
         "path": "ARTIFACT_MODEL.md",
@@ -62,7 +62,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "18153aea4d801542af63eb72a677048dd2e0c8ef504e66cf59462c0f53f05387"
+        "sha256": "a3f098480c8350bb0d203cf89add1798b83ca01620e32dd8039c900880a0809b"
       },
       {
         "path": "CITATION.cff",
@@ -477,12 +477,12 @@
       {
         "path": "governance/hypothesis-evaluation.md",
         "identity_mode": "content",
-        "sha256": "6a103aa8d7dceeb1a29715322f055e6b4c96fbd21c7a7f56d6bd720eabfe1116"
+        "sha256": "d20f1abb870e6c4693cdfdc170be6f3e2efc0659b4d586fad6bfdf47bfb2b4e4"
       },
       {
         "path": "governance/independent-review.md",
         "identity_mode": "content",
-        "sha256": "b121f46782e39af7de79b3000b25ed8ea716144a2d3341b4954725941eb746d0"
+        "sha256": "06af276a72c94a131c2b878c1f151280892cfd655fa73dd878fd4de3c25c57cc"
       },
       {
         "path": "governance/integration-audit.md",
@@ -1102,7 +1102,7 @@
       {
         "path": "governance/status-model.md",
         "identity_mode": "content",
-        "sha256": "894b57bdef93f5a4f05e1bd6ed186a007c9cb196de81b5cef6b3c44035244a7f"
+        "sha256": "56f00533eda5e9d965421bba5fe80499c6f6ea03036f992794e7b47e3548a258"
       },
       {
         "path": "governance/synchronization-matrix.toml",
@@ -1112,7 +1112,7 @@
       {
         "path": "governance/templates.md",
         "identity_mode": "content",
-        "sha256": "d779f5163821f1bf2aa25d45b04c74aacb6a24370d2fe0834a355417b1dbe7c0"
+        "sha256": "4899a1703ccd2401d4707e5adb1f1e504da17715f95cbe05f282ace5c63f50f8"
       },
       {
         "path": "governance/work-records/2026-08-04-evidence-state-integrity.toml",
@@ -1403,6 +1403,11 @@
         "path": "governance/work-records/2026-11-30-issue-163-phase1-verification-events.toml",
         "identity_mode": "content",
         "sha256": "06e3401fc53a27a0d3f214912876b2abdb95756da96e5f30fa39f25919412444"
+      },
+      {
+        "path": "governance/work-records/2026-11-30-issue-163-phase2a-method.toml",
+        "identity_mode": "content",
+        "sha256": "804a8415fedf04dd8d86c7f08a443236f3fe0eae98ceefd6a32a552c1c688a8b"
       },
       {
         "path": "governance/work-records/README.md",
@@ -4724,6 +4729,13 @@
     {
       "path": "governance/work-records/2026-11-30-issue-163-phase1-verification-events.toml",
       "title": "governance/work-records/2026-11-30-issue-163-phase1-verification-events.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-11-30-issue-163-phase2a-method.toml",
+      "title": "governance/work-records/2026-11-30-issue-163-phase2a-method.toml",
       "instructions": [
         "AGENTS.md"
       ]

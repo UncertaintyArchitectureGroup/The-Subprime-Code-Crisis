@@ -404,7 +404,7 @@ Every substantive repository change must complete the [Content synchronization a
 
 Every completed Flow A–E and every substantive repository change requires review by a second agent or reviewer who did not produce the work, using [`independent-review.md`](governance/independent-review.md). Allowed outcomes are `Confirmed`, `Corrections required`, `Unresolved disagreement`, and `Review unavailable`.
 
-- `Corrections required` returns work to the applicable flow and requires repeated independent review after correction.
+- `Corrections required` returns work to the applicable flow and requires repeated independent review after correction. After two `Corrections required` outcomes on the same change, the maintainer decides how to proceed; review scope, order and the per-cluster model-diversity check are set in [`independent-review.md`](governance/independent-review.md#review-scope-and-order).
 - `Unresolved disagreement` and `Review unavailable` require human escalation; neither equals `Confirmed`.
 - `Integration audit = Verified` is forbidden unless the independent-review outcome is `Confirmed`.
 - When unresolved integration problems remain, use `Integration audit = Corrections required` and `Last verified = —`.

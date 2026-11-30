@@ -274,7 +274,9 @@ Write one row per source: a Source ID appears at most once in a matrix.
 - **Direction:** `Supports`, `Weakens`, `Contradicts` or `Cannot distinguish`,
   as in the [comparison method](#compare-explanations).
 - **Strength:** `Strong`, `Moderate` or `Weak`, judged from design, fit and
-  uncertainty for this hypothesis.
+  uncertainty for this hypothesis, and derived from the
+  [source strength rubric](#source-strength-rubric) for every row added or
+  changed after 2026-11-30.
 - **Independence family:** a short lowercase hyphenated label. Rows that share
   data, analysis, a version line or the author's own essays share one label.
 
@@ -355,6 +357,112 @@ was assigned or changed without a matrix.
 The author and independent review check that rule against the diff. The
 validator also cannot check that the label matches the prose verdict, or that
 the strength and family judgments are sound; independent review checks those.
+
+## Source strength rubric
+
+Matrix `Strength` follows a short checklist instead of an impression (#163, M6).
+It has two parts. The source part is recorded once in the source brief, using
+the [source strength checklist](templates.md#source-strength-checklist). The
+fit part is judged per hypothesis, next to the matrix row.
+
+**Studies** (experiments, quasi-experiments, observational and survey research):
+
+1. Design: randomised comparison; quasi-experimental comparison (for example,
+   staggered adoption or difference-in-differences); observational with
+   controls; descriptive, survey or case study.
+2. Selection: who adopted, who responded, who dropped out.
+3. Confounding: other changes at the same time, and how they were handled.
+4. Measurement: whether the outcome measure is valid for what it claims.
+5. Precision: whether uncertainty is reported, and how wide it is.
+6. Conflict of interest: whether the producer sells a product or service that
+   the result promotes.
+7. Transparency: whether data, method or code can be inspected.
+
+**Grey and vendor literature** (industry reports, vendor telemetry, essays),
+following the multivocal review checklist of Garousi et al. (2019):
+
+1. Producer authority and track record.
+2. Method stated: sample, period, metrics, analysis.
+3. Objectivity and conflict of interest.
+4. Date, and whether the result is still current.
+5. Whether claims cite their own sources.
+
+**Fit for this hypothesis:** whether the source measures this hypothesis's
+outcome in this hypothesis's scope (directness), or only a neighbour of it.
+
+**Derivation:**
+
+- `Strong`: a comparison design (randomised or quasi-experimental), no major
+  concern on items 2–6, reported uncertainty, and direct fit.
+- `Moderate`: a comparison or controlled observational design with one major
+  concern, or with indirect fit.
+- `Weak`: a descriptive, survey or vendor source without a stated method; two or
+  more major concerns; or only a neighbouring outcome.
+
+When the derivation and the reviewer's judgment disagree, record both and the
+reason. Adopting the rubric reassesses nothing. Existing matrix rows keep their
+strength until their owning cluster next assesses that hypothesis.
+
+## Mechanism, test type and system links
+
+The thesis is a claim about a mechanism. Public studies mostly measure coding
+speed or overall delivery metrics, so many matrix rows are `Cannot
+distinguish`. Each hypothesis card therefore states what kind of test the
+available evidence can give, so that a dead end is visible and routed (#163,
+M7). This borrows from realist synthesis (context–mechanism–outcome) and process
+tracing (test types).
+
+**Context–mechanism–outcome (CMO).** Each card states:
+
+- Context: the settings and conditions in which the mechanism is expected to
+  operate, and where it is not.
+- Mechanism: what changes in capacity, flow, reasoning or ownership.
+- Outcome: the observable result, with its unit.
+
+**Test type.** For each hypothesis, record the strongest test the registered
+evidence can give:
+
+| Test type | Passing means | Failing means |
+| --- | --- | --- |
+| Hoop | The hypothesis survives; it is not confirmed | Strongly weakens |
+| Smoking gun | Strongly supports | Weakens little |
+| Doubly decisive | Strongly supports and excludes rivals | Strongly weakens |
+| Straw in the wind | Weak support | Weak weakening |
+| None available | — | — |
+
+When the test type is `None available` from public evidence, the card says so
+and routes the hypothesis either to primary data (the #54 pilot or a partner
+team) or to a rewrite into an observable form. It does not wait for more
+searching without a stated reason to expect a discriminating source.
+
+**System links (#163, M12).** Each card names the upstream and downstream nodes
+it affects and what happens to the constraint if only this node changes. The
+register keeps one [system model](templates.md#system-model) under a heading
+without a hypothesis ID: nodes, the flows and queues between them, where the
+constraint sits, how it moves, and the reinforcing and balancing loops. Every
+link names its supporting hypothesis ID and verdict, or is marked `inferred`.
+Each cluster updates the model; the C4 whole-thesis verdict is written against
+it.
+
+## Node output for the playbook
+
+Every node card ends with the output the per-node playbook (#165) needs (#163,
+M11). This extends the node template's observable and cost columns:
+
+- **Verdicts by function:** the verdict for each function in the node inventory.
+- **Detection metrics:** name, exact definition, data source (Git or pull
+  requests, CI, incidents, tracker, survey), the direction that signals a
+  problem, leading or lagging, a minimum data window, and gaming risk. Prefer
+  metrics a team can compute from data it already has.
+- **Intervention candidates:** the function supplied, the evidence grade
+  (evidence-backed, systems-derived or proposed, as in the
+  [protocol principles](../DOCTRINE.md#protocol-principles)), the metric it should move and in which direction, cost,
+  preconditions, the owning protocol layer, and a small experiment to try it
+  (baseline, comparison, duration, stop rule).
+
+A metric or intervention is never stronger than the verdict it rests on. A
+node whose hypotheses stay `Open` still lists metrics, framed as "measure this
+to find out", and labels its interventions as proposed.
 
 ## Integrate and hand off through existing flows
 
