@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-11-30 — #146 final verification of seventeen register sources
+
+- Source Registry and briefs: the seventeen sources that #146 (PR #159) added to the hypothesis register and reset to `Needs re-verification` (D-2025-11, P-2023-03, P-2024-03, P-2025-10, P-2025-11, P-2025-12, P-2025-13, P-2025-14, P-2026-07 to P-2026-10, P-2026-12 to P-2026-16) carry the proposed `Verified`, `Last verified` 2026-11-30, for independent review of this head; the state stands only if that review confirms it.
+- The end audit is rerun against `main` after PRs #160 and #161: no matrix row, register sentence, `REFERENCES.md` line or brief for these sources changed after #159, and the one changed register line beside them (METR's version note next to the Kaufman et al. sentence) leaves the Kaufman sentence unchanged. Every source's live version was checked on 2026-11-30; none changed. The DORA 2025 brief now records DORA's errata page; the Faros brief notes later, separately titled Faros reports that are not reviewed here.
+- No report text, verdict, citation or protocol changed. Pending independent review.
+
 ## 2026-11-29 — #158 part 2: METR appendices read and final verification proposed; Chen–Stratton re-reviewed against the 19 November 2026 edition
 
 - P-2025-02 (METR task horizon): Appendices H.7–J of arXiv v4 are read from a full PDF supplied by the maintainer (SHA256 recorded in the brief). They add a single-task file-name experiment, cross-model success correlations, code availability and author contributions; nothing changes the horizon definition, "about seven months" or the Appendix C.2 scoring result. The source is proposed `Reviewed brief` / `Verified` / 2026-11-29 under same-PR final verification, pending independent review.

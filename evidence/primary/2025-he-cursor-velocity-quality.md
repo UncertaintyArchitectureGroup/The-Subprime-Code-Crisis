@@ -1,17 +1,17 @@
 +++
 source_ids = ["P-2025-12"]
 evidence_review = "Reviewed brief"
-integration_audit = "Needs re-verification"
-last_verified = "—"
+integration_audit = "Verified"
+last_verified = "2026-11-30"
 independent_review = "Confirmed"
 current_use = ["REFERENCES.md", "report/appendices/mechanism-hypotheses.md"]
 +++
 
 # He et al.: Cursor adoption, transient velocity and persistent complexity
 
-## Cluster-end Flow D state — 2026-11-29, #146 (C1)
+## Final verification proposal — 2026-11-30, #146 (C1)
 
-New use: under [#146](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/146) (C1) the Code, Review and Test cards of the
+Use added in #146: under [#146](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/146) (C1) the Code, Review and Test cards of the
 [hypothesis register](../../report/appendices/mechanism-hypotheses.md) gain V4 evidence matrices and a dated "Assessment
 after #146 (C1), 2026-11-29". This source appears in these matrix rows: COD-1 `Cannot distinguish` / `Weak` (`cmu-vasilescu-group`); REV-1 (mechanism and consequences) `Cannot distinguish` / `Weak` (`cmu-vasilescu-group`); TST-1 `Cannot distinguish` / `Weak` (`cmu-vasilescu-group`);
 the assessment sentences that name it are traced in the
@@ -20,18 +20,34 @@ end, same PR)"). `report/appendices/mechanism-hypotheses.md` is added to
 `Current use` here and in the [Source Registry](../SOURCES.md). Source, version
 and findings are unchanged; evidence review stays **Reviewed brief**.
 
-Integration audit is **Needs re-verification**, `Last verified` —. The added
-`Current use` path changes this source's verified integration surface. Its
-previous verification date (2026-11-29, #153) is the date of this
-change, so this PR
-cannot carry a same-PR `Verified` transition: the evidence-state transition
-gate accepts a changed surface that stays `Verified` only with a strictly later
-date. The cluster-end audit of the new use is complete for independent review;
-the final `Verified` transition and its date follow that review in a later
-change. The front-matter `independent_review = "Confirmed"` records the #153
-review of this source and its earlier use; it is not a review of the #146 use.
-The #153 sections below are history: where they state `Verified / 2026-11-29`
-or `REFERENCES.md` as the only use, this section supersedes them.
+Integration audit is proposed as **Verified / 2026-11-30** in the separate
+final verification PR for #146 (verification-proposal commit of 2026-11-30). PR
+#159 merged the #146 use with this source at `Needs re-verification` / —,
+because its previous `Last verified` (2026-11-29, #153) left no strictly later
+date on that day. The cluster-end audit of the #146 use, in the C1
+implementation record, was part of the head that the #146 review 3
+([record](../../governance/reviews/issue-146-2026-11-29-c1-review-3.md))
+confirmed; that review did not verify this source. The final audit against
+`main` at `84d32ed` (after PRs #160 and #161) is in the
+[final verification implementation record](../../governance/reviews/issue-146-2026-11-30-final-verification-implementation.md):
+every use, this brief, the registry row and `Current use` are unchanged since
+#159, and no sentence that names this source changed on `main` after #159.
+Version check on 2026-11-30 (WebFetch, helper-model reading): the arXiv submission history lists v1 (6 November 2025), v2 (13 November 2025) and v3 (26 January 2026) only, with the MSR '26 journal reference.
+
+As the [same-PR final verification rule](../../governance/status-model.md#same-pr-final-verification)
+requires, this head already carries the proposed state, the proposed date and
+`independent_review = "Confirmed"` in the front matter. **No independent review
+of this final verification has taken place yet**: these values are a proposal
+for the review to be recorded at
+`governance/reviews/issue-146-2026-11-30-final-verification-review.md`, not its
+result. They stand only if that review confirms this exact head on 2026-11-30;
+any other outcome or date changes the state or date in a new commit and the
+review is repeated. The #153 sections and bullets below (*Current state*, the
+dated #153 search and the *Integration status* history under *Repository
+integration audit*, and *Independent review*) are history: the #153
+reviews confirmed this source and its earlier use with `Verified /
+2026-11-29`, which #146 reset; this section supersedes them as the current
+state.
 
 ## Current state — 2026-11-29, #153
 
@@ -232,9 +248,17 @@ Mellon University.
   "Cursor" mentions concern METR's tooling (P-2025-01), not this paper.
 - Trace and script: [implementation record](../../governance/reviews/issue-153-2026-11-29-implementation.md).
 - Protocol outcome: **No protocol change**.
-- Integration status: proposed **Verified**, Last verified
-  2026-11-29, pending a repeat independent review of the correction-round-2
-  head; not confirmed for that head.
+- Search on 2026-11-30 (#146 final verification): Source ID across the
+  repository on `main` at `84d32ed`; the uses found are the `Current use` paths,
+  including the register's matrix rows and assessment sentences, plus the
+  evidence index entry and, dependence notes or review-record pointers in other
+  briefs; trace in the
+  [final verification implementation record](../../governance/reviews/issue-146-2026-11-30-final-verification-implementation.md).
+- Integration status: proposed **Verified**, Last verified 2026-11-30, pending
+  the #146 final verification review named in the first section; not yet
+  confirmed. History: #153 proposed and its reviews confirmed `Verified` /
+  2026-11-29; #146 reset it to `Needs re-verification` / — for the new
+  register use.
 
 ## Independent review
 
@@ -251,3 +275,7 @@ Mellon University.
   (§4.2 null and codebase-size results; card directions for COD-1, DEBT-1, H0-D,
   ALT-2, ALT-3 and ALT-5), so a repeat review of the new head is required.
 - Review date of the current head: — (pending).
+- Final verification, 2026-11-30 (#146): the bullets above are #153 history.
+  The proposed `Verified` / 2026-11-30 is for the independent review to be
+  recorded at `governance/reviews/issue-146-2026-11-30-final-verification-review.md`
+  (not yet written); see the first section.
