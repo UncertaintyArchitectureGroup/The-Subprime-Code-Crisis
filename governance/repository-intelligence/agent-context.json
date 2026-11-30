@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "a515ea007592614c863766da12edbec90a7e35c65368c6cf9b2b6a885c120b02",
+    "digest": "85147cdde4fcc490e4c6b6cc99ed8f76e8b8981b52835b3cfd7b004d39ec3b13",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -895,6 +895,11 @@
         "sha256": "e14f0fc84ddb40ee8835d5b00c88e074672b4539092d71f3053850d572eb94bf"
       },
       {
+        "path": "governance/reviews/issue-158-2026-11-30-chen-stratton-final-rereview.md",
+        "identity_mode": "content",
+        "sha256": "3a6d07e6e34347537c69e539e5e76b82a29741857734d814f0ade033cf86079f"
+      },
+      {
         "path": "governance/reviews/issue-158-2026-11-30-chen-stratton-final-review.md",
         "identity_mode": "content",
         "sha256": "84b6bc930b79b875be65b8c738a9bf3212544bc0f7ba473b4cb0cfe6f2ce79bd"
@@ -1382,7 +1387,7 @@
       {
         "path": "governance/work-records/2026-11-30-issue-158-chen-stratton-final.toml",
         "identity_mode": "content",
-        "sha256": "91863b4e3c9100ab4bb06bfcfb16e1b6ed5944aa2d75225709d6073756a5809c"
+        "sha256": "5152489b6413c5e7e63ab97a0db615d5455cc6f2bd8936a92e4104158fc2e326"
       },
       {
         "path": "governance/work-records/README.md",
@@ -3985,6 +3990,13 @@
     {
       "path": "governance/reviews/issue-158-2026-11-30-chen-stratton-final-implementation.md",
       "title": "Issue #158 — Chen–Stratton final verification: PDF provenance, event-study pre-periods, and the REV-1 proposal",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-158-2026-11-30-chen-stratton-final-rereview.md",
+      "title": "Issue #158 — independent re-review of correction round 1: Chen–Stratton (P-2026-04) plots, figure inventory and proposed final verification",
       "instructions": [
         "AGENTS.md"
       ]
