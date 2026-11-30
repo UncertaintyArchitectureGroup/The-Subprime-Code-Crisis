@@ -17,7 +17,7 @@
 ## Non-material notes (applied unless stated)
 
 - Test-helper filter does not weaken coverage. Added tests for `Mixed` and `Against`, a split-part summary row, and an `Open` verdict with a non-`Open` line.
-- Validator gaps: `Provisional support` with `triangulated: yes` is now forbidden by rule and validator. Not applied (left to review, as documented): a summary table placed inside a card, free text in `Test type`, and `Supports` without a `Supports` row.
+- Validator gaps: `Provisional support` with `triangulated: yes` is now forbidden by rule and validator. Not applied (left to review; follow-up to name them in the playbook limits): a summary table placed inside a card, free text in `Test type`, and `Supports` without a `Supports` row.
 - Missing blank lines before "Verdicts by function" fixed; the systems-derived intervention wording aligned with the model; template heading levels changed to `###`; the COD-1 direct comparison uses the card's wording ("would test the claim directly"); the COD-1 mechanism is marked hypothesised.
 - Method origins: no method source cited; GRADE content matches the reviewer's knowledge but no original was opened.
 - The work record's `independent_review` is updated after the repeat review.
