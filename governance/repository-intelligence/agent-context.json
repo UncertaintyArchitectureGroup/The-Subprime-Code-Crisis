@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "983daaaed21dc58cca6f514c7f25b65236cc25e6508da51db8c397811b9ebbe5",
+    "digest": "c5debffece8ebf9a4196fe0ccee230991e86cafcd40808016ffba63043929dc1",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -775,6 +775,11 @@
         "sha256": "ada0075be0363918f91c367a364356f68bbd2b0eae48166ee0f06586172bda99"
       },
       {
+        "path": "governance/reviews/issue-146-2026-11-30-final-verification-review.md",
+        "identity_mode": "content",
+        "sha256": "83bca3b575b6ecd6781fcdcb130186a97bc4981c6f8fcd4726e093169060fd3d"
+      },
+      {
         "path": "governance/reviews/issue-153-2026-11-29-batch-b-implementation.md",
         "identity_mode": "content",
         "sha256": "801274ae0ee39a9f9977f1b9b7e4459c0adcdefa4adca152c530e8e45df0033e"
@@ -1347,7 +1352,7 @@
       {
         "path": "governance/work-records/2026-11-30-issue-146-c1-final-verification.toml",
         "identity_mode": "content",
-        "sha256": "0babc2c9e76aade46d43e5643a24b39781aeacae97537e895de799569c6854fb"
+        "sha256": "6d2242abb3efad7fa689492c344348fb40ae4ed4ec51b3dea7b825cc9d2db3b1"
       },
       {
         "path": "governance/work-records/README.md",
@@ -3782,6 +3787,13 @@
     {
       "path": "governance/reviews/issue-146-2026-11-30-final-verification-implementation.md",
       "title": "Issue #146 (C1) final verification — implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-146-2026-11-30-final-verification-review.md",
+      "title": "Issue #146 (C1) final verification — independent review",
       "instructions": [
         "AGENTS.md"
       ]
