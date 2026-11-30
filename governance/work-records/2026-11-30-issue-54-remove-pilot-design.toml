@@ -2,7 +2,9 @@ record_version = 1
 title = "Issue #54: remove the pilot design (modules P and B) from the hypothesis register"
 primary_flow = "Maintainer-directed governance change procedure; no Flow A-E. Removes a research design; no data, source or verdict changed"
 human_decision = "On 2026-11-30 the maintainer stated in the project thread that the work prepares an analysis and a report, not a pilot, after #172 had been merged. This change removes the pilot design subsection added by #172 and the #54-pilot and partner-team routing wording added earlier the same day, in the cards and in the routing rule of governance/hypothesis-evaluation.md."
-independent_review = "Review unavailable"
+# Independent review 1 (clean session, head 387c0b0): Corrections required; routing rule in governance/hypothesis-evaluation.md reworded.
+# Independent review 2 (clean session, head 60837d6): Confirmed.
+independent_review = "Confirmed"
 
 [changelog]
 decision = "Updated"
