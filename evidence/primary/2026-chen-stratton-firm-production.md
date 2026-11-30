@@ -1,8 +1,8 @@
 +++
 source_ids = ["P-2026-04"]
-evidence_review = "Needs re-review"
-integration_audit = "Needs re-verification"
-last_verified = "—"
+evidence_review = "Reviewed brief"
+integration_audit = "Verified"
+last_verified = "2026-11-30"
 independent_review = "Confirmed"
 current_use = ["README.md", "report/01_the_illusion.md", "report/02_broken_mechanics.md", "report/appendices/mechanism-hypotheses.md", "REFERENCES.md"]
 +++
@@ -13,15 +13,19 @@ current_use = ["README.md", "report/01_the_illusion.md", "report/02_broken_mecha
 
 **Current state.** This section is the current review of P-2026-04. It
 supersedes the dated sections below, which are history. The registry citation
-now names the 19 November 2026 edition. The evidence-state transition gate
-accepts a changed source identity only with **Evidence review = Needs re-review /
-Integration audit = Needs re-verification / Last verified = —**, so the source
-keeps those states in this change, even though the brief and the re-audit of
-every use are complete for review. `Reviewed brief` and `Verified` can follow in
-a separate final verification PR, once this change is independently confirmed
-and merged with the identity in place. The front-matter
-`independent_review = "Confirmed"` still records the earlier reviews of the
-4 August edition and its uses, not a review of this re-review.
+names the 19 November 2026 edition (changed in PR #161, #158 part 2, which kept
+the source at Needs re-review / Needs re-verification / — as the evidence-state
+transition gate requires for a changed identity). On 2026-11-30 (#158,
+Chen–Stratton final verification) the maintainer supplied the PDF itself; its
+text matches the extract this re-review was written from, and its event-study
+plots were inspected (see *Pre-period evidence* below). With the plots read and
+every use re-checked, this change proposes **Evidence review = Reviewed brief /
+Integration audit = Verified / Last verified = 2026-11-30** under the same-PR
+final verification rule (`governance/status-model.md`); the state stands only
+if independent review confirms this head. The front-matter
+`independent_review = "Confirmed"` is set on the head under review, as that
+rule requires; until the review is recorded it is the author's proposal, not a
+review outcome.
 
 ### Object read, provenance and limits
 
@@ -30,25 +34,40 @@ and merged with the identity in place. The front-matter
   "Current: November 19, 2026", "First: January 7, 2026". Both authors list
   Harvard. This is the edition the canonical URL serves (see the #146 and #158
   part 1 notes below).
-- **Provenance.** A **text extract supplied by the maintainer** on 2026-11-29,
-  not the PDF: SHA256
+- **Provenance.** Two maintainer-supplied copies. (1) The **byte-level copy**:
+  a PDF uploaded by the maintainer in a zip archive on 2026-11-30 ("Бери
+  архів"), file `jellyfish.pdf`, SHA256
+  `56cdeb6df4f0da8777bdbd13cbdc1489ff0c3143fb3926b89c0afb1bed3c6bb9`, 122
+  pages, producer pdfTeX, CreationDate 2026-11-20 02:00 UTC, title page
+  "Current: November 19, 2026". `fion.ac` is still refused by the egress proxy,
+  so the copy is identified by content, not compared with the server's file.
+  (2) The **text extract** supplied on 2026-11-29, from which the re-review was
+  written: SHA256
   `dbd7eea48b51c6f2b89612e0459b3c7013ad024110c2a06d4f43318b7e0fb32e`, 5,646
-  lines. The PDF itself was not obtained here (`fion.ac` is still refused by the
-  egress proxy), so the extract could not be compared with the PDF's bytes. Its
-  content matches everything #146 and #158 part 1 recorded from pages 1–32 of
-  the served edition (title-page dates, 720,542 workers, 655 firms, 445M work
-  events, January 2021–August 2026, the §4.3 coefficients). No original is
-  redistributed.
-- **Locators** are the printed page numbers in the extract (pp.1–122; main text
+  lines. A `pdftotext -layout` extraction of the PDF was compared with it: the
+  same 50 printed event-study coefficient lines ("Baseline mean …, β12/β16 …,
+  Pooled β …") in identical wording, the same counts of the key strings
+  (title-page dates, 720,542 workers, 655 firms, 445M work events, "1.99 days,
+  or 56.1%", "1.67 days, or 59.9%", "displayed in the results", 79.1%, 23.3%,
+  30.7%, "−15.6% to 10.5%", 0.552, 2.91), and the same numbers; the remaining
+  differences are layout and the rendering of mathematical notation. The
+  extract is therefore a text rendering of this PDF. Both also match what #146
+  and #158 part 1 recorded from pages 1–32 of the served edition. No original
+  is redistributed.
+- **Locators** are the printed page numbers of the PDF, the same as in the extract (pp.1–122; main text
   pp.1–48, figures pp.49–58, tables pp.59–64, appendices C–G pp.65–112,
   references pp.113–122).
-- **What a text extract cannot show.** The event-study plots are absent: for
-  each panel the extract gives only the axis labels and the printed line
-  "Baseline mean …, β12 (or β16) … (s.e. …), Pooled β … (s.e. …)". Pre-period
-  coefficients, confidence bands and the point estimates of Figure 7C–D and the
-  heterogeneity figures cannot be read. Every pre-trend statement below is
-  therefore the authors' own statement or an absence in the text, not a visual
-  check by this review. Mathematical notation is rendered in Unicode italics.
+- **Plots.** The text extract has no plots; the PDF does. The event-study
+  figures the repository relies on (Figures 3, 4, 5 and 7, pp.51–53 and 55;
+  App. Figures A12, A13, A14 and A16, pp.80–82 and 84) are vector graphics.
+  Their pre-period coefficients and 95% intervals were read from the plotted
+  coordinates (rendered with `pdftocairo -svg`, scaled to each panel's axis
+  ticks) and checked visually on 200–600 dpi renders. Each panel's plotted
+  end-of-window coefficient and interval reproduce the printed β12 or β16 and
+  ±1.96 × its printed SE (for example Figure 7A: plotted 1.99, interval 0.73 to
+  3.26; printed 1.99, SE 0.64), so the readings are accurate to about ±0.01 of
+  the axis unit. The heterogeneity figures (A21–A28) and Figure A7 were not read
+  point by point. Mathematical notation is rendered in Unicode italics.
 - **Funding and relationships.** Unchanged in kind: Stripe Economics of AI
   Fellowship; Harvard Kennedy School's Stone Program; Schmidt Sciences AI at
   Work; Jellyfish data partnership. "The manuscript was reviewed by the data
@@ -118,20 +137,69 @@ DiD estimators "all show flat pre-periods" (§4.4, p.32; App. Fig. A7A), and a
 balanced panel with never-adopters gives 73.8% "with no evidence of pre-trends"
 (p = 0.624; §4.4, p.32). Worker take-up is near zero before adoption (p.17). No
 pre-trend test or statement is given in the text for completion, employment or
-any review outcome; their event studies (Figures 4–5 and 7A–B) plot pre-period
-coefficients from month −8, which the extract cannot show. Figure 7C–D shows only the month-12 coefficient, so time in backlog,
-active review time, change requests and comments have **no pre-period
-information at all**. The 4 August edition's plots showed earlier agent
-pre-period estimates below zero rising toward the reference period for
-commits/PRs, merge latency, change requests and reviewer participation; whether
-that persists in this edition cannot be checked from the extract.
+any review outcome; their event studies plot pre-period coefficients from month
+−8, read here from the PDF (table below). Figure 7C–D shows only the month-12
+coefficient, so time in backlog, active review time, change requests and
+comments have **no pre-period information at all**.
+
+*What the plotted pre-periods show (PDF, inspected 2026-11-30).* Coefficients
+for months −8 to −2, relative to month −1 (= 0), with plotted 95% intervals;
+"excl. 0" marks an interval that excludes zero. Values are read from the plot
+coordinates, rounded.
+
+| Figure (page) | Outcome, tool | Months −8, −7, −6, −5, −4, −3, −2 | Pattern |
+| --- | --- | --- | --- |
+| 7A (p.55) | Submission to merge, days; agents (baseline 3.56; β12 +1.99) | −0.42 [−1.22, 0.38]; −0.42 [−1.15, 0.31]; −0.47 [−1.11, 0.18]; −0.54 [−1.06, −0.02] excl. 0; −0.35 [−0.79, 0.08]; −0.35 [−0.64, −0.06] excl. 0; −0.15 [−0.31, 0.02] | **All seven negative, drifting upward toward adoption**: about −0.4 to −0.5 days at months −8 to −5, −0.35 at −4 and −3, −0.15 at −2; two of seven intervals (months −5 and −3) exclude zero. Month 0 is +0.19 [0.05, 0.34] |
+| 7B (p.55) | Backlog size; agents (baseline 0.51; β12 +0.51) | −0.03, −0.02, −0.01, −0.02, −0.01, −0.01, −0.02; every interval includes zero (widest −0.09 to 0.04) | Flat near zero |
+| 3B (p.51) | Added lines; agents | −257, +404, −21, −20, −122, −36, +27; every interval includes zero | Flat, noisy (no drift) |
+| 3D (p.51) | Commits; agents (baseline 26.43; β12 +9.51) | −1.70, −0.89, −0.45, −1.31, −0.65, −0.57, −0.11; every interval includes zero | Negative, drifting upward (about +0.19 per month) |
+| 3F (p.51) | PRs opened; agents (baseline 4.83; β12 +1.73) | −0.10, −0.03, +0.08, −0.12, +0.01, +0.01, +0.04; every interval includes zero | Flat |
+| 4B (p.52) | Jira issues resolved; agents (baseline 2.55; β12 +0.35) | −0.15, −0.10, −0.06, −0.07, −0.04, +0.04, −0.03; every interval includes zero | Mostly negative, drifting upward (about +0.02 per month) |
+| 5B (p.53) | Log engineering employment; agents | 0.00, −0.01, −0.02, −0.01, −0.01, −0.01, 0.00; every interval includes zero | Flat |
+| A12B (p.80) | Jira bug reports; agents (baseline 1.09) | −0.07, −0.06, −0.07, −0.05, −0.02, −0.01, 0.00; every interval includes zero | Negative, drifting upward |
+| A13B (p.81) | PRs merged; agents | −0.01, +0.03, +0.10, −0.07, +0.03, +0.04, +0.04; every interval includes zero | Flat |
+| A16B (p.84) | Log LinkedIn employment; agents (β12 +0.04) | −0.021, −0.018, −0.015, −0.013, −0.011, −0.007, −0.004; every interval includes zero, upper bounds 0.000–0.005 | Steady upward drift that continues after adoption |
+| 3C (p.51) | Commits; assistants (baseline 18.55) | −1.84, −2.29, −2.02, −1.46, −1.14, −1.29, −0.21; five of seven intervals (months −8, −7, −6, −5, −3) exclude zero | Clearly negative, then near zero at −2 |
+| A14A (p.82) | Submission to merge, days; assistants (baseline 3.95; β16 −0.44) | +0.22, +0.42, −0.07, +0.33, +0.11, +0.23, +0.33; every interval includes zero | Mostly positive; post-period coefficients then turn negative |
+
+Assistant lines, PRs, issues, epics, employment and bug reports (Figures 3A,
+3E, 4A, 4C, 5A, A12A) and agent epics (4D) show no pre-period interval that
+excludes zero and no marked drift (assistant PRs are slightly negative from month
+−8 to −3, every interval including zero).
+
+*What this means for the uses.* (1) **Merge time (7A).** The pre-period is not
+flat: every coefficient is below the reference month and they rise toward it,
+with two of seven intervals excluding zero. No joint pre-trend test is printed
+for this outcome. If the pre-adoption drift simply continued (an unweighted
+linear fit to the plotted pre-period points, this review's illustration only,
+ignoring the coefficients' covariance), it would account for about 0.5 to 0.75
+days of the 1.99-day month-12 estimate, roughly a quarter to two-fifths. The
+post-adoption rise (about 0.15 days per month) is steeper than the pre-period
+drift (about 0.04 to 0.06), so the plot does not reduce the estimate to a
+trend; but part of the measured increase may continue a change already under
+way, and a causal reading of the merge-time increase is weaker than the
+month-12 coefficient alone suggests. The authors argue that remaining
+confounders would bias estimates upward (p.30); this drift is in that
+direction. (2) **Backlog size (7B)** has a flat pre-period. (3) **Coding and
+completion.** Added lines and PRs opened are flat before adoption; commits and
+resolved issues drift upward from below zero with every interval including
+zero. For resolved issues, a linear continuation of the drift would reach about
++0.26 to +0.30 by month 12, close to the +0.35 estimate, so the completion
+estimate is weaker still than its marginal significance suggests; the PR
+estimate is not affected in this way. (4) **Bug reports** drift upward before a
+null post-period; **engineering employment** is flat; **LinkedIn employment**
+rises steadily before and after adoption, so its +0.04 month-12 coefficient
+looks like a continuing trend. (5) The 4 August edition's plots also showed
+agent pre-period estimates below zero rising toward the reference period; the
+19 November edition shows the same for merge time, commits and issues, not for
+PRs opened.
 
 ### Published estimates and reproduced calculations
 
 Units: per active worker-month unless stated; days for review time. "Month 12"
 (agents) and "month 16" (assistants) are the end-of-window coefficients printed
 in the figures; "pooled" is the coefficient printed as "Pooled β" beside
-them; the extract does not define it (read here as a pooled post-adoption
+them; the paper does not define it (read here as a pooled post-adoption
 coefficient; see *Reporting ambiguities*). SEs are as printed. Percentages are `100 × coefficient / baseline`;
 intervals are approximate normal 95% intervals from printed rounded values,
 holding the baseline fixed. They are this review's derivations, except where
@@ -186,8 +254,10 @@ bound (30.7%) lies inside the PR interval (+12.3% to +59.4%).
   after the first comment, not reviewer labor or hours. Footnote 5: "these
   baseline means do not sum to the overall time to merge baseline mean, because
   they are computed over the subset of pull requests that have at least one
-  comment". SEs for these two estimates are not printed; Figure 7C shows month-12
-  confidence intervals as plot elements only.
+  comment". SEs for these two estimates are not printed; the plotted month-12 95%
+  intervals in Figure 7C (read from the PDF, 2026-11-30) are about +0.50 to
+  +2.84 days for the wait and +0.77 to +3.88 days for the post-comment time,
+  both excluding zero.
 - **Change requests.** "the share increases by 1.07 percentage points, or 38.5% of
   the baseline mean of 2.77%, though this estimate is marginally insignificant"
   (p.37). The abstract's "receives more requested changes" rests on a marginally
@@ -196,7 +266,10 @@ bound (30.7%) lies inside the PR interval (+12.3% to +59.4%).
   percentage points, or 13.1% of the baseline mean of 35.17%, though this
   estimate is also marginally insignificant" (p.38). Comments per PR: "AI agents
   increase it by 0.629 comments per PR, or 38.6% of the baseline mean of 1.63."
-  (p.38); its significance is not stated in the text, and whether bot comments
+  (p.38); its significance is not stated in the text, but the plotted 95%
+  interval in Figure 7D is about +0.20 to +1.06, excluding zero (change
+  requests: about −0.40 to +2.54 pp; share with a comment: about −1.38 to
+  +10.60 pp, both including zero, matching "marginally insignificant"), and whether bot comments
   are excluded from the comments-per-PR count is not stated (the share measure
   counts comments "from someone other than the author").
 - **Reviewer participation.** Not reported in this edition.
@@ -218,7 +291,7 @@ bound (30.7%) lies inside the PR interval (+12.3% to +59.4%).
   worker rise by 30.0%, against 64.3%" (p.40). The authors read this as
   consistent with the bottleneck. They say they report each group's last-month
   effect and "test whether it is equal across groups" (§5.4, pp.39–40); the
-  test results are not readable from the extract.
+  test results are not given in the text, and the heterogeneity figures were not read point by point.
 - **AI in review.** "as of July 2026, 79.1% of firms had used AI tools in the code
   review process."; "only 23.3% of all review comments are generated by AI, and
   only 10.8% of pull requests receive at least one AI-generated comment." (p.39).
@@ -307,7 +380,7 @@ What is identified and what is not:
 7. §2.4 (p.16) contains a broken sentence ("firms that adopted the tool prior to
    that In practice, …"); the meaning of the take-up caveat is incomplete.
 8. Every event-study figure prints "Pooled β = …" beside the month-12 (or
-   month-16) coefficient, but the extract never defines it; the only other uses
+   month-16) coefficient, but the paper never defines it; the only other uses
    are "the pooled specification" (p.33, IV test) and "the pooled estimates"
    (Figure A9 notes). The uses read it as a pooled post-adoption coefficient;
    whether it averages months 0–12 or includes the binned tail is not stated.
@@ -317,10 +390,13 @@ What is identified and what is not:
 Selected consenting Jellyfish customers, mostly medium-to-large established firms
 (p.12); incomplete adoption and take-up signals; firm, not individual, exposure;
 nonrandom timing correlated with firm size; a pre-trend test result stated in
-the text only for added lines (p = 0.624), with the pre-period coefficients of
-the review (Figure 7A–B), completion and employment event studies plotted from
-month −8 but not inspectable from the text extract, and no pre-period for the
-Figure 7C–D decomposition; month-12 coefficients rest on fewer
+the text only for added lines (p = 0.624); in the plotted event studies, an
+upward pre-adoption drift in merge time (Figure 7A: all seven pre-period
+coefficients negative, two of seven intervals excluding zero) and smaller
+upward drifts in commits, resolved issues and bug reports (every interval
+including zero), against flat pre-periods for backlog size, added lines, PRs
+opened and engineering employment; no pre-period for the Figure 7C–D
+decomposition; month-12 coefficients rest on fewer
 firms observed that long (the authors note estimates "become noisy past that
 time", p.29); outcome-specific sample sizes not reported; endogenous active-worker
 denominators; merge-time means over merged PRs only; elapsed times, not labor;
@@ -347,12 +423,21 @@ rests on descriptive uptake data, not a causal test of AI review.
   moderate. Agents' PRs +35.7% and commits +36.0% at month 12 against resolved
   issues +13.7% (interval about −3% to +31%), with PRs merged rising less than
   PRs opened. Jira resolution remains a completion proxy, not correct useful
-  change; no formal test of the difference. Row `Supports` / `Moderate` stays.
+  change; no formal test of the difference. The plotted pre-periods (PDF,
+  2026-11-30) are flat for PRs opened and drift upward from below zero for
+  resolved issues, so a trend-adjusted reading would, if anything, shrink the
+  completion estimate rather than the PR estimate; commits also drift upward.
+  Row `Supports` / `Moderate` stays.
 - **REV-1, review-process component:** supports, moderate. Longer elapsed time to
   merge, decomposed into a longer wait for a first human comment and a longer
   time from first comment to merge, plus more comments per PR, after agent
-  adoption. No pre-period information for the decomposition; assistants show no
-  significant change. Row `Supports` / `Moderate` stays.
+  adoption. The merge-time event study drifts upward before adoption (Figure
+  7A; two of seven pre-period intervals exclude zero), which weakens a causal
+  reading but leaves an association larger than a continued linear drift; the
+  backlog event study is flat before adoption; the decomposition has no
+  pre-period; assistants show no significant change. The row's scope is an
+  association and `Moderate` already reflects the observational design, so
+  row `Supports` / `Moderate` stays (reassessed 2026-11-30).
 - **REV-1, demand/capacity mechanism and quality/ownership consequences:** cannot
   distinguish, moderate. The queue decomposition matches the model's predictions,
   but service demand and competent capacity are not measured independently of
@@ -364,9 +449,10 @@ rests on descriptive uptake data, not a causal test of AI review.
   stays.
 - **H0-B, ALT-3, ALT-5:** the reading of more change requests as more defects is
   weaker in this edition (change requests marginally insignificant; bug reports
-  null), which keeps ALT-3 (changed standards or work) live; nonrandom timing, the
-  uninspected review pre-period plots and the decomposition's lack of a
-  pre-period keep ALT-5 live.
+  null), which keeps ALT-3 (changed standards or work) live; nonrandom timing,
+  the upward pre-adoption drift in the merge-time event study (Figure 7A) and
+  the decomposition's lack of a pre-period keep ALT-5 live, and the drift gives
+  ALT-5 positive support for merge time rather than only an absence of a test.
 
 The reassessment of COD-1 and REV-1 is in the register's Code and Review cards
 ("Assessment after #158 (part 2)") and the
@@ -400,6 +486,9 @@ Every use in `Current use` (`README.md`, `report/01_the_illusion.md`,
 `REFERENCES.md`) and the navigation entries (`evidence/primary/README.md`, the
 Faros brief's comparison) was re-audited against this edition; the per-use trace
 is in the [#158 part 2 record](../../governance/reviews/issue-158-2026-11-29-part-2-implementation.md).
+On 2026-11-30 every use that carried the pre-period wording of that change was
+re-checked against the PDF's plots and updated; the old → new trace is in the
+[#158 Chen–Stratton final verification record](../../governance/reviews/issue-158-2026-11-30-chen-stratton-final-implementation.md).
 **Protocol outcome: No protocol change.**
 
 ## Flow C re-review attempt — 2026-11-29, #158: blocked by access (history)

@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-11-30 — #158: Chen–Stratton event-study plots inspected; final verification proposed
+
+- P-2026-04 (Chen–Stratton, 19 November 2026 edition): the maintainer supplied the PDF (SHA256 recorded in the brief). Its text matches the extract the #158 part 2 re-review was written from, and its event-study plots are now read. In the merge-time event study (Figure 7A), every pre-adoption coefficient is negative and they drift upward toward adoption (about −0.4 to −0.5 days at months −8 to −5, −0.15 at month −2; two of seven 95% intervals exclude zero), so part of the measured increase may continue an existing trend. Backlog size, added lines and PRs opened are flat before adoption; commits, resolved issues and bug reports drift upward within their intervals.
+- README, chapter 1, the register (E-CHEN-STRATTON, comparison C2's ALT-5 row, the Code and Review assessments), the registry scope note, `REFERENCES.md` and the primary index replace "the plots could not be inspected" with what the plots show.
+- COD-1, REV-1 (both parts) and REV-2 keep their verdicts and matrix rows. The conditional proposal to move REV-1's review-process component to `Plausible — triangulated` is not advanced, because the merge-time plot shows pre-adoption movement. No protocol changed.
+- P-2026-04 carries the proposed `Reviewed brief` / `Verified` / 2026-11-30 (same-PR final verification), pending independent review.
+
 ## 2026-11-30 — #146 final verification of seventeen register sources
 
 - Source Registry and briefs: the seventeen sources that #146 (PR #159) added to the hypothesis register and reset to `Needs re-verification` (D-2025-11, P-2023-03, P-2024-03, P-2025-10, P-2025-11, P-2025-12, P-2025-13, P-2025-14, P-2026-07 to P-2026-10, P-2026-12 to P-2026-16) carry the proposed `Verified`, `Last verified` 2026-11-30, for independent review of this head; the state stands only if that review confirms it.
