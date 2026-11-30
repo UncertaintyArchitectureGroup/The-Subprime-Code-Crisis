@@ -1,0 +1,24 @@
+record_version = 1
+title = "Issue #54: remove the pilot design (modules P and B) from the hypothesis register"
+primary_flow = "Maintainer-directed governance change procedure; no Flow A-E. Removes a research design; no data, source or verdict"
+human_decision = "On 2026-11-30 the maintainer stated in the project thread that the work prepares an analysis and a report, not a pilot, after #172 had been merged. This change removes the pilot design subsection added by #172 and the #54-pilot and partner-team routing wording added earlier the same day."
+independent_review = "Review unavailable"
+
+[changelog]
+decision = "Updated"
+reason = "Records the removal of the #54 pilot design from the hypothesis register."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "reader-navigation", "doctrine", "repository-architecture", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
+
+[synchronization.non_applicable]
+governance = "No rule changes."
+contributor-guidance = "No contributor rule changes."
+reader-navigation = "Only a subsection is removed; no navigation links pointed to it."
+doctrine = "No principle, claim class or canonical term changed."
+repository-architecture = "No artifact role changed."
+source-registry = "No source registered or changed."
+evidence = "No evidence brief changed."
+evidence-indexes = "No evidence classification or index changed."
+references = "No source cited for a claim."
+protocols = "No protocol text changed."

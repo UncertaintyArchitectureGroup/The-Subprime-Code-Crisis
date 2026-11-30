@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-11-30 — #54: pilot design removed from the report
+
+- The maintainer stated that the work prepares an analysis and a report, not a pilot. The *Pilot design for #54: modules P and B* subsection added by #172 is removed from the hypothesis register, and the routing lines in the C1 cards and the gap map no longer name a #54 pilot or a partner team; they name primary data or a new published study. The pre-existing *Proposed measurement handoff to #54* section is unchanged. The #172 work record and review records stay as history. No data, source or verdict changed.
+
 ## 2026-11-30 — #54: pilot design for modules P and B
 
 - The hypothesis register records the #54 pilot design under *Proposed measurement handoff to #54*. No team or partner data are available, so the pilot uses only public data and open tasks: module P re-analyses public GitHub repositories for COD-1 (clean merges against opened PRs around a dated assistant-adoption signal, read as support or weakening only if opened PRs rise) and for the REV-1 review-time pre-trend; module B runs a controlled task experiment for TST-1 (tests written with the code against tests written from the specification, on EvalPlus tasks with extended tests not shown to the agent; narrower than TST-1, because both test sets come from the same model).

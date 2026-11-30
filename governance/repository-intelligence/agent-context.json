@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "50fbf9dc5406afeefe5afcd3fb9efc6a6f3bc89833988f0a90c45db89ad74a77",
+    "digest": "32660e9658f55a9a4cfc4fdba309164d63195f65dbf0b0fc445600c229181e1b",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -62,7 +62,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "69ac42e61130184d2d1de6941da01dcfdd74570bd10ee2ef29e54fa272a2d430"
+        "sha256": "aa9964186b76e338bf8d4ef215b0a4483e045b173996d107d00615b7c1bdfd58"
       },
       {
         "path": "CITATION.cff",
@@ -1485,6 +1485,11 @@
         "sha256": "4489f96da73c589fd92cb2c713691e594429d1f91315f65732aecc6f2ca39c8e"
       },
       {
+        "path": "governance/work-records/2026-11-30-issue-54-remove-pilot-design.toml",
+        "identity_mode": "content",
+        "sha256": "335930e93bbe284f2260ed7209509482f0c432a661e7bfc058f70a33abcd0550"
+      },
+      {
         "path": "governance/work-records/README.md",
         "identity_mode": "content",
         "sha256": "23b6a23e11c7ef8791537c19f6d4b1161bf68208a0fdce39ace0e4168d1e3540"
@@ -1537,7 +1542,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "496bf46327270323774dad9397eaf7e3bb1f04a10226a8f8d12112ca967d679b"
+        "sha256": "5c0a0751ea4440d71dd48e9a9d6139e5f7fbc1e24a400221d2fe6f081de5acd2"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -4916,6 +4921,13 @@
     {
       "path": "governance/work-records/2026-11-30-issue-54-pilot-design-p-b.toml",
       "title": "governance/work-records/2026-11-30-issue-54-pilot-design-p-b.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-11-30-issue-54-remove-pilot-design.toml",
+      "title": "governance/work-records/2026-11-30-issue-54-remove-pilot-design.toml",
       "instructions": [
         "AGENTS.md"
       ]
