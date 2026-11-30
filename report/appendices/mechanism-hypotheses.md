@@ -2132,21 +2132,24 @@ matrix row. Row counts are per matrix; a source can appear in several matrices.
 
 | Hypothesis | Outcome the hypothesis needs | Rows: Supports / Weakens / Cannot distinguish | Strongest test from public evidence | What the public evidence cannot tell apart | Route |
 | --- | --- | --- | --- | --- | --- |
-| COD-1 | Correct, accepted useful change against candidate activity | 3 / 1 / 14 | Straw in the wind | Attenuation against changed scope, experimentation and counting (ALT-3) and selection or calendar effects (ALT-5); no family measures correct accepted change | Primary data: activity against an independently assessed correct and accepted change measure in two settings |
+| COD-1 | Correct, accepted useful change against candidate activity | 3 / 1 / 14 | Straw in the wind | Attenuation against changed scope, experimentation and counting (ALT-3) and selection or calendar effects (ALT-5); no family measures correct accepted change | Primary data or a new study: activity against an independently assessed correct and accepted change measure in two independent settings |
 | COD-2 | Correct useful completions per total effort under task selection and change-size limits | 0 / 0 / 4 | None available | Whether the policy helps at all; rising PR size is exposure, not an evaluation | Primary data: a predefined policy against actual practice |
-| REV-1 (review-process component) | Review elapsed time per PR with adoption | 4 / 0 / 2 | Hoop | Adoption effect against pre-existing trend and selection (ALT-5); the merge-time pre-period drifts upward | Public evidence may suffice for the association; a new edition or study with a pre-trend test would settle the drift |
+| REV-1 (review-process component) | Review elapsed time per PR with adoption | 4 / 0 / 2 | Hoop | Adoption effect against pre-existing trend and selection (ALT-5); the merge-time pre-period drifts upward | Public evidence measures the association; a new edition or study with a pre-trend test would test the drift (ALT-5). Passing would not confirm the mechanism |
 | REV-1 (demand/capacity mechanism and quality/ownership consequences) | Demand against competent capacity; active review effort; escaped defects; ownership | 0 / 1 / 14 | None available | Overload against absorbed load (ALT-1) or adaptation (ALT-2); a preserved function against one weakened but not yet visible | Primary data: active review effort, competent capacity, escaped defects and a delayed ownership check |
-| REV-2 | Detection and ownership at total review-path cost under the specified combination | 0 / 3 / 8 | None available for the combination | Whether the combination works; the tested aids point against themselves (ALT-6b) | Primary data: the combination against actual practice |
+| REV-2 | Detection and ownership at total review-path cost under the specified combination | 0 / 3 / 8 | None available for the combination | Whether the combination works; the component studies weaken only the tested aids (fits ALT-6b for those aids) | Primary data: the combination against actual practice |
 | TST-1 | Missed requirement violations with jointly generated code and tests | 0 / 0 / 3 | None available | Whether shared-assumption errors are common or rise with AI | Primary data: a controlled task comparing jointly generated tests with independently grounded checks |
-| TST-2 | Relevant detection per total checking effort | 1 / 0 / 2 | Straw in the wind | Better assurance per effort against fewer false alarms with lost true detections; human effort unmeasured | Primary data or a new study that measures detection, false alarms and human effort together |
+| TST-2 | Relevant detection per total checking effort | 1 / 0 / 2 | Straw in the wind | Better assurance per effort against fewer false alarms with lost true detections; human effort unmeasured | Primary data or a new study that measures detection, false alarms and human effort together against actual checking |
 
 **Hypotheses that need primary data.** From the test types: COD-2, REV-1
 (demand/capacity mechanism and quality/ownership consequences), REV-2 and TST-1
 have no available test from public evidence. COD-1 and TST-2 have only straws in
-the wind, and their direct tests also need data no registered source has. Only
-REV-1's review-process component can plausibly be settled from public
-evidence. The #54 pilot design takes these as its candidate questions; it is a
-separate maintainer decision.
+the wind, and their direct tests also need data no registered source has.
+REV-1's review-process component is the only one whose needed outcome, review
+elapsed time, registered public sources measure directly. Its open question, a
+pre-existing trend or selection (ALT-5), could be tested by a public study or
+edition that reports a pre-trend test; that is a hoop test of the association
+and would not confirm the mechanism. These are the candidate questions for the
+#54 pilot design, which is a separate maintainer decision.
 
 ## Cross-cutting mechanisms
 

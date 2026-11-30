@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "cccaef9a4297be31dfa9ac8b9a4d1ae7a97625629477f972ca654b5e00449364",
+    "digest": "03b933f320bd0fd4a294cc6108b0b4cfe00ac18f73457eb72981b7171ec793c4",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -62,7 +62,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "deee449015cb7e755b2cb35ab1097bb7f2132907d49085b2dd4b9dff6da886a3"
+        "sha256": "8f1b56341ea49445d044bd2aac16f65743379fe0810b0eef49a85fb656a0664e"
       },
       {
         "path": "CITATION.cff",
@@ -1507,7 +1507,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "ca8d22405732eead0b0bdf5ab043b9678748e8c9282119ad6da91a4c4c9c9c27"
+        "sha256": "ccfb28bf9e1f36545b44e788d41ea5d759c7948e7e9606ed3d7bbd236ee0aa60"
       },
       {
         "path": "report/appendices/tco-results.json",
