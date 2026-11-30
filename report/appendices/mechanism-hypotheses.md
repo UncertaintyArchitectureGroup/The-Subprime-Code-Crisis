@@ -2443,38 +2443,91 @@ needed before data collection starts.
 
 - Question: in public repositories that adopt an AI coding assistant, do merged
   changes that are not later reverted or fixed grow more slowly than opened PRs,
-  relative to repositories that have not yet adopted? Does review elapsed time
-  drift before adoption?
-- Population: public GitHub repositories with at least 20 merged PRs per month
-  in the 12 months before adoption, from GH Archive public event data.
+  relative to repositories that have not adopted? Does review elapsed time drift
+  before adoption?
+- Population: public GitHub repositories with at least 20 PRs opened in every
+  month of one fixed calendar baseline window, 2023-07-01 to 2024-06-30, applied
+  identically to adopting and comparison repositories and excluded from the
+  estimation window. Dependency-update bot PRs are excluded from all counts; PRs
+  opened by AI agent accounts are kept. The rule uses PRs opened, not merged, so
+  that it does not select on the outcome.
 - Adoption signal, dated by its first commit on the default branch: a committed
   assistant instruction file (`.github/copilot-instructions.md`, `CLAUDE.md`,
   `AGENTS.md`, `.cursorrules` or `.cursor/rules/`) or a commit trailer naming an
-  AI assistant. Adoption dates between 2024-01-01 and 2025-12-31. This signal
-  records visible configuration, not measured use.
-- Comparison: repositories that have not yet adopted at the same calendar month
-  (staggered adoption, event study with leads and lags).
-- Outcomes per repository-month: PRs opened; clean merges, meaning merged PRs not
-  reverted and with no later PR referencing them as a fix within 90 days; the
-  ratio of clean merges to PRs opened; median submission-to-merge time.
-- Window: 12 months before and 12 months after adoption.
-- Primary contrast: change in the clean-merge ratio after adoption. A change of
-  at least 10% of the pre-adoption ratio is treated as meaningful; a smaller one
-  is reported with its interval and not called "no effect".
+  AI assistant. Adoption dates between 2024-07-01 and 2025-06-30, so that 12
+  months of PRs after adoption, a 30-day merge horizon and the 90-day fix window
+  are complete at extraction. This signal records visible configuration, not
+  measured use.
+- Data: PR events from GH Archive; the adoption date, commit trailers and
+  reverts from each repository's Git history or the GitHub REST API. The
+  extraction date is recorded. Only repository-month aggregates are stored and
+  reported; no contributor is identified.
+- Comparison: repositories meeting the same population rule that show no signal
+  by the extraction date (never-signal), plus adopting repositories in the months
+  before their own adoption (not yet adopted). Unit: repository-month; standard
+  errors clustered by repository.
+- Estimator: each adoption-month cohort is compared only with not-yet-adopting
+  and never-signal repositories in the same calendar months, and the cohort
+  estimates are then averaged by event month. A pooled two-way fixed-effects
+  regression is not used, because with staggered adoption it can bias both the
+  lags and the leads.
+- Window: 12 months before and 12 months after adoption. PRs are assigned to the
+  month they were opened; a PR counts as merged if merged within 30 days of
+  opening.
+- Outcomes per repository-month: PRs opened; clean merges; the ratio of clean
+  merges to PRs opened (primary); median submission-to-merge time of merged PRs.
+  A merge is not clean if, within 90 days of merging, a commit or PR reverts it
+  (GitHub's revert title or "This reverts commit" with its hash), or a later
+  merged PR in the same repository names it by number or commit hash together
+  with a fix keyword. The exact patterns are written down before extraction.
+  Before any outcome is read, 200 flagged and 200 unflagged merges, half before
+  and half after adoption, are labelled by hand; precision and recall are
+  reported for each period. If they differ between periods by more than 10
+  points, the fix proxy is dropped and reverts alone are used. PRs closed
+  unmerged stay in the denominator.
+- Primary contrast: change in the clean-merge ratio after adoption, averaged
+  over months 1–12. COD-1 predicts a fall. A fall of at least 10% of the
+  pre-adoption ratio, with an interval excluding zero, supports COD-1 at the
+  proxy level in this setting. An interval that excludes a 10% fall weakens it
+  in this setting. Anything else is reported with its interval and is not called
+  "no effect". The other outcomes are secondary and reported with intervals,
+  without a claim of confirmation.
 - Pre-trend test: joint test of the pre-adoption coefficients for each outcome,
-  reported before the post-adoption estimates.
-- Sample: target 300 adopting and 300 not-yet-adopting repositories. If fewer
-  than 100 adopting repositories meet the criteria, only descriptive results are
-  reported.
+  reported with the coefficients and intervals before the post-adoption
+  estimates. A nonsignificant joint test does not show the absence of a trend. A
+  significant lead has two readings that this design cannot separate: a
+  pre-existing trend or selection (ALT-5), or assistant use that began before the
+  visible signal. The test is run in public repositories, not in the firms where
+  the drift was observed, and passing it would not confirm the REV-1 mechanism.
+- Threats named before freezing: repositories choose to commit these files, so
+  adopters differ from non-adopters (ALT-5); the signal can postdate real use,
+  which contaminates the leads and shrinks the lags; comparison repositories may
+  use assistants without a visible signal, which biases toward no difference; a
+  falling clean-merge ratio also fits more exploratory or agent-opened PRs and
+  changed work mix (ALT-3); submission-to-merge time is measured only on merged
+  PRs, whose mix can change. Results are also reported by signal type
+  (instruction file or commit trailer; assistant named).
+- Sample: target 300 adopting and 300 never-signal repositories. If fewer than
+  100 adopting repositories meet the criteria, only descriptive results are
+  reported. Before any post-adoption outcome is read, a simulation on the
+  pre-adoption months states the detectable change in the ratio.
 - What it cannot show: correctness beyond the revert and fix proxies; review
-  effort, capacity or ownership; actual assistant use.
+  effort, capacity or ownership; actual assistant use. It is not the direct
+  COD-1 test named in the gap map (an independently assessed correct and
+  accepted change measure in two independent settings): it is one setting,
+  public GitHub, with a proxy, so at best it adds a stronger straw in the wind.
 
-**Module B — controlled task experiment (TST-1).**
+**Module B — controlled task experiment (narrower than TST-1).**
 
-- Question: do tests generated together with the code miss more requirement
-  violations than tests generated from the specification alone?
+- Question: among solutions that violate the requirements, do tests written in
+  the same session as the solution miss more of them than tests written from the
+  specification in a separate session of the same model? This isolates the
+  effect of sharing a session. It is narrower than TST-1: condition I is a
+  second invocation of the same model, which the TST-1 card does not accept as
+  an independently grounded check. The independently grounded check here is the
+  EvalPlus extended test set.
 - Tasks: the public EvalPlus task sets (HumanEval+ and MBPP+), whose extended
-  hidden tests serve as the independently grounded check.
+  tests, not shown to either session, serve as the independently grounded check.
 - Conditions, per task:
   - J (joint): one agent session writes the solution and its tests from the
     specification.
@@ -2483,17 +2536,48 @@ needed before data collection starts.
 - Executor: one AI agent, model and version fixed and recorded before the run,
   temperature 0. No people take part, so no consent is needed. Results describe
   that model on these tasks, not team delivery.
-- Outcome: among solutions that fail the hidden extended tests (a real
-  requirement violation), the share that pass the J tests against the share that
-  pass the I tests. This is the miss rate.
-- Analysis: paired by task; difference in miss rates with a 95% interval
-  (McNemar test). A difference of at least 10 percentage points is treated as
-  meaningful.
-- Stop rule: if fewer than 50 solutions fail the hidden tests, the comparison is
-  underpowered and is reported as descriptive only.
+- Execution: neither session runs code; each produces its output in one pass. A
+  J session that iterated its solution until its own tests pass would make the J
+  miss rate 100% by construction.
+- Outcome: the failing set is the J solutions that fail the EvalPlus extended
+  tests, one solution per task. Both the J tests and the I tests for that task
+  are run against that same J solution. A test counts only if it passes the
+  EvalPlus reference solution; tests that fail the reference solution are
+  excluded from detection and reported per condition as a false-alarm rate. The
+  miss rate of a condition is the share of the failing set that passes all of
+  that condition's valid tests.
+- Shared-assumption check: for each missed failing solution, record whether a J
+  test asserts the solution's wrong behaviour, meaning the test fails on the
+  reference solution. This identifies a shared assumption separately from the
+  miss.
+- Secondary measure: both test sets are also run against a fixed set of
+  known-wrong solutions per task, to separate tests fitted to their own solution
+  from tests that are weaker in general.
+- Analysis: the unit is the failing J solution, paired across conditions.
+  Report the paired difference in miss rates with a 95% interval for paired
+  proportions, and an exact McNemar test on the discordant pairs. A difference of
+  at least 10 percentage points is treated as meaningful.
+- Stop rule: if fewer than 50 solutions fail the extended tests, the comparison
+  is underpowered and is reported as descriptive only.
 - What it cannot show: whether shared-assumption errors are common in real
-  delivery, or whether they rise with AI adoption in teams.
+  delivery, or whether they rise with AI adoption in teams. These task sets and
+  their tests are public and may be in the model's training data. That can lower
+  the number of failing solutions and lets either condition reproduce known
+  tests, so the result describes this model on possibly memorised tasks.
+  Temperature 0 does not guarantee identical reruns; one run per task is
+  recorded with its date, and a model that does not expose temperature is run at
+  its default with that noted.
 
-**Reading the results.** Module P reads against scenarios S1–S3 above. Module B
-supports TST-1 within scope if J misses more by the margin above, weakens it if
-I misses as many or more, and is uninformative if underpowered.
+**Reading the results.** Module P reads by the primary-contrast rule above. It
+measures no effort or cost, so it can place a result only partly against
+scenarios S1–S3. Module B supports TST-1 within this scope if the J miss rate
+exceeds the I miss rate and the 95% interval of the difference lies above zero,
+with a point estimate of at least 10 percentage points. It does not weaken
+TST-1 when J and I miss alike: I shares the model's assumptions, and these tasks
+have clear specifications, where the card does not expect the mechanism, so
+that result is non-activation or uninformative. Only an interval whose upper
+bound is below 10 percentage points is reported as "no meaningful session
+effect for this model on these tasks". A nonsignificant difference is not
+equivalence. Fewer than 50 failing solutions is descriptive only; at 50 pairs
+the power to detect 10 points is roughly 25–35%, so results near the floor are
+reported as imprecise.

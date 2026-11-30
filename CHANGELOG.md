@@ -2,7 +2,7 @@
 
 ## 2026-11-30 — #54: pilot design for modules P and B
 
-- The hypothesis register records the #54 pilot design under *Proposed measurement handoff to #54*. No team or partner data are available, so the pilot uses only public data and open tasks: module P re-analyses public GitHub repositories for COD-1 (clean merges against opened PRs around a dated assistant-adoption signal) and for the REV-1 review-time pre-trend; module B runs a controlled task experiment for TST-1 (tests written with the code against tests written from the specification, on EvalPlus tasks with hidden tests).
+- The hypothesis register records the #54 pilot design under *Proposed measurement handoff to #54*. No team or partner data are available, so the pilot uses only public data and open tasks: module P re-analyses public GitHub repositories for COD-1 (clean merges against opened PRs around a dated assistant-adoption signal) and for the REV-1 review-time pre-trend; module B runs a controlled task experiment for TST-1 (tests written with the code against tests written from the specification, on EvalPlus tasks with extended tests not shown to the agent; narrower than TST-1, because both test sets come from the same model).
 - The design is frozen on merge; later changes are dated deviations. Team-level modules for the REV-1 mechanism, COD-2 and REV-2 are deferred, and those hypotheses stay without a primary test. A methods review by a human or a non-Claude model is still required before collection. No data, source or verdict changed.
 
 ## 2026-11-30 — #163 Phase 3: C1 evidence gap map
