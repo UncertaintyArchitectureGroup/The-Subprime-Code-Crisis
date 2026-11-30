@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "50fbf9dc5406afeefe5afcd3fb9efc6a6f3bc89833988f0a90c45db89ad74a77",
+    "digest": "a94c36a7272c149436d22e9560d200ea70281229115b5b1cc9edc3d3f993348d",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -62,7 +62,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "69ac42e61130184d2d1de6941da01dcfdd74570bd10ee2ef29e54fa272a2d430"
+        "sha256": "4d34cd921b3f0cad7ccb742e56032025f69fa2c9c2e577f9b064176c2df65e2e"
       },
       {
         "path": "CITATION.cff",
@@ -477,7 +477,7 @@
       {
         "path": "governance/hypothesis-evaluation.md",
         "identity_mode": "content",
-        "sha256": "e1c46f506bae5dec6419fb4fd121cf03c8d3aca4f893ed8341cc782b6bb2162f"
+        "sha256": "9737b007f7d98759cf14cc362d07f9424e9bff6fc13394d3a55e2ee9bb667547"
       },
       {
         "path": "governance/independent-review.md",
@@ -502,7 +502,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "c7b7ec019113132f529cd01aa4f8db1de70d86ad42daec9c28badb9ff123e76a"
+        "sha256": "a719bf3d02002b56c8ca4d07406bcebc3dcac65805d584e79c6076fcb2256cbe"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -1005,6 +1005,16 @@
         "sha256": "4cfdf8d57d51130e79828cfeb84f58545dd5b709e36b426a967c1f007ec5dbc8"
       },
       {
+        "path": "governance/reviews/issue-54-2026-11-30-remove-pilot-design-review-1.md",
+        "identity_mode": "content",
+        "sha256": "34ea951060c2817576039a9387c613a1e51f1cdd27f3643c50a396eab2a3e07d"
+      },
+      {
+        "path": "governance/reviews/issue-54-2026-11-30-remove-pilot-design-review-2.md",
+        "identity_mode": "content",
+        "sha256": "4150fadda931c8ff776c34275c3d6cd761879b54e30566ae88960c72a388b645"
+      },
+      {
         "path": "governance/reviews/issue-57-2026-10-20-productivity-audit.md",
         "identity_mode": "content",
         "sha256": "5d7498be8b55ef7ee49306363c123b323ad2083b9ce66529643b6f960f1cdf01"
@@ -1485,6 +1495,11 @@
         "sha256": "4489f96da73c589fd92cb2c713691e594429d1f91315f65732aecc6f2ca39c8e"
       },
       {
+        "path": "governance/work-records/2026-11-30-issue-54-remove-pilot-design.toml",
+        "identity_mode": "content",
+        "sha256": "d88dba46cf3d5718142b6ad3f96b26ca57338d7a00b29ad8610fbd17a151048d"
+      },
+      {
         "path": "governance/work-records/README.md",
         "identity_mode": "content",
         "sha256": "23b6a23e11c7ef8791537c19f6d4b1161bf68208a0fdce39ace0e4168d1e3540"
@@ -1537,7 +1552,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "496bf46327270323774dad9397eaf7e3bb1f04a10226a8f8d12112ca967d679b"
+        "sha256": "5c0a0751ea4440d71dd48e9a9d6139e5f7fbc1e24a400221d2fe6f081de5acd2"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -4249,6 +4264,20 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-54-2026-11-30-remove-pilot-design-review-1.md",
+      "title": "Issue #54 pilot design removal — independent review 1 (head 387c0b0)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-54-2026-11-30-remove-pilot-design-review-2.md",
+      "title": "Issue #54 pilot design removal — independent review 2 (head 60837d6)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-57-2026-10-20-productivity-audit.md",
       "title": "Issue #57: bounded productivity experiments",
       "instructions": [
@@ -4916,6 +4945,13 @@
     {
       "path": "governance/work-records/2026-11-30-issue-54-pilot-design-p-b.toml",
       "title": "governance/work-records/2026-11-30-issue-54-pilot-design-p-b.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-11-30-issue-54-remove-pilot-design.toml",
+      "title": "governance/work-records/2026-11-30-issue-54-remove-pilot-design.toml",
       "instructions": [
         "AGENTS.md"
       ]

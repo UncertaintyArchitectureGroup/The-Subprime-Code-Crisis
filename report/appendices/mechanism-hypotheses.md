@@ -1370,7 +1370,7 @@ They change no verdict and no matrix row. Certainty grades the existing verdict
   effort, counting rejected and failed tasks.
 - Test type: none available. No `Verified` source evaluates the intervention
   against actual practice; rising PR size in Faros and He et al. describes
-  exposure. Routing: primary data, a #54 pilot or partner team comparing a
+  exposure. Routing: primary data or a new published study comparing a
   predefined task-selection and change-size policy with actual practice. No
   further public search is planned without a known source that evaluates the
   intervention.
@@ -1716,7 +1716,7 @@ They change no verdict and no matrix row.
 - Outcome: independently measured service demand against competent capacity;
   active review effort; escaped defects; team explanation and recovery success.
 - Test type: none available. No `Verified` source estimates demand and capacity
-  independently of the queue. Routing: primary data, a #54 pilot or partner team
+  independently of the queue. Routing: primary data or a new published study
   that measures active review effort, competent capacity and escaped defects.
 - System links: if Review is the constraint, adding capacity or automation
   there moves it to Test, Integration or Operation; if automation replaces human
@@ -1733,7 +1733,7 @@ They change no verdict and no matrix row.
   checks, and total review-path hours including setup and false alarms.
 - Test type: none available for the specified combination. The component
   studies (Crupi et al., Kaufman et al., Cihan et al.) are straws in the wind
-  against the tested aids. Routing: primary data, a #54 pilot or partner team
+  against the tested aids. Routing: primary data or a new published study
   comparing the combination with actual practice.
 - System links: lowers review cost per change if it works; smaller batches come
   from Code (COD-2); missed defects would move work to Test and Operation
@@ -1891,7 +1891,7 @@ They change no verdict and no matrix row.
   grounded checks.
 - Test type: none available. No `Verified` source observes joint generation or
   compares missed violations with independent checks. Routing: primary data, a
-  #54 pilot or controlled task that compares jointly generated tests with
+  new published study or controlled task that compares jointly generated tests with
   independently grounded ones.
 - System links: upstream, Code supplies the code and tests (COD-1) and Review
   may not catch shared errors (REV-1); downstream, missed violations reach
@@ -2148,8 +2148,8 @@ REV-1's review-process component is the only one whose needed outcome, review
 elapsed time, registered public sources measure directly. Its open question, a
 pre-existing trend or selection (ALT-5), could be tested by a public study or
 edition that reports a pre-trend test; that is a hoop test of the association
-and would not confirm the mechanism. These are the candidate questions for the
-#54 pilot design, which is a separate maintainer decision.
+and would not confirm the mechanism. The report records these as open questions;
+no pilot or data collection is planned.
 
 ## Cross-cutting mechanisms
 
@@ -2420,197 +2420,3 @@ Compare useful releases/accepted outcomes with implementation, verification/rewo
 | **S3: adverse** | Persistent waits, rework or escaped defects with worse comparable delivery/effort | Investigate H1–H5 and alternatives before attributing causality or selecting a control |
 
 Chapter6 remains a thought experiment. No data, effect sizes, scenario probabilities or pilot conclusions have been produced for these tests.
-
-### Pilot design for #54: modules P and B
-
-Design recorded on 2026-11-30 under #163 Phase 3. The design is frozen when this
-section is merged. Any later change is listed below it as a dated deviation, with
-its reason, before any result is read. No data have been collected and no result
-exists. The questions come from the
-[C1 evidence gap map](#evidence-gap-map--c1-code-review-test). No team, partner
-or private data source is available, so the pilot uses only public data and open
-tasks. Team-level modules (the REV-1 demand/capacity mechanism, COD-2 and REV-2)
-are deferred until a team with access to its own Git, PR, CI and tracker data
-exists; until then those hypotheses stay without a primary test, which is a
-stated limit, not a pending result.
-
-Results enter the repository like any source: a registered source, a reviewed
-brief, matrix rows and independent review. A result changes no verdict by itself.
-A methods review by a human or a non-Claude model, required by #54, is still
-needed before data collection starts.
-
-**Module P — public repositories (COD-1; REV-1 review-process pre-trend).**
-
-- Question: in public repositories that adopt an AI coding assistant, do merged
-  changes that are not later reverted or fixed grow more slowly than opened PRs,
-  relative to repositories that have not adopted? Does review elapsed time drift
-  before adoption?
-- Population: public GitHub repositories with at least 20 PRs opened in every
-  month of one fixed calendar baseline window, 2022-07-01 to 2023-06-30, applied
-  identically to adopting and comparison repositories. The window ends before the
-  earliest pre-adoption month (2023-07 for the 2024-07 cohort), so every cohort
-  has 12 leads outside it, and it is excluded from the estimation window. Dependency-update bot PRs are excluded from all counts; PRs
-  opened by AI agent accounts are kept. The rule uses PRs opened, not merged, so
-  that it does not select on the outcome.
-- Adoption signal, dated by its first commit on the default branch: a committed
-  assistant instruction file (`.github/copilot-instructions.md`, `CLAUDE.md`,
-  `AGENTS.md`, `.cursorrules` or `.cursor/rules/`) or a commit trailer naming an
-  AI assistant. Adoption dates between 2024-07-01 and 2025-06-30, so that 12
-  months of PRs after adoption, a 30-day merge horizon and the 90-day fix window
-  are complete at extraction. This signal records visible configuration, not
-  measured use.
-- Data: PR events from GH Archive; the adoption date, commit trailers and
-  reverts from each repository's Git history or the GitHub REST API. The
-  extraction date is recorded. Only repository-month aggregates are stored and
-  reported; no contributor is identified.
-- Comparison: repositories meeting the same population rule that show no signal
-  by the extraction date (never-signal), plus adopting repositories in the months
-  before their own adoption (not yet adopted). Repositories whose first signal
-  falls before 2024-07-01 are excluded; those whose first signal falls after
-  2025-06-30 are used as not yet adopted only in months before their signal.
-  Repository-months with no PRs opened are kept for PRs opened and have no
-  ratio. Unit: repository-month; standard errors clustered by repository.
-- Estimator: each adoption-month cohort is compared only with not-yet-adopting
-  and never-signal repositories in the same calendar months, and the cohort
-  estimates are then averaged by event month. A pooled two-way fixed-effects
-  regression is not used, because with staggered adoption it can bias both the
-  lags and the leads.
-- Window: 12 months before and 12 months after adoption. PRs are assigned to the
-  month they were opened; a PR counts as merged if merged within 30 days of
-  opening. Event month −1 is the reference for the lead and lag coefficients,
-  and the pre-adoption ratio for the 10% threshold is the mean over event months
-  −12 to −1.
-- Activity at cohort time: an adopting or comparison repository enters a
-  cohort's comparison only if it is not archived at extraction and has at least
-  one PR opened in each quarter of that cohort's 12 lead months. The same rule
-  applies to both groups, so comparators that declined or stopped after the
-  baseline window do not enter as zeros. The number of zero-PR
-  repository-months is reported by group and period.
-- Outcomes per repository-month: PRs opened; clean merges; the ratio of clean
-  merges to PRs opened (primary); median submission-to-merge time of merged PRs.
-  A merge is not clean if, within 90 days of merging, a commit or PR reverts it
-  (GitHub's revert title or "This reverts commit" with its hash), or a later
-  merged PR in the same repository names it by number or commit hash together
-  with a fix keyword. The exact patterns are written down before extraction.
-  Before any outcome is read, 200 flagged and 200 unflagged merges, half before
-  and half after adoption (calendar halves of the estimation window for
-  never-signal repositories), are labelled by hand; precision and recall are
-  reported for each period and for adopters against comparators. If they differ
-  between periods by more than 10 points, the fix proxy is dropped and reverts
-  alone are used. The reverts-only ratio is reported as a fixed sensitivity
-  analysis in every case. PRs closed
-  unmerged stay in the denominator.
-- Trigger condition: COD-1 is about a gain in candidate activity outrunning the
-  gain in correct accepted change. The support and weakening readings below
-  apply only if log PRs opened rise after adoption relative to comparators,
-  averaged over months 1–12, with an interval excluding zero and a point
-  estimate of at least 10% of the pre-adoption level. The trigger is not met if
-  the joint pre-trend test for PRs opened is significant; the result is then
-  reported as unreadable. Otherwise the result is reported as trigger not shown
-  (non-activation or uninformative), neither support nor weakening. The
-  pre-trend test below is reported regardless of the trigger.
-- Primary contrast: change in the clean-merge ratio after adoption, averaged
-  over months 1–12. COD-1 predicts a fall. Given the trigger, a fall of at least 10% of the
-  pre-adoption ratio, with an interval excluding zero, supports COD-1 at the
-  proxy level in this setting. An interval that excludes a 10% fall weakens it
-  in this setting. Anything else is reported with its interval and is not called
-  "no effect". The other outcomes are secondary and reported with intervals,
-  without a claim of confirmation.
-- Pre-trend test: joint test of the pre-adoption coefficients for each outcome,
-  reported with the coefficients and intervals before the post-adoption
-  estimates. A nonsignificant joint test does not show the absence of a trend. A
-  significant lead has two readings that this design cannot separate: a
-  pre-existing trend or selection (ALT-5), or assistant use that began before the
-  visible signal. The test is run in public repositories, not in the firms where
-  the drift was observed, and passing it would not confirm the REV-1 mechanism.
-- Threats named before freezing: repositories choose to commit these files, so
-  adopters differ from non-adopters (ALT-5); adopters are active at adoption by
-  construction, so differential survival can raise their PRs opened relative to
-  comparators (guarded by the activity rule and the PRs-opened pre-trend
-  rule); the signal can postdate real use,
-  which contaminates the leads and shrinks the lags; comparison repositories may
-  use assistants without a visible signal, which biases toward no difference; a
-  falling clean-merge ratio also fits more exploratory or agent-opened PRs and
-  changed work mix (ALT-3); submission-to-merge time is measured only on merged
-  PRs, whose mix can change. Results are also reported by signal type
-  (instruction file or commit trailer; assistant named).
-- Sample: target 300 adopting and 300 never-signal repositories. If fewer than
-  100 adopting or fewer than 100 never-signal repositories meet the criteria,
-  only descriptive results are reported. Before any post-adoption outcome is read, a simulation on the
-  pre-adoption months states the detectable change in the ratio.
-- What it cannot show: correctness beyond the revert and fix proxies; review
-  effort, capacity or ownership; actual assistant use; repositories younger than the baseline window. It is not the direct
-  COD-1 test named in the gap map (an independently assessed correct and
-  accepted change measure in two independent settings): it is one setting,
-  public GitHub, with a proxy, so at best it is a straw in the wind.
-
-**Module B — controlled task experiment (narrower than TST-1).**
-
-- Question: among solutions that violate the requirements, do tests written in
-  the same session as the solution miss more of them than tests written from the
-  specification in a separate session of the same model? This isolates the
-  effect of sharing a session. It is narrower than TST-1: condition I is a
-  second invocation of the same model, which the TST-1 card does not accept as
-  an independently grounded check. The independently grounded check here is the
-  EvalPlus extended test set.
-- Tasks: the public EvalPlus task sets (HumanEval+ and MBPP+), whose extended
-  tests, not shown to either session, serve as the independently grounded check.
-- Conditions, per task:
-  - J (joint): one agent session writes the solution and its tests from the
-    specification.
-  - I (independent): a separate session, without seeing any solution, writes
-    tests from the specification only.
-- Executor: one AI agent, model and version fixed and recorded before the run,
-  temperature 0. No people take part, so no consent is needed. Results describe
-  that model on these tasks, not team delivery.
-- Execution: neither session runs code; each produces its output in one pass. A
-  J session that iterated its solution until its own tests pass would make the J
-  miss rate 100% by construction.
-- Outcome: the failing set is the J solutions that fail the EvalPlus extended
-  tests, one solution per task. Both the J tests and the I tests for that task
-  are run against that same J solution. A test counts only if it passes the
-  EvalPlus reference solution; tests that fail the reference solution are
-  excluded from detection and reported per condition as a false-alarm rate. The
-  miss rate of a condition is the share of the failing set that passes all of
-  that condition's valid tests.
-- Shared-assumption check: for every solution in the failing set and for both
-  conditions, record whether a test asserts the solution's wrong behaviour,
-  meaning the test fails on the reference solution and passes on the J
-  solution. This identifies a shared assumption independently of whether the
-  solution was missed.
-- Empty test sets: a condition with no valid tests for a task passes vacuously
-  and counts as a miss; the number of such tasks is reported per condition.
-- Secondary measure: both test sets are also run against a fixed set of
-  known-wrong solutions per task, to separate tests fitted to their own solution
-  from tests that are weaker in general.
-- Analysis: the unit is the failing J solution, paired across conditions.
-  Report the paired difference in miss rates with a 95% interval for paired
-  proportions, and an exact McNemar test on the discordant pairs. A difference of
-  at least 10 percentage points is treated as meaningful.
-- Stop rule: if fewer than 50 solutions fail the extended tests, the comparison
-  is underpowered and is reported as descriptive only.
-- What it cannot show: whether shared-assumption errors are common in real
-  delivery, or whether they rise with AI adoption in teams. These task sets and
-  their tests are public and may be in the model's training data. That can lower
-  the number of failing solutions and lets either condition reproduce known
-  tests, so the result describes this model on possibly memorised tasks.
-  Temperature 0 does not guarantee identical reruns; one run per task is
-  recorded with its date, and a model that does not expose temperature is run at
-  its default with that noted. Single-pass generation without execution is not
-  agentic practice, where agents usually iterate until their tests pass; the
-  result does not describe that loop.
-
-**Reading the results.** Module P reads by the trigger condition and the primary-contrast rule above;
-the pre-trend reading follows the pre-trend bullet. It
-measures no effort or cost, so it can place a result only partly against
-scenarios S1–S3. Module B supports TST-1 within this scope if the J miss rate
-exceeds the I miss rate and the 95% interval of the difference lies above zero,
-with a point estimate of at least 10 percentage points. It does not weaken
-TST-1 when J and I miss alike: I shares the model's assumptions, and these tasks
-have clear specifications, where the card does not expect the mechanism, so
-that result is non-activation or uninformative. Only an interval whose upper
-bound is below 10 percentage points is reported as "no meaningful session
-effect for this model on these tasks". A nonsignificant difference is not
-equivalence. Fewer than 50 failing solutions is descriptive only; at 50 pairs
-the power to detect 10 points is at most about 35%, and lower when discordant
-pairs run both ways, so results near the floor are reported as imprecise.

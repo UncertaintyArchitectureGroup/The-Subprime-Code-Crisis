@@ -16,7 +16,7 @@
 
 ## Decisions
 
-- 2026-11-28 defaults, overridable: research before chapters 6–17; node issues kept as sub-issues; V1–V6 as one proposal; #143 successor plan; #54 pilot after C1; another Claude model in a clean session without author notes counts as independent reviewer (to be made canonical via #144).
+- 2026-11-28 defaults, overridable: research before chapters 6–17; node issues kept as sub-issues; V1–V6 as one proposal; #143 successor plan; #54 pilot after C1 (superseded 2026-11-30: no pilot; the work prepares an analysis and a report); another Claude model in a clean session without author notes counts as independent reviewer (to be made canonical via #144).
 
 ## Evidence
 

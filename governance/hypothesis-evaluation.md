@@ -536,8 +536,8 @@ evidence can give:
 | None available | — | — |
 
 When the test type is `None available` from public evidence, the card says so
-and routes the hypothesis either to primary data (the #54 pilot or a partner
-team) or to a rewrite into an observable form. It does not wait for more
+and routes the hypothesis either to primary data or a new published study, or to a
+rewrite into an observable form. It does not wait for more
 searching without a stated reason to expect a discriminating source.
 
 **System links (#163, M12).** Each card names the upstream and downstream nodes
