@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "2bb1f58bd8d6cf7eee8f7a9f02f41b80f98b50c5177cdd76e43498aa387d40c8",
+    "digest": "50fbf9dc5406afeefe5afcd3fb9efc6a6f3bc89833988f0a90c45db89ad74a77",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -62,7 +62,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "8f1b56341ea49445d044bd2aac16f65743379fe0810b0eef49a85fb656a0664e"
+        "sha256": "69ac42e61130184d2d1de6941da01dcfdd74570bd10ee2ef29e54fa272a2d430"
       },
       {
         "path": "CITATION.cff",
@@ -990,6 +990,21 @@
         "sha256": "ded60e5abe9c881643009f07fa22e0eb8d04cb3bae7e5e3ba39a658e2ecfadd9"
       },
       {
+        "path": "governance/reviews/issue-54-2026-11-30-pilot-design-review-1.md",
+        "identity_mode": "content",
+        "sha256": "5dd3db322bba3a3f07692f3d0fcbb95e6f2fbe383da451872ef4eac71bd49629"
+      },
+      {
+        "path": "governance/reviews/issue-54-2026-11-30-pilot-design-review-2.md",
+        "identity_mode": "content",
+        "sha256": "3eea555a4d375bebf0ccf9e315672f403f19b8775b3a1fa867160e56c363ecdd"
+      },
+      {
+        "path": "governance/reviews/issue-54-2026-11-30-pilot-design-review-3.md",
+        "identity_mode": "content",
+        "sha256": "4cfdf8d57d51130e79828cfeb84f58545dd5b709e36b426a967c1f007ec5dbc8"
+      },
+      {
         "path": "governance/reviews/issue-57-2026-10-20-productivity-audit.md",
         "identity_mode": "content",
         "sha256": "5d7498be8b55ef7ee49306363c123b323ad2083b9ce66529643b6f960f1cdf01"
@@ -1465,6 +1480,11 @@
         "sha256": "af76a29c68bea7cba5cff82709b6a4c281a4953e8abab279d34c747030f20fb0"
       },
       {
+        "path": "governance/work-records/2026-11-30-issue-54-pilot-design-p-b.toml",
+        "identity_mode": "content",
+        "sha256": "4489f96da73c589fd92cb2c713691e594429d1f91315f65732aecc6f2ca39c8e"
+      },
+      {
         "path": "governance/work-records/README.md",
         "identity_mode": "content",
         "sha256": "23b6a23e11c7ef8791537c19f6d4b1161bf68208a0fdce39ace0e4168d1e3540"
@@ -1517,7 +1537,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "ccfb28bf9e1f36545b44e788d41ea5d759c7948e7e9606ed3d7bbd236ee0aa60"
+        "sha256": "496bf46327270323774dad9397eaf7e3bb1f04a10226a8f8d12112ca967d679b"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -4208,6 +4228,27 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-54-2026-11-30-pilot-design-review-1.md",
+      "title": "Issue #54 pilot design (modules P and B) — independent methods review 1 (head a8d6ed1)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-54-2026-11-30-pilot-design-review-2.md",
+      "title": "Issue #54 pilot design (modules P and B) — independent methods review 2 (head 6e7c33a)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-54-2026-11-30-pilot-design-review-3.md",
+      "title": "Issue #54 pilot design (modules P and B) — independent methods review 3 (head 1d89ab1)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-57-2026-10-20-productivity-audit.md",
       "title": "Issue #57: bounded productivity experiments",
       "instructions": [
@@ -4868,6 +4909,13 @@
     {
       "path": "governance/work-records/2026-11-30-issue-163-phase3-gap-map.toml",
       "title": "governance/work-records/2026-11-30-issue-163-phase3-gap-map.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-11-30-issue-54-pilot-design-p-b.toml",
+      "title": "governance/work-records/2026-11-30-issue-54-pilot-design-p-b.toml",
       "instructions": [
         "AGENTS.md"
       ]
