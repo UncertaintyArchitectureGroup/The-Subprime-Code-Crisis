@@ -2477,7 +2477,15 @@ needed before data collection starts.
   lags and the leads.
 - Window: 12 months before and 12 months after adoption. PRs are assigned to the
   month they were opened; a PR counts as merged if merged within 30 days of
-  opening.
+  opening. Event month −1 is the reference for the lead and lag coefficients,
+  and the pre-adoption ratio for the 10% threshold is the mean over event months
+  −12 to −1.
+- Activity at cohort time: an adopting or comparison repository enters a
+  cohort's comparison only if it is not archived at extraction and has at least
+  one PR opened in each quarter of that cohort's 12 lead months. The same rule
+  applies to both groups, so comparators that declined or stopped after the
+  baseline window do not enter as zeros. The number of zero-PR
+  repository-months is reported by group and period.
 - Outcomes per repository-month: PRs opened; clean merges; the ratio of clean
   merges to PRs opened (primary); median submission-to-merge time of merged PRs.
   A merge is not clean if, within 90 days of merging, a commit or PR reverts it
@@ -2494,9 +2502,13 @@ needed before data collection starts.
   unmerged stay in the denominator.
 - Trigger condition: COD-1 is about a gain in candidate activity outrunning the
   gain in correct accepted change. The support and weakening readings below
-  apply only if PRs opened rise after adoption relative to comparators, averaged
-  over months 1–12, with an interval excluding zero. Otherwise the result is
-  reported as non-activation in this setting, neither support nor weakening.
+  apply only if log PRs opened rise after adoption relative to comparators,
+  averaged over months 1–12, with an interval excluding zero and a point
+  estimate of at least 10% of the pre-adoption level. The trigger is not met if
+  the joint pre-trend test for PRs opened is significant; the result is then
+  reported as unreadable. Otherwise the result is reported as trigger not shown
+  (non-activation or uninformative), neither support nor weakening. The
+  pre-trend test below is reported regardless of the trigger.
 - Primary contrast: change in the clean-merge ratio after adoption, averaged
   over months 1–12. COD-1 predicts a fall. Given the trigger, a fall of at least 10% of the
   pre-adoption ratio, with an interval excluding zero, supports COD-1 at the
@@ -2512,7 +2524,10 @@ needed before data collection starts.
   visible signal. The test is run in public repositories, not in the firms where
   the drift was observed, and passing it would not confirm the REV-1 mechanism.
 - Threats named before freezing: repositories choose to commit these files, so
-  adopters differ from non-adopters (ALT-5); the signal can postdate real use,
+  adopters differ from non-adopters (ALT-5); adopters are active at adoption by
+  construction, so differential survival can raise their PRs opened relative to
+  comparators (guarded by the activity rule and the PRs-opened pre-trend
+  rule); the signal can postdate real use,
   which contaminates the leads and shrinks the lags; comparison repositories may
   use assistants without a visible signal, which biases toward no difference; a
   falling clean-merge ratio also fits more exploratory or agent-opened PRs and
@@ -2524,7 +2539,7 @@ needed before data collection starts.
   only descriptive results are reported. Before any post-adoption outcome is read, a simulation on the
   pre-adoption months states the detectable change in the ratio.
 - What it cannot show: correctness beyond the revert and fix proxies; review
-  effort, capacity or ownership; actual assistant use. It is not the direct
+  effort, capacity or ownership; actual assistant use; repositories younger than the baseline window. It is not the direct
   COD-1 test named in the gap map (an independently assessed correct and
   accepted change measure in two independent settings): it is one setting,
   public GitHub, with a proxy, so at best it is a straw in the wind.
@@ -2560,8 +2575,9 @@ needed before data collection starts.
   that condition's valid tests.
 - Shared-assumption check: for every solution in the failing set and for both
   conditions, record whether a test asserts the solution's wrong behaviour,
-  meaning the test fails on the reference solution. This identifies a shared
-  assumption independently of whether the solution was missed.
+  meaning the test fails on the reference solution and passes on the J
+  solution. This identifies a shared assumption independently of whether the
+  solution was missed.
 - Empty test sets: a condition with no valid tests for a task passes vacuously
   and counts as a miss; the number of such tasks is reported per condition.
 - Secondary measure: both test sets are also run against a fixed set of
@@ -2584,7 +2600,8 @@ needed before data collection starts.
   agentic practice, where agents usually iterate until their tests pass; the
   result does not describe that loop.
 
-**Reading the results.** Module P reads by the trigger condition and the primary-contrast rule above. It
+**Reading the results.** Module P reads by the trigger condition and the primary-contrast rule above;
+the pre-trend reading follows the pre-trend bullet. It
 measures no effort or cost, so it can place a result only partly against
 scenarios S1–S3. Module B supports TST-1 within this scope if the J miss rate
 exceeds the I miss rate and the 95% interval of the difference lies above zero,
