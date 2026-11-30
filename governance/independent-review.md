@@ -12,6 +12,21 @@ The reviewer must be a second agent or reviewer who did not produce the work. Th
 - The reviewer recomputes numbers by script where possible, and records the script or method. Where a script is not possible, it records why and how it checked the number.
 - The review record names the reviewer's model ID and session.
 
+## Review scope and order
+
+Review effort follows risk (#163, M4), as in rapid reviews:
+
+- **Full check** of every load-bearing use: a claim mapped to a verdict of at
+  least `Provisional support`, a headline number, a table, a caption or a
+  diagram, and every matrix row or verdict that changed.
+- **Sample** of about one in five other uses, chosen by the reviewer, not the
+  author, and listed in the review record by location. A defect found in the
+  sample extends the check to every use of that source.
+
+Check in this order: verdicts and matrix strength first, then source fit and
+numbers, then states, metadata and synchronization. A metadata finding does
+not hold back a review of the substance.
+
 ## Materials to inspect
 
 As applicable, independently inspect:
@@ -57,6 +72,10 @@ No other outcome substitutes for these values.
 ## Correction loop
 
 For `Corrections required`, identify each defect and affected artifact, return work to the applicable flow, complete corrections, rerun affected checks, and repeat independent review. The primary reviewer cannot self-confirm the correction.
+
+**Round limit (#163, M9).** A repeat review checks the corrections and anything they touched, not the whole change again, unless the corrections were broad. After two `Corrections required` outcomes on the same change, the author does not start a third round alone: the remaining findings, the author's position and the reviewer's position go to the maintainer, who decides whether to correct, accept with a recorded limit, or stop. The maintainer's decision is recorded with the review records. A maintainer acceptance is not `Confirmed`: the review outcome stays as recorded, and it permits no `Verified` transition. The delta-only repeat review follows the practice recorded in #162.
+
+**Model diversity (#163, M9).** The author and the reviewer are often models of the same family, and can share blind spots. Once per research cluster, before its verdicts are merged, a human or a model outside the Claude family checks a sample of the verdicts of at least `Provisional support` and their matrices. The record names who checked, the sample and the result. If no such reviewer is available, the cluster record says `Model-diversity check unavailable`, and the maintainer decides before merge whether the verdicts merge without it.
 
 For `Unresolved disagreement`, do not guess, average conclusions, or silently choose an interpretation. Record competing interpretations and evidence and escalate to the maintainer.
 

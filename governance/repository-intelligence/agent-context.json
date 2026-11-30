@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "0f98b8ddc0fb1af45d18fcc8f12a5ff2c20716d956d20e1e296868e241d786f8",
+    "digest": "e4dc8e5819c2c0873087035349676df81aa0e6528178de21192b11252a685bae",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -52,7 +52,7 @@
       {
         "path": "AGENTS.md",
         "identity_mode": "content",
-        "sha256": "a04fbcb1d63c93818a73a1e9f1f04417c55a97863b9074b3bb24dbbe00c9c537"
+        "sha256": "b3e009239b4ba4ee46fa500f9fd31bee3ad24c31c66a23dd2a741e48b64b7a48"
       },
       {
         "path": "ARTIFACT_MODEL.md",
@@ -62,7 +62,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "18153aea4d801542af63eb72a677048dd2e0c8ef504e66cf59462c0f53f05387"
+        "sha256": "454c193245f46d762b250056dd5b23e5eaebd99126799003b4c0334d8e4529a3"
       },
       {
         "path": "CITATION.cff",
@@ -477,12 +477,12 @@
       {
         "path": "governance/hypothesis-evaluation.md",
         "identity_mode": "content",
-        "sha256": "6a103aa8d7dceeb1a29715322f055e6b4c96fbd21c7a7f56d6bd720eabfe1116"
+        "sha256": "a88e7d2a46c307743197d0c0826367a46f8ab1d1910c364e4943b108abecf0c2"
       },
       {
         "path": "governance/independent-review.md",
         "identity_mode": "content",
-        "sha256": "b121f46782e39af7de79b3000b25ed8ea716144a2d3341b4954725941eb746d0"
+        "sha256": "d71506c3f6c33a38b611f63a90034fb4153bdeedf6e5a1373be49306b3753880"
       },
       {
         "path": "governance/integration-audit.md",
@@ -915,6 +915,21 @@
         "sha256": "9f74d291f45f596bb15866c4a4db165e334146bc24215f42ba1495653b94be12"
       },
       {
+        "path": "governance/reviews/issue-163-2026-11-30-phase2a-review-1.md",
+        "identity_mode": "content",
+        "sha256": "dd6d8a06d48cd74ff605e98d412f0f43252f23850baf31ced85ea9e03971a5c8"
+      },
+      {
+        "path": "governance/reviews/issue-163-2026-11-30-phase2a-review-2.md",
+        "identity_mode": "content",
+        "sha256": "478f562be40627b66e845a9943d617bba9584c96e54862bc5d71aaffdeb778ea"
+      },
+      {
+        "path": "governance/reviews/issue-163-2026-11-30-phase2a-review-3.md",
+        "identity_mode": "content",
+        "sha256": "5f84fa3b511c059c2d4a72eb6cb49e0ad4e39f2607a72e4e2a321b893693e1b3"
+      },
+      {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
         "identity_mode": "content",
         "sha256": "9887da42ea614c861d594eb26a8aec57a9bd0458fd8a4ff2365e61c3fa422a33"
@@ -1102,7 +1117,7 @@
       {
         "path": "governance/status-model.md",
         "identity_mode": "content",
-        "sha256": "894b57bdef93f5a4f05e1bd6ed186a007c9cb196de81b5cef6b3c44035244a7f"
+        "sha256": "56f00533eda5e9d965421bba5fe80499c6f6ea03036f992794e7b47e3548a258"
       },
       {
         "path": "governance/synchronization-matrix.toml",
@@ -1112,7 +1127,7 @@
       {
         "path": "governance/templates.md",
         "identity_mode": "content",
-        "sha256": "d779f5163821f1bf2aa25d45b04c74aacb6a24370d2fe0834a355417b1dbe7c0"
+        "sha256": "364d959afbbf96cf4bb16cb08fd936c2b195c2d1dd9ed74eca7475284aa81fc6"
       },
       {
         "path": "governance/work-records/2026-08-04-evidence-state-integrity.toml",
@@ -1403,6 +1418,11 @@
         "path": "governance/work-records/2026-11-30-issue-163-phase1-verification-events.toml",
         "identity_mode": "content",
         "sha256": "06e3401fc53a27a0d3f214912876b2abdb95756da96e5f30fa39f25919412444"
+      },
+      {
+        "path": "governance/work-records/2026-11-30-issue-163-phase2a-method.toml",
+        "identity_mode": "content",
+        "sha256": "f8b1aabd2746ce041113fe48430ffef1d8751d23d12f74fee38a6864b2c48995"
       },
       {
         "path": "governance/work-records/README.md",
@@ -4043,6 +4063,27 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-163-2026-11-30-phase2a-review-1.md",
+      "title": "Issue #163 Phase 2a — independent review 1 (head 4fffc52)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-163-2026-11-30-phase2a-review-2.md",
+      "title": "Issue #163 Phase 2a — independent review 2 (head 37f609c)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-163-2026-11-30-phase2a-review-3.md",
+      "title": "Issue #163 Phase 2a — independent review 3 (head b5d31ca, delta 37f609c..b5d31ca)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
       "title": "#4 — final source verification after accepted main",
       "instructions": [
@@ -4724,6 +4765,13 @@
     {
       "path": "governance/work-records/2026-11-30-issue-163-phase1-verification-events.toml",
       "title": "governance/work-records/2026-11-30-issue-163-phase1-verification-events.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-11-30-issue-163-phase2a-method.toml",
+      "title": "governance/work-records/2026-11-30-issue-163-phase2a-method.toml",
       "instructions": [
         "AGENTS.md"
       ]

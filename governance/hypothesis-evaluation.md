@@ -274,7 +274,9 @@ Write one row per source: a Source ID appears at most once in a matrix.
 - **Direction:** `Supports`, `Weakens`, `Contradicts` or `Cannot distinguish`,
   as in the [comparison method](#compare-explanations).
 - **Strength:** `Strong`, `Moderate` or `Weak`, judged from design, fit and
-  uncertainty for this hypothesis.
+  uncertainty for this hypothesis, and derived from the
+  [source strength rubric](#source-strength-rubric) for every row added or
+  changed after 2026-11-30.
 - **Independence family:** a short lowercase hyphenated label. Rows that share
   data, analysis, a version line or the author's own essays share one label.
 
@@ -355,6 +357,145 @@ was assigned or changed without a matrix.
 The author and independent review check that rule against the diff. The
 validator also cannot check that the label matches the prose verdict, or that
 the strength and family judgments are sound; independent review checks those.
+
+## Source strength rubric
+
+Matrix `Strength` follows a short checklist instead of an impression (#163, M6).
+It has two parts. The source part is recorded once in the source brief, using
+the [source strength checklist](templates.md#source-strength-checklist). The
+fit part is judged per hypothesis, next to the matrix row.
+
+**Studies** (experiments, quasi-experiments, observational and survey research):
+
+1. Design: randomised comparison; quasi-experimental comparison (for example,
+   staggered adoption or difference-in-differences); observational with
+   controls; descriptive, survey or case study.
+2. Selection: who adopted, who responded, who dropped out.
+3. Confounding: other changes at the same time, and how they were handled.
+4. Measurement: whether the outcome measure is valid for what it claims.
+5. Precision: whether uncertainty is reported, and how wide it is.
+6. Conflict of interest: whether the producer sells a product or service that
+   the result promotes.
+7. Transparency: whether data, method or code can be inspected.
+
+**Grey and vendor literature** (industry reports, vendor telemetry, essays).
+These items are adapted from multivocal literature review practice in software
+engineering. They have not yet been checked against an original methods source;
+any such source that a repository text cites goes through Flow A, owned by
+#163 Phase 2b:
+
+1. Producer authority and track record.
+2. Method stated: sample, period, metrics, analysis.
+3. Objectivity and conflict of interest.
+4. Date, and whether the result is still current.
+5. Whether claims cite their own sources.
+
+**Fit for this hypothesis:** whether the source measures this hypothesis's
+outcome in this hypothesis's scope (directness), or only a neighbour of it.
+
+**Source kind follows design, not publisher.** A source that reports a research
+design (study item 1) is assessed with the study items; the grey-literature
+items apply only to sources without one.
+
+**Concerns.** Each study item 2–7 and each grey-literature item 1–5 is marked
+`No concern`, `Minor concern`, `Major concern` or `Not applicable`. A missing
+or unstated item counts as `Major concern`.
+
+**Derivation, first match wins:**
+
+1. `Strong`: randomised or quasi-experimental comparison, no major concern,
+   reported uncertainty, and direct fit.
+2. `Moderate`: any comparison or controlled observational design with at most
+   one major concern and direct fit; or a design that would be `Strong` but
+   with indirect fit; or grey literature with a stated method that includes a
+   comparison, at most one major concern and direct fit.
+3. `Weak`: everything else, including descriptive, survey or case-study designs
+   with indirect fit or two or more major concerns, grey literature without a
+   stated method, and any other source that measures only a neighbouring outcome.
+
+A descriptive or survey design without a comparison is `Weak` under rule 3,
+even with a stated method and direct fit.
+
+The derived value enters the matrix. When the reviewer's judgment differs,
+record the reviewer's value and reason beside the row; the matrix keeps the
+derived value until the author or the maintainer resolves the difference.
+Adopting the rubric reassesses nothing. Existing matrix rows keep their
+strength until their owning cluster next assesses that hypothesis.
+
+## Mechanism, test type and system links
+
+The thesis is a claim about a mechanism. Public studies mostly measure coding
+speed or overall delivery metrics, so many matrix rows are `Cannot
+distinguish`. Each hypothesis card therefore states what kind of test the
+available evidence can give, so that a dead end is visible and routed (#163,
+M7). This applies to H0, H0-A to H0-R, the node hypotheses and the cross-cutting
+cards; ALT cards state only the test type that would separate them from the
+hypothesis they challenge. This borrows from realist synthesis (context–mechanism–outcome) and process
+tracing (test types).
+
+**Context–mechanism–outcome (CMO).** Each card states:
+
+- Context: the settings and conditions in which the mechanism is expected to
+  operate, and where it is not.
+- Mechanism: what changes in capacity, flow, reasoning or ownership.
+- Outcome: the observable result, with its unit.
+
+**Test type.** For each hypothesis, record the strongest test the registered
+evidence can give:
+
+| Test type | Passing means | Failing means |
+| --- | --- | --- |
+| Hoop | The hypothesis survives; it is not confirmed | Strongly weakens |
+| Smoking gun | Strongly supports | Weakens little |
+| Doubly decisive | Strongly supports and excludes rivals | Strongly weakens |
+| Straw in the wind | Weak support | Weak weakening |
+| None available | — | — |
+
+When the test type is `None available` from public evidence, the card says so
+and routes the hypothesis either to primary data (the #54 pilot or a partner
+team) or to a rewrite into an observable form. It does not wait for more
+searching without a stated reason to expect a discriminating source.
+
+**System links (#163, M12).** Each card names the upstream and downstream nodes
+it affects and what happens to the constraint if only this node changes. The
+register keeps one [system model](templates.md#system-model) under a heading
+without a hypothesis ID: nodes, the flows and queues between them, where the
+constraint sits, how it moves, and the reinforcing and balancing loops. Every
+link names its supporting hypothesis ID and verdict, or is marked `inferred`.
+Each cluster updates the model; the C4 whole-thesis verdict is written against
+it.
+
+## Node output for the playbook
+
+Every node card ends with the output the per-node playbook (#165) needs (#163,
+M11). This extends the node template's observable and cost columns:
+
+- **Verdicts by function:** the verdict for each function in the node inventory.
+- **Detection metrics:** name, exact definition, data source (Git or pull
+  requests, CI, incidents, tracker, survey), the direction that signals a
+  problem, leading or lagging, a minimum data window, and gaming risk. Prefer
+  metrics a team can compute from data it already has.
+- **Intervention candidates:** the function supplied, the evidence grade
+  (evidence-backed, systems-derived or proposed, as in the
+  [protocol labels](../AGENTS.md#repository-purpose-and-boundaries)), the metric it should move and in which direction, cost,
+  preconditions, the owning protocol layer, and a small experiment to try it
+  (baseline, comparison, duration, stop rule).
+
+A metric or intervention is never stronger than the verdict it rests on:
+`Evidence-backed` needs a verdict of `Provisional support`, `Plausible —
+triangulated` or `Supported within scope` for the
+function it serves; `Systems-derived` needs a stated link in the system model;
+anything else is `Proposed`. A node whose hypotheses stay `Open` still lists
+metrics, framed as "measure this to find out", and labels its interventions as
+proposed.
+
+**Application.** Adopting the CMO, test type, system links, system model and
+node output sections reassesses nothing and sets no verdict. Existing cards
+receive them through their owning cluster in the
+[matrix application table](#evidence-matrix); the C1 cards (Code, Review, Test)
+and the first system model through #163 Phase 2b. Until then a card without
+them is pending application, not a defect. A test type does not set or change a
+verdict.
 
 ## Integrate and hand off through existing flows
 

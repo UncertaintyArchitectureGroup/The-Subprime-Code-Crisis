@@ -55,11 +55,78 @@ hypothesis register or the task's issue/review record, following
 - Source IDs/versions; independent bodies of evidence; contrary evidence and search:
 - Relevant ALT IDs and link to the source comparison; important exclusions and why:
 - Verdict and reasons, remaining gaps, date and next evidence issue:
+- Context–mechanism–outcome: context (where it should and should not operate); mechanism; outcome and unit:
+- Strongest test type the registered evidence gives (hoop / smoking gun / doubly decisive / straw in the wind / none available), and routing when none is available:
+- System links: upstream and downstream nodes affected; what happens to the constraint if only this node changes; link to the system model:
+
+### Verdicts by function
+
+| Function | Verdict | Matrix label |
+| --- | --- | --- |
+| Function from the inventory above | Canonical verdict | Hypothesis ID (part) |
+
+### Detection metrics
+
+| Metric | Exact definition and unit | Data source | Problem signal (direction) | Leading or lagging | Minimum window | Gaming risk |
+| --- | --- | --- | --- | --- | --- | --- |
+| Name | Numerator, denominator, unit | Git/PR, CI, incidents, tracker, survey | Up / down / threshold | Leading or lagging | For example, 8 weeks | How it can be gamed |
+
+### Intervention candidates
+
+| Intervention | Function supplied | Evidence grade | Target metric and direction | Cost and preconditions | Protocol layer | Experiment (baseline, comparison, duration, stop rule) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Name | Function | Evidence-backed / systems-derived / proposed | Metric, expected direction | Cost; what must be true first | Protocol 1–4 | Small trial |
 ```
 
 Review includes both quality and competent shared ownership. An unmeasured outcome
 is neither preserved nor harmed by default. A study can support a bounded outcome
 without measuring the whole inventory. Verdicts do not change source status.
+Metrics and interventions are never stronger than the verdict they rest on
+([node output](hypothesis-evaluation.md#node-output-for-the-playbook)).
+
+## Source strength checklist
+
+Record once in the source brief, following the
+[source strength rubric](hypothesis-evaluation.md#source-strength-rubric). Mark
+each item `No concern`, `Minor concern`, `Major concern` or `Not applicable`,
+with a short reason and the source location.
+
+```markdown
+## Source strength
+
+- Source kind: study / grey or vendor literature
+- Design (studies): randomised / quasi-experimental / observational with controls / descriptive, survey or case study
+- Selection:
+- Confounding:
+- Measurement validity:
+- Precision and reported uncertainty:
+- Conflict of interest:
+- Transparency of data, method or code:
+- Grey literature only: producer authority; method stated; objectivity; date and currency; cites own sources:
+- Design class and number of major concerns (strength itself is derived per hypothesis, with fit, beside each matrix row):
+```
+
+Fit for each hypothesis is judged next to its matrix row, not here.
+
+## System model
+
+One per register, under a heading that names no hypothesis ID, following
+[system links](hypothesis-evaluation.md#mechanism-test-type-and-system-links).
+
+```markdown
+## System model
+
+- Clusters covered and date:
+- Diagram: nodes, flows, queues and loops (Mermaid flowchart)
+
+| Link (from → to) | What flows or waits | Effect when the upstream node speeds up | Supporting hypothesis ID and verdict, or inferred |
+| --- | --- | --- | --- |
+
+- Current constraint and the evidence for it:
+- How the constraint moves when one node changes:
+- Reinforcing and balancing loops:
+- Links that are inferred only, and what observation would test them:
+```
 
 ## Source hypothesis comparison
 
@@ -160,6 +227,7 @@ continues to cover routine completion steps within the current issue.
 - Synchronization completed:
 - Integration status:
 - Last verified:
+- Verification ID:
 - Completion-checklist result:
 ```
 
@@ -177,6 +245,10 @@ continues to cover routine completion steps within the current issue.
 - Originals opened by the reviewer (exact version and location; unopened originals):
 - Numbers recomputed (script or method; where not possible, why):
 - Applicable rival selection, predictions/results and diagnostic conclusions checked:
+- Full-check scope (load-bearing uses, changed rows and verdicts) and sampled uses by location:
+- Review round (1, 2, or maintainer decision after two):
+- verification_id confirmed by this review, when it confirms a Verified state:
+- Model-diversity check for the cluster, when applicable: who, sample, result | Model-diversity check unavailable
 - Outcome: Confirmed | Corrections required | Unresolved disagreement | Review unavailable
 - Discrepancies found:
 - Corrections completed:
