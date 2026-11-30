@@ -175,3 +175,15 @@ review, the next commit is record-only (review record, work record value,
 regenerated Repository Intelligence); the PR must be up to date with `main` and
 merged with a merge commit so that the post-merge tree check can compare the
 trees.
+
+## Correction round 1 (2026-11-30)
+
+A Codex P1 finding on PR #164 (comment 4736521708) pointed out that the DORA 2024 brief's ALT-2 row relies on P-2025-10, so it is a use whatever the containing brief's own review status. Leaving it out of `Current use` was wrong.
+
+- `evidence/primary/2024-dora-accelerate-state-of-devops.md` is added to P-2025-10's `Current use` in the registry and the brief front matter.
+- The P-2025-10 brief's "Repository locations" section traces it. The ALT-2 claim ("throughput sign reversed") is supported by the brief's p. 42 statement ("has turned from negative to positive" relative to 2024).
+- P-2025-10 keeps the proposed `Verified` / 2026-11-30. The previous `Last verified` on `main` is —, so the changed surface is allowed under the same-PR rule once it is reviewed.
+
+A second Codex P1 finding (comment 4736521695) is that the first review checked nine sources' register claims against briefs rather than originals, contrary to `governance/independent-review.md`. The repeat review must open the originals for those claims.
+
+Next: independent review of this head, covering the corrected P-2025-10 surface and the original-source checks for all 17 sources; then a record-only commit.

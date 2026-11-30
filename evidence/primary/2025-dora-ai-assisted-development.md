@@ -4,7 +4,7 @@ evidence_review = "Reviewed brief"
 integration_audit = "Verified"
 last_verified = "2026-11-30"
 independent_review = "Confirmed"
-current_use = ["TERMINOLOGY_AND_ATTRIBUTION.md", "REFERENCES.md", "report/appendices/mechanism-hypotheses.md"]
+current_use = ["TERMINOLOGY_AND_ATTRIBUTION.md", "REFERENCES.md", "report/appendices/mechanism-hypotheses.md", "evidence/primary/2024-dora-accelerate-state-of-devops.md"]
 +++
 
 # DORA 2025: AI adoption, throughput, instability and capabilities
@@ -227,6 +227,12 @@ outcomes, cross-sectional associations, 2025 tools. Partial read (pp. 1–51).
   Code, Review and Test evidence matrices (COD-1 `Cannot distinguish` / `Weak` (`dora-survey`); COD-2 `Cannot distinguish` / `Weak` (`dora-survey`); REV-1 (mechanism and consequences) `Cannot distinguish` / `Weak` (`dora-survey`); REV-2 `Cannot distinguish` / `Weak` (`dora-survey`)) and the
   assessment sentences that name this source; see the
   [C1 implementation record](../../governance/reviews/issue-146-2026-11-29-c1-implementation.md).
+
+- `evidence/primary/2024-dora-accelerate-state-of-devops.md` (added to `Current use`
+  2026-11-30, PR #164 correction round 1, after a Codex finding): the DORA 2024 brief's
+  ALT-2 row says DORA 2025 "reports the throughput sign reversed". This matches this
+  brief's p. 42 statement that throughput's relationship "has turned from negative to
+  positive" relative to 2024. Same programme, separate samples, one independence family.
 
 ## Repository integration audit
 
