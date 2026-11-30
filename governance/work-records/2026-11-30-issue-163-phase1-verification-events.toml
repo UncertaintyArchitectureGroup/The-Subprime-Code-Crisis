@@ -2,10 +2,12 @@ record_version = 1
 title = "Issue #163 Phase 1: verification events (M1) and a non-resetting hypothesis register (M2)"
 primary_flow = "Maintainer-approved governance change procedure (#163 M1 and M2, Phase 1); no Flow A-E"
 human_decision = "Maintainer approved all of M1-M12 as recommended on 2026-11-30 (decision card in the maintainer's Claude project, recorded on #163: https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/163#issuecomment-7276541437). Rejected alternatives: no change, the M1/M2/M11/M12 subset and item-by-item review. This PR implements Phase 1 (M1, M2) only. M1 uses the review-record ID option named in #163: a new brief front matter field verification_id, which every verification event (a new Verified state, a new date, or a changed integration surface on a source that stays Verified) must set to a value different from the one at the base. The transition gate rejects a missing or reused identifier and a Verified date that moves earlier. Existing Verified briefs need no change until their next verification event. Templates: governance/templates.md holds no brief front matter template and no date or reset rule, so it needs no change; AGENTS.md describes the front matter. Known limit: the post-merge tree check reads the contract from the merged commit, while the PR-time gates use the trusted base contract."
-independent_review = "Review unavailable"
-# Placeholder on the head under review. Only the record-only commit after an
-# independent review may change this value. This PR introduces no Verified
-# transition, so the Repository Gate does not require Confirmed here.
+independent_review = "Confirmed"
+# Record-only commit (2026-11-30): repeat review of head 21c8a90
+# (claude-fable-5-2) returned Confirmed; see
+# governance/reviews/issue-163-2026-11-30-phase1-rereview.md. The first review
+# is governance/reviews/issue-163-2026-11-30-phase1-independent-review.md.
+# Before this commit the value was the placeholder "Review unavailable".
 # First independent review (claude-fable-5-2, 2026-11-30, head 5c3e880):
 # Corrections required (RI context listed local cache files; M1 lacked an
 # identifier; integration-audit wording went beyond M2; the earlier-date

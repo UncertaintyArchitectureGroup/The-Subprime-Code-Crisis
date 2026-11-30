@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "8126d5d6eeae35226c514d2d6937693303f2732a76a566b6a884f7232af07c68",
+    "digest": "0f98b8ddc0fb1af45d18fcc8f12a5ff2c20716d956d20e1e296868e241d786f8",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -905,6 +905,16 @@
         "sha256": "84b6bc930b79b875be65b8c738a9bf3212544bc0f7ba473b4cb0cfe6f2ce79bd"
       },
       {
+        "path": "governance/reviews/issue-163-2026-11-30-phase1-independent-review.md",
+        "identity_mode": "content",
+        "sha256": "5c277402eb7664508f286e51d7724c7ecec0d7e74721341dfae25b3a5f1ab158"
+      },
+      {
+        "path": "governance/reviews/issue-163-2026-11-30-phase1-rereview.md",
+        "identity_mode": "content",
+        "sha256": "9f74d291f45f596bb15866c4a4db165e334146bc24215f42ba1495653b94be12"
+      },
+      {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
         "identity_mode": "content",
         "sha256": "9887da42ea614c861d594eb26a8aec57a9bd0458fd8a4ff2365e61c3fa422a33"
@@ -1392,7 +1402,7 @@
       {
         "path": "governance/work-records/2026-11-30-issue-163-phase1-verification-events.toml",
         "identity_mode": "content",
-        "sha256": "8e7df66ba7834316e52e6cb6f686384157226fac1caaa56cf8c489d8dca43a12"
+        "sha256": "06e3401fc53a27a0d3f214912876b2abdb95756da96e5f30fa39f25919412444"
       },
       {
         "path": "governance/work-records/README.md",
@@ -4014,6 +4024,20 @@
     {
       "path": "governance/reviews/issue-158-2026-11-30-chen-stratton-final-review.md",
       "title": "Issue #158 — independent review: Chen–Stratton (P-2026-04) plots, figure inventory and proposed final verification",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-163-2026-11-30-phase1-independent-review.md",
+      "title": "Issue #163 Phase 1 — first independent review (head 5c3e880)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-163-2026-11-30-phase1-rereview.md",
+      "title": "Issue #163 Phase 1 — repeat independent review (head 21c8a90)",
       "instructions": [
         "AGENTS.md"
       ]
