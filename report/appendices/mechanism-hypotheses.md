@@ -74,7 +74,10 @@ and [source-to-hypothesis comparison record](../../governance/templates.md#sourc
 to ask which explanation a result can actually distinguish.
 
 Each card carries an [evidence matrix](../../governance/hypothesis-evaluation.md#evidence-matrix)
-of sources, direction, strength and independence family. Cards written before
+of sources, direction, strength and independence family. An assessment line
+under each matrix gives the verdict's direction and certainty, and the
+[system model and summaries of findings](#system-model-and-summaries-of-findings)
+collect them by cluster. Cards written before
 that rule receive their matrices through the owning cluster issue; until then,
 the verdict rationale in the card is the record.
 
@@ -1317,6 +1320,61 @@ would shrink the completion estimate more than the PR estimate. COD-1 keeps
 proposed `Reviewed brief` / `Verified` / 2026-11-30 in that change
 ([record](../../governance/reviews/issue-158-2026-11-30-chen-stratton-final-implementation.md)).
 
+**Method fields, #163 Phase 2b, 2026-11-30.** These restate the card in the
+fields of the [evaluation method](../../governance/hypothesis-evaluation.md#mechanism-test-type-and-system-links).
+They change no verdict and no matrix row. Certainty grades the existing verdict
+([direction and certainty](../../governance/hypothesis-evaluation.md#direction-and-certainty)).
+
+*COD-1.*
+
+- Context: teams adopting AI coding assistants or agents, in settings like the
+  observed public-GitHub cohorts and firms. Not expected where merged or
+  released counts keep pace with activity (ALT-1, ALT-2).
+- Mechanism: generation lowers the cost of candidate change faster than the
+  capacity to accept, release or complete that change grows.
+- Outcome: growth in correct, accepted useful change relative to growth in
+  candidate coding activity, per assigned task or per active worker-month. The
+  registered evidence measures only later-stage proxies: releases, resolved
+  issues and merged PRs.
+- Test type: straw in the wind. The supporting rows compare activity with
+  later-stage proxies in non-randomised designs, and ALT-3 and ALT-5 remain
+  live. The comparison named above, candidate activity against an independently
+  assessed correct and accepted change measure in two settings, would give a
+  hoop test.
+- Certainty: starts at `Moderate`, because Chen–Stratton's staggered adoption is
+  a quasi-experimental design in the
+  [rubric's design classes](../../governance/hypothesis-evaluation.md#source-strength-rubric)
+  (the card's "observational" means non-randomised). It is lowered to `Low` for
+  indirectness (no family measures correct accepted change) and risk of bias
+  (selection, and the upward pre-period drift in resolved issues). The flag is
+  `no`: the verdict was not raised to the triangulated verdict, for the reasons
+  above.
+- System links: upstream, Design and Requirements decide which work is
+  generated; downstream, more and larger candidate changes reach Review (REV-1)
+  and Test (TST-1). If only Code speeds up, the constraint is expected to move
+  to Review or a later acceptance stage; this is inferred, because REV-1's
+  demand/capacity mechanism is Open. See the [system model](#system-model).
+
+*COD-2.*
+
+- Context: teams that can choose which tasks receive AI generation and can cap
+  change size. Not expected where work cannot be split, or where coordinating
+  many small changes costs more than it saves.
+- Mechanism: suitable tasks and smaller changes lower verification and rework
+  effort per useful change.
+- Outcome: correct useful completions per total generation and verification
+  effort, counting rejected and failed tasks.
+- Test type: none available. No `Verified` source evaluates the intervention
+  against actual practice; rising PR size in Faros and He et al. describes
+  exposure. Routing: primary data, a #54 pilot or partner team comparing a
+  predefined task-selection and change-size policy with actual practice. No
+  further public search is planned without a known source that evaluates the
+  intervention.
+- System links: smaller items reach Review (REV-1, REV-2) and their number may
+  rise; more items may add Integration coordination cost. If only Code changes,
+  review effort per item may fall while the review queue count rises
+  (inferred).
+
 **Evidence matrix — COD-1 — verdict: Provisional support**
 
 | Source | Direction | Strength | Independence family |
@@ -1340,6 +1398,8 @@ proposed `Reviewed brief` / `Verified` / 2026-11-30 in that change
 | P-2026-10 | Cannot distinguish | Weak | gardella-pairing-study |
 | P-2023-03 | Cannot distinguish | Weak | kazemitabaar-novice-rct |
 
+**Assessment —** direction: Supports · certainty: Low · start: Moderate · downgrades: indirectness, risk of bias · triangulated: no
+
 **Evidence matrix — COD-2 — verdict: Open**
 
 | Source | Direction | Strength | Independence family |
@@ -1348,6 +1408,33 @@ proposed `Reviewed brief` / `Verified` / 2026-11-30 in that change
 | P-2026-12 | Cannot distinguish | Weak | cmu-vasilescu-group |
 | P-2025-11 | Cannot distinguish | Weak | faros-vendor-telemetry |
 | P-2025-10 | Cannot distinguish | Weak | dora-survey |
+
+**Assessment —** direction: Open · certainty: Not assessed
+**Verdicts by function (Code)**
+
+| Function | Verdict | Matrix label |
+| --- | --- | --- |
+| Produce correct executable behavior and expose implementation realities | Provisional support, for the bounded activity-to-release or completion attenuation only; correctness is not measured | COD-1 |
+| Develop implementation and debugging knowledge | Open; Shen–Tamkin informs it, and HUM-1 owns the capability question | — (no Code hypothesis) |
+| Produce change another maintainer can understand, own and safely modify | Open | — (no Code hypothesis; HUM-1 and DEBT-1 are related) |
+| Feed feasibility, defects and unused work back to selection and design | Open | — (no Code hypothesis) |
+
+**Detection metrics (Code).** COD-1 has `Provisional support` only for a
+bounded attenuation, so these are framed as "measure this to find out".
+
+| Metric | Exact definition and unit | Data source | Problem signal (direction) | Leading or lagging | Minimum window | Gaming risk |
+| --- | --- | --- | --- | --- | --- | --- |
+| Accepted-change ratio | PRs merged ÷ PRs opened, per team per month | Git/PR | Falls as activity grows | Leading | Two release cycles | Splitting or auto-merging trivial changes |
+| Activity-to-completion gap | Growth in PRs opened per active developer minus growth in resolved tracker issues per active developer, same period | Git/PR, tracker | Gap widens | Lagging | One quarter, with a pre-adoption baseline | Splitting issues; closing issues without resolving them |
+| Discarded-change share | (PRs closed unmerged + reverted commits) ÷ PRs opened | Git/PR | Rises | Leading | 8 weeks | Abandoning branches before opening a PR |
+| Handoff check | Share of sampled merged changes that a second engineer can explain and modify within a stated time, without the producer or the assistant | Structured exercise or survey | Falls | Lagging | Quarterly sample | Choosing easy samples |
+
+**Intervention candidates (Code)**
+
+| Intervention | Function supplied | Evidence grade | Target metric and direction | Cost and preconditions | Protocol layer | Experiment (baseline, comparison, duration, stop rule) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Task selection and change-size limits (COD-2) | Correct useful change per total effort | Proposed (COD-2 is Open) | Accepted-change ratio up; discarded-change share down | Upkeep of the eligibility rule; possible fragmentation; tasks must be splittable and a baseline measured | Protocol 2 | Baseline: 8 weeks of current practice; comparison: the predefined policy on eligible tasks, keeping rejected tasks in the count; 8 weeks; stop if the accepted-change ratio does not rise or coordination cost erases the gain |
+| Handoff check on sampled changes | Maintainable change and shared ownership | Proposed | Handoff check up | Reviewer time for the sample | Protocol 2 | Baseline: one quarterly sample; comparison: the next quarter with the check in place; stop if no change after two quarters |
 
 ### Review — REV-1 and REV-2
 
@@ -1585,6 +1672,65 @@ demand/capacity mechanism but is not used here. Every verdict and matrix row is
 retained; whether these readings call for a weaker REV-1 process row is a
 follow-up for #146 (C1).
 
+**Method fields, #163 Phase 2b, 2026-11-30.** These restate the card in the
+fields of the [evaluation method](../../governance/hypothesis-evaluation.md#mechanism-test-type-and-system-links).
+They change no verdict and no matrix row.
+
+*REV-1, review-process component.*
+
+- Context: settings where AI or agent adoption increases admitted change, like
+  the observed firms and enterprise. Not expected where review headroom,
+  automation or added reviewers absorb the change (ALT-1), or after adaptation
+  (ALT-2).
+- Mechanism: more or larger admitted changes reach a review stage whose
+  practice has not adapted, so changes wait longer.
+- Outcome: elapsed time from PR submission to merge, and the wait for a first
+  reviewer comment, in days per PR, relative to non-adopters.
+- Test type: hoop. Longer review elapsed time with adoption is what REV-1 needs
+  to survive; passing does not confirm the mechanism, and failing in comparable
+  settings would weaken it.
+- Certainty: starts at `Moderate` (Chen–Stratton's staggered adoption). It is
+  lowered to `Low` for risk of bias (all seven merge-time pre-period
+  coefficients are negative and drift upward) and inconsistency (assistant
+  estimates show no significant increase, He et al.'s organisation-level
+  90th-percentile cycle time receded, and solo maintainers report less review
+  time). The flag is `no`: the conditional proposal to raise this component was
+  not supported.
+- System links: upstream, Code supplies more and larger changes (COD-1);
+  downstream, admitted changes go to Test and Integration, and change requests
+  return work to Code. See the [system model](#system-model).
+
+*REV-1, demand/capacity mechanism and quality/ownership consequences.*
+
+- Context: as above, where admitted demand exceeds competent review capacity.
+- Mechanism: demand above competent capacity leads to waiting, rework, or
+  weaker quality and ownership functions.
+- Outcome: independently measured service demand against competent capacity;
+  active review effort; escaped defects; team explanation and recovery success.
+- Test type: none available. No `Verified` source estimates demand and capacity
+  independently of the queue. Routing: primary data, a #54 pilot or partner team
+  that measures active review effort, competent capacity and escaped defects.
+- System links: if Review is the constraint, adding capacity or automation
+  there moves it to Test, Integration or Operation; if automation replaces human
+  review coverage, the ownership function may move or weaken downstream
+  (inferred).
+
+*REV-2.*
+
+- Context: teams that can combine AI assistance, risk-based review and smaller
+  batches, measured against actual practice.
+- Mechanism: the combination keeps defect detection and shared ownership while
+  lowering total review-path cost.
+- Outcome: detection and escaped-defect rates per comparable change, ownership
+  checks, and total review-path hours including setup and false alarms.
+- Test type: none available for the specified combination. The component
+  studies (Crupi et al., Kaufman et al., Cihan et al.) are straws in the wind
+  against the tested aids. Routing: primary data, a #54 pilot or partner team
+  comparing the combination with actual practice.
+- System links: lowers review cost per change if it works; smaller batches come
+  from Code (COD-2); missed defects would move work to Test and Operation
+  (inferred).
+
 **Evidence matrix — REV-1 (review-process component) — verdict: Provisional support**
 
 | Source | Direction | Strength | Independence family |
@@ -1595,6 +1741,8 @@ follow-up for #146 (C1).
 | P-2026-16 | Supports | Weak | linux-foundation-survey |
 | P-2024-03 | Cannot distinguish | Weak | beko-case-study |
 | P-2025-03 | Cannot distinguish | Weak | xu-oss-did |
+
+**Assessment —** direction: Supports · certainty: Low · start: Moderate · downgrades: risk of bias, inconsistency · triangulated: no
 
 **Evidence matrix — REV-1 (demand/capacity mechanism and quality/ownership consequences) — verdict: Open**
 
@@ -1616,6 +1764,8 @@ follow-up for #146 (C1).
 | P-2026-14 | Cannot distinguish | Weak | balepur-comprehension-rct |
 | D-2025-11 | Cannot distinguish | Weak | github-vendor-commentary |
 
+**Assessment —** direction: Open · certainty: Not assessed
+
 **Evidence matrix — REV-2 — verdict: Open**
 
 | Source | Direction | Strength | Independence family |
@@ -1631,6 +1781,37 @@ follow-up for #146 (C1).
 | P-2026-16 | Cannot distinguish | Weak | linux-foundation-survey |
 | P-2025-02 | Cannot distinguish | Weak | metr-horizon |
 | D-2025-11 | Cannot distinguish | Weak | github-vendor-commentary |
+
+**Assessment —** direction: Open · certainty: Not assessed
+**Verdicts by function (Review)**
+
+| Function | Verdict | Matrix label |
+| --- | --- | --- |
+| Quality gate: challenge assumptions, detect defects, assess fit, security and maintainability | Open | REV-1 (demand/capacity mechanism and quality/ownership consequences) |
+| Ownership gate: informed responsibility and shared understanding | Open | REV-1 (demand/capacity mechanism and quality/ownership consequences) |
+| Transfer domain context, standards and knowledge; support learning | Open | — (no Review hypothesis; HUM-1 is related) |
+| Coordinate admission and handoff; return changes and risks | Provisional support, for longer elapsed waiting and process observations only | REV-1 (review-process component) |
+
+**Detection metrics (Review).** Only elapsed waiting has `Provisional
+support`; the capacity, quality and ownership metrics are framed as "measure
+this to find out".
+
+| Metric | Exact definition and unit | Data source | Problem signal (direction) | Leading or lagging | Minimum window | Gaming risk |
+| --- | --- | --- | --- | --- | --- | --- |
+| Review elapsed time | Median days from PR submission to merge, by risk stratum | Git/PR | Rises against the team's own baseline | Leading | 8 weeks, with a pre-adoption baseline | Merging without review; splitting PRs |
+| First-response wait | Median days from PR submission to the first human reviewer comment | Git/PR | Rises | Leading | 8 weeks | Placeholder comments |
+| Load per reviewer | PRs opened ÷ distinct people who reviewed at least one PR, per month | Git/PR | Rises | Leading | One quarter | Counting rubber-stamp approvals as reviewers |
+| Human review coverage | Share of merged PRs with at least one substantive human review comment | Git/PR | Falls | Leading | One quarter | Trivial comments |
+| Escaped defects per change | Production defects traced to merged PRs ÷ merged PRs, by severity | Incidents, tracker | Rises | Lagging | Two quarters | Not tracing defects to changes |
+| Ownership check | Share of sampled changes a non-author team member can explain, diagnose and change without the producer or the assistant | Structured exercise | Falls | Lagging | Quarterly sample | Choosing easy samples |
+
+**Intervention candidates (Review)**
+
+| Intervention | Function supplied | Evidence grade | Target metric and direction | Cost and preconditions | Protocol layer | Experiment (baseline, comparison, duration, stop rule) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Combination of AI assistance, risk-based review and smaller batches (REV-2) | Quality and ownership gates at lower cost | Proposed (REV-2 is Open; the tested AI review aids did not deliver as tested) | Escaped defects flat or down, review hours down | Setup and upkeep; false alarms; a risk classification must exist | Protocol 2 | Baseline: 8 weeks of current practice with escaped defects tracked; comparison: the combination on comparable changes; one quarter; stop on a critical rise in escaped defects or no fall in total review hours |
+| Limit on work waiting for review | Coordinate admission | Systems-derived (inferred Code → Review link in the system model) | Review elapsed time down; load per reviewer down | Slower intake upstream; needs visible queue data | Protocol 2 | Baseline: 8 weeks; comparison: a stated limit on open PRs per reviewer; 8 weeks; stop if elapsed time does not fall or Code idle time rises without benefit |
+| Sampled ownership check | Ownership gate | Proposed | Ownership check up | Team time for the sample | Protocol 2 | Baseline: one quarterly sample; comparison: the next quarter; stop if no change after two quarters |
 
 ### Test — TST-1 and TST-2
 
@@ -1686,6 +1867,41 @@ undecided because the cost of missed true bugs is not valued. Next owner:
 [#94](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/94)
 under [#146](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/146).
 
+**Method fields, #163 Phase 2b, 2026-11-30.** These restate the card in the
+fields of the [evaluation method](../../governance/hypothesis-evaluation.md#mechanism-test-type-and-system-links).
+They change no verdict and no matrix row.
+
+*TST-1.*
+
+- Context: code and tests generated together from shared assumptions. Not
+  expected where strong existing oracles, diverse checks or clear
+  specifications exist.
+- Mechanism: tests generated from the same assumptions as the code share its
+  errors, so requirement violations pass.
+- Outcome: missed requirement violations per task against independently
+  grounded checks.
+- Test type: none available. No `Verified` source observes joint generation or
+  compares missed violations with independent checks. Routing: primary data, a
+  #54 pilot or controlled task that compares jointly generated tests with
+  independently grounded ones.
+- System links: upstream, Code supplies the code and tests (COD-1) and Review
+  may not catch shared errors (REV-1); downstream, missed violations reach
+  Integration and Operation (inferred).
+
+*TST-2.*
+
+- Context: teams that can add independent oracles, diverse or adversarial
+  checks, or automated triage.
+- Mechanism: independent and diverse checks raise relevant detection per total
+  effort.
+- Outcome: detection on defined failures, false alarms, escaped severity and
+  total checking effort.
+- Test type: straw in the wind. Du et al. support one narrow part, lower false
+  alarm burden, with lost true detections and unmeasured human effort.
+- System links: better detection returns failures to Code and Requirements
+  earlier; automated triage may move alarm review away from people (ALT-1)
+  (inferred).
+
 **Evidence matrix — TST-1 — verdict: Open**
 
 | Source | Direction | Strength | Independence family |
@@ -1694,6 +1910,8 @@ under [#146](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-C
 | P-2025-12 | Cannot distinguish | Weak | cmu-vasilescu-group |
 | P-2026-09 | Cannot distinguish | Weak | armesto-chiron-vendor |
 
+**Assessment —** direction: Open · certainty: Not assessed
+
 **Evidence matrix — TST-2 — verdict: Open**
 
 | Source | Direction | Strength | Independence family |
@@ -1701,6 +1919,35 @@ under [#146](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-C
 | P-2026-07 | Supports | Weak | tencent-alarm-triage |
 | P-2026-13 | Cannot distinguish | Weak | kaufman-assertion-study |
 | P-2026-09 | Cannot distinguish | Weak | armesto-chiron-vendor |
+
+**Assessment —** direction: Open · certainty: Not assessed
+**Verdicts by function (Test)**
+
+| Function | Verdict | Matrix label |
+| --- | --- | --- |
+| Establish behavioral evidence and independently challenge assumptions | Open | TST-1 |
+| Discover edge and failure boundaries and assess regression risk | Open | TST-2 |
+| Make expectations reproducible and failures diagnosable | Open | — (no Test hypothesis) |
+| Teach the team intended behavior and feed failures back | Open | — (no Test hypothesis) |
+
+**Detection metrics (Test).** Both hypotheses are `Open`, so these are framed
+as "measure this to find out".
+
+| Metric | Exact definition and unit | Data source | Problem signal (direction) | Leading or lagging | Minimum window | Gaming risk |
+| --- | --- | --- | --- | --- | --- | --- |
+| Escaped requirement violations | Production defects classified as requirement violations ÷ merged changes | Incidents, tracker | Rises | Lagging | Two quarters | Reclassifying defects |
+| Test provenance share | Share of merged PRs whose tests were generated in the same session as the code | Git/PR (labels or commit trailers) | Rises without independent checks | Leading | 8 weeks | Missing labels |
+| Mutation or seeded-fault detection | Share of seeded faults the suite detects, on a fixed sample of modules | CI | Falls | Leading | Monthly | Tuning the suite to the seeded faults |
+| False-alarm share | Failing checks closed as not a defect ÷ failing checks | CI, tracker | Rises | Leading | 8 weeks | Closing real failures as noise |
+| Flaky-test rate | Tests with inconsistent results on unchanged code ÷ tests run | CI | Rises | Leading | 4 weeks | Quarantining tests without fixing them |
+
+**Intervention candidates (Test)**
+
+| Intervention | Function supplied | Evidence grade | Target metric and direction | Cost and preconditions | Protocol layer | Experiment (baseline, comparison, duration, stop rule) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Independent oracles for critical behavior (TST-2) | Independent challenge of assumptions | Proposed (TST-2 is Open) | Escaped requirement violations down | Domain-owner time to state expected behavior | Protocol 2 | Baseline: escaped violations over two quarters; comparison: modules with independent oracles; two quarters; stop if no fall |
+| Automated triage of static-analysis alarms (TST-2) | Lower alarm-review burden | Proposed (TST-2 is Open; Du et al. show lost true detections) | False-alarm share down with detection kept above the owner's floor | Tooling; the owner must set a recall floor | Protocol 2 | Baseline: current triage; comparison: triage with the tool on the same alarms; 8 weeks; stop if recall falls below the floor |
+| Mutation testing on sampled modules | Discover failure boundaries | Proposed | Seeded-fault detection up | CI time | Protocol 2 | Baseline: one month; comparison: next quarter; stop if detection does not rise |
 
 ### Integration — INTG-1 and INTG-2
 
@@ -1796,6 +2043,75 @@ under [#146](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-C
 **Critical outcomes and decision:** the accountable product/finance or investment owner accepts valuation and horizon choices, with technical/operations owners responsible for cost/capability evidence. Record critical user/service and team-capability floors separately from an average financial score. User benefit, sustainable return and a defensible competitive advantage are different claims; each needs its own link and observation.
 
 **Starting verdict, 2026-10-22:** ECO-1 **Open**; ECO-2 **Open**. No comparison of actual adoption evaluations and later full-cost decisions is assessed here. Broad market spending or company R&D totals cannot substitute for that comparison. Next owner: [#99](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/99), with VAL-1/2, DEBT-1 and BAL-1 as linked questions.
+
+## System model and summaries of findings
+
+This section follows the [system links](../../governance/hypothesis-evaluation.md#mechanism-test-type-and-system-links)
+and [summary of findings](../../governance/hypothesis-evaluation.md#evidence-matrix)
+rules. It restates the cards' verdicts and assigns none.
+
+### System model
+
+- Clusters covered and date: C1 (Code, Review, Test), 2026-11-30, #163 Phase 2b.
+  Design upstream and Integration downstream appear only as boundaries; C2 and
+  C3 add their links.
+- Diagram:
+
+```mermaid
+flowchart LR
+    DES[Design] -->|selected work| COD[Code]
+    COD -->|candidate changes, PRs| RQ[(Review queue)]
+    RQ --> REV[Review]
+    REV -->|admitted changes| TST[Test]
+    TST -->|accepted changes| INTG[Integration]
+    REV -.->|change requests, rework| COD
+    TST -.->|failures| COD
+    REV -.->|automated review replaces human coverage| OWN[Shared ownership]
+```
+
+| Link (from → to) | What flows or waits | Effect when the upstream node speeds up | Supporting hypothesis ID and verdict, or inferred |
+| --- | --- | --- | --- |
+| Design → Code | Selected tasks and specifications | Not assessed in C1 | inferred |
+| Code → Review queue | Candidate changes (PRs), their number and size | More and larger PRs arrive; activity grows faster than later-stage completion | COD-1, Provisional support (activity against later-stage proxies only) |
+| Review queue → Review | Waiting changes | Changes wait longer before and after the first comment | REV-1 (review-process component), Provisional support (association only) |
+| Review → Code | Change requests and rework | More comments per PR | REV-1 (review-process component), Provisional support (comments per PR); the rework consequence is inferred |
+| Review → Test | Admitted changes | Not measured | inferred |
+| Test → Code | Failures and corrected assumptions | Not measured | inferred (TST-1 and TST-2 are Open) |
+| Test → Integration | Accepted changes | Not measured | inferred |
+| Review → Shared ownership | Human review coverage | Automated review covers more PRs and human review fewer (He et al., descriptive) | inferred (REV-1 demand/capacity mechanism and quality/ownership consequences is Open) |
+
+- Current constraint and the evidence for it: the observed signal sits at
+  Review, as longer elapsed waiting (REV-1, review-process component), while
+  Code activity outpaces later-stage completion (COD-1). Whether Review is the
+  constraint, meaning demand above competent capacity, is Open (REV-1,
+  demand/capacity mechanism). Test is unmeasured.
+- How the constraint moves when one node changes: if only Code speeds up, more
+  work arrives at Review (supported by COD-1 at the proxy level). If Review
+  adds automation, human coverage falls; whether quality and ownership
+  functions then move to Test or Operation is inferred and untested.
+- Reinforcing and balancing loops: a reinforcing loop, where longer waits lead
+  to larger PRs and larger PRs to longer reviews, is inferred; rising PR size is
+  observed (Faros, He et al.) but its link to waiting is not. A balancing loop,
+  where teams adapt or automate and waits recede (ALT-2), fits He et al.'s
+  organisation-level cycle time peaking and receding, a descriptive series.
+- Links that are inferred only, and what observation would test them: Review →
+  Test and Test → Code need test provenance and escaped-violation data (TST-1);
+  Review → Shared ownership needs a delayed ownership check with and without
+  automated review (REV-1, demand/capacity mechanism and quality/ownership
+  consequences); the PR size loop needs PR size and waiting time series within
+  the same teams.
+
+### Summary of findings — C1 (Code, Review, Test)
+
+| Hypothesis | Outcome | Verdict | Direction | Certainty | Downgrades | Triangulated | Supporting families | Test type | What would change it |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| COD-1 | Correct accepted useful change against candidate activity; proxies only | Provisional support | Supports | Low | indirectness, risk of bias | no | 3 | Straw in the wind | Activity compared with an independently assessed correct, accepted change measure in two independent settings; proportional gains at comparable quality would weaken it there |
+| COD-2 | Correct useful completions per total effort under task selection and change-size limits | Open | Open | Not assessed | — | — | 0 | None available | A comparison of a predefined policy with actual practice that keeps rejected and failed tasks in the count |
+| REV-1 (review-process component) | Review elapsed time per PR with adoption | Provisional support | Supports | Low | risk of bias, inconsistency | no | 4 | Hoop | Comparable settings where adoption leaves review elapsed time unchanged, or evidence that the pattern comes from selection or pre-existing trends (ALT-5) |
+| REV-1 (demand/capacity mechanism and quality/ownership consequences) | Demand against competent capacity; escaped defects; ownership | Open | Open | Not assessed | — | — | 0 | None available | Independent estimates of review demand and competent capacity, with escaped defects and ownership checks |
+| REV-2 | Detection and ownership at total review-path cost under the specified combination | Open | Open | Not assessed | — | — | 0 | None available | An evaluation of the specified combination against actual practice |
+| TST-1 | Missed requirement violations with jointly generated code and tests | Open | Open | Not assessed | — | — | 0 | None available | A comparison of jointly generated tests with independently grounded checks |
+| TST-2 | Relevant detection per total checking effort | Open | Open | Not assessed | — | — | 1 | Straw in the wind | A study that measures detection, false alarms and human effort together against actual checking |
 
 ## Cross-cutting mechanisms
 
