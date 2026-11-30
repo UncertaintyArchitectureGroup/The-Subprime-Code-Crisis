@@ -1298,7 +1298,7 @@ difference (the month-12 issue upper bound lies inside the PR interval); the tex
 states a pre-trend result only for added lines (in the plots, inspected in the
 PDF on 2026-11-30, PRs opened are flat before adoption, while resolved issues
 drift upward from about −0.15 to near zero with every interval including zero,
-so a continued drift would account for much of the month-12 issue estimate);
+so, in the brief's linear-extension illustration (not a test or an authors' result), a continued drift would account for much of the month-12 issue estimate);
 and the estimand changed from pooled to
 month-12 coefficients. The reasons the verdict was not raised after #146 (no
 family measures correct accepted change; NBER's outcome populations differ;

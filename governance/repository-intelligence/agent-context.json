@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "ed971ca9995f6ea10a74a042c5c9daf37b69cad4c1655c5e0e4e11a5f6708308",
+    "digest": "a515ea007592614c863766da12edbec90a7e35c65368c6cf9b2b6a885c120b02",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -347,7 +347,7 @@
       {
         "path": "evidence/primary/2026-chen-stratton-firm-production.md",
         "identity_mode": "content",
-        "sha256": "085ce4e841d59791b9b4cdda843f65972db91419e2acdc23779c5e0ce796eb90"
+        "sha256": "2d0b1f12ff3bfc60cdc5d089e427395a9b59441b87cfe06b72736c214fea680a"
       },
       {
         "path": "evidence/primary/2026-crupi-manual-vs-automated-review.md",
@@ -892,7 +892,12 @@
       {
         "path": "governance/reviews/issue-158-2026-11-30-chen-stratton-final-implementation.md",
         "identity_mode": "content",
-        "sha256": "6b137c3c0960d3a856384d7a0cddd5526a379fbc623bf1b534fe45c0c9cf545a"
+        "sha256": "e14f0fc84ddb40ee8835d5b00c88e074672b4539092d71f3053850d572eb94bf"
+      },
+      {
+        "path": "governance/reviews/issue-158-2026-11-30-chen-stratton-final-review.md",
+        "identity_mode": "content",
+        "sha256": "84b6bc930b79b875be65b8c738a9bf3212544bc0f7ba473b4cb0cfe6f2ce79bd"
       },
       {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
@@ -1412,7 +1417,7 @@
       {
         "path": "report/01_the_illusion.md",
         "identity_mode": "content",
-        "sha256": "385c7a6af94d72b295380764a4aebf76ef9bb7711ce2e068263f3c83a7234024"
+        "sha256": "293416637601b8570b1ac73c876792939d924ff54c89cbb23f8e3d7a9647450c"
       },
       {
         "path": "report/02_broken_mechanics.md",
@@ -1432,7 +1437,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "50b69af1125826ce0cf3f2d8a95a7903dfd42e5bb284430c2bb211b4460e1d36"
+        "sha256": "041b25ef50f099ddba6a71ec453b5868f51b696762bab4f7c520c9dabc9dfbf2"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -3980,6 +3985,13 @@
     {
       "path": "governance/reviews/issue-158-2026-11-30-chen-stratton-final-implementation.md",
       "title": "Issue #158 — Chen–Stratton final verification: PDF provenance, event-study pre-periods, and the REV-1 proposal",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-158-2026-11-30-chen-stratton-final-review.md",
+      "title": "Issue #158 — independent review: Chen–Stratton (P-2026-04) plots, figure inventory and proposed final verification",
       "instructions": [
         "AGENTS.md"
       ]

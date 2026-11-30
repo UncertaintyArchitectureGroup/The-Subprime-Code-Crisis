@@ -394,3 +394,13 @@ in the registry and brief; the registry citation cell is byte-identical to
 `main` (only the scope cell changed); this record keeps
 `independent_review = "Corrections required"`. No verdict, matrix row or
 protocol changed. Checks are recorded in the handoff report.
+
+## Correction round 1 (2026-11-30)
+
+The independent review of 5a36cf1 (`issue-158-2026-11-30-chen-stratton-final-review.md`) returned Corrections required with three narrow findings:
+
+1. In `report/01_the_illusion.md` l.408 the link text now reads "App. Figure A6 and Figure 2B, pp74 and 50". Figure 2B is a main-text figure.
+2. The brief's inventory row for Table 5 now cites p.42 instead of p.37 for the share-change passage.
+3. In the register Code card ("Assessment after #158 (part 2)"), the issue-drift sentence is now labelled as the brief's linear-extension illustration, not a test or an authors' result.
+
+No number, state or verdict changed. Next: independent review of this delta; then a record-only commit.
