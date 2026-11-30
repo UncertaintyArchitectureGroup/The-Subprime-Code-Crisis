@@ -158,7 +158,7 @@ A source appearing here is not automatically peer reviewed, independently valida
 ### P-2026-09 — Orchestrated agentic delivery in three programs
 
 - Armesto & Kolb. [*Orchestrating Human-AI Software Delivery: A Retrospective Longitudinal Field Study of Three Software Modernization Programs*](https://arxiv.org/abs/2603.20028v1). arXiv v1, 20 March 2026.
-- Preprint by executives of the platform's developer. [Evidence brief](evidence/primary/2026-armesto-orchestrated-delivery.md) records the descriptive, retrospective design, modelled effort and the tool-centric validation result.
+- Preprint by executives of the platform's developer. [Evidence brief](evidence/primary/2026-armesto-orchestrated-delivery.md) records the descriptive, retrospective design, modelled effort and the longer validation in V1 (tool-centric) and V2 (CLI-orchestrated).
 
 ### P-2026-10 — Copilot versus a human pair partner
 

@@ -1262,7 +1262,7 @@ intervention against actual practice. Average PR size rose with adoption in Faro
 describes exposure, not the remedy. Armesto and Kolb's agentic configurations
 all have more granular backlogs than the traditional baseline (5,850 versus 3,200
 tasks), yet only the later ones (V3, V4) coincide with lower validation issue
-load, while the tool-centric ones (V1, V2) had higher load; the versions are
+load, while V1 (tool-centric agent use) and V2 (CLI-orchestrated pipelines) had higher load; the versions are
 cumulative, retrospective and vendor-authored, not ablations. DORA 2025 names small batches as a moderator, with its capabilities
 chapter unread. Descriptive adoption is not counted as an evaluation. Next owner:
 [#92](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/92)
@@ -1438,7 +1438,7 @@ demand mechanism. Individual comprehension results (Shen–Tamkin, Bergh et al.,
 Balepur et al.) are adjacent to the ownership gate and measure no team ownership.
 NBER, Faros, Xu et al., the Linux Foundation survey, He et al.'s Cursor panel,
 DORA 2025 (no relationship with friction; its verification-cost reading is an
-authors' conjecture), Armesto and Kolb (longer validation under tool-centric use,
+authors' conjecture), Armesto and Kolb (longer validation in V1 and V2, the tool-centric and CLI-orchestrated configurations,
 retrospective and vendor-authored) and GitHub's vendor commentary describe or
 assert the mechanism without measuring capacity. ALT-1 (automation or added
 reviewers absorb the load) and ALT-2 (transitional adaptation, compatible with
@@ -1608,8 +1608,8 @@ LLM-generated postconditions in a controlled single-function task: a human check
 of generated specifications can miss errors, but shared-assumption exposure in
 delivered code was not studied. He et al.'s "quality assurance as a major
 bottleneck" for Cursor adopters is the authors' interpretation; testing was not
-measured. Armesto and Kolb's higher validation-stage issue load under
-tool-centric agent use is retrospective and vendor-authored and does not say how
+measured. Armesto and Kolb's higher validation-stage issue load in V1
+(tool-centric agent use) and V2 (CLI-orchestrated pipelines) is retrospective and vendor-authored and does not say how
 tests were produced. The logical possibility of a shared error still does not
 establish its prevalence or an AI-caused increase.
 
