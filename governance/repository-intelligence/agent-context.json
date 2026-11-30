@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "2179aebfdcd3eda89691b42d442d8419add1c1f62fb2d0b43a73ab48414e6e5e",
+    "digest": "2bb1f58bd8d6cf7eee8f7a9f02f41b80f98b50c5177cdd76e43498aa387d40c8",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -62,7 +62,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "8a82c8ccda55fb7eedbdbcb169aec3e14a68fae5daf72259250baf91b4caacd3"
+        "sha256": "8f1b56341ea49445d044bd2aac16f65743379fe0810b0eef49a85fb656a0664e"
       },
       {
         "path": "CITATION.cff",
@@ -945,6 +945,16 @@
         "sha256": "ba775714490a237761dbf495840731d2812c5f42636e37fe9e11249e582d7c18"
       },
       {
+        "path": "governance/reviews/issue-163-2026-11-30-phase3-gap-map-review-1.md",
+        "identity_mode": "content",
+        "sha256": "a52621d495dd8472e23d6a125839452bea5319a61b335cfc8c3f21993242d928"
+      },
+      {
+        "path": "governance/reviews/issue-163-2026-11-30-phase3-gap-map-review-2.md",
+        "identity_mode": "content",
+        "sha256": "89d7e3cb770a31f114109827d89aa357aad12ad5ff4dead8b0703ac8ce2eb28a"
+      },
+      {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
         "identity_mode": "content",
         "sha256": "9887da42ea614c861d594eb26a8aec57a9bd0458fd8a4ff2365e61c3fa422a33"
@@ -1450,6 +1460,11 @@
         "sha256": "3294380eac23c7337248a01ba6f84051cb6a602536521056bfe2c82cbe9cb6a7"
       },
       {
+        "path": "governance/work-records/2026-11-30-issue-163-phase3-gap-map.toml",
+        "identity_mode": "content",
+        "sha256": "af76a29c68bea7cba5cff82709b6a4c281a4953e8abab279d34c747030f20fb0"
+      },
+      {
         "path": "governance/work-records/README.md",
         "identity_mode": "content",
         "sha256": "23b6a23e11c7ef8791537c19f6d4b1161bf68208a0fdce39ace0e4168d1e3540"
@@ -1502,7 +1517,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "252fb1f499c7d343f28ee42a08398e1c2d7e8aa74ebac2d6cc4920cc8b115559"
+        "sha256": "ccfb28bf9e1f36545b44e788d41ea5d759c7948e7e9606ed3d7bbd236ee0aa60"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -4130,6 +4145,20 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-163-2026-11-30-phase3-gap-map-review-1.md",
+      "title": "Issue #163 Phase 3 gap map — independent review 1 (head 277223a)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-163-2026-11-30-phase3-gap-map-review-2.md",
+      "title": "Issue #163 Phase 3 gap map — independent review 2 (head 5803559)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
       "title": "#4 — final source verification after accepted main",
       "instructions": [
@@ -4832,6 +4861,13 @@
     {
       "path": "governance/work-records/2026-11-30-issue-163-phase3-cleanup.toml",
       "title": "governance/work-records/2026-11-30-issue-163-phase3-cleanup.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-11-30-issue-163-phase3-gap-map.toml",
+      "title": "governance/work-records/2026-11-30-issue-163-phase3-gap-map.toml",
       "instructions": [
         "AGENTS.md"
       ]
