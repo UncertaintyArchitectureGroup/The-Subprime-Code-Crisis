@@ -393,6 +393,10 @@ any such source that a repository text cites goes through Flow A, owned by
 **Fit for this hypothesis:** whether the source measures this hypothesis's
 outcome in this hypothesis's scope (directness), or only a neighbour of it.
 
+**Source kind follows design, not publisher.** A source that reports a research
+design (study item 1) is assessed with the study items; the grey-literature
+items apply only to sources without one.
+
 **Concerns.** Each study item 2–7 and each grey-literature item 1–5 is marked
 `No concern`, `Minor concern`, `Major concern` or `Not applicable`. A missing
 or unstated item counts as `Major concern`.
@@ -403,11 +407,11 @@ or unstated item counts as `Major concern`.
    reported uncertainty, and direct fit.
 2. `Moderate`: any comparison or controlled observational design with at most
    one major concern and direct fit; or a design that would be `Strong` but
-   with indirect fit; or grey literature with a stated method and at most one
-   major concern and direct fit.
+   with indirect fit; or grey literature with a stated method that includes a
+   comparison, at most one major concern and direct fit.
 3. `Weak`: everything else, including descriptive, survey or case-study designs
    with indirect fit or two or more major concerns, grey literature without a
-   stated method, and any source that measures only a neighbouring outcome.
+   stated method, and any other source that measures only a neighbouring outcome.
 
 A descriptive or survey design without a comparison is `Weak` under rule 3,
 even with a stated method and direct fit.
@@ -478,7 +482,8 @@ M11). This extends the node template's observable and cost columns:
   (baseline, comparison, duration, stop rule).
 
 A metric or intervention is never stronger than the verdict it rests on:
-`Evidence-backed` needs a verdict of at least `Provisional support` for the
+`Evidence-backed` needs a verdict of `Provisional support`, `Plausible —
+triangulated` or `Supported within scope` for the
 function it serves; `Systems-derived` needs a stated link in the system model;
 anything else is `Proposed`. A node whose hypotheses stay `Open` still lists
 metrics, framed as "measure this to find out", and labels its interventions as

@@ -11,6 +11,12 @@ independent_review = "Review unavailable"
 # bypass; softened model-diversity fallback; wrong canonical reference for
 # protocol labels; Summary of Findings table not disclosed as deferred).
 # Correction round 1 applies all seven and the non-material notes.
+# Repeat review (claude-fable-5-2, head 37f609c): Corrections required, one
+# material finding (N1: a survey published as a vendor report derived two
+# strengths). Under the round limit the maintainer decided on 2026-11-30
+# (decision card "Дозволити третій раунд рев'ю для Фази 2a з точним фіксом
+# рецензента?", option "Так, фікс і 3-й раунд") to apply the reviewer's exact
+# fix plus N2-N4 and run a third review limited to that delta.
 
 [changelog]
 decision = "Updated"
