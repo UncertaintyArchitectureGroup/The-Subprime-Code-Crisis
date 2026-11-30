@@ -2,7 +2,11 @@ record_version = 1
 title = "Issue #163 Phase 3 (M8): C1 evidence gap map and the list of hypotheses that need primary data"
 primary_flow = "Maintainer-approved governance change procedure (#163 Phase 3); no Flow A-E. The gap map restates the C1 matrices, method fields and summary of findings; no source use changes"
 human_decision = "Maintainer approved all of M1-M12 on 2026-11-30 (recorded on #163: https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/163#issuecomment-7276541437) and on 2026-11-30 approved starting Phase 3 (message in the maintainer's Claude project thread). This PR implements Phase 3 steps 1 and 2; the #54 pilot design (steps 3 and 4) is presented separately for a maintainer decision."
-independent_review = "Review unavailable"
+independent_review = "Confirmed"
+# Record-only commit (2026-11-30): review 2 of head 5803559 (claude-fable-5-2)
+# returned Confirmed; see governance/reviews/issue-163-2026-11-30-phase3-gap-map-review-2.md.
+# Review 1 of head 277223a returned Corrections required (four findings, applied).
+# Before this commit the value was the placeholder "Review unavailable".
 
 [changelog]
 decision = "Updated"
