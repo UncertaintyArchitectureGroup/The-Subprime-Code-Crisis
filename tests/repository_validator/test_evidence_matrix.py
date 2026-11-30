@@ -35,8 +35,35 @@ TRIANGULATED_ROWS = (
 )
 
 
-def codes(text: str, sources: set[str] | None = SOURCES) -> list[str]:
-    return [issue.code for issue in validate_evidence_matrices(text, sources)]
+# Codes of the M5 assessment line and the summary of findings table (#163).
+M5_CODES = frozenset(
+    {
+        "evidence-matrix-assessment-missing",
+        "evidence-matrix-assessment-invalid",
+        "evidence-matrix-assessment-direction",
+        "evidence-matrix-assessment-certainty",
+        "evidence-matrix-assessment-triangulated",
+        "evidence-matrix-summary-unknown",
+        "evidence-matrix-summary-duplicate",
+        "evidence-matrix-summary-mismatch",
+        "evidence-matrix-summary-missing",
+    }
+)
+
+
+def matrix_issues(text: str, sources: set[str] | None = SOURCES, *, m5: bool = False):
+    """Issues for ``text``. The tests in ``EvidenceMatrixTests`` predate M5 and
+    target the label, row, card and triangulated-mention rules, so their
+    fixtures carry no assessment line or summary row; with ``m5=False`` the M5
+    codes are left out. ``AssessmentTests`` checks those codes with ``m5=True``,
+    and ``test_current_repository_passes`` checks the live register with every
+    code."""
+    issues = validate_evidence_matrices(text, sources)
+    return tuple(i for i in issues if m5 or i.code not in M5_CODES)
+
+
+def codes(text: str, sources: set[str] | None = SOURCES, *, m5: bool = False) -> list[str]:
+    return [issue.code for issue in matrix_issues(text, sources, m5=m5)]
 
 
 def register() -> str:
@@ -54,7 +81,7 @@ class EvidenceMatrixTests(unittest.TestCase):
     def test_current_repository_passes(self) -> None:
         self.assertEqual(validate_repository(REPO_ROOT), ())
         text = (REPO_ROOT / HYPOTHESIS_REGISTER).read_text(encoding="utf-8")
-        self.assertEqual(codes(text, None), [])
+        self.assertEqual(codes(text, None, m5=True), [])
 
     def test_register_without_matrix_passes(self) -> None:
         self.assertEqual(codes("### H0-A — Card\n\nNo matrix yet.\n"), [])
@@ -113,7 +140,7 @@ class EvidenceMatrixTests(unittest.TestCase):
             "Open",
             "| P-2026-01 | Supports | Weak | one |\n| P-2099-99 | Supports | Weak | two |\n",
         )
-        issues = validate_evidence_matrices(text, SOURCES)
+        issues = matrix_issues(text, SOURCES)
         self.assertEqual(len(issues), 1)
         self.assertEqual(text.splitlines()[issues[0].line - 1].split("|")[1].strip(), "P-2099-99")
 
@@ -229,7 +256,7 @@ class EvidenceMatrixTests(unittest.TestCase):
             "- first point, no verdict;\n"
             "- COD-1: Plausible — triangulated.\n"
         )
-        issues = validate_evidence_matrices(list_item, SOURCES)
+        issues = matrix_issues(list_item, SOURCES)
         self.assertEqual([i.code for i in issues], ["evidence-matrix-triangulated-missing"])
         self.assertEqual(issues[0].line, 5)
 
@@ -254,7 +281,7 @@ class EvidenceMatrixTests(unittest.TestCase):
             + "| P-2026-01 | Supports | Moderate | nber-marketplace |\n"
             "| P-2026-04 | Supports | Strong | chen-stratton-firms |\n"
         )
-        issues = validate_evidence_matrices(text, SOURCES)
+        issues = matrix_issues(text, SOURCES)
         self.assertEqual([i.code for i in issues], ["evidence-matrix-triangulated-missing"])
         self.assertIn("COD-2", issues[0].message)
 
@@ -266,7 +293,7 @@ class EvidenceMatrixTests(unittest.TestCase):
             + HEADER
             + TRIANGULATED_ROWS
         )
-        issues = validate_evidence_matrices(text, SOURCES)
+        issues = matrix_issues(text, SOURCES)
         self.assertEqual([i.code for i in issues], ["evidence-matrix-triangulated-missing"])
         self.assertIn("COD-2", issues[0].message)
 
@@ -291,7 +318,7 @@ class EvidenceMatrixTests(unittest.TestCase):
             + "| P-2026-01 | Supports | Moderate | nber-marketplace |\n"
             "| P-2026-04 | Supports | Strong | chen-stratton-firms |\n"
         )
-        issues = validate_evidence_matrices(text, SOURCES)
+        issues = matrix_issues(text, SOURCES)
         self.assertEqual([i.code for i in issues], ["evidence-matrix-triangulated-missing"])
         self.assertIn("COD-2", issues[0].message)
 
@@ -346,7 +373,7 @@ class EvidenceMatrixTests(unittest.TestCase):
             + HEADER
             + TRIANGULATED_ROWS
         )
-        issues = validate_evidence_matrices(colon, SOURCES)
+        issues = matrix_issues(colon, SOURCES)
         self.assertEqual([i.code for i in issues], ["evidence-matrix-triangulated-missing"])
         self.assertIn("COD-1", issues[0].message)
         # Limit 5: an ID named only for contrast in the verdict sentence takes the
@@ -413,7 +440,7 @@ class EvidenceMatrixTests(unittest.TestCase):
         self.assertEqual(codes(with_matrix), [])
         # The live register: a whole-thesis verdict under its H0 heading is checked.
         live = inject(register(), "## H0: ", "H0 is **Plausible — triangulated**.")
-        issues = validate_evidence_matrices(live, None)
+        issues = matrix_issues(live, None)
         self.assertEqual([i.code for i in issues], ["evidence-matrix-triangulated-missing"])
         self.assertTrue(issues[0].message.startswith("H0:"))
 
@@ -434,7 +461,7 @@ class EvidenceMatrixTests(unittest.TestCase):
                 self.assertEqual(codes(with_matrix), [])
         # A range heading names every ID in it, in both checks.
         live = inject(register(), "## H1–H5 continuity", "H3 is Plausible — triangulated.")
-        issues = validate_evidence_matrices(live, None)
+        issues = matrix_issues(live, None)
         self.assertEqual([i.code for i in issues], ["evidence-matrix-triangulated-missing"])
         self.assertTrue(issues[0].message.startswith("H3:"))
         ranged = (
@@ -448,7 +475,7 @@ class EvidenceMatrixTests(unittest.TestCase):
 
     def test_lower_case_suffix_ids(self) -> None:
         mention = "### ALT-6 — Net value\n\nALT-6a is Plausible — triangulated.\n"
-        issues = validate_evidence_matrices(mention, SOURCES)
+        issues = matrix_issues(mention, SOURCES)
         self.assertEqual([i.code for i in issues], ["evidence-matrix-triangulated-missing"])
         self.assertTrue(issues[0].message.startswith("ALT-6a:"))
         # The same ID form is accepted by label validation and by the triangulated
@@ -496,6 +523,242 @@ class EvidenceMatrixTests(unittest.TestCase):
     def test_fenced_example_is_ignored(self) -> None:
         text = "```markdown\n" + card("Plausible — triangulated", "| X | Y | Z | W |\n") + "```\n"
         self.assertEqual(codes(text), [])
+
+
+SUMMARY_HEADER = (
+    "| Hypothesis | Outcome | Verdict | Direction | Certainty | Downgrades | "
+    "Triangulated | Supporting families | Test type | What would change it |\n"
+    "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n"
+)
+ONE_SUPPORT = "| P-2026-01 | Supports | Moderate | nber-marketplace |\n"
+SUPPORTS_LOW = (
+    "**Assessment —** direction: Supports · certainty: Low · start: Moderate · "
+    "downgrades: indirectness · triangulated: no"
+)
+OPEN_LINE = "**Assessment —** direction: Open · certainty: Not assessed"
+
+
+def assessed(
+    verdict: str,
+    rows: str,
+    line: str,
+    summary: str | None = None,
+) -> str:
+    """A card with a matrix, an assessment line and a summary of findings row."""
+    if summary is None:
+        summary = (
+            "| H0-A | Outcome | Provisional support | Supports | Low | indirectness "
+            "| no | 1 | Hoop | A comparison |\n"
+        )
+    return (
+        card(verdict, rows)
+        + "\n"
+        + line
+        + "\n\n## Summary of findings — test cluster\n\n"
+        + SUMMARY_HEADER
+        + summary
+    )
+
+
+class AssessmentTests(unittest.TestCase):
+    """The M5 assessment line and summary of findings table (#163)."""
+
+    def m5(self, text: str) -> list[str]:
+        return codes(text, m5=True)
+
+    def test_valid_assessment_and_summary_pass(self) -> None:
+        self.assertEqual(self.m5(assessed("Provisional support", ONE_SUPPORT, SUPPORTS_LOW)), [])
+
+    def test_open_assessment_passes(self) -> None:
+        summary = "| H0-A | Outcome | Open | Open | Not assessed | — | — | 1 | None available | X |\n"
+        self.assertEqual(self.m5(assessed("Open", ONE_SUPPORT, OPEN_LINE, summary)), [])
+
+    def test_missing_assessment_fails(self) -> None:
+        text = card("Provisional support", ONE_SUPPORT) + "\nProse only.\n"
+        self.assertIn("evidence-matrix-assessment-missing", self.m5(text))
+
+    def test_direction_must_follow_verdict(self) -> None:
+        line = SUPPORTS_LOW.replace("direction: Supports", "direction: Against")
+        summary = (
+            "| H0-A | Outcome | Provisional support | Against | Low | indirectness "
+            "| no | 1 | Hoop | X |\n"
+        )
+        self.assertEqual(
+            self.m5(assessed("Provisional support", ONE_SUPPORT, line, summary)),
+            ["evidence-matrix-assessment-direction"],
+        )
+
+    def test_certainty_rules(self) -> None:
+        cases = {
+            # above start: no upgrades
+            "**Assessment —** direction: Supports · certainty: High · start: Moderate · "
+            "downgrades: none · triangulated: no": "evidence-matrix-assessment-certainty",
+            # below start without a reason
+            "**Assessment —** direction: Supports · certainty: Low · start: Moderate · "
+            "downgrades: none · triangulated: no": "evidence-matrix-assessment-certainty",
+            # equal to start with a reason
+            "**Assessment —** direction: Supports · certainty: Moderate · start: Moderate · "
+            "downgrades: imprecision · triangulated: no": "evidence-matrix-assessment-certainty",
+            # three levels for one reason
+            "**Assessment —** direction: Supports · certainty: Very low · start: High · "
+            "downgrades: imprecision · triangulated: no": "evidence-matrix-assessment-certainty",
+            # one level for two reasons
+            "**Assessment —** direction: Supports · certainty: Low · start: Moderate · "
+            "downgrades: imprecision, indirectness · triangulated: no": "evidence-matrix-assessment-certainty",
+        }
+        for line, code in cases.items():
+            with self.subTest(line=line):
+                self.assertIn(code, self.m5(assessed("Provisional support", ONE_SUPPORT, line)))
+
+    def test_vocabulary_and_keys(self) -> None:
+        for line in (
+            SUPPORTS_LOW.replace("indirectness", "small sample"),
+            SUPPORTS_LOW.replace("certainty: Low", "certainty: Medium"),
+            SUPPORTS_LOW.replace(" · triangulated: no", ""),
+            SUPPORTS_LOW.replace("triangulated: no", "triangulated: maybe"),
+            SUPPORTS_LOW.replace("indirectness", "indirectness, indirectness"),
+            OPEN_LINE + " · start: Low",
+        ):
+            with self.subTest(line=line):
+                self.assertIn(
+                    "evidence-matrix-assessment-invalid",
+                    self.m5(assessed("Provisional support", ONE_SUPPORT, line)),
+                )
+
+    def test_supported_within_scope_needs_moderate_or_high(self) -> None:
+        summary = (
+            "| H0-A | Outcome | Supported within scope | Supports | Low | indirectness "
+            "| no | 1 | Hoop | X |\n"
+        )
+        self.assertEqual(
+            self.m5(assessed("Supported within scope", ONE_SUPPORT, SUPPORTS_LOW, summary)),
+            ["evidence-matrix-assessment-certainty"],
+        )
+
+    def test_triangulated_flag(self) -> None:
+        flagged = SUPPORTS_LOW.replace("triangulated: no", "triangulated: yes")
+        summary = (
+            "| H0-A | Outcome | Provisional support | Supports | Low | indirectness "
+            "| yes | 1 | Hoop | X |\n"
+        )
+        # yes is not for Provisional support, and needs two Supports families
+        self.assertEqual(
+            self.m5(assessed("Provisional support", ONE_SUPPORT, flagged, summary)),
+            ["evidence-matrix-assessment-triangulated"] * 2,
+        )
+        summary_two = summary.replace("| yes | 1 |", "| yes | 2 |")
+        self.assertEqual(
+            self.m5(assessed("Provisional support", TRIANGULATED_ROWS, flagged, summary_two)),
+            ["evidence-matrix-assessment-triangulated"],
+        )
+        # the triangulated verdict needs the flag
+        summary_tri = (
+            "| H0-A | Outcome | Plausible — triangulated | Supports | Low | indirectness "
+            "| no | 2 | Hoop | X |\n"
+        )
+        self.assertEqual(
+            self.m5(assessed("Plausible — triangulated", TRIANGULATED_ROWS, SUPPORTS_LOW, summary_tri)),
+            ["evidence-matrix-assessment-triangulated"],
+        )
+        # a Supported within scope verdict may carry the flag with two families
+        line = (
+            "**Assessment —** direction: Supports · certainty: Moderate · start: Moderate · "
+            "downgrades: none · triangulated: yes"
+        )
+        summary_sws = (
+            "| H0-A | Outcome | Supported within scope | Supports | Moderate | none "
+            "| yes | 2 | Smoking gun | X |\n"
+        )
+        self.assertEqual(
+            self.m5(assessed("Supported within scope", TRIANGULATED_ROWS, line, summary_sws)), []
+        )
+
+    def test_summary_must_match_matrix(self) -> None:
+        summary = (
+            "| H0-A | Outcome | Provisional support | Supports | Very low | indirectness "
+            "| no | 2 | Hoop | X |\n"
+        )
+        self.assertEqual(
+            self.m5(assessed("Provisional support", ONE_SUPPORT, SUPPORTS_LOW, summary)),
+            ["evidence-matrix-summary-mismatch", "evidence-matrix-summary-mismatch"],
+        )
+
+    def test_summary_row_missing_unknown_or_repeated(self) -> None:
+        no_table = card("Provisional support", ONE_SUPPORT) + "\n" + SUPPORTS_LOW + "\n"
+        self.assertEqual(self.m5(no_table), ["evidence-matrix-summary-missing"])
+        row = (
+            "| H0-A | Outcome | Provisional support | Supports | Low | indirectness "
+            "| no | 1 | Hoop | X |\n"
+        )
+        unknown = row.replace("| H0-A |", "| H0-B |", 1)
+        self.assertEqual(
+            sorted(self.m5(assessed("Provisional support", ONE_SUPPORT, SUPPORTS_LOW, row + unknown))),
+            ["evidence-matrix-summary-unknown"],
+        )
+        self.assertEqual(
+            self.m5(assessed("Provisional support", ONE_SUPPORT, SUPPORTS_LOW, row + row)),
+            ["evidence-matrix-summary-duplicate"],
+        )
+
+    def test_mixed_and_against_directions(self) -> None:
+        weakens = "| P-2026-01 | Weakens | Moderate | nber-marketplace |\n"
+        for verdict, direction in (
+            ("Mixed / context-dependent", "Mixed"),
+            ("Weakened / rejected within scope", "Against"),
+        ):
+            with self.subTest(verdict=verdict):
+                line = (
+                    f"**Assessment —** direction: {direction} · certainty: Low · "
+                    "start: Moderate · downgrades: imprecision · triangulated: no"
+                )
+                summary = (
+                    f"| H0-A | Outcome | {verdict} | {direction} | Low | imprecision "
+                    "| no | 0 | Hoop | X |\n"
+                )
+                self.assertEqual(self.m5(assessed(verdict, weakens, line, summary)), [])
+                wrong = line.replace(f"direction: {direction}", "direction: Supports")
+                self.assertIn(
+                    "evidence-matrix-assessment-direction",
+                    self.m5(assessed(verdict, weakens, wrong, summary)),
+                )
+
+    def test_open_verdict_with_other_direction_fails(self) -> None:
+        summary = "| H0-A | Outcome | Open | Open | Not assessed | — | — | 1 | None available | X |\n"
+        self.assertIn(
+            "evidence-matrix-assessment-direction",
+            self.m5(assessed("Open", ONE_SUPPORT, SUPPORTS_LOW, summary)),
+        )
+
+    def test_summary_row_for_split_part(self) -> None:
+        text = (
+            "### H0-B — Example card\n\n"
+            "**Evidence matrix — H0-B (premise) — verdict: Provisional support**\n\n"
+            + HEADER
+            + ONE_SUPPORT
+            + "\n" + SUPPORTS_LOW + "\n\n"
+            "**Evidence matrix — H0-B (mechanism) — verdict: Open**\n\n"
+            + HEADER
+            + "| P-2026-04 | Cannot distinguish | Weak | two |\n\n"
+            + OPEN_LINE
+            + "\n\n## Summary of findings — test\n\n"
+            + SUMMARY_HEADER
+            + "| H0-B (premise) | O | Provisional support | Supports | Low | indirectness | no | 1 | Hoop | X |\n"
+            "| H0-B (mechanism) | O | Open | Open | Not assessed | — | — | 0 | None available | X |\n"
+        )
+        self.assertEqual(self.m5(text), [])
+        self.assertEqual(
+            self.m5(text.replace("| H0-B (mechanism) |", "| H0-B |")),
+            ["evidence-matrix-summary-unknown", "evidence-matrix-summary-missing"],
+        )
+
+    def test_live_register_assessment_is_checked(self) -> None:
+        live = register().replace(
+            "**Assessment —** direction: Supports · certainty: Very low",
+            "**Assessment —** direction: Supports · certainty: High",
+            1,
+        )
+        self.assertNotEqual(live, register())
+        self.assertIn("evidence-matrix-assessment-certainty", codes(live, None, m5=True))
 
 
 if __name__ == "__main__":

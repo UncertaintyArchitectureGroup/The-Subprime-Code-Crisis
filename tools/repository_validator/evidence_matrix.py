@@ -12,6 +12,11 @@ A card is a section whose heading names at least one hypothesis ID in one of
 the forms the register uses (see ``hypothesis_ids``). Matrix labels and the
 triangulated check use the same ID forms and the same card-membership rule.
 
+Each matrix is followed by an assessment line that splits the verdict into a
+direction and a certainty with named downgrade reasons, and carries the
+triangulated flag (#163, M5). Every matrix also has one row in a summary of
+findings table, which must repeat the matrix's verdict and assessment.
+
 Whether a verdict other than ``Open`` was assigned or changed, or a verdict
 was changed to ``Open``, in a given change is a base-versus-head question that
 the author and independent review check; see the playbook.
@@ -38,6 +43,40 @@ VERDICTS = (
 DIRECTIONS = ("Supports", "Weakens", "Contradicts", "Cannot distinguish")
 STRENGTHS = ("Strong", "Moderate", "Weak")
 TRIANGULATED = "Plausible — triangulated"
+# M5: the direction each canonical verdict carries.
+VERDICT_DIRECTION = {
+    "Open": "Open",
+    "Provisional support": "Supports",
+    "Plausible — triangulated": "Supports",
+    "Supported within scope": "Supports",
+    "Mixed / context-dependent": "Mixed",
+    "Weakened / rejected within scope": "Against",
+}
+ASSESSMENT_DIRECTIONS = ("Supports", "Mixed", "Against", "Open")
+# Certainty levels, highest first.
+CERTAINTIES = ("High", "Moderate", "Low", "Very low")
+NOT_ASSESSED = "Not assessed"
+DOWNGRADE_REASONS = (
+    "risk of bias",
+    "inconsistency",
+    "indirectness",
+    "imprecision",
+    "publication bias",
+)
+ASSESSMENT_PREFIX = "**Assessment —**"
+SUMMARY_HEADERS = (
+    "Hypothesis",
+    "Outcome",
+    "Verdict",
+    "Direction",
+    "Certainty",
+    "Downgrades",
+    "Triangulated",
+    "Supporting families",
+    "Test type",
+    "What would change it",
+)
+_SUMMARY_ID_RE = re.compile(r"^(?P<id>[A-Za-z0-9-]+)(?: \((?P<part>[^()]+)\))?$")
 FAMILY_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 LABEL_RE = re.compile(
     r"^\*\*Evidence matrix — (?P<id>[A-Za-z0-9-]+)"
@@ -68,6 +107,15 @@ _TRIANGULATED_RE = re.compile(r"plausible\s*[\u2014\u2013-]\s*triangulated", re.
 _LIST_ITEM_RE = re.compile(r"^(?:[-*+]|\d+[.)])\s+")
 # Sentence boundary used to find the hypothesis ID that a mention refers to.
 _SENTENCE_SPLIT_RE = re.compile(r"(?<=[.;:!?])\s+")
+
+
+@dataclass(frozen=True)
+class Assessment:
+    direction: str
+    certainty: str
+    start: str | None
+    downgrades: tuple[str, ...]
+    triangulated: bool | None
 
 
 @dataclass(frozen=True)
@@ -110,8 +158,16 @@ def validate_evidence_matrices(
     seen_matrices: dict[str, list[tuple[str | None, int]]] = {}
     # (label line, IDs it counts for) of every matrix labelled triangulated
     triangulated_matrices: list[tuple[int, set[str]]] = []
+    # (ID, part) -> (verdict, assessment or None, supporting families, label line)
+    matrix_summaries: dict[
+        tuple[str, str | None], tuple[str, Assessment | None, int, int]
+    ] = {}
+    summary_tables = []
 
     for table in parse_markdown_tables(text):
+        if table.headers == SUMMARY_HEADERS:
+            summary_tables.append(table)
+            continue
         if table.headers != MATRIX_HEADERS:
             continue
         previous = [line for line in active_lines if line.line < table.start_line]
@@ -138,8 +194,19 @@ def validate_evidence_matrices(
                 )
             )
             continue
-        issues.extend(_validate_matrix(table, label, label_line, headings, source_ids))
+        matrix_issues, families = _validate_matrix(
+            table, label, label_line, headings, source_ids
+        )
+        issues.extend(matrix_issues)
+        assessment, assessment_issues = _validate_assessment(
+            table, active_lines, label, label_line, families
+        )
+        issues.extend(assessment_issues)
         part = label.group("part")
+        matrix_summaries.setdefault(
+            (label.group("id"), part.strip() if part else None),
+            (label.group("verdict").strip(), assessment, families, label_line),
+        )
         seen_matrices.setdefault(label.group("id"), []).append(
             (part.strip() if part else None, label_line)
         )
@@ -162,6 +229,7 @@ def validate_evidence_matrices(
                 )
             )
     issues.extend(_duplicate_matrix_issues(seen_matrices))
+    issues.extend(_summary_issues(summary_tables, matrix_summaries))
     issues.extend(
         _triangulated_without_matrix(
             active_lines, headings, triangulated_matrices, set(labels)
@@ -455,4 +523,254 @@ def _validate_matrix(table, label, label_line, headings, source_ids):
                 label_line,
             )
         )
+    return issues, len(supporting_families)
+
+
+def parse_assessment(line: str) -> dict[str, str] | None:
+    """Parse ``**Assessment —** key: value · key: value`` into a dict.
+
+    Returns ``None`` when the line does not start with the prefix or a part is
+    not ``key: value``; a repeated key also returns ``None``.
+    """
+    stripped = line.strip()
+    if not stripped.startswith(ASSESSMENT_PREFIX):
+        return None
+    fields: dict[str, str] = {}
+    for part in stripped[len(ASSESSMENT_PREFIX):].split(" · "):
+        key, separator, value = part.partition(":")
+        key, value = key.strip(), value.strip()
+        if not separator or not key or not value or key in fields:
+            return None
+        fields[key] = value
+    return fields
+
+
+def _validate_assessment(table, active_lines, label, label_line, families):
+    """Check the assessment line that follows a matrix table (#163, M5)."""
+    issues: list[MatrixIssue] = []
+    hypothesis_id = label.group("id")
+    verdict = label.group("verdict").strip()
+    table_end = table.start_line + 1 + len(table.rows)
+    following = [
+        line
+        for line in active_lines
+        if line.line > table_end and line.text.strip()
+    ]
+    line_no = following[0].line if following else table_end
+
+    def issue(code: str, message: str) -> None:
+        issues.append(MatrixIssue(code, f"{hypothesis_id}: {message}", line_no))
+
+    if not following or not following[0].text.strip().startswith(ASSESSMENT_PREFIX):
+        issue(
+            "evidence-matrix-assessment-missing",
+            "the matrix table must be followed by an assessment line "
+            f"'{ASSESSMENT_PREFIX} direction: … · certainty: …'",
+        )
+        return None, issues
+    fields = parse_assessment(following[0].text)
+    if fields is None:
+        issue(
+            "evidence-matrix-assessment-invalid",
+            "assessment line must be 'key: value' parts separated by ' · ', "
+            "each key once",
+        )
+        return None, issues
+
+    expected_direction = VERDICT_DIRECTION.get(verdict)
+    direction = fields.get("direction", "")
+    certainty = fields.get("certainty", "")
+    if direction not in ASSESSMENT_DIRECTIONS:
+        issue(
+            "evidence-matrix-assessment-invalid",
+            f"direction {direction!r} must be one of "
+            + ", ".join(ASSESSMENT_DIRECTIONS),
+        )
+        return None, issues
+    if expected_direction is not None and direction != expected_direction:
+        issue(
+            "evidence-matrix-assessment-direction",
+            f"verdict {verdict!r} carries direction {expected_direction!r}, "
+            f"not {direction!r}",
+        )
+
+    if direction == "Open":
+        allowed = {"direction", "certainty"}
+        if certainty != NOT_ASSESSED or set(fields) != allowed:
+            issue(
+                "evidence-matrix-assessment-invalid",
+                "an Open assessment is exactly "
+                f"'{ASSESSMENT_PREFIX} direction: Open · certainty: {NOT_ASSESSED}'",
+            )
+            return None, issues
+        return Assessment(direction, certainty, None, (), None), issues
+
+    required = {"direction", "certainty", "start", "downgrades", "triangulated"}
+    if set(fields) != required:
+        issue(
+            "evidence-matrix-assessment-invalid",
+            "an assessment other than Open has exactly the keys "
+            "direction, certainty, start, downgrades and triangulated",
+        )
+        return None, issues
+    start = fields["start"]
+    bad = [
+        name
+        for name, value in (("certainty", certainty), ("start", start))
+        if value not in CERTAINTIES
+    ]
+    if bad:
+        issue(
+            "evidence-matrix-assessment-invalid",
+            " and ".join(bad) + " must be one of " + ", ".join(CERTAINTIES),
+        )
+        return None, issues
+    raw_downgrades = fields["downgrades"]
+    downgrades: tuple[str, ...] = ()
+    if raw_downgrades != "none":
+        downgrades = tuple(item.strip() for item in raw_downgrades.split(","))
+        unknown = [item for item in downgrades if item not in DOWNGRADE_REASONS]
+        if unknown or len(set(downgrades)) != len(downgrades):
+            issue(
+                "evidence-matrix-assessment-invalid",
+                "downgrades must be 'none' or distinct reasons from: "
+                + ", ".join(DOWNGRADE_REASONS),
+            )
+            return None, issues
+    flag = fields["triangulated"]
+    if flag not in ("yes", "no"):
+        issue("evidence-matrix-assessment-invalid", "triangulated must be 'yes' or 'no'")
+        return None, issues
+    triangulated = flag == "yes"
+
+    if CERTAINTIES.index(certainty) < CERTAINTIES.index(start):
+        issue(
+            "evidence-matrix-assessment-certainty",
+            f"certainty {certainty} is above its start {start}; this repository "
+            "does not upgrade certainty",
+        )
+    elif CERTAINTIES.index(certainty) > CERTAINTIES.index(start) and not downgrades:
+        issue(
+            "evidence-matrix-assessment-certainty",
+            f"certainty {certainty} is below its start {start}; name at least "
+            "one downgrade reason",
+        )
+    elif certainty == start and downgrades:
+        issue(
+            "evidence-matrix-assessment-certainty",
+            f"certainty equals its start {start}; downgrades must be 'none'",
+        )
+    else:
+        lowered = CERTAINTIES.index(certainty) - CERTAINTIES.index(start)
+        if downgrades and not len(downgrades) <= lowered <= 2 * len(downgrades):
+            issue(
+                "evidence-matrix-assessment-certainty",
+                f"{len(downgrades)} downgrade reason(s) lower certainty by "
+                f"{len(downgrades)} to {2 * len(downgrades)} levels; "
+                f"{start} to {certainty} is {lowered}",
+            )
+    if verdict == "Supported within scope" and certainty not in ("High", "Moderate"):
+        issue(
+            "evidence-matrix-assessment-certainty",
+            "Supported within scope needs certainty High or Moderate",
+        )
+    if verdict == TRIANGULATED and not triangulated:
+        issue(
+            "evidence-matrix-assessment-triangulated",
+            f"verdict {TRIANGULATED} needs triangulated: yes",
+        )
+    if triangulated and verdict not in (TRIANGULATED, "Supported within scope"):
+        issue(
+            "evidence-matrix-assessment-triangulated",
+            f"triangulated: yes is only for {TRIANGULATED} or Supported within scope",
+        )
+    if triangulated and (direction != "Supports" or families < 2):
+        issue(
+            "evidence-matrix-assessment-triangulated",
+            "triangulated: yes needs direction Supports and Supports rows from "
+            "at least two distinct independence families",
+        )
+    return Assessment(direction, certainty, start, downgrades, triangulated), issues
+
+
+def _summary_issues(tables, matrices) -> list[MatrixIssue]:
+    """Check summary of findings rows against the matrices (#163, M5).
+
+    Every matrix needs exactly one row; every row names an existing matrix and
+    repeats its verdict, direction, certainty, downgrades, triangulated flag
+    and number of supporting families.
+    """
+    issues: list[MatrixIssue] = []
+    seen: dict[tuple[str, str | None], int] = {}
+    for table in tables:
+        for offset, row in enumerate(table.rows, start=2):
+            line = table.start_line + offset
+            cells = dict(zip(SUMMARY_HEADERS, (visible_text(cell) for cell in row)))
+            match = _SUMMARY_ID_RE.match(cells["Hypothesis"])
+            key = (
+                (match.group("id"), match.group("part").strip() if match.group("part") else None)
+                if match
+                else None
+            )
+            if key is None or key not in matrices:
+                issues.append(
+                    MatrixIssue(
+                        "evidence-matrix-summary-unknown",
+                        f"summary row {cells['Hypothesis']!r} names no evidence "
+                        "matrix; write '<ID>' or '<ID> (<part>)' as in the label",
+                        line,
+                    )
+                )
+                continue
+            if key in seen:
+                issues.append(
+                    MatrixIssue(
+                        "evidence-matrix-summary-duplicate",
+                        f"summary row {cells['Hypothesis']!r} repeats line {seen[key]}",
+                        line,
+                    )
+                )
+                continue
+            seen[key] = line
+            verdict, assessment, families, _ = matrices[key]
+            if assessment is None:
+                continue
+            if assessment.direction == "Open":
+                expected = {
+                    "Verdict": verdict,
+                    "Direction": "Open",
+                    "Certainty": NOT_ASSESSED,
+                    "Downgrades": "—",
+                    "Triangulated": "—",
+                }
+            else:
+                expected = {
+                    "Verdict": verdict,
+                    "Direction": assessment.direction,
+                    "Certainty": assessment.certainty,
+                    "Downgrades": ", ".join(assessment.downgrades) or "none",
+                    "Triangulated": "yes" if assessment.triangulated else "no",
+                }
+            expected["Supporting families"] = str(families)
+            for column, value in expected.items():
+                if cells[column] != value:
+                    issues.append(
+                        MatrixIssue(
+                            "evidence-matrix-summary-mismatch",
+                            f"summary row {cells['Hypothesis']!r}: {column} is "
+                            f"{cells[column]!r}; the matrix gives {value!r}",
+                            line,
+                        )
+                    )
+    for key, (_, _, _, label_line) in sorted(matrices.items(), key=lambda kv: kv[1][3]):
+        if key not in seen:
+            name = key[0] + (f" ({key[1]})" if key[1] else "")
+            issues.append(
+                MatrixIssue(
+                    "evidence-matrix-summary-missing",
+                    f"{name} has an evidence matrix but no row in a summary of "
+                    "findings table",
+                    label_line,
+                )
+            )
     return issues

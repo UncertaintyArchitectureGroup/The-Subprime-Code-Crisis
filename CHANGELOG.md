@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-11-30 — #163 Phase 2b: direction and certainty, summary of findings, C1 cards and the first system model
+
+- Maintainer decision of 2026-11-30 on #163 (M1–M12 approved). This PR implements the rest of Phase 2. M5 is applied additively: the six verdicts stay the canonical label, and retiring them, or `Plausible — triangulated` as a verdict, awaits a maintainer decision.
+- M5: `governance/hypothesis-evaluation.md` adds *Direction and certainty*, adapted from GRADE. Each verdict carries a direction (`Supports`, `Mixed`, `Against`, `Open`, derived from the verdict) and a certainty (`High`, `Moderate`, `Low`, `Very low`) that starts from the best design and is lowered one or two levels per named reason (risk of bias, inconsistency, indirectness, imprecision, publication bias); there are no upgrades. `Triangulated` is a flag. The six canonical verdicts stay the matrix label; an assessment line under each matrix carries the split. Certainty grades a verdict and never changes it.
+- Summary of findings: each cluster keeps one table in the register with one row per matrix (template added). The validator checks the assessment line (form, vocabulary, direction against verdict, certainty against start and downgrades, `Supported within scope` at least `Moderate`, levels lowered against the number of reasons, the triangulated flag against the verdict and the two-family count) and that every matrix has exactly one matching summary row. Fourteen new tests.
+- C1: the Code, Review and Test cards gain context–mechanism–outcome, test type, certainty and system links for each hypothesis, assessment lines under all seven matrices, and verdicts by function, detection metrics and intervention candidates. COD-1 and REV-1's review-process component are graded `Very low` certainty (start `Moderate`, two reasons each); the five `Open` matrices are `Not assessed`. The register gains the first system model (Code → Review → Test) and the C1 summary of findings. No verdict, matrix row or source state changed.
+- The rubric states that a comparison reported without a stated design (for example, before/after vendor telemetry) stays grey literature, and that no method source is cited (so no Flow A intake was needed). `AGENTS.md` names the assessment line and summary row.
+
 ## 2026-11-30 — #163 Phase 2a: source strength, mechanism tests, node output, system model and review limits
 
 - Maintainer decision of 2026-11-30 on #163 (M1–M12 approved). This PR implements the method texts of Phase 2: M4, M6, M7, M9, M11 and the M12 format. M5 (direction plus certainty verdicts, with validator support), the per-cluster Summary of Findings table, a Flow A check of any cited method source, and the migration of the C1 cards follow in Phase 2b.

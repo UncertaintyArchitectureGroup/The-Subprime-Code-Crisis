@@ -254,6 +254,56 @@ industry before a clearly labeled systems hypothesis can be investigated.
 | **Mixed / context-dependent** | Relevant results differ, conditions matter materially or the balance cannot be resolved at the proposed scope. |
 | **Weakened / rejected within scope** | Relevant observations materially weaken or contradict the stated proposition within the tested setting. |
 
+### Direction and certainty
+
+Each verdict is also read as a direction and a certainty, so that a reader sees
+why a verdict is weak (#163, M5). The approach is adapted from GRADE: certainty
+is separate from direction, starts from the study design, and is lowered for
+named reasons. **M5 is applied additively here.** Issue #163 M5 reads "split
+the verdict" and makes `Triangulated` a flag. In this application the six
+verdicts above stay the canonical label used by the matrix, the status rules and
+the node output, and `Plausible — triangulated` stays a verdict as well as the
+flag; the assessment line below carries the split next to every matrix.
+Retiring the six-verdict label, or `Plausible — triangulated` as a verdict,
+awaits a maintainer decision.
+
+- **Direction** follows the verdict: `Provisional support`, `Plausible —
+  triangulated` and `Supported within scope` carry `Supports`; `Mixed /
+  context-dependent` carries `Mixed`; `Weakened / rejected within scope` carries
+  `Against`; `Open` carries `Open`.
+- **Start.** Certainty starts from the best design among the rows that carry
+  the direction (for `Mixed`, among all rows that bear on the hypothesis):
+  randomised comparison `High`; quasi-experimental comparison `Moderate`;
+  observational with controls `Low`; descriptive, survey, case study or grey
+  literature without a stated design `Very low`. Few organisation-level
+  randomised studies exist here, so most assessments start at `Moderate` or
+  below.
+- **Downgrades.** Certainty is lowered from the start for one or more of five
+  named reasons: `risk of bias` (selection, confounding, pre-trends),
+  `inconsistency` (results that disagree without explanation), `indirectness`
+  (a proxy or neighbouring outcome, population or setting), `imprecision` (wide
+  or unreported uncertainty) and `publication bias` (missing or selectively
+  reported results). Each named reason lowers certainty by one level, or by
+  two when it is very serious, and the levels add up: two reasons lower it by
+  at least two levels. A concern that is not serious on its own is not named
+  and lowers nothing. The rationale states the levels taken for each reason. A
+  bias that runs against the claim lowers nothing.
+- **No upgrades.** This repository does not raise certainty above the start;
+  GRADE's upgrade reasons (large effect, dose-response, opposing confounding)
+  may be named in the rationale but do not change the level.
+- **Triangulated** is a flag, `yes` or `no`. `yes` means the triangulation
+  assessment under [Judge evidence by fit and independence](#judge-evidence-by-fit-and-independence)
+  is met. It needs direction `Supports` and `Supports` rows from at least two
+  independence families. The `Plausible — triangulated` verdict always carries
+  `yes`; `Supported within scope` may carry either value; every other verdict
+  carries `no`. Meeting the two-family count alone does not set `yes`.
+- `Supported within scope` needs certainty `High` or `Moderate`. An `Open`
+  verdict has no certainty: it is `Not assessed`.
+
+Certainty is a grading of the existing verdict from its recorded rationale. Adding
+it does not change the verdict, and a certainty that seems to conflict with the
+verdict is raised for the owning cluster rather than resolved by editing either.
+
 Record the rationale, source IDs/versions, outcome coverage, counterevidence and
 date next to the verdict. These are claim-level assessments, not probabilities or
 a compulsory ladder. They do not replace claim classes, `Evidence review`,
@@ -279,6 +329,22 @@ Write one row per source: a Source ID appears at most once in a matrix.
   changed after 2026-11-30.
 - **Independence family:** a short lowercase hyphenated label. Rows that share
   data, analysis, a version line or the author's own essays share one label.
+
+**Assessment line.** The first non-blank line after the matrix table is its
+assessment line, in exactly this form:
+`**Assessment —** direction: Supports · certainty: Low · start: Moderate · downgrades: indirectness · triangulated: no`.
+`downgrades` is `none` when certainty equals the start, and otherwise names at
+least one of the five reasons. An `Open` matrix has exactly
+`**Assessment —** direction: Open · certainty: Not assessed`.
+
+**Summary of findings.** Each cluster keeps one summary of findings table in the
+register, under a heading that names no hypothesis ID, with one row per matrix
+([template](templates.md#summary-of-findings)). Its `Hypothesis` cell is the
+label's ID, with the part in parentheses for a split verdict. Its `Verdict`,
+`Direction`, `Certainty`, `Downgrades` and `Triangulated` cells repeat the
+matrix label and assessment line (`—` for downgrades and the flag of an `Open`
+row), and `Supporting families` is the number of distinct independence families
+among its `Supports` rows. A change that adds a matrix adds its row.
 
 The verdict in the label must be the card's current verdict, from the table
 above. A `Plausible — triangulated` verdict needs `Supports` rows from at least
@@ -323,7 +389,16 @@ defect. From adoption on:
 
 **What the validator checks.** The repository validator checks every matrix
 that is present: registered Source IDs, no repeated Source ID, the allowed
-values, one matrix per hypothesis or part, and the two-family rule. It also
+values, one matrix per hypothesis or part, and the two-family rule. For the
+assessment line it checks the form and vocabulary, that the direction follows
+the verdict, that certainty is not above the start, that a lower certainty names
+a downgrade and an equal one names none, that the levels lowered lie between
+the number of reasons and twice that number, that `Supported within scope` is at
+least `Moderate`, and that the triangulated flag meets the two-family count, is
+`yes` for `Plausible — triangulated` and is `no` for verdicts other than that
+and `Supported within scope`. It checks that every matrix has exactly
+one summary of findings row and that the row repeats the label, the assessment
+and the number of supporting families. It also
 rejects a card in which any paragraph, list item or table row names
 `Plausible — triangulated` (with an em dash, en dash or hyphen, in any letter
 case) for a hypothesis ID that has no matrix labelled with that verdict in the
@@ -356,7 +431,8 @@ does not compare the change with its base, so it cannot tell whether a verdict
 was assigned or changed without a matrix.
 The author and independent review check that rule against the diff. The
 validator also cannot check that the label matches the prose verdict, or that
-the strength and family judgments are sound; independent review checks those.
+the strength, family, start, downgrade and triangulation judgments are sound;
+independent review checks those.
 
 ## Source strength rubric
 
@@ -380,9 +456,10 @@ fit part is judged per hypothesis, next to the matrix row.
 
 **Grey and vendor literature** (industry reports, vendor telemetry, essays).
 These items are adapted from multivocal literature review practice in software
-engineering. They have not yet been checked against an original methods source;
-any such source that a repository text cites goes through Flow A, owned by
-#163 Phase 2b:
+engineering. No methods source is cited for them, or for GRADE, realist synthesis
+or process tracing named in this playbook: each is named as the origin of an
+idea, not as evidence. A repository text that cites such a source for a claim
+routes it through Flow A first:
 
 1. Producer authority and track record.
 2. Method stated: sample, period, metrics, analysis.
@@ -414,7 +491,8 @@ or unstated item counts as `Major concern`.
    stated method, and any other source that measures only a neighbouring outcome.
 
 A descriptive or survey design without a comparison is `Weak` under rule 3,
-even with a stated method and direct fit.
+even with a stated method and direct fit. A comparison reported without a stated design (for
+example, before/after vendor telemetry) stays grey literature.
 
 The derived value enters the matrix. When the reviewer's judgment differs,
 record the reviewer's value and reason beside the row; the matrix keeps the
@@ -492,10 +570,13 @@ proposed.
 **Application.** Adopting the CMO, test type, system links, system model and
 node output sections reassesses nothing and sets no verdict. Existing cards
 receive them through their owning cluster in the
-[matrix application table](#evidence-matrix); the C1 cards (Code, Review, Test)
-and the first system model through #163 Phase 2b. Until then a card without
-them is pending application, not a defect. A test type does not set or change a
-verdict.
+[matrix application table](#evidence-matrix). The C1 cards (Code, Review, Test),
+the first system model and the C1 summary of findings received them in #163
+Phase 2b on 2026-11-30, without changing any verdict or matrix row. Until its
+cluster applies them, a card without them is pending application, not a defect.
+A test type does not set or change a verdict. The assessment line and summary
+row are required for every matrix from 2026-11-30, because every matrix present
+on that date is a C1 matrix and received them in the same change.
 
 ## Integrate and hand off through existing flows
 

@@ -114,7 +114,7 @@ One per register, under a heading that names no hypothesis ID, following
 [system links](hypothesis-evaluation.md#mechanism-test-type-and-system-links).
 
 ```markdown
-## System model
+### System model
 
 - Clusters covered and date:
 - Diagram: nodes, flows, queues and loops (Mermaid flowchart)
@@ -178,13 +178,35 @@ register.
 | Source | Direction | Strength | Independence family |
 | --- | --- | --- | --- |
 | <Source ID> | Supports / Weakens / Contradicts / Cannot distinguish | Strong / Moderate / Weak | <lowercase-hyphenated-label> |
+
+**Assessment —** direction: <Supports / Mixed / Against> · certainty: <High / Moderate / Low / Very low> · start: <level from the best design> · downgrades: <none, or risk of bias, inconsistency, indirectness, imprecision, publication bias> · triangulated: <yes / no>
 ```
+
+For an `Open` verdict the assessment line is exactly
+`**Assessment —** direction: Open · certainty: Not assessed`. The
+[direction and certainty rules](hypothesis-evaluation.md#direction-and-certainty)
+define start, downgrades and the triangulated flag.
 
 The label's hypothesis ID must appear in the card heading. The verdict must be
 one of the six canonical verdicts and match the card's prose verdict. Write one
 row per source. For a split verdict, write one matrix per part and name the part
 after the ID: `**Evidence matrix — <hypothesis ID> (<part>) — verdict: <verdict for that part>**`.
 The matrix does not change source status or a verdict.
+
+## Summary of findings
+
+One table per cluster in the register, under a heading that names no hypothesis
+ID, with one row per evidence matrix, following the
+[matrix format](hypothesis-evaluation.md#evidence-matrix). The validator checks
+that each row repeats its matrix.
+
+```markdown
+### Summary of findings — <cluster> (<nodes>)
+
+| Hypothesis | Outcome | Verdict | Direction | Certainty | Downgrades | Triangulated | Supporting families | Test type | What would change it |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| <ID> or <ID> (<part>) | Outcome and unit | Canonical verdict | Supports / Mixed / Against / Open | High / Moderate / Low / Very low / Not assessed | none / reasons / — | yes / no / — | Number of distinct families among Supports rows | Hoop / smoking gun / doubly decisive / straw in the wind / none available | The observation that would change the verdict |
+```
 
 ## Post-merge plan checkpoint
 

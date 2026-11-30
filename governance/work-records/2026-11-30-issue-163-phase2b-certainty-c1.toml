@@ -1,0 +1,28 @@
+record_version = 1
+title = "Issue #163 Phase 2b: direction and certainty (M5) with validator support, summary of findings, C1 cards in the new format and the first system model"
+primary_flow = "Maintainer-approved governance change procedure (#163 Phase 2b); no Flow A-E. The register's C1 cards restate existing assessments in new fields; no source use changes materially"
+human_decision = "Maintainer approved all of M1-M12 as recommended on 2026-11-30 (decision card in the maintainer's Claude project, recorded on #163: https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/163#issuecomment-7276541437). Phase 2b implements the remainder of Phase 2 as announced in the Phase 2a record. Implementation choice disclosed for review: the six canonical verdicts stay the matrix label (they are used by the status rules, the node output and the triangulated check); M5's direction, certainty, downgrade reasons and triangulated flag are carried by a validated assessment line under each matrix, with direction derived from the verdict. Retiring the six-verdict label, or Plausible — triangulated as a verdict, is not part of this change and awaits a maintainer decision; the playbook says so (review 1, finding 1)."
+independent_review = "Confirmed"
+# Record-only commit (2026-11-30): review 2 of head 5d6baf1 (claude-fable-5-2)
+# returned Confirmed; see governance/reviews/issue-163-2026-11-30-phase2b-review-2.md.
+# Review 1 of head 62d3640 returned Corrections required (six material findings,
+# all applied in f5cb891; governance/reviews/issue-163-2026-11-30-phase2b-review-1.md).
+# Before this commit the value was the placeholder "Review unavailable".
+
+[changelog]
+decision = "Updated"
+reason = "Changes contributor obligations for hypothesis assessment: every evidence matrix needs an assessment line (direction, certainty, start, downgrade reasons, triangulated flag) and a summary of findings row, both checked by the validator; the C1 cards and the first system model are written in the Phase 2a format."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "reader-navigation", "doctrine", "repository-architecture", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
+
+[synchronization.non_applicable]
+contributor-guidance = "CONTRIBUTING.md and the PR template carry no hypothesis-assessment rule; AGENTS.md and the playbooks carry it."
+reader-navigation = "No reader route changed; the register's own introduction links its new section."
+doctrine = "No research principle, claim class, claim boundary or canonical term changed; certainty grades a verdict and the intervention grades reuse the protocol labels in AGENTS.md."
+repository-architecture = "No artifact role changed; the system model and summary of findings live inside the existing hypothesis register."
+source-registry = "No source identity, state, date or Current use changed; the register is a non-resetting Current use path (M2)."
+evidence = "No evidence brief changed."
+evidence-indexes = "No evidence classification or index changed."
+references = "No source is cited for a method. GRADE, realist synthesis, process tracing and multivocal review practice are named as the origin of ideas, not as evidence, so no Flow A intake is needed; any later citation of a method source goes through Flow A first."
+protocols = "No operational control or protocol text changed; intervention candidates in the register are labelled proposed or systems-derived and are not protocols."
