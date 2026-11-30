@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-11-30 — #163: certainty floor and Phase 2b review follow-ups
+
+- Follow-ups from the Phase 2b independent review and the Codex note on #169. Certainty stops at `Very low`: reasons beyond the floor stay listed, so an assessment starting at `Low` may name two reasons and one starting at `Very low` may name any. The validator caps the required reduction at the levels available, with a test.
+- `governance/hypothesis-evaluation.md` names three validator limits (a summary table inside a card, free text in `Test type`, `Supports` without a `Supports` row) and says "every other assessed verdict" for the triangulated flag.
+- Register: two wording fixes in the C1 system model and COD-1's system links (PR size is descriptive, not covered by a verdict). No verdict, matrix row, assessment line or source state changed.
+
 ## 2026-11-30 — #163 Phase 2b: direction and certainty, summary of findings, C1 cards and the first system model
 
 - Maintainer decision of 2026-11-30 on #163 (M1–M12 approved). This PR implements the rest of Phase 2. M5 is applied additively: the six verdicts stay the canonical label, and retiring them, or `Plausible — triangulated` as a verdict, awaits a maintainer decision.

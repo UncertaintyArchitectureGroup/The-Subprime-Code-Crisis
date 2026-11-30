@@ -287,7 +287,9 @@ awaits a maintainer decision.
   two when it is very serious, and the levels add up: two reasons lower it by
   at least two levels. A concern that is not serious on its own is not named
   and lowers nothing. The rationale states the levels taken for each reason. A
-  bias that runs against the claim lowers nothing.
+  bias that runs against the claim lowers nothing. Certainty stops at `Very
+  low`: when the floor is reached, further reasons are still listed, so an
+  assessment that starts at `Very low` may name reasons and keep that level.
 - **No upgrades.** This repository does not raise certainty above the start;
   GRADE's upgrade reasons (large effect, dose-response, opposing confounding)
   may be named in the rationale but do not change the level.
@@ -295,7 +297,7 @@ awaits a maintainer decision.
   assessment under [Judge evidence by fit and independence](#judge-evidence-by-fit-and-independence)
   is met. It needs direction `Supports` and `Supports` rows from at least two
   independence families. The `Plausible — triangulated` verdict always carries
-  `yes`; `Supported within scope` may carry either value; every other verdict
+  `yes`; `Supported within scope` may carry either value; every other assessed verdict
   carries `no`. Meeting the two-family count alone does not set `yes`.
 - `Supported within scope` needs certainty `High` or `Moderate`. An `Open`
   verdict has no certainty: it is `Not assessed`.
@@ -392,8 +394,9 @@ that is present: registered Source IDs, no repeated Source ID, the allowed
 values, one matrix per hypothesis or part, and the two-family rule. For the
 assessment line it checks the form and vocabulary, that the direction follows
 the verdict, that certainty is not above the start, that a lower certainty names
-a downgrade and an equal one names none, that the levels lowered lie between
-the number of reasons and twice that number, that `Supported within scope` is at
+a downgrade and an equal one names none (except at the `Very low` floor), that
+the levels lowered lie between the number of reasons (capped at the levels
+available above `Very low`) and twice that number, that `Supported within scope` is at
 least `Moderate`, and that the triangulated flag meets the two-family count, is
 `yes` for `Plausible — triangulated` and is `no` for verdicts other than that
 and `Supported within scope`. It checks that every matrix has exactly
@@ -432,7 +435,10 @@ was assigned or changed without a matrix.
 The author and independent review check that rule against the diff. The
 validator also cannot check that the label matches the prose verdict, or that
 the strength, family, start, downgrade and triangulation judgments are sound;
-independent review checks those.
+independent review checks those. Three further limits: it does not check that a
+summary of findings table sits under a heading without a hypothesis ID; it
+accepts any text in the `Test type` cell; and it accepts direction `Supports`
+on a matrix with no `Supports` row. Independent review checks these too.
 
 ## Source strength rubric
 

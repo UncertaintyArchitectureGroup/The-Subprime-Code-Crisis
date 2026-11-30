@@ -643,32 +643,29 @@ def _validate_assessment(table, active_lines, label, label_line, families):
         return None, issues
     triangulated = flag == "yes"
 
-    if CERTAINTIES.index(certainty) < CERTAINTIES.index(start):
+    lowered = CERTAINTIES.index(certainty) - CERTAINTIES.index(start)
+    available = len(CERTAINTIES) - 1 - CERTAINTIES.index(start)
+    if lowered < 0:
         issue(
             "evidence-matrix-assessment-certainty",
             f"certainty {certainty} is above its start {start}; this repository "
             "does not upgrade certainty",
         )
-    elif CERTAINTIES.index(certainty) > CERTAINTIES.index(start) and not downgrades:
+    elif not downgrades and lowered:
         issue(
             "evidence-matrix-assessment-certainty",
             f"certainty {certainty} is below its start {start}; name at least "
             "one downgrade reason",
         )
-    elif certainty == start and downgrades:
+    elif downgrades and not min(len(downgrades), available) <= lowered <= 2 * len(downgrades):
+        # Each reason lowers one or two levels; certainty stops at Very low, and
+        # reasons beyond the floor stay listed.
         issue(
             "evidence-matrix-assessment-certainty",
-            f"certainty equals its start {start}; downgrades must be 'none'",
+            f"{len(downgrades)} downgrade reason(s) lower certainty by "
+            f"{min(len(downgrades), available)} to {2 * len(downgrades)} levels "
+            f"(certainty stops at Very low); {start} to {certainty} is {lowered}",
         )
-    else:
-        lowered = CERTAINTIES.index(certainty) - CERTAINTIES.index(start)
-        if downgrades and not len(downgrades) <= lowered <= 2 * len(downgrades):
-            issue(
-                "evidence-matrix-assessment-certainty",
-                f"{len(downgrades)} downgrade reason(s) lower certainty by "
-                f"{len(downgrades)} to {2 * len(downgrades)} levels; "
-                f"{start} to {certainty} is {lowered}",
-            )
     if verdict == "Supported within scope" and certainty not in ("High", "Moderate"):
         issue(
             "evidence-matrix-assessment-certainty",

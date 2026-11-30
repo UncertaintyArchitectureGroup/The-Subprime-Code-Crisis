@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "de71bf747b8faeffcee1da7f6a858e59eb1ce9862f94da6908be65edeab62035",
+    "digest": "0a99d553913c954f07051cb138a230c07350cf70c05f63123e5833a98cc02319",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -62,7 +62,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "3feb8056b9c134adc00bf2540353246e7002d61b8a36a7301f94ac32f76320ee"
+        "sha256": "8a82c8ccda55fb7eedbdbcb169aec3e14a68fae5daf72259250baf91b4caacd3"
       },
       {
         "path": "CITATION.cff",
@@ -477,7 +477,7 @@
       {
         "path": "governance/hypothesis-evaluation.md",
         "identity_mode": "content",
-        "sha256": "3ab108ff24689d9f05cbdecd8a0603769cad431f1c73441feff7e82ada174c38"
+        "sha256": "e1c46f506bae5dec6419fb4fd121cf03c8d3aca4f893ed8341cc782b6bb2162f"
       },
       {
         "path": "governance/independent-review.md",
@@ -1440,6 +1440,11 @@
         "sha256": "923bc40d860235b5635a2a34bccd78fd9e7b59901e2234299062e4a34c0b78a2"
       },
       {
+        "path": "governance/work-records/2026-11-30-issue-163-phase3-cleanup.toml",
+        "identity_mode": "content",
+        "sha256": "391240321eb677d6dab5a70ceeb8eb0aa4c421a56b241992717066a47270a722"
+      },
+      {
         "path": "governance/work-records/README.md",
         "identity_mode": "content",
         "sha256": "23b6a23e11c7ef8791537c19f6d4b1161bf68208a0fdce39ace0e4168d1e3540"
@@ -1492,7 +1497,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "d5c9b33729936a34c5fbdcb54ac4b70bef90fcc84ba5e62fd7dccf01c40b48e1"
+        "sha256": "252fb1f499c7d343f28ee42a08398e1c2d7e8aa74ebac2d6cc4920cc8b115559"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -1537,7 +1542,7 @@
       {
         "path": "tests/repository_validator/test_evidence_matrix.py",
         "identity_mode": "content",
-        "sha256": "8f66458b866bdaa7c725674fb74f5976541f00d3d45d30460bf90e4112855493"
+        "sha256": "adcb1d30bba00809a73b1adfb38345511609c0140fd4afa3acef68d0ca1526e6"
       },
       {
         "path": "tests/repository_validator/test_validator.py",
@@ -1642,7 +1647,7 @@
       {
         "path": "tools/repository_validator/evidence_matrix.py",
         "identity_mode": "content",
-        "sha256": "649e22ec5c20a644615131285f745cba55f1b72e175c406710d81bdf64bf77c5"
+        "sha256": "ae5e4d9289db03d3202c4b478bcb161323f38477a6d21670ba762c3b2376a5a7"
       },
       {
         "path": "tools/repository_validator/evidence_state.py",
@@ -4808,6 +4813,13 @@
     {
       "path": "governance/work-records/2026-11-30-issue-163-phase2b-certainty-c1.toml",
       "title": "governance/work-records/2026-11-30-issue-163-phase2b-certainty-c1.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-11-30-issue-163-phase3-cleanup.toml",
+      "title": "governance/work-records/2026-11-30-issue-163-phase3-cleanup.toml",
       "instructions": [
         "AGENTS.md"
       ]

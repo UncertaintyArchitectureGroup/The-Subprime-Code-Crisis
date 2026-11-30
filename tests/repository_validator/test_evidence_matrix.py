@@ -610,6 +610,31 @@ class AssessmentTests(unittest.TestCase):
             with self.subTest(line=line):
                 self.assertIn(code, self.m5(assessed("Provisional support", ONE_SUPPORT, line)))
 
+    def test_certainty_floor(self) -> None:
+        # Certainty stops at Very low; reasons beyond the floor stay listed.
+        for line in (
+            "**Assessment —** direction: Supports · certainty: Very low · start: Low · "
+            "downgrades: indirectness, risk of bias · triangulated: no",
+            "**Assessment —** direction: Supports · certainty: Very low · start: Very low · "
+            "downgrades: indirectness · triangulated: no",
+            "**Assessment —** direction: Supports · certainty: Very low · start: Moderate · "
+            "downgrades: indirectness, risk of bias, imprecision · triangulated: no",
+        ):
+            with self.subTest(line=line):
+                self.assertNotIn(
+                    "evidence-matrix-assessment-certainty",
+                    self.m5(assessed("Provisional support", ONE_SUPPORT, line)),
+                )
+        # Above the floor, two reasons still need two levels.
+        short = (
+            "**Assessment —** direction: Supports · certainty: Moderate · start: High · "
+            "downgrades: indirectness, risk of bias · triangulated: no"
+        )
+        self.assertIn(
+            "evidence-matrix-assessment-certainty",
+            self.m5(assessed("Provisional support", ONE_SUPPORT, short)),
+        )
+
     def test_vocabulary_and_keys(self) -> None:
         for line in (
             SUPPORTS_LOW.replace("indirectness", "small sample"),
