@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "fd3dbb8b9aed45d4e80c4952f16b07adacc60cd9228c5841407832e42d83a2a8",
+    "digest": "a73f653061cbfe80415487426d57aeabb61ebccade0f85d1b78d7ddc1a63a419",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -52,7 +52,7 @@
       {
         "path": "AGENTS.md",
         "identity_mode": "content",
-        "sha256": "85d06beb4f500b2f15c326ffc02e45af73dc31de2b42e0485800c9335798340a"
+        "sha256": "aac4d9a96e302583069405bdfbc1cfd1fbf036ab2661d120ffd7582f874bd784"
       },
       {
         "path": "ARTIFACT_MODEL.md",
@@ -62,7 +62,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "a3f098480c8350bb0d203cf89add1798b83ca01620e32dd8039c900880a0809b"
+        "sha256": "28ee0a329c297b67220ea2e5a7569ea548cbdf3c9ecc385c71fa9fecbe2951a5"
       },
       {
         "path": "CITATION.cff",
@@ -477,12 +477,12 @@
       {
         "path": "governance/hypothesis-evaluation.md",
         "identity_mode": "content",
-        "sha256": "d20f1abb870e6c4693cdfdc170be6f3e2efc0659b4d586fad6bfdf47bfb2b4e4"
+        "sha256": "8bc039a7fefee6547faec0ca7bf61d203fd9e3e2d2c29798363c22c76fde555d"
       },
       {
         "path": "governance/independent-review.md",
         "identity_mode": "content",
-        "sha256": "06af276a72c94a131c2b878c1f151280892cfd655fa73dd878fd4de3c25c57cc"
+        "sha256": "d71506c3f6c33a38b611f63a90034fb4153bdeedf6e5a1373be49306b3753880"
       },
       {
         "path": "governance/integration-audit.md",
@@ -1112,7 +1112,7 @@
       {
         "path": "governance/templates.md",
         "identity_mode": "content",
-        "sha256": "4899a1703ccd2401d4707e5adb1f1e504da17715f95cbe05f282ace5c63f50f8"
+        "sha256": "364d959afbbf96cf4bb16cb08fd936c2b195c2d1dd9ed74eca7475284aa81fc6"
       },
       {
         "path": "governance/work-records/2026-08-04-evidence-state-integrity.toml",
@@ -1407,7 +1407,7 @@
       {
         "path": "governance/work-records/2026-11-30-issue-163-phase2a-method.toml",
         "identity_mode": "content",
-        "sha256": "804a8415fedf04dd8d86c7f08a443236f3fe0eae98ceefd6a32a552c1c688a8b"
+        "sha256": "84fb4aa8ebf6561e3e16fd777885619f7ddc6113dc36a80d6223ea535a07aabe"
       },
       {
         "path": "governance/work-records/README.md",

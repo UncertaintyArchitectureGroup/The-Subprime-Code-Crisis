@@ -117,7 +117,12 @@ Evidence discipline must make their support and limits inspectable, rather than
 replace the argument with generic cautions. An industry-level hypothesis need
 not await a study of every developer; its scope and confidence must still follow
 the evidence. Separate an observed local gain, a plausible systems mechanism and
-an established downstream outcome.
+an established downstream outcome. Each card also states its context–mechanism–outcome, the
+strongest test type the evidence gives, its system links and, for a node card,
+its detection metrics and intervention candidates; the register keeps one system
+model. Matrix `Strength` follows the source strength rubric. The
+[hypothesis evaluation playbook](governance/hypothesis-evaluation.md#source-strength-rubric)
+defines these and their staged application (#163, M6, M7, M11, M12).
 
 For a new or materially revised SDLC-node hypothesis, AI-improvement claim or
 proposed control, use the [hypothesis evaluation method](governance/hypothesis-evaluation.md)

@@ -103,7 +103,7 @@ with a short reason and the source location.
 - Conflict of interest:
 - Transparency of data, method or code:
 - Grey literature only: producer authority; method stated; objectivity; date and currency; cites own sources:
-- Derived source strength before fit: Strong / Moderate / Weak, with reason:
+- Design class and number of major concerns (strength itself is derived per hypothesis, with fit, beside each matrix row):
 ```
 
 Fit for each hypothesis is judged next to its matrix row, not here.

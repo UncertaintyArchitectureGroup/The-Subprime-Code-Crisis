@@ -378,8 +378,11 @@ fit part is judged per hypothesis, next to the matrix row.
    the result promotes.
 7. Transparency: whether data, method or code can be inspected.
 
-**Grey and vendor literature** (industry reports, vendor telemetry, essays),
-following the multivocal review checklist of Garousi et al. (2019):
+**Grey and vendor literature** (industry reports, vendor telemetry, essays).
+These items are adapted from multivocal literature review practice in software
+engineering. They have not yet been checked against an original methods source;
+any such source that a repository text cites goes through Flow A, owned by
+#163 Phase 2b:
 
 1. Producer authority and track record.
 2. Method stated: sample, period, metrics, analysis.
@@ -390,17 +393,29 @@ following the multivocal review checklist of Garousi et al. (2019):
 **Fit for this hypothesis:** whether the source measures this hypothesis's
 outcome in this hypothesis's scope (directness), or only a neighbour of it.
 
-**Derivation:**
+**Concerns.** Each study item 2–7 and each grey-literature item 1–5 is marked
+`No concern`, `Minor concern`, `Major concern` or `Not applicable`. A missing
+or unstated item counts as `Major concern`.
 
-- `Strong`: a comparison design (randomised or quasi-experimental), no major
-  concern on items 2–6, reported uncertainty, and direct fit.
-- `Moderate`: a comparison or controlled observational design with one major
-  concern, or with indirect fit.
-- `Weak`: a descriptive, survey or vendor source without a stated method; two or
-  more major concerns; or only a neighbouring outcome.
+**Derivation, first match wins:**
 
-When the derivation and the reviewer's judgment disagree, record both and the
-reason. Adopting the rubric reassesses nothing. Existing matrix rows keep their
+1. `Strong`: randomised or quasi-experimental comparison, no major concern,
+   reported uncertainty, and direct fit.
+2. `Moderate`: any comparison or controlled observational design with at most
+   one major concern and direct fit; or a design that would be `Strong` but
+   with indirect fit; or grey literature with a stated method and at most one
+   major concern and direct fit.
+3. `Weak`: everything else, including descriptive, survey or case-study designs
+   with indirect fit or two or more major concerns, grey literature without a
+   stated method, and any source that measures only a neighbouring outcome.
+
+A descriptive or survey design without a comparison is `Weak` under rule 3,
+even with a stated method and direct fit.
+
+The derived value enters the matrix. When the reviewer's judgment differs,
+record the reviewer's value and reason beside the row; the matrix keeps the
+derived value until the author or the maintainer resolves the difference.
+Adopting the rubric reassesses nothing. Existing matrix rows keep their
 strength until their owning cluster next assesses that hypothesis.
 
 ## Mechanism, test type and system links
@@ -409,7 +424,9 @@ The thesis is a claim about a mechanism. Public studies mostly measure coding
 speed or overall delivery metrics, so many matrix rows are `Cannot
 distinguish`. Each hypothesis card therefore states what kind of test the
 available evidence can give, so that a dead end is visible and routed (#163,
-M7). This borrows from realist synthesis (context–mechanism–outcome) and process
+M7). This applies to H0, H0-A to H0-R, the node hypotheses and the cross-cutting
+cards; ALT cards state only the test type that would separate them from the
+hypothesis they challenge. This borrows from realist synthesis (context–mechanism–outcome) and process
 tracing (test types).
 
 **Context–mechanism–outcome (CMO).** Each card states:
@@ -456,13 +473,24 @@ M11). This extends the node template's observable and cost columns:
   metrics a team can compute from data it already has.
 - **Intervention candidates:** the function supplied, the evidence grade
   (evidence-backed, systems-derived or proposed, as in the
-  [protocol principles](../DOCTRINE.md#protocol-principles)), the metric it should move and in which direction, cost,
+  [protocol labels](../AGENTS.md#repository-purpose-and-boundaries)), the metric it should move and in which direction, cost,
   preconditions, the owning protocol layer, and a small experiment to try it
   (baseline, comparison, duration, stop rule).
 
-A metric or intervention is never stronger than the verdict it rests on. A
-node whose hypotheses stay `Open` still lists metrics, framed as "measure this
-to find out", and labels its interventions as proposed.
+A metric or intervention is never stronger than the verdict it rests on:
+`Evidence-backed` needs a verdict of at least `Provisional support` for the
+function it serves; `Systems-derived` needs a stated link in the system model;
+anything else is `Proposed`. A node whose hypotheses stay `Open` still lists
+metrics, framed as "measure this to find out", and labels its interventions as
+proposed.
+
+**Application.** Adopting the CMO, test type, system links, system model and
+node output sections reassesses nothing and sets no verdict. Existing cards
+receive them through their owning cluster in the
+[matrix application table](#evidence-matrix); the C1 cards (Code, Review, Test)
+and the first system model through #163 Phase 2b. Until then a card without
+them is pending application, not a defect. A test type does not set or change a
+verdict.
 
 ## Integrate and hand off through existing flows
 
