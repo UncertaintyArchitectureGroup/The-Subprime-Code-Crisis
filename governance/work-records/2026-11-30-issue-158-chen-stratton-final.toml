@@ -1,0 +1,29 @@
+record_version = 1
+title = "Issue #158: P-2026-04 (Chen–Stratton, 19 November 2026 edition) event-study plots inspected in the maintainer-supplied PDF, pre-period wording of every use updated, and same-PR final verification proposed"
+primary_flow = "Flow C completion and final verification for P-2026-04: the 19 November 2026 edition was re-reviewed in PR #161 (#158 part 2) from a maintainer-supplied text extract and kept at Needs re-review / Needs re-verification / — because its registry identity changed; this change records the maintainer-supplied PDF as the byte-level copy, confirms that the extract is a text rendering of it, reads the pre-period coefficients of every event study the repository relies on (Figures 3, 4, 5 and 7; App. Figures A12, A13, A14 and A16), updates every use that carried the #161 pre-period wording, reassesses the conditional REV-1 proposal, and proposes Reviewed brief / Verified / 2026-11-30 under the same-PR final verification rule with the registry citation cell unchanged from main; at the maintainer's request it also reads every other figure and table of the PDF into a figure and table inventory in the brief and corrects the three uses that inventory qualifies (merge-time increase relative to not-yet-adopters, App. Figure A6; assistants' review estimates show no significant increase rather than no change, App. Figure A14D; Figure 8B's AI-review shares beside the text's), listing readings that bear on cards not using them as follow-ups; hypothesis evaluation method (governance/hypothesis-evaluation.md) for the reassessment, with every verdict and matrix row retained"
+human_decision = "Maintainer instruction \"Роби\" of 2026-11-29 to proceed with #158; the maintainer's upload of the 19 November 2026 Chen–Stratton PDF in a zip archive on 2026-11-30 (\"Бери архів\"; jellyfish.pdf, SHA256 56cdeb6df4f0da8777bdbd13cbdc1489ff0c3143fb3926b89c0afb1bed3c6bb9). No verdict or matrix row changes; the report, README and register changes only replace the statement that the pre-period plots could not be inspected with what the plots show, within #158 AC-1/AC-2 as approved. The conditional REV-1 proposal recorded in PR #161 is reassessed and not advanced (governance/reviews/issue-158-2026-11-30-chen-stratton-final-implementation.md); nothing awaits approval for this change. The maintainer's request of 2026-11-30 that all charts in the paper be analysed (\"Не забудь інші сторінки розібрати бо там багато графіків\") is met by the figure and table inventory; its corrections qualify existing uses only and add no row, use or verdict."
+# Pre-review placeholder. This head introduces a Verified transition
+# (P-2026-04 -> Reviewed brief / Verified / 2026-11-30) while its independent
+# review is still to be recorded under governance/reviews/. The value stays
+# "Corrections required" until that review records an outcome; only a
+# record-only commit may set it to "Confirmed". The Repository Gate is
+# therefore expected to fail on this head by design (status-model.md, same-PR
+# final verification, automated consistency checks).
+independent_review = "Confirmed"
+# Record-only commit (2026-11-30): the delta review of head 4b153a7 (Claude Fable 5.2)
+# returned Confirmed; see governance/reviews/issue-158-2026-11-30-chen-stratton-final-rereview.md.
+# The first review (head 5a36cf1) required three corrections, applied in 4b153a7.
+
+[changelog]
+decision = "Updated"
+reason = "Changes what readers see: the README, chapter 1, the hypothesis register (E-CHEN-STRATTON, comparison C2's ALT-5 row, the Code and Review assessments) and the registry now say what the Chen–Stratton event-study plots show before adoption (an upward drift in merge time; flat backlog size), and P-2026-04 carries the proposed Reviewed brief / Verified / 2026-11-30, pending independent review. A figure and table inventory of the whole PDF qualifies the merge-time uses (the increase is relative to not-yet-adopting firms), the register's assistant review sentences and the REV-2 AI-review shares."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "doctrine", "repository-architecture", "reader-navigation", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
+
+[synchronization.non_applicable]
+governance = "No rule, flow, gate or template changes; only a dated implementation record and a dated handoff entry in governance/memory.md are added."
+contributor-guidance = "No contributor obligation changes; the existing Flow C and same-PR final verification procedures are applied."
+doctrine = "No term, claim class, claim boundary or attribution text changes; DOCTRINE.md and GLOSSARY.md are unchanged."
+repository-architecture = "Uses the existing registry, brief, register and review-record layers."
+protocols = "No protocol relies on this source; protocol outcome No protocol change."

@@ -1,8 +1,8 @@
 +++
 source_ids = ["P-2026-04"]
-evidence_review = "Needs re-review"
-integration_audit = "Needs re-verification"
-last_verified = "—"
+evidence_review = "Reviewed brief"
+integration_audit = "Verified"
+last_verified = "2026-11-30"
 independent_review = "Confirmed"
 current_use = ["README.md", "report/01_the_illusion.md", "report/02_broken_mechanics.md", "report/appendices/mechanism-hypotheses.md", "REFERENCES.md"]
 +++
@@ -13,15 +13,23 @@ current_use = ["README.md", "report/01_the_illusion.md", "report/02_broken_mecha
 
 **Current state.** This section is the current review of P-2026-04. It
 supersedes the dated sections below, which are history. The registry citation
-now names the 19 November 2026 edition. The evidence-state transition gate
-accepts a changed source identity only with **Evidence review = Needs re-review /
-Integration audit = Needs re-verification / Last verified = —**, so the source
-keeps those states in this change, even though the brief and the re-audit of
-every use are complete for review. `Reviewed brief` and `Verified` can follow in
-a separate final verification PR, once this change is independently confirmed
-and merged with the identity in place. The front-matter
-`independent_review = "Confirmed"` still records the earlier reviews of the
-4 August edition and its uses, not a review of this re-review.
+names the 19 November 2026 edition (changed in PR #161, #158 part 2, which kept
+the source at Needs re-review / Needs re-verification / — as the evidence-state
+transition gate requires for a changed identity). On 2026-11-30 (#158,
+Chen–Stratton final verification) the maintainer supplied the PDF itself; its
+text matches the extract this re-review was written from, and its event-study
+plots were inspected (see *Pre-period evidence* below). With the plots read and
+every use re-checked, this change proposes **Evidence review = Reviewed brief /
+Integration audit = Verified / Last verified = 2026-11-30** under the same-PR
+final verification rule (`governance/status-model.md`); the state stands only
+if independent review confirms this head. The front-matter
+`independent_review = "Confirmed"` is set on the head under review, as that
+rule requires; until the review is recorded it is the author's proposal, not a
+review outcome. Also on 2026-11-30, at the maintainer's request, every other
+figure and table of the PDF was read; see the
+[figure and table inventory](#figure-and-table-inventory-19-november-2026-edition-pdf-read-2026-11-30), three of whose readings qualify current uses (corrected
+in the same change) and lists follow-ups for cards that do not use the source's other
+figures.
 
 ### Object read, provenance and limits
 
@@ -30,25 +38,42 @@ and merged with the identity in place. The front-matter
   "Current: November 19, 2026", "First: January 7, 2026". Both authors list
   Harvard. This is the edition the canonical URL serves (see the #146 and #158
   part 1 notes below).
-- **Provenance.** A **text extract supplied by the maintainer** on 2026-11-29,
-  not the PDF: SHA256
+- **Provenance.** Two maintainer-supplied copies. (1) The **byte-level copy**:
+  a PDF uploaded by the maintainer in a zip archive on 2026-11-30 ("Бери
+  архів"), file `jellyfish.pdf`, SHA256
+  `56cdeb6df4f0da8777bdbd13cbdc1489ff0c3143fb3926b89c0afb1bed3c6bb9`, 122
+  pages, producer pdfTeX, CreationDate 2026-11-20 02:00 UTC, title page
+  "Current: November 19, 2026". `fion.ac` is still refused by the egress proxy,
+  so the copy is identified by content, not compared with the server's file.
+  (2) The **text extract** supplied on 2026-11-29, from which the re-review was
+  written: SHA256
   `dbd7eea48b51c6f2b89612e0459b3c7013ad024110c2a06d4f43318b7e0fb32e`, 5,646
-  lines. The PDF itself was not obtained here (`fion.ac` is still refused by the
-  egress proxy), so the extract could not be compared with the PDF's bytes. Its
-  content matches everything #146 and #158 part 1 recorded from pages 1–32 of
-  the served edition (title-page dates, 720,542 workers, 655 firms, 445M work
-  events, January 2021–August 2026, the §4.3 coefficients). No original is
-  redistributed.
-- **Locators** are the printed page numbers in the extract (pp.1–122; main text
+  lines. A `pdftotext -layout` extraction of the PDF was compared with it: the
+  same 50 printed event-study coefficient lines ("Baseline mean …, β12/β16 …,
+  Pooled β …") in identical wording, the same counts of the key strings
+  (title-page dates, 720,542 workers, 655 firms, 445M work events, "1.99 days,
+  or 56.1%", "1.67 days, or 59.9%", "displayed in the results", 79.1%, 23.3%,
+  30.7%, "−15.6% to 10.5%", 0.552, 2.91), and the same numbers; the remaining
+  differences are layout and the rendering of mathematical notation. The
+  extract is therefore a text rendering of this PDF. Both also match what #146
+  and #158 part 1 recorded from pages 1–32 of the served edition. No original
+  is redistributed.
+- **Locators** are the printed page numbers of the PDF, the same as in the extract (pp.1–122; main text
   pp.1–48, figures pp.49–58, tables pp.59–64, appendices C–G pp.65–112,
   references pp.113–122).
-- **What a text extract cannot show.** The event-study plots are absent: for
-  each panel the extract gives only the axis labels and the printed line
-  "Baseline mean …, β12 (or β16) … (s.e. …), Pooled β … (s.e. …)". Pre-period
-  coefficients, confidence bands and the point estimates of Figure 7C–D and the
-  heterogeneity figures cannot be read. Every pre-trend statement below is
-  therefore the authors' own statement or an absence in the text, not a visual
-  check by this review. Mathematical notation is rendered in Unicode italics.
+- **Plots.** The text extract has no plots; the PDF does. The event-study
+  figures the repository relies on (Figures 3, 4, 5 and 7, pp.51–53 and 55;
+  App. Figures A12, A13, A14 and A16, pp.80–82 and 84) are vector graphics.
+  Their pre-period coefficients and 95% intervals were read from the plotted
+  coordinates (rendered with `pdftocairo -svg`, scaled to each panel's axis
+  ticks) and checked visually on 200–600 dpi renders. Each panel's plotted
+  end-of-window coefficient and interval reproduce the printed β12 or β16 and
+  ±1.96 × its printed SE (for example Figure 7A: plotted 1.99, interval 0.73 to
+  3.26; printed 1.99, SE 0.64), so the readings are accurate to about ±0.01 of
+  the axis unit. Every other figure and table, including the heterogeneity
+  figures (A21–A28) and Figure A7, is read in the
+  [figure and table inventory](#figure-and-table-inventory-19-november-2026-edition-pdf-read-2026-11-30) (2026-11-30). Mathematical notation is
+  rendered in Unicode italics.
 - **Funding and relationships.** Unchanged in kind: Stripe Economics of AI
   Fellowship; Harvard Kennedy School's Stone Program; Schmidt Sciences AI at
   Work; Jellyfish data partnership. "The manuscript was reviewed by the data
@@ -118,20 +143,77 @@ DiD estimators "all show flat pre-periods" (§4.4, p.32; App. Fig. A7A), and a
 balanced panel with never-adopters gives 73.8% "with no evidence of pre-trends"
 (p = 0.624; §4.4, p.32). Worker take-up is near zero before adoption (p.17). No
 pre-trend test or statement is given in the text for completion, employment or
-any review outcome; their event studies (Figures 4–5 and 7A–B) plot pre-period
-coefficients from month −8, which the extract cannot show. Figure 7C–D shows only the month-12 coefficient, so time in backlog,
-active review time, change requests and comments have **no pre-period
-information at all**. The 4 August edition's plots showed earlier agent
-pre-period estimates below zero rising toward the reference period for
-commits/PRs, merge latency, change requests and reviewer participation; whether
-that persists in this edition cannot be checked from the extract.
+any review outcome; their event studies plot pre-period coefficients from month
+−8, read here from the PDF (table below). Figure 7C–D shows only the month-12
+coefficient, so time in backlog, active review time, change requests and
+comments have **no pre-period information at all**.
+
+*What the plotted pre-periods show (PDF, inspected 2026-11-30).* Coefficients
+for months −8 to −2, relative to month −1 (= 0), with plotted 95% intervals;
+"excl. 0" marks an interval that excludes zero. Values are read from the plot
+coordinates, rounded.
+
+| Figure (page) | Outcome, tool | Months −8, −7, −6, −5, −4, −3, −2 | Pattern |
+| --- | --- | --- | --- |
+| 7A (p.55) | Submission to merge, days; agents (baseline 3.56; β12 +1.99) | −0.42 [−1.22, 0.38]; −0.42 [−1.15, 0.31]; −0.47 [−1.11, 0.18]; −0.54 [−1.06, −0.02] excl. 0; −0.35 [−0.79, 0.08]; −0.35 [−0.64, −0.06] excl. 0; −0.15 [−0.31, 0.02] | **All seven negative, drifting upward toward adoption**: about −0.4 to −0.5 days at months −8 to −5, −0.35 at −4 and −3, −0.15 at −2; two of seven intervals (months −5 and −3) exclude zero. Month 0 is +0.19 [0.05, 0.34] |
+| 7B (p.55) | Backlog size; agents (baseline 0.51; β12 +0.51) | −0.03, −0.02, −0.01, −0.02, −0.01, −0.01, −0.02; every interval includes zero (widest −0.09 to 0.04) | Flat near zero |
+| 3B (p.51) | Added lines; agents | −257, +404, −21, −20, −122, −36, +27; every interval includes zero | Flat, noisy (no drift) |
+| 3D (p.51) | Commits; agents (baseline 26.43; β12 +9.51) | −1.70, −0.89, −0.45, −1.31, −0.65, −0.57, −0.11; every interval includes zero | Negative, drifting upward (about +0.19 per month) |
+| 3F (p.51) | PRs opened; agents (baseline 4.83; β12 +1.73) | −0.10, −0.03, +0.08, −0.12, +0.01, +0.01, +0.04; every interval includes zero | Flat |
+| 4B (p.52) | Jira issues resolved; agents (baseline 2.55; β12 +0.35) | −0.15, −0.10, −0.06, −0.07, −0.04, +0.04, −0.03; every interval includes zero | Mostly negative, drifting upward (about +0.02 per month) |
+| 5B (p.53) | Log engineering employment; agents | 0.00, −0.01, −0.02, −0.01, −0.01, −0.01, 0.00; every interval includes zero | Flat |
+| A12B (p.80) | Jira bug reports; agents (baseline 1.09) | −0.07, −0.06, −0.07, −0.05, −0.02, −0.01, 0.00; every interval includes zero | Negative, drifting upward |
+| A13B (p.81) | PRs merged; agents | −0.01, +0.03, +0.10, −0.07, +0.03, +0.04, +0.04; every interval includes zero | Flat |
+| A16B (p.84) | Log LinkedIn employment; agents (β12 +0.04) | −0.021, −0.018, −0.015, −0.013, −0.011, −0.007, −0.004; every interval includes zero, upper bounds 0.000–0.005 | Steady upward drift that continues after adoption |
+| 3C (p.51) | Commits; assistants (baseline 18.55) | −1.84, −2.29, −2.02, −1.46, −1.14, −1.29, −0.21; five of seven intervals (months −8, −7, −6, −5, −3) exclude zero | Clearly negative, then near zero at −2 |
+| A14A (p.82) | Submission to merge, days; assistants (baseline 3.95; β16 −0.44) | +0.22, +0.42, −0.07, +0.33, +0.11, +0.23, +0.33; every interval includes zero | Mostly positive; post-period coefficients then turn negative |
+
+Assistant lines, PRs, issues, epics, employment and bug reports (Figures 3A,
+3E, 4A, 4C, 5A, A12A) and agent epics (4D) show no pre-period interval that
+excludes zero and no marked drift (assistant PRs are slightly negative from month
+−8 to −3, every interval including zero).
+
+*What this means for the uses.* (1) **Merge time (7A).** The pre-period is not
+flat: every coefficient is below the reference month and they rise toward it,
+with two of seven intervals excluding zero. No joint pre-trend test is printed
+for this outcome. If the pre-adoption drift simply continued (an unweighted
+linear fit to the plotted pre-period points, this review's illustration only,
+ignoring the coefficients' covariance), it would account for about 0.5 to 0.75
+days of the 1.99-day month-12 estimate, roughly a quarter to two-fifths. The
+post-adoption rise (about 0.15 days per month) is steeper than the pre-period
+drift (about 0.04 to 0.06), so the plot does not reduce the estimate to a
+trend; but part of the measured increase may continue a change already under
+way, and a causal reading of the merge-time increase is weaker than the
+month-12 coefficient alone suggests. The authors argue that remaining
+confounders would bias estimates upward (p.30); this drift is in that
+direction. (2) **Backlog size (7B)** has a flat pre-period. (3) **Coding and
+completion.** Added lines and PRs opened are flat before adoption; commits and
+resolved issues drift upward from below zero with every interval including
+zero. For resolved issues, a linear continuation of the drift would reach about
++0.26 to +0.30 by month 12, close to the +0.35 estimate, so the completion
+estimate is weaker still than its marginal significance suggests; the PR
+estimate is not affected in this way. (4) **Bug reports** drift upward before a
+null post-period; **engineering employment** is flat; **LinkedIn employment**
+rises steadily before and after adoption, so its +0.04 month-12 coefficient
+looks like a continuing trend. (5) The 4 August edition's plots also showed
+agent pre-period estimates below zero rising toward the reference period; the
+19 November edition shows the same for merge time, commits and issues, not for
+PRs opened. (6) **Raw descriptives (added 2026-11-30, [inventory](#figure-and-table-inventory-19-november-2026-edition-pdf-read-2026-11-30)).** In
+App. Figure A6, adopters' own average merge time is slightly lower in months
+1–12 after agent adoption than in the eight months before (2.36 against 2.49
+days; median 2.15 against 2.21), while comments per PR rise (1.48 to 2.16). The
++1.99-day estimate is therefore a contrast with not-yet-adopting firms, few of
+which remain by mid-2026 (Figure 2B), not an observed rise in adopters' own
+merge times. This does not refute the estimate, since raw before-and-after
+means do not remove calendar-time changes, but it means the uses must call the
+increase relative.
 
 ### Published estimates and reproduced calculations
 
 Units: per active worker-month unless stated; days for review time. "Month 12"
 (agents) and "month 16" (assistants) are the end-of-window coefficients printed
 in the figures; "pooled" is the coefficient printed as "Pooled β" beside
-them; the extract does not define it (read here as a pooled post-adoption
+them; the paper does not define it (read here as a pooled post-adoption
 coefficient; see *Reporting ambiguities*). SEs are as printed. Percentages are `100 × coefficient / baseline`;
 intervals are approximate normal 95% intervals from printed rounded values,
 holding the baseline fixed. They are this review's derivations, except where
@@ -186,8 +268,10 @@ bound (30.7%) lies inside the PR interval (+12.3% to +59.4%).
   after the first comment, not reviewer labor or hours. Footnote 5: "these
   baseline means do not sum to the overall time to merge baseline mean, because
   they are computed over the subset of pull requests that have at least one
-  comment". SEs for these two estimates are not printed; Figure 7C shows month-12
-  confidence intervals as plot elements only.
+  comment". SEs for these two estimates are not printed; the plotted month-12 95%
+  intervals in Figure 7C (read from the PDF, 2026-11-30) are about +0.50 to
+  +2.84 days for the wait and +0.77 to +3.88 days for the post-comment time,
+  both excluding zero.
 - **Change requests.** "the share increases by 1.07 percentage points, or 38.5% of
   the baseline mean of 2.77%, though this estimate is marginally insignificant"
   (p.37). The abstract's "receives more requested changes" rests on a marginally
@@ -196,7 +280,10 @@ bound (30.7%) lies inside the PR interval (+12.3% to +59.4%).
   percentage points, or 13.1% of the baseline mean of 35.17%, though this
   estimate is also marginally insignificant" (p.38). Comments per PR: "AI agents
   increase it by 0.629 comments per PR, or 38.6% of the baseline mean of 1.63."
-  (p.38); its significance is not stated in the text, and whether bot comments
+  (p.38); its significance is not stated in the text, but the plotted 95%
+  interval in Figure 7D is about +0.20 to +1.06, excluding zero (change
+  requests: about −0.40 to +2.54 pp; share with a comment: about −1.38 to
+  +10.60 pp, both including zero, matching "marginally insignificant"), and whether bot comments
   are excluded from the comments-per-PR count is not stated (the share measure
   counts comments "from someone other than the author").
 - **Reviewer participation.** Not reported in this edition.
@@ -206,7 +293,8 @@ bound (30.7%) lies inside the PR interval (+12.3% to +59.4%).
   have not received a comment)". The definitions differ; the unit is not stated.
 - **PR size.** No significant change (App. Fig. A15).
 - **Calendar.** No noticeable change in meetings; review-related meetings +6.0%
-  for agents, imprecise (App. Fig. A20, p.88).
+  for agents, imprecise (plotted interval about −11.6% to +23.6%; App. Fig.
+  A20, p.88; 192 firms with calendar data, no pre-period shown).
 - **Review structure (descriptive).** 82.8% of reviews are in code bases the
   reviewer had worked in, against 17.2% under random assignment; senior
   engineers do 75.7% of reviewing of senior-authored PRs and 32.8% of
@@ -218,11 +306,18 @@ bound (30.7%) lies inside the PR interval (+12.3% to +59.4%).
   worker rise by 30.0%, against 64.3%" (p.40). The authors read this as
   consistent with the bottleneck. They say they report each group's last-month
   effect and "test whether it is equal across groups" (§5.4, pp.39–40); the
-  test results are not readable from the extract.
+  test results are not given. In the plots (App. Fig. A28, read 2026-11-30) the
+  bottom and top terciles' 95% intervals overlap for both merge time (about −4%
+  to +54% against +26% to +114%) and PRs (+25% to +104% against +9% to +51%),
+  so the contrast is a pattern, not a demonstrated difference. Merge time rises
+  by similar amounts across take-up terciles, firm sizes, industries, seniority
+  and software areas (A22, A24, A26); see the inventory.
 - **AI in review.** "as of July 2026, 79.1% of firms had used AI tools in the code
   review process."; "only 23.3% of all review comments are generated by AI, and
   only 10.8% of pull requests receive at least one AI-generated comment." (p.39).
-  Descriptive, not an evaluation of AI review.
+  Descriptive, not an evaluation of AI review. Figure 8B plots higher shares
+  than the text states, about 24.7% of comments and 13.2% of PRs (read from the
+  PDF, 2026-11-30); the paper does not reconcile the two.
 
 ### Output quality, task size and employment
 
@@ -235,6 +330,9 @@ bound (30.7%) lies inside the PR interval (+12.3% to +59.4%).
   scale (App. F.2, p.102), but Figure A11 shows baseline means of 5.08–5.11 for
   that measure; the transformation is not explained (as in the 4 August edition).
   Validation is against GPT-4o labels (MSE 0.4105, MAE 0.5019; Table A2, p.98).
+  The label is compressed: in App. Fig. A10 it rises only from about 4.4 to 6.2
+  (axis: hours) across 0 to 30 days of Jira completion time, so the null is weak
+  evidence of no change in task size.
 - **Employment.** "We cannot attribute significant employment changes to AI,
   though our estimates are noisy." (p.4). Engineering employment (active in
   Jellyfish), log points: agents β12 −0.03 (0.07), pooled −0.02 (0.03);
@@ -243,7 +341,9 @@ bound (30.7%) lies inside the PR interval (+12.3% to +59.4%).
   for agents." (p.34). Total LinkedIn employment: agents β12 0.04 (0.03),
   assistants β16 0.00 (0.03) (App. Fig. A16, p.84). No decline in hiring;
   assistants show a modest hiring increase; a marginally significant rise in
-  senior separations after agents (p.35). The authors stress short-run, partial
+  senior separations after agents (p.35), whose pre-period coefficients are all
+  negative, three of seven intervals excluding zero (App. Fig. A19D, read
+  2026-11-30). The authors stress short-run, partial
   equilibrium estimates (p.35).
 
 ### Model: mechanism claims versus what is identified
@@ -303,24 +403,46 @@ What is identified and what is not:
 4. Abstract "receives more requested changes" against a marginally insignificant
    change-request estimate.
 5. Backlog-size definition differs between §3.5 and Figure 7.
-6. LLM-label scale (0–3) against Figure A11 baselines near 5.
+6. LLM-label scale (0–3) against Figure A11 baselines near 5. Figure A10's axis
+   labels the measure in hours (about 4.4 to 6.2), which suggests a conversion
+   to hours; the conversion is not described.
 7. §2.4 (p.16) contains a broken sentence ("firms that adopted the tool prior to
    that In practice, …"); the meaning of the take-up caveat is incomplete.
 8. Every event-study figure prints "Pooled β = …" beside the month-12 (or
-   month-16) coefficient, but the extract never defines it; the only other uses
+   month-16) coefficient, but the paper never defines it; the only other uses
    are "the pooled specification" (p.33, IV test) and "the pooled estimates"
    (Figure A9 notes). The uses read it as a pooled post-adoption coefficient;
    whether it averages months 0–12 or includes the binned tail is not stated.
+9. Merge-time baselines: Figure 7A's baseline mean is 3.56 days, but App. Figure
+   A6's average of adopters' firm means over the eight pre-adoption months is
+   2.49 days; the same holds in reverse for PRs (event-study baseline 4.83,
+   raw 6.08; A4). The aggregation behind the event-study baselines is not
+   stated. (Read 2026-11-30.)
+10. AI-review shares: the text gives 23.3% of comments and 10.8% of PRs (p.39);
+    Figure 8B plots about 24.7% and 13.2%.
+11. Agent take-up at month 12: 35.30% in Figure 2D against 0.326 in App. Figure
+    A8; the denominators (baseline GitHub-active workers; active workers) may
+    explain it, but this is not stated.
+12. App. Figure A7A plots a TWFE series reaching about +3,800 lines at month 12,
+    against the main specification's +2,114 (Figure 3B); the panel's sample is
+    not stated.
 
 ### Limitations
 
 Selected consenting Jellyfish customers, mostly medium-to-large established firms
 (p.12); incomplete adoption and take-up signals; firm, not individual, exposure;
 nonrandom timing correlated with firm size; a pre-trend test result stated in
-the text only for added lines (p = 0.624), with the pre-period coefficients of
-the review (Figure 7A–B), completion and employment event studies plotted from
-month −8 but not inspectable from the text extract, and no pre-period for the
-Figure 7C–D decomposition; month-12 coefficients rest on fewer
+the text only for added lines (p = 0.624); in the plotted event studies, an
+upward pre-adoption drift in merge time (Figure 7A: all seven pre-period
+coefficients negative, two of seven intervals excluding zero) and smaller
+upward drifts in commits, resolved issues and bug reports (every interval
+including zero), against flat pre-periods for backlog size, added lines, PRs
+opened and engineering employment; adopters' own average merge time not
+rising in the raw before-and-after descriptives (App. Fig. A6: 2.49 to 2.36
+days), so the merge-time estimate is a contrast with not-yet-adopters, few of
+whom remain by mid-2026 (Figure 2B); robustness estimators reported only for
+lines of code (App. Fig. A7); no pre-period for the Figure 7C–D
+decomposition; month-12 coefficients rest on fewer
 firms observed that long (the authors note estimates "become noisy past that
 time", p.29); outcome-specific sample sizes not reported; endogenous active-worker
 denominators; merge-time means over merged PRs only; elapsed times, not labor;
@@ -347,12 +469,28 @@ rests on descriptive uptake data, not a causal test of AI review.
   moderate. Agents' PRs +35.7% and commits +36.0% at month 12 against resolved
   issues +13.7% (interval about −3% to +31%), with PRs merged rising less than
   PRs opened. Jira resolution remains a completion proxy, not correct useful
-  change; no formal test of the difference. Row `Supports` / `Moderate` stays.
+  change; no formal test of the difference. The plotted pre-periods (PDF,
+  2026-11-30) are flat for PRs opened and drift upward from below zero for
+  resolved issues, so a trend-adjusted reading would, if anything, shrink the
+  completion estimate rather than the PR estimate; commits also drift upward.
+  Row `Supports` / `Moderate` stays.
 - **REV-1, review-process component:** supports, moderate. Longer elapsed time to
   merge, decomposed into a longer wait for a first human comment and a longer
   time from first comment to merge, plus more comments per PR, after agent
-  adoption. No pre-period information for the decomposition; assistants show no
-  significant change. Row `Supports` / `Moderate` stays.
+  adoption. The merge-time event study drifts upward before adoption (Figure
+  7A; two of seven pre-period intervals exclude zero), which weakens a causal
+  reading but leaves an association larger than a continued linear drift; the
+  backlog event study is flat before adoption; the decomposition has no
+  pre-period; assistants show no significant increase (their share of PRs with
+  a comment falls 5.7 pp, an interval excluding zero; App. Fig. A14D). The row's
+  scope is an association and `Moderate` already reflects the observational
+  design, so row `Supports` / `Moderate` stays (reassessed 2026-11-30). The
+  inventory adds that adopters' raw average merge time does not rise (App.
+  Fig. A6), so the association is relative to not-yet-adopters, and that merge
+  time rises about equally across take-up terciles (A24); whether these call
+  for a weaker row is left to the follow-up named in the
+  [record](../../governance/reviews/issue-158-2026-11-30-chen-stratton-final-implementation.md);
+  no row changes here.
 - **REV-1, demand/capacity mechanism and quality/ownership consequences:** cannot
   distinguish, moderate. The queue decomposition matches the model's predictions,
   but service demand and competent capacity are not measured independently of
@@ -364,9 +502,12 @@ rests on descriptive uptake data, not a causal test of AI review.
   stays.
 - **H0-B, ALT-3, ALT-5:** the reading of more change requests as more defects is
   weaker in this edition (change requests marginally insignificant; bug reports
-  null), which keeps ALT-3 (changed standards or work) live; nonrandom timing, the
-  uninspected review pre-period plots and the decomposition's lack of a
-  pre-period keep ALT-5 live.
+  null), which keeps ALT-3 (changed standards or work) live; nonrandom timing,
+  the upward pre-adoption drift in the merge-time event study (Figure 7A) and
+  the decomposition's lack of a pre-period keep ALT-5 live, and the drift gives
+  ALT-5 positive support for merge time rather than only an absence of a test.
+  The raw descriptives (App. Fig. A6) and the near-complete agent adoption by
+  mid-2026 (Figure 2B) add to ALT-5 for merge time.
 
 The reassessment of COD-1 and REV-1 is in the register's Code and Review cards
 ("Assessment after #158 (part 2)") and the
@@ -393,6 +534,101 @@ data and the boundaries (no causal active-hours, capacity or ownership measure;
 no user outcome) are unchanged. The edition still cites the May NBER edition,
 "Retrieved 2026-06-19" (p.116), so it is not a comparison with September.
 
+### Figure and table inventory (19 November 2026 edition, PDF read 2026-11-30)
+
+Every figure and table of the PDF, read on 2026-11-30 for the maintainer's
+request that all charts be analysed (#158). Method: vector figures were
+converted with `pdftocairo -svg` and point estimates and 95% intervals taken
+from the drawing coordinates, scaled to the axis ticks; each reading was
+checked against the 150-dpi page render. Validation: where a figure prints a
+coefficient, the plotted end point and interval reproduce it (for example
+A28A: plotted +69.7% and +25.3% for the top and bottom repository terciles
+against the text's 69.7% and 25.4%, and +30.0% and +64.2% PRs against 30.0%
+and 64.3%; A15A: plotted interval −248 to +434 against 92.80 ± 1.96 × 173.85).
+Readings are accurate to about ±1 percentage point (heterogeneity figures) or
+±0.01 axis units (event studies). "Excl. 0" marks a 95% interval that excludes
+zero. Pre-period values are months −8 to −2 relative to month −1. Rows already
+covered above are referenced briefly and checked for consistency. **Descriptive**
+= raw data summaries; **model** = derived from the authors' structural model
+or a simulation, not observed. Relevance names the repository use or card;
+"follow-up" means the figure bears on a card that does not use it, recorded
+for a later change and not used here.
+
+| No. | Page | What it shows | Key reading | Relevance |
+| --- | --- | --- | --- | --- |
+| Fig. 1 | 49 | Schematic of software production (Jira issue → commits → PR → review → merge → epic) and where each work signal is observed | Diagram, no data | Not used (supports the outcome definitions above) |
+| Fig. 2 | 50 | A–B firm adoption of assistants and agents over calendar time; C–D worker take-up by months since firm adoption; E per-worker agent spend, July 2026 | **Descriptive.** A: about 48% of sample firms had adopted an assistant by mid-2024 (series ends there; assistant take-up is truncated at July 2024, App. F.1). B: agent adoption rises from about 10% in February 2025 to about 98% of sample firms by mid-2026, so few not-yet-adopters remain in the last calendar months (the notes to A7D say the same). C–D: take-up near zero before adoption; agents 35.30% (SE 1.97) at month 12, assistants 37.58% (1.73) at month 16. E: median $178 per worker-month; p99 $9,007; about 21% of developers in the top ($1,000+) bin | Exposure description above; the near-complete agent adoption bears on ALT-5 (the comparison group for late months is thin). Used in this change to qualify the merge-time uses (see the inventory addition in the record) |
+| Fig. 3 | 51 | Event studies, code output (lines, commits, PRs opened), assistants and agents | Covered in *Pre-period evidence* and *Published estimates*; re-checked, consistent | COD-1 (uses above) |
+| Fig. 4 | 52 | Event studies, Jira issues and epics resolved | Covered above; consistent | COD-1 |
+| Fig. 5 | 53 | Event studies, log engineering employment (active in Jellyfish) | Covered above; consistent | Not used beyond the brief's employment summary |
+| Fig. 6 | 54 | A pre-AI time allocation (Jellyfish imputation; Prolific survey of 100 engineers); B reviewer familiarity with the code reviewed; C reviewer seniority by author seniority | **Descriptive** (Jellyfish signals imputed as time since the prior signal, truncated at two hours; a survey). A: coding 40.8% / review 17.7% / management 41.5% (imputed) and 30.8% / 21.8% / 47.4% (survey). B: 82.8% of reviews in familiar code against 17.2% under random assignment. C: senior reviewers do 32.8% of reviews of junior-authored PRs and 75.7% of senior-authored ones (junior reviewers 67.2% and 24.3%) | Summarized above (*Review structure*); review share is a model input (Table 5). Follow-up: REV-1 mechanism and HUM (who reviews whom), C1 #146 / C4 #149 |
+| Fig. 7 | 55 | Agents and review: A merge time, B backlog size (event studies); C–D month-12 decomposition and intensity | Covered above (pre-periods, plotted 7C–D intervals); consistent | REV-1 process (all uses), ALT-5 |
+| Fig. 8 | 56 | A share of firms using AI code review over time; B share of review comments that are AI and share of PRs with at least one AI comment | **Descriptive.** A: from about 1% (October 2024) to 79.1% (July 2026), matching the text. B: the bars plot about **24.7%** of comments and **13.2%** of PRs (read from the drawing; the axis is in percent), against the text's 23.3% and 10.8% (p.39). The paper does not reconcile the two, and no period or denominator is given for B | REV-2 (register sentence uses the text's values; that use is qualified in this change). The difference does not alter the "low share" reading |
+| Fig. 9 | 57 | Long-run percent changes in output, total, coding and review labor against the demand elasticity ε, at Table 5's estimates | **Model.** At ε = 2.3 (Table 6 mean 2.27): output about +16%, total labor about −13%, coding labor about −33%, review labor about +25%; total labor rises above ε = 3.68, coding labor above 6.83. Consistent with §6.3 (+16.1%, −13.2%) | Not used; scenario only (*Simulations* above) |
+| Fig. 10 | 58 | A METR task-horizon trend and fitted coding productivity A_C, 2023–2031; B–C simulated output and employment with A_R fixed or growing with A_C | **Model/simulation.** A: METR dots and an extrapolated line (15,000× by 2028, 5,400,000× by 2031); A_C anchored at the measured 1.35× (assistants) and 2.3× (cumulative, agents), extrapolated to 8.9× (2028) and 41× (2031). B: output about +58%, employment about −10% by 2031. C: about +341% and −76%. Only the two dots are measured; everything else is projection | Not used; scenario only |
+| Table 1 | 59 | Sample size and data coverage | 655 firms; 720,542 workers; 297.6M commits, 54.1M PRs, 73.1M issues; calendar for 29.3% of firms (20.3M events) | Sample description above |
+| Table 2 | 60 | Firm characteristics | Mean 1,677 total workers (SD 5,538), 249 active engineers, age 19.4 years; SaaS 49.3%, digital service operators 29.5%, software as input 13.6%; customer industries by LLM classification | Population limits above |
+| Table 3 | 61 | Worker roles | Software engineering 76.6%; product and design 7.9%; data science 5.8% | Population limits above |
+| Table 4 | 62 | Balance: univariate regressions of early adoption on firm characteristics | Larger firms adopt both tools earlier (log engineers 0.069 and 0.089, both p < 0.01); for agents, digital service operators earlier (0.115***), software-as-input (−0.122**) and older firms (−0.055**) later; finance adopts assistants later (−0.119**) | ALT-5 (nonrandom timing, uses above) |
+| Table 5 | 63 | Minimum-distance estimates of the two-task model | **Model.** d ln A_C 0.552 (0.132), d ln A_R −0.073 (0.051), d ln L_C −0.257 (0.078), d ln L_R 0.361 (0.080), d ln n 0.159 (0.098); J = 2.914, p = 0.233; 6 moments, 4 free parameters; SEs assume zero covariance between moments. The text's −22.7% and +43.4% labor changes are share changes of 14.9 points on baseline shares 0.657 and 0.343 (p.42), consistent with these log changes | REV-1 mechanism row (register cites +43.4% and −7.0% as model-derived; consistent) |
+| Table 6 | 64 | Literature estimates of the price elasticity of software demand | Four estimates, 1.50 to 3.73, mean 2.27 (external; inputs to Fig. 9–10) | Not used |
+| A1 | 69 | Example Jira board and issue | Screenshots, no data | Not used |
+| A2 | 70 | Example GitHub commit and PR interfaces | Screenshots, no data | Not used |
+| A3 | 71 | Example AI coding assistant (Copilot) and agent (Claude Code) interfaces | Illustrative mock-ups, no data | Not used |
+| A4 | 72 | Raw firm-level distributions of code output, eight months before against months after adoption | **Descriptive** (average of firm means; no comparison group). Agents: lines 6,045 → 9,380, commits 33.62 → 40.26, PRs 6.08 → 7.65. Assistants: 5,087 → 7,055, 31.08 → 35.00, 5.70 → 6.39. The raw means differ from the event-study baseline means (for example agent PRs 6.08 against 4.83); the aggregation behind the baselines is not stated | COD-1 context only; not used |
+| A5 | 73 | Raw firm-level distributions of Jira issues and epics resolved | **Descriptive.** Agents: issues 2.94 → 3.25, epics 0.15 → 0.17. Assistants: 2.77 → 2.99, 0.14 → 0.15 | COD-1 context only; not used |
+| A6 | 74 | Raw firm-level distributions of days from PR open to merge and comments per PR | **Descriptive.** Agents: merge time **2.49 → 2.36 days** (median 2.21 → 2.15; p90 4.29 → 3.83); comments per PR 1.48 → 2.16. Assistants: 2.54 → 2.50 days; 1.76 → 1.74 comments. Adopters' own average merge time therefore does **not** rise after agent adoption; the +1.99-day estimate (Fig. 7A) is relative to not-yet-adopting firms. The pre-adoption mean of firm means (2.49) also differs from Fig. 7A's baseline mean (3.56), unexplained (see *Reporting ambiguities*) | **Qualifies REV-1 process uses** (README, chapter 1, register): corrected in this change |
+| A7 | 75 | Agent lines of code under alternative specifications | A: the Borusyak et al., de Chaisemartin–D'Haultfœuille, Callaway–Sant'Anna and Sun–Abraham estimators have flat pre-periods and month-12 points of about +4,800 to +5,500, every interval excluding zero; the TWFE series plotted beside them reaches about +3,800 [+1,500, +6,200], not the main specification's +2,114 (1,402), and the panel's sample is not stated. B (never-adopters added): β12 +2,775 (1,221). C (no controls): +1,839 (1,391), interval includes zero. D (balanced panel): +3,668 (1,433) on 4,971 (73.8%). E (firm totals): +1.3M (0.45M) on 1.6M. All pre-periods flat. **Only lines of code** are re-estimated; no robustness check exists for merge time or any review outcome | COD-1 context; bears on the REV-1 revisit condition (no trend-robust merge-time estimate exists in the paper) |
+| A8 | 76 | IV (2SLS) effect per adopting worker on lines added | Assistants θ16 +5,573 (3,112), pooled +5,297 (2,648); agents θ12 +8,271 (5,326), pooled +8,670 (5,804); most monthly intervals include zero. Take-up share at month 12 is 0.326 here against 35.30% in Fig. 2D (denominators differ; not explained) | Not used |
+| A9 | 77 | Comparison of the paper's pooled commit and PR estimates with other studies | Paper: assistants about +12.7% commits, +14.5% PRs; agents about +15.1%, +16.4%. Others plotted: Cui et al., Hoffmann et al., Song et al., Sarkar, and Demirer et al. (2026), whose points are far higher (about +40% assistant commits; about +150% agent commits and +80% agent PRs). The axis labels give 2025 years where the notes cite 2024 | Not used (the NBER comparison above uses printed text) |
+| A10 | 78 | Binned scatter: algorithm "length" label against Jira completion days | Label (axis: hours) rises concavely from about 4.4 for same-day tasks to about 6.2 at 30 days (printed β = 0.0523, SE 0.00007). A thirty-fold range of completion time maps to under two label hours, so the size measure is compressed. The axis in hours suggests the 0–3 labels are converted to hours (see ambiguity 6) | Qualifies the task-size null (A11) summarized above; follow-up for COD-1/COD-2 (task size), C1 #146 |
+| A11 | 79 | Event studies of Jira issue size (LLM label; cycle-time label) | Month-end coefficients near zero (0.00 to 0.01; −0.06). Agents, LLM label: pre-period −0.04, −0.04, −0.07 (excl. 0), −0.05 (excl. 0), −0.02, −0.03, −0.01, an upward drift into a flat post-period; other panels flat | Task-size summary above; follow-up as A10 |
+| A12 | 80 | Event studies, Jira bug reports | Covered above (A12B drifts upward from below zero; A12A flat); consistent | H0-B / quality null (uses above) |
+| A13 | 81 | Event studies, PRs merged | A13B covered above (flat pre-period). A13A (assistants): pre-period −0.08, −0.18, −0.23 (excl. 0), −0.15, −0.07, −0.08, −0.01, an upward drift; β16 +0.72 (0.31) | COD-1 (A13B, uses above) |
+| A14 | 82 | Assistants and review: A merge time, B backlog (event studies), C–D month-16 decomposition and intensity | A covered above. B: pre-period −0.04 to 0.00, mildly rising (month −4 excl. 0); β16 +0.07 (0.06). C: wait +0.21 days [−0.66, 1.07] (+5.6%), post-comment time −0.20 [−1.11, 0.70] (−4.9%). D: change requests 0.0 pp [−0.9, 0.9]; **share of PRs with a comment −5.7 pp [−9.1, −2.3] (−15.6%), excl. 0**; comments per PR −0.18 [−0.46, 0.10] (−9.4%) | **Qualifies the register's "no significant change" for assistants** (corrected in this change); REV-1 process |
+| A15 | 83 | Event studies, lines added per PR | Assistants: β16 +92.8 (173.9); pre-period all positive (+75 to +338; month −5 excl. 0). Agents: β12 −221.8 (239.0), pre-period −99 to +104, post-period drifting negative, every interval including zero | "No significant change" above; follow-up: COD-2 (batch size), C1 #146 |
+| A16 | 84 | Revelio employment, hires, separations | A–B covered above (A16B continuing trend). A flat near zero. C: assistant hires β16 +0.13 (0.06); several post-period months from month 5 exclude zero. D: agent hires pre-period negative (month −6 excl. 0), post near zero, β12 +0.03. E: assistant separations flat-positive, β16 +0.07. F: agent separations pre-period all negative (month −2 excl. 0), rising to β12 +0.08 (0.07) | Employment summary above; follow-up: HUM, C4 #149 |
+| A17 | 85 | Revelio employment by seniority (junior, senior) | Smooth trends through adoption, every interval including zero: assistants junior from +0.015 to −0.030 (β16 −0.03); agents junior −0.015 → +0.010; agents senior −0.026 → +0.050 (β12 +0.05, SE 0.04), a steady upward trend like A16B | Not used; follow-up: HUM (seniority), C4 #149 |
+| A18 | 86 | Junior hires and separations | No clear change; assistant junior hires positive before and after adoption (month −8 excl. 0), β16 +0.09 (0.06); agents β12 0.00 for both | Not used; follow-up: HUM, C4 #149 |
+| A19 | 87 | Senior hires and separations | Assistants: senior hires β16 +0.14 (0.06), several post months excl. 0. Agents: senior hires pre-period negative (month −6 excl. 0), β12 +0.05. **Agent senior separations:** pre-period all negative (−0.03 to −0.08; months −7, −4 and −2 excl. 0), post rising to β12 +0.13 (SE 0.07; plotted interval −0.001 to 0.26). The text's "marginally significant" rise (p.35) follows a pre-period that is itself below the reference month | Not used; follow-up: HUM (senior attrition), C4 #149 |
+| A20 | 88 | Calendar activity, pooled DiD (months 0–12/16 against the eight pre-months), percent of baseline; 192 firms with calendar data | Agents: overall −0.6% [−4.0, 2.6]; management −1.1% [−4.8, 2.7]; code-review events +6.0% [−11.6, 23.6]; non-work +4.3% [1.0, 7.4], excl. 0. Assistants: +0.3%, +0.9%, +11.5% [−13, 36], +3.5% [−2, 9]. No pre-period shown | Calendar summary above; follow-up: REV-1 mechanism (no measured rise in review meetings) and HUM, C1 #146 / C4 #149 |
+| A21 | 89 | Assistants, month-16 heterogeneity by worker baseline activity, seniority, software area (PRs, merge days, issues; % of group mean) | Baseline-activity terciles: PRs +61.5% (excl. 0), +20.5%, −6.3% (bottom interval does not overlap the top); merge time −30.0% (excl. 0), −4.5%, +4.8%. Seniority: no group differs (intervals overlap). Area: merge time falls in every area (other technical −24.3%, excl. 0). Issues: no group excludes zero | Not used; follow-up: REV-1 mechanism, C1 #146 |
+| A22 | 90 | Agents, month-12 heterogeneity by worker characteristics | Activity terciles: PRs +40.8% [−0.7, 82.4], +4.0%, 0.0%; **merge time +10.7%, +13.5%, +22.5%, no tercile's interval excludes zero**; issues 18.3%, 10.4%, 8.7%, none excl. 0. Seniority: merge time junior IC +42.3% [0.8, 83.8], senior IC +57.0% [10.3, 103.8], both excl. 0, overlapping; PRs +10.8% and +15.3%, neither excl. 0; issues senior +22.3% (just excl. 0). Area: merge time front end +37.5%, back end +30.9%, other technical +45.1%, all excl. 0, overlapping; PRs none excl. 0 | Not used; follow-up: REV-1 mechanism and HUM (junior/senior), C1 #146 / C4 #149 |
+| A23 | 91 | Assistants, month-16 heterogeneity by post-adoption take-up tercile | PRs +23.8%, +23.1%, +41.8% (top excl. 0); merge time −1.0%, −16.1%, −25.4%, none excl. 0; issues and employment none excl. 0. Take-up is measured after adoption (the notes call it dose-response, not a pre-determined split) | Not used; follow-up: REV-1 mechanism, C1 #146 |
+| A24 | 92 | Agents, month-12 heterogeneity by take-up tercile | **PRs rise with take-up** (+21.4% [−2.8, 45.5], +41.9%, +67.0%; bottom and top intervals overlap only at 37–46%), but **merge time does not** (+54.1%, +71.3%, +60.1%, all excl. 0, overlapping); issues +11.8%, +20.2% (excl. 0), +15.6%; employment −4.2, −1.0, −1.9, none excl. 0 | Not used; bears on REV-1 mechanism (merge time rises as much where few engineers take up agents) and ALT-5; follow-up, C1 #146 |
+| A25 | 93 | Assistants, heterogeneity by firm size, customer industry, software as product or input | Size: PRs +33.0% and +36.5% (bottom and top excl. 0), +12.4% middle; merge time none excl. 0; employment top tercile +15.1 (excl. 0). Industry: PRs horizontal +44.5% and finance +32.6% excl. 0; other outcomes none excl. 0. Product vs input: PRs +21.0% and +43.1%, both excl. 0, overlapping | Not used |
+| A26 | 94 | Agents, heterogeneity by firm type | Size: PRs +50.2%, +26.2%, +37.5%; merge time +51.2%, +51.1%, +69.4%, all excl. 0, overlapping. Industry: merge time +52% to +67% in all four groups, excl. 0, overlapping; PRs horizontal +47.6% and other verticals +37.3% excl. 0. Product vs input: merge time +62.2% (excl. 0) and +37.7% [−4.2, 79.5]; issues +13.5% and +27.6% (excl. 0); employment none excl. 0 | Not used; follow-up: REV-1 mechanism, C1 #146 |
+| A27 | 95 | Assistants, heterogeneity by codebase complexity (repositories; branches) | PRs +39.0%, +43.8% (excl. 0) and +6.8% in the top tercile (branches similar); merge time −8.8%, −22.5% (excl. 0), −0.9% (branches: −25.4% middle, excl. 0); issues none excl. 0 | Not used |
+| A28 | 96 | Agents, heterogeneity by codebase complexity | Repositories: PRs +64.2% [24.5, 104.0], +46.6%, +30.0% [8.7, 51.3]; merge time +25.3% [−3.6, 54.3], +33.7% [−4.9, 72.3], +69.7% [26.0, 113.5]; issues +19.5%, +15.2%, +14.5%, none excl. 0. Branches similar (PRs +72.5%, +50.4%, +29.0%; merge time +26.4%, +35.3%, +68.1%). **The bottom and top terciles' intervals overlap** for both PRs and merge time; the equality tests mentioned on pp.39–40 are not reported, so the contrast the text cites (69.7% against 25.4%) is a pattern, not a demonstrated difference | Summarized above (*Heterogeneity*); not used in any repository claim; follow-up: REV-1 mechanism, C1 #146 |
+| Table A1 | 97 | Example Jira issues with length labels | Four illustrative tasks, labels "Short (<4H)" or "Long (8-12H)" | Not used |
+| Table A2 | 98 | Validation of the supervised length label against GPT labels | MSE 0.4105, MAE 0.5019 (labels as true values are themselves model output) | Task-size summary above |
+
+**Consistency with the rows already in this brief.** The readings of Figures
+3, 4, 5 and 7 and App. Figures A12, A13, A14 (panel A) and A16 (panels A–B)
+agree with the pre-period table, the estimates table and the 7C–D intervals
+above. Nothing in them changes.
+
+**What the newly read figures change.** (1) App. Figure A6: adopters' own
+average merge time does not rise after agent adoption (2.49 → 2.36 days),
+while comments per PR do (1.48 → 2.16). The +1.99-day estimate is therefore a
+contrast with not-yet-adopting firms, few of which remain by mid-2026 (Figure
+2B), and its pre-period already drifts (Figure 7A). The association stands as
+the paper estimates it, but the uses now say it is relative. (2) App. Figure
+A14D: assistants significantly reduce the share of PRs with a comment
+(−15.6%); "no significant change on these review margins" was too broad and is
+corrected to "no significant increase". (3) Figure 8B plots higher AI-review
+shares than the text states (about 24.7% and 13.2% against 23.3% and 10.8%);
+the REV-2 sentence now names both. (4) App. Figures A21–A28: the heterogeneity
+contrasts the text cites have overlapping intervals; merge time rises by
+similar amounts across take-up terciles, firm sizes, industries, seniority and
+software areas, while PRs rise with take-up. (5) App. Figure A19D: the
+marginally significant rise in senior separations follows negative pre-period
+coefficients. (6) App. Figure A10: the task-size label is compressed, so the
+task-size null is weak evidence of no change. (7) App. Figure A7: the trend-robust
+estimators exist only for lines of code. Items (4)–(7) bear on cards that do
+not use them; they are follow-ups, listed in the record, and no row, verdict or
+use is added here.
+
 ### Uses and protocol outcome
 
 Every use in `Current use` (`README.md`, `report/01_the_illusion.md`,
@@ -400,6 +636,14 @@ Every use in `Current use` (`README.md`, `report/01_the_illusion.md`,
 `REFERENCES.md`) and the navigation entries (`evidence/primary/README.md`, the
 Faros brief's comparison) was re-audited against this edition; the per-use trace
 is in the [#158 part 2 record](../../governance/reviews/issue-158-2026-11-29-part-2-implementation.md).
+On 2026-11-30 every use that carried the pre-period wording of that change was
+re-checked against the PDF's plots and updated; the old → new trace is in the
+[#158 Chen–Stratton final verification record](../../governance/reviews/issue-158-2026-11-30-chen-stratton-final-implementation.md).
+After the figure and table inventory (2026-11-30), the merge-time uses also say
+that the increase is relative to not-yet-adopting firms (App. Fig. A6), the
+register's assistant sentences say "no significant increase" (App. Fig. A14D),
+and the REV-2 sentence names both AI-review shares (Figure 8B); the old → new
+trace is in that record's *Inventory addition (2026-11-30)*.
 **Protocol outcome: No protocol change.**
 
 ## Flow C re-review attempt — 2026-11-29, #158: blocked by access (history)

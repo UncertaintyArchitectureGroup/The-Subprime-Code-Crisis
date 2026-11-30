@@ -31,7 +31,7 @@ A source appearing here is not automatically peer reviewed, independently valida
 ### P-2026-04 — Firm software production and review
 
 - Fiona Chen & James Stratton. [*Artificial Intelligence in the Firm: Bottlenecks in Software Production*](https://fion.ac/jellyfish.pdf). Job Market Paper, **19 November 2026 edition** (current at the URL); first version 7 January 2026; the 4 August 2026 edition, reviewed earlier, is kept as history.
-- Status: working/job-market paper; completed peer review or journal acceptance not established. The [version-pinned brief](evidence/primary/2026-chen-stratton-firm-production.md) records the 19 November edition (122 pages, read from a maintainer-supplied text extract) and the 78-page 4 August edition, observational firm design, coding/completion and review-process measures, uncertainty and reporting limits. Elapsed merge time is not active review labor or competent ownership; source-processing states remain in the registry.
+- Status: working/job-market paper; completed peer review or journal acceptance not established. The [version-pinned brief](evidence/primary/2026-chen-stratton-firm-production.md) records the 19 November edition (122 pages, read from a maintainer-supplied text extract and checked against the maintainer-supplied PDF, including its event-study plots) and the 78-page 4 August edition, observational firm design, coding/completion and review-process measures, uncertainty and reporting limits. Elapsed merge time is not active review labor or competent ownership; source-processing states remain in the registry.
 
 ### P-2026-01 — Writing Code vs. Shipping Code
 

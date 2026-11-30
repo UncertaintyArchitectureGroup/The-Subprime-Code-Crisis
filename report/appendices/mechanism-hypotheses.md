@@ -617,11 +617,18 @@ share of PRs with a comment rise by marginally insignificant amounts; reviewer
 participation is not reported; Jira bug reports show no significant change.
 These are elapsed-time and process observations, not active labor, actual
 defects, quality effectiveness or demonstrated ownership. Assistant estimates do
-not show significant changes on these review margins. Adoption is observational
+not show significant increases on these review margins; the share of their PRs
+with a comment falls (−5.7 pp, interval excluding zero; App. Figure A14D). Adoption is observational
 and earlier among larger firms; the text states a pre-trend test result only for
-added lines (p = 0.624); the merge-time and backlog event studies (Figure 7A–B)
-plot pre-period coefficients from month −8 that could not be inspected from the
-text extract, and only the Figure 7C–D decomposition has no pre-period. The source's model reads the waits as
+added lines (p = 0.624). In the merge-time event study (Figure 7A, inspected in
+the PDF on 2026-11-30) every pre-adoption coefficient is negative, from about
+−0.4 to −0.5 days at months −8 to −5 to −0.15 at month −2, an upward drift with
+two of seven 95% intervals excluding zero; part of the increase may therefore
+continue an existing trend. The increase is also relative to not-yet-adopting
+firms, few of which remain by mid-2026 (Figure 2B): in the raw descriptives,
+adopters' own average merge time is slightly lower after adoption than before
+(2.36 against 2.49 days; App. Figure A6). The backlog event study (Figure 7B) is flat before
+adoption, and the Figure 7C–D decomposition has no pre-period. The source's model reads the waits as
 a capacity constraint and the longer post-comment time as lower code quality; it
 measures that quality channel by the share of PRs drawing a comment, and it does
 not identify review saturation or prove that AI review is ineffective.
@@ -868,7 +875,7 @@ The May PDF supplied with the task is the 97-page May edition, not the accepted 
 | H0-B/REV-1: complementary review work constrains translation | This packet's most direct review-process evidence, beyond a coding/release count gap: longer waits before a first reviewer comment and longer time after it. The joint pattern makes a review-related explanation worth testing. | Independently measured service demand/capability and mediation between exposure, review effort/waiting and accepted useful completion. |
 | ALT-3: changed work or review standards explain the process | Still possible. More comments and longer post-comment time need not mean more defects; the change-request rise is marginally insignificant and Jira bug reports do not rise; comparable PR size would not establish comparable difficulty or correctness. | Task/risk/standard-adjusted completion, handling of never-merged PRs and active effort by role. |
 | ALT-2/1: reallocation or automation absorbs additional work | The model infers a shift of labor toward review; that is a model estimate, not an observed adaptation. Adequate ownership and a settled long-run workflow were not tested. | Within-team trajectories, actual substitutions and all relevant outcomes before/after the adaptation. |
-| ALT-5: adoption selection or pre-existing changes | Nonrandom adoption (larger firms earlier); a pre-trend check is reported only for added lines, and the review decomposition shows no pre-period at all. The 4 August edition's plots showed pre-period movement. | Credible timing/assignment checks across review and completion, not just coding. |
+| ALT-5: adoption selection or pre-existing changes | Nonrandom adoption (larger firms earlier); a pre-trend check is reported only for added lines. In the plots (inspected in the PDF, 2026-11-30), merge time drifts upward before adoption, with every pre-period coefficient negative and two of seven intervals excluding zero, so part of the merge-time increase may continue an existing trend; backlog size and PRs opened are flat before adoption, and resolved issues drift upward within their intervals. Adopters' own average merge time does not rise in the raw descriptives (App. Figure A6: 2.49 to 2.36 days), so the merge-time estimate is a contrast with not-yet-adopters, few of whom remain by mid-2026 (Figure 2B). The review decomposition shows no pre-period at all. The 4 August edition's plots showed similar pre-period movement. | Credible timing/assignment checks across review and completion, not just coding. |
 
 **Coverage and conclusion.** The coding estimates and review observations support further investigation; significance of one estimate and nonsignificance of another do not test their difference. ALT-4 is outside these process outcomes. H0-C, persistent H0-D, complete ownership, ALT-6a and the added value of an H0-R remedy remain unanswered. Next: Q1, [#93](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/93)/#95. Do not rename elapsed days, including the authors' "active review" period, "reviewer-hours."
 
@@ -1288,13 +1295,27 @@ issues. Jira bug reports show no significant change. The row stays `Supports` /
 `Moderate`: the contrast still compares activity with a later-stage completion
 proxy, not correct accepted useful change; the edition supplies no test of the
 difference (the month-12 issue upper bound lies inside the PR interval); the text
-states a pre-trend result only for added lines (the completion event study's
-pre-period coefficients are plotted but could not be inspected from the extract); and the estimand changed from pooled to
+states a pre-trend result only for added lines (in the plots, inspected in the
+PDF on 2026-11-30, PRs opened are flat before adoption, while resolved issues
+drift upward from about −0.15 to near zero with every interval including zero,
+so, in the brief's linear-extension illustration (not a test or an authors' result), a continued drift would account for much of the month-12 issue estimate);
+and the estimand changed from pooled to
 month-12 coefficients. The reasons the verdict was not raised after #146 (no
 family measures correct accepted change; NBER's outcome populations differ;
 ALT-3 and ALT-5 remain live) are not affected by the new edition, so no change
 is proposed. The source's state stays `Needs re-review` in this change because
 its registry identity changed ([#158 part 2 record](../../governance/reviews/issue-158-2026-11-29-part-2-implementation.md)).
+
+**Update after the #158 Chen–Stratton final verification, 2026-11-30:** the
+maintainer supplied the 19 November PDF, and its event-study plots were read
+(pre-period wording above updated; readings in the
+[brief](../../evidence/primary/2026-chen-stratton-firm-production.md#research-question-design-and-identification)).
+For COD-1 they do not weaken the row: PRs opened are flat before adoption,
+while commits and resolved issues drift upward within their intervals, which
+would shrink the completion estimate more than the PR estimate. COD-1 keeps
+**Provisional support** and the row stays `Supports` / `Moderate`. P-2026-04 is
+proposed `Reviewed brief` / `Verified` / 2026-11-30 in that change
+([record](../../governance/reviews/issue-158-2026-11-30-chen-stratton-final-implementation.md)).
 
 **Evidence matrix — COD-1 — verdict: Provisional support**
 
@@ -1501,12 +1522,16 @@ the second called "active review" by the authors, and their SEs are not
 printed. Comments per PR rise 38.6%; formal change requests (+1.07 pp on 2.77%)
 and the share of PRs with a comment rise by marginally insignificant amounts;
 reviewer participation is no longer reported. Assistants show no significant
-change on these margins. The row stays `Supports` / `Moderate`. The new
+increase on these margins (their share of PRs with a comment falls, App. Figure
+A14D, read 2026-11-30). The row stays `Supports` / `Moderate`. The new
 decomposition gives direct elapsed-time evidence that waiting, not only
 post-review iteration, lengthens, which fits the component's scope. Against it:
-the text states a pre-trend result only for added lines, the merge-time event
-study's pre-period coefficients (Figure 7A, from month −8) could not be inspected
-from the text extract, the decomposition has no pre-period at all, the merge-time baseline halved between editions
+the text states a pre-trend result only for added lines; in the merge-time event
+study (Figure 7A, inspected in the PDF on 2026-11-30) every pre-adoption
+coefficient is negative and they drift upward toward adoption, with two of seven
+95% intervals excluding zero, so part of the increase may continue an existing
+trend (the backlog event study is flat before adoption); the decomposition has
+no pre-period at all; the merge-time baseline halved between editions
 without explanation, and the source's state stays `Needs re-review` in this
 change. Whether the component's verdict should change after the source is
 verified is a separate decision, recorded as a proposal for the maintainer in
@@ -1524,10 +1549,41 @@ reports do not rise, stricter review standards remain a source-native
 alternative, and no ownership outcome is measured.
 
 *REV-2.* The row stays `Cannot distinguish` / `Weak`: 79.1% of firms had used AI
-review tools by July 2026, and 23.3% of comments and 10.8% of PRs involve AI;
+review tools by July 2026, and the text reports 23.3% of comments and 10.8% of
+PRs involving AI (Figure 8B plots about 24.7% and 13.2%; the source does not
+reconcile them);
 this is descriptive uptake, not an evaluation of the specified remedy. The METR
 rows are unchanged; that source's v4 appendices H.7–J, read in #158 part 2,
 change nothing used here.
+
+**Update after the #158 Chen–Stratton final verification, 2026-11-30:** the
+maintainer supplied the 19 November PDF, and its event-study plots were read
+(pre-period wording above updated; readings in the
+[brief](../../evidence/primary/2026-chen-stratton-firm-production.md#research-question-design-and-identification)).
+Merge time (Figure 7A) drifts upward before adoption: all seven pre-period
+coefficients are negative, and two of seven intervals exclude zero. Backlog
+size (Figure 7B) is flat. The plotted month-12 intervals of the decomposition
+(Figure 7C) exclude zero for both the wait (about +0.50 to +2.84 days) and the
+post-comment time (about +0.77 to +3.88 days), and the plotted comments-per-PR
+interval (Figure 7D) excludes zero. Every Review verdict and matrix row is
+retained. The row's scope is an association, and `Moderate` already reflects
+the observational design. The merge-time drift explains part of the month-12
+estimate under a linear continuation, not all of it. It weakens a causal
+reading, so the conditional proposal to raise this component to the
+triangulated plausibility verdict is not supported on present evidence (see the
+[record](../../governance/reviews/issue-158-2026-11-30-chen-stratton-final-implementation.md)).
+P-2026-04 is proposed `Reviewed brief` / `Verified` / 2026-11-30 in that change.
+*Inventory addition, 2026-11-30:* every other figure and table of the PDF was
+then read ([figure inventory](../../evidence/primary/2026-chen-stratton-firm-production.md#figure-and-table-inventory-19-november-2026-edition-pdf-read-2026-11-30)). Three readings qualify sentences above,
+which are corrected: adopters' raw average merge time does not rise (App.
+Figure A6), so the merge-time increase is relative to not-yet-adopters;
+assistants reduce the share of PRs with a comment (App. Figure A14D), so their
+review estimates show no significant increase rather than no change; and Figure
+8B plots higher AI-review shares than the text. Merge time also rises about
+equally across take-up terciles (App. Figure A24), which bears on the
+demand/capacity mechanism but is not used here. Every verdict and matrix row is
+retained; whether these readings call for a weaker REV-1 process row is a
+follow-up for #146 (C1).
 
 **Evidence matrix — REV-1 (review-process component) — verdict: Provisional support**
 

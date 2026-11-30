@@ -28,6 +28,8 @@
 - 2026-11-29: #158 part 2: METR v4 Appendices H.7–J read from the maintainer's full PDF (nothing affects uses); P-2025-02 proposed `Reviewed brief` / `Verified` / 2026-11-29 (same-PR). P-2026-04 re-reviewed against the 19 November edition from a maintainer text extract (month-12 estimates: PRs +35.7%, merge time +56.1% on 3.56 days); every use updated; stays `Needs re-review` (registry identity changed). Verdicts retained.
 - 2026-11-30: #146 final verification (branch `issue-146-c1-final-verification`, from `main` `84d32ed`): the seventeen sources reset by PR #159 are proposed `Verified / 2026-11-30` after an end audit against current `main` and live version checks (none changed); [record](reviews/issue-146-2026-11-30-final-verification-implementation.md). Independent review pending.
 
+- 2026-11-30: #158 Chen–Stratton final (branch `issue-158-chen-stratton-final`, from `main` `64f5096`): maintainer PDF (SHA256 `56cdeb6d…`) matches the #161 extract; plots read. Figure 7A merge time drifts upward before adoption (all pre-period coefficients negative; 2 of 7 intervals exclude zero); 7B backlog flat. Uses updated; verdicts and rows retained; REV-1 `Plausible — triangulated` proposal not advanced. P-2026-04 proposed `Reviewed brief` / `Verified` / 2026-11-30 (same-PR); [record](reviews/issue-158-2026-11-30-chen-stratton-final-implementation.md). Independent review pending.
+
 ## Next actions
 
 - #146 next (2026-11-30): independent review of the final verification head (record `reviews/issue-146-2026-11-30-final-verification-review.md`); record-only commit; keep up to date with `main`; merge commit so the post-merge tree check applies.
