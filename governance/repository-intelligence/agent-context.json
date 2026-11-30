@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "a531d99363674f0bd46d7acaabefecb7a8655605983008062c95f57966f5ed16",
+    "digest": "a790154356342657bcc6c9d1fe29888b85700f1d0ab654e6fa065af4b14c23b8",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -785,6 +785,11 @@
         "sha256": "edc3daaa17233681f0b7759fc57a72b9abfd5b5757eb7c590cad7365032e9269"
       },
       {
+        "path": "governance/reviews/issue-146-2026-11-30-final-verification-review-4.md",
+        "identity_mode": "content",
+        "sha256": "b4ce45bdf562f6553857facdb3d1112b4b9ebeccfaf3ae7e27b551a14b7e3ddd"
+      },
+      {
         "path": "governance/reviews/issue-146-2026-11-30-final-verification-review.md",
         "identity_mode": "content",
         "sha256": "83bca3b575b6ecd6781fcdcb130186a97bc4981c6f8fcd4726e093169060fd3d"
@@ -1362,7 +1367,7 @@
       {
         "path": "governance/work-records/2026-11-30-issue-146-c1-final-verification.toml",
         "identity_mode": "content",
-        "sha256": "12fa996dc6c7fd056805cc49664fe66ef3bcff3dd14216701d943f1f3fe7c977"
+        "sha256": "90ee4d361e3877067b2258e67ca34ccce5531a87702d7b5d4b2008d1ba51966c"
       },
       {
         "path": "governance/work-records/README.md",
@@ -3811,6 +3816,13 @@
     {
       "path": "governance/reviews/issue-146-2026-11-30-final-verification-review-3.md",
       "title": "Issue #146 (C1) final verification — third independent review (correction round 2)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-146-2026-11-30-final-verification-review-4.md",
+      "title": "Issue #146 (C1) final verification — fourth independent review (correction round 3)",
       "instructions": [
         "AGENTS.md"
       ]
