@@ -230,3 +230,5 @@ the other fifteen sources and confirmed the corrected P-2025-10 surface.
   not acted on in this round.
 
 Next: independent review of this delta; then a record-only commit.
+
+Addendum to round 2: the `REFERENCES.md` note for P-2026-09 ("the tool-centric validation result") now reads "the longer validation in V1 (tool-centric) and V2 (CLI-orchestrated)", so it matches F-2.

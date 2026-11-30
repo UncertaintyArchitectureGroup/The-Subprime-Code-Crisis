@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "71350f60ed36ab6347ebe19e454a9b81c7c7e44bb9ad84b6de7a4de46510bf95",
+    "digest": "c0da331c1fb4a73043c1dfc1fffb2b61d99eb29ca4049f59af8dad53a0bece5a",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -97,7 +97,7 @@
       {
         "path": "REFERENCES.md",
         "identity_mode": "content",
-        "sha256": "afdaf884e3f210833a246b9e12fe035874a16ca0b9fce8bee6fe45992da19c00"
+        "sha256": "e59ce556a6b7247a936fd86ce8e77b2ffe609c9c04d828ef18274066411f81a5"
       },
       {
         "path": "SCOPE.md",
@@ -772,7 +772,7 @@
       {
         "path": "governance/reviews/issue-146-2026-11-30-final-verification-implementation.md",
         "identity_mode": "content",
-        "sha256": "e1477e3ea21d626ab8f7dc4409da15813df06a8f7a0ca964e53d01b94640e6e9"
+        "sha256": "467a4711455ba88b87994886231c52ba60376a5ce0e25dcf7afc6028434b2434"
       },
       {
         "path": "governance/reviews/issue-146-2026-11-30-final-verification-rereview.md",
