@@ -1,0 +1,24 @@
+record_version = 1
+title = "Issue #54 / #163 Phase 3 steps 3-4: pilot design for modules P (public repositories) and B (controlled task experiment)"
+primary_flow = "Maintainer-approved governance change procedure (#163 Phase 3); no Flow A-E. A research design, not evidence: no data, source or verdict"
+human_decision = "On 2026-11-30 the maintainer stated that no own or partner team is available for data and approved the direction of a pilot built only from public data and open tasks (modules P and B), and the merge of #170 and #171 (messages in the maintainer's Claude project, relayed to this thread). #54 requires the design and an explicit proceed/defer decision before data collection; merging this section freezes the design, and a methods review by a human or a non-Claude model is still required before collection."
+independent_review = "Review unavailable"
+
+[changelog]
+decision = "Updated"
+reason = "Adds the frozen design of the #54 pilot (modules P and B) to the hypothesis register."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "reader-navigation", "doctrine", "repository-architecture", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
+
+[synchronization.non_applicable]
+governance = "No rule changes."
+contributor-guidance = "No contributor rule changes."
+reader-navigation = "The design is a subsection of the existing 'Proposed measurement handoff to #54' section, already reachable from the register."
+doctrine = "No principle, claim class or canonical term changed."
+repository-architecture = "No artifact role changed; the design lives in the hypothesis register."
+source-registry = "No source registered or changed; EvalPlus task sets and GH Archive are named as planned data, and any result enters through Flow A."
+evidence = "No evidence brief changed."
+evidence-indexes = "No evidence classification or index changed."
+references = "No source cited for a claim."
+protocols = "No protocol text changed."

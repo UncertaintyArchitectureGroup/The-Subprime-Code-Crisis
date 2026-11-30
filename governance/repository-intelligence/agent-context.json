@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "2bb1f58bd8d6cf7eee8f7a9f02f41b80f98b50c5177cdd76e43498aa387d40c8",
+    "digest": "e34d2a316a16e99c1761451fb82829f4942db40351dccd83fb0d925876bdf0d3",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -62,7 +62,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "8f1b56341ea49445d044bd2aac16f65743379fe0810b0eef49a85fb656a0664e"
+        "sha256": "c7b78fa2f465d84f1f283f61df85732b4e55fc820de8d5c07d70dd9b24ba8b29"
       },
       {
         "path": "CITATION.cff",
@@ -1465,6 +1465,11 @@
         "sha256": "af76a29c68bea7cba5cff82709b6a4c281a4953e8abab279d34c747030f20fb0"
       },
       {
+        "path": "governance/work-records/2026-11-30-issue-54-pilot-design-p-b.toml",
+        "identity_mode": "content",
+        "sha256": "4489f96da73c589fd92cb2c713691e594429d1f91315f65732aecc6f2ca39c8e"
+      },
+      {
         "path": "governance/work-records/README.md",
         "identity_mode": "content",
         "sha256": "23b6a23e11c7ef8791537c19f6d4b1161bf68208a0fdce39ace0e4168d1e3540"
@@ -1517,7 +1522,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "ccfb28bf9e1f36545b44e788d41ea5d759c7948e7e9606ed3d7bbd236ee0aa60"
+        "sha256": "51016d74cc40690e981a6656bea7350aa1a397e120ad7177b20034e15843ec64"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -4868,6 +4873,13 @@
     {
       "path": "governance/work-records/2026-11-30-issue-163-phase3-gap-map.toml",
       "title": "governance/work-records/2026-11-30-issue-163-phase3-gap-map.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-11-30-issue-54-pilot-design-p-b.toml",
+      "title": "governance/work-records/2026-11-30-issue-54-pilot-design-p-b.toml",
       "instructions": [
         "AGENTS.md"
       ]

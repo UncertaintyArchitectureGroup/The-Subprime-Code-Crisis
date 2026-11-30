@@ -2420,3 +2420,80 @@ Compare useful releases/accepted outcomes with implementation, verification/rewo
 | **S3: adverse** | Persistent waits, rework or escaped defects with worse comparable delivery/effort | Investigate H1–H5 and alternatives before attributing causality or selecting a control |
 
 Chapter6 remains a thought experiment. No data, effect sizes, scenario probabilities or pilot conclusions have been produced for these tests.
+
+### Pilot design for #54: modules P and B
+
+Design recorded on 2026-11-30 under #163 Phase 3. The design is frozen when this
+section is merged. Any later change is listed below it as a dated deviation, with
+its reason, before any result is read. No data have been collected and no result
+exists. The questions come from the
+[C1 evidence gap map](#evidence-gap-map--c1-code-review-test). No team, partner
+or private data source is available, so the pilot uses only public data and open
+tasks. Team-level modules (the REV-1 demand/capacity mechanism, COD-2 and REV-2)
+are deferred until a team with access to its own Git, PR, CI and tracker data
+exists; until then those hypotheses stay without a primary test, which is a
+stated limit, not a pending result.
+
+Results enter the repository like any source: a registered source, a reviewed
+brief, matrix rows and independent review. A result changes no verdict by itself.
+A methods review by a human or a non-Claude model, required by #54, is still
+needed before data collection starts.
+
+**Module P — public repositories (COD-1; REV-1 review-process pre-trend).**
+
+- Question: in public repositories that adopt an AI coding assistant, do merged
+  changes that are not later reverted or fixed grow more slowly than opened PRs,
+  relative to repositories that have not yet adopted? Does review elapsed time
+  drift before adoption?
+- Population: public GitHub repositories with at least 20 merged PRs per month
+  in the 12 months before adoption, from GH Archive public event data.
+- Adoption signal, dated by its first commit on the default branch: a committed
+  assistant instruction file (`.github/copilot-instructions.md`, `CLAUDE.md`,
+  `AGENTS.md`, `.cursorrules` or `.cursor/rules/`) or a commit trailer naming an
+  AI assistant. Adoption dates between 2024-01-01 and 2025-12-31. This signal
+  records visible configuration, not measured use.
+- Comparison: repositories that have not yet adopted at the same calendar month
+  (staggered adoption, event study with leads and lags).
+- Outcomes per repository-month: PRs opened; clean merges, meaning merged PRs not
+  reverted and with no later PR referencing them as a fix within 90 days; the
+  ratio of clean merges to PRs opened; median submission-to-merge time.
+- Window: 12 months before and 12 months after adoption.
+- Primary contrast: change in the clean-merge ratio after adoption. A change of
+  at least 10% of the pre-adoption ratio is treated as meaningful; a smaller one
+  is reported with its interval and not called "no effect".
+- Pre-trend test: joint test of the pre-adoption coefficients for each outcome,
+  reported before the post-adoption estimates.
+- Sample: target 300 adopting and 300 not-yet-adopting repositories. If fewer
+  than 100 adopting repositories meet the criteria, only descriptive results are
+  reported.
+- What it cannot show: correctness beyond the revert and fix proxies; review
+  effort, capacity or ownership; actual assistant use.
+
+**Module B — controlled task experiment (TST-1).**
+
+- Question: do tests generated together with the code miss more requirement
+  violations than tests generated from the specification alone?
+- Tasks: the public EvalPlus task sets (HumanEval+ and MBPP+), whose extended
+  hidden tests serve as the independently grounded check.
+- Conditions, per task:
+  - J (joint): one agent session writes the solution and its tests from the
+    specification.
+  - I (independent): a separate session, without seeing any solution, writes
+    tests from the specification only.
+- Executor: one AI agent, model and version fixed and recorded before the run,
+  temperature 0. No people take part, so no consent is needed. Results describe
+  that model on these tasks, not team delivery.
+- Outcome: among solutions that fail the hidden extended tests (a real
+  requirement violation), the share that pass the J tests against the share that
+  pass the I tests. This is the miss rate.
+- Analysis: paired by task; difference in miss rates with a 95% interval
+  (McNemar test). A difference of at least 10 percentage points is treated as
+  meaningful.
+- Stop rule: if fewer than 50 solutions fail the hidden tests, the comparison is
+  underpowered and is reported as descriptive only.
+- What it cannot show: whether shared-assumption errors are common in real
+  delivery, or whether they rise with AI adoption in teams.
+
+**Reading the results.** Module P reads against scenarios S1–S3 above. Module B
+supports TST-1 within scope if J misses more by the margin above, weakens it if
+I misses as many or more, and is uninformative if underpowered.
