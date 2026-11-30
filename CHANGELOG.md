@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-11-30 — #163 Phase 3: C1 evidence gap map
+
+- The hypothesis register gains an evidence gap map for C1 (Code, Review, Test) under *System model and summaries of findings*: for each matrix, the outcome the hypothesis needs, the counts of supporting, weakening and non-distinguishing rows, the strongest test public evidence gives, what it cannot tell apart, and the route.
+- It lists the hypotheses that need primary data: COD-2, REV-1 (demand/capacity mechanism and quality/ownership consequences), REV-2 and TST-1, with COD-1 and TST-2 needing data for their direct tests. Only REV-1's review-process component may be settled from public evidence. These are the candidate questions for the #54 pilot design, which is a separate maintainer decision.
+- No verdict, matrix row, assessment line or source state changed.
+
 ## 2026-11-30 — #163: certainty floor and Phase 2b review follow-ups
 
 - Follow-ups from the Phase 2b independent review and the Codex note on #169. Certainty stops at `Very low`: reasons beyond the floor stay listed, so an assessment starting at `Low` may name two reasons and one starting at `Very low` may name any. The validator caps the required reduction at the levels available, with a test.

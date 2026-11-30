@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "2179aebfdcd3eda89691b42d442d8419add1c1f62fb2d0b43a73ab48414e6e5e",
+    "digest": "cccaef9a4297be31dfa9ac8b9a4d1ae7a97625629477f972ca654b5e00449364",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -62,7 +62,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "8a82c8ccda55fb7eedbdbcb169aec3e14a68fae5daf72259250baf91b4caacd3"
+        "sha256": "deee449015cb7e755b2cb35ab1097bb7f2132907d49085b2dd4b9dff6da886a3"
       },
       {
         "path": "CITATION.cff",
@@ -1450,6 +1450,11 @@
         "sha256": "3294380eac23c7337248a01ba6f84051cb6a602536521056bfe2c82cbe9cb6a7"
       },
       {
+        "path": "governance/work-records/2026-11-30-issue-163-phase3-gap-map.toml",
+        "identity_mode": "content",
+        "sha256": "7a2dd0e74a54a63db3ac1e2d11f79761956a4c287b99cb1bab5d0e09714d6b3c"
+      },
+      {
         "path": "governance/work-records/README.md",
         "identity_mode": "content",
         "sha256": "23b6a23e11c7ef8791537c19f6d4b1161bf68208a0fdce39ace0e4168d1e3540"
@@ -1502,7 +1507,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "252fb1f499c7d343f28ee42a08398e1c2d7e8aa74ebac2d6cc4920cc8b115559"
+        "sha256": "ca8d22405732eead0b0bdf5ab043b9678748e8c9282119ad6da91a4c4c9c9c27"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -4832,6 +4837,13 @@
     {
       "path": "governance/work-records/2026-11-30-issue-163-phase3-cleanup.toml",
       "title": "governance/work-records/2026-11-30-issue-163-phase3-cleanup.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-11-30-issue-163-phase3-gap-map.toml",
+      "title": "governance/work-records/2026-11-30-issue-163-phase3-gap-map.toml",
       "instructions": [
         "AGENTS.md"
       ]
