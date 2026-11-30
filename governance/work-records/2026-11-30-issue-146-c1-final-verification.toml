@@ -1,7 +1,7 @@
 record_version = 1
 title = "Issue #146 (C1): final verification of the seventeen register sources reset in PR #159"
 primary_flow = "Flow D — final verification, separate final verification PR path, for D-2025-11, P-2023-03, P-2024-03, P-2025-10, P-2025-11, P-2025-12, P-2025-13, P-2025-14, P-2026-07, P-2026-08, P-2026-09, P-2026-10, P-2026-12, P-2026-13, P-2026-14, P-2026-15 and P-2026-16: end audit of every use against main at 84d32ed (after PRs #160 and #161), version check of each source on 2026-11-30, and the proposed Integration audit = Verified, Last verified = 2026-11-30 in registry and briefs"
-human_decision = "Maintainer Edition 1 direction on #143 of 2026-11-29 (https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/143#issuecomment-7255882585 and governance/memory.md, Edition 1 target), which names C1 #146 with its per-cluster Flow D reset and end verification; #146 AC-4 owns the end audit. The maintainer's standing instruction is to merge after a Confirmed independent review and green CI. This PR changes only source states and dates; no report, protocol or verdict change awaits approval."
+human_decision = "Maintainer Edition 1 direction on #143 of 2026-11-29 (https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/143#issuecomment-7255882585 and governance/memory.md, Edition 1 target), which names C1 #146 with its per-cluster Flow D reset and end verification; #146 AC-4 owns the end audit. The maintainer's standing instruction is to merge after a Confirmed independent review and green CI. Besides source states and dates, this PR changes P-2025-10 and P-2025-13 Current use, wording about P-2026-09 in three register sentences, the registry support-limit cells for P-2025-13 and P-2026-09, the P-2026-09 brief title and its REFERENCES.md note (review corrections); no figure, matrix row, protocol or verdict changes, so nothing awaits approval."
 # Pre-review placeholder. This head introduces Verified transitions (seventeen
 # sources -> Verified / 2026-11-30) while the independent review of this head is
 # still to be recorded at
@@ -11,6 +11,8 @@ human_decision = "Maintainer Edition 1 direction on #143 of 2026-11-29 (https://
 # therefore expected to fail on this head by design (status-model.md, same-PR
 # final verification, automated consistency checks).
 independent_review = "Corrections required"
+# Review 3 (head 04d963b): F-1/F-2 resolved; N-1 (stale non_applicable.references and
+# human_decision wording) corrected in the next commit.
 # Correction round 1 (2026-11-30): two Codex P1 findings on PR #164; value reset
 # until the repeat review confirms the corrected head.
 # Correction round 2 (2026-11-30): the repeat review returned Corrections required
@@ -34,5 +36,4 @@ doctrine = "No term, claim class or claim boundary changes; DOCTRINE.md and GLOS
 repository-architecture = "Uses the existing registry, brief and review-record layers."
 reader-navigation = "No route, section or anchor that any file links to changes; README.md and chapter navigation are unchanged."
 evidence-indexes = "No classification or index entry changes; the primary and documentary indexes carry no source states."
-references = "No bibliography entry changes; the REFERENCES.md lines for the seventeen are unchanged since PR #159."
 protocols = "No protocol relies on these sources; protocol outcome No protocol change for every source."

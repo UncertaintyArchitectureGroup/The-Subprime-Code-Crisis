@@ -232,3 +232,9 @@ the other fifteen sources and confirmed the corrected P-2025-10 surface.
 Next: independent review of this delta; then a record-only commit.
 
 Addendum to round 2: the `REFERENCES.md` note for P-2026-09 ("the tool-centric validation result") now reads "the longer validation in V1 (tool-centric) and V2 (CLI-orchestrated)", so it matches F-2.
+
+## Correction round 3 (2026-11-30)
+
+Review 3 (`issue-146-2026-11-30-final-verification-review-3.md`, head 04d963b) resolved F-1 and F-2 and found N-1 in the work record. `[synchronization.non_applicable].references` claimed that `REFERENCES.md` was unchanged, and `human_decision` said that only states and dates change. The `references` entry is removed, because `REFERENCES.md` line 161 changed. The last sentence of `human_decision` now lists the review corrections this PR makes.
+
+Next: independent review of this delta; then a record-only commit.

@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "c0da331c1fb4a73043c1dfc1fffb2b61d99eb29ca4049f59af8dad53a0bece5a",
+    "digest": "a531d99363674f0bd46d7acaabefecb7a8655605983008062c95f57966f5ed16",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -772,12 +772,17 @@
       {
         "path": "governance/reviews/issue-146-2026-11-30-final-verification-implementation.md",
         "identity_mode": "content",
-        "sha256": "467a4711455ba88b87994886231c52ba60376a5ce0e25dcf7afc6028434b2434"
+        "sha256": "fcb5b01578aa6b6b84f8c2102458d78a4992489306d47bfc69f8281fc1f53ce3"
       },
       {
         "path": "governance/reviews/issue-146-2026-11-30-final-verification-rereview.md",
         "identity_mode": "content",
         "sha256": "7f73ea38e663a5fc28c00786740df50187b0d477ffa726eff266f2794f8366de"
+      },
+      {
+        "path": "governance/reviews/issue-146-2026-11-30-final-verification-review-3.md",
+        "identity_mode": "content",
+        "sha256": "edc3daaa17233681f0b7759fc57a72b9abfd5b5757eb7c590cad7365032e9269"
       },
       {
         "path": "governance/reviews/issue-146-2026-11-30-final-verification-review.md",
@@ -1357,7 +1362,7 @@
       {
         "path": "governance/work-records/2026-11-30-issue-146-c1-final-verification.toml",
         "identity_mode": "content",
-        "sha256": "c5abc36ab641e1efe4fd949a37c19ec9d744261f3289be2347fdef52e84ca83b"
+        "sha256": "12fa996dc6c7fd056805cc49664fe66ef3bcff3dd14216701d943f1f3fe7c977"
       },
       {
         "path": "governance/work-records/README.md",
@@ -3799,6 +3804,13 @@
     {
       "path": "governance/reviews/issue-146-2026-11-30-final-verification-rereview.md",
       "title": "Issue #146 (C1) final verification — repeat independent review",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-146-2026-11-30-final-verification-review-3.md",
+      "title": "Issue #146 (C1) final verification — third independent review (correction round 2)",
       "instructions": [
         "AGENTS.md"
       ]
