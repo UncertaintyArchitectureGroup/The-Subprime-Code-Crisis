@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "03b933f320bd0fd4a294cc6108b0b4cfe00ac18f73457eb72981b7171ec793c4",
+    "digest": "b25169aa139337e89f16a7b59473fb30621bbcb13a51b5c384c532ef32d236a0",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -943,6 +943,11 @@
         "path": "governance/reviews/issue-163-2026-11-30-phase3-cleanup-review-1.md",
         "identity_mode": "content",
         "sha256": "ba775714490a237761dbf495840731d2812c5f42636e37fe9e11249e582d7c18"
+      },
+      {
+        "path": "governance/reviews/issue-163-2026-11-30-phase3-gap-map-review-1.md",
+        "identity_mode": "content",
+        "sha256": "a52621d495dd8472e23d6a125839452bea5319a61b335cfc8c3f21993242d928"
       },
       {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
@@ -4130,6 +4135,13 @@
     {
       "path": "governance/reviews/issue-163-2026-11-30-phase3-cleanup-review-1.md",
       "title": "Issue #163 Phase 3 cleanup — independent review 1 (head 5fb350c)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-163-2026-11-30-phase3-gap-map-review-1.md",
+      "title": "Issue #163 Phase 3 gap map — independent review 1 (head 277223a)",
       "instructions": [
         "AGENTS.md"
       ]
