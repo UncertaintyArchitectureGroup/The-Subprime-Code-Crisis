@@ -2446,9 +2446,10 @@ needed before data collection starts.
   relative to repositories that have not adopted? Does review elapsed time drift
   before adoption?
 - Population: public GitHub repositories with at least 20 PRs opened in every
-  month of one fixed calendar baseline window, 2023-07-01 to 2024-06-30, applied
-  identically to adopting and comparison repositories and excluded from the
-  estimation window. Dependency-update bot PRs are excluded from all counts; PRs
+  month of one fixed calendar baseline window, 2022-07-01 to 2023-06-30, applied
+  identically to adopting and comparison repositories. The window ends before the
+  earliest pre-adoption month (2023-07 for the 2024-07 cohort), so every cohort
+  has 12 leads outside it, and it is excluded from the estimation window. Dependency-update bot PRs are excluded from all counts; PRs
   opened by AI agent accounts are kept. The rule uses PRs opened, not merged, so
   that it does not select on the outcome.
 - Adoption signal, dated by its first commit on the default branch: a committed
@@ -2464,8 +2465,11 @@ needed before data collection starts.
   reported; no contributor is identified.
 - Comparison: repositories meeting the same population rule that show no signal
   by the extraction date (never-signal), plus adopting repositories in the months
-  before their own adoption (not yet adopted). Unit: repository-month; standard
-  errors clustered by repository.
+  before their own adoption (not yet adopted). Repositories whose first signal
+  falls before 2024-07-01 are excluded; those whose first signal falls after
+  2025-06-30 are used as not yet adopted only in months before their signal.
+  Repository-months with no PRs opened are kept for PRs opened and have no
+  ratio. Unit: repository-month; standard errors clustered by repository.
 - Estimator: each adoption-month cohort is compared only with not-yet-adopting
   and never-signal repositories in the same calendar months, and the cohort
   estimates are then averaged by event month. A pooled two-way fixed-effects
@@ -2481,12 +2485,20 @@ needed before data collection starts.
   merged PR in the same repository names it by number or commit hash together
   with a fix keyword. The exact patterns are written down before extraction.
   Before any outcome is read, 200 flagged and 200 unflagged merges, half before
-  and half after adoption, are labelled by hand; precision and recall are
-  reported for each period. If they differ between periods by more than 10
-  points, the fix proxy is dropped and reverts alone are used. PRs closed
+  and half after adoption (calendar halves of the estimation window for
+  never-signal repositories), are labelled by hand; precision and recall are
+  reported for each period and for adopters against comparators. If they differ
+  between periods by more than 10 points, the fix proxy is dropped and reverts
+  alone are used. The reverts-only ratio is reported as a fixed sensitivity
+  analysis in every case. PRs closed
   unmerged stay in the denominator.
+- Trigger condition: COD-1 is about a gain in candidate activity outrunning the
+  gain in correct accepted change. The support and weakening readings below
+  apply only if PRs opened rise after adoption relative to comparators, averaged
+  over months 1–12, with an interval excluding zero. Otherwise the result is
+  reported as non-activation in this setting, neither support nor weakening.
 - Primary contrast: change in the clean-merge ratio after adoption, averaged
-  over months 1–12. COD-1 predicts a fall. A fall of at least 10% of the
+  over months 1–12. COD-1 predicts a fall. Given the trigger, a fall of at least 10% of the
   pre-adoption ratio, with an interval excluding zero, supports COD-1 at the
   proxy level in this setting. An interval that excludes a 10% fall weakens it
   in this setting. Anything else is reported with its interval and is not called
@@ -2508,14 +2520,14 @@ needed before data collection starts.
   PRs, whose mix can change. Results are also reported by signal type
   (instruction file or commit trailer; assistant named).
 - Sample: target 300 adopting and 300 never-signal repositories. If fewer than
-  100 adopting repositories meet the criteria, only descriptive results are
-  reported. Before any post-adoption outcome is read, a simulation on the
+  100 adopting or fewer than 100 never-signal repositories meet the criteria,
+  only descriptive results are reported. Before any post-adoption outcome is read, a simulation on the
   pre-adoption months states the detectable change in the ratio.
 - What it cannot show: correctness beyond the revert and fix proxies; review
   effort, capacity or ownership; actual assistant use. It is not the direct
   COD-1 test named in the gap map (an independently assessed correct and
   accepted change measure in two independent settings): it is one setting,
-  public GitHub, with a proxy, so at best it adds a stronger straw in the wind.
+  public GitHub, with a proxy, so at best it is a straw in the wind.
 
 **Module B — controlled task experiment (narrower than TST-1).**
 
@@ -2546,10 +2558,12 @@ needed before data collection starts.
   excluded from detection and reported per condition as a false-alarm rate. The
   miss rate of a condition is the share of the failing set that passes all of
   that condition's valid tests.
-- Shared-assumption check: for each missed failing solution, record whether a J
-  test asserts the solution's wrong behaviour, meaning the test fails on the
-  reference solution. This identifies a shared assumption separately from the
-  miss.
+- Shared-assumption check: for every solution in the failing set and for both
+  conditions, record whether a test asserts the solution's wrong behaviour,
+  meaning the test fails on the reference solution. This identifies a shared
+  assumption independently of whether the solution was missed.
+- Empty test sets: a condition with no valid tests for a task passes vacuously
+  and counts as a miss; the number of such tasks is reported per condition.
 - Secondary measure: both test sets are also run against a fixed set of
   known-wrong solutions per task, to separate tests fitted to their own solution
   from tests that are weaker in general.
@@ -2566,9 +2580,11 @@ needed before data collection starts.
   tests, so the result describes this model on possibly memorised tasks.
   Temperature 0 does not guarantee identical reruns; one run per task is
   recorded with its date, and a model that does not expose temperature is run at
-  its default with that noted.
+  its default with that noted. Single-pass generation without execution is not
+  agentic practice, where agents usually iterate until their tests pass; the
+  result does not describe that loop.
 
-**Reading the results.** Module P reads by the primary-contrast rule above. It
+**Reading the results.** Module P reads by the trigger condition and the primary-contrast rule above. It
 measures no effort or cost, so it can place a result only partly against
 scenarios S1–S3. Module B supports TST-1 within this scope if the J miss rate
 exceeds the I miss rate and the 95% interval of the difference lies above zero,
@@ -2579,5 +2595,5 @@ that result is non-activation or uninformative. Only an interval whose upper
 bound is below 10 percentage points is reported as "no meaningful session
 effect for this model on these tasks". A nonsignificant difference is not
 equivalence. Fewer than 50 failing solutions is descriptive only; at 50 pairs
-the power to detect 10 points is roughly 25–35%, so results near the floor are
-reported as imprecise.
+the power to detect 10 points is at most about 35%, and lower when discordant
+pairs run both ways, so results near the floor are reported as imprecise.

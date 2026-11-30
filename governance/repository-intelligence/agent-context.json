@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "ab31167c902b246ae86f4d59b86db85eb26004f4f979bb5978c9b4961193542b",
+    "digest": "131fe384b98245c5a5aa9d9fa6ef95dd9fdf3ff842f2af0d97e1ddccb78ef639",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -62,7 +62,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "02f866ca6aadda54eca9df5f6f576ef4482b23b860f2f0d59daacc71d0d87554"
+        "sha256": "69ac42e61130184d2d1de6941da01dcfdd74570bd10ee2ef29e54fa272a2d430"
       },
       {
         "path": "CITATION.cff",
@@ -995,6 +995,11 @@
         "sha256": "5dd3db322bba3a3f07692f3d0fcbb95e6f2fbe383da451872ef4eac71bd49629"
       },
       {
+        "path": "governance/reviews/issue-54-2026-11-30-pilot-design-review-2.md",
+        "identity_mode": "content",
+        "sha256": "3eea555a4d375bebf0ccf9e315672f403f19b8775b3a1fa867160e56c363ecdd"
+      },
+      {
         "path": "governance/reviews/issue-57-2026-10-20-productivity-audit.md",
         "identity_mode": "content",
         "sha256": "5d7498be8b55ef7ee49306363c123b323ad2083b9ce66529643b6f960f1cdf01"
@@ -1527,7 +1532,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "2f8e2fcc52536d95e8b31140205784e0e5fa2fd021dbecb4b713e3438fcc3dc4"
+        "sha256": "252efdd2fe714ab0c052613940b0e76b3dc96f0be623803b3cdaf8b4d0e82963"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -4220,6 +4225,13 @@
     {
       "path": "governance/reviews/issue-54-2026-11-30-pilot-design-review-1.md",
       "title": "Issue #54 pilot design (modules P and B) — independent methods review 1 (head a8d6ed1)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-54-2026-11-30-pilot-design-review-2.md",
+      "title": "Issue #54 pilot design (modules P and B) — independent methods review 2 (head 6e7c33a)",
       "instructions": [
         "AGENTS.md"
       ]
