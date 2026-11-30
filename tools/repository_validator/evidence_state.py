@@ -38,6 +38,7 @@ class BriefState:
     last_verified: str
     independent_review: str
     current_use: tuple[str, ...]
+    verification_id: str | None = None
 
 
 def parse_front_matter(text: str, path: str) -> BriefState:
@@ -73,6 +74,11 @@ def parse_front_matter(text: str, path: str) -> BriefState:
             )
         return value.strip()
 
+    def optional_string(name: str) -> str | None:
+        if name not in data:
+            return None
+        return string(name)
+
     def strings(name: str, *, allow_empty: bool = False) -> tuple[str, ...]:
         value = data.get(name)
         if not isinstance(value, list) or (not value and not allow_empty):
@@ -97,6 +103,7 @@ def parse_front_matter(text: str, path: str) -> BriefState:
         last_verified=string("last_verified"),
         independent_review=string("independent_review"),
         current_use=strings("current_use", allow_empty=True),
+        verification_id=optional_string("verification_id"),
     )
 
 
@@ -168,6 +175,8 @@ def validate_brief_state(
             errors.append("Verified requires a valid YYYY-MM-DD last_verified date")
     elif brief.last_verified != empty_date:
         errors.append(f"non-Verified brief requires last_verified = {empty_date}")
+    if brief.integration_audit != "Verified" and brief.verification_id is not None:
+        errors.append("non-Verified brief must not carry verification_id")
 
     for path in brief.current_use:
         problem = validate_repo_path(root, path)
@@ -255,8 +264,9 @@ def is_verification_event(
     verified`` date, or a changed integration surface on a source that stays
     ``Verified``. The date is not a version number: two verifications may carry
     the same date (#163, M1). What identifies the event is the change itself,
-    the work record that declares ``independent_review = "Confirmed"`` and the
-    reviewed head that the post-merge tree check compares.
+    brief's ``verification_id``, which must be new for every event (checked
+    by ``verification_id_errors``), the work record that declares
+    ``independent_review = "Confirmed"`` and the post-merge tree check.
     """
     if new.integration_audit != verified_status:
         return False
@@ -332,6 +342,11 @@ def validate_transition(
             errors.append("transition to Verified requires Reviewed brief")
         if new.last_verified == old.last_verified or new.last_verified == "—":
             errors.append("transition to Verified requires a new verification date")
+    if old.integration_audit == "Verified" and new.integration_audit == "Verified":
+        old_date = _parse_date(old.last_verified)
+        new_date = _parse_date(new.last_verified)
+        if old_date is not None and new_date is not None and new_date < old_date:
+            errors.append("Verified Last verified may not move to an earlier date")
     if (
         old.integration_audit == "Verified"
         and new.integration_audit == "Needs re-verification"
@@ -339,3 +354,24 @@ def validate_transition(
     ):
         errors.append("reset from Verified requires Last verified = —")
     return tuple(errors)
+
+
+def verification_id_errors(
+    old_brief: BriefState | None, new_brief: BriefState | None
+) -> tuple[str, ...]:
+    """Errors for a verification event's brief identifier (#163, M1).
+
+    Every verification event must carry a ``verification_id`` in the brief
+    front matter that differs from the one at the base. Reusing the previous
+    identifier means no new verification was recorded.
+    """
+    if new_brief is None:
+        return ("verification event requires a readable evidence brief",)
+    if new_brief.verification_id is None:
+        return ("verification event requires a new verification_id in the brief front matter",)
+    if old_brief is not None and old_brief.verification_id == new_brief.verification_id:
+        return (
+            "verification event requires a new verification_id; "
+            f"{new_brief.verification_id!r} is already recorded at the base",
+        )
+    return ()

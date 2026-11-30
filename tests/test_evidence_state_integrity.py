@@ -14,6 +14,7 @@ from tools.repository_validator.evidence_state import (
     validate_brief_state,
     validate_registry_current_use,
     is_verification_event,
+    verification_id_errors,
     validate_transition,
 )
 
@@ -59,6 +60,7 @@ def brief(
     verified: str = "2026-07-27",
     independent: str = "Confirmed",
     current_use: tuple[str, ...] = ("README.md",),
+    verification_id: str | None = None,
 ) -> BriefState:
     return BriefState(
         path="evidence/primary/example.md",
@@ -68,6 +70,7 @@ def brief(
         last_verified=verified,
         independent_review=independent,
         current_use=current_use,
+        verification_id=verification_id,
     )
 
 
@@ -276,7 +279,66 @@ class EvidenceStateIntegrityTests(unittest.TestCase):
             "changed verified integration surface requires Last verified = —",
             validate_transition(old, new),
         )
-        self.assertEqual(validate_transition(old, new, EXEMPT), ())
+        self.assertEqual(
+            validate_transition(old, new, EXEMPT),
+            ("Verified Last verified may not move to an earlier date",),
+        )
+
+    def test_verified_date_may_not_move_earlier_on_unchanged_surface(self) -> None:
+        self.assertIn(
+            "Verified Last verified may not move to an earlier date",
+            validate_transition(record(), record(verified="2020-01-01")),
+        )
+
+    def test_verification_event_requires_verification_id(self) -> None:
+        self.assertEqual(
+            verification_id_errors(brief(), brief()),
+            ("verification event requires a new verification_id in the brief front matter",),
+        )
+
+    def test_verification_event_rejects_reused_verification_id(self) -> None:
+        errors = verification_id_errors(
+            brief(verification_id="issue-146-r3"), brief(verification_id="issue-146-r3")
+        )
+        self.assertEqual(len(errors), 1)
+        self.assertIn("requires a new verification_id", errors[0])
+
+    def test_verification_event_accepts_new_verification_id(self) -> None:
+        self.assertEqual(
+            verification_id_errors(
+                brief(verification_id="issue-146-r3"), brief(verification_id="issue-163-r1")
+            ),
+            (),
+        )
+        self.assertEqual(verification_id_errors(None, brief(verification_id="x")), ())
+
+    def test_verification_event_requires_readable_brief(self) -> None:
+        self.assertEqual(
+            verification_id_errors(None, None),
+            ("verification event requires a readable evidence brief",),
+        )
+
+    def test_non_verified_brief_must_not_carry_verification_id(self) -> None:
+        errors = validate_brief_state(
+            REPO_ROOT,
+            brief(integration="Needs re-verification", verified="—", verification_id="x"),
+            {},
+            ("Reviewed brief",),
+            ("Needs re-verification", "Verified"),
+            "—",
+        )
+        self.assertIn("non-Verified brief must not carry verification_id", errors)
+
+    def test_front_matter_parses_verification_id(self) -> None:
+        text = (
+            '+++\nsource_ids = ["P-2026-01"]\nevidence_review = "Reviewed brief"\n'
+            'integration_audit = "Verified"\nlast_verified = "2026-11-30"\n'
+            'independent_review = "Confirmed"\ncurrent_use = []\n'
+            'verification_id = "issue-163-r1"\n+++\n'
+        )
+        self.assertEqual(parse_front_matter(text, "x.md").verification_id, "issue-163-r1")
+        with self.assertRaises(EvidenceStateError):
+            parse_front_matter(text.replace('"issue-163-r1"', '""'), "x.md")
 
     def test_exempt_path_does_not_hide_other_surface_changes(self) -> None:
         old = record(current_use="`README.md`")
