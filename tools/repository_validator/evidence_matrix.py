@@ -660,6 +660,15 @@ def _validate_assessment(table, active_lines, label, label_line, families):
             "evidence-matrix-assessment-certainty",
             f"certainty equals its start {start}; downgrades must be 'none'",
         )
+    else:
+        lowered = CERTAINTIES.index(certainty) - CERTAINTIES.index(start)
+        if downgrades and not len(downgrades) <= lowered <= 2 * len(downgrades):
+            issue(
+                "evidence-matrix-assessment-certainty",
+                f"{len(downgrades)} downgrade reason(s) lower certainty by "
+                f"{len(downgrades)} to {2 * len(downgrades)} levels; "
+                f"{start} to {certainty} is {lowered}",
+            )
     if verdict == "Supported within scope" and certainty not in ("High", "Moderate"):
         issue(
             "evidence-matrix-assessment-certainty",
@@ -669,6 +678,11 @@ def _validate_assessment(table, active_lines, label, label_line, families):
         issue(
             "evidence-matrix-assessment-triangulated",
             f"verdict {TRIANGULATED} needs triangulated: yes",
+        )
+    if triangulated and verdict not in (TRIANGULATED, "Supported within scope"):
+        issue(
+            "evidence-matrix-assessment-triangulated",
+            f"triangulated: yes is only for {TRIANGULATED} or Supported within scope",
         )
     if triangulated and (direction != "Supports" or families < 2):
         issue(

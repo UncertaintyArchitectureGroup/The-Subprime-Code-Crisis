@@ -114,7 +114,7 @@ One per register, under a heading that names no hypothesis ID, following
 [system links](hypothesis-evaluation.md#mechanism-test-type-and-system-links).
 
 ```markdown
-## System model
+### System model
 
 - Clusters covered and date:
 - Diagram: nodes, flows, queues and loops (Mermaid flowchart)
@@ -201,7 +201,7 @@ ID, with one row per evidence matrix, following the
 that each row repeats its matrix.
 
 ```markdown
-## Summary of findings — <cluster> (<nodes>)
+### Summary of findings — <cluster> (<nodes>)
 
 | Hypothesis | Outcome | Verdict | Direction | Certainty | Downgrades | Triangulated | Supporting families | Test type | What would change it |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

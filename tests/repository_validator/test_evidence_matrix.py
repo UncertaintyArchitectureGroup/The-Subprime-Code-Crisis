@@ -599,6 +599,12 @@ class AssessmentTests(unittest.TestCase):
             # equal to start with a reason
             "**Assessment —** direction: Supports · certainty: Moderate · start: Moderate · "
             "downgrades: imprecision · triangulated: no": "evidence-matrix-assessment-certainty",
+            # three levels for one reason
+            "**Assessment —** direction: Supports · certainty: Very low · start: High · "
+            "downgrades: imprecision · triangulated: no": "evidence-matrix-assessment-certainty",
+            # one level for two reasons
+            "**Assessment —** direction: Supports · certainty: Low · start: Moderate · "
+            "downgrades: imprecision, indirectness · triangulated: no": "evidence-matrix-assessment-certainty",
         }
         for line, code in cases.items():
             with self.subTest(line=line):
@@ -635,9 +641,14 @@ class AssessmentTests(unittest.TestCase):
             "| H0-A | Outcome | Provisional support | Supports | Low | indirectness "
             "| yes | 1 | Hoop | X |\n"
         )
-        # yes needs two Supports families
+        # yes is not for Provisional support, and needs two Supports families
         self.assertEqual(
             self.m5(assessed("Provisional support", ONE_SUPPORT, flagged, summary)),
+            ["evidence-matrix-assessment-triangulated"] * 2,
+        )
+        summary_two = summary.replace("| yes | 1 |", "| yes | 2 |")
+        self.assertEqual(
+            self.m5(assessed("Provisional support", TRIANGULATED_ROWS, flagged, summary_two)),
             ["evidence-matrix-assessment-triangulated"],
         )
         # the triangulated verdict needs the flag
@@ -689,9 +700,60 @@ class AssessmentTests(unittest.TestCase):
             ["evidence-matrix-summary-duplicate"],
         )
 
+    def test_mixed_and_against_directions(self) -> None:
+        weakens = "| P-2026-01 | Weakens | Moderate | nber-marketplace |\n"
+        for verdict, direction in (
+            ("Mixed / context-dependent", "Mixed"),
+            ("Weakened / rejected within scope", "Against"),
+        ):
+            with self.subTest(verdict=verdict):
+                line = (
+                    f"**Assessment —** direction: {direction} · certainty: Low · "
+                    "start: Moderate · downgrades: imprecision · triangulated: no"
+                )
+                summary = (
+                    f"| H0-A | Outcome | {verdict} | {direction} | Low | imprecision "
+                    "| no | 0 | Hoop | X |\n"
+                )
+                self.assertEqual(self.m5(assessed(verdict, weakens, line, summary)), [])
+                wrong = line.replace(f"direction: {direction}", "direction: Supports")
+                self.assertIn(
+                    "evidence-matrix-assessment-direction",
+                    self.m5(assessed(verdict, weakens, wrong, summary)),
+                )
+
+    def test_open_verdict_with_other_direction_fails(self) -> None:
+        summary = "| H0-A | Outcome | Open | Open | Not assessed | — | — | 1 | None available | X |\n"
+        self.assertIn(
+            "evidence-matrix-assessment-direction",
+            self.m5(assessed("Open", ONE_SUPPORT, SUPPORTS_LOW, summary)),
+        )
+
+    def test_summary_row_for_split_part(self) -> None:
+        text = (
+            "### H0-B — Example card\n\n"
+            "**Evidence matrix — H0-B (premise) — verdict: Provisional support**\n\n"
+            + HEADER
+            + ONE_SUPPORT
+            + "\n" + SUPPORTS_LOW + "\n\n"
+            "**Evidence matrix — H0-B (mechanism) — verdict: Open**\n\n"
+            + HEADER
+            + "| P-2026-04 | Cannot distinguish | Weak | two |\n\n"
+            + OPEN_LINE
+            + "\n\n## Summary of findings — test\n\n"
+            + SUMMARY_HEADER
+            + "| H0-B (premise) | O | Provisional support | Supports | Low | indirectness | no | 1 | Hoop | X |\n"
+            "| H0-B (mechanism) | O | Open | Open | Not assessed | — | — | 0 | None available | X |\n"
+        )
+        self.assertEqual(self.m5(text), [])
+        self.assertEqual(
+            self.m5(text.replace("| H0-B (mechanism) |", "| H0-B |")),
+            ["evidence-matrix-summary-unknown", "evidence-matrix-summary-missing"],
+        )
+
     def test_live_register_assessment_is_checked(self) -> None:
         live = register().replace(
-            "**Assessment —** direction: Supports · certainty: Low",
+            "**Assessment —** direction: Supports · certainty: Very low",
             "**Assessment —** direction: Supports · certainty: High",
             1,
         )

@@ -1330,7 +1330,8 @@ They change no verdict and no matrix row. Certainty grades the existing verdict
 - Context: teams adopting AI coding assistants or agents, in settings like the
   observed public-GitHub cohorts and firms. Not expected where merged or
   released counts keep pace with activity (ALT-1, ALT-2).
-- Mechanism: generation lowers the cost of candidate change faster than the
+- Mechanism (hypothesised; activity growth alone identifies no harmful
+  mechanism): generation lowers the cost of candidate change faster than the
   capacity to accept, release or complete that change grows.
 - Outcome: growth in correct, accepted useful change relative to growth in
   candidate coding activity, per assigned task or per active worker-month. The
@@ -1339,19 +1340,22 @@ They change no verdict and no matrix row. Certainty grades the existing verdict
 - Test type: straw in the wind. The supporting rows compare activity with
   later-stage proxies in non-randomised designs, and ALT-3 and ALT-5 remain
   live. The comparison named above, candidate activity against an independently
-  assessed correct and accepted change measure in two settings, would give a
-  hoop test.
+  assessed correct and accepted change measure in two independent settings,
+  would test the claim directly.
 - Certainty: starts at `Moderate`, because Chen–Stratton's staggered adoption is
   a quasi-experimental design in the
   [rubric's design classes](../../governance/hypothesis-evaluation.md#source-strength-rubric)
-  (the card's "observational" means non-randomised). It is lowered to `Low` for
-  indirectness (no family measures correct accepted change) and risk of bias
-  (selection, and the upward pre-period drift in resolved issues). The flag is
+  (the card's "observational" means non-randomised). It is lowered two levels
+  to `Very low`: one for indirectness (no family measures correct accepted
+  change) and one for risk of bias (selection into adoption; ALT-5 remains live
+  for every supporting row). The upward pre-period drift in resolved issues
+  biases against the claim, as the card notes, and lowers nothing. The flag is
   `no`: the verdict was not raised to the triangulated verdict, for the reasons
   above.
 - System links: upstream, Design and Requirements decide which work is
-  generated; downstream, more and larger candidate changes reach Review (REV-1)
-  and Test (TST-1). If only Code speeds up, the constraint is expected to move
+  generated; downstream, more candidate changes reach Review (REV-1), larger
+  ones too in the descriptive Faros and He et al. series, and changes reaching
+  Test (TST-1) is inferred. If only Code speeds up, the constraint is expected to move
   to Review or a later acceptance stage; this is inferred, because REV-1's
   demand/capacity mechanism is Open. See the [system model](#system-model).
 
@@ -1398,7 +1402,7 @@ They change no verdict and no matrix row. Certainty grades the existing verdict
 | P-2026-10 | Cannot distinguish | Weak | gardella-pairing-study |
 | P-2023-03 | Cannot distinguish | Weak | kazemitabaar-novice-rct |
 
-**Assessment —** direction: Supports · certainty: Low · start: Moderate · downgrades: indirectness, risk of bias · triangulated: no
+**Assessment —** direction: Supports · certainty: Very low · start: Moderate · downgrades: indirectness, risk of bias · triangulated: no
 
 **Evidence matrix — COD-2 — verdict: Open**
 
@@ -1410,6 +1414,7 @@ They change no verdict and no matrix row. Certainty grades the existing verdict
 | P-2025-10 | Cannot distinguish | Weak | dora-survey |
 
 **Assessment —** direction: Open · certainty: Not assessed
+
 **Verdicts by function (Code)**
 
 | Function | Verdict | Matrix label |
@@ -1685,18 +1690,21 @@ They change no verdict and no matrix row.
 - Mechanism: more or larger admitted changes reach a review stage whose
   practice has not adapted, so changes wait longer.
 - Outcome: elapsed time from PR submission to merge, and the wait for a first
-  reviewer comment, in days per PR, relative to non-adopters.
+  reviewer comment, in days per PR, relative to not-yet-adopters
+  (Chen–Stratton) or to other PRs (He et al.).
 - Test type: hoop. Longer review elapsed time with adoption is what REV-1 needs
   to survive; passing does not confirm the mechanism, and failing in comparable
   settings would weaken it.
 - Certainty: starts at `Moderate` (Chen–Stratton's staggered adoption). It is
-  lowered to `Low` for risk of bias (all seven merge-time pre-period
-  coefficients are negative and drift upward) and inconsistency (assistant
-  estimates show no significant increase, He et al.'s organisation-level
-  90th-percentile cycle time receded, and solo maintainers report less review
-  time). The flag is `no`: the conditional proposal to raise this component was
+  lowered two levels to `Very low`: one for risk of bias (all seven merge-time
+  pre-period coefficients are negative and drift upward) and one for
+  inconsistency (assistant estimates show no significant increase, He et al.'s
+  organisation-level 90th-percentile cycle time receded, and among solo
+  maintainers reports of reduced review time approach or exceed reports of an
+  increase). The flag is `no`: the conditional proposal to raise this component was
   not supported.
-- System links: upstream, Code supplies more and larger changes (COD-1);
+- System links: upstream, Code supplies more changes (COD-1; larger ones in
+  the descriptive Faros and He et al. series);
   downstream, admitted changes go to Test and Integration, and change requests
   return work to Code. See the [system model](#system-model).
 
@@ -1742,7 +1750,7 @@ They change no verdict and no matrix row.
 | P-2024-03 | Cannot distinguish | Weak | beko-case-study |
 | P-2025-03 | Cannot distinguish | Weak | xu-oss-did |
 
-**Assessment —** direction: Supports · certainty: Low · start: Moderate · downgrades: risk of bias, inconsistency · triangulated: no
+**Assessment —** direction: Supports · certainty: Very low · start: Moderate · downgrades: risk of bias, inconsistency · triangulated: no
 
 **Evidence matrix — REV-1 (demand/capacity mechanism and quality/ownership consequences) — verdict: Open**
 
@@ -1783,6 +1791,7 @@ They change no verdict and no matrix row.
 | D-2025-11 | Cannot distinguish | Weak | github-vendor-commentary |
 
 **Assessment —** direction: Open · certainty: Not assessed
+
 **Verdicts by function (Review)**
 
 | Function | Verdict | Matrix label |
@@ -1810,7 +1819,7 @@ this to find out".
 | Intervention | Function supplied | Evidence grade | Target metric and direction | Cost and preconditions | Protocol layer | Experiment (baseline, comparison, duration, stop rule) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Combination of AI assistance, risk-based review and smaller batches (REV-2) | Quality and ownership gates at lower cost | Proposed (REV-2 is Open; the tested AI review aids did not deliver as tested) | Escaped defects flat or down, review hours down | Setup and upkeep; false alarms; a risk classification must exist | Protocol 2 | Baseline: 8 weeks of current practice with escaped defects tracked; comparison: the combination on comparable changes; one quarter; stop on a critical rise in escaped defects or no fall in total review hours |
-| Limit on work waiting for review | Coordinate admission | Systems-derived (inferred Code → Review link in the system model) | Review elapsed time down; load per reviewer down | Slower intake upstream; needs visible queue data | Protocol 2 | Baseline: 8 weeks; comparison: a stated limit on open PRs per reviewer; 8 weeks; stop if elapsed time does not fall or Code idle time rises without benefit |
+| Limit on work waiting for review | Coordinate admission | Systems-derived (the Code → Review queue link in the system model; its effect on waiting is inferred) | Review elapsed time down; load per reviewer down | Slower intake upstream; needs visible queue data | Protocol 2 | Baseline: 8 weeks; comparison: a stated limit on open PRs per reviewer; 8 weeks; stop if elapsed time does not fall or Code idle time rises without benefit |
 | Sampled ownership check | Ownership gate | Proposed | Ownership check up | Team time for the sample | Protocol 2 | Baseline: one quarterly sample; comparison: the next quarter; stop if no change after two quarters |
 
 ### Test — TST-1 and TST-2
@@ -1921,6 +1930,7 @@ They change no verdict and no matrix row.
 | P-2026-09 | Cannot distinguish | Weak | armesto-chiron-vendor |
 
 **Assessment —** direction: Open · certainty: Not assessed
+
 **Verdicts by function (Test)**
 
 | Function | Verdict | Matrix label |
@@ -2072,9 +2082,9 @@ flowchart LR
 | Link (from → to) | What flows or waits | Effect when the upstream node speeds up | Supporting hypothesis ID and verdict, or inferred |
 | --- | --- | --- | --- |
 | Design → Code | Selected tasks and specifications | Not assessed in C1 | inferred |
-| Code → Review queue | Candidate changes (PRs), their number and size | More and larger PRs arrive; activity grows faster than later-stage completion | COD-1, Provisional support (activity against later-stage proxies only) |
-| Review queue → Review | Waiting changes | Changes wait longer before and after the first comment | REV-1 (review-process component), Provisional support (association only) |
-| Review → Code | Change requests and rework | More comments per PR | REV-1 (review-process component), Provisional support (comments per PR); the rework consequence is inferred |
+| Code → Review queue | Candidate changes (PRs), their number and size | More PRs arrive, and activity grows faster than later-stage completion; larger PRs are a descriptive observation (Faros, He et al.) | COD-1, Provisional support (activity against later-stage proxies only); PR size inferred |
+| Review queue → Review | Waiting changes | With adoption, changes wait longer before and after the first comment (association, not volume-linked); the link to upstream volume is inferred | REV-1 (review-process component), Provisional support (association only); volume link inferred (REV-1 demand/capacity mechanism is Open) |
+| Review → Code | Change requests and rework | With adoption, more comments per PR (association, not volume-linked) | REV-1 (review-process component), Provisional support (comments per PR); the volume link and the rework consequence are inferred |
 | Review → Test | Admitted changes | Not measured | inferred |
 | Test → Code | Failures and corrected assumptions | Not measured | inferred (TST-1 and TST-2 are Open) |
 | Test → Integration | Accepted changes | Not measured | inferred |
@@ -2086,9 +2096,10 @@ flowchart LR
   constraint, meaning demand above competent capacity, is Open (REV-1,
   demand/capacity mechanism). Test is unmeasured.
 - How the constraint moves when one node changes: if only Code speeds up, more
-  work arrives at Review (supported by COD-1 at the proxy level). If Review
-  adds automation, human coverage falls; whether quality and ownership
-  functions then move to Test or Operation is inferred and untested.
+  work arrives at Review (supported by COD-1 at the proxy level). In He et
+  al.'s enterprise, substantive human review fell as automated review grew
+  (descriptive); whether quality and ownership functions then move to Test or
+  Operation is inferred and untested.
 - Reinforcing and balancing loops: a reinforcing loop, where longer waits lead
   to larger PRs and larger PRs to longer reviews, is inferred; rising PR size is
   observed (Faros, He et al.) but its link to waiting is not. A balancing loop,
@@ -2105,9 +2116,9 @@ flowchart LR
 
 | Hypothesis | Outcome | Verdict | Direction | Certainty | Downgrades | Triangulated | Supporting families | Test type | What would change it |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| COD-1 | Correct accepted useful change against candidate activity; proxies only | Provisional support | Supports | Low | indirectness, risk of bias | no | 3 | Straw in the wind | Activity compared with an independently assessed correct, accepted change measure in two independent settings; proportional gains at comparable quality would weaken it there |
+| COD-1 | Correct accepted useful change against candidate activity; proxies only | Provisional support | Supports | Very low | indirectness, risk of bias | no | 3 | Straw in the wind | Activity compared with an independently assessed correct, accepted change measure in two independent settings; proportional gains at comparable quality would weaken it there |
 | COD-2 | Correct useful completions per total effort under task selection and change-size limits | Open | Open | Not assessed | — | — | 0 | None available | A comparison of a predefined policy with actual practice that keeps rejected and failed tasks in the count |
-| REV-1 (review-process component) | Review elapsed time per PR with adoption | Provisional support | Supports | Low | risk of bias, inconsistency | no | 4 | Hoop | Comparable settings where adoption leaves review elapsed time unchanged, or evidence that the pattern comes from selection or pre-existing trends (ALT-5) |
+| REV-1 (review-process component) | Review elapsed time per PR with adoption | Provisional support | Supports | Very low | risk of bias, inconsistency | no | 4 | Hoop | Comparable settings where adoption leaves review elapsed time unchanged, or evidence that the pattern comes from selection or pre-existing trends (ALT-5) |
 | REV-1 (demand/capacity mechanism and quality/ownership consequences) | Demand against competent capacity; escaped defects; ownership | Open | Open | Not assessed | — | — | 0 | None available | Independent estimates of review demand and competent capacity, with escaped defects and ownership checks |
 | REV-2 | Detection and ownership at total review-path cost under the specified combination | Open | Open | Not assessed | — | — | 0 | None available | An evaluation of the specified combination against actual practice |
 | TST-1 | Missed requirement violations with jointly generated code and tests | Open | Open | Not assessed | — | — | 0 | None available | A comparison of jointly generated tests with independently grounded checks |

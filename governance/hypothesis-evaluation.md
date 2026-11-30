@@ -259,9 +259,13 @@ industry before a clearly labeled systems hypothesis can be investigated.
 Each verdict is also read as a direction and a certainty, so that a reader sees
 why a verdict is weak (#163, M5). The approach is adapted from GRADE: certainty
 is separate from direction, starts from the study design, and is lowered for
-named reasons. The six verdicts above stay the canonical label used by the
-matrix, the status rules and the node output; the assessment line below makes
-the split explicit next to every matrix.
+named reasons. **M5 is applied additively here.** Issue #163 M5 reads "split
+the verdict" and makes `Triangulated` a flag. In this application the six
+verdicts above stay the canonical label used by the matrix, the status rules and
+the node output, and `Plausible — triangulated` stays a verdict as well as the
+flag; the assessment line below carries the split next to every matrix.
+Retiring the six-verdict label, or `Plausible — triangulated` as a verdict,
+awaits a maintainer decision.
 
 - **Direction** follows the verdict: `Provisional support`, `Plausible —
   triangulated` and `Supported within scope` carry `Supports`; `Mixed /
@@ -279,7 +283,11 @@ the split explicit next to every matrix.
   `inconsistency` (results that disagree without explanation), `indirectness`
   (a proxy or neighbouring outcome, population or setting), `imprecision` (wide
   or unreported uncertainty) and `publication bias` (missing or selectively
-  reported results). One reason may lower certainty by one or two levels.
+  reported results). Each named reason lowers certainty by one level, or by
+  two when it is very serious, and the levels add up: two reasons lower it by
+  at least two levels. A concern that is not serious on its own is not named
+  and lowers nothing. The rationale states the levels taken for each reason. A
+  bias that runs against the claim lowers nothing.
 - **No upgrades.** This repository does not raise certainty above the start;
   GRADE's upgrade reasons (large effect, dose-response, opposing confounding)
   may be named in the rationale but do not change the level.
@@ -287,8 +295,8 @@ the split explicit next to every matrix.
   assessment under [Judge evidence by fit and independence](#judge-evidence-by-fit-and-independence)
   is met. It needs direction `Supports` and `Supports` rows from at least two
   independence families. The `Plausible — triangulated` verdict always carries
-  `yes`; `Supported within scope` may carry either value; meeting the
-  two-family count alone does not set `yes`.
+  `yes`; `Supported within scope` may carry either value; every other verdict
+  carries `no`. Meeting the two-family count alone does not set `yes`.
 - `Supported within scope` needs certainty `High` or `Moderate`. An `Open`
   verdict has no certainty: it is `Not assessed`.
 
@@ -324,7 +332,7 @@ Write one row per source: a Source ID appears at most once in a matrix.
 
 **Assessment line.** The first non-blank line after the matrix table is its
 assessment line, in exactly this form:
-`**Assessment —** direction: Supports · certainty: Low · start: Moderate · downgrades: risk of bias, indirectness · triangulated: no`.
+`**Assessment —** direction: Supports · certainty: Low · start: Moderate · downgrades: indirectness · triangulated: no`.
 `downgrades` is `none` when certainty equals the start, and otherwise names at
 least one of the five reasons. An `Open` matrix has exactly
 `**Assessment —** direction: Open · certainty: Not assessed`.
@@ -384,9 +392,11 @@ that is present: registered Source IDs, no repeated Source ID, the allowed
 values, one matrix per hypothesis or part, and the two-family rule. For the
 assessment line it checks the form and vocabulary, that the direction follows
 the verdict, that certainty is not above the start, that a lower certainty names
-a downgrade and an equal one names none, that `Supported within scope` is at
-least `Moderate`, and that the triangulated flag meets the two-family count and
-is `yes` for `Plausible — triangulated`. It checks that every matrix has exactly
+a downgrade and an equal one names none, that the levels lowered lie between
+the number of reasons and twice that number, that `Supported within scope` is at
+least `Moderate`, and that the triangulated flag meets the two-family count, is
+`yes` for `Plausible — triangulated` and is `no` for verdicts other than that
+and `Supported within scope`. It checks that every matrix has exactly
 one summary of findings row and that the row repeats the label, the assessment
 and the number of supporting families. It also
 rejects a card in which any paragraph, list item or table row names

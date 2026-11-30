@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "d1508f65206ae8078548b223945854a77fea2cb8f6f25a6d07eef9a50d9e0da9",
+    "digest": "1188f3413d5032a083f52847953cbdf228c86c5c538b9d9ccecedf6ebf48d81f",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -62,7 +62,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "7ddf68e5654f8a73938e0bba087046b46ba9102caa9c323b45d4105fc0844294"
+        "sha256": "3feb8056b9c134adc00bf2540353246e7002d61b8a36a7301f94ac32f76320ee"
       },
       {
         "path": "CITATION.cff",
@@ -477,7 +477,7 @@
       {
         "path": "governance/hypothesis-evaluation.md",
         "identity_mode": "content",
-        "sha256": "0857f7623647e2e5de774b5ca6045e099391544204f05d8894b19ebbd9490423"
+        "sha256": "3ab108ff24689d9f05cbdecd8a0603769cad431f1c73441feff7e82ada174c38"
       },
       {
         "path": "governance/independent-review.md",
@@ -1127,7 +1127,7 @@
       {
         "path": "governance/templates.md",
         "identity_mode": "content",
-        "sha256": "a99668e94b8d115e893dd8d0bbe8d6e222eb86ab73750b6eddd64e8054bdf449"
+        "sha256": "1eedffc31786dd99306e9d4a4f511aa241ebd6468d63b87dc392c7cea920da42"
       },
       {
         "path": "governance/work-records/2026-08-04-evidence-state-integrity.toml",
@@ -1427,7 +1427,7 @@
       {
         "path": "governance/work-records/2026-11-30-issue-163-phase2b-certainty-c1.toml",
         "identity_mode": "content",
-        "sha256": "12b61f88dcfa640fcc5be8b3aa433b616c97749d811270dedf258040626545fe"
+        "sha256": "bec330cc611bf46d99ae331d668fd19c5bc6b8b244757ed777ce00b05ed7fd60"
       },
       {
         "path": "governance/work-records/README.md",
@@ -1482,7 +1482,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "f3b2edf86498e9e3356195e30f81a70f9bf3bb50838b45d54df5b1ad60d9c09f"
+        "sha256": "d5c9b33729936a34c5fbdcb54ac4b70bef90fcc84ba5e62fd7dccf01c40b48e1"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -1527,7 +1527,7 @@
       {
         "path": "tests/repository_validator/test_evidence_matrix.py",
         "identity_mode": "content",
-        "sha256": "d3517b2e8222826c3e7cc6605f1088b103019983d0d52013c20bd029c96bd254"
+        "sha256": "8f66458b866bdaa7c725674fb74f5976541f00d3d45d30460bf90e4112855493"
       },
       {
         "path": "tests/repository_validator/test_validator.py",
@@ -1632,7 +1632,7 @@
       {
         "path": "tools/repository_validator/evidence_matrix.py",
         "identity_mode": "content",
-        "sha256": "f84c0989c395b6fd50afba6087d86d8b861de9112951918657e69388f5923281"
+        "sha256": "649e22ec5c20a644615131285f745cba55f1b72e175c406710d81bdf64bf77c5"
       },
       {
         "path": "tools/repository_validator/evidence_state.py",
