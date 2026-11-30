@@ -1353,9 +1353,9 @@ They change no verdict and no matrix row. Certainty grades the existing verdict
   `no`: the verdict was not raised to the triangulated verdict, for the reasons
   above.
 - System links: upstream, Design and Requirements decide which work is
-  generated; downstream, more candidate changes reach Review (REV-1), larger
-  ones too in the descriptive Faros and He et al. series, and changes reaching
-  Test (TST-1) is inferred. If only Code speeds up, the constraint is expected to move
+  generated; downstream, more candidate changes reach Review (REV-1), and in
+  the descriptive Faros and He et al. series they are larger. That they then
+  reach Test (TST-1) is inferred. If only Code speeds up, the constraint is expected to move
   to Review or a later acceptance stage; this is inferred, because REV-1's
   demand/capacity mechanism is Open. See the [system model](#system-model).
 
@@ -2082,7 +2082,7 @@ flowchart LR
 | Link (from → to) | What flows or waits | Effect when the upstream node speeds up | Supporting hypothesis ID and verdict, or inferred |
 | --- | --- | --- | --- |
 | Design → Code | Selected tasks and specifications | Not assessed in C1 | inferred |
-| Code → Review queue | Candidate changes (PRs), their number and size | More PRs arrive, and activity grows faster than later-stage completion; larger PRs are a descriptive observation (Faros, He et al.) | COD-1, Provisional support (activity against later-stage proxies only); PR size inferred |
+| Code → Review queue | Candidate changes (PRs), their number and size | More PRs arrive, and activity grows faster than later-stage completion; larger PRs are a descriptive observation (Faros, He et al.) | COD-1, Provisional support (activity against later-stage proxies only); PR size descriptive, not covered by a verdict |
 | Review queue → Review | Waiting changes | With adoption, changes wait longer before and after the first comment (association, not volume-linked); the link to upstream volume is inferred | REV-1 (review-process component), Provisional support (association only); volume link inferred (REV-1 demand/capacity mechanism is Open) |
 | Review → Code | Change requests and rework | With adoption, more comments per PR (association, not volume-linked) | REV-1 (review-process component), Provisional support (comments per PR); the volume link and the rework consequence are inferred |
 | Review → Test | Admitted changes | Not measured | inferred |
