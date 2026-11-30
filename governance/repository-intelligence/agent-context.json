@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "d0833a9b545fa653e114eeec15d0fbdbf94699531d20f77d155a1996599eef63",
+    "digest": "ab31167c902b246ae86f4d59b86db85eb26004f4f979bb5978c9b4961193542b",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -988,6 +988,11 @@
         "path": "governance/reviews/issue-53-2026-10-20-evidence-audit.md",
         "identity_mode": "content",
         "sha256": "ded60e5abe9c881643009f07fa22e0eb8d04cb3bae7e5e3ba39a658e2ecfadd9"
+      },
+      {
+        "path": "governance/reviews/issue-54-2026-11-30-pilot-design-review-1.md",
+        "identity_mode": "content",
+        "sha256": "5dd3db322bba3a3f07692f3d0fcbb95e6f2fbe383da451872ef4eac71bd49629"
       },
       {
         "path": "governance/reviews/issue-57-2026-10-20-productivity-audit.md",
@@ -4208,6 +4213,13 @@
     {
       "path": "governance/reviews/issue-53-2026-10-20-evidence-audit.md",
       "title": "Аудит доказів, розміщення джерел і мови звіту — 2026-10-20",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-54-2026-11-30-pilot-design-review-1.md",
+      "title": "Issue #54 pilot design (modules P and B) — independent methods review 1 (head a8d6ed1)",
       "instructions": [
         "AGENTS.md"
       ]
