@@ -1,0 +1,27 @@
+record_version = 1
+title = "Issue #163 Phase 1: verification events (M1) and a non-resetting hypothesis register (M2)"
+primary_flow = "Maintainer-approved governance change procedure (#163 M1 and M2, Phase 1); no Flow A-E"
+human_decision = "Maintainer approved all of M1-M12 as recommended on 2026-11-30 (decision card in the maintainer's Claude project, recorded on #163: https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/163#issuecomment-7276541437). Rejected alternatives: no change, the M1/M2/M11/M12 subset and item-by-item review. This PR implements Phase 1 (M1, M2) only. Implementation note for M1: the issue text named a reviewed-commit SHA or review-record ID as the identity of a verification. This PR identifies a verification event by the registry change itself (new Verified state, new date, or changed integration surface on a source that stays Verified), requires a Confirmed work record for it and keeps it under the post-merge tree check, which pins the reviewed head. No new registry column or front matter field is added, so no existing row or brief has to change. Independent review is asked to check that this meets M1's intent."
+independent_review = "Review unavailable"
+# Placeholder on the head under review. Only the record-only commit after an
+# independent review may change this value. This PR introduces no Verified
+# transition, so the Repository Gate does not require Confirmed here.
+
+[changelog]
+decision = "Updated"
+reason = "Changes governance and contributor obligations: verification events replace strictly-later dates (M1), and the hypothesis register no longer resets Verified sources (M2)."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "reader-navigation", "doctrine", "repository-architecture", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
+
+[synchronization.non_applicable]
+contributor-guidance = "CONTRIBUTING.md and the PR template describe no date or reset rule that changes; AGENTS.md and the playbooks carry the rule."
+reader-navigation = "No reader route, section or anchor changed."
+doctrine = "No research principle, claim class, claim boundary or canonical term changed."
+repository-architecture = "No artifact role or relationship changed; the register stays in Current use."
+source-registry = "No source identity, state, date or Current use changed. Existing Verified states and dates stand."
+evidence = "No evidence brief or source interpretation changed."
+evidence-indexes = "No evidence classification or index changed."
+references = "No bibliography or citation changed."
+report = "No report text or verdict changed; the register is named only as a path in the rules."
+protocols = "No operational control, role, threshold or protocol text changed."

@@ -14,6 +14,7 @@ if __package__ in (None, ""):
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from tools.repository_validator.contract import load_contract  # noqa: E402
+from tools.repository_validator.evidence_state import is_verification_event  # noqa: E402
 from tools.repository_validator.registry import (  # noqa: E402
     RegistryParseError,
     parse_source_registry,
@@ -226,8 +227,10 @@ def _registry_records(text: str, contract):
 def introduced_verified_transitions(
     policy_root: Path, candidate_root: Path, repo: Path, base: str
 ) -> tuple[str, ...]:
-    """Return Source IDs whose ``Verified`` state or ``Last verified`` date is
-    new in the candidate registry relative to ``base``.
+    """Return Source IDs that carry a verification event in the candidate
+    registry relative to ``base``: a new ``Verified`` state, a new ``Last
+    verified`` date, or a changed integration surface on a source that stays
+    ``Verified`` (see ``is_verification_event``).
 
     The contract comes from the trusted policy root. A registry missing at the
     base counts as empty; a registry that cannot be parsed fails closed.
@@ -251,17 +254,12 @@ def introduced_verified_transitions(
     except RegistryParseError as exc:
         raise GateError(f"cannot compare Verified transitions: {exc}") from exc
     old = {record.source_id: record for record in old_records}
-    introduced = []
-    for record in new_records:
-        if record.integration_audit != VERIFIED:
-            continue
-        before = old.get(record.source_id)
-        if (
-            before is None
-            or before.integration_audit != VERIFIED
-            or before.last_verified != record.last_verified
-        ):
-            introduced.append(record.source_id)
+    exempt = frozenset(contract.registry.non_resetting_current_use)
+    introduced = [
+        record.source_id
+        for record in new_records
+        if is_verification_event(old.get(record.source_id), record, VERIFIED, exempt)
+    ]
     return tuple(sorted(introduced))
 
 

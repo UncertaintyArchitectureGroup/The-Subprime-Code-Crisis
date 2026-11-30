@@ -13,8 +13,12 @@ from tools.repository_validator.evidence_state import (
     registry_current_use_paths,
     validate_brief_state,
     validate_registry_current_use,
+    is_verification_event,
     validate_transition,
 )
+
+REGISTER = "report/appendices/mechanism-hypotheses.md"
+EXEMPT = frozenset({REGISTER})
 from tools.repository_validator.registry import SourceRecord
 
 
@@ -208,34 +212,31 @@ class EvidenceStateIntegrityTests(unittest.TestCase):
             errors,
         )
 
-    def test_added_current_use_path_requires_verified_reset(self) -> None:
-        errors = validate_transition(
-            record(current_use="`README.md`"),
-            record(current_use="`README.md`; `report/01_the_illusion.md`"),
-        )
-        self.assertIn(
-            "changed verified integration surface requires Integration audit = Needs re-verification",
-            errors,
+    def test_added_current_use_path_is_a_verification_event(self) -> None:
+        old = record(current_use="`README.md`")
+        new = record(current_use="`README.md`; `report/01_the_illusion.md`")
+        self.assertTrue(is_verification_event(old, new))
+
+    def test_removed_current_use_path_is_a_verification_event(self) -> None:
+        old = record(current_use="`README.md`; `report/01_the_illusion.md`")
+        new = record(current_use="`README.md`")
+        self.assertTrue(is_verification_event(old, new))
+
+    def test_changed_brief_link_is_a_verification_event(self) -> None:
+        self.assertTrue(
+            is_verification_event(
+                record(brief_link="primary/old.md"), record(brief_link="primary/new.md")
+            )
         )
 
-    def test_removed_current_use_path_requires_verified_reset(self) -> None:
-        errors = validate_transition(
-            record(current_use="`README.md`; `report/01_the_illusion.md`"),
-            record(current_use="`README.md`"),
-        )
-        self.assertIn(
-            "changed verified integration surface requires Last verified = —",
-            errors,
-        )
+    def test_unchanged_verified_record_is_not_a_verification_event(self) -> None:
+        self.assertFalse(is_verification_event(record(), record()))
 
-    def test_changed_brief_link_requires_verified_reset(self) -> None:
-        errors = validate_transition(
-            record(brief_link="primary/old.md"),
-            record(brief_link="primary/new.md"),
-        )
-        self.assertIn(
-            "changed verified integration surface requires Integration audit = Needs re-verification",
-            errors,
+    def test_reset_record_is_not_a_verification_event(self) -> None:
+        self.assertFalse(
+            is_verification_event(
+                record(), record(integration="Needs re-verification", verified="—")
+            )
         )
 
     def test_changed_integration_surface_accepts_same_pr_reverification(self) -> None:
@@ -248,18 +249,41 @@ class EvidenceStateIntegrityTests(unittest.TestCase):
         )
         self.assertEqual(errors, ())
 
-    def test_changed_integration_surface_rejects_kept_date(self) -> None:
-        errors = validate_transition(
-            record(current_use="`README.md`"),
-            record(
-                current_use="`README.md`; `report/01_the_illusion.md`",
-                verified="2026-07-27",
-            ),
+    def test_changed_integration_surface_accepts_same_day_reverification(self) -> None:
+        # #163 M1: the date is not a version number. A second verification on
+        # the same day is allowed; the change is a verification event, so the
+        # Repository Gate requires a Confirmed work record for it.
+        old = record(current_use="`README.md`", verified="2026-11-29")
+        new = record(
+            current_use="`README.md`; `report/01_the_illusion.md`",
+            verified="2026-11-29",
         )
+        self.assertEqual(validate_transition(old, new), ())
+        self.assertTrue(is_verification_event(old, new))
+
+    def test_register_path_does_not_change_the_surface_when_exempt(self) -> None:
+        # #163 M2: a new matrix row in the hypothesis register does not reset a
+        # Verified source and is not a verification event.
+        old = record(current_use="`README.md`", verified="2026-07-27")
+        new = record(current_use=f"`README.md`; `{REGISTER}`", verified="2026-07-27")
+        self.assertEqual(validate_transition(old, new, EXEMPT), ())
+        self.assertFalse(is_verification_event(old, new, "Verified", EXEMPT))
+
+    def test_register_path_with_earlier_date_still_fails_when_not_exempt(self) -> None:
+        old = record(current_use="`README.md`", verified="2026-07-27")
+        new = record(current_use=f"`README.md`; `{REGISTER}`", verified="2020-01-01")
         self.assertIn(
             "changed verified integration surface requires Last verified = —",
-            errors,
+            validate_transition(old, new),
         )
+        self.assertEqual(validate_transition(old, new, EXEMPT), ())
+
+    def test_exempt_path_does_not_hide_other_surface_changes(self) -> None:
+        old = record(current_use="`README.md`")
+        new = record(
+            current_use=f"`README.md`; `{REGISTER}`; `report/01_the_illusion.md`"
+        )
+        self.assertTrue(is_verification_event(old, new, "Verified", EXEMPT))
 
     def test_changed_integration_surface_rejects_earlier_date(self) -> None:
         errors = validate_transition(

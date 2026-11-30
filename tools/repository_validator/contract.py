@@ -47,6 +47,7 @@ class RegistryRequirement:
     verified_status: str
     verified_requires_evidence_status: str
     local_brief_link_required_for: tuple[str, ...]
+    non_resetting_current_use: tuple[str, ...] = ()
 
 
 @dataclass(frozen=True)
@@ -218,6 +219,14 @@ def load_contract(path: Path) -> RepositoryContract:
         ),
         local_brief_link_required_for=_string_list(
             registry_data, "local_brief_link_required_for"
+        ),
+        non_resetting_current_use=tuple(
+            _safe_relative_path(path, "registry.non_resetting_current_use")
+            for path in (
+                _string_list(registry_data, "non_resetting_current_use")
+                if "non_resetting_current_use" in registry_data
+                else ()
+            )
         ),
     )
 

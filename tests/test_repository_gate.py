@@ -315,6 +315,46 @@ assessed_surfaces = ["history"]
                 ("P-2026-01",),
             )
 
+    def _surface_change_fixture(self, directory: str, cell: str):
+        fixture = GitFixture(Path(directory))
+        registry = fixture.repo / "evidence/SOURCES.md"
+        registry.parent.mkdir(parents=True, exist_ok=True)
+        states = {"P-2026-01": ("Verified", "2026-11-29")}
+        registry.write_text(registry_text(states), encoding="utf-8")
+        fixture.base = fixture.commit("registry base")
+        registry.write_text(
+            registry_text(states, {"P-2026-01": cell}), encoding="utf-8"
+        )
+        fixture.commit()
+        return fixture
+
+    def test_same_day_surface_change_counts_as_transition(self) -> None:
+        # #163 M1: a source that stays Verified on the same date but gains a
+        # use carries a verification event and needs a Confirmed work record.
+        with TemporaryDirectory() as directory:
+            fixture = self._surface_change_fixture(
+                directory, "`README.md`; `CHANGELOG.md`"
+            )
+            self.assertEqual(
+                introduced_verified_transitions(
+                    fixture.policy, fixture.repo, fixture.repo, fixture.base
+                ),
+                ("P-2026-01",),
+            )
+
+    def test_register_path_is_not_a_transition(self) -> None:
+        # #163 M2: the hypothesis register is a non-resetting Current use path.
+        with TemporaryDirectory() as directory:
+            fixture = self._surface_change_fixture(
+                directory, "`README.md`; `report/appendices/mechanism-hypotheses.md`"
+            )
+            self.assertEqual(
+                introduced_verified_transitions(
+                    fixture.policy, fixture.repo, fixture.repo, fixture.base
+                ),
+                (),
+            )
+
     def test_unchanged_and_reset_states_are_not_transitions(self) -> None:
         with TemporaryDirectory() as directory:
             fixture = GitFixture(Path(directory))

@@ -119,6 +119,9 @@ empty_date = "—"
 verified_status = "Verified"
 verified_requires_evidence_status = "Reviewed brief"
 local_brief_link_required_for = ["Reviewed brief"]
+# Current use paths whose addition or removal does not reset a Verified source
+# (#163, M2). The cluster's independent review checks the matrix rows there.
+non_resetting_current_use = ["report/appendices/mechanism-hypotheses.md"]
 
 [[registry.sections]]
 heading = "Primary empirical research"

@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "85147cdde4fcc490e4c6b6cc99ed8f76e8b8981b52835b3cfd7b004d39ec3b13",
+    "digest": "3abecdf6ba9ff25f3fd48622e4cff475944f502998dccdc23645005c695d1aa2",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -50,9 +50,34 @@
         "sha256": "557fa38167e169d450781791b18c3f34e22bb5b536d26d86326bec8490ae5964"
       },
       {
+        "path": ".pytest_cache/.gitignore",
+        "identity_mode": "content",
+        "sha256": "3ed731b65d06150c138e2dadb0be0697550888a6b47eb8c45ecc9adba8b8e9bd"
+      },
+      {
+        "path": ".pytest_cache/CACHEDIR.TAG",
+        "identity_mode": "content",
+        "sha256": "37dc88ef9a0abeddbe81053a6dd8fdfb13afb613045ea1eb4a5c815a74a3bde4"
+      },
+      {
+        "path": ".pytest_cache/README.md",
+        "identity_mode": "content",
+        "sha256": "73fd6fccdd802c419a6b2d983d6c3173b7da97558ac4b589edec2dfe443db9ad"
+      },
+      {
+        "path": ".pytest_cache/v/cache/lastfailed",
+        "identity_mode": "content",
+        "sha256": "e9bf8bd5a2ecc981c0bcbaea309f3e195517f65015857ebbebae14d650dd7b80"
+      },
+      {
+        "path": ".pytest_cache/v/cache/nodeids",
+        "identity_mode": "content",
+        "sha256": "03dcdadaca02172bc487f67df0f74fb7525ffb1eeca02fdeabb3b9351588d9d0"
+      },
+      {
         "path": "AGENTS.md",
         "identity_mode": "content",
-        "sha256": "7e2d94ed781c18755a61289fb949439a6fd515b92ce0a07dec8cbb4a35eb818f"
+        "sha256": "5acb1af9e0d28ca224312ede299a5432274f46eee2b943d3fc499fbb2d0c6ef4"
       },
       {
         "path": "ARTIFACT_MODEL.md",
@@ -62,7 +87,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "bbf9063bb22fbfa1208c58729ddea63475aa1616316158c5e9efdac0fedebe21"
+        "sha256": "38e916ebe0170710a1a0a1519d3f1c886eacba8925894371674dd48236f06f19"
       },
       {
         "path": "CITATION.cff",
@@ -487,7 +512,7 @@
       {
         "path": "governance/integration-audit.md",
         "identity_mode": "content",
-        "sha256": "229a1f9cf999f3e157118f66a0f644d80a477093737657f5fd5aaf897a5aed26"
+        "sha256": "845c8736a863852b5bb702df164f2330aba07cc9795fde51e47f8c305aee9675"
       },
       {
         "path": "governance/issue-backlog-audit.md",
@@ -512,7 +537,7 @@
       {
         "path": "governance/repository-contract.toml",
         "identity_mode": "content",
-        "sha256": "8a037e2e5c834fcf3bce8da19912714eac3faab29fbd4120516413fecc6eb457"
+        "sha256": "d135056068c0e374f65ebf7008a465f80d212e2222382ffd23fe5e85b07a3dd2"
       },
       {
         "path": "governance/repository-intelligence-config.json",
@@ -1092,7 +1117,7 @@
       {
         "path": "governance/status-model.md",
         "identity_mode": "content",
-        "sha256": "f56a5b43e985e84394f5213d6f29da63854a2796fed9c33a69591d048b1830b1"
+        "sha256": "f8ed5cca8b0dd420e34bc78a965e5894dd55da3504f66bc0c020f5d26b4783ee"
       },
       {
         "path": "governance/synchronization-matrix.toml",
@@ -1390,6 +1415,11 @@
         "sha256": "5152489b6413c5e7e63ab97a0db615d5455cc6f2bd8936a92e4104158fc2e326"
       },
       {
+        "path": "governance/work-records/2026-11-30-issue-163-phase1-verification-events.toml",
+        "identity_mode": "content",
+        "sha256": "b14e6ae57ee37693cff96f824ac6b1281d19949a8ee5a375de172ac2187384c8"
+      },
+      {
         "path": "governance/work-records/README.md",
         "identity_mode": "content",
         "sha256": "23b6a23e11c7ef8791537c19f6d4b1161bf68208a0fdce39ace0e4168d1e3540"
@@ -1472,7 +1502,7 @@
       {
         "path": "tests/registry_fixture.py",
         "identity_mode": "content",
-        "sha256": "7b54c689c1a89af2186c7094c725c9853f15aad4fde6add733d6b20a3ec72bbe"
+        "sha256": "37919c2bc85d0b73b243b99b700045da4f928d5b2b2b3e70f751b87b6f2f22dc"
       },
       {
         "path": "tests/repository_validator/__init__.py",
@@ -1497,7 +1527,7 @@
       {
         "path": "tests/test_evidence_state_integrity.py",
         "identity_mode": "content",
-        "sha256": "a7eaadd36e37270932f3fef76917f1d3e9f744fda554771dda50547626252e4c"
+        "sha256": "a04e6366069d43af1f019b60526058d9dfe02586d3c33c607dae5b971b29eb91"
       },
       {
         "path": "tests/test_merge_tree_check.py",
@@ -1512,7 +1542,7 @@
       {
         "path": "tests/test_repository_gate.py",
         "identity_mode": "content",
-        "sha256": "f31be935c91676677792d7deb7f8d7156642a76fd79c8c71624e66e4121597fe"
+        "sha256": "f4581fe381829c777a4d443387c25a3e0706505e9bb3758e2792d57b1c7e15f7"
       },
       {
         "path": "tests/test_repository_intelligence.py",
@@ -1552,17 +1582,17 @@
       {
         "path": "tools/evidence_transition_gate.py",
         "identity_mode": "content",
-        "sha256": "2a05ff3503603bc95b630b45a7cc8be2c8fac6c6ce50825aec0493efb8955ffb"
+        "sha256": "793a1ccb3b64b47074fb197633e7b35274320a755efe0bc4e2c54c4b61abd87f"
       },
       {
         "path": "tools/merge_tree_check.py",
         "identity_mode": "content",
-        "sha256": "c3524be434b6d82fc1d5458df510e696ea93e6a3dbf60e0e646810793f2544a4"
+        "sha256": "3b6bfd66c20707259216bbfeabef5a30ef2be00a03b4318517124a61b66be723"
       },
       {
         "path": "tools/repository_gate.py",
         "identity_mode": "content",
-        "sha256": "512399fbc04691db413bb0d03f593760164bd075df97729553be1c0d8c2beefc"
+        "sha256": "cdff7236156499a07910a2873ed0b2e7de96bc3d1b26d06d1b2f85331d1b3c63"
       },
       {
         "path": "tools/repository_intelligence.py",
@@ -1582,7 +1612,7 @@
       {
         "path": "tools/repository_validator/contract.py",
         "identity_mode": "content",
-        "sha256": "f562ab51749aa8d757429b522ad0b056f7177d50243719d54fdeb9d1974aed6f"
+        "sha256": "ad19696e468673d7c04c619f95c8b6e1291fb937c6bc5ad27abf01484bbbe350"
       },
       {
         "path": "tools/repository_validator/evidence_matrix.py",
@@ -1592,7 +1622,7 @@
       {
         "path": "tools/repository_validator/evidence_state.py",
         "identity_mode": "content",
-        "sha256": "824fb4a2f48c896d40116e784a514db047edca4f5749c46d30007479aa341fa8"
+        "sha256": "114620613506fc2eaa0ef076f8d92b945a82399b3c1e7cd6b0ba93826b71a7d3"
       },
       {
         "path": "tools/repository_validator/markdown.py",
@@ -2807,6 +2837,41 @@
     {
       "path": ".gitignore",
       "title": ".gitignore",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": ".pytest_cache/.gitignore",
+      "title": ".pytest_cache/.gitignore",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": ".pytest_cache/CACHEDIR.TAG",
+      "title": ".pytest_cache/CACHEDIR.TAG",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": ".pytest_cache/README.md",
+      "title": "pytest cache directory #",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": ".pytest_cache/v/cache/lastfailed",
+      "title": ".pytest_cache/v/cache/lastfailed",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": ".pytest_cache/v/cache/nodeids",
+      "title": ".pytest_cache/v/cache/nodeids",
       "instructions": [
         "AGENTS.md"
       ]
@@ -4683,6 +4748,13 @@
     {
       "path": "governance/work-records/2026-11-30-issue-158-chen-stratton-final.toml",
       "title": "governance/work-records/2026-11-30-issue-158-chen-stratton-final.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-11-30-issue-163-phase1-verification-events.toml",
+      "title": "governance/work-records/2026-11-30-issue-163-phase1-verification-events.toml",
       "instructions": [
         "AGENTS.md"
       ]

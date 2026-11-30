@@ -50,7 +50,11 @@ def check(policy_root: Path, candidate_root: Path, repo: Path, base: str) -> tup
     if removed:
         errors.append("registered sources may not be removed: " + ", ".join(removed))
     for source_id in sorted(set(old) & set(new)):
-        for error in validate_transition(old[source_id], new[source_id]):
+        for error in validate_transition(
+            old[source_id],
+            new[source_id],
+            frozenset(contract.registry.non_resetting_current_use),
+        ):
             errors.append(f"{source_id}: {error}")
     return tuple(errors)
 
