@@ -1,8 +1,11 @@
 record_version = 1
-title = "Issue #163 Phase 3 preparation: certainty floor, named validator limits and three C1 wording fixes (follow-ups from the Phase 2b reviews)"
+title = "Issue #163 Phase 3 preparation: certainty floor, named validator limits and two C1 wording fixes and one playbook wording fix (follow-ups from the Phase 2b reviews)"
 primary_flow = "Maintainer-approved governance change procedure (#163); no Flow A-E"
 human_decision = "Maintainer approved all of M1-M12 on 2026-11-30 (recorded on #163: https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/163#issuecomment-7276541437) and on 2026-11-30 approved starting Phase 3 with this cleanup first (message in the maintainer's Claude project thread: \"Роби\" in reply to the Phase 3 plan). The items are the non-material follow-ups of governance/reviews/issue-163-2026-11-30-phase2b-review-2.md and the Codex P2 finding on #169, listed on #163 (https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/163#issuecomment-7278264466)."
-independent_review = "Review unavailable"
+independent_review = "Confirmed"
+# Record-only commit (2026-11-30): review 1 of head 5fb350c (claude-fable-5-2)
+# returned Confirmed; see governance/reviews/issue-163-2026-11-30-phase3-cleanup-review-1.md.
+# Before this commit the value was the placeholder "Review unavailable".
 
 [changelog]
 decision = "Updated"
