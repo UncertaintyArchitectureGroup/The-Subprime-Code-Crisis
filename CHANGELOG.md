@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-11-30 — #163 Phase 1: verification events (M1) and a non-resetting hypothesis register (M2)
+
+- Maintainer decision of 2026-11-30 on #163 (M1–M12 approved). This PR implements Phase 1 only.
+- M1: `Last verified` is no longer used as a version number. A verification is identified by a new `verification_id` field in the brief front matter, preferably the file stem of the confirming review record. Every verification event (a new `Verified` state, a new date, or a changed integration surface on a source that stays `Verified`) must set a `verification_id` that differs from the one at the base. Two verifications may therefore share a date, so a second verification on the same day no longer has to wait a day. A `Verified` date may not move earlier. Every verification event also needs a `Confirmed` work record in the Repository Gate and is covered by the post-merge tree check. Existing `Verified` briefs need no change until their next verification.
+- M2: the hypothesis register (`report/appendices/mechanism-hypotheses.md`) is a non-resetting `Current use` path, listed in `registry.non_resetting_current_use` of the repository contract. Adding a source to an evidence matrix there no longer resets it to `Needs re-verification`; the owning cluster's independent review checks those rows. The path stays recorded in `Current use`.
+- Updated: `AGENTS.md` (canonical source state model, Repository Gate rule), `governance/status-model.md`, `governance/integration-audit.md`, the validator (`evidence_state.py`, `contract.py`), `repository_gate.py`, `merge_tree_check.py`, `evidence_transition_gate.py` and their tests, plus a new `tests/test_verification_events.py`. No source state, date, brief, report text or verdict changed.
+
 ## 2026-11-30 — #158: Chen–Stratton event-study plots inspected; final verification proposed
 
 - P-2026-04 (Chen–Stratton, 19 November 2026 edition): the maintainer supplied the PDF (SHA256 recorded in the brief). Its text matches the extract the #158 part 2 re-review was written from, and its event-study plots are now read. In the merge-time event study (Figure 7A), every pre-adoption coefficient is negative and they drift upward toward adoption (about −0.4 to −0.5 days at months −8 to −5, −0.15 at month −2; two of seven 95% intervals exclude zero), so part of the measured increase may continue an existing trend. Backlog size, added lines and PRs opened are flat before adoption; commits, resolved issues and bug reports drift upward within their intervals.

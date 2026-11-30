@@ -224,6 +224,18 @@ class IntroducedVerificationTests(unittest.TestCase):
         new = record(integration_audit="Needs re-verification", last_verified="—")
         self.assertEqual(introduced_verifications((record(),), (new,)), ())
 
+    def test_same_date_surface_change_counts_as_introduced(self) -> None:
+        new = record(current_use="`README.md`; `CHANGELOG.md`")
+        self.assertEqual(introduced_verifications((record(),), (new,)), ("P-2026-01",))
+
+    def test_exempt_register_path_is_not_introduced(self) -> None:
+        register = "report/appendices/mechanism-hypotheses.md"
+        new = record(current_use=f"`README.md`; `{register}`")
+        self.assertEqual(
+            introduced_verifications((record(),), (new,), frozenset({register})), ()
+        )
+        self.assertEqual(introduced_verifications((record(),), (new,)), ("P-2026-01",))
+
 
 if __name__ == "__main__":
     unittest.main()

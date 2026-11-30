@@ -184,6 +184,8 @@ Only after all corrections are merged, the independent-review outcome is `Confir
 
 When a cluster or edition issue uses the [per-cluster Flow D rule](status-model.md#flow-d--changed-repository-content), run one audit per source at the cluster's end. It must cover every use of that source changed during the cluster, in every chapter, against the final cluster state. A chapter that merged earlier in the cluster is not exempt. The checklist below applies once, to that end audit.
 
+**Hypothesis register rows.** Adding or removing a source's row in the hypothesis register (an evidence-matrix row or verdict rationale) does not by itself trigger this audit, because the register is a non-resetting `Current use` path ([status model](status-model.md#same-pr-final-verification), #163 M2). The owning cluster's independent review checks each such row's Source ID, direction, strength and family against the source's reviewed brief and original. Any audit that runs for another reason (Flow A–C, or Flow D triggered by another path) still covers every use of the source, register rows and source hypothesis comparisons included, as the checklist below requires. The register path stays listed in `Current use` and in the brief front matter.
+
 ## Completion checklist
 
 - [ ] Current `AGENTS.md` and mandatory playbooks were read before work.

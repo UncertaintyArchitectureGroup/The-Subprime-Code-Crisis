@@ -47,6 +47,7 @@ class RegistryRequirement:
     verified_status: str
     verified_requires_evidence_status: str
     local_brief_link_required_for: tuple[str, ...]
+    non_resetting_current_use: tuple[str, ...] = ()
 
 
 @dataclass(frozen=True)
@@ -116,6 +117,28 @@ def _safe_directory_name(value: str, key: str) -> str:
     if len(path.parts) != 1 or normalized in {"", "."}:
         raise ContractError(f"{key} must be one evidence-class directory name")
     return normalized
+
+
+def _non_resetting_paths(registry_data: dict[str, Any]) -> tuple[str, ...]:
+    """Optional ``registry.non_resetting_current_use`` (#163, M2).
+
+    Absent or an empty array means no exempt path. Every entry must be a
+    non-empty, safe relative path; entries are stripped.
+    """
+    key = "non_resetting_current_use"
+    if key not in registry_data:
+        return ()
+    value = registry_data[key]
+    if not isinstance(value, list):
+        raise ContractError(f"registry.{key} must be an array of strings")
+    paths = []
+    for item in value:
+        if not isinstance(item, str) or not item.strip():
+            raise ContractError(f"registry.{key} must contain non-empty strings")
+        paths.append(_safe_relative_path(item.strip(), f"registry.{key}"))
+    if len(paths) != len(set(paths)):
+        raise ContractError(f"registry.{key} must not contain duplicates")
+    return tuple(paths)
 
 
 def _registry_sections(data: dict[str, Any]) -> tuple[RegistrySectionRequirement, ...]:
@@ -219,6 +242,7 @@ def load_contract(path: Path) -> RepositoryContract:
         local_brief_link_required_for=_string_list(
             registry_data, "local_brief_link_required_for"
         ),
+        non_resetting_current_use=_non_resetting_paths(registry_data),
     )
 
     if registry.required_columns != REQUIRED_REGISTRY_COLUMNS:

@@ -24,6 +24,7 @@ import subprocess
 import sys
 
 from tools.repository_validator.contract import load_contract
+from tools.repository_validator.evidence_state import is_verification_event
 from tools.repository_validator.registry import (
     RegistryParseError,
     SourceRecord,
@@ -70,21 +71,21 @@ def tree(repo: Path, commit: str) -> str:
 def introduced_verifications(
     old_records: tuple[SourceRecord, ...] | None,
     new_records: tuple[SourceRecord, ...],
+    exempt_current_use: frozenset[str] = frozenset(),
 ) -> tuple[str, ...]:
-    """Return Source IDs whose Verified state or date is new in ``new_records``."""
+    """Return Source IDs that carry a verification event in ``new_records``:
+    a new Verified state or date, or a changed integration surface on a source
+    that stays Verified (see ``is_verification_event``)."""
     old = {record.source_id: record for record in old_records or ()}
-    introduced: list[str] = []
-    for record in new_records:
-        if record.integration_audit != VERIFIED:
-            continue
-        before = old.get(record.source_id)
-        if (
-            before is None
-            or before.integration_audit != VERIFIED
-            or before.last_verified != record.last_verified
-        ):
-            introduced.append(record.source_id)
-    return tuple(sorted(introduced))
+    return tuple(
+        sorted(
+            record.source_id
+            for record in new_records
+            if is_verification_event(
+                old.get(record.source_id), record, VERIFIED, exempt_current_use
+            )
+        )
+    )
 
 
 def _records_at(repo: Path, commit: str, contract) -> tuple[SourceRecord, ...] | None:
@@ -114,7 +115,11 @@ def check(repo: Path, commit: str, contract_path: Path) -> Result:
     if new_records is None:
         raise MergeTreeError(f"{contract.source_registry} is missing at {commit}")
 
-    introduced = introduced_verifications(old_records, new_records)
+    introduced = introduced_verifications(
+        old_records,
+        new_records,
+        frozenset(contract.registry.non_resetting_current_use),
+    )
     listed = ", ".join(introduced)
 
     if len(commit_parents) != 2:

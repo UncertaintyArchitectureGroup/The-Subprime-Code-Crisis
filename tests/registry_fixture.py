@@ -16,13 +16,18 @@ SECTIONS = (
 TARGET_ID = "S-2026-01"
 
 
-def registry_text(states: dict[str, tuple[str, str]] | None = None) -> str:
+def registry_text(
+    states: dict[str, tuple[str, str]] | None = None,
+    current_use: dict[str, str] | None = None,
+) -> str:
     """Return a parseable registry with one row per required section.
 
     ``states`` maps a Source ID to ``(Integration audit, Last verified)``.
     Rows default to ``Verified`` on 2026-10-24, except the target, which
-    defaults to ``Needs re-verification`` and ``—``.
+    defaults to ``Needs re-verification`` and ``—``. ``current_use`` maps a
+    Source ID to its Current use cell; the default is ```README.md```.
     """
+    current_use = dict(current_use or {})
     states = dict(states or {})
     states.setdefault(TARGET_ID, ("Needs re-verification", "—"))
     text = "# Source Registry\n\n"
@@ -33,6 +38,6 @@ def registry_text(states: dict[str, tuple[str, str]] | None = None) -> str:
             + HEADER
             + f"| **{source_id}** | Example {source_id} | "
             f"[Reviewed brief]({directory}/example.md) | {audit} | {verified} | "
-            "Example claim | `README.md` |\n\n"
+            f"Example claim | {current_use.get(source_id, '`README.md`')} |\n\n"
         )
     return text + "## Datasets\n\n" + HEADER + "\n"

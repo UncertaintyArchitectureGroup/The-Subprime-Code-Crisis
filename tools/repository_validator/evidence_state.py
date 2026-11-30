@@ -38,6 +38,7 @@ class BriefState:
     last_verified: str
     independent_review: str
     current_use: tuple[str, ...]
+    verification_id: str | None = None
 
 
 def parse_front_matter(text: str, path: str) -> BriefState:
@@ -73,6 +74,11 @@ def parse_front_matter(text: str, path: str) -> BriefState:
             )
         return value.strip()
 
+    def optional_string(name: str) -> str | None:
+        if name not in data:
+            return None
+        return string(name)
+
     def strings(name: str, *, allow_empty: bool = False) -> tuple[str, ...]:
         value = data.get(name)
         if not isinstance(value, list) or (not value and not allow_empty):
@@ -97,6 +103,7 @@ def parse_front_matter(text: str, path: str) -> BriefState:
         last_verified=string("last_verified"),
         independent_review=string("independent_review"),
         current_use=strings("current_use", allow_empty=True),
+        verification_id=optional_string("verification_id"),
     )
 
 
@@ -168,6 +175,8 @@ def validate_brief_state(
             errors.append("Verified requires a valid YYYY-MM-DD last_verified date")
     elif brief.last_verified != empty_date:
         errors.append(f"non-Verified brief requires last_verified = {empty_date}")
+    if brief.integration_audit != "Verified" and brief.verification_id is not None:
+        errors.append("non-Verified brief must not carry verification_id")
 
     for path in brief.current_use:
         problem = validate_repo_path(root, path)
@@ -217,14 +226,64 @@ def _parse_date(value: str) -> date | None:
         return None
 
 
-def _is_later_date(new_value: str, old_value: str) -> bool:
-    """True when ``new_value`` is a valid date strictly after ``old_value``."""
+def _is_same_or_later_date(new_value: str, old_value: str) -> bool:
+    """True when ``new_value`` is a valid date on or after ``old_value``."""
     new_date = _parse_date(new_value)
     old_date = _parse_date(old_value)
-    return new_date is not None and old_date is not None and new_date > old_date
+    return new_date is not None and old_date is not None and new_date >= old_date
 
 
-def validate_transition(old: SourceRecord, new: SourceRecord) -> tuple[str, ...]:
+def integration_surface(
+    record: SourceRecord, exempt_current_use: frozenset[str] = frozenset()
+) -> tuple[frozenset[str], str | None]:
+    """Return the parts of a registry row whose change needs re-verification.
+
+    Paths in ``exempt_current_use`` (the contract's
+    ``registry.non_resetting_current_use``, today the hypothesis register) are
+    left out: a new matrix row is checked by the cluster's independent review,
+    not by a new audit of the whole source (#163, M2).
+    """
+    current_use = record.current_use_raw or record.current_use
+    paths = frozenset(
+        path
+        for path in registry_current_use_paths(current_use)
+        if path not in exempt_current_use
+    )
+    return paths, record.brief_link
+
+
+def is_verification_event(
+    old: SourceRecord | None,
+    new: SourceRecord,
+    verified_status: str = "Verified",
+    exempt_current_use: frozenset[str] = frozenset(),
+) -> bool:
+    """True when ``new`` records a verification that ``old`` did not.
+
+    A verification event is a new ``Verified`` state, a changed ``Last
+    verified`` date, or a changed integration surface on a source that stays
+    ``Verified``. The date is not a version number: two verifications may carry
+    the same date (#163, M1). What identifies the event is the change itself,
+    brief's ``verification_id``, which must be new for every event (checked
+    by ``verification_id_errors``), the work record that declares
+    ``independent_review = "Confirmed"`` and the post-merge tree check.
+    """
+    if new.integration_audit != verified_status:
+        return False
+    if old is None or old.integration_audit != verified_status:
+        return True
+    if old.last_verified != new.last_verified:
+        return True
+    return integration_surface(old, exempt_current_use) != integration_surface(
+        new, exempt_current_use
+    )
+
+
+def validate_transition(
+    old: SourceRecord,
+    new: SourceRecord,
+    exempt_current_use: frozenset[str] = frozenset(),
+) -> tuple[str, ...]:
     errors: list[str] = []
 
     source_identity_changed = old.source != new.source
@@ -238,18 +297,15 @@ def validate_transition(old: SourceRecord, new: SourceRecord) -> tuple[str, ...]
         if new.last_verified != "—":
             errors.append("changed source identity requires Last verified = —")
 
-    old_current_use = old.current_use_raw or old.current_use
-    new_current_use = new.current_use_raw or new.current_use
-    integration_surface_changed = (
-        set(registry_current_use_paths(old_current_use))
-        != set(registry_current_use_paths(new_current_use))
-        or old.brief_link != new.brief_link
-    )
-    # Same-PR final verification (status-model.md): a changed surface may stay
-    # Verified only when this change records a valid verification date that is
-    # strictly later than the previous one. This is a consistency check, not
-    # proof of review.
-    reverified_in_change = new.integration_audit == "Verified" and _is_later_date(
+    integration_surface_changed = integration_surface(
+        old, exempt_current_use
+    ) != integration_surface(new, exempt_current_use)
+    # A changed surface may stay Verified only when this change records a valid
+    # verification date that is not earlier than the previous one. The same
+    # date is allowed (#163, M1); the Repository Gate then requires a Confirmed
+    # work record, because the change counts as a verification event. This is
+    # a consistency check, not proof of review.
+    reverified_in_change = new.integration_audit == "Verified" and _is_same_or_later_date(
         new.last_verified, old.last_verified
     )
     if (
@@ -286,6 +342,11 @@ def validate_transition(old: SourceRecord, new: SourceRecord) -> tuple[str, ...]
             errors.append("transition to Verified requires Reviewed brief")
         if new.last_verified == old.last_verified or new.last_verified == "—":
             errors.append("transition to Verified requires a new verification date")
+    if old.integration_audit == "Verified" and new.integration_audit == "Verified":
+        old_date = _parse_date(old.last_verified)
+        new_date = _parse_date(new.last_verified)
+        if old_date is not None and new_date is not None and new_date < old_date:
+            errors.append("Verified Last verified may not move to an earlier date")
     if (
         old.integration_audit == "Verified"
         and new.integration_audit == "Needs re-verification"
@@ -293,3 +354,24 @@ def validate_transition(old: SourceRecord, new: SourceRecord) -> tuple[str, ...]
     ):
         errors.append("reset from Verified requires Last verified = —")
     return tuple(errors)
+
+
+def verification_id_errors(
+    old_brief: BriefState | None, new_brief: BriefState | None
+) -> tuple[str, ...]:
+    """Errors for a verification event's brief identifier (#163, M1).
+
+    Every verification event must carry a ``verification_id`` in the brief
+    front matter that differs from the one at the base. Reusing the previous
+    identifier means no new verification was recorded.
+    """
+    if new_brief is None:
+        return ("verification event requires a readable evidence brief",)
+    if new_brief.verification_id is None:
+        return ("verification event requires a new verification_id in the brief front matter",)
+    if old_brief is not None and old_brief.verification_id == new_brief.verification_id:
+        return (
+            "verification event requires a new verification_id; "
+            f"{new_brief.verification_id!r} is already recorded at the base",
+        )
+    return ()
