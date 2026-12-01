@@ -1,0 +1,191 @@
+{
+ "search_date": "2026-12-01",
+ "channel": "WebSearch general web index (standard mode); originals inspected with WebFetch unless stated",
+ "queries": [
+  {
+   "id": "Q01",
+   "family": 1,
+   "query": "large language model requirements engineering empirical study user stories quality evaluation practitioners",
+   "channel": "WebSearch standard",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "Q02",
+   "family": 2,
+   "query": "AI-assisted code maintainability controlled experiment evolution \"AI-generated code\" maintainability downstream developers",
+   "channel": "WebSearch standard",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "Q03",
+   "family": 2,
+   "query": "LLM generated code architecture erosion coupling empirical study repositories AI coding assistant",
+   "channel": "WebSearch standard",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "Q04",
+   "family": 5,
+   "query": "generative AI product management prototyping decisions empirical study software teams experimentation",
+   "channel": "WebSearch standard",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "Q05",
+   "family": 3,
+   "query": "\"technical debt\" AI coding assistant longitudinal repositories maintenance \"code churn\" duplication study 2025",
+   "channel": "WebSearch standard",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "Q06",
+   "family": 1,
+   "query": "LLM code generation ambiguous specification misunderstanding requirements clarification empirical study",
+   "channel": "WebSearch standard",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "Q07",
+   "family": 6,
+   "query": "spec-driven development AI coding agents evaluation empirical specification-first",
+   "channel": "WebSearch standard",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "Q08",
+   "family": 2,
+   "query": "LLM software architecture design decisions empirical study practitioners architects survey 2025",
+   "channel": "WebSearch standard",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "Q09",
+   "family": 4,
+   "query": "Copilot generated code \"more maintainable\" OR \"no significant difference\" maintainability quality experiment",
+   "channel": "WebSearch standard",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "Q10",
+   "family": 3,
+   "query": "AI coding agents pull requests dependencies added code complexity \"Cursor\" difference-in-differences static analysis warnings",
+   "channel": "WebSearch standard",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "Q11",
+   "family": 5,
+   "query": "generative AI more software projects started feature proliferation \"product\" decisions study firms build more features",
+   "channel": "WebSearch standard",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "Q12",
+   "family": 6,
+   "query": "LLM generated acceptance tests requirements traceability evaluation industrial case study",
+   "channel": "WebSearch standard",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "Q13",
+   "family": 7,
+   "query": "architectural review overhead AI-generated code design review LLM assistance controlled study cost",
+   "channel": "WebSearch standard",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "Q14",
+   "family": 5,
+   "query": "vibe coding prototypes product discovery user research study product managers 2026",
+   "channel": "WebSearch standard",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "Q15",
+   "family": 1,
+   "query": "requirements elicitation ChatGPT controlled experiment students requirements quality interview",
+   "channel": "WebSearch standard",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "Q16",
+   "family": 2,
+   "query": "architectural fitness functions OR \"dependency\" agentic coding agent pull requests added dependencies empirical study AIDev dataset",
+   "channel": "WebSearch standard",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "Q17",
+   "family": 5,
+   "query": "generative AI startups product launches experimentation cost entrepreneurship evidence software \"number of products\" study",
+   "channel": "WebSearch standard",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "Q18",
+   "family": 1,
+   "query": "LLM requirements specification \"domain\" misunderstanding propagate code tests semantic errors industrial study requirements engineers AI",
+   "channel": "WebSearch standard",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "Q19",
+   "family": 4,
+   "query": "code health AI-assisted refactoring maintainability improvement empirical \"code health\" LLM refactoring study",
+   "channel": "WebSearch standard",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "Q20",
+   "family": 4,
+   "query": "generative AI field experiment product ideas quality selection customers value \"idea generation\" firm randomized",
+   "channel": "WebSearch standard",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "Q21",
+   "family": 4,
+   "query": "LLM assisted requirements improved quality fewer defects downstream experiment",
+   "channel": "WebSearch standard, allowed_domains arxiv.org",
+   "date": "2026-12-01",
+   "pass": "correction round 1"
+  },
+  {
+   "id": "Q22",
+   "family": 6,
+   "query": "test-driven development LLM agents tests first code generation requirements evaluation cost",
+   "channel": "WebSearch standard, allowed_domains arxiv.org",
+   "date": "2026-12-01",
+   "pass": "correction round 1"
+  },
+  {
+   "id": "Q23",
+   "family": 5,
+   "query": "hypothesis-driven product development experiments stop criteria AI software teams value outcomes study",
+   "channel": "WebSearch standard",
+   "date": "2026-12-01",
+   "pass": "correction round 1"
+  },
+  {
+   "id": "Q24",
+   "family": 5,
+   "query": "generative AI product discovery outcomes user value feature usage prioritization empirical software companies",
+   "channel": "WebSearch standard, allowed_domains arxiv.org",
+   "date": "2026-12-01",
+   "pass": "correction round 1"
+  },
+  {
+   "id": "Q25",
+   "family": 7,
+   "query": "requirements specification effort overhead AI agents cost-benefit specification writing time study developers",
+   "channel": "WebSearch standard, allowed_domains arxiv.org",
+   "date": "2026-12-01",
+   "pass": "correction round 1"
+  }
+ ],
+ "notes": [
+  "Q21–Q25 were run in correction round 1 after Independent Search Review 1 found no contrary query for REQ, no remedy-value query for REQ-2 or INT-2 and no INT-2 query; four of them use a second channel (arXiv-restricted).",
+  "Search provenance 'reviewer' in the Candidate Register marks candidates named by Independent Search Review 1 (its own queries in general-web, arXiv-only and publisher-only channels); the primary searcher inspected each original at abstract depth or deeper before recording it.",
+  "Deviation from the strategy: only standard search mode was used (the strategy also allowed extended mode and named institutional sites as channels)."
+ ]
+}
