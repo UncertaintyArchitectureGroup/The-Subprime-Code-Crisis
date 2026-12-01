@@ -249,7 +249,7 @@
    "year": 2025
   },
   "canonical_url": "https://arxiv.org/abs/2511.04824",
-  "canonical_version": "arXiv v2, 28 October 2026 (v1 10 November 2025); ACM DOI 10.1145/3859242 (venue to confirm).",
+  "canonical_version": "arXiv v2, 28 October 2026 (v1 10 November 2025); ACM Trans. Softw. Eng. Methodol., DOI 10.1145/3859242",
   "publication_date": "2026-10-28 (v2)",
   "search_provenance": {
    "queries": [
@@ -262,18 +262,19 @@
   "relevance": "Adjacent",
   "relationship": "May support ALT-1 (substitution: agents perform maintenance refactoring); may weaken DES-1 at the structural-metric level",
   "hypothesis_comparison": "DES-1 vs ALT-1. Discriminating: do agents also reduce structural complexity, offsetting expansion?",
-  "diagnostic_assessment": "Observed (v1 abstract): 51,412 refactorings in 12,256 agent PRs (AIDev, Java). The human comparison in the abstract is on refactoring-type shares (27.6% vs 24.4% low-level edits); the small significant structural-metric improvements are not stated as a human comparison. Flow A reads v2.",
-  "inclusion_result": "Included",
-  "decision_reason": "Compares agent with human refactoring in real repositories; bears on whether AI also pays down structure.",
+  "diagnostic_assessment": "Observed (v2 full text, per the Independent Search Reviewer): 51,412 refactorings in 12,256 agent PRs (AIDev, Java). The structural-metric result is before versus after within agent commits only; no human commits are included. The human figures (refactoring-type shares, motivations) come from earlier papers and are not outcomes named in a C2 card.",
+  "inclusion_result": "Excluded",
+  "decision_reason": "No comparator on a C2 outcome (rule: works meeting none of clauses (a) to (c) are Context only), consistent with K03 and K05.",
   "research_entity": "Nara Institute of Science and Technology, Queen's University and co-authors.",
-  "funding": "Unknown at screening depth; to be read in Flow A.",
+  "funding": "JSPS KAKENHI, JST programmes and NSERC (v2).",
   "conflicts": "None declared at screening depth.",
   "scope": "Open-source Java projects; agent PRs.",
   "external_validity": "Java; public repositories; agents of 2025.",
   "replication": "None.",
-  "proposed_routing": "Accept for Flow A",
+  "proposed_routing": "Context only",
   "corrections": [
-   "Correction round 2 (Independent Search Review 2): canonical version set to v2; human-comparison scope clarified."
+   "Correction round 2 (Independent Search Review 2): canonical version set to v2; human-comparison scope clarified.",
+   "Correction round 3 (Independent Search Review 3): no human comparator on a C2 outcome; moved to Context only; venue and funding from v2."
   ]
  },
  {
@@ -956,12 +957,12 @@
   "id": "K29",
   "citation": {
    "title": "Generative AI in digital product engineering",
-   "authors_or_entity": "IBM Institute for Business Value",
-   "year": 2024
+   "authors_or_entity": "Lori Simonson, Nisha Kohli (IBM Institute for Business Value)",
+   "year": 2025
   },
-  "canonical_url": "https://www-935.ibm.com/thought-leadership/institute-business-value/en-us/report/gen-ai-digital-product",
-  "canonical_version": "Institutional report (date to confirm).",
-  "publication_date": "2024 (to confirm)",
+  "canonical_url": "https://www.ibm.com/thought-leadership/institute-business-value/en-us/report/gen-ai-digital-product",
+  "canonical_version": "Institutional report, 6 June 2025",
+  "publication_date": "2025-06-06",
   "search_provenance": {
    "queries": [
     "Q04"
@@ -969,21 +970,23 @@
    "channel": "WebSearch standard; result listing only",
    "date": "2026-12-01"
   },
-  "screening_depth": "Title and listing only",
+  "screening_depth": "Landing page (WebFetch); downloadable report not read",
   "relevance": "Adjacent",
-  "relationship": "Unknown",
-  "hypothesis_comparison": "INT-1. Vendor survey on generative AI in product engineering.",
-  "diagnostic_assessment": "Not inspected.",
-  "inclusion_result": "Held",
-  "decision_reason": "Not inspected; the listed host (www-935.ibm.com) is a legacy IBM host and was not fetched in this pass. Vendor survey; methods must be checked before routing.",
+  "relationship": "Contextualizes INT-2 (vendor claim that iterative, outcome-driven teams see greater ROI)",
+  "hypothesis_comparison": "INT-2. Vendor survey on generative AI in digital product work.",
+  "diagnostic_assessment": "Landing page: headline finding 'Iterative, outcome-driven teams see greater ROI on generative AI in their digital product initiatives'; sample and method only in the downloadable report.",
+  "inclusion_result": "Excluded",
+  "decision_reason": "Vendor publication without an inspectable method on the page (carve-out). Flow A may re-screen if the downloadable report states a method.",
   "research_entity": "IBM.",
   "funding": "IBM.",
   "conflicts": "Publisher sells AI services.",
   "scope": "Unknown.",
   "external_validity": "Unknown.",
   "replication": "None.",
-  "proposed_routing": "Hold",
-  "corrections": []
+  "proposed_routing": "Context only",
+  "corrections": [
+   "Correction round 3 (Independent Search Review 3): landing page inspected; year corrected to 2025; Hold replaced by Context only."
+  ]
  },
  {
   "id": "K30",
@@ -1328,7 +1331,7 @@
   "hypothesis_comparison": "REQ-2 vs ALT-6b. Discriminating: do PRs with upfront specification artifacts have fewer defects or less rework?",
   "diagnostic_assessment": "88,052 PRs in 119 repositories; PSM defects -0.6 pp (p=0.133), rework +0.5 pp (p=0.146); within-author estimates positive; no quality-dose response; no AI x spec interaction on churn. Specification measured as issue/ticket references; AI detection recall 24.2%; purposive sample; optional stopping; no multiplicity correction. Within-author rework +1.2 pp (p=0.001), adverse to the remedy; no-detected-AI subgroup rework -3.3 pp (p=0.014), not surviving correction; 25,209 specified PRs quality-scored; no sampled repository commits SDD-tool output.",
   "inclusion_result": "Included",
-  "decision_reason": "Peer-reviewed observational test of a specification remedy against defects and rework, with matching and within-author designs. Meets routing clause (c): AI-assisted work with and without a remedy named in a C2 card, with human participants or real delivery artefacts.",
+  "decision_reason": "Peer-reviewed observational test of a specification remedy against defects and rework, with matching and within-author designs. Meets routing clause (c): AI-assisted work with and without a remedy named in a C2 card, with human participants or real delivery artefacts. Clause (c) applies through its AI-interaction analysis; most PRs are not AI-detected.",
   "research_entity": "Independent researcher (Germany).",
   "funding": "Unknown at screening depth.",
   "conflicts": "Unknown at screening depth.",
@@ -1339,7 +1342,8 @@
   "corrections": [
    "Correction round 1 (Independent Search Review 1): added",
    "Correction round 2 (Independent Search Review 2): decision reason cites routing clause (c).",
-   "Correction round 2 (Independent Search Review 2): details and provenance corrected (named by Review 1)."
+   "Correction round 2 (Independent Search Review 2): details and provenance corrected (named by Review 1).",
+   "Correction round 3 (Independent Search Review 3): clause (c) scope stated."
   ]
  },
  {
@@ -1608,7 +1612,7 @@
   "relevance": "Direct",
   "relationship": "May support ALT-1 for drafting quality",
   "hypothesis_comparison": "REQ-1 vs ALT-1. LLM vs human-expert elicitation documents rated by users.",
-  "diagnostic_assessment": "Per the full PDF as read by the Independent Search Reviewer: 50 participants submitted ideas and rated both documents blind (alignment 1–10; completeness in three categories); human experts were Upwork freelancers; GPT-4 single-shot; some responses removed for a survey bug. LLM documents rated more aligned (+1.12), more complete (+10.2%), 720x faster, at 0.06% of cost. Raters were the idea submitters. No downstream outcome.",
+  "diagnostic_assessment": "Per the full PDF as read by the Independent Search Reviewer: 50 participants submitted ideas and rated both documents blind (alignment 1–10; completeness in three categories); human experts were Upwork freelancers; GPT-4 single-shot; some responses removed for a survey bug. LLM documents rated more aligned (+1.12), +10.2% completeness (not significant, p = 0.877), 720x faster, at 0.06% of cost. Raters were the idea submitters. No downstream outcome.",
   "inclusion_result": "Included",
   "decision_reason": "Measured comparison of LLM and expert drafting; same class as K12/K13.",
   "research_entity": "Crowdbotics (Berkeley); both authors.",
@@ -1620,7 +1624,8 @@
   "proposed_routing": "Accept for Flow A",
   "corrections": [
    "Correction round 1 (Independent Search Review 1): added",
-   "Correction round 2 (Independent Search Review 2): entity, funding, conflicts and sample recorded."
+   "Correction round 2 (Independent Search Review 2): entity, funding, conflicts and sample recorded.",
+   "Correction round 3 (Independent Search Review 3): completeness difference marked not significant."
   ]
  },
  {
@@ -1701,7 +1706,7 @@
    "year": 2026
   },
   "canonical_url": "https://arxiv.org/abs/2611.20195",
-  "canonical_version": "arXiv v1, 15 November 2026; accepted to ICSE 2026 per arXiv comment",
+  "canonical_version": "arXiv v1, 17 November 2026; replication-package URL reads ICSE2027 (venue to confirm)",
   "publication_date": "2026",
   "search_provenance": {
    "queries": [
@@ -1714,7 +1719,7 @@
   "relevance": "Direct",
   "relationship": "May support REQ-2 (explicit behavioral obligations nearly halve failures) and REQ-1 (overconfidence without them)",
   "hypothesis_comparison": "REQ-1/REQ-2 vs ALT-1/ALT-6b. Discriminating: does specification explicitness change hidden-test failures and judgment of correctness in AI-assisted implementation?",
-  "diagnostic_assessment": "Controlled experiment, 72 participants implementing and revising Python tasks with an LLM at three explicitness levels: lightweight structure -8.7% hidden-test failures; explicit behavioral obligations -47.2%, invariant violations -66.1%, unsupported assumptions -59.5%; without explicit obligations participants overestimated correctness by about 23 pp; after a requirement change, more submissions regressed under explicit specs but lost less behavior each. Specification cost to be read in Flow A. Distinct failure modes -20.5%. All conditions used an LLM; specifications were written by participants, not AI-drafted. arXiv v1 is dated 15 November 2026 while its comment says ICSE 2026; Flow A confirms the venue year.",
+  "diagnostic_assessment": "Controlled experiment, 72 participants implementing and revising Python tasks with an LLM at three explicitness levels: lightweight structure -8.7% hidden-test failures; explicit behavioral obligations -47.2%, invariant violations -66.1%, unsupported assumptions -59.5%; without explicit obligations participants overestimated correctness by about 23 pp; after a requirement change, more submissions regressed under explicit specs but lost less behavior each. The full text reports no time or cost for writing specifications. Distinct failure modes -20.5%. All conditions used an LLM; specifications were written by participants, not AI-drafted. arXiv v1 is dated 15 November 2026 while its comment says ICSE 2026; Flow A confirms the venue year.",
   "inclusion_result": "Included",
   "decision_reason": "Controlled experiment directly on the REQ propagation and remedy link with human participants. Meets routing clause (c): AI-assisted work with and without a remedy named in a C2 card, with human participants or real delivery artefacts.",
   "research_entity": "York University (to confirm).",
@@ -1726,7 +1731,8 @@
   "proposed_routing": "Accept for Flow A",
   "corrections": [
    "Correction round 1 (Independent Search Review 1): added",
-   "Correction round 2 (Independent Search Review 2): decision reason cites routing clause (c)."
+   "Correction round 2 (Independent Search Review 2): decision reason cites routing clause (c).",
+   "Correction round 3 (Independent Search Review 3): date and venue label corrected; specification cost not reported in the full text."
   ]
  },
  {
@@ -1977,7 +1983,7 @@
  {
   "id": "K58",
   "citation": {
-   "title": "Marchesi, University of Chicago Knowledge record 16975 (AI and entrepreneurship)",
+   "title": "Marchesi, University of Chicago Knowledge record 16975 (AI and entrepreneurship) (title not resolved at listing depth)",
    "authors_or_entity": "Marchesi (as listed)",
    "year": 2026
   },
@@ -1999,7 +2005,7 @@
   "diagnostic_assessment": "Title and listing.",
   "inclusion_result": "Excluded",
   "decision_reason": "Outside AI-assisted software development.",
-  "research_entity": "Various.",
+  "research_entity": "Unknown at listing depth.",
   "funding": "Unknown at screening depth.",
   "conflicts": "Unknown at screening depth.",
   "scope": "See diagnostic.",
@@ -2007,7 +2013,8 @@
   "replication": "None located.",
   "proposed_routing": "Context only",
   "corrections": [
-   "Correction round 2 (Independent Search Review 2): split from the grouped K58 record; title-level screen, outside the software boundary."
+   "Correction round 2 (Independent Search Review 2): split from the grouped K58 record; title-level screen, outside the software boundary.",
+   "Correction round 3 (Independent Search Review 3): research entity and unresolved title stated."
   ]
  },
  {
@@ -2033,7 +2040,7 @@
   "hypothesis_comparison": "Benchmark by title.",
   "diagnostic_assessment": "Requirement smells injected into four game applications; pass rates of GPT-4o and DeepSeek-V3 code on requirement-level tests. Model experiment without human participants.",
   "inclusion_result": "Excluded",
-  "decision_reason": "Benchmark by title.",
+  "decision_reason": "Model experiment without human participants (benchmark carve-out).",
   "research_entity": "Unknown.",
   "funding": "Unknown at screening depth.",
   "conflicts": "Unknown at screening depth.",
@@ -2043,13 +2050,14 @@
   "proposed_routing": "Context only",
   "corrections": [
    "Correction round 1 (Independent Search Review 1): added",
-   "Correction round 2 (Independent Search Review 2): authors recorded from the arXiv page."
+   "Correction round 2 (Independent Search Review 2): authors recorded from the arXiv page.",
+   "Correction round 3 (Independent Search Review 3): decision reason matches full-text depth."
   ]
  },
  {
   "id": "K60",
   "citation": {
-   "title": "Bena, Bian and Giannetti, NBER conference paper f238865",
+   "title": "Bena, Bian and Giannetti, NBER conference paper f238865 (title not resolved at listing depth)",
    "authors_or_entity": "Bena, Bian, Giannetti (as listed)",
    "year": 2026
   },
@@ -2071,7 +2079,7 @@
   "diagnostic_assessment": "Title and listing.",
   "inclusion_result": "Excluded",
   "decision_reason": "Outside AI-assisted software development.",
-  "research_entity": "Various.",
+  "research_entity": "Unknown at listing depth.",
   "funding": "Unknown at screening depth.",
   "conflicts": "Unknown at screening depth.",
   "scope": "See diagnostic.",
@@ -2079,7 +2087,8 @@
   "replication": "None located.",
   "proposed_routing": "Context only",
   "corrections": [
-   "Correction round 2 (Independent Search Review 2): split from the grouped K58 record; title-level screen, outside the software boundary."
+   "Correction round 2 (Independent Search Review 2): split from the grouped K58 record; title-level screen, outside the software boundary.",
+   "Correction round 3 (Independent Search Review 3): research entity and unresolved title stated."
   ]
  },
  {
@@ -2103,18 +2112,19 @@
   "relevance": "Direct",
   "relationship": "May weaken INT-1's admission prediction within firms; value proxy favourable to ALT-1/ALT-3",
   "hypothesis_comparison": "INT-1 vs ALT-3. Discriminating: does a dated AI exposure raise within-firm project starts, and does value per project fall?",
-  "diagnostic_assessment": "1,281 US public firms, 168,085 firm-owned public repositories, 26,026 developers; DiD around Copilot GA (21 June 2022) with language-based exposure: no change in the probability or number of new firm-owned projects (-0.0021 and -0.0012, n.s.); projects led by high-exposure innovators valued about 8% higher (stock reaction, 10% level); more stars. Firm-owned open-source repositories only; market-reaction proxy.",
+  "diagnostic_assessment": "1,281 US public firms, 168,085 firm-owned public repositories, 26,026 developers; DiD around Copilot GA (21 June 2022) with language-based exposure: no change in the probability or number of new firm-owned projects (-0.0021 and -0.0012, n.s.); projects led by high-exposure innovators valued about 8% higher (stock reaction, 10% level); more stars. Firm-owned open-source repositories only; market-reaction proxy. Junior developers at high-exposure firms 0.6 pp less likely to start firm-owned projects (-0.0065, 1% level). The about 8% value result applies to innovators with high AI exposure and is stronger for junior teams.",
   "inclusion_result": "Included",
   "decision_reason": "Clause (a): before/after exposure against a comparison group on within-firm project starts and value.",
   "research_entity": "Rotterdam School of Management, Erasmus University.",
-  "funding": "Unknown at screening depth.",
+  "funding": "LSE visit funded by the Erasmus Trustfonds (acknowledgement); a later linked version not inspected.",
   "conflicts": "None declared.",
   "scope": "See diagnostic.",
   "external_validity": "See diagnostic.",
   "replication": "None located.",
   "proposed_routing": "Accept for Flow A",
   "corrections": [
-   "Correction round 2 (Independent Search Review 2): added"
+   "Correction round 2 (Independent Search Review 2): added",
+   "Correction round 3 (Independent Search Review 3): junior-developer result, value-result scope and funding added."
   ]
  },
  {
@@ -2159,7 +2169,7 @@
    "authors_or_entity": "Optimizely",
    "year": 2026
   },
-  "canonical_url": "(vendor report; URL per reviewer)",
+  "canonical_url": "https://www.optimizely.com/insights/agentic-ai-experimentation-benchmark/",
   "canonical_version": "Vendor report, 28 September 2026",
   "publication_date": "2026-09-28",
   "search_provenance": {
@@ -2169,7 +2179,7 @@
    "channel": "Named by Independent Search Review 2",
    "date": "2026-12-01"
   },
-  "screening_depth": "Not inspected by the primary searcher",
+  "screening_depth": "Not inspected; routed on Review 2's reading as a vendor report (carve-out)",
   "relevance": "Adjacent",
   "relationship": "Contextualizes INT-1 (within-firm experiment admission)",
   "hypothesis_comparison": "INT-1. Experiments created vs concluded among customers.",
@@ -2184,14 +2194,15 @@
   "replication": "None located.",
   "proposed_routing": "Context only",
   "corrections": [
-   "Correction round 2 (Independent Search Review 2): added"
+   "Correction round 2 (Independent Search Review 2): added",
+   "Correction round 3 (Independent Search Review 3): canonical URL recorded; basis of routing stated."
   ]
  },
  {
   "id": "K64",
   "citation": {
    "title": "Toward Bounding Coding-Agent Autonomy in Software Maintenance: A Pilot Study of Boundary Contracts",
-   "authors_or_entity": "Eun et al.",
+   "authors_or_entity": "Heeyong Eun, Seungyeon Chung, Hyejee Park, Youngeun Lee, Sukhyun Hong, Hyewon Jung",
    "year": 2026
   },
   "canonical_url": "https://arxiv.org/abs/2611.01265",
@@ -2204,28 +2215,29 @@
    "channel": "Named by Independent Search Review 2",
    "date": "2026-12-01"
   },
-  "screening_depth": "Not inspected by the primary searcher",
+  "screening_depth": "Abstract (WebFetch); full-text figures per the Independent Search Reviewers",
   "relevance": "Adjacent",
-  "relationship": "Contextualizes DES-2",
-  "hypothesis_comparison": "DES-2. Same agent with and without boundary contracts on enterprise maintenance tasks.",
-  "diagnostic_assessment": "Per the reviewer: 40 tasks; acceptable patches 9/40 vs 18/40. Agent-only pilot; no later-effort outcome.",
-  "inclusion_result": "Excluded",
-  "decision_reason": "Agent-only pilot without human participants or later effort.",
+  "relationship": "May support DES-2 (explicit boundary contracts improve agent maintenance patches)",
+  "hypothesis_comparison": "DES-2 vs ALT-1. Discriminating: does an explicit boundary remedy improve AI-made changes on real maintenance tasks?",
+  "diagnostic_assessment": "Pilot: Codex-based agent with and without Boundary Contracts on 40 maintenance tasks from a real enterprise repository; strictly acceptable patches 9/40 vs 18/40; better edit-selection F1 and required-behaviour coverage; 21-task same-file follow-up. Authors call it preliminary. No human participants; no later-effort outcome.",
+  "inclusion_result": "Included",
+  "decision_reason": "Clause (c): same agent with and without a boundary remedy on real delivery artefacts, as for K18.",
   "research_entity": "Unknown at screening depth.",
   "funding": "Unknown at screening depth.",
   "conflicts": "Unknown at screening depth.",
   "scope": "See diagnostic.",
   "external_validity": "See diagnostic.",
   "replication": "None located.",
-  "proposed_routing": "Context only",
+  "proposed_routing": "Accept for Flow A",
   "corrections": [
-   "Correction round 2 (Independent Search Review 2): added"
+   "Correction round 2 (Independent Search Review 2): added",
+   "Correction round 3 (Independent Search Review 3): routed under clause (c) as K18; authors recorded; abstract inspected."
   ]
  },
  {
   "id": "K65",
   "citation": {
-   "title": "Telemetry study of AI use and code writing and deletion (arXiv 2601.10258)",
+   "title": "Evolving with AI: A Longitudinal Analysis of Developer Logs",
    "authors_or_entity": "Sergeyuk et al.",
    "year": 2026
   },
@@ -2239,13 +2251,13 @@
    "channel": "Named by Independent Search Review 2",
    "date": "2026-12-01"
   },
-  "screening_depth": "Not inspected by the primary searcher",
+  "screening_depth": "Not re-inspected; routed on the #111 register record and Review 2",
   "relevance": "Contextual",
   "relationship": "Contextualizes DES-1",
   "hypothesis_comparison": "DES-1. AI users write and delete more code.",
   "diagnostic_assessment": "Per the reviewer: 800 developers' telemetry; outcome is code volume and deletion, not structural exposure or later effort.",
   "inclusion_result": "Excluded",
-  "decision_reason": "Outcome not named in a C2 card.",
+  "decision_reason": "Outcome not named in a C2 card. Same routing as #111 D02/U005 (Context only).",
   "research_entity": "Unknown at screening depth.",
   "funding": "Unknown at screening depth.",
   "conflicts": "Unknown at screening depth.",
@@ -2254,13 +2266,14 @@
   "replication": "None located.",
   "proposed_routing": "Context only",
   "corrections": [
-   "Correction round 2 (Independent Search Review 2): added"
+   "Correction round 2 (Independent Search Review 2): added",
+   "Correction round 3 (Independent Search Review 3): title recorded; cross-reference to #111 D02/U005 (Context only)."
   ]
  },
  {
   "id": "K66",
   "citation": {
-   "title": "Two-wave developer survey (arXiv 2605.23135)",
+   "title": "The Impact of AI Coding Assistants on Software Engineering: A Longitudinal Study",
    "authors_or_entity": "Vella, Blincoe",
    "year": 2026
   },
@@ -2274,13 +2287,13 @@
    "channel": "Named by Independent Search Review 2",
    "date": "2026-12-01"
   },
-  "screening_depth": "Not inspected by the primary searcher",
+  "screening_depth": "Not re-inspected; routed on the #111 register record and Review 2",
   "relevance": "Contextual",
   "relationship": "Contextualizes C2",
   "hypothesis_comparison": "Survey without comparator.",
   "diagnostic_assessment": "Per the reviewer.",
   "inclusion_result": "Excluded",
-  "decision_reason": "No comparator; perception survey.",
+  "decision_reason": "No comparator; perception survey. Same routing as #111 D01/U003 (Context only).",
   "research_entity": "Unknown at screening depth.",
   "funding": "Unknown at screening depth.",
   "conflicts": "Unknown at screening depth.",
@@ -2289,7 +2302,8 @@
   "replication": "None located.",
   "proposed_routing": "Context only",
   "corrections": [
-   "Correction round 2 (Independent Search Review 2): added"
+   "Correction round 2 (Independent Search Review 2): added",
+   "Correction round 3 (Independent Search Review 3): title recorded; cross-reference to #111 D01/U003 (Context only)."
   ]
  },
  {
@@ -2325,6 +2339,41 @@
   "proposed_routing": "Hold",
   "corrections": [
    "Correction round 2 (Independent Search Review 2): added"
+  ]
+ },
+ {
+  "id": "K68",
+  "citation": {
+   "title": "Does the Agent's Map Match the Territory? Architectural Claims in AI Agent Context Files and Their Fit with the Code",
+   "authors_or_entity": "Bachan Ghimire, Daniela Damian",
+   "year": 2026
+  },
+  "canonical_url": "https://arxiv.org/abs/2611.29916",
+  "canonical_version": "arXiv v1, 24 November 2026",
+  "publication_date": "2026-11-24",
+  "search_provenance": {
+   "queries": [
+    "reviewer"
+   ],
+   "channel": "Named by Independent Search Review 3; original inspected by the primary searcher with WebFetch",
+   "date": "2026-12-01"
+  },
+  "screening_depth": "Abstract (WebFetch)",
+  "relevance": "Direct",
+  "relationship": "Bears on DES-1 (invariant violations by agent-assisted commits) and DES-2 (architectural rules as checks)",
+  "hypothesis_comparison": "DES-1/DES-2 vs ALT-1. Discriminating: do agent-assisted commits break stated dependency rules more often than other commits, and do written rules hold?",
+  "diagnostic_assessment": "41,090 path claims in 3,602 context files across 3,346 open-source projects (about 2.2% estimated real errors; READMEs 3.5%); 184 dependency rules, 33 (18%) already broken when written. Exploratory: 7,480 commits; agent-assisted commits broke rules at 0.29% vs 0.16% for other commits, on 14 breaks, not significant. LLM-assisted coding with human review.",
+  "inclusion_result": "Included",
+  "decision_reason": "Clause (a): agent-assisted against other commits on rule violations, an invariant outcome named in the DES card; the comparison is exploratory and imprecise (14 breaks).",
+  "research_entity": "University of Victoria (to confirm in Flow A).",
+  "funding": "Unknown at screening depth.",
+  "conflicts": "Unknown at screening depth.",
+  "scope": "Open-source projects with agent context files.",
+  "external_validity": "Open-source; rules as written by teams.",
+  "replication": "None located.",
+  "proposed_routing": "Accept for Flow A",
+  "corrections": [
+   "Correction round 3 (Independent Search Review 3): added."
   ]
  }
 ]

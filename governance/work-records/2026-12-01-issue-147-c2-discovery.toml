@@ -1,11 +1,12 @@
 record_version = 1
 title = "Issue #147: Flow E discovery search for C2 (INT, REQ, DES)"
-primary_flow = "Flow E (evidence discovery) for the C2 cluster: frozen strategy, query log, Candidate Register K01-K67 and discovery report; no source registered"
+primary_flow = "Flow E (evidence discovery) for the C2 cluster: frozen strategy, query log, Candidate Register K01-K68 and discovery report; no source registered"
 human_decision = "On 2026-12-01 the maintainer approved starting the C2 analysis (\"Починай\") after the plan to run a Flow E search for INT, REQ and DES and deliver it as its own PR."
 # Independent Search Review 1 (clean session): Corrections required; correction round 1 applied (report section 6).
 # Independent Search Review 2 (clean session): Corrections required; correction round 2 applied (report section 7).
-# Two Corrections required outcomes: the maintainer decides how to proceed.
-independent_review = "Review unavailable"
+# Maintainer chose on 2026-12-01 to run a third review before opening the PR.
+# Independent Search Review 3 (clean session, head ddd44f4): Corrections required; correction round 3 applied (report section 8), not reviewed again.
+independent_review = "Corrections required"
 
 [changelog]
 decision = "Updated"

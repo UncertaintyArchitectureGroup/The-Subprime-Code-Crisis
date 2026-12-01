@@ -2,9 +2,9 @@
 
 ## 2026-12-01 — #147: Flow E discovery search for C2
 
-- Flow E search for the C2 cluster (INT-1/2, REQ-1/2, DES-1/2) under a frozen strategy (`governance/reviews/issue-147-2026-12-01-c2-strategy.md`): 25 logged queries, a Candidate Register of 67 records and a discovery report. Routing: 25 Accept for Flow A, 2 Hold, 36 Context only, 4 Reject.
+- Flow E search for the C2 cluster (INT-1/2, REQ-1/2, DES-1/2) under a frozen strategy (`governance/reviews/issue-147-2026-12-01-c2-strategy.md`): 25 logged queries, a Candidate Register of 68 records and a discovery report. Routing: 26 Accept for Flow A, 1 Hold, 37 Context only, 4 Reject.
 - The report records provisional discrimination and gaps: INT-2 is untested and INT-1's incentive condition unobserved; REQ propagation in delivery settings is unmeasured; later maintenance effort is measured only by one study, and DES-2 has no later-effort outcome. Deviations: the 50-candidate cap was exceeded and only standard search mode was used.
-- Two Independent Search Reviews returned Corrections required; both correction rounds are applied and recorded. No source registered, and no verdict, matrix row or report text changed.
+- Three Independent Search Reviews returned Corrections required (the third run at the maintainer's choice); all three correction rounds are applied and recorded, and round 3 was not reviewed again. No source registered, and no verdict, matrix row or report text changed.
 
 ## 2026-11-30 — #54: pilot design removed from the report
 

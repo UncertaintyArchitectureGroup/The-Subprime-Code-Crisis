@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "45c9150d5c97d676972bd00f12c99df55570dadd818121cc5ecc9c3a6034b8ce",
+    "digest": "de15c43e1731a15b7b672c3110824c9dd09ab63b06a18f754ea4b69bfb2fa233",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -62,7 +62,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "c6a29fd1d1fc1ff9f86070ddc0d12e8b40ecc08107e505d9092214da76fd6826"
+        "sha256": "f2ed2f1df1dc0ccf1b89e9e67553d371a94f8fc71cd69178148f154bd67ec63a"
       },
       {
         "path": "CITATION.cff",
@@ -797,12 +797,12 @@
       {
         "path": "governance/reviews/issue-147-2026-12-01-c2-candidates.json",
         "identity_mode": "content",
-        "sha256": "f7aa5dc332127151f854efc2375a38b138b55a28f886f3c7b9e1481522905e83"
+        "sha256": "16def6e9caed96ec7b975cbd180db1cee6556f45c8ec2a81232dfbe588b17984"
       },
       {
         "path": "governance/reviews/issue-147-2026-12-01-c2-discovery-report.md",
         "identity_mode": "content",
-        "sha256": "1055b40cf2bbf857b4685a61668a92e0f1ad393c29dd1cc89f06abd9c5afcc06"
+        "sha256": "d0b07d3899efe04308a3122f93363fe9b7cc91e4837cd9cbf7cddef562fc37dc"
       },
       {
         "path": "governance/reviews/issue-147-2026-12-01-c2-queries.json",
@@ -818,6 +818,11 @@
         "path": "governance/reviews/issue-147-2026-12-01-c2-search-review-2.md",
         "identity_mode": "content",
         "sha256": "2a7687cc480177fe05a7034c116a24415d8deb8d98190369d3d593ec29d25e12"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-01-c2-search-review-3.md",
+        "identity_mode": "content",
+        "sha256": "70b987864b229f40cf06467e2870959fa196e01ea72ee888beced9ee5fb3d33b"
       },
       {
         "path": "governance/reviews/issue-147-2026-12-01-c2-strategy.md",
@@ -1532,7 +1537,7 @@
       {
         "path": "governance/work-records/2026-12-01-issue-147-c2-discovery.toml",
         "identity_mode": "content",
-        "sha256": "e3225cf9c8fc81498d42e7e1f4557a08be3a6600c1cd447e2767eadc84234d60"
+        "sha256": "f9afff0081eb37d764fa4bf111cf04959805782fc65be0f7af9cd0c19c69f331"
       },
       {
         "path": "governance/work-records/README.md",
@@ -4035,6 +4040,13 @@
     {
       "path": "governance/reviews/issue-147-2026-12-01-c2-search-review-2.md",
       "title": "Issue #147 C2 Flow E — Independent Search Review 2",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-01-c2-search-review-3.md",
+      "title": "Issue #147 C2 Flow E — Independent Search Review 3",
       "instructions": [
         "AGENTS.md"
       ]
