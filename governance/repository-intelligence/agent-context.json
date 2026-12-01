@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "a94c36a7272c149436d22e9560d200ea70281229115b5b1cc9edc3d3f993348d",
+    "digest": "45c9150d5c97d676972bd00f12c99df55570dadd818121cc5ecc9c3a6034b8ce",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -62,7 +62,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "4d34cd921b3f0cad7ccb742e56032025f69fa2c9c2e577f9b064176c2df65e2e"
+        "sha256": "c6a29fd1d1fc1ff9f86070ddc0d12e8b40ecc08107e505d9092214da76fd6826"
       },
       {
         "path": "CITATION.cff",
@@ -795,6 +795,36 @@
         "sha256": "83bca3b575b6ecd6781fcdcb130186a97bc4981c6f8fcd4726e093169060fd3d"
       },
       {
+        "path": "governance/reviews/issue-147-2026-12-01-c2-candidates.json",
+        "identity_mode": "content",
+        "sha256": "f7aa5dc332127151f854efc2375a38b138b55a28f886f3c7b9e1481522905e83"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-01-c2-discovery-report.md",
+        "identity_mode": "content",
+        "sha256": "1055b40cf2bbf857b4685a61668a92e0f1ad393c29dd1cc89f06abd9c5afcc06"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-01-c2-queries.json",
+        "identity_mode": "content",
+        "sha256": "7cefedeb929cabdeaa332ecbbc86df6ae66157184034d240e119733c0b437480"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-01-c2-search-review-1.md",
+        "identity_mode": "content",
+        "sha256": "eb04fe092a89bdc19c081d7001ddb48c32071b4693531161ea4ef6d7eff9bf4b"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-01-c2-search-review-2.md",
+        "identity_mode": "content",
+        "sha256": "2a7687cc480177fe05a7034c116a24415d8deb8d98190369d3d593ec29d25e12"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-01-c2-strategy.md",
+        "identity_mode": "content",
+        "sha256": "47466696fc146604a2fb73944fa32c20a750473972c3d0864b0d2f8379424a97"
+      },
+      {
         "path": "governance/reviews/issue-153-2026-11-29-batch-b-implementation.md",
         "identity_mode": "content",
         "sha256": "801274ae0ee39a9f9977f1b9b7e4459c0adcdefa4adca152c530e8e45df0033e"
@@ -1498,6 +1528,11 @@
         "path": "governance/work-records/2026-11-30-issue-54-remove-pilot-design.toml",
         "identity_mode": "content",
         "sha256": "d88dba46cf3d5718142b6ad3f96b26ca57338d7a00b29ad8610fbd17a151048d"
+      },
+      {
+        "path": "governance/work-records/2026-12-01-issue-147-c2-discovery.toml",
+        "identity_mode": "content",
+        "sha256": "e3225cf9c8fc81498d42e7e1f4557a08be3a6600c1cd447e2767eadc84234d60"
       },
       {
         "path": "governance/work-records/README.md",
@@ -3970,6 +4005,48 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-147-2026-12-01-c2-candidates.json",
+      "title": "governance/reviews/issue-147-2026-12-01-c2-candidates.json",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-01-c2-discovery-report.md",
+      "title": "Issue #147 C2 — Flow E discovery report (Intent, Requirements, Design)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-01-c2-queries.json",
+      "title": "governance/reviews/issue-147-2026-12-01-c2-queries.json",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-01-c2-search-review-1.md",
+      "title": "Issue #147 C2 Flow E — Independent Search Review 1",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-01-c2-search-review-2.md",
+      "title": "Issue #147 C2 Flow E — Independent Search Review 2",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-01-c2-strategy.md",
+      "title": "Issue #147 C2 — Flow E search strategy (frozen before screening)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-153-2026-11-29-batch-b-implementation.md",
       "title": "Issue #153 phase 1, Batch B — Flow A implementation record",
       "instructions": [
@@ -4952,6 +5029,13 @@
     {
       "path": "governance/work-records/2026-11-30-issue-54-remove-pilot-design.toml",
       "title": "governance/work-records/2026-11-30-issue-54-remove-pilot-design.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-01-issue-147-c2-discovery.toml",
+      "title": "governance/work-records/2026-12-01-issue-147-c2-discovery.toml",
       "instructions": [
         "AGENTS.md"
       ]

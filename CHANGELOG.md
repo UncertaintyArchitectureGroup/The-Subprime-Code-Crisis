@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-01 — #147: Flow E discovery search for C2
+
+- Flow E search for the C2 cluster (INT-1/2, REQ-1/2, DES-1/2) under a frozen strategy (`governance/reviews/issue-147-2026-12-01-c2-strategy.md`): 25 logged queries, a Candidate Register of 67 records and a discovery report. Routing: 25 Accept for Flow A, 2 Hold, 36 Context only, 4 Reject.
+- The report records provisional discrimination and gaps: INT-2 is untested and INT-1's incentive condition unobserved; REQ propagation in delivery settings is unmeasured; later maintenance effort is measured only by one study, and DES-2 has no later-effort outcome. Deviations: the 50-candidate cap was exceeded and only standard search mode was used.
+- Two Independent Search Reviews returned Corrections required; both correction rounds are applied and recorded. No source registered, and no verdict, matrix row or report text changed.
+
 ## 2026-11-30 — #54: pilot design removed from the report
 
 - The maintainer stated that the work prepares an analysis and a report, not a pilot. The *Pilot design for #54: modules P and B* subsection added by #172 is removed from the hypothesis register, and the routing lines in the C1 cards and the gap map no longer name a #54 pilot or a partner team; they name primary data or a new published study. The routing rule in `governance/hypothesis-evaluation.md` is reworded the same way, and the 2026-11-28 "#54 pilot after C1" default in `governance/memory.md` is marked superseded. The pre-existing *Proposed measurement handoff to #54* section is unchanged. The #172 work record and review records stay as history. No data, source or verdict changed.

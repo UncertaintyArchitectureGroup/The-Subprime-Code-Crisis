@@ -9,13 +9,16 @@ written before screening. Data:
 [`issue-147-2026-12-01-c2-queries.json`](issue-147-2026-12-01-c2-queries.json)
 (25 queries, Q01–Q25) and
 [`issue-147-2026-12-01-c2-candidates.json`](issue-147-2026-12-01-c2-candidates.json)
-(K01–K59; every record carries every Candidate Register field, its screening
+(K01–K67; every record carries every Candidate Register field, its screening
 depth and, where changed, a `corrections` note).
 
-**Status.** Primary screening and correction round 1 are complete.
+**Status.** Primary screening and correction rounds 1 and 2 are complete.
 [Independent Search Review 1](issue-147-2026-12-01-c2-search-review-1.md)
-returned `Corrections required` (11 findings); all are applied here (section 6).
-A repeat Independent Search Review is pending. Nothing here is accepted
+returned `Corrections required` (11 findings) and
+[Independent Search Review 2](issue-147-2026-12-01-c2-search-review-2.md)
+returned `Corrections required` (7 findings); all are applied here (sections 6
+and 7). After two `Corrections required` outcomes the maintainer decides how to
+proceed. Nothing here is accepted
 evidence. Flow E changes no report claim, source status, verdict or map; every
 `Accept for Flow A` below is a proposal for registration and full review, not
 permission to cite.
@@ -35,29 +38,34 @@ arXiv-only and publisher-only channels and named candidates; those are marked
 
 **Deviations from the strategy.** Only standard search mode was used (extended
 mode and named institutional sites were allowed but not used). The register now
-holds 59 records, above the cap of 50: the first pass stopped at 30 on family
-coverage; correction round 1 split one grouped record into nine and added the
-candidates the review required. The cap is not used to drop any of them.
+holds 67 records, above the cap of 50: the first pass stopped at 30 on family
+coverage; correction rounds 1 and 2 split grouped records and added the
+candidates the reviews required. The cap is not used to drop any of them.
 
 ## 2. Routing rule (corrected) and summary
 
 Review 1 found the first-pass routing inconsistent (two candidates held for
 missing numbers while others without comparators were accepted). The uniform
 rule now applied: **Accept for Flow A** an empirical work with a stated sample
-that either (a) compares AI-assisted with unassisted or human work, or before
+that (a) compares AI-assisted with unassisted or human work, or before
 with after adoption against a comparison group, on an outcome named in a
-C2 card, or (b) reports the node function directly from people doing it
-(interviews, observation or a survey with a stated method). Works without a
-comparator or with only model-on-benchmark outcomes are **Context only**;
-**Hold** is used only when the original cannot be inspected. Direction of the
-result plays no part.
+C2 card; or (b) reports how the node function, its ownership or its costs
+changed, from people doing it (interviews, observation or a survey with a stated
+method), where tool-helpfulness or perception ratings alone are context; or (c)
+compares AI-assisted work with and without a remedy named in a C2 card, using
+human participants or real delivery artefacts. The strategy's carve-outs still
+apply: vendor posts without inspectable methods, benchmark-only work and
+exposures outside AI-assisted development are **Context only** even with a
+comparator. Works without a comparator are Context only. **Reject** is used only
+for technique or tool papers and AI-inside-products work; **Hold** only when the
+original cannot be inspected. Direction of the result plays no part.
 
 | Routing | Candidates |
 | --- | --- |
-| Accept for Flow A (23) | **INT:** K22 Cao & Bhatia (v3); K23 Kim, Kang & Song; K24 Li et al.; K25 Ulloa et al.; K48 Heller & Asam; K49 Yeverechyahu et al. **REQ:** K11 Pasquale et al. (IEEE RE 2025); K12 Krishna et al.; K13 Ronanki et al.; K18 Tufano et al.; K19 Agarwal, Singhal et al.; K39 Hill (ESEM 2026); K46 Broccia et al.; K47 Hymel & Johnson; K50 Onagh & Nayebi (ICSE 2026); K53 Salgado Neto et al. **DES:** K01 Borg et al. (EMSE 2026); K08 Horikawa et al.; K40 Larsen & Moghaddam; K41 and K42 Rahman et al.; K43 Xia & Miller; K44 Sawada et al. |
-| Hold (1) | K29 IBM IBV report (legacy host not fetched) |
-| Context only (30) | K02, K03, K04, K05, K06, K07, K09, K10, K14, K15, K16, K17, K20, K21, K27, K30, K31, K32, K34, K37, K38, K45, K51, K52, K54, K55, K56, K57, K58, K59 |
-| Reject (5) | K26, K28, K33, K35, K36 |
+| Accept for Flow A (25) | **INT:** K22 Cao & Bhatia (v3); K23 Kim, Kang & Song; K24 Li et al.; K25 Ulloa et al.; K48 Heller & Asam; K49 Yeverechyahu et al.; K61 Ye; K62 Hoffmann et al. **REQ:** K11 Pasquale et al. (IEEE RE 2025); K12 Krishna et al.; K13 Ronanki et al.; K18 Tufano et al.; K19 Agarwal, Singhal et al.; K39 Hill (ESEM 2026); K46 Broccia et al.; K47 Hymel & Johnson; K50 Onagh & Nayebi (ICSE 2026); K53 Salgado Neto et al. **DES:** K01 Borg et al. (EMSE 2026); K08 Horikawa et al.; K40 Larsen & Moghaddam; K41 and K42 Rahman et al.; K43 Xia & Miller; K44 Sawada et al. |
+| Hold (2) | K29 IBM IBV report (legacy host not fetched); K67 Springer practitioner log study (page unreadable) |
+| Context only (36) | K02, K03, K04, K05, K06, K07, K09, K10, K14, K15, K16, K17, K20, K21, K27, K28, K30, K31, K32, K34, K37, K38, K45, K51, K52, K54, K55, K56, K57, K58, K59, K60, K63, K64, K65, K66 |
+| Reject (4) | K26, K33, K35, K36 |
 
 Cross-references to earlier registers: K01 is #111 D42/U078 (Hold) and #145 C53
 (Context only); K03 is #111 D43/U079; K44 is #111 D44; K45 is #111 D46; K55 is
@@ -71,21 +79,31 @@ Provisional, at screening depth. Final judgments belong to the C2 matrices
 after Flow A.
 
 **INT-1 / INT-2.** Cheaper AI coding is *associated with* more admissions in
-three market settings: more first-time venture launches in categories more
+two market settings and in open-source work: more first-time venture launches in categories more
 exposed to AI coding (K22 v3), about 40% more Product Hunt entry year on year,
 mostly solo and low-commitment, with a pre-trend caveat (K23), and 28–40% more
 open-source contributions under Copilot (K49). K22 v3 also reports that entrants
 are less likely to survive, which bears on value per admission in the INT-1
-direction, while financing rises among one-year survivors and only for founders
-with software experience (ALT-3, ALT-5). K48 reports faster first funding for
-software startups after Copilot, a value proxy favourable to the rivals. K49
-finds the extra work tilts toward incremental rather than substantive
-contributions. K24 reports the INT-1 tension qualitatively, alongside the rival
+direction; lower survival is also what ALT-3 predicts for cheaper experiments,
+so it does not separate the two without value or learning per effort. Financing
+rises among one-year survivors and only for founders with software experience
+(ALT-3, ALT-5). K48 reports faster first funding for software startups after
+Copilot, a weak value proxy favourable to the rivals. On the composition of
+admitted work the evidence conflicts: K49 finds the extra open-source work tilts
+toward incremental contributions, while K62 finds Copilot-eligible maintainers
+shifted toward coding and exploration (more new projects and languages) and
+away from project management. Inside firms, K61 finds no change in the
+probability or number of new firm-owned projects after Copilot, with projects led
+by highly exposed developers valued about 8% higher by the stock market: this
+runs against INT-1's admission prediction, within firm-owned open-source
+repositories and on a market-reaction proxy. K24 reports the INT-1 tension qualitatively, alongside the rival
 benefit of faster iteration; K25 reports that product managers keep
 accountability for specifications. **INT-1's condition that selection rewards
-activity rather than validated need is not observed in any candidate**, and all
-admission evidence is market entry or open-source work, not selection inside a
-firm's portfolio. **No candidate tests INT-2 in AI-assisted development**; the
+activity rather than validated need is not observed in any candidate.** One
+candidate observes within-firm project starts (K61: firm-owned open-source
+repositories, no rise) with a market-value proxy; none observes admitted,
+stopped and realized initiatives in a firm's product portfolio. A vendor report
+(K63, context) gives the nearest within-firm admission signal without a method. **No candidate tests INT-2 in AI-assisted development**; the
 closest analogue (K56) concerns general firm AI capability. Gap: within-firm
 admitted, stopped and realized initiatives under a dated AI exposure.
 
@@ -94,14 +112,21 @@ requirements comparable to or better than human drafts at far lower effort (K12,
 K13, K47, K53), while K11 finds mixed results (fewer syntactic defects for two
 models, higher semantic rejection for all three) and K12 found the human draft
 generally best per requirement. These bear on draft quality only and do not test
-ALT-1's prediction of fewer downstream errors. On the *ambiguity-discovery*
-function, a crossover experiment found LLM support lowered novice inspectors'
-defect detection and slowed learning (K46), in the REQ-1 direction. The one
+ALT-1's prediction of fewer downstream errors; K47 is authored and sponsored by
+one company, and its raters were the idea submitters. On the *ambiguity-discovery*
+function, a crossover experiment with 34 novice inspectors found lower
+smell-detection accuracy with LLM support (credible intervals overlap, per the
+first reviewer) and a smaller learning gain, with no effect on classification or
+duration (K46), in the REQ-1 direction. The one
 controlled test of the propagation and remedy link with people (K50, 72
 participants) found that explicit behavioral obligations cut hidden-test failures
 by 47.2% and unsupported-assumption failures by 59.5%, and that without them
-participants overestimated correctness by about 23 points: this supports REQ-2's
-remedy and the REQ-1 mechanism within lab tasks. Against the remedy, a
+participants overestimated correctness by about 23 points. This is consistent
+with REQ-2's direction and with unsupported assumptions filling under-specified
+requirements, within lab tasks and at abstract depth: specification cost is not
+reported in the abstract, all conditions used an LLM, the specifications were
+not AI-drafted, and after a requirement change more submissions regressed under
+explicit specifications (each losing less behaviour). Against the remedy, a
 peer-reviewed study of 88,052 PRs found no defect or rework reduction from
 upfront specification artifacts after matching (K39), although its specification
 measure is mostly issue or ticket references and its AI detection recall is low.
@@ -118,8 +143,8 @@ AI users (to verify); this weakens DES-1 within one task and a short horizon, an
 nonsignificance is not equivalence. K01 was screened at abstract depth. In real
 repositories with human comparators, post-merge proxies disagree: agent code is
 not modified sooner (K41) and is maintained less often, mostly for feature
-extension (K44), but needs more corrective maintenance and brings more
-dependency vulnerabilities, with burden rising with a project's no-review rate
+extension (K44), while K43 finds overall maintenance similar but more
+corrective maintenance and more dependency vulnerabilities for agentic code, with burden rising with a project's no-review rate
 (K43). A specification-curve reanalysis shows these survival verdicts are
 sensitive to measurement choices (K42). At the architectural level, smell counts
 did not rise after agentic adoption against matched controls while code grew 13%
@@ -128,7 +153,7 @@ Context without a comparator: persistence of AI-introduced static issues (K03),
 rare dependency additions (K05), a vendor RCT favourable to ALT-1 (K10), and a
 benchmark where agents extend agent-written code less successfully (K51).
 Registered sources add structural proxies (P-2025-12, P-2026-02, P-2025-04).
-**Later maintenance effort or cost is unmeasured**; post-merge modification,
+**Outside K01's single task, later maintenance effort or cost is unmeasured**; post-merge modification,
 survival and corrective-maintenance proxies with human comparators exist,
 disagree and depend on measurement choices. **No candidate tests DES-2 with a
 later-effort outcome**; K43's review-rate association is the nearest.
@@ -137,7 +162,9 @@ later-effort outcome**; K43's review-rate association is the nearest.
 
 Not Flow E candidates; listed so that the C2 matrix step considers them:
 P-2026-02 (Agarwal et al.), P-2025-12 (He et al.), P-2025-04 and P-2025-05
-(GitClear), P-2025-03 (Xu et al.) for DES; P-2025-10 (DORA 2025, user-centric
+(GitClear), P-2025-03 (Xu et al.) for DES; P-2026-01 (Demirer, Musolff and
+Yang; marketplace releases against usage) for INT-1's value-per-admission
+question; P-2025-10 (DORA 2025, user-centric
 focus and AI capabilities model) for INT-2; the #100 records (D-2025-09,
 D-2025-10, D-2024-04, P-2023-02, P-2026-06, D-2025-08, D-2022-01) and S-2025-06
 (Bain) for the incentive condition of INT-1; P-2026-13 (Kaufman et al.) for the
@@ -148,13 +175,15 @@ REQ/TST oracle link. Their states are as recorded in
 
 - General web index plus an arXiv-restricted channel; the reviewer added
   publisher-only searches. Full texts were read by the primary searcher for K04,
-  K06, K07, K10, K12, K16, K18–K20, K22 (v1), K23, K25, K32, K38, K39, K53 and
-  K56 (K06, K19, K22 and K56 only to 100,000 characters); K11 and K17 full-text
-  details come from the Independent Search Reviewer and are marked so. All other
+  K06, K07, K10, K12, K16, K18–K20, K22 (v1), K23, K25, K32, K38, K39, K53, K56
+  and K61 (K06, K19, K22, K56 and K61 only to 100,000 characters), and the MIT
+  IDE brief for K62; K11, K17 and K47 full-text details come from the
+  Independent Search Reviewers and are marked so; K63–K66 are recorded from
+  Review 2 without inspection. All other
   records are at abstract or title depth, as recorded. The K01 publisher page
   returned an error in both sessions.
 - English only; paywalled venues reached through open copies.
-- Owners: Flow A intake of the 23 accepted candidates and the K29 hold stay with
+- Owners: Flow A intake of the 25 accepted candidates and the K29 and K67 holds stay with
   #147; the INT-2, REQ-1 propagation-in-delivery and DES-2 later-effort gaps stay
   with #89, #90 and #91 as open questions for the report.
 
@@ -177,3 +206,19 @@ REQ/TST oracle link. Their states are as recorded in
 Leads named by the review were screened: K48–K58 record them, and K50 (found by
 Q21, not by the review) is the one controlled human experiment on the REQ
 propagation link.
+
+## 7. Correction round 2 (Independent Search Review 2)
+
+| # | Finding | Applied |
+| --- | --- | --- |
+| M1 | Rule lacked a remedy clause (K18, K39, K50) | Clause (c) added; cited in their decision reasons. |
+| M2 | Clause (b) and carve-outs uneven (K06, K17, K10) | Clause (b) narrowed; carve-outs restated; the applying sentence noted in K06, K17 and K10. |
+| M3 | K08 superseded version | Canonical v2 (28 October 2026); human-comparison scope clarified. |
+| M4 | K47 entity, funding, conflicts | Crowdbotics authorship and sponsorship, sample and raters recorded; caveat added to section 3. |
+| M5 | Section 3 wording (K50, K22 survival, K46, K43, DES gap) | Reworded as proposed. |
+| M6 | Residue of finding 8 | Authors recorded for K15, K21, K26, K28, K31, K33–K37 and K59 from arXiv pages; K58 split into K58 and K60. |
+| M7 | Omitted within-firm candidate | K61 (Ye) added, read in full; INT gap reworded. K62 (Hoffmann et al.) added from the MIT IDE brief. Leads K63–K67 recorded. |
+
+Non-material notes applied: P-2026-01 added to section 4; K39, K40, K42 and K50
+details; K39 provenance; "two market settings and open-source work"; K48 called
+weak in section 3; a Reject/Context rule added and K28 moved to Context only.

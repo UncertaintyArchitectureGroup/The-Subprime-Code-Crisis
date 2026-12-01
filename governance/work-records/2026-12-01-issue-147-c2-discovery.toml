@@ -1,0 +1,27 @@
+record_version = 1
+title = "Issue #147: Flow E discovery search for C2 (INT, REQ, DES)"
+primary_flow = "Flow E (evidence discovery) for the C2 cluster: frozen strategy, query log, Candidate Register K01-K67 and discovery report; no source registered"
+human_decision = "On 2026-12-01 the maintainer approved starting the C2 analysis (\"Починай\") after the plan to run a Flow E search for INT, REQ and DES and deliver it as its own PR."
+# Independent Search Review 1 (clean session): Corrections required; correction round 1 applied (report section 6).
+# Independent Search Review 2 (clean session): Corrections required; correction round 2 applied (report section 7).
+# Two Corrections required outcomes: the maintainer decides how to proceed.
+independent_review = "Review unavailable"
+
+[changelog]
+decision = "Updated"
+reason = "Records the C2 discovery search and its routing of candidates to Flow A."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "reader-navigation", "doctrine", "repository-architecture", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
+
+[synchronization.non_applicable]
+contributor-guidance = "No contributor rule changes."
+reader-navigation = "Only review-record files are added under governance/reviews."
+doctrine = "No principle, claim class or canonical term changed."
+repository-architecture = "No artifact role changed."
+source-registry = "No source registered; accepted candidates enter the registry through Flow A."
+evidence = "No evidence brief changed."
+evidence-indexes = "No evidence classification or index changed."
+references = "No bibliography change; accepted candidates enter REFERENCES.md through Flow A."
+report = "No report text, matrix row or verdict changed; C2 matrices follow after Flow A."
+protocols = "No protocol text changed."
