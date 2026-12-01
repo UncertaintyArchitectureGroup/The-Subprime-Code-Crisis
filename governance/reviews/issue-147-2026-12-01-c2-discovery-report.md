@@ -88,10 +88,13 @@ so it does not separate the two without value or learning per effort. Financing
 rises among one-year survivors and only for founders with software experience
 (ALT-3, ALT-5). K48 reports faster first funding for software startups after
 Copilot, a weak value proxy favourable to the rivals. On the composition of
-admitted work the evidence conflicts: K49 finds the extra open-source work tilts
-toward incremental contributions, while K62 finds Copilot-eligible maintainers
-shifted toward coding and exploration (more new projects and languages) and
-away from project management. Inside firms, K61 finds no change in the
+admitted work the two studies measure different things: K49 classifies
+contributions as incremental or substantive and finds the extra open-source work
+tilts toward incremental contributions, while K62 measures time shares and entry
+into new projects and languages and finds Copilot-eligible maintainers shifted
+toward coding and exploration and away from project management. Both can hold at
+once (more incremental work across more unfamiliar projects); whether they bear
+on the same result is left open until a common outcome is established. Inside firms, K61 finds no change in the
 probability or number of new firm-owned projects after Copilot, with projects led
 by highly exposed developers valued about 8% higher by the stock market: this
 runs against INT-1's admission prediction, within firm-owned open-source

@@ -2148,7 +2148,7 @@
   "relevance": "Adjacent",
   "relationship": "Bears on INT-1 vs ALT-3 (composition of work: more coding and exploration, less project management)",
   "hypothesis_comparison": "INT-1 vs ALT-3. Discriminating: does cheaper implementation shift effort toward exploration or toward incremental work?",
-  "diagnostic_assessment": "Per the MIT IDE brief: 187,489 open-source developers, July 2022 to July 2024; Copilot eligibility for top maintainers as natural experiment (the reviewer reports a regression-discontinuity design; the brief does not name the estimator): coding share +5.4%, project-management share -10%; 15 more new projects and about 22% more new-language exposure (exploration); less collaboration. Opposite composition result to K49. Open-source work, not firm portfolios.",
+  "diagnostic_assessment": "Per the MIT IDE brief: 187,489 open-source developers, July 2022 to July 2024; Copilot eligibility for top maintainers as natural experiment (the reviewer reports a regression-discontinuity design; the brief does not name the estimator): coding share +5.4%, project-management share -10%; 15 more new projects and about 22% more new-language exposure (exploration); less collaboration. Measures time shares and project or language entry, unlike K49's incremental/substantive classification; the two can coexist and their comparability is unresolved. Open-source work, not firm portfolios.",
   "inclusion_result": "Included",
   "decision_reason": "Clause (a): eligible vs ineligible developers on the composition of admitted work.",
   "research_entity": "UC Irvine; Linux Foundation; MIT IDE; Microsoft Research; GitHub.",
@@ -2159,7 +2159,8 @@
   "replication": "None located.",
   "proposed_routing": "Accept for Flow A",
   "corrections": [
-   "Correction round 2 (Independent Search Review 2): added"
+   "Correction round 2 (Independent Search Review 2): added",
+   "Codex review on PR #174: 'opposite composition result to K49' replaced; different operationalizations, comparability unresolved."
   ]
  },
  {

@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "de15c43e1731a15b7b672c3110824c9dd09ab63b06a18f754ea4b69bfb2fa233",
+    "digest": "d60da889f982eb6f801fec4214ccd56b6a98a86cdce53d1751e89cf44db59ad7",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -797,12 +797,12 @@
       {
         "path": "governance/reviews/issue-147-2026-12-01-c2-candidates.json",
         "identity_mode": "content",
-        "sha256": "16def6e9caed96ec7b975cbd180db1cee6556f45c8ec2a81232dfbe588b17984"
+        "sha256": "a5b687b44d25dfe0da8a1f49945e753ce9ea50983e3aa0eced4e978c69a2e076"
       },
       {
         "path": "governance/reviews/issue-147-2026-12-01-c2-discovery-report.md",
         "identity_mode": "content",
-        "sha256": "d0b07d3899efe04308a3122f93363fe9b7cc91e4837cd9cbf7cddef562fc37dc"
+        "sha256": "0dd880438177d92e8342be32896fda5d08ae9cbd5503612c214e032330368361"
       },
       {
         "path": "governance/reviews/issue-147-2026-12-01-c2-queries.json",
