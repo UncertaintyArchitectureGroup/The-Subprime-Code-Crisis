@@ -137,8 +137,8 @@ A source appearing here is not automatically peer reviewed, independently valida
 
 ### P-2023-04 — Expert ratings of ChatGPT answers to requirements questions
 
-- Ronanki, Berger & Horkoff. [*Investigating ChatGPT's Potential to Assist in Requirements Elicitation Processes*](https://arxiv.org/abs/2307.07381v1). arXiv v1, 14 July 2023.
-- Preprint. [Evidence brief](evidence/primary/2023-ronanki-chatgpt-requirements-elicitation.md) records the six generated answers, the absence of a specific system or test, and the low unambiguity and feasibility scores.
+- Ronanki, Berger & Horkoff. [*Investigating ChatGPT's Potential to Assist in Requirements Elicitation Processes*](https://arxiv.org/abs/2307.07381v1). arXiv v1, 14 July 2023; SEAA 2023 per arXiv comments, not checked.
+- [Evidence brief](evidence/primary/2023-ronanki-chatgpt-requirements-elicitation.md) records the six generated answers, the absence of a specific system or test, and the low unambiguity and feasibility scores.
 
 ### P-2024-04 — LLM-drafted requirements specification
 

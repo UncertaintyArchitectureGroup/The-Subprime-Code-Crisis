@@ -3,7 +3,7 @@
 ## 2026-12-12 — #147: C2 source intake, batch 1 (Requirements)
 
 - Register four C2 candidates routed "Accept for Flow A" and add evidence briefs, index entries and bibliography entries: P-2023-04 (Ronanki et al.), P-2024-04 (Krishna et al.), P-2025-15 (Hymel and Johnson) and P-2026-17 (Broccia et al.). Each brief carries the source strength checklist.
-- The three drafting comparisons show LLM requirement drafts rated close to or above constrained human drafts and produced far faster; none measures anything after the draft. The one controlled experiment found lower requirements-smell detection by students with ChatGPT (intervals overlap) and no time saving.
+- The three drafting comparisons show LLM requirement drafts rated close to or above constrained human drafts and produced far faster; none measures anything after the draft. The one controlled experiment found lower requirements-smell detection by students with ChatGPT (intervals overlap) and no credible time difference.
 - All four are `Reviewed brief` with integration audit `In progress`; `Verified` is not proposed here. No verdict, matrix row, report text or protocol changed.
 
 ## 2026-12-01 — #147: Flow E discovery search for C2

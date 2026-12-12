@@ -27,15 +27,16 @@ Krishna Ronanki, Christian Berger and Jennifer Horkoff (Department of Computer
 Science and Engineering, University of Gothenburg). *Investigating ChatGPT's
 Potential to Assist in Requirements Elicitation Processes*.
 [arXiv:2307.07381v1](https://arxiv.org/abs/2307.07381v1), 14 July 2023, the
-only version listed on 2026-12-12. Preprint. The C2 Candidate Register notes a
-later publication record; it was not located or opened in this review, so no
-published version is claimed.
+only version listed on 2026-12-12. The arXiv comments field says "Accepted at
+SEAA 2023. 8 pages, 5 figures"; the publisher's page was not opened, so the
+published version and its equivalence are not confirmed.
 
 **P-2023-04; primary empirical research; small expert-rating comparison.**
 Reviewed object: arXiv **v1**. Read on 2026-12-12: the abstract page and the v1
 PDF (8 pages), downloaded with `curl` and converted with `pdftotext -layout`;
-the whole text was read. The score table (Figure 3) and the comparison charts
-(Figures 4 and 5) are images; only values repeated in the text are recorded.
+the whole text was read. The score table (Figure 3) is an image; its rows for
+questions 1 to 5 were rendered and read in correction round 1, and values taken
+from it are marked. The charts (Figures 4 and 5) were not read as images.
 The supplementary material (doi:10.5281/zenodo.8124936) was not opened.
 
 ## Research question, design and population
@@ -47,8 +48,8 @@ requirements formulated by human RE experts.
 
 - **Task (§III-B).** Six open questions asking for requirements for
   "Trustworthy AI" systems in general (accuracy and robustness, unbiased data,
-  transparency, privacy and security, human oversight, anything else). The
-  requirements were "intended to be very general and not for a particular
+  transparency, privacy and security, human oversight, anything else). Per
+  §III-A the requirements were "intended to be very general and not for a particular
   system".
 - **Producers.** ChatGPT ("Feb 9 Version", described as based on GPT-3.5), with
   a context prompt and one answer per question, recorded unmodified; and five
@@ -65,15 +66,22 @@ requirements formulated by human RE experts.
 
 - **Comparison (RQ3, favourable to ChatGPT).** §IV-C: ChatGPT's average exceeds
   the expert average in most cells; the expert average is higher "in 4 out of
-  42 instances" (unambiguity for accuracy and robustness; feasibility for
-  transparency and explainability, for human oversight and for other
-  requirements).
+  42 instances". The text names unambiguity for accuracy and robustness and
+  feasibility for transparency and explainability, for human oversight and for
+  other requirements. Figure 3 disagrees with the text on one cell: for human
+  oversight (Q5) feasibility it prints expert 5.68 against ChatGPT 5.80, and
+  for unbiased data (Q2) feasibility it prints expert 6.28 against ChatGPT
+  6.20. The count of four expert-higher cells holds either way.
 - **Highest and lowest attributes (RQ1, RQ2).** Understandability is ChatGPT's
   highest-scoring attribute overall, followed by correctness, consistency and
   abstraction; unambiguity and feasibility are the lowest. Examples in the
   text: correctness 8.4 and unambiguity 4.6 for accuracy and robustness;
-  feasibility 5.4 for transparency; unambiguity 5.4 for human oversight;
-  feasibility 4.2 for the open question.
+  feasibility 5.4 for transparency; feasibility 4.2 for the open question. The
+  text also gives unambiguity 5.4 as the lowest score for human oversight;
+  Figure 3 prints 6.40 for that cell and 5.80 for feasibility, the lowest in
+  that block. The authors add that ChatGPT's averages for unambiguity and
+  feasibility "are still higher than human-formulated requirements in the
+  majority of instances" (§V).
 - **Authors' adverse conclusion (§IV-B, verbatim).** "the requirements are not
   clear and feasible enough to implement in real-world projects yet".
 - **Coverage.** For the open question, neither ChatGPT nor four of the five
@@ -85,9 +93,10 @@ requirements formulated by human RE experts.
 
 ## Derived calculations
 
-42 − 4 = 38 cells in which ChatGPT's average is at least as high as the expert
-average, as the text implies; the cell values themselves are in Figure 3 and
-were not read. No other calculation.
+42 − 4 = 38 cells in which ChatGPT's average is higher than the expert
+average. The 35 cells of questions 1 to 5 were read from Figure 3 (32 ChatGPT
+higher, 3 expert higher, no ties); the question 6 block rests on the text.
+No other calculation.
 
 ## Source-author interpretation
 
@@ -108,14 +117,15 @@ generated text on understandability and consistency for reasons unrelated to
 requirements skill. "Correct" here is a rater's judgment of general statements
 about trustworthy AI, not agreement with a stakeholder's need. The two
 attributes on which ChatGPT scored lowest, unambiguity and feasibility, are the
-ones closest to whether a requirement can be implemented and checked.
+ones closest to whether a requirement can be implemented and checked, although
+on those too its averages were above the experts' in most cells.
 
 ## Hypothesis cards this source bears on (AC-2)
 
 | Card | Direction | Why |
 | --- | --- | --- |
 | ALT-1 | Supports (very weak; text quality only) | Blind expert ratings favoured ChatGPT's answers in 38 of 42 averaged cells. Six generated answers, one early-2023 model, no test, no specific system. |
-| REQ-1 | Context | ChatGPT's lowest scores were on unambiguity and feasibility, and the authors judge the output not yet clear and feasible enough to implement. Whether such ambiguity propagates into later work is not measured. |
+| REQ-1 | Context | ChatGPT's lowest scores were on unambiguity and feasibility (still above the expert average in most cells), and the authors judge the output not yet clear and feasible enough to implement. Whether such ambiguity propagates into later work is not measured. |
 
 **Source hypothesis comparison.** ALT-1 predicts generated requirements rated
 at least as good as expert ones; REQ-1 predicts that fluent drafts leave
@@ -134,7 +144,7 @@ neither; nothing downstream is observed.
   interview answers; one generation per question; no specific system (§III-B,
   §III-C).
 - Measurement validity: Minor concern. Blind, randomised presentation and
-  published attribute definitions, but subjective 0–10 scores averaged across
+  attribute definitions given to the raters, but subjective 0–10 scores averaged across
   raters (§V-B).
 - Precision and reported uncertainty: Major concern. No test or interval;
   values mostly in figures.

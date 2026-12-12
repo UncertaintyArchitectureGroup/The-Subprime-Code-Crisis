@@ -28,8 +28,9 @@ Wadhwani AI). *Using LLMs in Software Requirements Specifications: An
 Empirical Evaluation*. [arXiv:2404.17842v1](https://arxiv.org/abs/2404.17842v1),
 27 April 2024, the only version listed on 2026-12-12. The arXiv comments field
 says "Accepted to RE@Next! at the IEEE International Requirements Engineering
-Conference 2024"; the publisher's page was not opened, so the published
-version and its equivalence are not confirmed.
+Conference 2024", and the abstract page lists a related DOI,
+10.1109/RE59067.2024.00056; the publisher's page was not opened, so the
+published version and its equivalence are not confirmed.
 
 **P-2024-04; primary empirical research; small rated comparison of documents
 plus a timing exercise.** Reviewed object: arXiv **v1**. Read on 2026-12-12:
@@ -63,7 +64,8 @@ specification).
   statistic or test is given.
 - **Validation and correction (§III-F).** Each LLM rated every requirement of
   the human SRS on the four per-requirement criteria and then rewrote those
-  without perfect scores. Deviation is the LLM rating minus the mean human
+  without perfect scores, using the January 2024 version of ChatGPT and the
+  same CodeLlama-34b setup. Deviation is the LLM rating minus the mean human
   rating.
 - **Effort (§VI).** For four use cases, SRS generation with ChatGPT (GPT-4) and
   CodeLlama-13b was timed over prompt and context tuning; "three students"
@@ -89,7 +91,8 @@ statement.
   human SRS ahead on unambiguity and understandability and behind on
   correctness; LLMs strong on performance requirements; the human SRS ahead of
   both on design constraints; both LLMs "much worse than the human benchmark" on
-  external interfaces. Both LLMs mixed up which requirements belong in which
+  external interfaces; on security requirements, "On average, the LLMs performed
+  better than the human benchmark." Both LLMs mixed up which requirements belong in which
   section.
 - **Validation (§V-A; mixed by model).** ChatGPT's ratings stayed within ±1 of
   the human mean "for the vast majority of cases" and its comments often matched
@@ -98,7 +101,9 @@ statement.
   justifications and omitted three requirements.
 - **Correction (§V-B).** ChatGPT rewrote ten of the eleven requirements it
   flagged. CodeLlama gave imperfect scores to all requirements and rewrote four;
-  one rewrite changed a response-time threshold from 500 ms to 300 ms.
+  one rewrite loosened a response-time requirement from an average of 300 ms or
+  less to a maximum of 500 ms (Table V; the authors say it "drastically
+  changes" the requirement).
 - **Effort (Tables VI and VII; favourable).** Overall LLM time per SRS 28 to
   38.67 minutes with ChatGPT (mean 32.75) and 16.67 to 30.33 minutes with
   CodeLlama-13b, against an "Approx. time for Human SRS" of 240 to 1,440
@@ -106,6 +111,8 @@ statement.
   47.5× (CodeLlama-13b, average 29.5×). §VI: "The time saving is almost 7-47x".
 - **Authors' caution on effort (§VI, verbatim).** "SRS development, in general,
   consumes only a small portion of the overall software development effort."
+  They add that savings in the requirements activity will have only a small
+  impact on overall project effort and cost.
 - **First attempts.** §VII: good results on the first attempt are "often hard";
   CodeLlama-34b was more prone to hallucination; ChatGPT's compact answers were
   often incomplete.
@@ -132,8 +139,9 @@ visible only as bar charts: this is an illustration, not an estimate. The
 abstract's "can match" is more favourable than §IV-A, which ranks the human
 first draft best overall and GPT-4 mostly below CodeLlama. The speed-up
 compares minutes of prompt tuning with self-reported, rounded hours of student
-writing; the LLM time excludes any time to read, check and correct the draft
-against the real need, and the timing used a smaller CodeLlama model than the
+writing; the LLM time covers tuning until the document held the required information
+in the right format, and does not separately measure checking the draft
+against stakeholders' needs; the timing used a smaller CodeLlama model than the
 one rated. The validation result (GPT-4's ratings near the human mean) concerns
 form criteria such as ambiguity and verifiability, judged without an external
 record of what the users need.
@@ -144,7 +152,7 @@ record of what the users need.
 | --- | --- | --- |
 | ALT-1 | Supports (weak; drafting form only) | Blind-rated LLM drafts came close to a human first draft on several form criteria and were produced in tens of minutes. One system, three documents, no test, and the human draft was still rated best overall. |
 | REQ-1 | Context | Shows the exposure (drafts 7–47× faster than self-reported human writing) and that both LLMs produced generic or misplaced requirements. No mistaken domain assumption, downstream error or rework is measured. |
-| REQ-2 | Context | LLM self-checking of requirement form is not the independently grounded oracle the card specifies; GPT-4 agreed with human raters on form, CodeLlama did not. |
+| REQ-2 | Context | LLM rating of a human-written SRS on form criteria is not the independently grounded oracle the card specifies; GPT-4 agreed with human raters on form, CodeLlama did not. |
 
 **Source hypothesis comparison.** ALT-1 predicts LLM drafts of adequate quality
 at lower effort; REQ-1 predicts that quickly drafted requirements carry

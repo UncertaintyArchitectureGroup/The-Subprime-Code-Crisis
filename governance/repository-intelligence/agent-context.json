@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "9b9ce881e3279dd8466e0b8a2d3633f1bd1e7670f070d74b92c80c36e26f7090",
+    "digest": "9469cb5b7e8f71040cb14cde4d286b43b04053134e93a0c64ec54567c727f5e2",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -62,7 +62,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "df1e57645a1ec7215f46e656b6560a9730e0c8117e0b9cadc960f0cbaa4015c7"
+        "sha256": "5eaa15e263d201a81794348b4f8f7864f3fbf10942a3613b10448a49b776c65e"
       },
       {
         "path": "CITATION.cff",
@@ -97,7 +97,7 @@
       {
         "path": "REFERENCES.md",
         "identity_mode": "content",
-        "sha256": "8922f21c5f66f5fb7338f5c23b5f6939d59235a539064e4fd5ba42eae48456cb"
+        "sha256": "dd60042304b799a901f2ddb6be2a047df2fe9f319d543e94c3198d53f3e4bdac"
       },
       {
         "path": "SCOPE.md",
@@ -127,7 +127,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "fad1d19fc6efe365e8ef20382933f449a74bcda1b9e3e64b4c34b87bb3748d9a"
+        "sha256": "84d2848cba75d7d79ecb7432ad8eb79cf9ae47042c1301a7605874dc2a9e5e10"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -232,7 +232,7 @@
       {
         "path": "evidence/primary/2023-ronanki-chatgpt-requirements-elicitation.md",
         "identity_mode": "content",
-        "sha256": "e24fe2b5e67b6c38d77c75bac2125c3c1d99bc4d723eae27617118b11aa386a4"
+        "sha256": "2b93d5ef5118a7a0f0814921b2749aff2edff41d9f5b0334e7688f6b41ac4af7"
       },
       {
         "path": "evidence/primary/2024-cihan-automated-code-review.md",
@@ -247,7 +247,7 @@
       {
         "path": "evidence/primary/2024-krishna-llm-srs-drafting.md",
         "identity_mode": "content",
-        "sha256": "7ebc1f3a527a9e9a3364828d7aae96ba3b21ee834324fd42ec5968f878212367"
+        "sha256": "fb7ff395437f6637fad4cc828c8678ded99f7b6522b7093a97850a26fc3e8252"
       },
       {
         "path": "evidence/primary/2024-stackoverflow-ai-attitudes.md",
@@ -297,7 +297,7 @@
       {
         "path": "evidence/primary/2025-hymel-llm-vs-expert-requirements.md",
         "identity_mode": "content",
-        "sha256": "960b4e9ad7bf85bfc3939f64788524b10883670058b8577747d1204e12ed0617"
+        "sha256": "6b1d50ab32b5ba72511a0f642027cafb2308a4fa1e1807968193857916a852b9"
       },
       {
         "path": "evidence/primary/2025-mckinsey-ai-adoption-value.md",
@@ -362,7 +362,7 @@
       {
         "path": "evidence/primary/2026-broccia-llm-requirements-inspection.md",
         "identity_mode": "content",
-        "sha256": "72ffe484675246aee7cf616d90869d5891c5ace0b4f77dbaee7111b6c08fb233"
+        "sha256": "07fb7edf868d49f870e47a5d670c89ba7a3520d7aa10d3691e412c7bbaea4c2c"
       },
       {
         "path": "evidence/primary/2026-chen-stratton-firm-production.md",
@@ -417,7 +417,7 @@
       {
         "path": "evidence/primary/README.md",
         "identity_mode": "content",
-        "sha256": "685a8733f1bd393b6b1a72a11bdc63e9173673681941a812ee4bd305b2f16636"
+        "sha256": "0d6ac387a4f9c798515bae68f976d9211ab374a4d88a8cbd272a36d2f083488b"
       },
       {
         "path": "evidence/secondary/2023-boeckeler-genai-delivery.md",
@@ -852,7 +852,12 @@
       {
         "path": "governance/reviews/issue-147-2026-12-12-c2-intake-batch-1-implementation.md",
         "identity_mode": "content",
-        "sha256": "c8ef712a7184cbf948184cc3863fb61cfbd76556cac00809f5a5f71d6b9568f8"
+        "sha256": "fa37a3aeccde4a945c26a8cbcccac644d2c5f8bff196b2ec7980e9b6aee311dd"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-12-c2-intake-batch-1-review-1.md",
+        "identity_mode": "content",
+        "sha256": "d02d9dc12ab6cd6c9b0ac95ec7fe420426621fb41237d382c656f4c7e40f0057"
       },
       {
         "path": "governance/reviews/issue-153-2026-11-29-batch-b-implementation.md",
@@ -2641,7 +2646,7 @@
     {
       "id": "P-2023-04",
       "path": "evidence/SOURCES.md",
-      "source": "Ronanki, Berger & Horkoff, [*Investigating ChatGPT's Potential to Assist in Requirements Elicitation Processes*](https://arxiv.org/abs/2307.07381v1), arXiv v1, 14 July 2023; preprint",
+      "source": "Ronanki, Berger & Horkoff, [*Investigating ChatGPT's Potential to Assist in Requirements Elicitation Processes*](https://arxiv.org/abs/2307.07381v1), arXiv v1, 14 July 2023; SEAA 2023 per arXiv comments, not checked",
       "evidence_review": "Reviewed brief",
       "integration_audit": "In progress",
       "last_verified": "—",
@@ -2667,7 +2672,7 @@
       "evidence_review": "Reviewed brief",
       "integration_audit": "In progress",
       "last_verified": "—",
-      "can_support": "Sponsor-run paired rating (n = 50): idea owners rated a GPT-4 draft +1.1 of 10 more aligned than a one-hour freelance draft; completeness not different; generation cost only; fixed document labels",
+      "can_support": "Sponsor-run paired rating (n = 50): idea owners rated a GPT-4 draft +1.1 of 10 more aligned than a one-hour freelance draft; no significant difference in perceived completeness (not an equivalence test); generation cost only; fixed document labels",
       "current_use": "`REFERENCES.md`",
       "brief_path": "evidence/primary/2025-hymel-llm-vs-expert-requirements.md"
     },
@@ -2678,7 +2683,7 @@
       "evidence_review": "Reviewed brief",
       "integration_audit": "In progress",
       "last_verified": "—",
-      "can_support": "Crossover experiment with 34 students: with ChatGPT, requirements-smell detection about 8% F1 lower (intervals overlap), no time saving; smaller later gain for the ChatGPT-first group",
+      "can_support": "Crossover experiment with 34 students: with ChatGPT, requirements-smell detection about 8% F1 lower (intervals overlap) and no credible time difference; reported smaller later gain for the ChatGPT-first group is not identifiable from the manuscript",
       "current_use": "`REFERENCES.md`",
       "brief_path": "evidence/primary/2026-broccia-llm-requirements-inspection.md"
     },
@@ -4163,6 +4168,13 @@
     {
       "path": "governance/reviews/issue-147-2026-12-12-c2-intake-batch-1-implementation.md",
       "title": "Issue #147, C2 intake batch 1 — Flow A implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-12-c2-intake-batch-1-review-1.md",
+      "title": "Issue #147, C2 intake batch 1 — independent review 1",
       "instructions": [
         "AGENTS.md"
       ]

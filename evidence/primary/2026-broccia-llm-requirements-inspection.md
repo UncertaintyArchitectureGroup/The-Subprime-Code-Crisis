@@ -70,7 +70,10 @@ requirements inspection.
   macro-averaged F1; classification accuracy (nocuous or innocuous) as F1 on
   correctly detected smells. One Bayesian regression per outcome (brms/Stan),
   with a participant-level intercept, period, sequence and covariates, and
-  N(0, 1) priors.
+  N(0, 1) priors. The models also include the mediator LLM-usage and, for RQ2
+  and RQ3, duration, so the reported effects are direct effects from the
+  model, not differences of raw means; the manuscript does not print the full
+  model terms.
 
 ## Directly observed findings
 
@@ -127,7 +130,15 @@ with lower smell-detection accuracy, with overlapping intervals. The abstract's
 overlap; the repository uses the §4.2 wording. The smaller between-period gain
 of the ChatGPT-first group is a sequence-by-period contrast in which period is
 tied to the document inspected, so "learning" cannot be separated from a
-difference between the two documents interacting with the groups. The study
+difference between the two documents interacting with the groups. More
+basically, in a two-period, two-sequence crossover the difference between the
+two groups' between-period gains is the same contrast as the treatment effect
+(group 1 gain minus group 2 gain equals twice the ChatGPT effect), and
+carryover is aliased with the difference between the groups. On raw means a
+negative ChatGPT effect would make group 1 gain less, the opposite of what the
+paper reports beside a negative effect, so the "reduced learning" figures
+depend on model terms that the manuscript does not show. They were not checked
+against the replication package. The study
 measures detection of seeded smell types in short game specifications; it does
 not measure what happens to undetected ambiguity in later implementation or
 tests.
@@ -137,8 +148,8 @@ tests.
 | Card | Direction | Why |
 | --- | --- | --- |
 | REQ-1 | Context (bears on one precondition; weak) | The first REQ function is discovering ambiguity. With LLM support novices detected seeded smells less accurately (about 8% F1, intervals overlap) in the same time. Propagation into implementation, tests or semantic rework is not measured, and the LLM here assists inspection, not drafting. |
-| ALT-1 | Weakens (within scope; weak) | Free ChatGPT access did not supply or improve the defect-detection function for novice inspectors and saved no time. |
-| HUM-1 | Supports (weak) | The group that first inspected with ChatGPT improved less in the later session without it (about 6–7% against 12%). Sequence allocation is not stated to be random, period is tied to document, and no interval is printed for the contrast. |
+| ALT-1 | Weakens (within scope; weak) | Free ChatGPT access did not improve the defect-detection function for novice inspectors, and no credible time difference was found (overlapping intervals; not an equivalence test). |
+| HUM-1 | Cannot distinguish | The paper reports that the group that first inspected with ChatGPT improved less in the later session without it (about 6–7% against 12%). In a two-by-two crossover this contrast is aliased with the treatment and sequence effects, period is tied to document, and no interval or model term is printed; the replication package was not opened. |
 
 **Source hypothesis comparison.** A substitution or assistance account (ALT-1)
 predicts equal or better detection, or less time, with the LLM. A displaced-
@@ -156,9 +167,10 @@ errors or rework) is observed.
   (§3.2).
 - Selection: Minor concern. Opportunistic sample of 34 students from one
   course, with an exam bonus (§3.2).
-- Confounding: Minor concern. Each participant serves as own control, but
-  period is tied to document and the authors report carryover (§4.2); skill and
-  motivation were not measured (§6).
+- Confounding: Major concern. Each participant serves as own control, but the
+  authors report carryover (§4.2), which biases a crossover estimate; period is
+  tied to document; allocation to sequence is not stated to be random (§3.2);
+  skill and motivation were not measured (§6).
 - Measurement validity: Minor concern. Ground truth by author consensus without
   an agreement statistic; self-recorded times; seeded smell types, at most one
   per requirement (§6).
@@ -168,12 +180,13 @@ errors or rework) is observed.
 - Conflict of interest: No concern. No funding or competing-interest statement
   appears in the manuscript; the authors are at universities and a public
   research institute.
-- Transparency of data, method or code: No concern. A replication package is
-  cited (doi:10.5281/zenodo.18360108); it was not opened in this review.
+- Transparency of data, method or code: Minor concern. A replication package
+  is cited (doi:10.5281/zenodo.18360108) but was not opened in this review, and
+  the manuscript omits the full model terms.
 - Grey literature only: Not applicable.
 - Design class and number of major concerns (strength itself is derived per
-  hypothesis, with fit, beside each matrix row): quasi-experimental; one major
-  concern (precision).
+  hypothesis, with fit, beside each matrix row): quasi-experimental; two major
+  concerns (confounding, precision).
 
 ## What the source does not establish
 

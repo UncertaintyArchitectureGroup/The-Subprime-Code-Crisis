@@ -62,12 +62,18 @@ whether familiarity with AI tools changes either (Q3).
 
 ## Directly observed findings
 
-Every result of §V and the appendix:
+The main results of §V and the appendix:
 
 - **Alignment (favourable to the LLM).** §V-A reports a significant difference
   "(t(48) = 3.179, p = 0.002)" with "a mean difference of 1.122" in favour of
   the AI document. Table A-1: AI document mean 8.450 (variance 1.838); human
-  document mean 7.347 (variance 5.231).
+  document mean 7.347 (variance 5.231). The authors note that the AI document
+  "received more consistently high scores, while the human document had a wider
+  range".
+- **Completeness and attribution.** Completeness ratings were related to source
+  attribution for both documents (t(84) = 5.24 and t(84) = 6.30, both
+  p < 0.001); of those who rated the AI document "Fully Complete", 57.1%
+  identified it as AI-made (Table A-3).
 - **Perceived source and score.** Documents that participants believed to be
   human-made scored higher (mean 8.52) than those they believed AI-made (7.38),
   whatever the true source.
@@ -104,7 +110,9 @@ implies 5 seconds per LLM document; the paper does not state this.
 Abstract (verbatim): "LLMs will play an increasingly important role in
 requirements engineering". The authors see LLMs as "first draft agents" whose
 drafts human experts "validate and refine", note the "financial incentive" to
-replace much expert work, and say the study "is a small sample of the work that
+replace much expert work, say that LLM output here shows "a certain lack of
+creativity and intuition that is important during the RE process", and say the
+study "is a small sample of the work that
 goes into the full process of RE".
 
 ## Repository interpretation
@@ -123,7 +131,7 @@ longer generated list was not measured.
 
 | Card | Direction | Why |
 | --- | --- | --- |
-| ALT-1 | Supports (weak; drafting only) | Idea owners rated the LLM draft as more aligned (+1.1 on a 10-point scale) and no less complete than a one-hour freelance draft. Perceived alignment is not correctness, and the baseline is constrained. |
+| ALT-1 | Supports (weak; drafting only) | Idea owners rated the LLM draft as more aligned (+1.1 on a 10-point scale) than a one-hour freelance draft, with no significant difference in perceived completeness (p = 0.877; not an equivalence test). Perceived alignment is not correctness, and the baseline is constrained. |
 | REQ-1 | Context | Establishes the exposure side only: a draft at about 0.06% of the cost of an expert hour. No mistaken assumption, downstream error or rework is measured. |
 | H0-A | Context | One priced example of uneven cost change at the drafting step (generation cost only; checking cost not measured). |
 
@@ -152,12 +160,14 @@ them.
   calculations).
 - Conflict of interest: Major concern. Both authors are at Crowdbotics, and the
   acknowledgement reads "We would like to thank Crowdbotics for sponsoring this
-  research."
-- Transparency of data, method or code: Minor concern. Prompt and job post are
-  printed; no data or documents are released.
+  research." The basis for the mark is that the employer sponsors a study whose
+  conclusion favours adopting LLMs in software requirements work; the paper
+  does not describe the company's products.
+- Transparency of data, method or code: Major concern. Prompt and job post are
+  printed, but no data and none of the rated documents are released.
 - Grey literature only: Not applicable.
 - Design class and number of major concerns (strength itself is derived per
-  hypothesis, with fit, beside each matrix row): descriptive; four major
+  hypothesis, with fit, beside each matrix row): descriptive; five major
   concerns.
 
 ## What the source does not establish

@@ -102,8 +102,9 @@ P-2025-14) in its discussion; this is a citation, not a dependence of results.
   section.
 - K13: screened at abstract depth; now read in full. Affiliation printed on the
   paper is the University of Gothenburg. The questions ask for general
-  requirements, not for a system. Funding: Vinnova project ASPECT. The later
-  publication record noted in the register was not located.
+  requirements, not for a system. Funding: Vinnova project ASPECT. The arXiv
+  comments field says "Accepted at SEAA 2023"; the publisher's page was not
+  opened (corrected in round 1).
 
 ## Decisions and judgment calls
 
@@ -125,8 +126,8 @@ P-2025-14) in its discussion; this is a citation, not a dependence of results.
    very weak support for ALT-1 for drafting only, and as `Context` for REQ-1,
    because none measures anything after the draft. K46 is `Context` for REQ-1
    (it concerns the ambiguity-discovery function, with LLM-assisted inspection
-   and no propagation measure), weak `Weakens` for ALT-1 and weak `Supports`
-   for HUM-1.
+   and no propagation measure), weak `Weakens` for ALT-1 and `Cannot
+   distinguish` for HUM-1 (changed from weak `Supports` in correction round 1).
 6. **Proposed card HUM-3.** K46 also bears on the comprehension-asymmetry card
    proposed in draft PR #178 (an LLM aid at a checking step did not raise the
    checker's detection or save time). That card is not on `main`, so no brief
@@ -183,3 +184,28 @@ the local Repository Gate.
 - Independent review of this head (different model, clean session).
 - Final verification of all C2 intake sources in one later PR.
 - `governance/memory.md` is not updated here; see "Out of scope".
+
+## Correction round 1 — 2026-12-12
+
+The first independent review (Claude Opus 5.5, head `3383a40`,
+[record](issue-147-2026-12-12-c2-intake-batch-1-review-1.md)) returned
+`Corrections required` with seven material findings. All are applied:
+
+| Finding | Correction |
+| --- | --- |
+| M1 Krishna: response-time change reversed | Now "from an average of 300 ms or less to a maximum of 500 ms" (Table V). |
+| M2 Krishna: REQ-2 row said "self-checking" | Now "LLM rating of a human-written SRS on form criteria". |
+| M3 Broccia: Confounding marked Minor | Now Major (carryover reported, period tied to document, sequence allocation not stated as random); two major concerns. |
+| M4 Broccia: HUM-1 "Supports (weak)" | Now `Cannot distinguish`; the brief explains that in a two-by-two crossover the gain contrast is aliased with the treatment and sequence effects and that the figures depend on unprinted model terms. The replication package was not opened. |
+| M5 Ronanki: text values contradicted by Figure 3 | Figure 3 rows for questions 1 to 5 were rendered and read by the author; the brief records the disagreements (Q5 unambiguity 6.40 not 5.4; Q5 feasibility ChatGPT higher; Q2 feasibility expert higher). The question 6 block was not read by the author and rests on the text. |
+| M6 Ronanki: acceptance note omitted | "Accepted at SEAA 2023" per arXiv comments, not checked, in the brief, registry and `REFERENCES.md`. |
+| M7 Hymel: non-significance written as equivalence | Brief and registry now say no significant difference in perceived completeness, not an equivalence test. |
+
+Non-material observations applied: N1 (section label; authors' qualifier),
+N2 (wording), N3 (security result, follow-on sentence, related DOI, January
+2024 version, interpretation of LLM time), N4 ("main results"; spread and
+attribution results; limiting interpretation), N5 (basis for the conflict mark;
+Hymel transparency now Major, five major concerns), N6 (mediator adjustment;
+"no credible time difference"; Broccia transparency now Minor). Left for the
+C2 matrices: N7 (mapping `Context` and "very weak" to rubric values) and N8
+(design class label; the derived class does not change).
