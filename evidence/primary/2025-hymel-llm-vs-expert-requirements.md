@@ -3,7 +3,7 @@ source_ids = ["P-2025-15"]
 evidence_review = "Reviewed brief"
 integration_audit = "In progress"
 last_verified = "—"
-independent_review = "Corrections required"
+independent_review = "Confirmed"
 current_use = ["REFERENCES.md"]
 +++
 
@@ -16,9 +16,9 @@ Registered and briefed under Flow A in [#147](https://github.com/UncertaintyArch
 [C2 Candidate Register](../../governance/reviews/issue-147-2026-12-01-c2-candidates.json)).
 Evidence review is **Reviewed brief**. Integration audit is **In progress**:
 this PR does not propose `Verified`; final verification is left to a separate
-PR at the end of the C2 intake. The front-matter value
-`independent_review = "Corrections required"` is a pre-review placeholder and
-records no reviewer finding. See the
+PR at the end of the C2 intake. Independent review: review 1 returned
+`Corrections required`, and review 2 of the corrected head returned
+`Confirmed` (records linked under *Independent review*). See the
 [batch 1 implementation record](../../governance/reviews/issue-147-2026-12-12-c2-intake-batch-1-implementation.md).
 
 ## Citation, version and access
@@ -81,7 +81,7 @@ The main results of §V and the appendix:
   Participants correctly identified Document 01 as AI-generated, while only
   41.9% accurately recognized Document 02 as human-generated" (Table A-2;
   t(41) = 2.44, p = 0.019).
-- **Completeness (no difference).** §V-C (verbatim): "We did not find any
+- **Completeness (no significant difference).** §V-C (verbatim): "We did not find any
   significant statistical difference"; t(94) = 0.155, p = 0.877. The "+10.2%"
   in the abstract is the AI document's higher share in the "fairly complete"
   category; the human document had a 14.3% higher share of "Not Complete".
@@ -207,8 +207,13 @@ description is not in the paper and is not adopted here.
 ## Independent review
 
 - Primary agent: #147 batch 1 implementer (Claude Fable 5.2, this session).
-- Proposed independent reviewer: a different model (Claude Opus 5.5) in a clean
-  session without the author's notes, opening the originals.
-- Review record: to be written at
-  `governance/reviews/issue-147-2026-12-12-c2-intake-batch-1-review-1.md`.
-- Outcome: none yet. The front-matter value is a placeholder.
+- Independent reviewer: a different model (Claude Opus 5.5) in clean sessions
+  without the author's notes, opening the originals.
+- Review 1, 2026-12-12, head `3383a40`: `Corrections required`
+  ([record](../../governance/reviews/issue-147-2026-12-12-c2-intake-batch-1-review-1.md)).
+- Review 2, 2026-12-12, head `18e4045`: `Confirmed`
+  ([record](../../governance/reviews/issue-147-2026-12-12-c2-intake-batch-1-review-2.md)).
+  Its non-material wording observations were applied afterwards without a
+  further review.
+- The review confirms the brief and registration; it does not verify the
+  source, whose integration audit stays `In progress`.

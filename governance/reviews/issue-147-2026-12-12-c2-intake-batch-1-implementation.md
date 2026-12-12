@@ -196,7 +196,7 @@ The first independent review (Claude Opus 5.5, head `3383a40`,
 | M1 Krishna: response-time change reversed | Now "from an average of 300 ms or less to a maximum of 500 ms" (Table V). |
 | M2 Krishna: REQ-2 row said "self-checking" | Now "LLM rating of a human-written SRS on form criteria". |
 | M3 Broccia: Confounding marked Minor | Now Major (carryover reported, period tied to document, sequence allocation not stated as random); two major concerns. |
-| M4 Broccia: HUM-1 "Supports (weak)" | Now `Cannot distinguish`; the brief explains that in a two-by-two crossover the gain contrast is aliased with the treatment and sequence effects and that the figures depend on unprinted model terms. The replication package was not opened. |
+| M4 Broccia: HUM-1 "Supports (weak)" | Now `Cannot distinguish`; the brief explains that in a two-by-two crossover the gain contrast is the treatment contrast, confounded with differential carryover, and that the figures depend on unprinted model terms. The replication package was not opened. |
 | M5 Ronanki: text values contradicted by Figure 3 | Figure 3 rows for questions 1 to 5 were rendered and read by the author; the brief records the disagreements (Q5 unambiguity 6.40 not 5.4; Q5 feasibility ChatGPT higher; Q2 feasibility expert higher). The question 6 block was not read by the author and rests on the text. |
 | M6 Ronanki: acceptance note omitted | "Accepted at SEAA 2023" per arXiv comments, not checked, in the brief, registry and `REFERENCES.md`. |
 | M7 Hymel: non-significance written as equivalence | Brief and registry now say no significant difference in perceived completeness, not an equivalence test. |
@@ -209,3 +209,18 @@ Hymel transparency now Major, five major concerns), N6 (mediator adjustment;
 "no credible time difference"; Broccia transparency now Minor). Left for the
 C2 matrices: N7 (mapping `Context` and "very weak" to rubric values) and N8
 (design class label; the derived class does not change).
+
+## Review 2 and record commit — 2026-12-12
+
+The repeat review (Claude Opus 5.5, head `18e4045`,
+[record](issue-147-2026-12-12-c2-intake-batch-1-review-2.md)) returned
+`Confirmed`: M1–M7 resolved, no new material finding, six non-material
+observations. Applied after the review, in the same commit as the record and
+**not reviewed again**: N-1 ("changed" for "loosened"), N-2 (wording of the
+Figure 3 disagreement), N-3 and N-4 ("no significant" or "no credible"
+difference in three headings and sentences), N-5 (review status text in the
+briefs; front matter and work record set to `Confirmed`) and N-6 (wording of
+the crossover contrast). Correction to the access section above: Ronanki
+Figure 3, rows for questions 1 to 5, was read as an image in correction round
+1; the reviewer also read question 6, which agrees with the text. No state
+changes: all four sources stay `Reviewed brief` / `In progress` / —.

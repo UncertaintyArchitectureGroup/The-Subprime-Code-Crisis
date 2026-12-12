@@ -2,9 +2,11 @@ record_version = 1
 title = "Issue #147 C2 intake batch 1: Flow A registration and briefs for four Requirements candidates"
 primary_flow = "Flow A — Add source, for P-2023-04, P-2024-04, P-2025-15 and P-2026-17"
 human_decision = "C2 (#147) is the active cluster in the live plan #143; the maintainer's instruction of 2026-12-12 in the project thread approved the Flow A intake of the 26 accepted C2 candidates in reviewed batches, after the open C1 PRs and the HUM-3 card."
-independent_review = "Corrections required"
-# Pre-review placeholder: no independent review has taken place on this head.
-# It records no reviewer finding and is replaced in the record-only commit.
+independent_review = "Confirmed"
+# Review history, both Claude Opus 5.5 in clean sessions: head 3383a40 ->
+# Corrections required (c2-intake-batch-1-review-1.md); head 18e4045 ->
+# Confirmed (c2-intake-batch-1-review-2.md). The final commit adds the review-2
+# record and applies its non-material wording observations without re-review.
 
 [changelog]
 decision = "Updated"

@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "9469cb5b7e8f71040cb14cde4d286b43b04053134e93a0c64ec54567c727f5e2",
+    "digest": "a9884c27e00750fd8fd6d3cc121c5527aa851340c707cf94475e4f1737e9071c",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -232,7 +232,7 @@
       {
         "path": "evidence/primary/2023-ronanki-chatgpt-requirements-elicitation.md",
         "identity_mode": "content",
-        "sha256": "2b93d5ef5118a7a0f0814921b2749aff2edff41d9f5b0334e7688f6b41ac4af7"
+        "sha256": "e67a72cd7fed5e1a6b1fb601f77e9556cc8d44a22ca13f41e97878cc50797386"
       },
       {
         "path": "evidence/primary/2024-cihan-automated-code-review.md",
@@ -247,7 +247,7 @@
       {
         "path": "evidence/primary/2024-krishna-llm-srs-drafting.md",
         "identity_mode": "content",
-        "sha256": "fb7ff395437f6637fad4cc828c8678ded99f7b6522b7093a97850a26fc3e8252"
+        "sha256": "76851fcaee96a9edb5f38a35ee9eeb00d04244dc0f43006579bd0e240cdc2c08"
       },
       {
         "path": "evidence/primary/2024-stackoverflow-ai-attitudes.md",
@@ -297,7 +297,7 @@
       {
         "path": "evidence/primary/2025-hymel-llm-vs-expert-requirements.md",
         "identity_mode": "content",
-        "sha256": "6b1d50ab32b5ba72511a0f642027cafb2308a4fa1e1807968193857916a852b9"
+        "sha256": "cff25a135901dfd83d79eac2a008545257d76d85fde6d5101a6300993ef9df7c"
       },
       {
         "path": "evidence/primary/2025-mckinsey-ai-adoption-value.md",
@@ -362,7 +362,7 @@
       {
         "path": "evidence/primary/2026-broccia-llm-requirements-inspection.md",
         "identity_mode": "content",
-        "sha256": "07fb7edf868d49f870e47a5d670c89ba7a3520d7aa10d3691e412c7bbaea4c2c"
+        "sha256": "16951612df41cc0d4d16faba00f82511b8d2eaffe200bd20b7cb67eefe274a62"
       },
       {
         "path": "evidence/primary/2026-chen-stratton-firm-production.md",
@@ -852,12 +852,17 @@
       {
         "path": "governance/reviews/issue-147-2026-12-12-c2-intake-batch-1-implementation.md",
         "identity_mode": "content",
-        "sha256": "fa37a3aeccde4a945c26a8cbcccac644d2c5f8bff196b2ec7980e9b6aee311dd"
+        "sha256": "b11dec9f1376bca745a1d60149eddf870e73f90e825205a6080cd64269b6c079"
       },
       {
         "path": "governance/reviews/issue-147-2026-12-12-c2-intake-batch-1-review-1.md",
         "identity_mode": "content",
         "sha256": "d02d9dc12ab6cd6c9b0ac95ec7fe420426621fb41237d382c656f4c7e40f0057"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-12-c2-intake-batch-1-review-2.md",
+        "identity_mode": "content",
+        "sha256": "a3ac5b1600c4933748ea5540e4e7ed9670247d9f060d55ea0087eaf86a13124e"
       },
       {
         "path": "governance/reviews/issue-153-2026-11-29-batch-b-implementation.md",
@@ -1572,7 +1577,7 @@
       {
         "path": "governance/work-records/2026-12-12-issue-147-c2-intake-batch-1.toml",
         "identity_mode": "content",
-        "sha256": "0a3bc1cdc7071f901a1ba4bc3c508057e29c19bb319de03cbf1fee7830fbb914"
+        "sha256": "bbc33d8f9966c2348184d439cdcce297709beb5ec6ec05944a8aa83063270ae8"
       },
       {
         "path": "governance/work-records/README.md",
@@ -4175,6 +4180,13 @@
     {
       "path": "governance/reviews/issue-147-2026-12-12-c2-intake-batch-1-review-1.md",
       "title": "Issue #147, C2 intake batch 1 — independent review 1",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-12-c2-intake-batch-1-review-2.md",
+      "title": "Issue #147, C2 intake batch 1 — independent review 2 (delta review)",
       "instructions": [
         "AGENTS.md"
       ]

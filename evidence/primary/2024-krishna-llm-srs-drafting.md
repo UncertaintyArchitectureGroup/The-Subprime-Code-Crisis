@@ -3,7 +3,7 @@ source_ids = ["P-2024-04"]
 evidence_review = "Reviewed brief"
 integration_audit = "In progress"
 last_verified = "—"
-independent_review = "Corrections required"
+independent_review = "Confirmed"
 current_use = ["REFERENCES.md"]
 +++
 
@@ -16,9 +16,9 @@ Registered and briefed under Flow A in [#147](https://github.com/UncertaintyArch
 [C2 Candidate Register](../../governance/reviews/issue-147-2026-12-01-c2-candidates.json)).
 Evidence review is **Reviewed brief**. Integration audit is **In progress**:
 this PR does not propose `Verified`; final verification is left to a separate
-PR at the end of the C2 intake. The front-matter value
-`independent_review = "Corrections required"` is a pre-review placeholder and
-records no reviewer finding. See the
+PR at the end of the C2 intake. Independent review: review 1 returned
+`Corrections required`, and review 2 of the corrected head returned
+`Confirmed` (records linked under *Independent review*). See the
 [batch 1 implementation record](../../governance/reviews/issue-147-2026-12-12-c2-intake-batch-1-implementation.md).
 
 ## Citation, version and access
@@ -101,7 +101,7 @@ statement.
   justifications and omitted three requirements.
 - **Correction (§V-B).** ChatGPT rewrote ten of the eleven requirements it
   flagged. CodeLlama gave imperfect scores to all requirements and rewrote four;
-  one rewrite loosened a response-time requirement from an average of 300 ms or
+  one rewrite changed a response-time requirement from an average of 300 ms or
   less to a maximum of 500 ms (Table V; the authors say it "drastically
   changes" the requirement).
 - **Effort (Tables VI and VII; favourable).** Overall LLM time per SRS 28 to
@@ -220,8 +220,13 @@ repository interpretation and source strength.
 ## Independent review
 
 - Primary agent: #147 batch 1 implementer (Claude Fable 5.2, this session).
-- Proposed independent reviewer: a different model (Claude Opus 5.5) in a clean
-  session without the author's notes, opening the originals.
-- Review record: to be written at
-  `governance/reviews/issue-147-2026-12-12-c2-intake-batch-1-review-1.md`.
-- Outcome: none yet. The front-matter value is a placeholder.
+- Independent reviewer: a different model (Claude Opus 5.5) in clean sessions
+  without the author's notes, opening the originals.
+- Review 1, 2026-12-12, head `3383a40`: `Corrections required`
+  ([record](../../governance/reviews/issue-147-2026-12-12-c2-intake-batch-1-review-1.md)).
+- Review 2, 2026-12-12, head `18e4045`: `Confirmed`
+  ([record](../../governance/reviews/issue-147-2026-12-12-c2-intake-batch-1-review-2.md)).
+  Its non-material wording observations were applied afterwards without a
+  further review.
+- The review confirms the brief and registration; it does not verify the
+  source, whose integration audit stays `In progress`.

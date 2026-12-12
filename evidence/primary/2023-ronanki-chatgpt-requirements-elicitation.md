@@ -3,7 +3,7 @@ source_ids = ["P-2023-04"]
 evidence_review = "Reviewed brief"
 integration_audit = "In progress"
 last_verified = "—"
-independent_review = "Corrections required"
+independent_review = "Confirmed"
 current_use = ["REFERENCES.md"]
 +++
 
@@ -16,9 +16,9 @@ Registered and briefed under Flow A in [#147](https://github.com/UncertaintyArch
 [C2 Candidate Register](../../governance/reviews/issue-147-2026-12-01-c2-candidates.json)).
 Evidence review is **Reviewed brief**. Integration audit is **In progress**:
 this PR does not propose `Verified`; final verification is left to a separate
-PR at the end of the C2 intake. The front-matter value
-`independent_review = "Corrections required"` is a pre-review placeholder and
-records no reviewer finding. See the
+PR at the end of the C2 intake. Independent review: review 1 returned
+`Corrections required`, and review 2 of the corrected head returned
+`Confirmed` (records linked under *Independent review*). See the
 [batch 1 implementation record](../../governance/reviews/issue-147-2026-12-12-c2-intake-batch-1-implementation.md).
 
 ## Citation, version and access
@@ -68,7 +68,7 @@ requirements formulated by human RE experts.
   the expert average in most cells; the expert average is higher "in 4 out of
   42 instances". The text names unambiguity for accuracy and robustness and
   feasibility for transparency and explainability, for human oversight and for
-  other requirements. Figure 3 disagrees with the text on one cell: for human
+  other requirements. Figure 3 disagrees with the text on the fourth expert-higher cell: for human
   oversight (Q5) feasibility it prints expert 5.68 against ChatGPT 5.80, and
   for unbiased data (Q2) feasibility it prints expert 6.28 against ChatGPT
   6.20. The count of four expert-higher cells holds either way.
@@ -193,8 +193,13 @@ Vinnova (Swedish innovation agency).
 ## Independent review
 
 - Primary agent: #147 batch 1 implementer (Claude Fable 5.2, this session).
-- Proposed independent reviewer: a different model (Claude Opus 5.5) in a clean
-  session without the author's notes, opening the originals.
-- Review record: to be written at
-  `governance/reviews/issue-147-2026-12-12-c2-intake-batch-1-review-1.md`.
-- Outcome: none yet. The front-matter value is a placeholder.
+- Independent reviewer: a different model (Claude Opus 5.5) in clean sessions
+  without the author's notes, opening the originals.
+- Review 1, 2026-12-12, head `3383a40`: `Corrections required`
+  ([record](../../governance/reviews/issue-147-2026-12-12-c2-intake-batch-1-review-1.md)).
+- Review 2, 2026-12-12, head `18e4045`: `Confirmed`
+  ([record](../../governance/reviews/issue-147-2026-12-12-c2-intake-batch-1-review-2.md)).
+  Its non-material wording observations were applied afterwards without a
+  further review.
+- The review confirms the brief and registration; it does not verify the
+  source, whose integration audit stays `In progress`.

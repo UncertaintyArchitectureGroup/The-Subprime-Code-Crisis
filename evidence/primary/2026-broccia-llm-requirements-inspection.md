@@ -3,7 +3,7 @@ source_ids = ["P-2026-17"]
 evidence_review = "Reviewed brief"
 integration_audit = "In progress"
 last_verified = "—"
-independent_review = "Corrections required"
+independent_review = "Confirmed"
 current_use = ["REFERENCES.md"]
 +++
 
@@ -16,9 +16,9 @@ Registered and briefed under Flow A in [#147](https://github.com/UncertaintyArch
 [C2 Candidate Register](../../governance/reviews/issue-147-2026-12-01-c2-candidates.json)).
 Evidence review is **Reviewed brief**. Integration audit is **In progress**:
 this PR does not propose `Verified`; final verification is left to a separate
-PR at the end of the C2 intake. The front-matter value
-`independent_review = "Corrections required"` is a pre-review placeholder and
-records no reviewer finding. See the
+PR at the end of the C2 intake. Independent review: review 1 returned
+`Corrections required`, and review 2 of the corrected head returned
+`Confirmed` (records linked under *Independent review*). See the
 [batch 1 implementation record](../../governance/reviews/issue-147-2026-12-12-c2-intake-batch-1-implementation.md).
 
 ## Citation, version and access
@@ -80,7 +80,7 @@ requirements inspection.
 Every summary result of §4. The paper gives these results in prose and
 figures; it prints no posterior intervals as numbers.
 
-- **Duration (RQ1, no difference).** §4.1: mean durations with and without
+- **Duration (RQ1, no credible difference).** §4.1: mean durations with and without
   ChatGPT are close and the 95% credibility intervals overlap. Period 2 was
   about 5 minutes shorter, "not significant".
 - **Detection accuracy (RQ2, adverse).** §4.2 (verbatim): "Observations from
@@ -147,14 +147,14 @@ tests.
 
 | Card | Direction | Why |
 | --- | --- | --- |
-| REQ-1 | Context (bears on one precondition; weak) | The first REQ function is discovering ambiguity. With LLM support novices detected seeded smells less accurately (about 8% F1, intervals overlap) in the same time. Propagation into implementation, tests or semantic rework is not measured, and the LLM here assists inspection, not drafting. |
+| REQ-1 | Context (bears on one precondition; weak) | The first REQ function is discovering ambiguity. With LLM support novices detected seeded smells less accurately (about 8% F1, intervals overlap), with no credible time difference. Propagation into implementation, tests or semantic rework is not measured, and the LLM here assists inspection, not drafting. |
 | ALT-1 | Weakens (within scope; weak) | Free ChatGPT access did not improve the defect-detection function for novice inspectors, and no credible time difference was found (overlapping intervals; not an equivalence test). |
-| HUM-1 | Cannot distinguish | The paper reports that the group that first inspected with ChatGPT improved less in the later session without it (about 6–7% against 12%). In a two-by-two crossover this contrast is aliased with the treatment and sequence effects, period is tied to document, and no interval or model term is printed; the replication package was not opened. |
+| HUM-1 | Cannot distinguish | The paper reports that the group that first inspected with ChatGPT improved less in the later session without it (about 6–7% against 12%). In a two-by-two crossover this contrast is the treatment contrast, confounded with differential carryover (itself aliased with sequence); period is tied to document, and no interval or model term is printed; the replication package was not opened. |
 
 **Source hypothesis comparison.** A substitution or assistance account (ALT-1)
 predicts equal or better detection, or less time, with the LLM. A displaced-
 checking account predicts lower detection with no time saving. The source
-observes no time saving and lower detection whose intervals overlap, which
+observes no credible time difference and lower detection whose intervals overlap, which
 leans against the assistance account for novices in this task without
 excluding a null effect. Neither account's downstream prediction (semantic
 errors or rework) is observed.
@@ -227,8 +227,13 @@ was found in the text.
 ## Independent review
 
 - Primary agent: #147 batch 1 implementer (Claude Fable 5.2, this session).
-- Proposed independent reviewer: a different model (Claude Opus 5.5) in a clean
-  session without the author's notes, opening the originals.
-- Review record: to be written at
-  `governance/reviews/issue-147-2026-12-12-c2-intake-batch-1-review-1.md`.
-- Outcome: none yet. The front-matter value is a placeholder.
+- Independent reviewer: a different model (Claude Opus 5.5) in clean sessions
+  without the author's notes, opening the originals.
+- Review 1, 2026-12-12, head `3383a40`: `Corrections required`
+  ([record](../../governance/reviews/issue-147-2026-12-12-c2-intake-batch-1-review-1.md)).
+- Review 2, 2026-12-12, head `18e4045`: `Confirmed`
+  ([record](../../governance/reviews/issue-147-2026-12-12-c2-intake-batch-1-review-2.md)).
+  Its non-material wording observations were applied afterwards without a
+  further review.
+- The review confirms the brief and registration; it does not verify the
+  source, whose integration audit stays `In progress`.
