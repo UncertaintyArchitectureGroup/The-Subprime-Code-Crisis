@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "1d0ede19e748f43db9e6d51b4a30b52f86f997ebf26259c52806d4bcdd30999a",
+    "digest": "25d9255feb76359b2a8f2ec369c13eae67936eaf32ddb8784ccbd9df7d372079",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -810,6 +810,11 @@
         "sha256": "a48cbbe285a8c0f230c896a5991b737c950a7cf28032b1bcb2e4055f0017a453"
       },
       {
+        "path": "governance/reviews/issue-146-2026-12-12-narrowed-hypotheses-review-3.md",
+        "identity_mode": "content",
+        "sha256": "a3ebb031b1f8a0d0110baa0d1a088613ee82243d4a35b41980d64ae117c072e5"
+      },
+      {
         "path": "governance/reviews/issue-147-2026-12-01-c2-candidates.json",
         "identity_mode": "content",
         "sha256": "a5b687b44d25dfe0da8a1f49945e753ce9ea50983e3aa0eced4e978c69a2e076"
@@ -1557,7 +1562,7 @@
       {
         "path": "governance/work-records/2026-12-12-issue-146-narrowed-c1-hypotheses.toml",
         "identity_mode": "content",
-        "sha256": "ec9fb822342a7a77a04beb2114fe02b8bf3498989e5ed31d585f3ee0baff79e3"
+        "sha256": "5116fc40328eb00b19697ef325a1f375c12a8583c0392aa21442df1c305dfa8f"
       },
       {
         "path": "governance/work-records/README.md",
@@ -4046,6 +4051,13 @@
     {
       "path": "governance/reviews/issue-146-2026-12-12-narrowed-hypotheses-review-2.md",
       "title": "Issue #146 — narrowed C1 hypotheses: independent review 2",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-146-2026-12-12-narrowed-hypotheses-review-3.md",
+      "title": "Issue #146 — narrowed C1 hypotheses: independent review 3",
       "instructions": [
         "AGENTS.md"
       ]
