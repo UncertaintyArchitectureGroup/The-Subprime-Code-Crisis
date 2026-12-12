@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-12 — #146: narrowed C1 hypotheses (maintainer decision)
+
+- The maintainer chose to narrow hypotheses to what the registered evidence can test. COD-1 gains a narrowed part, *activity versus delivery output* (coding activity grows more than releases or resolved tracked issues after adoption, with no claim about quality, usefulness or cause), proposed as `Plausible — triangulated` with certainty `Low` (NBER and Chen–Stratton, Faros as a weak third family). REV-2 gains a narrowed part, *tested AI review aids*, proposed as `Weakened / rejected within scope` with certainty `Low` (Crupi et al., Kaufman et al., Cihan et al.).
+- The original matrices are kept and labelled by part: COD-1 (correct accepted useful change) stays `Provisional support`, REV-2 (specified combination) stays `Open`. REV-1's review-process component is stated as an association only and keeps `Provisional support` and `Very low`: its pre-trend and inconsistency downgrades still hold. COD-2, the REV-1 mechanism, TST-1 and TST-2 stay `Open`, each with the measure it lacks named in its card.
+- Summary of findings and gap map gain one row per new matrix. No source state changes. The proposed verdicts stand only if independent review is `Confirmed`.
+
 ## 2026-12-01 — #147: Flow E discovery search for C2
 
 - Flow E search for the C2 cluster (INT-1/2, REQ-1/2, DES-1/2) under a frozen strategy (`governance/reviews/issue-147-2026-12-01-c2-strategy.md`): 25 logged queries, a Candidate Register of 68 records and a discovery report. Routing: 26 Accept for Flow A, 1 Hold, 37 Context only, 4 Reject.

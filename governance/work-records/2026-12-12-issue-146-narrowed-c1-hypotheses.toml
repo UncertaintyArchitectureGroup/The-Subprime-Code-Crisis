@@ -1,0 +1,25 @@
+record_version = 1
+title = "Issue #146: narrowed C1 hypotheses under the maintainer decision of 2026-12-12"
+primary_flow = "Hypothesis assessment within the C1 cluster (#146) under governance/hypothesis-evaluation.md; no Flow A-E source work and no source state change"
+human_decision = "On 2026-12-12 the maintainer chose to narrow hypotheses to what the registered evidence can test (decision card \"Звузити гіпотези під дані\"), then approved: COD-1 narrowed without the usefulness claim (\"Так\"), REV-1 as an association only (\"Ок\"), a narrowed REV-2 part on tested AI review aids (\"Звузь\"), and COD-2, the REV-1 mechanism, TST-1 and TST-2 left Open with the missing measure named (\"Ок\")."
+# Independent review not yet run; the proposed verdicts stand only if it is Confirmed.
+independent_review = "Review unavailable"
+
+[changelog]
+decision = "Updated"
+reason = "Adds narrowed hypothesis parts and proposed verdicts to the register."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "reader-navigation", "doctrine", "repository-architecture", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
+
+[synchronization.non_applicable]
+governance = "No rule or playbook changes; the existing verdict, matrix and assessment rules are applied."
+contributor-guidance = "No contributor rule changes."
+reader-navigation = "README claim map and report chapters are not changed in this PR; aligning them with the narrowed verdicts needs a separate approved change after review."
+doctrine = "No principle, claim class or canonical term changed."
+repository-architecture = "No artifact role changed."
+source-registry = "No source state, Current use path or registry row changed (the register is not a Current use path under M2)."
+evidence = "No evidence brief changed."
+evidence-indexes = "No evidence classification or index changed."
+references = "No bibliography change."
+protocols = "No protocol text changed."
