@@ -83,7 +83,9 @@ registered in batch 1 as P-2023-04; this is a citation only.
 
 ### Differences from the C2 Candidate Register found in this review
 
-- K11: reviewed object is the arXiv v1 preprint, not the IEEE version. The
+- K11: reviewed object is the arXiv v1 preprint, not the IEEE version (the
+  register's `canonical_version` also names "arXiv v1 25 July 2025" as the
+  preprint, without its identifier). The
   register's defect and rejection figures are confirmed. The "internally
   inconsistent semantic average row" is specified: for the three models the
   printed average equals the internal-consistency score, and the recomputed
@@ -93,9 +95,11 @@ registered in batch 1 as P-2023-04; this is a citation only.
   significant; line coverage is not higher; the comparison with human-written
   tests is by an LLM judge only; tokens per uniquely detected bug are 16.2%
   higher.
-- K50: first submission is 15 November 2026 (register: 17 November). The arXiv
-  comments field and the manuscript say ICSE 2026 (register: replication URL
-  reads ICSE2027). The adjusted G3 contrast has a Holm-adjusted p of 0.205.
+- K50: first submission is 15 November 2026 (register: 17 November). The
+  source conflicts with itself on the venue: the arXiv comments field and the
+  manuscript say ICSE 2026, while the replication URL reads ICSE2027, as the
+  register correctly notes, and §XII speaks of archiving "upon acceptance".
+  The adjusted G3 contrast has a Holm-adjusted p of 0.205.
   Calibration in G3 reverses sign and keeps its size. No time is reported, as
   the register notes.
 
@@ -111,15 +115,19 @@ registered in batch 1 as P-2023-04; this is a citation only.
    major concerns (vendor authorship; nothing released) are recorded.
 4. **K50 measurement mark.** Marked a major concern because the hidden tests
    encode the authors' unstated intended rules for deliberately ambiguous
-   tasks, under the same class labels the fullest template asks for. The
+   tasks, under class labels of which the fullest template names four. The
    randomised design is otherwise sound.
 5. **Hypothesis directions (AC-2)** are inputs for the C2 matrices. K50 is
    entered as support within scope for REQ-1 and partial support for REQ-2,
    with the limits that the LLM is present in every condition, the examples
-   are not independently grounded and effort is unmeasured. K11 is weak
-   support for REQ-1's precondition and weakens ALT-1 within scope. K18 bears
-   mainly on the Test cards of C1 (TST-1, TST-2), which #146 owns; its REQ-2
-   entry is `Context`.
+   are not independently grounded and effort is unmeasured; every K50 row is
+   an indirect fit and derives weak strength. K11 is `Context` for REQ-1 (it
+   shows the precondition, not propagation, as in batch 1) and weakens ALT-1
+   within scope. K18 bears mainly on the Test cards of C1 (TST-1, TST-2),
+   which #146 owns; its REQ-2 entry is `Context` because the contract is the
+   agent's own. K18 and K50 each carry an ALT-6b row, `Cannot distinguish`,
+   as the register's comparison "REQ-2 vs ALT-6b" requires (added after
+   review 1).
 6. **Abstract against body.** K11 "reducing time and human effort" against an
    unmeasured estimate; K18 "matching expert human engineering rigor" against
    an LLM-judged comparison; K50 "improved calibration" against Table IV. Each
@@ -167,3 +175,31 @@ K50: (21.54-11.38)/21.54 = 47.2%; (21.54-19.67)/21.54 = 8.7%;
 - Batch 3 (K19, K39) once `drops.dagstuhl.de` is reachable; then the Intent and
   Design candidates.
 - Final verification of all C2 intake sources in one later PR.
+
+## Correction round 1 — 2026-12-12
+
+The first independent review (Claude Opus 5.5, head `2fb6145`,
+[record](issue-147-2026-12-12-c2-intake-batch-2-review-1.md)) returned
+`Corrections required` with two material findings and eleven non-material
+ones. All are applied:
+
+| Finding | Correction |
+| --- | --- |
+| F1 (material) K18: interpretation said significance "only when five independent runs are pooled" | Now "only at four and five runs (p = 0.0352 at both; marginal at three, p = 0.0574)"; the three- and four-run results are added to the findings; the index line says four and five runs. |
+| F2 (material) K18 and K50: rival ALT-6b missing | Each brief has an ALT-6b row, `Cannot distinguish`, with the reported cost (K18: 1.38× tokens, +16.2% tokens per uniquely detected bug, human effort unmeasured; K50: no time or cost; the lighter template added little), and a sentence in the source hypothesis comparison. |
+| F3 K50: calibration read as change in one group | Reworded as different groups (G1 about +23; G3 about −22 and −18), with the authors' contrast −45.33 [−60.87, −29.80]. |
+| F4 K50: "same class labels" overstated | Now four of five classes in the G3 template; G2 names two and gained little on them (76.49% to 71.06%; 58.33% to 49.54%). |
+| F5 K50: "extra planning time" | Now "specification work, including planning and reflection"; same session timing; time on the specification not separated or reported. |
+| F6 K50: venue signals incomplete | "ICSE2027" in the replication address, "upon acceptance" in §XII and the v1 date are recorded as a conflict inside the source; the register note above is reworded. |
+| F7 K50: two RQ1 analyses presented without noting they disagree | The brief says the ANOVA and the adjusted interval do not sit together, gives an approximate check, and treats neither as more reliable. |
+| F8 K18: oracle independence overstated | Now: inferred by the agent from the fixed code and repository text (requirements, docstrings, comments, call sites), with no human review. |
+| F9 K18: Confounding "No concern" | Now Minor: the extra phase and 38% more tokens are not separated from the contract's content. Still two major concerns. |
+| F10 K18: TST-2 row and total effort | Row is "Supports (weak; detection only)" and names tokens per detected bug, unmeasured human effort and the agent baseline. |
+| F11 K11: semantic bullet selective | Rationale clarity, problem orientation and internal consistency added with the authors' sentence on GPT-4o; "no better meaning" now says the rejection rates differ by one or two stories. |
+| F12 directions inconsistent across briefs | K11 REQ-1 is now `Context` (precondition only), as in batch 1. K50 rows carry "indirect; weak". The K18 and K50 REQ-2 rows each say why one is `Context` and the other partial support (who states the obligations, and against what they are checked). |
+| F13 this record: register details | K11 note corrected above. K19: the register's v4 date (16 October 2026) differs from arXiv's 15 October 2026 (UTC); to be recorded with K19 in batch 3. |
+
+Checks after the corrections: quotation script, repository validator,
+evidence-state check, Repository Intelligence rebuild and verify, local
+Repository Gate and the test suite. This is the first `Corrections required`
+on this change; a second would pass the decision to the maintainer.

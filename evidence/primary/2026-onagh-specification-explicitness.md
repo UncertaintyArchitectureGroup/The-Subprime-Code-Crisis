@@ -17,8 +17,9 @@ Registered and briefed under Flow A in [#147](https://github.com/UncertaintyArch
 Evidence review is **Reviewed brief**. Integration audit is **In progress**:
 this PR does not propose `Verified`; final verification is left to a separate
 PR at the end of the C2 intake. The front-matter value
-`independent_review = "Corrections required"` is a pre-review placeholder and
-records no reviewer finding. See the
+`independent_review = "Corrections required"` records the outcome of
+[independent review 1](../../governance/reviews/issue-147-2026-12-12-c2-intake-batch-2-review-1.md);
+its findings are applied in this text and await a repeat review. See the
 [batch 2 implementation record](../../governance/reviews/issue-147-2026-12-12-c2-intake-batch-2-implementation.md).
 
 ## Citation, version and access
@@ -29,7 +30,10 @@ Explicitness Shapes Failure in LLM-Generated Code*.
 only version listed on 2026-12-12. The arXiv comments field says "Accepted to
 ICSE 2026" and the manuscript is marked "Authors' preprint of ICSE 2026
 accepted paper"; the publisher's page was not opened, so the venue, its year
-and the published version are not confirmed.
+and the published version are not confirmed. The source itself gives
+conflicting signals: the replication repository cited as reference [122] has
+"ICSE2027" in its address, §XII says the data "will be archived on Zenodo upon
+acceptance", and v1 is dated after ICSE 2026 took place.
 
 **P-2026-19; primary empirical research; controlled between-subjects
 experiment.** Reviewed object: arXiv **v1**. Read on 2026-12-12: the abstract
@@ -101,7 +105,14 @@ violations (92.71 − 31.46) / 92.71 = 66.1%; unsupported assumptions (58.33 −
 23.61) / 58.33 = 59.5%; (0.38 − 0.17) / 0.38 = 55.3%; (2.38 − 0.70) / 2.38 =
 70.6%. All match the paper. Even in G3, 11.38 / 33 = 34% of hidden tests failed
 on average. The absolute calibration gap of G3 in Phase I (22.20) is about the
-same size as that of G1 (22.78), with the opposite sign.
+same size as that of G1 (22.78), with the opposite sign. Approximate check of
+the two RQ1 analyses, by the author and by reviewer 1 independently: the group
+means with n = 24 and F(2, 69) = 26.77 give a within-group standard deviation
+of about 5.1 failures, which for the ratio 11.38 / 21.54 = 0.53 implies an
+interval of roughly [0.43, 0.65] under a normal approximation, against the
+printed [0.24, 0.93] for the adjusted ratio of 0.48. The paper's model is a
+negative binomial with task adjustment, so the two need not agree exactly, but
+the gap is not explained.
 
 ## Source-author interpretation
 
@@ -116,15 +127,27 @@ specification, prompts, tests and code.
 A randomised experiment showing a large difference between conditions on the
 authors' hidden tests. Three limits bound its use. First, the tasks were built
 with latent ambiguities, and the hidden tests encode the authors' "plausible
-domain rules" under the same class labels that the G3 template asks
-participants to write down; the experiment therefore shows that prompting
+domain rules" under class labels (constraints, invariants, edge cases,
+tie-breaking) that the G3 template asks participants to write down; the fifth
+class, unsupported assumptions, has a field of its own only in the G2
+template; the experiment therefore shows that prompting
 people to think about those classes brings their solutions closer to the
 authors' intended behaviour, in a setting where no stakeholder could be asked.
-Second, the adjusted estimate is not significant after the paper's own
-multiplicity correction, while the unadjusted group test is. Third,
-"improved calibration" is not what Table IV shows for G3: over-estimation by
-about 23 points became under-estimation by about 22; only G2 in Phase I was
-close to calibrated. The G1 result is the clearest finding for this
+Naming a class was not enough by itself: the G2 template also names
+constraints and assumptions, and G2 gained little on those classes
+(constraint omission 76.49% to 71.06%, unsupported assumptions 58.33% to
+49.54%). Second, the adjusted estimate is not significant after the paper's
+own multiplicity correction, while the unadjusted group test is. The two
+analyses do not sit easily together: group means of 21.54 and 11.38 with an
+ANOVA of F(2, 69) = 26.77 imply a much narrower interval than the printed
+[0.24, 0.93], and the paper does not explain the difference, so this brief
+treats neither analysis as the more reliable one. Third, "improved
+calibration" is not what Table IV shows for G3. These are different
+participants, not one group over time: G1 over-estimated by about 23 points,
+while G3 under-estimated by about 22 (Phase I) and 18 (Phase II). The authors'
+own contrast for G3 against G1 in Phase I, −45.33 points [−60.87, −29.80], is
+a shift in sign, not a gain in accuracy; only G2 in Phase I was close to
+calibrated. The G1 result is the clearest finding for this
 repository: people who prompted without writing obligations down believed
 their generated code was much more correct than it was, in both phases. Cost
 is unmeasured: the paper reports no time for writing the specifications.
@@ -133,10 +156,11 @@ is unmeasured: the paper reports no time for writing the specifications.
 
 | Card | Direction | Why |
 | --- | --- | --- |
-| REQ-1 | Supports (within scope) | With requirements left implicit, generated code failed about two thirds of hidden behavioural checks and participants over-estimated its correctness by about 23 points: unresolved assumptions went into the implementation unnoticed. The comparison is between specification levels with the LLM always present, so it does not show that fast drafting increases the problem relative to work without an LLM, and semantic rework is not measured. |
-| REQ-2 | Supports (partial) | Writing constraints, invariants, negative requirements and edge cases before generation roughly halved hidden-test failures (significance lost after correction). The examples were the participant's own, not independently grounded; effort was not measured, so "at acceptable total effort" is untested; regressions after a change were more frequent, though shallower. |
-| ALT-1 | Weakens (within scope) | The model did not infer the missing obligations by itself: unstructured and lightly structured prompting left about 60–65% of hidden tests failing. |
-| TST-1 | Context | Participants' own tests passed while hidden tests failed, with over-confidence in G1; tests and code came from the same understanding. No independent-check baseline. |
+| REQ-1 | Supports (within scope; indirect; weak) | With requirements left implicit, generated code failed about two thirds of hidden behavioural checks and participants over-estimated its correctness by about 23 points: unresolved assumptions went into the implementation unnoticed. The comparison is between specification levels with the LLM always present, so it does not show that fast drafting increases the problem relative to work without an LLM, and semantic rework is not measured. Unlike the batch 1 sources entered as `Context`, this one observes the step from unresolved assumptions to wrong behaviour that the author does not notice. |
+| REQ-2 | Supports (partial; indirect; weak) | Writing constraints, invariants, negative requirements and edge cases before generation roughly halved hidden-test failures (significance lost after correction). A person states the obligations before generation and the result is checked against tests that neither the person nor the model saw, which is why this is entered as support where P-2026-18's self-derived contract is `Context`. The support is partial: the obligations were the participant's own, not independently grounded; effort was not measured, so "at acceptable total effort" is untested; regressions after a change were more frequent, though shallower. |
+| ALT-6b | Cannot distinguish | The source compares two remedies with unchanged AI-assisted practice but reports no time or cost for either, so the fullest template's incremental value net of cost cannot be judged. Within scope, the lighter template added little (8.7% fewer failures; IRR 0.95 [0.50, 1.82]), which is the pattern ALT-6b predicts for that remedy. |
+| ALT-1 | Weakens (within scope; indirect; weak) | The model did not infer the missing obligations by itself: unstructured and lightly structured prompting left about 60–65% of hidden tests failing. |
+| TST-1 | Context (indirect; weak) | Participants' own tests passed while hidden tests failed, with over-confidence in G1; tests and code came from the same understanding. No independent-check baseline. |
 
 **Source hypothesis comparison.** ALT-1 predicts that a capable model fills
 gaps in a loose specification adequately; REQ-1 predicts that gaps become
@@ -144,7 +168,12 @@ wrong behaviour that the author does not notice. The source observes many
 failures and over-confidence without explicit obligations and far fewer
 failures with them, which favours REQ-1's account of the mechanism over ALT-1
 in this setting. It cannot say how often real requirements contain such gaps,
-because the tasks were designed to contain them.
+because the tasks were designed to contain them. On the remedy's incremental
+value (ALT-6b), the lightweight template added little and the fullest one
+added much on this outcome, but with no time or cost reported the source
+cannot say whether either is worth its cost. Every row is an indirect fit by
+the caveats given, so each derives weak strength under the rubric although
+the design is randomised with one major concern.
 
 ## Source strength
 
@@ -154,15 +183,18 @@ because the tasks were designed to contain them.
 - Selection: Minor concern. Convenience sample of people with requirements
   coursework, unpaid; 72 of 76 completed.
 - Confounding: Minor concern. Randomised, but the treatment bundles the
-  template with extra planning time, which the authors acknowledge (§X), and
-  time is not reported.
+  template with specification work, "including planning and reflection" (§X).
+  Session timing was the same across groups, so time spent on the
+  specification is not separated from coding time and is not reported.
 - Measurement validity: Major concern. Hidden tests encode the authors'
-  unstated intended rules for deliberately ambiguous tasks, labelled with the
-  classes the G3 template names; five-point predictions are mapped to range
+  unstated intended rules for deliberately ambiguous tasks, labelled with
+  classes of which the G3 template names four (the G2 template names two and
+  G2 gained little); five-point predictions are mapped to range
   midpoints.
 - Precision and reported uncertainty: Minor concern. Intervals are reported;
   24 per condition; the adjusted main contrast is not significant after
-  correction; eight regression events.
+  correction and its interval is much wider than the group means and ANOVA
+  suggest, unexplained; eight regression events.
 - Conflict of interest: No concern. Academic authors; no funding statement
   found.
 - Transparency of data, method or code: Minor concern. A replication package
@@ -209,6 +241,7 @@ benefit of a template.
 - Primary agent: #147 batch 2 implementer (Claude Fable 5.2, this session).
 - Proposed independent reviewer: a different model (Claude Opus 5.5) in a clean
   session without the author's notes, opening the originals.
-- Review record: to be written at
-  `governance/reviews/issue-147-2026-12-12-c2-intake-batch-2-review-1.md`.
-- Outcome: none yet. The front-matter value is a placeholder.
+- Review 1 (Claude Opus 5.5, head `2fb6145`): **Corrections required**;
+  [record](../../governance/reviews/issue-147-2026-12-12-c2-intake-batch-2-review-1.md).
+  The findings are applied in this text.
+- Repeat review: pending.

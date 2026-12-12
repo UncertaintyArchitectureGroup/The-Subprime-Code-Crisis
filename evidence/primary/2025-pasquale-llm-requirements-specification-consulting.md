@@ -17,8 +17,9 @@ Registered and briefed under Flow A in [#147](https://github.com/UncertaintyArch
 Evidence review is **Reviewed brief**. Integration audit is **In progress**:
 this PR does not propose `Verified`; final verification is left to a separate
 PR at the end of the C2 intake. The front-matter value
-`independent_review = "Corrections required"` is a pre-review placeholder and
-records no reviewer finding. See the
+`independent_review = "Corrections required"` records the outcome of
+[independent review 1](../../governance/reviews/issue-147-2026-12-12-c2-intake-batch-2-review-1.md);
+its findings are applied in this text and await a repeat review. See the
 [batch 2 implementation record](../../governance/reviews/issue-147-2026-12-12-c2-intake-batch-2-implementation.md).
 
 ## Citation, version and access
@@ -81,7 +82,11 @@ specification process". No numbered research questions.
 - **Semantic quality (Table II; mixed).** Rejection rate: analysts 15.79%,
   GPT-3.5 23.08%, GPT-4o 20%, Llama 28.57%. Language clarity: analysts 2.62,
   GPT-3.5 2.46, GPT-4o 2.4, Llama 2.36. Feature specificity: 2.38, 2.31, 2.4,
-  2.21. The authors: analysts' stories "obtained the smallest rejection rate".
+  2.21. GPT-4o scored at or above the analysts on the other three criteria:
+  rationale clarity 2.95 against 2.92, problem orientation 2.9 against
+  2.85, internal consistency 2.95 against 2.77. The authors: analysts' stories
+  "obtained the smallest rejection rate", and "GPT4 performs better than the
+  other models for all semantic criteria except for language clarity (LC)".
 - **Documents.** GPT-3.5 output was redundant; GPT-4o more concise but
   sometimes fragmented one feature across stories; Llama shorter and less
   detailed. §V-A: "their outputs often require manual refinement to bridge gaps
@@ -121,7 +126,10 @@ analyst oversight.
 The one industrial comparison in this batch with real elicitation inputs and
 professionally written requirements as the reference. It shows better form
 (fewer syntactic defects for two of three models), no better meaning (more
-stories rejected on a semantic criterion for every model, on small counts) and
+stories rejected on a semantic criterion for every model, although the rates
+differ by one or two stories: 3 of 19 against 3 of 13, 4 of 20 and 4 of 14;
+GPT-4o's criterion means are level with or slightly above the analysts' on
+four of five criteria) and
 gaps wherever the needed knowledge was not written down. "Reducing time and
 human effort" rests on one analyst's estimate of 10–15% for drafting, with the
 same analyst saying the drafts need significant rework; no time was measured.
@@ -132,8 +140,8 @@ is of documents, not of what was later built from them.
 
 | Card | Direction | Why |
 | --- | --- | --- |
-| REQ-1 | Supports (weak) for the precondition; propagation unmeasured | In a real project, LLM drafts were well formed but omitted requirements that depended on unwritten analyst knowledge and were more often semantically rejected. Whether such drafts, once used, raise downstream semantic rework is not observed. |
-| ALT-1 | Weakens (within scope; weak) | The drafts did not substitute for analyst work: every model had a higher semantic rejection rate than the analysts, some stories were never produced, and the analyst judged the documents unusable without rework. |
+| REQ-1 | Context (bears on the precondition; weak) | In a real project, LLM drafts were well formed but omitted requirements that depended on unwritten analyst knowledge and were more often semantically rejected. Whether such drafts, once used, raise downstream semantic rework is not observed, so the row is `Context`, as for the batch 1 sources that show a precondition without propagation. |
+| ALT-1 | Weakens (within scope; weak) | The drafts did not substitute for analyst work: every model had a somewhat higher semantic rejection rate than the analysts (a difference of one or two stories), some stories were never produced, and the analyst judged the documents unusable without rework. |
 | H0-B | Context | The estimated saving (10–15% of drafting time) is small against the reported need for refinement; neither was measured. |
 
 **Source hypothesis comparison.** ALT-1 predicts drafts of adequate quality
@@ -202,6 +210,7 @@ one analyst, whose view may be biased. Funding: TITANUX, Apulia Region.
 - Primary agent: #147 batch 2 implementer (Claude Fable 5.2, this session).
 - Proposed independent reviewer: a different model (Claude Opus 5.5) in a clean
   session without the author's notes, opening the originals.
-- Review record: to be written at
-  `governance/reviews/issue-147-2026-12-12-c2-intake-batch-2-review-1.md`.
-- Outcome: none yet. The front-matter value is a placeholder.
+- Review 1 (Claude Opus 5.5, head `2fb6145`): **Corrections required**;
+  [record](../../governance/reviews/issue-147-2026-12-12-c2-intake-batch-2-review-1.md).
+  The findings are applied in this text.
+- Repeat review: pending.

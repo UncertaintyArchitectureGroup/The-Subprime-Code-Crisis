@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "0f3ea769748961e06821f11ae7e8344d7e67498cacdc0e7d672a0d06c255533a",
+    "digest": "7033b2dab0072944054b10270ad53bffe9df7d13db8e67edb7d56df55135136a",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -322,7 +322,7 @@
       {
         "path": "evidence/primary/2025-pasquale-llm-requirements-specification-consulting.md",
         "identity_mode": "content",
-        "sha256": "1610e416fecbad4e67fa0dfbbaf2c0cf6f459a4ccd86cfc71de2e8f41d0d370d"
+        "sha256": "56f1be7350ab947a5020243414a2bf56516552008a2c92ced091eb3b0d9bf0a3"
       },
       {
         "path": "evidence/primary/2025-stray-nav-copilot-longitudinal.md",
@@ -412,7 +412,7 @@
       {
         "path": "evidence/primary/2026-onagh-specification-explicitness.md",
         "identity_mode": "content",
-        "sha256": "2c1ed655327fcdacd33234244df1c2373b654473b0d54db85a796572e75f437e"
+        "sha256": "e81cb7f6400ca17d2ce38a017d12402a198cd9e5356151257ecada212289f842"
       },
       {
         "path": "evidence/primary/2026-singh-deferred-ai-hints.md",
@@ -422,7 +422,7 @@
       {
         "path": "evidence/primary/2026-tufano-spec-driven-test-generation.md",
         "identity_mode": "content",
-        "sha256": "dd32a83bd8dab5dd2413fcfd4923551db889988a5eaa363cac7b656a9504ac8d"
+        "sha256": "221adcf611e06644db84546114642b5a178b4593fd586d30db2dfb928c4322d4"
       },
       {
         "path": "evidence/primary/2026-writing-code-vs-shipping-code.md",
@@ -432,7 +432,7 @@
       {
         "path": "evidence/primary/README.md",
         "identity_mode": "content",
-        "sha256": "720abed8b69d17fb5ae6c394286b6fe7d28c8ff0750893978e822c527d8f9731"
+        "sha256": "758b5f67bae98ccf52259b9f6ae76eb552ff511ab75276fdb3408a9e1b2c1a47"
       },
       {
         "path": "evidence/secondary/2023-boeckeler-genai-delivery.md",
@@ -882,7 +882,12 @@
       {
         "path": "governance/reviews/issue-147-2026-12-12-c2-intake-batch-2-implementation.md",
         "identity_mode": "content",
-        "sha256": "4626bbb71530f0679cbecbde3b38723144e3d0db24d8e7d877c6f8c826bc8e0f"
+        "sha256": "3fcc2c0a294c538078f6ed0aa6ed2bd023ed61b80533ae4b15e88c4fe47e9c43"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-12-c2-intake-batch-2-review-1.md",
+        "identity_mode": "content",
+        "sha256": "8d19f147ae220222d8e47d08886f9d66ced56ae4c77debbb6a3f88737eaee645"
       },
       {
         "path": "governance/reviews/issue-153-2026-11-29-batch-b-implementation.md",
@@ -4273,6 +4278,13 @@
     {
       "path": "governance/reviews/issue-147-2026-12-12-c2-intake-batch-2-implementation.md",
       "title": "Issue #147, C2 intake batch 2 — Flow A implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-12-c2-intake-batch-2-review-1.md",
+      "title": "Issue #147, C2 intake batch 2 — independent review 1",
       "instructions": [
         "AGENTS.md"
       ]

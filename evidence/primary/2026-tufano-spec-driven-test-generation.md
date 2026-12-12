@@ -17,8 +17,9 @@ Registered and briefed under Flow A in [#147](https://github.com/UncertaintyArch
 Evidence review is **Reviewed brief**. Integration audit is **In progress**:
 this PR does not propose `Verified`; final verification is left to a separate
 PR at the end of the C2 intake. The front-matter value
-`independent_review = "Corrections required"` is a pre-review placeholder and
-records no reviewer finding. See the
+`independent_review = "Corrections required"` records the outcome of
+[independent review 1](../../governance/reviews/issue-147-2026-12-12-c2-intake-batch-2-review-1.md);
+its findings are applied in this text and await a repeat review. See the
 [batch 2 implementation record](../../governance/reviews/issue-147-2026-12-12-c2-intake-batch-2-implementation.md).
 
 ## Citation, version and access
@@ -70,8 +71,10 @@ generated specifications capture the violated contract. RQ4: token cost.
 - **Bug detection (favourable at larger budgets).** Table 2: with one run,
   41.1% against 36.9% (p = 0.3075); with five runs, "63.2% [53.3%, 73.3%]"
   against "53.4% [43.3%, 63.3%]", +9.8 points, p = 0.0352. The differences at
-  one and two runs are not significant. At five runs 45 bugs were detected by
-  both agents, 12 only by the spec-driven agent and 3 only by the baseline.
+  one and two runs are not significant; at three runs the difference is +7.2
+  points, which the paper calls marginal (p = 0.0574); at four runs it is +8.7
+  points (p = 0.0352). At five runs 45 bugs were detected by both agents, 12
+  only by the spec-driven agent and 3 only by the baseline.
 - **Pass rate (no difference).** Both agents' suites passed on the fixed code
   at about 94% with one run and 98.9% with five.
 - **Coverage (mixed).** Line coverage 74.4% against 74.8% (p = 0.3659); branch
@@ -111,13 +114,19 @@ generation capable of matching expert human engineering rigor".
 
 A vendor-run, well-specified paired comparison on real bugs. The executed
 outcome (fail on the buggy code, pass on the fixed code) is objective; it shows
-a moderate gain in detection that reaches significance only when five
-independent runs are pooled, at 38% more tokens. "Matching expert human
+a moderate gain in detection that reaches significance only at four and five
+runs (p = 0.0352 at both; marginal at three, p = 0.0574), at 38% more tokens.
+The conditions differ by a whole extra phase, so the content of the contract
+is not separated from additional planning or computation as such; the authors
+leave a comparison with other "structured cognitive scaffolding techniques" to
+future work (§7). "Matching expert human
 engineering rigor" rests on a judge model from the same family, not on the
 executed outcome, and the developer-written suites were not run through the
-detection protocol. The contract is written by the same model from the same
-code that it then tests; no person or independent record supplies the intended
-behaviour, and the fixed code is taken as correct. The study therefore shows
+detection protocol. The contract is inferred by the agent from the fixed code
+and whatever repository text it finds (requirements, docstrings, comments,
+call sites; §2 and §3.1); no person reviewed it, because the human-review step was
+bypassed, so the intended behaviour is not independently supplied, and the
+fixed code is taken as correct. The study therefore shows
 that an explicit intermediate contract helps an agent test existing code, not
 that such a contract is an independent oracle. False alarms on correct code
 other than the fixed version were not measured.
@@ -126,8 +135,9 @@ other than the fixed version were not measured.
 
 | Card | Direction | Why |
 | --- | --- | --- |
-| REQ-2 | Context (indirect; weak) | An explicit contract before generation raised detection of real bugs, which is the direction the remedy predicts, but the contract is derived by the same agent from the code, not grounded independently, and no rework or total human effort is measured. |
-| TST-2 | Supports (weak) | Suitable automation improved detection of historical bugs (+9.8 points at five runs) for 1.38× tokens. Oracle independence is absent by design and false-alarm burden is not measured, both of which the card requires. |
+| REQ-2 | Context (indirect; weak) | An explicit contract before generation raised detection of real bugs, which is the direction the remedy predicts, but the contract is inferred by the same agent from the fixed code and the repository text around it, with no human review, so it is not grounded independently; no rework or total human effort is measured. The row is `Context`, not support, because the remedy's actor (a person or independent record stating intent before generation) is absent; compare P-2026-19, where a person writes the specification. |
+| ALT-6b | Cannot distinguish | The source compares a remedy with unchanged agent practice and reports part of its cost: +9.8 points of detection at five runs for 1.38× tokens, and 16.2% more tokens per uniquely detected bug (Table 4). Whether that gain justifies the cost depends on the value of a detected bug and on human effort to read contracts and triage tests, neither of which is measured. |
+| TST-2 | Supports (weak; detection only) | Suitable automation improved detection of historical bugs (+9.8 points at five runs) for 1.38× tokens. The card speaks of assurance per total effort: tokens per uniquely detected bug rose 16.2% (Table 4), human effort is not measured, and the baseline is another agent, not existing checking practice. Oracle independence is absent by design and false-alarm burden is not measured, both of which the card requires. |
 | TST-1 | Context | Contract and tests share one model's reading of the code; in 141 runs the contract itself missed the violated behaviour. The source has no comparison with independently grounded checks. |
 
 **Source hypothesis comparison.** If shared assumptions made self-written
@@ -136,7 +146,10 @@ detect no more bugs than the baseline; if explicit contracts help regardless of
 who writes them, detection rises. The source observes a rise at larger budgets,
 which weighs against the strong reading and for the usefulness of making
 obligations explicit, while leaving open how much an independently grounded
-contract would add, since none was tested.
+contract would add, since none was tested. On the remedy's incremental value
+(ALT-6b), the source reports a detection gain together with a higher token
+cost per detected bug and no human-effort figure, so it does not say whether
+the extra step is worth its cost.
 
 ## Source strength
 
@@ -146,9 +159,11 @@ contract would add, since none was tested.
   assignment is involved because every bug receives both.
 - Selection: Minor concern. Bugs filtered to single-file fixes with
   reproducible failures from one company's repository (§4.1).
-- Confounding: No concern. Same model, tools and bugs; the conditions differ
-  only in the specification phase. The spec-driven agent uses more tokens,
-  which is reported.
+- Confounding: Minor concern. Same model, tools and bugs; the conditions
+  differ by the specification phase. That phase adds planning steps and 38%
+  more tokens, so the effect of the contract's content is not separated from
+  extra planning or computation; no other scaffolding technique was compared
+  (§7).
 - Measurement validity: Minor concern. Detection is executed and objective;
   quality and contract coverage are judged by a model of the same family (§6).
 - Precision and reported uncertainty: Minor concern. Intervals and tests are
@@ -199,6 +214,7 @@ statement; all authors at Google.
 - Primary agent: #147 batch 2 implementer (Claude Fable 5.2, this session).
 - Proposed independent reviewer: a different model (Claude Opus 5.5) in a clean
   session without the author's notes, opening the originals.
-- Review record: to be written at
-  `governance/reviews/issue-147-2026-12-12-c2-intake-batch-2-review-1.md`.
-- Outcome: none yet. The front-matter value is a placeholder.
+- Review 1 (Claude Opus 5.5, head `2fb6145`): **Corrections required**;
+  [record](../../governance/reviews/issue-147-2026-12-12-c2-intake-batch-2-review-1.md).
+  The findings are applied in this text.
+- Repeat review: pending.
