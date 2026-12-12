@@ -160,6 +160,11 @@ A source appearing here is not automatically peer reviewed, independently valida
 - Hymel & Johnson (Crowdbotics). [*Analysis of LLMs vs Human Experts in Requirements Engineering*](https://arxiv.org/abs/2501.19297v2). arXiv v2, 4 February 2025 (v1: 31 January 2025).
 - Preprint sponsored by the authors' employer. [Evidence brief](evidence/primary/2025-hymel-llm-vs-expert-requirements.md) records the constrained human baseline, the fixed document labels and that only generation cost was priced.
 
+### P-2025-16 — LLM-drafted specification in an IT consulting company
+
+- Pasquale, Ragone, Piemontese & Amiri Darban. [*Exploring the Use of LLMs for Requirements Specification in an IT Consulting Company*](https://arxiv.org/abs/2507.19113v1). arXiv v1, 25 July 2025; RE 2025 Industrial Innovation Track per arXiv comments, not checked.
+- [Evidence brief](evidence/primary/2025-pasquale-llm-requirements-specification-consulting.md) records the single project and feature, the higher semantic rejection rates of the generated stories, the mis-computed average column and that no time was measured.
+
 ### P-2026-07 — LLM filtering of static-analysis alarms
 
 - Du, Feng, Zou, Xu, Ma, Zhang, Liu, Peng & Lou. [*Reducing False Positives in Static Bug Detection with LLMs: An Empirical Study in Industry*](https://arxiv.org/abs/2601.18844v1). arXiv v1, 26 January 2026.
@@ -214,6 +219,16 @@ A source appearing here is not automatically peer reviewed, independently valida
 
 - Broccia, Frattini, Arora, ter Beek, Fantechi, Vogelsang & Ferrari. [*Human-AI Collaboration in Requirements Engineering: Evidence of the Negative Effect of LLMs on Requirements Inspection*](https://arxiv.org/abs/2608.21298v1). arXiv v1, 21 August 2026.
 - Preprint. [Evidence brief](evidence/primary/2026-broccia-llm-requirements-inspection.md) records the student sample, the overlapping intervals of the detection result and the tie between period and document.
+
+### P-2026-18 — Agent test generation from a self-written contract
+
+- Tufano, McClure, Cambronero, Cheng, Shi, Wei, Chen, Ivančić, Dalloro & Rondon (Google). [*Grounding AI Agents in Contracts: An Empirical Evaluation of Spec-Driven Test Generation*](https://arxiv.org/abs/2608.17177v2). arXiv v2, 21 August 2026 (v1: 17 August 2026); SpecOps '26 per manuscript, not checked.
+- [Evidence brief](evidence/primary/2026-tufano-spec-driven-test-generation.md) records that the gain is significant only at four and five runs, that the contract is written by the same agent from the code, and that quality comparisons use an LLM judge of the same model family.
+
+### P-2026-19 — Specification explicitness before LLM code generation
+
+- Onagh & Nayebi. [*How Specification Explicitness Shapes Failure in LLM-Generated Code*](https://arxiv.org/abs/2611.20195v1). arXiv v1, 15 November 2026; ICSE 2026 per arXiv comments, not checked.
+- [Evidence brief](evidence/primary/2026-onagh-specification-explicitness.md) records the designed ambiguity of the tasks, the hidden tests written by the authors, the correction that removes significance from the adjusted contrast and the reversal, not removal, of the calibration gap.
 
 ## Primary documentary sources
 

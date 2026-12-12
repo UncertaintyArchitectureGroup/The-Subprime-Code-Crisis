@@ -1,0 +1,21 @@
+record_version = 1
+title = "Issue #147 C2 intake batch 2: Flow A registration and briefs for three more Requirements candidates"
+primary_flow = "Flow A — Add source, for P-2025-16, P-2026-18 and P-2026-19"
+human_decision = "C2 (#147) is the active cluster in the live plan #143; the maintainer's instruction of 2026-12-12 in the project thread approved the Flow A intake of the 26 accepted C2 candidates in reviewed batches, after the open C1 PRs and the HUM-3 card."
+independent_review = "Corrections required"
+# Pre-review placeholder: no independent review has taken place on this head.
+
+[changelog]
+decision = "Updated"
+reason = "Registers three new sources with evidence briefs, index and bibliography entries, which changes the evidence library readers and contributors use. Integration audit stays In progress; no Verified transition, report claim, verdict, protocol, map or attribution text changes."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "doctrine", "repository-architecture", "reader-navigation", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
+
+[synchronization.non_applicable]
+contributor-guidance = "No rule, obligation or template changes; the existing Flow A procedure is applied."
+doctrine = "No term, claim class, claim boundary or attribution text changes; DOCTRINE.md, GLOSSARY.md and TERMINOLOGY_AND_ATTRIBUTION.md are unchanged."
+repository-architecture = "Uses the existing registry, brief and review-record layers."
+reader-navigation = "README.md and report navigation are unchanged; the only reader entry point changed is REFERENCES.md (bibliography entries)."
+report = "None of the three is used in the report; no hypothesis card, verdict, matrix or claim changes."
+protocols = "No protocol uses these sources; protocol outcome No protocol change for all three."
