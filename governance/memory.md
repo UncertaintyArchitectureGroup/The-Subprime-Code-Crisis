@@ -4,7 +4,7 @@
 
 - 2026-12-12, `main` `3d298f1` (no commits since 2026-12-01): live master plan is [#143](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/143), successor to #84 (historical); its body was refreshed on 2026-12-12. Entries below are dated history; revalidate issue, PR and check facts before use.
 - Active issue: C2 [#147](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/147) (#89 INT, #90 REQ, #91 DES). Flow E search merged in PR #174; Flow A intake of the 26 accepted candidates has not started (no branch or PR).
-- Sources: 64 registered, 58 `Verified`. Not verified: P-2024-02 (DORA 2024, #157), D-2025-05, D-2025-06, D-2026-04, S-2025-01 (`Needs re-verification`), M-1984-01 (`Not started`).
+- Sources: 64 registered, 58 `Verified`. Not verified: P-2024-02 (DORA 2024, #157), D-2025-05, D-2025-06, D-2026-04, S-2025-01 and M-1984-01 (`Needs re-verification`; M-1984-01 also `Needs re-review`).
 - C1 verdicts: COD-1 and REV-1's review-process component `Provisional support`, certainty `Very low`; COD-2, REV-1 mechanism, REV-2, TST-1, TST-2 `Open`. No `Plausible / triangulated` verdict in the register.
 
 ## Active owners
