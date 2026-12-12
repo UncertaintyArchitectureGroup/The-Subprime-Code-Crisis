@@ -3,7 +3,7 @@ source_ids = ["P-2026-19"]
 evidence_review = "Reviewed brief"
 integration_audit = "In progress"
 last_verified = "—"
-independent_review = "Corrections required"
+independent_review = "Confirmed"
 current_use = ["REFERENCES.md"]
 +++
 
@@ -17,9 +17,9 @@ Registered and briefed under Flow A in [#147](https://github.com/UncertaintyArch
 Evidence review is **Reviewed brief**. Integration audit is **In progress**:
 this PR does not propose `Verified`; final verification is left to a separate
 PR at the end of the C2 intake. The front-matter value
-`independent_review = "Corrections required"` records the outcome of
-[independent review 1](../../governance/reviews/issue-147-2026-12-12-c2-intake-batch-2-review-1.md);
-its findings are applied in this text and await a repeat review. See the
+`independent_review = "Confirmed"` records the outcome of
+[independent review 2](../../governance/reviews/issue-147-2026-12-12-c2-intake-batch-2-review-2.md),
+which followed the corrections from review 1. See the
 [batch 2 implementation record](../../governance/reviews/issue-147-2026-12-12-c2-intake-batch-2-implementation.md).
 
 ## Citation, version and access
@@ -157,8 +157,8 @@ is unmeasured: the paper reports no time for writing the specifications.
 | Card | Direction | Why |
 | --- | --- | --- |
 | REQ-1 | Supports (within scope; indirect; weak) | With requirements left implicit, generated code failed about two thirds of hidden behavioural checks and participants over-estimated its correctness by about 23 points: unresolved assumptions went into the implementation unnoticed. The comparison is between specification levels with the LLM always present, so it does not show that fast drafting increases the problem relative to work without an LLM, and semantic rework is not measured. Unlike the batch 1 sources entered as `Context`, this one observes the step from unresolved assumptions to wrong behaviour that the author does not notice. |
-| REQ-2 | Supports (partial; indirect; weak) | Writing constraints, invariants, negative requirements and edge cases before generation roughly halved hidden-test failures (significance lost after correction). A person states the obligations before generation and the result is checked against tests that neither the person nor the model saw, which is why this is entered as support where P-2026-18's self-derived contract is `Context`. The support is partial: the obligations were the participant's own, not independently grounded; effort was not measured, so "at acceptable total effort" is untested; regressions after a change were more frequent, though shallower. |
-| ALT-6b | Cannot distinguish | The source compares two remedies with unchanged AI-assisted practice but reports no time or cost for either, so the fullest template's incremental value net of cost cannot be judged. Within scope, the lighter template added little (8.7% fewer failures; IRR 0.95 [0.50, 1.82]), which is the pattern ALT-6b predicts for that remedy. |
+| REQ-2 | Supports (partial; indirect; weak) | Writing constraints, invariants, negative requirements and edge cases before generation roughly halved hidden-test failures (significance lost after correction). A person states the obligations before generation and the generated implementation itself is checked against hidden behavioural tests (in P-2026-18 the outcome is bug detection by the agent's own tests, and the contract is the agent's own), which is why this is entered as support where P-2026-18 is `Context`. The support is partial: the obligations were the participant's own, not independently grounded; effort was not measured, so "at acceptable total effort" is untested; regressions after a change were more frequent, though shallower. |
+| ALT-6b | Cannot distinguish | The source compares two remedies with unchanged AI-assisted practice but reports no time or cost for either, so the fullest template's incremental value net of cost cannot be judged. Within scope, the lighter template's estimate was small and imprecise (8.7% fewer failures; IRR 0.95 [0.50, 1.82]); it neither shows nor excludes a meaningful benefit. |
 | ALT-1 | Weakens (within scope; indirect; weak) | The model did not infer the missing obligations by itself: unstructured and lightly structured prompting left about 60–65% of hidden tests failing. |
 | TST-1 | Context (indirect; weak) | Participants' own tests passed while hidden tests failed, with over-confidence in G1; tests and code came from the same understanding. No independent-check baseline. |
 
@@ -169,8 +169,9 @@ failures and over-confidence without explicit obligations and far fewer
 failures with them, which favours REQ-1's account of the mechanism over ALT-1
 in this setting. It cannot say how often real requirements contain such gaps,
 because the tasks were designed to contain them. On the remedy's incremental
-value (ALT-6b), the lightweight template added little and the fullest one
-added much on this outcome, but with no time or cost reported the source
+value (ALT-6b), the lightweight template's estimate was small and imprecise,
+and the fullest one's large but not significant after the paper's correction;
+with no time or cost reported the source
 cannot say whether either is worth its cost. Every row is an indirect fit by
 the caveats given, so each derives weak strength under the rubric although
 the design is randomised with one major concern.
@@ -244,4 +245,7 @@ benefit of a template.
 - Review 1 (Claude Opus 5.5, head `2fb6145`): **Corrections required**;
   [record](../../governance/reviews/issue-147-2026-12-12-c2-intake-batch-2-review-1.md).
   The findings are applied in this text.
-- Repeat review: pending.
+- Review 2 (Claude Opus 5.5, head `df2b5e5`): **Confirmed**;
+  [record](../../governance/reviews/issue-147-2026-12-12-c2-intake-batch-2-review-2.md).
+  Its non-material observations were applied afterwards without a further
+  review.

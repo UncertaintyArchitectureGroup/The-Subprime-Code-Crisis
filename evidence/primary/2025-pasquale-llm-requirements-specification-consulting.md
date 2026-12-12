@@ -3,7 +3,7 @@ source_ids = ["P-2025-16"]
 evidence_review = "Reviewed brief"
 integration_audit = "In progress"
 last_verified = "—"
-independent_review = "Corrections required"
+independent_review = "Confirmed"
 current_use = ["REFERENCES.md"]
 +++
 
@@ -17,9 +17,9 @@ Registered and briefed under Flow A in [#147](https://github.com/UncertaintyArch
 Evidence review is **Reviewed brief**. Integration audit is **In progress**:
 this PR does not propose `Verified`; final verification is left to a separate
 PR at the end of the C2 intake. The front-matter value
-`independent_review = "Corrections required"` records the outcome of
-[independent review 1](../../governance/reviews/issue-147-2026-12-12-c2-intake-batch-2-review-1.md);
-its findings are applied in this text and await a repeat review. See the
+`independent_review = "Confirmed"` records the outcome of
+[independent review 2](../../governance/reviews/issue-147-2026-12-12-c2-intake-batch-2-review-2.md),
+which followed the corrections from review 1. See the
 [batch 2 implementation record](../../governance/reviews/issue-147-2026-12-12-c2-intake-batch-2-implementation.md).
 
 ## Citation, version and access
@@ -86,7 +86,8 @@ specification process". No numbered research questions.
   rationale clarity 2.95 against 2.92, problem orientation 2.9 against
   2.85, internal consistency 2.95 against 2.77. The authors: analysts' stories
   "obtained the smallest rejection rate", and "GPT4 performs better than the
-  other models for all semantic criteria except for language clarity (LC)".
+  other models for all semantic criteria except for language clarity (LC)"
+  (Table II shows GPT-3.5 higher on internal consistency, 3 against 2.95).
 - **Documents.** GPT-3.5 output was redundant; GPT-4o more concise but
   sometimes fragmented one feature across stories; Llama shorter and less
   detailed. §V-A: "their outputs often require manual refinement to bridge gaps
@@ -213,4 +214,7 @@ one analyst, whose view may be biased. Funding: TITANUX, Apulia Region.
 - Review 1 (Claude Opus 5.5, head `2fb6145`): **Corrections required**;
   [record](../../governance/reviews/issue-147-2026-12-12-c2-intake-batch-2-review-1.md).
   The findings are applied in this text.
-- Repeat review: pending.
+- Review 2 (Claude Opus 5.5, head `df2b5e5`): **Confirmed**;
+  [record](../../governance/reviews/issue-147-2026-12-12-c2-intake-batch-2-review-2.md).
+  Its non-material observations were applied afterwards without a further
+  review.

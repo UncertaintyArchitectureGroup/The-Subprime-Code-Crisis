@@ -203,3 +203,13 @@ Checks after the corrections: quotation script, repository validator,
 evidence-state check, Repository Intelligence rebuild and verify, local
 Repository Gate and the test suite. This is the first `Corrections required`
 on this change; a second would pass the decision to the maintainer.
+
+## Review 2 and record commit — 2026-12-12
+
+The repeat review (Claude Opus 5.5, head `df2b5e5`,
+[record](issue-147-2026-12-12-c2-intake-batch-2-review-2.md)) returned
+**Confirmed**: all thirteen corrections adequate, no material finding. The
+record commit sets `independent_review = "Confirmed"` in the three briefs and
+the work record, and applies the reviewer's non-material observations N1, N2,
+N3 and N5 (wording only; no direction, strength or number changes). These
+last edits were not reviewed again. N4 concerns K19 and goes to batch 3.

@@ -3,8 +3,9 @@
 ## 2026-12-12 — #147: C2 source intake, batch 2 (Requirements)
 
 - Register three more C2 candidates routed "Accept for Flow A", with evidence briefs, index entries and bibliography entries: P-2025-16 (Pasquale et al.), P-2026-18 (Tufano et al.) and P-2026-19 (Onagh and Nayebi).
-- An industrial case found LLM-drafted requirements better formed but more often semantically rejected than analysts' and missing what was not written down. A randomised experiment found about half as many hidden-test failures when participants wrote out constraints and invariants before LLM coding, and over-confidence of about 23 points when they did not; it reports no time. A vendor study found higher bug detection when an agent first writes a contract for the code, at 1.38× tokens.
+- An industrial case found LLM-drafted requirements better formed but, on small counts, somewhat more often semantically rejected than analysts' and missing what was not written down. A randomised experiment found about half as many hidden-test failures when participants wrote out constraints and invariants before LLM coding, and over-confidence of about 23 points when they did not; it reports no time. A vendor study found higher bug detection when an agent first writes a contract for the code, at 1.38× tokens.
 - All three are `Reviewed brief` with integration audit `In progress`; `Verified` is not proposed here. No verdict, matrix row, report text or protocol changed.
+- The first independent review returned `Corrections required` (significance wording for P-2026-18; missing ALT-6b rows for P-2026-18 and P-2026-19; eleven smaller points); the repeat review returned `Confirmed`.
 
 ## 2026-12-12 — #147: C2 source intake, batch 1 (Requirements)
 

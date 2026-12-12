@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "7033b2dab0072944054b10270ad53bffe9df7d13db8e67edb7d56df55135136a",
+    "digest": "539b1a6402a6d9db30254f29dee724bafc663d5a844f0dc928c07e09cc7dc851",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -62,7 +62,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "ea3e702cb5535cf2a6207d41cf78a7eb6d2ac296287341d8942ca7f0f649ef5e"
+        "sha256": "f5ba5611b89ec15fd9997f2cd8bd927df0c57c1d1349d7729828d9b9bd27cc37"
       },
       {
         "path": "CITATION.cff",
@@ -322,7 +322,7 @@
       {
         "path": "evidence/primary/2025-pasquale-llm-requirements-specification-consulting.md",
         "identity_mode": "content",
-        "sha256": "56f1be7350ab947a5020243414a2bf56516552008a2c92ced091eb3b0d9bf0a3"
+        "sha256": "3501a1a3b495376c09f5514c921eaf537ed386d0db66812e5532951d04a0c5d2"
       },
       {
         "path": "evidence/primary/2025-stray-nav-copilot-longitudinal.md",
@@ -412,7 +412,7 @@
       {
         "path": "evidence/primary/2026-onagh-specification-explicitness.md",
         "identity_mode": "content",
-        "sha256": "e81cb7f6400ca17d2ce38a017d12402a198cd9e5356151257ecada212289f842"
+        "sha256": "646086405759d2168e60b6c35facaf5e1c5d2f04d10f4ce96c9dcd8d9178139f"
       },
       {
         "path": "evidence/primary/2026-singh-deferred-ai-hints.md",
@@ -422,7 +422,7 @@
       {
         "path": "evidence/primary/2026-tufano-spec-driven-test-generation.md",
         "identity_mode": "content",
-        "sha256": "221adcf611e06644db84546114642b5a178b4593fd586d30db2dfb928c4322d4"
+        "sha256": "b1e8ae69a166adb159faa0a24170721d96cca2518963da06d29179214d99720a"
       },
       {
         "path": "evidence/primary/2026-writing-code-vs-shipping-code.md",
@@ -432,7 +432,7 @@
       {
         "path": "evidence/primary/README.md",
         "identity_mode": "content",
-        "sha256": "758b5f67bae98ccf52259b9f6ae76eb552ff511ab75276fdb3408a9e1b2c1a47"
+        "sha256": "1e944e7bab971cb17c7f07e26bd1978ca6a228cdadc971b9c322d32a77939969"
       },
       {
         "path": "evidence/secondary/2023-boeckeler-genai-delivery.md",
@@ -882,12 +882,17 @@
       {
         "path": "governance/reviews/issue-147-2026-12-12-c2-intake-batch-2-implementation.md",
         "identity_mode": "content",
-        "sha256": "3fcc2c0a294c538078f6ed0aa6ed2bd023ed61b80533ae4b15e88c4fe47e9c43"
+        "sha256": "824f483d973581cf7bc414d43f963d0e504c9fcd6be1d1590fde75458e5e4cbf"
       },
       {
         "path": "governance/reviews/issue-147-2026-12-12-c2-intake-batch-2-review-1.md",
         "identity_mode": "content",
         "sha256": "8d19f147ae220222d8e47d08886f9d66ced56ae4c77debbb6a3f88737eaee645"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-12-c2-intake-batch-2-review-2.md",
+        "identity_mode": "content",
+        "sha256": "93f141ee72873ca219274faa90f20d67dc43ac8940b4fc47f66a2e779814da16"
       },
       {
         "path": "governance/reviews/issue-153-2026-11-29-batch-b-implementation.md",
@@ -1607,7 +1612,7 @@
       {
         "path": "governance/work-records/2026-12-12-issue-147-c2-intake-batch-2.toml",
         "identity_mode": "content",
-        "sha256": "3520124000356c7e542fe92a4009fe07757ad5368374d9f1282a57afd72732f2"
+        "sha256": "83646630f159a0eee564747b860653c82b755a740c5a0da021dd2a1da6becde8"
       },
       {
         "path": "governance/work-records/README.md",
@@ -4285,6 +4290,13 @@
     {
       "path": "governance/reviews/issue-147-2026-12-12-c2-intake-batch-2-review-1.md",
       "title": "Issue #147, C2 intake batch 2 — independent review 1",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-12-c2-intake-batch-2-review-2.md",
+      "title": "Issue #147, C2 intake batch 2 — independent review 2 (repeat)",
       "instructions": [
         "AGENTS.md"
       ]
