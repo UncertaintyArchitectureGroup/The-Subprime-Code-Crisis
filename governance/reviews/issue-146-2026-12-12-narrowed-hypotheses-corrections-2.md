@@ -55,3 +55,23 @@ CHANGELOG. After this round the register again holds no triangulated verdict.
    reassesses them when their cluster next assesses the hypothesis.
 
 Checks on the corrected head are recorded in the PR body.
+
+## Correction round 3 — 2026-12-12
+
+Applies [independent review 3](issue-146-2026-12-12-narrowed-hypotheses-review-3.md)
+under the maintainer decision of 2026-12-12 (decision card, option "Виправити й
+прийняти з обмеженням": correct, and accept the REV-2 verdict with a recorded
+limit; a short review of this delta follows).
+
+| Item | Disposition |
+| --- | --- |
+| Finding 1 | Applied. P-2026-08 fit is `Indirect` and its strength `Weak` in the marks table and the matrix; P-2024-03 fit is `Indirect`; the summary and gap-map outcome cells name the needed outcome and its neighbours; the sentence under the marks table states both changes. This amends the P-2026-08 row of the table above: derived value `Weak`, not `Moderate`. |
+| Finding 2 | Recorded. REV-2 (tested AI review aids): `Weakened / rejected within scope` at certainty `Very low`, on one `Moderate` (indirect) and two `Weak` rows, was raised to the maintainer on 2026-12-12 under `hypothesis-evaluation.md` (Direction and certainty). The maintainer kept the verdict with a recorded limit, stated in the card. Verdict and certainty were not edited. |
+| Observation 1 | Applied. P-2026-04 precision is `m`; the missing test of the difference is in the fit cell. Derived `Weak` on two major concerns. |
+| Observation 2 | Applied. One transparency rule for every row: public inputs with code or labels unstated are `m`; proprietary data without access is `M`. P-2026-08 becomes `m`; P-2024-03 stays `M`; P-2026-01 stays `m`. No derived value changes because of this. |
+| Observations 3, 4, 6 | Applied: NBER labelled observational with controls and the start attributed to Chen–Stratton; levels per reason stated for REV-2; Kaufman's design class named. |
+| Observation 5 | Not applied. Marks carry short reasons without page locators; the briefs receive `Source strength` sections with locators when next reviewed. |
+| Observation 7 | Follow-up for #146: re-derive the P-2026-13 row of REV-2 (specified combination) and the P-2026-04 row of COD-1 (correct accepted useful change) when the cluster next assesses those matrices. |
+
+A maintainer acceptance is not `Confirmed`. The outcome of the review of this
+delta is recorded separately.

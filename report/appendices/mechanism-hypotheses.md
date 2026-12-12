@@ -1452,8 +1452,8 @@ step.
   bounds the claim: the gap is not observed at the merge step there. DORA 2025
   associates adoption with higher self-reported throughput without an activity
   measure (`Cannot distinguish`).
-- Certainty starts at `Moderate` (quasi-experimental comparisons in both
-  supporting rows) and is lowered two levels to `Very low`: one for risk of
+- Certainty starts at `Moderate` (Chen–Stratton's staggered
+  difference-in-differences; NBER is a matched event study) and is lowered two levels to `Very low`: one for risk of
   bias (selection; ALT-5) and one for imprecision (Chen–Stratton reports no
   interval for the difference, and its intervals overlap). Indirectness is not
   named, because the narrowed outcome is the one measured.
@@ -1468,12 +1468,14 @@ step.
 - Row strength, derived from the rubric on 2026-12-12 from the reviewed briefs.
   The briefs carry no `Source strength` section yet, so the marks for study
   items 2–7 are recorded here, beside the rows; no brief is changed. Marks:
-  N = `No concern`, m = `Minor concern`, M = `Major concern`.
+  N = `No concern`, m = `Minor concern`, M = `Major concern`. Transparency is
+  marked the same way in every row: public inputs with code or labels not
+  stated in the brief are `m`; proprietary data without access is `M`.
 
   | Source | Design | Selection | Confounding | Measurement | Precision | Conflict of interest | Transparency | Fit to this part | Derived |
   | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-  | P-2026-01 | Quasi-experimental: matched comparison with prior-year controls | M: adoption and trace selection; release sample far smaller than commit sample | m: calendar shocks; sign holds with contemporaneous controls, size falls | m: a release is a repository with a GitHub release that week, not a verified deployment | N: standard errors reported | m: authors' earlier Microsoft roles; Microsoft supplied usage signals | m: public GitHub histories and full appendices; usage signals not public | Direct | Moderate (one major concern) |
-  | P-2026-04 | Quasi-experimental: staggered difference-in-differences | M: consenting Jellyfish customers; adoption timing follows firm size | m: pre-trend test stated for added lines only; PRs opened flat, commits and resolved issues drift upward | m: resolved Jira issues per active worker-month; endogenous denominator | M: no test or interval for the PR-against-issue difference; outcome sample sizes not reported | m: data partner sells engineering analytics | M: no raw-data access | Direct | Weak (three major concerns) |
+  | P-2026-01 | Observational with controls: matched event study, controls one calendar year earlier | M: adoption and trace selection; release sample far smaller than commit sample | m: calendar shocks; sign holds with contemporaneous controls, size falls | m: a release is a repository with a GitHub release that week, not a verified deployment | N: standard errors reported | m: authors' earlier Microsoft roles; Microsoft supplied usage signals | m: public GitHub histories and full appendices; usage signals not public | Direct | Moderate (one major concern) |
+  | P-2026-04 | Quasi-experimental: staggered difference-in-differences | M: consenting Jellyfish customers; adoption timing follows firm size | m: pre-trend test stated for added lines only; PRs opened flat, commits and resolved issues drift upward | m: resolved Jira issues per active worker-month; endogenous denominator | m: standard errors reported; issue interval wide (about −3% to +31%); outcome sample sizes not reported | m: data partner sells engineering analytics | M: proprietary data, no raw-data access | Direct, but the source gives no test of the PR-against-issue difference | Weak (two major concerns) |
   | P-2025-11 | Grey literature: vendor telemetry, comparison without a stated design | — | — | — | — | — | — | Indirect: activity is merged PRs | Weak (grey items: objectivity M, the vendor sells the analytics; own sources not cited M; method stated m, full report unread) |
   | P-2026-12 | Quasi-experimental: staggered difference-in-differences, one firm | m: one AI-forward firm; 451 adopters, 113 never-adopters | M: company-wide "2×" mandate during adoption | m | N | m | m: code public, data proprietary | Indirect: no release or completion outcome | Weak (neighbouring outcome) |
   | P-2025-10 | Survey, cross-sectional | M: self-selected respondents | M | M: self-reported throughput | m: credible intervals reported | m: Google sells AI coding tools | M: methodology chapter unread | Indirect: no activity measure | Weak (survey design) |
@@ -1926,9 +1928,10 @@ and smaller batches), which stays `Open`, nor about later models or tools.
 - Certainty starts at `Moderate`: Kaufman et al. is a controlled experiment
   with conditions balanced within and across participants, but random
   assignment is not confirmed from the original, so the start is not `High`.
-  It is lowered to the `Very low` floor: indirectness (a laboratory judgment
+  It is lowered two levels to the `Very low` floor: one for indirectness
+  (very serious; the floor stops a second level: a laboratory judgment
   of generated assertions, not review in delivery; one 2024-era model
-  retrospectively; one firm without adjustment) and imprecision (the
+  retrospectively; one firm without adjustment) and one for imprecision (the
   experiment's relevant result is a non-significant difference without an
   equivalence margin). The verdict `Weakened / rejected within scope` is
   proposed under the maintainer decision and stands only if independent review
@@ -1939,20 +1942,26 @@ and smaller batches), which stays `Open`, nor about later models or tools.
 
   | Source | Design | Selection | Confounding | Measurement | Precision | Conflict of interest | Transparency | Fit to this part | Derived |
   | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-  | P-2026-08 | Comparison of human and ChatGPT recommendations on the same merged changes | m: 46 repositories, recent merged PRs; 292 of 739 comments discarded | m: base prompt saw one file and its diff; a fuller-context variant did worse | m: subjective labels, two evaluators | m: counts reported, no intervals | N | M: availability of data and labels not stated in the brief | Direct for detection overlap; no time measure | Moderate (one major concern) |
-  | P-2026-13 | Controlled experiment, balanced conditions; random assignment not confirmed | m: 86 of 106 submissions retained; convenience recruitment | N | m: judgment of single assertions | m: odds ratios and p-values reported; no equivalence margin, no multiple-comparison correction | N | N: RQ2 pre-registered; microdata on OSF (not opened) | Indirect: assertion judgment, not review | Moderate (no major concern, reported uncertainty, indirect fit) |
-  | P-2024-03 | Case study: unadjusted before/after in one firm | m: three focus projects of ten; outlier threshold | M: no adjustment for PR size or season | m | m | m: four authors work at the firm | M: not stated in the brief | Direct for closure time; no detection measure | Weak (two major concerns) |
+  | P-2026-08 | Comparison of human and ChatGPT recommendations on the same merged changes | m: 46 repositories, recent merged PRs; 292 of 739 comments discarded | m: base prompt saw one file and its diff; a fuller-context variant did worse | m: subjective labels, two evaluators | m: counts reported, no intervals | N | m: public OSS inputs; availability of labels not stated in the brief | Indirect: overlap with human review recommendations on merged changes, with human comments as the reference; no detection against ground truth and no time measure | Weak (neither randomised nor quasi-experimental, with indirect fit) |
+  | P-2026-13 | Quasi-experimental (controlled experiment with balanced conditions; random assignment not confirmed) | m: 86 of 106 submissions retained; convenience recruitment | N | m: judgment of single assertions | m: odds ratios and p-values reported; no equivalence margin, no multiple-comparison correction | N | N: RQ2 pre-registered; microdata on OSF (not opened) | Indirect: assertion judgment, not review | Moderate (no major concern, reported uncertainty, indirect fit) |
+  | P-2024-03 | Case study: unadjusted before/after in one firm | m: three focus projects of ten; outlier threshold | M: no adjustment for PR size or season | m | m | m: four authors work at the firm | M: proprietary firm data | Indirect: PR closure time, not review time or detection | Weak (two major concerns) |
   | P-2026-12 | Quasi-experimental: staggered difference-in-differences, one firm | m | M: company-wide "2×" mandate during adoption | m | N | m | m | Indirect: the aid's effect is not isolated | Weak (neighbouring outcome) |
 
-  The Kaufman row changes from `Weak` to `Moderate` under the derivation: the
-  rubric gives `Moderate` to a design that would be `Strong` but has indirect
-  fit. Its indirectness is counted in the certainty downgrade above.
+  Under the derivation the Kaufman row changes from `Weak` to `Moderate` (a
+  design that would be `Strong`, with indirect fit) and the Crupi row from
+  `Moderate` to `Weak` (indirect fit, not a quasi-experimental design). Every
+  row is indirect, so the `Weakens` direction rests on one `Moderate` row and
+  two `Weak` rows. Indirectness is counted in the certainty downgrade above.
+- Recorded limit (maintainer decision of 2026-12-12 after review 3): the
+  verdict is kept at certainty `Very low` on that basis. It is a statement
+  about the tested aids as studied, not about AI review aids in general, and a
+  single stronger study in delivery settings could change it.
 
 **Evidence matrix — REV-2 (tested AI review aids) — verdict: Weakened / rejected within scope**
 
 | Source | Direction | Strength | Independence family |
 | --- | --- | --- | --- |
-| P-2026-08 | Weakens | Moderate | usi-review-comparison |
+| P-2026-08 | Weakens | Weak | usi-review-comparison |
 | P-2026-13 | Weakens | Moderate | kaufman-assertion-study |
 | P-2024-03 | Weakens | Weak | beko-case-study |
 | P-2026-12 | Cannot distinguish | Weak | cmu-vasilescu-group |
@@ -2308,7 +2317,7 @@ flowchart LR
 | REV-1 (review-process component) | Review elapsed time per PR with adoption | Provisional support | Supports | Very low | risk of bias, inconsistency | no | 4 | Hoop | Comparable settings where adoption leaves review elapsed time unchanged, or evidence that the pattern comes from selection or pre-existing trends (ALT-5) |
 | REV-1 (demand/capacity mechanism and quality/ownership consequences) | Demand against competent capacity; escaped defects; ownership | Open | Open | Not assessed | — | — | 0 | None available | Independent estimates of review demand and competent capacity, with escaped defects and ownership checks |
 | REV-2 (specified combination) | Detection and ownership at total review-path cost under the specified combination | Open | Open | Not assessed | — | — | 0 | None available | An evaluation of the specified combination against actual practice |
-| REV-2 (tested AI review aids) | Recommendation overlap (Crupi), judgment accuracy with generated comments (Kaufman), PR closure time (Cihan) | Weakened / rejected within scope | Against | Very low | indirectness, imprecision | no | 0 | Straw in the wind | A study in delivery settings where a current AI review aid matches human review on detection at comparable or lower total cost |
+| REV-2 (tested AI review aids) | Review detection or judgment accuracy at equal or lower review time, for the tested aids as studied (measured only by neighbours: recommendation overlap, assertion judgment, PR closure time) | Weakened / rejected within scope | Against | Very low | indirectness, imprecision | no | 0 | Straw in the wind | A study in delivery settings where a current AI review aid matches human review on detection at comparable or lower total cost |
 | TST-1 | Missed requirement violations with jointly generated code and tests | Open | Open | Not assessed | — | — | 0 | None available | A comparison of jointly generated tests with independently grounded checks |
 | TST-2 | Relevant detection per total checking effort | Open | Open | Not assessed | — | — | 1 | Straw in the wind | A study that measures detection, false alarms and human effort together against actual checking |
 
@@ -2326,7 +2335,7 @@ matrix row. Row counts are per matrix; a source can appear in several matrices.
 | REV-1 (review-process component) | Review elapsed time per PR with adoption | 4 / 0 / 2 | Hoop | Adoption effect against pre-existing trend and selection (ALT-5); the merge-time pre-period drifts upward | Public evidence measures the association; a new edition or study with a pre-trend test would test the drift (ALT-5). Passing would not confirm the mechanism |
 | REV-1 (demand/capacity mechanism and quality/ownership consequences) | Demand against competent capacity; active review effort; escaped defects; ownership | 0 / 1 / 14 | None available | Overload against absorbed load (ALT-1) or adaptation (ALT-2); a preserved function against one weakened but not yet visible | Primary data: active review effort, competent capacity, escaped defects and a delayed ownership check |
 | REV-2 (specified combination) | Detection and ownership at total review-path cost under the specified combination | 0 / 3 / 8 | None available for the combination | Whether the combination works; the component studies weaken only the tested aids (fits ALT-6b for those aids) | Primary data: the combination against actual practice |
-| REV-2 (tested AI review aids) | Recommendation overlap, judgment accuracy with generated comments, PR closure time | 0 / 3 / 1 | Straw in the wind | Later models and tools; aids used inside the specified combination | A study of a current aid in delivery settings, measuring detection and total cost |
+| REV-2 (tested AI review aids) | Review detection or judgment accuracy at equal or lower review time, for the tested aids as studied (measured only by neighbours: recommendation overlap, assertion judgment, PR closure time) | 0 / 3 / 1 | Straw in the wind | Later models and tools; aids used inside the specified combination | A study of a current aid in delivery settings, measuring detection and total cost |
 | TST-1 | Missed requirement violations with jointly generated code and tests | 0 / 0 / 3 | None available | Whether shared-assumption errors are common or rise with AI | Primary data: a controlled task comparing jointly generated tests with independently grounded checks |
 | TST-2 | Relevant detection per total checking effort | 1 / 0 / 2 | Straw in the wind | Better assurance per effort against fewer false alarms with lost true detections; human effort unmeasured | Primary data or a new study that measures detection, false alarms and human effort together against actual checking |
 
