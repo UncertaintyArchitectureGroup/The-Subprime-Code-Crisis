@@ -2,8 +2,8 @@
 
 ## 2026-12-12 — #177: cross-cutting card HUM-3 (comprehension asymmetry)
 
-- The maintainer proposed a cross-cutting hypothesis: at SDLC nodes and handoffs, AI output grows faster than a person can take it in and verify it. The register gains the card HUM-3 with three separately assessable parts (premise: volume per receiver; mechanism and consequences: comprehension as the binding limit, with a forced choice among waiting, shallower checking and automation; remedy: verifiable compression, five remedies each needing its own comparison). Each part starts `Open`; no matrix is assessed and no verdict changes.
-- The card records four predictions that separate it from REV-1 before any matrix row is assessed, a table of handoffs for clusters C1–C4 to fill, and adjacent observations with their limits. No source state changes. Research plan: #177.
+- The maintainer proposed a cross-cutting hypothesis: at SDLC nodes and handoffs, AI output grows faster than a person can take it in and verify it. The register gains the card HUM-3 with three separately assessable parts (premise: volume per receiver; mechanism and consequences: comprehension as the binding limit, with at least one of four responses: waiting, shallower checking, automation or displaced checking time; remedy: verifiable compression, five remedies each needing its own comparison). Each part starts `Open`; no matrix is assessed and no verdict changes.
+- The card records four predictions that separate it from REV-1 and, for two of them, from ALT-1 and HUM-1 before any matrix row is assessed, a table of handoffs for clusters C1–C4 to fill, and adjacent observations with their limits. No source state changes. Research plan: #177.
 
 ## 2026-12-01 — #147: Flow E discovery search for C2
 

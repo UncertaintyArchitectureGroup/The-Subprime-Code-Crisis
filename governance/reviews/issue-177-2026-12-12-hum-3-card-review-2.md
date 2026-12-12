@@ -68,3 +68,16 @@ equal delegation; every changed source statement matches its brief.
 
 - The decision on F1–F3 under the round limit.
 - Whether a new card may start `Open` without a matrix and the #163 method fields, and whether #177 or #149 owns HUM-3's matrices.
+
+## Correction round 2 — 2026-12-12
+
+Maintainer decision, 2026-12-12 (decision card, option "Виправити, третє
+рев'ю"): correct and run a third review of the delta by a different model.
+This section is the author's disposition, not a review.
+
+| Finding | Disposition |
+| --- | --- |
+| F1 | Applied with the reviewer's wording: the fifth outcome is absorption within the checking time available beforehand (fits ALT-1 and weakens the part); a rise beyond it is displaced work. |
+| F2 | Applied: prediction 1 describes a per-change service model without attributing it to REV-1. |
+| F3 | Applied in both CHANGELOG bullets. |
+| F4, F5, F6, F7, F8 | Applied with the reviewer's wording. |
