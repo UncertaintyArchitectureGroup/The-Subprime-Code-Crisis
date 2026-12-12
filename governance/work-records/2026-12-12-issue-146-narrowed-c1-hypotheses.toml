@@ -3,8 +3,9 @@ title = "Issue #146: narrowed C1 hypotheses under the maintainer decision of 202
 primary_flow = "Hypothesis assessment within the C1 cluster (#146) under governance/hypothesis-evaluation.md; no Flow A-E source work and no source state change"
 human_decision = "On 2026-12-12 the maintainer chose to narrow hypotheses to what the registered evidence can test (decision card \"Звузити гіпотези під дані\"), then approved: COD-1 narrowed without the usefulness claim (\"Так\"), REV-1 as an association only (\"Ок\"), a narrowed REV-2 part on tested AI review aids (\"Звузь\"), and COD-2, the REV-1 mechanism, TST-1 and TST-2 left Open with the missing measure named (\"Ок\")."
 # Independent review 1 (Claude Fable 5.2, clean session, head 80b9349): Corrections required, 8 findings; correction round 1 applied (governance/reviews/issue-146-2026-12-12-narrowed-hypotheses-review-1.md). 
-# Independent review 2 (Claude Fable 5.2, clean session, delta 80b9349..1c6ecaf): Corrections required, findings A-F (governance/reviews/issue-146-2026-12-12-narrowed-hypotheses-review-2.md); not yet applied.
+# Independent review 2 (Claude Fable 5.2, clean session, delta 80b9349..1c6ecaf): Corrections required, findings A-F (governance/reviews/issue-146-2026-12-12-narrowed-hypotheses-review-2.md); applied in correction round 2 (governance/reviews/issue-146-2026-12-12-narrowed-hypotheses-corrections-2.md): the Chen-Stratton row derives Weak, so COD-1 (activity versus delivery output) is Provisional support and no triangulated verdict is assigned.
 # Maintainer decision 2026-12-12 after two Corrections required outcomes: apply the findings, derive row strength from the rubric, and run a third review by a different model.
+# Third independent review (different model) pending on the corrected head. Model-diversity check unavailable for C1 in this change; maintainer decides before merge.
 independent_review = "Review unavailable"
 
 [changelog]

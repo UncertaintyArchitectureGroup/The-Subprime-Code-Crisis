@@ -134,8 +134,10 @@ evidence matrices and a dated assessment to the Code, Review and Test cards on
 2026-11-29, which retains every earlier verdict in those cards and assigns no
 triangulated verdict. On 2026-12-12, under a maintainer decision to narrow
 hypotheses to what the registered evidence can test, #146 adds two narrowed
-parts: COD-1 (activity versus delivery output), proposed as the triangulated
-verdict for that bounded association only, and REV-2 (tested AI review aids),
+parts: COD-1 (activity versus delivery output), which receives provisional
+support for that bounded association only (the triangulated verdict was
+considered and not assigned, because one of its two supporting rows derives
+`Weak` under the source strength rubric), and REV-2 (tested AI review aids),
 proposed as weakened within scope; every earlier matrix keeps its verdict.
 These are not systematic searches of every node.
 No full-chain **Plausible — triangulated** verdict
@@ -1432,7 +1434,9 @@ step.
   edition) shows PRs opened and commits up about 36% per active worker-month at
   month 12 against a marginally insignificant +13.7% in resolved Jira issues
   (pooled: about +16% PRs against +6% issues).
-- Limits: NBER's activity and release samples differ. Chen–Stratton gives no
+- Limits: NBER's activity and release samples differ; on the common
+  six-outcome sample the gap persists (commits +103.0%, PRs +112.4%, releases
+  +35.0%, SE 6.1). Chen–Stratton gives no
   formal test of the difference, and its issue interval (about −3% to +31%)
   overlaps its PR interval. Its resolved-issue pre-period drifts upward, a
   bias against the claim; its commits also drift upward before adoption (about
@@ -1448,32 +1452,43 @@ step.
   bounds the claim: the gap is not observed at the merge step there. DORA 2025
   associates adoption with higher self-reported throughput without an activity
   measure (`Cannot distinguish`).
-- Certainty starts at `Moderate` (Chen–Stratton's staggered adoption) and is
-  lowered two levels to `Very low`: one for risk of bias (selection; ALT-5)
-  and one for imprecision (Chen–Stratton reports no interval for the
-  difference, and its intervals overlap). Indirectness is not named, because
-  the narrowed outcome is the one measured. The COD-1 verdict `Plausible —
-  triangulated` is proposed under the maintainer decision and stands only if
-  independent review is `Confirmed`.
-- Row strength (rubric, fit to this part): P-2026-01, observational cohorts
-  with matched controls, large samples, outcome populations differ: Moderate.
-  P-2026-04, quasi-experimental staggered adoption, pre-period drift, firm
-  selection: Moderate. P-2025-11, vendor telemetry without a stated design,
-  activity measured as merged PRs: Weak. P-2026-12, panel with adoption
-  timing, no release or completion outcome: Weak. P-2025-10, survey,
-  self-reported throughput, no activity measure: Weak.
+- Certainty starts at `Moderate` (quasi-experimental comparisons in both
+  supporting rows) and is lowered two levels to `Very low`: one for risk of
+  bias (selection; ALT-5) and one for imprecision (Chen–Stratton reports no
+  interval for the difference, and its intervals overlap). Indirectness is not
+  named, because the narrowed outcome is the one measured.
+- Verdict: **Provisional support**. Two independence families have `Supports`
+  rows, but the Chen–Stratton row derives `Weak` under the
+  [source strength rubric](../../governance/hypothesis-evaluation.md#source-strength-rubric)
+  (marks below), so the convergence rests on one `Moderate` row and one `Weak`
+  row and the triangulation assessment is not met. The maintainer decided on
+  2026-12-12, before the derivation, that a `Weak` Chen–Stratton row keeps this
+  part at provisional support. The verdict stands only if independent review
+  is `Confirmed`.
+- Row strength, derived from the rubric on 2026-12-12 from the reviewed briefs.
+  The briefs carry no `Source strength` section yet, so the marks for study
+  items 2–7 are recorded here, beside the rows; no brief is changed. Marks:
+  N = `No concern`, m = `Minor concern`, M = `Major concern`.
 
-**Evidence matrix — COD-1 (activity versus delivery output) — verdict: Plausible — triangulated**
+  | Source | Design | Selection | Confounding | Measurement | Precision | Conflict of interest | Transparency | Fit to this part | Derived |
+  | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+  | P-2026-01 | Quasi-experimental: matched comparison with prior-year controls | M: adoption and trace selection; release sample far smaller than commit sample | m: calendar shocks; sign holds with contemporaneous controls, size falls | m: a release is a repository with a GitHub release that week, not a verified deployment | N: standard errors reported | m: authors' earlier Microsoft roles; Microsoft supplied usage signals | m: public GitHub histories and full appendices; usage signals not public | Direct | Moderate (one major concern) |
+  | P-2026-04 | Quasi-experimental: staggered difference-in-differences | M: consenting Jellyfish customers; adoption timing follows firm size | m: pre-trend test stated for added lines only; PRs opened flat, commits and resolved issues drift upward | m: resolved Jira issues per active worker-month; endogenous denominator | M: no test or interval for the PR-against-issue difference; outcome sample sizes not reported | m: data partner sells engineering analytics | M: no raw-data access | Direct | Weak (three major concerns) |
+  | P-2025-11 | Grey literature: vendor telemetry, comparison without a stated design | — | — | — | — | — | — | Indirect: activity is merged PRs | Weak (grey items: objectivity M, the vendor sells the analytics; own sources not cited M; method stated m, full report unread) |
+  | P-2026-12 | Quasi-experimental: staggered difference-in-differences, one firm | m: one AI-forward firm; 451 adopters, 113 never-adopters | M: company-wide "2×" mandate during adoption | m | N | m | m: code public, data proprietary | Indirect: no release or completion outcome | Weak (neighbouring outcome) |
+  | P-2025-10 | Survey, cross-sectional | M: self-selected respondents | M | M: self-reported throughput | m: credible intervals reported | m: Google sells AI coding tools | M: methodology chapter unread | Indirect: no activity measure | Weak (survey design) |
+
+**Evidence matrix — COD-1 (activity versus delivery output) — verdict: Provisional support**
 
 | Source | Direction | Strength | Independence family |
 | --- | --- | --- | --- |
 | P-2026-01 | Supports | Moderate | nber-github-cohorts |
-| P-2026-04 | Supports | Moderate | jellyfish-firm-telemetry |
+| P-2026-04 | Supports | Weak | jellyfish-firm-telemetry |
 | P-2025-11 | Cannot distinguish | Weak | faros-vendor-telemetry |
 | P-2026-12 | Cannot distinguish | Weak | cmu-vasilescu-group |
 | P-2025-10 | Cannot distinguish | Weak | dora-survey |
 
-**Assessment —** direction: Supports · certainty: Very low · start: Moderate · downgrades: risk of bias, imprecision · triangulated: yes
+**Assessment —** direction: Supports · certainty: Very low · start: Moderate · downgrades: risk of bias, imprecision · triangulated: no
 
 **Evidence matrix — COD-2 — verdict: Open**
 
@@ -1490,7 +1505,7 @@ step.
 
 | Function | Verdict | Matrix label |
 | --- | --- | --- |
-| Produce correct executable behavior and expose implementation realities | Plausible — triangulated for activity growing more than release or completion output (narrowed, 2026-12-12); Provisional support for the original COD-1; correctness is not measured | COD-1 (activity versus delivery output); COD-1 (correct accepted useful change) |
+| Produce correct executable behavior and expose implementation realities | Provisional support for activity growing more than release or completion output (narrowed, 2026-12-12); Provisional support for the original COD-1, for the bounded attenuation only; correctness is not measured | COD-1 (activity versus delivery output); COD-1 (correct accepted useful change) |
 | Develop implementation and debugging knowledge | Open; Shen–Tamkin informs it, and HUM-1 owns the capability question | — (no Code hypothesis) |
 | Produce change another maintainer can understand, own and safely modify | Open | — (no Code hypothesis; HUM-1 and DEBT-1 are related) |
 | Feed feasibility, defects and unused work back to selection and design | Open | — (no Code hypothesis) |
@@ -1908,32 +1923,41 @@ This weakens REV-2 for those aids, as studied, in those settings. It says
 nothing about the specified combination (AI assistance with risk-based review
 and smaller batches), which stays `Open`, nor about later models or tools.
 
-- Certainty starts at `High`, because Kaufman et al. is a controlled
-  experiment with conditions balanced within and across participants (random
-  assignment is not confirmed from the original), and is lowered three levels
-  to `Very low`: two for very serious indirectness (a laboratory judgment of
-  generated assertions, not review in delivery; one 2024-era model
-  retrospectively; one firm without adjustment) and one for imprecision (the
+- Certainty starts at `Moderate`: Kaufman et al. is a controlled experiment
+  with conditions balanced within and across participants, but random
+  assignment is not confirmed from the original, so the start is not `High`.
+  It is lowered to the `Very low` floor: indirectness (a laboratory judgment
+  of generated assertions, not review in delivery; one 2024-era model
+  retrospectively; one firm without adjustment) and imprecision (the
   experiment's relevant result is a non-significant difference without an
   equivalence margin). The verdict `Weakened / rejected within scope` is
   proposed under the maintainer decision and stands only if independent review
   is `Confirmed`.
-- Row strength (rubric, fit to this part): P-2026-08, retrospective comparison
-  on real changes, one model: Moderate. P-2026-13, controlled task, judgment of
-  assertions rather than review: Weak. P-2024-03, single-firm unadjusted
-  before/after, no detection measure: Weak. P-2026-12, panel, aid not
-  isolated: Weak.
+- Row strength, derived from the rubric on 2026-12-12 from the reviewed briefs
+  (marks as in the Code card: N, m, M; recorded here because the briefs carry
+  no `Source strength` section yet).
+
+  | Source | Design | Selection | Confounding | Measurement | Precision | Conflict of interest | Transparency | Fit to this part | Derived |
+  | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+  | P-2026-08 | Comparison of human and ChatGPT recommendations on the same merged changes | m: 46 repositories, recent merged PRs; 292 of 739 comments discarded | m: base prompt saw one file and its diff; a fuller-context variant did worse | m: subjective labels, two evaluators | m: counts reported, no intervals | N | M: availability of data and labels not stated in the brief | Direct for detection overlap; no time measure | Moderate (one major concern) |
+  | P-2026-13 | Controlled experiment, balanced conditions; random assignment not confirmed | m: 86 of 106 submissions retained; convenience recruitment | N | m: judgment of single assertions | m: odds ratios and p-values reported; no equivalence margin, no multiple-comparison correction | N | N: RQ2 pre-registered; microdata on OSF (not opened) | Indirect: assertion judgment, not review | Moderate (no major concern, reported uncertainty, indirect fit) |
+  | P-2024-03 | Case study: unadjusted before/after in one firm | m: three focus projects of ten; outlier threshold | M: no adjustment for PR size or season | m | m | m: four authors work at the firm | M: not stated in the brief | Direct for closure time; no detection measure | Weak (two major concerns) |
+  | P-2026-12 | Quasi-experimental: staggered difference-in-differences, one firm | m | M: company-wide "2×" mandate during adoption | m | N | m | m | Indirect: the aid's effect is not isolated | Weak (neighbouring outcome) |
+
+  The Kaufman row changes from `Weak` to `Moderate` under the derivation: the
+  rubric gives `Moderate` to a design that would be `Strong` but has indirect
+  fit. Its indirectness is counted in the certainty downgrade above.
 
 **Evidence matrix — REV-2 (tested AI review aids) — verdict: Weakened / rejected within scope**
 
 | Source | Direction | Strength | Independence family |
 | --- | --- | --- | --- |
 | P-2026-08 | Weakens | Moderate | usi-review-comparison |
-| P-2026-13 | Weakens | Weak | kaufman-assertion-study |
+| P-2026-13 | Weakens | Moderate | kaufman-assertion-study |
 | P-2024-03 | Weakens | Weak | beko-case-study |
 | P-2026-12 | Cannot distinguish | Weak | cmu-vasilescu-group |
 
-**Assessment —** direction: Against · certainty: Very low · start: High · downgrades: indirectness, imprecision · triangulated: no
+**Assessment —** direction: Against · certainty: Very low · start: Moderate · downgrades: indirectness, imprecision · triangulated: no
 
 *Hypotheses left `Open` and the measure each lacks (2026-12-12).* COD-2: correct
 useful completions per total effort under a predefined task-selection and
@@ -1948,7 +1972,7 @@ see the Test card. No registered source measures these; the
 
 | Function | Verdict | Matrix label |
 | --- | --- | --- |
-| Quality gate: challenge assumptions, detect defects, assess fit, security and maintainability | Open; for the tested AI review aids alone, Weakened / rejected within scope (2026-12-12) | REV-1 (demand/capacity mechanism and quality/ownership consequences); REV-2 (tested AI review aids) |
+| Quality gate: challenge assumptions, detect defects, assess fit, security and maintainability | Open; for the tested AI review aids as studied, Weakened / rejected within scope (2026-12-12) | REV-1 (demand/capacity mechanism and quality/ownership consequences); REV-2 (tested AI review aids) |
 | Ownership gate: informed responsibility and shared understanding | Open | REV-1 (demand/capacity mechanism and quality/ownership consequences) |
 | Transfer domain context, standards and knowledge; support learning | Open | — (no Review hypothesis; HUM-1 is related) |
 | Coordinate admission and handoff; return changes and risks | Provisional support, for longer elapsed waiting and process observations only | REV-1 (review-process component) |
@@ -2242,7 +2266,7 @@ flowchart LR
 | Link (from → to) | What flows or waits | Effect when the upstream node speeds up | Supporting hypothesis ID and verdict, or inferred |
 | --- | --- | --- | --- |
 | Design → Code | Selected tasks and specifications | Not assessed in C1 | inferred |
-| Code → Review queue | Candidate changes (PRs), their number and size | More PRs arrive, and activity grows faster than later-stage completion; larger PRs are a descriptive observation (Faros, He et al.) | COD-1 (activity versus delivery output), proposed Plausible — triangulated for this association; COD-1 (correct accepted useful change), Provisional support; PR size descriptive, not covered by a verdict |
+| Code → Review queue | Candidate changes (PRs), their number and size | More PRs arrive, and activity grows faster than later-stage completion; larger PRs are a descriptive observation (Faros, He et al.) | COD-1 (activity versus delivery output), Provisional support for this association; COD-1 (correct accepted useful change), Provisional support; PR size descriptive, not covered by a verdict |
 | Review queue → Review | Waiting changes | With adoption, changes wait longer before and after the first comment (association, not volume-linked); the link to upstream volume is inferred | REV-1 (review-process component), Provisional support (association only); volume link inferred (REV-1 demand/capacity mechanism is Open) |
 | Review → Code | Change requests and rework | With adoption, more comments per PR (association, not volume-linked) | REV-1 (review-process component), Provisional support (comments per PR); the volume link and the rework consequence are inferred |
 | Review → Test | Admitted changes | Not measured | inferred |
@@ -2279,12 +2303,12 @@ flowchart LR
 | Hypothesis | Outcome | Verdict | Direction | Certainty | Downgrades | Triangulated | Supporting families | Test type | What would change it |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | COD-1 (correct accepted useful change) | Correct accepted useful change against candidate activity; proxies only | Provisional support | Supports | Very low | indirectness, risk of bias | no | 3 | Straw in the wind | Activity compared with an independently assessed correct, accepted change measure in two independent settings; proportional gains at comparable quality would weaken it there |
-| COD-1 (activity versus delivery output) | Measured coding activity against later-stage delivery output (releases, resolved tracked issues) after adoption | Plausible — triangulated | Supports | Very low | risk of bias, imprecision | yes | 2 | Hoop | Comparable settings where release or completion output grows in step with activity, or a pre-trend or selection test that removes the gap (ALT-5) |
+| COD-1 (activity versus delivery output) | Measured coding activity against later-stage delivery output (releases, resolved tracked issues) after adoption | Provisional support | Supports | Very low | risk of bias, imprecision | no | 2 | Hoop | Comparable settings where release or completion output grows in step with activity, or a pre-trend or selection test that removes the gap (ALT-5) |
 | COD-2 | Correct useful completions per total effort under task selection and change-size limits | Open | Open | Not assessed | — | — | 0 | None available | A comparison of a predefined policy with actual practice that keeps rejected and failed tasks in the count |
 | REV-1 (review-process component) | Review elapsed time per PR with adoption | Provisional support | Supports | Very low | risk of bias, inconsistency | no | 4 | Hoop | Comparable settings where adoption leaves review elapsed time unchanged, or evidence that the pattern comes from selection or pre-existing trends (ALT-5) |
 | REV-1 (demand/capacity mechanism and quality/ownership consequences) | Demand against competent capacity; escaped defects; ownership | Open | Open | Not assessed | — | — | 0 | None available | Independent estimates of review demand and competent capacity, with escaped defects and ownership checks |
 | REV-2 (specified combination) | Detection and ownership at total review-path cost under the specified combination | Open | Open | Not assessed | — | — | 0 | None available | An evaluation of the specified combination against actual practice |
-| REV-2 (tested AI review aids) | Recommendation overlap (Crupi), judgment accuracy with generated comments (Kaufman), PR closure time (Cihan) | Weakened / rejected within scope | Against | Very low | indirectness, imprecision | no | 0 | Straw in the wind | A study in delivery settings where a current AI review aid alone matches human review on detection at comparable or lower total cost |
+| REV-2 (tested AI review aids) | Recommendation overlap (Crupi), judgment accuracy with generated comments (Kaufman), PR closure time (Cihan) | Weakened / rejected within scope | Against | Very low | indirectness, imprecision | no | 0 | Straw in the wind | A study in delivery settings where a current AI review aid matches human review on detection at comparable or lower total cost |
 | TST-1 | Missed requirement violations with jointly generated code and tests | Open | Open | Not assessed | — | — | 0 | None available | A comparison of jointly generated tests with independently grounded checks |
 | TST-2 | Relevant detection per total checking effort | Open | Open | Not assessed | — | — | 1 | Straw in the wind | A study that measures detection, false alarms and human effort together against actual checking |
 
@@ -2307,13 +2331,16 @@ matrix row. Row counts are per matrix; a source can appear in several matrices.
 | TST-2 | Relevant detection per total checking effort | 1 / 0 / 2 | Straw in the wind | Better assurance per effort against fewer false alarms with lost true detections; human effort unmeasured | Primary data or a new study that measures detection, false alarms and human effort together against actual checking |
 
 **Hypotheses that need primary data.** From the test types: COD-2, REV-1
-(demand/capacity mechanism and quality/ownership consequences), REV-2 and TST-1
-have no available test from public evidence. COD-1 (correct accepted useful
-change) and TST-2 have only straws in the wind, and their direct tests also need
-data no registered source has. Three narrowed or component parts have their
-needed outcome measured directly by registered public sources: REV-1's
-review-process component (review elapsed time), COD-1 (activity versus delivery
-output) and REV-2 (tested AI review aids). Its open question, a
+(demand/capacity mechanism and quality/ownership consequences), REV-2 (specified
+combination) and TST-1 have no available test from public evidence. COD-1
+(correct accepted useful change) and TST-2 have only straws in the wind, and
+their direct tests also need data no registered source has. Two narrowed or
+component parts have their needed outcome measured directly by registered
+public sources: REV-1's review-process component (review elapsed time) and
+COD-1 (activity versus delivery output). REV-2 (tested AI review aids) is
+measured by neighbouring outcomes only (recommendation overlap, assertion
+judgment, PR closure time), not by review detection in delivery. The open
+question for REV-1's review-process component, a
 pre-existing trend or selection (ALT-5), could be tested by a public study or
 edition that reports a pre-trend test; that is a hoop test of the association
 and would not confirm the mechanism. The report records these as open questions;

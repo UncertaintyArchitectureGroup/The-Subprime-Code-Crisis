@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "7fa54844a4b7898e89da72a35aa37e48a1406a5a3fa4b911a74825af049e0a6b",
+    "digest": "1d0ede19e748f43db9e6d51b4a30b52f86f997ebf26259c52806d4bcdd30999a",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -62,7 +62,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "ee25c3ba32663a96b0b1271b2b5a1b7bfc80cad114c82b65cfb409e65bb266b2"
+        "sha256": "09d5f18148f53b5921a2716f9b143a9effeffa60bd48cf2c19564c5b820375a3"
       },
       {
         "path": "CITATION.cff",
@@ -795,9 +795,14 @@
         "sha256": "83bca3b575b6ecd6781fcdcb130186a97bc4981c6f8fcd4726e093169060fd3d"
       },
       {
+        "path": "governance/reviews/issue-146-2026-12-12-narrowed-hypotheses-corrections-2.md",
+        "identity_mode": "content",
+        "sha256": "5793d1c858b8b596a4e71b775190e773887d004d9a6b51182f3a233a54f71069"
+      },
+      {
         "path": "governance/reviews/issue-146-2026-12-12-narrowed-hypotheses-review-1.md",
         "identity_mode": "content",
-        "sha256": "9a0e572e7b53ac6b694b4c7b9984c4f3e1beb7d2f7a704e61eec9dd590ba21ad"
+        "sha256": "5e61ac21e7567d20d7b372295b2daf5cd98ff281c630fa7360c61aec51ef2e82"
       },
       {
         "path": "governance/reviews/issue-146-2026-12-12-narrowed-hypotheses-review-2.md",
@@ -1552,7 +1557,7 @@
       {
         "path": "governance/work-records/2026-12-12-issue-146-narrowed-c1-hypotheses.toml",
         "identity_mode": "content",
-        "sha256": "8810c5cc418ac90b66c1f0319dbd91dbd04756c02f47a37a676138ba05eacb68"
+        "sha256": "ec9fb822342a7a77a04beb2114fe02b8bf3498989e5ed31d585f3ee0baff79e3"
       },
       {
         "path": "governance/work-records/README.md",
@@ -1607,7 +1612,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "c6d8168b202d0f4fae465864bdba9c3987e73d1dc8cc37e7775411cf55663076"
+        "sha256": "4b14b0fa6169058cbee7bc0a37e6377df6cd1a0a319bfc6d12a159fc7483ed55"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -4020,6 +4025,13 @@
     {
       "path": "governance/reviews/issue-146-2026-11-30-final-verification-review.md",
       "title": "Issue #146 (C1) final verification — independent review",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-146-2026-12-12-narrowed-hypotheses-corrections-2.md",
+      "title": "Issue #146 — narrowed C1 hypotheses: correction round 2",
       "instructions": [
         "AGENTS.md"
       ]
