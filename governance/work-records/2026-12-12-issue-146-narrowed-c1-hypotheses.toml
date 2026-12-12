@@ -2,7 +2,7 @@ record_version = 1
 title = "Issue #146: narrowed C1 hypotheses under the maintainer decision of 2026-12-12"
 primary_flow = "Hypothesis assessment within the C1 cluster (#146) under governance/hypothesis-evaluation.md; no Flow A-E source work and no source state change"
 human_decision = "On 2026-12-12 the maintainer chose to narrow hypotheses to what the registered evidence can test (decision card \"Звузити гіпотези під дані\"), then approved: COD-1 narrowed without the usefulness claim (\"Так\"), REV-1 as an association only (\"Ок\"), a narrowed REV-2 part on tested AI review aids (\"Звузь\"), and COD-2, the REV-1 mechanism, TST-1 and TST-2 left Open with the missing measure named (\"Ок\")."
-# Independent review not yet run; the proposed verdicts stand only if it is Confirmed.
+# Independent review 1 (Claude Fable 5.2, clean session, head 80b9349): Corrections required, 8 findings; correction round 1 applied (governance/reviews/issue-146-2026-12-12-narrowed-hypotheses-review-1.md). Repeat review pending.
 independent_review = "Review unavailable"
 
 [changelog]

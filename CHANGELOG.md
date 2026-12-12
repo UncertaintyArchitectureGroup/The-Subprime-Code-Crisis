@@ -2,9 +2,9 @@
 
 ## 2026-12-12 — #146: narrowed C1 hypotheses (maintainer decision)
 
-- The maintainer chose to narrow hypotheses to what the registered evidence can test. COD-1 gains a narrowed part, *activity versus delivery output* (coding activity grows more than releases or resolved tracked issues after adoption, with no claim about quality, usefulness or cause), proposed as `Plausible — triangulated` with certainty `Low` (NBER and Chen–Stratton, Faros as a weak third family). REV-2 gains a narrowed part, *tested AI review aids*, proposed as `Weakened / rejected within scope` with certainty `Low` (Crupi et al., Kaufman et al., Cihan et al.).
+- The maintainer chose to narrow hypotheses to what the registered evidence can test. COD-1 gains a narrowed part, *activity versus delivery output* (coding activity grows more than releases or resolved tracked issues after adoption, with no claim about quality, usefulness or cause), proposed as `Plausible — triangulated` with certainty `Very low` (NBER and Chen–Stratton; risk of bias and imprecision). REV-2 gains a narrowed part, *tested AI review aids* (defined after the results were known), proposed as `Weakened / rejected within scope` with certainty `Very low` (Crupi et al., Kaufman et al., Cihan et al.; favourable results kept visible).
 - The original matrices are kept and labelled by part: COD-1 (correct accepted useful change) stays `Provisional support`, REV-2 (specified combination) stays `Open`. REV-1's review-process component is stated as an association only and keeps `Provisional support` and `Very low`: its pre-trend and inconsistency downgrades still hold. COD-2, the REV-1 mechanism, TST-1 and TST-2 stay `Open`, each with the measure it lacks named in its card.
-- Summary of findings and gap map gain one row per new matrix. No source state changes. The proposed verdicts stand only if independent review is `Confirmed`.
+- Summary of findings and gap map gain one row per new matrix; the assessment history, Code detection-metric lead-in, system model and primary-data list name the narrowed parts. Independent review round 1 returned `Corrections required` (eight findings); all are applied. No source state changes. The proposed verdicts stand only if independent review is `Confirmed`.
 
 ## 2026-12-01 — #147: Flow E discovery search for C2
 

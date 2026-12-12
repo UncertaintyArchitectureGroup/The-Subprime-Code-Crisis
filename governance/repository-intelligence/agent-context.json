@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "8645d9a7ac927b19e1822b5f1c0c6b9663be125b1cc3db8efe1161eb3245ef2a",
+    "digest": "b85b3301b37907c59f83fd198ce1cc2e67cb851cb36fe0f596e9f319485529c9",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -62,7 +62,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "ea285e6eec8b792dec1fec49c48738d6e2966dd10675fc5cb1c59bdf98404d71"
+        "sha256": "ee25c3ba32663a96b0b1271b2b5a1b7bfc80cad114c82b65cfb409e65bb266b2"
       },
       {
         "path": "CITATION.cff",
@@ -793,6 +793,11 @@
         "path": "governance/reviews/issue-146-2026-11-30-final-verification-review.md",
         "identity_mode": "content",
         "sha256": "83bca3b575b6ecd6781fcdcb130186a97bc4981c6f8fcd4726e093169060fd3d"
+      },
+      {
+        "path": "governance/reviews/issue-146-2026-12-12-narrowed-hypotheses-review-1.md",
+        "identity_mode": "content",
+        "sha256": "9a0e572e7b53ac6b694b4c7b9984c4f3e1beb7d2f7a704e61eec9dd590ba21ad"
       },
       {
         "path": "governance/reviews/issue-147-2026-12-01-c2-candidates.json",
@@ -1542,7 +1547,7 @@
       {
         "path": "governance/work-records/2026-12-12-issue-146-narrowed-c1-hypotheses.toml",
         "identity_mode": "content",
-        "sha256": "9631731ab9b66680421ac7ceefda5e70ed9b1bbef86fec95d4dfc8628425536d"
+        "sha256": "7b73e3dc5a5d0dc1e74a7e2df5d950cdb24451da5c4db3f31456e8238f50ee48"
       },
       {
         "path": "governance/work-records/README.md",
@@ -1597,7 +1602,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "24bcc43ebf53534238d390149ab606c45feb245b80358e3e6f2167ad94c8840c"
+        "sha256": "c6d8168b202d0f4fae465864bdba9c3987e73d1dc8cc37e7775411cf55663076"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -4010,6 +4015,13 @@
     {
       "path": "governance/reviews/issue-146-2026-11-30-final-verification-review.md",
       "title": "Issue #146 (C1) final verification — independent review",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-146-2026-12-12-narrowed-hypotheses-review-1.md",
+      "title": "Issue #146 — narrowed C1 hypotheses: independent review 1",
       "instructions": [
         "AGENTS.md"
       ]
