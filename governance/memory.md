@@ -4,13 +4,14 @@
 
 - 2026-12-12, `main` `3d298f1` (no commits since 2026-12-01): live master plan is [#143](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/143), successor to #84 (historical); its body was refreshed on 2026-12-12. Entries below are dated history; revalidate issue, PR and check facts before use.
 - Active issue: C2 [#147](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/147) (#89 INT, #90 REQ, #91 DES). Flow E search merged in PR #174; Flow A intake of the 26 accepted candidates has not started (no branch or PR).
-- Sources: 64 registered, 58 `Verified`. Not verified: P-2024-02 (DORA 2024, #157), D-2025-05, D-2025-06, D-2026-04, S-2025-01 and M-1984-01 (`Needs re-verification`; M-1984-01 also `Needs re-review`).
+- Sources: 64 registered, 58 `Verified`. Not verified: P-2024-02 (DORA 2024, #157; `Brief in progress` / `Not started`); D-2025-05, D-2025-06, D-2026-04, S-2025-01 and M-1984-01 (each `Needs re-review` / `Needs re-verification`).
 - C1 verdicts: COD-1 and REV-1's review-process component `Provisional support`, certainty `Very low`; COD-2, REV-1 mechanism, REV-2, TST-1, TST-2 `Open`. No `Plausible / triangulated` verdict in the register.
 
 ## Active owners
 
 - #143 owns cross-issue order. #163 owns the research method (Phases 1–3 merged in PRs #167–#171; Phase 4 M3/M10 after C2; Phase 5 evaluation); #162 the verification pipeline document; #165 the per-node playbook; #88 the editorial umbrella.
 - Clusters: C1 #146 (#92–#94; open AC-1 node inventories and AC-5 plan update), C2 #147 (active), C3 #148 (#95–#97, #49), C4 #149 (#98, #99).
+- Open on 2026-12-12, not on `main`: draft PR #176 (narrowed C1 hypotheses, #146; two `Corrections required` reviews, corrections and a third review by a different model decided by the maintainer); [#177](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/177) (comprehension-asymmetry hypothesis, working ID HUM-3; position in #143 not assigned).
 - Follow-ups: #157 DORA 2024 brief (PDF unreachable); #143 comment of 2026-11-29 on aligning `evidence/documentary/terminology-provenance.md` with W2.
 - Paused: chapters 6–17 (#126–#132) until E2; site #74 / PR #75 until E1. Triage later: PRs #40–#42, #46 and #48–#51.
 
@@ -24,7 +25,7 @@
 
 ## Evidence
 
-- 2026-11-29: #136 closed (PR #150, independent review of PR #137 `Confirmed`, [record](reviews/issue-136-2026-11-28-independent-review.md)). R0 #145 closed (PRs #151, #154; 73 candidates). #153 closed (PRs #155, #156; 21 sources registered).
+- 2026-11-29: #136 closed (PR #150, independent review of PR #137 `Confirmed`, [record](reviews/issue-136-2026-11-28-independent-review.md)). R0 #145 closed (PRs #151, #154; 73 candidates). #153 closed (PRs #155, #156; 22 sources registered, 21 `Verified`; P-2024-02 remains under #157).
 - 2026-11-29 to 2026-11-30: C1 matrices (PR #159), final verification of 17 sources (#164), METR horizon and Chen–Stratton Flow C (#158; PRs #160, #161, #166).
 - 2026-11-30: #163 Phase 1 verification events and non-resetting register (#167), Phase 2a method texts (#168), Phase 2b direction and certainty with C1 summary of findings (#169), certainty floor (#170), C1 evidence gap map (#171).
 - 2026-12-01: C2 Flow E (#174): 25 queries, 68 candidates, routing 26 Accept for Flow A, 1 Hold, 37 Context only, 4 Reject ([report](reviews/issue-147-2026-12-01-c2-discovery-report.md)).

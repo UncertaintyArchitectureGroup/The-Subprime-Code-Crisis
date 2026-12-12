@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "3e18535ac052b9790019da026c8720a1ce3c7b70f91ed26cdf468ead5fbfd96b",
+    "digest": "66625e349fab778afcf593ec521e1e4d8fb3e63e9272d997228c39805d37d581",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -502,7 +502,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "94a5c700fa1594c42b995f88be542013c401bbf56cdea233a5db2a7a05fe2f13"
+        "sha256": "4d739f331f996ff3d175005f8a407f3b2a4544618583c2b5bb972ea7b70a135f"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
