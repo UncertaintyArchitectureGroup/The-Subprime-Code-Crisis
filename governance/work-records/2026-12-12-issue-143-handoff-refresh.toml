@@ -1,0 +1,18 @@
+record_version = 1
+title = "Issue #143: refresh the dated handoff to the state at main on 2026-12-12"
+primary_flow = "Approved procedure: handoff update under AGENTS.md (governance/memory.md at meaningful handoff), no Flow A-E"
+human_decision = "On 2026-12-12 the maintainer asked to update the plan and the handoff (\"Онови\") after a status report showed governance/memory.md was stale since 2026-11-29."
+# No independent review has been run on this PR. Human decision required before merge.
+independent_review = "Review unavailable"
+
+[changelog]
+decision = "Not required"
+reason = "Navigation handoff only: governance/memory.md is a dated hint, not current evidence; no rule, source state, verdict or report text changes."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "repository-architecture"]
+
+[synchronization.non_applicable]
+contributor-guidance = "No contributor rule or workflow text changes; the handoff is a navigation hint."
+history = "No material evolution of repository content; the handoff refresh is recorded on #143."
+repository-architecture = "No artifact role changed; Repository Intelligence regenerated for the changed memory file."

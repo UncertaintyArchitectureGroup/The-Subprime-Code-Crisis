@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "d60da889f982eb6f801fec4214ccd56b6a98a86cdce53d1751e89cf44db59ad7",
+    "digest": "847dc19ea298d0d515e6ba38997655beafef7a1cfbf62d95041aa9f1574a21eb",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -502,7 +502,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "a719bf3d02002b56c8ca4d07406bcebc3dcac65805d584e79c6076fcb2256cbe"
+        "sha256": "ed3772eae7efb3e2c8aeda70f2cf1ec090579291a09c75ddeb3d475bee9a7c7c"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -1538,6 +1538,11 @@
         "path": "governance/work-records/2026-12-01-issue-147-c2-discovery.toml",
         "identity_mode": "content",
         "sha256": "f9afff0081eb37d764fa4bf111cf04959805782fc65be0f7af9cd0c19c69f331"
+      },
+      {
+        "path": "governance/work-records/2026-12-12-issue-143-handoff-refresh.toml",
+        "identity_mode": "content",
+        "sha256": "acdf02a113088f381739ed4e4496db9869b9004b593dfe2c410e6f548be86ab6"
       },
       {
         "path": "governance/work-records/README.md",
@@ -5048,6 +5053,13 @@
     {
       "path": "governance/work-records/2026-12-01-issue-147-c2-discovery.toml",
       "title": "governance/work-records/2026-12-01-issue-147-c2-discovery.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-12-issue-143-handoff-refresh.toml",
+      "title": "governance/work-records/2026-12-12-issue-143-handoff-refresh.toml",
       "instructions": [
         "AGENTS.md"
       ]
