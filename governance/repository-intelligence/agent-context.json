@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "d60da889f982eb6f801fec4214ccd56b6a98a86cdce53d1751e89cf44db59ad7",
+    "digest": "5c0a6bdb0e7032376e71fd065fb9524b1bcf578c5c2bd1ae52f31fc8f217bf23",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -62,7 +62,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "f2ed2f1df1dc0ccf1b89e9e67553d371a94f8fc71cd69178148f154bd67ec63a"
+        "sha256": "af8db5862baaa715da5c85912b6d0869913cb72f8ae4c94e10c329f782321fc4"
       },
       {
         "path": "CITATION.cff",
@@ -1540,6 +1540,11 @@
         "sha256": "f9afff0081eb37d764fa4bf111cf04959805782fc65be0f7af9cd0c19c69f331"
       },
       {
+        "path": "governance/work-records/2026-12-12-issue-177-hum-3-card.toml",
+        "identity_mode": "content",
+        "sha256": "d4f59d57f440fecea41ca0513479c2f0d2da31a85aae6fcac17b791115b5110d"
+      },
+      {
         "path": "governance/work-records/README.md",
         "identity_mode": "content",
         "sha256": "23b6a23e11c7ef8791537c19f6d4b1161bf68208a0fdce39ace0e4168d1e3540"
@@ -1592,7 +1597,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "5c0a0751ea4440d71dd48e9a9d6139e5f7fbc1e24a400221d2fe6f081de5acd2"
+        "sha256": "456fa46feab8bf6506eaa94c19b52e6ee2847635e44b316429f4c522a2493c2b"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -5048,6 +5053,13 @@
     {
       "path": "governance/work-records/2026-12-01-issue-147-c2-discovery.toml",
       "title": "governance/work-records/2026-12-01-issue-147-c2-discovery.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-12-issue-177-hum-3-card.toml",
+      "title": "governance/work-records/2026-12-12-issue-177-hum-3-card.toml",
       "instructions": [
         "AGENTS.md"
       ]

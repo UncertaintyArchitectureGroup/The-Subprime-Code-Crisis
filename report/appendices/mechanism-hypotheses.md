@@ -132,7 +132,9 @@ dated successor assessments below; #4 adds the reviewed Shen–Tamkin skill-form
 study and a bounded immediate individual-learning assessment; #146 (C1) adds
 evidence matrices and a dated assessment to the Code, Review and Test cards on
 2026-11-29, which retains every earlier verdict in those cards and assigns no
-triangulated verdict. These are not systematic searches of every node.
+triangulated verdict. On 2026-12-12 #177 adds the cross-cutting card HUM-3 (comprehension
+asymmetry at nodes and handoffs) with three parts, each starting `Open`.
+These are not systematic searches of every node.
 No full-chain **Plausible — triangulated** verdict
 is assigned. Independent macro/micro evidence can justify that verdict when it
 fits the same scoped proposition, methods and contrary evidence have been assessed,
@@ -2156,7 +2158,7 @@ no pilot or data collection is planned.
 These cards inherit the common baseline, measurement and decision rules above.
 They connect node outcomes without turning one proxy into several findings.
 Their **2026-10-22 starting verdicts are Open** for both mechanism and proposed
-remedy; the existing evidence map supplies adjacent observations where named,
+remedy (HUM-3 was added on 2026-12-12 and starts `Open` on that date); the existing evidence map supplies adjacent observations where named,
 not a completed assessment of these causal links.
 
 ### MKT-1 — Extrapolation from task speed to delivery commitments
@@ -2266,6 +2268,125 @@ owners must assess human outcomes directly alongside justified service/cost
 tradeoffs. No direct study of sustained workload or exhaustion is assessed in this register. Owners:
 [Review #93](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/93)
 and [Operation #97](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/97).
+
+### HUM-3 — Comprehension asymmetry at nodes and handoffs
+
+**Origin and status.** Proposed by the maintainer on 2026-12-12 and owned by
+[#177](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/177).
+It names a candidate for the capability that H0-B and REV-1 leave unidentified:
+the rate at which a person can take in and verify output that someone else, or
+an AI tool, produced. It is a decomposition of a publicly discussed idea, not a
+first observation: "review becomes the bottleneck" is public since 2023
+([R0](../../governance/reviews/issue-145-2026-11-28-discovery-report.md)), and
+P-2026-12 states the review case directly. The card has three parts that can
+receive different answers. **Starting verdicts, 2026-12-12: Open** for each
+part. No evidence matrix is assessed yet; the sources named below are adjacent
+observations, not a completed assessment.
+
+**Part 1 — premise (volume per receiver).** *Prediction:* at a node or handoff
+where AI assistance is used upstream, the volume of new content that one
+accountable person must take in per unit of time rises. Measure it as new
+content per receiving person and period (for example changed lines, requirement
+items or test cases to check), independently of any queue or delay. *What would
+weaken it:* stable or lower volume per receiver under measured AI use, for
+example because changes get smaller or fewer are admitted.
+
+**Part 2 — mechanism and consequences (comprehension is the binding limit).**
+*Prediction:* where part 1 holds and no adequate substitute exists, the
+receiver's comprehension rate limits the node, and the team faces a forced
+choice among three observable responses: it waits longer, it checks less deeply
+per unit of content, or it hands checking to automation. A fourth outcome,
+unchanged waiting and depth with unchanged human coverage, is not expected.
+Shallower checking is then predicted to lower later independent understanding
+(the link to HUM-1) and detection (the links to REV-1 and TST-1). Define exposure
+as volume per receiver against active checking time; do not infer overload from
+a queue and then use the queue as confirmation.
+
+*Predictions that separate this card from REV-1,* written before any matrix row
+is assessed:
+
+1. The effect scales with the volume of new content, not with the number of
+   changes.
+2. Active checking time per unit of content falls as the size of a change
+   rises.
+3. The effect appears without a handoff, when a person checks their own
+   AI-assisted work.
+4. The effect is stronger where machine checking (compiler, types, tests) is
+   thinner. Requirements and design handoffs should show it more than code
+   that arrives with passing tests. An equal effect regardless of machine
+   checking weakens the mechanism.
+
+*Other explanations and what would weaken it:* full reading was never the
+actual baseline and existing practice or a working substitute absorbs the
+volume (ALT-1); teams adapt within a defined period (ALT-2); changed task mix
+or counting explains the volume (ALT-3); selection of adopters or concurrent
+changes explains the association (ALT-5). Preserved later understanding and
+detection under higher measured volume per receiver, at unchanged waiting,
+weakens this part in that setting.
+
+**Part 3 — remedy (verifiable compression).** *Prediction:* a specified way of
+reducing what the receiver must read improves intake time without lowering
+later understanding or detection, compared with the unchanged AI-assisted
+workflow and counting every displaced cost. "Compression" covers five different
+remedies, and each needs its own comparison (ALT-6b):
+
+| Remedy | What it changes | Known risk to test |
+| --- | --- | --- |
+| Smaller batches | Volume per handoff | More handoffs and coordination |
+| Automated tests or checks before handoff | Replaces reading with executable evidence | Tests generated with the code can share its assumptions (TST-1) |
+| AI-written summary or explanation | What the receiver reads | The receiver verifies the summary, not the artifact |
+| AI tools for the receiving role | The receiver's rate | Automation replaces human coverage without a check on ownership |
+| Verification returned to the author | Who checks | The work is displaced, not removed; the same asymmetry moves inside one role |
+
+A compressed representation counts as a remedy here only if it can be checked
+against the artifact (tests, invariants, a stated behaviour change). No
+durable gain sufficient to justify total effort, or a loss in understanding or
+detection, weakens the remedy tested.
+
+**Functions and outcomes.** Quality and ownership gates at every handoff
+(see [Review has two gates](../../governance/hypothesis-evaluation.md#review-has-two-gates)),
+knowledge transfer and the receiver's capacity. Actual baseline checking depth
+is unmeasured. Observe volume per receiver, active checking time, elapsed
+waiting, share of content covered by human and by automated checks, a delayed
+held-out explanation or diagnosis task, and escaped defects. Elapsed time is
+not active effort, and an approval is not an ownership result.
+
+**Handoffs to assess.** One line per handoff; each owning cluster fills its
+lines. `U` means unmeasured in registered sources.
+
+| Handoff (receiver) | Volume measure | Intake measure | Machine checking available | Registered observations | Owner |
+| --- | --- | --- | --- | --- | --- |
+| Self-check of AI-assisted work (author) | Generated content accepted per session | Delayed unassisted explanation or quiz | Varies | P-2026-05, P-2026-14, P-2026-15: lower immediate understanding with AI assistance in learning tasks | C1 [#146](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/146), HUM-1 |
+| Intent and requirements (product owner, analyst) | Requirement items or pages per reviewer | U | Little | None registered; C2 candidates are not yet taken in | C2 [#147](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/147) |
+| Design (architect, lead) | Design decisions or documents per reviewer | U | Little | None registered | C2 #147 |
+| Code to review (reviewer) | Changed lines and PRs per reviewer | Active review time per line; elapsed time is a proxy only | Compiler, types, tests | P-2025-11 and P-2026-12 (larger PRs; review load per reviewer about 2×); P-2026-04 (longer elapsed merge time); P-2026-16 (maintainer reports) | C1 #146 |
+| Review to test (tester) | Changes and test cases to assess per tester | U | Test suite | None registered | C1 #146 |
+| Integration, deployment, operation (operator) | Changes per release; alerts and diagnoses per operator | U | Pipelines, monitoring | None registered | C3 [#148](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/148) |
+| User outcomes and economics (owner) | Shipped changes to evaluate per decision | U | Product telemetry | None registered | C4 [#149](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/149) |
+
+**Adjacent observations and their limits (not an assessment).**
+
+- For part 1 the registered observations cover the code-to-review handoff
+  only. "At every node" is an extrapolation until each cluster fills its line.
+- For part 2 no registered source measures comprehension rate or active
+  checking time against volume. Reading Chen–Stratton (P-2026-04) as "wait
+  longer" and He et al. (P-2026-12) as "hand checking to automation" was done
+  after the results were known and is retrospective. He et al. also report
+  short-horizon quality proxies that are not worse, which fits ALT-1 as well.
+- Against a simple reading of part 2: in METR's internal exercise (P-2025-02)
+  scoring a PR was faster than implementing it. The asymmetry claimed here is
+  between generation time and comprehension time, which that exercise does not
+  measure.
+- For part 3: in Kaufman et al. (P-2026-13) generated comments gave no overall
+  accuracy benefit and lengthened responses (94.3 s with no comment against
+  105.3–114.5 s with one). This bears on prose explanations in one laboratory
+  task, not on the other four remedies.
+
+**Next.** [#177](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/177)
+owns the matrices from registered C1 sources, a bounded Flow E search, the gap
+map routing and the Flow A intake of accepted sources. Parts with no public
+test are routed to primary data or a new published study; no pilot or data
+collection is planned.
 
 ### DEBT-1 — Retained obligations and future change cost
 

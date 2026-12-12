@@ -1,0 +1,25 @@
+record_version = 1
+title = "Issue #177: cross-cutting hypothesis card HUM-3 (comprehension asymmetry at nodes and handoffs)"
+primary_flow = "Hypothesis definition under governance/hypothesis-evaluation.md: a new cross-cutting card with three parts, each starting Open; no Flow A-E source work, no matrix assessed and no source state change"
+human_decision = "On 2026-12-12 the maintainer proposed the hypothesis, asked for an issue with the research plan (#177) and approved the order of work that includes this card (\"Роби\"). Earlier the same day the maintainer approved a cross-cutting card with separate parts for mechanism and remedy, starting Open (\"Так оформи\")."
+# Independent review by a model other than Claude Fable 5.2 is pending on this head.
+independent_review = "Review unavailable"
+
+[changelog]
+decision = "Updated"
+reason = "Adds a hypothesis card to the register."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "reader-navigation", "doctrine", "repository-architecture", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
+
+[synchronization.non_applicable]
+governance = "No rule or playbook changes; the existing card, verdict and comparison rules are applied."
+contributor-guidance = "No contributor rule changes."
+reader-navigation = "README claim map and report chapters are not changed; HUM-3 is Open and carries no reader-facing claim yet."
+doctrine = "No principle, claim class or canonical term changed."
+repository-architecture = "No artifact role changed."
+source-registry = "No source state, Current use path or registry row changed (the register is not a Current use path under M2)."
+evidence = "No evidence brief changed."
+evidence-indexes = "No evidence classification or index changed."
+references = "No bibliography change."
+protocols = "No protocol text changed."

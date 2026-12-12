@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-12 — #177: cross-cutting card HUM-3 (comprehension asymmetry)
+
+- The maintainer proposed a cross-cutting hypothesis: at SDLC nodes and handoffs, AI output grows faster than a person can take it in and verify it. The register gains the card HUM-3 with three separately assessable parts (premise: volume per receiver; mechanism and consequences: comprehension as the binding limit, with a forced choice among waiting, shallower checking and automation; remedy: verifiable compression, five remedies each needing its own comparison). Each part starts `Open`; no matrix is assessed and no verdict changes.
+- The card records four predictions that separate it from REV-1 before any matrix row is assessed, a table of handoffs for clusters C1–C4 to fill, and adjacent observations with their limits. No source state changes. Research plan: #177.
+
 ## 2026-12-01 — #147: Flow E discovery search for C2
 
 - Flow E search for the C2 cluster (INT-1/2, REQ-1/2, DES-1/2) under a frozen strategy (`governance/reviews/issue-147-2026-12-01-c2-strategy.md`): 25 logged queries, a Candidate Register of 68 records and a discovery report. Routing: 26 Accept for Flow A, 1 Hold, 37 Context only, 4 Reject.
