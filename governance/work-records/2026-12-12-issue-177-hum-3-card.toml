@@ -2,7 +2,7 @@ record_version = 1
 title = "Issue #177: cross-cutting hypothesis card HUM-3 (comprehension asymmetry at nodes and handoffs)"
 primary_flow = "Hypothesis definition under governance/hypothesis-evaluation.md: a new cross-cutting card with three parts, each starting Open; no Flow A-E source work, no matrix assessed and no source state change"
 human_decision = "On 2026-12-12 the maintainer proposed the hypothesis, asked for an issue with the research plan (#177) and approved the order of work that includes this card (\"Роби\"). Earlier the same day the maintainer approved a cross-cutting card with separate parts for mechanism and remedy, starting Open (\"Так оформи\")."
-# Independent review by a model other than Claude Fable 5.2 is pending on this head.
+# Independent review 1 (Claude Opus 5.5, clean session, head 85ff598): Corrections required, seven blocking and five non-material findings; correction round 1 applied (governance/reviews/issue-177-2026-12-12-hum-3-card-review-1.md). Repeat review of the delta pending.
 independent_review = "Review unavailable"
 
 [changelog]
@@ -18,7 +18,7 @@ contributor-guidance = "No contributor rule changes."
 reader-navigation = "README claim map and report chapters are not changed; HUM-3 is Open and carries no reader-facing claim yet."
 doctrine = "No principle, claim class or canonical term changed."
 repository-architecture = "No artifact role changed."
-source-registry = "No source state, Current use path or registry row changed (the register is not a Current use path under M2)."
+source-registry = "No source state, Current use path or registry row changed (the register is already listed in Current use for every source named; under M2 it is a non-resetting path, and no matrix row is added)."
 evidence = "No evidence brief changed."
 evidence-indexes = "No evidence classification or index changed."
 references = "No bibliography change."

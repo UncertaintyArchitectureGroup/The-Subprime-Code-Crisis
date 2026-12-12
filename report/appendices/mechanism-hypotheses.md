@@ -132,9 +132,9 @@ dated successor assessments below; #4 adds the reviewed Shen–Tamkin skill-form
 study and a bounded immediate individual-learning assessment; #146 (C1) adds
 evidence matrices and a dated assessment to the Code, Review and Test cards on
 2026-11-29, which retains every earlier verdict in those cards and assigns no
-triangulated verdict. On 2026-12-12 #177 adds the cross-cutting card HUM-3 (comprehension
-asymmetry at nodes and handoffs) with three parts, each starting `Open`.
-These are not systematic searches of every node.
+triangulated verdict. These are not systematic searches of every node. On 2026-12-12 #177 adds the
+cross-cutting card HUM-3 (comprehension asymmetry at nodes and handoffs) with
+three parts, each starting `Open`; this adds a card and assesses no evidence.
 No full-chain **Plausible — triangulated** verdict
 is assigned. Independent macro/micro evidence can justify that verdict when it
 fits the same scoped proposition, methods and contrary evidence have been assessed,
@@ -2276,53 +2276,82 @@ and [Operation #97](https://github.com/UncertaintyArchitectureGroup/The-Subprime
 It names a candidate for the capability that H0-B and REV-1 leave unidentified:
 the rate at which a person can take in and verify output that someone else, or
 an AI tool, produced. It is a decomposition of a publicly discussed idea, not a
-first observation: "review becomes the bottleneck" is public since 2023
-([R0](../../governance/reviews/issue-145-2026-11-28-discovery-report.md)), and
+first observation: that coding gains leave the constraint elsewhere in
+delivery is public since at least 2023, and the review-specific form ("AI that
+codes faster than humans can review") is located from 2025
+([R0](../../governance/reviews/issue-145-2026-11-28-discovery-report.md));
 P-2026-12 states the review case directly. The card has three parts that can
 receive different answers. **Starting verdicts, 2026-12-12: Open** for each
-part. No evidence matrix is assessed yet; the sources named below are adjacent
-observations, not a completed assessment.
+part. No evidence matrix is assessed yet; its evidence matrices, test type,
+context–mechanism–outcome fields and system links are pending under #177
+(AC-3, AC-5), as for a card pending application under the evidence matrix
+rule. The sources named below are adjacent observations, not a completed
+assessment.
 
 **Part 1 — premise (volume per receiver).** *Prediction:* at a node or handoff
 where AI assistance is used upstream, the volume of new content that one
 accountable person must take in per unit of time rises. Measure it as new
 content per receiving person and period (for example changed lines, requirement
-items or test cases to check), independently of any queue or delay. *What would
-weaken it:* stable or lower volume per receiver under measured AI use, for
-example because changes get smaller or fewer are admitted.
+items or test cases to check), independently of any queue or delay. Compare
+the same handoff before and after the measured AI use, or with a comparable
+handoff without it, over a period the owning task sets before testing. *What
+would weaken it:* stable or lower volume per receiver under measured AI use,
+for example because changes get smaller or fewer are admitted. *Other
+explanations:* changed task mix, scope or counting, not AI-assisted production,
+explains the higher volume (ALT-3); who adopts AI, or a concurrent change in
+staffing or review policy, explains the association (ALT-5).
 
 **Part 2 — mechanism and consequences (comprehension is the binding limit).**
-*Prediction:* where part 1 holds and no adequate substitute exists, the
-receiver's comprehension rate limits the node, and the team faces a forced
-choice among three observable responses: it waits longer, it checks less deeply
-per unit of content, or it hands checking to automation. A fourth outcome,
-unchanged waiting and depth with unchanged human coverage, is not expected.
-Shallower checking is then predicted to lower later independent understanding
-(the link to HUM-1) and detection (the links to REV-1 and TST-1). Define exposure
-as volume per receiver against active checking time; do not infer overload from
-a queue and then use the queue as confirmation.
+*Prediction:* where part 1 holds and, before the volume rose, no substitute
+had been shown to supply the checking function (judged from the workflow, not
+from the later outcome), the receiver's comprehension rate limits the node, and
+the team shows at least one of four observable responses: it waits longer, it
+checks less deeply per unit of content, it hands checking to automation, or the
+receiver spends more active checking time taken from other work or hours
+(displaced work; the link to HUM-2). A fifth outcome, unchanged waiting, depth,
+human coverage and active checking time per receiver under higher volume, is
+not expected. Shallower checking is then predicted to lower later independent
+understanding (the link to HUM-1) and detection (the links to REV-1 and TST-1).
+Follow later understanding and detection over a follow-up period set before
+testing. Define exposure as volume per receiver against the checking time
+available to that receiver, recorded from duties and schedules before the
+outcomes are measured. Active checking time per unit of content is an outcome
+(the "checks less deeply" response), not part of the exposure. Do not infer
+overload from a queue, or from shallower checking, and then use it as
+confirmation.
 
 *Predictions that separate this card from REV-1,* written before any matrix row
 is assessed:
 
-1. The effect scales with the volume of new content, not with the number of
-   changes.
+1. The part 2 responses scale with the volume of new content per receiver,
+   not with the number of changes: at an equal count of changes, more content
+   gives more waiting or shallower checking. A per-change queue (REV-1's
+   reading) predicts that the count matters at equal content.
 2. Active checking time per unit of content falls as the size of a change
-   rises.
+   rises, more steeply under higher volume per receiver than in the same
+   teams' baseline before the measured AI use, and changes checked at the
+   lower rate show lower later detection or understanding. The same slope in
+   the baseline without that later loss fits ALT-1 (full reading was never the
+   baseline) and does not separate this card from it.
 3. The effect appears without a handoff, when a person checks their own
-   AI-assisted work.
+   AI-assisted work. This separates the card from REV-1, not from HUM-1: to
+   separate it from HUM-1, the loss of understanding should rise with the
+   volume of generated content accepted per unit of time, at equal delegation
+   of practice.
 4. The effect is stronger where machine checking (compiler, types, tests) is
    thinner. Requirements and design handoffs should show it more than code
    that arrives with passing tests. An equal effect regardless of machine
    checking weakens the mechanism.
 
 *Other explanations and what would weaken it:* full reading was never the
-actual baseline and existing practice or a working substitute absorbs the
-volume (ALT-1); teams adapt within a defined period (ALT-2); changed task mix
-or counting explains the volume (ALT-3); selection of adopters or concurrent
-changes explains the association (ALT-5). Preserved later understanding and
-detection under higher measured volume per receiver, at unchanged waiting,
-weakens this part in that setting.
+actual baseline and existing practice, spare capacity or a working substitute
+absorbs the volume (ALT-1); teams adapt within a defined period (ALT-2);
+selection of adopters or concurrent changes explains the association between
+volume and the observed response (ALT-5). Preserved later understanding and
+detection under higher measured volume per receiver, at unchanged waiting and
+unchanged active checking time per receiver, weakens this part in that
+setting. If active checking time rose, the volume was absorbed by displaced
+work, which is a cost and does not weaken it.
 
 **Part 3 — remedy (verifiable compression).** *Prediction:* a specified way of
 reducing what the receiver must read improves intake time without lowering
@@ -2338,8 +2367,11 @@ remedies, and each needs its own comparison (ALT-6b):
 | AI tools for the receiving role | The receiver's rate | Automation replaces human coverage without a check on ownership |
 | Verification returned to the author | Who checks | The work is displaced, not removed; the same asymmetry moves inside one role |
 
-A compressed representation counts as a remedy here only if it can be checked
-against the artifact (tests, invariants, a stated behaviour change). No
+Part 3 predicts a benefit only for representations that can be checked against
+the artifact (tests, invariants, a stated behaviour change). A representation
+that cannot, such as a prose summary, is still tested; the prediction for it
+is that verification moves onto the summary, and a demonstrated benefit from
+it would weaken that prediction. No
 durable gain sufficient to justify total effort, or a loss in understanding or
 detection, weakens the remedy tested.
 
@@ -2356,10 +2388,10 @@ lines. `U` means unmeasured in registered sources.
 
 | Handoff (receiver) | Volume measure | Intake measure | Machine checking available | Registered observations | Owner |
 | --- | --- | --- | --- | --- | --- |
-| Self-check of AI-assisted work (author) | Generated content accepted per session | Delayed unassisted explanation or quiz | Varies | P-2026-05, P-2026-14, P-2026-15: lower immediate understanding with AI assistance in learning tasks | C1 [#146](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/146), HUM-1 |
+| Self-check of AI-assisted work (author) | Generated content accepted per session | Delayed unassisted explanation or quiz | Varies | P-2026-05, P-2026-15: lower immediate understanding with AI assistance than without, in learning tasks (P-2026-15 also at 48 hours); P-2026-14: lower comprehension of one's own code with an editing agent than with a restricted chatbot. HUM-1 predicts these results without a volume mechanism, so they cannot separate the two cards | C1 [#146](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/146), HUM-1 |
 | Intent and requirements (product owner, analyst) | Requirement items or pages per reviewer | U | Little | None registered; C2 candidates are not yet taken in | C2 [#147](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/147) |
 | Design (architect, lead) | Design decisions or documents per reviewer | U | Little | None registered | C2 #147 |
-| Code to review (reviewer) | Changed lines and PRs per reviewer | Active review time per line; elapsed time is a proxy only | Compiler, types, tests | P-2025-11 and P-2026-12 (larger PRs; review load per reviewer about 2×); P-2026-04 (longer elapsed merge time); P-2026-16 (maintainer reports) | C1 #146 |
+| Code to review (reviewer) | Changed lines and PRs per reviewer | Active review time per line; elapsed time is a proxy only | Compiler, types, tests | P-2026-12: PRs per reviewer about 2× (3.1× PR volume against a 1.5× reviewer pool; a descriptive organisation-level series of total PR volume, not volume attributed to AI, and a count of changes, not content) and median PR size 35 → 61 lines; P-2025-11: average PR size +154% with adoption (vendor telemetry); P-2026-04: longer elapsed merge time relative to not-yet-adopters, with upward pre-adoption drift (waiting, not volume); P-2026-16: self-reported higher contribution volume and longer review time, with solo maintainers reporting reduced review time about as often as an increase | C1 #146 |
 | Review to test (tester) | Changes and test cases to assess per tester | U | Test suite | None registered | C1 #146 |
 | Integration, deployment, operation (operator) | Changes per release; alerts and diagnoses per operator | U | Pipelines, monitoring | None registered | C3 [#148](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/148) |
 | User outcomes and economics (owner) | Shipped changes to evaluate per decision | U | Product telemetry | None registered | C4 [#149](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/149) |

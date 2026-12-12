@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "5c0a6bdb0e7032376e71fd065fb9524b1bcf578c5c2bd1ae52f31fc8f217bf23",
+    "digest": "19675b7c9ea55948b7ce4e8ffc176a104e12be3ada7e4534bc29336ec7724269",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -990,6 +990,11 @@
         "sha256": "89d7e3cb770a31f114109827d89aa357aad12ad5ff4dead8b0703ac8ce2eb28a"
       },
       {
+        "path": "governance/reviews/issue-177-2026-12-12-hum-3-card-review-1.md",
+        "identity_mode": "content",
+        "sha256": "7a7a6716556ef2d32c7235e702b9b6802df7634e0151b222992cc1101fe322a6"
+      },
+      {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
         "identity_mode": "content",
         "sha256": "9887da42ea614c861d594eb26a8aec57a9bd0458fd8a4ff2365e61c3fa422a33"
@@ -1542,7 +1547,7 @@
       {
         "path": "governance/work-records/2026-12-12-issue-177-hum-3-card.toml",
         "identity_mode": "content",
-        "sha256": "d4f59d57f440fecea41ca0513479c2f0d2da31a85aae6fcac17b791115b5110d"
+        "sha256": "a6bc622db966e4eb3d6d5053de01f42b6a88ca846b636868b774d7d70f8f8d02"
       },
       {
         "path": "governance/work-records/README.md",
@@ -1597,7 +1602,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "456fa46feab8bf6506eaa94c19b52e6ee2847635e44b316429f4c522a2493c2b"
+        "sha256": "ec6e36474ef51337b698b29a35fcc167857110ea79e5b13e8ad5fb04ab83e930"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -4283,6 +4288,13 @@
     {
       "path": "governance/reviews/issue-163-2026-11-30-phase3-gap-map-review-2.md",
       "title": "Issue #163 Phase 3 gap map — independent review 2 (head 5803559)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-12-hum-3-card-review-1.md",
+      "title": "Issue #177 — HUM-3 card: independent review 1 and correction round 1",
       "instructions": [
         "AGENTS.md"
       ]
