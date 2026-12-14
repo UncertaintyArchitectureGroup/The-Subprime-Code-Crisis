@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "539b1a6402a6d9db30254f29dee724bafc663d5a844f0dc928c07e09cc7dc851",
+    "digest": "4ab17cbd3d2f3f56b807070475f71ee6480df50c8fa844ff7c2023d444a37ac2",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -62,7 +62,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "f5ba5611b89ec15fd9997f2cd8bd927df0c57c1d1349d7729828d9b9bd27cc37"
+        "sha256": "ad9e14fa8cd4d82cd1dd1976ce637f85c6787126f920f349af25b206cd569732"
       },
       {
         "path": "CITATION.cff",
@@ -97,7 +97,7 @@
       {
         "path": "REFERENCES.md",
         "identity_mode": "content",
-        "sha256": "2cac187f2de1cc40e24a28aecc5549f25b606cbbfe569a16104d3d5ac757e02b"
+        "sha256": "abebd1b03cc915455a272720618a2572b0b374f217b288b3418d6de5ccab38cc"
       },
       {
         "path": "SCOPE.md",
@@ -127,7 +127,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "a9d78f5816e06397b361d6be8f566d2edf25c619ecb12fd1afb7a187ff41a694"
+        "sha256": "b80211658ef959eaa353d28d76e06a5d010614e4116c1ed68621cfa0c7ae8000"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -340,6 +340,11 @@
         "sha256": "d4ce994e9220b5b87d53ab4cb7fd37ec62629c716f4a2165f0c66d1504e95304"
       },
       {
+        "path": "evidence/primary/2026-agarwal-spec-driven-development-practice.md",
+        "identity_mode": "content",
+        "sha256": "9f74351659c7d1bf07944b3045785469d492e9e708eeaf33c5a7a3c29089ec50"
+      },
+      {
         "path": "evidence/primary/2026-ai-impacts-skill-formation.md",
         "identity_mode": "content",
         "sha256": "8fc2d5be818a92bbecdc5df383118088c736cdff5f8fa3e365edc4c1b5fc5b36"
@@ -432,7 +437,7 @@
       {
         "path": "evidence/primary/README.md",
         "identity_mode": "content",
-        "sha256": "1e944e7bab971cb17c7f07e26bd1978ca6a228cdadc971b9c322d32a77939969"
+        "sha256": "dad74b1d8f61a43c78409ac66f62f9cea0ab23098ff8a465e36fefa8e242ec83"
       },
       {
         "path": "evidence/secondary/2023-boeckeler-genai-delivery.md",
@@ -893,6 +898,11 @@
         "path": "governance/reviews/issue-147-2026-12-12-c2-intake-batch-2-review-2.md",
         "identity_mode": "content",
         "sha256": "93f141ee72873ca219274faa90f20d67dc43ac8940b4fc47f66a2e779814da16"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-14-c2-intake-batch-3-implementation.md",
+        "identity_mode": "content",
+        "sha256": "588e988b10852c08523f81937c9df4e28e8d22cd3f8f353a51fd00b55c2a33fc"
       },
       {
         "path": "governance/reviews/issue-153-2026-11-29-batch-b-implementation.md",
@@ -1613,6 +1623,11 @@
         "path": "governance/work-records/2026-12-12-issue-147-c2-intake-batch-2.toml",
         "identity_mode": "content",
         "sha256": "83646630f159a0eee564747b860653c82b755a740c5a0da021dd2a1da6becde8"
+      },
+      {
+        "path": "governance/work-records/2026-12-14-issue-147-c2-intake-batch-3.toml",
+        "identity_mode": "content",
+        "sha256": "c27be750c2e42a17af44f5ceeb253b6561d28954b9ca1e25e13b2a56ae0935a7"
       },
       {
         "path": "governance/work-records/README.md",
@@ -2761,6 +2776,17 @@
       "brief_path": "evidence/primary/2026-onagh-specification-explicitness.md"
     },
     {
+      "id": "P-2026-20",
+      "path": "evidence/SOURCES.md",
+      "source": "Agarwal, Singhal, Macvean, Vasilescu & Breaux, [*Spec-Driven Development as Prescribed and as Practiced*](https://arxiv.org/abs/2608.25202v5), arXiv v5, 16 November 2026 (v1: 25 August 2026); preprint",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "In progress",
+      "last_verified": "—",
+      "can_support": "Descriptive mixed-methods study (21 interviews, 154 coded Reddit records, 266 repositories): how spec-driven development is practised with agents, with reported costs, drift and decay; in the sample 81.5% of spec files have one recorded commit and 98.3% one author; no outcome or comparison group, so no effect of the practice",
+      "current_use": "`REFERENCES.md`",
+      "brief_path": "evidence/primary/2026-agarwal-spec-driven-development-practice.md"
+    },
+    {
       "id": "D-2022-01",
       "path": "evidence/SOURCES.md",
       "source": "Eirini Kalliamvakou / GitHub, Research: quantifying GitHub Copilot’s impact on developer productivity and happiness; publication/version qualifications in brief",
@@ -3520,6 +3546,13 @@
     {
       "path": "evidence/primary/2026-agarwal-agent-adoption.md",
       "title": "Agarwal: agent adoption, activity and code structure",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "evidence/primary/2026-agarwal-spec-driven-development-practice.md",
+      "title": "Agarwal, Singhal et al.: spec-driven development as prescribed and as practised",
       "instructions": [
         "AGENTS.md"
       ]
@@ -4297,6 +4330,13 @@
     {
       "path": "governance/reviews/issue-147-2026-12-12-c2-intake-batch-2-review-2.md",
       "title": "Issue #147, C2 intake batch 2 — independent review 2 (repeat)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-14-c2-intake-batch-3-implementation.md",
+      "title": "Issue #147, C2 intake batch 3 — Flow A implementation record",
       "instructions": [
         "AGENTS.md"
       ]
@@ -5305,6 +5345,13 @@
     {
       "path": "governance/work-records/2026-12-12-issue-147-c2-intake-batch-2.toml",
       "title": "governance/work-records/2026-12-12-issue-147-c2-intake-batch-2.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-14-issue-147-c2-intake-batch-3.toml",
+      "title": "governance/work-records/2026-12-14-issue-147-c2-intake-batch-3.toml",
       "instructions": [
         "AGENTS.md"
       ]

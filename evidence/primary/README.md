@@ -53,6 +53,7 @@ This directory contains evidence briefs for original empirical studies.
 - **P-2026-17** — [Broccia et al.: requirements inspection with ChatGPT](2026-broccia-llm-requirements-inspection.md). Student crossover; lower smell detection with ChatGPT (intervals overlap), no credible time difference.
 - **P-2026-18** — [Tufano et al.: test generation from a self-written contract](2026-tufano-spec-driven-test-generation.md). Vendor-run; higher bug detection at four and five runs for 1.38× tokens; quality claims rest on an LLM judge.
 - **P-2026-19** — [Onagh and Nayebi: specification explicitness and LLM-generated code](2026-onagh-specification-explicitness.md). Randomised; fuller template roughly halves hidden-test failures; over-confidence without written obligations; no time data.
+- **P-2026-20** — [Agarwal, Singhal et al.: spec-driven development as practised](2026-agarwal-spec-driven-development-practice.md). Descriptive; agent-drafted specs read partially and rarely revised; reported planning cost, drift and decay; no outcome measured.
 
 ## Inclusion criteria
 

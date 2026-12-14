@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-14 — #147: C2 source intake, batch 3 (Requirements)
+
+- Register C2 candidate K19 as P-2026-20 (Agarwal, Singhal et al., spec-driven development as practised) with an evidence brief, index entry and bibliography entry. Each finding in the brief carries a locator and a verbatim quote, ahead of the method change approved in #181.
+- The study is descriptive: practitioners report more reliable agent work that they cannot separate from model improvement, higher planning and reading cost, and divergence between specification and code; it measures no defect, rework or delivery outcome.
+- `Reviewed brief` with integration audit `In progress`; `Verified` is not proposed here. No verdict, matrix row, report text or protocol changed. Candidate K39 stays unregistered until its publisher's host can be reached.
+
 ## 2026-12-12 — #147: C2 source intake, batch 2 (Requirements)
 
 - Register three more C2 candidates routed "Accept for Flow A", with evidence briefs, index entries and bibliography entries: P-2025-16 (Pasquale et al.), P-2026-18 (Tufano et al.) and P-2026-19 (Onagh and Nayebi).

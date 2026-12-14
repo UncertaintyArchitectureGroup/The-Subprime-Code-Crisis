@@ -1,0 +1,141 @@
+# Issue #147, C2 intake batch 3 — Flow A implementation record
+
+Date: 2026-12-14. Owning issue: [#147](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/147).
+Owner plan: [#143](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/143).
+Branch `issue-147-c2-intake-batch-3`, stacked on batch 2 (branch
+`issue-147-c2-intake-batch-2`, head `03cbe3c`, draft PR #180), which is stacked
+on batch 1 (draft PR #179, base `origin/main` `3d298f1`). Input: the
+[C2 Candidate Register](issue-147-2026-12-01-c2-candidates.json). Model: the
+[batch 2 implementation record](issue-147-2026-12-12-c2-intake-batch-2-implementation.md).
+
+This is the author's record, written before independent review. It does not
+state that anything is reviewed, verified, merged or ready for merge.
+
+## Start-of-work declaration
+
+- Active issue and live master plan: #147 (C2); #143.
+- Maintainer approval: as for batches 1 and 2 (maintainer's instruction of
+  2026-12-12 in the project thread: Flow A intake of the 26 accepted C2
+  candidates in reviewed batches). The maintainer's decision of 2026-12-14
+  recorded in [#181](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/181)
+  lets source intake continue while the method is revised, and postpones new
+  matrices and verdicts until its phase 2.
+- Selected primary flow: **Flow A — Add source**, for one object.
+- Files in scope: one new brief under `evidence/primary/`;
+  `evidence/SOURCES.md`; `evidence/primary/README.md`; `REFERENCES.md`;
+  `CHANGELOG.md`; this record; the work record
+  `governance/work-records/2026-12-14-issue-147-c2-intake-batch-3.toml`; RI
+  output.
+- Source IDs in scope: P-2026-20.
+- Evidence review required: Yes. Integration audit required: Yes; started
+  here, not completed to `Verified`.
+- Content synchronization assessment required: Yes.
+- Independent reviewer available: Yes, a different model (Claude Opus 5.5) in a
+  clean session.
+- Substantive-change discussion potentially required: No finding touched a
+  report claim, verdict, protocol, map or attribution text.
+
+Out of scope: report text, hypothesis cards, verdicts, evidence matrices,
+protocols, maps and `governance/memory.md`.
+
+## Batch choice and what is deferred
+
+Batch 3 was planned as the pair K19 and K39 on spec-driven development. It
+holds K19 only. K39 (ESEM 2026, DOI 10.4230/LIPIcs.ESEM.2026.84) resolves to
+`drops.dagstuhl.de`, which the session's network policy does not allow; no
+preprint was found on arXiv. A request to allow the host was put to the
+maintainer on 2026-12-12 and was not answered before this record. K39 stays a
+candidate and is not registered from secondary descriptions.
+
+## Duplicate and version check against the registry
+
+No registered source has arXiv identifier 2608.25202, the title, or the term
+"SpecMine". The surname Agarwal and the name Vasilescu occur in P-2026-02,
+P-2025-12 and P-2026-12: different papers, the same research group. The brief
+carries an independence note for later matrix work.
+
+## Access method and its limits
+
+- arXiv abstract page and v5 PDF fetched with `curl` on 2026-12-12 into a
+  directory of their own; converted with `pdftotext` in layout mode and in
+  reading order. sha256 prefix of the PDF: `39b2f4d75267d0e6`; 31 pages.
+- Read in full: sections I to IX. Read in part: Appendix B (sample
+  construction, pull requests, LLM judging), Appendix D (authorship and
+  revision). Not read: the remaining appendices (tool documentation table,
+  normalisation rules, prompts beyond their opening, per-community counts,
+  codebook, participant-to-claim table), earlier versions, the replication
+  package and the dataset.
+- Figures 2 to 6 were read only through their text layer; no figure value is
+  used in the brief except the file counts printed beside Figure 2.
+
+## Per-source record
+
+| Candidate | Source ID and brief | Reviewed object | Opened | sha256 prefix | States |
+| --- | --- | --- | --- | --- | --- |
+| K19 | P-2026-20, `evidence/primary/2026-agarwal-spec-driven-development-practice.md` | arXiv v5, 2026-11-16 | Abstract page; v5 PDF text (31 pages), main text in full | `39b2f4d75267d0e6` | Reviewed brief / In progress / — |
+
+### Differences from the C2 Candidate Register found in this review
+
+- Version: the register gives "arXiv v4, 16 October 2026 (submitted 27 August
+  2026)". arXiv lists v4 as 15 October 2026 (UTC), a later v5 of 16 November
+  2026, and v1 as 25 August 2026; 27 August is v2. The reviewed object is v5.
+- Counts: the register's "1,497 Reddit records (154 coded)", 21 interviews,
+  470,795 files in 73,030 repositories, 77.6%, 81.5%, 266 repositories with
+  36,890 files and the OpenSpec share of 78.4% are confirmed in v5.
+- Added: 99 of the 154 coded Reddit records were relevant to the practice;
+  98.3% of spec files have one recorded author and 68.5% of inline comments
+  on specs are by bots; the authors state that commit counts cannot show
+  decay; no agreement statistic for the coding and no reported comparison of
+  the LLM judge with human labels in the parts read.
+
+## Decisions and judgment calls
+
+1. **Classification and ID.** Primary empirical research, descriptive. ID
+   P-2026-20: year of first submission and the next free number after batch 2.
+   File name by first author; the two first authors contributed equally.
+2. **States.** `Reviewed brief` / `In progress` / —, as in batches 1 and 2.
+3. **Locator and quote per finding.** The brief gives each finding a section
+   and finding locator and a verbatim quote, anticipating E7 of #181. The
+   quote check script confirms that every quotation occurs in the extracted
+   text; `tools/claim_check.py` does not exist yet.
+4. **Directions.** REQ-2 and ALT-6b are `Cannot distinguish`: the source has
+   no outcome and no comparison group, and its benefit and cost statements are
+   reports. TST-1 and REQ-1 are `Context`. No matrix row is written; under
+   #181 new matrices wait for phase 2 of the method change.
+5. **Abstract against body.** The abstract's "reported more reliable agent
+   behavior alongside greater planning and review costs" matches Findings 7
+   and 9; the brief adds the participants' own caveat on attribution.
+6. **Conflict of interest** marked Minor: one Google author and a Google gift
+   beside public funding. The paper does not say whether a studied tool is
+   Google's, and the brief does not assert it.
+
+## Repository-wide search and claim-to-source trace
+
+Search on 2026-12-14 with `git grep` at `7ef572e` over `report/`, `README.md`,
+`protocols/`, `REFERENCES.md`, `evidence/`, `TERMINOLOGY_AND_ATTRIBUTION.md`,
+`GLOSSARY.md` and `DOCTRINE.md` for "2608.25202", "SpecMine", "Singhal" and
+"as Prescribed and as Practiced": no hit.
+
+| Claim ID | Repository text | Location | Source result | Relationship | Action |
+| --- | --- | --- | --- | --- | --- |
+| T147B3-1 | One new bibliography entry | `REFERENCES.md` | The brief | Direct | Added in this commit |
+| T147B3-2 | One registry row with a "Can support" summary | `evidence/SOURCES.md` | The brief | Direct | Added in this commit |
+| T147B3-3 | One index entry | `evidence/primary/README.md` | The brief | Direct | Added in this commit |
+
+No report chapter, README table, map, hypothesis card, protocol or attribution
+text uses the source. **Protocol outcome: No protocol change.**
+
+### Numbers recomputed (script)
+
+```text
+K19: 8+13 = 21; 99/154 = 64.3%; 6,644+3,089+135+19,067 = 28,935;
+     28,935/36,890 = 78.4%; 19,067/6,644 = 2.87; (165+71)/279 = 84.6%;
+     266/85,300 = 0.31%
+```
+
+## Open items
+
+- K39 once `drops.dagstuhl.de` is reachable; then the Intent and Design
+  candidates.
+- Matrices and verdicts for C2 wait for phase 2 of #181.
+- One final-verification PR for the whole C2 intake.
