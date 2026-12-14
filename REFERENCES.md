@@ -233,7 +233,7 @@ A source appearing here is not automatically peer reviewed, independently valida
 ### P-2026-20 — Spec-driven development with agents as practised
 
 - Agarwal, Singhal, Macvean, Vasilescu & Breaux. [*Spec-Driven Development as Prescribed and as Practiced*](https://arxiv.org/abs/2608.25202v5). arXiv v5, 16 November 2026 (v1: 25 August 2026); preprint.
-- [Evidence brief](evidence/primary/2026-agarwal-spec-driven-development-practice.md) records that the study is descriptive, that benefits and costs are practitioner reports which participants could not separate from model improvement, and that file counts cannot show specification decay.
+- [Evidence brief](evidence/primary/2026-agarwal-spec-driven-development-practice.md) records that the study is descriptive, that benefits and costs are practitioner reports which participants could not separate from model improvement, and that commit counts cannot show specification decay.
 
 ## Primary documentary sources
 

@@ -17,8 +17,9 @@ Registered and briefed under Flow A in [#147](https://github.com/UncertaintyArch
 Evidence review is **Reviewed brief**. Integration audit is **In progress**:
 this PR does not propose `Verified`; final verification is left to a separate
 PR at the end of the C2 intake. The front-matter value
-`independent_review = "Corrections required"` is a pre-review placeholder and
-records no reviewer finding. See the
+`independent_review = "Corrections required"` records the outcome of
+[independent review 1](../../governance/reviews/issue-147-2026-12-14-c2-intake-batch-3-review-1.md);
+its findings are applied in this text and await a repeat review. See the
 [batch 3 implementation record](../../governance/reviews/issue-147-2026-12-14-c2-intake-batch-3-implementation.md).
 
 Each finding below carries a locator and a verbatim quote, as the method
@@ -57,8 +58,10 @@ content (RQ1), workflows (RQ2), observed benefits (RQ3), challenges (RQ4).
   records kept after filtering; 154 coded, 99 of them relevant to SDD practice.
 - **Interviews (§III-B).** 21 practitioners (8 tool makers, 13 tool users),
   recruited through LinkedIn, Reddit and GitHub; May to September 2026; 39 to
-  106 minutes. Each source was first coded by one author; "we did not compute
-  inter-rater agreement".
+  106 minutes.
+- **Coding.** Each source was first coded by one author (§VI-A); the Reddit
+  records were coded in two batches by two coders, with 47 records in both.
+  §III, Trustworthiness: "we did not compute inter-rater agreement".
 - **Repositories (§III-C).** SpecMine: 470,795 spec files in 73,030 public
   GitHub repositories found by file name in July 2026. The analysed sample is
   266 repositories and 36,890 files after five filters (named tool, at least
@@ -66,19 +69,22 @@ content (RQ1), workflows (RQ2), observed benefits (RQ3), challenges (RQ4).
   commits). OpenSpec supplies 78.4% of the sample's files.
 - **Content labels.** An LLM (gemini-2.5-pro) labelled a stratified sample of
   1,000 documents for requirements, implementation detail and kind of work.
-  The validation reported in the passage read is that the model's supporting
-  quotes occur in the documents; no comparison with human labels was found in
-  the parts read.
-- **Scope the authors set.** Benefits and challenges (RQ3, RQ4) "rest on the
-  qualitative sources alone".
+  The paper reports no comparison of these labels with human labels; its only
+  check is that the model's supporting quotes occur in the documents (Appendix
+  B: "the cited quotes match the source text for 98.3% of content labels and
+  99.4% of work labels").
+- **Scope the authors set (§III).** The repository sample does not measure
+  effort, perceptions or reasons, so "the remaining findings on benefits and
+  all findings on challenges (RQ3 and RQ4) rest on the qualitative sources
+  alone"; only Finding 6 on benefits has repository context.
 
 ## Directly observed findings
 
 Repository measurements:
 
-- **Specs mostly contain implementation detail.** Locator: §IV-A, Finding 1.
+- **Most specs include implementation detail (LLM-judged).** Locator: §IV-A, Finding 1.
   Quote: "files (77.6%) contain implementation detail, including 58.2% wherein
-  that material occupies a section or more". These are LLM-judged shares.
+  that material occupies a section or more".
 - **Specs are written mainly for new features.** Locator: §IV-B, Finding 2.
   Quote: "We estimate that 82.0% of specs describe new features".
 - **Recorded review by people is thin.** Locator: §IV-B, Finding 3. Quote:
@@ -106,7 +112,9 @@ Practitioner reports (interviews and Reddit; no measurement):
   Locator: §IV-C, Finding 7. Quotes: "Most participants described specs making
   agent work more reliable." and "Participants could not separate the benefit
   from concurrent improvements in models". One Reddit team after months of
-  use: "We couldn't prove it improved the code" (R41).
+  use: "We couldn't prove it improved the code" (R41). Also: "A few did not
+  report the benefit", and "other posts found no clear gain over direct
+  prompting".
 - **Clarified intent for some (favourable).** Locator: §IV-C, Finding 8.
   Quote: "Some participants found that this process made their intent
   clearer".
@@ -114,16 +122,32 @@ Practitioner reports (interviews and Reddit; no measurement):
   Finding 6. Quote: "Collaboration benefits came from the few organizations
   where specs pass between developers and team members employed in roles
   besides software development."
-- **Cost moves to planning (adverse).** Locator: §IV-D, Finding 9. Quotes:
+- **Cost moves to planning (adverse; reported as a trade-off against
+  rework).** Locator: §IV-D, Finding 9. Quotes:
   "SDD spends more on planning in exchange for less rework and review later";
   one team's comparison (R41): "the spec-driven runs typically consume two to
   three times as many tokens and take about twice as long"; on reading load:
   "long agent-written specs were hard to read and human attention was the
-  bottleneck (P3)". Some tool makers reported less load.
+  bottleneck (P3)". Some tool makers reported less load. On savings and
+  speed: "Reported savings were rework avoided, not a smaller bill (P13)."
+  and "Participants credited faster delivery to AI rather than SDD".
 - **Code and spec diverge (adverse).** Locator: §IV-D, Finding 10. Quotes:
   "Most participants reported that code and spec diverged, in two ways." and
   "Checks such as scheduled agent reviews or end-to-end tests in continuous
   integration can show that code and spec disagree, but not which is wrong."
+- **Human-set acceptance criteria in a minority (favourable to REQ-2 and
+  TST-2; associative).** Locator: §V-C. Quote: "Most participants who set or
+  checked acceptance criteria, or reviewed the agent's tests, did not raise
+  verification as a challenge. We cannot show these practices prevented
+  defects, but the association suggests that human effort may be better spent
+  on setting acceptance criteria that define correct behavior than on
+  inspecting code line by line." Locator: Appendix H. Quote: "Humans defined
+  the behavior-level tests that agents implemented". Some participants built
+  specs from requirements produced by others in the organisation (Appendix
+  H).
+- **Agent-run consistency checks are costly and unreliable (adverse).**
+  Locator: §V-C. Quote: "when one verify command worked about half the time
+  (P20)".
 - **Evaluation outgrows human review (adverse).** Locator: §IV-D, Finding 11.
   Quotes: "The volume of all three outgrew human ability to review." and, from
   one participant, "a thousand lines of changes in one operation, I'm not
@@ -153,7 +177,10 @@ they argue that "when one agent writes the spec, the code, and the tests, one
 misunderstanding can propagate to all three" and that "Delegating spec review
 to an agent removes the one point where a person decides what the system
 should do." These two sentences are the authors' reasoning, not measured
-results.
+results. They also offer a rival account of the reported benefit (§V-D): it
+may come less from the agent having a spec than from the developer having
+stated goals first, in which case "the same benefit should appear with any
+practice that leads a developer to plan before acting".
 
 ## Repository interpretation
 
@@ -163,22 +190,29 @@ and it has no comparison group, so it cannot show that the remedy works or
 fails. What it does establish, within a self-selected and OpenSpec-heavy
 sample, is the form the remedy takes in practice: specs drafted by agents,
 read partially, rarely revised in the public record, with code checked mainly
-by tests from the same agent. That is not the remedy REQ-2 describes, which
-needs independently grounded examples and oracles. The reported costs
+by tests from the same agent. That is mostly not the remedy REQ-2 describes,
+which needs independently grounded examples and oracles; a minority of
+participants set or checked acceptance criteria or defined behaviour-level
+tests themselves, and those participants mostly did not report verification
+as a difficulty (§V-C), an association the authors do not present as
+prevention of defects. The reported costs
 (planning tokens, reading load, drift and decay) are the costs ALT-6b asks
 about, but they are reports from 21 interviewees and selected Reddit posts,
-without amounts apart from one team's unverified figure. The repository
+without amounts apart from one team's unverified figure; the authors' own
+suggestion that any planning-before-acting practice might give the same
+benefit is the comparison with another investment that ALT-6b names, and it
+is untested. The repository
 shares are counts of files, not of practitioners or projects, and the content
 shares depend on an LLM judge whose accuracy against human labels is not
-reported in the parts read.
+reported.
 
 ## Hypothesis cards this source bears on (AC-2)
 
 | Card | Direction | Why |
 | --- | --- | --- |
-| REQ-2 | Cannot distinguish (indirect; weak) | No outcome is compared with and without the remedy. Reported benefit ("more reliable") is not separable from model improvement by the participants' own account; reported practice lacks the independent grounding the card specifies. |
-| ALT-6b | Cannot distinguish (indirect; weak) | Practitioners report higher planning cost, reading load, drift and decay, and one team could not show a code-quality gain; these are the costs the card names, but none is measured against a benefit, and the reports come from self-selected sources. |
-| TST-1 | Context (indirect; weak) | Describes the exposure: nearly all participants verified code through agent-written tests and most did not read specs in full. No violation rate and no independently grounded baseline. |
+| REQ-2 | Cannot distinguish (indirect; weak) | No outcome is compared with and without the remedy. Reported benefit ("more reliable") is not separable from model improvement by the participants' own account. Most reported practice lacks the independent grounding the card specifies; the minority who set or checked acceptance criteria mostly did not report verification as a challenge (§V-C), a qualitative association that the authors say does not show defects were prevented. |
+| ALT-6b | Cannot distinguish (indirect; weak) | Practitioners report higher planning cost, reading load, drift and decay, and one team could not show a code-quality gain; savings were described as rework avoided, not a smaller bill, and faster delivery was credited to AI, not to the practice. These are the costs the card names, but none is measured against a benefit, and the reports come from self-selected sources. The authors' untested suggestion that any plan-first practice may give the same benefit is the card's comparison with another investment. |
+| TST-1 | Context (indirect; weak) | Describes the exposure: nearly all participants verified code through agent-written tests and most tool users did not read specs in full; a minority defined behaviour-level tests themselves or had a separate team test. No violation rate and no independently grounded baseline. |
 | REQ-1 | Context (indirect; weak) | Some participants said drafting a spec with an agent clarified their intent; intent kept changing during implementation. No measure of unresolved assumptions or rework. |
 
 **Source hypothesis comparison.** REQ-2 predicts fewer propagated errors at
@@ -186,7 +220,10 @@ acceptable effort where requirements are grounded independently and checked;
 ALT-6b predicts that the extra step costs more than it returns. The source
 observes neither outcome. It reports perceived reliability gains that
 participants could not attribute, and perceived cost shifts that are not
-quantified, so it does not favour either. Its diagnostic contribution is
+quantified, so it does not favour either. The one association in REQ-2's
+direction (fewer verification difficulties among those who set acceptance
+criteria) and the reports in ALT-6b's direction (no provable gain over direct
+prompting for some) are both qualitative. Its diagnostic contribution is
 narrower: where the practice is observed, the checks are mostly not
 independent of the agent, which means evidence about spec-driven development
 as practised should not be read as evidence about REQ-2's remedy as
@@ -206,18 +243,19 @@ specified.
   are direct but are proxies for revision and review, as the authors say;
   content labels come from an LLM without reported agreement with human
   labels; one coder per qualitative source, no agreement statistic.
-- Precision and reported uncertainty: Minor concern. Shares are reported
-  without intervals; the judged sample is 1,000 documents; several document
+- Precision and reported uncertainty: Major concern. Shares are reported
+  without intervals, standard errors or tests; the judged sample is 1,000 documents; several document
   types draw most files from one repository.
 - Conflict of interest: Minor concern. One Google author and a Google research
   gift alongside NSF and university funding (§IX). The paper does not say
-  whether any studied tool is Google's.
+  whether any studied tool is Google's; Appendix C lists Gemini CLI as the
+  agent Conductor supports, and the judge model is gemini-2.5-pro.
 - Transparency of data, method or code: Minor concern. Replication package and
   dataset released (not opened); transcripts withheld to protect participants.
 - Grey literature only: Not applicable (research preprint).
 - Design class and number of major concerns (strength itself is derived per
-  hypothesis, with fit, beside each matrix row): descriptive; two major
-  concerns.
+  hypothesis, with fit, beside each matrix row): descriptive; three major
+  concerns (selection, confounding, precision).
 
 ## What the source does not establish
 
@@ -236,11 +274,10 @@ popular, OpenSpec-heavy repositories; an early period of adoption (histories
 under a year). Funding: NSF Award #2217572, a CMU fellowship and a Google
 research gift.
 
-Independence note for later matrix work: Vasilescu is a co-author of
-registered sources P-2025-12 and P-2026-12, and an Agarwal is listed on
-P-2026-02, P-2025-12 and P-2026-12 (whether the same person was not checked).
-This source comes from the same research group and should not be counted as
-an independent family alongside them without that check.
+Independence note for later matrix work: Shyam Agarwal and Bogdan Vasilescu
+are co-authors of registered sources P-2026-02, P-2025-12 and P-2026-12 (the
+same Carnegie Mellon group, as those briefs record). This source belongs to
+that author family and is not an independent family alongside them.
 
 ## Repository locations using the source
 
@@ -255,9 +292,9 @@ an independent family alongside them without that check.
   "as Prescribed and as Practiced" across `report/`, `README.md`,
   `protocols/`, `REFERENCES.md`, `evidence/`,
   `TERMINOLOGY_AND_ATTRIBUTION.md`, `GLOSSARY.md` and `DOCTRINE.md`. No use
-  before this PR; the #147 discovery records mention the candidate. The
-  surname Agarwal and the name Vasilescu occur in registered sources
-  P-2026-02, P-2025-12 and P-2026-12 (see the note on independence above).
+  before this PR; the #147 discovery records mention the candidate. Shyam
+  Agarwal and Bogdan Vasilescu are authors of registered sources P-2026-02,
+  P-2025-12 and P-2026-12 (see the note on independence above).
 - Trace and script: [batch 3 implementation record](../../governance/reviews/issue-147-2026-12-14-c2-intake-batch-3-implementation.md).
 - Protocol outcome: **No protocol change**.
 - Integration status: **In progress**; `Last verified` —. Not proposed as
@@ -268,4 +305,7 @@ an independent family alongside them without that check.
 - Primary agent: #147 batch 3 implementer (Claude Fable 5.2, this session).
 - Proposed independent reviewer: a different model (Claude Opus 5.5) in a clean
   session without the author's notes, opening the originals.
-- Outcome: none yet. The front-matter value is a placeholder.
+- Review 1 (Claude Opus 5.5, head `4a1dfc4`): **Corrections required**;
+  [record](../../governance/reviews/issue-147-2026-12-14-c2-intake-batch-3-review-1.md).
+  The findings are applied in this text.
+- Repeat review: pending.

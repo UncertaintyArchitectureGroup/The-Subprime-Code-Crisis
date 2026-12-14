@@ -50,7 +50,7 @@ candidate and is not registered from secondary descriptions.
 ## Duplicate and version check against the registry
 
 No registered source has arXiv identifier 2608.25202, the title, or the term
-"SpecMine". The surname Agarwal and the name Vasilescu occur in P-2026-02,
+"SpecMine". Shyam Agarwal and Bogdan Vasilescu are authors of P-2026-02,
 P-2025-12 and P-2026-12: different papers, the same research group. The brief
 carries an independence note for later matrix work.
 
@@ -139,3 +139,28 @@ K19: 8+13 = 21; 99/154 = 64.3%; 6,644+3,089+135+19,067 = 28,935;
   candidates.
 - Matrices and verdicts for C2 wait for phase 2 of #181.
 - One final-verification PR for the whole C2 intake.
+
+## Correction round 1 — 2026-12-14
+
+The first independent review (Claude Opus 5.5, head `4a1dfc4`,
+[record](issue-147-2026-12-14-c2-intake-batch-3-review-1.md)) returned
+`Corrections required` with four material findings and eight non-material
+ones. All are applied:
+
+| Finding | Correction |
+| --- | --- |
+| F1 (material) REQ-2: "reported practice lacks the independent grounding" unqualified; §V-C association omitted | Now "most reported practice"; a finding with the §V-C quote and the Appendix H quote on human-defined behaviour-level tests is added; interpretation, REQ-2 and TST-1 rows and the comparison name the minority. Direction unchanged. |
+| F2 (material) independence note wrong and hedged | Now names Shyam Agarwal and Bogdan Vasilescu as co-authors of P-2026-02, P-2025-12 and P-2026-12 and places the source in that author family. |
+| F3 (material) Precision marked Minor with no interval or test | Now Major; three major concerns. Derived strength stays weak. |
+| F4 (material) registry row "so no effect of the practice" | Now "so it cannot show an effect of the practice". |
+| F5 omitted reports bearing on ALT-6b | Added: a few saw no benefit and no clear gain over direct prompting; savings as rework avoided; speed credited to AI; the authors' plan-first rival account; the unreliable verify command. |
+| F6 Finding 9 label one-sided | "(adverse; reported as a trade-off against rework)". |
+| F7 heading stronger than the finding | "Most specs include implementation detail (LLM-judged)". |
+| F8 TST-1 row scope | "most tool users". |
+| F9 paraphrase and locator | The §III scope sentence is quoted in full; the agreement quote is located in §III, Trustworthiness; the two Reddit coders are named. |
+| F10 index and bibliography wording | "in the recorded history"; "commit counts". |
+| F11 judge validation | Stated firmly: no comparison with human labels; the quote-match rates are quoted. |
+| F12 conflict-of-interest context | Gemini CLI as Conductor's agent (Appendix C) and the judge model are added, without asserting who makes the tool. |
+
+This is the first `Corrections required` on this change; a second would pass
+the decision to the maintainer.
