@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "d60da889f982eb6f801fec4214ccd56b6a98a86cdce53d1751e89cf44db59ad7",
+    "digest": "7744e996c221babac707b308a67d6d51780ab8ed8e10ce766a12ac7410418852",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -52,7 +52,7 @@
       {
         "path": "AGENTS.md",
         "identity_mode": "content",
-        "sha256": "74f860629d5dba9c65e600ace200e608785a8658c75d18302f83acf3965372ac"
+        "sha256": "8beea4883636d34fedcba225af977ddef7d87de1014a1317d93d089b5d3ba6c8"
       },
       {
         "path": "ARTIFACT_MODEL.md",
@@ -62,7 +62,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "f2ed2f1df1dc0ccf1b89e9e67553d371a94f8fc71cd69178148f154bd67ec63a"
+        "sha256": "664352d8c2a62482895ac4aab37c9fe097097b26a5b1e88b8c094f6cfbe578ae"
       },
       {
         "path": "CITATION.cff",
@@ -467,7 +467,7 @@
       {
         "path": "governance/evidence-discovery.md",
         "identity_mode": "content",
-        "sha256": "d4e6805b51da7bd693dba17f4af3a11f4a95f27fa24ba5f3f0c0d816e3dc6dfa"
+        "sha256": "3fe024702422ca7bd46d7893e3872c73d862a1d907d753a70afc6ec56056f397"
       },
       {
         "path": "governance/evidence-review.md",
@@ -477,7 +477,7 @@
       {
         "path": "governance/hypothesis-evaluation.md",
         "identity_mode": "content",
-        "sha256": "9737b007f7d98759cf14cc362d07f9424e9bff6fc13394d3a55e2ee9bb667547"
+        "sha256": "86c466b1c0ee7140e7f3d8cb1ce0697ea316f126da16ba3cf01ea1d9340ba59b"
       },
       {
         "path": "governance/independent-review.md",
@@ -1212,7 +1212,7 @@
       {
         "path": "governance/templates.md",
         "identity_mode": "content",
-        "sha256": "1eedffc31786dd99306e9d4a4f511aa241ebd6468d63b87dc392c7cea920da42"
+        "sha256": "e0402fc82f7c694d68ff8766301e5edc687699edac9c228a0234a104cff7fc0b"
       },
       {
         "path": "governance/work-records/2026-08-04-evidence-state-integrity.toml",
@@ -1540,6 +1540,11 @@
         "sha256": "f9afff0081eb37d764fa4bf111cf04959805782fc65be0f7af9cd0c19c69f331"
       },
       {
+        "path": "governance/work-records/2026-12-14-issue-181-derived-verdicts.toml",
+        "identity_mode": "content",
+        "sha256": "e6c3064f86b94cfe260cf621c9f00a54ddc69773acb190ccbbdcb50918302699"
+      },
+      {
         "path": "governance/work-records/README.md",
         "identity_mode": "content",
         "sha256": "23b6a23e11c7ef8791537c19f6d4b1161bf68208a0fdce39ace0e4168d1e3540"
@@ -1633,6 +1638,11 @@
         "path": "tests/repository_validator/test_contract_invariants.py",
         "identity_mode": "content",
         "sha256": "5ab90311f2a2171be0c7ea0dcfcd944127765fad29e7241e7c6a6e6a2784084f"
+      },
+      {
+        "path": "tests/repository_validator/test_derived_verdict.py",
+        "identity_mode": "content",
+        "sha256": "feac987be5ed0736045a0e4ba683f7e8468921cbb0748706fabd659e064e6b7a"
       },
       {
         "path": "tests/repository_validator/test_evidence_matrix.py",
@@ -1740,9 +1750,14 @@
         "sha256": "00fb04d7114e4881c4508e3998d4ce2bbfc1ddd09a7056a5dba09eea9e00d39c"
       },
       {
+        "path": "tools/repository_validator/derived_verdict.py",
+        "identity_mode": "content",
+        "sha256": "a083a724405b3b4283d190cbb6a73f834ffe6bbc926d93e89f9945ca9f491bed"
+      },
+      {
         "path": "tools/repository_validator/evidence_matrix.py",
         "identity_mode": "content",
-        "sha256": "ae5e4d9289db03d3202c4b478bcb161323f38477a6d21670ba762c3b2376a5a7"
+        "sha256": "9373ceda0a0f832e8d25cf2e9ac990acc6c845557f27ebbdbd3400ef3d517ef8"
       },
       {
         "path": "tools/repository_validator/evidence_state.py",
@@ -1762,7 +1777,7 @@
       {
         "path": "tools/repository_validator/validator.py",
         "identity_mode": "content",
-        "sha256": "b2fc46958bff9292c3dd79ed1df9b37653bf49d242bd460091ca43a676352033"
+        "sha256": "08ec384e3e1307eca2a1d67f91a5a44bc82a92631273a727f92ac60ac378a5fc"
       },
       {
         "path": "tools/tco_sensitivity.py",
@@ -5053,6 +5068,13 @@
       ]
     },
     {
+      "path": "governance/work-records/2026-12-14-issue-181-derived-verdicts.toml",
+      "title": "governance/work-records/2026-12-14-issue-181-derived-verdicts.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/work-records/README.md",
       "title": "Machine-readable work records",
       "instructions": [
@@ -5181,6 +5203,13 @@
     {
       "path": "tests/repository_validator/test_contract_invariants.py",
       "title": "tests/repository_validator/test_contract_invariants.py",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "tests/repository_validator/test_derived_verdict.py",
+      "title": "tests/repository_validator/test_derived_verdict.py",
       "instructions": [
         "AGENTS.md"
       ]
@@ -5328,6 +5357,13 @@
     {
       "path": "tools/repository_validator/contract.py",
       "title": "tools/repository_validator/contract.py",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "tools/repository_validator/derived_verdict.py",
+      "title": "tools/repository_validator/derived_verdict.py",
       "instructions": [
         "AGENTS.md"
       ]
