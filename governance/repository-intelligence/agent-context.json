@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "9817badaef9b06bdd3c159e7d940eea8e4445a6c06d35c39946bb060db0d7d16",
+    "digest": "0c99cb2e15f2c9db911c437d4ca4eaa034c53454b462f34202c3d4f2f47964d3",
     "inputs": [
       {
         "path": ".claude/agents/decision-digest.md",
@@ -27,12 +27,12 @@
       {
         "path": ".claude/agents/evidence-scout.md",
         "identity_mode": "content",
-        "sha256": "539340d2f904342acdb5f1295c70e88452d0041d71218366dab5ff8bed880094"
+        "sha256": "84a41bf760f0d2d88a24029daf714e691269bdc48f1ba14c3e9a02a7d30e144d"
       },
       {
         "path": ".claude/agents/falsifier.md",
         "identity_mode": "content",
-        "sha256": "b7ff035f99a28db050adfc3c113bdc0a0b7353770d81a5567d9ea5aef78bccbf"
+        "sha256": "97dbafe645f8d55f1404ca6a939b65fcb29bd647e7fac30f101df55224d34b8b"
       },
       {
         "path": ".claude/agents/hypothesis-steward.md",
@@ -87,7 +87,7 @@
       {
         "path": ".claude/skills/pre-mortem/SKILL.md",
         "identity_mode": "content",
-        "sha256": "bad3db84e47f109501f4af04311b071cf17a7c7576b3421221c6354c2e8bd01a"
+        "sha256": "299b452e75a831a311e5e26580eebd5d1884bfc8334d98c851f32c94f15a615f"
       },
       {
         "path": ".claude/skills/preregister-hypothesis/SKILL.md",
@@ -1087,7 +1087,7 @@
       {
         "path": "governance/reviews/issue-181-2026-12-14-harness-files-review-1.md",
         "identity_mode": "content",
-        "sha256": "2d8f5c7275276419d685f711c799c11193695f50448b211d354215157c4c5ca1"
+        "sha256": "b4370a5eadc142d1b646f21ec08322fb301950c628019ed2b4701fb4d6bfe709"
       },
       {
         "path": "governance/reviews/issue-181-2026-12-14-harness-rules-review-1.md",
@@ -1647,7 +1647,7 @@
       {
         "path": "governance/work-records/2026-12-14-issue-181-harness-files.toml",
         "identity_mode": "content",
-        "sha256": "11bdae0db3d355ae813887995b36381bbd39a090622233cbc433005e94a37245"
+        "sha256": "65e8a3618a3e75c809d481d26a5bf5493527c692f9527afdec50a57fc4c574c8"
       },
       {
         "path": "governance/work-records/2026-12-14-issue-181-harness-rules.toml",

@@ -20,3 +20,13 @@
 | 9 | Non-material | Test did not pin the checking roles or the reading minimum. | Tests added for both. |
 
 The author also softened the steward's "do not stack PRs" line to guidance, since it read as a new obligation.
+
+## Repeat review (delta)
+
+- Date: 2026-12-14
+- Change reviewed: `901daea..b693127`
+- Independent reviewer: Claude Sonnet 5.5 (`claude-sonnet-5-5`), new clean subagent session, no access to the author's notes
+- Checks: unit tests (236, OK), validator, evidence-state check, RI verify, Repository Gate — passed
+- Outcome: **Confirmed**
+
+Findings 1–9 fixed; no new gate, threshold or required artifact found. Two non-material observations were applied afterwards as wording only, not reviewed again: N1, pre-mortem "top 3-5" became "the few causes that bind to this card (guidance)"; N2, the scout and falsifier refer to "any pre-registration notes" instead of a pre-registration record.

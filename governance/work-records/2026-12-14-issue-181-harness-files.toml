@@ -2,7 +2,9 @@ record_version = 1
 title = "Issue #181: agent harness files (roles, skills, workflow, models, CLAUDE.md)"
 primary_flow = "Approved governance change procedure (#181, phase 1 harness files after the canonical rules)"
 human_decision = "On 2026-12-14 the maintainer approved the #181 plan (\"1. Так 2. Так 3. Так 4. Так. Роби.\"), including the agent core: roles, skills, workflow and models; recorded in #181."
-independent_review = "Review unavailable"
+# Independent review 1 (clean session, claude-sonnet-5-5): Corrections required; corrections in b693127.
+# Repeat review (clean session, claude-sonnet-5-5): Confirmed; two non-material wording notes applied after it. Record: governance/reviews/issue-181-2026-12-14-harness-files-review-1.md
+independent_review = "Confirmed"
 
 [changelog]
 decision = "Updated"

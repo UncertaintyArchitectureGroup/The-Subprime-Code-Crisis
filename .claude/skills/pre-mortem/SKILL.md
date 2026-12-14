@@ -16,7 +16,7 @@ Adapted from the upstream pre-mortem for plans and launches. "The plan" is a hyp
 ## Procedure
 1. **Failure frame, past tense.** Date and failed outcome.
 2. **Failure reasons, breadth first.** Sweep evidence (a contrary study missed, a row's strength overstated, a number out of scope, two rows sharing data), argument (a proxy taken for the outcome, a single-cause story), method (criteria set after seeing results) and process (an unread original, a stale brief). Second pass: "What did the verdict most need to be true that was not?"
-3. **Prioritise.** Group, score likelihood × impact, keep the top 3-5 that bind to this card.
+3. **Prioritise.** Group, score likelihood × impact, keep the few causes that bind to this card (guidance).
 4. **Reverse each top cause.** Conditions that had to hold → an inverted, checkable requirement with an owner.
 5. **Change the plan.** Each top cause ends in a concrete change. A pre-mortem with no change is incomplete.
 

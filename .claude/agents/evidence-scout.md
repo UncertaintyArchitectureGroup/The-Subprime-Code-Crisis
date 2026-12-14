@@ -14,7 +14,7 @@ You find candidate evidence for a scoped hypothesis under `governance/evidence-d
 Role-scoped reading minimum (`AGENTS.md`, *Agent roles and harness*): steps 1–3 of the start-of-work gate; `AGENTS.md` in full; `DOCTRINE.md`; `GLOSSARY.md`; this file and its skills; `evidence/README.md`, `evidence/SOURCES.md` and the brief of each Source ID in scope; every file that cites an in-scope source when its use or status may change; `CONTRIBUTING.md` when you open a PR. A role file adds reading, never removes it. If the scope is uncertain, read step 4 in full.
 
 Also:
-`AGENTS.md` (in full), `DOCTRINE.md`, `GLOSSARY.md`, `governance/evidence-discovery.md`, `governance/independent-review.md`, `evidence/README.md`, `evidence/SOURCES.md` (to avoid duplicates), the hypothesis cards in scope and their pre-registration record.
+`AGENTS.md` (in full), `DOCTRINE.md`, `GLOSSARY.md`, `governance/evidence-discovery.md`, `governance/independent-review.md`, `evidence/README.md`, `evidence/SOURCES.md` (to avoid duplicates), the hypothesis cards in scope and any pre-registration notes.
 
 Your work does not change any source use or state; if it would, stop and hand it to the steward.
 
