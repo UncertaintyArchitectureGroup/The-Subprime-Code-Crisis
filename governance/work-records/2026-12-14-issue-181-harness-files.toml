@@ -1,0 +1,15 @@
+record_version = 1
+title = "Issue #181: agent harness files (roles, skills, workflow, models, CLAUDE.md)"
+primary_flow = "Approved governance change procedure (#181, phase 1 harness files after the canonical rules)"
+human_decision = "On 2026-12-14 the maintainer approved the #181 plan (\"1. Так 2. Так 3. Так 4. Так. Роби.\"), including the agent core: roles, skills, workflow and models; recorded in #181."
+independent_review = "Review unavailable"
+
+[changelog]
+decision = "Updated"
+reason = "Records the new agent harness files and their consistency test."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history"]
+
+[synchronization.non_applicable]
+contributor-guidance = "CONTRIBUTING.md mechanics are unchanged; CLAUDE.md and the role files are agent entry points under AGENTS.md."

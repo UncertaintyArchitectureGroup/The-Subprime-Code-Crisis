@@ -1,0 +1,26 @@
+---
+name: flow-a-intake
+description: Checklist for taking an accepted candidate through Flow A (or a changed source through Flow C) - registration, original read, brief with locators, quotes and the strength checklist, repository-wide audit, states, review.
+source: original for this repository; follows governance/status-model.md, evidence-review.md and integration-audit.md
+adapted: false
+---
+
+# Flow A intake
+
+The playbooks are the procedure; this is the order of work and the details that most often cause review rounds.
+
+## Order
+1. **Duplicate check** in `evidence/SOURCES.md` (title, DOI, authors, other versions). A known object goes to Flow B or C, never a second ID.
+2. **Register and classify** under `governance/evidence-review.md#registration-and-classification`; initialise states exactly as `governance/status-model.md` says.
+3. **Read the original**, the exact version. Record version, date and the URL or file actually read. No original, no review: the source stays `Brief in progress` and the gap is escalated.
+4. **Write the brief** (`governance/evidence-review.md#2-create-or-update-the-brief`, TOML front matter first):
+   - every finding with an exact locator (page, section, table, figure) and a short verbatim quote;
+   - every number copied exactly with unit, denominator, population, period and uncertainty;
+   - findings, the authors' interpretation and repository inference kept apart;
+   - the source strength checklist (`governance/templates.md#source-strength-checklist`): each item `No concern`, `Minor concern`, `Major concern` or `Not applicable`; unstated means `Major concern`.
+5. **Integration audit** of every repository use (`governance/integration-audit.md`), with a claim-to-source trace.
+6. **Synchronise** registry row, `Current use` paths in backticks, evidence-directory index, `REFERENCES.md`.
+7. **Independent review**, then the work record and the PR.
+
+## Checks before push
+Run from the repository root: `python3 -m tools.repository_validator`, `python3 -m tools.evidence_state_check`, the RI `build` then `verify`, and `python3 tools/repository_gate.py --policy-root . --candidate-root . --repo . --base <main sha> --head HEAD`. See skill `validator-pitfalls`.

@@ -9,6 +9,9 @@ source_registry = "evidence/SOURCES.md"
 
 required_files = [
   "AGENTS.md",
+  "CLAUDE.md",
+  "research/workflow.yaml",
+  "research/models.yaml",
   "DOCTRINE.md",
   "GLOSSARY.md",
   "SCOPE.md",
@@ -69,6 +72,7 @@ required_files = [
   "tests/repository_validator/test_contract_invariants.py",
   "tests/repository_validator/test_evidence_matrix.py",
   "tests/repository_validator/test_validator.py",
+  "tests/test_agent_harness.py",
   ".github/pull_request_template.md",
   ".github/workflows/main-health.yml",
   ".github/workflows/repository-gate.yml",
