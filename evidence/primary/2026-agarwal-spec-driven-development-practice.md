@@ -19,7 +19,9 @@ this PR does not propose `Verified`; final verification is left to a separate
 PR at the end of the C2 intake. The front-matter value
 `independent_review = "Corrections required"` records the outcome of
 [independent review 1](../../governance/reviews/issue-147-2026-12-14-c2-intake-batch-3-review-1.md);
-its findings are applied in this text and await a repeat review. See the
+a repeat review (review 2) also returned `Corrections required`. Both sets of
+findings are applied in this text; under the round limit the next step is the
+maintainer's decision. See the
 [batch 3 implementation record](../../governance/reviews/issue-147-2026-12-14-c2-intake-batch-3-implementation.md).
 
 Each finding below carries a locator and a verbatim quote, as the method
@@ -41,8 +43,9 @@ the manuscript as read. Preprint; peer review not confirmed.
 **v5**. Read on 2026-12-12 and 2026-12-14: the abstract page and the v5 PDF
 (31 pages, sha256 prefix `39b2f4d75267d0e6`), downloaded with `curl` and
 converted with `pdftotext` in both modes. Sections I to IX were read in full;
-of the appendices, only the passages of Appendix B on sample construction and
-LLM judging and of Appendix D on authorship and revision. Figures were read
+of the appendices, the passages of Appendix B on sample construction and LLM
+judging, Table VII of Appendix C, the passages of Appendix D on authorship and
+revision, Appendix H and the Finding 3 rows of Table X in Appendix J. Figures were read
 through their text layer. Earlier versions, the replication package and the
 SpecMine dataset were not opened.
 
@@ -135,19 +138,25 @@ Practitioner reports (interviews and Reddit; no measurement):
   "Most participants reported that code and spec diverged, in two ways." and
   "Checks such as scheduled agent reviews or end-to-end tests in continuous
   integration can show that code and spec disagree, but not which is wrong."
-- **Human-set acceptance criteria in a minority (favourable to REQ-2 and
-  TST-2; associative).** Locator: §V-C. Quote: "Most participants who set or
+- **Human-anchored verification in about half of interviewees
+  (associative).** Locator: Appendix J, Table X: the code "human-anchored
+  verification (acceptance criteria or human-defined tests)" is assigned to 11
+  of 21 participants, of whom 2 are also coded "verification is hard or
+  unsolved"; 6 of the other 10 carry that code. The table's caption warns that
+  an absent participant "did not raise that topic" in a coded way. Locator:
+  §V-C. Quote: "Most participants who set or
   checked acceptance criteria, or reviewed the agent's tests, did not raise
   verification as a challenge. We cannot show these practices prevented
   defects, but the association suggests that human effort may be better spent
   on setting acceptance criteria that define correct behavior than on
   inspecting code line by line." Locator: Appendix H. Quote: "Humans defined
-  the behavior-level tests that agents implemented". Some participants built
+  the behavior-level tests that agents implemented" (five participants named;
+  a sixth had a separate team test). Some participants built
   specs from requirements produced by others in the organisation (Appendix
   H).
-- **Agent-run consistency checks are costly and unreliable (adverse).**
-  Locator: §V-C. Quote: "when one verify command worked about half the time
-  (P20)".
+- **Self-built decay checks reported as costly and, when agents ran them,
+  unreliable (adverse; one example).** Locator: §V-C. Quote: "when one verify
+  command worked about half the time (P20)".
 - **Evaluation outgrows human review (adverse).** Locator: §IV-D, Finding 11.
   Quotes: "The volume of all three outgrew human ability to review." and, from
   one participant, "a thousand lines of changes in one operation, I'm not
@@ -158,7 +167,9 @@ Practitioner reports (interviews and Reddit; no measurement):
 
 ## Derived calculations
 
-Recomputed by script from figures in the paper: 8 + 13 = 21 participants;
+Recomputed by script from figures in the paper: 8 + 13 = 21 participants; Table X, Finding 3: 11 participants coded
+human-anchored verification, 8 coded verification hard or unsolved, 2 in both,
+so 9 of 11 and 4 of 10 did not raise it;
 99 / 154 = 64.3% of coded Reddit records relevant; OpenSpec files 6,644 +
 3,089 + 135 + 19,067 = 28,935, and 28,935 / 36,890 = 78.4%, matching the
 stated share; archived changes to capability specs 19,067 / 6,644 = 2.87
@@ -190,12 +201,13 @@ and it has no comparison group, so it cannot show that the remedy works or
 fails. What it does establish, within a self-selected and OpenSpec-heavy
 sample, is the form the remedy takes in practice: specs drafted by agents,
 read partially, rarely revised in the public record, with code checked mainly
-by tests from the same agent. That is mostly not the remedy REQ-2 describes,
-which needs independently grounded examples and oracles; a minority of
-participants set or checked acceptance criteria or defined behaviour-level
-tests themselves, and those participants mostly did not report verification
-as a difficulty (§V-C), an association the authors do not present as
-prevention of defects. The reported costs
+by tests from the same agent. Much of that is not the remedy REQ-2 describes,
+which needs independently grounded examples and oracles. About half of the
+interviewees (11 of 21, Appendix J) were coded as anchoring verification in
+acceptance criteria or human-defined tests, and most of them did not raise
+verification as a challenge (§V-C), an association the authors do not present
+as prevention of defects. Whether human-set acceptance criteria meet the
+card's independent grounding is not reported. The reported costs
 (planning tokens, reading load, drift and decay) are the costs ALT-6b asks
 about, but they are reports from 21 interviewees and selected Reddit posts,
 without amounts apart from one team's unverified figure; the authors' own
@@ -210,7 +222,7 @@ reported.
 
 | Card | Direction | Why |
 | --- | --- | --- |
-| REQ-2 | Cannot distinguish (indirect; weak) | No outcome is compared with and without the remedy. Reported benefit ("more reliable") is not separable from model improvement by the participants' own account. Most reported practice lacks the independent grounding the card specifies; the minority who set or checked acceptance criteria mostly did not report verification as a challenge (§V-C), a qualitative association that the authors say does not show defects were prevented. |
+| REQ-2 | Cannot distinguish (indirect; weak) | No outcome is compared with and without the remedy. Reported benefit ("more reliable") is not separable from model improvement by the participants' own account. Much reported practice lacks the independent grounding the card specifies, and whether human-set acceptance criteria meet it is not reported. About half of the interviewees (11 of 21, Appendix J) anchored verification in acceptance criteria or human-defined tests and mostly did not raise verification as a challenge (§V-C), a qualitative association that the authors say does not show defects were prevented. |
 | ALT-6b | Cannot distinguish (indirect; weak) | Practitioners report higher planning cost, reading load, drift and decay, and one team could not show a code-quality gain; savings were described as rework avoided, not a smaller bill, and faster delivery was credited to AI, not to the practice. These are the costs the card names, but none is measured against a benefit, and the reports come from self-selected sources. The authors' untested suggestion that any plan-first practice may give the same benefit is the card's comparison with another investment. |
 | TST-1 | Context (indirect; weak) | Describes the exposure: nearly all participants verified code through agent-written tests and most tool users did not read specs in full; a minority defined behaviour-level tests themselves or had a separate team test. No violation rate and no independently grounded baseline. |
 | REQ-1 | Context (indirect; weak) | Some participants said drafting a spec with an agent clarified their intent; intent kept changing during implementation. No measure of unresolved assumptions or rework. |
@@ -221,8 +233,8 @@ ALT-6b predicts that the extra step costs more than it returns. The source
 observes neither outcome. It reports perceived reliability gains that
 participants could not attribute, and perceived cost shifts that are not
 quantified, so it does not favour either. The one association in REQ-2's
-direction (fewer verification difficulties among those who set acceptance
-criteria) and the reports in ALT-6b's direction (no provable gain over direct
+direction (fewer reports of verification as a challenge among those who set
+or checked acceptance criteria or reviewed the agent's tests) and the reports in ALT-6b's direction (no provable gain over direct
 prompting for some) are both qualitative. Its diagnostic contribution is
 narrower: where the practice is observed, the checks are mostly not
 independent of the agent, which means evidence about spec-driven development
@@ -308,4 +320,8 @@ that author family and is not an independent family alongside them.
 - Review 1 (Claude Opus 5.5, head `4a1dfc4`): **Corrections required**;
   [record](../../governance/reviews/issue-147-2026-12-14-c2-intake-batch-3-review-1.md).
   The findings are applied in this text.
-- Repeat review: pending.
+- Review 2 (Claude Opus 5.5, head `468984f`): **Corrections required**;
+  [record](../../governance/reviews/issue-147-2026-12-14-c2-intake-batch-3-review-2.md).
+  Its findings are applied in this text.
+- Second `Corrections required` on this change: the maintainer decides what
+  follows.

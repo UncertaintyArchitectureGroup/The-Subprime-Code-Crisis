@@ -164,3 +164,21 @@ ones. All are applied:
 
 This is the first `Corrections required` on this change; a second would pass
 the decision to the maintainer.
+
+## Review 2 and correction round 2 — 2026-12-14
+
+The repeat review (Claude Opus 5.5, head `468984f`,
+[record](issue-147-2026-12-14-c2-intake-batch-3-review-2.md)) found eleven of
+the twelve corrections adequate and returned `Corrections required` on the
+correction to F1 and four related points:
+
+| Finding | Correction |
+| --- | --- |
+| N1 (material) "minority" set or checked acceptance criteria | Appendix J, Table X codes 11 of 21 participants with human-anchored verification. The finding, the interpretation and the REQ-2 row now say about half (11 of 21) and give the table as locator; "Most reported practice lacks" is now "Much reported practice lacks", with the note that the paper does not report whether human-set criteria meet the card's independent grounding. The author's count from Table X is 8 participants coded "verification is hard or unsolved" (the reviewer's report listed 7), 2 of them among the 11. |
+| N2 (material) "fewer verification difficulties" | Now "fewer reports of verification as a challenge". |
+| N3 (material) "favourable to REQ-2 and TST-2" on a finding heading | Label removed; "associative" kept. No TST-2 row is added. |
+| N4 heading on agent-run checks broader than the source | Now "Self-built decay checks reported as costly and, when agents ran them, unreliable (adverse; one example)". |
+| N5 (material) list of appendices read out of date | Appendix C Table VII, Appendix H and the Finding 3 rows of Table X are listed. |
+
+This was the second `Corrections required` on this change. Under the round
+limit the author does not start a third review alone; the maintainer decides.
