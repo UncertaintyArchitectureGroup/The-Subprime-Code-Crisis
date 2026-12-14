@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-14 — #181: agent roles, role-scoped reading and record-only merges
+
+- `AGENTS.md` gains *Agent roles and harness* under the start-of-work gate: roles in `.claude/agents/`, skills in `.claude/skills/`, the hypothesis pipeline in `research/workflow.yaml` and models per role in `research/models.yaml`, all subordinate to `AGENTS.md`. A session in a role reads the files its scope touches instead of every step 4 file; a session without a role reads step 4 in full. Review, strength-rating and red-team roles run on a model that did not author the work.
+- *PR and implementation rules* gain record-only merges: a PR limited to review records, its work record, `CHANGELOG.md`, `governance/memory.md` and regenerated RI may be merged by the authoring agent or by auto-merge once `Repository Gate` and `Main health` pass.
+- The changed-path classifier covers `CLAUDE.md`, `.claude/**` and `research/*.yaml` as governance and `research/hypotheses/**` as report, so the harness and the per-hypothesis cards can be added in later PRs. The start-of-work declaration names the role.
+- Maintainer decision 2026-12-14 on #181. No method, source state, verdict or report text changed; the harness files and the E1–E8 method follow in later PRs.
+
 ## 2026-12-01 — #147: Flow E discovery search for C2
 
 - Flow E search for the C2 cluster (INT-1/2, REQ-1/2, DES-1/2) under a frozen strategy (`governance/reviews/issue-147-2026-12-01-c2-strategy.md`): 25 logged queries, a Candidate Register of 68 records and a discovery report. Routing: 26 Accept for Flow A, 1 Hold, 37 Context only, 4 Reject.

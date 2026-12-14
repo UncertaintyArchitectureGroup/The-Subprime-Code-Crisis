@@ -8,6 +8,7 @@ These templates are mandatory record shapes when required by [`AGENTS.md`](../AG
 ## Start-of-work declaration
 
 - Active issue and live master plan:
+- Role (`.claude/agents/`), or None for full step 4 reading:
 - Maintainer approval of this issue's scope/acceptance (reference/date):
 - Selected primary flow:
 - Files in scope:

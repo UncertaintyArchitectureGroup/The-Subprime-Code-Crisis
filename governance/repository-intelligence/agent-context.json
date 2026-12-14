@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "d60da889f982eb6f801fec4214ccd56b6a98a86cdce53d1751e89cf44db59ad7",
+    "digest": "7dcf44569587745a6ed03aec96126f7c8f24450ca40438c8fa7cfa5c7d7b8f5d",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -52,7 +52,7 @@
       {
         "path": "AGENTS.md",
         "identity_mode": "content",
-        "sha256": "74f860629d5dba9c65e600ace200e608785a8658c75d18302f83acf3965372ac"
+        "sha256": "bf6dc83acff3a2c244c63c5ac476e9ba2ebbe71e84889457c2627980d23a1647"
       },
       {
         "path": "ARTIFACT_MODEL.md",
@@ -62,7 +62,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "f2ed2f1df1dc0ccf1b89e9e67553d371a94f8fc71cd69178148f154bd67ec63a"
+        "sha256": "8feb2284df68f0a76845c55faca109ee5cd1ed60348e3c9f3b2d3f9f718c4d9f"
       },
       {
         "path": "CITATION.cff",
@@ -1207,12 +1207,12 @@
       {
         "path": "governance/synchronization-matrix.toml",
         "identity_mode": "content",
-        "sha256": "4373843a61b839ead805a32c230c015701894b5957a0d99546f2cb5c20480247"
+        "sha256": "3bc28119ca36d6e4793ea3f8bcc8a9da433761b92915c6bf9e111cee635b2c37"
       },
       {
         "path": "governance/templates.md",
         "identity_mode": "content",
-        "sha256": "1eedffc31786dd99306e9d4a4f511aa241ebd6468d63b87dc392c7cea920da42"
+        "sha256": "b9400b56c21d39881af0cef23d6d35825fce19eae606dd70be71a52fb253c564"
       },
       {
         "path": "governance/work-records/2026-08-04-evidence-state-integrity.toml",
@@ -1538,6 +1538,11 @@
         "path": "governance/work-records/2026-12-01-issue-147-c2-discovery.toml",
         "identity_mode": "content",
         "sha256": "f9afff0081eb37d764fa4bf111cf04959805782fc65be0f7af9cd0c19c69f331"
+      },
+      {
+        "path": "governance/work-records/2026-12-14-issue-181-harness-rules.toml",
+        "identity_mode": "content",
+        "sha256": "78424c55b739d96abe9723db2eb52a387b08b5c335a9f7fcc1eae3b81f7de605"
       },
       {
         "path": "governance/work-records/README.md",
@@ -5048,6 +5053,13 @@
     {
       "path": "governance/work-records/2026-12-01-issue-147-c2-discovery.toml",
       "title": "governance/work-records/2026-12-01-issue-147-c2-discovery.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-14-issue-181-harness-rules.toml",
+      "title": "governance/work-records/2026-12-14-issue-181-harness-rules.toml",
       "instructions": [
         "AGENTS.md"
       ]
