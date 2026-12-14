@@ -27,6 +27,9 @@ from __future__ import annotations
 from dataclasses import dataclass
 import re
 
+from typing import Callable
+
+from .derived_verdict import RECORD_PREFIXES, Row, validate_derived
 from .markdown import parse_markdown_tables, scan_markdown_lines, visible_text
 
 
@@ -116,6 +119,8 @@ class Assessment:
     start: str | None
     downgrades: tuple[str, ...]
     triangulated: bool | None
+    derived: bool = False
+    line: int = 0
 
 
 @dataclass(frozen=True)
@@ -128,6 +133,7 @@ class MatrixIssue:
 def validate_evidence_matrices(
     text: str,
     source_ids: set[str] | None,
+    path_exists: Callable[[str], bool] | None = None,
 ) -> tuple[MatrixIssue, ...]:
     """Validate every evidence matrix in ``text``.
 
@@ -202,6 +208,13 @@ def validate_evidence_matrices(
             table, active_lines, label, label_line, families
         )
         issues.extend(assessment_issues)
+        if assessment is not None and assessment.derived:
+            issues.extend(
+                _derived_issues(
+                    table, label, label_line, assessment, active_lines, headings,
+                    set(labels), path_exists,
+                )
+            )
         part = label.group("part")
         matrix_summaries.setdefault(
             (label.group("id"), part.strip() if part else None),
@@ -594,6 +607,13 @@ def _validate_assessment(table, active_lines, label, label_line, families):
             f"not {direction!r}",
         )
 
+    derived = False
+    if "derived" in fields:
+        if fields.pop("derived") != "yes":
+            issue("evidence-matrix-assessment-invalid", "derived must be 'yes' when present")
+            return None, issues
+        derived = True
+
     if direction == "Open":
         allowed = {"direction", "certainty"}
         if certainty != NOT_ASSESSED or set(fields) != allowed:
@@ -603,7 +623,7 @@ def _validate_assessment(table, active_lines, label, label_line, families):
                 f"'{ASSESSMENT_PREFIX} direction: Open · certainty: {NOT_ASSESSED}'",
             )
             return None, issues
-        return Assessment(direction, certainty, None, (), None), issues
+        return Assessment(direction, certainty, None, (), None, derived, line_no), issues
 
     required = {"direction", "certainty", "start", "downgrades", "triangulated"}
     if set(fields) != required:
@@ -687,7 +707,10 @@ def _validate_assessment(table, active_lines, label, label_line, families):
             "triangulated: yes needs direction Supports and Supports rows from "
             "at least two distinct independence families",
         )
-    return Assessment(direction, certainty, start, downgrades, triangulated), issues
+    return (
+        Assessment(direction, certainty, start, downgrades, triangulated, derived, line_no),
+        issues,
+    )
 
 
 def _summary_issues(tables, matrices) -> list[MatrixIssue]:
@@ -771,3 +794,54 @@ def _summary_issues(tables, matrices) -> list[MatrixIssue]:
                 )
             )
     return issues
+
+
+def _derived_issues(
+    table, label, label_line, assessment, active_lines, headings, label_lines, path_exists
+) -> list[MatrixIssue]:
+    """Run the derived-verdict checks (#181) for a matrix marked ``derived: yes``."""
+    rows = [
+        Row(*(visible_text(cell) for cell in row))
+        for row in table.rows
+        if len(row) == len(MATRIX_HEADERS)
+    ]
+    after = [line for line in active_lines if line.line > assessment.line]
+    record_lines: list[tuple[int, str]] = []
+    for source_line in after:
+        stripped = source_line.text.strip()
+        if not stripped:
+            continue
+        if not stripped.startswith(RECORD_PREFIXES):
+            break
+        record_lines.append((source_line.line, stripped))
+
+    card_start = max((line for line, _ in headings if line < label_line), default=0)
+    card_end = min((line for line, _ in headings if line > label_line), default=10**9)
+    skipped = set(label_lines) | {assessment.line} | {line for line, _ in record_lines}
+    card_lines: list[tuple[int, str]] = []
+    for source_line in active_lines:
+        stripped = source_line.text.strip()
+        if not (card_start < source_line.line < card_end) or not stripped:
+            continue
+        if source_line.line in skipped or stripped.startswith(("|", ASSESSMENT_PREFIX)):
+            continue
+        if stripped.startswith(RECORD_PREFIXES):
+            continue
+        for sentence in _SENTENCE_SPLIT_RE.split(stripped):
+            card_lines.append((source_line.line, sentence))
+
+    return [
+        MatrixIssue(item.code, item.message, item.line)
+        for item in validate_derived(
+            hypothesis_id=label.group("id"),
+            verdict=label.group("verdict").strip(),
+            rows=rows,
+            certainty=assessment.certainty,
+            downgrades=assessment.downgrades,
+            flag=assessment.triangulated,
+            label_line=label_line,
+            record_lines=record_lines,
+            card_lines=card_lines,
+            path_exists=path_exists,
+        )
+    ]

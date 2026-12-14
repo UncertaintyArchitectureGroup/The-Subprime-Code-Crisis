@@ -1,0 +1,330 @@
+"""Derived verdicts for evidence matrices (#181, E1-E5 and E8).
+
+A matrix opts in with ``derived: yes`` in its assessment line. For such a
+matrix the verdict is computed from its rows and its assessment line, and the
+label must carry the computed verdict unless a verdict override line records a
+maintainer decision. The rules are defined in
+governance/hypothesis-evaluation.md#derived-verdicts.
+
+Matrices without ``derived: yes`` keep the earlier checks only; they are
+pending re-derivation by their owning cluster. Whether a matrix that should
+carry the marker carries it is a base-versus-head question for the author and
+independent review.
+
+The checks here read only the matrix, its assessment line, the record lines
+that follow it and the card text. Whether a strength, a design label or a
+record is sound remains a review judgment.
+"""
+
+from __future__ import annotations
+
+from dataclasses import dataclass
+import re
+from typing import Callable
+
+TRIANGULATED = "Plausible — triangulated"
+SUPPORTED = "Supported within scope"
+PROVISIONAL = "Provisional support"
+MIXED = "Mixed / context-dependent"
+WEAKENED = "Weakened / rejected within scope"
+OPEN = "Open"
+
+AGAINST_DIRECTIONS = ("Weakens", "Contradicts")
+MATERIAL_STRENGTHS = ("Strong", "Moderate")
+CERTAINTIES = ("High", "Moderate", "Low", "Very low")
+
+PREREGISTRATION_PREFIX = "**Pre-registration —**"
+DISCONFIRMATION_PREFIX = "**Disconfirmation —**"
+TRIANGULATION_PREFIX = "**Triangulation —**"
+OVERRIDE_PREFIX = "**Verdict override —**"
+RECORD_PREFIXES = (
+    PREREGISTRATION_PREFIX,
+    DISCONFIRMATION_PREFIX,
+    TRIANGULATION_PREFIX,
+    OVERRIDE_PREFIX,
+)
+MINIMUM_DISCONFIRMATION_QUERIES = 6
+_RECORD_PATH_RE = re.compile(r"^governance/reviews/[A-Za-z0-9._/-]+\.md$")
+_DATE_RE = re.compile(r"^[0-9]{4}-[0-9]{2}-[0-9]{2}$")
+_DESIGN_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
+# Verbs that state an established result. Under E8 they are reserved for
+# certainty High; "not", "no" or "does not" before them is a negation.
+_STRONG_VERB_RE = re.compile(
+    r"(?<![A-Za-z])(?<!not )(?<!no )"
+    r"(shows?|demonstrates?|establish(?:es|ed)?|proves?|confirms?)(?![A-Za-z])",
+    re.IGNORECASE,
+)
+
+
+@dataclass(frozen=True)
+class Row:
+    source: str
+    direction: str
+    strength: str
+    family: str
+
+
+@dataclass(frozen=True)
+class DerivedIssue:
+    code: str
+    message: str
+    line: int
+
+
+def parse_record_line(text: str, prefix: str) -> dict[str, str] | None:
+    """Parse ``<prefix> key: value · key: value``; ``None`` if malformed."""
+    stripped = text.strip()
+    if not stripped.startswith(prefix):
+        return None
+    fields: dict[str, str] = {}
+    for part in stripped[len(prefix):].split(" · "):
+        key, separator, value = part.partition(":")
+        key, value = key.strip(), value.strip()
+        if not separator or not key or not value or key in fields:
+            return None
+        fields[key] = value
+    return fields
+
+
+def material_against(rows: list[Row]) -> list[Row]:
+    return [
+        row
+        for row in rows
+        if row.direction in AGAINST_DIRECTIONS and row.strength in MATERIAL_STRENGTHS
+    ]
+
+
+def material_support_families(rows: list[Row]) -> set[str]:
+    """Families with at least one Supports row of strength Strong or Moderate."""
+    return {
+        row.family
+        for row in rows
+        if row.direction == "Supports" and row.strength in MATERIAL_STRENGTHS
+    }
+
+
+def at_least(certainty: str, floor: str) -> bool:
+    return (
+        certainty in CERTAINTIES
+        and CERTAINTIES.index(certainty) <= CERTAINTIES.index(floor)
+    )
+
+
+def derive_verdict(rows: list[Row], certainty: str, triangulated: bool) -> str:
+    """The E1 table. ``triangulated`` is whether E2 is met."""
+    supports = [row for row in rows if row.direction == "Supports"]
+    against = material_against(rows)
+    if supports and against:
+        return MIXED
+    if against:
+        return WEAKENED if at_least(certainty, "Low") else OPEN
+    if not supports:
+        return OPEN
+    if triangulated and at_least(certainty, "Moderate"):
+        return TRIANGULATED
+    if at_least(certainty, "Moderate"):
+        return SUPPORTED
+    return PROVISIONAL
+
+
+def validate_derived(
+    *,
+    hypothesis_id: str,
+    verdict: str,
+    rows: list[Row],
+    certainty: str,
+    downgrades: tuple[str, ...],
+    flag: bool | None,
+    label_line: int,
+    record_lines: list[tuple[int, str]],
+    card_lines: list[tuple[int, str]],
+    path_exists: Callable[[str], bool] | None,
+) -> list[DerivedIssue]:
+    issues: list[DerivedIssue] = []
+
+    def issue(code: str, message: str, line: int = label_line) -> None:
+        issues.append(DerivedIssue(code, f"{hypothesis_id}: {message}", line))
+
+    records: dict[str, tuple[int, dict[str, str]]] = {}
+    for line, text in record_lines:
+        prefix = next(p for p in RECORD_PREFIXES if text.strip().startswith(p))
+        fields = parse_record_line(text, prefix)
+        if fields is None or prefix in records:
+            issue(
+                "derived-verdict-record-invalid",
+                f"{prefix} line must appear once as 'key: value' parts separated by ' · '",
+                line,
+            )
+            continue
+        records[prefix] = (line, fields)
+
+    def check_path(value: str, line: int, what: str) -> None:
+        if not _RECORD_PATH_RE.fullmatch(value):
+            issue(
+                "derived-verdict-record-invalid",
+                f"{what} must be a governance/reviews/*.md path, not {value!r}",
+                line,
+            )
+        elif path_exists is not None and not path_exists(value):
+            issue("derived-verdict-record-missing", f"{what} {value} does not exist", line)
+
+    # E5: pre-registration for every assessed (non-Open) derived matrix.
+    pre = records.get(PREREGISTRATION_PREFIX)
+    if certainty in CERTAINTIES:
+        if pre is None:
+            issue(
+                "derived-verdict-preregistration",
+                f"a derived assessment needs a '{PREREGISTRATION_PREFIX} record: … · "
+                "date: YYYY-MM-DD · post hoc: none' line",
+            )
+        else:
+            line, fields = pre
+            if set(fields) != {"record", "date", "post hoc"}:
+                issue(
+                    "derived-verdict-record-invalid",
+                    "pre-registration has exactly the keys record, date and post hoc",
+                    line,
+                )
+            else:
+                if fields["record"] != "retrospective":
+                    check_path(fields["record"], line, "pre-registration record")
+                if not _DATE_RE.fullmatch(fields["date"]):
+                    issue("derived-verdict-record-invalid", "date must be YYYY-MM-DD", line)
+                if fields["post hoc"] != "none" and "risk of bias" not in downgrades:
+                    issue(
+                        "derived-verdict-preregistration",
+                        "a post hoc change to the pre-registered criteria adds the "
+                        "downgrade 'risk of bias'",
+                        line,
+                    )
+
+    # E4: disconfirmation search, required above Provisional support.
+    disconfirmation_done = False
+    dis = records.get(DISCONFIRMATION_PREFIX)
+    if dis is not None:
+        line, fields = dis
+        if set(fields) != {"record", "queries", "contrary found"}:
+            issue(
+                "derived-verdict-record-invalid",
+                "disconfirmation has exactly the keys record, queries and contrary found",
+                line,
+            )
+        else:
+            check_path(fields["record"], line, "disconfirmation record")
+            numbers = [fields["queries"], fields["contrary found"]]
+            if not all(value.isdigit() for value in numbers):
+                issue(
+                    "derived-verdict-record-invalid",
+                    "queries and contrary found are whole numbers",
+                    line,
+                )
+            elif int(fields["queries"]) < MINIMUM_DISCONFIRMATION_QUERIES:
+                issue(
+                    "derived-verdict-disconfirmation",
+                    f"a disconfirmation search records at least "
+                    f"{MINIMUM_DISCONFIRMATION_QUERIES} queries",
+                    line,
+                )
+            else:
+                disconfirmation_done = True
+
+    # E2: triangulation.
+    families = material_support_families(rows)
+    tri = records.get(TRIANGULATION_PREFIX)
+    designs: dict[str, str] = {}
+    if tri is not None:
+        line, fields = tri
+        raw = fields.get("designs", "")
+        ok = set(fields) == {"designs"}
+        for part in raw.split(";") if ok else []:
+            family, separator, design = part.partition("=")
+            family, design = family.strip(), design.strip()
+            if not separator or family in designs or not _DESIGN_RE.fullmatch(design):
+                ok = False
+                break
+            designs[family] = design
+        if not ok:
+            issue(
+                "derived-verdict-record-invalid",
+                f"'{TRIANGULATION_PREFIX} designs: <family> = <design>; <family> = "
+                "<design>' with lowercase hyphenated design labels",
+                line,
+            )
+            designs = {}
+    listed = {family: design for family, design in designs.items() if family in families}
+    unknown = sorted(set(designs) - families)
+    if unknown:
+        issue(
+            "derived-verdict-triangulation",
+            "triangulation lists families without a Supports row of strength "
+            "Moderate or Strong: " + ", ".join(unknown),
+            tri[0] if tri else label_line,
+        )
+    triangulation_met = (
+        len(listed) >= 2
+        and len(set(listed.values())) >= 2
+        and not material_against(rows)
+        and disconfirmation_done
+    )
+    if flag is not None and flag != triangulation_met:
+        reasons = []
+        if len(families) < 2:
+            reasons.append("Supports rows of strength Moderate or Strong from two families")
+        if len(set(listed.values())) < 2:
+            reasons.append(f"a '{TRIANGULATION_PREFIX}' line with two different designs")
+        if material_against(rows):
+            reasons.append("no Weakens or Contradicts row of strength Moderate or Strong")
+        if not disconfirmation_done:
+            reasons.append(f"a valid '{DISCONFIRMATION_PREFIX}' line")
+        expected = "yes" if triangulation_met else "no"
+        detail = "; needs " + ", ".join(reasons) if reasons and flag else ""
+        issue(
+            "derived-verdict-triangulation",
+            f"triangulated must be {expected} under E2{detail}",
+        )
+
+    computed = derive_verdict(rows, certainty, triangulation_met)
+    if computed in (TRIANGULATED, SUPPORTED) and not disconfirmation_done:
+        issue(
+            "derived-verdict-disconfirmation",
+            f"{computed} needs a valid '{DISCONFIRMATION_PREFIX} record: … · "
+            "queries: N · contrary found: M' line (E4)",
+        )
+        computed = PROVISIONAL
+
+    override = records.get(OVERRIDE_PREFIX)
+    if override is not None:
+        line, fields = override
+        if set(fields) != {"derived", "reason", "decision"}:
+            issue(
+                "derived-verdict-record-invalid",
+                "a verdict override has exactly the keys derived, reason and decision",
+                line,
+            )
+        elif fields["derived"] != computed:
+            issue(
+                "derived-verdict-override",
+                f"the override names derived verdict {fields['derived']!r}; the rows "
+                f"derive {computed!r}",
+                line,
+            )
+    elif verdict != computed:
+        issue(
+            "derived-verdict-mismatch",
+            f"label verdict {verdict!r} differs from the derived verdict "
+            f"{computed!r}; change the label or record a maintainer override",
+        )
+
+    # E8: calibrated language in the card.
+    if certainty != "High":
+        for line, sentence in card_lines:
+            if hypothesis_id in sentence and _STRONG_VERB_RE.search(sentence):
+                word = _STRONG_VERB_RE.search(sentence).group(1)
+                issue(
+                    "derived-verdict-language",
+                    f"'{word}' states an established result; certainty "
+                    f"{certainty or 'Not assessed'} calls for calibrated wording "
+                    "(E8)",
+                    line,
+                )
+    return issues

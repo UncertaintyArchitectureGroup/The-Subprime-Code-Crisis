@@ -46,6 +46,16 @@ independence of empirical families; a macro/micro label or two citations is not
 itself triangulation. Flow E still cannot assign a final repository verdict or
 integrate claims.
 
+### Disconfirmation search (#181, E4)
+
+When a cluster seeks a verdict above `Provisional support` under
+[derived verdicts](hypothesis-evaluation.md#derived-verdicts), its search strategy
+includes a disconfirmation arm for each such hypothesis: at least six logged
+queries aimed at null, contrary and successful-adaptation results and at evidence
+against the proposed remedy, with the number of contrary candidates found (zero is
+a valid result). The arm's query log and result are the record that the matrix's
+`**Disconfirmation —**` line cites.
+
 ## 2. Inclusion
 
 Define inclusion criteria before candidate selection. Criteria should address:
