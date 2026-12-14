@@ -167,8 +167,8 @@ example) can triangulate it when their outcomes and mechanisms fit; two citation
 alone cannot. From 2026-12-14 a new or changed matrix uses
 [derived verdicts](governance/hypothesis-evaluation.md#derived-verdicts) (#181,
 E1–E5, E8): the verdict follows from the rows, triangulation needs two families of
-at least `Moderate` strength with different designs and a recorded disconfirmation
-search, and the hypothesis is pre-registered. Record study quality, dependence, uncertainty,
+at least `Moderate` strength with different designs, a recorded disconfirmation
+search and certainty at least `Moderate`, and the hypothesis is pre-registered. Record study quality, dependence, uncertainty,
 counterevidence, alternatives and the reason for the verdict. A single rigorous
 study can establish its bounded finding. Hypothesis verdicts remain separate
 from claim classes, source states and independent-review outcomes; they never

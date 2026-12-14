@@ -52,7 +52,7 @@ _DESIGN_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 # certainty High, in present and past forms; "not", "no", "never" or "n't"
 # directly before them is a negation.
 _STRONG_VERB_RE = re.compile(
-    r"(?<![A-Za-z])(?<!not )(?<!no )(?<!never )(?<!n't )"
+    r"(?<![A-Za-z])(?<!not )(?<!no )(?<!never )(?<!cannot )(?<!n't )(?<!n\u2019t )"
     r"(show(?:s|ed|n)?|demonstrat(?:es?|ed)|establish(?:es|ed)?|prov(?:es?|ed|en)"
     r"|confirm(?:s|ed)?)(?![A-Za-z])",
     re.IGNORECASE,

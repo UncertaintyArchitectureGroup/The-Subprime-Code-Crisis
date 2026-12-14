@@ -582,7 +582,8 @@ the assessment then names `risk of bias` among its downgrades.
 **E8. Calibrated wording.** In a card with a derived matrix, a sentence that names
 the hypothesis ID uses "shows", "demonstrates", "establishes", "proves" or
 "confirms", in any tense, only at certainty `High`; the check skips a verb directly
-after "not", "no", "never" or "n't". Use "likely" at `Moderate`, "there are signs"
+after "not", "no", "never", "cannot" or "n't", and misses other negations such as
+"fails to show", which review catches. Use "likely" at `Moderate`, "there are signs"
 or "indicates" at `Low`, and "hypothesis" or "untested" at `Very low` and `Open`.
 The same calibration applies to report text that relies on the verdict
 ([edition criterion](../AGENTS.md#completion-and-verification-gates)).

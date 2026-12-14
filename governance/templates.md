@@ -194,7 +194,7 @@ lines, each in its own paragraph:
 ```
 
 Disconfirmation is needed above `Provisional support`, triangulation for
-`triangulated: yes`, and an override only with a maintainer decision.
+`triangulated: yes` (with certainty at least `Moderate`), and an override only with a maintainer decision.
 
 For an `Open` verdict the assessment line is exactly
 `**Assessment —** direction: Open · certainty: Not assessed`. The
