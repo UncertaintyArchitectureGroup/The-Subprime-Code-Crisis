@@ -19,3 +19,13 @@
 | 4 | Non-material | CHANGELOG said `research/*.yaml`; the matrix names two files. | CHANGELOG names `research/workflow.yaml` and `research/models.yaml`. |
 | 5 | Non-material | Reviewer-model rule points to `research/models.yaml`, which does not exist yet. | Until that file exists, the reviewer's model differs from the author's. |
 | 6 | Non-material | Work record says `Review unavailable`; must carry the real outcome before merge. | Work record updated after the repeat review. |
+
+## Repeat review (delta)
+
+- Date: 2026-12-14
+- Change reviewed: correction commit `cc1a299` against `e727cc9`, base `3d298f1`
+- Independent reviewer: Claude Sonnet 5.5 (`claude-sonnet-5-5`), new clean subagent session, no access to the author's notes
+- Checks run by the reviewer: unit tests (230, OK), repository validator, evidence-state check, Repository Gate — passed; RI stale because of this record, rebuilt afterwards
+- Outcome: **Confirmed**
+
+Findings 1, 2, 4 and 5 are correctly fixed with no new problem. Finding 3 is a maintainer decision and is acceptable as a disclosure, provided the PR body carries it. Finding 6 is fixed after this review: the work record carries `Confirmed`.

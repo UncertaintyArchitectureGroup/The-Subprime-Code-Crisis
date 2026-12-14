@@ -2,7 +2,9 @@ record_version = 1
 title = "Issue #181: agent roles, role-scoped reading and record-only merges"
 primary_flow = "Approved governance change procedure (#181, phase 1 canonical rules)"
 human_decision = "On 2026-12-14 the maintainer approved the #181 plan (\"1. Так 2. Так 3. Так 4. Так. Роби.\"): proposal issue, derived verdicts and stricter triangulation, per-hypothesis cards, and auto-merge for record-only PRs; recorded in #181."
-independent_review = "Review unavailable"
+# Independent review 1 (clean session, claude-sonnet-5-5): Corrections required; corrections applied in cc1a299.
+# Repeat review (clean session, claude-sonnet-5-5): Confirmed. Record: governance/reviews/issue-181-2026-12-14-harness-rules-review-1.md
+independent_review = "Confirmed"
 
 [changelog]
 decision = "Updated"
