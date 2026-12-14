@@ -4,7 +4,9 @@ primary_flow = "Approved governance change procedure (#181, phase 2 evidence met
 human_decision = "On 2026-12-14 the maintainer approved the #181 plan (\"1. Так 2. Так 3. Так 4. Так. Роби.\"), including question 2: derived verdicts (E1) and stricter triangulation (E2), and asked to rework the method first; recorded in #181."
 # Independent review 1 (clean session, claude-sonnet-5-5): Corrections required; corrections applied in 46c8bec.
 # Repeat review (clean session, claude-sonnet-5-5): Confirmed. Record: governance/reviews/issue-181-2026-12-14-derived-verdicts-review-1.md
-independent_review = "Confirmed"
+# Codex automated review on the PR: two findings, fixed in ea0d96e.
+# Delta review 2 (clean session, claude-sonnet-5-5, 8bc7d9e..ea0d96e): Corrections required; corrections applied and not reviewed again.
+independent_review = "Corrections required"
 
 [changelog]
 decision = "Updated"
