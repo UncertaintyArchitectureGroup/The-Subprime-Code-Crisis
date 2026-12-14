@@ -532,7 +532,10 @@ these rules reassesses nothing by itself.
 
 **E1. The verdict is derived.** `Supports` rows count at any strength;
 `Weakens`/`Contradicts` rows count as material at `Moderate` or `Strong`. First
-match wins:
+match wins. A single `Weak` row can therefore reach `Supported within scope` only
+when the assessment grades the hypothesis at least `Moderate`; the start, the
+downgrades and the caps (E3) are what hold certainty down, and independent review
+checks them.
 
 | Rows and assessment | Derived verdict |
 | --- | --- |
@@ -547,14 +550,15 @@ match wins:
 The label carries the derived verdict. When the maintainer decides otherwise, a
 `**Verdict override —** derived: <derived verdict> · reason: <reason> · decision: <reference>`
 line records it; the override must name the verdict the rows actually derive.
+In every record line, ` · ` separates the keys, so a value must not contain it.
 
 **E2. Triangulation.** `triangulated: yes` holds exactly when: `Supports` rows of
 strength `Moderate` or `Strong` come from at least two independence families; a
 `**Triangulation —** designs: <family> = <design>; <family> = <design>` line gives
 those families at least two different design labels (lowercase hyphenated, such as
 `quasi-experiment`, `randomised-experiment`, `qualitative-mechanism`); no material
-`Weakens`/`Contradicts` row remains; and E4 is done. The flag must equal that
-result.
+`Weakens`/`Contradicts` row remains; E4 is done; and certainty is at least
+`Moderate`. The flag must equal that result.
 
 **E3. Strength caps.** See *Caps* in the [rubric](#source-strength-rubric).
 
@@ -577,7 +581,8 @@ the assessment then names `risk of bias` among its downgrades.
 
 **E8. Calibrated wording.** In a card with a derived matrix, a sentence that names
 the hypothesis ID uses "shows", "demonstrates", "establishes", "proves" or
-"confirms" only at certainty `High`. Use "likely" at `Moderate`, "there are signs"
+"confirms", in any tense, only at certainty `High`; the check skips a verb directly
+after "not", "no", "never" or "n't". Use "likely" at `Moderate`, "there are signs"
 or "indicates" at `Low`, and "hypothesis" or "untested" at `Very low` and `Open`.
 The same calibration applies to report text that relies on the verdict
 ([edition criterion](../AGENTS.md#completion-and-verification-gates)).

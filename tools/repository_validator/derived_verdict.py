@@ -19,6 +19,7 @@ record is sound remains a review judgment.
 from __future__ import annotations
 
 from dataclasses import dataclass
+from datetime import date
 import re
 from typing import Callable
 
@@ -48,12 +49,24 @@ _RECORD_PATH_RE = re.compile(r"^governance/reviews/[A-Za-z0-9._/-]+\.md$")
 _DATE_RE = re.compile(r"^[0-9]{4}-[0-9]{2}-[0-9]{2}$")
 _DESIGN_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 # Verbs that state an established result. Under E8 they are reserved for
-# certainty High; "not", "no" or "does not" before them is a negation.
+# certainty High, in present and past forms; "not", "no", "never" or "n't"
+# directly before them is a negation.
 _STRONG_VERB_RE = re.compile(
-    r"(?<![A-Za-z])(?<!not )(?<!no )"
-    r"(shows?|demonstrates?|establish(?:es|ed)?|proves?|confirms?)(?![A-Za-z])",
+    r"(?<![A-Za-z])(?<!not )(?<!no )(?<!never )(?<!n't )"
+    r"(show(?:s|ed|n)?|demonstrat(?:es?|ed)|establish(?:es|ed)?|prov(?:es?|ed|en)"
+    r"|confirm(?:s|ed)?)(?![A-Za-z])",
     re.IGNORECASE,
 )
+
+
+def _valid_date(value: str) -> bool:
+    if not _DATE_RE.fullmatch(value):
+        return False
+    try:
+        date.fromisoformat(value)
+    except ValueError:
+        return False
+    return True
 
 
 @dataclass(frozen=True)
@@ -188,7 +201,7 @@ def validate_derived(
             else:
                 if fields["record"] != "retrospective":
                     check_path(fields["record"], line, "pre-registration record")
-                if not _DATE_RE.fullmatch(fields["date"]):
+                if not _valid_date(fields["date"]):
                     issue("derived-verdict-record-invalid", "date must be YYYY-MM-DD", line)
                 if fields["post hoc"] != "none" and "risk of bias" not in downgrades:
                     issue(
@@ -261,7 +274,8 @@ def validate_derived(
             tri[0] if tri else label_line,
         )
     triangulation_met = (
-        len(listed) >= 2
+        at_least(certainty, "Moderate")
+        and len(listed) >= 2
         and len(set(listed.values())) >= 2
         and not material_against(rows)
         and disconfirmation_done
@@ -276,6 +290,8 @@ def validate_derived(
             reasons.append("no Weakens or Contradicts row of strength Moderate or Strong")
         if not disconfirmation_done:
             reasons.append(f"a valid '{DISCONFIRMATION_PREFIX}' line")
+        if not at_least(certainty, "Moderate"):
+            reasons.append("certainty at least Moderate")
         expected = "yes" if triangulation_met else "no"
         detail = "; needs " + ", ".join(reasons) if reasons and flag else ""
         issue(
@@ -317,8 +333,11 @@ def validate_derived(
 
     # E8: calibrated language in the card.
     if certainty != "High":
+        id_re = re.compile(
+            r"(?<![A-Za-z0-9-])" + re.escape(hypothesis_id) + r"(?![A-Za-z0-9-])"
+        )
         for line, sentence in card_lines:
-            if hypothesis_id in sentence and _STRONG_VERB_RE.search(sentence):
+            if id_re.search(sentence) and _STRONG_VERB_RE.search(sentence):
                 word = _STRONG_VERB_RE.search(sentence).group(1)
                 issue(
                     "derived-verdict-language",

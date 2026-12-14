@@ -177,6 +177,30 @@ class DerivedMatrixTests(unittest.TestCase):
         )
         self.assertNotIn("derived-verdict-language", derived_codes(text))
 
+    def test_low_certainty_two_families_is_not_triangulated(self) -> None:
+        text = register(
+            PROVISIONAL,
+            TWO_MODERATE,
+            assessment("Low", "Moderate", "indirectness", "no"),
+            [PRE, DIS, TRI],
+        )
+        self.assertEqual(derived_codes(text), [])
+
+    def test_language_boundaries_and_past_forms(self) -> None:
+        base = assessment("Low", "Moderate", "risk of bias", "no")
+        prose = "The trial showed that COD-1 holds."
+        self.assertIn("derived-verdict-language", derived_codes(register(PROVISIONAL, MODERATE_AND_WEAK, base, [PRE], prose)))
+        for prose in ("The trial shows that COD-10 holds.", "It can't show that COD-1 holds."):
+            self.assertNotIn(
+                "derived-verdict-language",
+                derived_codes(register(PROVISIONAL, MODERATE_AND_WEAK, base, [PRE], prose)),
+            )
+
+    def test_impossible_preregistration_date(self) -> None:
+        bad = PRE.replace("2026-12-14", "2026-13-45")
+        text = register(PROVISIONAL, MODERATE_AND_WEAK, assessment("Low", "Moderate", "risk of bias", "no"), [bad])
+        self.assertIn("derived-verdict-record-invalid", derived_codes(text))
+
     def test_not_derived_keeps_old_checks(self) -> None:
         text = register(
             TRIANGULATED,
