@@ -88,14 +88,19 @@ conflicts with this file, this file wins and the conflict is escalated.
 - **Role-scoped reading.** A session working in a role completes steps 1–3 of
   this gate, then reads `DOCTRINE.md`, `GLOSSARY.md`, its role file, the skills
   and materials that role file lists, and every step 4 file that its declared
-  scope touches: the evidence brief and registry row of each Source ID in scope,
-  each report, protocol, register or README section it will read or edit, and
+  scope touches: each report, protocol, register or README file it will read or
+  edit; `evidence/README.md` and `evidence/SOURCES.md`, plus the evidence brief,
+  whenever any Source ID, brief or registry row is in scope; every file that
+  cites a Source ID in scope when that source's use or status may change; and
   `CONTRIBUTING.md` when it opens a PR. It need not read the rest of step 4. A
-  session without a role, or whose work a role file does not cover, follows step
-  4 in full. The start-of-work declaration names the role.
+  role file may add reading but never remove an item named here. A session
+  without a role, whose role file is absent, whose work a role file does not
+  cover, or whose scope is uncertain follows step 4 in full. The start-of-work
+  declaration names the role.
 - **Reviewer model.** An independent-review, strength-rating or red-team role
   runs on a model that did not author the work it checks, as `research/models.yaml`
-  assigns, and its record names both models. This applies
+  assigns; until that file exists, the reviewer's model differs from the author's.
+  The record names both models. This applies
   [reviewer independence](governance/independent-review.md#reviewer-independence)
   and does not replace it.
 
@@ -458,12 +463,16 @@ A source may be marked `Verified` only after every item in the [integration-audi
 - Set `Integration audit = Verified` either in the content PR under the [same-PR final verification rule](governance/status-model.md#same-pr-final-verification), or in a separate final verification PR after the default branch reflects the completed and independently confirmed state. Use the separate PR when the merge will not be a merge commit of the reviewed head.
 - The post-merge tree check applies to every merge commit that introduces a `Verified` transition, including a separate final verification PR, so that PR must also be up to date with `main`. When the check fails, or a same-PR `Verified` transition arrives in a one-parent commit, the next PR must revert each affected source to `Needs re-verification` and `Last verified = —`.
 - Use the [PR completion summary](governance/templates.md#pr-completion-summary). A PR must disclose unresolved decisions and independent review status; it must not be described as complete or ready for merge when review is not `Confirmed`.
-- **Record-only merges (#181).** A PR whose changes are limited to review records
-  under `governance/reviews/`, its work record, `CHANGELOG.md`,
-  `governance/memory.md` and regenerated Repository Intelligence, and which changes
-  no claim, source state, verdict, matrix row or rule, may be merged by the
-  authoring agent or by GitHub auto-merge once `Repository Gate` and `Main health`
-  pass. Such a merge establishes nothing beyond the records added. Other PRs are
+- **Record-only merges (#181).** A PR whose changes are limited to new review
+  records under `governance/reviews/`, its work record, `CHANGELOG.md` and
+  `governance/memory.md` entries that record those reviews or that handoff state,
+  and regenerated Repository Intelligence, and which changes no claim, source
+  state, verdict, matrix row or rule, may be merged by GitHub auto-merge once
+  `Repository Gate` and `Main health` pass and its work record says
+  `independent_review = "Confirmed"`. A PR that changes any other path, including
+  any file under `report/`, `protocols/` or `evidence/`, any other
+  `governance/*.md` file, or any tool, is not record-only. Such a merge does not
+  verify, review or confirm anything beyond the records added. Other PRs are
   unaffected.
 - Follow `CONTRIBUTING.md` for contributor mechanics. It cannot override this file.
 
