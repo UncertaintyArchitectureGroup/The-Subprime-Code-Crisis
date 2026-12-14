@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "30c94253bdb305b78b1ccc49b879a62f7e4aae9a2fe931f801ea546c79deb7ba",
+    "digest": "9474d5288fb6c02f918916c523f2a96d063fc45874e0fe7ee9f5bbb1c5ef2423",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -1547,7 +1547,7 @@
       {
         "path": "governance/work-records/2026-12-14-issue-181-derived-verdicts.toml",
         "identity_mode": "content",
-        "sha256": "2a2e0089802ead493252d636f975255420fca1e116005390f75d02be29e808cb"
+        "sha256": "e04808e03886cdc4a8c30fd1015e393106537169e9f6240634a28edf665e441c"
       },
       {
         "path": "governance/work-records/README.md",
