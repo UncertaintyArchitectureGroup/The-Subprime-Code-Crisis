@@ -29,7 +29,13 @@ import re
 
 from typing import Callable
 
-from .derived_verdict import RECORD_PREFIXES, Row, validate_derived
+from .derived_verdict import (
+    OVERRIDE_PREFIX,
+    RECORD_PREFIXES,
+    Row,
+    parse_record_line,
+    validate_derived,
+)
 from .markdown import parse_markdown_tables, scan_markdown_lines, visible_text
 
 
@@ -559,7 +565,12 @@ def parse_assessment(line: str) -> dict[str, str] | None:
 
 
 def _validate_assessment(table, active_lines, label, label_line, families):
-    """Check the assessment line that follows a matrix table (#163, M5)."""
+    """Check the assessment line that follows a matrix table (#163, M5).
+
+    For a derived matrix (#181) with a verdict override, the assessment grades
+    the derived verdict that the override names, so the verdict-dependent
+    checks use that verdict; the label carries the maintainer's verdict.
+    """
     issues: list[MatrixIssue] = []
     hypothesis_id = label.group("id")
     verdict = label.group("verdict").strip()
@@ -590,6 +601,16 @@ def _validate_assessment(table, active_lines, label, label_line, families):
         )
         return None, issues
 
+    derived = False
+    if "derived" in fields:
+        if fields.pop("derived") != "yes":
+            issue("evidence-matrix-assessment-invalid", "derived must be 'yes' when present")
+            return None, issues
+        derived = True
+        overridden = _override_verdict(following[1:])
+        if overridden is not None:
+            verdict = overridden
+
     expected_direction = VERDICT_DIRECTION.get(verdict)
     direction = fields.get("direction", "")
     certainty = fields.get("certainty", "")
@@ -607,14 +628,11 @@ def _validate_assessment(table, active_lines, label, label_line, families):
             f"not {direction!r}",
         )
 
-    derived = False
-    if "derived" in fields:
-        if fields.pop("derived") != "yes":
-            issue("evidence-matrix-assessment-invalid", "derived must be 'yes' when present")
-            return None, issues
-        derived = True
-
-    if direction == "Open":
+    required = {"direction", "certainty", "start", "downgrades", "triangulated"}
+    # A derived Open verdict may be graded: material contrary rows at certainty
+    # Very low derive Open (E1) and keep their start and downgrades.
+    graded_open = derived and direction == "Open" and set(fields) == required
+    if direction == "Open" and not graded_open:
         allowed = {"direction", "certainty"}
         if certainty != NOT_ASSESSED or set(fields) != allowed:
             issue(
@@ -625,7 +643,6 @@ def _validate_assessment(table, active_lines, label, label_line, families):
             return None, issues
         return Assessment(direction, certainty, None, (), None, derived, line_no), issues
 
-    required = {"direction", "certainty", "start", "downgrades", "triangulated"}
     if set(fields) != required:
         issue(
             "evidence-matrix-assessment-invalid",
@@ -713,6 +730,19 @@ def _validate_assessment(table, active_lines, label, label_line, families):
     )
 
 
+def _override_verdict(lines) -> str | None:
+    """Return the derived verdict named by a record-line override, if any."""
+    for source_line in lines:
+        stripped = source_line.text.strip()
+        if not stripped.startswith(RECORD_PREFIXES):
+            break
+        if stripped.startswith(OVERRIDE_PREFIX):
+            fields = parse_record_line(stripped, OVERRIDE_PREFIX)
+            if fields and fields.get("derived") in VERDICT_DIRECTION:
+                return fields["derived"]
+    return None
+
+
 def _summary_issues(tables, matrices) -> list[MatrixIssue]:
     """Check summary of findings rows against the matrices (#163, M5).
 
@@ -755,7 +785,7 @@ def _summary_issues(tables, matrices) -> list[MatrixIssue]:
             verdict, assessment, families, _ = matrices[key]
             if assessment is None:
                 continue
-            if assessment.direction == "Open":
+            if assessment.start is None:
                 expected = {
                     "Verdict": verdict,
                     "Direction": "Open",

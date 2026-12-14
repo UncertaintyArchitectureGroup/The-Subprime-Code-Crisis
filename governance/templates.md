@@ -197,7 +197,9 @@ Disconfirmation is needed above `Provisional support`, triangulation for
 `triangulated: yes` (with certainty at least `Moderate`), and an override only with a maintainer decision.
 
 For an `Open` verdict the assessment line is exactly
-`**Assessment —** direction: Open · certainty: Not assessed`. The
+`**Assessment —** direction: Open · certainty: Not assessed`, except a derived
+`Open` from contrary rows at `Very low` certainty, which keeps its graded line
+([derived verdicts](hypothesis-evaluation.md#derived-verdicts)). The
 [direction and certainty rules](hypothesis-evaluation.md#direction-and-certainty)
 define start, downgrades and the triangulated flag.
 

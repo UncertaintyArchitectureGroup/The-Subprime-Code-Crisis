@@ -77,6 +77,14 @@ def assessment(certainty: str, start: str, downgrades: str, flag: str, direction
     )
 
 
+def all_codes(text: str) -> list[str]:
+    return [
+        issue.code
+        for issue in validate_evidence_matrices(text, SOURCES, lambda p: p in EXISTING)
+        if issue.code != "evidence-matrix-summary-missing"
+    ]
+
+
 class DeriveTableTests(unittest.TestCase):
     def rows(self, *specs: tuple[str, str, str]) -> list[Row]:
         return [Row(f"S{i}", d, s, f) for i, (d, s, f) in enumerate(specs)]
@@ -155,7 +163,9 @@ class DerivedMatrixTests(unittest.TestCase):
     def test_override_must_name_the_derived_verdict(self) -> None:
         good = "**Verdict override —** derived: Provisional support · reason: maintainer view · decision: #181"
         text = register(OPEN, MODERATE_AND_WEAK, assessment("Low", "Moderate", "risk of bias", "no"), [PRE, good])
-        self.assertNotIn("derived-verdict-mismatch", derived_codes(text))
+        self.assertEqual(all_codes(text), [])
+        text += summary(OPEN, "Supports", "Low", "risk of bias", "no", 1)
+        self.assertEqual(all_codes(text), [])
         bad = good.replace("Provisional support", "Open")
         text = register(OPEN, MODERATE_AND_WEAK, assessment("Low", "Moderate", "risk of bias", "no"), [PRE, bad])
         self.assertIn("derived-verdict-override", derived_codes(text))
@@ -164,6 +174,14 @@ class DerivedMatrixTests(unittest.TestCase):
         rows = "| P-2026-01 | Cannot distinguish | Moderate | nber |\n"
         text = register(OPEN, rows, "**Assessment —** direction: Open · certainty: Not assessed · derived: yes", [])
         self.assertEqual(derived_codes(text), [])
+
+    def test_graded_open_from_very_low_contrary_rows(self) -> None:
+        rows = "| P-2026-01 | Weakens | Moderate | nber |\n"
+        graded = assessment("Very low", "Low", "imprecision", "no", direction="Open")
+        text = register(OPEN, rows, graded, [PRE]) + summary(OPEN, "Open", "Very low", "imprecision", "no", 0)
+        self.assertEqual(all_codes(text), [])
+        text = register(OPEN, rows, graded.replace(" · derived: yes", ""), [])
+        self.assertIn("evidence-matrix-assessment-invalid", all_codes(text))
 
     def test_calibrated_language(self) -> None:
         prose = "The NBER result shows that COD-1 holds."

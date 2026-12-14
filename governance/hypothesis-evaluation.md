@@ -551,6 +551,11 @@ The label carries the derived verdict. When the maintainer decides otherwise, a
 `**Verdict override —** derived: <derived verdict> · reason: <reason> · decision: <reference>`
 line records it; the override must name the verdict the rows actually derive.
 In every record line, ` · ` separates the keys, so a value must not contain it.
+With an override, the assessment line and its checks still grade the derived
+verdict the override names; the label and the summary row carry the maintainer's
+verdict. A derived `Open` that comes from material contrary rows at `Very low`
+certainty keeps its graded assessment (`direction: Open` with certainty, start,
+downgrades and `triangulated: no`); any other `Open` uses the `Not assessed` form.
 
 **E2. Triangulation.** `triangulated: yes` holds exactly when: `Supports` rows of
 strength `Moderate` or `Strong` come from at least two independence families; a
