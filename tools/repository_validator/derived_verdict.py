@@ -300,6 +300,12 @@ def validate_derived(
         )
 
     computed = derive_verdict(rows, certainty, triangulation_met)
+    if computed == OPEN and certainty not in (None, "Not assessed") and not material_against(rows):
+        issue(
+            "derived-verdict-mismatch",
+            "a graded Open needs material Weakens or Contradicts rows; any other "
+            "Open uses 'direction: Open · certainty: Not assessed'",
+        )
     if computed in (TRIANGULATED, SUPPORTED) and not disconfirmation_done:
         issue(
             "derived-verdict-disconfirmation",

@@ -31,3 +31,24 @@ Scope: no file under `report/` changed, no existing matrix carries `derived: yes
 - Outcome: **Confirmed**
 
 All six findings are correctly fixed. Three non-material notes were applied afterwards without re-review: "cannot" and a curly "n’t" are treated as negations and E8 names the remaining limit ("fails to show" is left to review); `governance/templates.md` and `AGENTS.md` name the `Moderate` certainty floor for triangulation. A hyphenated compound such as "COD-1-based" is not read as a mention of `COD-1`; accepted as a minor limit.
+
+## Automated review on the PR and delta review 2
+
+- Date: 2026-12-14
+- Automated review (Codex, on `8bc7d9e`), two findings:
+  - A: with a verdict override, the assessment checks used the label verdict, so an override to another direction failed.
+  - B: E1 derives `Open` from contrary rows at `Very low` certainty, but an `Open` assessment had to be `Not assessed`.
+- Fixes in `ea0d96e`:
+  - A: the assessment grades the derived verdict that the override names.
+  - B: a derived `Open` may keep a graded line.
+- Delta review 2: Claude Sonnet 5.5 (`claude-sonnet-5-5`), new clean subagent session, reviewing `8bc7d9e..ea0d96e`. Outcome: **Corrections required**. The code fixes are correct, but:
+  - (material) The tests' summary table had the wrong columns, so the summary-row assertions could never fail.
+  - (non-material) Two passages in `hypothesis-evaluation.md` were stale.
+  - (non-material) The summary-row rule for a graded `Open` was undocumented.
+  - (non-material) A graded `Open` was accepted at any certainty, and without contrary rows.
+- Corrections, applied in the next commit and not reviewed again:
+  - The test summary table now has all ten columns, and its family count is corrected.
+  - Negative tests were added for a graded `Open` with a `Not assessed` summary row and for a graded `Open` without contrary rows.
+  - A graded `Open` now needs `Very low` certainty and a material contrary row.
+  - The passages are updated, and the summary-row rule is documented.
+- One non-material note is accepted as is: an unparsable override also produces direction and mismatch issues, which is noisy but correct.

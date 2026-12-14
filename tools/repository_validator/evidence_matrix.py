@@ -631,7 +631,12 @@ def _validate_assessment(table, active_lines, label, label_line, families):
     required = {"direction", "certainty", "start", "downgrades", "triangulated"}
     # A derived Open verdict may be graded: material contrary rows at certainty
     # Very low derive Open (E1) and keep their start and downgrades.
-    graded_open = derived and direction == "Open" and set(fields) == required
+    graded_open = (
+        derived
+        and direction == "Open"
+        and set(fields) == required
+        and certainty == "Very low"
+    )
     if direction == "Open" and not graded_open:
         allowed = {"direction", "certainty"}
         if certainty != NOT_ASSESSED or set(fields) != allowed:

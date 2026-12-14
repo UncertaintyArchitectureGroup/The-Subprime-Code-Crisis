@@ -39,11 +39,11 @@ MODERATE_AND_WEAK = (
 def summary(verdict: str, direction: str, certainty: str, downgrades: str, flag: str, families: int) -> str:
     return (
         "\n### Summary of findings\n\n"
-        "| Hypothesis | Verdict | Direction | Certainty | Downgrades | Triangulated "
-        "| Supporting families | Test type |\n"
-        "| --- | --- | --- | --- | --- | --- | --- | --- |\n"
-        f"| COD-1 | {verdict} | {direction} | {certainty} | {downgrades} | {flag} "
-        f"| {families} | Hoop |\n"
+        "| Hypothesis | Outcome | Verdict | Direction | Certainty | Downgrades | Triangulated "
+        "| Supporting families | Test type | What would change it |\n"
+        "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n"
+        f"| COD-1 | Merge rate | {verdict} | {direction} | {certainty} | {downgrades} | {flag} "
+        f"| {families} | Hoop | A null replication |\n"
     )
 
 
@@ -81,7 +81,6 @@ def all_codes(text: str) -> list[str]:
     return [
         issue.code
         for issue in validate_evidence_matrices(text, SOURCES, lambda p: p in EXISTING)
-        if issue.code != "evidence-matrix-summary-missing"
     ]
 
 
@@ -163,8 +162,8 @@ class DerivedMatrixTests(unittest.TestCase):
     def test_override_must_name_the_derived_verdict(self) -> None:
         good = "**Verdict override —** derived: Provisional support · reason: maintainer view · decision: #181"
         text = register(OPEN, MODERATE_AND_WEAK, assessment("Low", "Moderate", "risk of bias", "no"), [PRE, good])
-        self.assertEqual(all_codes(text), [])
-        text += summary(OPEN, "Supports", "Low", "risk of bias", "no", 1)
+        self.assertNotIn("evidence-matrix-assessment-direction", all_codes(text))
+        text += summary(OPEN, "Supports", "Low", "risk of bias", "no", 2)
         self.assertEqual(all_codes(text), [])
         bad = good.replace("Provisional support", "Open")
         text = register(OPEN, MODERATE_AND_WEAK, assessment("Low", "Moderate", "risk of bias", "no"), [PRE, bad])
@@ -180,8 +179,13 @@ class DerivedMatrixTests(unittest.TestCase):
         graded = assessment("Very low", "Low", "imprecision", "no", direction="Open")
         text = register(OPEN, rows, graded, [PRE]) + summary(OPEN, "Open", "Very low", "imprecision", "no", 0)
         self.assertEqual(all_codes(text), [])
+        ungraded_row = register(OPEN, rows, graded, [PRE]) + summary(OPEN, "Open", "Not assessed", "—", "—", 0)
+        self.assertIn("evidence-matrix-summary-mismatch", all_codes(ungraded_row))
         text = register(OPEN, rows, graded.replace(" · derived: yes", ""), [])
         self.assertIn("evidence-matrix-assessment-invalid", all_codes(text))
+        no_contrary = "| P-2026-01 | Cannot distinguish | Moderate | nber |\n"
+        text = register(OPEN, no_contrary, graded, [PRE])
+        self.assertIn("derived-verdict-mismatch", all_codes(text))
 
     def test_calibrated_language(self) -> None:
         prose = "The NBER result shows that COD-1 holds."

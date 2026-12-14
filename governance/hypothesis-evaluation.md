@@ -306,7 +306,8 @@ awaits a maintainer decision.
   `yes`; `Supported within scope` may carry either value; every other assessed verdict
   carries `no`. Meeting the two-family count alone does not set `yes`.
 - `Supported within scope` needs certainty `High` or `Moderate`. An `Open`
-  verdict has no certainty: it is `Not assessed`.
+  verdict has no certainty: it is `Not assessed`, except a derived `Open` from
+  material contrary rows at `Very low` certainty ([derived verdicts](#derived-verdicts)).
 
 Certainty is a grading of the existing verdict from its recorded rationale. Adding
 it does not change the verdict, and a certainty that seems to conflict with the
@@ -343,7 +344,8 @@ assessment line, in exactly this form:
 `**Assessment —** direction: Supports · certainty: Low · start: Moderate · downgrades: indirectness · triangulated: no`.
 `downgrades` is `none` when certainty equals the start, and otherwise names at
 least one of the five reasons. An `Open` matrix has exactly
-`**Assessment —** direction: Open · certainty: Not assessed`.
+`**Assessment —** direction: Open · certainty: Not assessed`, except the graded
+derived `Open` described under [derived verdicts](#derived-verdicts).
 
 **Summary of findings.** Each cluster keeps one summary of findings table in the
 register, under a heading that names no hypothesis ID, with one row per matrix
@@ -555,7 +557,8 @@ With an override, the assessment line and its checks still grade the derived
 verdict the override names; the label and the summary row carry the maintainer's
 verdict. A derived `Open` that comes from material contrary rows at `Very low`
 certainty keeps its graded assessment (`direction: Open` with certainty, start,
-downgrades and `triangulated: no`); any other `Open` uses the `Not assessed` form.
+downgrades and `triangulated: no`), and its summary row repeats that certainty,
+those downgrades and `no`; any other `Open` uses the `Not assessed` form.
 
 **E2. Triangulation.** `triangulated: yes` holds exactly when: `Supports` rows of
 strength `Moderate` or `Strong` come from at least two independence families; a
