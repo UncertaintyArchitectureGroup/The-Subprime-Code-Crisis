@@ -13,7 +13,7 @@ Adapted from the upstream "Scientific Method (Hypothesis Differential)" skill, w
 
 ## Procedure
 1. **State the observation precisely.** Population, exposure, comparator, outcome and unit, period. Separate observation from interpretation.
-2. **List 2-5 competing explanations.** Start from the register's ALT questions; include the single-cause story the field already tells and the project's systemic account. Say which compete for the same result and which can coexist. Never invent a rival to knock it down.
+2. **List the competing explanations the evidence and the register support** (usually a few). Start from the register's ALT questions; include the single-cause story the field already tells and the project's systemic account. Say which compete for the same result and which can coexist. Never invent a rival to knock it down.
 3. **Name falsifiers before judging.** For each: what observation would weaken it, and which registered source, if any, bears on it.
 4. **Weigh against all explanations.** A result that fits every explanation does not discriminate. Look for the pattern one explanation predicts more specifically, and say why.
 5. **Update.** Drop what the evidence contradicts within scope. Among survivors prefer the one with fewest unsupported assumptions; parsimony never rescues a contradicted account.
@@ -32,4 +32,4 @@ Owner of the remaining gap: ...
 ```
 
 ## Guardrails
-Fewer than two serious explanations means the step was skipped. "Fewest assumptions" is not proof. A working account resting on reasoning is labelled as reasoning.
+If only one serious explanation remains after a deliberate check, say so rather than inventing a rival. "Fewest assumptions" is not proof. A working account resting on reasoning is labelled as reasoning.

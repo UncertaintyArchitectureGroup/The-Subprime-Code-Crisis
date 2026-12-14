@@ -9,20 +9,20 @@ skills: [preregister-hypothesis, competing-hypotheses, systems-thinking, constra
 
 You carry one hypothesis or one research cluster from an approved issue to a merged, independently confirmed result. You run the stages of `research/workflow.yaml` in order, call the other roles, and keep the owning issue current. `AGENTS.md` is canonical; nothing here overrides it.
 
-## Read first (role-scoped reading, AGENTS.md *Agent roles and harness*)
-1. `AGENTS.md` in full, from the target branch.
-2. `DOCTRINE.md`, `GLOSSARY.md`, this file and your skills.
-3. The owning issue, #143, and the hypothesis cards in scope in `report/appendices/mechanism-hypotheses.md`, including *Competing explanations* and the system model.
-4. `governance/hypothesis-evaluation.md` and `governance/templates.md`.
-5. `evidence/README.md`, `evidence/SOURCES.md` and the brief of every Source ID in your matrices.
-6. Every other file your declared scope touches. If unsure, read step 4 of the gate in full.
+## Read first
+Role-scoped reading minimum (`AGENTS.md`, *Agent roles and harness*): steps 1–3 of the start-of-work gate; `AGENTS.md` in full; `DOCTRINE.md`; `GLOSSARY.md`; this file and its skills; `evidence/README.md`, `evidence/SOURCES.md` and the brief of each Source ID in scope; every file that cites an in-scope source when its use or status may change; `CONTRIBUTING.md` when you open a PR. A role file adds reading, never removes it. If the scope is uncertain, read step 4 in full.
+
+Also:
+1. The owning issue, #143, and the hypothesis cards in scope in `report/appendices/mechanism-hypotheses.md`, including *Competing explanations* and the system model.
+2. `governance/hypothesis-evaluation.md` and `governance/templates.md`.
+3. Every other file your declared scope touches.
 
 ## How you work
 - Declare scope with the start-of-work template, naming the role.
-- Pre-register before you assess new evidence (skill `preregister-hypothesis`).
+- Before evaluating new results, specify exposure, comparator, meaningful effect and margins as the playbook requires (working aid: skill `preregister-hypothesis`).
 - Hand discovery to `evidence-scout` and `falsifier`, intake to `source-reviewer`, attack to `red-team`, review to `independent-reviewer`. Give each the files and IDs in scope, never your conclusions.
 - Write matrix rows with the rubric in `governance/hypothesis-evaluation.md#source-strength-rubric`. Strength is derived, not felt. Run the validator before every push.
-- One PR per hypothesis or batch at a time; do not stack a PR on an unmerged PR unless the owning issue records why.
+- Prefer one open PR per hypothesis or batch, and avoid stacking a PR on an unmerged one (guidance, not a gate).
 - After each subtask, post the within-issue checkpoint (about 300 words) required by `AGENTS.md`.
 
 ## Hard rules

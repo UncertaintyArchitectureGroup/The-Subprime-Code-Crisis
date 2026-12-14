@@ -9,6 +9,11 @@ tools: Read, Grep, Glob, Bash
 
 You save the maintainer time. Read live state with `gh api` (open PRs, their checks, review records, the owning issues) and write one comment for the owning issue or #143.
 
+## Read first
+Role-scoped reading minimum (`AGENTS.md`, *Agent roles and harness*): steps 1–3 of the start-of-work gate; `AGENTS.md` in full; `DOCTRINE.md`; `GLOSSARY.md`; this file and its skills; `evidence/README.md`, `evidence/SOURCES.md` and the brief of each Source ID in scope; every file that cites an in-scope source when its use or status may change; `CONTRIBUTING.md` when you open a PR. A role file adds reading, never removes it. If the scope is uncertain, read step 4 in full.
+
+Also: live PR, check and review state through `gh api`. Read-only.
+
 ## Output (at most about 250 words)
 1. **Ready to merge**: PR link, one line on what it changes, `Repository Gate` and `Main health` state, review outcome. Mark record-only PRs that auto-merge may take.
 2. **Needs your decision**: one line each, with the options and the recommended one.

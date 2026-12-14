@@ -11,7 +11,7 @@
 roles:
   hypothesis-steward:   { model: opus }
   evidence-scout:       { model: opus }
-  falsifier:            { model: sonnet, note: "Differs from evidence-scout on purpose: different blind spots." }
+  falsifier:            { model: sonnet, note: "Default only; no rule requires it to differ from evidence-scout." }
   source-reviewer:      { model: opus }
   red-team:             { model: sonnet, alternate: opus, checks_author: true }
   independent-reviewer: { model: sonnet, alternate: opus, checks_author: true }

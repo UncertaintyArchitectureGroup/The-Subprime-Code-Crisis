@@ -7,7 +7,7 @@ adapted: false
 
 # Pre-register a hypothesis
 
-`governance/hypothesis-evaluation.md` already requires specifying exposure, comparator, meaningful effect and margins before evaluating results, and disclosing what was learned afterwards. This skill makes that a dated record, written before the assess stage, in the owning issue or its `governance/reviews/` record. It creates no new artifact type and no verdict.
+`governance/hypothesis-evaluation.md` already requires specifying exposure, comparator, meaningful effect and margins before evaluating results, and disclosing what was learned afterwards. This skill is a working aid for doing that: a dated note in the owning issue or its `governance/reviews/` record. It creates no required artifact, gate or verdict. A required pre-registration record with `post hoc` marking is E5 of #181 and becomes canonical only when that phase merges.
 
 ## Record shape
 ```markdown
@@ -23,7 +23,7 @@ adapted: false
 - What is already known from registered sources (IDs):
 ```
 
-## Rules
-- Write it before reading new results for this hypothesis. If results were already seen, say which, and treat the record as retrospective.
-- A later change is appended with its date and marked `post hoc`, with the reason; the original stays visible.
-- Defining exposure by the outcome that tests it (overload from the queue, lost ownership from the recovery failure) is not allowed.
+## Practice
+- Write it before reading new results for this hypothesis where you can. If results were already seen, say which, as the playbook requires for retrospective synthesis.
+- Append later changes with their date and reason; keep the original visible.
+- Do not define exposure by the outcome that tests it (the playbook forbids inferring overload from a queue and then using that queue as confirmation).

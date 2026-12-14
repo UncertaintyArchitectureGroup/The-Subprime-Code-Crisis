@@ -17,52 +17,52 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "3fdbd291bf893cfe6c504e20cabcbc1f761982ccac61275a20b93d907849554a",
+    "digest": "9817badaef9b06bdd3c159e7d940eea8e4445a6c06d35c39946bb060db0d7d16",
     "inputs": [
       {
         "path": ".claude/agents/decision-digest.md",
         "identity_mode": "content",
-        "sha256": "21a9e46b382c99fb22650ea51dd7ac7f1e7616d4865d92322f0bafd9ace3de75"
+        "sha256": "4c782146a12ab15d540a93c13c3ac8ae1ab4b58606dae578a57dd28ea08eb14f"
       },
       {
         "path": ".claude/agents/evidence-scout.md",
         "identity_mode": "content",
-        "sha256": "cbfd322f56d8b9e3cc56a31a56045428e0d740578a28280f847ab57ddcb114f3"
+        "sha256": "539340d2f904342acdb5f1295c70e88452d0041d71218366dab5ff8bed880094"
       },
       {
         "path": ".claude/agents/falsifier.md",
         "identity_mode": "content",
-        "sha256": "a3f5738b89476b1d7b51add1f871d05fd8ebade36e7569ada7bbe7adde4470de"
+        "sha256": "b7ff035f99a28db050adfc3c113bdc0a0b7353770d81a5567d9ea5aef78bccbf"
       },
       {
         "path": ".claude/agents/hypothesis-steward.md",
         "identity_mode": "content",
-        "sha256": "ea2a9145f8570440904fbd23b2b4fbc5a5bce03d4db1ff83bf70a87bb6655e91"
+        "sha256": "9d04c7310e81a8b463455455d6c5e8f5c186639f00a7b0e65cc34d5b294f6903"
       },
       {
         "path": ".claude/agents/independent-reviewer.md",
         "identity_mode": "content",
-        "sha256": "847afdc4d2772a698cc2251c3bdf6aa68f2c5e7c0ad2fe0fa42d253181572c64"
+        "sha256": "0cdeb58257cefcfbd6f5b36942401b6b427aeb019d9447ef2b4de6599f92e991"
       },
       {
         "path": ".claude/agents/red-team.md",
         "identity_mode": "content",
-        "sha256": "acf4116c917e3672a799d2237cd762a0c4c13a89385f0e010130d617c5eae290"
+        "sha256": "b0d169f6792fb80afeb14e72f00e53709693d211cd646be8d5c133846a46c227"
       },
       {
         "path": ".claude/agents/source-reviewer.md",
         "identity_mode": "content",
-        "sha256": "94ebfbd3281e29b714b0fc5d84a0b4b8b4efabda8e256373bc062b5862a851e8"
+        "sha256": "0bc60ae2c71416cee61f3f68522979e59b9b0a6839ded65aec7743159949d61f"
       },
       {
         "path": ".claude/skills/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "b1f28da3828991c177ff0a8f78642265d8c12b3a57aea2df5fde972fdc1dbe36"
+        "sha256": "eedf39732aa2b86eebae6827a4492e60023578abcf98bdbcadbf0e3bc8533715"
       },
       {
         "path": ".claude/skills/competing-hypotheses/SKILL.md",
         "identity_mode": "content",
-        "sha256": "80336611f18a697a13c94d82e8ccbc5a1ad9d0ec0bca2c24215696209ebf8b11"
+        "sha256": "e62054ba3f15e5e3f1cbb13bb058ba742f34920bb516ff4d81a0a0f754673179"
       },
       {
         "path": ".claude/skills/constraint-first/SKILL.md",
@@ -72,12 +72,12 @@
       {
         "path": ".claude/skills/evidence-scout/SKILL.md",
         "identity_mode": "content",
-        "sha256": "10c24e8b095cbdf2e7dff511e411a9331b0b372cc58b584992bf3df0926a9532"
+        "sha256": "eb48d119623fc8e63a176ad68597b0e355aa33c3bc0de0a8b4c33dea51502597"
       },
       {
         "path": ".claude/skills/flow-a-intake/SKILL.md",
         "identity_mode": "content",
-        "sha256": "8b2de737fd7d158aad09b42c8f805dbadca4e9591aa608a70bb438c227b17d4d"
+        "sha256": "883b51d48a89cdf7593f91f29867fdcf59afdbdadc70ddc0c05a007049d849e9"
       },
       {
         "path": ".claude/skills/independent-review/SKILL.md",
@@ -92,12 +92,12 @@
       {
         "path": ".claude/skills/preregister-hypothesis/SKILL.md",
         "identity_mode": "content",
-        "sha256": "04ce96b136e9689d3be58ab634ecfa77057e9eaa17e78717e611ae57c8313805"
+        "sha256": "5aba9b1de2ca87efcca41729bd33a759aae95ce99fefd54e97fc8fd51c6055cc"
       },
       {
         "path": ".claude/skills/red-team/SKILL.md",
         "identity_mode": "content",
-        "sha256": "7bfba8c96130d8dd0afa626dc4c6d72f6c41547fca180b3f4b0f19ad25b47a18"
+        "sha256": "4c397a3070ee3743240d538558ada624dae1f84c4bef8995805f044175a270f6"
       },
       {
         "path": ".claude/skills/systems-thinking/SKILL.md",
@@ -1085,6 +1085,11 @@
         "sha256": "89d7e3cb770a31f114109827d89aa357aad12ad5ff4dead8b0703ac8ce2eb28a"
       },
       {
+        "path": "governance/reviews/issue-181-2026-12-14-harness-files-review-1.md",
+        "identity_mode": "content",
+        "sha256": "2d8f5c7275276419d685f711c799c11193695f50448b211d354215157c4c5ca1"
+      },
+      {
         "path": "governance/reviews/issue-181-2026-12-14-harness-rules-review-1.md",
         "identity_mode": "content",
         "sha256": "833e844cb0487d57d7167e2646b97b9c56ff60a6ee4a1cbd31f9a857ff022237"
@@ -1722,12 +1727,12 @@
       {
         "path": "research/models.yaml",
         "identity_mode": "content",
-        "sha256": "4c5985cb64487865a63e68faca04710ee02fae37c43b3badbb4dc60856332b14"
+        "sha256": "f42a11a238c69fda3068240b2c0a4930cef776a2c8b07a4454a240ede6b9705b"
       },
       {
         "path": "research/workflow.yaml",
         "identity_mode": "content",
-        "sha256": "9d67aa7215151c3b932815be69feea1f719e4c98336997f49d7b11b025ce6a56"
+        "sha256": "fa300c023808e7ecc00cfa925092fa3542f848cbe414d7675af87d79459609f0"
       },
       {
         "path": "tests/.gitignore",
@@ -1767,7 +1772,7 @@
       {
         "path": "tests/test_agent_harness.py",
         "identity_mode": "content",
-        "sha256": "d95c50d39c5bd3ec730b31953b745adc2179d960fb950d9ec1ec0f3ffab6920f"
+        "sha256": "ead2bf7f4134c30bd5e12d02697e7861c23c5732ae1ceb0797307eb8fb3fa0d6"
       },
       {
         "path": "tests/test_evidence_state_integrity.py",
@@ -4536,6 +4541,13 @@
     {
       "path": "governance/reviews/issue-163-2026-11-30-phase3-gap-map-review-2.md",
       "title": "Issue #163 Phase 3 gap map — independent review 2 (head 5803559)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-181-2026-12-14-harness-files-review-1.md",
+      "title": "Issue #181 — harness files PR, independent review 1",
       "instructions": [
         "AGENTS.md"
       ]

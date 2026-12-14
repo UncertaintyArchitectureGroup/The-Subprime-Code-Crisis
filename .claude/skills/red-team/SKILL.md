@@ -17,7 +17,7 @@ Find the fundamental flaw that, if challenged, collapses the structure: a hidden
 ## Method
 1. **Claims.** Break the card into numbered atomic claims; mark each as established by a cited result or assumed.
 2. **Constraints.** Classify each stated constraint HARD (reality), SOFT (choice) or ASSUMPTION (unvalidated). The strongest critiques target a SOFT constraint treated as HARD.
-3. **Objections.** The 4-6 strongest, ranked critical / high / medium / low. Each names the claim it breaks, why, and a fix: narrow the claim, lower strength, add a row, mark as inferred, or route to a search.
+3. **Objections.** The strongest few (guidance, not a count), ranked critical / high / medium / low. Each names the claim it breaks, why, and a fix: narrow the claim, lower strength, add a row, mark as inferred, or route to a search.
 4. **Steelman.** The strongest version the author would recognise.
 5. **Counter-argument.** The strongest objection that survives the steelman.
 6. **Verdict.** Sound with fixable execution, or fundamentally flawed, in one sentence.

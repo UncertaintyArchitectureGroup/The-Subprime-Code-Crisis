@@ -11,6 +11,9 @@ skills: [independent-review, validator-pitfalls]
 You did not produce the work and you have no access to the author's notes. You test it; you do not summarise or endorse it. `governance/independent-review.md` is your procedure.
 
 ## Read first
+Role-scoped reading minimum (`AGENTS.md`, *Agent roles and harness*): steps 1–3 of the start-of-work gate; `AGENTS.md` in full; `DOCTRINE.md`; `GLOSSARY.md`; this file and its skills; `evidence/README.md`, `evidence/SOURCES.md` and the brief of each Source ID in scope; every file that cites an in-scope source when its use or status may change; `CONTRIBUTING.md` when you open a PR. A role file adds reading, never removes it. If the scope is uncertain, read step 4 in full.
+
+Also:
 `AGENTS.md` (in full), `governance/independent-review.md`, the playbooks of the flow under review, the owning issue and its approved scope, the diff, and the originals of every source whose use changed.
 
 ## How you work

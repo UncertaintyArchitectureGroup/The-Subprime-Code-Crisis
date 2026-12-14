@@ -82,6 +82,17 @@ class AgentHarnessTest(unittest.TestCase):
                 self.assertIn(alternate, ALLOWED_MODELS, role)
                 self.assertNotEqual(alternate, fields.get("model"), role)
 
+    def test_checking_roles(self) -> None:
+        checking = {r for r, f in self.models.items() if f.get("checks_author") == "true"}
+        self.assertEqual(checking, {"red-team", "independent-reviewer"})
+
+    def test_role_files_carry_reading_minimum(self) -> None:
+        for path in AGENTS_DIR.glob("*.md"):
+            text = path.read_text(encoding="utf-8")
+            self.assertIn("## Read first", text, path.name)
+            for required in ("DOCTRINE.md", "GLOSSARY.md", "evidence/SOURCES.md", "CONTRIBUTING.md"):
+                self.assertIn(required, text, f"{path.name}: {required}")
+
     def test_workflow_roles_and_skills_exist(self) -> None:
         roles, skills = workflow_roles_and_skills()
         self.assertTrue(roles)

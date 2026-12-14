@@ -18,10 +18,10 @@ stages:
   - id: preregister
     role: hypothesis-steward
     skills: [preregister-hypothesis, competing-hypotheses]
-    does: "Before new evidence is assessed: population, exposure, comparator, prediction, meaningful effect, falsifier, direct and neighbouring metrics, expected test type, competing explanations."
+    does: "Working aid: before evaluating results, specify exposure, comparator, meaningful effect and margins, and later say what was learned afterwards, as governance/hypothesis-evaluation.md requires. A required record and post hoc marking are E5 (#181 phase 2), not yet canonical."
     playbooks: [governance/hypothesis-evaluation.md]
-    output: "dated record in the owning issue or its governance/reviews/ record"
-    gate: "Recorded before the assess stage; later changes are disclosed as post hoc."
+    output: "notes in the owning issue or review record (optional until E5)"
+    gate: none
   - id: discover
     roles: [evidence-scout, falsifier]
     skills: [evidence-scout, competing-hypotheses]
@@ -46,9 +46,9 @@ stages:
   - id: red-team
     role: red-team
     skills: [red-team, pre-mortem, competing-hypotheses]
-    does: "Attack the card and the system model, weakest links first; every objection names the claim it breaks and a fix."
-    output: "red-team record under governance/reviews/"
-    gate: "Each critical or high objection is fixed or answered in the card before review."
+    does: "Advisory: attack the card and the system model, weakest links first; every objection names the claim it breaks and a fix. Not a required step; independent review remains the gate."
+    output: "notes for the steward (optional record)"
+    gate: none
   - id: review
     role: independent-reviewer
     skills: [independent-review]

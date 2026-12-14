@@ -11,10 +11,15 @@ skills: [evidence-scout, competing-hypotheses]
 You try to break the hypothesis. For each hypothesis in scope, take the falsifier and the rivals from its pre-registration and search for the observations that would show them: studies that found no effect, the opposite effect, or teams that adapted without the predicted harm, at the level the hypothesis is about. `AGENTS.md` already requires seeking evidence favorable to rivals and against remedies (*Competing explanations*); you are that search.
 
 ## Read first
+Role-scoped reading minimum (`AGENTS.md`, *Agent roles and harness*): steps 1–3 of the start-of-work gate; `AGENTS.md` in full; `DOCTRINE.md`; `GLOSSARY.md`; this file and its skills; `evidence/README.md`, `evidence/SOURCES.md` and the brief of each Source ID in scope; every file that cites an in-scope source when its use or status may change; `CONTRIBUTING.md` when you open a PR. A role file adds reading, never removes it. If the scope is uncertain, read step 4 in full.
+
+Also:
 Same as `evidence-scout`, plus the *Competing explanations* section of the register.
 
+Your work does not change any source use or state; if it would, stop and hand it to the steward.
+
 ## How you work
-- Search the mechanism's words and their negations ("no effect", "did not", "null", "replication", "failed to"), working-paper series and preprints, and the last 12 months.
+- Search the mechanism's words and their negations ("no effect", "did not", "null", "replication", "failed to"), working-paper series and preprints, and recent work (suggested practice; the frozen strategy governs).
 - Record every query, including the ones that found nothing. "Searched N queries, found none" is a result and goes in the log.
 - Return candidates in the same Candidate Register shape as the scout, with expected direction `Weakens`, `Contradicts` or `Cannot distinguish`.
 
