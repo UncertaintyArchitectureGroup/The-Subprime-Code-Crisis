@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-15 — #147: C2 source intake, batch 12 (Intent)
+
+- Register C2 candidates K22 as P-2025-20 (Cao and Bhatia) and K49 as P-2024-05 (Yeverechyahu, Mayya and Oestreicher-Singer) with evidence briefs, index entries and bibliography entries; each finding carries a locator and a verbatim quote.
+- The first compares product categories by their exposure to AI coding: more first-time venture launches after late 2022, lower one-year survival, and more financing among surviving ventures with a software-experienced founder; no venture's use of AI tools is observed. The second compares open-source packages by whether GitHub Copilot supported their language: more commits of every reported type, with a larger rise in counts for routine commits; the proportional shift is shown for one language pair only, and use of Copilot is not observed.
+- Both are `Reviewed brief` with integration audit `In progress`; `Verified` is not proposed here. No verdict, matrix row, report text or protocol changed.
+
 ## 2026-12-15 — #147: C2 source intake, batch 11 (Design)
 
 - Register C2 candidate K01 as P-2025-19 (Borg et al., *Echoes of AI*) with an evidence brief, index entry and bibliography entry; each finding carries a locator and a verbatim quote. The reviewed object is arXiv v3; the published journal version could not be opened and was not read.

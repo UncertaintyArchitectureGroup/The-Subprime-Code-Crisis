@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "0f4df361e91ccd851ac6a8210e4f1827ceb5e6e64fc9370de50cdc393606fcd5",
+    "digest": "4539159865f240b6bb1cf8d8a0f412a74a1eb7fffe6ea5d0e8706054413ff55a",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -157,7 +157,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "a595e2f5e263960b83075a5f251e00b6e5ad58792aa379813c1e664442cd33f3"
+        "sha256": "3ea491f34605a1f7ff9629272cb1232d5d016b310c7f7893086eb89e904bd682"
       },
       {
         "path": "CITATION.cff",
@@ -197,7 +197,7 @@
       {
         "path": "REFERENCES.md",
         "identity_mode": "content",
-        "sha256": "081ad4b45b21b0e51be25c3eddd8584c6ed14af2a55dd836619e3276754f3f9e"
+        "sha256": "9cf1e1c359dd56f460526222b9face23bd1663147bfdba5eb578d7c5e8a2b154"
       },
       {
         "path": "SCOPE.md",
@@ -227,7 +227,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "04f43c53e8e9dbb33dd8bda08cde79394340706e59924660ad5251b9ede2cfe1"
+        "sha256": "0af9f6f58654161e1e56b06e6a329fee293f871dd85841c3cea3304431f1ef87"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -355,9 +355,19 @@
         "sha256": "b4f50edcca331d5b318ff91c89799635ea5e0034682ee2dced7d92e3efba5c0e"
       },
       {
+        "path": "evidence/primary/2024-yeverechyahu-copilot-open-source-innovation.md",
+        "identity_mode": "content",
+        "sha256": "9de0b265901f99441e7d5434ec7691cfb471ecddebba373252686446cb07fa13"
+      },
+      {
         "path": "evidence/primary/2025-borg-echoes-of-ai-maintainability.md",
         "identity_mode": "content",
         "sha256": "c897faa414924a0743dc099970af3b599239c35ac439725ca36be4e97b96a411"
+      },
+      {
+        "path": "evidence/primary/2025-cao-ai-coding-digital-entrepreneurship.md",
+        "identity_mode": "content",
+        "sha256": "df0cee129575e1bf5efc58041694aab39c97a739d0c9d65716b2694d5c5f44d8"
       },
       {
         "path": "evidence/primary/2025-chen-agent-vs-copilot.md",
@@ -602,7 +612,7 @@
       {
         "path": "evidence/primary/README.md",
         "identity_mode": "content",
-        "sha256": "2cac20b7cc095b7d63d7aceef474a328570c970c987b739f14c5a1e146ee2052"
+        "sha256": "e29cd19c41f83863e2c88ce5bd694f9050ef58113ebf108621dc9aa0ba312034"
       },
       {
         "path": "evidence/secondary/2023-boeckeler-genai-delivery.md",
@@ -1113,6 +1123,11 @@
         "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-11-review-2.md",
         "identity_mode": "content",
         "sha256": "2b9d14c63074a14637e90927db18e6b95696ea753bfb5624c4c46feefc153c41"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-12-implementation.md",
+        "identity_mode": "content",
+        "sha256": "591d65b86f953c7badbb64bd33f6d415648e637bb2a66783b72ca3acca14b061"
       },
       {
         "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-4-implementation.md",
@@ -1963,6 +1978,11 @@
         "path": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-11.toml",
         "identity_mode": "content",
         "sha256": "8cea514a4b2da5af059a2cdc27c7335bfa7a967c7e57b5ef8c19b3b8dcfe6657"
+      },
+      {
+        "path": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-12.toml",
+        "identity_mode": "content",
+        "sha256": "951fc141ad26ce2758192c1a4a9a72e76097d0abd455ca5c2188d16e52bb229a"
       },
       {
         "path": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-4.toml",
@@ -3320,6 +3340,28 @@
       "brief_path": "evidence/primary/2025-borg-echoes-of-ai-maintainability.md"
     },
     {
+      "id": "P-2025-20",
+      "path": "evidence/SOURCES.md",
+      "source": "Cao & Bhatia, [*AI Coding Tools and Digital Entrepreneurship: The Role of Software Expertise*](https://arxiv.org/abs/2511.06545v3), arXiv v3, 8 September 2026 (v1: 9 November 2025); working paper; only v3 was read",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "In progress",
+      "last_verified": "—",
+      "can_support": "Difference-in-differences across 310 product categories scored by a language model for exposure to AI coding, Product Hunt first-time launches 2021Q1 to 2024Q4 (41,487 ventures; 33,155 in venture-level models): after 2022Q4 exposed categories have more launches (coefficient 0.205 on the log count, which the paper gives as 21%), a share of software-experienced founders higher by 5.1 percentage points (the 2021 pre-period coefficient is of similar size and not significant), one-year survival lower by 3.5 and 5.8 percentage points for partial and full exposure (3.1, not significant, and 5.1 with venture controls), and more venture financing among one-year survivors, confined to ventures with a software-experienced founder; no venture's use of AI tools is observed, other generative AI tools spread from the same quarter, survival is a website-traffic threshold and financing is analysed only among survivors; same platform as P-2026-23, so the two are not independent observations of entry; market entry, not selection of work inside organisations",
+      "current_use": "`REFERENCES.md`",
+      "brief_path": "evidence/primary/2025-cao-ai-coding-digital-entrepreneurship.md"
+    },
+    {
+      "id": "P-2024-05",
+      "path": "evidence/SOURCES.md",
+      "source": "Yeverechyahu, Mayya & Oestreicher-Singer, [*The Impact of Large Language Models on Open-Source Innovation: Evidence from GitHub Copilot*](https://arxiv.org/abs/2409.08379v4), arXiv v4, 24 May 2026 (v1: 12 September 2024); working paper; only v4 was read",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "In progress",
+      "last_verified": "—",
+      "can_support": "Difference-in-differences between 1,187 matched pairs of Python packages (language supported by GitHub Copilot) and R packages (not supported), quarterly commits October 2019 to late 2022: 6.8, 5.5 and 4.9 more commits per package and quarter by three estimators (39.6%, 31.9% and 28.4% of the pre-launch mean); a within-Python comparison with 2016 to 2018 gives 4.6, 4.3 and 3.4 (27.1%, 25.3%, 20.1%); commits of both reported types rise under two classifications (adds a function or not; code development or maintenance by a language model reading commit messages, 79.5% agreement with human annotators), and the rise in counts is significantly larger for the routine type; in logarithms the routine type rises more for Python against R (0.397 against 0.186; 0.259 against 0.191) and the coefficients are close for Rust against Haskell (0.099 against 0.094; 0.114 against 0.093), with no test of the logarithmic difference reported; estimates by type are less precise in the within-Python design; use of Copilot is not observed, exposure is the package's language, and value, correctness and reasons for a commit are not measured; open-source packages before chat assistants and agents",
+      "current_use": "`REFERENCES.md`",
+      "brief_path": "evidence/primary/2024-yeverechyahu-copilot-open-source-innovation.md"
+    },
+    {
       "id": "D-2022-01",
       "path": "evidence/SOURCES.md",
       "source": "Eirini Kalliamvakou / GitHub, Research: quantifying GitHub Copilot’s impact on developer productivity and happiness; publication/version qualifications in brief",
@@ -4105,8 +4147,22 @@
       ]
     },
     {
+      "path": "evidence/primary/2024-yeverechyahu-copilot-open-source-innovation.md",
+      "title": "Yeverechyahu, Mayya and Oestreicher-Singer: commit volume and commit types in Python and R packages around the launch of GitHub Copilot (2019 to 2022)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "evidence/primary/2025-borg-echoes-of-ai-maintainability.md",
       "title": "Borg et al.: a two-phase experiment on how other developers evolve code written with or without AI assistants (151 participants, one Java application)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "evidence/primary/2025-cao-ai-coding-digital-entrepreneurship.md",
+      "title": "Cao and Bhatia: first-time venture launches, one-year survival and financing by product-category exposure to AI coding (Product Hunt, 2021 to 2024)",
       "instructions": [
         "AGENTS.md"
       ]
@@ -5164,6 +5220,13 @@
     {
       "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-11-review-2.md",
       "title": "Issue #147, C2 intake batch 11: independent review 2",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-12-implementation.md",
+      "title": "Issue #147, C2 intake batch 12 — Flow A implementation record",
       "instructions": [
         "AGENTS.md"
       ]
@@ -6354,6 +6417,13 @@
     {
       "path": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-11.toml",
       "title": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-11.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-12.toml",
+      "title": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-12.toml",
       "instructions": [
         "AGENTS.md"
       ]

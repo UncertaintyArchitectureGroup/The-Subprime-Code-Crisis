@@ -300,6 +300,16 @@ A source appearing here is not automatically peer reviewed, independently valida
 - Borg, Hewett, Hagatulah, Couderc, Söderberg, Graham, Kini & Farley. [*Echoes of AI: Investigating the Downstream Effects of AI Assistants on Software Maintainability*](https://arxiv.org/abs/2507.00788v3). arXiv v3, 26 February 2026 (v1: 1 July 2025). A published version is recorded in Empirical Software Engineering (DOI 10.1007/s10664-026-10889-1); it was not read.
 - [Evidence brief](evidence/primary/2025-borg-echoes-of-ai-maintainability.md) records that the randomised second phase found no significant difference in the time other developers needed to extend the code, with an interval from 90 minutes faster to 38 minutes slower and power for large effects only; that use of AI in the first phase was not randomised; and that coupling, architecture and effects beyond one hand-off are not measured.
 
+### P-2025-20 — Venture launches, survival and financing by exposure to AI coding
+
+- Cao & Bhatia. [*AI Coding Tools and Digital Entrepreneurship: The Role of Software Expertise*](https://arxiv.org/abs/2511.06545v3). arXiv v3, 8 September 2026 (v1: 9 November 2025). Working paper; only v3 was read.
+- [Evidence brief](evidence/primary/2025-cao-ai-coding-digital-entrepreneurship.md) records that product categories scored as exposed to AI coding have more first-time launches after 2022Q4, lower one-year survival and more financing among survivors with a software-experienced founder; that no venture's use of AI tools is observed and other generative AI tools spread from the same quarter; and that the setting is market entry, not selection of work inside organisations.
+
+### P-2024-05 — Commit volume and commit types after the launch of GitHub Copilot
+
+- Yeverechyahu, Mayya & Oestreicher-Singer. [*The Impact of Large Language Models on Open-Source Innovation: Evidence from GitHub Copilot*](https://arxiv.org/abs/2409.08379v4). arXiv v4, 24 May 2026 (v1: 12 September 2024). Working paper; only v4 was read.
+- [Evidence brief](evidence/primary/2024-yeverechyahu-copilot-open-source-innovation.md) records that matched Python packages receive 28% to 40% more commits than R packages after the launch, that commits of both reported types rise and routine commits rise by more in counts, that the proportional shift is shown for one language pair and not established for the other, and that use of Copilot, value and reasons for a commit are not measured.
+
 ## Primary documentary sources
 
 ### D-2022-01 — GitHub: the scope of its Copilot productivity claim
