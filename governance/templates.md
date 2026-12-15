@@ -8,6 +8,7 @@ These templates are mandatory record shapes when required by [`AGENTS.md`](../AG
 ## Start-of-work declaration
 
 - Active issue and live master plan:
+- Role (`.claude/agents/`), or None for full step 4 reading:
 - Maintainer approval of this issue's scope/acceptance (reference/date):
 - Selected primary flow:
 - Files in scope:
@@ -182,8 +183,25 @@ register.
 **Assessment —** direction: <Supports / Mixed / Against> · certainty: <High / Moderate / Low / Very low> · start: <level from the best design> · downgrades: <none, or risk of bias, inconsistency, indirectness, imprecision, publication bias> · triangulated: <yes / no>
 ```
 
+A matrix under [derived verdicts](hypothesis-evaluation.md#derived-verdicts)
+ends its assessment line with ` · derived: yes` and is followed by its record
+lines, each in its own paragraph:
+
+```markdown
+**Pre-registration —** record: governance/reviews/<file>.md · date: <YYYY-MM-DD> · post hoc: none
+**Disconfirmation —** record: governance/reviews/<file>.md · queries: <N> · contrary found: <M>
+**Triangulation —** designs: <family> = <design>; <family> = <design>
+**Verdict override —** derived: <derived verdict> · reason: <reason> · decision: <reference>
+```
+
+Disconfirmation is needed above `Provisional support`, triangulation for
+`triangulated: yes` (with certainty at least `Moderate`), and an override only with a maintainer decision.
+
 For an `Open` verdict the assessment line is exactly
-`**Assessment —** direction: Open · certainty: Not assessed`. The
+`**Assessment —** direction: Open · certainty: Not assessed`, except a derived
+`Open` from contrary rows at `Very low` certainty, which keeps its graded line
+and repeats it in its summary row
+([derived verdicts](hypothesis-evaluation.md#derived-verdicts)). The
 [direction and certainty rules](hypothesis-evaluation.md#direction-and-certainty)
 define start, downgrades and the triangulated flag.
 
@@ -192,6 +210,30 @@ one of the six canonical verdicts and match the card's prose verdict. Write one
 row per source. For a split verdict, write one matrix per part and name the part
 after the ID: `**Evidence matrix — <hypothesis ID> (<part>) — verdict: <verdict for that part>**`.
 The matrix does not change source status or a verdict.
+
+## Pre-registration
+
+For a hypothesis assessed under [derived verdicts](hypothesis-evaluation.md#derived-verdicts)
+(E5). Commit it under `governance/reviews/` before the evidence is assessed; the
+matrix's `**Pre-registration —**` line links it.
+
+```markdown
+# Pre-registration — <hypothesis ID> (<part>) — <YYYY-MM-DD>
+
+- Written before assessing: <sources or search, or "retrospective: results already seen">
+- Population and setting:
+- Exposure or intervention (defined independently of the outcome):
+- Comparator:
+- Outcome, unit and horizon; direct measure or neighbouring proxy:
+- Prediction: direction and meaningful size:
+- Falsifier: the result that weakens it (absent trigger, adaptation, disconfirmation):
+- Competing explanations and what each predicts:
+- Expected strongest test type:
+- Registered sources already known (IDs):
+
+## Post hoc changes
+- <YYYY-MM-DD>: <what changed, why, after which results>
+```
 
 ## Summary of findings
 
