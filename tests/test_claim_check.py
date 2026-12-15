@@ -101,6 +101,20 @@ class ClaimCheckTest(unittest.TestCase):
         self.assertIsNone(result["sha256"])
         self.assertEqual(claim_check.main([str(self.brief)]), 2)
 
+    def test_number_is_not_matched_as_prefix_of_longer_number(self) -> None:
+        self.brief.write_text("## Directly observed findings\n\nAbout 63 and 2.9 and 0.00 here.\n", encoding="utf-8")
+        result = claim_check.check(self.brief, self.source, claim_check.DEFAULT_SECTIONS)
+        numbers = self.items(result, "number")
+        for token in ("63", "2.9", "0.00"):
+            self.assertEqual(numbers[token]["status"], "not found", token)
+
+    def test_mistyped_source_path_is_named(self) -> None:
+        missing = self.source.with_name("typo.txt")
+        result = claim_check.check(self.brief, missing, claim_check.DEFAULT_SECTIONS)
+        self.assertEqual(result["source_missing"], str(missing))
+        self.assertIn("source file not found", claim_check.render(result))
+        self.assertEqual(claim_check.main([str(self.brief), "--source", str(missing)]), 2)
+
     def test_strict_numbers_fails_on_unmatched_number(self) -> None:
         argv = [str(self.brief), "--source", str(self.source)]
         self.assertEqual(claim_check.main(argv), 0)

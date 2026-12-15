@@ -192,7 +192,7 @@ Rules the orchestration keeps, from `AGENTS.md` and its playbooks:
 
 ## 5. Derived verdicts
 
-From 2026-12-14 ([PR #184](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/pull/184)), a new or changed matrix uses derived verdicts (E1 to E5 and E8); existing matrices keep their verdicts until re-derived, C1 first. The author writes rows, strengths and the assessment, and the validator computes the verdict. The canonical text is *Derived verdicts* in `governance/hypothesis-evaluation.md`.
+From 2026-12-14 ([PR #184](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/pull/184)), a new or changed matrix uses derived verdicts (E1 to E5 and E8, with E6 and E7 below); existing matrices keep their verdicts until re-derived, C1 first. The author writes rows, strengths and the assessment, and the validator computes the verdict. The canonical text is *Derived verdicts* in `governance/hypothesis-evaluation.md`.
 
 ```mermaid
 flowchart TD

@@ -17,12 +17,12 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "971fd8d469f080bc1ec38d47a3dc37d56089bf3b1726410350475caee3e2d796",
+    "digest": "6ad2c3cc7ecefb7d6dc4b148c389e2361dfce40adad9951efa81358d67265ea2",
     "inputs": [
       {
         "path": ".claude/README.md",
         "identity_mode": "content",
-        "sha256": "fa30d78b42fd01516b5b72abcd8daf6efc94d8c312f1553c855a6de0760fde6b"
+        "sha256": "869f939a3303fb711ff790b95bbcdbf9cff509944e22cbc0b0abbd3c5c03421d"
       },
       {
         "path": ".claude/agents/decision-digest.md",
@@ -62,7 +62,7 @@
       {
         "path": ".claude/agents/strength-rater.md",
         "identity_mode": "content",
-        "sha256": "72da90a1d23bfa91590427ef5412b2d80d3be7d5021c43ded057949f07026873"
+        "sha256": "22121393a9f10750b8c60e0e19ae36e48230a785ca684fbbe5135b7987310c39"
       },
       {
         "path": ".claude/skills/SOURCES.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "3889c5e8b132933ac2f9cad017fa356de2f035876918403cfe4a9c1b46ece259"
+        "sha256": "907f5a014d1d1773a5fb8b16dca5344f5d93abb68aac4a3ddd50e9ad900998b0"
       },
       {
         "path": "CITATION.cff",
@@ -582,7 +582,7 @@
       {
         "path": "governance/hypothesis-evaluation.md",
         "identity_mode": "content",
-        "sha256": "c3bac3aee0a883d31d58d3946ad98f0d8244751cbb7b52eb02ab3b55db7d0fa1"
+        "sha256": "8abadab84b5949f181050768a2814c6bc791f85ffd97f5d9b66dec9bc1588561"
       },
       {
         "path": "governance/independent-review.md",
@@ -1797,7 +1797,7 @@
       {
         "path": "research/workflow.yaml",
         "identity_mode": "content",
-        "sha256": "d4f1d4aa57c574e46780e8429ed2c14d6dacdb751ec5b569651f0ffd36f95b1e"
+        "sha256": "d496121ec365179eb2b032657e95fbbb47013f179ca84025d4bee4e41c55c971"
       },
       {
         "path": "tests/.gitignore",
@@ -1847,7 +1847,7 @@
       {
         "path": "tests/test_claim_check.py",
         "identity_mode": "content",
-        "sha256": "7ac014b3673e71a481b3d1ca3a2a2ec918bf35efdbe03612e140f7e63a607209"
+        "sha256": "dfb418f11ebd67596026fcc6f6a690233b4583feae710330e687395afb0d2d91"
       },
       {
         "path": "tests/test_evidence_state_integrity.py",
@@ -1912,7 +1912,7 @@
       {
         "path": "tools/claim_check.py",
         "identity_mode": "content",
-        "sha256": "3e4530c11e8c7596ee9669e13ba9b4842986f551375be4a7233ffbf22e3cea59"
+        "sha256": "552c69b803a9468cd40a94047233ac5befa75a6ab2b19121e33f568e0edca10e"
       },
       {
         "path": "tools/evidence_state_check.py",

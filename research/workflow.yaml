@@ -40,7 +40,7 @@ stages:
     role: strength-rater
     does: "E6 blind double rating: for every row to be added to or changed in a derived matrix, two strength-rater runs on different models rate Strength from the brief and the pre-registration record, without the matrix value; tools/rating_compare.py gives agreement and disagreements; the independent reviewer or the maintainer resolves each disagreement, and the more cautious value applies until then."
     playbooks: [governance/hypothesis-evaluation.md]
-    output: "rating record governance/reviews/<issue>-<date>-strength-rating.md with both tables, resolutions and the agreement rate"
+    output: "rating record governance/reviews/issue-<n>-<date>-strength-rating.md with both tables, resolutions and the agreement rate"
     gate: "none here; independent review checks the record (E6)"
   - id: assess
     role: hypothesis-steward

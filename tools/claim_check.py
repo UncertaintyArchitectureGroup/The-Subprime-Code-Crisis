@@ -176,9 +176,13 @@ def check(brief_path: Path, source_path: Path | None, sections: tuple[str, ...])
     quotes, numbers = extract(brief_text, sections)
     result: dict = {"brief": str(brief_path), "sections": list(sections), "source": None, "sha256": None}
     if source_path is None or not source_path.is_file():
+        note = "original text not available"
+        if source_path is not None:
+            note = f"source file not found: {source_path}"
+            result["source_missing"] = str(source_path)
         for item in quotes + numbers:
             item.status = "not checked"
-            item.note = "original text not available"
+            item.note = note
         result["items"] = [asdict(item) for item in quotes + numbers]
         result["summary"] = _summary(quotes, numbers)
         return result
@@ -196,7 +200,7 @@ def check(brief_path: Path, source_path: Path | None, sections: tuple[str, ...])
             item.note = "missing part: " + missing[0][:80]
     for item in numbers:
         variants = number_variants(item.text)
-        found = any(re.search(r"(?<![\d.,])" + re.escape(v) + r"(?![\d])", haystack) for v in variants)
+        found = any(re.search(r"(?<![\d.,])" + re.escape(v) + r"(?!\d|[.,]\d)", haystack) for v in variants)
         item.status = "found" if found else "not found"
         if not found:
             item.note = "check by hand (rounded, converted or read from a figure?)"
@@ -220,7 +224,9 @@ def render(result: dict) -> str:
     if result["source"]:
         out.append(f"Original text: {result['source']} (SHA-256 {result['sha256']})")
     else:
-        out.append("Original text: not available — nothing was checked (this is not a pass)")
+        missing = result.get("source_missing")
+        reason = f"source file not found: {missing}" if missing else "not available"
+        out.append(f"Original text: {reason} — nothing was checked (this is not a pass)")
     s = result["summary"]
     out.append(
         "Quotes: {found} found, {nf} not found, {nc} not checked".format(
