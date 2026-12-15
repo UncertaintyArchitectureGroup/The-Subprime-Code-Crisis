@@ -83,8 +83,12 @@ python3 tools/claim_check.py <brief> --source <plain-text copy of the original>
 
 Keep the plain-text copy outside the repository (copyright): extract it from the
 original PDF or HTML, and record the locator and, when useful, the SHA-256 that
-the tool prints in the brief or the review record. The tool reads the brief's
-design, findings and source-author interpretation sections, normalises Unicode,
+the tool prints in the brief or the review record. By default the tool reads every
+section of the brief that reports the source (design, findings, results,
+source-author interpretation, limitations) and skips sections the repository
+writes about it (citation and access, repository use, audit, review, checkpoints,
+derived calculations); it lists the sections it read, and `--sections` narrows
+them. It normalises Unicode,
 quotes, dashes, spacing and line-end hyphenation, and reports each quote of at
 least four words and each attributed number as `found` or `not found`.
 
@@ -94,6 +98,8 @@ least four words and each attributed number as `found` or `not found`.
   from a figure. Say so in the brief when it is, or correct it.
 - Without a copy of the original, every item is `not checked`. That is not a pass;
   state in the record that the check was not run and why.
+- When it reads no section, the result is also `not checked`: name the sections
+  with `--sections` and run it again.
 
 The tool cannot judge whether a quote is used in its context or whether a number
 supports the claim it is cited for; review still does that.

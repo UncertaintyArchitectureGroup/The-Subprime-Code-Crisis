@@ -17,7 +17,13 @@ Fixes 1 and 3–6 verified. One material finding: the role file excused itself f
 
 ## E7 trial
 
-`python3 tools/claim_check.py evidence/primary/2026-kaufman-llm-assertion-judgment.md --source <plain text of arXiv 2607.08885v1, kept outside the repository>`: SHA-256 `8ca3f4a1e3b5a990e6105b3be3cd07d1d3ad949cd4adfb7f096cbf238b26d18a`; quotes 14 found of 14; numbers 39 found of 42. The three not found (123, 97, 2.1) are stated as approximate in the brief; the original gives 123.0 s and 97.1 s.
+`python3 tools/claim_check.py evidence/primary/2026-kaufman-llm-assertion-judgment.md --source <plain text of arXiv 2607.08885v1, kept outside the repository>`: SHA-256 `8ca3f4a1e3b5a990e6105b3be3cd07d1d3ad949cd4adfb7f096cbf238b26d18a`; quotes 15 found of 15; numbers 44 found of 47 (after the Codex corrections below widened the default sections to include limitations). The three not found (123, 97, 2.1) are stated as approximate in the brief; the original gives 123.0 s and 97.1 s.
+
+## Codex review on PR #197 (three findings, all applied, not reviewed again)
+
+1. P1: both raters had to avoid the author's model (`AGENTS.md`, *Reviewer model*), but the pairing named opus, the author's model. Now sonnet and fable, `checks_author: true`, and opus replaces whichever one authored the rows.
+2. P2: the default sections missed briefs with other headings (for example METR's "Research question, design and observed findings") and passed an empty check. The default now reads every section that reports the source and lists them; a brief with none is `not checked`.
+3. P2: single-digit numbers were dropped. They are now checked; only list markers at line start are skipped.
 
 ## Status
 

@@ -26,9 +26,13 @@ Published 2026; arXiv:2607.08885, Section 4.2.
 
 "Explanations could impair ... assessment accuracy."
 
-## Limitations
+## Repository integration audit
 
-"This section is not checked at all by default."
+"This section is not checked at all by default." 7 uses.
+
+## Reported results and exact locator
+
+1. There were 8 failures in this run.
 """
 
 ORIGINAL = """Results. Participants correctly identi-
@@ -72,8 +76,24 @@ class ClaimCheckTest(unittest.TestCase):
             self.assertEqual(numbers[token]["status"], "found", token)
         self.assertEqual(numbers["2.1"]["status"], "not found")
         self.assertIn("check by hand", numbers["2.1"]["note"])
-        for context in ("2026", "4.2", "5.1", "3", "2"):
+        for context in ("2026", "4.2", "5.1", "3", "2", "1", "7"):
             self.assertNotIn(context, numbers)
+        # A single-digit count is a finding too; the list marker "1." is not.
+        self.assertEqual(numbers["8"]["status"], "not found")
+
+    def test_default_scope_lists_checked_sections(self) -> None:
+        result = claim_check.check(self.brief, self.source, claim_check.DEFAULT_SECTIONS)
+        self.assertEqual(
+            result["sections"],
+            ["Directly observed findings", "Source-author interpretation", "Reported results and exact locator"],
+        )
+
+    def test_no_section_in_scope_is_not_checked(self) -> None:
+        self.brief.write_text("## Independent review\n\n\"Confirmed with no findings at all.\"\n", encoding="utf-8")
+        result = claim_check.check(self.brief, self.source, claim_check.DEFAULT_SECTIONS)
+        self.assertTrue(result["no_sections"])
+        self.assertIn("Sections checked: none", claim_check.render(result))
+        self.assertEqual(claim_check.main([str(self.brief), "--source", str(self.source)]), 2)
 
     def test_missing_quote_is_a_finding(self) -> None:
         self.brief.write_text(

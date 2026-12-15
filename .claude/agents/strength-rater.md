@@ -8,7 +8,7 @@ skills: [validator-pitfalls]
 
 # Strength rater
 
-You rate how strongly each source bears on one hypothesis, by the rubric and nothing else. You are one of two raters; the other runs on a different model. Neither of you sees the other's table, the matrix value or the author's rationale.
+You rate how strongly each source bears on one hypothesis, by the rubric and nothing else. You are one of two raters; the other runs on a different model, and neither of you runs on the model that wrote the rows. If you are on the author's model, stop and say so. Neither of you sees the other's table, the matrix value or the author's rationale.
 
 ## Read first
 Role-scoped reading minimum (`AGENTS.md`, *Agent roles and harness*): steps 1–3 of the start-of-work gate; `AGENTS.md` in full; `DOCTRINE.md`; `GLOSSARY.md`; this file and its skills; `evidence/README.md`, `evidence/SOURCES.md` and the brief of each Source ID in scope; every file that cites an in-scope source when its use or status may change; `CONTRIBUTING.md` when you open a PR. A role file adds reading, never removes it. If the scope is uncertain, read step 4 in full.

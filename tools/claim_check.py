@@ -33,11 +33,28 @@ import unicodedata
 from dataclasses import asdict, dataclass
 from pathlib import Path
 
-DEFAULT_SECTIONS = (
-    "Research question, design and population",
-    "Directly observed findings",
-    "Source-author interpretation",
+# By default every `##` section of the brief that reports the source is checked,
+# whatever its heading (briefs use many variants: "Directly observed findings",
+# "Research question, design and observed findings", "Reported results and exact
+# locator", ...). Sections the repository writes about the source are skipped:
+# review, audit, checkpoints, citation and access, repository use, derived
+# calculations. A heading that names findings, results, design or method is
+# always checked. The report lists the headings it checked.
+DEFAULT_SECTIONS: tuple[str, ...] = ()
+_EXCLUDE_RE = re.compile(
+    r"review|audit|checkpoint|repository|history|current state|proposal|verification|"
+    r"does not establish|hypothesis cards|disposition|reset|pending|ledger|citation|"
+    r"bibliograph|access|acquisition|placement|locations|^derived|^flow [a-e]\b|\bastra\b|\bsol\b",
+    re.I,
 )
+_INCLUDE_RE = re.compile(r"finding|result|observ|design|method|question|population|documented|"
+                         r"source-author|figures|content|retelling|statement|states", re.I)
+
+
+def heading_in_scope(heading: str, sections: tuple[str, ...]) -> bool:
+    if sections:
+        return any(heading.startswith(name) for name in sections)
+    return bool(_INCLUDE_RE.search(heading)) or not _EXCLUDE_RE.search(heading)
 MIN_QUOTE_WORDS = 4
 
 # Straight or curly double quotes around at least one character, on one line or
@@ -113,19 +130,21 @@ def _is_context_number(token: str, line: str, start: int) -> bool:
     return False
 
 
-def extract(brief_text: str, sections: tuple[str, ...]) -> tuple[list[Item], list[Item]]:
-    """Quotes and numbers from the named sections of a brief."""
+def extract(brief_text: str, sections: tuple[str, ...]) -> tuple[list[Item], list[Item], list[str]]:
+    """Quotes, numbers and the checked headings of a brief (named sections, or
+    by default every section that reports the source)."""
+    checked: list[str] = []
     lines = brief_text.splitlines()
     in_scope = False
-    level = 0
     chunks: list[tuple[int, str]] = []
     for number, line in enumerate(lines, start=1):
         match = _SECTION_RE.match(line)
         if match:
-            heading_level = len(match.group(1))
-            if heading_level == 2 or (in_scope and heading_level <= level):
-                in_scope = any(match.group(2).startswith(name) for name in sections)
-                level = heading_level
+            # Only `##` headings set the scope; a `###` stays in its parent's.
+            if len(match.group(1)) == 2:
+                in_scope = heading_in_scope(match.group(2), sections)
+                if in_scope:
+                    checked.append(match.group(2))
             continue
         if in_scope:
             chunks.append((number, line))
@@ -164,20 +183,24 @@ def extract(brief_text: str, sections: tuple[str, ...]) -> tuple[list[Item], lis
             token = match.group(0).strip()
             if _is_context_number(token, unquoted, match.start()):
                 continue
-            if re.fullmatch(r"\d", token):
-                continue  # single digits: counts of conditions, list markers
+            if re.fullmatch(r"\s*(?:[-*]\s+)?", unquoted[: match.start()]) and unquoted[match.end(): match.end() + 1] in ".)":
+                continue  # list markers: "1." or "2)" at the start of a line
             numbers.append(Item("number", token, number, "pending"))
     flush()
-    return quotes, numbers
+    return quotes, numbers, checked
 
 
 def check(brief_path: Path, source_path: Path | None, sections: tuple[str, ...]) -> dict:
     brief_text = brief_path.read_text(encoding="utf-8")
-    quotes, numbers = extract(brief_text, sections)
-    result: dict = {"brief": str(brief_path), "sections": list(sections), "source": None, "sha256": None}
-    if source_path is None or not source_path.is_file():
+    quotes, numbers, checked = extract(brief_text, sections)
+    result: dict = {"brief": str(brief_path), "sections": checked, "source": None, "sha256": None}
+    if not checked:
+        result["no_sections"] = True
+    if not checked or source_path is None or not source_path.is_file():
         note = "original text not available"
-        if source_path is not None:
+        if not checked:
+            note = "no section of the brief was in scope"
+        elif source_path is not None and not source_path.is_file():
             note = f"source file not found: {source_path}"
             result["source_missing"] = str(source_path)
         for item in quotes + numbers:
@@ -221,6 +244,7 @@ def _summary(quotes: list[Item], numbers: list[Item]) -> dict:
 
 def render(result: dict) -> str:
     out = [f"Brief: {result['brief']}"]
+    out.append("Sections checked: " + ("; ".join(result["sections"]) or "none — nothing was checked (this is not a pass)"))
     if result["source"]:
         out.append(f"Original text: {result['source']} (SHA-256 {result['sha256']})")
     else:

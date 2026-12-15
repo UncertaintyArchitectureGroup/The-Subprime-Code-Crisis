@@ -1,7 +1,7 @@
 # Model per agent role (#181). Supporting entry point: AGENTS.md is canonical.
 #
 # Rule (AGENTS.md, Agent roles and harness): a role that checks work
-# (independent-reviewer, red-team) runs on a model that did not author the work
+# (independent-reviewer, red-team, strength-rater) runs on a model that did not author the work
 # it checks. `checks_author: true` marks those roles; when the author ran on
 # the role's default model, use `alternate` instead and name both models in the
 # record. tests/test_agent_harness.py keeps this file, research/workflow.yaml
@@ -13,7 +13,7 @@ roles:
   evidence-scout:       { model: opus }
   falsifier:            { model: sonnet, note: "Default only; no rule requires it to differ from evidence-scout." }
   source-reviewer:      { model: opus }
-  strength-rater:       { model: sonnet, alternate: opus, note: "E6: run twice, once on each model; the two blind ratings come from different models." }
+  strength-rater:       { model: sonnet, alternate: fable, checks_author: true, note: "E6: run twice, once on each model; neither may be the model that authored the rows (if it is, use opus in its place)." }
   red-team:             { model: sonnet, alternate: opus, checks_author: true }
   independent-reviewer: { model: sonnet, alternate: opus, checks_author: true }
   decision-digest:      { model: haiku }

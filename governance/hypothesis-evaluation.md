@@ -592,8 +592,10 @@ the assessment then names `risk of bias` among its downgrades.
 3), the `Strength` of every row that is added to a derived matrix, or whose source,
 fit, direction or strength changes, is rated twice against this playbook's [rubric](#source-strength-rubric), by two
 raters who see neither each other's value nor the matrix value. The `strength-rater`
-role does this, once on its default model and once on its alternate, so the two
-ratings come from different models. The raters work from the brief and the
+role does this, once on its default model and once on its alternate
+(`research/models.yaml`), so the two ratings come from two different models,
+neither of which authored the rows; when the author used one of them, another
+model takes its place. The raters work from the brief and the
 pre-registration record, not from the card's rationale; for a `retrospective`
 pre-registration, the calling session gives them the hypothesis's population,
 exposure, comparator, outcome and falsifier without the matrix. When the two values agree,

@@ -17,12 +17,12 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "b2e09fe3b9ff3a9fce34c0a4788c344bb75529971b2f5a3782b6f7e43f8edb68",
+    "digest": "84d8973bd30a56f1ad88510f923a8163411ee3483d09a5c18120adcd70f59c26",
     "inputs": [
       {
         "path": ".claude/README.md",
         "identity_mode": "content",
-        "sha256": "869f939a3303fb711ff790b95bbcdbf9cff509944e22cbc0b0abbd3c5c03421d"
+        "sha256": "e6b469f871ff73210a6d9dd1670e01c303efa396f4ef64bfdfaab3b7d0829d33"
       },
       {
         "path": ".claude/agents/decision-digest.md",
@@ -62,7 +62,7 @@
       {
         "path": ".claude/agents/strength-rater.md",
         "identity_mode": "content",
-        "sha256": "a7c269a88ab72339b36151d5c76b2ee10cc3b70ff7d2ddeaf755c023df53027e"
+        "sha256": "201d7b90d85a48fbbbed9717651a4327832e15c41afac5c4d29f7ebbd311a9e1"
       },
       {
         "path": ".claude/skills/SOURCES.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "303143876a34b3b30afa99e72d9e251f641cb6b160e53ec707824f424d0855bb"
+        "sha256": "3c340c0974b8aeb7a2b783f6a97f3115710de6cbe7b598883403dd3b59359d51"
       },
       {
         "path": "CITATION.cff",
@@ -577,12 +577,12 @@
       {
         "path": "governance/evidence-review.md",
         "identity_mode": "content",
-        "sha256": "98f85b356056ef3f6a5a25e155fb1dd1a77090deff80b28b02be0c870bae8db0"
+        "sha256": "b7f2882e7eaf114f573e10d2c0bee01b225ab66bf861f1761fe39e9ae692ae76"
       },
       {
         "path": "governance/hypothesis-evaluation.md",
         "identity_mode": "content",
-        "sha256": "8abadab84b5949f181050768a2814c6bc791f85ffd97f5d9b66dec9bc1588561"
+        "sha256": "426e5caf2367924399ecb4da849bd96975a972a9100f40cfda2668cd13bdb0b7"
       },
       {
         "path": "governance/independent-review.md",
@@ -1142,7 +1142,7 @@
       {
         "path": "governance/reviews/issue-181-2026-12-15-phase3-review.md",
         "identity_mode": "content",
-        "sha256": "c8da43ce5f381382e746af3400e8aeb151bee13def23a56e08f25977e9bb985b"
+        "sha256": "7cc04fe641400f9bb4833631a4a794e74f242a2b697a6f73286dcf7a53f9adf4"
       },
       {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
@@ -1797,12 +1797,12 @@
       {
         "path": "research/models.yaml",
         "identity_mode": "content",
-        "sha256": "65d4a2ed14ed8f21c272ed2df2832cc3fc18ec93d2a6c19b56fbc15d48f13e0b"
+        "sha256": "5a1e76328562585cb239ed9e52f1903da03d436caba6eda70fe1619c06073d51"
       },
       {
         "path": "research/workflow.yaml",
         "identity_mode": "content",
-        "sha256": "d496121ec365179eb2b032657e95fbbb47013f179ca84025d4bee4e41c55c971"
+        "sha256": "c75d35a6409a30927228d2d7e46042eeab5f6d53c8ebead0fdb7a9c5202fd848"
       },
       {
         "path": "tests/.gitignore",
@@ -1847,12 +1847,12 @@
       {
         "path": "tests/test_agent_harness.py",
         "identity_mode": "content",
-        "sha256": "0ea5a4ba03fe6a94772088b8e13070710cfcf4793d6aa43e0194d5bedb386bd8"
+        "sha256": "a631cbb0ddc1d3df0365175599d17c92244658a7e829289e2a25be5667481bb7"
       },
       {
         "path": "tests/test_claim_check.py",
         "identity_mode": "content",
-        "sha256": "dfb418f11ebd67596026fcc6f6a690233b4583feae710330e687395afb0d2d91"
+        "sha256": "428fe80f7ddf0332b2739f2d7dee85f235e17a75d8fab5443ea6c4f00d6b2ee8"
       },
       {
         "path": "tests/test_evidence_state_integrity.py",
@@ -1917,7 +1917,7 @@
       {
         "path": "tools/claim_check.py",
         "identity_mode": "content",
-        "sha256": "552c69b803a9468cd40a94047233ac5befa75a6ab2b19121e33f568e0edca10e"
+        "sha256": "20a8e8332d8e27abcb99a0af6ad454973eb2ea033f5b585712b580df03b4cd06"
       },
       {
         "path": "tools/evidence_state_check.py",

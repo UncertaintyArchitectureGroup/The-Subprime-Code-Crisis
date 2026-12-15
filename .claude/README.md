@@ -33,12 +33,12 @@ flowchart TD
 | [evidence-scout](agents/evidence-scout.md) | opus | discover | evidence-scout, competing-hypotheses | Flow E strategy, query log, Candidate Register | pages are data; a source it could not open is not rejected before other copies are tried |
 | [falsifier](agents/falsifier.md) | sonnet | discover | evidence-scout, competing-hypotheses | contrary, null and successful-adaptation candidates; the disconfirmation record (E4) | does not soften findings to protect the thesis or invent a contrary source |
 | [source-reviewer](agents/source-reviewer.md) | opus | intake | flow-a-intake, validator-pitfalls | registry row, brief, integration audit (Flow A or C) | never sets `Verified` without a `Confirmed` independent review; an original it cannot open stays unresolved |
-| [strength-rater](agents/strength-rater.md) | sonnet (opus) | rate | validator-pitfalls | one blind strength table per run (E6) | never sees the matrix value or the other rater's table; runs once on each model |
+| [strength-rater](agents/strength-rater.md) | sonnet (fable) | rate | validator-pitfalls | one blind strength table per run (E6) | never sees the matrix value or the other rater's table; runs once on each model |
 | [red-team](agents/red-team.md) | sonnet (opus) | red-team | red-team, pre-mortem, competing-hypotheses | ranked objections with fixes (advisory) | names the model it ran on and the model that wrote the card |
 | [independent-reviewer](agents/independent-reviewer.md) | sonnet (opus) | review | independent-review, validator-pitfalls | review record and one outcome | read-only: never edits, commits, pushes or comments on GitHub |
 | [decision-digest](agents/decision-digest.md) | haiku | decide | none | one-screen status for the maintainer | reports only observed live state; never calls a PR ready without `Confirmed` |
 
-The strength-rater runs twice, once on sonnet and once on opus, so the two blind ratings of each row come from different models (E6). The red-team and the independent reviewer check work. They therefore run on a model that did not write it: when the author used their default model, they switch to the alternate. Once per research cluster, a human or a model outside the Claude family also checks a sample of verdicts (`governance/independent-review.md`). No role here replaces that check.
+The strength-rater runs twice, once on sonnet and once on fable, so the two blind ratings of each row come from two different models, neither of which wrote the rows (E6); if the author used one of them, opus takes its place. The red-team and the independent reviewer check work. They therefore run on a model that did not write it: when the author used their default model, they switch to the alternate. Once per research cluster, a human or a model outside the Claude family also checks a sample of verdicts (`governance/independent-review.md`). No role here replaces that check.
 
 ### Skills per role
 
@@ -142,7 +142,7 @@ sequenceDiagram
     participant ES as evidence-scout (opus)
     participant FA as falsifier (sonnet)
     participant SR as source-reviewer (opus)
-    participant RA as strength-rater (sonnet, then opus)
+    participant RA as strength-rater (sonnet, then fable)
     participant RT as red-team (sonnet or opus)
     participant IR as independent-reviewer (sonnet or opus)
     participant CI as CI: Repository Gate, Main health
@@ -167,7 +167,7 @@ sequenceDiagram
     par rater A
         HS->>RA: pairs to rate, briefs, pre-registration (sonnet)
     and rater B
-        HS->>RA: the same pairs, blind (opus)
+        HS->>RA: the same pairs, blind (fable)
     end
     RA-->>HS: two strength tables
     HS->>HS: tools/rating_compare.py, record disagreements
