@@ -72,6 +72,32 @@ the [source hypothesis comparison](templates.md#source-hypothesis-comparison) in
 the repository interpretation. Keep its predictions and bounded judgments separate
 from findings reported by the source.
 
+### Quotes and numbers check
+
+(#181, E7.) Before the brief is marked `Reviewed brief`, and in every independent
+review of a brief when the original's text is available, run:
+
+```text
+python3 tools/claim_check.py <brief> --source <plain-text copy of the original>
+```
+
+Keep the plain-text copy outside the repository (copyright): extract it from the
+original PDF or HTML, and record the locator and, when useful, the SHA-256 that
+the tool prints in the brief or the review record. The tool reads the brief's
+design, findings and source-author interpretation sections, normalises Unicode,
+quotes, dashes, spacing and line-end hyphenation, and reports each quote of at
+least four words and each attributed number as `found` or `not found`.
+
+- A quote `not found` is a finding: correct the quote, or mark the passage as a
+  paraphrase.
+- A number `not found` is checked by hand: it may be rounded, converted or read
+  from a figure. Say so in the brief when it is, or correct it.
+- Without a copy of the original, every item is `not checked`. That is not a pass;
+  state in the record that the check was not run and why.
+
+The tool cannot judge whether a quote is used in its context or whether a number
+supports the claim it is cited for; review still does that.
+
 ### 3. Complete evidence review
 
 Add the brief to the relevant evidence-directory index and set:

@@ -13,6 +13,7 @@ roles:
   evidence-scout:       { model: opus }
   falsifier:            { model: sonnet, note: "Default only; no rule requires it to differ from evidence-scout." }
   source-reviewer:      { model: opus }
+  strength-rater:       { model: sonnet, alternate: opus, note: "E6: run twice, once on each model; the two blind ratings come from different models." }
   red-team:             { model: sonnet, alternate: opus, checks_author: true }
   independent-reviewer: { model: sonnet, alternate: opus, checks_author: true }
   decision-digest:      { model: haiku }

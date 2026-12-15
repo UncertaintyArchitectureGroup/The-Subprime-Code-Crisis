@@ -14,7 +14,7 @@ The playbooks are the procedure; this is the order of work and the details that 
 2. **Register and classify** under `governance/evidence-review.md#registration-and-classification`; initialise states exactly as `governance/status-model.md` says.
 3. **Read the original**, the exact version. Record version, date and the URL or file actually read. No original, no review: the source stays `Brief in progress` and the gap is escalated.
 4. **Write the brief** (`governance/evidence-review.md#2-create-or-update-the-brief`, TOML front matter first):
-   - every finding with an exact locator (page, section, table, figure), as the playbooks require; a short verbatim quote is recommended (it becomes required under E7 of #181, phase 3);
+   - every finding with an exact locator (page, section, table, figure), as the playbooks require; a short verbatim quote is recommended, and every quote and attributed number is then checked by `tools/claim_check.py` against a plain-text copy of the original kept outside the repository (E7; `governance/evidence-review.md`, *Quotes and numbers check*); fix each quote not found and check each number not found by hand;
    - every number copied exactly with unit, denominator, population, period and uncertainty;
    - findings, the authors' interpretation and repository inference kept apart;
    - the source strength checklist (`governance/templates.md#source-strength-checklist`): each item `No concern`, `Minor concern`, `Major concern` or `Not applicable`; unstated means `Major concern`.
