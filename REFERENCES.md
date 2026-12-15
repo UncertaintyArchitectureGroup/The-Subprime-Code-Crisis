@@ -263,7 +263,7 @@ A source appearing here is not automatically peer reviewed, independently valida
 ### P-2026-24 — Survival of agent-attributed lines after merge
 
 - Rahman, Begoug & Shihab. [*Will It Survive? Deciphering the Fate of AI Agent-Authored Code in Open Source*](https://arxiv.org/abs/2601.16809v3). arXiv v3, 14 November 2026.
-- [Evidence brief](evidence/primary/2026-rahman-fate-of-agent-authored-code.md) records that the outcome is the first change to a line and not later effort, that the favourable result depends on weighting pull requests equally and on the agent, and that the same authors re-measure the cohort in P-2026-25.
+- [Evidence brief](evidence/primary/2026-rahman-fate-of-agent-authored-code.md) records that the outcome is the first change to a line and not later effort, that the favourable result depends on weighting pull requests equally, on the agent and on when the pull requests were merged, and that the same authors re-measure the cohort in P-2026-25.
 
 ### P-2026-25 — Measurement choices and the survival verdict
 

@@ -156,3 +156,33 @@ texts; the strings not found are repository phrases (register wording, the
 placeholder value, one sentence of the hypothesis register) and, in the
 P-2026-25 brief, one phrase quoted from P-2026-24 ("the 5,600 commits that
 modify our lines"), which was found in that paper's text.
+
+## Correction round 1 — 2026-12-15
+
+[Independent review 1](issue-147-2026-12-15-c2-intake-batch-7-review-1.md)
+(Claude Opus 5.5, head `d8dc4f2`) returned **Corrections required**: three
+material and fourteen non-material findings. Each was checked against the
+original before the text was changed.
+
+| Finding | Action |
+| --- | --- |
+| M1 (K41: result for PRs merged from 16 May 2025 omitted) | Findings bullet added with the three estimates and the 133 Devin PRs; Repository interpretation, ALT-5 row, registry row and bibliography entry changed. |
+| M2 (K42: "structural definition only" wrong) | Bullet heading reworded; PR-weighted within-repository result (0.765) and the estimate with file covariates added. |
+| M3 (K42: adverse Devin results understated) | DES-1 row, source hypothesis comparison and Repository interpretation rewritten; findings bullet added for the window-variant permutation results and Table 6, marked post hoc. |
+| N1, N6 | K41: task-type and file-history adjustments added as a finding and in the interpretation and Confounding item. |
+| N2 | K41: second sentence of §6.1 quoted, with the kappa 0.38 note. |
+| N3 | K41: the tension with "in any design we examined" stated; registry row says "in the paper's line-level designs". |
+| N4 | K41: Table 2's own reason quoted; the two Devin estimates related to the tier and per-agent models of §3.2, stated as possible because the tables do not say it. |
+| N5 | Registry row names the supervised-assistant estimate. |
+| N7 | K41 Measurement item now rests on tracker, attribution and classifier; the proxy gap is recorded as fit, as in K42. |
+| N8 | K42: like-for-like comparison with K41 Table 3 "Line, unweighted". |
+| N9 | K42: reworded as a repository remark citing §12.2 and §12.3; "lower bound" removed. |
+| N10 | K42: validation of the human baseline described as in §4.3; Figure 1 cited in the reporting gap. |
+| N11 | K42: findings added for the first month, agent self-modification and the 37.7% figure. |
+| N12 | DEBT-1 `Context` row added to K41; DEBT-1 named in K42's DES-1 row. |
+| N13 | No change; the open question stays with the maintainer. |
+| N14 | K42: §4.5 locator added; "for Devin" added to the interpretation. |
+
+The suggested correction for N4 said the two tables "need not agree"; the
+brief states this as a possibility, because the paper does not say which
+model each table reports.

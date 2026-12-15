@@ -17,9 +17,9 @@ Registered and briefed under Flow A in [#147](https://github.com/UncertaintyArch
 Evidence review is **Reviewed brief**. Integration audit is **In progress**:
 this PR does not propose `Verified`; final verification is left to a separate
 PR at the end of the C2 intake. The front-matter value
-`independent_review = "Corrections required"` is the pre-review placeholder
-used in this intake; it is replaced by the outcome of the independent review.
-See the
+`independent_review = "Corrections required"` records the outcome of
+[independent review 1](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-7-review-1.md);
+its findings are applied in this text and a repeat review is pending. See the
 [batch 7 implementation record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-7-implementation.md).
 
 Each finding below carries a locator and a verbatim quote (E7,
@@ -60,7 +60,7 @@ sooner, or no different.
 
 - **Data (§4.2).** The cohort of P-2026-24: "2,802 PRs in 215 repositories,
   which add 854,139 lines", from the AIDev dataset, merged before 1 August
-  2025 and followed to 31 December 2025. After removing vendored and
+  2025 and followed to 31 December 2025 (§4.5). After removing vendored and
   generated code: 2,794 PRs and 644,177 verified lines (378,756 human,
   177,787 from human-supervised agents, 87,634 from Devin).
 - **Groups (§4.4).** "Human-supervised" agents (Copilot, Cursor, Claude Code,
@@ -81,7 +81,10 @@ sooner, or no different.
   compared with 500 permutations of the tier labels.
 - **Manual validation.** By the first author: 300 tracked units; 383 plus 100
   modification classifications; 618 commit intents (100 also labelled by a
-  second rater); 200 human-baseline PRs (100 labelled from their pages).
+  second rater). For 200 human-baseline PRs, rules labelled the PRs opened
+  by bots, those with an empty description and those with no AI signal; the
+  first author reviewed the remaining 26 by hand and then labelled 100 of the
+  200 from their pages (§4.3).
 - **Declared after seeing results.** The window dimension: "We added the
   window dimension after seeing the results of the other dimensions, so it is
   not a pre-planned choice."
@@ -126,11 +129,23 @@ sooner, or no different.
   retained longer than human code in 13 of the 22 across-repository
   specifications and in 11 of the 22 within-repository specifications", more
   than permuted labels give (p = 0.008 for both).
-- **Within repositories, the human-supervised difference is significant under
-  the structural definition only.** Locator: §6.2 and Figure 5. Quote: "It is
-  not significant under the syntactic definition, but significant under the
+- **Within repositories, all lines, each line counted once: the
+  human-supervised difference is significant under the structural definition,
+  not the syntactic one.** Locator: §6.2 and Figure 5. Quote: "It is not
+  significant under the syntactic definition, but significant under the
   structural one (HR = 0.717, 95% CI [0.477, 0.921])." Figure 5 prints the
-  syntactic estimate as 0.81 [0.54, 1.03].
+  syntactic estimate as 0.81 [0.54, 1.03]. With each PR counted once the
+  within-repository difference is also significant (§7.2: "human-supervised
+  code is retained longer when each PR counts once (HR = 0.765) and under the
+  structural definition"), and the structural estimate holds with file
+  covariates (0.742 [0.487, 0.967]).
+- **In the first month neither tier is ahead of human code.** Locator: §5.2
+  and §7.2. Quote: "In the first weeks after merge, lines of both tiers are
+  modified slightly sooner than human lines: 30 days after merge, 88.8% of
+  human-supervised lines, 88.2% of Devin lines, and 90.4% of human lines are
+  still unmodified." Piecewise, human-supervised code is 1.20 [0.67, 2.15] in
+  the first 30 days and 0.45 [0.23, 0.90] from 30 to 90 days across
+  repositories.
 - **The effect is carried by one agent.** Locator: §7.2 and Table 11. Quote:
   "Copilot code is retained longer than human code in the same 53
   repositories (0.653, [0.459, 0.954])." Codex 0.831 [0.468, 1.218], Cursor
@@ -152,6 +167,17 @@ sooner, or no different.
   moves from 0.896 to 1.704 (95% CI [1.00, 2.90])". Dropping the same 142 PRs
   and censoring at 150 days gives 1.717 [1.010, 2.916]; dropping the single
   largest PR gives 1.423 [0.866, 2.339].
+- **Under some window variants the adverse Devin pattern across repositories
+  exceeds chance (adverse; post hoc).** Locator: §10.1, Table 16 and Figure
+  6b. Quote: "Against permuted labels, the median across-repository hazard
+  ratio is beyond chance in every variant (𝑝 = 0.008 to 0.040) except the full
+  window (𝑝 = 0.052). The count of “sooner” verdicts under repository
+  clustering is beyond chance only with eight months of follow-up (𝑝 = 0.046,
+  Figure 6b). Within repositories, no variant differs from chance (𝑝 ≥ 0.21
+  for the median)." The window dimension was added after seeing the other
+  results (§4.8). Devin hunks of 2 to 10 lines and of 11 or more lines are
+  also modified sooner across repositories under repository clustering (1.736
+  [1.11, 2.71] and 1.440 [1.01, 2.05]; Table 6).
 - **An early adverse signal for Devin did not replicate on held-out
   repositories.** Locator: §7.2. Quote: "Devin code is modified sooner within
   repositories (HR = 1.72, 𝑝 = 0.007)" in the first week, a window chosen
@@ -179,7 +205,16 @@ sooner, or no different.
   14. Quote: "Human developers make 88.6% of the modifications to
   human-supervised code and 85.7% of those to Devin code, against 96.9% of
   the modifications to human code." Across units and windows the largest
-  agent share is 29.9% (follow-up PRs to Devin code within 7 days).
+  agent share in Table 15 is 29.9% (follow-up PRs to Devin code within 7
+  days; "37.7% when each pair of original and follow-up PR counts once").
+- **When an agent changes agent code, it is nearly always its own, and for
+  Devin within days.** Locator: §9.2. Quote: "Devin does so soon after merge
+  (median 2.8 days), whereas Copilot does so weeks later (median 42.0 days
+  after the merge of its own PR)". In a sample of 20 Devin self-modifications,
+  14 "belong to the work of the original PR rather than to later
+  maintenance"; of 20 Copilot ones, 6 do. The authors add a conjecture
+  (§11.5) that a follow-up from the same agent "may be reviewed less
+  carefully than a new contribution."
 - **The human baseline is not purely human.** Locator: §4.3. Quote: "21.0%
   (two-stage bootstrap 95% CI [14.7, 27.4]) come from an automation bot" and
   "In 5.5% (CI [2.8, 8.9]), the PR shows that an AI tool wrote its code or its
@@ -206,10 +241,12 @@ so people make 1,816, 87.7%. Intent labels: 224 + 144 + 250 = 618. The
 standard errors quoted for the Devin line model (0.008 against 0.38) differ
 by a factor of 47.5, the paper's "about 50 times".
 
-Differences from P-2026-24 on the same cohort, as this paper reports them:
-within repositories with each line counted once and identity tracking, Devin
-is 1.06 [0.41, 2.08] here against 0.95 [0.82, 1.11] there (PR-weighted,
-earlier tracker, PR-clustered errors); the modification commits number 5,303
+Differences from P-2026-24 on the same cohort: within repositories with each
+line counted once, Devin is 1.06 [0.41, 2.08] here (identity tracking,
+intervals from resampled repositories) against 1.06 [0.65, 1.71] in
+P-2026-24's Table 3 row "Line, unweighted" (earlier tracker, PR-clustered
+errors): the same point estimate with a wider interval. The modification
+commits number 5,303
 here, where P-2026-24 speaks of "the 5,600 commits that modify our lines".
 The two papers also define the intent classes differently: new functionality
 is "adaptive" here and part of "perfective" there, so their intent shares are
@@ -218,8 +255,9 @@ not comparable.
 Two reporting gaps. §8.2 refers to Section 4.6 for the agreement between two
 human raters on 100 commits (0.68), but Section 4.6 describes labelling by
 the first author only and does not describe the second rater. §12.1 says of
-the 200 human-baseline PRs that "two raters labeled 100", while §4.3 says
-"the first author labeled 100 of the 200 PRs".
+the 200 human-baseline PRs that "two raters labeled 100", and Figure 1 says
+"(100 by two raters)", while §4.3 says "the first author labeled 100 of the
+200 PRs".
 
 ## Source-author interpretation
 
@@ -235,9 +273,10 @@ Devin."
 
 This is a methods paper with a substantive remainder. The methods result:
 on one fixed cohort, defensible choices about tracking, counting, clustering
-and the cohort implied by the window change whether agent code is reported as
-changed sooner or later than human code, and intent verdicts change with the
-classifier. A single post-merge survival estimate, including P-2026-24's,
+and the cohort implied by the window change, for Devin, whether agent code is
+reported as changed sooner or later than human code; for human-supervised
+code they change the size and significance of the effect, not its direction.
+Intent verdicts change with the classifier. A single post-merge survival estimate, including P-2026-24's,
 should be read as one point on such a curve. For this repository that is a
 reason to hold every post-merge source in the Design cluster to the same
 questions: within or across repositories, clustered how, which unit, which
@@ -248,7 +287,10 @@ unchanged longer than human lines in more analyses than chance gives; per
 agent, within repositories, only Copilot's interval excludes 1. For
 Devin nothing is detectable within repositories, and the design could detect
 only a threefold difference, so the null is uninformative about moderate
-effects in either direction. Corrected intent shares do not show more defect
+effects in either direction. Across repositories some adverse Devin estimates
+do hold under repository clustering (hunks; lines on the cohort with at
+least eight months of follow-up), in comparisons the paper itself shows to
+mix project differences with agent differences. Corrected intent shares do not show more defect
 fixing for agent code, with intervals several points wide.
 
 As in P-2026-24, the outcome is the first change to a line, not the effort of
@@ -261,15 +303,18 @@ show that the work is larger or smaller than for human code.
 
 | Card | Direction | Why |
 | --- | --- | --- |
-| DES-1 | Cannot distinguish (indirect; weak) | The card predicts more later change or maintenance effort where implementation outruns architectural assessment and ownership. The source finds no earlier modification of merged agent lines that survives repository clustering, longer retention for Copilot lines, and corrected defect-fix shares that overlap across groups. Coupling and later effort are not measured, the Devin comparison can detect only hazard ratios below 0.32 or above 3.13, and the authors state that no difference is not equality. The source mainly limits what line-survival evidence can show for the card. |
+| DES-1 | Cannot distinguish (indirect; weak) | The card predicts more later change or maintenance effort where implementation outruns architectural assessment and ownership. Across repositories, Devin hunks (1.56 [1.07, 2.28]) and, on the cohort with at least eight months of follow-up, Devin lines (1.70 to 1.72, lower bound about 1.00) are modified sooner under repository clustering; in the full window the count of such verdicts is no more than permuted labels give, and within repositories nothing is detectable. Human-supervised lines are retained longer in more specifications than chance gives, and corrected defect-fix shares overlap across groups. DEBT-1 adds that "Changed lines, short-term rework and throwaway code are not debt stock". Coupling and later effort are not measured, the Devin comparison can detect only hazard ratios below 0.32 or above 3.13, and the authors state that no difference is not equality. The source mainly limits what line-survival evidence can show for the card. |
 | ALT-1 | Cannot distinguish (indirect; weak) | Adequate existing capability would predict that reviewed, merged agent code holds up like human code. That is the direction of the Copilot result and is not contradicted for the others, on a proxy, among merged PRs, with low power for Devin. |
 | ALT-3 | Context | The card's general point, that counting practice can create or remove an apparent effect, is demonstrated here for post-merge survival and intent (tracker, unit, clustering, classifier). The card's own claim concerns an activity-to-output gap, which this source does not study. |
 | ALT-5 | Context | The two agent tiers sit in largely different repositories (10 of 215 contain both), repositories with Devin code have more contributors, and only merged PRs enter. The source shows that pooled comparisons mix project differences with agent differences. |
 
 **Source hypothesis comparison.** DES-1 predicts later cost from agent-written
 code; ALT-1 predicts none beyond that of human code. On time to first change
-of merged lines, this source finds no adverse difference that survives its
-own checks and a favourable one for one agent. Both hypotheses are compatible
+of merged lines, this source finds a favourable difference for
+human-supervised code (carried by Copilot), and for Devin adverse estimates
+across repositories at the hunk level and on the longer-follow-up cohort that
+are not detectable within repositories and, in the full window, are no more
+frequent than chance. Both hypotheses are compatible
 with that: DES-1's cost would be effort and change propagation, which are not
 measured. The source's stronger contribution is to ALT-3 and ALT-5 as cautions
 about measurement and project differences when other post-merge sources are
@@ -335,9 +380,11 @@ follow-up, "which is short for code that may live for years." The
 Acknowledgement says AI tools (Claude and Grammarly) assisted manuscript
 revision. No funding statement.
 
-Not discussed by the authors: the specification curve varies measurement but
-keeps one cohort filter and one attribution source, so the range of verdicts
-shown is a lower bound on what other cohorts might show.
+Repository remark: the specification curve varies measurement on one cohort
+with one attribution source. The authors say as much (§12.2: "The curve
+covers measurement choices, not modeling choices such as covariates"; §12.3:
+"Whether the agent effects themselves generalize needs replication on other
+datasets"), so the range of verdicts shown describes this cohort only.
 
 ## Repository locations using the source
 
@@ -363,4 +410,6 @@ shown is a lower bound on what other cohorts might show.
 - Primary agent: #147 batch 7 implementer (Claude Fable 5.2, this session).
 - Proposed independent reviewer: a different model (Claude Opus 5.5) in a clean
   session without the author's notes, opening the originals.
-- Outcome: pending; recorded here and in the front matter after the review.
+- Review 1 (Claude Opus 5.5, head `d8dc4f2`): **Corrections required**;
+  [record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-7-review-1.md).
+  The findings are applied in this text; a repeat review is pending.
