@@ -28,10 +28,27 @@ No E8 wording issue was found in the C1 cards.
 On 2026-12-15 the maintainer was asked "Чи приймаємо похідні вердикти для REV-2 та TST-2 у пілоті C1?" and chose "Прийняти обидва похідні". The register applies the derived verdicts and records no override.
 
 TST-2 needed a graded assessment, because a `Provisional support` verdict is assessed:
-- Start `Very low`. Du et al. evaluate triage techniques on one firm's labelled alarms, without a comparison of checking practice.
+- Start `Very low`. Du et al. benchmark triage techniques against baselines on one firm's labelled alarms, with no controlled comparison against checking practice. This is the conservative reading; `Low` (observational with controls) was considered.
 - Downgrades: indirectness (false alarms only; human effort and escaped failures unmeasured) and risk of bias (the authors' own technique). Both stay listed at the floor.
 
 ## Notes for the maintainer (not decided here)
 
 1. REV-2 (specified combination) has a material contrary row (Crupi et al. `Weakens` / `Moderate`) but is `Not assessed`. E1 derives `Open` for a matrix with contrary rows only at `Very low` certainty. If this matrix were graded at `Low` or above, it would derive `Weakened / rejected within scope`. Grading it is a separate decision.
 2. E3 caps vendor studies of the vendor's own customers at `Weak`. Chen and Stratton (P-2026-04) analyse Jellyfish customer data, but the authors are academic and the study is not run by the vendor. Rows keep their strengths here. Whether the cap applies is a question for the maintainer; it would change no C1 verdict.
+
+## Independent review
+
+- Reviewer: Claude Sonnet 5.5 (`claude-sonnet-5-5`), independent-reviewer role, clean subagent session, read-only.
+- Change reviewed: `origin/main..0b77c9b`.
+- Checks run by the reviewer: repository validator, unit tests (255, OK), Repository Gate and evidence-state check passed. RI verify failed.
+- Outcome: **Corrections required**.
+- The reviewer recomputed all nine derived verdicts and found them correct. It found the TST-2 grading consistent with the rules, found no stale verdict outside dated history, and found the dry-run table and both notes accurate.
+
+| # | Severity | Finding | Correction |
+| --- | --- | --- | --- |
+| 1 | Material | Repository Intelligence was stale. | Rebuilt and verified in the same commit. |
+| 2 | Non-material | The dated 2026-11-29 Review text said "The tested aids did not deliver as tested". | Reworded to "showed no measured benefit as studied", with a dated note pointing to the 2026-12-15 `Open` verdict. |
+| 3 | Non-material | `governance/memory.md` does not mention the pilot. | Deferred: the handoff file has not been updated since 2026-11-30 and needs its own refresh. The PR says so. |
+| 4 | Non-material | The reason for starting TST-2 at `Very low` could be clearer. | The register and this record now say it is a benchmark against baselines with no controlled comparison against checking practice. They also note that `Low` was considered. |
+
+The corrections were applied after the review and were not reviewed again.

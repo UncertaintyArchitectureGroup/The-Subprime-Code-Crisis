@@ -2,7 +2,9 @@ record_version = 1
 title = "Issue #181 pilot: C1 re-derived under derived verdicts"
 primary_flow = "Approved governance change procedure (#181 pilot: re-derivation of existing matrices under derived verdicts); no source state changes"
 human_decision = "On 2026-12-14 the maintainer approved the #181 plan, including the C1 pilot. On 2026-12-15 the maintainer chose to accept both derived verdicts (REV-2 tested AI review aids to Open; TST-2 to Provisional support), answering \"Прийняти обидва похідні\" on a decision card."
-independent_review = "Review unavailable"
+# Independent review (clean session, claude-sonnet-5-5): Corrections required (1 material: stale RI; 3 non-material); corrections applied, not reviewed again.
+# Record: governance/reviews/issue-181-2026-12-15-c1-rederivation.md
+independent_review = "Corrections required"
 
 [changelog]
 decision = "Updated"

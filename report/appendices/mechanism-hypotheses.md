@@ -1673,7 +1673,7 @@ and fit ALT-6b for those aids. None evaluates the specified combination of AI
 assistance, risk-based review and smaller batches against actual practice, or
 measures escaped defects or ownership, and Crupi et al. leave a complementary role
 open; a weakened verdict for the AI-assistance component was considered and not
-assigned for those reasons. The tested aids did not deliver as tested. A split
+assigned for those reasons. The tested aids showed no measured benefit as studied. (Dated 2026-11-29; since 2026-12-15 REV-2 (tested AI review aids) is `Open`: the rows lean against the aids at `Very low` certainty.) A split
 REV-2 verdict is a possible future refinement, not a pending decision. Balepur et al.'s exploratory association between
 file-by-file acceptance of agent edits and comprehension (n = 7 versus 6)
 suggests, but does not test, a review practice. Du et al.'s automated triage of
@@ -2151,7 +2151,7 @@ evidence, so it stays `Open`. Under the #181 derived verdicts, TST-2's one
 `Supports` row yields `Provisional support` (maintainer decision of 2026-12-15 on
 the C1 pilot). Certainty starts at `Very low` (Du et al. evaluate triage
 techniques on one firm's labelled alarms, without a comparison of checking
-practice) and names indirectness (false alarms only; human effort and escaped
+practice: a benchmark of techniques against baselines, with no controlled comparison against checking practice) and names indirectness (false alarms only; human effort and escaped
 failures unmeasured) and risk of bias (the authors' own technique). The
 support covers lower false-alarm burden only, with lost true detections, and
 says nothing yet about assurance per total effort. The pre-registration is
