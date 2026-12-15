@@ -119,7 +119,8 @@ as the canonical version.
    because the exposure the cards care about, use of AI when the code was
    first written, was not randomised. `randomised` and `quasi-experimental`
    are treated alike in the derivation rule.
-5. **Directions.** DES-1 and ALT-1 `Cannot distinguish`; ALT-3, ALT-5,
+5. **Directions.** DES-1 and ALT-1 `Cannot distinguish (within scope;
+   weak)` (plain `Cannot distinguish` before Correction round 1); ALT-3, ALT-5,
    DEBT-1 and HUM-1 `Context`. The source measures the DES-1 endpoint
    (later change time by another developer) directly, so the label does not
    carry "indirect". The null is not read as equivalence, and so it is not
@@ -127,15 +128,14 @@ as the canonical version.
    limit it to large effects. The scope limit (one small application, no
    coupling or ownership measure) is given in the row. No matrix row is
    written.
-6. **Major concerns: three.** Confounding (authors of the code not
+6. **Major concerns: four, per independent review 1** (three in the first
+   version, which marked selection `Minor concern`). Selection (attrition by
+   arm after randomisation is unstated), confounding (authors of the code not
    randomised; a judgment, stated as such in the brief), precision
    (underpowered by the authors' own calculation) and conflict of interest
    (the first author's employer owns the quality metric; three authors work
    for a firm that sells AI-accelerated delivery; both disclosed).
-   Selection is marked `Minor concern` although the flow of Task 2
-   participants is not reported by group; if the reviewer reads the rubric
-   sentence "A missing or unstated item counts as `Major concern`" as
-   covering that gap, the count is four. Measurement is `Minor concern`.
+   Measurement is `Minor concern`.
 7. **Conflict of interest.** `Major concern`, disclosed, consistent with
    earlier batches where company authors evaluate with or towards their own
    product or service. The result that would promote the product is the
@@ -184,3 +184,31 @@ Every quotation in the brief was checked by script against the extracted
 texts; the strings not found are repository phrases (register wording and
 the placeholder value). One quotation that crossed a page break was
 shortened.
+
+## Correction round 1 — 2026-12-15
+
+[Independent review 1](issue-147-2026-12-15-c2-intake-batch-11-review-1.md)
+(Claude Opus 5.5, head `a687d1b`) returned **Corrections required**: three
+material and twelve non-material findings. Each was checked against the
+original before the text was changed; Figure 9 was rendered and read for
+N1.
+
+| Finding | Action |
+| --- | --- |
+| M1 (the stability of the CodeHealth estimate under all priors was omitted while the time estimate's sensitivity was reported) | Accepted; the omission was one-sided. The authors' sentence is quoted in the finding, the interpretation says the estimate is stable under all three priors and about half a standard deviation, and the registry row says so too. The three caveats stay. |
+| M2 (selection is `Major concern`) | Accepted. Selection item replaced with the reviewer's text; the count is four major concerns; decision 6 changed. |
+| M3 (registry row and index line misstate the Phase 2 flow) | Both reworded: 225 assigned, 75 valid solutions (40 and 35), 24 of 76 Task 1 solutions not evolved, 76 solutions from 75 participants. |
+| N1 (further inconsistent figures in the paper) | Six items added to the list; Figure 9 cited for 76 and 52. |
+| N2 (independence assumption concerns communication) | Reworded with the paper's phrase. |
+| N3 (what the paper says about the unknown first developer) | Added. |
+| N4 (Task 2 participants drawn from those outside the AI group) | Added to the Phase 2 bullet. |
+| N5 (split of self-estimated times known only for Task 1) | Measurement item reworded. |
+| N6 (Java skill of the evolving developers differed slightly; no model term) | Added to the Confounding item. |
+| N7 (Phase 1 comments, refactoring and lint results) | One bullet added. |
+| N8 (posterior probability for time; posterior mean and the authors' reading for perceived productivity) | Added. |
+| N9 (He et al. is P-2025-12) | Dependence note corrected. |
+| N10 (recruitment wording) | ALT-5 row quotes the paper. |
+| N11 (author order) | Citation follows the paper's order. |
+| N12 (direction labels) | DES-1 and ALT-1 are `Cannot distinguish (within scope; weak)`. |
+
+Decision 9 stands with the wording of N2 and N3.

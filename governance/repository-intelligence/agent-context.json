@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "1ec7c478e4b09f3217ceb042ac3ab825973b0366c8db6e7e3b4205da7db4c340",
+    "digest": "aab45ef6265e4f9bd33f0d9fb4a73efcb973e941eda712b657b03ed9530d87b8",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -227,7 +227,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "9bd842fdcc995ab0cc348d2adfa0012e1c79ba70be5f50fd8f989e82fde451e8"
+        "sha256": "04f43c53e8e9dbb33dd8bda08cde79394340706e59924660ad5251b9ede2cfe1"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -357,7 +357,7 @@
       {
         "path": "evidence/primary/2025-borg-echoes-of-ai-maintainability.md",
         "identity_mode": "content",
-        "sha256": "b18c9b8b9da7807c5c196a5214244a5df892ed89a0226f4e0a084ad687004b8c"
+        "sha256": "c3cf5820638eecd2c71626ef97993746a7c84337659b86ae64ac39e4ce65dc6f"
       },
       {
         "path": "evidence/primary/2025-chen-agent-vs-copilot.md",
@@ -602,7 +602,7 @@
       {
         "path": "evidence/primary/README.md",
         "identity_mode": "content",
-        "sha256": "4368f20ed7aaded956468029b8170be86fd10a6d774721d2148c445cd9b88d0c"
+        "sha256": "2cac20b7cc095b7d63d7aceef474a328570c970c987b739f14c5a1e146ee2052"
       },
       {
         "path": "evidence/secondary/2023-boeckeler-genai-delivery.md",
@@ -1102,7 +1102,12 @@
       {
         "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-11-implementation.md",
         "identity_mode": "content",
-        "sha256": "f796ba236380eb850594c5877b127de21a3f609e319c630c317fa494226f0337"
+        "sha256": "f3a6a983f8942434fb90967809afac9b570360a68f55b69c04bf5c4652fbc44d"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-11-review-1.md",
+        "identity_mode": "content",
+        "sha256": "ea05c8d366c2ba57d4311ae0e50fe6ad0c72122b58756fd7b1ea3641bf21bd65"
       },
       {
         "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-4-implementation.md",
@@ -3305,7 +3310,7 @@
       "evidence_review": "Reviewed brief",
       "integration_audit": "In progress",
       "last_verified": "—",
-      "can_support": "Two-phase experiment with 151 valid submissions, late 2024: 76 participants added a feature to a small Java application with AI assistants (39, by stated habit and preference, not randomised) or without (37); 75 others were randomly assigned to extend one of those solutions without AI; no significant difference in time to evolve the code (median 136 against 173 minutes; difference −37, 95% interval −90 to +38; p = 0.56), in the CodeHealth score, in test coverage or in perceived productivity; 75 of a planned 128 participants, so the authors read the result as evidence against large effects only and as inconclusive for small or moderate ones; a Bayesian model gives a small CodeHealth gain (+0.10, credible interval +0.02 to +0.19) for code first written by habitual AI users, on a metric owned by the first author's employer; in the non-randomised first phase participants with AI had a 30.7% shorter median completion time; coupling, architecture, ownership, more than one hand-off and coding agents are not studied",
+      "can_support": "Two-phase experiment with 151 valid submissions, late 2024: 76 valid solutions (from 75 participants; one submitted twice) added a feature to a small Java application with AI assistants (39, by stated habit and preference, not randomised) or without (37); of 225 others randomly assigned to extend one of those solutions without AI, 75 submitted valid solutions, by group 40 and 35, and 24 Task 1 solutions were not evolved; no significant difference in time to evolve the code (median 136 against 173 minutes; difference −37, 95% interval −90 to +38; p = 0.56), in the CodeHealth score, in test coverage or in perceived productivity; 75 of a planned 128 participants, so the authors read the result as evidence against large effects only and as inconclusive for small or moderate ones; a Bayesian model gives a small CodeHealth gain (+0.10, credible interval +0.02 to +0.19, stable across the priors tried) for code first written by habitual AI users, on a metric owned by the first author's employer; in the non-randomised first phase participants with AI had a 30.7% shorter median completion time; coupling, architecture, ownership, more than one hand-off and coding agents are not studied",
       "current_use": "`REFERENCES.md`",
       "brief_path": "evidence/primary/2025-borg-echoes-of-ai-maintainability.md"
     },
@@ -5140,6 +5145,13 @@
     {
       "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-11-implementation.md",
       "title": "Issue #147, C2 intake batch 11 — Flow A implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-11-review-1.md",
+      "title": "Issue #147, C2 intake batch 11: independent review 1",
       "instructions": [
         "AGENTS.md"
       ]

@@ -27,9 +27,10 @@ Each finding below carries a locator and a verbatim quote (E7,
 
 ## Citation, version and access
 
-Markus Borg (CodeScene; Lund University), Dave Hewett, Donald Graham and
-Uttam Kini (Equal Experts), Nadim Hagatulah, Noric Couderc and Emma
-Söderberg (Lund University) and Dave Farley (Continuous Delivery). *Echoes of
+Markus Borg (CodeScene; Lund University), Dave Hewett (Equal Experts),
+Nadim Hagatulah, Noric Couderc and Emma Söderberg (Lund University), Donald
+Graham and Uttam Kini (Equal Experts) and Dave Farley (Continuous
+Delivery). *Echoes of
 AI: Investigating the Downstream Effects of AI Assistants on Software
 Maintainability*. [arXiv:2507.00788v3](https://arxiv.org/abs/2507.00788v3),
 26 February 2026. The abstract page lists v1 (1 July 2025), v2 and v3, and
@@ -47,9 +48,9 @@ read.
 
 Dependence note. The study's design was published beforehand as a
 registered report by the same team (arXiv 2408.10758; candidate K02 in the
-register, not a registered source). The paper cites He et al. (2026), an
-analysis of Cursor adoption in open-source projects, as related work; it
-shares no data with a registered source.
+register, not a registered source). The paper cites He et al. (2026),
+registered here as P-2025-12, as related work; the study shares no data
+with it or with any other registered source.
 
 **P-2025-19; primary empirical research; a two-phase controlled experiment
 whose second phase is a randomised trial.** Reviewed object: arXiv **v3**.
@@ -81,7 +82,8 @@ evolution?"
   AI group, and 106 of the others were randomly selected to work without AI.
   Valid solutions (passing the acceptance tests): 39 with AI and 37 without,
   after one participant who reported using AI was moved.
-- **Phase 2, Task 2 (§3.1, §4.1.2).** The remaining 225 volunteers were each
+- **Phase 2, Task 2 (§3.1, §4.1.2).** The remaining 225 volunteers, drawn
+  from those who did not qualify for the AI group (§3.3.1), were each
   assigned to extend one valid Task 1 solution with a second filter, without
   AI assistance. Quote: "In Task 2, which constituted the RCT, new
   participants were randomly assigned to evolve a valid Task 1 solution."
@@ -114,7 +116,9 @@ evolution?"
   robust (null; favourable direction).** Locator: §4.2.1. Quote: "The
   posterior mean effect of using AI is −12.59%, but the posterior
   distribution is wide (CrI: [−45.77%, +32.68%]), encompassing both
-  substantial speedups and slowdowns." And: "When using a pessimistic prior,
+  substantial speedups and slowdowns." The reported probability of a
+  speed-up: "the posterior probability that prior use of AI made Dev2 faster
+  is 76%". And: "When using a pessimistic prior,
   the posterior probability that prior AI use decreases Task 2 completion
   time fell to about 38-39%, which shows that we do not have conclusive
   results yet." With the optimistic prior the effect was significant, "which
@@ -124,8 +128,10 @@ evolution?"
   direction).** Locator: §4.2.2. Quote: "The treatment group had a mean of
   3.95 (95% CI: 3.77–4.12), while the control group had a mean of 4.06 (95%
   CI: 3.88–4.24)." Welch's test p = 0.37. Bayesian, for solutions by
-  habitual AI users: probability of a negative effect 84%, with a credible
-  interval from −2.46 to +2.31 standard deviations. Quote: "In Bayesian
+  habitual AI users: probability of a negative effect 84%, posterior mean
+  −1.26 standard deviations, with a credible interval from −2.46 to +2.31.
+  On the predicted answers to the questionnaire items the authors say: "The
+  effects are small." Quote: "In Bayesian
   terms, this pattern suggests that negative effects are more likely than
   positive ones, but the evidence is too weak for firm conclusions."
 - **CodeHealth after evolution: no significant difference in the
@@ -134,7 +140,9 @@ evolution?"
   group had a mean of 8.49 (95% CI: 8.43–8.54), while the control group had
   a mean of 8.44 (95% CI: 8.39–8.49)." Welch's test p = 0.24. Bayesian, for
   solutions by habitual AI users: "a mean effect of +0.1 (CrI: [+0.02,
-  +0.19])" on a scale of 1 to 10. For comparison, the Task 1 developer's
+  +0.19])" on a scale of 1 to 10. The authors add: "These estimates are
+  small but stable under the alternative priors considered in our
+  sensitivity analysis." For comparison, the Task 1 developer's
   Java skill: "The mean effect was +0.16 points (CrI: [+0.07, +0.26])."
 - **Code-smell changes during evolution differ by group in both directions
   (mixed; untested).** Locator: §4.3.1 and Table 8. Quote: "We observe that
@@ -180,6 +188,15 @@ evolution?"
   least one Complex Method smell, and new Code Duplication smells came from
   23% against 11%. The authors call the differences in introduced smells
   minor, with high variance and identical medians.
+- **Phase 1, observational: comments, refactoring and lint results differ
+  in both directions (mixed; untested).** Locator: §4.4.2, Tables 11 and 12.
+  Participants with AI added comments more often (79% against 54%) and had
+  fewer violations of complexity rules, with more variation in style
+  violations. Quote: "Overall, it appears that contemporary use of AI
+  assistants may reduce complexity but add stylistic clutter." Participants
+  without AI did more structural refactoring; one such operation, Extract
+  And Move Method, "was only recorded by !AI-devs". No test is reported for
+  these.
 
 ## Derived calculations
 
@@ -201,7 +218,21 @@ found:
   refers to "the 51 that were evolved"; §4.1.1 gives 39 + 37 = 76 valid
   Task 1 solutions. With 14 solutions evolved twice, 3 three times and 1
   four times, 75 Task 2 submissions need 52 evolved solutions (34 + 28 + 9 +
-  4 = 75), not 51 (74).
+  4 = 75), not 51 (74). Figure 9 agrees with 76 and 52: its labels give 24
+  solutions without evolution and 34 with one.
+- The paper's "151 participants" are 151 valid submissions: one participant
+  submitted two Task 1 solutions (§3.3.2), so they come from 150 people.
+- §4.1.3 says "the median number of added lines for !AI-dev is lower than
+  for AI-dev"; Table 7 gives medians of 123 with AI and 166 without. This
+  brief follows the table.
+- §4.1.1 gives 38 valid solutions of 106 for the group without AI and then
+  accounts for "the remaining 67 participants"; 38 + 67 = 105.
+- The base system is "2 KLoC across 47 files" in Appendix A.3 and "the
+  subpar 2,500 LoC of the base system" in §4.4.1.
+- The caption of Figure 17 says "about 4 percentage points" where §4.2.2
+  says "3 percentage points".
+- In §4.2.2 the quotation attributed to participant anon144 carries the
+  group, time and scores printed for anon100 just above it.
 - Internal consistency of the productivity scale is 0.82 in §3.3.2 and
   "Cronbach’s α > 0.85" in §6.4.
 - 118 / 449 = 26.3%; the paper prints 26.2%.
@@ -253,17 +284,22 @@ the study; the authors say that studying "architectural considerations
 requires larger systems". There is one hand-off and no later history.
 Several Task 2 participants evolved the same Task 1 solution, and the model
 equations in Appendix B have no term for the shared solution; the paper
-states that it assumes independent observations. The paper does not report,
+assumes independence of observations in the sense "that the participants
+did not communicate or influence each other" (§3.4) and does not discuss
+shared starting solutions. The paper does not report,
 by group, how many Task 2 participants were invited, started or failed the
-acceptance tests, and only valid solutions are analysed. Whether Task 2
-participants knew or could tell that their starting code had been written
-with AI is not stated.
+acceptance tests, and only valid solutions are analysed. The paper says
+Task 2 participants extended code by "an unknown Task 1 developer"
+(§4.1.2); whether they knew or could tell that their starting code had been
+written with AI is not stated.
 
 The one result with a credible interval that excludes zero, a CodeHealth
 gain of about 0.1 points for code first written by habitual AI users, is a
 model-based estimate for a subgroup, on a metric owned by the first
 author's employer and configured for this study, and the preregistered test
-on the same outcome is not significant. The Phase 1 speed result is
+on the same outcome is not significant. Unlike the time estimate, it is
+stable under all three priors (§4.3.1), and the authors put it at about
+half a standard deviation (§5.2). The Phase 1 speed result is
 observational and concerns the implementation step, which C1 cards cover;
 it is not used for a C2 card here.
 
@@ -271,10 +307,10 @@ it is not used for a C2 card here.
 
 | Card | Direction | Why |
 | --- | --- | --- |
-| DES-1 | Cannot distinguish | The card predicts higher later change or maintenance effort after faster local implementation expands coupling faster than assessment and ownership adapt; stable or lower later effort weakens it. The source measures later change time by another developer directly, once, on a 2 KLoC application: median difference −37 minutes, 95% interval −90 to +38, p = 0.56, with power for large effects only. The authors read it as evidence against large effects and inconclusive otherwise. Coupling, dependencies, assessment and ownership are not measured, and the system is too small for architectural effects by the authors' own account. |
-| ALT-1 | Cannot distinguish | The card holds that existing capability or a new tool supplies the needed function. No significant difference in evolution time, CodeHealth or coverage is compatible with it, and so is the small Bayesian CodeHealth gain for code by habitual AI users; none of these is evidence of equivalence, and the perceived-productivity estimate points the other way with a wide interval. |
+| DES-1 | Cannot distinguish (within scope; weak) | The card predicts higher later change or maintenance effort after faster local implementation expands coupling faster than assessment and ownership adapt; stable or lower later effort weakens it. The source measures later change time by another developer directly, once, on a 2 KLoC application: median difference −37 minutes, 95% interval −90 to +38, p = 0.56, with power for large effects only. The authors read it as evidence against large effects and inconclusive otherwise. Coupling, dependencies, assessment and ownership are not measured, and the system is too small for architectural effects by the authors' own account. |
+| ALT-1 | Cannot distinguish (within scope; weak) | The card holds that existing capability or a new tool supplies the needed function. No significant difference in evolution time, CodeHealth or coverage is compatible with it, and so is the small Bayesian CodeHealth gain for code by habitual AI users; none of these is evidence of equivalence, and the perceived-productivity estimate points the other way with a wide interval. |
 | ALT-3 | Context | In Task 1 the mean of added lines with AI is about three times the mean without, while the median is lower; four participants account for the difference. Output volume here says little about typical use. |
-| ALT-5 | Context | Use of AI in Task 1 followed stated habit and preference. The Bayesian estimates are reported for habitual AI users, and the first developer's Java skill has a larger estimated effect on later CodeHealth than AI use. Volunteers reached largely through one author's audience; 95% men. |
+| ALT-5 | Context | Use of AI in Task 1 followed stated habit and preference. The Bayesian estimates are reported for habitual AI users, and the first developer's Java skill has a larger estimated effect on later CodeHealth than AI use. The authors say the sample "reflects the reach of the last author’s English-language YouTube channel" (§6.3); 95% men. |
 | DEBT-1 | Context | The study observes one hand-off. It follows no retained obligation and measures no later cost; the authors name short-term scope as their first limitation. |
 | HUM-1 | Context | The authors warn about loss of understanding under heavy AI use and say more research is needed; the study does not measure understanding, retention or diagnosis. |
 
@@ -295,21 +331,32 @@ architecture over time, in either direction.
 - Design (studies): randomised. Task 2 participants were randomly assigned
   to a Task 1 solution written with or without AI. Use of AI in Task 1 was
   assigned by stated habit and preference, not at random.
-- Selection: Minor concern. Volunteers; about a third of those assigned
+- Selection: Major concern. Volunteers; about a third of those assigned
   completed each task (32.2% and 35.8% in Task 1, 33.3% in Task 2), with
-  reasons reported for Task 1. For Task 2 the numbers invited, started and
-  failed are not reported by group, and only solutions that pass the
-  acceptance tests are analysed.
+  reasons reported for Task 1. Only solutions that pass the acceptance tests
+  are analysed, in both phases. In Task 2, 150 of the 225 randomly assigned
+  participants did not submit a valid solution, and the numbers invited,
+  started and failed are not reported by group (§4.1.2); the paper says
+  three participants were invited for each submitted Task 1 solution
+  (§3.3.1). Attrition by arm after randomisation is unstated, which the
+  rubric counts as a major concern.
 - Confounding: Major concern. The evolving developers are randomised; the
   authors of the code are not. "Phase 1 was not randomized with respect to
   AI use". The preregistered tests are unadjusted; the Bayesian models
   adjust for self-reported Java skill and habitual AI use of the first
-  developer. This is a judgment: for a reader who takes the contrast as
+  developer. For the evolving developers the paper says: "The reported
+  levels of Java mastery differed slightly between the treatment and control
+  groups, which we account for later." The models in Appendix B have no term
+  for the second developer's skill, and Table 3 lists that developer as
+  unobserved and assumed balanced by randomisation. This is a judgment: for a reader who takes the contrast as
   code from AI-preferring authors against code from others, the concern is
   minor.
 - Measurement validity: Minor concern. Completion time is the outcome
-  closest to the cards; 67 of the times are participants' later estimates,
-  in both groups, and interruption is a covariate in the Bayesian model.
+  closest to the cards; 67 of the times are participants' later estimates
+  (19 and 20 by group in Task 1; by subtraction 28 of the 72 Task 2 times,
+  split by group not reported), which the authors believe "generally
+  overestimated" the time, and interruption is a covariate in the Bayesian
+  model.
   CodeHealth is averaged over the whole codebase, most of which no
   participant changed, with a rule set calibrated for this purpose.
 - Precision and reported uncertainty: Major concern. Intervals are reported
@@ -328,8 +375,8 @@ architecture over time, in either direction.
   report were not checked against it.
 - Grey literature only: Not applicable.
 - Design class and number of major concerns (strength itself is derived per
-  hypothesis, with fit, beside each matrix row): randomised; three major
-  concerns.
+  hypothesis, with fit, beside each matrix row): randomised; four major
+  concerns (selection, confounding, precision, conflict of interest).
 
 ## What the source does not establish
 
