@@ -1,0 +1,260 @@
++++
+source_ids = ["P-2026-21"]
+evidence_review = "Reviewed brief"
+integration_audit = "In progress"
+last_verified = "—"
+independent_review = "Corrections required"
+current_use = ["REFERENCES.md"]
++++
+
+# Hill: specification artifacts in open-source pull requests and defects
+
+## Current state — 2026-12-15, #147 C2 intake batch 4
+
+Registered and briefed under Flow A in [#147](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/147)
+(C2 candidate K39, routed "Accept for Flow A" in the
+[C2 Candidate Register](../../governance/reviews/issue-147-2026-12-01-c2-candidates.json)).
+Evidence review is **Reviewed brief**. Integration audit is **In progress**:
+this PR does not propose `Verified`; final verification is left to a separate
+PR at the end of the C2 intake. The front-matter value
+`independent_review = "Corrections required"` is a pre-review placeholder and
+records no reviewer finding. See the
+[batch 4 implementation record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-4-implementation.md).
+
+Each finding below carries a locator and a verbatim quote, as the method
+change approved in [#181](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/181)
+(E7) will require.
+
+## Citation, version and access
+
+Brenn Hill (independent researcher, Germany). *Specification Artifacts in
+Open-Source Pull Request Workflows Do Not Reduce Defects: An Empirical Test of
+Spec-Driven Development Claims*. 20th International Symposium on Empirical
+Software Engineering and Measurement (ESEM 2026), LIPIcs, article 84, pages
+84:1–84:20, Software Engineering in Practice track.
+[DOI 10.4230/LIPIcs.ESEM.2026.84](https://doi.org/10.4230/LIPIcs.ESEM.2026.84),
+published 5 October 2026 under CC BY 4.0. The paper names a full version
+(zenodo.org/records/19432099) and a replication package (DOI
+10.5281/zenodo.19415187); neither was opened.
+
+**P-2026-21; primary empirical research; observational study with
+within-author and matched comparisons.** Reviewed object: the published
+proceedings PDF (20 pages, sha256 prefix `c28a29ded7936c57`), downloaded with
+`curl` from the publisher on 2026-12-15 and converted with `pdftotext` in both
+modes. The text from the abstract to the end of the conclusion was read in
+full. The reference list was not checked.
+
+## Research question, design and population
+
+The paper tests five hypotheses derived from tool vendors' claims: that pull
+requests with specification artifacts have fewer defects (H1) and less rework
+(H2), that higher specification quality predicts fewer defects (H3) and less
+rework (H4), and that specifications reduce code churn more for AI-tagged
+pull requests (H5).
+
+- **Data (§4.1).** 88,052 merged pull requests from 119 open-source
+  repositories over about one year to early April 2026, after excluding 12,195
+  bot-authored pull requests.
+- **Sampling (§4.1.1).** Purposive, stratified on issue-linking practice and
+  AI adoption, and enriched for strong specification practice. "the sample
+  size was not fixed in advance. Repositories were added while no effect was
+  evident, and collection stopped at 119 once the null appeared stable".
+- **Treatment (§4.2.1).** A pull request counts as specified if its title or
+  description references an issue, ticket or document, or has a filled
+  requirements section; 24,298 pull requests (27.6%). "97.5% of spec'd PRs are
+  identified by a reference to a tracking issue or ticket, while structured
+  requirements text written directly into the PR body accounts for 24 PRs."
+- **Quality score (§4.2.2).** Seven dimensions scored by an LLM (Claude Haiku)
+  for 25,209 pull requests; validated against human ratings on 38 pull
+  requests: "Overall agreement was moderate (Spearman ρ = 0.42".
+- **Outcomes.** Defect introduction by the basic SZZ algorithm in 103
+  repositories (§4.2.3); rework as a later corrective pull request on
+  overlapping files within 30 days (§4.2.4).
+- **AI tagging (§4.2.5).** Pattern matching on co-author tags and disclosures:
+  "98.8% precision (1 false positive) but 24.2% recall"; 5,989 tagged pull
+  requests.
+- **Analysis (§4.3).** Pooled, size-controlled, and within-author linear
+  probability models; propensity score matching on just-in-time risk
+  features. "We do not apply multiple-comparison corrections across the five
+  hypotheses".
+
+## Directly observed findings
+
+- **Defects, matched (primary; no detected difference).** Locator: §5.1 and
+  Table 4. Quote: "spec'd and unspec'd PRs are indistinguishable in
+  defect-introduction rate (−0.6pp, p = 0.133, 17,375 matched pairs". §5.6.9
+  gives the rates: 14.7% against 15.2%. No interval is reported for the
+  matched estimate.
+- **Defects, within-author (adverse association).** Locator: Table 4.
+  Within-author with size controls: +0.014 [+0.005, +0.024], p = 0.003; with
+  just-in-time controls +0.006, p = 0.229. Quote (§5.1): "This is confounding
+  by indication – developers write specs for their hardest work, and harder
+  work produces more defects."
+- **Rework (no protective association; adverse within-author).** Locator:
+  §5.2 and Table 5. Quote: "the same author's spec'd PRs have a 1.2
+  percentage-point higher rework rate than their unspec'd PRs (p = 0.001)";
+  interval [+0.005, +0.019]. Matched: +0.005, p = 0.146 (15.2% against 14.7%,
+  19,648 pairs, §5.6.9).
+- **Specification quality and defects (no detected association).** Locator:
+  §5.3. Quote: "−0.0003 (95% CI [−0.0007, +0.0001], p = 0.164)". The authors
+  treat H3 and H4 "as exploratory rather than confirmatory, because the
+  measure has limited construct validity".
+- **Specification quality and rework (no detected association).** Locator:
+  §5.4. Quote: "The within-author coefficient is effectively zero, +0.000 (95%
+  CI [−0.000, +0.000], p = 0.860)".
+- **AI-tagged pull requests (no detected interaction).** Locator: §5.5. Quote:
+  "The spec × AI interaction is +0.000 (95% CI [−0.101, +0.102], p = 0.997,
+  identified from 366 authors)." Table 6: among 5,989 AI-tagged pull requests
+  the coefficients are +0.011 (p = 0.424) for defects and +0.010 (p = 0.399)
+  for rework.
+- **One subgroup in the remedy's direction (favourable; not robust).**
+  Locator: §5.6.6 and Table 6. Quote: "In repositories with no detected AI
+  use, specifications are associated with less rework (−3.3pp, nominal p =
+  0.014)." It is one of six subgroup tests and does not meet the corrected
+  threshold; the subgroup has 3,562 pull requests.
+- **High-quality specifications (no detected gradient).** Locator: §5.6.7 and
+  Table 7. Quote: "The top-quartile result (−0.7pp, p = 0.190) and top-decile
+  result (−0.5pp, p = 0.545) are both non-significant".
+- **Hardest tasks (adverse association).** Locator: §5.6.11. Quote: "In the
+  top quintile, specifications are associated with substantially more defects
+  and more rework".
+- **No spec-driven tool output in the sample.** Locator: §6.3. Quote: "The
+  sample contains no SDD tool output to measure, established two ways."
+
+## Derived calculations
+
+Recomputed by script from figures in the paper: 24,298 / 88,052 = 27.6%;
+(11,348 + 7,252 + 5,112) / 24,298 = 97.6% by the three reference criteria
+(the paper states 97.5%; summing the printed percentages 46.7 + 29.8 + 21.0
+gives 97.5); 11,348 + 7,252 = 18,600 issue-linked pull requests, 76.5% of the
+treatment; 100,247 − 12,195 = 88,052; 5,989 / 88,052 = 6.8%; 9,754 / 77,814 =
+12.5%; 11,820 / 88,052 = 13.4%; 25,209 / 88,052 = 28.6%; 1 / 0.012 = 83 pull
+requests per extra rework event; matched defect difference 14.7 − 15.2 = −0.5
+points from the rounded rates against the stated −0.6.
+
+## Source-author interpretation
+
+Locator: §6.1. Quote: "The null admits two readings – specifications genuinely
+have no effect, or a small protective effect is concealed by residual task
+selection – and observational data cannot separate them." and "Any protective
+effect is smaller than this study can detect." Locator: §7.1. Quote: "Our
+result concerns specification artifacts in ordinary pull request workflows and
+should not be read as a measurement of SDD tool adoption". Locator: §8. Quote:
+"Specification presence proxies for task complexity, not quality improvement."
+
+## Repository interpretation
+
+The largest observational test located so far of whether an upfront
+specification artifact goes with fewer defects or less rework. It detects no
+protective association under any of its models, and its unmatched
+within-author intervals lie wholly on the adverse side, which the author
+attributes to developers specifying their hardest work. Three limits bound
+its use here. First, the treatment is almost entirely the presence of an
+issue or ticket reference; it is not the remedy REQ-2 describes
+(independently grounded examples, acceptance oracles, traceability) and not
+spec-driven tooling. Second, the matched estimates, which the author treats
+as primary, are reported with p-values and no intervals, so they show no
+detected difference and do not bound how large a protective effect could be;
+the title's "Do Not Reduce Defects" is stronger than the body, which says a
+small protective effect cannot be excluded. Third, both outcomes are noisy
+proxies (SZZ attribution; corrective titles on overlapping files), AI use is
+detected with 24.2% recall, the sample was extended while no effect was
+evident, and all analyses are post hoc. The paper's wording "indistinguishable"
+and "the null holds" is the author's; this brief reads the matched results as
+no detected difference.
+
+## Hypothesis cards this source bears on (AC-2)
+
+| Card | Direction | Why |
+| --- | --- | --- |
+| REQ-2 | Cannot distinguish (indirect; weak) | The treatment is a reference to an issue or ticket in 97.5% of cases, not independently grounded examples or oracles, and total effort is not measured. Within that weaker form no protective association with defects or rework is detected; matched estimates have no interval, so a small benefit is not excluded. The result weighs against the looser claim that any upfront artifact reduces defects in open-source pull requests. |
+| ALT-6b | Cannot distinguish (indirect; weak) | No benefit of the artifact is detected, which is what the card predicts for a remedy of little incremental value, but the remedy observed is not the one a C2 card specifies, cost is not measured, and nonsignificant matched differences are not evidence of no effect. |
+| REQ-1 | Context (indirect; weak) | Specified pull requests are larger and touch older files; the author reads specification presence as a marker of task complexity. Nothing is measured about unresolved assumptions. |
+
+**Source hypothesis comparison.** REQ-2 predicts fewer propagated errors and
+less rework where requirements are grounded and checked before
+implementation; ALT-6b predicts too little benefit to justify the step. The
+source observes no detected benefit from the presence or the scored quality
+of a specification artifact, with unmatched associations in the adverse
+direction that matching removes. That is closer to what ALT-6b predicts than
+to what REQ-2 predicts, but for a different and weaker intervention than
+either card names, in an observational design whose author says it cannot
+separate no effect from a small effect hidden by task selection. It therefore
+does not decide between them.
+
+## Source strength
+
+- Source kind: study (peer-reviewed symposium paper, practice track).
+- Design (studies): observational with controls. Within-author fixed effects
+  and propensity score matching on pull-request risk features; no
+  manipulation.
+- Selection: Major concern. Purposive sample of open-source repositories,
+  enriched for specification practice; sample extended while no effect was
+  evident (§4.1.1); quality scores on a non-random subsample.
+- Confounding: Major concern. Confounding by indication (harder tasks get
+  specifications) is the author's own explanation of the raw association;
+  matching addresses measured complexity only, and task selection within a
+  developer remains (§7.2).
+- Measurement validity: Major concern. Treatment is issue or ticket reference
+  presence; defects come from basic SZZ, for which the paper cites 46–71%
+  misattribution; rework is inferred from titles and file overlap; AI tagging
+  has 24.2% recall; quality scores agree only moderately with human ratings
+  on 38 pull requests.
+- Precision and reported uncertainty: Minor concern. Large sample and
+  intervals for within-author estimates; the primary matched estimates carry
+  p-values only; no correction across the five hypotheses; analyses are post
+  hoc (§7.4).
+- Conflict of interest: Minor concern. Independent researcher; no funding or
+  conflict statement was found in the paper.
+- Transparency of data, method or code: No concern. Dataset and replication
+  package are deposited (not opened).
+- Grey literature only: Not applicable.
+- Design class and number of major concerns (strength itself is derived per
+  hypothesis, with fit, beside each matrix row): observational with controls;
+  three major concerns.
+
+## What the source does not establish
+
+That specifications have no effect on defects or rework (no equivalence test
+and no interval on the primary estimates); anything about spec-driven tools,
+whose output no sampled repository commits; anything about independently
+grounded acceptance tests; effects in commercial or private development;
+effects in agentic workflows, which the author says are barely represented;
+the cost of writing specifications.
+
+## Limitations, conflicts and external validity
+
+Author (§7): the distance between a specification artifact and spec-driven
+development; artifacts against thinking; agentic workflows not observable;
+SZZ noise possibly differential; confounding by indication; LLM-applied
+quality rubric with limited validation; possibly contaminated control group;
+AI detection by voluntary tagging; open-source only; purposive sample; no
+correction across hypotheses; post hoc analyses with a sample size not fixed
+in advance. No funding statement.
+
+## Repository locations using the source
+
+- `REFERENCES.md`: bibliography entry added in #147 batch 4. No report, README,
+  map, protocol, hypothesis-register or attribution use.
+
+## Repository integration audit
+
+- Source ID and exact version: P-2026-21, published version (2026-10-05), read
+  2026-12-15.
+- Search on 2026-12-15: "ESEM.2026.84", "Brenn Hill", "19415187",
+  "Specification Artifacts in Open-Source" across `report/`, `README.md`,
+  `protocols/`, `REFERENCES.md`, `evidence/`,
+  `TERMINOLOGY_AND_ATTRIBUTION.md`, `GLOSSARY.md` and `DOCTRINE.md`. No use
+  before this PR; the #147 discovery records mention the candidate. Source
+  P-2026-20 cites this paper as related work.
+- Trace and script: [batch 4 implementation record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-4-implementation.md).
+- Protocol outcome: **No protocol change**.
+- Integration status: **In progress**; `Last verified` —. Not proposed as
+  `Verified` in this PR.
+
+## Independent review
+
+- Primary agent: #147 batch 4 implementer (Claude Fable 5.2, this session).
+- Proposed independent reviewer: a different model (Claude Opus 5.5) in a clean
+  session without the author's notes, opening the originals.
+- Outcome: none yet. The front-matter value is a placeholder.

@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "4c825993aada927b7ba5fd4c84f336a1b7652c7d889dc43c2a1e53ee8446f1b7",
+    "digest": "74be09168f26ad347ea572ec74b63bccffe19ba099bdd4f1d4475fac839cdb55",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -62,7 +62,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "ad9e14fa8cd4d82cd1dd1976ce637f85c6787126f920f349af25b206cd569732"
+        "sha256": "943b01dff2aae78372afd20f3ea59e41e8c33b2fb188c921b3324566eb533809"
       },
       {
         "path": "CITATION.cff",
@@ -97,7 +97,7 @@
       {
         "path": "REFERENCES.md",
         "identity_mode": "content",
-        "sha256": "c47e2462a01179ce08f96e9154d45a8675eeb390c4b7e80691d4318259253b4c"
+        "sha256": "dd17bb456b1d34620e2dbc5056d46829b9ba9f720382dcf999b17d632d80db47"
       },
       {
         "path": "SCOPE.md",
@@ -127,7 +127,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "e77de9833ad05990ffeb0530ab078904f91cf4aa81110581a858d43dd9c89288"
+        "sha256": "c910052f3572feb28e129d937f1a7a74d6730ff6853a8c8c3c72dbebf38b17d8"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -400,6 +400,11 @@
         "sha256": "0cd19ce9ed841ba6e67aa5257f7020951dfcf09612e5b8a3be23fd119bd97f46"
       },
       {
+        "path": "evidence/primary/2026-hill-specification-artifacts-defects.md",
+        "identity_mode": "content",
+        "sha256": "f6d8813a7ce9720a1d4fbedbbaa4d21b1d8f5feecf66a3fba0dd7942987a6de0"
+      },
+      {
         "path": "evidence/primary/2026-kaufman-llm-assertion-judgment.md",
         "identity_mode": "content",
         "sha256": "67cfaf620d3a1c138b7d1274b5fa4c30dc53c1adacb331d80b24c0c3534e03e4"
@@ -437,7 +442,7 @@
       {
         "path": "evidence/primary/README.md",
         "identity_mode": "content",
-        "sha256": "a06724875b21f187cd6934d9e1f4e059b6182c6e845fc7d26c4d503b30dfaf57"
+        "sha256": "71ebf93c320005f16a95f81cdc41c63387334264c6f71e8657f8bfd5d8ff8fd0"
       },
       {
         "path": "evidence/secondary/2023-boeckeler-genai-delivery.md",
@@ -918,6 +923,11 @@
         "path": "governance/reviews/issue-147-2026-12-14-c2-intake-batch-3-review-3.md",
         "identity_mode": "content",
         "sha256": "f7e7c73b2f2cc78f841e79364bb7775c22062164e2399409b28a4d708ff282b9"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-4-implementation.md",
+        "identity_mode": "content",
+        "sha256": "2e99c652cefea9867a261690cf342595a5117fb7d1ce682ac1e2a9fb6d82a7cf"
       },
       {
         "path": "governance/reviews/issue-153-2026-11-29-batch-b-implementation.md",
@@ -1643,6 +1653,11 @@
         "path": "governance/work-records/2026-12-14-issue-147-c2-intake-batch-3.toml",
         "identity_mode": "content",
         "sha256": "d91f00b3ecebaf62deef07807d2b933bec062dac84801af3bf58ac3d87cf1fc0"
+      },
+      {
+        "path": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-4.toml",
+        "identity_mode": "content",
+        "sha256": "33657714c1c500decf59f8325bfcba521cac43a863e040e3273cd2636dd3bcb9"
       },
       {
         "path": "governance/work-records/README.md",
@@ -2802,6 +2817,17 @@
       "brief_path": "evidence/primary/2026-agarwal-spec-driven-development-practice.md"
     },
     {
+      "id": "P-2026-21",
+      "path": "evidence/SOURCES.md",
+      "source": "Hill, [*Specification Artifacts in Open-Source Pull Request Workflows Do Not Reduce Defects*](https://doi.org/10.4230/LIPIcs.ESEM.2026.84), ESEM 2026 (LIPIcs), article 84, published 5 October 2026",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "In progress",
+      "last_verified": "—",
+      "can_support": "Observational study of 88,052 pull requests in 119 open-source repositories: no protective association detected between specification artifacts (97.5% issue or ticket references) and SZZ-traced defects or rework after matching (−0.6 pp, p = 0.133; +0.5 pp, p = 0.146; no intervals); not a test of spec-driven tools or of independently grounded oracles, and not an equivalence result",
+      "current_use": "`REFERENCES.md`",
+      "brief_path": "evidence/primary/2026-hill-specification-artifacts-defects.md"
+    },
+    {
       "id": "D-2022-01",
       "path": "evidence/SOURCES.md",
       "source": "Eirini Kalliamvakou / GitHub, Research: quantifying GitHub Copilot’s impact on developer productivity and happiness; publication/version qualifications in brief",
@@ -3650,6 +3676,13 @@
       ]
     },
     {
+      "path": "evidence/primary/2026-hill-specification-artifacts-defects.md",
+      "title": "Hill: specification artifacts in open-source pull requests and defects",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "evidence/primary/2026-kaufman-llm-assertion-judgment.md",
       "title": "Kaufman et al.: programmers judging LLM-generated assertions, with and without comments",
       "instructions": [
@@ -4373,6 +4406,13 @@
     {
       "path": "governance/reviews/issue-147-2026-12-14-c2-intake-batch-3-review-3.md",
       "title": "Issue #147, C2 intake batch 3 — independent review 3",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-4-implementation.md",
+      "title": "Issue #147, C2 intake batch 4 — Flow A implementation record",
       "instructions": [
         "AGENTS.md"
       ]
@@ -5388,6 +5428,13 @@
     {
       "path": "governance/work-records/2026-12-14-issue-147-c2-intake-batch-3.toml",
       "title": "governance/work-records/2026-12-14-issue-147-c2-intake-batch-3.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-4.toml",
+      "title": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-4.toml",
       "instructions": [
         "AGENTS.md"
       ]

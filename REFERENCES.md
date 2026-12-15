@@ -235,6 +235,11 @@ A source appearing here is not automatically peer reviewed, independently valida
 - Agarwal, Singhal, Macvean, Vasilescu & Breaux. [*Spec-Driven Development as Prescribed and as Practiced*](https://arxiv.org/abs/2608.25202v5). arXiv v5, 16 November 2026 (v1: 25 August 2026); preprint.
 - [Evidence brief](evidence/primary/2026-agarwal-spec-driven-development-practice.md) records that the study is descriptive, that benefits and costs are practitioner reports which participants could not separate from model improvement, and that commit counts cannot show specification decay.
 
+### P-2026-21 — Specification artifacts in pull requests and defects
+
+- Hill. [*Specification Artifacts in Open-Source Pull Request Workflows Do Not Reduce Defects: An Empirical Test of Spec-Driven Development Claims*](https://doi.org/10.4230/LIPIcs.ESEM.2026.84). ESEM 2026, LIPIcs, article 84, published 5 October 2026.
+- [Evidence brief](evidence/primary/2026-hill-specification-artifacts-defects.md) records that the treatment is almost entirely issue or ticket references, that the primary matched estimates show no detected difference without intervals, and that the author does not exclude a small protective effect.
+
 ## Primary documentary sources
 
 ### D-2022-01 — GitHub: the scope of its Copilot productivity claim

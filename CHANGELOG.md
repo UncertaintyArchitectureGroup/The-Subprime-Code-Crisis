@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-15 — #147: C2 source intake, batch 4 (Requirements)
+
+- Register C2 candidate K39 as P-2026-21 (Hill, ESEM 2026) with an evidence brief, index entry and bibliography entry; each finding carries a locator and a verbatim quote.
+- The study detects no protective association between specification artifacts in open-source pull requests (almost all issue or ticket references) and defects or rework; it does not test spec-driven tools and is not an equivalence result.
+- `Reviewed brief` with integration audit `In progress`; `Verified` is not proposed here. No verdict, matrix row, report text or protocol changed.
+
 ## 2026-12-14 — #147: C2 source intake, batch 3 (Requirements)
 
 - Register C2 candidate K19 as P-2026-20 (Agarwal, Singhal et al., spec-driven development as practised) with an evidence brief, index entry and bibliography entry. Each finding in the brief carries a locator and a verbatim quote, ahead of the method change approved in #181.

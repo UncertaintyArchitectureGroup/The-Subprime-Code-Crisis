@@ -54,6 +54,7 @@ This directory contains evidence briefs for original empirical studies.
 - **P-2026-18** — [Tufano et al.: test generation from a self-written contract](2026-tufano-spec-driven-test-generation.md). Vendor-run; higher bug detection at four and five runs for 1.38× tokens; quality claims rest on an LLM judge.
 - **P-2026-19** — [Onagh and Nayebi: specification explicitness and LLM-generated code](2026-onagh-specification-explicitness.md). Randomised; fuller template roughly halves hidden-test failures; over-confidence without written obligations; no time data.
 - **P-2026-20** — [Agarwal, Singhal et al.: spec-driven development as practised](2026-agarwal-spec-driven-development-practice.md). Descriptive; agent-drafted specs read partially and rarely revised in the recorded history; reported planning cost, drift and decay; no outcome measured.
+- **P-2026-21** — [Hill: specification artifacts in open-source pull requests and defects](2026-hill-specification-artifacts-defects.md). Observational; no protective association detected for issue- or ticket-referenced pull requests; not a test of spec-driven tools.
 
 ## Inclusion criteria
 
