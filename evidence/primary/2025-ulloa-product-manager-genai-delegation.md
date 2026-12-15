@@ -3,7 +3,7 @@ source_ids = ["P-2025-17"]
 evidence_review = "Reviewed brief"
 integration_audit = "In progress"
 last_verified = "—"
-independent_review = "Corrections required"
+independent_review = "Confirmed"
 current_use = ["REFERENCES.md"]
 +++
 
@@ -17,9 +17,9 @@ Registered and briefed under Flow A in [#147](https://github.com/UncertaintyArch
 Evidence review is **Reviewed brief**. Integration audit is **In progress**:
 this PR does not propose `Verified`; final verification is left to a separate
 PR at the end of the C2 intake. The front-matter value
-`independent_review = "Corrections required"` records the outcome of
-[independent review 1](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-5-review-1.md);
-its findings are applied in this text and await a repeat review. See the
+`independent_review = "Confirmed"` records the outcome of
+[independent review 2](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-5-review-2.md),
+which followed the corrections from review 1. See the
 [batch 5 implementation record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-5-implementation.md).
 
 Each finding below carries a locator and a verbatim quote, as the method
@@ -110,9 +110,13 @@ integrated into their workflows?"
   output quality or inaccuracies, and 37% reported insufficient time to
   experiment." One quarter selected "none". In the coded open answers, "22
   participants said quality isn't good enough", and the listed issues include
-  "high overhead (e.g., validating output) making use impractical". Managers
-  (multi-select, n = 150) most often named difficulty integrating the tools
-  into existing workflows: "77 managers (51% of 150)". Seven respondents wrote
+  "high overhead (e.g., validating output) making use impractical". For
+  managers (multi-select) the text reads: "The most reported was difficulty
+  integrating GenAI tools into existing workflows, cited by 77 managers (51%
+  of 150). Next was not enough time to experiment / adopt new processes
+  (55%), followed by concern about accuracy or bias (54%)." The paper calls
+  51% the most reported although the two items it lists next are higher.
+  Seven respondents wrote
   that they could give no example of time saved (§4.1.2).
 - **Risk awareness against practice.** Locator: §4.1.4 (body text, page 6).
   Quote: "67% reported being aware of ethical considerations (such as bias,
@@ -161,9 +165,9 @@ percentages as printed sum to 102%; education counts sum to 1,249 because
 respondents could name more than one field. The use-frequency categories for
 individual contributors in §4.1.1 (62%, 16%, 3% and two of "less than 1%") sum
 to about 82%; the text does not say where the rest are. The paper states no
-denominator for the percentages described as "of ICs". It gives the number of
-managers as 150 (§4.1.3), which leaves 735 individual contributors among the
-885 respondents, and 91 / 735 = 12.4% agrees with the printed "91 (12%)"
+denominator for the percentages described as "of ICs". If 150, the base of the managers' multi-select item
+in §4.1.3, is the number of manager respondents, 735 individual contributors
+remain among the 885, and 91 / 735 = 12.4% agrees with the printed "91 (12%)"
 (§4.3.4); the base per item is still not stated. Table 1 describes only the
 731 who consented to telemetry and is not the base. These are the brief's
 observations about the printed figures, not errors the authors acknowledge.
@@ -225,8 +229,8 @@ source has no outcome on which the accounts differ.
 - Measurement validity: Minor concern. The survey was piloted and self-reported
   frequency was checked against logs (correlation 0.37, a modest agreement);
   the constructs of interest are perceptions, which self-report measures
-  directly; interviews were coded by one author and most open survey
-  questions by one researcher each (three were double-coded), with team
+  directly; interviews were coded by one author and the open survey
+  questions by one researcher each except three that were double-coded, with team
   consensus and no agreement statistic.
 - Precision and reported uncertainty: Major concern. Percentages without
   intervals; denominators for the individual-contributor percentages are not
@@ -289,4 +293,8 @@ statement.
   session without the author's notes, opening the originals.
 - Review 1 (Claude Opus 5.5, head `1684379`): **Corrections required**;
   [record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-5-review-1.md).
-  The findings are applied in this text; a repeat review is pending.
+  The findings are applied in this text.
+- Review 2 (Claude Opus 5.5, head `db23523`): **Confirmed**;
+  [record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-5-review-2.md).
+  Its non-material observations were applied afterwards without a further
+  review.

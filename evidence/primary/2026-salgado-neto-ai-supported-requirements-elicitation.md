@@ -3,7 +3,7 @@ source_ids = ["P-2026-22"]
 evidence_review = "Reviewed brief"
 integration_audit = "In progress"
 last_verified = "—"
-independent_review = "Corrections required"
+independent_review = "Confirmed"
 current_use = ["REFERENCES.md"]
 +++
 
@@ -17,9 +17,9 @@ Registered and briefed under Flow A in [#147](https://github.com/UncertaintyArch
 Evidence review is **Reviewed brief**. Integration audit is **In progress**:
 this PR does not propose `Verified`; final verification is left to a separate
 PR at the end of the C2 intake. The front-matter value
-`independent_review = "Corrections required"` records the outcome of
-[independent review 1](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-5-review-1.md);
-its findings are applied in this text and await a repeat review. See the
+`independent_review = "Confirmed"` records the outcome of
+[independent review 2](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-5-review-2.md),
+which followed the corrections from review 1. See the
 [batch 5 implementation record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-5-implementation.md).
 
 Each finding below carries a locator and a verbatim quote, as the method
@@ -152,7 +152,8 @@ people, and scored the two documents in which a model wrote up a human
 discussion (B and D) at or above the one the authors produced with a model
 from the scenario text alone (C). The one discussion that people wrote up
 themselves (A) was rated below C on all seven criteria, so the pattern is
-about model synthesis of a discussion, not about discussion as such. It cannot separate the
+consistent with model synthesis of a discussion, rather than discussion as
+such, making the difference. It cannot separate the
 approach from the particular group, from the platform's structure, or from
 how a model formats a document, which the authors list among their threats
 ("differences among conditions may reflect not only the elicitation approach
@@ -167,7 +168,7 @@ the design, not what one document per condition can support.
 
 | Card | Direction | Why |
 | --- | --- | --- |
-| ALT-1 | Supports (very weak; documentation step only) | The basis is D against A: the same group discussion written up by a model was rated above the participants' own document on all seven criteria (overall 4.0 against 2.5). The platform document (B, a different group) was also rated above A on all seven. The document made from the scenario alone (C, overall 3.5) is weaker evidence of substitution, because the main author produced it with a second author resolving conflicts by consensus, so it is not the unaided output of a model. One document per condition, one fictitious scenario, no stated blinding or scale, no test, and nothing observed after the document. The row concerns writing up requirements, not eliciting them or their correctness. The register's "May support ALT-1 for elicitation artifacts" is adopted with that scope. |
+| ALT-1 | Supports (very weak; documentation step only) | The basis is D against A: the same group discussion written up by a model (run by the authors, with an unnamed model and unreported prompts) was rated above the participants' own document on all seven criteria (overall 4.0 against 2.5). The platform document (B, a different group) was also rated above A on all seven. The document made from the scenario alone (C, overall 3.5) is weaker evidence of substitution, because the main author produced it with a second author resolving conflicts by consensus, so it is not the unaided output of a model. One document per condition, one fictitious scenario, no stated blinding or scale, no test, and nothing observed after the document. The row concerns writing up requirements, not eliciting them or their correctness. The register's "May support ALT-1 for elicitation artifacts" is adopted with that scope. |
 | REQ-1 | Context | The study rates documents and stops there. It observes neither unresolved intent or domain assumptions in a draft nor any later rework. Its one relevant pattern is that the two documents in which a model wrote up a human discussion (B and D) were rated at or above the document built from the scenario text alone (C; by 0 to 1.0 points per criterion), while the discussion written up by people (A) was rated below C on all seven criteria. That neither supports nor weakens the card. |
 | REQ-2 | Context | No independently grounded examples, acceptance oracles or traceability checks were applied; "traceability" here is a rated property of the document. |
 
@@ -191,8 +192,8 @@ documentation step and says nothing about which card holds downstream.
 - Selection: Major concern. Convenience and snowball sampling; six
   participants; one fictitious scenario; two raters.
 - Confounding: Major concern. Group, platform structure and AI synthesis vary
-  together between A and B; C was run by the authors; D reuses group A's
-  discussion; prompts are not reported.
+  together between A and B; C and D were run by the authors; D reuses group
+  A's discussion; prompts are not reported.
 - Measurement validity: Major concern. Rating scale not stated; blinding of
   the two raters not stated; no agreement statistic; the instrument is not
   published; model-written documents may be recognisable by form.
@@ -254,4 +255,8 @@ statement.
   session without the author's notes, opening the originals.
 - Review 1 (Claude Opus 5.5, head `1684379`): **Corrections required**;
   [record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-5-review-1.md).
-  The findings are applied in this text; a repeat review is pending.
+  The findings are applied in this text.
+- Review 2 (Claude Opus 5.5, head `db23523`): **Confirmed**;
+  [record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-5-review-2.md).
+  Its non-material observations were applied afterwards without a further
+  review.

@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "69d3053f69e5c3b9129797ef5d514cb9a3efc467ef29431c9e863d6fe4c3ed36",
+    "digest": "946e0e171d69dcbd69f478ba4b30d89ceaff46a7d57e5c6ca4004ba70e6e709e",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -332,7 +332,7 @@
       {
         "path": "evidence/primary/2025-ulloa-product-manager-genai-delegation.md",
         "identity_mode": "content",
-        "sha256": "56a1ae67bffffe75d89e03f525b68c94b7d0102e3e3a38f8d5e77dc49027ffc6"
+        "sha256": "1ce6220110ecadc1aa8a95738436230e8ecaf249f1a7e0a9840ac99d39455739"
       },
       {
         "path": "evidence/primary/2025-xu-copilot-oss-activity.md",
@@ -432,7 +432,7 @@
       {
         "path": "evidence/primary/2026-salgado-neto-ai-supported-requirements-elicitation.md",
         "identity_mode": "content",
-        "sha256": "f643ed6d8cbb0b11a47802c4cbafa4c30ebcbbe12d74897c9711d35506ee2d66"
+        "sha256": "78fcb87cb98e40a5e8934b2cdc92160f0ad869fcaaf44f5a691e77d9a271a668"
       },
       {
         "path": "evidence/primary/2026-singh-deferred-ai-hints.md",
@@ -952,12 +952,17 @@
       {
         "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-5-implementation.md",
         "identity_mode": "content",
-        "sha256": "895c88d422db2eaafe30fb7b7347d8e3c8f8885486fb88bb300e0678fbe94bda"
+        "sha256": "8f373f07e709a21d18447203a156a98adcc4c411f7d2220482c673d2a164c572"
       },
       {
         "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-5-review-1.md",
         "identity_mode": "content",
         "sha256": "2d3afb44494fb815e17aadb00cbd1ad3841981355fe565e649e502c5ef3a7585"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-5-review-2.md",
+        "identity_mode": "content",
+        "sha256": "9e8e58cca12943dd0c5b0c3736a603101be483ad661194a768db481ff4bb1b4d"
       },
       {
         "path": "governance/reviews/issue-153-2026-11-29-batch-b-implementation.md",
@@ -1692,7 +1697,7 @@
       {
         "path": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-5.toml",
         "identity_mode": "content",
-        "sha256": "af0b397a96eae7026f33fdbfd5cadb3550ac1a8fb9c6e462c633606a3a88f543"
+        "sha256": "f80dbab7d1167358c559b49d41303d50ccc64eac25c88a9ccce5f4f3a469ae92"
       },
       {
         "path": "governance/work-records/README.md",
@@ -4512,6 +4517,13 @@
     {
       "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-5-review-1.md",
       "title": "Issue #147, C2 intake batch 5: independent review 1",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-5-review-2.md",
+      "title": "Issue #147, C2 intake batch 5: independent review 2",
       "instructions": [
         "AGENTS.md"
       ]

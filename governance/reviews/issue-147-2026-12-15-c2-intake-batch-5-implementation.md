@@ -70,7 +70,7 @@ versions were not searched for.
   D have no participants and C was run by the authors; the rating scale and
   blinding are not stated; the models in C and D are not named; the paper has
   no funding or conflict statement ("Unknown at screening depth" in the
-  register). The text's statement that the model-only scores "remained below"
+  register). The text's statement that the scores of condition C "remained below"
   the collaborative-plus-AI conditions holds on five of seven criteria against
   B and six of seven against D; two criteria tie with B and one with D.
 - K25. The register's figures are confirmed (885 responses, 17%; telemetry for
@@ -92,8 +92,8 @@ versions were not searched for.
    classes it as descriptive and records the authors' labels.
 3. **States.** `Reviewed brief` / `In progress` / —, as in earlier batches.
 4. **Locator and quote per finding**, anticipating E7 of #181.
-5. **Directions.** K53: ALT-1 `Supports (very weak; document ratings only)`,
-   in line with the three drafting comparisons of batch 1; REQ-1 and REQ-2
+5. **Directions.** K53: ALT-1 `Supports (very weak; documentation step only)`,
+   resting on D against A after review 1, in line with the three drafting comparisons of batch 1; REQ-1 and REQ-2
    `Context`. K25: INT-2, REQ-2, REQ-1, H0-B and HUM-1 all `Context`, because
    the study compares nothing and measures no outcome; the register's "may
    support the ownership condition in INT-2/REQ-2" is not adopted as a
@@ -164,8 +164,25 @@ Each was checked against the original text before it was applied.
 | N9 K25 omissions | P440 and P236 on specifications, the validation-overhead barrier, 22 responses on quality, the manager barrier and the 30% with ethical concerns added. |
 | N10 RQ2 | Quoted verbatim. |
 
+## Review 2 — 2026-12-15
+
+The repeat review (Claude Opus 5.5, head `db23523`,
+[record](issue-147-2026-12-15-c2-intake-batch-5-review-2.md)) found all
+fifteen corrections adequate and returned `Confirmed` with six non-material
+observations. They are applied in the record commit without a further review:
+
+| Observation | Change |
+| --- | --- |
+| O1 K25 "most often" for the managers' barrier | The paper's sentence is quoted with all three figures, noting that it calls 51% the most reported although 55% and 54% follow. |
+| O2 K53 authors also ran condition D | Stated in the ALT-1 row and the confounding item. |
+| O3 K25 "number of managers as 150" | Now conditional on 150 being the number of manager respondents. |
+| O4 K25 "most open survey questions" | "the open survey questions … except three that were double-coded". |
+| O5 K53 "the pattern is about model synthesis" | "consistent with". |
+| O6 this record's decision 5 and register-difference wording | Updated to match the brief. |
+
 ## Open items
 
-- Independent review of this batch.
+- The maintainer's merge decision; how the rubric's rule on unstated items
+  applies to a missing conflict statement across the C2 briefs.
 - The remaining Intent and Design candidates; matrices and verdicts after
   phase 2 of #181; one final-verification PR for the whole C2 intake.
