@@ -3,7 +3,7 @@ source_ids = ["P-2026-24"]
 evidence_review = "Reviewed brief"
 integration_audit = "In progress"
 last_verified = "—"
-independent_review = "Corrections required"
+independent_review = "Confirmed"
 current_use = ["REFERENCES.md"]
 +++
 
@@ -17,9 +17,9 @@ Registered and briefed under Flow A in [#147](https://github.com/UncertaintyArch
 Evidence review is **Reviewed brief**. Integration audit is **In progress**:
 this PR does not propose `Verified`; final verification is left to a separate
 PR at the end of the C2 intake. The front-matter value
-`independent_review = "Corrections required"` records the outcome of
-[independent review 1](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-7-review-1.md);
-its findings are applied in this text and a repeat review is pending. See the
+`independent_review = "Confirmed"` records the outcome of
+[independent review 2](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-7-review-2.md),
+which followed the corrections from review 1. See the
 [batch 7 implementation record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-7-implementation.md).
 
 Each finding below carries a locator and a verbatim quote (E7,
@@ -103,7 +103,8 @@ modification at merge time.
   (HR = 0.95 [0.82, 1.11], 𝑝 = 0.53)." Per agent (Table 4): Copilot 0.75 [0.59,
   0.94], Codex 0.69 [0.57, 0.84], Cursor 1.81 [0.91, 3.60], Claude Code 1.66
   [0.81, 3.41], Devin 0.96 [0.82, 1.11].
-- **Without PR weighting no difference is significant (null).** Locator: §3.3
+- **Without PR weighting no difference is significant in the Table 3 designs
+  (null).** Locator: §3.3
   and Table 3. Quote: "However, without weighting, no difference is
   significant." Unweighted line estimates: all agents 0.91 [0.69, 1.20],
   supervised 0.80 [0.60, 1.07], Devin 1.06 [0.65, 1.71].
@@ -131,13 +132,16 @@ modification at merge time.
   assistants and 0.61 [0.44, 0.84] for Devin, although only 133 Devin PRs
   remain." The authors conclude that "the difference between the tiers in the
   full cohort may partly reflect when their PRs were merged."
-- **File history and task type explain part, not all, of the difference.**
+- **File history explains about a quarter of the difference; task type does
+  not explain it.**
   Locator: §3.3. Quote: "Adjusting for the history of each line’s file moves
   the agent HR to 0.88 [0.79, 0.98] and the supervised-assistant HR to 0.81
   [0.70, 0.93]. About a quarter of the difference is explained by the files
   that the PRs change, but the difference remains." Within repository and task
   type: "Without weighting, the supervised-assistant difference is now
-  significant (0.77 [0.61, 0.96])." §6.2: 35.6% of supervised-assistant lines
+  significant (0.77 [0.61, 0.96])." The authors conclude: "The difference
+  therefore does not come from the tasks that the supervised assistants are
+  given." §6.2: 35.6% of supervised-assistant lines
   are in test files, against 24.1% of human lines, and test lines are modified
   later.
 - **Hunks: one adverse estimate for Devin.** Locator: §3.3. Quote: "Without
@@ -145,9 +149,12 @@ modification at merge time.
   0.049)." With weighting the Devin hunk estimate is 1.11 [0.98, 1.26]; at the
   file level no group differs. The paper's summary statements (RQ1 Summary, §6.1, §9)
   say agent-attributed code is not modified sooner "in any design we
-  examined"; this unweighted hunk estimate, and the 12.0% against 9.6% of
-  lines modified within two weeks for Devin, are in the other direction, and
-  the paper does not reconcile them with that statement.
+  examined"; this unweighted hunk estimate is in the other direction, and
+  the paper does not reconcile it with that statement. The 12.0% against 9.6%
+  of lines modified within two weeks for Devin is a descriptive share without
+  a test; in the split follow-up "Devin does not differ from human code in
+  any period", and §6.5 says the share "may reflect when its PRs were
+  merged".
 - **Attribution audit.** Locator: §2.1.5. Quote: "Of the 325 audited PRs, 218
   (67.1% [61.8, 72.0]) are labeled agent, 71 (21.8%) mixed, 20 (6.2%) human
   and 16 (4.9%) unclear, so the agent made substantive changes in 88.9% of
@@ -271,9 +278,13 @@ two.
   and the estimate stratified by repository and merge month is 0.96 [0.74,
   1.24]; adjusting for file history explains about a quarter of the
   difference; the tiers describe products, not how each PR was supervised.
-- Measurement validity: Major concern. The line tracker counts moved or
-  renamed code as modified (P-2026-25 §4.5 puts its "modified" claims at
-  93.3% correct and finds 26,963 such lines); attribution is by PR-level
+- Measurement validity: Major concern. The line tracker counts some
+  unchanged code as modified (P-2026-25: 93.3% of its "modified" claims
+  correct, §4.5; 26,963 lines it records as modified are retained under
+  identity tracking, in a sample of 1,000 of them 88.6% renamed, moved or
+  copied, §5.2; the two papers describe the tracker's handling of renamed
+  files differently, this one saying it "follows the lines of a renamed
+  file"); attribution is by PR-level
   signals (the agent made substantive changes in 87.3% of audited cohort PRs,
   and human PRs may contain undisclosed AI-assisted code); the authors "did
   not verify" that the tracker's treatment of moved blocks affects both
@@ -341,4 +352,8 @@ shares should not be read as defect rates." The Acknowledgement says AI tools
   session without the author's notes, opening the originals.
 - Review 1 (Claude Opus 5.5, head `d8dc4f2`): **Corrections required**;
   [record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-7-review-1.md).
-  The findings are applied in this text; a repeat review is pending.
+  The findings are applied in this text.
+- Review 2 (Claude Opus 5.5, head `a020e14`): **Confirmed**;
+  [record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-7-review-2.md).
+  Its non-material observations were applied afterwards without a further
+  review.

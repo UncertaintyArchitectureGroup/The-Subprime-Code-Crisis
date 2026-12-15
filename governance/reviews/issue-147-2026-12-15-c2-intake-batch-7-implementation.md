@@ -186,3 +186,16 @@ original before the text was changed.
 The suggested correction for N4 said the two tables "need not agree"; the
 brief states this as a possibility, because the paper does not say which
 model each table reports.
+
+## Review 2 — 2026-12-15
+
+[Independent review 2](issue-147-2026-12-15-c2-intake-batch-7-review-2.md)
+(Claude Opus 5.5, head `a020e14`) returned **Confirmed** with six non-material
+observations (N-a to N-f). All six were applied afterwards, each checked
+against the original, and have not been reviewed again: the registry row and
+one heading now limit the unweighted null to the main designs; the task-type
+heading follows the paper; the two-week Devin share is described as an
+untested descriptive share; the tracker note gives both locators and the
+papers' differing accounts of renamed files; the exception for hunk units
+with line-number tracking is stated; the first-month heading follows §5.2.
+The front matter of both briefs and the work record now carry `Confirmed`.

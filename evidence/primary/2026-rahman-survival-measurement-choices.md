@@ -3,7 +3,7 @@ source_ids = ["P-2026-25"]
 evidence_review = "Reviewed brief"
 integration_audit = "In progress"
 last_verified = "—"
-independent_review = "Corrections required"
+independent_review = "Confirmed"
 current_use = ["REFERENCES.md"]
 +++
 
@@ -17,9 +17,9 @@ Registered and briefed under Flow A in [#147](https://github.com/UncertaintyArch
 Evidence review is **Reviewed brief**. Integration audit is **In progress**:
 this PR does not propose `Verified`; final verification is left to a separate
 PR at the end of the C2 intake. The front-matter value
-`independent_review = "Corrections required"` records the outcome of
-[independent review 1](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-7-review-1.md);
-its findings are applied in this text and a repeat review is pending. See the
+`independent_review = "Confirmed"` records the outcome of
+[independent review 2](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-7-review-2.md),
+which followed the corrections from review 1. See the
 [batch 7 implementation record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-7-implementation.md).
 
 Each finding below carries a locator and a verbatim quote (E7,
@@ -139,7 +139,8 @@ sooner, or no different.
   code is retained longer when each PR counts once (HR = 0.765) and under the
   structural definition"), and the structural estimate holds with file
   covariates (0.742 [0.487, 0.967]).
-- **In the first month neither tier is ahead of human code.** Locator: §5.2
+- **In the first month both tiers are modified slightly sooner than human
+  code (descriptive; not significant).** Locator: §5.2
   and §7.2. Quote: "In the first weeks after merge, lines of both tiers are
   modified slightly sooner than human lines: 30 days after merge, 88.8% of
   human-supervised lines, 88.2% of Devin lines, and 90.4% of human lines are
@@ -275,7 +276,9 @@ This is a methods paper with a substantive remainder. The methods result:
 on one fixed cohort, defensible choices about tracking, counting, clustering
 and the cohort implied by the window change, for Devin, whether agent code is
 reported as changed sooner or later than human code; for human-supervised
-code they change the size and significance of the effect, not its direction.
+code they change the size and significance of the effect, not its direction,
+apart from two specifications that combine hunk units with line-number
+tracking (§10.1).
 Intent verdicts change with the classifier. A single post-merge survival estimate, including P-2026-24's,
 should be read as one point on such a curve. For this repository that is a
 reason to hold every post-merge source in the Design cluster to the same
@@ -412,4 +415,8 @@ datasets"), so the range of verdicts shown describes this cohort only.
   session without the author's notes, opening the originals.
 - Review 1 (Claude Opus 5.5, head `d8dc4f2`): **Corrections required**;
   [record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-7-review-1.md).
-  The findings are applied in this text; a repeat review is pending.
+  The findings are applied in this text.
+- Review 2 (Claude Opus 5.5, head `a020e14`): **Confirmed**;
+  [record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-7-review-2.md).
+  Its non-material observations were applied afterwards without a further
+  review.

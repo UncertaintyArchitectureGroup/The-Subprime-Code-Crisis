@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "6804d63a7c03fd023948c2422656e92793f4848cbc15291282122d309a6e89dd",
+    "digest": "f9f8248f314456c6309749faa9f38fad02b423dadff10bef5a18fc245a856bd1",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -227,7 +227,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "5fb8cf4ea44cb8f85cd0596f8fa1f16bf48902ed7a14f188c37ac6261f826c2d"
+        "sha256": "256de54f54f5184110d40c115093bf6a868b45d52d1db4dfc22fd57df431bd8e"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -542,12 +542,12 @@
       {
         "path": "evidence/primary/2026-rahman-fate-of-agent-authored-code.md",
         "identity_mode": "content",
-        "sha256": "82fa242cb1c422e966d2d80a33d25356dd381be0e130b1a22abce242ae8c21f8"
+        "sha256": "b237422ae316ea941b6e0b383b676ddf80b556b5c3fc1cd3d959bfe01c6b7b58"
       },
       {
         "path": "evidence/primary/2026-rahman-survival-measurement-choices.md",
         "identity_mode": "content",
-        "sha256": "d32db2cf153d4c53ad1c63f8a5e7c6bf8189cb00016d469056d2131d4e7a17bf"
+        "sha256": "7cb10f13b962a99b77e4e74be7a05f5a092b8f81d8ebe3716eae30b3bef3aa97"
       },
       {
         "path": "evidence/primary/2026-salgado-neto-ai-supported-requirements-elicitation.md",
@@ -1102,12 +1102,17 @@
       {
         "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-7-implementation.md",
         "identity_mode": "content",
-        "sha256": "bfa1eac30ea064139ec7491952387b3e67c50e1e349ce0d8cf6ffcc64450c84e"
+        "sha256": "f16c661a5475871bae35c80766451de790035236bba20a3788f13ee15ced1989"
       },
       {
         "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-7-review-1.md",
         "identity_mode": "content",
         "sha256": "3998dd6f8a9858ca9099cd692e53b9d8c9ab963b7f1e63b4657966841552f1d4"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-7-review-2.md",
+        "identity_mode": "content",
+        "sha256": "508851c0e1f01247af1f75c43cac8441833df5d79794927096b09a7f3a1d28ae"
       },
       {
         "path": "governance/reviews/issue-153-2026-11-29-batch-b-implementation.md",
@@ -1882,7 +1887,7 @@
       {
         "path": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-7.toml",
         "identity_mode": "content",
-        "sha256": "84c6423fa2baad07bf3fe840dbe883a54ce2c25509453ad43f37bca03c86606a"
+        "sha256": "6c47ca151c0679736725239cd1538ce4620fee663c60477e8d8d6d0ba56cb653"
       },
       {
         "path": "governance/work-records/README.md",
@@ -3128,7 +3133,7 @@
       "evidence_review": "Reviewed brief",
       "integration_audit": "In progress",
       "last_verified": "—",
-      "can_support": "648,959 lines added by 2,794 merged pull requests in 215 open-source repositories, followed at least five months: in the paper's line-level designs agent-attributed lines are not modified sooner than human lines in the same repositories; with each pull request weighted equally they are modified later (hazard ratio 0.83, 95% interval 0.75 to 0.93), from Copilot and Codex, not Devin over the whole period (0.95, 0.82 to 1.11); among pull requests merged from 16 May 2025 Devin lines are also modified later (0.61, 0.44 to 0.84; 133 pull requests); unweighted, no line-level difference is significant, and within repository and merge month the supervised-assistant estimate is 0.96 (0.74 to 1.24); the outcome is the first change to a line, not effort; merged pull requests only; same cohort and authors as P-2026-25",
+      "can_support": "648,959 lines added by 2,794 merged pull requests in 215 open-source repositories, followed at least five months: in the paper's line-level designs agent-attributed lines are not modified sooner than human lines in the same repositories; with each pull request weighted equally they are modified later (hazard ratio 0.83, 95% interval 0.75 to 0.93), from Copilot and Codex, not Devin over the whole period (0.95, 0.82 to 1.11); among pull requests merged from 16 May 2025 Devin lines are also modified later (0.61, 0.44 to 0.84; 133 pull requests); unweighted, no line-level difference is significant in the main designs (one exception within repository and task type), and within repository and merge month the supervised-assistant estimate is 0.96 (0.74 to 1.24); the outcome is the first change to a line, not effort; merged pull requests only; same cohort and authors as P-2026-25",
       "current_use": "`REFERENCES.md`",
       "brief_path": "evidence/primary/2026-rahman-fate-of-agent-authored-code.md"
     },
@@ -4981,6 +4986,13 @@
     {
       "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-7-review-1.md",
       "title": "Issue #147, C2 intake batch 7: independent review 1",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-7-review-2.md",
+      "title": "Issue #147, C2 intake batch 7: independent review 2",
       "instructions": [
         "AGENTS.md"
       ]
