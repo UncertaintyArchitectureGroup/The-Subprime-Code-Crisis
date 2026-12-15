@@ -130,6 +130,8 @@ evolution?"
   CI: 3.88–4.24)." Welch's test p = 0.37. Bayesian, for solutions by
   habitual AI users: probability of a negative effect 84%, posterior mean
   −1.26 standard deviations, with a credible interval from −2.46 to +2.31.
+  The authors add: "Our sensitivity analysis shows similar results with
+  optimistic, pessimistic, and neutral priors."
   On the predicted answers to the questionnaire items the authors say: "The
   effects are small." Quote: "In Bayesian
   terms, this pattern suggests that negative effects are more likely than
@@ -138,7 +140,9 @@ evolution?"
   preregistered test; a small positive Bayesian estimate for one subgroup
   (null; favourable direction).** Locator: §4.3.1. Quote: "The treatment
   group had a mean of 8.49 (95% CI: 8.43–8.54), while the control group had
-  a mean of 8.44 (95% CI: 8.39–8.49)." Welch's test p = 0.24. Bayesian, for
+  a mean of 8.44 (95% CI: 8.39–8.49)." Welch's test p = 0.24. The summary box
+  gives "Mean difference = +0.05; 95% CI [−0.03, +0.12]" and Cohen's d =
+  0.28. Bayesian, for
   solutions by habitual AI users: "a mean effect of +0.1 (CrI: [+0.02,
   +0.19])" on a scale of 1 to 10. The authors add: "These estimates are
   small but stable under the alternative priors considered in our
@@ -154,7 +158,10 @@ evolution?"
   more often (9 against 3). The paper uses the word "significantly" for
   these and reports no test for them.
 - **Test coverage: no significant difference (null).** Locator: §4.3.2.
-  Both medians are 0.70; Wilcoxon p = 0.49.
+  Both medians are 0.70; "Median difference = 0; 95% CI [−0.01, 0.01]";
+  Wilcoxon p = 0.49. Bayesian, for habitual AI users with high Java
+  proficiency: P(∆ > 0) = 91%, a model-predicted change of +1 percentage
+  point.
 - **The trial can detect only large effects (limiting).** Locator: §3.4.1
   and §6.4. The preregistered target was 128 Phase 2 participants; 75 were
   reached. Quote: "For a medium effect size (d ≈ 0.5), the power is
@@ -190,11 +197,15 @@ evolution?"
   minor, with high variance and identical medians.
 - **Phase 1, observational: comments, refactoring and lint results differ
   in both directions (mixed; untested).** Locator: §4.4.2, Tables 11 and 12.
-  Participants with AI added comments more often (79% against 54%) and had
-  fewer violations of complexity rules, with more variation in style
-  violations. Quote: "Overall, it appears that contemporary use of AI
+  Participants with AI added comments more often (79% against 54%) and new
+  unit tests more often (46% against 31%, which the authors do not read as
+  a clear tendency), and had fewer violations of
+  complexity and documentation rules, with more variation in style
+  violations; the paper says "significantly fewer" for complexity and
+  reports no test. Quote: "Overall, it appears that contemporary use of AI
   assistants may reduce complexity but add stylistic clutter." Participants
-  without AI did more structural refactoring; one such operation, Extract
+  with AI did more simplification refactorings and those without AI more
+  structural ones; one such operation, Extract
   And Move Method, "was only recorded by !AI-devs". No test is reported for
   these.
 
@@ -318,8 +329,12 @@ it is not used for a C2 card here.
 with AI is costlier for others to change later; ALT-1 predicts no added
 cost. The source tests this at the scale of one feature on a small
 application and finds no significant difference in time, quality score or
-coverage, with intervals that include a moderate advantage and a moderate
-disadvantage. It rules out large effects in this setting, by the authors'
+coverage. The interval for time (−90 to +38 minutes) includes a moderate
+advantage and a moderate disadvantage; the interval for the quality score
+(mean difference +0.05 points, 95% CI −0.03 to +0.12; Cohen's d 0.28)
+includes a moderate advantage but at most a small disadvantage; the interval
+for coverage is narrow (median difference 0, 95% CI −0.01 to +0.01) (§4.2.1,
+§4.3.1, §4.3.2). It rules out large effects in this setting, by the authors'
 reading, and cannot decide between the two cards for smaller ones. It does
 not reach the mechanism DES-1 names, growth of coupling in a real
 architecture over time, in either direction.
@@ -338,7 +353,7 @@ architecture over time, in either direction.
   participants did not submit a valid solution, and the numbers invited,
   started and failed are not reported by group (§4.1.2); the paper says
   three participants were invited for each submitted Task 1 solution
-  (§3.3.1). Attrition by arm after randomisation is unstated, which the
+  (§3.3.1), and on a few occasions more (§4.1.2, footnote 18). Attrition by arm after randomisation is unstated, which the
   rubric counts as a major concern.
 - Confounding: Major concern. The evolving developers are randomised; the
   authors of the code are not. "Phase 1 was not randomized with respect to

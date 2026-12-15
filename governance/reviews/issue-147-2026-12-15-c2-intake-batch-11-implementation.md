@@ -100,7 +100,8 @@ as the canonical version.
 - **Inconsistent figures inside the paper**, listed in the brief: the
   habitual-user speed-up (55.9%, about 60%, 59.6%); the count of Task 1
   solutions in §4.1.2 (75 against 76); Cronbach's alpha (0.82 against above
-  0.85); 26.2% printed for 118 of 449.
+  0.85); 26.2% printed for 118 of 449. Six more were added in Correction
+  round 1 (see below).
 
 ## Decisions and judgment calls
 
@@ -212,3 +213,26 @@ N1.
 | N12 (direction labels) | DES-1 and ALT-1 are `Cannot distinguish (within scope; weak)`. |
 
 Decision 9 stands with the wording of N2 and N3.
+
+## Review 2 and correction round 2 — 2026-12-15
+
+[Independent review 2](issue-147-2026-12-15-c2-intake-batch-11-review-2.md)
+(Claude Opus 5.5, head `96584ab`) found all fifteen round-1 findings
+resolved and returned **Corrections required** for one new material finding
+from its fresh pass, with five non-material observations. This is the
+second `Corrections required` on this change, so under the round limit the
+next step is the maintainer's decision; the author did not start a third
+review.
+
+The corrections below were applied so that the text does not stay wrong
+while the decision is pending. They have **not** been independently
+reviewed.
+
+| Finding | Action |
+| --- | --- |
+| M1 (the Source hypothesis comparison described the intervals of all three outcomes as including a moderate disadvantage; true for time only) | Accepted; the sentence was the author's own summary and was wrong for the quality score and for coverage. Replaced with the reviewer's text, which gives each interval. |
+| N-a (the perceived-productivity estimate is also stable across priors) | Sentence quoted in the bullet. |
+| N-b (intervals for CodeHealth and coverage; Bayesian coverage result) | Added to the two bullets. |
+| N-c (Phase 1: simplification refactorings, documentation rules, unit tests, "significantly" without a test) | Bullet reworded and extended. |
+| N-d (more than three invitations on a few occasions) | Added to the Selection item. |
+| N-e (list of inconsistent figures in this record) | Pointer added. |

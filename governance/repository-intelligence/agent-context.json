@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "aab45ef6265e4f9bd33f0d9fb4a73efcb973e941eda712b657b03ed9530d87b8",
+    "digest": "0f4df361e91ccd851ac6a8210e4f1827ceb5e6e64fc9370de50cdc393606fcd5",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -357,7 +357,7 @@
       {
         "path": "evidence/primary/2025-borg-echoes-of-ai-maintainability.md",
         "identity_mode": "content",
-        "sha256": "c3cf5820638eecd2c71626ef97993746a7c84337659b86ae64ac39e4ce65dc6f"
+        "sha256": "c897faa414924a0743dc099970af3b599239c35ac439725ca36be4e97b96a411"
       },
       {
         "path": "evidence/primary/2025-chen-agent-vs-copilot.md",
@@ -1102,12 +1102,17 @@
       {
         "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-11-implementation.md",
         "identity_mode": "content",
-        "sha256": "f3a6a983f8942434fb90967809afac9b570360a68f55b69c04bf5c4652fbc44d"
+        "sha256": "c5a9babd76b45a91cdcc1fa1d4af632068f41a5ee1688efd8cd44a3532386db5"
       },
       {
         "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-11-review-1.md",
         "identity_mode": "content",
         "sha256": "ea05c8d366c2ba57d4311ae0e50fe6ad0c72122b58756fd7b1ea3641bf21bd65"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-11-review-2.md",
+        "identity_mode": "content",
+        "sha256": "2b9d14c63074a14637e90927db18e6b95696ea753bfb5624c4c46feefc153c41"
       },
       {
         "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-4-implementation.md",
@@ -5152,6 +5157,13 @@
     {
       "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-11-review-1.md",
       "title": "Issue #147, C2 intake batch 11: independent review 1",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-11-review-2.md",
+      "title": "Issue #147, C2 intake batch 11: independent review 2",
       "instructions": [
         "AGENTS.md"
       ]
