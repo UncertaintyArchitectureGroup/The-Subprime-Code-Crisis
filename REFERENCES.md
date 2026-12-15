@@ -308,7 +308,7 @@ A source appearing here is not automatically peer reviewed, independently valida
 ### P-2024-05 — Commit volume and commit types after the launch of GitHub Copilot
 
 - Yeverechyahu, Mayya & Oestreicher-Singer. [*The Impact of Large Language Models on Open-Source Innovation: Evidence from GitHub Copilot*](https://arxiv.org/abs/2409.08379v4). arXiv v4, 24 May 2026 (v1: 12 September 2024). Working paper; only v4 was read.
-- [Evidence brief](evidence/primary/2024-yeverechyahu-copilot-open-source-innovation.md) records that matched Python packages receive 28% to 40% more commits than R packages after the launch, that commits of both reported types rise and routine commits rise by more in counts, that the proportional shift is shown for one language pair and not established for the other, and that use of Copilot, value and reasons for a commit are not measured.
+- [Evidence brief](evidence/primary/2024-yeverechyahu-copilot-open-source-innovation.md) records that matched Python packages receive 28% to 40% more commits than R packages after the launch, that commits of both reported types rise and routine commits rise by more in counts, that the proportional shift is shown for Python against R by the function classification and not established for Rust against Haskell, and that use of Copilot, value and reasons for a commit are not measured.
 
 ## Primary documentary sources
 

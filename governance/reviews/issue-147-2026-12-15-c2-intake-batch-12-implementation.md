@@ -69,9 +69,10 @@ must use v3. K49: arXiv lists v1 (12 September 2024), v2 (13 May 2025), v3
   B18, Appendices C and D. Section 2 for the research questions; figures for
   captions and notes only. Not read: v1 to v3; the copy the title page links
   to outside arXiv.
-- Figures were not rendered. Statements about prior trends in both briefs
-  rest on the papers' text and tables, not on a reading of the event-study
-  plots.
+- Figures were not rendered in the first version. After independent review
+  1, K49 Figures 4, 5 and B1 (pages 16, 18 and 46 of the PDF) were rendered
+  and read; values taken from them are approximate. K22 Figure 1 was not
+  rendered; the brief relies on the paper's description of it.
 
 ## Per-source record
 
@@ -129,11 +130,11 @@ must use v3. K49: arXiv lists v1 (12 September 2024), v2 (13 May 2025), v3
    value per effort), so results in either direction on a proxy get the
    indirect label. No matrix row is written.
 6. **Major concerns.** K22: four (selection, confounding, measurement,
-   transparency). K49: three (selection, confounding, transparency);
-   measurement is `Minor concern` because one of the two classifications is
-   benchmarked against human annotators and both give the same ordering.
-   This last call is a judgment for the reviewer: the function rule has no
-   reported check, and the construct is represented by proxies.
+   transparency). K49: four, per independent review 1 (selection,
+   confounding, measurement, transparency). The first version marked K49
+   measurement `Minor concern` and flagged the call for the reviewer; the
+   reviewer's reason is that the function rule has no reported check and the
+   classifier's agreement is not reported for the two categories used.
 7. **Conflict of interest.** `No concern` for both (university authors),
    with the open question for the maintainer on unstated conflict
    statements repeated in each brief. K22 acknowledges a data vendor's
@@ -206,10 +207,45 @@ texts; the strings not found are repository phrases (register wording, the
 placeholder value and the register's earlier title for K22). One K22
 quotation that crossed a page break was shortened.
 
+## Correction round 1 — 2026-12-15
+
+[Independent review 1](issue-147-2026-12-15-c2-intake-batch-12-review-1.md)
+(Claude Opus 5.5, head `ff4a64c`) returned **Corrections required**: four
+material and twelve non-material findings; every quotation and recomputed
+number matched. Each finding was checked against the original before the
+text was changed; K49 Figures 4, 5 and B1 were rendered and read for M3.
+
+| Finding | Action |
+| --- | --- |
+| M1 (K22: the 2021 survival coefficient has the same sign and about half the size of the effect; the reference year includes a treated quarter) | Accepted. Table 5 Model 3, Table 7 and Table 3 checked. Paragraph replaced with the reviewer's text; registry row extended. |
+| M2 (K22: "confined to" and "null for the rest"; triple interactions and Appendix Table A5 column 6 omitted) | Accepted; the heading read a nonsignificant estimate as a null, against the repository's own rule. Bullet replaced with the reviewer's text after checking Tables 8 and A5; registry row and index line reworded. |
+| M3 (K49: pre-launch estimates rise towards the launch in Figure 4) | Accepted. Figure 4 rendered: the description matches. For Figure 5 the brief says what the rendered panels show (pre-launch estimates below zero for two outcomes, most intervals including zero) instead of the reviewer's "some upward drift", which the author could not confirm as a steady rise; Figure B1 as the reviewer describes. The reviewer's linear extrapolation is not adopted in the brief because it rests on values read off a plot. The list of what was read is corrected. |
+| M4 (K49: measurement validity is `Major concern`; four major concerns) | Accepted. Item replaced with the reviewer's text; count, registry row and decision 6 changed. |
+| N1 (K22 locator) | Corrected to §1. |
+| N2 (K22: entry does not grow beyond partial exposure) | Added in the paper's words; Figure 1 was not rendered by the author, and the sentence says "is not shown to grow". |
+| N3 (K22: the authors justify the restriction to survivors) | Sentence corrected. |
+| N4 (K22: prompt assumes 2024 to 2025 tools) | Added to the measurement item with the quotation; the list of what was read is corrected. |
+| N5 (K22: moderation estimates offset pre-period gaps) | Added to the interpretation, labelled as the repository's reading, with the coefficients from Tables 6 and 8. |
+| N6 (K49: the proportional shift is clear for one classification only) | Brief, index, bibliography and changelog reworded; intervals recomputed (0.334 to 0.460 against 0.145 to 0.227; 0.208 to 0.310 against 0.148 to 0.234). |
+| N7 (K49: five times for one pair, three for the other) | Corrected. |
+| N8 (K49: dependence on P-2025-03) | Note replaced with the reviewer's text. |
+| N9 (K49: end of period and ChatGPT) | Corrected. |
+| N10 (K49 registry row) | Test scope stated; percentages as printed. |
+| N11 (K49: balanced-panel estimates for low-activity packages) | Added from Table 6. |
+| N12 (stale note in the P-2026-23 brief) | Updated; that brief is on the batch 6 branch below this one and is unmerged. |
+
+```text
+Round 1 recomputation:
+0.397 +/- 1.96*0.032 = 0.334..0.460; 0.186 +/- 1.96*0.021 = 0.145..0.227;
+0.259 +/- 1.96*0.026 = 0.208..0.310; 0.191 +/- 1.96*0.022 = 0.148..0.234;
+0.022 +/- 1.96*0.019 = -0.015..0.059; 0.038 +/- 1.96*0.017 = 0.005..0.071;
+0.017/0.033 = 0.52; 0.017/0.034 = 0.50; 13.40/2.51 = 5.3; 6.56/2.34 = 2.8
+```
+
 ## What remains
 
-- Independent review of this batch by a different model; corrections; the
-  outcome recorded in the briefs, the work record and here.
+- Independent review 2 of the corrected text; the outcome recorded in the
+  briefs, the work record and here.
 - The batch 11 decision by the maintainer, on which this branch is stacked.
 - The remaining Intent candidates (K61; K48 and K62 need PDFs from the
   maintainer because the host refuses automated access); matrices and

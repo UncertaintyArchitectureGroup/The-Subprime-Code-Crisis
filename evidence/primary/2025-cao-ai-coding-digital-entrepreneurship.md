@@ -52,9 +52,10 @@ product categories with different exposure to AI coding.** Reviewed object:
 arXiv **v3**. Read on 2026-12-15: the abstract page and the v3 PDF (56
 pages), downloaded with `curl` and converted with `pdftotext` in both modes.
 Read in full: sections 1 to 5, Tables 1 and 3 to 8, Appendix Tables A2 and
-A4, and Appendix B. Table 2, Figure 1 and the other appendix figures and
-tables were read for their captions and notes only; the classification
-prompt (Appendix Table A1) was not read. No replication material is linked.
+A4, Appendix Table A5 (after independent review 1) and Appendix B. Table 2,
+Figure 1 and the other appendix figures and tables were read for their
+captions and notes only; of the classification prompt (Appendix Table A1)
+only the instruction quoted under Source strength was read. No replication material is linked.
 
 ## Research question, design and population
 
@@ -73,7 +74,7 @@ performance?"
   grouped into 310 product categories by clustering text embeddings. A
   language model scores up to 15 sampled products per category from 0 to 4
   for how far AI-assisted development could build them; the category takes
-  the median, grouped as minimal, partial or full exposure. Quote: "The
+  the median, grouped as minimal, partial or full exposure. Quote (§1): "The
   resulting measure captures variation across product categories’ overall
   exposure (Felten et al., 2021) to AI coding, rather than across ventures’
   adoption or usage of specific AI tools which cannot be observed in our
@@ -99,7 +100,10 @@ performance?"
   Quote: "In Model 1, partial or full AI coding exposure increases the
   number of new ventures launched after treatment by 21% (p = 0.002)." The
   coefficient is 0.205 (standard error 0.067) on the log count. The 2021
-  interaction is −0.017 (0.063).
+  interaction is −0.017 (0.063). For full against partial exposure the
+  paper describes the post-treatment event-study estimates (Figure 1) as
+  "close to zero in the bottom" panel, so the entry increase is not shown to
+  grow beyond partial exposure.
 - **A larger share of launches by founders with software experience
   (significant at 5%).** Locator: §4.1.2 and Table 4. The share rises by 5.1
   percentage points more in exposed categories (coefficient 0.051, standard
@@ -128,13 +132,19 @@ performance?"
   the log of one plus funding in millions: 0.036 (0.021) for partial and
   0.068 (0.020) for full exposure; outcome mean 0.032. Of the survivors,
   3.8% raised any venture financing in the year.
-- **The financing increase is confined to ventures with a
-  software-experienced founder (favourable for that group; null for the
-  rest).** Locator: §4.3.2 and Table 8. With such a founder: 0.110 (0.037)
-  and 0.145 (0.038). Without: −0.006 (0.020) and 0.022 (0.019). Quote: "By
-  contrast, exposure to AI coding has no effect on venture financing when no
-  founder has prior software experience." That sentence is the authors'; the
-  estimates are not significant, with the standard errors shown.
+- **The financing increase is concentrated among ventures with a
+  software-experienced founder (favourable for that group; not significant
+  for the rest).** Locator: §4.3.2, Table 8 and Appendix Table A5. With such
+  a founder: 0.110 (0.037) and 0.145 (0.038); the pooled triple interactions
+  are 0.095 (0.040) and 0.098 (0.039). Without one: −0.006 (0.020) and 0.022
+  (0.019); the 95% interval for full exposure runs from about −0.015 to
+  0.059. Quote: "By contrast, exposure to AI coding has no effect on venture
+  financing when no founder has prior software experience." That sentence is
+  the authors'; the estimates are not significant, which does not show the
+  absence of an effect. In the robustness sample without founders from top
+  engineering universities (Appendix Table A5, column 6), the full-exposure
+  estimate for ventures without a software-experienced founder is 0.038
+  (0.017), significant at 5%.
 - **Founder characteristics of entrants do not move towards weaker
   credentials on the measures tried (limits one adverse reading).** Locator:
   §4.4.1 and Appendix Table A4. No differential change in the share of solo
@@ -196,13 +206,28 @@ widely available; the authors name this and rely on the assumption quoted
 above. Third, financing is analysed only among ventures that survived a
 year, and survival itself falls with exposure in the same models, so the
 financing comparison is between groups of survivors that were selected
-differently; the main text does not discuss this.
+differently; the authors justify the restriction by the near absence of
+financing among ventures that did not survive (footnotes 3 and 11), but do
+not discuss the selection it introduces.
+
+In Tables 6 and 8 the moderation estimates are close in size and opposite
+in sign to pre-period differences (survival, partial exposure: −0.055
+before against +0.069; financing: −0.092 and −0.087 before against +0.095
+and +0.098). Before 2022Q4, ventures with a software-experienced founder in
+exposed categories survived less and raised less than such ventures in
+minimally exposed categories. The moderation can be read as the closing of
+a pre-existing gap as well as a new advantage. This reading is the
+repository's, not the authors'.
 
 On prior trends, the authors rely on yearly coefficients for 2021 that are
-not significant. For the software-experienced share the 2021 coefficient
-(0.044) is of the same order as the later ones (0.081 and 0.059) and has a
-similar standard error, so the absence of a prior trend is not established
-for that outcome.
+not significant, against 2022 as the reference year, which includes the
+first treated quarter (2022Q4). For the software-experienced share the 2021
+coefficient (0.044, standard error 0.031) is of the same order as the later
+ones (0.081 and 0.059). For survival the 2021 coefficient is −0.017 (0.014),
+the same sign as and about half the size of the post-period coefficients
+(−0.033 and −0.034; Table 5, Model 3). For neither outcome is the absence of
+a prior trend established. For financing (−0.011, 0.016) and entry (−0.017,
+0.063) the 2021 coefficient has the opposite sign to the later ones.
 
 Survival here means that a website still receives at least 50 visits a
 month by a traffic estimator. It is not revenue, and a venture that stops
@@ -245,7 +270,10 @@ cost or taught, so it cannot separate the three.
   trends rest on non-significant coefficients.
 - Measurement validity: Major concern. Exposure comes from a language
   model's scores of up to 15 products per category, and the text read
-  reports no human validation of them. Survival is a traffic threshold from
+  reports no human validation of them. The scoring prompt (Appendix Table
+  A1) tells the model to "Assume modern AI tools (2024-2025 capabilities)",
+  so exposure is scored against tools later than those available at the
+  2022Q4 start. Survival is a traffic threshold from
   a commercial estimator; the authors say results are robust to a threshold
   of zero. Software experience is recent employment in a software role.
 - Precision and reported uncertainty: Minor concern. Standard errors

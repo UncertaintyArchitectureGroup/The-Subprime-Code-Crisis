@@ -40,11 +40,13 @@ equally and are listed in reverse order of academic seniority.
 Version note. Only **v4** was read here; nothing below describes v1 to v3.
 The title page links to a later copy outside arXiv, which was not opened.
 
-Dependence note. The paper shares no data with a registered source. It uses
-the same kind of comparison as P-2025-03 (Xu et al.), registered here:
-languages that GitHub Copilot supported against languages it did not. The
-two papers use different repositories, and this paper does not cite that
-one. It cites Peng et al., registered here as P-2023-01, as an example of
+Dependence note. It uses the same kind of comparison and the same event as
+P-2025-03 (Xu et al.), registered here: GitHub Copilot's 2021 language
+support. The samples are drawn differently (the most popular Python
+packages and CRAN here; Microsoft-owned repositories there, per that
+source's brief), and whether they overlap was not checked. A
+language-specific change at the same time would bias both alike. This paper
+does not cite that one. It cites Peng et al., registered here as P-2023-01, as an example of
 evidence from guided tasks.
 
 **P-2024-05; primary empirical research; difference-in-differences between
@@ -53,8 +55,9 @@ it did not.** Reviewed object: arXiv **v4**. Read on 2026-12-15: the abstract
 page and the v4 PDF (53 pages), downloaded with `curl` and converted with
 `pdftotext` in both modes. Read in full: sections 1 and 3 to 6, Tables 2 to
 7, Appendix Tables A1 to A10 and B1 to B18, and Appendices C and D. Section
-2 (theory) was read for the research questions; figures were read for their
-captions and notes only. No replication material is linked.
+2 (theory) was read for the research questions. Figures 4, 5 and B1 (the
+event studies) were rendered and read after independent review 1; the
+other figures were read for their captions and notes only. No replication material is linked.
 
 ## Research question, design and population
 
@@ -76,7 +79,9 @@ difference varies with project context and model capability.
   before the launch (nearest neighbour, without replacement): 1,187 pairs.
   Commits are counted per package and quarter.
 - **Period.** §1 gives October 2019 to December 2022; §3.2 gives October
-  2019 to October 2022. The period ends before ChatGPT's release.
+  2019 to October 2022. The period is meant to end at ChatGPT's release;
+  with the December 2022 end given in §1 and §6.3 the last quarter would
+  include it.
 - **Contribution types (§3.3).** Two classifications. By code: "we classify
   a commit as a substantive contribution only if there is a positive net
   addition of functions across all files in the commit"; a function is found
@@ -152,7 +157,11 @@ difference varies with project context and model capability.
   launch.** Locator: §5.3.1 and Table 6. For low-activity Python packages
   the text gives 0.276 and 1.915 (function added, not added) and 0.254 and
   0.676 (code development, maintenance); for high-activity packages the
-  totals are 1.178, 9.857, 2.596 and 3.768. For Rust against Haskell the
+  totals are 1.178, 9.857, 2.596 and 3.768. On the balanced panel the
+  low-activity estimates for function-adding commits (0.093, standard error
+  0.063) and for code development (0.086, standard error 0.072) carry no
+  significance mark; those for commits adding no function (1.279) and for
+  maintenance (0.473) do. For Rust against Haskell the
   low-activity coefficients are −0.011 (0.050), 0.115 (0.120), −0.075
   (0.048) and 0.003 (0.078), none marked significant, and the added effects
   for high-activity packages are 3.846, 7.301, 2.878 and 3.583 (Appendix
@@ -240,8 +249,9 @@ were written with Copilot.
 The paper's main claim concerns composition: incremental work rises more
 than substantive work. The tests of that difference compare increases in
 counts between categories of different size. Commits that add no function
-are about five times as frequent as commits that add one in the pooled
-sample, so an equal proportional rise in both would also give a larger rise
+are about five times as frequent as commits that add one for Python and R,
+and about three times for Rust and Haskell (pooled means, Appendix Tables
+A1 and B1), so an equal proportional rise in both would also give a larger rise
 in counts for the first. The logarithmic models are the paper's
 proportional evidence. For Python against R they show a larger rise for the
 incremental category under both classifications (0.397 against 0.186; 0.259
@@ -249,8 +259,11 @@ against 0.191). For Rust against Haskell the two coefficients are close
 (0.099 against 0.094; 0.114 against 0.093), with standard errors of about
 0.02, and the text read reports no test of the difference between
 logarithmic coefficients for either pair. On this reading the proportional
-shift towards incremental work is shown for Python against R and is not
-established for Rust against Haskell. The abstract's phrase "across all
+shift towards incremental work is clear for Python against R under the
+function classification (0.397 against 0.186; the 95% intervals, computed
+here from the standard errors, do not overlap), is in the same direction
+but untested under the message classification (0.259 against 0.191; the
+intervals overlap), and is not established for Rust against Haskell. The abstract's phrase "across all
 specifications" covers the ordering of the count estimates; the difference
 is tested in four tables, all with two-way fixed effects.
 
@@ -284,8 +297,9 @@ matrices are not changed in this PR.
 admits more weakly justified work; ALT-3 predicts that the work itself
 changes in scope or kind, so that counts mislead. The source finds more
 commits of each reported type and a larger rise in counts for the routine
-types, with a proportional shift for one language pair and close
-logarithmic coefficients for the other. That is evidence that the mix of
+types, with a proportional shift for one language pair that is clear under
+one of the two classifications, and close logarithmic coefficients for the
+other pair. That is evidence that the mix of
 recorded work changed, which both cards can accommodate. The source has no
 measure of why work was admitted or what it was worth, so it cannot
 separate them.
@@ -306,18 +320,31 @@ separate them.
   for both the unbalanced and the balanced panel.
 - Confounding: Major concern. Exposure is assigned by language, and use of
   Copilot is not observed. The design assumes that, without Copilot, Python
-  and R packages (or the two eras of Python) would have moved alike; prior
-  trends are shown in figures, and lead coefficients are not tabulated in
-  the text read. That R contributors lacked comparable assistance is stated
-  by the authors without a cited source. Three designs with different
-  assumptions give estimates of the same sign, which limits this concern
-  and does not remove it.
-- Measurement validity: Minor concern. Commit counts come from the GitHub
-  API. The message classifier is benchmarked against human annotators
-  (agreement 79.5%, kappa 0.72) on Python and R messages; the function
-  detector is a text pattern with no reported check. Whether commits by
-  automated accounts were removed is not stated. The construct of interest,
-  cognitive demand, is represented by these two proxies.
+  and R packages (or the two eras of Python) would have moved alike. Lead
+  coefficients are not tabulated. In the cross-language event study (Figure
+  4, total commits only, 99% intervals) the pre-launch point estimates rise
+  from about −3.5 eight quarters before the launch to 0 at the reference
+  quarter, with every interval including zero; the values are read off the
+  rendered figure and are approximate. No event study by contribution type
+  is shown for this design. In the temporal-control event studies (Figure
+  5, 95% intervals) the pre-launch point estimates for commits without a
+  new function and for maintenance lie below zero and most of their
+  intervals include zero; the Rust and Haskell event study (Figure B1)
+  shows no steady rise before the launch. That R contributors lacked
+  comparable assistance is stated by the authors without a cited source.
+  Three designs with different assumptions give estimates of the same sign,
+  which limits this concern and does not remove it.
+- Measurement validity: Major concern. Commit counts come from the GitHub
+  API. The paper's construct, the cognitive demand of a contribution, is
+  represented by two proxies. The function rule (a text pattern such as
+  "def" in an added line, net of removed definitions; Appendix D) has no
+  reported check; by construction it counts a commit that adds test
+  functions or extracts a helper as substantive and a rewrite of an
+  existing function as incremental. The message classifier agrees with
+  human annotators on 79.5% of 400 Python and R messages over five
+  categories (kappa 0.72); its agreement on the two categories used, and on
+  Rust and Haskell messages, is not reported. Whether commits by automated
+  accounts were removed is not stated.
 - Precision and reported uncertainty: Minor concern. Clustered standard
   errors and significance marks are reported, without intervals. The
   difference between contribution types is tested on counts only. Several
@@ -333,8 +360,8 @@ separate them.
   model settings and function-detection rules are printed in appendices.
 - Grey literature only: Not applicable.
 - Design class and number of major concerns (strength itself is derived per
-  hypothesis, with fit, beside each matrix row): quasi-experimental; three
-  major concerns (selection, confounding, transparency).
+  hypothesis, with fit, beside each matrix row): quasi-experimental; four
+  major concerns (selection, confounding, measurement, transparency).
 
 ## What the source does not establish
 
@@ -342,7 +369,8 @@ That any contributor used Copilot, or how much; that the additional commits
 were valuable, wanted, correct or retained; that additional maintenance
 commits were unjustified, or that they were upkeep caused by earlier
 AI-assisted changes; a proportional shift towards incremental work in the
-Rust and Haskell pair; anything about how organisations select work;
+Rust and Haskell pair, or under the message classification for Python and
+R; anything about how organisations select work;
 effects of chat assistants or coding agents, which postdate the sample.
 
 ## Limitations, conflicts and external validity

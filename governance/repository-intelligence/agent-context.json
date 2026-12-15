@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "4539159865f240b6bb1cf8d8a0f412a74a1eb7fffe6ea5d0e8706054413ff55a",
+    "digest": "cdcabc1e0678ebe9770abe220382ba8844b35a5792ff0ec48a88d503dbe4ed2e",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -157,7 +157,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "3ea491f34605a1f7ff9629272cb1232d5d016b310c7f7893086eb89e904bd682"
+        "sha256": "ae52ef791555a78764c43829932ae2a145f89ad53ffc3672ce692be9f159ad19"
       },
       {
         "path": "CITATION.cff",
@@ -197,7 +197,7 @@
       {
         "path": "REFERENCES.md",
         "identity_mode": "content",
-        "sha256": "9cf1e1c359dd56f460526222b9face23bd1663147bfdba5eb578d7c5e8a2b154"
+        "sha256": "bfd58b1aab2b58f627b63f7af29835b1f202793d4b4d6293a7914a7030fbdd1f"
       },
       {
         "path": "SCOPE.md",
@@ -227,7 +227,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "0af9f6f58654161e1e56b06e6a329fee293f871dd85841c3cea3304431f1ef87"
+        "sha256": "1e31a8ccd4f100e743ada2b6ff7e91e910980aa5aa27cbd56c52b1311faa9ed1"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -357,7 +357,7 @@
       {
         "path": "evidence/primary/2024-yeverechyahu-copilot-open-source-innovation.md",
         "identity_mode": "content",
-        "sha256": "9de0b265901f99441e7d5434ec7691cfb471ecddebba373252686446cb07fa13"
+        "sha256": "c7ef6e2edc6a89084f921a135ca8854b84483b61811e5518b9f7dbe87ba42411"
       },
       {
         "path": "evidence/primary/2025-borg-echoes-of-ai-maintainability.md",
@@ -367,7 +367,7 @@
       {
         "path": "evidence/primary/2025-cao-ai-coding-digital-entrepreneurship.md",
         "identity_mode": "content",
-        "sha256": "df0cee129575e1bf5efc58041694aab39c97a739d0c9d65716b2694d5c5f44d8"
+        "sha256": "a728f72cc8933f208b6cb0f8358b4bd65b3d4af24478222fdf3c69665a2f36fc"
       },
       {
         "path": "evidence/primary/2025-chen-agent-vs-copilot.md",
@@ -547,7 +547,7 @@
       {
         "path": "evidence/primary/2026-kim-generative-ai-solo-entrepreneurship.md",
         "identity_mode": "content",
-        "sha256": "600451ed83f55c4aa7d6811c3e286c27b789e16a14fb858169203e372a7660d6"
+        "sha256": "a8c08afee59fcb7adeeea2009107b5e27f6cc1a4a085a3312bdefc8ea1541767"
       },
       {
         "path": "evidence/primary/2026-larsen-architectural-smells-agentic-adoption.md",
@@ -612,7 +612,7 @@
       {
         "path": "evidence/primary/README.md",
         "identity_mode": "content",
-        "sha256": "e29cd19c41f83863e2c88ce5bd694f9050ef58113ebf108621dc9aa0ba312034"
+        "sha256": "93e088c6dd620df3f18169e3641a17ec54ac0cb7433dd9258178970d20b84d88"
       },
       {
         "path": "evidence/secondary/2023-boeckeler-genai-delivery.md",
@@ -1127,7 +1127,12 @@
       {
         "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-12-implementation.md",
         "identity_mode": "content",
-        "sha256": "591d65b86f953c7badbb64bd33f6d415648e637bb2a66783b72ca3acca14b061"
+        "sha256": "b35c49d9c064aaa1e450e65d45cea4fd14764c1a9ce7a899383624a56672a327"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-12-review-1.md",
+        "identity_mode": "content",
+        "sha256": "b510b0e9b755933b53d4ea37c6b57b81f3d0c40c21b57fc79f121b0971d232c1"
       },
       {
         "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-4-implementation.md",
@@ -3346,7 +3351,7 @@
       "evidence_review": "Reviewed brief",
       "integration_audit": "In progress",
       "last_verified": "—",
-      "can_support": "Difference-in-differences across 310 product categories scored by a language model for exposure to AI coding, Product Hunt first-time launches 2021Q1 to 2024Q4 (41,487 ventures; 33,155 in venture-level models): after 2022Q4 exposed categories have more launches (coefficient 0.205 on the log count, which the paper gives as 21%), a share of software-experienced founders higher by 5.1 percentage points (the 2021 pre-period coefficient is of similar size and not significant), one-year survival lower by 3.5 and 5.8 percentage points for partial and full exposure (3.1, not significant, and 5.1 with venture controls), and more venture financing among one-year survivors, confined to ventures with a software-experienced founder; no venture's use of AI tools is observed, other generative AI tools spread from the same quarter, survival is a website-traffic threshold and financing is analysed only among survivors; same platform as P-2026-23, so the two are not independent observations of entry; market entry, not selection of work inside organisations",
+      "can_support": "Difference-in-differences across 310 product categories scored by a language model for exposure to AI coding, Product Hunt first-time launches 2021Q1 to 2024Q4 (41,487 ventures; 33,155 in venture-level models): after 2022Q4 exposed categories have more launches (coefficient 0.205 on the log count, which the paper gives as 21%), a share of software-experienced founders higher by 5.1 percentage points (the 2021 pre-period coefficient is of similar size and not significant), one-year survival lower by 3.5 and 5.8 percentage points for partial and full exposure (3.1, not significant, and 5.1 with venture controls; the 2021 survival coefficient has the same sign and about half the size, not significant), and more venture financing among one-year survivors, concentrated among ventures with a software-experienced founder (not significant without one in the main table; significant under full exposure without one in one robustness table); no venture's use of AI tools is observed, other generative AI tools spread from the same quarter, survival is a website-traffic threshold and financing is analysed only among survivors; same platform as P-2026-23, so the two are not independent observations of entry; market entry, not selection of work inside organisations",
       "current_use": "`REFERENCES.md`",
       "brief_path": "evidence/primary/2025-cao-ai-coding-digital-entrepreneurship.md"
     },
@@ -3357,7 +3362,7 @@
       "evidence_review": "Reviewed brief",
       "integration_audit": "In progress",
       "last_verified": "—",
-      "can_support": "Difference-in-differences between 1,187 matched pairs of Python packages (language supported by GitHub Copilot) and R packages (not supported), quarterly commits October 2019 to late 2022: 6.8, 5.5 and 4.9 more commits per package and quarter by three estimators (39.6%, 31.9% and 28.4% of the pre-launch mean); a within-Python comparison with 2016 to 2018 gives 4.6, 4.3 and 3.4 (27.1%, 25.3%, 20.1%); commits of both reported types rise under two classifications (adds a function or not; code development or maintenance by a language model reading commit messages, 79.5% agreement with human annotators), and the rise in counts is significantly larger for the routine type; in logarithms the routine type rises more for Python against R (0.397 against 0.186; 0.259 against 0.191) and the coefficients are close for Rust against Haskell (0.099 against 0.094; 0.114 against 0.093), with no test of the logarithmic difference reported; estimates by type are less precise in the within-Python design; use of Copilot is not observed, exposure is the package's language, and value, correctness and reasons for a commit are not measured; open-source packages before chat assistants and agents",
+      "can_support": "Difference-in-differences between 1,187 matched pairs of Python packages (language supported by GitHub Copilot) and R packages (not supported), quarterly commits October 2019 to late 2022: 6.8, 5.5 and 4.9 more commits per package and quarter by three estimators (39.55%, 31.89% and 28.40% of the pre-launch mean, as printed); a within-Python comparison with 2016 to 2018 gives 4.6, 4.3 and 3.4 (27.13%, 25.31%, 20.07%); commits of both reported types rise under two classifications (adds a function or not; code development or maintenance by a language model reading commit messages, 79.5% agreement with human annotators), and the rise in counts is larger for the routine type, significantly so in the two-way fixed-effects triple-difference tests for both language pairs (not tested for the synthetic estimator or the within-Python design); in logarithms the routine type rises more for Python against R (0.397 against 0.186 by the function classification; 0.259 against 0.191 by the message classification, with overlapping intervals) and the coefficients are close for Rust against Haskell (0.099 against 0.094; 0.114 against 0.093), with no test of the logarithmic difference reported; estimates by type are less precise in the within-Python design; the cross-language event study shows pre-launch estimates rising towards the launch, each within its 99% interval; four major concerns including measurement, since the function rule has no reported check; use of Copilot is not observed, exposure is the package's language, and value, correctness and reasons for a commit are not measured; open-source packages before chat assistants and agents",
       "current_use": "`REFERENCES.md`",
       "brief_path": "evidence/primary/2024-yeverechyahu-copilot-open-source-innovation.md"
     },
@@ -5227,6 +5232,13 @@
     {
       "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-12-implementation.md",
       "title": "Issue #147, C2 intake batch 12 — Flow A implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-12-review-1.md",
+      "title": "Issue #147, C2 intake batch 12: independent review 1",
       "instructions": [
         "AGENTS.md"
       ]
