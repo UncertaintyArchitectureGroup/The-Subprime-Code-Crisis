@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "8c8640067da75a26f5d5944bef4977549ee252f1ee70d4c7e4546a1cabfb3934",
+    "digest": "a052c974904e157a6d753ec41285dfbfbd13e0558b4e7f838008acbb823853fa",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -157,7 +157,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "c23aac6f7e78c370a1ebbea4ca5af6dc37048cf42bdc96d4ac9bc71dab27e61d"
+        "sha256": "6aacce661d3cf3bb261d5cb578122bca502d85546717da13fb79d5fe3ac658c2"
       },
       {
         "path": "CITATION.cff",
@@ -893,6 +893,31 @@
         "path": "governance/reviews/issue-146-2026-11-30-final-verification-review.md",
         "identity_mode": "content",
         "sha256": "83bca3b575b6ecd6781fcdcb130186a97bc4981c6f8fcd4726e093169060fd3d"
+      },
+      {
+        "path": "governance/reviews/issue-146-2026-12-12-narrowed-hypotheses-corrections-2.md",
+        "identity_mode": "content",
+        "sha256": "5cc5bb65110ea698e2a68cd3d04df398d0670889ddc049223b916190152921c0"
+      },
+      {
+        "path": "governance/reviews/issue-146-2026-12-12-narrowed-hypotheses-review-1.md",
+        "identity_mode": "content",
+        "sha256": "5e61ac21e7567d20d7b372295b2daf5cd98ff281c630fa7360c61aec51ef2e82"
+      },
+      {
+        "path": "governance/reviews/issue-146-2026-12-12-narrowed-hypotheses-review-2.md",
+        "identity_mode": "content",
+        "sha256": "a48cbbe285a8c0f230c896a5991b737c950a7cf28032b1bcb2e4055f0017a453"
+      },
+      {
+        "path": "governance/reviews/issue-146-2026-12-12-narrowed-hypotheses-review-3.md",
+        "identity_mode": "content",
+        "sha256": "a3ebb031b1f8a0d0110baa0d1a088613ee82243d4a35b41980d64ae117c072e5"
+      },
+      {
+        "path": "governance/reviews/issue-146-2026-12-12-narrowed-hypotheses-review-4.md",
+        "identity_mode": "content",
+        "sha256": "d1cc9c0ebd59e081e60368194bd717b00a6395d3ae56392fc97dda4ddda0e241"
       },
       {
         "path": "governance/reviews/issue-147-2026-12-01-c2-candidates.json",
@@ -1655,6 +1680,11 @@
         "sha256": "f9afff0081eb37d764fa4bf111cf04959805782fc65be0f7af9cd0c19c69f331"
       },
       {
+        "path": "governance/work-records/2026-12-12-issue-146-narrowed-c1-hypotheses.toml",
+        "identity_mode": "content",
+        "sha256": "fc3a14f2e0f471f83b6cf26e17612b1d0d0775ae0bd7109f15f5249bc833ae3d"
+      },
+      {
         "path": "governance/work-records/2026-12-14-issue-181-derived-verdicts.toml",
         "identity_mode": "content",
         "sha256": "e04808e03886cdc4a8c30fd1015e393106537169e9f6240634a28edf665e441c"
@@ -1722,7 +1752,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "5c0a0751ea4440d71dd48e9a9d6139e5f7fbc1e24a400221d2fe6f081de5acd2"
+        "sha256": "e238668ddc0728c13dcd208b2dc736fb11d53b01e22173104faf4ea89fc1a72d"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -4305,6 +4335,41 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-146-2026-12-12-narrowed-hypotheses-corrections-2.md",
+      "title": "Issue #146 — narrowed C1 hypotheses: correction round 2",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-146-2026-12-12-narrowed-hypotheses-review-1.md",
+      "title": "Issue #146 — narrowed C1 hypotheses: independent review 1",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-146-2026-12-12-narrowed-hypotheses-review-2.md",
+      "title": "Issue #146 — narrowed C1 hypotheses: independent review 2",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-146-2026-12-12-narrowed-hypotheses-review-3.md",
+      "title": "Issue #146 — narrowed C1 hypotheses: independent review 3",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-146-2026-12-12-narrowed-hypotheses-review-4.md",
+      "title": "Issue #146 — narrowed C1 hypotheses: independent review 4 (delta only)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-147-2026-12-01-c2-candidates.json",
       "title": "governance/reviews/issue-147-2026-12-01-c2-candidates.json",
       "instructions": [
@@ -5364,6 +5429,13 @@
     {
       "path": "governance/work-records/2026-12-01-issue-147-c2-discovery.toml",
       "title": "governance/work-records/2026-12-01-issue-147-c2-discovery.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-12-issue-146-narrowed-c1-hypotheses.toml",
+      "title": "governance/work-records/2026-12-12-issue-146-narrowed-c1-hypotheses.toml",
       "instructions": [
         "AGENTS.md"
       ]
