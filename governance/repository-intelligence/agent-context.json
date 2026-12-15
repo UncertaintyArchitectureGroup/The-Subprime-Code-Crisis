@@ -17,12 +17,12 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "058e29fb4537415ddde86efba3a6eda330b4af50a0a68926e1a70d382b33f24f",
+    "digest": "8c8640067da75a26f5d5944bef4977549ee252f1ee70d4c7e4546a1cabfb3934",
     "inputs": [
       {
         "path": ".claude/README.md",
         "identity_mode": "content",
-        "sha256": "5f1bfa77ae3c79065860dcd99e8a50bd87b8664e704294acf60b5199d445e041"
+        "sha256": "326fe9bb4eb6d4e26f8d0405d619e2ccda9ef93110780f4742def98a6091c4ca"
       },
       {
         "path": ".claude/agents/decision-digest.md",
@@ -42,7 +42,7 @@
       {
         "path": ".claude/agents/hypothesis-steward.md",
         "identity_mode": "content",
-        "sha256": "2323be7654875ffbdaec153d49c95fb2a2d356a3809cc352fb1e76823d717715"
+        "sha256": "bdb2d65dd98ccbb29807624ee7322b5d5cfa810fc7ffb507b8951f3da5b051d7"
       },
       {
         "path": ".claude/agents/independent-reviewer.md",
@@ -1097,7 +1097,7 @@
       {
         "path": "governance/reviews/issue-181-2026-12-14-harness-files-review-1.md",
         "identity_mode": "content",
-        "sha256": "6bb2929d1f32feb3dccbb30b2501c8b8f5c105d06ede835e82ddbe34e9d30933"
+        "sha256": "7eae3bff0483130d24906ec965712af61e28ef6c81f87e196156cf41bf7a5eef"
       },
       {
         "path": "governance/reviews/issue-181-2026-12-14-harness-rules-review-1.md",
@@ -1747,7 +1747,7 @@
       {
         "path": "research/workflow.yaml",
         "identity_mode": "content",
-        "sha256": "bdaf798dd2bf0934c5fa4750d9cd524fca4c24344e75640a75f16b461a73a27a"
+        "sha256": "0d7b5713125cbbe72660e5ae0b87b64afc091ae30096e3282902346519fa1061"
       },
       {
         "path": "tests/.gitignore",
