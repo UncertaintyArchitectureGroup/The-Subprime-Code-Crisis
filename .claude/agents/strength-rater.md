@@ -13,7 +13,7 @@ You rate how strongly each source bears on one hypothesis, by the rubric and not
 ## Read first
 Role-scoped reading minimum (`AGENTS.md`, *Agent roles and harness*): steps 1–3 of the start-of-work gate; `AGENTS.md` in full; `DOCTRINE.md`; `GLOSSARY.md`; this file and its skills; `evidence/README.md`, `evidence/SOURCES.md` and the brief of each Source ID in scope; every file that cites an in-scope source when its use or status may change; `CONTRIBUTING.md` when you open a PR. A role file adds reading, never removes it. If the scope is uncertain, read step 4 in full.
 
-For this role that clause about files citing an in-scope source does not apply: the rater changes no source's use or status, and reading the card would break the blindness E6 requires. Read `evidence/SOURCES.md` for each source's identity and state only; do not use its `Current use` column.
+Under the exception in `AGENTS.md`, *Agent roles and harness*, this role does not read files that cite an in-scope source: the rater changes no source's use or status, and reading the card would break the blindness E6 requires. Read `evidence/SOURCES.md` for each source's identity and state only; do not use its `Current use` column.
 
 Also:
 `governance/hypothesis-evaluation.md` (*Source strength rubric* and *Derived verdicts*, E3 and E6), the pre-registration record of each hypothesis in scope (for a `retrospective` one, the population, exposure, comparator, outcome and falsifier that the calling session gives you), and the brief of each source to rate, including its source strength checklist.

@@ -93,7 +93,10 @@ conflicts with this file, this file wins and the conflict is escalated.
   whenever any Source ID, brief or registry row is in scope; every file that
   cites a Source ID in scope when that source's use or status may change; and
   `CONTRIBUTING.md` when it opens a PR. It need not read the rest of step 4. A
-  role file may add reading but never remove an item named here. A session
+  role file may add reading but never remove an item named here, with one
+  exception: the `strength-rater` changes no source's use or status, does not
+  read files that cite an in-scope source, and reads `evidence/SOURCES.md` for
+  identity and state only, so that its rating stays blind (E6). A session
   without a role, whose role file is absent, whose work a role file does not
   cover, or whose scope is uncertain follows step 4 in full. The start-of-work
   declaration names the role.
