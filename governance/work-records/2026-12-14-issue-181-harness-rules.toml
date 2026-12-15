@@ -1,0 +1,18 @@
+record_version = 1
+title = "Issue #181: agent roles, role-scoped reading and record-only merges"
+primary_flow = "Approved governance change procedure (#181, phase 1 canonical rules)"
+human_decision = "On 2026-12-14 the maintainer approved the #181 plan (\"1. Так 2. Так 3. Так 4. Так. Роби.\"): proposal issue, derived verdicts and stricter triangulation, per-hypothesis cards, and auto-merge for record-only PRs; recorded in #181. On 2026-12-15 the maintainer explicitly approved role-scoped reading for agent roles (decision card answer \"Так, затверджую\"), recorded in #181."
+# Independent review 1 (clean session, claude-sonnet-5-5): Corrections required; corrections applied in cc1a299.
+# Repeat review (clean session, claude-sonnet-5-5): Confirmed. Record: governance/reviews/issue-181-2026-12-14-harness-rules-review-1.md
+independent_review = "Confirmed"
+
+[changelog]
+decision = "Updated"
+reason = "Records the new canonical rules for agent roles, role-scoped reading, reviewer models and record-only merges."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "report"]
+
+[synchronization.non_applicable]
+contributor-guidance = "CONTRIBUTING.md mechanics are unchanged; the role rules apply to agent sessions and are stated in AGENTS.md."
+report = "Only the classifier pattern for future research/hypotheses cards changes; no report text changed."
