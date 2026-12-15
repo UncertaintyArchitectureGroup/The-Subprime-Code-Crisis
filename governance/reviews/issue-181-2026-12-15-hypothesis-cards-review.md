@@ -12,4 +12,8 @@ Confirmed by the reviewer: the built register differs from main's only by the ge
 4. CRLF is normalised silently. Documented.
 5. The decision-digest role now points to `status`; "byte-for-byte … apart from" reworded.
 
-Corrections applied, not reviewed again.
+Corrections applied.
+
+## Review 2: Confirmed
+
+All five fixes verified; the built register still differs from main's only by the generated-file comment; 283 tests, validator, register check, RI and gate pass. Minor notes: the work record said "5 minor" (corrected to 4); the fence toggle does not match fence type or length, which no real file exercises.

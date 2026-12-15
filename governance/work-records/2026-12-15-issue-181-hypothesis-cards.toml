@@ -2,9 +2,10 @@ record_version = 1
 title = "Issue #181: hypothesis register split into per-hypothesis cards"
 primary_flow = "Approved governance change procedure (#181 item 3: per-hypothesis cards); text moved without change; no source state changes"
 human_decision = "On 2026-12-14 the maintainer approved the #181 plan, including item 3, splitting the register into per-hypothesis cards (\"1. Так 2. Так 3. Так 4. Так. Роби.\"), recorded in #181."
-# Independent review (clean session, claude-sonnet-5-5): Corrections required (1 material: the planned per-folder pre-registration was not addressed; 5 minor); corrections applied, not reviewed again.
+# Independent review (clean session, claude-sonnet-5-5): Corrections required (1 material: the planned per-folder pre-registration was not addressed; 4 minor); corrections applied.
+# Repeat review (clean session, claude-sonnet-5-5): Confirmed (two minor notes: this count, and the fence toggle does not match fence types; no real file is affected).
 # Record: governance/reviews/issue-181-2026-12-15-hypothesis-cards-review.md
-independent_review = "Corrections required"
+independent_review = "Confirmed"
 
 [changelog]
 decision = "Updated"
