@@ -1,0 +1,21 @@
+record_version = 1
+title = "Issue #181 pilot: C1 re-derived under derived verdicts"
+primary_flow = "Approved governance change procedure (#181 pilot: re-derivation of existing matrices under derived verdicts); no source state changes"
+human_decision = "On 2026-12-14 the maintainer approved the #181 plan, including the C1 pilot. On 2026-12-15 the maintainer chose to accept both derived verdicts (REV-2 tested AI review aids to Open; TST-2 to Provisional support), answering \"Прийняти обидва похідні\" on a decision card."
+# Independent review (clean session, claude-sonnet-5-5): Corrections required (1 material: stale RI; 3 non-material); corrections applied, not reviewed again.
+# Codex review on the PR: two findings (post hoc marking, grading of REV-2 specified combination), corrections applied, not reviewed again.
+# Record: governance/reviews/issue-181-2026-12-15-c1-rederivation.md
+independent_review = "Corrections required"
+
+[changelog]
+decision = "Updated"
+reason = "Records the re-derivation of the C1 verdicts and the two verdict changes."
+
+[synchronization]
+assessed_surfaces = ["history", "report", "contributor-guidance", "governance", "reader-navigation", "source-registry"]
+
+[synchronization.non_applicable]
+contributor-guidance = "No contributor rule changes; the method was set by #184."
+governance = "No playbook or rule changes; the pilot applies the derived verdicts merged in #184."
+reader-navigation = "Only a review record is added under governance/reviews; no navigation changes."
+source-registry = "No source is registered or changes state, and no matrix row, strength or family changes. The briefs' lists of matrix rows stay accurate."
