@@ -283,3 +283,27 @@ reviewed.
   maintainer because the host refuses automated access); matrices and
   verdicts under the derived-verdict method; one final-verification PR for
   the whole C2 intake.
+
+## Maintainer's decision and review 3 — 2026-12-15
+
+The maintainer decided on 2026-12-15, on a decision card in the project
+thread, that a third review of the corrected text should be done.
+[Independent review 3](issue-147-2026-12-15-c2-intake-batch-12-review-3.md)
+(Claude Opus 5.5, head `b25cb86`) returned **Confirmed**: review 2's
+material finding and its observations resolved, every quotation in both
+briefs verbatim, no new material finding, and six non-material observations
+on which the outcome does not depend. The front matter of both briefs and
+the work record now carry `Confirmed`. The model-diversity check is not
+provided by this review.
+
+Handling of the observations, each checked against the original; the
+changes have not been reviewed again:
+
+| Observation | Action |
+| --- | --- |
+| 1 (K22: "about half" is loose for the share) | Applied in the confounding item with the reviewer's sentence (0.044 against 0.081 and 0.059). |
+| 2 (K22: entry prior trend from Figure 1; optional) | Not applied: the author did not render Figure 1. Left for final verification. |
+| 3 (K49: Figure 5, the other two panels) | Not applied: it rests on values measured from a figure by the reviewers; the current sentence is correct per reviews 2 and 3. Left for final verification. |
+| 4 (K22: "advantage") | Applied. |
+| 5 (K22: 14,042 against 14,041) | Not accepted. The review says 14,042 does not occur in the paper; it is the number of observations in the descriptive table for surviving ventures (Table 2, Panel B), and the brief's ratio uses it. The regressions use 14,041, which the brief gives two lines later. |
+| 6 (K22: "no differential change") | Applied, with the coefficients from Appendix Table A4. |

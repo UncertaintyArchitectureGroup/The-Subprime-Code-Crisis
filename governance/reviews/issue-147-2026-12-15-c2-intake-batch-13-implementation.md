@@ -4,8 +4,10 @@ Date: 2026-12-15. Owning issue: [#147](https://github.com/UncertaintyArchitectur
 Owner plan: [#143](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/143).
 Branch `issue-147-c2-intake-batch-13`, stacked on the batch 12 branch (head
 `b25cb86`, no PR yet), which is stacked on the batch 11 branch (no PR yet).
-For both of those the second review returned `Corrections required` and the
-maintainer's decision under the round limit is pending. Below them are
+For both of those the second review returned `Corrections required`; when
+this batch was written the maintainer's decision under the round limit was
+pending, and the third reviews that the maintainer then decided on
+returned `Confirmed` (see those batches' records). Below them are
 batch 10 (draft PR #193) and batches 9 to 1 (draft PRs #192, #191, #189,
 #188, #187, #186, #185, #180 and #179, base `origin/main` `b67c94c`).
 Input: the [C2 Candidate Register](issue-147-2026-12-01-c2-candidates.json).
@@ -242,8 +244,7 @@ not provided by this review.
 
 
 - A draft PR for this batch once the branches below it have PRs.
-- The maintainer's decisions on batches 12 and 11, on which this branch is
-  stacked.
+- Merge of batches 11 and 12, on which this branch is stacked.
 - The remaining Intent candidates K48 and K62, which need PDFs from the
   maintainer because the host refuses automated access; matrices and
   verdicts under the derived-verdict method; one final-verification PR for

@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "4a8ee3263561c2a4c97e46d85cf4a367a0fcf6af621782396d515a0f13d796ea",
+    "digest": "8318c6dea725050cfa430da293c88121bd3d78f8221e20e4c0af76ee6b75a777",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -357,17 +357,17 @@
       {
         "path": "evidence/primary/2024-yeverechyahu-copilot-open-source-innovation.md",
         "identity_mode": "content",
-        "sha256": "0ea77fa52f3cfe82e30440893a617025c298a2007e2dc2f04d1f873d716bc65d"
+        "sha256": "32b4ab0539e9d2a0ad7373b97dd10e3a4c5bc4e243af37d97fb1fac3eac9de80"
       },
       {
         "path": "evidence/primary/2025-borg-echoes-of-ai-maintainability.md",
         "identity_mode": "content",
-        "sha256": "c897faa414924a0743dc099970af3b599239c35ac439725ca36be4e97b96a411"
+        "sha256": "85c72f8873349c45aff0fc0034adcff813100c17cf8f15ecc1cd07db60af599d"
       },
       {
         "path": "evidence/primary/2025-cao-ai-coding-digital-entrepreneurship.md",
         "identity_mode": "content",
-        "sha256": "8444042d1bb5bdff5736b38c9e3e1ecb4ec5678c447f27f271c4fb2dc10f4d7a"
+        "sha256": "8939805328b0fd6c89e2837c214696438d46fddea666865a9bc3701364e141b3"
       },
       {
         "path": "evidence/primary/2025-chen-agent-vs-copilot.md",
@@ -1142,7 +1142,7 @@
       {
         "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-11-implementation.md",
         "identity_mode": "content",
-        "sha256": "c5a9babd76b45a91cdcc1fa1d4af632068f41a5ee1688efd8cd44a3532386db5"
+        "sha256": "911ae1dd13fad091446d08f7dcd6e59a742218ad9b10b42505107237393f412a"
       },
       {
         "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-11-review-1.md",
@@ -1155,9 +1155,14 @@
         "sha256": "2b9d14c63074a14637e90927db18e6b95696ea753bfb5624c4c46feefc153c41"
       },
       {
+        "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-11-review-3.md",
+        "identity_mode": "content",
+        "sha256": "4eb1bfa003c034941e9467f79b553cc90d31f9e845f3d75ec479d772d1cedf1c"
+      },
+      {
         "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-12-implementation.md",
         "identity_mode": "content",
-        "sha256": "65fc942082506db50f447f225bcb426d30f469debe8593ad31324a7c2a95155c"
+        "sha256": "6ccf963f42dce24003d8abca20bf243525b48133feebfa7c8db1c90245e2e280"
       },
       {
         "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-12-review-1.md",
@@ -1170,9 +1175,14 @@
         "sha256": "878d404e0eb5f2c454cb80208833bb44d6e3872fc56485d9d103baf0f3d9f55a"
       },
       {
+        "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-12-review-3.md",
+        "identity_mode": "content",
+        "sha256": "2f8b31c047bbbad25b8281235ad78b840aab7f5745a37376670d1642547bc99a"
+      },
+      {
         "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-13-implementation.md",
         "identity_mode": "content",
-        "sha256": "62e9e94e4212c6e12e3524c8ece9e55fb1c254198efd109f8de3afb5714f41cb"
+        "sha256": "9cd417034e61ba10343886c30d3e5d1d172eaf9f5a721059c7b20bcf8bcbaced"
       },
       {
         "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-13-review-1.md",
@@ -2042,12 +2052,12 @@
       {
         "path": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-11.toml",
         "identity_mode": "content",
-        "sha256": "8cea514a4b2da5af059a2cdc27c7335bfa7a967c7e57b5ef8c19b3b8dcfe6657"
+        "sha256": "b1ba8bd65d9f87f7c0c1477689ea63da3984fe2202b36b49c9c6c4515f712682"
       },
       {
         "path": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-12.toml",
         "identity_mode": "content",
-        "sha256": "951fc141ad26ce2758192c1a4a9a72e76097d0abd455ca5c2188d16e52bb229a"
+        "sha256": "8b4fe2c83165ff6859e06c9d1e0eebc8647e28352f611dc6872c8073726289f1"
       },
       {
         "path": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-13.toml",
@@ -5353,6 +5363,13 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-11-review-3.md",
+      "title": "Issue #147, C2 intake batch 11 — independent review 3",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-12-implementation.md",
       "title": "Issue #147, C2 intake batch 12 — Flow A implementation record",
       "instructions": [
@@ -5369,6 +5386,13 @@
     {
       "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-12-review-2.md",
       "title": "Issue #147, C2 intake batch 12: independent review 2",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-12-review-3.md",
+      "title": "Issue #147, C2 intake batch 12 — independent review 3",
       "instructions": [
         "AGENTS.md"
       ]
