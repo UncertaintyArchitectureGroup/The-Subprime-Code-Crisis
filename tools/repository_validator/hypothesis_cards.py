@@ -42,11 +42,14 @@ def _expand(source: Path, rel: str, used: list[str], stack: tuple[str, ...]) -> 
             raise RegisterError(f"{rel} must end with a newline")
         text = text[:-1]
     out: list[str] = []
+    fenced = False
     for line in text.split("\n"):
-        match = _INCLUDE.match(line)
+        if line.lstrip().startswith(("```", "~~~")):
+            fenced = not fenced
+        match = None if fenced else _INCLUDE.match(line)
         if match:
             out.append(_expand(source, match.group(1), used, stack + (rel,)))
-        elif "<!-- include:" in line:
+        elif "<!-- include:" in line and not fenced:
             raise RegisterError(f"malformed include line in {rel}: {line}")
         else:
             out.append(line)
@@ -97,6 +100,14 @@ def read_state(folder: Path) -> dict:
         raise RegisterError(f"{folder.name}/state.toml: stage must be one of {', '.join(STAGES)}")
     if state.get("cluster", "") not in ("", "C1", "C2", "C3", "C4"):
         raise RegisterError(f"{folder.name}/state.toml: cluster must be C1-C4 or empty")
+    expected_kind = (
+        "premise" if state["id"].startswith("H0-")
+        else "alternative" if state["id"].startswith("ALT-")
+        else "node" if (folder / "statement.md").is_file()
+        else "cross-cutting"
+    )
+    if state["kind"] != expected_kind:
+        raise RegisterError(f"{folder.name}/state.toml: kind must be {expected_kind} for this folder")
     text_files = {p.name for p in folder.glob("*.md")}
     if not ({"statement.md", "card.md"} & text_files):
         raise RegisterError(f"{folder.name}: needs statement.md or card.md")
@@ -137,6 +148,9 @@ def register_issues(root: Path) -> list[tuple[str, str, str]]:
         for folder in hypothesis_dirs(root):
             read_state(folder)
         text = build_text(root)
+        for folder in hypothesis_dirs(root):
+            if not re.search(rf"(?<![A-Z0-9-]){re.escape(folder.name)}(?![0-9])", text):
+                raise RegisterError(f"{folder.name} does not appear in the built register")
     except RegisterError as error:
         return [(str(SOURCE_DIR), "hypothesis-cards", str(error))]
     target = root / REGISTER

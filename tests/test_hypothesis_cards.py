@@ -92,6 +92,26 @@ class BuildTest(FixtureMixin, unittest.TestCase):
                     hc.build_text(root)
 
 
+class FenceAndPresenceTest(FixtureMixin, unittest.TestCase):
+    def test_include_inside_fence_is_text(self) -> None:
+        fenced = "```\n<!-- include: COD-1/statement.md -->\n```\n"
+        root = self.make({**BASE, "research/hypotheses/register.md": BASE["research/hypotheses/register.md"] + fenced})
+        self.assertTrue(hc.build_text(root).endswith(fenced))
+
+    def test_id_must_appear_in_register(self) -> None:
+        files = {
+            **BASE,
+            "research/hypotheses/COD-1/statement.md": "**Something else.**\n",
+            "research/hypotheses/COD-1/matrix-main.md": "No label here.\n",
+        }
+        files["report/appendices/mechanism-hypotheses.md"] = ""
+        root = self.make(files)
+        (root / "report/appendices/mechanism-hypotheses.md").write_text(hc.build_text(root), encoding="utf-8")
+        issues = hc.register_issues(root)
+        self.assertEqual([code for _, code, _ in issues], ["hypothesis-cards"])
+        self.assertIn("does not appear", issues[0][2])
+
+
 class StateTest(FixtureMixin, unittest.TestCase):
     def check(self, state: str, expected: str) -> None:
         root = self.make({**BASE, "research/hypotheses/COD-1/state.toml": state})
@@ -102,6 +122,7 @@ class StateTest(FixtureMixin, unittest.TestCase):
         good = STATE.format(id="COD-1")
         self.check(good.replace('stage = "not-recorded"', 'stage = "done"'), "stage must be one of")
         self.check(good.replace('kind = "node"', 'kind = "other"'), "kind must be one of")
+        self.check(good.replace('kind = "node"', 'kind = "premise"'), "kind must be node")
         self.check(good.replace('id = "COD-1"', 'id = "COD-2"'), "id is COD-2")
         self.check(good.replace('blocked_on = ""\n', ""), "missing key blocked_on")
         self.check(good + "verdict = \"Open\"\n", "unknown key verdict")

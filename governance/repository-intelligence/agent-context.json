@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "9bf5e36a32f9467289feba4b18ad4e68e06b1ec3f35ebf2d64cf77fb7103c4ce",
+    "digest": "51a4b88bc47dbc86be4dc318bda6d0b0f2e5eb6a16b980855189371171bc4fad",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -27,7 +27,7 @@
       {
         "path": ".claude/agents/decision-digest.md",
         "identity_mode": "content",
-        "sha256": "4c782146a12ab15d540a93c13c3ac8ae1ab4b58606dae578a57dd28ea08eb14f"
+        "sha256": "0a4d56b008e335d3b415bbf91974256e8af35f78c6f058ee21019d6b385ca636"
       },
       {
         "path": ".claude/agents/evidence-scout.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "feb2afa027dba19e34186f77643d2326b4b0ae0af4febff9dfedeaf49696141c"
+        "sha256": "3054d3717887afb2d9cc77ac9d804886079ccfc64f18f22daa1d5d5ee5162c58"
       },
       {
         "path": "CITATION.cff",
@@ -1140,6 +1140,11 @@
         "sha256": "fa9410bda989bfebcee0f2d8cb9f649e5cbdeab2b87183e368e3a70e7c74e2af"
       },
       {
+        "path": "governance/reviews/issue-181-2026-12-15-hypothesis-cards-review.md",
+        "identity_mode": "content",
+        "sha256": "ffddd47621235a12ddb73425a874c5bb1e2d16b625bbdc5336cac6c0af66a959"
+      },
+      {
         "path": "governance/reviews/issue-181-2026-12-15-phase3-review.md",
         "identity_mode": "content",
         "sha256": "5a55d7cec675655f8b2b6991c6d4a6d7a9754312669659c2193cee977f407208"
@@ -1722,7 +1727,7 @@
       {
         "path": "governance/work-records/2026-12-15-issue-181-hypothesis-cards.toml",
         "identity_mode": "content",
-        "sha256": "8a5cdd1b8ffea59342d4f5bcc3adaf23ac2932da83b35d57950685521835167e"
+        "sha256": "d6ef28a22a4a578e1bdcfef2063504613f370767888b98f70b39357967150bac"
       },
       {
         "path": "governance/work-records/2026-12-15-issue-181-phase3-rating-and-claim-check.toml",
@@ -2117,7 +2122,7 @@
       {
         "path": "research/hypotheses/README.md",
         "identity_mode": "content",
-        "sha256": "0fc1eced4c3fd71f8bff3caa0c741ab70c4ef115b82d70d90b8d9b06b4241c83"
+        "sha256": "532ae3a5dc16c9401a15ed935137f1b7ae69583241901889084ebaeeb7ffa52c"
       },
       {
         "path": "research/hypotheses/REQ-1/state.toml",
@@ -2357,7 +2362,7 @@
       {
         "path": "tests/test_hypothesis_cards.py",
         "identity_mode": "content",
-        "sha256": "7138bcd30f52c56d82146ab0f38c8602e0f6a2a16ec4723491c41692d346f865"
+        "sha256": "5e2e083ddd6efe1bc4fae910c58006560137c7df0abfd2eb7ba2c9dac1779b72"
       },
       {
         "path": "tests/test_merge_tree_check.py",
@@ -2487,7 +2492,7 @@
       {
         "path": "tools/repository_validator/hypothesis_cards.py",
         "identity_mode": "content",
-        "sha256": "e62d55c0e3fd91402340a2361c23d2f4d444141d7c7b2d946d6bc8b82b851241"
+        "sha256": "17065bfc879dd007741c35e93c3c44dd4e1a672addb491644ff8778b26b7d0ff"
       },
       {
         "path": "tools/repository_validator/markdown.py",
@@ -5228,6 +5233,13 @@
     {
       "path": "governance/reviews/issue-181-2026-12-15-c1-rederivation.md",
       "title": "Issue #181 — C1 re-derivation pilot under derived verdicts",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-181-2026-12-15-hypothesis-cards-review.md",
+      "title": "Issue #181 item 3: hypothesis cards, independent review record",
       "instructions": [
         "AGENTS.md"
       ]
