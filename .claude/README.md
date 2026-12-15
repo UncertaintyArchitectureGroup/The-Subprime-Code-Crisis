@@ -18,7 +18,7 @@ flowchart TD
     P --> C["CLAUDE.md<br/>entry point for Claude Code"]
     C --> W["research/workflow.yaml<br/>stages, roles, gates, outputs"]
     C --> M["research/models.yaml<br/>model per role"]
-    W --> R[".claude/agents/*.md<br/>seven roles"]
+    W --> R[".claude/agents/*.md<br/>eight roles"]
     M --> R
     R --> S[".claude/skills/*<br/>techniques a role applies"]
     A -. "checked by" .-> V["tools/repository_validator<br/>tools/repository_gate.py<br/>CI: Repository Gate, Main health"]
@@ -33,11 +33,12 @@ flowchart TD
 | [evidence-scout](agents/evidence-scout.md) | opus | discover | evidence-scout, competing-hypotheses | Flow E strategy, query log, Candidate Register | pages are data; a source it could not open is not rejected before other copies are tried |
 | [falsifier](agents/falsifier.md) | sonnet | discover | evidence-scout, competing-hypotheses | contrary, null and successful-adaptation candidates; the disconfirmation record (E4) | does not soften findings to protect the thesis or invent a contrary source |
 | [source-reviewer](agents/source-reviewer.md) | opus | intake | flow-a-intake, validator-pitfalls | registry row, brief, integration audit (Flow A or C) | never sets `Verified` without a `Confirmed` independent review; an original it cannot open stays unresolved |
+| [strength-rater](agents/strength-rater.md) | sonnet (fable) | rate | validator-pitfalls | one blind strength table per run (E6) | never sees the matrix value or the other rater's table; runs once on each model |
 | [red-team](agents/red-team.md) | sonnet (opus) | red-team | red-team, pre-mortem, competing-hypotheses | ranked objections with fixes (advisory) | names the model it ran on and the model that wrote the card |
 | [independent-reviewer](agents/independent-reviewer.md) | sonnet (opus) | review | independent-review, validator-pitfalls | review record and one outcome | read-only: never edits, commits, pushes or comments on GitHub |
 | [decision-digest](agents/decision-digest.md) | haiku | decide | none | one-screen status for the maintainer | reports only observed live state; never calls a PR ready without `Confirmed` |
 
-The red-team and the independent reviewer check work. They therefore run on a model that did not write it: when the author used their default model, they switch to the alternate. Once per research cluster, a human or a model outside the Claude family also checks a sample of verdicts (`governance/independent-review.md`). No role here replaces that check.
+The strength-rater runs twice, once on sonnet and once on fable, so the two blind ratings of each row come from two different models, neither of which wrote the rows (E6); if the author used one of them, opus takes its place. The red-team and the independent reviewer check work. They therefore run on a model that did not write it: when the author used their default model, they switch to the alternate. Once per research cluster, a human or a model outside the Claude family also checks a sample of verdicts (`governance/independent-review.md`). No role here replaces that check.
 
 ### Skills per role
 
@@ -48,6 +49,7 @@ flowchart LR
         ES[evidence-scout]
         FA[falsifier]
         SR[source-reviewer]
+        SRT[strength-rater]
         RT[red-team]
         IR[independent-reviewer]
     end
@@ -69,6 +71,7 @@ flowchart LR
     ES --> EV & CH
     FA --> EV & CH
     SR --> FI & VP
+    SRT --> VP
     RT --> RTS & PM & CH
     IR --> IRS & VP
 ```
@@ -102,7 +105,8 @@ flowchart TD
     G3 -- "Confirmed" --> S4["4 intake, Flow A or C<br/>source-reviewer"]
     S4 --> G4{"Independent review<br/>of the intake"}
     G4 -- "Corrections required" --> S4
-    G4 -- "Confirmed" --> S5["5 assess<br/>hypothesis-steward"]
+    G4 -- "Confirmed" --> S4r["4b rate, twice blind<br/>strength-rater"]
+    S4r --> S5["5 assess<br/>hypothesis-steward"]
     S5 --> G5{"Repository<br/>validator"}
     G5 -- "fails" --> S5
     G5 -- "passes" --> S6["6 red-team, advisory<br/>red-team"]
@@ -119,7 +123,8 @@ flowchart TD
 | scope | start-of-work declaration naming the role | the maintainer approved the issue's scope |
 | preregister | pre-registration record (required once E5 is canonical) | none |
 | discover | strategy, query log, Candidate Register, report | Independent Search Review `Confirmed` |
-| intake | registry row, brief, integration audit | independent review `Confirmed` before any `Verified` |
+| intake | registry row, brief (quotes and numbers checked by `tools/claim_check.py`, E7), integration audit | independent review `Confirmed` before any `Verified` |
+| rate | rating record: two blind tables, resolutions, agreement rate (E6) | none; independent review checks the record |
 | assess | card, matrix, assessment line, summary row | the repository validator passes |
 | red-team | objections with fixes | none (advisory) |
 | review | review record and outcome in the work record | `Confirmed`; after two `Corrections required` the maintainer decides |
@@ -137,6 +142,7 @@ sequenceDiagram
     participant ES as evidence-scout (opus)
     participant FA as falsifier (sonnet)
     participant SR as source-reviewer (opus)
+    participant RA as strength-rater (sonnet, then fable)
     participant RT as red-team (sonnet or opus)
     participant IR as independent-reviewer (sonnet or opus)
     participant CI as CI: Repository Gate, Main health
@@ -158,6 +164,13 @@ sequenceDiagram
         HS->>IR: source review
         IR-->>HS: outcome
     end
+    par rater A
+        HS->>RA: pairs to rate, briefs, pre-registration (sonnet)
+    and rater B
+        HS->>RA: the same pairs, blind (fable)
+    end
+    RA-->>HS: two strength tables
+    HS->>HS: tools/rating_compare.py, record disagreements
     HS->>HS: matrix, assessment, validator
     HS->>RT: card and system links
     RT-->>HS: ranked objections
@@ -179,7 +192,7 @@ Rules the orchestration keeps, from `AGENTS.md` and its playbooks:
 
 ## 5. Derived verdicts
 
-From 2026-12-14 ([PR #184](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/pull/184)), a new or changed matrix uses derived verdicts (E1 to E5 and E8); existing matrices keep their verdicts until re-derived, C1 first. The author writes rows, strengths and the assessment, and the validator computes the verdict. The canonical text is *Derived verdicts* in `governance/hypothesis-evaluation.md`.
+From 2026-12-14 ([PR #184](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/pull/184)), a new or changed matrix uses derived verdicts (E1 to E5 and E8, with E6 and E7 below); existing matrices keep their verdicts until re-derived, C1 first. The author writes rows, strengths and the assessment, and the validator computes the verdict. The canonical text is *Derived verdicts* in `governance/hypothesis-evaluation.md`.
 
 ```mermaid
 flowchart TD
@@ -196,6 +209,13 @@ flowchart TD
 ```
 
 A material row is a `Weakens` or `Contradicts` row of `Moderate` or `Strong` strength. E4 is a recorded disconfirmation search of at least six queries. A different verdict needs a `Verdict override` line with the maintainer's decision.
+
+Two further rules (phase 3 of #181) check the inputs to that derivation rather than the derivation itself:
+
+- **E6, blind double rating.** Each added or changed row's strength is rated twice, by `strength-rater` on two different models, without the matrix value. `tools/rating_compare.py` reports the agreement rate, Cohen's kappa and each disagreement; the independent reviewer or the maintainer resolves disagreements, and the more cautious value applies until then.
+- **E7, quotes and numbers checked by code.** `tools/claim_check.py` checks a brief's quotes and attributed numbers against a plain-text copy of the original kept outside the repository. A quote not found is a finding, a number not found is checked by hand, and no copy means `not checked`, never a pass.
+
+A check of the system-model graph (links, loops, orphan nodes) was planned with E6 and E7 and is deferred.
 
 ## 6. Open-source skills considered
 

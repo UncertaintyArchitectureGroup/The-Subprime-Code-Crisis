@@ -525,8 +525,9 @@ strength until their owning cluster next assesses that hypothesis.
 
 A matrix opts in by ending its assessment line with `· derived: yes` (#181). For
 such a matrix the verdict follows from its rows, its assessment line and the record
-lines below, under rules E1–E5 and E8; the author writes rows, strengths and
-rationale, and the validator computes the verdict. From 2026-12-14, every matrix
+lines below, under rules E1–E5 and E8 (E6 and E7 check its inputs); the author writes rows, strengths and
+rationale, and the validator computes the verdict. E6 and E7 govern how row
+strengths and the quotes behind them are checked. From 2026-12-14, every matrix
 that is added, or whose rows, assessment or verdict change, carries `derived: yes`.
 An existing matrix without it keeps the earlier rules until its owning cluster
 re-derives it; the C1 matrices are re-derived first, as the #181 pilot. Adopting
@@ -586,6 +587,33 @@ and meaningful size, the falsifier, the rivals and the expected test type
 evidence was seen before the criteria were written, as for the C1 re-derivation.
 Any change to the criteria after results were seen is named under `post hoc`, and
 the assessment then names `risk of bias` among its downgrades.
+
+**E6. Blind double rating of strength.** From the merge of this rule (#181, phase
+3), the `Strength` of every row that is added to a derived matrix, or whose source,
+fit, direction or strength changes, is rated twice against this playbook's [rubric](#source-strength-rubric), by two
+raters who see neither each other's value nor the matrix value. The `strength-rater`
+role does this, once on its default model and once on its alternate
+(`research/models.yaml`), so the two ratings come from two different models,
+neither of which authored the rows; when the author used one of them, another
+model takes its place. The raters work from the brief and the
+pre-registration record, not from the card's rationale; for a `retrospective`
+pre-registration, the calling session gives them the hypothesis's population,
+exposure, comparator, outcome and falsifier without the matrix. When the two values agree,
+that value enters the matrix. When they differ, the independent reviewer or the
+maintainer chooses one and records why; the more cautious value applies until then.
+The rating record under `governance/reviews/` (`issue-<n>-<date>-strength-rating.md`)
+holds both tables, the resolution of each disagreement and the agreement rate,
+which `python3 tools/rating_compare.py <rater A table> <rater B table>` computes;
+the rate is reported per cluster. A change to a row's rationale wording alone does not
+trigger E6. Other rows keep their strength. The validator does not check E6; independent review checks that the
+record exists and that the matrix carries the agreed or resolved values.
+
+**E7. Quotes and numbers are checked by code.** A brief's verbatim quotes and the
+numbers it attributes to the source are checked with `python3 tools/claim_check.py`
+against a plain-text copy of the original, as the
+[evidence review playbook](evidence-review.md#quotes-and-numbers-check) describes.
+A quote not found is a finding; a number not found is checked by hand; with no
+copy of the original, the result is `not checked`, never a pass.
 
 **E8. Calibrated wording.** In a card with a derived matrix, a sentence that names
 the hypothesis ID uses "shows", "demonstrates", "establishes", "proves" or

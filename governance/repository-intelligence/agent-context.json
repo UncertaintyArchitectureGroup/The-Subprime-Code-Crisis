@@ -17,12 +17,12 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "cad8f857f8e0bdf7c1c53d7afdc8b91042156dae09a81b3eb051f1c2df9a4a4c",
+    "digest": "0407db4c6f353e9d8fcfdd7ab7f3854492e941d9018e26a58af6b1d2e0d7b5bc",
     "inputs": [
       {
         "path": ".claude/README.md",
         "identity_mode": "content",
-        "sha256": "326fe9bb4eb6d4e26f8d0405d619e2ccda9ef93110780f4742def98a6091c4ca"
+        "sha256": "e6b469f871ff73210a6d9dd1670e01c303efa396f4ef64bfdfaab3b7d0829d33"
       },
       {
         "path": ".claude/agents/decision-digest.md",
@@ -60,6 +60,11 @@
         "sha256": "0bc60ae2c71416cee61f3f68522979e59b9b0a6839ded65aec7743159949d61f"
       },
       {
+        "path": ".claude/agents/strength-rater.md",
+        "identity_mode": "content",
+        "sha256": "1b64b399277482f7d8159722bc513afcadeaede90b8b94a247048af5d142a6a3"
+      },
+      {
         "path": ".claude/skills/SOURCES.md",
         "identity_mode": "content",
         "sha256": "eedf39732aa2b86eebae6827a4492e60023578abcf98bdbcadbf0e3bc8533715"
@@ -82,12 +87,12 @@
       {
         "path": ".claude/skills/flow-a-intake/SKILL.md",
         "identity_mode": "content",
-        "sha256": "883b51d48a89cdf7593f91f29867fdcf59afdbdadc70ddc0c05a007049d849e9"
+        "sha256": "9cd2a2f1c66f6ebe52099f9aa351da1d850531f84a94cccd500129e6d4edae51"
       },
       {
         "path": ".claude/skills/independent-review/SKILL.md",
         "identity_mode": "content",
-        "sha256": "0906d89330711e7f3f7b17c3bcaa8d76fb38843bfc0deaf346ceda5d71c1493a"
+        "sha256": "6dc0fd24542741bca284626c40381dc0842ffb0a3124ef044dbfc3bb1ab2a5b6"
       },
       {
         "path": ".claude/skills/pre-mortem/SKILL.md",
@@ -147,7 +152,7 @@
       {
         "path": "AGENTS.md",
         "identity_mode": "content",
-        "sha256": "bcc1d2de2334ce7e45dfc8951693e35a7fe18c1c6f58a50fe1594a2a11191bd8"
+        "sha256": "fb563f08e0842247a29b3f41581ca2f2bf23127e7dd1f393859d5b09ea4f9385"
       },
       {
         "path": "ARTIFACT_MODEL.md",
@@ -157,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "a910086c8ef16fc4d00a33bbf83cc79fcf5181d8e1b837da43f8150c24232e28"
+        "sha256": "3c340c0974b8aeb7a2b783f6a97f3115710de6cbe7b598883403dd3b59359d51"
       },
       {
         "path": "CITATION.cff",
@@ -572,17 +577,17 @@
       {
         "path": "governance/evidence-review.md",
         "identity_mode": "content",
-        "sha256": "c336147e08771a2a9f9137f7d4b3199f5ded7680b457e19eef97fe4662c245f0"
+        "sha256": "292f1f6d799d13933a3f5f94397815cc8ca76c6a549e93fcd96bfd77b9213984"
       },
       {
         "path": "governance/hypothesis-evaluation.md",
         "identity_mode": "content",
-        "sha256": "7f7486a0799827119e8132f6d2489c4b34f11c5449ea2a4afc46519eb698a44b"
+        "sha256": "426e5caf2367924399ecb4da849bd96975a972a9100f40cfda2668cd13bdb0b7"
       },
       {
         "path": "governance/independent-review.md",
         "identity_mode": "content",
-        "sha256": "d71506c3f6c33a38b611f63a90034fb4153bdeedf6e5a1373be49306b3753880"
+        "sha256": "e78ed9859b56a36408fe6705d290ce0ff919d6f31799774c9edd039b45c0c220"
       },
       {
         "path": "governance/integration-audit.md",
@@ -1133,6 +1138,11 @@
         "path": "governance/reviews/issue-181-2026-12-15-c1-rederivation.md",
         "identity_mode": "content",
         "sha256": "fa9410bda989bfebcee0f2d8cb9f649e5cbdeab2b87183e368e3a70e7c74e2af"
+      },
+      {
+        "path": "governance/reviews/issue-181-2026-12-15-phase3-review.md",
+        "identity_mode": "content",
+        "sha256": "5a55d7cec675655f8b2b6991c6d4a6d7a9754312669659c2193cee977f407208"
       },
       {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
@@ -1710,6 +1720,11 @@
         "sha256": "ac3c9fbd497a6d40256e3a66b1f4f10ffb6783342952f6a0981a7cbf90704ba1"
       },
       {
+        "path": "governance/work-records/2026-12-15-issue-181-phase3-rating-and-claim-check.toml",
+        "identity_mode": "content",
+        "sha256": "af231580f41d4b2c182488d3815c273b6c6ba48857f21679a557d058ec83fe5f"
+      },
+      {
         "path": "governance/work-records/README.md",
         "identity_mode": "content",
         "sha256": "23b6a23e11c7ef8791537c19f6d4b1161bf68208a0fdce39ace0e4168d1e3540"
@@ -1782,12 +1797,12 @@
       {
         "path": "research/models.yaml",
         "identity_mode": "content",
-        "sha256": "f42a11a238c69fda3068240b2c0a4930cef776a2c8b07a4454a240ede6b9705b"
+        "sha256": "5a1e76328562585cb239ed9e52f1903da03d436caba6eda70fe1619c06073d51"
       },
       {
         "path": "research/workflow.yaml",
         "identity_mode": "content",
-        "sha256": "0d7b5713125cbbe72660e5ae0b87b64afc091ae30096e3282902346519fa1061"
+        "sha256": "c75d35a6409a30927228d2d7e46042eeab5f6d53c8ebead0fdb7a9c5202fd848"
       },
       {
         "path": "tests/.gitignore",
@@ -1832,7 +1847,12 @@
       {
         "path": "tests/test_agent_harness.py",
         "identity_mode": "content",
-        "sha256": "0ea5a4ba03fe6a94772088b8e13070710cfcf4793d6aa43e0194d5bedb386bd8"
+        "sha256": "a631cbb0ddc1d3df0365175599d17c92244658a7e829289e2a25be5667481bb7"
+      },
+      {
+        "path": "tests/test_claim_check.py",
+        "identity_mode": "content",
+        "sha256": "e715ef432764e3295be0b26bd721926d6728830570c33a5a2bb5137484e3cffd"
       },
       {
         "path": "tests/test_evidence_state_integrity.py",
@@ -1848,6 +1868,11 @@
         "path": "tests/test_pr_governance_contract.py",
         "identity_mode": "content",
         "sha256": "3786506e40b1a09a09d1b2a3ae19241a623e62e4e16040209792b2e26d1ef370"
+      },
+      {
+        "path": "tests/test_rating_compare.py",
+        "identity_mode": "content",
+        "sha256": "2e26cd1812a7bb36e73c76ac2641da7475245fff6fa15ac23a80aa17c13e5104"
       },
       {
         "path": "tests/test_repository_gate.py",
@@ -1890,6 +1915,11 @@
         "sha256": "be5884a1e2e6a9dc2d5199d65efca8a37ca06a609f6b50869830412f15668571"
       },
       {
+        "path": "tools/claim_check.py",
+        "identity_mode": "content",
+        "sha256": "277f22a0275e36383c418dc5eb378c2f67084e3dd24231c8fa1094393c5dc837"
+      },
+      {
         "path": "tools/evidence_state_check.py",
         "identity_mode": "content",
         "sha256": "c63bc5f4040bc37efed634b072e79f1da67c1286f76a791b15a73d082cb3362b"
@@ -1903,6 +1933,11 @@
         "path": "tools/merge_tree_check.py",
         "identity_mode": "content",
         "sha256": "3b6bfd66c20707259216bbfeabef5a30ef2be00a03b4318517124a61b66be723"
+      },
+      {
+        "path": "tools/rating_compare.py",
+        "identity_mode": "content",
+        "sha256": "0baa1462bdbd1e1d31bff300992da1f3aa7a4b0b2cd825f713c7a653e51d0f1c"
       },
       {
         "path": "tools/repository_gate.py",
@@ -3171,6 +3206,13 @@
     {
       "path": ".claude/agents/source-reviewer.md",
       "title": "Source reviewer",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": ".claude/agents/strength-rater.md",
+      "title": "Strength rater",
       "instructions": [
         "AGENTS.md"
       ]
@@ -4681,6 +4723,13 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-181-2026-12-15-phase3-review.md",
+      "title": "Issue #181 phase 3: independent review record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
       "title": "#4 — final source verification after accepted main",
       "instructions": [
@@ -5486,6 +5535,13 @@
       ]
     },
     {
+      "path": "governance/work-records/2026-12-15-issue-181-phase3-rating-and-claim-check.toml",
+      "title": "governance/work-records/2026-12-15-issue-181-phase3-rating-and-claim-check.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/work-records/README.md",
       "title": "Machine-readable work records",
       "instructions": [
@@ -5661,6 +5717,13 @@
       ]
     },
     {
+      "path": "tests/test_claim_check.py",
+      "title": "tests/test_claim_check.py",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "tests/test_evidence_state_integrity.py",
       "title": "tests/test_evidence_state_integrity.py",
       "instructions": [
@@ -5677,6 +5740,13 @@
     {
       "path": "tests/test_pr_governance_contract.py",
       "title": "tests/test_pr_governance_contract.py",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "tests/test_rating_compare.py",
+      "title": "tests/test_rating_compare.py",
       "instructions": [
         "AGENTS.md"
       ]
@@ -5738,6 +5808,13 @@
       ]
     },
     {
+      "path": "tools/claim_check.py",
+      "title": "tools/claim_check.py",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "tools/evidence_state_check.py",
       "title": "tools/evidence_state_check.py",
       "instructions": [
@@ -5754,6 +5831,13 @@
     {
       "path": "tools/merge_tree_check.py",
       "title": "tools/merge_tree_check.py",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "tools/rating_compare.py",
+      "title": "tools/rating_compare.py",
       "instructions": [
         "AGENTS.md"
       ]
