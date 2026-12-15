@@ -270,6 +270,16 @@ A source appearing here is not automatically peer reviewed, independently valida
 - Rahman, Begoug & Shihab. [*Revisiting the Survival of Agent-Attributed Code: How Measurement Choices Decide the Verdict*](https://arxiv.org/abs/2611.21784v2). arXiv v2, 19 November 2026.
 - [Evidence brief](evidence/primary/2026-rahman-survival-measurement-choices.md) records that the paper shares its cohort and authors with P-2026-24, that its null result for Devin has low power, and that its re-runs of other studies' designs are approximations on different data.
 
+### P-2026-26 — Post-merge fate of agentic code
+
+- Xia & Miller. [*Do These Violent Delights Have Violent Ends? Measuring the Post-Merge Fate of Agentic Code*](https://arxiv.org/abs/2607.09902v1). arXiv v1, 10 July 2026.
+- [Evidence brief](evidence/primary/2026-xia-post-merge-fate-of-agentic-code.md) records that overall line termination does not differ while termination by bug-fixing commits is higher, that the corrective estimates rest on an intent classifier validated by one author, that effort is not measured, and that the paper's account of a generation-review asymmetry is an argument and not a result.
+
+### P-2026-27 — Later commits to agent-created files
+
+- Sawada, Shirai, Kashiwa, Yamaguchi, Iwata & Iida. [*To What Extent Does Agent-generated Code Require Maintenance? An Empirical Study*](https://arxiv.org/abs/2605.06464v2). arXiv v2, 9 May 2026.
+- [Evidence brief](evidence/primary/2026-sawada-maintenance-of-agent-generated-files.md) records that the comparison is descriptive and untested, that file role and importance are uncontrolled, that the authors themselves name alternative explanations for fewer commits, and that the data come from the same dataset as P-2026-24 and P-2026-25.
+
 ## Primary documentary sources
 
 ### D-2022-01 — GitHub: the scope of its Copilot productivity claim
