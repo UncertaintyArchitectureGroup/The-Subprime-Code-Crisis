@@ -3,7 +3,7 @@ source_ids = ["P-2026-26"]
 evidence_review = "Reviewed brief"
 integration_audit = "In progress"
 last_verified = "—"
-independent_review = "Corrections required"
+independent_review = "Confirmed"
 current_use = ["REFERENCES.md"]
 +++
 
@@ -17,9 +17,9 @@ Registered and briefed under Flow A in [#147](https://github.com/UncertaintyArch
 Evidence review is **Reviewed brief**. Integration audit is **In progress**:
 this PR does not propose `Verified`; final verification is left to a separate
 PR at the end of the C2 intake. The front-matter value
-`independent_review = "Corrections required"` is the pre-review placeholder
-used in this intake; it is replaced by the outcome of the independent review.
-See the
+`independent_review = "Confirmed"` records the outcome of
+[independent review 2](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-8-review-2.md),
+which followed the corrections from review 1. See the
 [batch 8 implementation record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-8-implementation.md).
 
 Each finding below carries a locator and a verbatim quote (E7,
@@ -44,7 +44,9 @@ citation only, with no shared data.
 approximation of this paper's design and discusses its measurement choices;
 that brief does not stand in for this one. The two papers are by different
 authors on different datasets (Agents in the Wild here, AIDev there);
-neither paper reports whether their repositories overlap.
+neither paper reports whether their repositories overlap. P-2026-25 groups
+this paper with work "that uses AIDev attribution"; this paper names Agents
+in the Wild as its source (§III).
 
 **P-2026-26; primary empirical research; observational comparison of merged
 code within repositories, with a repository-month panel and a project-level
@@ -211,13 +213,16 @@ errors; the static-analysis and panel models use repository random
 intercepts.
 
 Their weight is limited in four ways. The corrective estimates are just
-distinguishable from no difference (lower bounds 1.02 to 1.06), among 18
-estimates in Table IV without a stated adjustment for multiple comparisons.
+distinguishable from no difference: the lower bounds are 1.02 in the
+Fine-Gray models (Table IV, which holds 18 estimates without a stated
+adjustment for multiple comparisons) and 1.05 to 1.06 in the Cox models
+(Table V).
 They depend
 on classifying the intent of the terminating commit, validated by one author
 on 100 commits; P-2026-25 reports that an approximation of this design on
 other data gave corrective estimates on opposite sides of 1 under two
-classifier families (0.68 and 1.37; P-2026-25, §11.1). The outcome is lines changed and commits
+classifier families (0.68 and 1.37), neither significant on that data
+(P-2026-25, §10 and §11.1). The outcome is lines changed and commits
 counted: the authors say their corrective commit rate measures one aspect of
 corrective burden "but not the size, complexity, or review effort to perform
 those fixes". And agents
@@ -240,7 +245,7 @@ is recorded here as such.
 
 | Card | Direction | Why |
 | --- | --- | --- |
-| DES-1 | Cannot distinguish (indirect; weak) | The card predicts more later change or maintenance effort where implementation outruns architectural assessment and ownership. Within repositories, agentic lines are terminated by commits classified as bug fixes at a higher rate (Cox 1.51 [1.06, 2.16]; Fine-Gray 1.45 [1.02, 2.07]), and a month's corrective commit share rises with the previous month's agentic share (1.08 [1.05, 1.12]). That is the direction the card predicts, but neither the card's exposure (coupling or dependencies outrunning assessment) nor its endpoint (effort) is measured. Overall termination shows no significant difference (1.11 [0.85, 1.45]). The corrective lower bounds are 1.02 to 1.06, among 18 Fine-Gray estimates with no stated multiplicity adjustment. The estimates depend on an intent classifier validated by one author on 100 commits, and P-2026-25 reports that an approximation of this estimate on other data gives 0.68 or 1.37 depending on the classifier. Which work was given to agents is controlled only through file role, so ALT-5 predicts the same pattern. DEBT-1 adds that "Changed lines, short-term rework and throwaway code are not debt stock". |
+| DES-1 | Cannot distinguish (indirect; weak) | The card predicts more later change or maintenance effort where implementation outruns architectural assessment and ownership. Within repositories, agentic lines are terminated by commits classified as bug fixes at a higher rate (Cox 1.51 [1.06, 2.16]; Fine-Gray 1.45 [1.02, 2.07]), and a month's corrective commit share rises with the previous month's agentic share (1.08 [1.05, 1.12]). That is the direction the card predicts, but neither the card's exposure (coupling or dependencies outrunning assessment) nor its endpoint (effort) is measured. Overall termination shows no significant difference (1.11 [0.85, 1.45]). The corrective lower bounds are 1.02 in the Fine-Gray models (Table IV, 18 estimates with no stated multiplicity adjustment) and 1.05 to 1.06 in the Cox models (Table V). The estimates depend on an intent classifier validated by one author on 100 commits, and P-2026-25 reports that an approximation of this estimate on other data gives 0.68 or 1.37 depending on the classifier, neither significant. Which work was given to agents is controlled only through file role, so ALT-5 predicts the same pattern. DEBT-1 adds that "Changed lines, short-term rework and throwaway code are not debt stock". |
 | ALT-1 | Cannot distinguish (indirect; weak) | ALT-1 is weakened by a capability shortfall, persistent waiting or rework, or loss of required quality under independently measured higher demand. More bug-fix terminations and more static-analysis findings per changed line point against adequate quality on these proxies, but demand, capacity and effort are not measured, and the limits given for DES-1 apply. The null on overall termination is not evidence of equivalence (interval 0.85 to 1.45). |
 | REV-1 | Context | A project's rate of merging without review is associated with a higher agentic burden (1.75 [1.01, 3.04]), where burden is the project's hazard ratio for overall termination. Review demand, capacity and waiting are not measured, and the association comes from an exploratory model across projects. |
 | DES-2 | Context | The card's remedy (boundaries, ownership, architectural checks) is not studied; the no-review, test-share and technical-debt covariates are adjacent, two of the three are not significant, and the test-share estimate (1.90 [0.85, 4.26]) lies opposite to the authors' stated expectation. |
@@ -343,4 +348,10 @@ than fully explaining cross-project variation". No funding statement.
 - Primary agent: #147 batch 8 implementer (Claude Fable 5.2, this session).
 - Proposed independent reviewer: a different model (Claude Opus 5.5) in a clean
   session without the author's notes, opening the originals.
-- Outcome: pending; recorded here and in the front matter after the review.
+- Review 1 (Claude Opus 5.5, head `23398af`): **Corrections required**;
+  [record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-8-review-1.md).
+  The findings are applied in this text.
+- Review 2 (Claude Opus 5.5, head `f471ce5`): **Confirmed**;
+  [record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-8-review-2.md).
+  Its non-material observations were applied afterwards without a further
+  review.

@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "c4f3591d23603dcbe23c3f4e92d79f74c7559b0da3d52b955c46e94eef732d56",
+    "digest": "ecff98c2934b32a6e355f1a125a77ec19fd354c2194626235cbfdc11d8436801",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -227,7 +227,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "f9650f8398744869b5dd2fac159e07633928dc7c5d726a6d3b7f106a3eb5b902"
+        "sha256": "ac02cdd495d854a7f26d5bc1b9e7413d4da721e1c4ccc91f40ac8e64c5c97ab5"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -557,7 +557,7 @@
       {
         "path": "evidence/primary/2026-sawada-maintenance-of-agent-generated-files.md",
         "identity_mode": "content",
-        "sha256": "3d13b003fcc350a1442c69fe205dca62edcf125f693a04112e2634537abccf7f"
+        "sha256": "4ee5502338b56c6a9a1ea80a76d103e74f359b189fafc61a676d86d17c0c67a0"
       },
       {
         "path": "evidence/primary/2026-singh-deferred-ai-hints.md",
@@ -577,7 +577,7 @@
       {
         "path": "evidence/primary/2026-xia-post-merge-fate-of-agentic-code.md",
         "identity_mode": "content",
-        "sha256": "55f08898856da4feeec55fbfa7b2d31d3eb495f3581578ec71dfd03e0b4174b0"
+        "sha256": "aa24a52da15460b0af9a1d602bc3c492ab78a46abadbbc88e103091a4601b362"
       },
       {
         "path": "evidence/primary/README.md",
@@ -1127,12 +1127,17 @@
       {
         "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-8-implementation.md",
         "identity_mode": "content",
-        "sha256": "e47ca72f9917b25afcc38d97e18014772492dd763baf96a487705d9cc39e630a"
+        "sha256": "63f3c2d85351d6a9dddc5fdff2adbef6847707d5ae9b84aa6c1653fd35540410"
       },
       {
         "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-8-review-1.md",
         "identity_mode": "content",
         "sha256": "3f026a0db94610a11c20403321855520efed60645c22a223b305e61e56a1fdc9"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-8-review-2.md",
+        "identity_mode": "content",
+        "sha256": "0e3cec2b2b1030ef01825d949ee48fb6a8e530539c22e0284e99004174255518"
       },
       {
         "path": "governance/reviews/issue-153-2026-11-29-batch-b-implementation.md",
@@ -1912,7 +1917,7 @@
       {
         "path": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-8.toml",
         "identity_mode": "content",
-        "sha256": "77b1f3bbfa56b025c6cbb1f1154ad4c842cf5b5b139df05284bf20453847e121"
+        "sha256": "2420faa99834b2dab2d4f806e5807b9462c939d86cfbf5b686505ed2bafb35a6"
       },
       {
         "path": "governance/work-records/README.md",
@@ -3180,7 +3185,7 @@
       "evidence_review": "Reviewed brief",
       "integration_audit": "In progress",
       "last_verified": "—",
-      "can_support": "Merged commits in 182 open-source repositories with sustained agent use, May 2025 to May 2026, compared within repository: lines from agentic commits show no significant difference from human lines in modification or removal (hazard ratio 1.11, 95% interval 0.85 to 1.45; a null, not equivalence); they are modified or removed more often by commits classified as corrective (1.49, 1.05 to 2.12) and as bug fixes (1.51, 1.06 to 2.16), lower bounds near 1 among 18 intent estimates, and less often by style and management commits; agentic commits add more static-analysis findings per changed line (1.14 and 1.51 for Semgrep, 1.10 and 1.15 for dependency findings); a month's corrective commit share rises with the previous month's agentic share (odds ratio 1.08, 1.05 to 1.12; human commits 1.09); across 177 projects a higher no-review rate goes with a higher hazard ratio for overall termination of agentic lines (1.75, 1.01 to 3.04) in an exploratory model that explains 6% of the variation; intent labels were validated by one author on 100 commits; agentic commits make close to half of the changes to agentic lines; effort, cost and coupling are not measured; the paper's generation-review asymmetry is an argument the authors say they do not measure",
+      "can_support": "Merged commits in 182 open-source repositories with sustained agent use, May 2025 to May 2026, compared within repository: lines from agentic commits show no significant difference from human lines in modification or removal (hazard ratio 1.11, 95% interval 0.85 to 1.45; a null, not equivalence); they are modified or removed more often by commits classified as corrective (1.49, 1.05 to 2.12) and as bug fixes (1.51, 1.06 to 2.16), lower bounds near 1 (Table IV reports 18 intent estimates with no stated adjustment for multiple comparisons), and less often by style and management commits; agentic commits add more static-analysis findings per changed line (1.14 and 1.51 for Semgrep, 1.10 and 1.15 for dependency findings); a month's corrective commit share rises with the previous month's agentic share (odds ratio 1.08, 1.05 to 1.12; human commits 1.09); across 177 projects a higher no-review rate goes with a higher hazard ratio for overall termination of agentic lines (1.75, 1.01 to 3.04) in an exploratory model that explains 6% of the variation; intent labels were validated by one author on 100 commits; agentic commits make close to half of the changes to agentic lines; effort, cost and coupling are not measured; the paper's generation-review asymmetry is an argument the authors say they do not measure",
       "current_use": "`REFERENCES.md`",
       "brief_path": "evidence/primary/2026-xia-post-merge-fate-of-agentic-code.md"
     },
@@ -5068,6 +5073,13 @@
     {
       "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-8-review-1.md",
       "title": "Issue #147, C2 intake batch 8: independent review 1",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-8-review-2.md",
+      "title": "Issue #147, C2 intake batch 8: independent review 2",
       "instructions": [
         "AGENTS.md"
       ]

@@ -3,7 +3,7 @@ source_ids = ["P-2026-27"]
 evidence_review = "Reviewed brief"
 integration_audit = "In progress"
 last_verified = "—"
-independent_review = "Corrections required"
+independent_review = "Confirmed"
 current_use = ["REFERENCES.md"]
 +++
 
@@ -17,9 +17,9 @@ Registered and briefed under Flow A in [#147](https://github.com/UncertaintyArch
 Evidence review is **Reviewed brief**. Integration audit is **In progress**:
 this PR does not propose `Verified`; final verification is left to a separate
 PR at the end of the C2 intake. The front-matter value
-`independent_review = "Corrections required"` is the pre-review placeholder
-used in this intake; it is replaced by the outcome of the independent review.
-See the
+`independent_review = "Confirmed"` records the outcome of
+[independent review 2](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-8-review-2.md),
+which followed the corrections from review 1. See the
 [batch 8 implementation record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-8-implementation.md).
 
 Each finding below carries a locator and a verbatim quote (E7,
@@ -266,4 +266,10 @@ JST grants, listed in the Acknowledgments.
 - Primary agent: #147 batch 8 implementer (Claude Fable 5.2, this session).
 - Proposed independent reviewer: a different model (Claude Opus 5.5) in a clean
   session without the author's notes, opening the originals.
-- Outcome: pending; recorded here and in the front matter after the review.
+- Review 1 (Claude Opus 5.5, head `23398af`): **Corrections required**;
+  [record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-8-review-1.md).
+  The findings are applied in this text.
+- Review 2 (Claude Opus 5.5, head `f471ce5`): **Confirmed**;
+  [record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-8-review-2.md).
+  Its non-material observations were applied afterwards without a further
+  review.

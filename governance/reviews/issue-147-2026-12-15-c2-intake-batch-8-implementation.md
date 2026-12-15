@@ -102,7 +102,8 @@ for or read.
 2. **Independence.** K43 uses the Agents in the Wild dataset and different
    authors from P-2026-24 and P-2026-25, and is treated as a separate
    evidence family; Courtney Miller also co-authors P-2025-12 and P-2025-17,
-   on other data. K44 draws on AIDev, the dataset behind P-2026-24 and
+   on other data. (Correction round 1: for P-2025-17 the identity rests on
+   the name; see the brief's independence notes.) K44 draws on AIDev, the dataset behind P-2026-24 and
    P-2026-25, with different authors, unit and sample; each brief and
    registry entry says so. Whether K44 counts as a family of its own is left
    to the matrix stage.
@@ -201,3 +202,16 @@ build, configuration or CI 0.58 [0.34, 0.99]) and the test estimate (1.54
 the absence of a stated adjustment for multiple comparisons. The changelog
 sentence that the two papers "point in different directions" is replaced,
 because neither now carries a direction.
+
+## Review 2 — 2026-12-15
+
+[Independent review 2](issue-147-2026-12-15-c2-intake-batch-8-review-2.md)
+(Claude Opus 5.5, head `f471ce5`) returned **Confirmed** with four
+non-material observations (N-a to N-d). All four were applied afterwards,
+each checked against the original, and have not been reviewed again: the
+P-2026-25 re-run figures are again marked as not significant, with §10 as
+locator; the lower bounds are attributed to their tables (1.02 Fine-Gray,
+Table IV; 1.05 to 1.06 Cox, Table V) in the brief and the registry row;
+decision 2 carries a note on the name-based identity; the independence notes
+record that P-2026-25 describes this paper's attribution differently. The
+front matter of both briefs and the work record now carry `Confirmed`.
