@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "d60da889f982eb6f801fec4214ccd56b6a98a86cdce53d1751e89cf44db59ad7",
+    "digest": "9474d5288fb6c02f918916c523f2a96d063fc45874e0fe7ee9f5bbb1c5ef2423",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -52,7 +52,7 @@
       {
         "path": "AGENTS.md",
         "identity_mode": "content",
-        "sha256": "74f860629d5dba9c65e600ace200e608785a8658c75d18302f83acf3965372ac"
+        "sha256": "80fb21cd0309bb818476a12f5a1c2862203733a9b379497b2fe3b889eb0cf582"
       },
       {
         "path": "ARTIFACT_MODEL.md",
@@ -62,7 +62,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "f2ed2f1df1dc0ccf1b89e9e67553d371a94f8fc71cd69178148f154bd67ec63a"
+        "sha256": "07e7cb93e496e0fec4e630073e7b5525f553515b1dda4c673e13fd0e419bb4f2"
       },
       {
         "path": "CITATION.cff",
@@ -467,7 +467,7 @@
       {
         "path": "governance/evidence-discovery.md",
         "identity_mode": "content",
-        "sha256": "d4e6805b51da7bd693dba17f4af3a11f4a95f27fa24ba5f3f0c0d816e3dc6dfa"
+        "sha256": "3fe024702422ca7bd46d7893e3872c73d862a1d907d753a70afc6ec56056f397"
       },
       {
         "path": "governance/evidence-review.md",
@@ -477,7 +477,7 @@
       {
         "path": "governance/hypothesis-evaluation.md",
         "identity_mode": "content",
-        "sha256": "9737b007f7d98759cf14cc362d07f9424e9bff6fc13394d3a55e2ee9bb667547"
+        "sha256": "7f7486a0799827119e8132f6d2489c4b34f11c5449ea2a4afc46519eb698a44b"
       },
       {
         "path": "governance/independent-review.md",
@@ -990,6 +990,11 @@
         "sha256": "89d7e3cb770a31f114109827d89aa357aad12ad5ff4dead8b0703ac8ce2eb28a"
       },
       {
+        "path": "governance/reviews/issue-181-2026-12-14-derived-verdicts-review-1.md",
+        "identity_mode": "content",
+        "sha256": "a55fbe99cf263a440b0c933478f833980d195126d229d1c2a4c834f5a8ec7459"
+      },
+      {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
         "identity_mode": "content",
         "sha256": "9887da42ea614c861d594eb26a8aec57a9bd0458fd8a4ff2365e61c3fa422a33"
@@ -1212,7 +1217,7 @@
       {
         "path": "governance/templates.md",
         "identity_mode": "content",
-        "sha256": "1eedffc31786dd99306e9d4a4f511aa241ebd6468d63b87dc392c7cea920da42"
+        "sha256": "6fbe5df520135214795aba5988311bbd45e43ca4dc863627bb046d18073b368c"
       },
       {
         "path": "governance/work-records/2026-08-04-evidence-state-integrity.toml",
@@ -1540,6 +1545,11 @@
         "sha256": "f9afff0081eb37d764fa4bf111cf04959805782fc65be0f7af9cd0c19c69f331"
       },
       {
+        "path": "governance/work-records/2026-12-14-issue-181-derived-verdicts.toml",
+        "identity_mode": "content",
+        "sha256": "e04808e03886cdc4a8c30fd1015e393106537169e9f6240634a28edf665e441c"
+      },
+      {
         "path": "governance/work-records/README.md",
         "identity_mode": "content",
         "sha256": "23b6a23e11c7ef8791537c19f6d4b1161bf68208a0fdce39ace0e4168d1e3540"
@@ -1633,6 +1643,11 @@
         "path": "tests/repository_validator/test_contract_invariants.py",
         "identity_mode": "content",
         "sha256": "5ab90311f2a2171be0c7ea0dcfcd944127765fad29e7241e7c6a6e6a2784084f"
+      },
+      {
+        "path": "tests/repository_validator/test_derived_verdict.py",
+        "identity_mode": "content",
+        "sha256": "847079d09a9d12b1f18586cdd42c017f7be64d47e75b2297d7563b0baf6935af"
       },
       {
         "path": "tests/repository_validator/test_evidence_matrix.py",
@@ -1740,9 +1755,14 @@
         "sha256": "00fb04d7114e4881c4508e3998d4ce2bbfc1ddd09a7056a5dba09eea9e00d39c"
       },
       {
+        "path": "tools/repository_validator/derived_verdict.py",
+        "identity_mode": "content",
+        "sha256": "fcdf7e42c4503bff94ecbf8bab6a247f79d8da353e0e7452d5ac3d45dc48e106"
+      },
+      {
         "path": "tools/repository_validator/evidence_matrix.py",
         "identity_mode": "content",
-        "sha256": "ae5e4d9289db03d3202c4b478bcb161323f38477a6d21670ba762c3b2376a5a7"
+        "sha256": "b0184336b033f89efc96129540ddee4bd26a96e38ee71d2467a0062d859526c9"
       },
       {
         "path": "tools/repository_validator/evidence_state.py",
@@ -1762,7 +1782,7 @@
       {
         "path": "tools/repository_validator/validator.py",
         "identity_mode": "content",
-        "sha256": "b2fc46958bff9292c3dd79ed1df9b37653bf49d242bd460091ca43a676352033"
+        "sha256": "08ec384e3e1307eca2a1d67f91a5a44bc82a92631273a727f92ac60ac378a5fc"
       },
       {
         "path": "tools/tco_sensitivity.py",
@@ -4283,6 +4303,13 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-181-2026-12-14-derived-verdicts-review-1.md",
+      "title": "Issue #181 — phase 2 derived verdicts PR, independent review 1",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
       "title": "#4 — final source verification after accepted main",
       "instructions": [
@@ -5053,6 +5080,13 @@
       ]
     },
     {
+      "path": "governance/work-records/2026-12-14-issue-181-derived-verdicts.toml",
+      "title": "governance/work-records/2026-12-14-issue-181-derived-verdicts.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/work-records/README.md",
       "title": "Machine-readable work records",
       "instructions": [
@@ -5181,6 +5215,13 @@
     {
       "path": "tests/repository_validator/test_contract_invariants.py",
       "title": "tests/repository_validator/test_contract_invariants.py",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "tests/repository_validator/test_derived_verdict.py",
+      "title": "tests/repository_validator/test_derived_verdict.py",
       "instructions": [
         "AGENTS.md"
       ]
@@ -5328,6 +5369,13 @@
     {
       "path": "tools/repository_validator/contract.py",
       "title": "tools/repository_validator/contract.py",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "tools/repository_validator/derived_verdict.py",
+      "title": "tools/repository_validator/derived_verdict.py",
       "instructions": [
         "AGENTS.md"
       ]

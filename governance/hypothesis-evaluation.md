@@ -215,12 +215,16 @@ afterward. An adverse local result does not demonstrate industry-wide prevalence
 
 ## Judge evidence by fit and independence
 
-One macro study and one micro study can provide useful triangulation when they
-address the same scoped claim or complementary links in its stated mechanism.
-For this purpose, "macro" means evidence across a broader delivery population or
-organizational system; "micro" means direct investigation of the local task,
-team behavior or mechanism. Record the actual unit and design: sample size alone
-does not determine either category or its strength.
+Triangulation means that independent evidence families with **different sources
+of bias** converge on the same scoped claim or on complementary links in its
+stated mechanism. Different designs or data types supply that difference: for
+example a quasi-experiment on platform telemetry and a randomised or laboratory
+experiment, or a quantitative study and a qualitative study of the mechanism.
+A macro/micro pair ("macro": a broader delivery population or organisational
+system; "micro": the local task, team behaviour or mechanism) is one example of
+such a difference, not the criterion. Record the actual unit and design: sample
+size alone does not determine either category or its strength. For a matrix
+under [derived verdicts](#derived-verdicts), rule E2 below makes this checkable.
 
 Before assigning a triangulated verdict:
 
@@ -234,7 +238,9 @@ Before assigning a triangulated verdict:
 
 Two independent, relevant empirical evidence families with convergent results can
 justify **Plausible — triangulated** when methodological adequacy, metric fit and
-material contrary evidence have been addressed. A macro/micro pair is one route,
+material contrary evidence have been addressed. Under derived verdicts each of
+those families needs a `Supports` row of strength `Moderate` or `Strong`; a
+`Moderate` and a `Weak` family do not triangulate. A macro/micro pair is one route,
 not a rigid quota. Convergence on separate links does not itself identify the full
 causal chain. A serious unresolved contradiction requires a narrower or mixed
 verdict. Institution reputation and source counts do not substitute for this work.
@@ -300,7 +306,8 @@ awaits a maintainer decision.
   `yes`; `Supported within scope` may carry either value; every other assessed verdict
   carries `no`. Meeting the two-family count alone does not set `yes`.
 - `Supported within scope` needs certainty `High` or `Moderate`. An `Open`
-  verdict has no certainty: it is `Not assessed`.
+  verdict has no certainty: it is `Not assessed`, except a derived `Open` from
+  material contrary rows at `Very low` certainty ([derived verdicts](#derived-verdicts)).
 
 Certainty is a grading of the existing verdict from its recorded rationale. Adding
 it does not change the verdict, and a certainty that seems to conflict with the
@@ -337,7 +344,8 @@ assessment line, in exactly this form:
 `**Assessment —** direction: Supports · certainty: Low · start: Moderate · downgrades: indirectness · triangulated: no`.
 `downgrades` is `none` when certainty equals the start, and otherwise names at
 least one of the five reasons. An `Open` matrix has exactly
-`**Assessment —** direction: Open · certainty: Not assessed`.
+`**Assessment —** direction: Open · certainty: Not assessed`, except the graded
+derived `Open` described under [derived verdicts](#derived-verdicts).
 
 **Summary of findings.** Each cluster keeps one summary of findings table in the
 register, under a heading that names no hypothesis ID, with one row per matrix
@@ -500,11 +508,101 @@ A descriptive or survey design without a comparison is `Weak` under rule 3,
 even with a stated method and direct fit. A comparison reported without a stated design (for
 example, before/after vendor telemetry) stays grey literature.
 
+**Caps (#181, E3).** A study that a vendor runs on its own customers' or users'
+data is at most `Weak` for any hypothesis that the result could promote,
+whatever its size or design. A news item, blog post or summary that reports
+someone else's study is not a matrix row: find and register the study itself.
+The author's own essays and versions of the same dataset share one family and one
+row, as above.
+
 The derived value enters the matrix. When the reviewer's judgment differs,
 record the reviewer's value and reason beside the row; the matrix keeps the
 derived value until the author or the maintainer resolves the difference.
 Adopting the rubric reassesses nothing. Existing matrix rows keep their
 strength until their owning cluster next assesses that hypothesis.
+
+## Derived verdicts
+
+A matrix opts in by ending its assessment line with `· derived: yes` (#181). For
+such a matrix the verdict follows from its rows, its assessment line and the record
+lines below, under rules E1–E5 and E8; the author writes rows, strengths and
+rationale, and the validator computes the verdict. From 2026-12-14, every matrix
+that is added, or whose rows, assessment or verdict change, carries `derived: yes`.
+An existing matrix without it keeps the earlier rules until its owning cluster
+re-derives it; the C1 matrices are re-derived first, as the #181 pilot. Adopting
+these rules reassesses nothing by itself.
+
+**E1. The verdict is derived.** `Supports` rows count at any strength;
+`Weakens`/`Contradicts` rows count as material at `Moderate` or `Strong`. First
+match wins. A single `Weak` row can therefore reach `Supported within scope` only
+when the assessment grades the hypothesis at least `Moderate`; the start, the
+downgrades and the caps (E3) are what hold certainty down, and independent review
+checks them.
+
+| Rows and assessment | Derived verdict |
+| --- | --- |
+| `Supports` rows and material `Weakens`/`Contradicts` rows | `Mixed / context-dependent` |
+| Material `Weakens`/`Contradicts` rows only, certainty at least `Low` | `Weakened / rejected within scope` |
+| Material `Weakens`/`Contradicts` rows only, certainty `Very low` | `Open` |
+| No `Supports` row and no material `Weakens`/`Contradicts` row | `Open` |
+| `Supports`, E2 met, certainty at least `Moderate` | `Plausible — triangulated` |
+| `Supports`, certainty at least `Moderate`, E4 done | `Supported within scope` |
+| `Supports` otherwise | `Provisional support` |
+
+The label carries the derived verdict. When the maintainer decides otherwise, a
+`**Verdict override —** derived: <derived verdict> · reason: <reason> · decision: <reference>`
+line records it; the override must name the verdict the rows actually derive.
+In every record line, ` · ` separates the keys, so a value must not contain it.
+With an override, the assessment line and its checks still grade the derived
+verdict the override names; the label and the summary row carry the maintainer's
+verdict. A derived `Open` that comes from material contrary rows at `Very low`
+certainty keeps its graded assessment (`direction: Open` with certainty, start,
+downgrades and `triangulated: no`), and its summary row repeats that certainty,
+those downgrades and `no`; any other `Open` uses the `Not assessed` form.
+
+**E2. Triangulation.** `triangulated: yes` holds exactly when: `Supports` rows of
+strength `Moderate` or `Strong` come from at least two independence families; a
+`**Triangulation —** designs: <family> = <design>; <family> = <design>` line gives
+those families at least two different design labels (lowercase hyphenated, such as
+`quasi-experiment`, `randomised-experiment`, `qualitative-mechanism`); no material
+`Weakens`/`Contradicts` row remains; E4 is done; and certainty is at least
+`Moderate`. The flag must equal that result.
+
+**E3. Strength caps.** See *Caps* in the [rubric](#source-strength-rubric).
+
+**E4. Disconfirmation search.** A verdict above `Provisional support` needs a
+recorded search for null, contrary and successful-adaptation evidence, normally
+run by the `falsifier` role inside the cluster's Flow E:
+`**Disconfirmation —** record: governance/reviews/<file>.md · queries: <N> · contrary found: <M>`.
+`N` is at least 6 logged queries; `M` may be 0, which records that none was found.
+Accepted contrary items enter the matrix through Flow A like any other source.
+
+**E5. Pre-registration.** Every assessed derived matrix carries
+`**Pre-registration —** record: <governance/reviews/ path, or retrospective> · date: <YYYY-MM-DD> · post hoc: <none, or what changed>`.
+The record states, before the evidence is assessed, the population, exposure,
+comparator, outcome and its direct or neighbouring measure, the predicted direction
+and meaningful size, the falsifier, the rivals and the expected test type
+([template](templates.md#pre-registration)). `retrospective` discloses that the
+evidence was seen before the criteria were written, as for the C1 re-derivation.
+Any change to the criteria after results were seen is named under `post hoc`, and
+the assessment then names `risk of bias` among its downgrades.
+
+**E8. Calibrated wording.** In a card with a derived matrix, a sentence that names
+the hypothesis ID uses "shows", "demonstrates", "establishes", "proves" or
+"confirms", in any tense, only at certainty `High`; the check skips a verb directly
+after "not", "no", "never", "cannot" or "n't", and misses other negations such as
+"fails to show", which review catches. Use "likely" at `Moderate`, "there are signs"
+or "indicates" at `Low`, and "hypothesis" or "untested" at `Very low` and `Open`.
+The same calibration applies to report text that relies on the verdict
+([edition criterion](../AGENTS.md#completion-and-verification-gates)).
+
+**What the validator checks for derived matrices:** the record lines' form and
+keys, that record paths exist under `governance/reviews/`, the query minimum, the
+`risk of bias` downgrade after a post hoc change, the E2 conditions against the
+flag, the derived verdict against the label or override, and the E8 verbs in the
+card. It cannot check that a strength, a design label, a family or a record's
+content is sound, or that a matrix that should carry `derived: yes` does;
+independent review checks those.
 
 ## Mechanism, test type and system links
 

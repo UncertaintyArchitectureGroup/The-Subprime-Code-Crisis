@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-14 — #181 phase 2: derived verdicts and stricter triangulation (E1–E5, E8)
+
+- Maintainer decision of 2026-12-14 on #181 (questions 1–4 approved). `governance/hypothesis-evaluation.md` gains *Derived verdicts*: a matrix whose assessment line carries `derived: yes` has its verdict computed from its rows and certainty (E1) instead of chosen. `Triangulated` needs at least two source families with `Supports` rows at `Moderate` strength or above, from different study designs, with no material row against, at certainty `Moderate` or above (E2). A matrix may claim `Supported` or `Triangulated` only after a recorded disconfirmation search of at least six queries (E4); the pre-registration record and any post hoc change are named on the card (E5); strong verbs such as "shows" or "proves" are not used for a hypothesis below `High` certainty (E8). A different verdict needs a named override with reason and decision.
+- E3: strength caps in the rubric (vendor data about its own customers is at most `Weak`). The old "one macro plus one micro" reading is replaced by "different sources of bias".
+- `governance/evidence-discovery.md` adds the disconfirmation search; `governance/templates.md` adds the pre-registration template and the derived record lines; `AGENTS.md` names derived verdicts.
+- The validator computes the derived verdict and checks the record lines (`tools/repository_validator/derived_verdict.py`, 18 tests; overrides and a graded `Open` are handled in the assessment checks). The rules apply to new or changed matrices from 2026-12-14; existing matrices keep their verdicts until they are re-derived, C1 first. No verdict, matrix row or source state changed in this PR.
+
 ## 2026-12-01 — #147: Flow E discovery search for C2
 
 - Flow E search for the C2 cluster (INT-1/2, REQ-1/2, DES-1/2) under a frozen strategy (`governance/reviews/issue-147-2026-12-01-c2-strategy.md`): 25 logged queries, a Candidate Register of 68 records and a discovery report. Routing: 26 Accept for Flow A, 1 Hold, 37 Context only, 4 Reject.
