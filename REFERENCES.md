@@ -280,6 +280,16 @@ A source appearing here is not automatically peer reviewed, independently valida
 - Sawada, Shirai, Kashiwa, Yamaguchi, Iwata & Iida. [*To What Extent Does Agent-generated Code Require Maintenance? An Empirical Study*](https://arxiv.org/abs/2605.06464v2). arXiv v2, 9 May 2026.
 - [Evidence brief](evidence/primary/2026-sawada-maintenance-of-agent-generated-files.md) records that the comparison is descriptive and untested, that file role and importance are uncontrolled, that the authors themselves name alternative explanations for fewer commits, and that the data come from the same dataset as P-2026-24 and P-2026-25.
 
+### P-2026-28 — Architectural smells after agentic tool adoption
+
+- Larsen & Moghaddam. [*Mining Architectural Quality Under Agentic AI Adoption: A Causal Study of Java Repositories*](https://arxiv.org/abs/2606.13298v1). arXiv v1, 11 June 2026.
+- [Evidence brief](evidence/primary/2026-larsen-architectural-smells-agentic-adoption.md) records that the fall in smell density comes from code growth, that the result for smell counts is a null with a wide interval over six months, that repositories were lost unevenly, and that later change effort is not measured.
+
+### P-2026-29 — Pilot of boundary contracts for a coding agent
+
+- Eun, Chung, Park, Lee, Hong & Jung. [*Toward Bounding Coding-Agent Autonomy in Software Maintenance: A Pilot Study of Boundary Contracts*](https://arxiv.org/abs/2611.01265v1). arXiv v1, submitted 31 October 2026.
+- [Evidence brief](evidence/primary/2026-eun-boundary-contracts-pilot.md) records that the pilot is by the method's authors on tasks and review records of their own, with one run per task and no statistical test, that the authors do not claim general effectiveness, and that later burden and the cost of the remedy are not measured.
+
 ## Primary documentary sources
 
 ### D-2022-01 — GitHub: the scope of its Copilot productivity claim

@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-15 — #147: C2 source intake, batch 9 (Design)
+
+- Register C2 candidates K40 as P-2026-28 (Larsen and Moghaddam) and K64 as P-2026-29 (Eun et al.) with evidence briefs, index entries and bibliography entries; each finding carries a locator and a verbatim quote.
+- The first compares 74 Java repositories that adopted agentic tools with 77 matched controls: code grows faster and architectural smell counts show no significant change over six months, with a wide interval and uneven loss of repositories. The second is a pilot by the authors of a method that tells a coding agent which files it may edit; the agent's patches pass the authors' review more often with it. Neither measures later change or maintenance effort.
+- Both are `Reviewed brief` with integration audit `In progress`; `Verified` is not proposed here. No verdict, matrix row, report text or protocol changed.
+
 ## 2026-12-15 — #147: C2 source intake, batch 8 (Design)
 
 - Register C2 candidates K43 as P-2026-26 (Xia and Miller) and K44 as P-2026-27 (Sawada et al.) with evidence briefs, index entries and bibliography entries; each finding carries a locator and a verbatim quote.
