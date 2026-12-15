@@ -16,7 +16,7 @@ The validator computed each verdict from the unchanged rows and assessment lines
 | COD-2 | Open | Open | No `Supports` row and no material contrary row |
 | REV-1 (review-process component) | Provisional support | Provisional support | `Supports` rows only; certainty `Very low` |
 | REV-1 (demand/capacity mechanism and quality/ownership consequences) | Open | Open | The only contrary row is `Weak` |
-| REV-2 (specified combination) | Open | Open | Not assessed. See note 1 |
+| REV-2 (specified combination) | Open | Open | Not assessed in the dry run; graded after the Codex review (see below): `Very low`, so `Open` |
 | REV-2 (tested AI review aids) | Weakened / rejected within scope | **Open** | One material contrary row (Kaufman et al., `Moderate`) at certainty `Very low`. `Weakened` needs at least `Low` (E1) |
 | TST-1 | Open | Open | No `Supports` row and no material contrary row |
 | TST-2 | Open | **Provisional support** | One `Supports` row (Du et al., `Weak`). Under E1, `Supports` rows count at any strength |
@@ -33,7 +33,7 @@ TST-2 needed a graded assessment, because a `Provisional support` verdict is ass
 
 ## Notes for the maintainer (not decided here)
 
-1. REV-2 (specified combination) has a material contrary row (Crupi et al. `Weakens` / `Moderate`) but is `Not assessed`. E1 derives `Open` for a matrix with contrary rows only at `Very low` certainty. If this matrix were graded at `Low` or above, it would derive `Weakened / rejected within scope`. Grading it is a separate decision.
+1. REV-2 (specified combination) has a material contrary row (Crupi et al. `Weakens` / `Moderate`). The dry run left it `Not assessed`. After the Codex review it is graded: start `Moderate` (Kaufman et al.'s controlled experiment), lowered two levels for very serious indirectness, because every contrary row tests a component and not the combination. That gives `Very low` and a derived `Open`, unchanged. The maintainer may want to confirm the grading: at `Low`, the rows would derive `Weakened / rejected within scope`.
 2. E3 caps vendor studies of the vendor's own customers at `Weak`. Chen and Stratton (P-2026-04) analyse Jellyfish customer data, but the authors are academic and the study is not run by the vendor. Rows keep their strengths here. Whether the cap applies is a question for the maintainer; it would change no C1 verdict.
 
 ## Independent review
@@ -52,3 +52,12 @@ TST-2 needed a graded assessment, because a `Provisional support` verdict is ass
 | 4 | Non-material | The reason for starting TST-2 at `Very low` could be clearer. | The register and this record now say it is a benchmark against baselines with no controlled comparison against checking practice. They also note that `Low` was considered. |
 
 The corrections were applied after the review and were not reviewed again.
+
+## Automated review on the PR (Codex, on `4ffbeb5`)
+
+| # | Finding | Correction |
+| --- | --- | --- |
+| 1 | REV-2 (tested AI review aids) was defined after its results were known, yet its pre-registration said `post hoc: none`, and E5 requires the change to be named and `risk of bias` to be added. | The line now names the change under `post hoc`, and the assessment and summary add `risk of bias`, listed at the `Very low` floor. The same applies to COD-1 (activity versus delivery output), which was narrowed on 2026-12-12 after its results were known; its `post hoc` now names that, and it already carried `risk of bias`. |
+| 2 | REV-2 (specified combination) carried `derived: yes` with certainty `Not assessed`, despite a material contrary row. | Graded at `Very low` (see note 1). It gains a pre-registration line, and its summary row is updated. The verdict stays `Open`. |
+
+These corrections were not reviewed again.

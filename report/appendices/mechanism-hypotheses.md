@@ -1501,7 +1501,7 @@ step.
 
 **Assessment —** direction: Supports · certainty: Very low · start: Moderate · downgrades: risk of bias, imprecision · triangulated: no · derived: yes
 
-**Pre-registration —** record: retrospective · date: 2026-12-15 · post hoc: none
+**Pre-registration —** record: retrospective · date: 2026-12-15 · post hoc: the part was narrowed on 2026-12-12 to the outcomes registered sources measure, after their results were known
 
 **Evidence matrix — COD-2 — verdict: Open**
 
@@ -1893,7 +1893,19 @@ They change no verdict and no matrix row.
 | P-2025-02 | Cannot distinguish | Weak | metr-horizon |
 | D-2025-11 | Cannot distinguish | Weak | github-vendor-commentary |
 
-**Assessment —** direction: Open · certainty: Not assessed · derived: yes
+**Assessment —** direction: Open · certainty: Very low · start: Moderate · downgrades: indirectness · triangulated: no · derived: yes
+
+**Pre-registration —** record: retrospective · date: 2026-12-15 · post hoc: none
+
+*Grading under the #181 re-derivation (2026-12-15).* The matrix has one
+material contrary row (Crupi et al., `Moderate`), so E1 needs a graded
+certainty. Certainty starts at `Moderate`: the best design among the contrary
+rows is Kaufman et al.'s controlled experiment. It is lowered two levels to
+`Very low` for very serious indirectness: every contrary row tests a component
+(an AI review aid used alone), and none tests the specified combination of AI
+assistance, risk-based review and smaller batches. At `Very low` the derived
+verdict is `Open`, unchanged. The combination was specified on 2026-10-22,
+before these results, so no post hoc change is named.
 
 **Narrowed REV-1 and REV-2, maintainer decision of 2026-12-12.** The
 maintainer chose to narrow hypotheses to what the registered evidence can test
@@ -1971,7 +1983,10 @@ and smaller batches), which stays `Open`, nor about later models or tools.
   the matrix now carries a derived verdict. Its only material row against
   (Kaufman et al., `Moderate`) sits at certainty `Very low`, and a verdict of
   `Weakened / rejected within scope` needs at least `Low`, so the derived
-  verdict is `Open`, graded at `Very low` with the same start and downgrades.
+  verdict is `Open`, graded at `Very low` with the same start. Because the part
+  was defined after the results were known, the pre-registration names that
+  change under `post hoc` and the assessment adds `risk of bias` (listed at the
+  `Very low` floor, so certainty does not change).
   The rows still point against the tested aids; they are too weak to reject
   them. The pre-registration is retrospective: the part was defined after the
   results were known. It is a statement
@@ -1987,9 +2002,9 @@ and smaller batches), which stays `Open`, nor about later models or tools.
 | P-2024-03 | Weakens | Weak | beko-case-study |
 | P-2026-12 | Cannot distinguish | Weak | cmu-vasilescu-group |
 
-**Assessment —** direction: Open · certainty: Very low · start: Moderate · downgrades: indirectness, imprecision · triangulated: no · derived: yes
+**Assessment —** direction: Open · certainty: Very low · start: Moderate · downgrades: indirectness, imprecision, risk of bias · triangulated: no · derived: yes
 
-**Pre-registration —** record: retrospective · date: 2026-12-15 · post hoc: none
+**Pre-registration —** record: retrospective · date: 2026-12-15 · post hoc: the part was defined on 2026-12-12 around the tested aids, after their results were known
 
 *Hypotheses left `Open` and the measure each lacks (2026-12-12).* COD-2: correct
 useful completions per total effort under a predefined task-selection and
@@ -2355,8 +2370,8 @@ flowchart LR
 | COD-2 | Correct useful completions per total effort under task selection and change-size limits | Open | Open | Not assessed | — | — | 0 | None available | A comparison of a predefined policy with actual practice that keeps rejected and failed tasks in the count |
 | REV-1 (review-process component) | Review elapsed time per PR with adoption | Provisional support | Supports | Very low | risk of bias, inconsistency | no | 4 | Hoop | Comparable settings where adoption leaves review elapsed time unchanged, or evidence that the pattern comes from selection or pre-existing trends (ALT-5) |
 | REV-1 (demand/capacity mechanism and quality/ownership consequences) | Demand against competent capacity; escaped defects; ownership | Open | Open | Not assessed | — | — | 0 | None available | Independent estimates of review demand and competent capacity, with escaped defects and ownership checks |
-| REV-2 (specified combination) | Detection and ownership at total review-path cost under the specified combination | Open | Open | Not assessed | — | — | 0 | None available | An evaluation of the specified combination against actual practice |
-| REV-2 (tested AI review aids) | Review detection or judgment accuracy at equal or lower review time, for the tested aids as studied (measured only by neighbours: recommendation overlap, assertion judgment, PR closure time) | Open | Open | Very low | indirectness, imprecision | no | 0 | Straw in the wind | A study in delivery settings where a current AI review aid matches human review on detection at comparable or lower total cost |
+| REV-2 (specified combination) | Detection and ownership at total review-path cost under the specified combination | Open | Open | Very low | indirectness | no | 0 | None available | An evaluation of the specified combination against actual practice |
+| REV-2 (tested AI review aids) | Review detection or judgment accuracy at equal or lower review time, for the tested aids as studied (measured only by neighbours: recommendation overlap, assertion judgment, PR closure time) | Open | Open | Very low | indirectness, imprecision, risk of bias | no | 0 | Straw in the wind | A study in delivery settings where a current AI review aid matches human review on detection at comparable or lower total cost |
 | TST-1 | Missed requirement violations with jointly generated code and tests | Open | Open | Not assessed | — | — | 0 | None available | A comparison of jointly generated tests with independently grounded checks |
 | TST-2 | Relevant detection per total checking effort | Provisional support | Supports | Very low | indirectness, risk of bias | no | 1 | Straw in the wind | A study that measures detection, false alarms and human effort together against actual checking |
 

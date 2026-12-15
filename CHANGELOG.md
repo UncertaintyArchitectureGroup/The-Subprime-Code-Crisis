@@ -2,12 +2,12 @@
 
 ## 2026-12-15 — #181 pilot: C1 re-derived under derived verdicts
 
-- The nine C1 matrices carry `derived: yes`, and each assessed matrix carries a retrospective pre-registration line. No row, strength or family changed.
+- The nine C1 matrices carry `derived: yes`, and each assessed matrix carries a retrospective pre-registration line. The two parts narrowed after their results were known (COD-1 activity versus delivery output, REV-2 tested AI review aids) name that under `post hoc` and carry `risk of bias`. REV-2 (specified combination) is graded `Very low` for very serious indirectness and stays `Open`. No row, strength or family changed.
 - Seven verdicts are unchanged. Under the maintainer decision of 2026-12-15, two take the derived value:
   - REV-2 (tested AI review aids) moves from `Weakened / rejected within scope` to `Open`. It is graded at `Very low`, which is too low to reject it.
   - TST-2 moves from `Open` to `Provisional support` at `Very low` certainty, for lower false-alarm burden only.
 - The cards, the summary of findings, the verdict-by-function tables, the intervention grades and the system-model links are updated to match.
-- The pilot record `governance/reviews/issue-181-2026-12-15-c1-rederivation.md` holds the dry-run comparison and two open questions: whether to grade REV-2 (specified combination), and whether the E3 cap applies to Chen–Stratton.
+- The pilot record `governance/reviews/issue-181-2026-12-15-c1-rederivation.md` holds the dry-run comparison and two questions for the maintainer: whether the `Very low` grading of REV-2 (specified combination) stands, and whether the E3 cap applies to Chen–Stratton.
 
 ## 2026-12-12 — #146: narrowed C1 hypotheses (maintainer decision)
 
