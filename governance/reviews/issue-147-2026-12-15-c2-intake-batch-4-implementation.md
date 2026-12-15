@@ -172,3 +172,14 @@ phrase in the correction to M1:
 
 This was the second `Corrections required` on this change. The corrections of
 this round are not reviewed; the maintainer decides what follows.
+
+## Maintainer decision — 2026-12-15
+
+After the second `Corrections required` on this batch and the third on batch
+3 (K19, P-2026-20), the maintainer chose on a decision card in the project
+thread to accept both briefs with a recorded limitation: the corrections made
+after the last review of each (batch 3 head `0c19007`, batch 4 head `41f3e4f`)
+are not independently reviewed. Draft PRs are opened on that basis. The work
+records keep `independent_review = "Corrections required"`, the outcome of the
+last review actually held; neither brief is proposed as `Verified`, and the
+final-verification PR for the C2 intake must review both again.

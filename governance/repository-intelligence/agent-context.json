@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "3324bbe6130058a797e72a445ce19085e917a073ade07724357c76fd981319e0",
+    "digest": "f710634bb2260f92636d10f1d73f4d37815966fdf4a01ffbd08b546b3884bd98",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -927,7 +927,7 @@
       {
         "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-4-implementation.md",
         "identity_mode": "content",
-        "sha256": "85ac30995ccc9369eba25c617a74f4ff1a28c037324321e9126787f57323b670"
+        "sha256": "4aa998eb6db4f95f49006b5bde344ab230cd703364bdb62ef2c249bcda3d77f0"
       },
       {
         "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-4-review-1.md",
