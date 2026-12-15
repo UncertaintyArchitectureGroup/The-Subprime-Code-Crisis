@@ -19,9 +19,10 @@ this PR does not propose `Verified`; final verification is left to a separate
 PR at the end of the C2 intake. The front-matter value
 `independent_review = "Corrections required"` records the outcome of
 [independent review 1](../../governance/reviews/issue-147-2026-12-14-c2-intake-batch-3-review-1.md);
-a repeat review (review 2) also returned `Corrections required`. Both sets of
-findings are applied in this text; under the round limit the next step is the
-maintainer's decision. See the
+reviews 2 and 3 also returned `Corrections required`, review 3 (run at the
+maintainer's choice) with one material finding on one phrase. All three sets
+of findings are applied in this text; the corrections after review 3 have not
+been reviewed. See the
 [batch 3 implementation record](../../governance/reviews/issue-147-2026-12-14-c2-intake-batch-3-implementation.md).
 
 Each finding below carries a locator and a verbatim quote, as the method
@@ -142,8 +143,10 @@ Practitioner reports (interviews and Reddit; no measurement):
   (associative).** Locator: Appendix J, Table X: the code "human-anchored
   verification (acceptance criteria or human-defined tests)" is assigned to 11
   of 21 participants, of whom 2 are also coded "verification is hard or
-  unsolved"; 6 of the other 10 carry that code. The table's caption warns that
-  an absent participant "did not raise that topic" in a coded way. Locator:
+  unsolved"; 6 of the other 10 carry that code. The caption notes that codes
+  are assigned independently and that a participant absent from every code of
+  a finding "did not raise that topic in a way we coded"; absence from the
+  single code means only that the participant was not coded with it. Locator:
   §V-C. Quote: "Most participants who set or
   checked acceptance criteria, or reviewed the agent's tests, did not raise
   verification as a challenge. We cannot show these practices prevented
@@ -169,7 +172,7 @@ Practitioner reports (interviews and Reddit; no measurement):
 
 Recomputed by script from figures in the paper: 8 + 13 = 21 participants; Table X, Finding 3: 11 participants coded
 human-anchored verification, 8 coded verification hard or unsolved, 2 in both,
-so 9 of 11 and 4 of 10 did not raise it;
+so 9 of 11 and 4 of 10 were not coded with it;
 99 / 154 = 64.3% of coded Reddit records relevant; OpenSpec files 6,644 +
 3,089 + 135 + 19,067 = 28,935, and 28,935 / 36,890 = 78.4%, matching the
 stated share; archived changes to capability specs 19,067 / 6,644 = 2.87
@@ -198,10 +201,13 @@ practice that leads a developer to plan before acting".
 A descriptive account of how a specification remedy is used once agents write
 most of the specification. It measures no defect, rework or delivery outcome,
 and it has no comparison group, so it cannot show that the remedy works or
-fails. What it does establish, within a self-selected and OpenSpec-heavy
+fails. What it does describe, within a self-selected and OpenSpec-heavy
 sample, is the form the remedy takes in practice: specs drafted by agents,
 read partially, rarely revised in the public record, with code checked mainly
-by tests from the same agent. Much of that is not the remedy REQ-2 describes,
+by agent-written tests (the first, second and last of these are practitioner
+reports). The paper does not say whether the tests come from the same agent
+that wrote the code; some participants used other agents or models for
+review. Much of that is not the remedy REQ-2 describes,
 which needs independently grounded examples and oracles. About half of the
 interviewees (11 of 21, Appendix J) were coded as anchoring verification in
 acceptance criteria or human-defined tests, and most of them did not raise
@@ -323,5 +329,7 @@ that author family and is not an independent family alongside them.
 - Review 2 (Claude Opus 5.5, head `468984f`): **Corrections required**;
   [record](../../governance/reviews/issue-147-2026-12-14-c2-intake-batch-3-review-2.md).
   Its findings are applied in this text.
-- Second `Corrections required` on this change: the maintainer decides what
-  follows.
+- Review 3 (Claude Opus 5.5, head `6cdb34a`, run at the maintainer's choice of
+  2026-12-15): **Corrections required**, one material finding;
+  [record](../../governance/reviews/issue-147-2026-12-14-c2-intake-batch-3-review-3.md).
+  Its findings are applied in this text and have not been reviewed again.

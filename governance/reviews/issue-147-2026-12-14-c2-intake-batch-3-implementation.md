@@ -182,3 +182,21 @@ correction to F1 and four related points:
 
 This was the second `Corrections required` on this change. Under the round
 limit the author does not start a third review alone; the maintainer decides.
+
+## Review 3 and correction round 3 — 2026-12-15
+
+The maintainer chose a third review on 2026-12-15 (decision card in the
+project thread). Review 3 (Claude Opus 5.5, head `6cdb34a`,
+[record](issue-147-2026-12-14-c2-intake-batch-3-review-3.md)) found N1 to N5
+adequate and returned `Corrections required` on one phrase present since the
+first head:
+
+| Finding | Correction |
+| --- | --- |
+| M1 (material) "code checked mainly by tests from the same agent" under "What it does establish" | Now "agent-written tests", under "What it does describe", with the note that three of the four items are practitioner reports and that the paper does not say the tests come from the agent that wrote the code. |
+| O1 caption paraphrase widened | The caption is quoted with its condition (absence from every code of a finding); "did not raise it" is now "were not coded with it". |
+| O2 stale placeholder comment in the work record | Replaced. |
+| O3 this record's access list and recomputation block out of date | Superseded here: Appendix C Table VII, Appendix H and Table X (Finding 3 rows and caption) were read in correction rounds 1 and 2. Recomputed from Table X, Finding 3: 11 coded human-anchored verification, 8 coded hard or unsolved, 2 in both; 9/11 and 4/10 not coded with it. |
+
+The corrections of this round are not reviewed. The maintainer decides
+whether to accept them with that limitation or to ask for another review.

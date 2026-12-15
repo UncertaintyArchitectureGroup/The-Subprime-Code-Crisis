@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "1a5a5bc0f3841d10ed8fa12994c34e0b3ce0e1cfe233cb7748dc7d593e549d39",
+    "digest": "4c825993aada927b7ba5fd4c84f336a1b7652c7d889dc43c2a1e53ee8446f1b7",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -342,7 +342,7 @@
       {
         "path": "evidence/primary/2026-agarwal-spec-driven-development-practice.md",
         "identity_mode": "content",
-        "sha256": "216195f271b848fb640b18d6e32843827c448e3d64b3c0e370b2911b17e16005"
+        "sha256": "222eadb14e8b16ba8ed8b08dcccc37427e37fe5a0b8d947dcc51b261c78c712c"
       },
       {
         "path": "evidence/primary/2026-ai-impacts-skill-formation.md",
@@ -902,7 +902,7 @@
       {
         "path": "governance/reviews/issue-147-2026-12-14-c2-intake-batch-3-implementation.md",
         "identity_mode": "content",
-        "sha256": "00641f0fb64a650fdac26d6623afd555a427ebc9690d2f8c1582cd8006ec95dd"
+        "sha256": "c19ab08989d6216ed0987106e0aea3b593784420a39eb87586480a1aed739a98"
       },
       {
         "path": "governance/reviews/issue-147-2026-12-14-c2-intake-batch-3-review-1.md",
@@ -913,6 +913,11 @@
         "path": "governance/reviews/issue-147-2026-12-14-c2-intake-batch-3-review-2.md",
         "identity_mode": "content",
         "sha256": "c5fd14535174c1c99eaebe261aeb1aca090d971749af057822c1a6b10a5595a8"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-14-c2-intake-batch-3-review-3.md",
+        "identity_mode": "content",
+        "sha256": "f7e7c73b2f2cc78f841e79364bb7775c22062164e2399409b28a4d708ff282b9"
       },
       {
         "path": "governance/reviews/issue-153-2026-11-29-batch-b-implementation.md",
@@ -1637,7 +1642,7 @@
       {
         "path": "governance/work-records/2026-12-14-issue-147-c2-intake-batch-3.toml",
         "identity_mode": "content",
-        "sha256": "c27be750c2e42a17af44f5ceeb253b6561d28954b9ca1e25e13b2a56ae0935a7"
+        "sha256": "d91f00b3ecebaf62deef07807d2b933bec062dac84801af3bf58ac3d87cf1fc0"
       },
       {
         "path": "governance/work-records/README.md",
@@ -4361,6 +4366,13 @@
     {
       "path": "governance/reviews/issue-147-2026-12-14-c2-intake-batch-3-review-2.md",
       "title": "Issue #147, C2 intake batch 3 — independent review 2 (repeat)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-14-c2-intake-batch-3-review-3.md",
+      "title": "Issue #147, C2 intake batch 3 — independent review 3",
       "instructions": [
         "AGENTS.md"
       ]
