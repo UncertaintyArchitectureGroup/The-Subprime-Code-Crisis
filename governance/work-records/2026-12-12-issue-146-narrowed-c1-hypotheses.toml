@@ -1,0 +1,31 @@
+record_version = 1
+title = "Issue #146: narrowed C1 hypotheses under the maintainer decision of 2026-12-12"
+primary_flow = "Hypothesis assessment within the C1 cluster (#146) under governance/hypothesis-evaluation.md; no Flow A-E source work and no source state change"
+human_decision = "On 2026-12-12 the maintainer chose to narrow hypotheses to what the registered evidence can test (decision card \"Звузити гіпотези під дані\"), then approved: COD-1 narrowed without the usefulness claim (\"Так\"), REV-1 as an association only (\"Ок\"), a narrowed REV-2 part on tested AI review aids (\"Звузь\"), and COD-2, the REV-1 mechanism, TST-1 and TST-2 left Open with the missing measure named (\"Ок\")."
+# Independent review 1 (Claude Fable 5.2, clean session, head 80b9349): Corrections required, 8 findings; correction round 1 applied (governance/reviews/issue-146-2026-12-12-narrowed-hypotheses-review-1.md). 
+# Independent review 2 (Claude Fable 5.2, clean session, delta 80b9349..1c6ecaf): Corrections required, findings A-F (governance/reviews/issue-146-2026-12-12-narrowed-hypotheses-review-2.md); applied in correction round 2 (governance/reviews/issue-146-2026-12-12-narrowed-hypotheses-corrections-2.md): the Chen-Stratton row derives Weak, so COD-1 (activity versus delivery output) is Provisional support and no triangulated verdict is assigned.
+# Maintainer decision 2026-12-12 after two Corrections required outcomes: apply the findings, derive row strength from the rubric, and run a third review by a different model.
+# Independent review 3 (Claude Opus 5.5, clean session, delta af33d67..a5f5c3f): Corrections required, one blocking finding (P-2026-08 fit and strength) and one required record (governance/reviews/issue-146-2026-12-12-narrowed-hypotheses-review-3.md); raised to the maintainer under the round limit.
+# Maintainer decision 2026-12-12 after review 3: correct and accept the REV-2 (tested AI review aids) verdict with a recorded limit; applied in correction round 3 (same corrections record). 
+# Independent review 4 (Claude Opus 5.5, clean session, delta 43188b5..c522aa1): Confirmed, two non-material findings left as #146 follow-ups (governance/reviews/issue-146-2026-12-12-narrowed-hypotheses-review-4.md). Each earlier round's corrections were reviewed by the following round.
+# Model-diversity check unavailable for C1; the maintainer decides before merge. Model-diversity check unavailable for C1 in this change; maintainer decides before merge.
+independent_review = "Confirmed"
+
+[changelog]
+decision = "Updated"
+reason = "Adds narrowed hypothesis parts and proposed verdicts to the register."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "reader-navigation", "doctrine", "repository-architecture", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
+
+[synchronization.non_applicable]
+governance = "No rule or playbook changes; the existing verdict, matrix and assessment rules are applied."
+contributor-guidance = "No contributor rule changes."
+reader-navigation = "README claim map and report chapters are not changed in this PR; aligning them with the narrowed verdicts needs a separate approved change after review."
+doctrine = "No principle, claim class or canonical term changed."
+repository-architecture = "No artifact role changed."
+source-registry = "No source state, Current use path or registry row changed (the register is not a Current use path under M2)."
+evidence = "No evidence brief changed."
+evidence-indexes = "No evidence classification or index changed."
+references = "No bibliography change."
+protocols = "No protocol text changed."
