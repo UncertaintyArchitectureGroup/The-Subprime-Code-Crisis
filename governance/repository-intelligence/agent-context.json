@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "f332e3660cdedc2e31c9291946c709b7fd41c918a58697a55dacec9736b3c9de",
+    "digest": "c4f3591d23603dcbe23c3f4e92d79f74c7559b0da3d52b955c46e94eef732d56",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -157,7 +157,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "0aafd56cb313678471da44be8d0473309a2d732864a4423d9ec8d2d159c6b8ab"
+        "sha256": "ee56d9824edd9fa2f11d5cf11a87a03cd0c7622983f21c5dfddd275678340e2d"
       },
       {
         "path": "CITATION.cff",
@@ -197,7 +197,7 @@
       {
         "path": "REFERENCES.md",
         "identity_mode": "content",
-        "sha256": "c043219828d894566a71b8bbd633ac929a5695a985c8e6dfe82cc303e6a337a6"
+        "sha256": "e6606b72fc4891ac23da15a8d8b0d9a9e20b9a766e2c3553efd3dc1a45a84f03"
       },
       {
         "path": "SCOPE.md",
@@ -227,7 +227,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "4be6c74f55f2043b57d18050c019f0098222f069e751613dc534781c85b9bb71"
+        "sha256": "f9650f8398744869b5dd2fac159e07633928dc7c5d726a6d3b7f106a3eb5b902"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -557,7 +557,7 @@
       {
         "path": "evidence/primary/2026-sawada-maintenance-of-agent-generated-files.md",
         "identity_mode": "content",
-        "sha256": "78d830cae837cf1052f84f466b4e3beda520ce84d9cf8df09cf59f2e19ca6b9b"
+        "sha256": "3d13b003fcc350a1442c69fe205dca62edcf125f693a04112e2634537abccf7f"
       },
       {
         "path": "evidence/primary/2026-singh-deferred-ai-hints.md",
@@ -577,12 +577,12 @@
       {
         "path": "evidence/primary/2026-xia-post-merge-fate-of-agentic-code.md",
         "identity_mode": "content",
-        "sha256": "a8ffb470b3a07b50b93330d135283703253ea6e0da7919e18b4540368217187c"
+        "sha256": "55f08898856da4feeec55fbfa7b2d31d3eb495f3581578ec71dfd03e0b4174b0"
       },
       {
         "path": "evidence/primary/README.md",
         "identity_mode": "content",
-        "sha256": "74e2c87354cd988bef7541e4902f571cee16ff2f82f659571335629da6108dd5"
+        "sha256": "2cf140ecad613e15edafa55979329da5fee4050808adfffa6f414c3bc97bb5f7"
       },
       {
         "path": "evidence/secondary/2023-boeckeler-genai-delivery.md",
@@ -1127,7 +1127,12 @@
       {
         "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-8-implementation.md",
         "identity_mode": "content",
-        "sha256": "47b7905a3b293e6f1f0e5d2280e8729157811dcd35e73d1f7c6753869de077c5"
+        "sha256": "e47ca72f9917b25afcc38d97e18014772492dd763baf96a487705d9cc39e630a"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-8-review-1.md",
+        "identity_mode": "content",
+        "sha256": "3f026a0db94610a11c20403321855520efed60645c22a223b305e61e56a1fdc9"
       },
       {
         "path": "governance/reviews/issue-153-2026-11-29-batch-b-implementation.md",
@@ -3175,7 +3180,7 @@
       "evidence_review": "Reviewed brief",
       "integration_audit": "In progress",
       "last_verified": "—",
-      "can_support": "Merged commits in 182 open-source repositories with sustained agent use, May 2025 to May 2026, compared within repository: lines from agentic commits are modified or removed about as often as human lines (hazard ratio 1.11, 95% interval 0.85 to 1.45; a null, not equivalence), but more often by commits classified as corrective (1.49, 1.05 to 2.12) and as bug fixes (1.51, 1.06 to 2.16), and less often by style and management commits; agentic commits add more static-analysis findings per changed line (1.14 and 1.51 for Semgrep, 1.10 and 1.15 for dependency findings); a month's corrective commit share rises with the previous month's agentic share (odds ratio 1.08, 1.05 to 1.12; human commits 1.09); across 177 projects a higher no-review rate goes with a higher agentic burden (1.75, 1.01 to 3.04) in an exploratory model that explains 6% of the variation; intent labels were validated by one author on 100 commits; agentic commits make close to half of the changes to agentic lines; effort, cost and coupling are not measured; the paper's generation-review asymmetry is an argument the authors say they do not measure",
+      "can_support": "Merged commits in 182 open-source repositories with sustained agent use, May 2025 to May 2026, compared within repository: lines from agentic commits show no significant difference from human lines in modification or removal (hazard ratio 1.11, 95% interval 0.85 to 1.45; a null, not equivalence); they are modified or removed more often by commits classified as corrective (1.49, 1.05 to 2.12) and as bug fixes (1.51, 1.06 to 2.16), lower bounds near 1 among 18 intent estimates, and less often by style and management commits; agentic commits add more static-analysis findings per changed line (1.14 and 1.51 for Semgrep, 1.10 and 1.15 for dependency findings); a month's corrective commit share rises with the previous month's agentic share (odds ratio 1.08, 1.05 to 1.12; human commits 1.09); across 177 projects a higher no-review rate goes with a higher hazard ratio for overall termination of agentic lines (1.75, 1.01 to 3.04) in an exploratory model that explains 6% of the variation; intent labels were validated by one author on 100 commits; agentic commits make close to half of the changes to agentic lines; effort, cost and coupling are not measured; the paper's generation-review asymmetry is an argument the authors say they do not measure",
       "current_use": "`REFERENCES.md`",
       "brief_path": "evidence/primary/2026-xia-post-merge-fate-of-agentic-code.md"
     },
@@ -5056,6 +5061,13 @@
     {
       "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-8-implementation.md",
       "title": "Issue #147, C2 intake batch 8 — Flow A implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-8-review-1.md",
+      "title": "Issue #147, C2 intake batch 8: independent review 1",
       "instructions": [
         "AGENTS.md"
       ]

@@ -3,7 +3,7 @@
 ## 2026-12-15 — #147: C2 source intake, batch 8 (Design)
 
 - Register C2 candidates K43 as P-2026-26 (Xia and Miller) and K44 as P-2026-27 (Sawada et al.) with evidence briefs, index entries and bibliography entries; each finding carries a locator and a verbatim quote.
-- The first compares merged agentic and human code within 182 repositories: lines are changed about as often overall, and more often by commits classified as bug fixes. The second describes later commits to about a thousand new files in 100 repositories without a statistical test: fewer early commits to agent-created files and a different mix of commit types. Neither measures maintenance effort; the two point in different directions on different proxies.
+- The first compares merged agentic and human code within 182 repositories: no significant difference in how often lines are changed overall, and more frequent change by commits classified as bug fixes. The second describes later commits to about a thousand new files in 100 repositories without a statistical test: fewer early commits to agent-created files and a different mix of commit types. Neither measures maintenance effort, and neither separates the design hypothesis from its alternatives.
 - Both are `Reviewed brief` with integration audit `In progress`; `Verified` is not proposed here. No verdict, matrix row, report text or protocol changed.
 
 ## 2026-12-15 — #147: C2 source intake, batch 7 (Design)

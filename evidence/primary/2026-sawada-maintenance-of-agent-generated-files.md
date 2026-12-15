@@ -204,7 +204,10 @@ understanding, so it does not decide between them.
 - Measurement validity: Major concern. Commit counts stand for maintenance;
   commit types come from a classifier not validated on this sample;
   authorship is by committer name and undeclared AI use in human files
-  cannot be detected.
+  cannot be detected; later commits are also attributed by committer name
+  (§4, RQ3), and the paper does not say how commits that an agent authored
+  but a person committed are counted, which bears directly on the 83.21%
+  human share.
 - Precision and reported uncertainty: Major concern. No interval or test is
   reported for any comparison, and RQ1 gives no numbers.
 - Conflict of interest: No concern. University and college authors funded by

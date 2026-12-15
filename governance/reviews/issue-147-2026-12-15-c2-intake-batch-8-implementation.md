@@ -83,7 +83,9 @@ for or read.
   of the changes to agentic lines; the no-review association comes from a
   model with covariates chosen after exploratory screening that explains 6%
   of the variation; the window is May 2025 to May 2026. The register's "May
-  support DES-1" is adopted as `Supports (very weak; indirect proxy)`.
+  support DES-1" was first adopted as `Supports (very weak; indirect proxy)`
+  and, after review 1, is not adopted as a direction (see Correction round
+  1).
   Funding and conflicts: no statement in the paper.
 - K44. The register's "Over 1,000 AI-generated files, about 3,200 changes" is
   corrected: 508 AI-generated and 508 human-generated files, with 1,543 and
@@ -109,7 +111,9 @@ for or read.
    interval is reported, so the comparison is not treated as a controlled
    observational estimate. This is a judgment call for the reviewer.
 4. **States.** `Reviewed brief` / `In progress` / —, as in earlier batches.
-5. **Directions.** K43: DES-1 `Supports (very weak; indirect proxy)`, ALT-1
+5. **Directions (as first written; changed for K43 in Correction round 1 to
+   `Cannot distinguish (indirect; weak)` for DES-1 and ALT-1).** K43: DES-1
+   `Supports (very weak; indirect proxy)`, ALT-1
    `Weakens (very weak; indirect proxy)`, REV-1, DES-2 and ALT-5 `Context`.
    The difference from P-2026-24 and P-2026-25 (`Cannot distinguish`) is that
    K43's outcome separates changes by bug-fixing commits from other changes,
@@ -167,3 +171,33 @@ Every quotation in the two briefs was checked by script against the extracted
 texts; the strings not found are repository phrases (register wording, the
 placeholder value, one sentence of the hypothesis register, and the two
 phrases quoted from the P-2026-25 brief).
+
+## Correction round 1 — 2026-12-15
+
+[Independent review 1](issue-147-2026-12-15-c2-intake-batch-8-review-1.md)
+(Claude Opus 5.5, head `23398af`) returned **Corrections required**: two
+material and ten non-material findings. Each was checked against the original
+before the text was changed.
+
+| Finding | Action |
+| --- | --- |
+| M1 (K43: `Supports` for DES-1 and `Weakens` for ALT-1 not supported; asymmetric with batch 7) | Accepted. Both rows are now `Cannot distinguish (indirect; weak)` with the reviewer's wording, checked against Tables IV and V, §IV-A and P-2026-25 §11.1; the source hypothesis comparison is rewritten. |
+| M2 (K43: nonsignificance read as no difference) | Findings heading, corrective-split sentence, Repository interpretation, comparison, registry row, index line, bibliography entry and changelog now say "no significant difference" with the interval. |
+| N1 | "Agentic maintenance burden" defined in the findings bullet, the REV-1 row and the registry row as the per-project hazard ratio for overall termination; "later cost" replaced. |
+| N2 | Source-author interpretation notes that the test-share estimate lies opposite to the authors' stated expectation; DES-2 row qualified. |
+| N3 | Calendar-period check added to the ALT-5 row. |
+| N4 | The limitation about unobservable AI assistance in the human baseline added, with the authors' note on intent labels near category boundaries. |
+| N5 | One sentence on the removal bars of Figure 7 added; the bar values are not transcribed, because they were read by position. |
+| N6 | The sentence on clustering now distinguishes the survival models from the mixed models. |
+| N7 | Independence notes reworded: datasets, not repositories; the identity of the P-2025-17 co-author rests on the name; [58] is a citation only. |
+| N8 | K44 Measurement item: later commits attributed by committer name. |
+| N9, N10 | No change; the conflict-of-interest question stays open for the maintainer. |
+
+Added by the author while checking M2 against Table IV, not raised by the
+reviewer: the housekeeping finding in the K43 brief omitted two significant
+operational categories (merge, release or versioning 0.28 [0.16, 0.51];
+build, configuration or CI 0.58 [0.34, 0.99]) and the test estimate (1.54
+[0.96, 2.47]); these are now reported, with the count of 18 estimates and
+the absence of a stated adjustment for multiple comparisons. The changelog
+sentence that the two papers "point in different directions" is replaced,
+because neither now carries a direction.
