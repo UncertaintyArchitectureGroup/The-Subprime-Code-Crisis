@@ -192,8 +192,13 @@ These are functions, not a mandatory waterfall or a requirement for equal capaci
   it where possible.
 
 Evaluate support at the level of the scoped hypothesis. Independent, relevant
-macro and micro studies can triangulate it when their outcomes and mechanisms
-fit; two citations alone cannot. Record study quality, dependence, uncertainty,
+evidence families with different sources of bias (a macro/micro pair is one
+example) can triangulate it when their outcomes and mechanisms fit; two citations
+alone cannot. From 2026-12-14 a new or changed matrix uses
+[derived verdicts](governance/hypothesis-evaluation.md#derived-verdicts) (#181,
+E1–E5, E8): the verdict follows from the rows, triangulation needs two families of
+at least `Moderate` strength with different designs, a recorded disconfirmation
+search and certainty at least `Moderate`, and the hypothesis is pre-registered. Record study quality, dependence, uncertainty,
 counterevidence, alternatives and the reason for the verdict. A single rigorous
 study can establish its bounded finding. Hypothesis verdicts remain separate
 from claim classes, source states and independent-review outcomes; they never

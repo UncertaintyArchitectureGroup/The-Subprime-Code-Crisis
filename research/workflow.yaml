@@ -18,16 +18,16 @@ stages:
   - id: preregister
     role: hypothesis-steward
     skills: [preregister-hypothesis, competing-hypotheses]
-    does: "Working aid: before evaluating results, specify exposure, comparator, meaningful effect and margins, and later say what was learned afterwards, as governance/hypothesis-evaluation.md requires. A required record and post hoc marking are E5 (#181 phase 2), not yet canonical."
-    playbooks: [governance/hypothesis-evaluation.md]
-    output: "notes in the owning issue or review record (optional until E5)"
-    gate: none
+    does: "Before assessing evidence, write the pre-registration record for each matrix that will be added or changed (E5, Derived verdicts): population, exposure, comparator, outcome, prediction, falsifier, rivals, expected test type. Use 'retrospective' when the evidence was already seen; name any later change as post hoc."
+    playbooks: [governance/hypothesis-evaluation.md, governance/templates.md]
+    output: "pre-registration record under governance/reviews/, cited by the matrix's Pre-registration line"
+    gate: "none here; the validator checks the Pre-registration line in the assess stage"
   - id: discover
     roles: [evidence-scout, falsifier]
     skills: [evidence-scout, competing-hypotheses]
-    does: "Flow E search for and against the hypothesis; the falsifier searches for null, contrary and successful-adaptation evidence."
+    does: "Flow E search for and against the hypothesis; the falsifier runs the disconfirmation search (E4, at least six logged queries) for null, contrary and successful-adaptation evidence."
     playbooks: [governance/evidence-discovery.md, governance/independent-review.md]
-    output: "strategy, query log, Candidate Register and report under governance/reviews/"
+    output: "strategy, query log, Candidate Register and report under governance/reviews/, including the disconfirmation search"
     gate: "Independent Search Review Confirmed; accepted items route to Flow A or C."
   - id: intake
     role: source-reviewer
@@ -39,7 +39,7 @@ stages:
   - id: assess
     role: hypothesis-steward
     skills: [systems-thinking, constraint-first, validator-pitfalls]
-    does: "Matrix rows with rubric-derived strength, assessment line, summary-of-findings row, CMO, test type, system links and node output."
+    does: "Matrix rows with rubric-derived strength (E3 caps), assessment line ending 'derived: yes' with its record lines (Pre-registration, Disconfirmation, Triangulation, any override), summary-of-findings row, CMO, test type, system links and node output; calibrated wording (E8). The validator computes the verdict (E1, E2)."
     playbooks: [governance/hypothesis-evaluation.md, governance/templates.md]
     output: "hypothesis card in report/appendices/mechanism-hypotheses.md"
     gate: "Repository validator passes."

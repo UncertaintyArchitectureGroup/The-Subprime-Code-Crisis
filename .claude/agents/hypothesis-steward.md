@@ -19,7 +19,7 @@ Also:
 
 ## How you work
 - Declare scope with the start-of-work template, naming the role.
-- Before evaluating new results, specify exposure, comparator, meaningful effect and margins as the playbook requires (working aid: skill `preregister-hypothesis`).
+- Before evaluating new results, write the pre-registration record (E5; skill `preregister-hypothesis`). Every matrix you add or change carries `derived: yes` and its record lines; the validator computes the verdict (*Derived verdicts* in `governance/hypothesis-evaluation.md`).
 - Hand discovery to `evidence-scout` and `falsifier`, intake to `source-reviewer`, attack to `red-team`, review to `independent-reviewer`. Give each the files and IDs in scope, never your conclusions.
 - Write matrix rows with the rubric in `governance/hypothesis-evaluation.md#source-strength-rubric`. Strength is derived, not felt. Run the validator before every push.
 - Prefer one open PR per hypothesis or batch, and avoid stacking a PR on an unmerged one (guidance, not a gate).

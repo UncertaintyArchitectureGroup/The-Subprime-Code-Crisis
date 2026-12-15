@@ -7,7 +7,7 @@ adapted: false
 
 # Pre-register a hypothesis
 
-`governance/hypothesis-evaluation.md` already requires specifying exposure, comparator, meaningful effect and margins before evaluating results, and disclosing what was learned afterwards. This skill is a working aid for doing that: a dated note in the owning issue or its `governance/reviews/` record. It creates no required artifact, gate or verdict. A required pre-registration record with `post hoc` marking is E5 of #181 and becomes canonical only when that phase merges.
+`governance/hypothesis-evaluation.md` already requires specifying exposure, comparator, meaningful effect and margins before evaluating results, and disclosing what was learned afterwards. Since #181 phase 2 (E5, *Derived verdicts*), every matrix added or changed from 2026-12-14 needs a pre-registration record under `governance/reviews/`, cited by a `**Pre-registration —** record: … · date: … · post hoc: …` line under the matrix ([template](../../../governance/templates.md#pre-registration)). This skill helps write that record; the playbook and template govern its required content.
 
 ## Record shape
 ```markdown
