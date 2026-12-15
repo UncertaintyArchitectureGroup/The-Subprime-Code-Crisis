@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-15 — #147: C2 source intake, batch 5 (Requirements and Intent)
+
+- Register C2 candidates K53 as P-2026-22 (Salgado Neto et al.) and K25 as P-2025-17 (Ulloa et al., Microsoft) with evidence briefs, index entries and bibliography entries; each finding carries a locator and a verbatim quote.
+- The first compares four requirements documents for one fictitious scenario, rated by two specialists: the model-written documents were rated above the manual one, with one document per condition and nothing observed afterwards. The second is a survey of product managers in one division of Microsoft: they report frequent use, say they keep accountability and hesitate to delegate specifications; it measures no outcome.
+- Both are `Reviewed brief` with integration audit `In progress`; `Verified` is not proposed here. No verdict, matrix row, report text or protocol changed.
+
 ## 2026-12-15 — #147: C2 source intake, batch 4 (Requirements)
 
 - Register C2 candidate K39 as P-2026-21 (Hill, ESEM 2026) with an evidence brief, index entry and bibliography entry; each finding carries a locator and a verbatim quote.

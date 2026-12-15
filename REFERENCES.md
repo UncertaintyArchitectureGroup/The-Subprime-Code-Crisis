@@ -240,6 +240,16 @@ A source appearing here is not automatically peer reviewed, independently valida
 - Hill. [*Specification Artifacts in Open-Source Pull Request Workflows Do Not Reduce Defects: An Empirical Test of Spec-Driven Development Claims*](https://doi.org/10.4230/LIPIcs.ESEM.2026.84). ESEM 2026, LIPIcs, article 84, published 5 October 2026.
 - [Evidence brief](evidence/primary/2026-hill-specification-artifacts-defects.md) records that the treatment is almost entirely issue or ticket references, that the primary matched estimates show no detected difference without intervals, and that the author does not exclude a small protective effect.
 
+### P-2026-22 — Requirements elicitation with and without AI synthesis
+
+- Salgado Neto, Araujo & de Souza Santos. [*Collaborative and AI-Supported Requirements Elicitation: An Empirical Study*](https://arxiv.org/abs/2606.24060v1). arXiv v1, 23 June 2026.
+- [Evidence brief](evidence/primary/2026-salgado-neto-ai-supported-requirements-elicitation.md) records that the comparison is of four single documents rated by two specialists, with no stated scale or blinding, and that nothing is observed after the document.
+
+### P-2025-17 — Product managers delegating work to generative AI
+
+- Ulloa, Butler, Haniyur, Miller, Amos, Sarkar & Storey. [*Product Manager Practices for Delegating Work to Generative AI*](https://arxiv.org/abs/2510.02504v1). arXiv v1, 2 October 2025.
+- [Evidence brief](evidence/primary/2025-ulloa-product-manager-genai-delegation.md) records that the results are stated beliefs and practices from one division of the company that makes the tools, with a 17% response and no outcome or comparison.
+
 ## Primary documentary sources
 
 ### D-2022-01 — GitHub: the scope of its Copilot productivity claim

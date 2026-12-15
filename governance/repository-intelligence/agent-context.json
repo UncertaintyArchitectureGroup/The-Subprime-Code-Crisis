@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "f710634bb2260f92636d10f1d73f4d37815966fdf4a01ffbd08b546b3884bd98",
+    "digest": "c149548c7db29af662ff369f860c190681105c9647ed64c9f38d299226d5db69",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -62,7 +62,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "07227907cfae7832a804c665623928a931b14d7b61cb340a1c9979a72afab4ff"
+        "sha256": "6723685b813f97ffae58c23f18dc9de468fc9b3a6a4484e9e5d5f82ced45ac90"
       },
       {
         "path": "CITATION.cff",
@@ -97,7 +97,7 @@
       {
         "path": "REFERENCES.md",
         "identity_mode": "content",
-        "sha256": "dd17bb456b1d34620e2dbc5056d46829b9ba9f720382dcf999b17d632d80db47"
+        "sha256": "e81f45c101d1be1c4afa6562f110dfa50c939b212fcbac80eed8b3286fd2f349"
       },
       {
         "path": "SCOPE.md",
@@ -127,7 +127,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "c910052f3572feb28e129d937f1a7a74d6730ff6853a8c8c3c72dbebf38b17d8"
+        "sha256": "f538297e8787e039dda0d252266f23ddb0d41d47c8c6bd44027854cc1f4587cf"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -330,6 +330,11 @@
         "sha256": "732588ca847f05026c582a41cbdf17d5891dfd81026c515330a02abfc1f18499"
       },
       {
+        "path": "evidence/primary/2025-ulloa-product-manager-genai-delegation.md",
+        "identity_mode": "content",
+        "sha256": "4529c249a0a25c82ddeb0e8facbc209863c1163a6ab9a2748b1a1a0799604a42"
+      },
+      {
         "path": "evidence/primary/2025-xu-copilot-oss-activity.md",
         "identity_mode": "content",
         "sha256": "2627d3df800da3259dff97b78f54de21ff4690384cade3fcc66ae9f5a8829fc4"
@@ -425,6 +430,11 @@
         "sha256": "646086405759d2168e60b6c35facaf5e1c5d2f04d10f4ce96c9dcd8d9178139f"
       },
       {
+        "path": "evidence/primary/2026-salgado-neto-ai-supported-requirements-elicitation.md",
+        "identity_mode": "content",
+        "sha256": "db49c4894ac33bc8694e004db00badb7496ed3ddf0e15bc32d8d16f964b66a75"
+      },
+      {
         "path": "evidence/primary/2026-singh-deferred-ai-hints.md",
         "identity_mode": "content",
         "sha256": "6013ad86c8ece425752a5e8d91d1c3384ca32d86d931a7fbf6c6347186ead1a4"
@@ -442,7 +452,7 @@
       {
         "path": "evidence/primary/README.md",
         "identity_mode": "content",
-        "sha256": "f17ef6d188aa58b2825cdbb60dc5228470ef077a4e3dc57530603a47f88b783e"
+        "sha256": "35ebf571d93918bca947201a43b7ed60c56bf4dd76a92493b769829c480200e6"
       },
       {
         "path": "evidence/secondary/2023-boeckeler-genai-delivery.md",
@@ -938,6 +948,11 @@
         "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-4-review-2.md",
         "identity_mode": "content",
         "sha256": "b7a7990f4dd4d380780a321887f48da08f943f210f40e6cdc4d45892aa459362"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-5-implementation.md",
+        "identity_mode": "content",
+        "sha256": "958abede0d4e2e873883b212bc3a8f0d23dee667c3a730c3bbd6f78b04f1d6a3"
       },
       {
         "path": "governance/reviews/issue-153-2026-11-29-batch-b-implementation.md",
@@ -1668,6 +1683,11 @@
         "path": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-4.toml",
         "identity_mode": "content",
         "sha256": "c44ddbcfb17435429baa12a314863284ad687a61f0364873521740ef446a2a54"
+      },
+      {
+        "path": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-5.toml",
+        "identity_mode": "content",
+        "sha256": "727086c3b3ff73f26f4dfa0ac5284975b137fa37c9b8993040f197330b045eac"
       },
       {
         "path": "governance/work-records/README.md",
@@ -2838,6 +2858,28 @@
       "brief_path": "evidence/primary/2026-hill-specification-artifacts-defects.md"
     },
     {
+      "id": "P-2026-22",
+      "path": "evidence/SOURCES.md",
+      "source": "Salgado Neto, Araujo & de Souza Santos, [*Collaborative and AI-Supported Requirements Elicitation: An Empirical Study*](https://arxiv.org/abs/2606.24060v1), arXiv v1, 23 June 2026; preprint",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "In progress",
+      "last_verified": "—",
+      "can_support": "Exploratory comparison of four requirements documents for one fictitious scenario (group without AI, group on a platform with AI synthesis, model only, discussion transcript plus model), each rated by the same two specialists: the manual document was rated lowest on all seven criteria and the two discussion-plus-model documents highest or joint highest; one document per condition, scale and blinding not stated, no test, nothing observed after the document",
+      "current_use": "`REFERENCES.md`",
+      "brief_path": "evidence/primary/2026-salgado-neto-ai-supported-requirements-elicitation.md"
+    },
+    {
+      "id": "P-2025-17",
+      "path": "evidence/SOURCES.md",
+      "source": "Ulloa, Butler, Haniyur, Miller, Amos, Sarkar & Storey, [*Product Manager Practices for Delegating Work to Generative AI*](https://arxiv.org/abs/2510.02504v1), arXiv v1, 2 October 2025; preprint",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "In progress",
+      "last_verified": "—",
+      "can_support": "Survey of 885 Microsoft product managers (17% response, one division), usage logs for 731 and 15 interviews: reported frequent use, mostly for documents; 81% agree it often saves time while a figure caption says effort has not decreased for 56%; respondents say they keep accountability and hesitate to delegate specifications; stated beliefs and practices only, no outcome or comparison; authors affiliated with the tool maker",
+      "current_use": "`REFERENCES.md`",
+      "brief_path": "evidence/primary/2025-ulloa-product-manager-genai-delegation.md"
+    },
+    {
       "id": "D-2022-01",
       "path": "evidence/SOURCES.md",
       "source": "Eirini Kalliamvakou / GitHub, Research: quantifying GitHub Copilot’s impact on developer productivity and happiness; publication/version qualifications in brief",
@@ -3588,6 +3630,13 @@
       ]
     },
     {
+      "path": "evidence/primary/2025-ulloa-product-manager-genai-delegation.md",
+      "title": "Ulloa et al.: how product managers at Microsoft decide what to delegate to generative AI",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "evidence/primary/2025-xu-copilot-oss-activity.md",
       "title": "Xu: Copilot availability and open-source activity",
       "instructions": [
@@ -3716,6 +3765,13 @@
     {
       "path": "evidence/primary/2026-onagh-specification-explicitness.md",
       "title": "Onagh and Nayebi: how explicit a specification must be before an LLM writes the code",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "evidence/primary/2026-salgado-neto-ai-supported-requirements-elicitation.md",
+      "title": "Salgado Neto et al.: four ways of eliciting requirements, with and without AI synthesis",
       "instructions": [
         "AGENTS.md"
       ]
@@ -4437,6 +4493,13 @@
     {
       "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-4-review-2.md",
       "title": "Issue #147, C2 intake batch 4 — independent review 2 (repeat)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-5-implementation.md",
+      "title": "Issue #147, C2 intake batch 5 — Flow A implementation record",
       "instructions": [
         "AGENTS.md"
       ]
@@ -5459,6 +5522,13 @@
     {
       "path": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-4.toml",
       "title": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-4.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-5.toml",
+      "title": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-5.toml",
       "instructions": [
         "AGENTS.md"
       ]

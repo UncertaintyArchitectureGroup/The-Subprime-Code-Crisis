@@ -1,0 +1,243 @@
++++
+source_ids = ["P-2026-22"]
+evidence_review = "Reviewed brief"
+integration_audit = "In progress"
+last_verified = "—"
+independent_review = "Corrections required"
+current_use = ["REFERENCES.md"]
++++
+
+# Salgado Neto et al.: four ways of eliciting requirements, with and without AI synthesis
+
+## Current state — 2026-12-15, #147 C2 intake batch 5
+
+Registered and briefed under Flow A in [#147](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/147)
+(C2 candidate K53, routed "Accept for Flow A" in the
+[C2 Candidate Register](../../governance/reviews/issue-147-2026-12-01-c2-candidates.json)).
+Evidence review is **Reviewed brief**. Integration audit is **In progress**:
+this PR does not propose `Verified`; final verification is left to a separate
+PR at the end of the C2 intake. The front-matter value
+`independent_review = "Corrections required"` is a pre-review placeholder and
+records no reviewer finding. See the
+[batch 5 implementation record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-5-implementation.md).
+
+Each finding below carries a locator and a verbatim quote, as the method
+change approved in [#181](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/181)
+(E7) will require.
+
+## Citation, version and access
+
+Manoel Salgado Neto and Allan Araujo (CESAR School, Recife, Brazil) and Ronnie
+de Souza Santos (University of Calgary, Canada). *Collaborative and
+AI-Supported Requirements Elicitation: An Empirical Study*.
+[arXiv:2606.24060v1](https://arxiv.org/abs/2606.24060v1), 23 June 2026, the
+only version listed on 2026-12-15. The abstract page gives no venue. A
+published version was not searched for.
+
+**P-2026-22; primary empirical research; exploratory comparison of four
+single artifacts.** Reviewed object: arXiv **v1**. Read on 2026-12-15: the
+abstract page and the v1 PDF (8 pages), downloaded with `curl` and converted
+with `pdftotext` in both modes; the whole text up to the reference list was
+read. Figure 1 (study overview) and Figure 2 (a screenshot of the Writer
+applet) were read only through their captions.
+
+## Research question, design and population
+
+Research question (§I): "How does an AI-supported collaborative platform
+influence software requirements elicitation and the production of requirements
+artifacts compared with alternative elicitation approaches?"
+
+- **What the authors call the design.** The abstract and §I say "a mixed-method
+  controlled experiment"; §III says "We conducted a quasi-experiment"; §III-B
+  says "a between-subjects experimental design". The text does not mention
+  random assignment.
+- **Task (§III-A).** One fictitious scenario, a room-reservation process run
+  by email and spreadsheets. Each condition had to produce a requirements
+  document structured after ISO/IEC/IEEE 29148.
+- **Conditions (§III-B).** A: three professionals working together without AI
+  (activities inspired by JAD and the Nominal Group Technique). B: three other
+  professionals on the Strateegia platform, with the final document generated
+  by its Writer applet (GPT-4.1 and GPT-4.1 Mini). C: "The main author used a
+  Large Language Model to generate a requirements artifact directly from the
+  problem scenario"; the model is not named. D: the transcript of group A's
+  discussion given to a large language model, also not named.
+- **Participants (§III-C).** "six technology professionals distributed across
+  two collaborative elicitation groups and two independent requirements
+  engineering specialists responsible for artifact evaluation", recruited
+  "through convenience and snowball sampling". Each group had a product owner,
+  a quality-assurance professional and a developer.
+- **Unit of comparison (§III-D).** "Each experimental condition produced a
+  single consolidated requirements artifact". Four documents in total.
+- **Measures (§III-D, §III-E).** The two specialists rated each document on
+  completeness, clarity, consistency, absence of ambiguity, level of detail,
+  traceability and overall quality; the paper reports the mean of the two
+  ratings. The rating scale is not stated, and the paper does not say whether
+  the raters knew which document came from which condition. The six group
+  participants answered five questions about the process; that scale is not
+  stated either. Qualitative material was open-ended answers and researcher
+  observations.
+- **Analysis (§III-E).** "the quantitative analysis was restricted to
+  descriptive statistics and should be interpreted as providing descriptive
+  indicators rather than statistically generalizable findings".
+
+## Directly observed findings
+
+- **Document ratings (Table II; favourable to the three AI conditions).**
+  Locator: §IV-A, Table II. Means for A, B, C and D: completeness 3.5, 4.5,
+  4.0, 5.0; clarity 2.0, 4.0, 3.5, 4.0; consistency 3.0, 4.0, 3.5, 4.0; absence
+  of ambiguity 2.5, 3.5, 3.5, 3.5; level of detail 2.5, 3.0, 3.0, 3.5;
+  traceability 2.0, 3.5, 2.5, 3.5; overall quality 2.5, 4.0, 3.5, 4.0. Quote:
+  "Condition A, corresponding to the collaborative process without AI support,
+  received the lowest ratings across all evaluated quality dimensions."
+- **Model alone against the group without AI (favourable to the model).**
+  Locator: §IV-A. Quote: "The generated artifact received an overall quality
+  score of 3.5 and obtained ratings above those of Condition A in all
+  evaluated dimensions." Table II agrees on all seven criteria.
+- **Model alone against the two conditions that combined discussion and AI
+  (mixed).** Locator: §IV-A. Quote: "However, the scores remained below those
+  obtained by the approaches that incorporated collaborative interaction."
+  Table II shows C below D on six criteria and equal on one, and below B on
+  five criteria and equal on two (absence of ambiguity 3.5 and level of detail
+  3.0 against B; absence of ambiguity against D).
+- **Transcript plus model rated highest or joint highest.** Locator: §IV-A.
+  Quote: "This artifact achieved the highest score for completeness (5.0) and
+  detail (3.5), while also obtaining the highest or joint-highest scores for
+  clarity, consistency, traceability, and overall quality." Its input was the
+  discussion of group A, whose own document received the lowest ratings.
+- **Process perceptions (Table III; three participants per group).** Locator:
+  §IV-B, Table III. Means for A and B: clear and easy to understand 3.3 and
+  5.0; easy to follow and execute 4.3 and 5.0; supported collaboration 4.7 and
+  5.0; required high mental effort 3.0 and 3.3; tool adequate 5.0 and 4.7.
+  Quote: "the results do not suggest a meaningful reduction in the mental
+  effort associated with requirements elicitation."
+- **Nothing after the document.** No condition's document was used to build or
+  test anything; time spent per condition is not reported; the paper reports
+  no count of missing, wrong or invented requirements.
+
+## Derived calculations
+
+Recomputed by script from Table II. Differences B minus A: completeness +1.0,
+clarity +2.0, consistency +1.0, absence of ambiguity +1.0, level of detail
++0.5, traceability +1.5, overall +1.5. Differences D minus B: +0.5 on
+completeness and level of detail, 0 on the other five. Mean of the six
+specific criteria: A 2.58, B 3.75, C 3.33, D 3.92. Every printed mean in Table
+II is a multiple of 0.5, as two whole-number ratings would give; every mean in
+Table III is a multiple of one third, as three would give. With two raters and
+one document per condition, a difference of 0.5 is one rater moving one point
+(if the scale has whole-number steps, which the paper does not state).
+
+## Source-author interpretation
+
+Abstract (verbatim): "approaches combining stakeholder collaboration and
+AI-supported synthesis produced the highest-rated requirements artifacts and
+were perceived as clearer and easier to execute than traditional collaborative
+elicitation." §V: "Neither the human-only condition nor the AI-only condition
+produced the highest-rated artifact." §IV-C: "the primary contribution of AI
+in requirements elicitation is supporting the synthesis and documentation of
+stakeholder discussions rather than replacing stakeholder participation."
+
+## Repository interpretation
+
+A very small exploratory comparison: four documents about one invented
+scenario, each rated by the same two people. It shows that these two raters
+scored the three model-written documents above the one document written by
+people, and scored the two documents that drew on a human discussion at or
+above the one produced from the scenario text alone. It cannot separate the
+approach from the particular group, from the platform's structure, or from
+how a model formats a document, which the authors list among their threats
+("differences among conditions may reflect not only the elicitation approach
+but also the mechanisms used to produce the final requirements artifacts").
+The scenario is fictitious and complete in itself, so there is no real
+stakeholder whose unstated intent a document could miss; the ratings are of
+document quality criteria, not of whether the requirements are right. The
+labels "controlled experiment" and "between-subjects" describe the intent of
+the design, not what one document per condition can support.
+
+## Hypothesis cards this source bears on (AC-2)
+
+| Card | Direction | Why |
+| --- | --- | --- |
+| ALT-1 | Supports (very weak; document ratings only) | Two specialists rated the model-only document above the group's manual document on all seven criteria (overall 3.5 against 2.5), and the two discussion-plus-model documents higher still (4.0). One document per condition, one fictitious scenario, no stated blinding or scale, no test, and nothing observed after the document. The register's "May support ALT-1 for elicitation artifacts" is adopted with that scope. |
+| REQ-1 | Context | The study rates documents and stops there. It observes neither unresolved intent or domain assumptions in a draft nor any later rework. Its one relevant pattern is that documents built on a human discussion were rated at or above the document built from the scenario text alone (by 0 to 1.0 points per criterion), which neither supports nor weakens the card. |
+| REQ-2 | Context | No independently grounded examples, acceptance oracles or traceability checks were applied; "traceability" here is a rated property of the document. |
+
+**Source hypothesis comparison.** ALT-1 predicts that a model can supply the
+drafting function at adequate quality; REQ-1 predicts fluent drafts that carry
+unresolved intent into later work. The source observes higher ratings for
+model-written documents, which is what ALT-1 predicts for the drafting step
+and is also what REQ-1 expects of fluent drafts. The observation that would
+separate them, what happens when such a document is built from, is absent. On
+a scenario with no real stakeholder the two cards cannot be told apart beyond
+the drafting step.
+
+## Source strength
+
+- Source kind: study (preprint; no venue stated).
+- Design (studies): descriptive, survey or case study. The authors call it a
+  controlled experiment and a quasi-experiment; there is one group and one
+  document per condition, conditions C and D have no participants, and no
+  assignment procedure is described.
+- Selection: Major concern. Convenience and snowball sampling; six
+  participants; one fictitious scenario; two raters.
+- Confounding: Major concern. Group, platform structure and AI synthesis vary
+  together between A and B; C was run by the authors; D reuses group A's
+  discussion; prompts are not reported.
+- Measurement validity: Major concern. Rating scale not stated; blinding of
+  the two raters not stated; no agreement statistic; the instrument is not
+  published; model-written documents may be recognisable by form.
+- Precision and reported uncertainty: Major concern. Means of two ratings per
+  document and of three participants per group; no interval or test.
+- Conflict of interest: Minor concern. No funding or conflict statement; the
+  paper does not state the authors' relationship to the Strateegia platform
+  it evaluates.
+- Transparency of data, method or code: Major concern. No data, documents,
+  prompts or questionnaire are published or offered; the models in C and D
+  are not named.
+- Grey literature only: Not applicable.
+- Design class and number of major concerns (strength itself is derived per
+  hypothesis, with fit, beside each matrix row): descriptive; five major
+  concerns.
+
+## What the source does not establish
+
+That AI support improves requirements elicitation in general; that the rated
+documents contain correct or complete requirements; anything about software
+built from them or about rework; time or effort per condition; results for
+real stakeholders, other scenarios, other groups or other raters; which of
+group, platform and model produced the rating differences.
+
+## Limitations, conflicts and external validity
+
+Authors (§III-F): "the experiment involved a small number of participants and
+was conducted within a limited time window"; a single scenario; group
+dynamics; differences that may reflect the mechanism that produced the final
+document; dependence on prompts and model behaviour; the platform supports
+text only. No funding statement, no conflict statement, no data-availability
+statement.
+
+## Repository locations using the source
+
+- `REFERENCES.md`: bibliography entry added in #147 batch 5. No report, README,
+  map, protocol, hypothesis-register or attribution use.
+
+## Repository integration audit
+
+- Source ID and exact version: P-2026-22, arXiv v1 (2026-06-23), read
+  2026-12-15.
+- Search on 2026-12-15: "2606.24060", "Salgado", "Strateegia", "Collaborative
+  and AI-Supported Requirements Elicitation" across `report/`, `README.md`,
+  `protocols/`, `REFERENCES.md`, `evidence/`,
+  `TERMINOLOGY_AND_ATTRIBUTION.md`, `GLOSSARY.md` and `DOCTRINE.md` at the base
+  `14b889e`. No use before this PR; the #147 discovery records mention the
+  candidate.
+- Trace and script: [batch 5 implementation record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-5-implementation.md).
+- Protocol outcome: **No protocol change**.
+- Integration status: **In progress**; `Last verified` —. Not proposed as
+  `Verified` in this PR.
+
+## Independent review
+
+- Primary agent: #147 batch 5 implementer (Claude Fable 5.2, this session).
+- Proposed independent reviewer: a different model (Claude Opus 5.5) in a clean
+  session without the author's notes, opening the originals.
+- Outcome: none yet. The front-matter value is a placeholder.

@@ -55,6 +55,8 @@ This directory contains evidence briefs for original empirical studies.
 - **P-2026-19** — [Onagh and Nayebi: specification explicitness and LLM-generated code](2026-onagh-specification-explicitness.md). Randomised; fuller template roughly halves hidden-test failures; over-confidence without written obligations; no time data.
 - **P-2026-20** — [Agarwal, Singhal et al.: spec-driven development as practised](2026-agarwal-spec-driven-development-practice.md). Descriptive; agent-drafted specs read partially and rarely revised in the recorded history; reported planning cost, drift and decay; no outcome measured.
 - **P-2026-21** — [Hill: specification artifacts in open-source pull requests and defects](2026-hill-specification-artifacts-defects.md). Observational; no protective association that survives correction for issue- or ticket-referenced pull requests; not a test of spec-driven tools.
+- **P-2026-22** — [Salgado Neto et al.: four ways of eliciting requirements, with and without AI synthesis](2026-salgado-neto-ai-supported-requirements-elicitation.md). Descriptive; four documents, two raters; model-written documents rated above the manual one; nothing observed after the document.
+- **P-2025-17** — [Ulloa et al.: how product managers at Microsoft decide what to delegate to generative AI](2025-ulloa-product-manager-genai-delegation.md). Descriptive survey with usage logs and interviews; stated practices and beliefs about delegation and accountability; no outcome or comparison.
 
 ## Inclusion criteria
 
