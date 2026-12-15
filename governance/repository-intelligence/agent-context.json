@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "f3aba60688f552496ccdbe6ca0b7c0154283adeca3bdd5127f4817bd2d8cc509",
+    "digest": "365889a9279f05f39d6ebf2c2689195a123f7cf2b9a13c907c203f33a686af43",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -227,7 +227,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "0c432c04d7fca3b87861ef5cd2c1a4c39bc56cb7f848a920374234fcb1e8bec4"
+        "sha256": "c6fbde146a65536589d8cb81e606f72b03da9adf04d317db720a770330478980"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -512,7 +512,7 @@
       {
         "path": "evidence/primary/2026-ghimire-agent-context-files-architecture.md",
         "identity_mode": "content",
-        "sha256": "c8711de4ebd5a45200eb570d3e3aa851d6b11ab11283f76c4eb763fc392d47f7"
+        "sha256": "26b5ac22752b848e9b9448992b3e823854d75cc19cae1fd6363ce227c1fb44a8"
       },
       {
         "path": "evidence/primary/2026-he-enterprise-2x-mandate.md",
@@ -1082,7 +1082,12 @@
       {
         "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-10-implementation.md",
         "identity_mode": "content",
-        "sha256": "711f0fae996efb0e2bbe7fc8e0946d3afc100e68bb7d36b581d185e59ec26f1f"
+        "sha256": "73bd63cad0e565a29604a6503b083836465f7010756a062677dbe63586eadcb7"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-10-review-1.md",
+        "identity_mode": "content",
+        "sha256": "a329eb16ca4023b0a9968b9860abf1d365379918e4a89717fc2a237ef4ee9558"
       },
       {
         "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-4-implementation.md",
@@ -3269,7 +3274,7 @@
       "evidence_review": "Reviewed brief",
       "integration_audit": "In progress",
       "last_verified": "—",
-      "can_support": "41,090 path claims and 184 dependency rules from 3,602 agent context files in 3,346 open-source projects, checked against code and history with human-reviewed checkers over a median window of 67 days: an estimated 2.2% of path claims are real errors (READMEs 3.5%), and 61% of claims that went stale were fixed; 33 of 184 dependency rules (18%) were confirmed broken on the day they were written, mostly by code older than the rule, and nearly all stayed broken, a lower bound because the checker misses some breaks; new rule breaks were rare (14 confirmed in 7,480 commits); in an exploratory within-project comparison agent-assisted commits broke rules more often than other commits (0.29% against 0.16%; odds ratio 2.6, 95% interval 0.7 to 10.2), which the authors call an early signal and not evidence of a difference or of its absence; whether agents follow the files, and any effort or maintenance outcome, are not measured",
+      "can_support": "41,090 path claims and 184 dependency rules from 3,602 agent context files in 3,346 open-source projects, checked against code and history with human-reviewed checkers over a median window of 67 days: an estimated 2.2% of path claims are real errors (READMEs 3.5%), and 61% of claims that went stale were fixed; 33 of 184 dependency rules (18%) were confirmed broken on the day they were written, mostly by code older than the rule, and nearly all stayed broken, a lower bound because the checker misses some breaks; new rule breaks were rare (14 confirmed in 7,480 commits); in an exploratory comparison agent-assisted commits broke rules more often than other commits (0.29% against 0.16% pooled; within-project odds ratio 2.6, 95% interval 0.7 to 10.2), which the authors call an early signal and not evidence of a difference or of its absence; whether agents follow the files, and any effort or maintenance outcome, are not measured",
       "current_use": "`REFERENCES.md`",
       "brief_path": "evidence/primary/2026-ghimire-agent-context-files-architecture.md"
     },
@@ -5076,6 +5081,13 @@
     {
       "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-10-implementation.md",
       "title": "Issue #147, C2 intake batch 10 — Flow A implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-10-review-1.md",
+      "title": "Issue #147, C2 intake batch 10: independent review 1",
       "instructions": [
         "AGENTS.md"
       ]

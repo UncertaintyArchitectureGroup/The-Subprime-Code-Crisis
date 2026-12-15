@@ -86,7 +86,10 @@ and whether agent-assisted commits break them more often than other commits
 - **Path claims are mostly accurate (favourable).** Locator: abstract and
   §4.1. Quote: "About 5% of path claims point to paths we cannot find, but we
   estimate that only 2.2% are real errors, similar to READMEs (3.5%)." The
-  intervals are 1.9% to 2.6% and 2.7% to 4.6%.
+  intervals are 1.9% to 2.6% and 2.7% to 4.6%. On raw missing rates, without
+  a test: "Files first committed with an agent trace show a similar rate to
+  other files (4.9% vs. 5.5%). We did not estimate precision for each
+  subgroup, so small differences may be noise."
 - **Stale path claims are often fixed with the code change (favourable).**
   Locator: abstract and §4.2. Quote: "When code moves, 61% of claims that
   became stale are fixed, most in the same commit." The other 39% were still
@@ -95,7 +98,9 @@ and whether agent-assisted commits break them more often than other commits
   (adverse for rules as boundaries).** Locator: abstract and §4.3. Quote: "33
   of 184 (18%) were confirmed broken on the day they were written, usually by
   older code, and nearly all stayed broken." The checker flagged 51; review
-  confirmed 33. Of the 51, 50 were still broken at the snapshot.
+  confirmed 33. Of the 51, 50 were still broken at the snapshot. Erosion
+  after writing was uncommon: "Only 4 rules held when written and were broken
+  later."
 - **The count of broken rules is a lower bound.** Locator: §4.3. Quote: "In a
   sample of 40 rules that our checker found intact, 5 had a break that it
   missed."
@@ -103,7 +108,9 @@ and whether agent-assisted commits break them more often than other commits
   "In 26 of the 33 confirmed cases, every rule-breaking import was already in
   the code before the project’s first context file existed." The authors
   read such rules as describing "a target architecture rather than the
-  current one".
+  current one". Also: "Most of these rules (24 of 33) were written in commits
+  without an agent trace. In three projects, agent-assisted commits wrote
+  both a rule and some of the code that broke it."
 - **New breaks after a rule is written are rare in both groups (favourable or
   neutral).** Locator: §4.3. Of 7,480 exposed commits, 1,728 were
   agent-assisted. The checker flagged 30 commits. Quote: "Human review
@@ -115,6 +122,8 @@ and whether agent-assisted commits break them more often than other commits
   from 0.7 to 10.2 (p = 0.21)." And: "The data are therefore compatible both
   with no difference and with a several times higher rate in agent-assisted
   commits." Per 1,000 exposed commits the confirmed breaks are 2.9 and 1.6.
+  The estimate rests on few projects: "Only 8 of the 51 projects with both
+  groups had any confirmed break."
 - **Fewer repairs by agent-assisted commits (adverse direction; untested).**
   Locator: §4.3. Quote: "Of the 29 commits that removed rule-breaking
   imports, only 2 were agent-assisted, against about 7 expected at equal
@@ -132,10 +141,12 @@ Recomputed by script. 33 / 184 = 17.9%; 54 / 184 = 29.3% flagged at the
 snapshot and 32 / 184 = 17.4% confirmed; 5 / 40 = 12.5% of sampled intact
 rules had a missed break. 1,728 / 7,480 = 23.1%; 7,480 − 1,728 = 5,752 other
 commits. Confirmed breaks: 5 / 1,728 = 0.29% and 9 / 5,752 = 0.16%, a ratio
-of 1.85. Flagged breaks: 7 / 1,728 = 0.41% and 23 / 5,752 = 0.40%, so before
-human review the raw rates of the two groups are equal; the difference in
-confirmed rates comes from review confirming 5 of 7 agent-assisted and 9 of
-23 other flagged commits. Expected agent-assisted repairs at equal rates: 29
+of 1.85. Flagged breaks: 7 / 1,728 = 0.41% and 23 / 5,752 = 0.40%, which the paper
+reports as "0.4% of each group"; review confirmed 5 of 7 agent-assisted and
+9 of 23 other flagged commits (71% and 39%). Pooled over projects the
+flagged rates are therefore equal, but compared within projects, as the
+paper's test does, the flagged breaks already give an odds ratio of 2.4 (0.9
+to 6.5, p = 0.13) before review, against 2.6 after it. Expected agent-assisted repairs at equal rates: 29
 × 0.231 = 6.7. Trace counts: 1,332 + 65 + 331 = 1,728; 331 / 1,397 = 23.7%.
 Rules broken when written: 14 / 58 = 24.1% for library rules and 19 / 126 =
 15.1% for rules between internal modules.
@@ -160,7 +171,9 @@ The paper measures something this repository's design remedy assumes:
 whether boundaries written down for agents are true of the code. For
 locations they mostly are. For dependency rules, close to a fifth were
 already violated on the day they were written, mostly by code older than the
-rule, and stayed violated through a median window of about two months. A
+rule, and nearly all stayed violated to the snapshot, within observation
+windows with a median of 67 days per context file; the paper does not report
+how long each rule was followed. A
 written boundary is therefore not the same as a boundary that holds, and the
 paper does not observe whether an agent that reads a violated rule follows
 the text or the code.
@@ -168,9 +181,13 @@ the text or the code.
 On whether agents break stated boundaries more than people do, the paper
 gives a direction and no more. Fourteen confirmed breaks in 7,480 commits,
 five of them agent-assisted, yield an odds ratio whose interval runs from 0.7
-to 10.2. The raw rates of commits flagged by the checker are equal in the
-two groups; the difference appears after human review, which was not blind
-to the commit group as far as the paper says. New breaks were rare in both
+to 10.2. Pooled over projects, the rates of commits flagged by the checker
+are equal in the two groups (0.4% each); within projects, as the paper
+compares them, the flagged breaks already give an odds ratio of 2.4 (0.9 to
+6.5) before human review. The paper does not say whether the review of
+flagged commits was blind to the commit group; a second reviewer, who saw
+the first author's labels, checked all 35 flagged commit-rule pairs and
+accepted 34. New breaks were rare in both
 groups.
 
 The comparison group contains some unmarked agent work (3 of 53 sampled),
@@ -185,9 +202,9 @@ and 115 projects have any.
 | --- | --- | --- |
 | DES-1 | Cannot distinguish (indirect; weak) | The card's chain runs from faster local implementation through expanded coupling or dependencies to later effort. The source's nearest observation is whether agent-assisted commits add imports that break stated dependency rules more often than other commits: odds ratio 2.6, interval 0.7 to 10.2, on 14 breaks. The direction is the card's; the interval includes no difference; breaks were rare in both groups; assessment, ownership and later effort are not measured. |
 | DES-2 | Context | The card's remedy includes boundaries and architectural checks. The source shows that written rules are often untrue of the code when written (33 of 184 confirmed), and it recommends linters. It does not compare outcomes with and without rules or checks, and measures no later burden. |
-| ALT-1 | Context | Rare new breaks in both commit groups are compatible with existing practice holding stated boundaries; with this sample the paper cannot say more. |
+| ALT-1 | Cannot distinguish (indirect; weak) | Rare new breaks in both commit groups are compatible with existing practice holding stated boundaries; with this sample the paper cannot say more. |
 | ALT-5 | Context | Open-source projects that adopted context files; agent use is visible only through traces; 115 projects have checkable rules. |
-| DEBT-1 | Context | The authors read rules that the code breaks as unmarked architectural debt; 50 of 51 flagged rules were still broken at the snapshot. Persistence is observed over a median of 67 days, and no cost is measured. |
+| DEBT-1 | Context | The authors read rules that the code breaks as unmarked architectural debt; 50 of 51 flagged rules were still broken at the snapshot. Persistence is observed up to the snapshot, within observation windows with a median of 67 days per context file; no cost is measured. |
 
 **Source hypothesis comparison.** DES-1 predicts that agent-assisted work
 adds dependencies across boundaries faster than assessment keeps up; ALT-1
