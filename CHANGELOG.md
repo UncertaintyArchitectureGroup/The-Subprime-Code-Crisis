@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-14 — #181: agent harness files
+
+- Seven agent roles in `.claude/agents/` (hypothesis-steward, evidence-scout, falsifier, source-reviewer, red-team, independent-reviewer, decision-digest), each with role-scoped reading, skills, output and hard rules under `AGENTS.md` *Agent roles and harness*.
+- Ten skills in `.claude/skills/`: five adapted from MIT-licensed upstream skills pinned to a commit (competing-hypotheses, pre-mortem, red-team, systems-thinking, constraint-first) and five written for this repository (evidence-scout, preregister-hypothesis, flow-a-intake, independent-review, validator-pitfalls); sources and licenses in `.claude/skills/SOURCES.md`.
+- `research/workflow.yaml` orders the existing work into eight stages with roles, playbooks, outputs and gates; `research/models.yaml` assigns a model per role, with a different model for roles that check work. `CLAUDE.md` is the Claude Code entry point. `tests/test_agent_harness.py` keeps them in step; the contract lists the new files.
+- `.claude/README.md` describes how the harness works, with Mermaid diagrams: the layers, roles and their skills, the pipeline, the orchestration and the derived-verdict flow. It also lists open-source skills considered for each role, none of them installed, with their licenses as given in a public index. `CLAUDE.md` and `governance/README.md` link it, and a test keeps its role and skill tables in step.
+- No verdict rule, source state, matrix or report text changes here. The preregister, discover and assess stages, the steward and falsifier roles and the pre-registration skill point to the derived verdicts (E1–E5, E8) merged in #184. E6 and E7 follow in phase 3.
+
 ## 2026-12-14 — #181: agent roles, role-scoped reading and record-only merges
 
 - `AGENTS.md` gains *Agent roles and harness* under the start-of-work gate: roles in `.claude/agents/`, skills in `.claude/skills/`, the hypothesis pipeline in `research/workflow.yaml` and models per role in `research/models.yaml`, all subordinate to `AGENTS.md`. A session in a role reads the files its scope touches instead of every step 4 file, always including the registry and evidence index when a source is in scope; a role file may add reading but not remove it; a session without a role, or with an uncertain scope, reads step 4 in full. Review, strength-rating and red-team roles run on a model that did not author the work.
