@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-15 — #147: C2 source intake, batch 11 (Design)
+
+- Register C2 candidate K01 as P-2025-19 (Borg et al., *Echoes of AI*) with an evidence brief, index entry and bibliography entry; each finding carries a locator and a verbatim quote. The reviewed object is arXiv v3; the published journal version could not be opened and was not read.
+- The study hands code written with or without AI assistants to other developers, at random, and measures how long they need to extend it. It finds no significant difference, with a wide interval and enough participants to detect large effects only. Use of AI in the first phase was not randomised, and the system is a small application built for the study.
+- `Reviewed brief` with integration audit `In progress`; `Verified` is not proposed here. No verdict, matrix row, report text or protocol changed.
+
 ## 2026-12-15 — #147: C2 source intake, batch 10 (Design)
 
 - Register C2 candidate K68 as P-2026-30 (Ghimire and Damian) with an evidence brief, index entry and bibliography entry; each finding carries a locator and a verbatim quote.

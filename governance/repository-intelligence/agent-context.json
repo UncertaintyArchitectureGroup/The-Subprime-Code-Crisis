@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "bcb22e745e7669eef5f0939c8de4ca51dc88638d5e789dfab2228956c86b4846",
+    "digest": "1ec7c478e4b09f3217ceb042ac3ab825973b0366c8db6e7e3b4205da7db4c340",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -157,7 +157,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "92f394096680e1df42a44d912c3d4943c27e50ab6d5d20e329166c160e4129b9"
+        "sha256": "a595e2f5e263960b83075a5f251e00b6e5ad58792aa379813c1e664442cd33f3"
       },
       {
         "path": "CITATION.cff",
@@ -197,7 +197,7 @@
       {
         "path": "REFERENCES.md",
         "identity_mode": "content",
-        "sha256": "cfedf65380b303eed4f151247fccc16e345e08b339142ce22222fa626580eac3"
+        "sha256": "081ad4b45b21b0e51be25c3eddd8584c6ed14af2a55dd836619e3276754f3f9e"
       },
       {
         "path": "SCOPE.md",
@@ -227,7 +227,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "c6fbde146a65536589d8cb81e606f72b03da9adf04d317db720a770330478980"
+        "sha256": "9bd842fdcc995ab0cc348d2adfa0012e1c79ba70be5f50fd8f989e82fde451e8"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -353,6 +353,11 @@
         "path": "evidence/primary/2024-stackoverflow-ai-attitudes.md",
         "identity_mode": "content",
         "sha256": "b4f50edcca331d5b318ff91c89799635ea5e0034682ee2dced7d92e3efba5c0e"
+      },
+      {
+        "path": "evidence/primary/2025-borg-echoes-of-ai-maintainability.md",
+        "identity_mode": "content",
+        "sha256": "b18c9b8b9da7807c5c196a5214244a5df892ed89a0226f4e0a084ad687004b8c"
       },
       {
         "path": "evidence/primary/2025-chen-agent-vs-copilot.md",
@@ -597,7 +602,7 @@
       {
         "path": "evidence/primary/README.md",
         "identity_mode": "content",
-        "sha256": "46aa45dedd23803f220b00299334f57e5d880148429f6f80ffe6d88013e9d2dd"
+        "sha256": "4368f20ed7aaded956468029b8170be86fd10a6d774721d2148c445cd9b88d0c"
       },
       {
         "path": "evidence/secondary/2023-boeckeler-genai-delivery.md",
@@ -1093,6 +1098,11 @@
         "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-10-review-2.md",
         "identity_mode": "content",
         "sha256": "4a122be4352c3d28e3491b25c7741a35d67ac29464acd09be7f1c4fa272b5649"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-11-implementation.md",
+        "identity_mode": "content",
+        "sha256": "f796ba236380eb850594c5877b127de21a3f609e319c630c317fa494226f0337"
       },
       {
         "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-4-implementation.md",
@@ -1938,6 +1948,11 @@
         "path": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-10.toml",
         "identity_mode": "content",
         "sha256": "19ddacd2b88f73367f290d4a8b9dbb66bbdfea14e515066db8de93783012562b"
+      },
+      {
+        "path": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-11.toml",
+        "identity_mode": "content",
+        "sha256": "8cea514a4b2da5af059a2cdc27c7335bfa7a967c7e57b5ef8c19b3b8dcfe6657"
       },
       {
         "path": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-4.toml",
@@ -3284,6 +3299,17 @@
       "brief_path": "evidence/primary/2026-ghimire-agent-context-files-architecture.md"
     },
     {
+      "id": "P-2025-19",
+      "path": "evidence/SOURCES.md",
+      "source": "Borg, Hewett, Hagatulah, Couderc, Söderberg, Graham, Kini & Farley, [*Echoes of AI: Investigating the Downstream Effects of AI Assistants on Software Maintainability*](https://arxiv.org/abs/2507.00788v3), arXiv v3, 26 February 2026 (v1: 1 July 2025); preprint of a preregistered study; the published journal version (Empirical Software Engineering, DOI 10.1007/s10664-026-10889-1) was not read",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "In progress",
+      "last_verified": "—",
+      "can_support": "Two-phase experiment with 151 valid submissions, late 2024: 76 participants added a feature to a small Java application with AI assistants (39, by stated habit and preference, not randomised) or without (37); 75 others were randomly assigned to extend one of those solutions without AI; no significant difference in time to evolve the code (median 136 against 173 minutes; difference −37, 95% interval −90 to +38; p = 0.56), in the CodeHealth score, in test coverage or in perceived productivity; 75 of a planned 128 participants, so the authors read the result as evidence against large effects only and as inconclusive for small or moderate ones; a Bayesian model gives a small CodeHealth gain (+0.10, credible interval +0.02 to +0.19) for code first written by habitual AI users, on a metric owned by the first author's employer; in the non-randomised first phase participants with AI had a 30.7% shorter median completion time; coupling, architecture, ownership, more than one hand-off and coding agents are not studied",
+      "current_use": "`REFERENCES.md`",
+      "brief_path": "evidence/primary/2025-borg-echoes-of-ai-maintainability.md"
+    },
+    {
       "id": "D-2022-01",
       "path": "evidence/SOURCES.md",
       "source": "Eirini Kalliamvakou / GitHub, Research: quantifying GitHub Copilot’s impact on developer productivity and happiness; publication/version qualifications in brief",
@@ -4064,6 +4090,13 @@
     {
       "path": "evidence/primary/2024-stackoverflow-ai-attitudes.md",
       "title": "Stack Overflow: reported AI attitudes in 2024",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "evidence/primary/2025-borg-echoes-of-ai-maintainability.md",
+      "title": "Borg et al.: a two-phase experiment on how other developers evolve code written with or without AI assistants (151 participants, one Java application)",
       "instructions": [
         "AGENTS.md"
       ]
@@ -5100,6 +5133,13 @@
     {
       "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-10-review-2.md",
       "title": "Issue #147, C2 intake batch 10: independent review 2",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-11-implementation.md",
+      "title": "Issue #147, C2 intake batch 11 — Flow A implementation record",
       "instructions": [
         "AGENTS.md"
       ]
@@ -6283,6 +6323,13 @@
     {
       "path": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-10.toml",
       "title": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-10.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-11.toml",
+      "title": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-11.toml",
       "instructions": [
         "AGENTS.md"
       ]
