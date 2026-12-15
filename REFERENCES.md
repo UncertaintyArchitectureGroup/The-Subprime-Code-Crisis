@@ -250,6 +250,16 @@ A source appearing here is not automatically peer reviewed, independently valida
 - Ulloa, Butler, Haniyur, Miller, Amos, Sarkar & Storey. [*Product Manager Practices for Delegating Work to Generative AI*](https://arxiv.org/abs/2510.02504v1). arXiv v1, 2 October 2025.
 - [Evidence brief](evidence/primary/2025-ulloa-product-manager-genai-delegation.md) records that the results are stated beliefs and practices from one division of the company that makes the tools, with a 17% response and no outcome or comparison.
 
+### P-2026-23 — Solo and team product launches before and after ChatGPT
+
+- Kim, Kang & Song. [*Generative AI Fuels Solo Entrepreneurship, but Teams Still Lead at the Top*](https://arxiv.org/abs/2605.10291v1). arXiv v1, 11 May 2026.
+- [Evidence brief](evidence/primary/2026-kim-generative-ai-solo-entrepreneurship.md) records that exposure is a release date and AI use is not observed, that quality is a rank among a fixed number of daily places, and that some table figures disagree with the text.
+
+### P-2025-18 — Vibe coding in product teams
+
+- Li, Hou, Lin, Zhu, Cao & El Ali. [*Vibe Coding in Product Teams: Reconfiguring AI-Assisted Workflows, Prototyping, and Collaboration*](https://arxiv.org/abs/2509.10652v3). arXiv v3, 1 May 2026 (v1: 12 September 2025).
+- [Evidence brief](evidence/primary/2025-li-vibe-coding-product-teams.md) records that the results are statements by 22 self-selected tool users without counts per theme, and that the speed-against-reflection tension is the authors' synthesis.
+
 ## Primary documentary sources
 
 ### D-2022-01 — GitHub: the scope of its Copilot productivity claim
