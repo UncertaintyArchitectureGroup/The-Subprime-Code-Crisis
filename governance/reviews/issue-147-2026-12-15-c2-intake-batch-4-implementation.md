@@ -41,8 +41,12 @@ protocols, maps and `governance/memory.md`.
 ## Duplicate and version check against the registry
 
 No registered source has the DOI, the title or the author. P-2026-20 cites
-this paper as related work and notes that its treatment is defined at the
+an earlier version of this study (an SSRN working paper, "Does spec-driven
+development reduce defects? An empirical test of industry claims across 119
+open-source repositories") and notes that its treatment is defined at the
 pull-request level; the two are by different authors with different data.
+The SSRN version and the full version on Zenodo were not opened; the reviewed
+object is the proceedings paper.
 
 ## Access method and its limits
 
@@ -84,16 +88,20 @@ pull-request level; the two are by different authors with different data.
 4. **Directions.** REQ-2 and ALT-6b are `Cannot distinguish`: the treatment is
    not the remedy a C2 card specifies, cost is not measured, and
    nonsignificant matched differences are not treated as evidence of no
-   effect. The brief records that the result weighs against the looser claim
-   that any upfront artifact reduces defects. No matrix row is written.
+   effect. The brief records that the rework estimates weigh against a
+   meaningful rework reduction for this weaker form, and that the matched
+   defect estimate does not exclude a reduction of about one point. The
+   register's relationship "May weaken REQ-2 (in the issue/ticket-reference
+   form)" is therefore not adopted as a direction. No matrix row is written.
 5. **Title against body.** The title says specification artifacts "Do Not
    Reduce Defects"; the body says a small protective effect cannot be
    excluded. The brief follows the body.
-6. **Conflict of interest** marked Minor: nothing is stated.
+6. **Conflict of interest** marked No concern, as in earlier briefs whose
+   authors state nothing and sell nothing the result promotes.
 
 ## Repository-wide search and claim-to-source trace
 
-Search on 2026-12-15 with `git grep` at `7ef572e` over `report/`, `README.md`,
+Search on 2026-12-15 with `git grep` at `7ef572e` and at the base `0c19007` over `report/`, `README.md`,
 `protocols/`, `REFERENCES.md`, `evidence/`, `TERMINOLOGY_AND_ATTRIBUTION.md`,
 `GLOSSARY.md` and `DOCTRINE.md` for "ESEM.2026.84", "Brenn Hill", "19415187"
 and "Specification Artifacts in Open-Source": no hit.
@@ -121,3 +129,28 @@ K39: 24,298/88,052 = 27.6%; (11,348+7,252+5,112)/24,298 = 97.6% (paper: 97.5%);
 - Independent review of this batch.
 - The Intent and Design candidates; matrices and verdicts after phase 2 of
   #181; one final-verification PR for the whole C2 intake.
+
+## Correction round 1 — 2026-12-15
+
+The first independent review (Claude Opus 5.5, head `cf32e1c`,
+[record](issue-147-2026-12-15-c2-intake-batch-4-review-1.md)) returned
+`Corrections required` with two material findings and ten non-material ones.
+All are applied:
+
+| Finding | Correction |
+| --- | --- |
+| M1 (material) "no protective association under any of its models" | Now "that survives correction", naming the one nominal protective subgroup estimate. Index and changelog wording follow (N4). |
+| M2 (material) REQ-2 row: nonsignificant defect result read as weighing against a reduction | The row now separates rework (estimates weigh against a meaningful reduction, subject to confounding) from defects (matched estimate in the claimed direction, not significant, a reduction of about one point not excluded). |
+| N1 matched estimates "do not bound" the effect | The brief says the paper reports no interval and gives its own normal-approximation intervals, labelled as such. |
+| N2 "within-author intervals" | "size-controlled within-author intervals", with the just-in-time-controlled results. |
+| N3 omitted robustness results | Added: high-quality tiers and rework; issue-linked; recent months; size-only quality trend and the two near-significant dimensions; repository level; escaped defects. |
+| N5 analysis bullet mislabelled models | Each level is named as in §4.3. |
+| N6 AI-tagged defect sample | 5,324 for defects, 5,989 for rework. |
+| N7 P-2026-20 cites an earlier version | Stated in the brief and in the version check above. |
+| N8 search at an older commit | Re-run at the base `0c19007`; no hit. |
+| N9 register relationship not listed as a difference | Recorded in decision 4. |
+| N10 conflict-of-interest mark | Now No concern, as in earlier briefs. |
+
+Author's check of the approximate intervals: defects z = 1.50, standard error
+0.40 points, interval [−1.38, +0.18]; rework z = 1.45, standard error 0.34
+points, interval [−0.17, +1.17].

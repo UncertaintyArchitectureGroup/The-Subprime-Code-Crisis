@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "74be09168f26ad347ea572ec74b63bccffe19ba099bdd4f1d4475fac839cdb55",
+    "digest": "c0dc526aa6471ec0df505fa2b41a1ad3c1ded1947a8957c38690d1f3b831632e",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -62,7 +62,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "943b01dff2aae78372afd20f3ea59e41e8c33b2fb188c921b3324566eb533809"
+        "sha256": "07227907cfae7832a804c665623928a931b14d7b61cb340a1c9979a72afab4ff"
       },
       {
         "path": "CITATION.cff",
@@ -402,7 +402,7 @@
       {
         "path": "evidence/primary/2026-hill-specification-artifacts-defects.md",
         "identity_mode": "content",
-        "sha256": "f6d8813a7ce9720a1d4fbedbbaa4d21b1d8f5feecf66a3fba0dd7942987a6de0"
+        "sha256": "a69f470b88ad46b0c111045652e8baf1b1c5ff0d2e27e21a56bab2288f7dbe66"
       },
       {
         "path": "evidence/primary/2026-kaufman-llm-assertion-judgment.md",
@@ -442,7 +442,7 @@
       {
         "path": "evidence/primary/README.md",
         "identity_mode": "content",
-        "sha256": "71ebf93c320005f16a95f81cdc41c63387334264c6f71e8657f8bfd5d8ff8fd0"
+        "sha256": "f17ef6d188aa58b2825cdbb60dc5228470ef077a4e3dc57530603a47f88b783e"
       },
       {
         "path": "evidence/secondary/2023-boeckeler-genai-delivery.md",
@@ -927,7 +927,12 @@
       {
         "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-4-implementation.md",
         "identity_mode": "content",
-        "sha256": "2e99c652cefea9867a261690cf342595a5117fb7d1ce682ac1e2a9fb6d82a7cf"
+        "sha256": "fcbf45159afcfce1ef203c76d24f5b169d459c639c844cf2407e62a99df932ea"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-4-review-1.md",
+        "identity_mode": "content",
+        "sha256": "ee14f001770eddfc3ec7bbddacdb261e8b9ee0fb49a13f654509a47c5a0af571"
       },
       {
         "path": "governance/reviews/issue-153-2026-11-29-batch-b-implementation.md",
@@ -4413,6 +4418,13 @@
     {
       "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-4-implementation.md",
       "title": "Issue #147, C2 intake batch 4 — Flow A implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-4-review-1.md",
+      "title": "Issue #147, C2 intake batch 4 — independent review 1",
       "instructions": [
         "AGENTS.md"
       ]

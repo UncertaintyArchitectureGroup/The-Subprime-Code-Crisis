@@ -17,8 +17,9 @@ Registered and briefed under Flow A in [#147](https://github.com/UncertaintyArch
 Evidence review is **Reviewed brief**. Integration audit is **In progress**:
 this PR does not propose `Verified`; final verification is left to a separate
 PR at the end of the C2 intake. The front-matter value
-`independent_review = "Corrections required"` is a pre-review placeholder and
-records no reviewer finding. See the
+`independent_review = "Corrections required"` records the outcome of
+[independent review 1](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-4-review-1.md);
+its findings are applied in this text and await a repeat review. See the
 [batch 4 implementation record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-4-implementation.md).
 
 Each finding below carries a locator and a verbatim quote, as the method
@@ -73,9 +74,11 @@ pull requests (H5).
 - **AI tagging (§4.2.5).** Pattern matching on co-author tags and disclosures:
   "98.8% precision (1 false positive) but 24.2% recall"; 5,989 tagged pull
   requests.
-- **Analysis (§4.3).** Pooled, size-controlled, and within-author linear
-  probability models; propensity score matching on just-in-time risk
-  features. "We do not apply multiple-comparison corrections across the five
+- **Analysis (§4.3).** Three levels: a pooled raw comparison; a logistic
+  regression with size controls and, where it converged, repository fixed
+  effects; and a within-author linear probability model. Propensity score
+  matching on just-in-time risk features is among the robustness checks and
+  supplies the estimates the author treats as primary. "We do not apply multiple-comparison corrections across the five
   hypotheses".
 
 ## Directly observed findings
@@ -96,17 +99,21 @@ pull requests (H5).
   interval [+0.005, +0.019]. Matched: +0.005, p = 0.146 (15.2% against 14.7%,
   19,648 pairs, §5.6.9).
 - **Specification quality and defects (no detected association).** Locator:
-  §5.3. Quote: "−0.0003 (95% CI [−0.0007, +0.0001], p = 0.164)". The authors
-  treat H3 and H4 "as exploratory rather than confirmatory, because the
+  §5.3. Quote: "−0.0003 (95% CI [−0.0007, +0.0001], p = 0.164)". With size
+  controls only the coefficient is −0.002 (p = 0.080), a trend in the
+  remedy's direction that does not survive within-author estimation; two
+  single dimensions come close (scope boundaries p = 0.053, behavioural
+  specificity p = 0.083; §5.6.4). The author
+  treats H3 and H4 "as exploratory rather than confirmatory, because the
   measure has limited construct validity".
 - **Specification quality and rework (no detected association).** Locator:
   §5.4. Quote: "The within-author coefficient is effectively zero, +0.000 (95%
   CI [−0.000, +0.000], p = 0.860)".
 - **AI-tagged pull requests (no detected interaction).** Locator: §5.5. Quote:
   "The spec × AI interaction is +0.000 (95% CI [−0.101, +0.102], p = 0.997,
-  identified from 366 authors)." Table 6: among 5,989 AI-tagged pull requests
-  the coefficients are +0.011 (p = 0.424) for defects and +0.010 (p = 0.399)
-  for rework.
+  identified from 366 authors)." Table 6: among AI-tagged pull requests the
+  coefficients are +0.011 (p = 0.424) for defects (5,324 pull requests in
+  SZZ-covered repositories) and +0.010 (p = 0.399) for rework (5,989).
 - **One subgroup in the remedy's direction (favourable; not robust).**
   Locator: §5.6.6 and Table 6. Quote: "In repositories with no detected AI
   use, specifications are associated with less rework (−3.3pp, nominal p =
@@ -114,7 +121,17 @@ pull requests (H5).
   threshold; the subgroup has 3,562 pull requests.
 - **High-quality specifications (no detected gradient).** Locator: §5.6.7 and
   Table 7. Quote: "The top-quartile result (−0.7pp, p = 0.190) and top-decile
-  result (−0.5pp, p = 0.545) are both non-significant".
+  result (−0.5pp, p = 0.545) are both non-significant". For rework the
+  association is adverse for high-quality and ordinary specifications alike:
+  "for rework both tiers are positive (+0.017, p = 0.006; +0.010, p = 0.012)".
+- **Issue-linked specifications and the most recent months (adverse
+  associations).** Locator: §5.6.12 and Table 8: issue-linked against no
+  specification, defects +0.011 (p = 0.037) and rework +0.014 (p < 0.001).
+  Locator: §5.6.10: in January to March 2026, rework +0.016 (p = 0.001).
+- **Other outcomes and levels (no detected association).** Locator: §5.6.5.
+  Quote: "specification rate has no relationship with either defect rate
+  (Spearman ρ = −0.11, p = 0.27) or rework rate (ρ = −0.05, p = 0.64)".
+  Escaped defects are directionally adverse and not significant (§5.6.2).
 - **Hardest tasks (adverse association).** Locator: §5.6.11. Quote: "In the
   top quintile, specifications are associated with substantially more defects
   and more rework".
@@ -130,7 +147,11 @@ gives 97.5); 11,348 + 7,252 = 18,600 issue-linked pull requests, 76.5% of the
 treatment; 100,247 − 12,195 = 88,052; 5,989 / 88,052 = 6.8%; 9,754 / 77,814 =
 12.5%; 11,820 / 88,052 = 13.4%; 25,209 / 88,052 = 28.6%; 1 / 0.012 = 83 pull
 requests per extra rework event; matched defect difference 14.7 − 15.2 = −0.5
-points from the rounded rates against the stated −0.6.
+points from the rounded rates against the stated −0.6. The paper reports no
+interval for the matched estimates. A normal approximation from each estimate
+and its p-value gives roughly [−1.4, +0.2] points for defects (−0.6, p =
+0.133) and [−0.2, +1.2] points for rework (+0.5, p = 0.146); these are the
+brief's approximations, affected by rounding, not figures from the paper.
 
 ## Source-author interpretation
 
@@ -146,16 +167,22 @@ should not be read as a measurement of SDD tool adoption". Locator: §8. Quote:
 
 The largest observational test located so far of whether an upfront
 specification artifact goes with fewer defects or less rework. It detects no
-protective association under any of its models, and its unmatched
+protective association that survives correction: its only protective
+estimate, less rework in the 3,562 pull requests of repositories with no
+detected AI use (−3.3 points, nominal p = 0.014; Table 6), is one of six
+subgroup tests and fails the corrected threshold. Its size-controlled
 within-author intervals lie wholly on the adverse side, which the author
-attributes to developers specifying their hardest work. Three limits bound
+attributes to developers specifying their hardest work; with just-in-time
+controls the defect estimate loses significance (+0.006, p = 0.229) while
+rework stays adverse (+0.009, p = 0.024). Three limits bound
 its use here. First, the treatment is almost entirely the presence of an
 issue or ticket reference; it is not the remedy REQ-2 describes
 (independently grounded examples, acceptance oracles, traceability) and not
 spec-driven tooling. Second, the matched estimates, which the author treats
-as primary, are reported with p-values and no intervals, so they show no
-detected difference and do not bound how large a protective effect could be;
-the title's "Do Not Reduce Defects" is stronger than the body, which says a
+as primary, are reported with p-values and no intervals. They show no
+detected difference; the approximate intervals derived above leave room for a
+defect reduction of about one point on a base of about 15%, and for rework
+they leave little room for a reduction. The title's "Do Not Reduce Defects" is stronger than the body, which says a
 small protective effect cannot be excluded. Third, both outcomes are noisy
 proxies (SZZ attribution; corrective titles on overlapping files), AI use is
 detected with 24.2% recall, the sample was extended while no effect was
@@ -167,16 +194,16 @@ no detected difference.
 
 | Card | Direction | Why |
 | --- | --- | --- |
-| REQ-2 | Cannot distinguish (indirect; weak) | The treatment is a reference to an issue or ticket in 97.5% of cases, not independently grounded examples or oracles, and total effort is not measured. Within that weaker form no protective association with defects or rework is detected; matched estimates have no interval, so a small benefit is not excluded. The result weighs against the looser claim that any upfront artifact reduces defects in open-source pull requests. |
+| REQ-2 | Cannot distinguish (indirect; weak) | The treatment is a reference to an issue or ticket in 97.5% of cases, not independently grounded examples or oracles, and total effort is not measured. Within that weaker form, the rework estimates (size-controlled within-author interval +0.5 to +1.9 points; matched +0.5 points, p = 0.146) weigh against a meaningful rework reduction, subject to confounding by indication. For defects the primary matched estimate (−0.6 points, p = 0.133) points in the claimed direction, is not significant, and does not exclude a reduction of about one point. The register's "may weaken REQ-2" is not adopted, because the intervention is not the card's remedy. |
 | ALT-6b | Cannot distinguish (indirect; weak) | No benefit of the artifact is detected, which is what the card predicts for a remedy of little incremental value, but the remedy observed is not the one a C2 card specifies, cost is not measured, and nonsignificant matched differences are not evidence of no effect. |
 | REQ-1 | Context (indirect; weak) | Specified pull requests are larger and touch older files; the author reads specification presence as a marker of task complexity. Nothing is measured about unresolved assumptions. |
 
 **Source hypothesis comparison.** REQ-2 predicts fewer propagated errors and
 less rework where requirements are grounded and checked before
 implementation; ALT-6b predicts too little benefit to justify the step. The
-source observes no detected benefit from the presence or the scored quality
-of a specification artifact, with unmatched associations in the adverse
-direction that matching removes. That is closer to what ALT-6b predicts than
+source observes no benefit that survives correction from the presence or the
+scored quality of a specification artifact, with unmatched associations in
+the adverse direction that matching removes. That is closer to what ALT-6b predicts than
 to what REQ-2 predicts, but for a different and weaker intervention than
 either card names, in an observational design whose author says it cannot
 separate no effect from a small effect hidden by task selection. It therefore
@@ -204,8 +231,9 @@ does not decide between them.
   intervals for within-author estimates; the primary matched estimates carry
   p-values only; no correction across the five hypotheses; analyses are post
   hoc (§7.4).
-- Conflict of interest: Minor concern. Independent researcher; no funding or
-  conflict statement was found in the paper.
+- Conflict of interest: No concern. Independent researcher who sells nothing
+  the result promotes, as far as the paper shows; no funding or conflict
+  statement was found, which earlier briefs also mark No concern.
 - Transparency of data, method or code: No concern. Dataset and replication
   package are deposited (not opened).
 - Grey literature only: Not applicable.
@@ -245,8 +273,10 @@ in advance. No funding statement.
   "Specification Artifacts in Open-Source" across `report/`, `README.md`,
   `protocols/`, `REFERENCES.md`, `evidence/`,
   `TERMINOLOGY_AND_ATTRIBUTION.md`, `GLOSSARY.md` and `DOCTRINE.md`. No use
-  before this PR; the #147 discovery records mention the candidate. Source
-  P-2026-20 cites this paper as related work.
+  before this PR, at `7ef572e` and at the base `0c19007`; the #147 discovery
+  records mention the candidate. Source P-2026-20 cites an earlier version of
+  this study, an SSRN working paper under a different title (its reference
+  [28]), not the proceedings paper.
 - Trace and script: [batch 4 implementation record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-4-implementation.md).
 - Protocol outcome: **No protocol change**.
 - Integration status: **In progress**; `Last verified` —. Not proposed as
@@ -257,4 +287,7 @@ in advance. No funding statement.
 - Primary agent: #147 batch 4 implementer (Claude Fable 5.2, this session).
 - Proposed independent reviewer: a different model (Claude Opus 5.5) in a clean
   session without the author's notes, opening the originals.
-- Outcome: none yet. The front-matter value is a placeholder.
+- Review 1 (Claude Opus 5.5, head `cf32e1c`): **Corrections required**;
+  [record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-4-review-1.md).
+  The findings are applied in this text.
+- Repeat review: pending.
