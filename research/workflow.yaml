@@ -18,9 +18,9 @@ stages:
   - id: preregister
     role: hypothesis-steward
     skills: [preregister-hypothesis, competing-hypotheses]
-    does: "Before assessing evidence, write the pre-registration record for each matrix that will be added or changed (E5, Derived verdicts): population, exposure, comparator, outcome, prediction, falsifier, rivals, expected test type. Use 'retrospective' when the evidence was already seen; name any later change as post hoc."
+    does: "Before assessing evidence, write the pre-registration record for each matrix that will be added or changed and assessed (E5, Derived verdicts; an Open matrix with certainty Not assessed needs none): population, exposure, comparator, outcome, prediction, falsifier, rivals, expected test type. Use 'retrospective' when the evidence was already seen; name any later change as post hoc."
     playbooks: [governance/hypothesis-evaluation.md, governance/templates.md]
-    output: "pre-registration record under governance/reviews/ (or 'retrospective' when the evidence was already seen), cited by the matrix's Pre-registration line"
+    output: "pre-registration record under governance/reviews/ (or 'retrospective' when the evidence was already seen), cited by the Pre-registration line of each assessed derived matrix"
     gate: "none here; the validator checks the Pre-registration line in the assess stage"
   - id: discover
     roles: [evidence-scout, falsifier]

@@ -59,3 +59,7 @@ Findings 1–9 fixed; no new gate, threshold or required artifact found. Two non
   - the E4 threshold applies only above `Provisional support`;
   - the skill's record shape differed from the template.
 - All findings are fixed in the next commit and were not reviewed again.
+- Codex reviewed `744db65` on the PR and raised two findings:
+  - the steward's hard rule named Flow A only, but a legacy source completes Flow B;
+  - the preregister stage required pre-registration for unassessed `Open` matrices.
+  Both are fixed in the next commit (the applicable flow A, B or C; assessed derived matrices only) and were not reviewed again.
