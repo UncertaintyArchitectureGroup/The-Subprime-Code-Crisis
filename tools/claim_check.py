@@ -36,25 +36,34 @@ from pathlib import Path
 # By default every `##` section of the brief that reports the source is checked,
 # whatever its heading (briefs use many variants: "Directly observed findings",
 # "Research question, design and observed findings", "Reported results and exact
-# locator", ...). Sections the repository writes about the source are skipped:
-# review, audit, checkpoints, citation and access, repository use, derived
-# calculations. A heading that names findings, results, design or method is
-# always checked. The report lists the headings it checked.
+# locator", ...). Order of the rules, first match wins:
+# 1. A heading that names repository work is skipped: repository use, checkpoints,
+#    integration, traces, review, audit, citation and access, derived calculations.
+# 2. A heading that names findings, results, estimates, design or method is read,
+#    even when it is marked "(history)".
+# 3. Other history and access headings are skipped; everything else is read.
+# The report lists the headings it read; `--sections` replaces this selection.
 DEFAULT_SECTIONS: tuple[str, ...] = ()
-_EXCLUDE_RE = re.compile(
-    r"review|audit|checkpoint|repository|history|current state|proposal|verification|"
-    r"does not establish|hypothesis cards|disposition|reset|pending|ledger|citation|"
-    r"bibliograph|access|acquisition|placement|locations|^derived|^flow [a-e]\b|\bastra\b|\bsol\b",
+_REPOSITORY_RE = re.compile(
+    r"\buses?\b|checkpoint|integration|trace|adopted|^derived|repository|reconciliation|"
+    r"review|audit|verification|proposal|reset|disposition|pending|ledger|citation|"
+    r"bibliograph|acquisition|placement|locations|hypothesis cards|^what .*not establish|withdrawal|proposed application|"
+    r"current state|calculations and interpretations|^flow [a-e]\b|\bastra\b|\bsol\b",
     re.I,
 )
-_INCLUDE_RE = re.compile(r"finding|result|observ|design|method|question|population|documented|"
-                         r"source-author|figures|content|retelling|statement|states", re.I)
+_SOURCE_RE = re.compile(r"finding|result|estimate|published|observ|design|method|question|population|"
+                        r"documented|source-author|figures|content|retelling|statement|states", re.I)
+_OTHER_SKIP_RE = re.compile(r"history|access", re.I)
 
 
 def heading_in_scope(heading: str, sections: tuple[str, ...]) -> bool:
     if sections:
         return any(heading.startswith(name) for name in sections)
-    return bool(_INCLUDE_RE.search(heading)) or not _EXCLUDE_RE.search(heading)
+    if _REPOSITORY_RE.search(heading):
+        return False
+    if _SOURCE_RE.search(heading):
+        return True
+    return not _OTHER_SKIP_RE.search(heading)
 MIN_QUOTE_WORDS = 4
 
 # Straight or curly double quotes around at least one character, on one line or

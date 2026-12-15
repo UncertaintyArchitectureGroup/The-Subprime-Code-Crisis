@@ -88,6 +88,35 @@ class ClaimCheckTest(unittest.TestCase):
             ["Directly observed findings", "Source-author interpretation", "Reported results and exact locator"],
         )
 
+    def test_default_scope_on_real_heading_variants(self) -> None:
+        read = (
+            "Research question, design and observed findings",
+            "Reported results and exact locator",
+            "4 August 2026 edition: published estimates and reproduced calculations (history)",
+            "Limitations, conflicts and claims not established",
+            "Identity, question and population",
+            "Findings and derived result",
+        )
+        skipped = (
+            "New chapter-opening changed use — 2026-10-24, #124 (pre-merge Flow D)",
+            "Final accepted README use — 2026-10-24, #123",
+            "Changed Design-chapter integration checkpoint — 2026-10-24, #133",
+            "Repository use and non-findings",
+            "Claim-to-source trace",
+            "Source content versus adopted evidence",
+            "Findings, author claims and repository interpretation",
+            "Derived findings",
+            "Calculations and interpretations",
+            "Citation, version and access",
+            "What the source does not establish",
+            "Independent review",
+            "v1 assessment, 21 October 2026 (history)",
+        )
+        for heading in read:
+            self.assertTrue(claim_check.heading_in_scope(heading, ()), heading)
+        for heading in skipped:
+            self.assertFalse(claim_check.heading_in_scope(heading, ()), heading)
+
     def test_no_section_in_scope_is_not_checked(self) -> None:
         self.brief.write_text("## Independent review\n\n\"Confirmed with no findings at all.\"\n", encoding="utf-8")
         result = claim_check.check(self.brief, self.source, claim_check.DEFAULT_SECTIONS)

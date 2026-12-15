@@ -25,6 +25,10 @@ Fixes 1 and 3–6 verified. One material finding: the role file excused itself f
 2. P2: the default sections missed briefs with other headings (for example METR's "Research question, design and observed findings") and passed an empty check. The default now reads every section that reports the source and lists them; a brief with none is `not checked`.
 3. P2: single-digit numbers were dropped. They are now checked; only list markers at line start are skipped.
 
+## Review 3 (clean session, claude-sonnet-5-5): Corrections required
+
+The AGENTS.md reading exception and the model change were confirmed. One material finding: the default section selection let words like "design" or "question" pull in repository-written sections (use, checkpoints, traces, "Derived findings") and dropped a source section marked "(history)". Fixed: headings that name repository work are skipped first, then headings that name findings, results, estimates, design or method are read, then other history and access headings are skipped; a test covers the real heading variants. The evidence-review text now says the selection goes by heading and must be checked against the listed sections. The role file says plainly that the exception overrides the reading clause. Not reviewed again.
+
 ## Status
 
-Two rounds returned `Corrections required`. Under `governance/independent-review.md` the maintainer decides: accept the last correction as applied, or ask for a third review.
+Three rounds returned `Corrections required`; every finding is corrected. Under `governance/independent-review.md` the maintainer decides whether to accept the PR as corrected.

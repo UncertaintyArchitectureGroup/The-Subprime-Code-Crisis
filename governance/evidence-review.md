@@ -85,10 +85,12 @@ Keep the plain-text copy outside the repository (copyright): extract it from the
 original PDF or HTML, and record the locator and, when useful, the SHA-256 that
 the tool prints in the brief or the review record. By default the tool reads every
 section of the brief that reports the source (design, findings, results,
-source-author interpretation, limitations) and skips sections the repository
-writes about it (citation and access, repository use, audit, review, checkpoints,
-derived calculations); it lists the sections it read, and `--sections` narrows
-them. It normalises Unicode,
+estimates, source-author interpretation, limitations) and skips sections whose
+heading names repository work (repository use or interpretation, integration,
+checkpoints, traces, audit, review, citation and access, sections headed
+"Derived ..."). The selection goes by heading, so a mixed section can be read or
+skipped wrongly: the tool lists the sections it read, check that list, and use
+`--sections` to name them instead. It normalises Unicode,
 quotes, dashes, spacing and line-end hyphenation, and reports each quote of at
 least four words and each attributed number as `found` or `not found`.
 

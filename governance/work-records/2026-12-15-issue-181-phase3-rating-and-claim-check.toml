@@ -4,6 +4,7 @@ primary_flow = "Approved governance change procedure (#181 phase 3: E6 and E7); 
 human_decision = "On 2026-12-14 the maintainer approved the #181 plan, phases 1 to 3 (\"1. Так 2. Так 3. Так 4. Так. Роби.\"), recorded in #181. Phase 3 continued after the C1 pilot merged (#190) with no objection from the maintainer."
 # Independent review 1 (clean session, claude-sonnet-5-5): Corrections required (2 material, 4 minor); corrections applied.
 # Review 2 (clean session, claude-sonnet-5-5): Corrections required (1 material: the reading exception belongs in AGENTS.md); correction applied, not reviewed again.
+# Codex review on PR #197: three findings, fixed in 22f38b5. Review 3 (clean session, claude-sonnet-5-5): Corrections required (1 material: default section selection); corrected, not reviewed again.
 # Record: governance/reviews/issue-181-2026-12-15-phase3-review.md
 independent_review = "Corrections required"
 
