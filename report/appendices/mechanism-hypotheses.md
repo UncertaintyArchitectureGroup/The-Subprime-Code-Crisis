@@ -139,11 +139,18 @@ support for that bounded association only (the triangulated verdict was
 considered and not assigned, because one of its two supporting rows derives
 `Weak` under the source strength rubric), and REV-2 (tested AI review aids),
 proposed as weakened within scope; every earlier matrix keeps its verdict.
+On 2026-12-15, the #181 pilot re-derives every C1 matrix under the
+[derived verdicts](../../governance/hypothesis-evaluation.md#derived-verdicts)
+with retrospective pre-registration. Seven verdicts are unchanged. By maintainer
+decision, two take the derived value: REV-2 (tested AI review aids) becomes
+`Open`, because certainty `Very low` is too low to reject it, and TST-2 becomes
+`Provisional support` at `Very low` certainty, for lower false-alarm burden only.
 These are not systematic searches of every node.
 No full-chain **Plausible — triangulated** verdict
-is assigned. Independent macro/micro evidence can justify that verdict when it
-fits the same scoped proposition, methods and contrary evidence have been assessed,
-and underlying data are independent. One rigorous study can establish its own
+is assigned. Under the derived verdicts, that verdict needs `Supports` rows of at
+least `Moderate` strength from two independence families with different study
+designs (different sources of bias), no material contrary row, a recorded
+disconfirmation search and certainty at least `Moderate`. One rigorous study can establish its own
 bounded finding without a second citation. Source states and hypothesis verdicts
 remain different records.
 
@@ -1409,7 +1416,9 @@ They change no verdict and no matrix row. Certainty grades the existing verdict
 | P-2026-10 | Cannot distinguish | Weak | gardella-pairing-study |
 | P-2023-03 | Cannot distinguish | Weak | kazemitabaar-novice-rct |
 
-**Assessment —** direction: Supports · certainty: Very low · start: Moderate · downgrades: indirectness, risk of bias · triangulated: no
+**Assessment —** direction: Supports · certainty: Very low · start: Moderate · downgrades: indirectness, risk of bias · triangulated: no · derived: yes
+
+**Pre-registration —** record: retrospective · date: 2026-12-15 · post hoc: none
 
 **Narrowed COD-1, maintainer decision of 2026-12-12.** The maintainer chose to
 narrow hypotheses to what the registered evidence can test
@@ -1490,7 +1499,9 @@ step.
 | P-2026-12 | Cannot distinguish | Weak | cmu-vasilescu-group |
 | P-2025-10 | Cannot distinguish | Weak | dora-survey |
 
-**Assessment —** direction: Supports · certainty: Very low · start: Moderate · downgrades: risk of bias, imprecision · triangulated: no
+**Assessment —** direction: Supports · certainty: Very low · start: Moderate · downgrades: risk of bias, imprecision · triangulated: no · derived: yes
+
+**Pre-registration —** record: retrospective · date: 2026-12-15 · post hoc: none
 
 **Evidence matrix — COD-2 — verdict: Open**
 
@@ -1501,7 +1512,7 @@ step.
 | P-2025-11 | Cannot distinguish | Weak | faros-vendor-telemetry |
 | P-2025-10 | Cannot distinguish | Weak | dora-survey |
 
-**Assessment —** direction: Open · certainty: Not assessed
+**Assessment —** direction: Open · certainty: Not assessed · derived: yes
 
 **Verdicts by function (Code)**
 
@@ -1840,7 +1851,9 @@ They change no verdict and no matrix row.
 | P-2024-03 | Cannot distinguish | Weak | beko-case-study |
 | P-2025-03 | Cannot distinguish | Weak | xu-oss-did |
 
-**Assessment —** direction: Supports · certainty: Very low · start: Moderate · downgrades: risk of bias, inconsistency · triangulated: no
+**Assessment —** direction: Supports · certainty: Very low · start: Moderate · downgrades: risk of bias, inconsistency · triangulated: no · derived: yes
+
+**Pre-registration —** record: retrospective · date: 2026-12-15 · post hoc: none
 
 **Evidence matrix — REV-1 (demand/capacity mechanism and quality/ownership consequences) — verdict: Open**
 
@@ -1862,7 +1875,7 @@ They change no verdict and no matrix row.
 | P-2026-14 | Cannot distinguish | Weak | balepur-comprehension-rct |
 | D-2025-11 | Cannot distinguish | Weak | github-vendor-commentary |
 
-**Assessment —** direction: Open · certainty: Not assessed
+**Assessment —** direction: Open · certainty: Not assessed · derived: yes
 
 **Evidence matrix — REV-2 (specified combination) — verdict: Open**
 
@@ -1880,7 +1893,7 @@ They change no verdict and no matrix row.
 | P-2025-02 | Cannot distinguish | Weak | metr-horizon |
 | D-2025-11 | Cannot distinguish | Weak | github-vendor-commentary |
 
-**Assessment —** direction: Open · certainty: Not assessed
+**Assessment —** direction: Open · certainty: Not assessed · derived: yes
 
 **Narrowed REV-1 and REV-2, maintainer decision of 2026-12-12.** The
 maintainer chose to narrow hypotheses to what the registered evidence can test
@@ -1902,7 +1915,8 @@ unresolved contradiction requires a narrower or mixed verdict.
 studies, as studied, preserve review detection or judgment accuracy at equal or
 lower review time. This part was defined after the results were known, at the
 maintainer's request to narrow hypotheses to the registered evidence. The
-evidence weakens it:
+evidence points against it, though too weakly to reject it (see the
+re-derivation below):
 
 - Crupi et al. (P-2026-08): on merged OSS changes, ChatGPT matched 10% of 447
   human review recommendations (23% with partial matches); about 43% of its
@@ -1921,7 +1935,7 @@ evidence weakens it:
   of PRs with fewer reverts, but do not isolate the aid's effect on detection
   (`Cannot distinguish`).
 
-This weakens REV-2 for those aids, as studied, in those settings. It says
+The rows lean against REV-2 for those aids, as studied, in those settings. They say
 nothing about the specified combination (AI assistance with risk-based review
 and smaller batches), which stays `Open`, nor about later models or tools.
 
@@ -1933,9 +1947,8 @@ and smaller batches), which stays `Open`, nor about later models or tools.
   of generated assertions, not review in delivery; one 2024-era model
   retrospectively; one firm without adjustment) and one for imprecision (the
   experiment's relevant result is a non-significant difference without an
-  equivalence margin). The verdict `Weakened / rejected within scope` is
-  proposed under the maintainer decision and stands only if independent review
-  is `Confirmed`.
+  equivalence margin). The verdict `Weakened / rejected within scope` was
+  assigned on 2026-12-12 under the earlier rules.
 - Row strength, derived from the rubric on 2026-12-12 from the reviewed briefs
   (marks as in the Code card: N, m, M; recorded here because the briefs carry
   no `Source strength` section yet).
@@ -1953,11 +1966,19 @@ and smaller batches), which stays `Open`, nor about later models or tools.
   row is indirect, so the `Weakens` direction rests on one `Moderate` row and
   two `Weak` rows. Indirectness is counted in the certainty downgrade above.
 - Recorded limit (maintainer decision of 2026-12-12 after review 3): the
-  verdict is kept at certainty `Very low` on that basis. It is a statement
+  assessment is kept at certainty `Very low` on that basis.
+- Re-derivation under #181 (2026-12-15, maintainer decision on the C1 pilot):
+  the matrix now carries a derived verdict. Its only material row against
+  (Kaufman et al., `Moderate`) sits at certainty `Very low`, and a verdict of
+  `Weakened / rejected within scope` needs at least `Low`, so the derived
+  verdict is `Open`, graded at `Very low` with the same start and downgrades.
+  The rows still point against the tested aids; they are too weak to reject
+  them. The pre-registration is retrospective: the part was defined after the
+  results were known. It is a statement
   about the tested aids as studied, not about AI review aids in general, and a
   single stronger study in delivery settings could change it.
 
-**Evidence matrix — REV-2 (tested AI review aids) — verdict: Weakened / rejected within scope**
+**Evidence matrix — REV-2 (tested AI review aids) — verdict: Open**
 
 | Source | Direction | Strength | Independence family |
 | --- | --- | --- | --- |
@@ -1966,22 +1987,26 @@ and smaller batches), which stays `Open`, nor about later models or tools.
 | P-2024-03 | Weakens | Weak | beko-case-study |
 | P-2026-12 | Cannot distinguish | Weak | cmu-vasilescu-group |
 
-**Assessment —** direction: Against · certainty: Very low · start: Moderate · downgrades: indirectness, imprecision · triangulated: no
+**Assessment —** direction: Open · certainty: Very low · start: Moderate · downgrades: indirectness, imprecision · triangulated: no · derived: yes
+
+**Pre-registration —** record: retrospective · date: 2026-12-15 · post hoc: none
 
 *Hypotheses left `Open` and the measure each lacks (2026-12-12).* COD-2: correct
 useful completions per total effort under a predefined task-selection and
 change-size policy, against actual practice. REV-1 (demand/capacity mechanism):
 active review effort and competent review capacity, with escaped defects and a
 delayed ownership check. REV-2 (the specified combination): detection and
-ownership at total review-path cost against actual practice. TST-1 and TST-2:
-see the Test card. No registered source measures these; the
+ownership at total review-path cost against actual practice. REV-2 (tested AI
+review aids, `Open` since the 2026-12-15 re-derivation): a study in delivery
+settings that measures a current aid's detection against human review at total
+cost. TST-1 and TST-2: see the Test card. No registered source measures these; the
 [gap map](#evidence-gap-map--c1-code-review-test) gives the route for each.
 
 **Verdicts by function (Review)**
 
 | Function | Verdict | Matrix label |
 | --- | --- | --- |
-| Quality gate: challenge assumptions, detect defects, assess fit, security and maintainability | Open; for the tested AI review aids as studied, Weakened / rejected within scope (2026-12-12) | REV-1 (demand/capacity mechanism and quality/ownership consequences); REV-2 (tested AI review aids) |
+| Quality gate: challenge assumptions, detect defects, assess fit, security and maintainability | Open; for the tested AI review aids as studied, also Open (2026-12-15 re-derivation; the rows lean against them at Very low certainty) | REV-1 (demand/capacity mechanism and quality/ownership consequences); REV-2 (tested AI review aids) |
 | Ownership gate: informed responsibility and shared understanding | Open | REV-1 (demand/capacity mechanism and quality/ownership consequences) |
 | Transfer domain context, standards and knowledge; support learning | Open | — (no Review hypothesis; HUM-1 is related) |
 | Coordinate admission and handoff; return changes and risks | Provisional support, for longer elapsed waiting and process observations only | REV-1 (review-process component) |
@@ -2003,7 +2028,7 @@ this to find out".
 
 | Intervention | Function supplied | Evidence grade | Target metric and direction | Cost and preconditions | Protocol layer | Experiment (baseline, comparison, duration, stop rule) |
 | --- | --- | --- | --- | --- | --- | --- |
-| Combination of AI assistance, risk-based review and smaller batches (REV-2) | Quality and ownership gates at lower cost | Proposed (REV-2 is Open; the tested AI review aids did not deliver as tested) | Escaped defects flat or down, review hours down | Setup and upkeep; false alarms; a risk classification must exist | Protocol 2 | Baseline: 8 weeks of current practice with escaped defects tracked; comparison: the combination on comparable changes; one quarter; stop on a critical rise in escaped defects or no fall in total review hours |
+| Combination of AI assistance, risk-based review and smaller batches (REV-2) | Quality and ownership gates at lower cost | Proposed (REV-2 is Open; the tested AI review aids gave no measured benefit as studied) | Escaped defects flat or down, review hours down | Setup and upkeep; false alarms; a risk classification must exist | Protocol 2 | Baseline: 8 weeks of current practice with escaped defects tracked; comparison: the combination on comparable changes; one quarter; stop on a critical rise in escaped defects or no fall in total review hours |
 | Limit on work waiting for review | Coordinate admission | Systems-derived (the Code → Review queue link in the system model; its effect on waiting is inferred) | Review elapsed time down; load per reviewer down | Slower intake upstream; needs visible queue data | Protocol 2 | Baseline: 8 weeks; comparison: a stated limit on open PRs per reviewer; 8 weeks; stop if elapsed time does not fall or Code idle time rises without benefit |
 | Sampled ownership check | Ownership gate | Proposed | Ownership check up | Team time for the sample | Protocol 2 | Baseline: one quarterly sample; comparison: the next quarter; stop if no change after two quarters |
 
@@ -2057,7 +2082,9 @@ bear on oracle independence only indirectly, through humans checking generated
 oracles. Armesto and Kolb's acceptance-criteria validation coincides with lower
 issue load in cumulative, non-ablated platform versions. ALT-1 (automated triage
 supplies part of the alarm-review function) is partly consistent; ALT-6b is
-undecided because the cost of missed true bugs is not valued. Next owner:
+undecided because the cost of missed true bugs is not valued. (Superseded on
+2026-12-15: the #181 re-derivation assigns `Provisional support` at `Very low`
+certainty; see the matrix below.) Next owner:
 [#94](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/94)
 under [#146](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/146).
 
@@ -2104,9 +2131,9 @@ They change no verdict and no matrix row.
 | P-2025-12 | Cannot distinguish | Weak | cmu-vasilescu-group |
 | P-2026-09 | Cannot distinguish | Weak | armesto-chiron-vendor |
 
-**Assessment —** direction: Open · certainty: Not assessed
+**Assessment —** direction: Open · certainty: Not assessed · derived: yes
 
-**Evidence matrix — TST-2 — verdict: Open**
+**Evidence matrix — TST-2 — verdict: Provisional support**
 
 | Source | Direction | Strength | Independence family |
 | --- | --- | --- | --- |
@@ -2114,10 +2141,21 @@ They change no verdict and no matrix row.
 | P-2026-13 | Cannot distinguish | Weak | kaufman-assertion-study |
 | P-2026-09 | Cannot distinguish | Weak | armesto-chiron-vendor |
 
-**Assessment —** direction: Open · certainty: Not assessed
+**Assessment —** direction: Supports · certainty: Very low · start: Very low · downgrades: indirectness, risk of bias · triangulated: no · derived: yes
 
-*Measures TST-1 and TST-2 lack (maintainer decision of 2026-12-12).* No narrower
-part of either is supported by registered evidence, so both stay `Open`. TST-1
+**Pre-registration —** record: retrospective · date: 2026-12-15 · post hoc: none
+
+*Measures TST-1 and TST-2 lack (maintainer decision of 2026-12-12; TST-2
+re-derived 2026-12-15).* No narrower part of TST-1 is supported by registered
+evidence, so it stays `Open`. Under the #181 derived verdicts, TST-2's one
+`Supports` row yields `Provisional support` (maintainer decision of 2026-12-15 on
+the C1 pilot). Certainty starts at `Very low` (Du et al. evaluate triage
+techniques on one firm's labelled alarms, without a comparison of checking
+practice) and names indirectness (false alarms only; human effort and escaped
+failures unmeasured) and risk of bias (the authors' own technique). The
+support covers lower false-alarm burden only, with lost true detections, and
+says nothing yet about assurance per total effort. The pre-registration is
+retrospective. TST-1
 needs missed requirement violations for jointly generated code and tests
 against independently grounded checks; its three rows cannot distinguish.
 TST-2 needs relevant detection, false alarms and human effort measured
@@ -2129,12 +2167,13 @@ firm) is weak and covers false alarms only.
 | Function | Verdict | Matrix label |
 | --- | --- | --- |
 | Establish behavioral evidence and independently challenge assumptions | Open | TST-1 |
-| Discover edge and failure boundaries and assess regression risk | Open | TST-2 |
+| Discover edge and failure boundaries and assess regression risk | Provisional support at Very low certainty, for lower false-alarm burden only (2026-12-15) | TST-2 |
 | Make expectations reproducible and failures diagnosable | Open | — (no Test hypothesis) |
 | Teach the team intended behavior and feed failures back | Open | — (no Test hypothesis) |
 
-**Detection metrics (Test).** Both hypotheses are `Open`, so these are framed
-as "measure this to find out".
+**Detection metrics (Test).** TST-1 is `Open` and TST-2 has only `Provisional
+support` at `Very low` certainty, so these are framed as "measure this to find
+out".
 
 | Metric | Exact definition and unit | Data source | Problem signal (direction) | Leading or lagging | Minimum window | Gaming risk |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2148,8 +2187,8 @@ as "measure this to find out".
 
 | Intervention | Function supplied | Evidence grade | Target metric and direction | Cost and preconditions | Protocol layer | Experiment (baseline, comparison, duration, stop rule) |
 | --- | --- | --- | --- | --- | --- | --- |
-| Independent oracles for critical behavior (TST-2) | Independent challenge of assumptions | Proposed (TST-2 is Open) | Escaped requirement violations down | Domain-owner time to state expected behavior | Protocol 2 | Baseline: escaped violations over two quarters; comparison: modules with independent oracles; two quarters; stop if no fall |
-| Automated triage of static-analysis alarms (TST-2) | Lower alarm-review burden | Proposed (TST-2 is Open; Du et al. show lost true detections) | False-alarm share down with detection kept above the owner's floor | Tooling; the owner must set a recall floor | Protocol 2 | Baseline: current triage; comparison: triage with the tool on the same alarms; 8 weeks; stop if recall falls below the floor |
+| Independent oracles for critical behavior (TST-2) | Independent challenge of assumptions | Proposed (TST-2 has Provisional support at Very low certainty, for false-alarm burden only) | Escaped requirement violations down | Domain-owner time to state expected behavior | Protocol 2 | Baseline: escaped violations over two quarters; comparison: modules with independent oracles; two quarters; stop if no fall |
+| Automated triage of static-analysis alarms (TST-2) | Lower alarm-review burden | Proposed (TST-2 has Provisional support at Very low certainty; Du et al. report lost true detections) | False-alarm share down with detection kept above the owner's floor | Tooling; the owner must set a recall floor | Protocol 2 | Baseline: current triage; comparison: triage with the tool on the same alarms; 8 weeks; stop if recall falls below the floor |
 | Mutation testing on sampled modules | Discover failure boundaries | Proposed | Seeded-fault detection up | CI time | Protocol 2 | Baseline: one month; comparison: next quarter; stop if detection does not rise |
 
 ### Integration — INTG-1 and INTG-2
@@ -2279,7 +2318,7 @@ flowchart LR
 | Review queue → Review | Waiting changes | With adoption, changes wait longer before and after the first comment (association, not volume-linked); the link to upstream volume is inferred | REV-1 (review-process component), Provisional support (association only); volume link inferred (REV-1 demand/capacity mechanism is Open) |
 | Review → Code | Change requests and rework | With adoption, more comments per PR (association, not volume-linked) | REV-1 (review-process component), Provisional support (comments per PR); the volume link and the rework consequence are inferred |
 | Review → Test | Admitted changes | Not measured | inferred |
-| Test → Code | Failures and corrected assumptions | Not measured | inferred (TST-1 and TST-2 are Open) |
+| Test → Code | Failures and corrected assumptions | Not measured | inferred (TST-1 is Open; TST-2 has Provisional support for false-alarm reduction only) |
 | Test → Integration | Accepted changes | Not measured | inferred |
 | Review → Shared ownership | Human review coverage | Automated review covers more PRs and human review fewer (He et al., descriptive) | inferred (REV-1 demand/capacity mechanism and quality/ownership consequences is Open) |
 
@@ -2317,9 +2356,9 @@ flowchart LR
 | REV-1 (review-process component) | Review elapsed time per PR with adoption | Provisional support | Supports | Very low | risk of bias, inconsistency | no | 4 | Hoop | Comparable settings where adoption leaves review elapsed time unchanged, or evidence that the pattern comes from selection or pre-existing trends (ALT-5) |
 | REV-1 (demand/capacity mechanism and quality/ownership consequences) | Demand against competent capacity; escaped defects; ownership | Open | Open | Not assessed | — | — | 0 | None available | Independent estimates of review demand and competent capacity, with escaped defects and ownership checks |
 | REV-2 (specified combination) | Detection and ownership at total review-path cost under the specified combination | Open | Open | Not assessed | — | — | 0 | None available | An evaluation of the specified combination against actual practice |
-| REV-2 (tested AI review aids) | Review detection or judgment accuracy at equal or lower review time, for the tested aids as studied (measured only by neighbours: recommendation overlap, assertion judgment, PR closure time) | Weakened / rejected within scope | Against | Very low | indirectness, imprecision | no | 0 | Straw in the wind | A study in delivery settings where a current AI review aid matches human review on detection at comparable or lower total cost |
+| REV-2 (tested AI review aids) | Review detection or judgment accuracy at equal or lower review time, for the tested aids as studied (measured only by neighbours: recommendation overlap, assertion judgment, PR closure time) | Open | Open | Very low | indirectness, imprecision | no | 0 | Straw in the wind | A study in delivery settings where a current AI review aid matches human review on detection at comparable or lower total cost |
 | TST-1 | Missed requirement violations with jointly generated code and tests | Open | Open | Not assessed | — | — | 0 | None available | A comparison of jointly generated tests with independently grounded checks |
-| TST-2 | Relevant detection per total checking effort | Open | Open | Not assessed | — | — | 1 | Straw in the wind | A study that measures detection, false alarms and human effort together against actual checking |
+| TST-2 | Relevant detection per total checking effort | Provisional support | Supports | Very low | indirectness, risk of bias | no | 1 | Straw in the wind | A study that measures detection, false alarms and human effort together against actual checking |
 
 ### Evidence gap map — C1 (Code, Review, Test)
 
