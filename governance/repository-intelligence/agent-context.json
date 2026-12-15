@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "0bf266e17e1fe26c6c16bca5c146f856bfc07961b07314191c4ae95bced1d773",
+    "digest": "235734ff874d6d80f55687b33b18d55fab394bd86ff5c574f28bfa8f62de4b49",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -52,7 +52,7 @@
       {
         "path": "AGENTS.md",
         "identity_mode": "content",
-        "sha256": "bcd59071e17e80c657d1028e8a9e062726615976ae38adc9cadf6f5233e86f8d"
+        "sha256": "bcc1d2de2334ce7e45dfc8951693e35a7fe18c1c6f58a50fe1594a2a11191bd8"
       },
       {
         "path": "ARTIFACT_MODEL.md",
@@ -62,7 +62,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "8406820f6263acb729aa2bb1bf66f6c5037c6d01968415ba08914674784c9d4c"
+        "sha256": "5f6d84940f839cbda041a9f4f581873895add950caa83c2adfb7f68904d70aaf"
       },
       {
         "path": "CITATION.cff",
@@ -467,7 +467,7 @@
       {
         "path": "governance/evidence-discovery.md",
         "identity_mode": "content",
-        "sha256": "d4e6805b51da7bd693dba17f4af3a11f4a95f27fa24ba5f3f0c0d816e3dc6dfa"
+        "sha256": "3fe024702422ca7bd46d7893e3872c73d862a1d907d753a70afc6ec56056f397"
       },
       {
         "path": "governance/evidence-review.md",
@@ -477,7 +477,7 @@
       {
         "path": "governance/hypothesis-evaluation.md",
         "identity_mode": "content",
-        "sha256": "9737b007f7d98759cf14cc362d07f9424e9bff6fc13394d3a55e2ee9bb667547"
+        "sha256": "7f7486a0799827119e8132f6d2489c4b34f11c5449ea2a4afc46519eb698a44b"
       },
       {
         "path": "governance/independent-review.md",
@@ -990,6 +990,11 @@
         "sha256": "89d7e3cb770a31f114109827d89aa357aad12ad5ff4dead8b0703ac8ce2eb28a"
       },
       {
+        "path": "governance/reviews/issue-181-2026-12-14-derived-verdicts-review-1.md",
+        "identity_mode": "content",
+        "sha256": "a55fbe99cf263a440b0c933478f833980d195126d229d1c2a4c834f5a8ec7459"
+      },
+      {
         "path": "governance/reviews/issue-181-2026-12-14-harness-rules-review-1.md",
         "identity_mode": "content",
         "sha256": "757c711cbd3486faf83c87b906ed5e46e5d07d51b2690fdc9fa3ff4f7a2dc298"
@@ -1217,7 +1222,7 @@
       {
         "path": "governance/templates.md",
         "identity_mode": "content",
-        "sha256": "b9400b56c21d39881af0cef23d6d35825fce19eae606dd70be71a52fb253c564"
+        "sha256": "94b52312b312bc9059424a153a66b8c1730f94d62403712edbd6377ce1435e07"
       },
       {
         "path": "governance/work-records/2026-08-04-evidence-state-integrity.toml",
@@ -1545,6 +1550,11 @@
         "sha256": "f9afff0081eb37d764fa4bf111cf04959805782fc65be0f7af9cd0c19c69f331"
       },
       {
+        "path": "governance/work-records/2026-12-14-issue-181-derived-verdicts.toml",
+        "identity_mode": "content",
+        "sha256": "e04808e03886cdc4a8c30fd1015e393106537169e9f6240634a28edf665e441c"
+      },
+      {
         "path": "governance/work-records/2026-12-14-issue-181-harness-rules.toml",
         "identity_mode": "content",
         "sha256": "606ed7284d15d470c6006c6f2b6bbfe20aa9b51738b9d75bae34088d91cdeca3"
@@ -1643,6 +1653,11 @@
         "path": "tests/repository_validator/test_contract_invariants.py",
         "identity_mode": "content",
         "sha256": "5ab90311f2a2171be0c7ea0dcfcd944127765fad29e7241e7c6a6e6a2784084f"
+      },
+      {
+        "path": "tests/repository_validator/test_derived_verdict.py",
+        "identity_mode": "content",
+        "sha256": "847079d09a9d12b1f18586cdd42c017f7be64d47e75b2297d7563b0baf6935af"
       },
       {
         "path": "tests/repository_validator/test_evidence_matrix.py",
@@ -1750,9 +1765,14 @@
         "sha256": "00fb04d7114e4881c4508e3998d4ce2bbfc1ddd09a7056a5dba09eea9e00d39c"
       },
       {
+        "path": "tools/repository_validator/derived_verdict.py",
+        "identity_mode": "content",
+        "sha256": "fcdf7e42c4503bff94ecbf8bab6a247f79d8da353e0e7452d5ac3d45dc48e106"
+      },
+      {
         "path": "tools/repository_validator/evidence_matrix.py",
         "identity_mode": "content",
-        "sha256": "ae5e4d9289db03d3202c4b478bcb161323f38477a6d21670ba762c3b2376a5a7"
+        "sha256": "b0184336b033f89efc96129540ddee4bd26a96e38ee71d2467a0062d859526c9"
       },
       {
         "path": "tools/repository_validator/evidence_state.py",
@@ -1772,7 +1792,7 @@
       {
         "path": "tools/repository_validator/validator.py",
         "identity_mode": "content",
-        "sha256": "b2fc46958bff9292c3dd79ed1df9b37653bf49d242bd460091ca43a676352033"
+        "sha256": "08ec384e3e1307eca2a1d67f91a5a44bc82a92631273a727f92ac60ac378a5fc"
       },
       {
         "path": "tools/tco_sensitivity.py",
@@ -4293,6 +4313,13 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-181-2026-12-14-derived-verdicts-review-1.md",
+      "title": "Issue #181 — phase 2 derived verdicts PR, independent review 1",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-181-2026-12-14-harness-rules-review-1.md",
       "title": "Issue #181 — harness rules PR, independent review 1",
       "instructions": [
@@ -5070,6 +5097,13 @@
       ]
     },
     {
+      "path": "governance/work-records/2026-12-14-issue-181-derived-verdicts.toml",
+      "title": "governance/work-records/2026-12-14-issue-181-derived-verdicts.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/work-records/2026-12-14-issue-181-harness-rules.toml",
       "title": "governance/work-records/2026-12-14-issue-181-harness-rules.toml",
       "instructions": [
@@ -5205,6 +5239,13 @@
     {
       "path": "tests/repository_validator/test_contract_invariants.py",
       "title": "tests/repository_validator/test_contract_invariants.py",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "tests/repository_validator/test_derived_verdict.py",
+      "title": "tests/repository_validator/test_derived_verdict.py",
       "instructions": [
         "AGENTS.md"
       ]
@@ -5352,6 +5393,13 @@
     {
       "path": "tools/repository_validator/contract.py",
       "title": "tools/repository_validator/contract.py",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "tools/repository_validator/derived_verdict.py",
+      "title": "tools/repository_validator/derived_verdict.py",
       "instructions": [
         "AGENTS.md"
       ]
