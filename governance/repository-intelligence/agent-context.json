@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "fad99248b5e4d3a79912ec3f05ce73b9b849d284cc7190259826e240365236e4",
+    "digest": "1f53eda4818aefd15ad98ac7bff0d91e6555781b973afce82dd6eb066c62a7e5",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -157,7 +157,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "c23aac6f7e78c370a1ebbea4ca5af6dc37048cf42bdc96d4ac9bc71dab27e61d"
+        "sha256": "a910086c8ef16fc4d00a33bbf83cc79fcf5181d8e1b837da43f8150c24232e28"
       },
       {
         "path": "CITATION.cff",
@@ -900,6 +900,31 @@
         "sha256": "83bca3b575b6ecd6781fcdcb130186a97bc4981c6f8fcd4726e093169060fd3d"
       },
       {
+        "path": "governance/reviews/issue-146-2026-12-12-narrowed-hypotheses-corrections-2.md",
+        "identity_mode": "content",
+        "sha256": "5cc5bb65110ea698e2a68cd3d04df398d0670889ddc049223b916190152921c0"
+      },
+      {
+        "path": "governance/reviews/issue-146-2026-12-12-narrowed-hypotheses-review-1.md",
+        "identity_mode": "content",
+        "sha256": "5e61ac21e7567d20d7b372295b2daf5cd98ff281c630fa7360c61aec51ef2e82"
+      },
+      {
+        "path": "governance/reviews/issue-146-2026-12-12-narrowed-hypotheses-review-2.md",
+        "identity_mode": "content",
+        "sha256": "a48cbbe285a8c0f230c896a5991b737c950a7cf28032b1bcb2e4055f0017a453"
+      },
+      {
+        "path": "governance/reviews/issue-146-2026-12-12-narrowed-hypotheses-review-3.md",
+        "identity_mode": "content",
+        "sha256": "a3ebb031b1f8a0d0110baa0d1a088613ee82243d4a35b41980d64ae117c072e5"
+      },
+      {
+        "path": "governance/reviews/issue-146-2026-12-12-narrowed-hypotheses-review-4.md",
+        "identity_mode": "content",
+        "sha256": "d1cc9c0ebd59e081e60368194bd717b00a6395d3ae56392fc97dda4ddda0e241"
+      },
+      {
         "path": "governance/reviews/issue-147-2026-12-01-c2-candidates.json",
         "identity_mode": "content",
         "sha256": "a5b687b44d25dfe0da8a1f49945e753ce9ea50983e3aa0eced4e978c69a2e076"
@@ -1108,6 +1133,11 @@
         "path": "governance/reviews/issue-181-2026-12-14-harness-rules-review-1.md",
         "identity_mode": "content",
         "sha256": "757c711cbd3486faf83c87b906ed5e46e5d07d51b2690fdc9fa3ff4f7a2dc298"
+      },
+      {
+        "path": "governance/reviews/issue-181-2026-12-15-c1-rederivation.md",
+        "identity_mode": "content",
+        "sha256": "fa9410bda989bfebcee0f2d8cb9f649e5cbdeab2b87183e368e3a70e7c74e2af"
       },
       {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
@@ -1665,6 +1695,11 @@
         "sha256": "47129927b9145f98b751ac2db54a651e2e46b411c7d7d68c33eaa7bfc6b84452"
       },
       {
+        "path": "governance/work-records/2026-12-12-issue-146-narrowed-c1-hypotheses.toml",
+        "identity_mode": "content",
+        "sha256": "fc3a14f2e0f471f83b6cf26e17612b1d0d0775ae0bd7109f15f5249bc833ae3d"
+      },
+      {
         "path": "governance/work-records/2026-12-14-issue-181-derived-verdicts.toml",
         "identity_mode": "content",
         "sha256": "e04808e03886cdc4a8c30fd1015e393106537169e9f6240634a28edf665e441c"
@@ -1678,6 +1713,11 @@
         "path": "governance/work-records/2026-12-14-issue-181-harness-rules.toml",
         "identity_mode": "content",
         "sha256": "606ed7284d15d470c6006c6f2b6bbfe20aa9b51738b9d75bae34088d91cdeca3"
+      },
+      {
+        "path": "governance/work-records/2026-12-15-issue-181-c1-rederivation.toml",
+        "identity_mode": "content",
+        "sha256": "ac3c9fbd497a6d40256e3a66b1f4f10ffb6783342952f6a0981a7cbf90704ba1"
       },
       {
         "path": "governance/work-records/README.md",
@@ -1732,7 +1772,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "5c0a0751ea4440d71dd48e9a9d6139e5f7fbc1e24a400221d2fe6f081de5acd2"
+        "sha256": "37d58024e99456e2c05e5150f72aebc551e510b2cfd6ca0153a3a4ac7837bdb6"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -4322,6 +4362,41 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-146-2026-12-12-narrowed-hypotheses-corrections-2.md",
+      "title": "Issue #146 — narrowed C1 hypotheses: correction round 2",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-146-2026-12-12-narrowed-hypotheses-review-1.md",
+      "title": "Issue #146 — narrowed C1 hypotheses: independent review 1",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-146-2026-12-12-narrowed-hypotheses-review-2.md",
+      "title": "Issue #146 — narrowed C1 hypotheses: independent review 2",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-146-2026-12-12-narrowed-hypotheses-review-3.md",
+      "title": "Issue #146 — narrowed C1 hypotheses: independent review 3",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-146-2026-12-12-narrowed-hypotheses-review-4.md",
+      "title": "Issue #146 — narrowed C1 hypotheses: independent review 4 (delta only)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-147-2026-12-01-c2-candidates.json",
       "title": "governance/reviews/issue-147-2026-12-01-c2-candidates.json",
       "instructions": [
@@ -4611,6 +4686,13 @@
     {
       "path": "governance/reviews/issue-181-2026-12-14-harness-rules-review-1.md",
       "title": "Issue #181 — harness rules PR, independent review 1",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-181-2026-12-15-c1-rederivation.md",
+      "title": "Issue #181 — C1 re-derivation pilot under derived verdicts",
       "instructions": [
         "AGENTS.md"
       ]
@@ -5393,6 +5475,13 @@
       ]
     },
     {
+      "path": "governance/work-records/2026-12-12-issue-146-narrowed-c1-hypotheses.toml",
+      "title": "governance/work-records/2026-12-12-issue-146-narrowed-c1-hypotheses.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/work-records/2026-12-14-issue-181-derived-verdicts.toml",
       "title": "governance/work-records/2026-12-14-issue-181-derived-verdicts.toml",
       "instructions": [
@@ -5409,6 +5498,13 @@
     {
       "path": "governance/work-records/2026-12-14-issue-181-harness-rules.toml",
       "title": "governance/work-records/2026-12-14-issue-181-harness-rules.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-15-issue-181-c1-rederivation.toml",
+      "title": "governance/work-records/2026-12-15-issue-181-c1-rederivation.toml",
       "instructions": [
         "AGENTS.md"
       ]
