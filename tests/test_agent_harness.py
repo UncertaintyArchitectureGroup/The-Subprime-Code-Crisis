@@ -125,9 +125,14 @@ class AgentHarnessTest(unittest.TestCase):
         self.assertEqual(set(rows), set(self.agents))
         for role, fields in self.agents.items():
             cells = [cell.strip() for cell in rows[role].split("|")]
-            self.assertTrue(cells[2].startswith(fields.get("model", "")), role)
-            for skill in bracket_list(fields.get("skills", "")):
-                self.assertIn(skill, cells[4], f"{role}: {skill}")
+            model = fields.get("model", "")
+            self.assertTrue(model, role)
+            self.assertEqual(cells[2].split(" ")[0], model, role)
+            alternate = self.models[role].get("alternate")
+            if alternate:
+                self.assertIn(f"({alternate})", cells[2], role)
+            listed = set() if cells[4] == "none" else {s.strip() for s in cells[4].split(",")}
+            self.assertEqual(listed, set(bracket_list(fields.get("skills", ""))), role)
         for skill_file in SKILLS_DIR.glob("*/SKILL.md"):
             name = skill_file.parent.name
             self.assertIn(f"[{name}](skills/{name}/SKILL.md)", overview, name)
