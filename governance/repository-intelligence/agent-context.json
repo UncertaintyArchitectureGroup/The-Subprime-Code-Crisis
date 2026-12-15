@@ -17,8 +17,103 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "0a8aa5a31b16cab429f62860da89113edf323b908dcae6b41b67778655cfdf61",
+    "digest": "216c1c10cfb57cef89cd4e71a7e0ac8d3d5ee0dc3564903acda55db86aa6bf24",
     "inputs": [
+      {
+        "path": ".claude/README.md",
+        "identity_mode": "content",
+        "sha256": "326fe9bb4eb6d4e26f8d0405d619e2ccda9ef93110780f4742def98a6091c4ca"
+      },
+      {
+        "path": ".claude/agents/decision-digest.md",
+        "identity_mode": "content",
+        "sha256": "4c782146a12ab15d540a93c13c3ac8ae1ab4b58606dae578a57dd28ea08eb14f"
+      },
+      {
+        "path": ".claude/agents/evidence-scout.md",
+        "identity_mode": "content",
+        "sha256": "84a41bf760f0d2d88a24029daf714e691269bdc48f1ba14c3e9a02a7d30e144d"
+      },
+      {
+        "path": ".claude/agents/falsifier.md",
+        "identity_mode": "content",
+        "sha256": "7c2f97b1756f227a59095385e2fcfa109ae717d66f3249319e8501e9d1392bf9"
+      },
+      {
+        "path": ".claude/agents/hypothesis-steward.md",
+        "identity_mode": "content",
+        "sha256": "bdb2d65dd98ccbb29807624ee7322b5d5cfa810fc7ffb507b8951f3da5b051d7"
+      },
+      {
+        "path": ".claude/agents/independent-reviewer.md",
+        "identity_mode": "content",
+        "sha256": "0cdeb58257cefcfbd6f5b36942401b6b427aeb019d9447ef2b4de6599f92e991"
+      },
+      {
+        "path": ".claude/agents/red-team.md",
+        "identity_mode": "content",
+        "sha256": "b0d169f6792fb80afeb14e72f00e53709693d211cd646be8d5c133846a46c227"
+      },
+      {
+        "path": ".claude/agents/source-reviewer.md",
+        "identity_mode": "content",
+        "sha256": "0bc60ae2c71416cee61f3f68522979e59b9b0a6839ded65aec7743159949d61f"
+      },
+      {
+        "path": ".claude/skills/SOURCES.md",
+        "identity_mode": "content",
+        "sha256": "eedf39732aa2b86eebae6827a4492e60023578abcf98bdbcadbf0e3bc8533715"
+      },
+      {
+        "path": ".claude/skills/competing-hypotheses/SKILL.md",
+        "identity_mode": "content",
+        "sha256": "e62054ba3f15e5e3f1cbb13bb058ba742f34920bb516ff4d81a0a0f754673179"
+      },
+      {
+        "path": ".claude/skills/constraint-first/SKILL.md",
+        "identity_mode": "content",
+        "sha256": "08287aa75c3cc0f1db4bd085a4e68c1e2488a40d462291b908709c642933cef8"
+      },
+      {
+        "path": ".claude/skills/evidence-scout/SKILL.md",
+        "identity_mode": "content",
+        "sha256": "eb48d119623fc8e63a176ad68597b0e355aa33c3bc0de0a8b4c33dea51502597"
+      },
+      {
+        "path": ".claude/skills/flow-a-intake/SKILL.md",
+        "identity_mode": "content",
+        "sha256": "883b51d48a89cdf7593f91f29867fdcf59afdbdadc70ddc0c05a007049d849e9"
+      },
+      {
+        "path": ".claude/skills/independent-review/SKILL.md",
+        "identity_mode": "content",
+        "sha256": "0906d89330711e7f3f7b17c3bcaa8d76fb38843bfc0deaf346ceda5d71c1493a"
+      },
+      {
+        "path": ".claude/skills/pre-mortem/SKILL.md",
+        "identity_mode": "content",
+        "sha256": "299b452e75a831a311e5e26580eebd5d1884bfc8334d98c851f32c94f15a615f"
+      },
+      {
+        "path": ".claude/skills/preregister-hypothesis/SKILL.md",
+        "identity_mode": "content",
+        "sha256": "e3d396c567c3eb3f29a1bfc137ca59719007560884eb3a0cb02f5eadd6254cf0"
+      },
+      {
+        "path": ".claude/skills/red-team/SKILL.md",
+        "identity_mode": "content",
+        "sha256": "4c397a3070ee3743240d538558ada624dae1f84c4bef8995805f044175a270f6"
+      },
+      {
+        "path": ".claude/skills/systems-thinking/SKILL.md",
+        "identity_mode": "content",
+        "sha256": "d1ff1479d9b54b5ddce5f4f45ea917efbe19a92ccd4e6f833101e18839a3bbe7"
+      },
+      {
+        "path": ".claude/skills/validator-pitfalls/SKILL.md",
+        "identity_mode": "content",
+        "sha256": "d237989a987c79c93306e5d0735e93e594ff32bff5c286a91b0fe26bff12cf45"
+      },
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
         "identity_mode": "content",
@@ -52,7 +147,7 @@
       {
         "path": "AGENTS.md",
         "identity_mode": "content",
-        "sha256": "74f860629d5dba9c65e600ace200e608785a8658c75d18302f83acf3965372ac"
+        "sha256": "bcc1d2de2334ce7e45dfc8951693e35a7fe18c1c6f58a50fe1594a2a11191bd8"
       },
       {
         "path": "ARTIFACT_MODEL.md",
@@ -62,12 +157,17 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "5aaf08cf4e89309616bd1f34b9049601e499569619eeb3e3519e2b805ea54a99"
+        "sha256": "d3ef0b26c4e52b289869c240ee18ec343ccdd34d95e32ae17565f72667747018"
       },
       {
         "path": "CITATION.cff",
         "identity_mode": "content",
         "sha256": "a3492a01ea794eba777b3c3c1412780ff070c1390474097831495da898ebfcb5"
+      },
+      {
+        "path": "CLAUDE.md",
+        "identity_mode": "content",
+        "sha256": "c925280d6a614c8e0e6911b1be2173e494d7c46fc32e2d86dafb7ea5016c856e"
       },
       {
         "path": "CONTRIBUTING.md",
@@ -522,7 +622,7 @@
       {
         "path": "governance/README.md",
         "identity_mode": "content",
-        "sha256": "9fa8101a40b7cd28f54100dcbb55f0afd5237be1a7172da3dc3eda60c217371c"
+        "sha256": "f1c4fcd8631b36e17a055444601f62427b7afc18f30c36237992bffadfc2c5e0"
       },
       {
         "path": "governance/content-synchronization.md",
@@ -532,7 +632,7 @@
       {
         "path": "governance/evidence-discovery.md",
         "identity_mode": "content",
-        "sha256": "d4e6805b51da7bd693dba17f4af3a11f4a95f27fa24ba5f3f0c0d816e3dc6dfa"
+        "sha256": "3fe024702422ca7bd46d7893e3872c73d862a1d907d753a70afc6ec56056f397"
       },
       {
         "path": "governance/evidence-review.md",
@@ -542,7 +642,7 @@
       {
         "path": "governance/hypothesis-evaluation.md",
         "identity_mode": "content",
-        "sha256": "9737b007f7d98759cf14cc362d07f9424e9bff6fc13394d3a55e2ee9bb667547"
+        "sha256": "7f7486a0799827119e8132f6d2489c4b34f11c5449ea2a4afc46519eb698a44b"
       },
       {
         "path": "governance/independent-review.md",
@@ -577,7 +677,7 @@
       {
         "path": "governance/repository-contract.toml",
         "identity_mode": "content",
-        "sha256": "d135056068c0e374f65ebf7008a465f80d212e2222382ffd23fe5e85b07a3dd2"
+        "sha256": "e3a7614b3940c1ce082ea70926884de14c99c2f7442ec53630985f8f0b5ade34"
       },
       {
         "path": "governance/repository-intelligence-config.json",
@@ -1150,6 +1250,21 @@
         "sha256": "89d7e3cb770a31f114109827d89aa357aad12ad5ff4dead8b0703ac8ce2eb28a"
       },
       {
+        "path": "governance/reviews/issue-181-2026-12-14-derived-verdicts-review-1.md",
+        "identity_mode": "content",
+        "sha256": "a55fbe99cf263a440b0c933478f833980d195126d229d1c2a4c834f5a8ec7459"
+      },
+      {
+        "path": "governance/reviews/issue-181-2026-12-14-harness-files-review-1.md",
+        "identity_mode": "content",
+        "sha256": "7eae3bff0483130d24906ec965712af61e28ef6c81f87e196156cf41bf7a5eef"
+      },
+      {
+        "path": "governance/reviews/issue-181-2026-12-14-harness-rules-review-1.md",
+        "identity_mode": "content",
+        "sha256": "757c711cbd3486faf83c87b906ed5e46e5d07d51b2690fdc9fa3ff4f7a2dc298"
+      },
+      {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
         "identity_mode": "content",
         "sha256": "9887da42ea614c861d594eb26a8aec57a9bd0458fd8a4ff2365e61c3fa422a33"
@@ -1367,12 +1482,12 @@
       {
         "path": "governance/synchronization-matrix.toml",
         "identity_mode": "content",
-        "sha256": "4373843a61b839ead805a32c230c015701894b5957a0d99546f2cb5c20480247"
+        "sha256": "3bc28119ca36d6e4793ea3f8bcc8a9da433761b92915c6bf9e111cee635b2c37"
       },
       {
         "path": "governance/templates.md",
         "identity_mode": "content",
-        "sha256": "1eedffc31786dd99306e9d4a4f511aa241ebd6468d63b87dc392c7cea920da42"
+        "sha256": "94b52312b312bc9059424a153a66b8c1730f94d62403712edbd6377ce1435e07"
       },
       {
         "path": "governance/work-records/2026-08-04-evidence-state-integrity.toml",
@@ -1715,6 +1830,21 @@
         "sha256": "d91f00b3ecebaf62deef07807d2b933bec062dac84801af3bf58ac3d87cf1fc0"
       },
       {
+        "path": "governance/work-records/2026-12-14-issue-181-derived-verdicts.toml",
+        "identity_mode": "content",
+        "sha256": "e04808e03886cdc4a8c30fd1015e393106537169e9f6240634a28edf665e441c"
+      },
+      {
+        "path": "governance/work-records/2026-12-14-issue-181-harness-files.toml",
+        "identity_mode": "content",
+        "sha256": "6fab2b6ea2c56618bcd52e8d3aa316f5fe78d662400c37911905fba1fd55cd46"
+      },
+      {
+        "path": "governance/work-records/2026-12-14-issue-181-harness-rules.toml",
+        "identity_mode": "content",
+        "sha256": "606ed7284d15d470c6006c6f2b6bbfe20aa9b51738b9d75bae34088d91cdeca3"
+      },
+      {
         "path": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-4.toml",
         "identity_mode": "content",
         "sha256": "c44ddbcfb17435429baa12a314863284ad687a61f0364873521740ef446a2a54"
@@ -1800,6 +1930,16 @@
         "sha256": "3f39181bd9c301d0c09667eb63d562c134cea13bace44bfa318f60d5e83b26e7"
       },
       {
+        "path": "research/models.yaml",
+        "identity_mode": "content",
+        "sha256": "f42a11a238c69fda3068240b2c0a4930cef776a2c8b07a4454a240ede6b9705b"
+      },
+      {
+        "path": "research/workflow.yaml",
+        "identity_mode": "content",
+        "sha256": "0d7b5713125cbbe72660e5ae0b87b64afc091ae30096e3282902346519fa1061"
+      },
+      {
         "path": "tests/.gitignore",
         "identity_mode": "content",
         "sha256": "862263fa1f46c20f0d1e4dac5ffcc75abd55c08211b2c3864c5f8764b9d87793"
@@ -1825,6 +1965,11 @@
         "sha256": "5ab90311f2a2171be0c7ea0dcfcd944127765fad29e7241e7c6a6e6a2784084f"
       },
       {
+        "path": "tests/repository_validator/test_derived_verdict.py",
+        "identity_mode": "content",
+        "sha256": "847079d09a9d12b1f18586cdd42c017f7be64d47e75b2297d7563b0baf6935af"
+      },
+      {
         "path": "tests/repository_validator/test_evidence_matrix.py",
         "identity_mode": "content",
         "sha256": "adcb1d30bba00809a73b1adfb38345511609c0140fd4afa3acef68d0ca1526e6"
@@ -1833,6 +1978,11 @@
         "path": "tests/repository_validator/test_validator.py",
         "identity_mode": "content",
         "sha256": "e153efa7d8798e7d9067d3372e18cb23dea39f1cdd1e291abb7b33500fab99e9"
+      },
+      {
+        "path": "tests/test_agent_harness.py",
+        "identity_mode": "content",
+        "sha256": "0ea5a4ba03fe6a94772088b8e13070710cfcf4793d6aa43e0194d5bedb386bd8"
       },
       {
         "path": "tests/test_evidence_state_integrity.py",
@@ -1930,9 +2080,14 @@
         "sha256": "00fb04d7114e4881c4508e3998d4ce2bbfc1ddd09a7056a5dba09eea9e00d39c"
       },
       {
+        "path": "tools/repository_validator/derived_verdict.py",
+        "identity_mode": "content",
+        "sha256": "fcdf7e42c4503bff94ecbf8bab6a247f79d8da353e0e7452d5ac3d45dc48e106"
+      },
+      {
         "path": "tools/repository_validator/evidence_matrix.py",
         "identity_mode": "content",
-        "sha256": "ae5e4d9289db03d3202c4b478bcb161323f38477a6d21670ba762c3b2376a5a7"
+        "sha256": "b0184336b033f89efc96129540ddee4bd26a96e38ee71d2467a0062d859526c9"
       },
       {
         "path": "tools/repository_validator/evidence_state.py",
@@ -1952,7 +2107,7 @@
       {
         "path": "tools/repository_validator/validator.py",
         "identity_mode": "content",
-        "sha256": "b2fc46958bff9292c3dd79ed1df9b37653bf49d242bd460091ca43a676352033"
+        "sha256": "08ec384e3e1307eca2a1d67f91a5a44bc82a92631273a727f92ac60ac378a5fc"
       },
       {
         "path": "tools/tco_sensitivity.py",
@@ -3258,6 +3413,139 @@
   ],
   "artifacts": [
     {
+      "path": ".claude/README.md",
+      "title": "How the agent harness works",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": ".claude/agents/decision-digest.md",
+      "title": "Decision digest",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": ".claude/agents/evidence-scout.md",
+      "title": "Evidence scout",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": ".claude/agents/falsifier.md",
+      "title": "Falsifier",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": ".claude/agents/hypothesis-steward.md",
+      "title": "Hypothesis steward",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": ".claude/agents/independent-reviewer.md",
+      "title": "Independent reviewer",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": ".claude/agents/red-team.md",
+      "title": "Red team",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": ".claude/agents/source-reviewer.md",
+      "title": "Source reviewer",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": ".claude/skills/SOURCES.md",
+      "title": "Skills: sources and licenses",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": ".claude/skills/competing-hypotheses/SKILL.md",
+      "title": "Competing hypotheses",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": ".claude/skills/constraint-first/SKILL.md",
+      "title": "Constraint first",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": ".claude/skills/evidence-scout/SKILL.md",
+      "title": "Evidence scout",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": ".claude/skills/flow-a-intake/SKILL.md",
+      "title": "Flow A intake",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": ".claude/skills/independent-review/SKILL.md",
+      "title": "Independent review",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": ".claude/skills/pre-mortem/SKILL.md",
+      "title": "Pre-mortem",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": ".claude/skills/preregister-hypothesis/SKILL.md",
+      "title": "Pre-register a hypothesis",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": ".claude/skills/red-team/SKILL.md",
+      "title": "Red team",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": ".claude/skills/systems-thinking/SKILL.md",
+      "title": "Systems thinking",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": ".claude/skills/validator-pitfalls/SKILL.md",
+      "title": "Validator pitfalls",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": ".github/ISSUE_TEMPLATE/research-input.md",
       "title": ".github/ISSUE_TEMPLATE/research-input.md",
       "instructions": [
@@ -3323,6 +3611,13 @@
     {
       "path": "CITATION.cff",
       "title": "CITATION.cff",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "CLAUDE.md",
+      "title": "CLAUDE.md",
       "instructions": [
         "AGENTS.md"
       ]
@@ -4840,6 +5135,27 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-181-2026-12-14-derived-verdicts-review-1.md",
+      "title": "Issue #181 — phase 2 derived verdicts PR, independent review 1",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-181-2026-12-14-harness-files-review-1.md",
+      "title": "Issue #181 — harness files PR, independent review 1",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-181-2026-12-14-harness-rules-review-1.md",
+      "title": "Issue #181 — harness rules PR, independent review 1",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
       "title": "#4 — final source verification after accepted main",
       "instructions": [
@@ -5631,6 +5947,27 @@
       ]
     },
     {
+      "path": "governance/work-records/2026-12-14-issue-181-derived-verdicts.toml",
+      "title": "governance/work-records/2026-12-14-issue-181-derived-verdicts.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-14-issue-181-harness-files.toml",
+      "title": "governance/work-records/2026-12-14-issue-181-harness-files.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-14-issue-181-harness-rules.toml",
+      "title": "governance/work-records/2026-12-14-issue-181-harness-rules.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-4.toml",
       "title": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-4.toml",
       "instructions": [
@@ -5750,6 +6087,20 @@
       ]
     },
     {
+      "path": "research/models.yaml",
+      "title": "research/models.yaml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/workflow.yaml",
+      "title": "research/workflow.yaml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "tests/.gitignore",
       "title": "tests/.gitignore",
       "instructions": [
@@ -5785,6 +6136,13 @@
       ]
     },
     {
+      "path": "tests/repository_validator/test_derived_verdict.py",
+      "title": "tests/repository_validator/test_derived_verdict.py",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "tests/repository_validator/test_evidence_matrix.py",
       "title": "tests/repository_validator/test_evidence_matrix.py",
       "instructions": [
@@ -5794,6 +6152,13 @@
     {
       "path": "tests/repository_validator/test_validator.py",
       "title": "tests/repository_validator/test_validator.py",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "tests/test_agent_harness.py",
+      "title": "tests/test_agent_harness.py",
       "instructions": [
         "AGENTS.md"
       ]
@@ -5927,6 +6292,13 @@
     {
       "path": "tools/repository_validator/contract.py",
       "title": "tools/repository_validator/contract.py",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "tools/repository_validator/derived_verdict.py",
+      "title": "tools/repository_validator/derived_verdict.py",
       "instructions": [
         "AGENTS.md"
       ]

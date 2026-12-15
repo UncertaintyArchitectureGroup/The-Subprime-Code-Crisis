@@ -13,6 +13,10 @@ These documents do not create a workflow, source status, verification outcome, c
 
 After selecting a flow under `AGENTS.md`, read only its required playbooks plus the repository materials required by the start-of-work gate. For every substantive repository change, also use the [content synchronization](content-synchronization.md) playbook to assess affected surfaces and make an explicit changelog decision. Every governed pull request must also follow the [PR process and synchronization](pr-process-and-synchronization.md) playbook.
 
+## Agent harness
+
+Agent roles (`.claude/agents/`), skills (`.claude/skills/`), the hypothesis pipeline (`research/workflow.yaml`), models per role (`research/models.yaml`) and the Claude Code entry point (`CLAUDE.md`) apply `AGENTS.md` *Agent roles and harness* ([#181](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/181)). Like these playbooks, they cannot create or override a workflow, source state, gate or obligation. [`.claude/README.md`](../.claude/README.md) describes roles, skills, the pipeline and the orchestration with diagrams. `tests/test_agent_harness.py` keeps roles, models, skills and the pipeline in step.
+
 ## Executable repository contract
 
 [`repository-contract.toml`](repository-contract.toml) is a machine-readable projection of selected structural invariants already defined by `AGENTS.md` and the governance playbooks. It cannot create or override policy, source states, gates, contributor obligations, review outcomes, or exceptions.
