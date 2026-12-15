@@ -31,4 +31,4 @@ The AGENTS.md reading exception and the model change were confirmed. One materia
 
 ## Status
 
-Three rounds returned `Corrections required`; every finding is corrected. Under `governance/independent-review.md` the maintainer decides whether to accept the PR as corrected.
+Three rounds returned `Corrections required`; every finding is corrected. Under `governance/independent-review.md` the maintainer decided: on 2026-12-15 they chose to accept the PR as corrected, without a fourth review.
