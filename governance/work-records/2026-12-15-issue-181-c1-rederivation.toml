@@ -9,4 +9,10 @@ decision = "Updated"
 reason = "Records the re-derivation of the C1 verdicts and the two verdict changes."
 
 [synchronization]
-assessed_surfaces = ["history", "report"]
+assessed_surfaces = ["history", "report", "contributor-guidance", "governance", "reader-navigation", "source-registry"]
+
+[synchronization.non_applicable]
+contributor-guidance = "No contributor rule changes; the method was set by #184."
+governance = "No playbook or rule changes; the pilot applies the derived verdicts merged in #184."
+reader-navigation = "Only a review record is added under governance/reviews; no navigation changes."
+source-registry = "No source is registered or changes state, and no matrix row, strength or family changes. The briefs' lists of matrix rows stay accurate."
