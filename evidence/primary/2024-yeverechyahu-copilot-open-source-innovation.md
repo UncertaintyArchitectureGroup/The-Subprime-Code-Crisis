@@ -3,7 +3,7 @@ source_ids = ["P-2024-05"]
 evidence_review = "Reviewed brief"
 integration_audit = "In progress"
 last_verified = "—"
-independent_review = "Corrections required"
+independent_review = "Confirmed"
 current_use = ["REFERENCES.md"]
 +++
 
@@ -17,8 +17,10 @@ Registered and briefed under Flow A in [#147](https://github.com/UncertaintyArch
 Evidence review is **Reviewed brief**. Integration audit is **In progress**:
 this PR does not propose `Verified`; final verification is left to a separate
 PR at the end of the C2 intake. The front-matter value
-`independent_review = "Corrections required"` is the pre-review placeholder
-used in this intake; it is replaced by the outcome of the independent review.
+`independent_review = "Confirmed"` records the outcome of
+[independent review 3](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-12-review-3.md),
+which the maintainer decided on under the round limit after two reviews
+returned `Corrections required`.
 See the
 [batch 12 implementation record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-12-implementation.md).
 
@@ -424,4 +426,12 @@ Economy and Business at NYU Stern. No conflict statement.
 - Primary agent: #147 batch 12 implementer (Claude Fable 5.2, this session).
 - Proposed independent reviewer: a different model (Claude Opus 5.5) in a clean
   session without the author's notes, opening the originals.
-- Outcome: pending; recorded here and in the front matter after the review.
+- Reviews 1 and 2 (Claude Opus 5.5): **Corrections required**;
+  [record 1](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-12-review-1.md),
+  [record 2](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-12-review-2.md).
+  The findings are applied in this text.
+- Maintainer's decision under the round limit, 2026-12-15, in the project
+  thread: a third review of the corrected text.
+- Review 3 (Claude Opus 5.5, head `b25cb86`): **Confirmed**;
+  [record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-12-review-3.md).
+  Of its non-material observations, 1, 4 and 6 were applied afterwards\n  without a further review; 2 and 3 were not applied; 5 was not accepted\n  (see the implementation record).
