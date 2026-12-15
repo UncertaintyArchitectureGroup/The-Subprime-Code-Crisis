@@ -90,9 +90,9 @@ set in a journal manuscript template; no published version was searched for.
    rule-status results are descriptive measurements. This is a judgment call
    for the reviewer.
 4. **States.** `Reviewed brief` / `In progress` / —, as in earlier batches.
-5. **Directions.** DES-1 `Cannot distinguish (indirect; weak)`; DES-2, ALT-1,
-   ALT-5 and DEBT-1 `Context` (ALT-1 changed to `Cannot distinguish
-   (indirect; weak)` in Correction round 1). The commit comparison has the card's direction
+5. **Directions.** DES-1 and ALT-1 `Cannot distinguish (indirect; weak)`
+   (ALT-1 was `Context` before Correction round 1); DES-2, ALT-5 and DEBT-1
+   `Context`. The commit comparison has the card's direction
    and an interval that includes no difference; nonsignificance is not read
    as equivalence in either direction. No matrix row is written.
 6. **Major concerns.** Confounding and precision, both for the commit
@@ -155,3 +155,16 @@ original before the text was changed.
 | N2 (omitted results) | Four quotations added to the findings: rules broken later (4), projects with any confirmed break (8 of 51), rules written without an agent trace (24 of 33), and raw missing rates for files first committed with an agent trace. |
 | N3 (ALT-1 direction inconsistent with the comparison) | ALT-1 set to `Cannot distinguish (indirect; weak)`. |
 | N4 (registry row labels pooled rates as within-project) | Registry row reworded. |
+
+## Review 2 — 2026-12-15
+
+[Independent review 2](issue-147-2026-12-15-c2-intake-batch-10-review-2.md)
+(Claude Opus 5.5, head `2ccad7f`) returned **Confirmed** with four
+non-material observations (N-a to N-d). All four were applied afterwards,
+each checked against the original, and have not been reviewed again:
+decision 5 names ALT-1 with DES-1; the odds ratio of 2.4 before review is
+attributed to the paper (§4.3) rather than listed as a recomputation; the
+four rules broken after writing are marked as the checker's status for each
+rule; the corrected paragraphs are re-wrapped. The front matter of the brief
+and the work record now carry `Confirmed`. The reviewer notes that the
+cluster's model-diversity check is not provided by this review.

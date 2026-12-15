@@ -3,7 +3,7 @@ source_ids = ["P-2026-30"]
 evidence_review = "Reviewed brief"
 integration_audit = "In progress"
 last_verified = "—"
-independent_review = "Corrections required"
+independent_review = "Confirmed"
 current_use = ["REFERENCES.md"]
 +++
 
@@ -17,9 +17,9 @@ Registered and briefed under Flow A in [#147](https://github.com/UncertaintyArch
 Evidence review is **Reviewed brief**. Integration audit is **In progress**:
 this PR does not propose `Verified`; final verification is left to a separate
 PR at the end of the C2 intake. The front-matter value
-`independent_review = "Corrections required"` is the pre-review placeholder
-used in this intake; it is replaced by the outcome of the independent review.
-See the
+`independent_review = "Confirmed"` records the outcome of
+[independent review 2](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-10-review-2.md),
+which followed the corrections from review 1. See the
 [batch 10 implementation record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-10-implementation.md).
 
 Each finding below carries a locator and a verbatim quote (E7,
@@ -98,9 +98,9 @@ and whether agent-assisted commits break them more often than other commits
   (adverse for rules as boundaries).** Locator: abstract and §4.3. Quote: "33
   of 184 (18%) were confirmed broken on the day they were written, usually by
   older code, and nearly all stayed broken." The checker flagged 51; review
-  confirmed 33. Of the 51, 50 were still broken at the snapshot. Erosion
-  after writing was uncommon: "Only 4 rules held when written and were broken
-  later."
+  confirmed 33. Of the 51, 50 were still broken at the snapshot. By the
+  checker's status for each rule (Figure 6a), erosion after writing was
+  uncommon: "Only 4 rules held when written and were broken later."
 - **The count of broken rules is a lower bound.** Locator: §4.3. Quote: "In a
   sample of 40 rules that our checker found intact, 5 had a break that it
   missed."
@@ -141,13 +141,14 @@ Recomputed by script. 33 / 184 = 17.9%; 54 / 184 = 29.3% flagged at the
 snapshot and 32 / 184 = 17.4% confirmed; 5 / 40 = 12.5% of sampled intact
 rules had a missed break. 1,728 / 7,480 = 23.1%; 7,480 − 1,728 = 5,752 other
 commits. Confirmed breaks: 5 / 1,728 = 0.29% and 9 / 5,752 = 0.16%, a ratio
-of 1.85. Flagged breaks: 7 / 1,728 = 0.41% and 23 / 5,752 = 0.40%, which the paper
-reports as "0.4% of each group"; review confirmed 5 of 7 agent-assisted and
-9 of 23 other flagged commits (71% and 39%). Pooled over projects the
-flagged rates are therefore equal, but compared within projects, as the
-paper's test does, the flagged breaks already give an odds ratio of 2.4 (0.9
-to 6.5, p = 0.13) before review, against 2.6 after it. Expected agent-assisted repairs at equal rates: 29
-× 0.231 = 6.7. Trace counts: 1,332 + 65 + 331 = 1,728; 331 / 1,397 = 23.7%.
+of 1.85. Flagged breaks: 7 / 1,728 = 0.41% and 23 / 5,752 = 0.40%, which
+the paper reports as "0.4% of each group"; review confirmed 5 of 7
+agent-assisted and 9 of 23 other flagged commits (71% and 39%). Pooled over
+projects the flagged rates are therefore equal, but compared within
+projects, as the paper's test does, the paper reports an odds ratio of 2.4
+(0.9 to 6.5, p = 0.13) for the flagged breaks before review (§4.3), against
+2.6 after it. Expected agent-assisted repairs at equal rates: 29 × 0.231 =
+6.7. Trace counts: 1,332 + 65 + 331 = 1,728; 331 / 1,397 = 23.7%.
 Rules broken when written: 14 / 58 = 24.1% for library rules and 19 / 126 =
 15.1% for rules between internal modules.
 
@@ -291,4 +292,10 @@ not applicable; no competing interests declared.
 - Primary agent: #147 batch 10 implementer (Claude Fable 5.2, this session).
 - Proposed independent reviewer: a different model (Claude Opus 5.5) in a clean
   session without the author's notes, opening the originals.
-- Outcome: pending; recorded here and in the front matter after the review.
+- Review 1 (Claude Opus 5.5, head `6b7609d`): **Corrections required**;
+  [record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-10-review-1.md).
+  The findings are applied in this text.
+- Review 2 (Claude Opus 5.5, head `2ccad7f`): **Confirmed**;
+  [record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-10-review-2.md).
+  Its non-material observations were applied afterwards without a further
+  review.

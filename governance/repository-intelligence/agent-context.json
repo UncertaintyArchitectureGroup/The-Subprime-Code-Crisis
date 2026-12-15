@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "365889a9279f05f39d6ebf2c2689195a123f7cf2b9a13c907c203f33a686af43",
+    "digest": "bcb22e745e7669eef5f0939c8de4ca51dc88638d5e789dfab2228956c86b4846",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -512,7 +512,7 @@
       {
         "path": "evidence/primary/2026-ghimire-agent-context-files-architecture.md",
         "identity_mode": "content",
-        "sha256": "26b5ac22752b848e9b9448992b3e823854d75cc19cae1fd6363ce227c1fb44a8"
+        "sha256": "4e89ca5388ae980ba54039c2839c769276cf03247155b8b7461751d2d9aee22f"
       },
       {
         "path": "evidence/primary/2026-he-enterprise-2x-mandate.md",
@@ -1082,12 +1082,17 @@
       {
         "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-10-implementation.md",
         "identity_mode": "content",
-        "sha256": "73bd63cad0e565a29604a6503b083836465f7010756a062677dbe63586eadcb7"
+        "sha256": "c19f67fc8d2232a19089bd2908e5033b15f4f2deb4c076e659ac19903acee5eb"
       },
       {
         "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-10-review-1.md",
         "identity_mode": "content",
         "sha256": "a329eb16ca4023b0a9968b9860abf1d365379918e4a89717fc2a237ef4ee9558"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-10-review-2.md",
+        "identity_mode": "content",
+        "sha256": "4a122be4352c3d28e3491b25c7741a35d67ac29464acd09be7f1c4fa272b5649"
       },
       {
         "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-4-implementation.md",
@@ -1932,7 +1937,7 @@
       {
         "path": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-10.toml",
         "identity_mode": "content",
-        "sha256": "3dd9bd67ee0fa9eb5aa765a39196f135a4863342c6d552399e7a987918a46eaa"
+        "sha256": "19ddacd2b88f73367f290d4a8b9dbb66bbdfea14e515066db8de93783012562b"
       },
       {
         "path": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-4.toml",
@@ -5088,6 +5093,13 @@
     {
       "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-10-review-1.md",
       "title": "Issue #147, C2 intake batch 10: independent review 1",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-10-review-2.md",
+      "title": "Issue #147, C2 intake batch 10: independent review 2",
       "instructions": [
         "AGENTS.md"
       ]
