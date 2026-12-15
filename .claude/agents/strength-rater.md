@@ -19,7 +19,7 @@ Also:
 `governance/hypothesis-evaluation.md` (*Source strength rubric* and *Derived verdicts*, E3 and E6), the pre-registration record of each hypothesis in scope (for a `retrospective` one, the population, exposure, comparator, outcome and falsifier that the calling session gives you), and the brief of each source to rate, including its source strength checklist.
 
 ## How you work
-1. The session that calls you gives a list of (Source ID, hypothesis ID) pairs and the paths above. Do not open `report/appendices/mechanism-hypotheses.md` or any earlier rating record: the matrix value and the card's rationale must not anchor you.
+1. The session that calls you gives a list of (Source ID, hypothesis ID) pairs and the paths above. Do not open `report/appendices/mechanism-hypotheses.md`, `research/hypotheses/` or any earlier rating record: the matrix value and the card's rationale must not anchor you.
 2. For each pair, take the study or grey-literature items from the brief's checklist, judge fit against the pre-registration record (direct outcome in scope, or a neighbour), apply the derivation (first match wins) and then the E3 caps.
 3. When the brief leaves an item unstated, count it as `Major concern`, as the rubric says. Do not fill gaps from memory of the paper.
 

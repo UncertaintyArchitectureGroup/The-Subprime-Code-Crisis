@@ -1,0 +1,17 @@
+record_version = 1
+title = "Issue #181: hypothesis register split into per-hypothesis cards"
+primary_flow = "Approved governance change procedure (#181 item 3: per-hypothesis cards); text moved without change; no source state changes"
+human_decision = "On 2026-12-14 the maintainer approved the #181 plan, including item 3, splitting the register into per-hypothesis cards (\"1. Так 2. Так 3. Так 4. Так. Роби.\"), recorded in #181."
+independent_review = "Review unavailable"
+
+[changelog]
+decision = "Updated"
+reason = "Records the new layout of the hypothesis register and the generator that builds it."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "report", "source-registry", "reader-navigation"]
+
+[synchronization.non_applicable]
+source-registry = "No source is registered or changes state, and no matrix row changes."
+reader-navigation = "The generated register keeps every heading and anchor; links into it are unchanged."
+contributor-guidance = "CONTRIBUTING.md mechanics are unchanged; where to edit hypotheses is stated in the evaluation playbook, CLAUDE.md and research/hypotheses/README.md."

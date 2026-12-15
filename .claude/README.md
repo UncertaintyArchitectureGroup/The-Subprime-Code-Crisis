@@ -217,6 +217,23 @@ Two further rules (phase 3 of #181) check the inputs to that derivation rather t
 
 A check of the system-model graph (links, loops, orphan nodes) was planned with E6 and E7 and is deferred.
 
+## 5a. Hypothesis cards
+
+The register `report/appendices/mechanism-hypotheses.md` is generated from one folder per hypothesis under [`research/hypotheses/`](../research/hypotheses/README.md). Each folder holds the hypothesis text, its evidence matrices and a `state.toml` with the pipeline stage, next action, blocker and review rounds. `python3 tools/hypothesis_register.py status` lists them, which gives the steward and the decision digest one place to read where each hypothesis stands.
+
+```mermaid
+flowchart LR
+    subgraph cards["research/hypotheses/"]
+        RG["register.md<br/>thesis, rivals, evidence, system model"]
+        ND["nodes/COD.md ...<br/>node prose"]
+        HC["COD-1/<br/>statement.md, matrix-*.md, state.toml"]
+    end
+    RG -- include --> ND
+    ND -- include --> HC
+    cards -- "tools/hypothesis_register.py build" --> REG["report/appendices/<br/>mechanism-hypotheses.md"]
+    REG -- "checked by" --> V["repository validator<br/>(stale register fails)"]
+```
+
 ## 6. Open-source skills considered
 
 The table lists published skills that fit a role and that the project may adopt later. **None is installed.** Licenses and descriptions come from the public index [awesome-academic-skills](https://github.com/O0000-code/awesome-academic-skills), read on 2026-12-15. They were not checked in the repositories themselves, so confirm the license file at the pinned commit before adopting.

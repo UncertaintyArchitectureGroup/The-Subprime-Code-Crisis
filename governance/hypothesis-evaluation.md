@@ -13,7 +13,10 @@ extension of [AGENTS](../AGENTS.md#sdlc-hypotheses-and-complete-node-outcomes). 
 for relevant source assessments/searches. It runs inside the existing source and
 governance procedures, not as a new source flow.
 The [hypothesis register](../report/appendices/mechanism-hypotheses.md) owns the
-research content; [live master plan #143](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/143)
+research content. It is generated (#181) from one folder per hypothesis under
+[`research/hypotheses/`](../research/hypotheses/README.md): edit the card,
+statement or matrix file there and run `python3 tools/hypothesis_register.py build`;
+the validator reports a register that does not match its cards; [live master plan #143](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/143)
 (successor to #84, now historical) records the order of work. This is a method for testing the thesis and proposed
 controls; adopting the method does not establish that either is correct.
 
