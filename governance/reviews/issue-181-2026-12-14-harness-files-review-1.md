@@ -46,3 +46,16 @@ Findings 1–9 fixed; no new gate, threshold or required artifact found. Two non
   
   There were also 6 non-material findings. All are fixed in `31ed050`.
 - Repeat review (new clean session, `a3a8ce7..31ed050`): **Confirmed**. One optional note: the red-team cell holds an output requirement, not a prohibition. It is accepted as is.
+
+## Alignment with derived verdicts after #184 merged (2026-12-15)
+
+- Change reviewed: `d8c8f7b^1..d8c8f7b`, the non-merge edits to `research/workflow.yaml`, `.claude/` and CHANGELOG. They make the harness point to E1–E5 and E8 as canonical.
+- Independent reviewer: Claude Sonnet 5.5 (`claude-sonnet-5-5`), clean subagent session.
+- Outcome: **Corrections required**.
+- Material finding: the pre-registration skill required a `governance/reviews/` file for every changed matrix. The canonical rule covers assessed derived matrices only and allows `retrospective`.
+- Non-material findings:
+  - the record lines were stated as always required;
+  - the workflow output omitted `retrospective`;
+  - the E4 threshold applies only above `Provisional support`;
+  - the skill's record shape differed from the template.
+- All findings are fixed in the next commit and were not reviewed again.

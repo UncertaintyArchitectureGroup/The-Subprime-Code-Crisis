@@ -7,9 +7,9 @@ adapted: false
 
 # Pre-register a hypothesis
 
-`governance/hypothesis-evaluation.md` already requires specifying exposure, comparator, meaningful effect and margins before evaluating results, and disclosing what was learned afterwards. Since #181 phase 2 (E5, *Derived verdicts*), every matrix added or changed from 2026-12-14 needs a pre-registration record under `governance/reviews/`, cited by a `**Pre-registration —** record: … · date: … · post hoc: …` line under the matrix ([template](../../../governance/templates.md#pre-registration)). This skill helps write that record; the playbook and template govern its required content.
+`governance/hypothesis-evaluation.md` already requires specifying exposure, comparator, meaningful effect and margins before evaluating results, and disclosing what was learned afterwards. Since #181 phase 2 (E5, *Derived verdicts*), every assessed derived matrix added or changed from 2026-12-14 carries a `**Pre-registration —** record: … · date: … · post hoc: …` line whose record is a `governance/reviews/` file, or `retrospective` when the evidence was already seen. The required shape is the [template](../../../governance/templates.md#pre-registration); this skill helps fill it. The checklist below is a drafting aid, not the record's shape.
 
-## Record shape
+## Drafting checklist
 ```markdown
 ### Pre-registration — <hypothesis ID> (<part>) — <date>, before assessing <sources or search>
 - Population and setting:
