@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "2e433ae32527decc721a34d671175b72a4c42d28ce3fb48f1a97ab7abeb535f2",
+    "digest": "0bf266e17e1fe26c6c16bca5c146f856bfc07961b07314191c4ae95bced1d773",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -992,7 +992,7 @@
       {
         "path": "governance/reviews/issue-181-2026-12-14-harness-rules-review-1.md",
         "identity_mode": "content",
-        "sha256": "833e844cb0487d57d7167e2646b97b9c56ff60a6ee4a1cbd31f9a857ff022237"
+        "sha256": "757c711cbd3486faf83c87b906ed5e46e5d07d51b2690fdc9fa3ff4f7a2dc298"
       },
       {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
@@ -1547,7 +1547,7 @@
       {
         "path": "governance/work-records/2026-12-14-issue-181-harness-rules.toml",
         "identity_mode": "content",
-        "sha256": "fc9ffb38886a5d3c7d3070ef0f7cd928d715412eaf75e83c31ae3ea0a956eba3"
+        "sha256": "606ed7284d15d470c6006c6f2b6bbfe20aa9b51738b9d75bae34088d91cdeca3"
       },
       {
         "path": "governance/work-records/README.md",
