@@ -290,6 +290,11 @@ A source appearing here is not automatically peer reviewed, independently valida
 - Eun, Chung, Park, Lee, Hong & Jung. [*Toward Bounding Coding-Agent Autonomy in Software Maintenance: A Pilot Study of Boundary Contracts*](https://arxiv.org/abs/2611.01265v1). arXiv v1, submitted 31 October 2026.
 - [Evidence brief](evidence/primary/2026-eun-boundary-contracts-pilot.md) records that the pilot is by the method's authors on tasks they constructed and review records prepared within the study, with one run per task and no statistical test, that the authors do not claim general effectiveness, and that later burden and the cost of the remedy are not measured.
 
+### P-2026-30 — Architectural claims in agent context files
+
+- Ghimire & Damian. [*Does the Agent's Map Match the Territory? Architectural Claims in AI Agent Context Files and Their Fit with the Code*](https://arxiv.org/abs/2611.29916v1). arXiv v1, submitted 23 November 2026.
+- [Evidence brief](evidence/primary/2026-ghimire-agent-context-files-architecture.md) records that written dependency rules were often untrue of the code when written, that the comparison of agent-assisted and other commits rests on 14 confirmed breaks with an interval that includes no difference, and that no effort or maintenance outcome is measured.
+
 ## Primary documentary sources
 
 ### D-2022-01 — GitHub: the scope of its Copilot productivity claim

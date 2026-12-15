@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "75ea1fab6222f21bcc6c389461949a71a4d233ea6e83393fa02e34c045cad320",
+    "digest": "f3aba60688f552496ccdbe6ca0b7c0154283adeca3bdd5127f4817bd2d8cc509",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -157,7 +157,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "6e5ef04c8d5ff360913efaa6f7cdeca7bf88d70077049ec6db6dd20c3c50126c"
+        "sha256": "92f394096680e1df42a44d912c3d4943c27e50ab6d5d20e329166c160e4129b9"
       },
       {
         "path": "CITATION.cff",
@@ -197,7 +197,7 @@
       {
         "path": "REFERENCES.md",
         "identity_mode": "content",
-        "sha256": "f4e2ab581faf8eef381df58d5a8c2e016fa4a4c4f7e730265d07ee62df352480"
+        "sha256": "cfedf65380b303eed4f151247fccc16e345e08b339142ce22222fa626580eac3"
       },
       {
         "path": "SCOPE.md",
@@ -227,7 +227,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "d3ca2e8f956513ae467bc7a81d875f9ef8ce9fb3202e67a49b3f1cb45cdda87c"
+        "sha256": "0c432c04d7fca3b87861ef5cd2c1a4c39bc56cb7f848a920374234fcb1e8bec4"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -510,6 +510,11 @@
         "sha256": "a5a584f29e2c4460616a28f7fa0b2f45e83fa3746d8597653cffcd3d2a531b12"
       },
       {
+        "path": "evidence/primary/2026-ghimire-agent-context-files-architecture.md",
+        "identity_mode": "content",
+        "sha256": "c8711de4ebd5a45200eb570d3e3aa851d6b11ab11283f76c4eb763fc392d47f7"
+      },
+      {
         "path": "evidence/primary/2026-he-enterprise-2x-mandate.md",
         "identity_mode": "content",
         "sha256": "0cd19ce9ed841ba6e67aa5257f7020951dfcf09612e5b8a3be23fd119bd97f46"
@@ -592,7 +597,7 @@
       {
         "path": "evidence/primary/README.md",
         "identity_mode": "content",
-        "sha256": "38d6184949fb812736c1fd1e8d6dff2a2380d9db6d259bf3e5c135d3b5886747"
+        "sha256": "46aa45dedd23803f220b00299334f57e5d880148429f6f80ffe6d88013e9d2dd"
       },
       {
         "path": "evidence/secondary/2023-boeckeler-genai-delivery.md",
@@ -1073,6 +1078,11 @@
         "path": "governance/reviews/issue-147-2026-12-14-c2-intake-batch-3-review-3.md",
         "identity_mode": "content",
         "sha256": "f7e7c73b2f2cc78f841e79364bb7775c22062164e2399409b28a4d708ff282b9"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-10-implementation.md",
+        "identity_mode": "content",
+        "sha256": "711f0fae996efb0e2bbe7fc8e0946d3afc100e68bb7d36b581d185e59ec26f1f"
       },
       {
         "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-4-implementation.md",
@@ -1913,6 +1923,11 @@
         "path": "governance/work-records/2026-12-14-issue-181-harness-rules.toml",
         "identity_mode": "content",
         "sha256": "606ed7284d15d470c6006c6f2b6bbfe20aa9b51738b9d75bae34088d91cdeca3"
+      },
+      {
+        "path": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-10.toml",
+        "identity_mode": "content",
+        "sha256": "3dd9bd67ee0fa9eb5aa765a39196f135a4863342c6d552399e7a987918a46eaa"
       },
       {
         "path": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-4.toml",
@@ -3248,6 +3263,17 @@
       "brief_path": "evidence/primary/2026-eun-boundary-contracts-pilot.md"
     },
     {
+      "id": "P-2026-30",
+      "path": "evidence/SOURCES.md",
+      "source": "Ghimire & Damian, [*Does the Agent's Map Match the Territory? Architectural Claims in AI Agent Context Files and Their Fit with the Code*](https://arxiv.org/abs/2611.29916v1), arXiv v1, submitted 23 November 2026; preprint",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "In progress",
+      "last_verified": "—",
+      "can_support": "41,090 path claims and 184 dependency rules from 3,602 agent context files in 3,346 open-source projects, checked against code and history with human-reviewed checkers over a median window of 67 days: an estimated 2.2% of path claims are real errors (READMEs 3.5%), and 61% of claims that went stale were fixed; 33 of 184 dependency rules (18%) were confirmed broken on the day they were written, mostly by code older than the rule, and nearly all stayed broken, a lower bound because the checker misses some breaks; new rule breaks were rare (14 confirmed in 7,480 commits); in an exploratory within-project comparison agent-assisted commits broke rules more often than other commits (0.29% against 0.16%; odds ratio 2.6, 95% interval 0.7 to 10.2), which the authors call an early signal and not evidence of a difference or of its absence; whether agents follow the files, and any effort or maintenance outcome, are not measured",
+      "current_use": "`REFERENCES.md`",
+      "brief_path": "evidence/primary/2026-ghimire-agent-context-files-architecture.md"
+    },
+    {
       "id": "D-2022-01",
       "path": "evidence/SOURCES.md",
       "source": "Eirini Kalliamvakou / GitHub, Research: quantifying GitHub Copilot’s impact on developer productivity and happiness; publication/version qualifications in brief",
@@ -4250,6 +4276,13 @@
       ]
     },
     {
+      "path": "evidence/primary/2026-ghimire-agent-context-files-architecture.md",
+      "title": "Ghimire and Damian: architectural claims in agent context files checked against the code of 3,346 projects",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "evidence/primary/2026-he-enterprise-2x-mandate.md",
       "title": "He et al.: an enterprise \"2×\" mandate, AI adoption and review load",
       "instructions": [
@@ -5036,6 +5069,13 @@
     {
       "path": "governance/reviews/issue-147-2026-12-14-c2-intake-batch-3-review-3.md",
       "title": "Issue #147, C2 intake batch 3 — independent review 3",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-10-implementation.md",
+      "title": "Issue #147, C2 intake batch 10 — Flow A implementation record",
       "instructions": [
         "AGENTS.md"
       ]
@@ -6212,6 +6252,13 @@
     {
       "path": "governance/work-records/2026-12-14-issue-181-harness-rules.toml",
       "title": "governance/work-records/2026-12-14-issue-181-harness-rules.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-10.toml",
+      "title": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-10.toml",
       "instructions": [
         "AGENTS.md"
       ]
