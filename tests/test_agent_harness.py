@@ -114,6 +114,24 @@ class AgentHarnessTest(unittest.TestCase):
                 self.assertRegex(fields.get("source", ""), r"/blob/[0-9a-f]{40}/")
                 self.assertIn("## Adaptation for Subprime", skill_file.read_text(encoding="utf-8"))
 
+    def test_overview_names_every_role_and_skill(self) -> None:
+        """.claude/README.md lists each role with its model and skills, and each skill."""
+        overview = (ROOT / ".claude" / "README.md").read_text(encoding="utf-8")
+        rows = {
+            match.group(1): line
+            for line in overview.splitlines()
+            if (match := re.match(r"^\| \[([a-z-]+)\]\(agents/", line))
+        }
+        self.assertEqual(set(rows), set(self.agents))
+        for role, fields in self.agents.items():
+            cells = [cell.strip() for cell in rows[role].split("|")]
+            self.assertTrue(cells[2].startswith(fields.get("model", "")), role)
+            for skill in bracket_list(fields.get("skills", "")):
+                self.assertIn(skill, cells[4], f"{role}: {skill}")
+        for skill_file in SKILLS_DIR.glob("*/SKILL.md"):
+            name = skill_file.parent.name
+            self.assertIn(f"[{name}](skills/{name}/SKILL.md)", overview, name)
+
 
 if __name__ == "__main__":
     unittest.main()

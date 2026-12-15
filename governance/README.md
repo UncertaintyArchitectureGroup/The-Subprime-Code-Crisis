@@ -15,7 +15,7 @@ After selecting a flow under `AGENTS.md`, read only its required playbooks plus 
 
 ## Agent harness
 
-Agent roles (`.claude/agents/`), skills (`.claude/skills/`), the hypothesis pipeline (`research/workflow.yaml`), models per role (`research/models.yaml`) and the Claude Code entry point (`CLAUDE.md`) apply `AGENTS.md` *Agent roles and harness* ([#181](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/181)). Like these playbooks, they cannot create or override a workflow, source state, gate or obligation. `tests/test_agent_harness.py` keeps roles, models, skills and the pipeline in step.
+Agent roles (`.claude/agents/`), skills (`.claude/skills/`), the hypothesis pipeline (`research/workflow.yaml`), models per role (`research/models.yaml`) and the Claude Code entry point (`CLAUDE.md`) apply `AGENTS.md` *Agent roles and harness* ([#181](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/181)). Like these playbooks, they cannot create or override a workflow, source state, gate or obligation. [`.claude/README.md`](../.claude/README.md) describes roles, skills, the pipeline and the orchestration with diagrams. `tests/test_agent_harness.py` keeps roles, models, skills and the pipeline in step.
 
 ## Executable repository contract
 

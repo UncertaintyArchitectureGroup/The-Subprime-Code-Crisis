@@ -6,6 +6,7 @@ Entry point for Claude Code sessions. [`AGENTS.md`](AGENTS.md) is the canonical 
 An evidence-governed research synthesis on how AI-assisted development changes software-delivery systems: a source registry with reviewed briefs, a hypothesis register with evidence matrices, a report, and protocols. The live cross-issue plan is [#143](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/143); the agent harness is [#181](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/181).
 
 ## Working in a role
+- How it all fits together, with diagrams: [`.claude/README.md`](.claude/README.md).
 - Roles: `.claude/agents/` (hypothesis-steward, evidence-scout, falsifier, source-reviewer, red-team, independent-reviewer, decision-digest).
 - Pipeline stages, gates and outputs: `research/workflow.yaml`.
 - Model per role: `research/models.yaml`. A role that checks work runs on a model that did not write it.
