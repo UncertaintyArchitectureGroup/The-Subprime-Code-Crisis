@@ -37,7 +37,7 @@ critical_paths = [
 
 [[classifiers]]
 name = "canonical-governance"
-patterns = ["AGENTS.md", "governance/**", "CONTRIBUTING.md", ".github/**", "tools/**", "tests/**"]
+patterns = ["AGENTS.md", "governance/**", "CONTRIBUTING.md", ".github/**", "tools/**", "tests/**", "CLAUDE.md", ".claude/**", "research/workflow.yaml", "research/models.yaml"]
 primary_surface = "governance"
 requires = ["governance", "contributor-guidance", "history"]
 
@@ -67,7 +67,7 @@ requires = ["evidence", "source-registry", "evidence-indexes", "references", "hi
 
 [[classifiers]]
 name = "report"
-patterns = ["report/**"]
+patterns = ["report/**", "research/hypotheses/**"]
 primary_surface = "report"
 requires = ["report", "reader-navigation", "source-registry", "history"]
 
