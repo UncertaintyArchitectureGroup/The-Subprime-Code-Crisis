@@ -29,3 +29,8 @@
 - Outcome: **Confirmed**
 
 Findings 1, 2, 4 and 5 are correctly fixed with no new problem. Finding 3 is a maintainer decision and is acceptable as a disclosure, provided the PR body carries it. Finding 6 is fixed after this review: the work record carries `Confirmed`.
+
+## Maintainer decision on finding 3
+
+- Date: 2026-12-15
+- The automated Codex review on the PR raised the same point as finding 3. The maintainer then explicitly approved role-scoped reading for agent roles, answering "Так, затверджую" to the question "Чи дозволяєте агентам читати лише файли своєї ролі (PR #182)?". The decision is recorded in #181. Finding 3 is closed.
