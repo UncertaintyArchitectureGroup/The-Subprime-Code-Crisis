@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "a052c974904e157a6d753ec41285dfbfbd13e0558b4e7f838008acbb823853fa",
+    "digest": "abf9b9cef10e38b10ee585939661e80b311142ffa8b13a615a9513b934916636",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -157,7 +157,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "6aacce661d3cf3bb261d5cb578122bca502d85546717da13fb79d5fe3ac658c2"
+        "sha256": "64909caf3d5d62d22e91fb40122e3121aa7d0a01062b85ad5b01b9166be51666"
       },
       {
         "path": "CITATION.cff",
@@ -1130,6 +1130,11 @@
         "sha256": "757c711cbd3486faf83c87b906ed5e46e5d07d51b2690fdc9fa3ff4f7a2dc298"
       },
       {
+        "path": "governance/reviews/issue-181-2026-12-15-c1-rederivation.md",
+        "identity_mode": "content",
+        "sha256": "2eb80321715c3ee8afa8d2327489b23627b23185ec8b81f49cae104751100c61"
+      },
+      {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
         "identity_mode": "content",
         "sha256": "9887da42ea614c861d594eb26a8aec57a9bd0458fd8a4ff2365e61c3fa422a33"
@@ -1700,6 +1705,11 @@
         "sha256": "606ed7284d15d470c6006c6f2b6bbfe20aa9b51738b9d75bae34088d91cdeca3"
       },
       {
+        "path": "governance/work-records/2026-12-15-issue-181-c1-rederivation.toml",
+        "identity_mode": "content",
+        "sha256": "d2c299de7ab161839df03794b7de5969597572618abb9e93ef36370d5d400f99"
+      },
+      {
         "path": "governance/work-records/README.md",
         "identity_mode": "content",
         "sha256": "23b6a23e11c7ef8791537c19f6d4b1161bf68208a0fdce39ace0e4168d1e3540"
@@ -1752,7 +1762,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "e238668ddc0728c13dcd208b2dc736fb11d53b01e22173104faf4ea89fc1a72d"
+        "sha256": "2f10535b46ccb3c91223cd0ef8c335c995d6054710b50d15b9dee66d3e7329f0"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -4664,6 +4674,13 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-181-2026-12-15-c1-rederivation.md",
+      "title": "Issue #181 — C1 re-derivation pilot under derived verdicts",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
       "title": "#4 — final source verification after accepted main",
       "instructions": [
@@ -5457,6 +5474,13 @@
     {
       "path": "governance/work-records/2026-12-14-issue-181-harness-rules.toml",
       "title": "governance/work-records/2026-12-14-issue-181-harness-rules.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-15-issue-181-c1-rederivation.toml",
+      "title": "governance/work-records/2026-12-15-issue-181-c1-rederivation.toml",
       "instructions": [
         "AGENTS.md"
       ]
