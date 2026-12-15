@@ -68,7 +68,8 @@ compared. Published versions were not searched for.
 
 - K23. Added: exposure is a date and AI use is not observed; both groups are
   exposed; one pre-release year differs significantly (Table A3); the daily
-  Top 10 has a fixed number of places; the one-shot rate was about 95% before
+  Top 10 has a limited number of places, about seven of ten of which are in
+  the analysed sample; the one-shot rate was about 95% before
   the release; three figures for the change in the team share of all launches
   disagree (text −2.0 points, Table A6 −15.1, Table A1 implies −4.6), and
   Tables A6 and A7 differ in their Top 10 counts. The register's "May support
@@ -93,8 +94,8 @@ compared. Published versions were not searched for.
 4. **Locator and quote per finding**, anticipating E7 of #181.
 5. **Directions.** K23: INT-1 and ALT-3 `Cannot distinguish (indirect;
    weak)`, because more low-commitment entry is predicted by both and the
-   discriminating observation (value or learning per effort) is absent; ALT-5
-   and ALT-1 `Context`. K24: INT-1, ALT-3, INT-2, HUM-1 and REQ-1 all
+   discriminating observation (value or learning per effort) is absent; ALT-5,
+   ALT-1 and (after review 1) ALT-4 `Context`. K24: INT-1, ALT-3, INT-2, HUM-1 and REQ-1 all
    `Context`, because nothing is compared and no outcome is measured. No
    matrix row is written.
 6. **Conflict of interest.** K23 `No concern`: the rubric item asks whether
@@ -173,8 +174,26 @@ ones. Each was checked against the original text before it was applied.
 | N14 K24 transparency | Now Major concern (supplement could not be located); five major concerns. |
 | N15 section 2 | No change; the reviewer read it and found no study findings. |
 
+## Review 2 — 2026-12-15
+
+The repeat review (Claude Opus 5.5, head `d9c5ca1`,
+[record](issue-147-2026-12-15-c2-intake-batch-6-review-2.md)) found all
+nineteen corrections adequate and returned `Confirmed` with seven
+non-material observations. They are applied in the record commit without a
+further review:
+
+| Observation | Change |
+| --- | --- |
+| N-a "fixed number of daily places" left in two places; ALT-4 missing from decision 5 | Both reworded; decision 5 updated. |
+| N-b rank-tier outcome and common shocks | The confounding item now separates the one-shot outcome from the team-share outcome. |
+| N-c K24 registry row quantifier | "participants describe … (five named in Figure 1)". |
+| N-d Figure 1 item shortened | Full item wording restored in the REQ-1 row. |
+| N-e stigma quantifier | "Some participants reported feeling judged" quoted; HUM-1 row updated. |
+| N-f §5.2 sentence cut short | Qualifying clause added; "this review" reworded. |
+| N-g K23 registry row | The Figure 4 coefficient is named beside the text's figures. |
+
 ## Open items
 
-- Independent review of this batch.
+- The maintainer's merge decision; the rubric question on unstated items.
 - The remaining Intent and Design candidates; matrices and verdicts after
   phase 2 of #181; one final-verification PR for the whole C2 intake.

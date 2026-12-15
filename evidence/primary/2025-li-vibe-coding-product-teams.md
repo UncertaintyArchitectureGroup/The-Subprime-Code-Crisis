@@ -3,7 +3,7 @@ source_ids = ["P-2025-18"]
 evidence_review = "Reviewed brief"
 integration_audit = "In progress"
 last_verified = "—"
-independent_review = "Corrections required"
+independent_review = "Confirmed"
 current_use = ["REFERENCES.md"]
 +++
 
@@ -17,9 +17,9 @@ Registered and briefed under Flow A in [#147](https://github.com/UncertaintyArch
 Evidence review is **Reviewed brief**. Integration audit is **In progress**:
 this PR does not propose `Verified`; final verification is left to a separate
 PR at the end of the C2 intake. The front-matter value
-`independent_review = "Corrections required"` records the outcome of
-[independent review 1](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-6-review-1.md);
-its findings are applied in this text and await a repeat review. See the
+`independent_review = "Confirmed"` records the outcome of
+[independent review 2](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-6-review-2.md),
+which followed the corrections from review 1. See the
 [batch 6 implementation record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-6-implementation.md).
 
 Each finding below carries a locator and a verbatim quote, as the method
@@ -153,10 +153,13 @@ paper gives no frequency.
   "The demand for entry-level positions is decreasing, while senior roles are
   shifting toward decision-making." Against this, the discussion (§5.2) says
   "we find that fears of job replacement, especially among junior product
-  designers (cf., [52]), are reduced"; the findings sections give no basis for
-  that sentence that this review could locate.
-- **Stigma around using AI (one participant quoted).** Locator: §4.5.2. Quote
-  (P20): "I feel a bit ashamed using AI in front of skeptical senior
+  designers (cf., [52]), are reduced, at least current United States data
+  suggests otherwise"; the brief's author could locate no basis for the first
+  part of that sentence in the findings sections, where §4.5.2 reports
+  worries about junior roles.
+- **Stigma around using AI (attributed to "Some participants", one
+  quoted).** Locator: §4.5.2. Quote: "Some participants reported feeling
+  judged when using AI tools". Quote (P20): "I feel a bit ashamed using AI in front of skeptical senior
   engineers."
 - **Best practices by number of participants named (Figure 1).** Thirteen of
   22 are listed under balancing AI patterns with human creativity; seven
@@ -210,8 +213,8 @@ either is, or what either does to what teams choose to build.
 | INT-1 | Context | The card concerns admission of weakly justified initiatives and value per invested effort. Participants describe cheaper, faster prototypes; the paper reports, for "Some participants" and "Others" without counts and with one quotation each, taking on more work and settling for first-draft output. It also reports that participants spend time framing the problem before generating. No admission decision, selection incentive or outcome is observed, and production use is reported as rare. The register's "May support the INT-1 mechanism qualitatively" is recorded as context, not as a direction. |
 | ALT-3 | Context | Participants describe using prototypes to test ideas and flows early, which is the useful-experimentation account in their own words. Whether the experiments changed decisions is not observed. |
 | INT-2 | Context | Participants say responsibility stays human and tie ownership to setting intent, and describe articulating intent, scope and constraints as a first step (five participants named in Figure 1); some report weaker felt ownership of AI-drafted work and shared drafts that no one owns. No explicit ownership practice is defined or compared. |
-| HUM-1 | Context | Concerns about over-reliance, called widespread by the authors, and about juniors skipping fundamentals are stated worries; no capability is measured. One participant reports feeling ashamed to use AI in front of senior engineers. One participant (P18) says the team's coding knowledge let it catch AI mistakes. |
-| REQ-1 | Context | Two sides are reported. Favourable to clearer requirements: participants say preparing a problem for the tool "forced them to become more explicit about assumptions, constraints, and desired outcomes", and six are named as using language models to structure requirements. Adverse: participants report that tools lose project context, do not know product-specific rules and add components nobody asked for, which they correct by hand. Neither the quality of the resulting requirements nor propagation into later work is observed. |
+| HUM-1 | Context | Concerns about over-reliance, called widespread by the authors, and about juniors skipping fundamentals are stated worries; no capability is measured. Some participants report feeling judged when using AI; one (P20) reports feeling ashamed to use it in front of senior engineers. One participant (P18) says the team's coding knowledge let it catch AI mistakes. |
+| REQ-1 | Context | Two sides are reported. Favourable to clearer requirements: participants say preparing a problem for the tool "forced them to become more explicit about assumptions, constraints, and desired outcomes", and six are named as using language models to develop design strategies and structure requirements. Adverse: participants report that tools lose project context, do not know product-specific rules and add components nobody asked for, which they correct by hand. Neither the quality of the resulting requirements nor propagation into later work is observed. |
 
 **Source hypothesis comparison.** INT-1 predicts that cheap implementation
 lets weakly justified work through; ALT-3 predicts that cheap prototypes are
@@ -300,4 +303,8 @@ done by people. No funding statement.
   session without the author's notes, opening the originals.
 - Review 1 (Claude Opus 5.5, head `86673e5`): **Corrections required**;
   [record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-6-review-1.md).
-  The findings are applied in this text; a repeat review is pending.
+  The findings are applied in this text.
+- Review 2 (Claude Opus 5.5, head `d9c5ca1`): **Confirmed**;
+  [record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-6-review-2.md).
+  Its non-material observations were applied afterwards without a further
+  review.

@@ -3,7 +3,7 @@ source_ids = ["P-2026-23"]
 evidence_review = "Reviewed brief"
 integration_audit = "In progress"
 last_verified = "—"
-independent_review = "Corrections required"
+independent_review = "Confirmed"
 current_use = ["REFERENCES.md"]
 +++
 
@@ -17,9 +17,9 @@ Registered and briefed under Flow A in [#147](https://github.com/UncertaintyArch
 Evidence review is **Reviewed brief**. Integration audit is **In progress**:
 this PR does not propose `Verified`; final verification is left to a separate
 PR at the end of the C2 intake. The front-matter value
-`independent_review = "Corrections required"` records the outcome of
-[independent review 1](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-6-review-1.md);
-its findings are applied in this text and await a repeat review. See the
+`independent_review = "Confirmed"` records the outcome of
+[independent review 2](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-6-review-2.md),
+which followed the corrections from review 1. See the
 [batch 6 implementation record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-6-implementation.md).
 
 Each finding below carries a locator and a verbatim quote, as the method
@@ -248,11 +248,15 @@ the rise to cheaper implementation as distinct from other changes after 2022.
   group; a significant pre-release difference in 2021; no control for platform
   changes or other shocks. In the entry model month fixed effects absorb a
   shock common to both groups, but not one that affects solo and team
-  launches differently; the one-shot and rank-tier outcomes are plain
-  before-and-after comparisons, exposed to any common shock. The placebo
+  launches differently; the one-shot outcome is a plain
+  before-and-after comparison per group, exposed to any common shock, and
+  the rank-tier outcome is a before-and-after change in a team share,
+  exposed to anything that changes who ranks, such as changes in the
+  platform's ranking or audience. The placebo
   tests permute group labels.
 - Measurement validity: Major concern. Use of AI is not observed; quality is a
-  rank among a fixed number of daily places; persistence is the absence of an
+  rank among a limited number of daily places, about seven of ten of which
+  are in the analysed sample; persistence is the absence of an
   update post; team size is the number of makers listed; some table figures
   disagree with the text.
 - Precision and reported uncertainty: Minor concern. Standard errors,
@@ -315,4 +319,8 @@ unobserved use of AI. No funding statement.
   session without the author's notes, opening the originals.
 - Review 1 (Claude Opus 5.5, head `86673e5`): **Corrections required**;
   [record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-6-review-1.md).
-  The findings are applied in this text; a repeat review is pending.
+  The findings are applied in this text.
+- Review 2 (Claude Opus 5.5, head `d9c5ca1`): **Confirmed**;
+  [record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-6-review-2.md).
+  Its non-material observations were applied afterwards without a further
+  review.
