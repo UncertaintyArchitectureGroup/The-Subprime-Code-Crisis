@@ -217,10 +217,31 @@ and read for M1, and the author's render of Figure 4 was read again for N1.
 
 No number in "Derived calculations" changed.
 
+## Review 2 — 2026-12-15
+
+[Independent review 2](issue-147-2026-12-15-c2-intake-batch-13-review-2.md)
+(Claude Opus 5.5, head `7052242`) returned **Confirmed**: all twelve
+findings of review 1 resolved, both departures from review 1's wording
+supported by the original, no new material finding, and eight non-material
+observations on which the outcome does not depend. Observations O1 to O6
+were applied afterwards, each checked against the original (Tables 2, 4, 5
+and 9, footnote 26, the author's render of Figure IA1), and have not been
+reviewed again: the stock-return heading no longer says "trading" days and
+names the interaction, with the untested implied sum (−8.9922 − 9.0036 +
+16.3546 = −1.64); the prior-trend wording in the confounding item and the
+registry row says three of five quarters; footnote 26 is quoted with its
+closing clause; the Figure IA1 description notes months 0 and 1; the
+seniority splits of Tables 4 and 5 and the pre-launch difference in coding
+(Table 2, panel (b)) are added. O7 (detail of Table IA4) was not applied.
+O8 (the open question on unstated conflict statements) needs no change
+now. The front matter of the brief and the work record now carry
+`Confirmed`. The reviewer notes that the cluster's model-diversity check is
+not provided by this review.
+
 ## What remains
 
-- Independent review of the corrected text by a different model; the
-  outcome recorded in the brief, the work record and here.
+
+- A draft PR for this batch once the branches below it have PRs.
 - The maintainer's decisions on batches 12 and 11, on which this branch is
   stacked.
 - The remaining Intent candidates K48 and K62, which need PDFs from the

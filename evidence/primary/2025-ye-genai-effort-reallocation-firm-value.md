@@ -3,7 +3,7 @@ source_ids = ["P-2025-21"]
 evidence_review = "Reviewed brief"
 integration_audit = "In progress"
 last_verified = "—"
-independent_review = "Corrections required"
+independent_review = "Confirmed"
 current_use = ["REFERENCES.md"]
 +++
 
@@ -17,8 +17,9 @@ Registered and briefed under Flow A in [#147](https://github.com/UncertaintyArch
 Evidence review is **Reviewed brief**. Integration audit is **In progress**:
 this PR does not propose `Verified`; final verification is left to a separate
 PR at the end of the C2 intake. The front-matter value
-`independent_review = "Corrections required"` is the pre-review placeholder
-used in this intake; it is replaced by the outcome of the independent review.
+`independent_review = "Confirmed"` records the outcome of
+[independent review 2](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-13-review-2.md),
+which followed the corrections from review 1.
 See the
 [batch 13 implementation record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-13-implementation.md).
 
@@ -167,12 +168,18 @@ and starting new projects, and what follows for firm value (§1).
   (a)), and in Figure IA1 their pre-launch estimates are close to zero. For
   issues opened per star, Figure IA1 shows pre-launch estimates of about
   +0.01 to +0.02, several with intervals above zero, falling to zero at the
-  reference month and continuing to fall afterwards; for stars per push,
+  reference month, slightly positive in months 0 and 1, and below zero and
+  falling from month 2; for stars per push,
   pre-launch estimates of about −0.01 rise to zero before the launch. These
-  values are read off the figure and are approximate.
+  values are read off the figure and are approximate. By seniority (Table
+  4, columns 2 and 4): for junior developers the counts and issues per star
+  are not significant (0.0164, t = 1.14; −0.0080, t = −0.70; −0.0112,
+  t = −0.65); the totals for senior developers are 0.0652 (t = 5.08), 0.0381
+  (t = 4.02) and −0.0381 (t = −2.98).
 - **No significant change in the share of work outside usual hours or at
-  weekends; more events per hour.** Locator: §5.2 and Table 5. 0.0041
-  (t = 1.58), 0.0012 (t = 1.06) and 0.0109 (t = 2.02).
+  weekends; more events per hour.** Locator: §5.2 and Table 5. 0.0041 (t = 1.58), 0.0012 (t = 1.06) and 0.0109 (t = 2.02). For events per
+  hour the junior coefficient is −0.0015 (t = −0.17) and the senior total
+  0.0176 (t = 2.55).
 - **More moves to other employers, mainly by junior developers.** Locator:
   §5.4 and Table 8, panel (a). Job changes of any kind, within or across
   firms, show no significant change (0.0025, t = 0.74). Across-firm job
@@ -181,13 +188,15 @@ and starting new projects, and what follows for firm value (§1).
   (b) the promotion results are at the 10% level or not significant, apart
   from a lower promotion probability for senior project initiators
   (−0.0090, t = −2.04).
-- **Over 10 to 30 trading days after the Copilot launch, abnormal returns
-  are lower for exposed firms without the paper's "alignment" and higher
-  where exposure and alignment coincide (5% or 1% level at 20 days; 10%
-  level for exposure at 10 and 30 days).** Locator: §5.4 and Table 9, panel (a);
+- **Over 10 to 30 days after the Copilot launch, abnormal returns are lower
+  for exposed firms without the paper's "alignment", and the interaction of
+  exposure and alignment is positive (5% or 1% level at 20 days; 10% level
+  for exposure at 10 and 30 days).** Locator: §5.4 and Table 9, panel (a);
   191 information-technology firms. The 20-day cumulative abnormal return
   is −8.9922 (t = −2.98) for exposed firms, −9.0036 (t = −2.28) for aligned
-  firms and +16.3546 (t = 2.50) for their interaction; for exposure the 10-day
+  firms and +16.3546 (t = 2.50) for their interaction; the implied 20-day sum
+  for exposed, aligned firms relative to firms with neither is −1.64, which
+  the paper does not test; for exposure the 10-day
   and 30-day figures are −4.9531 (t = −1.94) and −8.5442 (t = −1.94), and
   the day-0 interaction is −2.6533 (t = −1.67). In panel (b) the 20-day
   interaction is 21.9545 (t = 2.17) among non-innovative firms (N = 96) and
@@ -319,9 +328,11 @@ separate the accounts.
   matched to LinkedIn.
 - Confounding: Major concern. Exposure follows the languages a developer
   used, and the comparison is top quartile against the rest. ChatGPT's
-  release falls inside the post period. For coding quantity the rendered
-  event study shows pre-launch estimates of similar size to post-launch
-  ones. No event study or prior-trend check is shown for project starts or
+  release falls inside the post period. For coding quantity, three of five
+  pre-launch quarterly estimates in the rendered event study are of similar
+  size to post-launch ones. Before the launch high-exposure developers coded
+  less (Table 2, panel (b): a mean of 24.81 against 35.37 coding events per
+  month), so a later catch-up is a rival reading. No event study or prior-trend check is shown for project starts or
   for the stars and value of new projects; Figure IA1, for stars and issues
   attributed to developers' work, shows flat pre-launch estimates for the
   counts and pre-launch movement in issues opened per star and stars per
@@ -384,8 +395,10 @@ tables and "in the fourth quartile" in Table IA1; the exposure scores come
 from "ChatGPT’s suggestions" in §4.2 and from GPT-4 in Table IA1 and the
 appendix heading; the text sometimes describes exposure as a property of
 firms ("developers at firms with high AI exposure") where the models use a
-developer-level score; footnote 26 says junior developers "reallocate effort
-toward new projects launched after GenAI’s introduction", while Table 6,
+developer-level score; footnote 26 infers, from contributions excluded
+from its measures, that junior developers "reallocate effort toward new
+projects launched after GenAI’s introduction, consistent with their
+increased investment in innovative activities", while Table 6,
 column 2 shows junior high-exposure developers less likely to start
 firm-owned projects (−0.0065, t = −2.66).
 
@@ -418,4 +431,10 @@ from the Erasmus Trustfonds". No conflict statement.
 - Primary agent: #147 batch 13 implementer (Claude Fable 5.2, this session).
 - Proposed independent reviewer: a different model (Claude Opus 5.5) in a clean
   session without the author's notes, opening the originals.
-- Outcome: pending; recorded here and in the front matter after the review.
+- Review 1 (Claude Opus 5.5, head `52b2079`): **Corrections required**;
+  [record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-13-review-1.md).
+  The findings are applied in this text.
+- Review 2 (Claude Opus 5.5, head `7052242`): **Confirmed**;
+  [record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-13-review-2.md).
+  Its non-material observations O1 to O6 were applied afterwards without a
+  further review.
