@@ -1,0 +1,63 @@
+# Hypothesis pipeline (#181): stages, roles, gates and outputs.
+# Supporting entry point. AGENTS.md and its playbooks are canonical; this file
+# only orders work they already require and names who does it. It creates no
+# workflow, source state, gate, verdict rule or obligation.
+#
+# A pipeline runs inside one approved issue (AGENTS.md, issue lifecycle). Stages
+# run in order; a stage may repeat after a gate returns work. The owning issue
+# carries the within-issue plan and checkpoints.
+version: 1
+unit: "one hypothesis or one research cluster (C1-C4), owned by one issue"
+stages:
+  - id: scope
+    role: hypothesis-steward
+    does: "Start-of-work declaration with the role named; read the owning issue, #143 and the hypothesis cards in scope."
+    playbooks: [governance/issue-workflow.md, governance/templates.md]
+    output: "start-of-work declaration in the owning issue or PR"
+    gate: "Maintainer approval of the issue's scope and acceptance exists."
+  - id: preregister
+    role: hypothesis-steward
+    skills: [preregister-hypothesis, competing-hypotheses]
+    does: "Before assessing evidence, write the pre-registration record for each matrix that will be added or changed and assessed (E5, Derived verdicts; an Open matrix with certainty Not assessed needs none): population, exposure, comparator, outcome, prediction, falsifier, rivals, expected test type. Use 'retrospective' when the evidence was already seen; name any later change as post hoc."
+    playbooks: [governance/hypothesis-evaluation.md, governance/templates.md]
+    output: "pre-registration record under governance/reviews/ (or 'retrospective' when the evidence was already seen), cited by the Pre-registration line of each assessed derived matrix"
+    gate: "none here; the validator checks the Pre-registration line in the assess stage"
+  - id: discover
+    roles: [evidence-scout, falsifier]
+    skills: [evidence-scout, competing-hypotheses]
+    does: "Flow E search for and against the hypothesis; the falsifier runs the disconfirmation search (E4, at least six logged queries, needed before any verdict above Provisional support) for null, contrary and successful-adaptation evidence."
+    playbooks: [governance/evidence-discovery.md, governance/independent-review.md]
+    output: "strategy, query log, Candidate Register and report under governance/reviews/, including the disconfirmation search"
+    gate: "Independent Search Review Confirmed; accepted items route to Flow A or C."
+  - id: intake
+    role: source-reviewer
+    skills: [flow-a-intake, validator-pitfalls]
+    does: "Flow A (or C) for accepted candidates: registration, original read, brief with source strength checklist, repository-wide audit."
+    playbooks: [governance/status-model.md, governance/evidence-review.md, governance/integration-audit.md, governance/templates.md]
+    output: "briefs under evidence/, registry rows in evidence/SOURCES.md"
+    gate: "Independent review Confirmed before any Verified transition."
+  - id: assess
+    role: hypothesis-steward
+    skills: [systems-thinking, constraint-first, validator-pitfalls]
+    does: "Matrix rows with rubric-derived strength (E3 caps), assessment line ending 'derived: yes' with the record lines the verdict requires (Pre-registration; Disconfirmation above Provisional support; Triangulation for triangulated: yes; an override only with a maintainer decision), summary-of-findings row, CMO, test type, system links and node output; calibrated wording (E8). The validator computes the verdict (E1, E2)."
+    playbooks: [governance/hypothesis-evaluation.md, governance/templates.md]
+    output: "hypothesis card in report/appendices/mechanism-hypotheses.md"
+    gate: "Repository validator passes."
+  - id: red-team
+    role: red-team
+    skills: [red-team, pre-mortem, competing-hypotheses]
+    does: "Advisory: attack the card and the system model, weakest links first; every objection names the claim it breaks and a fix. Not a required step; independent review remains the gate."
+    output: "notes for the steward (optional record)"
+    gate: none
+  - id: review
+    role: independent-reviewer
+    skills: [independent-review]
+    does: "Independent review under governance/independent-review.md on a model that did not author the work."
+    playbooks: [governance/independent-review.md]
+    output: "review record under governance/reviews/; outcome in the work record"
+    gate: "Confirmed. After two Corrections required, the maintainer decides."
+  - id: decide
+    role: decision-digest
+    does: "One-screen summary for the maintainer: what is ready, what needs a decision, what is blocked, with links."
+    output: "comment on the owning issue"
+    gate: "Maintainer merge decision; record-only PRs follow AGENTS.md record-only merges."

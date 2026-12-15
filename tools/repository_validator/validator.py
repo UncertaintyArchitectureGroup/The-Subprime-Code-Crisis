@@ -261,7 +261,9 @@ class RepositoryValidator:
         return [
             Issue(HYPOTHESIS_REGISTER, issue.code, issue.message, issue.line)
             for issue in validate_evidence_matrices(
-                path.read_text(encoding="utf-8"), source_ids
+                path.read_text(encoding="utf-8"),
+                source_ids,
+                lambda relative: self._path(relative).is_file(),
             )
         ]
 
