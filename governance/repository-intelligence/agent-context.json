@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "216c1c10cfb57cef89cd4e71a7e0ac8d3d5ee0dc3564903acda55db86aa6bf24",
+    "digest": "bff95b476f298daaa4928be74211f13835f135bc0efdfca292e2e8769f11aff0",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -157,7 +157,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "d3ef0b26c4e52b289869c240ee18ec343ccdd34d95e32ae17565f72667747018"
+        "sha256": "a19daaa8befde0ef741d48ffa31a1c27bb97e3560b76d688829a001c7577c153"
       },
       {
         "path": "CITATION.cff",
@@ -197,7 +197,7 @@
       {
         "path": "REFERENCES.md",
         "identity_mode": "content",
-        "sha256": "611db89f76237f29211cb84d0efd401342c5d0ae72cecd398896fae6552b34e0"
+        "sha256": "3cc5c7c84e964f80980068561139f6ed233c19ff074716a00e6e0e41714369c8"
       },
       {
         "path": "SCOPE.md",
@@ -227,7 +227,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "e58cf6beb6b26e13a8a471399ad3ccb3da3cba54642bc0e208e56675edf6b28c"
+        "sha256": "a5755d1bd6e99f8bf2c190e6782ba91755520ad8a33cdb652ebcd3188d86e746"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -540,6 +540,16 @@
         "sha256": "646086405759d2168e60b6c35facaf5e1c5d2f04d10f4ce96c9dcd8d9178139f"
       },
       {
+        "path": "evidence/primary/2026-rahman-fate-of-agent-authored-code.md",
+        "identity_mode": "content",
+        "sha256": "169df06d22954385407f395e4cb8ee3dbd2afb1873b29330a4e090b6ab5945b4"
+      },
+      {
+        "path": "evidence/primary/2026-rahman-survival-measurement-choices.md",
+        "identity_mode": "content",
+        "sha256": "84966f5af08c22923647c00b9fe96edaa1e6a6a8d5d51c0b5de3cc64e1b23388"
+      },
+      {
         "path": "evidence/primary/2026-salgado-neto-ai-supported-requirements-elicitation.md",
         "identity_mode": "content",
         "sha256": "78fcb87cb98e40a5e8934b2cdc92160f0ad869fcaaf44f5a691e77d9a271a668"
@@ -562,7 +572,7 @@
       {
         "path": "evidence/primary/README.md",
         "identity_mode": "content",
-        "sha256": "94211fafe46914a7941ccea94186a447e08820795a46f8bbfa916a2212461eba"
+        "sha256": "e2a6a6e305cedfbac885c9fe84e965aace4ea740e08532bb134d27dfd96d72bd"
       },
       {
         "path": "evidence/secondary/2023-boeckeler-genai-delivery.md",
@@ -1088,6 +1098,11 @@
         "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-6-review-2.md",
         "identity_mode": "content",
         "sha256": "12ef3cb7b8a97636d626d28dc90c36f3af5e6906826e1f4bd3490cf440039efc"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-7-implementation.md",
+        "identity_mode": "content",
+        "sha256": "aa4b8d20168975640130f9c3b9d7ff636bdcec0879910422578639b785bcbf0d"
       },
       {
         "path": "governance/reviews/issue-153-2026-11-29-batch-b-implementation.md",
@@ -1858,6 +1873,11 @@
         "path": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-6.toml",
         "identity_mode": "content",
         "sha256": "e0a59b26d39942683d23f72a132bbea7d64f3e280180bdf9722f0d0a62726398"
+      },
+      {
+        "path": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-7.toml",
+        "identity_mode": "content",
+        "sha256": "1b391c13a9844a95aecd7d106646f9487485811abd2280a5df392996dfa02b02"
       },
       {
         "path": "governance/work-records/README.md",
@@ -3097,6 +3117,28 @@
       "brief_path": "evidence/primary/2025-li-vibe-coding-product-teams.md"
     },
     {
+      "id": "P-2026-24",
+      "path": "evidence/SOURCES.md",
+      "source": "Rahman, Begoug & Shihab, [*Will It Survive? Deciphering the Fate of AI Agent-Authored Code in Open Source*](https://arxiv.org/abs/2601.16809v3), arXiv v3, 14 November 2026 (v1: 23 January 2026); preprint under review",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "In progress",
+      "last_verified": "—",
+      "can_support": "648,959 lines added by 2,794 merged pull requests in 215 open-source repositories, followed at least five months: agent-attributed lines are not modified sooner than human lines in the same repositories; with each pull request weighted equally they are modified later (hazard ratio 0.83, 95% interval 0.75 to 0.93), from Copilot and Codex, not Devin (0.95, 0.82 to 1.11); unweighted, no difference is significant, and within repository and merge month the estimate is 0.96 (0.74 to 1.24); the outcome is the first change to a line, not effort; merged pull requests only; same cohort and authors as P-2026-25",
+      "current_use": "`REFERENCES.md`",
+      "brief_path": "evidence/primary/2026-rahman-fate-of-agent-authored-code.md"
+    },
+    {
+      "id": "P-2026-25",
+      "path": "evidence/SOURCES.md",
+      "source": "Rahman, Begoug & Shihab, [*Revisiting the Survival of Agent-Attributed Code: How Measurement Choices Decide the Verdict*](https://arxiv.org/abs/2611.21784v2), arXiv v2, 19 November 2026 (v1: 16 November 2026); preprint",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "In progress",
+      "last_verified": "—",
+      "can_support": "Re-measurement of the P-2026-24 cohort (644,177 lines) over 88 specifications: for Devin, 15 of 22 across-repository specifications report earlier modification with errors that treat lines as independent and 3 with errors clustered by repository, no more than permuted labels give, and within 31 shared repositories nothing is detectable (only hazard ratios below 0.32 or above 3.13 would be); for human-supervised agents the direction (retained longer) holds and exceeds chance, with Copilot the one agent whose interval excludes 1; keyword intent rules agree with manual labels at kappa 0.38, language models at 0.69 to 0.72; corrected defect-fix shares overlap across groups; people make 87.7% of later modifying commits to agent code; survival of lines is not effort; not independent of P-2026-24",
+      "current_use": "`REFERENCES.md`",
+      "brief_path": "evidence/primary/2026-rahman-survival-measurement-choices.md"
+    },
+    {
       "id": "D-2022-01",
       "path": "evidence/SOURCES.md",
       "source": "Eirini Kalliamvakou / GitHub, Research: quantifying GitHub Copilot’s impact on developer productivity and happiness; publication/version qualifications in brief",
@@ -4141,6 +4183,20 @@
       ]
     },
     {
+      "path": "evidence/primary/2026-rahman-fate-of-agent-authored-code.md",
+      "title": "Rahman, Begoug and Shihab: how long lines from merged agent pull requests stay unmodified, against human lines in the same repositories",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "evidence/primary/2026-rahman-survival-measurement-choices.md",
+      "title": "Rahman, Begoug and Shihab: how measurement choices change the verdict on the survival of agent-attributed code",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "evidence/primary/2026-salgado-neto-ai-supported-requirements-elicitation.md",
       "title": "Salgado Neto et al.: four ways of eliciting requirements, with and without AI synthesis",
       "instructions": [
@@ -4906,6 +4962,13 @@
     {
       "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-6-review-2.md",
       "title": "Issue #147, C2 intake batch 6: independent review 2",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-7-implementation.md",
+      "title": "Issue #147, C2 intake batch 7 — Flow A implementation record",
       "instructions": [
         "AGENTS.md"
       ]
@@ -5984,6 +6047,13 @@
     {
       "path": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-6.toml",
       "title": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-6.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-7.toml",
+      "title": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-7.toml",
       "instructions": [
         "AGENTS.md"
       ]
