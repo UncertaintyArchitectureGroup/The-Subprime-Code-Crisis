@@ -253,7 +253,7 @@ A source appearing here is not automatically peer reviewed, independently valida
 ### P-2026-23 — Solo and team product launches before and after ChatGPT
 
 - Kim, Kang & Song. [*Generative AI Fuels Solo Entrepreneurship, but Teams Still Lead at the Top*](https://arxiv.org/abs/2605.10291v1). arXiv v1, 11 May 2026.
-- [Evidence brief](evidence/primary/2026-kim-generative-ai-solo-entrepreneurship.md) records that exposure is a release date and AI use is not observed, that quality is a rank among a fixed number of daily places, and that some table figures disagree with the text.
+- [Evidence brief](evidence/primary/2026-kim-generative-ai-solo-entrepreneurship.md) records that exposure is a release date and AI use is not observed, that quality is a rank among a limited number of daily places (about seven of ten a day are in the analysed sample, for an unstated reason), and that some table figures disagree with the text.
 
 ### P-2025-18 — Vibe coding in product teams
 

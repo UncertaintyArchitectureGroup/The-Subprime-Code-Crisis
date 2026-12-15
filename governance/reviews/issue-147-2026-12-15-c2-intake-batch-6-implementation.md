@@ -72,13 +72,15 @@ compared. Published versions were not searched for.
   the release; three figures for the change in the team share of all launches
   disagree (text −2.0 points, Table A6 −15.1, Table A1 implies −4.6), and
   Tables A6 and A7 differ in their Top 10 counts. The register's "May support
-  INT-1 (more admissions, lower survival per admission)" is not adopted as a
-  direction.
+  INT-1 (more low-commitment admissions); top outcomes still led by teams" is
+  not adopted as a direction. The register notes that K23 partially
+  replicates K22's entry finding on the same platform; the brief records the
+  dependence.
 - K24. The reviewed version is v3, not v2. Added: recruitment through AI-tool
   communities with hands-on use required, 22 selected from 50; no counts per
   theme; the speed-against-reflection tension is the authors' synthesis and
-  rests in the findings on single quoted participants; production use is
-  reported as rare.
+  is attributed in the findings to "Some participants" and "Others" without
+  counts, with one quotation each; production use is reported as rare.
 
 ## Decisions and judgment calls
 
@@ -141,6 +143,35 @@ Every quotation in the two briefs was checked by script against the extracted
 texts; the only strings not found are repository phrases (register routing and
 relationship wording, the placeholder value, one sentence of the hypothesis
 register).
+
+## Correction round 1 — 2026-12-15
+
+The first independent review (Claude Opus 5.5, head `86673e5`,
+[record](issue-147-2026-12-15-c2-intake-batch-6-review-1.md)) returned
+`Corrections required` with four material findings and fifteen non-material
+ones. Each was checked against the original text before it was applied.
+
+| Finding | Correction |
+| --- | --- |
+| M1 (material) K23: Selection rested on "All launches on the platform", which the paper does not say | Now Major concern: sample construction unstated and the ranked subsample unexplained; four major concerns. |
+| M2 (material) K23: "never updated" | "not updated on the platform within 12 months" in the brief, the registry row and the changelog. |
+| M3 (material) K24: "single participants" | The paper's own quantifiers ("Some participants", "Others", "A recurrent finding") with no count and one quotation each, in the brief, the registry row and this record. |
+| M4 (material) K24: favourable intent-articulation findings omitted | Stage 1 finding added with Figure 1 counts; REQ-1, INT-1 and INT-2 rows and the interpretation updated. |
+| N1 Top 10 places | Ten places a day, about seven in the analysed sample (974 days per window); the "All" tier's pre-release base (209 above Top 50) recorded; references entry reworded. |
+| N2 Tables A6 and A7 | Team counts agree; the gap is in solo launches. |
+| N3 confounding wording | Common shocks are absorbed in the entry model; differential shocks and the before-and-after outcomes are named. |
+| N4 further inconsistencies | 2019 estimate, log of one plus, median against mean, "majority" against 0.497 added. |
+| N5 "215 additional such entries" | Quoted and compared with Table A1. |
+| N6 index wording | "about half of the daily Top 10, a share that rose slightly". |
+| N7 vote mobilisation | ALT-4 Context row added. |
+| N8 dependence on K22 | Recorded in the brief and above. |
+| N9 register quotation | Corrected to K23's own relationship text. |
+| N10 conflict-of-interest ratings | Unchanged; the first author's unexplained affiliation is noted for K24. |
+| N11 recruitment channels | Quoted in full. |
+| N12 omissions on junior roles and stigma | §5.2 sentence, "widespread" and the P20 quote added. |
+| N13 P3 quote | Quoted in full under a handoff finding. |
+| N14 K24 transparency | Now Major concern (supplement could not be located); five major concerns. |
+| N15 section 2 | No change; the reviewer read it and found no study findings. |
 
 ## Open items
 

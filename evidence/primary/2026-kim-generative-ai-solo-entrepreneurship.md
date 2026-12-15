@@ -17,8 +17,9 @@ Registered and briefed under Flow A in [#147](https://github.com/UncertaintyArch
 Evidence review is **Reviewed brief**. Integration audit is **In progress**:
 this PR does not propose `Verified`; final verification is left to a separate
 PR at the end of the C2 intake. The front-matter value
-`independent_review = "Corrections required"` is a pre-review placeholder and
-records no reviewer finding. See the
+`independent_review = "Corrections required"` records the outcome of
+[independent review 1](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-6-review-1.md);
+its findings are applied in this text and await a repeat review. See the
 [batch 6 implementation record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-6-implementation.md).
 
 Each finding below carries a locator and a verbatim quote, as the method
@@ -34,13 +35,18 @@ at the Top*. [arXiv:2605.10291v1](https://arxiv.org/abs/2605.10291v1), 11 May
 2026-12-15. Working paper; no venue is stated. A published version was not
 searched for.
 
+Dependence note: the C2 Candidate Register describes this study as a
+"Partial replication of K22's entry finding (same platform)". K22 is another
+accepted candidate, not yet registered. The two use the same platform and
+must not be counted as independent observations of entry.
+
 **P-2026-23; primary empirical research; before-and-after comparison of two
 groups on one platform.** Reviewed object: arXiv **v1**. Read on 2026-12-15:
 the abstract page and the v1 PDF (40 pages), downloaded with `curl` and
 converted with `pdftotext` in both modes. Read in full: sections 1 to 7,
 Appendix B (supplementary methods) and Appendix C (Figures A1 to A6 through
-their notes, Tables A1 to A7). Appendix A (platform description) was read in
-part. The reference list was not read. Figures were read through the numbers
+their notes, Tables A1 to A7). Appendix A (platform description) was read for the
+passages on updates and ranking. The reference list was not read. Figures were read through the numbers
 printed in them, their notes and the text.
 
 ## Research question, design and population
@@ -51,7 +57,9 @@ what are the implications for the quality of new ventures?"
 - **Data (§3).** Product Hunt, a site where makers publicly launch digital
   products. "The sample includes 160,143 product launches." Monthly data from
   April 2020 to July 2025; yearly data from 2019 to 2025. How the data were
-  obtained is not described in the text read.
+  obtained, and whether the sample is every launch in the window, is not
+  described in the text read. Appendix A gives the platform's total since
+  2013 as "more than 315,000 products".
 - **Exposure (§5).** A date, not observed use: "the public release of
   ChatGPT-3.5 in November 2022 as a shock". No launch is identified as built
   with or without AI.
@@ -97,7 +105,9 @@ what are the implications for the quality of new ventures?"
   rises from 95.1% to 97% , more than twice the increase observed for
   team-based ventures in Figure 4b." Figure 4 prints b = 0.009 (p < 0.001) in
   the solo panel and b = 0.004 (p < 0.05) in the team panel. Footnote 3: "the
-  baseline one-shot rate is already relatively high at around 95%."
+  baseline one-shot rate is already relatively high at around 95%." The text
+  adds: "The magnitude of the effect translates into approximately 215
+  additional such entries per year."
 - **More distinctive tag combinations among solo launches.** Locator: §6.3,
   Table A4. Quote: "solo ventures experienced approximately 4% larger increase
   in product distinctiveness relative to team ventures in the post-ChatGPT
@@ -138,9 +148,34 @@ not explain the "All" tier's base. Table A7's counts sum to 6,461 before and
 6,703 after against 6,616 and 6,919 Top 10 launches in Table A6, and its solo
 share (0.491) is not one minus Table A6's team share (0.497). The one-shot
 rise in the text (95.1% to 97%, 1.9 points) is about twice the coefficient
-printed in Figure 4 (0.009). The daily Top 10 has a fixed number of places:
-6,616 and 6,919 launches over two 32-month windows are about seven per day.
-These are the brief's observations, not errors the authors acknowledge.
+printed in Figure 4 (0.009), and "215 additional such entries per year"
+corresponds to neither figure applied to the roughly 33,600 solo launches a
+year after the release in Table A1 (0.9% would be about 300, 1.9% about
+640).
+
+The team counts implied by the two tables agree (0.497 × 6,616 = 3,288 and
+0.530 × 6,919 = 3,667 in Table A6; 6,461 − 3,171 = 3,290 and 6,703 − 3,036 =
+3,667 in Table A7), so the difference between them is in solo launches: 155
+fewer before and 216 fewer after in Table A7.
+
+A daily Top 10 has ten places. Each window has 974 days, so the 6,616 and
+6,919 Top 10 launches analysed are 6.8 and 7.1 per day, about seven of the
+ten daily places; the paper does not say why. Appendix A says that "each
+update undergoes the same ranking and evaluation process as an initial
+launch", and the paper does not say whether updates occupying places were
+excluded. In the pre-release window the "All" tier (22,405) exceeds the Top
+50 tier (22,196) by 209 launches, against 31,522 after the release, so the
+pre-release "All" share (0.342) is in effect the Top 50 share (0.344) and the
+"All" comparison is not like for like.
+
+Further inconsistencies: Table A3 reports an estimate for 2019 from monthly
+observations, while the monthly data are said to start in April 2020, and
+2025 covers January to July only; Table A2's note gives the dependent
+variable as "the logarithm of one plus the number", §5 as the logarithm of
+the number; the note to Figure A3 classifies categories by the median, §4 by
+the mean; §6.4 says "teams account for the majority of the Top 10" where
+Table A6's pre-release share is 0.497. These are the brief's observations,
+not errors the authors acknowledge.
 
 ## Source-author interpretation
 
@@ -156,9 +191,9 @@ longer-term development and improvement."
 ## Repository interpretation
 
 On one launch platform, launches roughly doubled after late 2022 and the
-increase came mostly from single makers; slightly more of them were never
-updated on the platform, and teams held a slightly larger share of a fixed
-number of daily top places. The link to generative AI is the date. Nothing
+increase came mostly from single makers; slightly more of them were not
+updated on the platform within 12 months, and teams held a slightly larger
+share of the daily top places analysed. The link to generative AI is the date. Nothing
 identifies which launches used AI, both groups were exposed, one pre-release
 year already differs, and other changes over 2020 to 2025 (the platform's own
 rules and ranking, the pandemic period at the start of the window, later
@@ -166,8 +201,9 @@ tools) are not examined. The largest solo-against-team gap appears in 2025,
 the third year after the release, not at the release.
 
 The quality evidence is narrower than "quality" suggests. A daily Top 10 has
-a fixed number of places, so a group whose launches double cannot double its
-share of them; the measure shows who occupies the top places, not whether the
+a limited number of places (ten a day, of which about seven a day are in the
+analysed sample), so a group whose launches double cannot double its share of
+them; the measure shows who occupies the top places, not whether the
 added launches were poor. The one-shot rate was already about 95% before the
 release, so the reported rise is from very high to slightly higher, and the
 absence of an update post within 12 months is a platform behaviour, not abandonment of a
@@ -180,10 +216,11 @@ do not touch the Top 10 result but leave the "All" comparison unusable.
 
 | Card | Direction | Why |
 | --- | --- | --- |
-| INT-1 | Cannot distinguish (indirect; weak) | The card predicts more admission of weakly justified initiatives where selection rewards activity, with poorer need-to-admission fit or lower value per invested effort. The source observes more launches after a date, most from single makers, a slightly higher share never updated, and no gain in solo representation at the top. That is the direction the card predicts for admissions, but AI use, the selection incentive, need and effort are all unobserved, and the card itself says "Marketplace activity is not a measurement of intent quality." The register's "May support INT-1" is not adopted as a direction. |
+| INT-1 | Cannot distinguish (indirect; weak) | The card predicts more admission of weakly justified initiatives where selection rewards activity, with poorer need-to-admission fit or lower value per invested effort. The source observes more launches after a date, most from single makers, a slightly higher share not updated within 12 months, and no gain in solo representation at the top. That is the direction the card predicts for admissions, but AI use, the selection incentive, need and effort are all unobserved, and the card itself says "Marketplace activity is not a measurement of intent quality." The register's "May support INT-1" is not adopted as a direction. |
 | ALT-3 | Cannot distinguish (indirect; weak) | More short-lived launches with more unusual tag combinations is what useful, cheap experimentation would look like, and the authors interpret it so. No learning, reuse or later outcome of an experiment is measured, so the pattern does not show the experiments were useful. |
 | ALT-5 | Context | The before-and-after contrast is exposed to other changes over five years and shows a significant difference in one pre-release year; the solo-against-team contrast compares two exposed groups. |
-| ALT-1 | Context | Teams' share of the daily Top 10 rose by 3.3 points (interval 0.9 to 5.6) while solo launches doubled. The authors read this as limits to substituting AI for co-founders; with fixed daily places and no measure of use, it shows who ranks highest on one platform. |
+| ALT-1 | Context | Teams' share of the daily Top 10 rose by 3.3 points (interval 0.9 to 5.6) while solo launches doubled. The authors read this as limits to substituting AI for co-founders; with a limited number of daily places and no measure of use, it shows who ranks highest on one platform. |
+| ALT-4 | Context | The rank comes from "a platform-weighted algorithm that incorporates the number and velocity of user upvotes as well as user engagement" (§4). Larger teams may gather votes through larger networks whatever the product's quality, so the rank result may reflect discovery and attention as well as quality. The source does not separate these. |
 
 **Source hypothesis comparison.** INT-1 predicts that cheaper building admits
 more weakly justified initiatives and lowers value per effort; ALT-3 predicts
@@ -202,13 +239,18 @@ the rise to cheaper implementation as distinct from other changes after 2022.
 - Design (studies): quasi-experimental. Difference-in-differences and event
   study around a release date, comparing two groups that were both exposed;
   before-and-after comparisons for the other outcomes.
-- Selection: Minor concern. All launches on the platform in the window, so no
-  sampling within it; one platform whose users choose to launch there, and the
-  ranking analyses use about half of the launches for an unstated reason.
+- Selection: Major concern. How the 160,143 launches were obtained and
+  whether they are every launch in the window is not stated; the ranking
+  analyses use 22,405 and 58,353 launches (42% and 55% of the Table A1
+  totals) without a stated reason; one platform whose users choose to launch
+  there.
 - Confounding: Major concern. Exposure is a calendar date; no untreated
   group; a significant pre-release difference in 2021; no control for platform
-  changes or other shocks; placebo tests permute group labels, which does not
-  address a common time shock.
+  changes or other shocks. In the entry model month fixed effects absorb a
+  shock common to both groups, but not one that affects solo and team
+  launches differently; the one-shot and rank-tier outcomes are plain
+  before-and-after comparisons, exposed to any common shock. The placebo
+  tests permute group labels.
 - Measurement validity: Major concern. Use of AI is not observed; quality is a
   rank among a fixed number of daily places; persistence is the absence of an
   update post; team size is the number of makers listed; some table figures
@@ -225,7 +267,7 @@ the rise to cheaper implementation as distinct from other changes after 2022.
   text read.
 - Grey literature only: Not applicable.
 - Design class and number of major concerns (strength itself is derived per
-  hypothesis, with fit, beside each matrix row): quasi-experimental; three
+  hypothesis, with fit, beside each matrix row): quasi-experimental; four
   major concerns.
 
 ## What the source does not establish
@@ -243,7 +285,8 @@ digital platform focused on software product launches, which may not fully
 capture venture creation in other sectors or later-stage business outcomes.
 Accordingly, generalization should be made with caution." They also note that
 not all launches correspond to incorporated firms (§1). Not discussed by the
-authors: the fixed number of top places; other changes on the platform; the
+authors: the limited number of top places; why the ranked sample is smaller
+than the full sample; other changes on the platform; the
 unobserved use of AI. No funding statement.
 
 ## Repository locations using the source
@@ -270,4 +313,6 @@ unobserved use of AI. No funding statement.
 - Primary agent: #147 batch 6 implementer (Claude Fable 5.2, this session).
 - Proposed independent reviewer: a different model (Claude Opus 5.5) in a clean
   session without the author's notes, opening the originals.
-- Outcome: none yet. The front-matter value is a placeholder.
+- Review 1 (Claude Opus 5.5, head `86673e5`): **Corrections required**;
+  [record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-6-review-1.md).
+  The findings are applied in this text; a repeat review is pending.

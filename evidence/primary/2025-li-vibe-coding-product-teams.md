@@ -17,8 +17,9 @@ Registered and briefed under Flow A in [#147](https://github.com/UncertaintyArch
 Evidence review is **Reviewed brief**. Integration audit is **In progress**:
 this PR does not propose `Verified`; final verification is left to a separate
 PR at the end of the C2 intake. The front-matter value
-`independent_review = "Corrections required"` is a pre-review placeholder and
-records no reviewer finding. See the
+`independent_review = "Corrections required"` records the outcome of
+[independent review 1](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-6-review-1.md);
+its findings are applied in this text and await a repeat review. See the
 [batch 6 implementation record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-6-implementation.md).
 
 Each finding below carries a locator and a verbatim quote, as the method
@@ -55,9 +56,10 @@ AI-assisted coding into design workflows (RQ1), and "RQ2: What opportunities
 and risks do product teams envision for human–human and human–AI collaboration
 in the age of vibe coding?"
 
-- **Recruitment (§3.1).** A screening questionnaire posted in online
-  communities, including Discord servers and mailing lists for AI-assisted
-  development and AI design tools. "Eligibility required hands-on experience
+- **Recruitment (§3.1).** A screening questionnaire distributed "across
+  online communities and networks frequented by these professionals,
+  including LinkedIn, Twitter/X, Discord servers for AI-assisted development,
+  and mailing lists for AI design tool communities." "Eligibility required hands-on experience
   with at least one such tool for professional work or substantial side
   projects." Quote: "We received 50 responses and selected 22 participants to
   ensure diversity across roles, organizational sizes, regions, and use
@@ -86,11 +88,23 @@ All findings are participants' reports as summarised by the authors. Where
 the paper gives participant identifiers, they are counted; otherwise the
 paper gives no frequency.
 
+- **Intent made explicit before generation (favourable).** Locator: §4.1.1,
+  Stage 1, and Figure 1. Quote: "Before generating anything, participants
+  described spending time constructing the problem in a form that AI could
+  act on." Quote: "Participants noted that the process forced them to become
+  more explicit about assumptions, constraints, and desired outcomes." Quote
+  (P22): "I always set aside time to brainstorm on my own." Figure 1 lists
+  five participants under articulating intent, scope and constraints clearly
+  and six under using language models to develop design strategies and
+  structure requirements.
 - **Faster movement from idea to working prototype (favourable).** Locator:
-  §4.2 and §4.5.1. Quote: "Participants described faster transitions from
-  abstract ideas to working prototypes, enabling early testing without
-  producing pixel-perfect mockups." Quote (P3): "What used to take weeks can
-  now be done in just a few days."
+  §4.2. Quote: "Participants described faster transitions from abstract ideas
+  to working prototypes, enabling early testing without producing
+  pixel-perfect mockups."
+- **Faster handoff between roles (favourable; one participant quoted).**
+  Locator: §4.5.1. Quote (P3): "It speeds up handoff and iteration across
+  different roles. What used to take weeks can now be done in just a few
+  days."
 - **Prototypes used to test an idea early (favourable to useful
   experimentation).** Locator: §4.1.2. Quote (P8): "at this stage you just
   want to test the idea and see if the flow works."
@@ -98,14 +112,18 @@ paper gives no frequency.
   emphasized that vibe coding was rarely used for production-level tasks,
   particularly when projects involved complex back-end systems,
   security-sensitive operations, or large-scale deployments."
-- **More work taken on (adverse; one participant quoted).** Locator: §4.3.3.
-  The authors report that some participants warned of a productivity paradox,
+- **More work taken on (adverse; attributed to "Some participants", one
+  quoted).** Locator: §4.3.3; §5.3 calls it "A recurrent finding". The
+  authors report that some participants warned of a productivity paradox,
   "where speed gains encouraged taking on more work, increasing pressure
   without necessarily improving outcomes." Quote (P19): "I get more projects,
   they try to beat me more, although it gives me pleasure to see my
   potential."
-- **Settling for the first acceptable output (adverse; one participant
-  quoted).** Locator: §4.3.3. Quote (P21): "It's easy to stop at the easy
+- **Settling for the first acceptable output (adverse; attributed to
+  "Others", one quoted).** Locator: §4.3.3. Quote: "Others noted that AI's
+  convenience could lead to shallow creativity, with teams settling for
+  first-draft outputs rather than exploring deeper, more original solutions."
+  Quote (P21): "It's easy to stop at the easy
   answer instead of pushing for depth."
 - **Iteration without satisfaction (adverse; one participant quoted).**
   Locator: §4.3.3. Quote (P7): "It's easy to spend a whole day just vibe
@@ -129,10 +147,17 @@ paper gives no frequency.
   §4.5.4. Quote (P17): "There's no firewall, nothing to stop bad AI code
   before it hits the system."
 - **Concern about skills and junior roles (stated concern, not a measured
-  change).** Locator: §4.3.3 and §4.5.2. Quote (P14): "they might skip
+  change).** Locator: §4.3.3 and §4.5.2. Quote: "Concerns about over-reliance
+  were also widespread." Quote (P14): "they might skip
   learning the basics and just trust whatever the AI gives them." Quote (P7):
   "The demand for entry-level positions is decreasing, while senior roles are
-  shifting toward decision-making."
+  shifting toward decision-making." Against this, the discussion (§5.2) says
+  "we find that fears of job replacement, especially among junior product
+  designers (cf., [52]), are reduced"; the findings sections give no basis for
+  that sentence that this review could locate.
+- **Stigma around using AI (one participant quoted).** Locator: §4.5.2. Quote
+  (P20): "I feel a bit ashamed using AI in front of skeptical senior
+  engineers."
 - **Best practices by number of participants named (Figure 1).** Thirteen of
   22 are listed under balancing AI patterns with human creativity; seven
   under iterating in small increments; seven under manual review and editing
@@ -161,17 +186,20 @@ and oversight."
 ## Repository interpretation
 
 An interview study of people who already use these tools, recruited through
-communities for those tools, in mid-2025. It documents how they describe their
+professional networks and AI-tool communities, in mid-2025. It documents how they describe their
 practice: quick functional prototypes for early testing, little production
 use, substantial manual debugging, and a stated norm that the person who sets
 the intent remains responsible.
 
 The contrast the abstract leads with, speed of prototyping against reflection
 on which intention to pursue, is the authors' synthesis in the discussion. In
-the findings it rests on §4.3.3, where one participant is quoted on stopping
-at the easy answer and one on taking on more projects; the paper gives no
-count for either. The same interviews report the opposite use too: prototypes
-made to test an idea before investing in it. The study therefore shows that
+the findings it rests on §4.3.3, where taking on more work is attributed to
+"Some participants" and settling for first drafts to "Others", each
+illustrated by one quotation; §5.3 calls the first "A recurrent finding".
+The paper gives no count for either. The same interviews report the opposite
+too: prototypes made to test an idea before investing in it, and a first
+stage in which participants say they make assumptions and constraints
+explicit before generating anything. The study therefore shows that
 both patterns are described by practitioners, and does not show how common
 either is, or what either does to what teams choose to build.
 
@@ -179,11 +207,11 @@ either is, or what either does to what teams choose to build.
 
 | Card | Direction | Why |
 | --- | --- | --- |
-| INT-1 | Context | The card concerns admission of weakly justified initiatives and value per invested effort. Participants describe cheaper, faster prototypes, and single participants describe taking on more projects and stopping at the first acceptable answer. No admission decision, selection incentive or outcome is observed, and production use is reported as rare. The register's "May support the INT-1 mechanism qualitatively" is recorded as context, not as a direction. |
+| INT-1 | Context | The card concerns admission of weakly justified initiatives and value per invested effort. Participants describe cheaper, faster prototypes; the paper reports, for "Some participants" and "Others" without counts and with one quotation each, taking on more work and settling for first-draft output. It also reports that participants spend time framing the problem before generating. No admission decision, selection incentive or outcome is observed, and production use is reported as rare. The register's "May support the INT-1 mechanism qualitatively" is recorded as context, not as a direction. |
 | ALT-3 | Context | Participants describe using prototypes to test ideas and flows early, which is the useful-experimentation account in their own words. Whether the experiments changed decisions is not observed. |
-| INT-2 | Context | Participants say responsibility stays human and tie ownership to setting intent; some report weaker felt ownership of AI-drafted work and shared drafts that no one owns. No explicit ownership practice is defined or compared. |
-| HUM-1 | Context | Concerns about over-reliance and juniors skipping fundamentals are stated worries; no capability is measured. One participant (P18) says the team's coding knowledge let it catch AI mistakes. |
-| REQ-1 | Context | Participants report that tools lose project context, do not know product-specific rules and add components nobody asked for, and that they correct this by hand. Propagation into later work is not observed. |
+| INT-2 | Context | Participants say responsibility stays human and tie ownership to setting intent, and describe articulating intent, scope and constraints as a first step (five participants named in Figure 1); some report weaker felt ownership of AI-drafted work and shared drafts that no one owns. No explicit ownership practice is defined or compared. |
+| HUM-1 | Context | Concerns about over-reliance, called widespread by the authors, and about juniors skipping fundamentals are stated worries; no capability is measured. One participant reports feeling ashamed to use AI in front of senior engineers. One participant (P18) says the team's coding knowledge let it catch AI mistakes. |
+| REQ-1 | Context | Two sides are reported. Favourable to clearer requirements: participants say preparing a problem for the tool "forced them to become more explicit about assumptions, constraints, and desired outcomes", and six are named as using language models to structure requirements. Adverse: participants report that tools lose project context, do not know product-specific rules and add components nobody asked for, which they correct by hand. Neither the quality of the resulting requirements nor propagation into later work is observed. |
 
 **Source hypothesis comparison.** INT-1 predicts that cheap implementation
 lets weakly justified work through; ALT-3 predicts that cheap prototypes are
@@ -199,8 +227,8 @@ them.
 - Source kind: study (preprint of a manuscript submitted to a symposium).
 - Design (studies): descriptive, survey or case study. Semi-structured
   interviews; no comparison.
-- Selection: Major concern. Volunteers from AI-tool communities, required to
-  be hands-on users; 22 chosen by the researchers from 50 respondents; nine of
+- Selection: Major concern. Volunteers from professional networks and
+  AI-tool communities, required to be hands-on users; 22 chosen by the researchers from 50 respondents; nine of
   22 are designers.
 - Confounding: Major concern. No comparison; reports cannot be separated from
   enthusiasm for or investment in the tools, role, or employer.
@@ -211,16 +239,19 @@ them.
   "some", "many" and "participants" are not quantified, apart from the
   identifiers in Figure 1 and Table 4.
 - Conflict of interest: Major concern. Two authors list company affiliations
-  (Notion Labs, Collov AI) and the paper has no funding or conflict statement,
+  (Notion Labs, Collov AI), the first author's first affiliation ("Cake
+  Researcher") is not explained, and the paper has no funding or conflict
+  statement,
   so whether a producer sells something the result promotes is unstated; the
   rubric counts an unstated item as a major concern. No conflict is known or
   alleged, and the findings include adverse ones.
-- Transparency of data, method or code: Minor concern. The interview guide
-  and code manual are said to be in supplementary material, which is not part
-  of the arXiv PDF and was not opened; transcripts are not shared.
+- Transparency of data, method or code: Major concern. The interview guide
+  and code manual are said to be in supplementary material, which is not in
+  the arXiv PDF and not among ancillary files on the abstract page, so it
+  could not be inspected; transcripts are not shared.
 - Grey literature only: Not applicable.
 - Design class and number of major concerns (strength itself is derived per
-  hypothesis, with fit, beside each matrix row): descriptive; four major
+  hypothesis, with fit, beside each matrix row): descriptive; five major
   concerns.
 
 ## What the source does not establish
@@ -236,7 +267,8 @@ that do not use these tools; anything after mid-2025.
 Authors (§5.5): the study is "only a snapshot in time of vibe coding
 practices"; a breadth-first approach "at the expense of digging deeper into
 the nuances of vibe coding workflows"; roles are fluid and hard to define.
-Not discussed by the authors: recruitment through tool communities and the
+Not discussed by the authors: recruitment of tool users through online
+networks and the
 selection of 22 from 50. The closing statement discloses that language
 models were used for writing structure and readability and that analysis was
 done by people. No funding statement.
@@ -266,4 +298,6 @@ done by people. No funding statement.
 - Primary agent: #147 batch 6 implementer (Claude Fable 5.2, this session).
 - Proposed independent reviewer: a different model (Claude Opus 5.5) in a clean
   session without the author's notes, opening the originals.
-- Outcome: none yet. The front-matter value is a placeholder.
+- Review 1 (Claude Opus 5.5, head `86673e5`): **Corrections required**;
+  [record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-6-review-1.md).
+  The findings are applied in this text; a repeat review is pending.

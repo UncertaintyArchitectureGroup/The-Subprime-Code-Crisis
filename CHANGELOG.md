@@ -3,7 +3,7 @@
 ## 2026-12-15 — #147: C2 source intake, batch 6 (Intent)
 
 - Register C2 candidates K23 as P-2026-23 (Kim, Kang and Song) and K24 as P-2025-18 (Li et al.) with evidence briefs, index entries and bibliography entries; each finding carries a locator and a verbatim quote.
-- The first finds more product launches on one platform after the ChatGPT release date, mostly from single makers, slightly more never updated, and teams holding a slightly larger share of the daily top ranks; AI use is not observed and neither value nor learning is measured. The second reports how 22 users of vibe coding tools describe their practice: fast prototypes, rare production use, and both early idea testing and acceptance of first-draft output.
+- The first finds more product launches on one platform after the ChatGPT release date, mostly from single makers, slightly more not updated within 12 months, and teams holding a slightly larger share of the daily top ranks; AI use is not observed and neither value nor learning is measured. The second reports how 22 users of vibe coding tools describe their practice: fast prototypes, rare production use, and both early idea testing and acceptance of first-draft output.
 - Both are `Reviewed brief` with integration audit `In progress`; `Verified` is not proposed here. No verdict, matrix row, report text or protocol changed.
 
 ## 2026-12-15 — #147: C2 source intake, batch 5 (Requirements and Intent)

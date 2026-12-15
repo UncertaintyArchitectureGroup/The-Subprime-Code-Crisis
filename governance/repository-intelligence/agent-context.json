@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "a578086f5818def23a01206cd60447b11d21f7035fe4938c42ea735a9344556d",
+    "digest": "a82ceacfd6d9b8db3d3d6cc8958ba8860d01e9e5fc2ebf0d8993e96f64dea3e8",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -62,7 +62,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "9952c3d049b280ba098cecb7285943d827c5fc4a4708f3d1498688403937ac35"
+        "sha256": "5aaf08cf4e89309616bd1f34b9049601e499569619eeb3e3519e2b805ea54a99"
       },
       {
         "path": "CITATION.cff",
@@ -97,7 +97,7 @@
       {
         "path": "REFERENCES.md",
         "identity_mode": "content",
-        "sha256": "86a5f900b7bbb7a96b8c17c469d73ac1aedb1188e022e6074cae5ed31066382d"
+        "sha256": "611db89f76237f29211cb84d0efd401342c5d0ae72cecd398896fae6552b34e0"
       },
       {
         "path": "SCOPE.md",
@@ -127,7 +127,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "70bf11807ee228f57f09d311e5096dba51115ec8c18f15bced7711877e15a969"
+        "sha256": "43bf58da38dfa067e6c75783102c4482d283447432a97ee171f824a1c4958acd"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -302,7 +302,7 @@
       {
         "path": "evidence/primary/2025-li-vibe-coding-product-teams.md",
         "identity_mode": "content",
-        "sha256": "e856bdc97b8aab505047fd7a47271392c6c6a7a26f5da2e9d03aa2307d4b844d"
+        "sha256": "3acf24a77ac5a24db23297458fa269938acdd137601e3b0e34ad908ac532fcf4"
       },
       {
         "path": "evidence/primary/2025-mckinsey-ai-adoption-value.md",
@@ -422,7 +422,7 @@
       {
         "path": "evidence/primary/2026-kim-generative-ai-solo-entrepreneurship.md",
         "identity_mode": "content",
-        "sha256": "d71fe15f5831f8e1c7ff7c0a978b18abfddf88b4f44338bd98940b418b0c71da"
+        "sha256": "44d7b4113f0d1f4346ec4e2124a14d1d116cb8d2eccda425b4b5ccb3098b3c3b"
       },
       {
         "path": "evidence/primary/2026-linux-foundation-oss-genai-survey.md",
@@ -462,7 +462,7 @@
       {
         "path": "evidence/primary/README.md",
         "identity_mode": "content",
-        "sha256": "bb23ca2835a79e977417d3add121d756a1a9f925d81c33942d5f210f4b17d6fc"
+        "sha256": "94211fafe46914a7941ccea94186a447e08820795a46f8bbfa916a2212461eba"
       },
       {
         "path": "evidence/secondary/2023-boeckeler-genai-delivery.md",
@@ -977,7 +977,12 @@
       {
         "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-6-implementation.md",
         "identity_mode": "content",
-        "sha256": "f12db49f05e0ae074b44db78c92156d8d3c250d756813420e11f8cbcfadc5ee5"
+        "sha256": "c39df1d0376777c1f79bc017899864294b325998845ff9bc8347df07f0f47f22"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-6-review-1.md",
+        "identity_mode": "content",
+        "sha256": "0cc3352d006297c21a15f6700032ba58f2d85fbc60db34328c753a180d9cae5a"
       },
       {
         "path": "governance/reviews/issue-153-2026-11-29-batch-b-implementation.md",
@@ -1717,7 +1722,7 @@
       {
         "path": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-6.toml",
         "identity_mode": "content",
-        "sha256": "4e928fbe65870aab136cfe309e6f6c109ddff8b95c67f6426fcbcec1948de646"
+        "sha256": "ed0eb0c05d65b61d35f9731f783b17a899576e07cbf005c29c101ee1bb4cc87b"
       },
       {
         "path": "governance/work-records/README.md",
@@ -2916,7 +2921,7 @@
       "evidence_review": "Reviewed brief",
       "integration_audit": "In progress",
       "last_verified": "—",
-      "can_support": "160,143 Product Hunt launches, April 2020 to July 2025: launches rose after the ChatGPT release date, solo launches more than team launches (pooled difference-in-differences 0.264; one significant pre-release year); the share never updated rose from about 95% to 97% among solo launches; teams' share of the daily Top 10 rose 3.3 points (95% interval 0.9 to 5.6); AI use is not observed, exposure is a date, and neither value, learning nor effort is measured",
+      "can_support": "160,143 Product Hunt launches, April 2020 to July 2025: launches rose after the ChatGPT release date, solo launches more than team launches (pooled difference-in-differences 0.264; one significant pre-release year); the share not updated on the platform within 12 months rose from 95.1% to 97% among solo launches; teams' share of the daily Top 10 rose 3.3 points (95% interval 0.9 to 5.6); AI use is not observed, exposure is a date, and neither value, learning nor effort is measured",
       "current_use": "`REFERENCES.md`",
       "brief_path": "evidence/primary/2026-kim-generative-ai-solo-entrepreneurship.md"
     },
@@ -2927,7 +2932,7 @@
       "evidence_review": "Reviewed brief",
       "integration_audit": "In progress",
       "last_verified": "—",
-      "can_support": "Interviews with 22 product team members who use vibe coding tools (May to June 2025): reported fast prototypes for early testing, rare production use, manual debugging, responsibility described as staying human; single participants describe taking on more work and stopping at the first acceptable output; stated practices and concerns only, no counts per theme, no outcome or comparison",
+      "can_support": "Interviews with 22 product team members who use vibe coding tools (May to June 2025): reported fast prototypes for early testing, rare production use, manual debugging, responsibility described as staying human; taking on more work and settling for first-draft output are reported for some participants without counts, as is making assumptions explicit before generating; stated practices and concerns only, no counts per theme, no outcome or comparison",
       "current_use": "`REFERENCES.md`",
       "brief_path": "evidence/primary/2025-li-vibe-coding-product-teams.md"
     },
@@ -4587,6 +4592,13 @@
     {
       "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-6-implementation.md",
       "title": "Issue #147, C2 intake batch 6 — Flow A implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-6-review-1.md",
+      "title": "Issue #147, C2 intake batch 6: independent review 1",
       "instructions": [
         "AGENTS.md"
       ]
