@@ -62,8 +62,9 @@ must use v3. K49: arXiv lists v1 (12 September 2024), v2 (13 May 2025), v3
 - K22 v3: 56 pages, sha256 prefix `2c282ea4a4cdc8df`. Read in full:
   sections 1 to 5, Tables 1 and 3 to 8, Appendix Tables A2 and A4, Appendix
   B. Captions and notes only: Table 2, Figure 1, the other appendix figures
-  and tables. Not read: the classification prompt (Appendix Table A1); v1
-  and v2.
+  and tables. Appendix Table A5 and the first guideline of the prompt in
+  Appendix Table A1 were read after independent review 1; the rest of the
+  prompt was not read. Not read: v1 and v2.
 - K49 v4: 53 pages, sha256 prefix `266511c03b4007b0`. Read in full:
   sections 1 and 3 to 6, Tables 2 to 7, Appendix Tables A1 to A10 and B1 to
   B18, Appendices C and D. Section 2 for the research questions; figures for
@@ -120,8 +121,9 @@ must use v3. K49: arXiv lists v1 (12 September 2024), v2 (13 May 2025), v3
 2. **Reviewed objects.** K22 v3 and K49 v4, the latest arXiv versions on
    2026-12-15, stated on every surface.
 3. **Independence.** K22 shares a platform with P-2026-23; recorded in the
-   brief, the registry row and the index. K49 shares a kind of comparison,
-   not data, with P-2025-03.
+   brief, the registry row and the index. K49 shares the comparison and the
+   2021 Copilot event with P-2025-03; whether the samples overlap was not
+   checked.
 4. **Design class.** `quasi-experimental` for both.
 5. **Directions.** K22: INT-1 and ALT-3 `Cannot distinguish (indirect;
    weak)`; ALT-4, ALT-5 and HUM-1 `Context`. K49: INT-1 and ALT-3 `Cannot
@@ -152,8 +154,9 @@ must use v3. K49: arXiv lists v1 (12 September 2024), v2 (13 May 2025), v3
    elsewhere); routing is left to final verification.
 10. **Repository observations that are not in the papers**, each a
     statement about what the text does or does not contain: K22, that the
-    financing models condition on an outcome that exposure changes and that
-    the main text does not discuss it; K49, that no source is cited for the
+    financing models condition on an outcome that exposure changes, which
+    the authors justify by the rarity of financing among non-survivors
+    (footnotes 3 and 11) without discussing the selection; K49, that no source is cited for the
     footnote on why R was unsupported, that the matched sample's flow and
     balance are not reported, and that removal of automated commits is not
     stated.
@@ -242,10 +245,39 @@ Round 1 recomputation:
 0.017/0.033 = 0.52; 0.017/0.034 = 0.50; 13.40/2.51 = 5.3; 6.56/2.34 = 2.8
 ```
 
+## Review 2 and correction round 2 — 2026-12-15
+
+[Independent review 2](issue-147-2026-12-15-c2-intake-batch-12-review-2.md)
+(Claude Opus 5.5, head `40c68e9`) found all sixteen round-1 findings
+resolved and returned **Corrections required** for one new material
+finding, with seven non-material observations. The material finding is in
+text adopted from review 1: the K22 prior-trend paragraph flagged the 2021
+coefficient for survival (the adverse result) and presented the
+opposite-sign 2021 coefficient for financing (the favourable result) as a
+contrast, although a rising yearly series is the pattern a continuing trend
+would produce. This is the second `Corrections required` on this change, so
+under the round limit the next step is the maintainer's decision; the
+author did not start a third review.
+
+The corrections below were applied so that the text does not stay wrong
+while the decision is pending. They have **not** been independently
+reviewed.
+
+| Finding | Action |
+| --- | --- |
+| 1, material (K22 prior trends treated unevenly between survival and financing) | Accepted. Coefficients rechecked in Tables 3, 4, 5 and 7; paragraph, confounding item and registry row replaced with the reviewer's text. |
+| Observation 1 (K49 Figure 5: one interval excludes zero) | Added. The author's own render shows the interval ending at about zero; the brief says it reaches zero at most and gives the reviewer's measurement as the reviewer's. |
+| Observation 2 (registry phrase) | Corrected. |
+| Observation 3 (K22: what the moderation terms compare) | Sentence replaced with the reviewer's text. |
+| Observation 4 (K22 Figure 1 from a render; optional) | Not applied: the author did not render Figure 1, and the current sentence is correct per the review. |
+| Observation 5 (K49 synthetic plots by type; optional) | Added that they were read for captions only. |
+| Observation 6 (stale lines in this record) | Corrected above. |
+| Observation 7 (K49 precision item) | Corrected. |
+
 ## What remains
 
-- Independent review 2 of the corrected text; the outcome recorded in the
-  briefs, the work record and here.
+- The maintainer's decision on this batch under the round limit; the
+  outcome recorded in the briefs, the work record and here.
 - The batch 11 decision by the maintainer, on which this branch is stacked.
 - The remaining Intent candidates (K61; K48 and K62 need PDFs from the
   maintainer because the host refuses automated access); matrices and

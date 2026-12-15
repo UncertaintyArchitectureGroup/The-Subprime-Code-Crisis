@@ -213,21 +213,32 @@ not discuss the selection it introduces.
 In Tables 6 and 8 the moderation estimates are close in size and opposite
 in sign to pre-period differences (survival, partial exposure: −0.055
 before against +0.069; financing: −0.092 and −0.087 before against +0.095
-and +0.098). Before 2022Q4, ventures with a software-experienced founder in
-exposed categories survived less and raised less than such ventures in
-minimally exposed categories. The moderation can be read as the closing of
+and +0.098). Before 2022Q4, the advantage in survival and financing of
+ventures with a software-experienced founder over ventures without one was
+smaller in exposed categories than in minimally exposed ones (for survival
+under partial exposure only; under full exposure the pre-period term is
+0.011, standard error 0.029). The moderation can be read as the closing of
 a pre-existing gap as well as a new advantage. This reading is the
 repository's, not the authors'.
 
 On prior trends, the authors rely on yearly coefficients for 2021 that are
 not significant, against 2022 as the reference year, which includes the
-first treated quarter (2022Q4). For the software-experienced share the 2021
-coefficient (0.044, standard error 0.031) is of the same order as the later
-ones (0.081 and 0.059). For survival the 2021 coefficient is −0.017 (0.014),
-the same sign as and about half the size of the post-period coefficients
-(−0.033 and −0.034; Table 5, Model 3). For neither outcome is the absence of
-a prior trend established. For financing (−0.011, 0.016) and entry (−0.017,
-0.063) the 2021 coefficient has the opposite sign to the later ones.
+first treated quarter (2022Q4). Such tests cannot establish the absence of a
+prior trend, and the 2021 coefficients point to different risks for
+different outcomes. For survival (−0.017, standard error 0.014, against
+−0.033 and −0.034 after; Table 5, Model 3) and for the software-experienced
+share (0.044, 0.031, against 0.081 and 0.059; Table 4, Model 3) the 2021
+coefficient has the same sign as the later ones: measured from 2021 instead
+of 2022 the post-period differences would be about half as large for
+survival and smaller still for the share, while a continuing trend from
+2021 to 2022 would run against these effects. For financing (−0.011, 0.016,
+against 0.021 and 0.024; Table 7, Model 3) the 2021 coefficient has the
+opposite sign and about half the size, so the yearly estimates rise
+steadily from 2021 to 2024; a continuation of the 2021-to-2022 change would
+be of similar size to the post-period estimates, so a prior trend is not
+excluded for the financing result either. For entry the 2021 coefficient
+(−0.017, 0.063) is small against the later ones (0.169 and 0.219; Table 3,
+Model 2).
 
 Survival here means that a website still receives at least 50 visits a
 month by a traffic estimator. It is not revenue, and a venture that stops
@@ -267,7 +278,9 @@ cost or taught, so it cannot separate the three.
 - Confounding: Major concern. Other generative AI tools spread from the same
   quarter, and the design assumes that they affect exposed and unexposed
   categories alike; the assumption is stated and not tested. Checks on prior
-  trends rest on non-significant coefficients.
+  trends rest on non-significant 2021 coefficients that are about half the
+  size of the post-period ones for survival, the software-experienced share
+  and financing.
 - Measurement validity: Major concern. Exposure comes from a language
   model's scores of up to 15 products per category, and the text read
   reports no human validation of them. The scoring prompt (Appendix Table

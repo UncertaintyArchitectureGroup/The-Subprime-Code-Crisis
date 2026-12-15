@@ -326,10 +326,13 @@ separate them.
   from about −3.5 eight quarters before the launch to 0 at the reference
   quarter, with every interval including zero; the values are read off the
   rendered figure and are approximate. No event study by contribution type
-  is shown for this design. In the temporal-control event studies (Figure
+  is shown for this design; the synthetic difference-in-differences plots
+  by type (Figures A1 and A2) were read for captions only. In the temporal-control event studies (Figure
   5, 95% intervals) the pre-launch point estimates for commits without a
-  new function and for maintenance lie below zero and most of their
-  intervals include zero; the Rust and Haskell event study (Figure B1)
+  new function and for maintenance lie below zero throughout; one interval
+  (three quarters before the launch, commits without a new function)
+  reaches zero at most and by the reviewer's measurement excludes it, while
+  the paper states that parallel trends hold for all contribution types; the Rust and Haskell event study (Figure B1)
   shows no steady rise before the launch. That R contributors lacked
   comparable assistance is stated by the authors without a cited source.
   Three designs with different assumptions give estimates of the same sign,
@@ -346,7 +349,9 @@ separate them.
   Rust and Haskell messages, is not reported. Whether commits by automated
   accounts were removed is not stated.
 - Precision and reported uncertainty: Minor concern. Clustered standard
-  errors and significance marks are reported, without intervals. The
+  errors and significance marks are reported in tables without intervals;
+  the event-study figures show 99% (Figures 4 and B1) and 95% (Figure 5)
+  intervals. The
   difference between contribution types is tested on counts only. Several
   within-Python estimates are significant at 5% or 10%, and one is not
   marked.
