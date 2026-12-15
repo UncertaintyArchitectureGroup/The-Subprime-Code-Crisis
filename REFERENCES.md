@@ -310,6 +310,11 @@ A source appearing here is not automatically peer reviewed, independently valida
 - Yeverechyahu, Mayya & Oestreicher-Singer. [*The Impact of Large Language Models on Open-Source Innovation: Evidence from GitHub Copilot*](https://arxiv.org/abs/2409.08379v4). arXiv v4, 24 May 2026 (v1: 12 September 2024). Working paper; only v4 was read.
 - [Evidence brief](evidence/primary/2024-yeverechyahu-copilot-open-source-innovation.md) records that matched Python packages receive 28% to 40% more commits than R packages after the launch, that commits of both reported types rise and routine commits rise by more in counts, that the proportional shift is shown for Python against R by the function classification and not established for Rust against Haskell, and that use of Copilot, value and reasons for a commit are not measured.
 
+### P-2025-21 — Project starts and their market value after GitHub Copilot's general release
+
+- Ye. [*Task Efficiency and Signaling in the Age of GenAI: Effort Reallocation and Firm Value Effects*](https://shiwei-ye.github.io/files/aivalue.pdf). Working paper dated 3 September 2025, author's site; file downloaded 2026-12-15 (sha256 prefix `bf8b55b422181867`). A linked later version was not opened.
+- [Evidence brief](evidence/primary/2025-ye-genai-effort-reallocation-firm-value.md) records that developers with higher language-based exposure did not start significantly more firm-owned public projects after June 2022 and junior ones started fewer; that projects they started received more stars and, at the 10% level in one specification, a higher stock-reaction value; and that use of AI tools, private work, and the justification, cost and use of projects are not measured.
+
 ## Primary documentary sources
 
 ### D-2022-01 — GitHub: the scope of its Copilot productivity claim
