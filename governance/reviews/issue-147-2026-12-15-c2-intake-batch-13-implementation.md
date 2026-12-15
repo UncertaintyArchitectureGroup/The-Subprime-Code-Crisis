@@ -65,7 +65,8 @@ conference programme listings for 2026; they were not opened.
   derivations were not checked. Internet Appendix B (a second model) was
   not read.
 - Figure 4 (PDF page 42) was rendered and read; values taken from it are
-  approximate. The other figures were read for captions only.
+  approximate. Figure IA1 (PDF page 67) was rendered and read after
+  independent review 1. The other figures were read for captions only.
 - The extracted text contains ligature characters; quotations were checked
   against a copy normalised to compatibility form.
 - Not read: the companion paper that defines the value measure (Emery, Lim
@@ -104,7 +105,9 @@ conference programme listings for 2026; they were not opened.
 - **Prior trend.** Added: the paper says the pre-launch coefficients
   confirm parallel trends for coding activity; in the rendered Figure 4
   several pre-launch quarterly estimates are about 0.05 to 0.07 with
-  intervals above zero. No event study is shown for starts, stars or value.
+  intervals above zero. No event study is shown for project starts or for the
+  stars and value of new projects; Figure IA1 (developer-level stars and
+  issues) was not read before review and is added in correction round 1.
 - **Exposure.** Added: the score is a language model's answer to one
   prompt; the text names ChatGPT and the appendix GPT-4.
 - **Funding.** The register says the visit to the London School of
@@ -184,12 +187,40 @@ rounded to two decimals, so the intervals are approximate.
 
 Every quotation in the brief was checked by script against the extracted
 text in compatibility form; the strings not found are repository phrases
-(the register's routing wording and the placeholder value).
+(the register's routing wording and the placeholder value), the search term
+"aivalue" and the title-page label, which was quoted in lower case and is
+corrected in round 1.
+
+## Correction round 1 — 2026-12-15
+
+[Independent review 1](issue-147-2026-12-15-c2-intake-batch-13-review-1.md)
+(Claude Opus 5.5, head `52b2079`) returned **Corrections required**: two
+material and ten non-material findings; every quotation from the paper and
+every recomputed number matched. Each finding was checked against the
+original before the text was changed; Figure IA1 (PDF page 67) was rendered
+and read for M1, and the author's render of Figure 4 was read again for N1.
+
+| Finding | Action |
+| --- | --- |
+| M1 (Figure IA1 not read; an absence statement wrong; pre-launch movement behind the issues-per-star result omitted) | Accepted. The author's render of Figure IA1 matches the reviewer's description. Bullet, confounding item, reading list and this record replaced with the reviewer's text. |
+| M2 (nonsignificant results described as established nulls in headings, the interpretation, the INT-1 row, the comparison and the registry row) | Accepted; replaced with the reviewer's wording in all seven places. |
+| N1 (Figure 4 described by its adverse features only) | Accepted after re-reading the render. In the interpretation the author writes "three of the four quarters from −5 to −2" instead of the reviewer's "quarters −5 to −2", because quarter −4 is about 0.03 with an interval including zero. Changelog phrase narrowed. |
+| N2 (registry row: level of the value result) | Added. |
+| N3 (pre-event differences in Table 7 reported only where significant) | Added after checking Table 7, panels (a) and (b). |
+| N4 (coding by seniority; any job change; stock-return windows and panel (b)) | Added after checking Tables 3, 8 and 9. |
+| N5 (footnote 26 against Table 6) | Added to the internal inconsistencies. |
+| N6 (exposure score obtained in April 2024; support uses the outcome) | Accepted. The author's wording says "predicts greater coding activity, which is the study's own outcome" instead of "post-launch coding activity", following the sentence in §4.2. |
+| N7 (novelty score defined and not used) | Added; a search of the text for "novel" finds the score only in Table IA1. |
+| N8 (ALT-1 paraphrase) | Replaced with the card's wording. |
+| N9 (title-page label; this record) | Corrected. |
+| N10 (intervals in figures) | Corrected. |
+
+No number in "Derived calculations" changed.
 
 ## What remains
 
-- Independent review of this batch by a different model; the outcome
-  recorded in the brief, the work record and here.
+- Independent review of the corrected text by a different model; the
+  outcome recorded in the brief, the work record and here.
 - The maintainer's decisions on batches 12 and 11, on which this branch is
   stacked.
 - The remaining Intent candidates K48 and K62, which need PDFs from the

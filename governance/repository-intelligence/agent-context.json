@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "933f7ff14b266e27949e583b29c43e073343b9013ff479f8a4b05bef0b24abb3",
+    "digest": "d250872eaf2d76f6fbe625294061f84e6e2984e97f1a801a6af8625f8b688e7f",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -157,7 +157,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "65fa692875501b037082cc5875cb2bf7fc48bcececbd4c469def473748963d53"
+        "sha256": "a6d0935967c2124c81e4f5a19277bf6bfe5cd847dc748eb0f7e0af05c6461e7b"
       },
       {
         "path": "CITATION.cff",
@@ -227,7 +227,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "e6fbffe064201065d037416a161335e39f453c900fc8faa35454bc0daf5bcd1a"
+        "sha256": "6eec2ec692f2e451bca576e7f8e868bf76e29339066ce9b3379de92626916a84"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -462,7 +462,7 @@
       {
         "path": "evidence/primary/2025-ye-genai-effort-reallocation-firm-value.md",
         "identity_mode": "content",
-        "sha256": "f60c5525948ca903b18cdfd0a7b7ea3833727a36a9eb7c9071248e07aae8b14d"
+        "sha256": "c6581d9829a3e9b722303b6e7146eb0caa72c78c2e8fdf2d9d9426ce07c6411d"
       },
       {
         "path": "evidence/primary/2026-agarwal-agent-adoption.md",
@@ -1172,7 +1172,12 @@
       {
         "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-13-implementation.md",
         "identity_mode": "content",
-        "sha256": "a20f7d7d2b3d74cd3935960b86fa5da3bbb3160dfac1b5b6f134974632240627"
+        "sha256": "8310b8d7cb7ccae880a8f04b833783602a95a3a49c8134a8de008dec300186ac"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-13-review-1.md",
+        "identity_mode": "content",
+        "sha256": "5c30fe87d98846ac9b4d96c70a354a6fe29a5edc03abdbb34fcd3ddc1025c147"
       },
       {
         "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-4-implementation.md",
@@ -3433,7 +3438,7 @@
       "evidence_review": "Reviewed brief",
       "integration_audit": "In progress",
       "last_verified": "—",
-      "can_support": "Difference-in-differences among 26,026 developer accounts pushing to public repositories of 1,281 US public firms, January 2021 to December 2023, by a language-based exposure score from a language model (top quartile against the rest), around general availability of GitHub Copilot in June 2022: no significant change in starting new firm-owned public projects (−0.0021, t = −1.42, approximate 95% interval −0.0050 to +0.0008; number of projects −0.0012, t = −0.39), a significant fall for junior developers (−0.0065) and none for senior ones; new projects by high-exposure developers receive more stars (0.4382 in logs, t = 2.21; 1,995 repositories) and a higher stock-reaction value of about 8% (0.0796, t = 1.68; 0.0747, t = 1.64, not significant, with a repository control), larger for junior teams; more coding activity for high-exposure developers (0.0116 and 0.0574), with pre-launch estimates of similar size in the event-study figure for coding quantity; high-exposure developers leave the sample at a higher rate afterwards; use of AI tools is not observed, starts are public repositories only, value is a three-day stock reaction by a method not read here, and justification, cost and use of projects are not measured",
+      "can_support": "Difference-in-differences among 26,026 developer accounts pushing to public repositories of 1,281 US public firms, January 2021 to December 2023, by a language-based exposure score from a language model (top quartile against the rest), around general availability of GitHub Copilot in June 2022: no significant change in starting new firm-owned public projects (−0.0021, t = −1.42, approximate 95% interval −0.0050 to +0.0008; number of projects −0.0012, t = −0.39), a significant fall for junior developers (−0.0065, t = −2.66) and no significant change for senior ones (total 0.0006, t = 0.32); new projects by high-exposure developers receive more stars (0.4382 in logs, t = 2.21; 1,995 repositories) and a higher stock-reaction value of about 8% at the 10% level (0.0796, t = 1.68; 0.0747, t = 1.64, not significant, with a repository control), larger for junior teams; more coding activity for high-exposure developers (0.0116 and 0.0574), with pre-launch estimates of similar size in the event-study figure for coding quantity; high-exposure developers leave the sample at a higher rate afterwards; use of AI tools is not observed, starts are public repositories only, value is a three-day stock reaction by a method not read here, and justification, cost and use of projects are not measured",
       "current_use": "`REFERENCES.md`",
       "brief_path": "evidence/primary/2025-ye-genai-effort-reallocation-firm-value.md"
     },
@@ -5366,6 +5371,13 @@
     {
       "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-13-implementation.md",
       "title": "Issue #147, C2 intake batch 13 — Flow A implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-13-review-1.md",
+      "title": "Issue #147, C2 intake batch 13 — independent review 1",
       "instructions": [
         "AGENTS.md"
       ]

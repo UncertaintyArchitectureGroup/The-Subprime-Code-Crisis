@@ -36,8 +36,8 @@ No journal, working-paper series or peer review is stated.
 
 Version note. The file was downloaded on 2026-12-15 (78 pages, sha256 prefix
 `bf8b55b422181867`); the server reported it as last modified on 13 December
-2026, and its title page carries the September 2025 date. The title page
-links to a "latest version", which was not opened. An address on a personal
+2026, and its title page carries the September 2025 date. The title page carries a link labelled "Link to the Latest Version", which
+was not opened. An address on a personal
 site can change without notice; the hash identifies the reviewed object.
 
 Dependence note. The paper shares no data with a registered source. It uses
@@ -55,8 +55,8 @@ developers with high and lower language-based exposure to generative AI.**
 Read on 2026-12-15: the PDF, converted with `pdftotext` in both modes. Read
 in full: sections 1 and 3 to 6, Tables 1 to 9, Internet Appendix Tables IA1
 to IA7 and the prompt in Internet Appendix A.3. Section 2 and Appendix A
-(the model) were read for their statements only, not checked. Figure 4 was
-rendered and read; the other figures were read for captions only. Internet
+(the model) were read for their statements only, not checked. Figures 4 and IA1 were rendered and read (Figure IA1 after independent
+review 1); the other figures were read for captions only. Internet
 Appendix B (a second model) was not read.
 
 ## Research question, design and population
@@ -96,14 +96,14 @@ and starting new projects, and what follows for firm value (§1).
 
 ## Directly observed findings
 
-- **No significant change in starting new firm-owned projects (null, with
-  point estimates below zero).** Locator: §5.3 and Table 6, columns 1 and 3.
+- **No significant change in starting new firm-owned projects (not
+  significant; point estimates below zero).** Locator: §5.3 and Table 6, columns 1 and 3.
   Quote: "Overall, the introduction of GenAI does not affect either the
   probability of innovation or the number of new projects." The coefficients
   are −0.0021 (t = −1.42) for starting any project in a quarter and −0.0012
   (t = −0.39) for the number started; 194,973 developer-quarters.
 - **Junior developers with high exposure start fewer projects
-  (significant); senior ones show no change.** Locator: §5.3 and Table 6,
+  (significant); for senior ones the total is not significant.** Locator: §5.3 and Table 6,
   column 2. Quote: "If anything, junior developers at firms with high AI
   exposure appear to be 0.6 percentage points less likely to create
   firm-owned new projects post-treatment." The coefficient is −0.0065
@@ -119,9 +119,11 @@ and starting new projects, and what follows for firm value (§1).
 - **New projects started by high-exposure developers receive more stars
   (favourable; 5% level).** Locator: §5.3 and Table 7, panel (a). The
   coefficient on the log of one plus stars is 0.4382 (t = 2.21), and 0.5481
-  (t = 2.18) with repository exposure added; 1,995 repositories. The
-  repository's own language exposure has no significant coefficient (0.0357
-  and −0.0028). The interaction with team seniority is −0.3603 (t = −0.39);
+  (t = 2.18) with repository exposure added; 1,995 repositories. Before the event, projects by high-exposure innovators do not
+  differ significantly in stars (0.0636, t = 0.24). The repository's own
+  language exposure has no significant coefficient (0.0357 and −0.0028). In
+  the seniority column the coefficient for a team with no senior members is
+  0.7181 (t = 1.09), not significant. The interaction with team seniority is −0.3603 (t = −0.39);
   the paper says the effect is driven by junior teams, "though the
   difference is not statistically significant."
 - **Those projects have a higher market-based value (favourable; 10% level
@@ -130,7 +132,8 @@ and starting new projects, and what follows for firm value (§1).
   8% higher." The coefficient on log value is 0.0796 (t = 1.68); with
   repository exposure added it is 0.0747 (t = 1.64), which carries no
   significance mark. Before the event, projects by high-exposure innovators
-  already have a higher value (0.0523, t = 2.06).
+  already have a higher value (0.0523, t = 2.06); with repository exposure
+  added the pre-event difference is 0.0557 (t = 1.40), not significant.
 - **The value result differs by team seniority (significant).** Locator:
   Table 7, panel (b), column 4. For a team with no senior members the
   coefficient is 0.3012 (t = 2.30); the interaction with the share of
@@ -141,34 +144,54 @@ and starting new projects, and what follows for firm value (§1).
   coding event in a month rises by 0.0116 (t = 2.39) and the log of one plus
   quarterly coding events by 0.0574 (t = 2.63). By seniority, junior
   developers show 0.0028 (t = 0.35) and −0.0018 (t = −0.05); the totals for
-  senior developers are 0.0167 (t = 2.71) and 0.0924 (t = 3.35). The paper
+  senior developers are 0.0167 (t = 2.71) and 0.0924 (t = 3.35). The
+  difference between senior and junior developers is significant for
+  quantity (0.0942, t = 2.09) but not for the probability of coding (0.0139,
+  t = 1.39). The paper
   states: "The pre-launch coefficients confirm that the parallel trend
-  assumption is not violated." In the rendered Figure 4, several pre-launch
-  point estimates in the quarterly panel are about 0.05 to 0.07 with 95%
-  intervals above zero, against about 0.07 to 0.10 for the first five
-  quarters after the launch; in the monthly panel the earliest pre-launch
-  estimate is about 0.03 with an interval above zero. These values are read
-  off the figure and are approximate.
+  assumption is not violated." In the rendered Figure 4, three of five pre-launch
+  estimates in the quarterly panel (quarters −5, −3 and −2) are about 0.05
+  to 0.07 with 95% intervals above zero, against about 0.06 to 0.10 for
+  quarters 0 to 4 after the launch (the interval for quarter 4 includes
+  zero) and about 0.19 for the binned quarter 5 and later. In the monthly
+  panel the binned earliest estimate (month −7 and before) is about 0.03
+  with an interval above zero and month −6 about 0.02 with an interval
+  touching zero; months −5 to −2 lie between about −0.01 and +0.01 with
+  intervals including zero, against about 0.01 to 0.05 after the launch.
+  These values are read off the figure and are approximate.
 - **Quality proxies per unit of activity: no significant change in stars
-  per push; fewer issues opened per star.** Locator: §5.2 and Table 4,
-  panel (b). Stars per push: 0.0141 (t = 1.46). Issues opened per star:
-  −0.0287 (t = −2.81). Counts of both stars and issues rise (0.0473 and
-  0.0211).
+  per push; fewer issues opened per star, with a decline that begins before
+  the launch.** Locator: §5.2, Table 4, panel (b), and Figure IA1. Stars per
+  push: 0.0141 (t = 1.46). Issues opened per star: −0.0287 (t = −2.81).
+  Counts of both stars and issues rise (0.0473 and 0.0211; Table 4, panel
+  (a)), and in Figure IA1 their pre-launch estimates are close to zero. For
+  issues opened per star, Figure IA1 shows pre-launch estimates of about
+  +0.01 to +0.02, several with intervals above zero, falling to zero at the
+  reference month and continuing to fall afterwards; for stars per push,
+  pre-launch estimates of about −0.01 rise to zero before the launch. These
+  values are read off the figure and are approximate.
 - **No significant change in the share of work outside usual hours or at
   weekends; more events per hour.** Locator: §5.2 and Table 5. 0.0041
   (t = 1.58), 0.0012 (t = 1.06) and 0.0109 (t = 2.02).
 - **More moves to other employers, mainly by junior developers.** Locator:
-  §5.4 and Table 8, panel (a). Across-firm job changes rise by 0.0064
-  (t = 2.45) per quarter; for junior developers 0.0122 (t = 2.79). In panel
+  §5.4 and Table 8, panel (a). Job changes of any kind, within or across
+  firms, show no significant change (0.0025, t = 0.74). Across-firm job
+  changes rise by 0.0064 (t = 2.45) per quarter; for junior developers
+  0.0122 (t = 2.79). In panel
   (b) the promotion results are at the 10% level or not significant, apart
   from a lower promotion probability for senior project initiators
   (−0.0090, t = −2.04).
-- **Stock returns after the Copilot launch are lower for firms whose
-  repositories are more exposed, and higher where exposure coincides with
-  the paper's "alignment" measure.** Locator: §5.4 and Table 9, panel (a);
+- **Over 10 to 30 trading days after the Copilot launch, abnormal returns
+  are lower for exposed firms without the paper's "alignment" and higher
+  where exposure and alignment coincide (5% or 1% level at 20 days; 10%
+  level for exposure at 10 and 30 days).** Locator: §5.4 and Table 9, panel (a);
   191 information-technology firms. The 20-day cumulative abnormal return
   is −8.9922 (t = −2.98) for exposed firms, −9.0036 (t = −2.28) for aligned
-  firms and +16.3546 (t = 2.50) for their interaction. Quote: "On the day of
+  firms and +16.3546 (t = 2.50) for their interaction; for exposure the 10-day
+  and 30-day figures are −4.9531 (t = −1.94) and −8.5442 (t = −1.94), and
+  the day-0 interaction is −2.6533 (t = −1.67). In panel (b) the 20-day
+  interaction is 21.9545 (t = 2.17) among non-innovative firms (N = 96) and
+  7.8709 (t = 0.94), not significant, among innovative firms (N = 95). Quote: "On the day of
   Copilot’s launch, there is little market reaction".
 
 ## Derived calculations
@@ -207,15 +230,16 @@ before.
 ## Repository interpretation
 
 For the question this cluster asks of it, the paper's first relevant
-result is a null: developers more exposed to AI coding tools did not start
-more firm-owned public projects after Copilot became generally available.
+result is not significant: developers more exposed to AI coding tools did
+not start significantly more firm-owned public projects after Copilot
+became generally available.
 The point estimates are below zero, the interval for the probability runs
 from about half a percentage point lower to about a tenth higher, and the
 baseline rate is not reported. Among junior developers the probability
 falls significantly. This is not evidence that starts were unchanged; it is
 evidence against a large rise in this population on this measure.
 
-Two things qualify the null. First, more high-exposure developers left the
+Two things qualify this result. First, more high-exposure developers left the
 sample after the launch, and more still among those who had started
 projects, so the developers observed afterwards are a selected group; the
 author offers this as a possible reason for the junior result. Second, a
@@ -236,8 +260,10 @@ teams, which the paper does not test or discuss.
 
 The coding-activity result concerns the coding node (cluster C1). The
 paper's claim of no prior trend does not match its own Figure 4 as
-rendered, where pre-launch estimates for the quantity of coding are of
-similar size to the post-launch ones. Routing to C1 is left to the final
+rendered, where pre-launch estimates for the quantity of coding in three of the
+four quarters from −5 to −2 are of similar size to those in the first five
+quarters after the launch; the monthly panel is flat in the four months
+before the launch but not earlier. Routing to C1 is left to the final
 verification of this intake; C1 matrices are not changed in this PR.
 
 Exposure is a score that a language model gave to each programming language
@@ -253,7 +279,7 @@ project models only.
 
 | Card | Direction | Why |
 | --- | --- | --- |
-| INT-1 | Cannot distinguish (indirect; weak) | The card concerns admission of weakly justified initiatives where selection rewards activity, and predicts lower realised value per invested effort. The source's nearest observations are starts of firm-owned public projects by developers, which do not rise (point estimates below zero; significantly lower for junior developers), and stars and a market-based value of new projects, which are higher for projects started by high-exposure developers (value at the 10% level in one of two specifications). On these proxies the direction is against the card's prediction. Justification, the selection practice, effort and realised value are not measured; the sample is public repositories only; exits differ by exposure; and use of AI is not observed. |
+| INT-1 | Cannot distinguish (indirect; weak) | The card concerns admission of weakly justified initiatives where selection rewards activity, and predicts lower realised value per invested effort. The source's nearest observations are starts of firm-owned public projects by developers, which do not rise significantly (point estimates below zero; significantly lower for junior developers), and stars and a market-based value of new projects, which are higher for projects started by high-exposure developers (value at the 10% level in one of two specifications). On these proxies the direction is against the card's prediction. Justification, the selection practice, effort and realised value are not measured; the sample is public repositories only; exits differ by exposure; and use of AI is not observed. |
 | ALT-3 | Cannot distinguish (indirect; weak) | The card says changed work scope, useful experiments or counting differences explain a gap between activity and output. The source finds more coding activity without more project starts, and a shift in which developers start projects. It does not measure output or what any project was for. |
 | ALT-1 | Context | The stars and value results are compatible with successful use of the tools by the developers who start projects. Use is not observed, and value is a short-window stock reaction. |
 | ALT-5 | Context | Effects differ by seniority; high-exposure developers and project initiators leave the sample at higher rates; exposure follows the languages developers already used. |
@@ -262,12 +288,16 @@ project models only.
 **Source hypothesis comparison.** INT-1 predicts that cheaper building
 brings more starts of weakly justified work and less value per unit of
 effort; ALT-3 predicts that the kind of work changes, so that counts
-mislead; ALT-1 predicts that capable use raises value. The source finds no
-rise in starts of firm-owned public projects, an interval that excludes a
+mislead; ALT-1 predicts that useful delivery improves while
+quality, understanding and recovery capability stay adequate at acceptable
+total cost. The source finds no
+significant rise in starts of firm-owned public projects, an interval that excludes a
 rise of more than about a tenth of a percentage point per quarter, and
 higher stars and (weakly) higher market value for projects started by
 high-exposure developers. On its proxies that runs against INT-1's
-admission prediction and with ALT-1. It does not measure justification,
+admission prediction; the stars and value results are compatible with ALT-1
+but do not test it, since capacity, quality of delivered changes and cost
+are not measured. It does not measure justification,
 effort or realised value, the starts it counts are public ones by
 developers who stayed in the sample, and exposure is not use, so it cannot
 separate the accounts.
@@ -291,19 +321,28 @@ separate the accounts.
   used, and the comparison is top quartile against the rest. ChatGPT's
   release falls inside the post period. For coding quantity the rendered
   event study shows pre-launch estimates of similar size to post-launch
-  ones. No event study or prior-trend check is shown for project starts,
-  stars or value; the repository models are repeated cross-sections in
-  which high-exposure innovators' projects already differ in value before
-  the event.
+  ones. No event study or prior-trend check is shown for project starts or
+  for the stars and value of new projects; Figure IA1, for stars and issues
+  attributed to developers' work, shows flat pre-launch estimates for the
+  counts and pre-launch movement in issues opened per star and stars per
+  push; the repository models are repeated cross-sections in
+  which high-exposure innovators' projects already have a higher value
+  before the event in one specification (0.0523, t = 2.06; 0.0557, t = 1.40
+  with repository exposure).
 - Measurement validity: Major concern. The exposure score is a language
-  model's answer to one prompt, with no reported validation. Value is a
+  model's answer to one prompt, obtained from GPT-4 in April 2024 (Internet
+  Appendix A.3), after the sample period; no validation against tool
+  performance or use is reported, and the support the author offers (§4.2, Table
+  IA4) is that a higher share of exposed languages predicts greater coding
+  activity, which is the study's own outcome. Value is a
   three-day stock reaction estimated by a method in another paper by the
   author. A project start requires a public push within two weeks of
   creation. Seniority is the age of the GitHub account, defined as above
   the median in the text and as the fourth quartile in Internet Appendix
   Table IA1.
-- Precision and reported uncertainty: Minor concern. Coefficients carry
-  t-statistics and significance marks, without intervals. The value result
+- Precision and reported uncertainty: Minor concern. Table coefficients carry t-statistics and significance marks without
+  intervals; the event-study figures (Figures 4 and IA1) show 95%
+  intervals. The value result
   is at the 10% level in one specification and unmarked in the other.
 - Conflict of interest: No concern. University author; the acknowledgement
   names a visit to another university and financial support from a
@@ -312,7 +351,9 @@ separate the accounts.
   concern; that question is open for the maintainer across this intake.
 - Transparency of data, method or code: Major concern. No data or code
   availability statement was found. The value method is in an unregistered
-  companion paper; one robustness analysis is described as unreported. The
+  companion paper; one robustness analysis is described as unreported.
+  Table IA1 defines a repository novelty score from GPT-4o that no reported
+  table uses. The
   exposure prompt and the list of selected language scores are printed.
 - Grey literature only: Not applicable.
 - Design class and number of major concerns (strength itself is derived per
@@ -343,7 +384,10 @@ tables and "in the fourth quartile" in Table IA1; the exposure scores come
 from "ChatGPT’s suggestions" in §4.2 and from GPT-4 in Table IA1 and the
 appendix heading; the text sometimes describes exposure as a property of
 firms ("developers at firms with high AI exposure") where the models use a
-developer-level score.
+developer-level score; footnote 26 says junior developers "reallocate effort
+toward new projects launched after GenAI’s introduction", while Table 6,
+column 2 shows junior high-exposure developers less likely to start
+firm-owned projects (−0.0065, t = −2.66).
 
 The population is developers at US public firms who work in public
 repositories. Funding: the author thanks the London
