@@ -30,3 +30,19 @@ The author also softened the steward's "do not stack PRs" line to guidance, sinc
 - Outcome: **Confirmed**
 
 Findings 1–9 fixed; no new gate, threshold or required artifact found. Two non-material observations were applied afterwards as wording only, not reviewed again: N1, pre-mortem "top 3-5" became "the few causes that bind to this card (guidance)"; N2, the scout and falsifier refer to "any pre-registration notes" instead of a pre-registration record.
+
+## Addition: harness overview page (2026-12-15)
+
+- Maintainer request (2026-12-15): describe how the agents work, with Markdown diagrams covering the agents, skills per agent (including suitable open-source skills), the workflow and the orchestration.
+- Change reviewed: `50468ba..a3a8ce7`, which adds `.claude/README.md`, links to it, a CHANGELOG bullet and a test.
+- Independent reviewer: Claude Sonnet 5.5 (`claude-sonnet-5-5`), new clean subagent session.
+- Outcome: **Corrections required**. There were 6 material findings:
+  - derived verdicts from #184 were presented as current;
+  - the record-only merge rule was misstated;
+  - a license rule was invented;
+  - the adoption steps were presented as the existing procedure;
+  - the "Never" column did not match the role files;
+  - a `par` block was missing its `and`.
+  
+  There were also 6 non-material findings. All are fixed in `31ed050`.
+- Repeat review (new clean session, `a3a8ce7..31ed050`): **Confirmed**. One optional note: the red-team cell holds an output requirement, not a prohibition. It is accepted as is.
