@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-14 — #181: agent roles, role-scoped reading and record-only merges
+
+- `AGENTS.md` gains *Agent roles and harness* under the start-of-work gate: roles in `.claude/agents/`, skills in `.claude/skills/`, the hypothesis pipeline in `research/workflow.yaml` and models per role in `research/models.yaml`, all subordinate to `AGENTS.md`. A session in a role reads the files its scope touches instead of every step 4 file, always including the registry and evidence index when a source is in scope; a role file may add reading but not remove it; a session without a role, or with an uncertain scope, reads step 4 in full. Review, strength-rating and red-team roles run on a model that did not author the work.
+- *PR and implementation rules* gain record-only merges: a PR limited to review records, its work record, `CHANGELOG.md`, `governance/memory.md` and regenerated RI may be merged by GitHub auto-merge once `Repository Gate` and `Main health` pass and its work record says `independent_review = "Confirmed"`; any other path makes a PR not record-only.
+- The changed-path classifier covers `CLAUDE.md`, `.claude/**`, `research/workflow.yaml` and `research/models.yaml` as governance and `research/hypotheses/**` as report, so the harness and the per-hypothesis cards can be added in later PRs. The start-of-work declaration names the role.
+- Maintainer decision 2026-12-14 on #181. No method, source state, verdict or report text changed; the harness files and the E1–E8 method follow in later PRs.
+
 ## 2026-12-14 — #181 phase 2: derived verdicts and stricter triangulation (E1–E5, E8)
 
 - Maintainer decision of 2026-12-14 on #181 (questions 1–4 approved). `governance/hypothesis-evaluation.md` gains *Derived verdicts*: a matrix whose assessment line carries `derived: yes` has its verdict computed from its rows and certainty (E1) instead of chosen. `Triangulated` needs at least two source families with `Supports` rows at `Moderate` strength or above, from different study designs, with no material row against, at certainty `Moderate` or above (E2). A matrix may claim `Supported` or `Triangulated` only after a recorded disconfirmation search of at least six queries (E4); the pre-registration record and any post hoc change are named on the card (E5); strong verbs such as "shows" or "proves" are not used for a hypothesis below `High` certainty (E8). A different verdict needs a named override with reason and decision.
