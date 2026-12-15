@@ -3,7 +3,7 @@ source_ids = ["P-2026-28"]
 evidence_review = "Reviewed brief"
 integration_audit = "In progress"
 last_verified = "—"
-independent_review = "Corrections required"
+independent_review = "Confirmed"
 current_use = ["REFERENCES.md"]
 +++
 
@@ -17,8 +17,8 @@ Registered and briefed under Flow A in [#147](https://github.com/UncertaintyArch
 Evidence review is **Reviewed brief**. Integration audit is **In progress**:
 this PR does not propose `Verified`; final verification is left to a separate
 PR at the end of the C2 intake. The front-matter value
-`independent_review = "Corrections required"` is the pre-review placeholder
-used in this intake; it is replaced by the outcome of the independent review.
+`independent_review = "Confirmed"` records the outcome of the
+[independent review](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-9-review-1.md).
 See the
 [batch 9 implementation record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-9-implementation.md).
 
@@ -39,9 +39,13 @@ The proceedings version was not searched for or read.
 
 Dependence note. The paper says it follows the mining design of He et al.
 (registered here as P-2025-12) "one abstraction level higher", and cites
-Agarwal et al. (P-2026-02). The authors, the repositories (Java projects
-chosen for this study) and the outcome (Arcan architectural smells) are
-different from both; the two earlier papers are cited, not re-used.
+Agarwal et al. (P-2026-02). The authors and the outcome (Arcan architectural
+smells) differ from both. The repository sample was drawn for this study
+(Java only, with its own detection patterns); the paper does not report
+whether any repositories overlap with the earlier samples. The two earlier
+papers are cited; their data are not re-used. The paper also cites the Stack
+Overflow 2024 survey (P-2024-01) for background ("AI tools are now used by
+63.2% of professional developers", §2.1).
 
 **P-2026-28; primary empirical research; staggered difference-in-differences
 with matched controls on a repository-month panel.** Reviewed object: arXiv
@@ -178,18 +182,24 @@ bundle".
 
 ## Repository interpretation
 
-In established open-source Java projects, the six months after a repository
-first shows signs of agentic tool use brought faster growth in code and in
-packages than in matched repositories, and no detectable change in the
-number of architectural smells or in three coupling metrics. Smells per line
+In established open-source Java projects, in the six months after a
+repository first showed signs of agentic tool use, code and package count
+grew faster than in matched repositories (a difference-in-differences
+estimate under the assumptions the authors state in §6), with no detectable
+change in the number of architectural smells or in three coupling metrics. Smells per line
 therefore fell. The authors read the fall as arithmetic, not improvement,
 and this brief follows them.
 
 For this repository the result of interest is the count, not the density.
 It is a null with an interval from about 8% fewer to about 11% more smells,
-so it does not show that smells stay level; it shows that an increase of the
-size this paper cites from He et al. for code-level warnings (+30%) is unlikely for
-architectural smells over this window. One smell type (unstable dependency)
+so it does not show that smells stay level. An increase of +30%, the size
+this paper cites from He et al. for a different measure (code-level
+static-analysis warnings, §2.3) in a different sample, lies well outside the
+interval; that figure is a reference size, not a like-for-like comparison.
+The closer yardstick is this paper's own code growth (+12.8%), and whether
+smells kept pace with code is what the density estimate tests (−6.7%), which
+under worst-case attrition cannot be distinguished from zero (§6). One smell
+type (unstable dependency)
 rose in count by 5.8% before correction for four tests and not after it.
 
 Three limits bear on how far the null reaches. Repositories were lost
@@ -211,7 +221,7 @@ violations". Later change effort is not observed at all.
 | --- | --- | --- |
 | DES-1 | Cannot distinguish (indirect; weak) | The card's chain runs from faster local implementation through expanded coupling or dependencies to higher later change effort, and asks for output and structural exposure to be measured separately from effort. The source measures the first two: output grows (+12.8% lines, +9.7% packages) and structural exposure, as Arcan smell counts and coupling metrics, shows no significant change (smell count +1.1%, interval −8.1% to +11.2%). That is against a large early structural effect, not evidence of none; later effort, assessment and ownership are not measured; the window is six months; and the losses in analysis were concentrated among the largest projects. The register's "May weaken DES-1 at the architectural-smell level" is not adopted as a direction. The card itself says "Static complexity alone measures neither human load nor money-valued debt". |
 | ALT-1 | Cannot distinguish (indirect; weak) | Adequate existing capability would predict growth without structural decay. The counts are compatible with that and, given the interval and the limits above, do not establish it. |
-| ALT-3 | Context | The card's "purposeful added functionality" is one reading of faster code growth without more smells; what the added code does is not examined. |
+| ALT-3 | Context | Broader work or added functionality (ALT-3; DES-1 also lists "purposeful added functionality" among its alternatives) is one reading of faster code growth without more smells; what the added code does is not examined. |
 | ALT-5 | Context | Adopters are a purposive subset of mature Java projects; the authors name a possible "modernization bundle" and survivorship; effects may differ in new projects, which the authors propose to study. |
 | DEBT-1 | Context | Smell counts are static structure. No persistence beyond six months, cost or effort is measured. |
 
@@ -233,8 +243,9 @@ deciding between the two.
   difference-in-differences with matched controls, repository and month
   fixed effects, an event study and a placebo test.
 - Selection: Major concern. 29 of 180 matched repositories were lost, more
-  from the treatment group (16 against 13) and concentrated among the
-  largest projects; the authors call
+  from the treatment group (16 against 13); the 24 lost in the Arcan
+  analysis (16 treatment, 8 control) were "concentrated among the largest
+  projects"; the authors call
   this "the most serious concern" and under worst-case bounds the density
   effect is not distinguishable from zero. Treated repositories are those
   that left visible markers.
@@ -253,7 +264,10 @@ deciding between the two.
   the coupling metrics.
 - Conflict of interest: No concern. University authors who, as far as the
   paper shows, sell nothing the result promotes; the paper has no funding or
-  conflict statement.
+  conflict statement. Under the strict reading of the rubric this unstated
+  item would be a second major concern, which would make the derived
+  strength Weak even with direct fit; the reading is open for the
+  maintainer.
 - Transparency of data, method or code: Minor concern. A replication package
   with the monthly panel is archived on Zenodo; it was not opened in this
   review. The paper says two robustness checks were "Pre-registered" and
@@ -306,4 +320,7 @@ Arcan was used. No funding statement.
 - Primary agent: #147 batch 9 implementer (Claude Fable 5.2, this session).
 - Proposed independent reviewer: a different model (Claude Opus 5.5) in a clean
   session without the author's notes, opening the originals.
-- Outcome: pending; recorded here and in the front matter after the review.
+- Review 1 (Claude Opus 5.5, head `66a80ce`): **Confirmed**;
+  [record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-9-review-1.md).
+  Its non-material observations were applied afterwards without a further
+  review.

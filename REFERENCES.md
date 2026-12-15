@@ -288,7 +288,7 @@ A source appearing here is not automatically peer reviewed, independently valida
 ### P-2026-29 — Pilot of boundary contracts for a coding agent
 
 - Eun, Chung, Park, Lee, Hong & Jung. [*Toward Bounding Coding-Agent Autonomy in Software Maintenance: A Pilot Study of Boundary Contracts*](https://arxiv.org/abs/2611.01265v1). arXiv v1, submitted 31 October 2026.
-- [Evidence brief](evidence/primary/2026-eun-boundary-contracts-pilot.md) records that the pilot is by the method's authors on tasks and review records of their own, with one run per task and no statistical test, that the authors do not claim general effectiveness, and that later burden and the cost of the remedy are not measured.
+- [Evidence brief](evidence/primary/2026-eun-boundary-contracts-pilot.md) records that the pilot is by the method's authors on tasks they constructed and review records prepared within the study, with one run per task and no statistical test, that the authors do not claim general effectiveness, and that later burden and the cost of the remedy are not measured.
 
 ## Primary documentary sources
 

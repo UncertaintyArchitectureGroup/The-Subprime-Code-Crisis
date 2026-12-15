@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "41b48f4fa5bd90501a9ce672dad31ddd773322038efa0e7406d6afeeadf6ef25",
+    "digest": "75ea1fab6222f21bcc6c389461949a71a4d233ea6e83393fa02e34c045cad320",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -157,7 +157,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "0117cd395fa21ba1fa26437aac3d1d87a22c96cc2bab5438c2b79bedcdd8b6e7"
+        "sha256": "6e5ef04c8d5ff360913efaa6f7cdeca7bf88d70077049ec6db6dd20c3c50126c"
       },
       {
         "path": "CITATION.cff",
@@ -197,7 +197,7 @@
       {
         "path": "REFERENCES.md",
         "identity_mode": "content",
-        "sha256": "54e4c0140ab59a2f16171694dd77507f38c8952e67ca891e93e4cf85a2ec17cd"
+        "sha256": "f4e2ab581faf8eef381df58d5a8c2e016fa4a4c4f7e730265d07ee62df352480"
       },
       {
         "path": "SCOPE.md",
@@ -227,7 +227,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "24cb4b7e1336845e0c15f1eb97b5bd174e82738e6455e2167f5a82ec7c75f03b"
+        "sha256": "d3ca2e8f956513ae467bc7a81d875f9ef8ce9fb3202e67a49b3f1cb45cdda87c"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -502,7 +502,7 @@
       {
         "path": "evidence/primary/2026-eun-boundary-contracts-pilot.md",
         "identity_mode": "content",
-        "sha256": "5c953043eda3d0f389e8e59d3da44f1770f3304d827ee7d976838315c3fb7c1d"
+        "sha256": "d3345c17b5c4174b27632f61aaf3a39b230aa901a1773a90ec8bba95d61e4777"
       },
       {
         "path": "evidence/primary/2026-gardella-pair-programming-retention.md",
@@ -532,7 +532,7 @@
       {
         "path": "evidence/primary/2026-larsen-architectural-smells-agentic-adoption.md",
         "identity_mode": "content",
-        "sha256": "79d8e4f51836afcc89ad34057d50689c6dc7b07fce1bba615904af68df281405"
+        "sha256": "a3bec4380f42252da85525ace6c8aaef6c6bc5bb93455a162fbbc9cd411d7636"
       },
       {
         "path": "evidence/primary/2026-linux-foundation-oss-genai-survey.md",
@@ -592,7 +592,7 @@
       {
         "path": "evidence/primary/README.md",
         "identity_mode": "content",
-        "sha256": "56f06e75a9970647d76d4495ada4b55dd64285d8dd8066ff9df31957666af221"
+        "sha256": "38d6184949fb812736c1fd1e8d6dff2a2380d9db6d259bf3e5c135d3b5886747"
       },
       {
         "path": "evidence/secondary/2023-boeckeler-genai-delivery.md",
@@ -1152,7 +1152,12 @@
       {
         "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-9-implementation.md",
         "identity_mode": "content",
-        "sha256": "012a7739e0e26ccabe6cb12ae6a18cb96a021f736b5f157af2ff6807f27a3192"
+        "sha256": "e8167df8db174840c5ed7fa58507645f58e5c2aeae0fa31fb05451396efd1d56"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-9-review-1.md",
+        "identity_mode": "content",
+        "sha256": "f65d0d0d617a4d6506a9c369387b785890d4e1e14b1f6af00930885211fbbe3d"
       },
       {
         "path": "governance/reviews/issue-153-2026-11-29-batch-b-implementation.md",
@@ -1937,7 +1942,7 @@
       {
         "path": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-9.toml",
         "identity_mode": "content",
-        "sha256": "5a5106b176daad58d72c5a85a1d04c6e868e5563037a490049d7514377324753"
+        "sha256": "f9f13cfb69601605abb39edda09a39765713521d5c1f009c740b24cad1762f4d"
       },
       {
         "path": "governance/work-records/README.md",
@@ -3227,7 +3232,7 @@
       "evidence_review": "Reviewed brief",
       "integration_audit": "In progress",
       "last_verified": "—",
-      "can_support": "Staggered difference-in-differences on 151 open-source Java repositories (74 with markers of agentic tool adoption, 77 matched controls), six months before and after adoption: architectural smell counts show no significant change (+1.1%, 95% interval about −8.1% to +11.2%; a null, not equivalence) while lines of code grow (+12.8%, +4.2% to +22.0%) and package count grows (+9.7%), so smells per thousand lines fall (−6.7%), which the authors call a denominator effect and not an improvement; one smell type rises in count (+5.8%) before multiplicity correction and not after; coupling metrics show no significant change; 29 of 180 matched repositories were lost, concentrated among the largest, and under worst-case attrition bounds the density effect is not distinguishable from zero; treatment is a repository-level marker, not the share of agent-written code; later effort, ownership and design intent are not measured",
+      "can_support": "Staggered difference-in-differences on 151 open-source Java repositories (74 with markers of agentic tool adoption, 77 matched controls), six months before and after adoption: architectural smell counts show no significant change (+1.1%, 95% interval about −8.1% to +11.2%; a null, not equivalence) while lines of code grow (+12.8%, +4.2% to +22.0%) and package count grows (+9.7%), so smells per thousand lines fall (−6.7%), which the authors call a denominator effect and not an improvement; one smell type rises in count (+5.8%) before multiplicity correction and not after; coupling metrics show no significant change; 29 of 180 matched repositories were lost (16 treatment, 13 control), the 24 lost in the Arcan analysis concentrated among the largest projects, and under worst-case attrition bounds the density effect is not distinguishable from zero; treatment is a repository-level marker, not the share of agent-written code; later effort, ownership and design intent are not measured",
       "current_use": "`REFERENCES.md`",
       "brief_path": "evidence/primary/2026-larsen-architectural-smells-agentic-adoption.md"
     },
@@ -3238,7 +3243,7 @@
       "evidence_review": "Reviewed brief",
       "integration_audit": "In progress",
       "last_verified": "—",
-      "can_support": "Pilot by the method's authors (all at one professional services firm) on 40 maintenance tasks they built in one unnamed enterprise repository: the same Codex-based agent, given a prepared file that marks artifacts as editable, inspect-only, required or protected, selects the expected edit scope more often (macro F1 0.440 to 0.682) and produces more patches that pass the authors' strict review (9 to 18 of 40), with 22 of 40 still failing; one run per task, no statistical test, coding by LLM-assisted review with one manual check, patches not executed; the authors say the effect of role information is not separated from better file localization and that the pilot does not establish general effectiveness; later burden, human effort and the cost of preparing boundaries are not measured; no data are available",
+      "can_support": "Pilot by the method's authors (all at one professional services firm) on 40 maintenance tasks they built in one unnamed enterprise repository: the same Codex-based agent, given a prepared file that marks artifacts as editable, inspect-only, required or protected, selects the expected edit scope more closely (macro F1 0.440 to 0.682) and produces more patches that pass the study's strict review (9 to 18 of 40), with 22 of 40 still failing; one run per task, no statistical test, coding by LLM-assisted review with one manual check, patches not assessed by running the test suite; the authors say the effect of role information is not separated from better file localization and that the pilot does not establish general effectiveness; later burden, human effort and the cost of preparing boundaries are not measured; no data are available",
       "current_use": "`REFERENCES.md`",
       "brief_path": "evidence/primary/2026-eun-boundary-contracts-pilot.md"
     },
@@ -5143,6 +5148,13 @@
     {
       "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-9-implementation.md",
       "title": "Issue #147, C2 intake batch 9 — Flow A implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-9-review-1.md",
+      "title": "Issue #147, C2 intake batch 9: independent review 1",
       "instructions": [
         "AGENTS.md"
       ]

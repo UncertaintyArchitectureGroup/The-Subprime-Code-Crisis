@@ -158,3 +158,28 @@ K64: 9/40 = 22.5%; 18/40 = 45.0%; 11/40 = 27.5%; 26/40 = 65.0%;
 Every quotation in the two briefs was checked by script against the extracted
 texts; the strings not found are repository phrases (register wording, the
 placeholder value and phrases of the hypothesis cards).
+
+## Review 1 — 2026-12-15
+
+[Independent review 1](issue-147-2026-12-15-c2-intake-batch-9-review-1.md)
+(Claude Opus 5.5, head `66a80ce`) returned **Confirmed** with ten
+non-material findings (N1 to N10). They were applied afterwards, each checked
+against the original, and have not been reviewed again.
+
+| Finding | Action |
+| --- | --- |
+| N1 (K40: the +30% yardstick is not like-for-like) | Sentence replaced with the reviewer's wording: a reference size for a different measure and sample; the paper's own code growth is the closer yardstick. |
+| N2 (K40: "largest projects" applies to the 24 lost in analysis) | Selection item and registry row reworded. |
+| N3 (K40: phrase attributed to the wrong card) | ALT-3 row reworded; the phrase is DES-1's. |
+| N4 (K40: repository overlap not established) | Dependence note reworded; the citation of P-2024-01 added. |
+| N5 (K40: causal verb) | Repository interpretation names the estimate and its assumptions. |
+| N6 (K40: conflict-of-interest reading changes derived strength) | Note added to the item; the question stays open for the maintainer. |
+| N7 (K64: who prepared gold records and coding is not stated) | "the authors'" replaced by "the study's" or "prepared within the study" in the brief, registry row, index line, bibliography entry and changelog. |
+| N8 (K64: contracts and gold targets share a source of knowledge) | Sentence added to the Measurement item. |
+| N9 (K64: "not executed" goes beyond §7) | Reworded in the brief and registry row: not assessed by running the test suite. |
+| N10 (K64: "operational boundary"; "more closely") | Reworded in the brief and registry row. |
+
+Decision 8 above and the remark in decision 7 are unchanged. N6 adds one
+fact to the open maintainer question: for P-2026-28 the reading of an
+unstated conflict-of-interest item decides between `Moderate` and `Weak`
+derived strength when fit is direct.

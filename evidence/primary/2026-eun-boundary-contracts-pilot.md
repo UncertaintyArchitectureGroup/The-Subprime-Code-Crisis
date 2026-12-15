@@ -3,7 +3,7 @@ source_ids = ["P-2026-29"]
 evidence_review = "Reviewed brief"
 integration_audit = "In progress"
 last_verified = "—"
-independent_review = "Corrections required"
+independent_review = "Confirmed"
 current_use = ["REFERENCES.md"]
 +++
 
@@ -17,8 +17,8 @@ Registered and briefed under Flow A in [#147](https://github.com/UncertaintyArch
 Evidence review is **Reviewed brief**. Integration audit is **In progress**:
 this PR does not propose `Verified`; final verification is left to a separate
 PR at the end of the C2 intake. The front-matter value
-`independent_review = "Corrections required"` is the pre-review placeholder
-used in this intake; it is replaced by the outcome of the independent review.
+`independent_review = "Confirmed"` records the outcome of the
+[independent review](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-9-review-1.md).
 See the
 [batch 9 implementation record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-9-implementation.md).
 
@@ -151,20 +151,23 @@ need generalises.
 
 A coding agent given, for each task, a prepared statement of which files it
 may edit, must edit and must leave alone produced patches that matched the
-expected edit scope more often and passed the authors' strict review twice
+expected edit scope more closely and passed the study's strict review twice
 as often (18 against 9 of 40) as the same agent without it. More than half of
 the patches made with the contract still failed that review.
 
 This is a small pilot by the people who built the method, on one unnamed
-repository, with tasks, gold records and patch coding of their own, one run
-per task and no statistical test. The difference may partly be the extra
+repository, with tasks they constructed, and gold records and patch coding
+prepared within the study by people the paper does not name, one run per
+task and no statistical test. The difference may partly be the extra
 information about where to look, which the authors say they cannot separate.
-Nothing was executed, so "acceptable" is a reviewer's judgment of a patch
-against a checklist.
+The patches were assessed against predefined evaluation records, not by
+running the repository's test suite (§7), so "acceptable" is a judgment of a
+patch against a checklist.
 
 For this repository the paper's use is narrow. It specifies one concrete
-form of an architectural boundary for agents and shows that, in one setting,
-supplying it changed what the agent edited. It does not measure what the
+form of what the authors call an operational boundary for agents, and
+reports that, in one setting and with one run per task, supplying it changed
+what the agent edited. It does not measure what the
 design hypotheses are about: later burden on people. It also leaves out the
 cost side that DES-2 asks for: someone has to prepare and maintain the
 knowledge base from which contracts are generated, and the paper does not
@@ -179,7 +182,7 @@ repository, with no human comparison.
 
 | Card | Direction | Why |
 | --- | --- | --- |
-| DES-2 | Cannot distinguish (indirect; weak) | The card says suitable boundaries and architectural checks reduce later burden without erasing useful gains, and asks to "Specify the actual intervention and compare equivalent capabilities". The intervention is specified and compared on the same tasks, and immediate patch review improves (9 to 18 of 40). Later burden is not measured, the total cost of the remedy is not reported, the assessment is the authors' own and untested, and 22 of 40 patches still fail. The register's "May support DES-2" is not adopted as a direction. |
+| DES-2 | Cannot distinguish (indirect; weak) | The card says suitable boundaries and architectural checks reduce later burden without erasing useful gains, and asks to "Specify the actual intervention and compare equivalent capabilities". The intervention is specified and compared on the same tasks, and immediate patch review improves (9 to 18 of 40). Later burden is not measured, the total cost of the remedy is not reported, the assessment was prepared within the study and is untested, and 22 of 40 patches still fail. The register's "May support DES-2" is not adopted as a direction. |
 | DES-1 | Context | The baseline shows an agent editing outside the expected scope (56 extra edits) and missing expected edits (62) in one repository. Coupling, assessment, ownership and later effort are not measured, and there is no human comparator. |
 | ALT-1 | Context | The card concerns whether existing capability handles extra accepted work. Here no person reviews or accepts the patches within the study, so the capability the card names is not observed. |
 | ALT-5 | Context | One repository, one agent configuration, tasks built by the authors; the authors say results may depend on repository structure and agent capability. |
@@ -205,10 +208,16 @@ candidate remedy and a first signal.
 - Confounding: Minor concern. Task, repository, agent and procedure are held
   constant; the contract brings both role information and candidate
   locations, which the authors acknowledge they do not separate.
-- Measurement validity: Major concern. Gold records and patch coding are the
-  authors' own; coding is LLM-assisted with one manual check; "the pilot does
-  not include independent double coding or an inter-rater agreement
-  analysis"; blinding is not stated; patches were not executed.
+- Measurement validity: Major concern. Gold records and patch coding were
+  prepared within the study, and the paper does not say by whom; coding is
+  LLM-assisted with one manual check; "the pilot does not include
+  independent double coding or an inter-rater agreement analysis"; blinding
+  is not stated; patches were not assessed by running the test suite. The
+  knowledge base from which contracts are generated and the gold records
+  that define the expected edit targets were both prepared within the study;
+  the paper states they were prepared separately (§3.2) but not by whom, so
+  part of the edit-selection gain may reflect repository conventions encoded
+  in both.
 - Precision and reported uncertainty: Major concern. No interval or test;
   one run per task and condition.
 - Conflict of interest: Major concern. All authors work at a professional
@@ -267,4 +276,7 @@ funding or conflict statement.
 - Primary agent: #147 batch 9 implementer (Claude Fable 5.2, this session).
 - Proposed independent reviewer: a different model (Claude Opus 5.5) in a clean
   session without the author's notes, opening the originals.
-- Outcome: pending; recorded here and in the front matter after the review.
+- Review 1 (Claude Opus 5.5, head `66a80ce`): **Confirmed**;
+  [record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-9-review-1.md).
+  Its non-material observations were applied afterwards without a further
+  review.
