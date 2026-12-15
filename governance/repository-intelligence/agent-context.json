@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "c0dc526aa6471ec0df505fa2b41a1ad3c1ded1947a8957c38690d1f3b831632e",
+    "digest": "3324bbe6130058a797e72a445ce19085e917a073ade07724357c76fd981319e0",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -402,7 +402,7 @@
       {
         "path": "evidence/primary/2026-hill-specification-artifacts-defects.md",
         "identity_mode": "content",
-        "sha256": "a69f470b88ad46b0c111045652e8baf1b1c5ff0d2e27e21a56bab2288f7dbe66"
+        "sha256": "5139e4ce5b15c44facce1b33dd2d810b7876ae417812731cd602eadf8c4f58c5"
       },
       {
         "path": "evidence/primary/2026-kaufman-llm-assertion-judgment.md",
@@ -927,12 +927,17 @@
       {
         "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-4-implementation.md",
         "identity_mode": "content",
-        "sha256": "fcbf45159afcfce1ef203c76d24f5b169d459c639c844cf2407e62a99df932ea"
+        "sha256": "85ac30995ccc9369eba25c617a74f4ff1a28c037324321e9126787f57323b670"
       },
       {
         "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-4-review-1.md",
         "identity_mode": "content",
         "sha256": "ee14f001770eddfc3ec7bbddacdb261e8b9ee0fb49a13f654509a47c5a0af571"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-4-review-2.md",
+        "identity_mode": "content",
+        "sha256": "b7a7990f4dd4d380780a321887f48da08f943f210f40e6cdc4d45892aa459362"
       },
       {
         "path": "governance/reviews/issue-153-2026-11-29-batch-b-implementation.md",
@@ -1662,7 +1667,7 @@
       {
         "path": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-4.toml",
         "identity_mode": "content",
-        "sha256": "33657714c1c500decf59f8325bfcba521cac43a863e040e3273cd2636dd3bcb9"
+        "sha256": "c44ddbcfb17435429baa12a314863284ad687a61f0364873521740ef446a2a54"
       },
       {
         "path": "governance/work-records/README.md",
@@ -4425,6 +4430,13 @@
     {
       "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-4-review-1.md",
       "title": "Issue #147, C2 intake batch 4 — independent review 1",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-4-review-2.md",
+      "title": "Issue #147, C2 intake batch 4 — independent review 2 (repeat)",
       "instructions": [
         "AGENTS.md"
       ]

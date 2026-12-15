@@ -19,7 +19,10 @@ this PR does not propose `Verified`; final verification is left to a separate
 PR at the end of the C2 intake. The front-matter value
 `independent_review = "Corrections required"` records the outcome of
 [independent review 1](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-4-review-1.md);
-its findings are applied in this text and await a repeat review. See the
+the repeat review (review 2) also returned `Corrections required`, with one
+material finding on one phrase. Both sets of findings are applied in this
+text; the corrections after review 2 have not been reviewed, and under the
+round limit the next step is the maintainer's decision. See the
 [batch 4 implementation record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-4-implementation.md).
 
 Each finding below carries a locator and a verbatim quote, as the method
@@ -130,7 +133,9 @@ pull requests (H5).
   Locator: §5.6.10: in January to March 2026, rework +0.016 (p = 0.001).
 - **Other outcomes and levels (no detected association).** Locator: §5.6.5.
   Quote: "specification rate has no relationship with either defect rate
-  (Spearman ρ = −0.11, p = 0.27) or rework rate (ρ = −0.05, p = 0.64)".
+  (Spearman ρ = −0.11, p = 0.27) or rework rate (ρ = −0.05, p = 0.64)"
+  (98 repositories; the wording is the author's, and a nonsignificant
+  correlation is not evidence of no relationship).
   Escaped defects are directionally adverse and not significant (§5.6.2).
 - **Hardest tasks (adverse association).** Locator: §5.6.11. Quote: "In the
   top quintile, specifications are associated with substantially more defects
@@ -167,10 +172,13 @@ should not be read as a measurement of SDD tool adoption". Locator: §8. Quote:
 
 The largest observational test located so far of whether an upfront
 specification artifact goes with fewer defects or less rework. It detects no
-protective association that survives correction: its only protective
-estimate, less rework in the 3,562 pull requests of repositories with no
+protective association that survives correction: its only nominally
+significant protective estimate, less rework in the 3,562 pull requests of repositories with no
 detected AI use (−3.3 points, nominal p = 0.014; Table 6), is one of six
-subgroup tests and fails the corrected threshold. Its size-controlled
+subgroup tests and fails the corrected threshold. Other estimates point in
+the protective direction without reaching significance, among them the
+matched defect estimate (−0.6 points), the high-quality tiers for defects and
+the size-only quality coefficient. Its size-controlled
 within-author intervals lie wholly on the adverse side, which the author
 attributes to developers specifying their hardest work; with just-in-time
 controls the defect estimate loses significance (+0.006, p = 0.229) while
@@ -181,8 +189,8 @@ issue or ticket reference; it is not the remedy REQ-2 describes
 spec-driven tooling. Second, the matched estimates, which the author treats
 as primary, are reported with p-values and no intervals. They show no
 detected difference; the approximate intervals derived above leave room for a
-defect reduction of about one point on a base of about 15%, and for rework
-they leave little room for a reduction. The title's "Do Not Reduce Defects" is stronger than the body, which says a
+defect reduction of up to about 1.4 points on a base of about 15%, and for
+rework they leave room for a reduction of no more than about 0.2 points. The title's "Do Not Reduce Defects" is stronger than the body, which says a
 small protective effect cannot be excluded. Third, both outcomes are noisy
 proxies (SZZ attribution; corrective titles on overlapping files), AI use is
 detected with 24.2% recall, the sample was extended while no effect was
@@ -194,9 +202,9 @@ no detected difference.
 
 | Card | Direction | Why |
 | --- | --- | --- |
-| REQ-2 | Cannot distinguish (indirect; weak) | The treatment is a reference to an issue or ticket in 97.5% of cases, not independently grounded examples or oracles, and total effort is not measured. Within that weaker form, the rework estimates (size-controlled within-author interval +0.5 to +1.9 points; matched +0.5 points, p = 0.146) weigh against a meaningful rework reduction, subject to confounding by indication. For defects the primary matched estimate (−0.6 points, p = 0.133) points in the claimed direction, is not significant, and does not exclude a reduction of about one point. The register's "may weaken REQ-2" is not adopted, because the intervention is not the card's remedy. |
+| REQ-2 | Cannot distinguish (indirect; weak) | The treatment is a reference to an issue or ticket in 97.5% of cases, not independently grounded examples or oracles, and total effort is not measured. Within that weaker form, the rework estimates (size-controlled within-author interval +0.5 to +1.9 points; matched +0.5 points, the brief's approximate interval −0.2 to +1.2) weigh against a rework reduction larger than about 0.2 points, subject to confounding by indication and apart from one nominal subgroup estimate (−3.3 points where no AI use is detected). For defects the primary matched estimate (−0.6 points, p = 0.133) points in the claimed direction, is not significant, and does not exclude a reduction of up to about 1.4 points. The register's "may weaken REQ-2" is not adopted, because the intervention is not the card's remedy. |
 | ALT-6b | Cannot distinguish (indirect; weak) | No benefit of the artifact is detected, which is what the card predicts for a remedy of little incremental value, but the remedy observed is not the one a C2 card specifies, cost is not measured, and nonsignificant matched differences are not evidence of no effect. |
-| REQ-1 | Context (indirect; weak) | Specified pull requests are larger and touch older files; the author reads specification presence as a marker of task complexity. Nothing is measured about unresolved assumptions. |
+| REQ-1 | Context (indirect; weak) | Specified pull requests are larger and touch older files, and their authors have fewer prior commits (median 64 against 116; §6.1); the author reads specification presence as a marker of task complexity. Nothing is measured about unresolved assumptions. |
 
 **Source hypothesis comparison.** REQ-2 predicts fewer propagated errors and
 less rework where requirements are grounded and checked before
@@ -290,4 +298,9 @@ in advance. No funding statement.
 - Review 1 (Claude Opus 5.5, head `cf32e1c`): **Corrections required**;
   [record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-4-review-1.md).
   The findings are applied in this text.
-- Repeat review: pending.
+- Review 2 (Claude Opus 5.5, head `407f536`): **Corrections required**, one
+  material finding;
+  [record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-4-review-2.md).
+  Its findings are applied in this text and have not been reviewed again.
+- Second `Corrections required` on this change: the maintainer decides what
+  follows.

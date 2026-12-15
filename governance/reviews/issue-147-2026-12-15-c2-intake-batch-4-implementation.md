@@ -89,8 +89,9 @@ object is the proceedings paper.
    not the remedy a C2 card specifies, cost is not measured, and
    nonsignificant matched differences are not treated as evidence of no
    effect. The brief records that the rework estimates weigh against a
-   meaningful rework reduction for this weaker form, and that the matched
-   defect estimate does not exclude a reduction of about one point. The
+   rework reduction larger than about 0.2 points for this weaker form, and
+   that the matched defect estimate does not exclude a reduction of up to
+   about 1.4 points. The
    register's relationship "May weaken REQ-2 (in the issue/ticket-reference
    form)" is therefore not adopted as a direction. No matrix row is written.
 5. **Title against body.** The title says specification artifacts "Do Not
@@ -154,3 +155,20 @@ All are applied:
 Author's check of the approximate intervals: defects z = 1.50, standard error
 0.40 points, interval [−1.38, +0.18]; rework z = 1.45, standard error 0.34
 points, interval [−0.17, +1.17].
+
+## Review 2 and correction round 2 — 2026-12-15
+
+The repeat review (Claude Opus 5.5, head `407f536`,
+[record](issue-147-2026-12-15-c2-intake-batch-4-review-2.md)) found eleven of
+the twelve corrections adequate and returned `Corrections required` on one
+phrase in the correction to M1:
+
+| Finding | Correction |
+| --- | --- |
+| A1 (material) "its only protective estimate" | Now "its only nominally significant protective estimate", followed by the nonsignificant estimates in the protective direction (matched defects, high-quality tiers, size-only quality coefficient). The phrase came from review 1's proposed wording, which the author adopted without checking it against Tables 4, 7 and 8. |
+| B1 margins in the REQ-2 row and interpretation | Rework: "a reduction larger than about 0.2 points", citing the brief's approximate interval and the nominal subgroup; defects: "up to about 1.4 points". |
+| B2 author experience (review 1, N3) not added although the table above says all were applied | Added to the REQ-1 row (median 64 against 116 prior commits, §6.1). The statement "All are applied" in round 1 was wrong on this item. |
+| B3 repository-level quote | Scope (98 repositories) and the caution on nonsignificance added. |
+
+This was the second `Corrections required` on this change. The corrections of
+this round are not reviewed; the maintainer decides what follows.
