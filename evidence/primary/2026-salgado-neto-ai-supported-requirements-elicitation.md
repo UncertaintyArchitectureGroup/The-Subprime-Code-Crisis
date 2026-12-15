@@ -17,8 +17,9 @@ Registered and briefed under Flow A in [#147](https://github.com/UncertaintyArch
 Evidence review is **Reviewed brief**. Integration audit is **In progress**:
 this PR does not propose `Verified`; final verification is left to a separate
 PR at the end of the C2 intake. The front-matter value
-`independent_review = "Corrections required"` is a pre-review placeholder and
-records no reviewer finding. See the
+`independent_review = "Corrections required"` records the outcome of
+[independent review 1](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-5-review-1.md);
+its findings are applied in this text and await a repeat review. See the
 [batch 5 implementation record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-5-implementation.md).
 
 Each finding below carries a locator and a verbatim quote, as the method
@@ -57,9 +58,13 @@ artifacts compared with alternative elicitation approaches?"
 - **Conditions (§III-B).** A: three professionals working together without AI
   (activities inspired by JAD and the Nominal Group Technique). B: three other
   professionals on the Strateegia platform, with the final document generated
-  by its Writer applet (GPT-4.1 and GPT-4.1 Mini). C: "The main author used a
-  Large Language Model to generate a requirements artifact directly from the
-  problem scenario"; the model is not named. D: the transcript of group A's
+  by its Writer applet (GPT-4.1 and GPT-4.1 Mini) "without further manual
+  modification" (§III-A). C: "The main author used a Large Language Model to
+  generate a requirements artifact directly from the problem scenario without
+  collaborative activities. A second author followed the process closely and
+  conflicts were solved through discussion and consensus meetings." The model
+  is not named, and the paper does not say what the authors decided or changed
+  in that process. D: the transcript of group A's
   discussion given to a large language model, also not named.
 - **Participants (§III-C).** "six technology professionals distributed across
   two collaborative elicitation groups and two independent requirements
@@ -89,12 +94,13 @@ artifacts compared with alternative elicitation approaches?"
   traceability 2.0, 3.5, 2.5, 3.5; overall quality 2.5, 4.0, 3.5, 4.0. Quote:
   "Condition A, corresponding to the collaborative process without AI support,
   received the lowest ratings across all evaluated quality dimensions."
-- **Model alone against the group without AI (favourable to the model).**
+- **Author-run model document against the group without AI (favourable to
+  the model document).**
   Locator: §IV-A. Quote: "The generated artifact received an overall quality
   score of 3.5 and obtained ratings above those of Condition A in all
   evaluated dimensions." Table II agrees on all seven criteria.
-- **Model alone against the two conditions that combined discussion and AI
-  (mixed).** Locator: §IV-A. Quote: "However, the scores remained below those
+- **Author-run model document against the two conditions that combined
+  discussion and AI (mixed).** Locator: §IV-A. Quote: "However, the scores remained below those
   obtained by the approaches that incorporated collaborative interaction."
   Table II shows C below D on six criteria and equal on one, and below B on
   five criteria and equal on two (absence of ambiguity 3.5 and level of detail
@@ -121,8 +127,9 @@ clarity +2.0, consistency +1.0, absence of ambiguity +1.0, level of detail
 +0.5, traceability +1.5, overall +1.5. Differences D minus B: +0.5 on
 completeness and level of detail, 0 on the other five. Mean of the six
 specific criteria: A 2.58, B 3.75, C 3.33, D 3.92. Every printed mean in Table
-II is a multiple of 0.5, as two whole-number ratings would give; every mean in
-Table III is a multiple of one third, as three would give. With two raters and
+II is a multiple of 0.5, as two whole-number ratings would give; the
+means in Table III (3.3, 4.3, 4.7, 5.0, 3.0) are consistent with thirds
+rounded to one decimal, as three ratings would give. With two raters and
 one document per condition, a difference of 0.5 is one rater moving one point
 (if the scale has whole-number steps, which the paper does not state).
 
@@ -141,8 +148,11 @@ stakeholder discussions rather than replacing stakeholder participation."
 A very small exploratory comparison: four documents about one invented
 scenario, each rated by the same two people. It shows that these two raters
 scored the three model-written documents above the one document written by
-people, and scored the two documents that drew on a human discussion at or
-above the one produced from the scenario text alone. It cannot separate the
+people, and scored the two documents in which a model wrote up a human
+discussion (B and D) at or above the one the authors produced with a model
+from the scenario text alone (C). The one discussion that people wrote up
+themselves (A) was rated below C on all seven criteria, so the pattern is
+about model synthesis of a discussion, not about discussion as such. It cannot separate the
 approach from the particular group, from the platform's structure, or from
 how a model formats a document, which the authors list among their threats
 ("differences among conditions may reflect not only the elicitation approach
@@ -157,8 +167,8 @@ the design, not what one document per condition can support.
 
 | Card | Direction | Why |
 | --- | --- | --- |
-| ALT-1 | Supports (very weak; document ratings only) | Two specialists rated the model-only document above the group's manual document on all seven criteria (overall 3.5 against 2.5), and the two discussion-plus-model documents higher still (4.0). One document per condition, one fictitious scenario, no stated blinding or scale, no test, and nothing observed after the document. The register's "May support ALT-1 for elicitation artifacts" is adopted with that scope. |
-| REQ-1 | Context | The study rates documents and stops there. It observes neither unresolved intent or domain assumptions in a draft nor any later rework. Its one relevant pattern is that documents built on a human discussion were rated at or above the document built from the scenario text alone (by 0 to 1.0 points per criterion), which neither supports nor weakens the card. |
+| ALT-1 | Supports (very weak; documentation step only) | The basis is D against A: the same group discussion written up by a model was rated above the participants' own document on all seven criteria (overall 4.0 against 2.5). The platform document (B, a different group) was also rated above A on all seven. The document made from the scenario alone (C, overall 3.5) is weaker evidence of substitution, because the main author produced it with a second author resolving conflicts by consensus, so it is not the unaided output of a model. One document per condition, one fictitious scenario, no stated blinding or scale, no test, and nothing observed after the document. The row concerns writing up requirements, not eliciting them or their correctness. The register's "May support ALT-1 for elicitation artifacts" is adopted with that scope. |
+| REQ-1 | Context | The study rates documents and stops there. It observes neither unresolved intent or domain assumptions in a draft nor any later rework. Its one relevant pattern is that the two documents in which a model wrote up a human discussion (B and D) were rated at or above the document built from the scenario text alone (C; by 0 to 1.0 points per criterion), while the discussion written up by people (A) was rated below C on all seven criteria. That neither supports nor weakens the card. |
 | REQ-2 | Context | No independently grounded examples, acceptance oracles or traceability checks were applied; "traceability" here is a rated property of the document. |
 
 **Source hypothesis comparison.** ALT-1 predicts that a model can supply the
@@ -168,7 +178,8 @@ model-written documents, which is what ALT-1 predicts for the drafting step
 and is also what REQ-1 expects of fluent drafts. The observation that would
 separate them, what happens when such a document is built from, is absent. On
 a scenario with no real stakeholder the two cards cannot be told apart beyond
-the drafting step.
+the drafting step. The `Supports` direction for ALT-1 is therefore limited to the
+documentation step and says nothing about which card holds downstream.
 
 ## Source strength
 
@@ -187,15 +198,16 @@ the drafting step.
   published; model-written documents may be recognisable by form.
 - Precision and reported uncertainty: Major concern. Means of two ratings per
   document and of three participants per group; no interval or test.
-- Conflict of interest: Minor concern. No funding or conflict statement; the
-  paper does not state the authors' relationship to the Strateegia platform
-  it evaluates.
+- Conflict of interest: Major concern. No funding or conflict statement, and
+  the paper does not state the authors' relationship to the Strateegia
+  platform it evaluates; the rubric counts an unstated item as a major
+  concern. No conflict is known or alleged.
 - Transparency of data, method or code: Major concern. No data, documents,
   prompts or questionnaire are published or offered; the models in C and D
   are not named.
 - Grey literature only: Not applicable.
 - Design class and number of major concerns (strength itself is derived per
-  hypothesis, with fit, beside each matrix row): descriptive; five major
+  hypothesis, with fit, beside each matrix row): descriptive; six major
   concerns.
 
 ## What the source does not establish
@@ -211,8 +223,8 @@ group, platform and model produced the rating differences.
 Authors (§III-F): "the experiment involved a small number of participants and
 was conducted within a limited time window"; a single scenario; group
 dynamics; differences that may reflect the mechanism that produced the final
-document; dependence on prompts and model behaviour; the platform supports
-text only. No funding statement, no conflict statement, no data-availability
+document; dependence on prompts and model behaviour; the platform "primarily
+supports textual interactions". No funding statement, no conflict statement, no data-availability
 statement.
 
 ## Repository locations using the source
@@ -240,4 +252,6 @@ statement.
 - Primary agent: #147 batch 5 implementer (Claude Fable 5.2, this session).
 - Proposed independent reviewer: a different model (Claude Opus 5.5) in a clean
   session without the author's notes, opening the originals.
-- Outcome: none yet. The front-matter value is a placeholder.
+- Review 1 (Claude Opus 5.5, head `1684379`): **Corrections required**;
+  [record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-5-review-1.md).
+  The findings are applied in this text; a repeat review is pending.

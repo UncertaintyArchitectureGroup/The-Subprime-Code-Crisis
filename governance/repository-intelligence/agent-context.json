@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "c149548c7db29af662ff369f860c190681105c9647ed64c9f38d299226d5db69",
+    "digest": "69d3053f69e5c3b9129797ef5d514cb9a3efc467ef29431c9e863d6fe4c3ed36",
     "inputs": [
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -127,7 +127,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "f538297e8787e039dda0d252266f23ddb0d41d47c8c6bd44027854cc1f4587cf"
+        "sha256": "f67f6caa5d64f95fc0a5758cef29d99d72696b2d27b0d5a8799bab13a0562716"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -332,7 +332,7 @@
       {
         "path": "evidence/primary/2025-ulloa-product-manager-genai-delegation.md",
         "identity_mode": "content",
-        "sha256": "4529c249a0a25c82ddeb0e8facbc209863c1163a6ab9a2748b1a1a0799604a42"
+        "sha256": "56a1ae67bffffe75d89e03f525b68c94b7d0102e3e3a38f8d5e77dc49027ffc6"
       },
       {
         "path": "evidence/primary/2025-xu-copilot-oss-activity.md",
@@ -432,7 +432,7 @@
       {
         "path": "evidence/primary/2026-salgado-neto-ai-supported-requirements-elicitation.md",
         "identity_mode": "content",
-        "sha256": "db49c4894ac33bc8694e004db00badb7496ed3ddf0e15bc32d8d16f964b66a75"
+        "sha256": "f643ed6d8cbb0b11a47802c4cbafa4c30ebcbbe12d74897c9711d35506ee2d66"
       },
       {
         "path": "evidence/primary/2026-singh-deferred-ai-hints.md",
@@ -952,7 +952,12 @@
       {
         "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-5-implementation.md",
         "identity_mode": "content",
-        "sha256": "958abede0d4e2e873883b212bc3a8f0d23dee667c3a730c3bbd6f78b04f1d6a3"
+        "sha256": "895c88d422db2eaafe30fb7b7347d8e3c8f8885486fb88bb300e0678fbe94bda"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-5-review-1.md",
+        "identity_mode": "content",
+        "sha256": "2d3afb44494fb815e17aadb00cbd1ad3841981355fe565e649e502c5ef3a7585"
       },
       {
         "path": "governance/reviews/issue-153-2026-11-29-batch-b-implementation.md",
@@ -1687,7 +1692,7 @@
       {
         "path": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-5.toml",
         "identity_mode": "content",
-        "sha256": "727086c3b3ff73f26f4dfa0ac5284975b137fa37c9b8993040f197330b045eac"
+        "sha256": "af0b397a96eae7026f33fdbfd5cadb3550ac1a8fb9c6e462c633606a3a88f543"
       },
       {
         "path": "governance/work-records/README.md",
@@ -2864,7 +2869,7 @@
       "evidence_review": "Reviewed brief",
       "integration_audit": "In progress",
       "last_verified": "—",
-      "can_support": "Exploratory comparison of four requirements documents for one fictitious scenario (group without AI, group on a platform with AI synthesis, model only, discussion transcript plus model), each rated by the same two specialists: the manual document was rated lowest on all seven criteria and the two discussion-plus-model documents highest or joint highest; one document per condition, scale and blinding not stated, no test, nothing observed after the document",
+      "can_support": "Exploratory comparison of four requirements documents for one fictitious scenario (group without AI, group on a platform with AI synthesis, model only, discussion transcript plus model), each rated by the same two specialists: the manual document was rated lowest on all seven criteria and the two discussion-plus-model documents highest or joint highest on overall quality; one document per condition, scale and blinding not stated, no test, nothing observed after the document",
       "current_use": "`REFERENCES.md`",
       "brief_path": "evidence/primary/2026-salgado-neto-ai-supported-requirements-elicitation.md"
     },
@@ -2875,7 +2880,7 @@
       "evidence_review": "Reviewed brief",
       "integration_audit": "In progress",
       "last_verified": "—",
-      "can_support": "Survey of 885 Microsoft product managers (17% response, one division), usage logs for 731 and 15 interviews: reported frequent use, mostly for documents; 81% agree it often saves time while a figure caption says effort has not decreased for 56%; respondents say they keep accountability and hesitate to delegate specifications; stated beliefs and practices only, no outcome or comparison; authors affiliated with the tool maker",
+      "can_support": "Survey of 885 Microsoft product managers (17% response, one division), usage logs for 731 and 15 interviews: reported frequent use, mostly for documents; 81% agree it often saves time while the text says effort has not decreased for 56%; respondents say they keep accountability and hesitate to delegate specifications; stated beliefs and practices only, no outcome or comparison; authors affiliated with the tool maker",
       "current_use": "`REFERENCES.md`",
       "brief_path": "evidence/primary/2025-ulloa-product-manager-genai-delegation.md"
     },
@@ -4500,6 +4505,13 @@
     {
       "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-5-implementation.md",
       "title": "Issue #147, C2 intake batch 5 — Flow A implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-5-review-1.md",
+      "title": "Issue #147, C2 intake batch 5: independent review 1",
       "instructions": [
         "AGENTS.md"
       ]

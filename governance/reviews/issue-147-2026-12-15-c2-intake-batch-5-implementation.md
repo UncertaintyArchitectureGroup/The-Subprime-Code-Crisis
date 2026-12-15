@@ -76,8 +76,8 @@ versions were not searched for.
 - K25. The register's figures are confirmed (885 responses, 17%; telemetry for
   731; 15 interviews). "Funding: Microsoft" is the register's inference; the
   paper has no funding statement. Added: all seven authors list a Microsoft
-  affiliation; the percentages "of ICs" have no stated denominator and do not
-  reconcile with Table 1; the statement on hesitating to delegate
+  affiliation; the percentages "of ICs" have no stated denominator per item
+  (885 less 150 managers gives 735, which fits "91 (12%)"); the statement on hesitating to delegate
   specifications carries no count; "performative posturing" is one
   respondent's phrase.
 
@@ -99,9 +99,12 @@ versions were not searched for.
    support the ownership condition in INT-2/REQ-2" is not adopted as a
    direction. No matrix row is written.
 6. **Conflict of interest.** K25 Major concern (authors affiliated with the
-   maker of the tools studied; no statement). K53 Minor concern (no statement;
-   relationship to the evaluated platform not stated in the paper, and not
-   investigated outside it).
+   maker of the tools studied; no statement). K53 Major concern after review
+   1 (no statement, and the relationship to the evaluated platform is not
+   stated; the rubric counts an unstated item as major). Earlier briefs
+   marked academic authors with no statement `No concern`; how the rubric's
+   rule applies to a missing conflict statement is unsettled across the C2
+   briefs and is left for the final-verification PR and the maintainer.
 7. **Card HUM-3** is not referenced, because it is not on `main` (PR #178).
 
 ## Repository-wide search and claim-to-source trace
@@ -135,6 +138,31 @@ K25: 885/5,111 = 17.3%; 731/885 = 82.6%; 604+127 = 731; 28+125+186+114+278 = 731
 Every quotation in the two briefs was checked by script against the extracted
 texts; the only strings not found are repository phrases (register routing and
 relationship wording, the placeholder value).
+
+## Correction round 1 — 2026-12-15
+
+The first independent review (Claude Opus 5.5, head `1684379`,
+[record](issue-147-2026-12-15-c2-intake-batch-5-review-1.md)) returned
+`Corrections required` with five material findings and ten non-material ones.
+Each was checked against the original text before it was applied.
+
+| Finding | Correction |
+| --- | --- |
+| M1 (material) K53: "documents built on a human discussion" included condition A | Now "the two documents in which a model wrote up a human discussion (B and D)", with A rated below C on all seven criteria stated in the interpretation and the REQ-1 row. |
+| M2 (material) K53: condition C called "model-only" | The second sentence of the condition's description is quoted; C is described as author-run; the ALT-1 row now rests on D against A and treats C as weaker evidence of substitution. |
+| M3 (material) K53: conflict of interest marked Minor against the rubric | Now Major concern; six major concerns. Decision 6 updated. |
+| M4 (material) K25: transparency item said no instrument was offered | Footnote 1 and its unopened link are recorded; the reason for Major is now absent data and codebook and unarchived instruments. |
+| M5 (material) K25: 72%, 56% and 67%/49% located in the Figure 4 caption | Locator is §4.1.4, body text on page 6, in the findings, the H0-B row and the registry row. |
+| N1 registry row "highest or joint highest" | "on overall quality" added. |
+| N2 "text only" | Replaced by the authors' words. |
+| N3 "multiple of one third" | "consistent with thirds rounded to one decimal". |
+| N4 "without further manual modification" | Added to condition B. |
+| N5 scope of the ALT-1 direction | Stated in the row and in the comparison paragraph. |
+| N6 K25 denominators | 150 managers and 735 individual contributors recorded; the reference to Table 1 removed. |
+| N7 K25 analysis | Mann–Whitney named without result; coding of open answers quoted; measurement item reworded. |
+| N8 P329 locator | §4.2.2. |
+| N9 K25 omissions | P440 and P236 on specifications, the validation-overhead barrier, 22 responses on quality, the manager barrier and the 30% with ethical concerns added. |
+| N10 RQ2 | Quoted verbatim. |
 
 ## Open items
 
