@@ -236,3 +236,17 @@ reviewed.
 | N-c (Phase 1: simplification refactorings, documentation rules, unit tests, "significantly" without a test) | Bullet reworded and extended. |
 | N-d (more than three invitations on a few occasions) | Added to the Selection item. |
 | N-e (list of inconsistent figures in this record) | Pointer added. |
+
+## Maintainer's decision and review 3 — 2026-12-15
+
+The maintainer decided on 2026-12-15, on a decision card in the project
+thread, that a third review of the corrected text should be done.
+[Independent review 3](issue-147-2026-12-15-c2-intake-batch-11-review-3.md)
+(Claude Opus 5.5, head `daedfb6`) returned **Confirmed**: review 2's
+material finding and its five observations resolved, every quotation
+verbatim, no new material finding, and four non-material observations on
+which the outcome does not depend. Observation 3 (the stale review section)
+is applied by recording the outcome: the front matter of the brief and the
+work record now carry `Confirmed`. Observations 1, 2 and 4 are optional and
+were not applied, so the reviewed text of the findings is unchanged. The
+model-diversity check is not provided by this review.

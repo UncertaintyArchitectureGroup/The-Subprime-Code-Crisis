@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "0a4a3949a296ec4eb7d42311b5eb43cf371f9a2da47a700d1bcda4c4922caf4b",
+    "digest": "85ee120e922f3d4a65d23e1ae8c009ce9058ccb689a4c529d32fe3201cf37718",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -357,7 +357,7 @@
       {
         "path": "evidence/primary/2025-borg-echoes-of-ai-maintainability.md",
         "identity_mode": "content",
-        "sha256": "c897faa414924a0743dc099970af3b599239c35ac439725ca36be4e97b96a411"
+        "sha256": "85c72f8873349c45aff0fc0034adcff813100c17cf8f15ecc1cd07db60af599d"
       },
       {
         "path": "evidence/primary/2025-chen-agent-vs-copilot.md",
@@ -1127,7 +1127,7 @@
       {
         "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-11-implementation.md",
         "identity_mode": "content",
-        "sha256": "c5a9babd76b45a91cdcc1fa1d4af632068f41a5ee1688efd8cd44a3532386db5"
+        "sha256": "911ae1dd13fad091446d08f7dcd6e59a742218ad9b10b42505107237393f412a"
       },
       {
         "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-11-review-1.md",
@@ -1138,6 +1138,11 @@
         "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-11-review-2.md",
         "identity_mode": "content",
         "sha256": "2b9d14c63074a14637e90927db18e6b95696ea753bfb5624c4c46feefc153c41"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-11-review-3.md",
+        "identity_mode": "content",
+        "sha256": "4eb1bfa003c034941e9467f79b553cc90d31f9e845f3d75ec479d772d1cedf1c"
       },
       {
         "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-4-implementation.md",
@@ -1997,7 +2002,7 @@
       {
         "path": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-11.toml",
         "identity_mode": "content",
-        "sha256": "8cea514a4b2da5af059a2cdc27c7335bfa7a967c7e57b5ef8c19b3b8dcfe6657"
+        "sha256": "b1ba8bd65d9f87f7c0c1477689ea63da3984fe2202b36b49c9c6c4515f712682"
       },
       {
         "path": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-4.toml",
@@ -5239,6 +5244,13 @@
     {
       "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-11-review-2.md",
       "title": "Issue #147, C2 intake batch 11: independent review 2",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-11-review-3.md",
+      "title": "Issue #147, C2 intake batch 11 — independent review 3",
       "instructions": [
         "AGENTS.md"
       ]
