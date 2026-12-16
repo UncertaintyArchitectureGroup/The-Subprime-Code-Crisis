@@ -1,0 +1,1 @@
+**INT-2:** Explicit problem/value hypotheses, decision owners and stop criteria improve value or useful learning per invested effort. Compare the defined practice with actual selection, including its decision cost. No meaningful decision/value gain, slower learning or costs exceeding the benefit weakens the remedy; extra documentation is not its success measure.
