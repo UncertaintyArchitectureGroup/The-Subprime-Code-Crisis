@@ -168,3 +168,28 @@ four rules broken after writing are marked as the checker's status for each
 rule; the corrected paragraphs are re-wrapped. The front matter of the brief
 and the work record now carry `Confirmed`. The reviewer notes that the
 cluster's model-diversity check is not provided by this review.
+
+## Quotes and numbers check (E7) — 2026-12-16
+
+Added after an automated PR comment noted that the record lacked the E7 run.
+`tools/claim_check.py` entered the repository on 2026-12-15 at 15:12 UTC,
+after review 2 was filed (11:30 UTC), so neither review could run it. The
+author ran it on the final brief at head `a58f915`:
+
+```text
+python3 tools/claim_check.py evidence/primary/2026-ghimire-agent-context-files-architecture.md --source <plain-text copy of the original>
+Sections checked: Research question, design and population; Directly observed findings; Source-author interpretation; Source strength; Limitations, conflicts and external validity
+Original text SHA-256 ac6dd80e0708bc24e3e39f105a844d72e91b43ad2e57c3a191434ab39d45035b
+Quotes: 29 found, 0 not found, 0 not checked
+Numbers: 74 found, 0 not found, 0 not checked
+```
+
+The plain-text copy is the same `pdftotext` extraction of the arXiv PDF that
+review 2 read. This is the author's run, not an independent review, and it
+does not change the outcome of review 2.
+
+Known limit of review 2, recorded by the reviewer and unchanged here: its
+session read the independent-review skill and the round-1 record but did not
+re-read `AGENTS.md`, `governance/independent-review.md` or the Flow A playbook
+in full. Whether that requires a repeated review is the maintainer's decision;
+the source stays `In progress` until final verification either way.
