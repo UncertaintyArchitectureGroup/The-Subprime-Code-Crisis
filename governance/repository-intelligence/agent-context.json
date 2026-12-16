@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "286ccf35e42feffb24aae8c329a13df561997c79a233e2590f641f50f468604c",
+    "digest": "3d7efa99fc0c1160ca117713911a37b8456fbc30bfbca709d1d2a020a7d636fa",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -1305,6 +1305,11 @@
         "sha256": "33518d3e3b79f7d6113d60164533311354882e9f17a62c3c2e26b8fe506a7e0a"
       },
       {
+        "path": "governance/reviews/issue-147-2026-12-16-c2-final-verification-review.md",
+        "identity_mode": "content",
+        "sha256": "17158b1581dcd188c35620cf90e9c7277bede05a4f0fee5ac0e76fa9b441fd12"
+      },
+      {
         "path": "governance/reviews/issue-147-2026-12-16-c2-intake-batch-14-implementation.md",
         "identity_mode": "content",
         "sha256": "95ebc402fb2f318aea8aebeb0f5604a81e3b495b45a44245c07c865c998208ec"
@@ -2197,7 +2202,7 @@
       {
         "path": "governance/work-records/2026-12-16-issue-147-c2-final-verification.toml",
         "identity_mode": "content",
-        "sha256": "3576428f9d908715470572853a3f85c3aae5baab95c84b276e051d528f2b71d4"
+        "sha256": "59d25331be5326bdce2b254c24cb83233d81665c5fec7d62491246296c81f077"
       },
       {
         "path": "governance/work-records/2026-12-16-issue-147-c2-intake-batch-14.toml",
@@ -6250,6 +6255,13 @@
     {
       "path": "governance/reviews/issue-147-2026-12-16-c2-final-verification-implementation.md",
       "title": "Issue #147 (C2) final verification of the intake sources — implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-16-c2-final-verification-review.md",
+      "title": "Independent review record: issue #147 (C2), final verification of the 26 intake sources",
       "instructions": [
         "AGENTS.md"
       ]

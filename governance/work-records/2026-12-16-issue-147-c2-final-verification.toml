@@ -2,7 +2,10 @@ record_version = 1
 title = "Issue #147 (C2): final verification of the 26 sources registered by the C2 intake"
 primary_flow = "Flow A — Add source, final step (integration audit to Verified) by the separate final verification PR path, for P-2023-04, P-2024-04, P-2024-05, P-2024-06, P-2024-07, P-2025-15, P-2025-16, P-2025-17, P-2025-18, P-2025-19, P-2025-20, P-2025-21, P-2026-17, P-2026-18, P-2026-19, P-2026-20, P-2026-21, P-2026-22, P-2026-23, P-2026-24, P-2026-25, P-2026-26, P-2026-27, P-2026-28, P-2026-29 and P-2026-30"
 human_decision = "C2 (#147) is the active cluster in the live plan #143; the maintainer's instruction of 2026-12-12 in the project thread approved the Flow A intake of the 26 accepted C2 candidates, of which final verification is the last step; each intake PR stated that final verification follows in a separate PR at the end of the intake."
-independent_review = "Corrections required"
+independent_review = "Confirmed"
+# Record-only commit (2026-12-16): the independent review of head daede27 (Claude Sonnet 5.5)
+# returned Confirmed; see governance/reviews/issue-147-2026-12-16-c2-final-verification-review.md.
+# The comment lines below describe the pre-review state as history.
 # Pre-review placeholder. This head introduces Verified transitions (26 sources
 # -> Verified / 2026-12-16) while the independent review of this head is still to
 # be recorded at governance/reviews/issue-147-2026-12-16-c2-final-verification-review.md. Only a record-only commit may set
