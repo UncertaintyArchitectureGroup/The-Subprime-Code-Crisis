@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "8e7b65bb65f11d5dd14cddfc032f2ea6a911c28ee6ba3c266e33d55fdd7cd83e",
+    "digest": "a20515aa7ec4e86ee74f0a1061eccb76b2af9d11f434076dc7a54b1e27a7699a",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "db3351f4890ebb6a670d7129f5482b8c7e7a800006b74268e29bc7414ab95d8a"
+        "sha256": "3534f95c779cbd4514b954be41b053889c196307a64532dbf30c5f728cd198b8"
       },
       {
         "path": "CITATION.cff",
@@ -202,7 +202,7 @@
       {
         "path": "REFERENCES.md",
         "identity_mode": "content",
-        "sha256": "dd60042304b799a901f2ddb6be2a047df2fe9f319d543e94c3198d53f3e4bdac"
+        "sha256": "2cac187f2de1cc40e24a28aecc5549f25b606cbbfe569a16104d3d5ac757e02b"
       },
       {
         "path": "SCOPE.md",
@@ -232,7 +232,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "84d2848cba75d7d79ecb7432ad8eb79cf9ae47042c1301a7605874dc2a9e5e10"
+        "sha256": "a9d78f5816e06397b361d6be8f566d2edf25c619ecb12fd1afb7a187ff41a694"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -425,6 +425,11 @@
         "sha256": "741a5426ee6aa500945e11ad9daf9f3472dbf20929984b3ba28db7a6de7c6f87"
       },
       {
+        "path": "evidence/primary/2025-pasquale-llm-requirements-specification-consulting.md",
+        "identity_mode": "content",
+        "sha256": "3501a1a3b495376c09f5514c921eaf537ed386d0db66812e5532951d04a0c5d2"
+      },
+      {
         "path": "evidence/primary/2025-stray-nav-copilot-longitudinal.md",
         "identity_mode": "content",
         "sha256": "732588ca847f05026c582a41cbdf17d5891dfd81026c515330a02abfc1f18499"
@@ -510,9 +515,19 @@
         "sha256": "da20df1f7694ba85c9c7c3b06d7e81ea8f91f7b6788c6ae0795357d20b5e0ff4"
       },
       {
+        "path": "evidence/primary/2026-onagh-specification-explicitness.md",
+        "identity_mode": "content",
+        "sha256": "646086405759d2168e60b6c35facaf5e1c5d2f04d10f4ce96c9dcd8d9178139f"
+      },
+      {
         "path": "evidence/primary/2026-singh-deferred-ai-hints.md",
         "identity_mode": "content",
         "sha256": "6013ad86c8ece425752a5e8d91d1c3384ca32d86d931a7fbf6c6347186ead1a4"
+      },
+      {
+        "path": "evidence/primary/2026-tufano-spec-driven-test-generation.md",
+        "identity_mode": "content",
+        "sha256": "b1e8ae69a166adb159faa0a24170721d96cca2518963da06d29179214d99720a"
       },
       {
         "path": "evidence/primary/2026-writing-code-vs-shipping-code.md",
@@ -522,7 +537,7 @@
       {
         "path": "evidence/primary/README.md",
         "identity_mode": "content",
-        "sha256": "0d6ac387a4f9c798515bae68f976d9211ab374a4d88a8cbd272a36d2f083488b"
+        "sha256": "1e944e7bab971cb17c7f07e26bd1978ca6a228cdadc971b9c322d32a77939969"
       },
       {
         "path": "evidence/secondary/2023-boeckeler-genai-delivery.md",
@@ -998,6 +1013,21 @@
         "path": "governance/reviews/issue-147-2026-12-12-c2-intake-batch-1-review-2.md",
         "identity_mode": "content",
         "sha256": "a3ac5b1600c4933748ea5540e4e7ed9670247d9f060d55ea0087eaf86a13124e"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-12-c2-intake-batch-2-implementation.md",
+        "identity_mode": "content",
+        "sha256": "824f483d973581cf7bc414d43f963d0e504c9fcd6be1d1590fde75458e5e4cbf"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-12-c2-intake-batch-2-review-1.md",
+        "identity_mode": "content",
+        "sha256": "8d19f147ae220222d8e47d08886f9d66ced56ae4c77debbb6a3f88737eaee645"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-12-c2-intake-batch-2-review-2.md",
+        "identity_mode": "content",
+        "sha256": "93f141ee72873ca219274faa90f20d67dc43ac8940b4fc47f66a2e779814da16"
       },
       {
         "path": "governance/reviews/issue-153-2026-11-29-batch-b-implementation.md",
@@ -1773,6 +1803,11 @@
         "path": "governance/work-records/2026-12-12-issue-147-c2-intake-batch-1.toml",
         "identity_mode": "content",
         "sha256": "bbc33d8f9966c2348184d439cdcce297709beb5ec6ec05944a8aa83063270ae8"
+      },
+      {
+        "path": "governance/work-records/2026-12-12-issue-147-c2-intake-batch-2.toml",
+        "identity_mode": "content",
+        "sha256": "83646630f159a0eee564747b860653c82b755a740c5a0da021dd2a1da6becde8"
       },
       {
         "path": "governance/work-records/2026-12-12-issue-177-hum-3-card.toml",
@@ -3492,6 +3527,17 @@
       "brief_path": "evidence/primary/2025-hymel-llm-vs-expert-requirements.md"
     },
     {
+      "id": "P-2025-16",
+      "path": "evidence/SOURCES.md",
+      "source": "Pasquale, Ragone, Piemontese & Amiri Darban, [*Exploring the Use of LLMs for Requirements Specification in an IT Consulting Company*](https://arxiv.org/abs/2507.19113v1), arXiv v1, 25 July 2025; RE 2025 Industrial Innovation Track per arXiv comments, not checked",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "In progress",
+      "last_verified": "—",
+      "can_support": "One company, one feature: LLM-drafted user stories had fewer syntactic defects for two of three models, higher semantic rejection rates than analysts for all three, and gaps where analyst knowledge was unwritten; time saving is one analyst's estimate",
+      "current_use": "`REFERENCES.md`",
+      "brief_path": "evidence/primary/2025-pasquale-llm-requirements-specification-consulting.md"
+    },
+    {
       "id": "P-2026-17",
       "path": "evidence/SOURCES.md",
       "source": "Broccia, Frattini, Arora, ter Beek, Fantechi, Vogelsang & Ferrari, [*Human-AI Collaboration in Requirements Engineering: Evidence of the Negative Effect of LLMs on Requirements Inspection*](https://arxiv.org/abs/2608.21298v1), arXiv v1, 21 August 2026; preprint",
@@ -3501,6 +3547,28 @@
       "can_support": "Crossover experiment with 34 students: with ChatGPT, requirements-smell detection about 8% F1 lower (intervals overlap) and no credible time difference; reported smaller later gain for the ChatGPT-first group is not identifiable from the manuscript",
       "current_use": "`REFERENCES.md`",
       "brief_path": "evidence/primary/2026-broccia-llm-requirements-inspection.md"
+    },
+    {
+      "id": "P-2026-18",
+      "path": "evidence/SOURCES.md",
+      "source": "Tufano, McClure, Cambronero, Cheng, Shi, Wei, Chen, Ivančić, Dalloro & Rondon (Google), [*Grounding AI Agents in Contracts: An Empirical Evaluation of Spec-Driven Test Generation*](https://arxiv.org/abs/2608.17177v2), arXiv v2, 21 August 2026 (v1: 17 August 2026); SpecOps '26 per manuscript, not checked",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "In progress",
+      "last_verified": "—",
+      "can_support": "Vendor-run paired comparison on 90 internal bugs: an agent that first writes a contract from the code detected 63.2% against 53.4% with five runs (not significant with one or two), at 1.38× tokens; contract not independently grounded",
+      "current_use": "`REFERENCES.md`",
+      "brief_path": "evidence/primary/2026-tufano-spec-driven-test-generation.md"
+    },
+    {
+      "id": "P-2026-19",
+      "path": "evidence/SOURCES.md",
+      "source": "Onagh & Nayebi, [*How Specification Explicitness Shapes Failure in LLM-Generated Code*](https://arxiv.org/abs/2611.20195v1), arXiv v1, 15 November 2026; ICSE 2026 per arXiv comments, not checked",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "In progress",
+      "last_verified": "—",
+      "can_support": "Randomised experiment (n = 72): a constraint-complete template before LLM coding cut mean hidden-test failures from 21.5 to 11.4 of 33 (adjusted contrast not significant after correction); without written obligations participants over-estimated correctness by about 23 points; time not reported",
+      "current_use": "`REFERENCES.md`",
+      "brief_path": "evidence/primary/2026-onagh-specification-explicitness.md"
     },
     {
       "id": "D-2022-01",
@@ -4386,6 +4454,13 @@
       ]
     },
     {
+      "path": "evidence/primary/2025-pasquale-llm-requirements-specification-consulting.md",
+      "title": "Pasquale et al.: three LLMs drafting a functional specification in an IT consulting company",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "evidence/primary/2025-stray-nav-copilot-longitudinal.md",
       "title": "Stray et al.: Copilot users and non-users at NAV over two years",
       "instructions": [
@@ -4505,8 +4580,22 @@
       ]
     },
     {
+      "path": "evidence/primary/2026-onagh-specification-explicitness.md",
+      "title": "Onagh and Nayebi: how explicit a specification must be before an LLM writes the code",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "evidence/primary/2026-singh-deferred-ai-hints.md",
       "title": "Singh et al.: deferred AI assistance in a hint-writing exercise",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "evidence/primary/2026-tufano-spec-driven-test-generation.md",
+      "title": "Tufano et al.: test generation by an agent that first writes a contract for the code",
       "instructions": [
         "AGENTS.md"
       ]
@@ -5186,6 +5275,27 @@
     {
       "path": "governance/reviews/issue-147-2026-12-12-c2-intake-batch-1-review-2.md",
       "title": "Issue #147, C2 intake batch 1 — independent review 2 (delta review)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-12-c2-intake-batch-2-implementation.md",
+      "title": "Issue #147, C2 intake batch 2 — Flow A implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-12-c2-intake-batch-2-review-1.md",
+      "title": "Issue #147, C2 intake batch 2 — independent review 1",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-12-c2-intake-batch-2-review-2.md",
+      "title": "Issue #147, C2 intake batch 2 — independent review 2 (repeat)",
       "instructions": [
         "AGENTS.md"
       ]
@@ -6271,6 +6381,13 @@
     {
       "path": "governance/work-records/2026-12-12-issue-147-c2-intake-batch-1.toml",
       "title": "governance/work-records/2026-12-12-issue-147-c2-intake-batch-1.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-12-issue-147-c2-intake-batch-2.toml",
+      "title": "governance/work-records/2026-12-12-issue-147-c2-intake-batch-2.toml",
       "instructions": [
         "AGENTS.md"
       ]
