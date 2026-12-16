@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "cedead0722f24182ef361821ea9c133352f0b3fd38bf6278756337e40d36bb4c",
+    "digest": "8e7b65bb65f11d5dd14cddfc032f2ea6a911c28ee6ba3c266e33d55fdd7cd83e",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "129dc24509227604dd340117183180118ff05512fff7afc0e4bec0e75903cd12"
+        "sha256": "db3351f4890ebb6a670d7129f5482b8c7e7a800006b74268e29bc7414ab95d8a"
       },
       {
         "path": "CITATION.cff",
@@ -202,7 +202,7 @@
       {
         "path": "REFERENCES.md",
         "identity_mode": "content",
-        "sha256": "517a90b307fc66128cdb1a9abf9ba7d4497d08494c53ca1eab1f19f6fc33bf92"
+        "sha256": "dd60042304b799a901f2ddb6be2a047df2fe9f319d543e94c3198d53f3e4bdac"
       },
       {
         "path": "SCOPE.md",
@@ -232,7 +232,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "09056254112c9cc2c7f773a0c325e71f250e08c67e475e59af219a50bd27b260"
+        "sha256": "84d2848cba75d7d79ecb7432ad8eb79cf9ae47042c1301a7605874dc2a9e5e10"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -335,6 +335,11 @@
         "sha256": "2bd13aed8fd6e58e8ee36dd3a0984bfc31aa1f7c41ff2dc133303b581ae545c3"
       },
       {
+        "path": "evidence/primary/2023-ronanki-chatgpt-requirements-elicitation.md",
+        "identity_mode": "content",
+        "sha256": "e67a72cd7fed5e1a6b1fb601f77e9556cc8d44a22ca13f41e97878cc50797386"
+      },
+      {
         "path": "evidence/primary/2024-cihan-automated-code-review.md",
         "identity_mode": "content",
         "sha256": "2174951e994ca336b036abd5ae5731907a757808cc7ab29d19efddfdf4897405"
@@ -343,6 +348,11 @@
         "path": "evidence/primary/2024-dora-accelerate-state-of-devops.md",
         "identity_mode": "content",
         "sha256": "1616f9fd344a02db5900531a85ee71be80ba8472fcb087f0d78caabddbff24c3"
+      },
+      {
+        "path": "evidence/primary/2024-krishna-llm-srs-drafting.md",
+        "identity_mode": "content",
+        "sha256": "76851fcaee96a9edb5f38a35ee9eeb00d04244dc0f43006579bd0e240cdc2c08"
       },
       {
         "path": "evidence/primary/2024-stackoverflow-ai-attitudes.md",
@@ -388,6 +398,11 @@
         "path": "evidence/primary/2025-he-cursor-velocity-quality.md",
         "identity_mode": "content",
         "sha256": "efe889b83f4155c80e02c476e32a8d4012d8a76dae0be0ea5502e5873ef0da9a"
+      },
+      {
+        "path": "evidence/primary/2025-hymel-llm-vs-expert-requirements.md",
+        "identity_mode": "content",
+        "sha256": "cff25a135901dfd83d79eac2a008545257d76d85fde6d5101a6300993ef9df7c"
       },
       {
         "path": "evidence/primary/2025-mckinsey-ai-adoption-value.md",
@@ -450,6 +465,11 @@
         "sha256": "85bacbe60de4e59ee4f9d2aa47fffde1b7dc914830807e887c63b69c49127aa8"
       },
       {
+        "path": "evidence/primary/2026-broccia-llm-requirements-inspection.md",
+        "identity_mode": "content",
+        "sha256": "16951612df41cc0d4d16faba00f82511b8d2eaffe200bd20b7cb67eefe274a62"
+      },
+      {
         "path": "evidence/primary/2026-chen-stratton-firm-production.md",
         "identity_mode": "content",
         "sha256": "2d0b1f12ff3bfc60cdc5d089e427395a9b59441b87cfe06b72736c214fea680a"
@@ -502,7 +522,7 @@
       {
         "path": "evidence/primary/README.md",
         "identity_mode": "content",
-        "sha256": "ee2f128dee53daf194d36677690b2ca4015dce13d0931d11566aca227d088307"
+        "sha256": "0d6ac387a4f9c798515bae68f976d9211ab374a4d88a8cbd272a36d2f083488b"
       },
       {
         "path": "evidence/secondary/2023-boeckeler-genai-delivery.md",
@@ -963,6 +983,21 @@
         "path": "governance/reviews/issue-147-2026-12-01-c2-strategy.md",
         "identity_mode": "content",
         "sha256": "47466696fc146604a2fb73944fa32c20a750473972c3d0864b0d2f8379424a97"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-12-c2-intake-batch-1-implementation.md",
+        "identity_mode": "content",
+        "sha256": "b11dec9f1376bca745a1d60149eddf870e73f90e825205a6080cd64269b6c079"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-12-c2-intake-batch-1-review-1.md",
+        "identity_mode": "content",
+        "sha256": "d02d9dc12ab6cd6c9b0ac95ec7fe420426621fb41237d382c656f4c7e40f0057"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-12-c2-intake-batch-1-review-2.md",
+        "identity_mode": "content",
+        "sha256": "a3ac5b1600c4933748ea5540e4e7ed9670247d9f060d55ea0087eaf86a13124e"
       },
       {
         "path": "governance/reviews/issue-153-2026-11-29-batch-b-implementation.md",
@@ -1733,6 +1768,11 @@
         "path": "governance/work-records/2026-12-12-issue-146-narrowed-c1-hypotheses.toml",
         "identity_mode": "content",
         "sha256": "fc3a14f2e0f471f83b6cf26e17612b1d0d0775ae0bd7109f15f5249bc833ae3d"
+      },
+      {
+        "path": "governance/work-records/2026-12-12-issue-147-c2-intake-batch-1.toml",
+        "identity_mode": "content",
+        "sha256": "bbc33d8f9966c2348184d439cdcce297709beb5ec6ec05944a8aa83063270ae8"
       },
       {
         "path": "governance/work-records/2026-12-12-issue-177-hum-3-card.toml",
@@ -3419,6 +3459,50 @@
       "brief_path": "evidence/primary/2026-linux-foundation-oss-genai-survey.md"
     },
     {
+      "id": "P-2023-04",
+      "path": "evidence/SOURCES.md",
+      "source": "Ronanki, Berger & Horkoff, [*Investigating ChatGPT's Potential to Assist in Requirements Elicitation Processes*](https://arxiv.org/abs/2307.07381v1), arXiv v1, 14 July 2023; SEAA 2023 per arXiv comments, not checked",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "In progress",
+      "last_verified": "—",
+      "can_support": "Small blind expert rating: ChatGPT answers to six general requirements questions scored above the expert average in 38 of 42 cells; lowest on unambiguity and feasibility; no test, no specific system",
+      "current_use": "`REFERENCES.md`",
+      "brief_path": "evidence/primary/2023-ronanki-chatgpt-requirements-elicitation.md"
+    },
+    {
+      "id": "P-2024-04",
+      "path": "evidence/SOURCES.md",
+      "source": "Krishna, Gaur, Verma & Jalote, [*Using LLMs in Software Requirements Specifications: An Empirical Evaluation*](https://arxiv.org/abs/2404.17842v1), arXiv v1, 27 April 2024; RE@Next! 2024 per arXiv comments, not checked",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "In progress",
+      "last_verified": "—",
+      "can_support": "One system, three SRS documents rated by four reviewers: human first draft rated best overall, LLM drafts close on several criteria; drafting 7–47× faster than self-reported human writing; no downstream outcome",
+      "current_use": "`REFERENCES.md`",
+      "brief_path": "evidence/primary/2024-krishna-llm-srs-drafting.md"
+    },
+    {
+      "id": "P-2025-15",
+      "path": "evidence/SOURCES.md",
+      "source": "Hymel & Johnson (Crowdbotics), [*Analysis of LLMs vs Human Experts in Requirements Engineering*](https://arxiv.org/abs/2501.19297v2), arXiv v2, 4 February 2025 (v1: 31 January 2025); preprint, sponsor-run",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "In progress",
+      "last_verified": "—",
+      "can_support": "Sponsor-run paired rating (n = 50): idea owners rated a GPT-4 draft +1.1 of 10 more aligned than a one-hour freelance draft; no significant difference in perceived completeness (not an equivalence test); generation cost only; fixed document labels",
+      "current_use": "`REFERENCES.md`",
+      "brief_path": "evidence/primary/2025-hymel-llm-vs-expert-requirements.md"
+    },
+    {
+      "id": "P-2026-17",
+      "path": "evidence/SOURCES.md",
+      "source": "Broccia, Frattini, Arora, ter Beek, Fantechi, Vogelsang & Ferrari, [*Human-AI Collaboration in Requirements Engineering: Evidence of the Negative Effect of LLMs on Requirements Inspection*](https://arxiv.org/abs/2608.21298v1), arXiv v1, 21 August 2026; preprint",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "In progress",
+      "last_verified": "—",
+      "can_support": "Crossover experiment with 34 students: with ChatGPT, requirements-smell detection about 8% F1 lower (intervals overlap) and no credible time difference; reported smaller later gain for the ChatGPT-first group is not identifiable from the manuscript",
+      "current_use": "`REFERENCES.md`",
+      "brief_path": "evidence/primary/2026-broccia-llm-requirements-inspection.md"
+    },
+    {
       "id": "D-2022-01",
       "path": "evidence/SOURCES.md",
       "source": "Eirini Kalliamvakou / GitHub, Research: quantifying GitHub Copilot’s impact on developer productivity and happiness; publication/version qualifications in brief",
@@ -4176,6 +4260,13 @@
       ]
     },
     {
+      "path": "evidence/primary/2023-ronanki-chatgpt-requirements-elicitation.md",
+      "title": "Ronanki et al.: expert ratings of ChatGPT and expert answers to requirements questions",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "evidence/primary/2024-cihan-automated-code-review.md",
       "title": "Cihan et al.: an LLM review tool in one company",
       "instructions": [
@@ -4185,6 +4276,13 @@
     {
       "path": "evidence/primary/2024-dora-accelerate-state-of-devops.md",
       "title": "DORA 2024: announced AI-adoption estimates; report not yet read",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "evidence/primary/2024-krishna-llm-srs-drafting.md",
+      "title": "Krishna et al.: GPT-4 and CodeLlama drafting and checking a requirements specification",
       "instructions": [
         "AGENTS.md"
       ]
@@ -4248,6 +4346,13 @@
     {
       "path": "evidence/primary/2025-he-cursor-velocity-quality.md",
       "title": "He et al.: Cursor adoption, transient velocity and persistent complexity",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "evidence/primary/2025-hymel-llm-vs-expert-requirements.md",
+      "title": "Hymel and Johnson: GPT-4 and freelance experts drafting initial requirements",
       "instructions": [
         "AGENTS.md"
       ]
@@ -4332,6 +4437,13 @@
     {
       "path": "evidence/primary/2026-bergh-chatgpt-retention-ownership.md",
       "title": "Bergh et al.: ChatGPT, novice coding scores, recall and ownership",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "evidence/primary/2026-broccia-llm-requirements-inspection.md",
+      "title": "Broccia et al.: requirements inspection by novices with and without ChatGPT",
       "instructions": [
         "AGENTS.md"
       ]
@@ -5053,6 +5165,27 @@
     {
       "path": "governance/reviews/issue-147-2026-12-01-c2-strategy.md",
       "title": "Issue #147 C2 — Flow E search strategy (frozen before screening)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-12-c2-intake-batch-1-implementation.md",
+      "title": "Issue #147, C2 intake batch 1 — Flow A implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-12-c2-intake-batch-1-review-1.md",
+      "title": "Issue #147, C2 intake batch 1 — independent review 1",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-12-c2-intake-batch-1-review-2.md",
+      "title": "Issue #147, C2 intake batch 1 — independent review 2 (delta review)",
       "instructions": [
         "AGENTS.md"
       ]
@@ -6131,6 +6264,13 @@
     {
       "path": "governance/work-records/2026-12-12-issue-146-narrowed-c1-hypotheses.toml",
       "title": "governance/work-records/2026-12-12-issue-146-narrowed-c1-hypotheses.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-12-issue-147-c2-intake-batch-1.toml",
+      "title": "governance/work-records/2026-12-12-issue-147-c2-intake-batch-1.toml",
       "instructions": [
         "AGENTS.md"
       ]

@@ -135,6 +135,16 @@ A source appearing here is not automatically peer reviewed, independently valida
 - Kazemitabaar, Chow, Ma, Ericson, Weintrop & Grossman. [*Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming*](https://arxiv.org/abs/2302.07427v2). arXiv v2, 21 February 2023; CHI '23 per arXiv (ACM version not checked).
 - [Evidence brief](evidence/primary/2023-kazemitabaar-novice-code-generators.md) records assisted authoring gains and non-significant unaided and one-week differences, which are not equivalence.
 
+### P-2023-04 — Expert ratings of ChatGPT answers to requirements questions
+
+- Ronanki, Berger & Horkoff. [*Investigating ChatGPT's Potential to Assist in Requirements Elicitation Processes*](https://arxiv.org/abs/2307.07381v1). arXiv v1, 14 July 2023; SEAA 2023 per arXiv comments, not checked.
+- [Evidence brief](evidence/primary/2023-ronanki-chatgpt-requirements-elicitation.md) records the six generated answers, the absence of a specific system or test, and the low unambiguity and feasibility scores.
+
+### P-2024-04 — LLM-drafted requirements specification
+
+- Krishna, Gaur, Verma & Jalote. [*Using LLMs in Software Requirements Specifications: An Empirical Evaluation*](https://arxiv.org/abs/2404.17842v1). arXiv v1, 27 April 2024; RE@Next! 2024 per arXiv comments, not checked.
+- [Evidence brief](evidence/primary/2024-krishna-llm-srs-drafting.md) records the single system, the human draft rated best overall and the self-reported human times behind the speed-up.
+
 ### P-2025-13 — An agent versus a copilot
 
 - Chen, Talwalkar, Brennan & Neubig. [*Code with Me or for Me? How Increasing AI Automation Transforms Developer Workflows*](https://arxiv.org/abs/2507.08149v2). arXiv v2, 13 September 2025.
@@ -144,6 +154,11 @@ A source appearing here is not automatically peer reviewed, independently valida
 
 - Stray, Brandtzæg, Wivestad, Barbala & Moe. [*Developer Productivity With and Without GitHub Copilot: A Longitudinal Mixed-Methods Case Study*](https://arxiv.org/abs/2509.20353v2). arXiv v2, 28 January 2026 (v1: 24 September 2025); HICSS-59 per arXiv.
 - [Evidence brief](evidence/primary/2025-stray-nav-copilot-longitudinal.md) records the null commit-activity result and the pre-adoption difference between users and non-users.
+
+### P-2025-15 — GPT-4 and freelance experts drafting requirements
+
+- Hymel & Johnson (Crowdbotics). [*Analysis of LLMs vs Human Experts in Requirements Engineering*](https://arxiv.org/abs/2501.19297v2). arXiv v2, 4 February 2025 (v1: 31 January 2025).
+- Preprint sponsored by the authors' employer. [Evidence brief](evidence/primary/2025-hymel-llm-vs-expert-requirements.md) records the constrained human baseline, the fixed document labels and that only generation cost was priced.
 
 ### P-2026-07 — LLM filtering of static-analysis alarms
 
@@ -194,6 +209,11 @@ A source appearing here is not automatically peer reviewed, independently valida
 
 - Boysel & Lai / Linux Foundation Research. [*Navigating Open Source Software Development in the Generative AI Era: Challenges and Opportunities for Project Communities*](https://www.linuxfoundation.org/research/oss-development-gen-ai-era-2026?hsLang=en). October 2026; DOI 10.70828/BUHS3754.
 - Institutional survey report; not peer reviewed. [Evidence brief](evidence/primary/2026-linux-foundation-oss-genai-survey.md) records self-selected respondents, item denominators and the combined "low-quality and/or AI-generated" item.
+
+### P-2026-17 — Requirements inspection with and without ChatGPT
+
+- Broccia, Frattini, Arora, ter Beek, Fantechi, Vogelsang & Ferrari. [*Human-AI Collaboration in Requirements Engineering: Evidence of the Negative Effect of LLMs on Requirements Inspection*](https://arxiv.org/abs/2608.21298v1). arXiv v1, 21 August 2026.
+- Preprint. [Evidence brief](evidence/primary/2026-broccia-llm-requirements-inspection.md) records the student sample, the overlapping intervals of the detection result and the tie between period and document.
 
 ## Primary documentary sources
 

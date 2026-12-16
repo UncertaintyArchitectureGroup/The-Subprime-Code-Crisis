@@ -46,6 +46,10 @@ This directory contains evidence briefs for original empirical studies.
 - **P-2026-14** — [Balepur et al.: coding agents and comprehension](2026-balepur-agent-comprehension.md). Randomized; higher initial success, lower comprehension.
 - **P-2026-15** — [Bergh et al.: ChatGPT, recall and ownership](2026-bergh-chatgpt-retention-ownership.md). Higher scores, lower recall, no detected difference in decay.
 - **P-2026-16** — [Linux Foundation: OSS communities survey](2026-linux-foundation-oss-genai-survey.md). Self-selected survey; reported savings and maintainer burden.
+- **P-2023-04** — [Ronanki et al.: ChatGPT and expert answers to requirements questions](2023-ronanki-chatgpt-requirements-elicitation.md). Blind expert ratings favour ChatGPT text; weakest on unambiguity and feasibility.
+- **P-2024-04** — [Krishna et al.: LLM-drafted requirements specification](2024-krishna-llm-srs-drafting.md). One system; human first draft rated best, LLM drafts close and much faster to produce.
+- **P-2025-15** — [Hymel and Johnson: GPT-4 and freelance requirements drafts](2025-hymel-llm-vs-expert-requirements.md). Sponsor-run; idea owners rate the GPT-4 draft as more aligned; generation cost only.
+- **P-2026-17** — [Broccia et al.: requirements inspection with ChatGPT](2026-broccia-llm-requirements-inspection.md). Student crossover; lower smell detection with ChatGPT (intervals overlap), no credible time difference.
 
 ## Inclusion criteria
 

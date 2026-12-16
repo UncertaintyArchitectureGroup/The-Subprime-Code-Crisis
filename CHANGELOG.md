@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-12 — #147: C2 source intake, batch 1 (Requirements)
+
+- Register four C2 candidates routed "Accept for Flow A" and add evidence briefs, index entries and bibliography entries: P-2023-04 (Ronanki et al.), P-2024-04 (Krishna et al.), P-2025-15 (Hymel and Johnson) and P-2026-17 (Broccia et al.). Each brief carries the source strength checklist.
+- The three drafting comparisons show LLM requirement drafts rated close to or above constrained human drafts and produced far faster; none measures anything after the draft. The one controlled experiment found lower requirements-smell detection by students with ChatGPT (intervals overlap) and no credible time difference.
+- All four are `Reviewed brief` with integration audit `In progress`; `Verified` is not proposed here. No verdict, matrix row, report text or protocol changed.
+
 ## 2026-12-16 — #181: system-model graph check
 
 - Maintainer decision of 2026-12-16 (answer 3: schedule the deferred check). The repository validator checks the register's system model (`tools/repository_validator/system_model.py`). The Mermaid diagram and the link table must list the same links, no diagram node may be left without a link, no two nodes may share a label, every support cell must name a hypothesis ID or say `inferred`, and a citation `<ID> (<part>), <verdict>` (or with ` is `, ` has `, `: `) must name an existing matrix part and its current verdict. Other wordings and IDs without a matrix are not checked. A bidirectional link (`<-->`) needs a row for each direction, and a link table without a readable Mermaid diagram fails. The current C1 model passes unchanged. `governance/hypothesis-evaluation.md` (*System links*), the validator-pitfalls skill and `.claude/README.md` describe the check; `tests/test_system_model.py` covers it. The check cannot judge whether a link is causally right; review still does.
