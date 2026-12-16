@@ -679,7 +679,7 @@ The validator checks the model's graph (#181): every diagram link has one table
 row and every row a diagram link, no diagram node is left without a link and no
 two nodes share a label, every support cell names a hypothesis ID or `inferred`,
 and a citation written `<ID> (<part>), <verdict>` (or with ` is `, ` has ` or
-`: `) names an existing matrix part and its current verdict. Citations in other
+`: `, with the verdict capitalised as in the register) names an existing matrix part and its current verdict. Citations in other
 wordings, and IDs that have no matrix yet, are not checked; unrecognised Mermaid
 syntax fails the check. It does not check that a link is causally right or that
 the hypothesis supports it; review does. Each cluster updates the model; the C4 whole-thesis verdict is written against

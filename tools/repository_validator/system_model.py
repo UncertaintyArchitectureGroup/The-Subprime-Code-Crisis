@@ -14,18 +14,20 @@ that every verdict the table cites matches the evidence matrix it names:
   (`system-model-support-missing`);
 - two diagram nodes do not share a label (`system-model-label-duplicate`);
 - a citation `<ID> (<part>)<sep><verdict>`, where `<sep>` is `, `, ` is `,
-  ` has ` or `: ` (any case, any dash in "Plausible — triangulated"), matches
-  that matrix's current verdict (`system-model-verdict-mismatch`), and a part
-  names an existing matrix part (`system-model-part-unknown`). An ID without a
-  part is checked only when it has exactly one matrix. An ID that has no matrix
-  yet is not checked.
+  ` has ` or `: ` and the verdict is written as in the register (capitalised;
+  any dash in "Plausible — triangulated"), matches that matrix's current verdict
+  (`system-model-verdict-mismatch`), and a part names an existing matrix part
+  (`system-model-part-unknown`). An ID without a part is checked only when all
+  its matrices have the same verdict. An ID that has no matrix yet is not checked.
 
 Other wordings ("COD-1 (a) and (b), …", "not Open") are not checked. Diagram
 lines may use `-->`, `-.->`, `==>`, `---`, `<-->`, `--x`, `--o`, `~~~`, edge
 labels (`|text|` or `-- text -->`), chains, `&`, node shapes `[ ]`, `[( )]`,
 `([ ])`, `(( ))`, `( )`, `{ }`, quoted labels, `subgraph`/`end`, `style`,
 `class`, `classDef`, `direction` and `%%` comments; anything else fails as
-`system-model-diagram-line`. Only the first Mermaid block in the section is
+`system-model-diagram-line`. Labels must not contain `&`, `--`, `==` or `-.`,
+and edge text in `-- text -->` must not contain `-`. A label may be given at a
+node's first or a later use. Only the first Mermaid block in the section is
 read; rows and diagram links are matched by label, ignoring case; only the
 table's first and last columns are checked. Other codes:
 `system-model-table-missing`, `system-model-row-link`.
@@ -65,7 +67,6 @@ _CITE_RE = re.compile(
     r"\b([A-Z]{2,5}-\d+)(?: \(([^)]*)\))?(?:, | is | has |: )("
     + _VERDICT_ALT.replace("—", "[-–—]").replace("\\ ", " ")
     + r")\b",
-    re.I,
 )
 _ID_RE = re.compile(r"\b(?:[A-Z]{2,5}|H0)-(?:\d+|[A-Z])\b")
 
@@ -118,7 +119,7 @@ def validate_system_model(text: str) -> tuple[ModelIssue, ...]:
         if label is not None:
             label = " ".join(label.replace("<br/>", " ").split())
             previous = labels.get(match.group("id"))
-            if previous is None:
+            if previous is None or previous == match.group("id"):
                 labels[match.group("id")] = label
         else:
             labels.setdefault(match.group("id"), match.group("id"))
@@ -194,7 +195,7 @@ def validate_system_model(text: str) -> tuple[ModelIssue, ...]:
             issues.append(ModelIssue("system-model-support-missing", f"{cells[0]}: name a hypothesis ID and verdict, or mark it inferred", number))
         for cite in _CITE_RE.finditer(support):
             hyp, part = cite.group(1), cite.group(2)
-            verdict = next(v for v in VERDICTS if _norm(v.replace("—", "-")) == _norm(re.sub("[–—]", "-", cite.group(3))))
+            verdict = next(v for v in VERDICTS if v.replace("—", "-") == re.sub("[–—]", "-", cite.group(3)))
             if hyp not in by_id:
                 continue  # no matrix yet: the citation cannot be checked here
             if part is not None:
@@ -203,9 +204,8 @@ def validate_system_model(text: str) -> tuple[ModelIssue, ...]:
                     if verdicts[label] != verdict:
                         issues.append(ModelIssue("system-model-verdict-mismatch", f"{cells[0]}: {label} is {verdicts[label]}, not {verdict}", number))
                     continue
-                if any(lab.startswith(hyp + " (") for lab in verdicts):
-                    issues.append(ModelIssue("system-model-part-unknown", f"{cells[0]}: {hyp} has no matrix part ({part})", number))
-                    continue
+                issues.append(ModelIssue("system-model-part-unknown", f"{cells[0]}: {hyp} has no matrix part ({part})", number))
+                continue
             if len(by_id[hyp]) == 1 and verdict not in by_id[hyp]:
                 issues.append(ModelIssue("system-model-verdict-mismatch", f"{cells[0]}: {hyp} is {next(iter(by_id[hyp]))}, not {verdict}", number))
 

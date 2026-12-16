@@ -91,6 +91,19 @@ class SystemModelTest(unittest.TestCase):
         fan = MODEL.replace("    REV -.->|rework| COD\n", "    REV -.->|rework| COD & RQ\n")
         self.assertEqual(codes(fan), ["system-model-row-missing"])
 
+    def test_prose_is_not_a_citation(self) -> None:
+        prose = MODEL.replace("COD-1 (activity), Provisional support", "COD-1 (activity), Provisional support; COD-1 (activity) has open questions")
+        self.assertEqual(codes(prose), [])
+
+    def test_part_on_unlabelled_matrix(self) -> None:
+        text = MODEL + "\n**Evidence matrix — COD-2 — verdict: Open**\n"
+        text = text.replace("| inferred |", "| COD-2 (x), Open |")
+        self.assertEqual(codes(text), ["system-model-part-unknown"])
+
+    def test_label_given_after_bare_use(self) -> None:
+        later = MODEL.replace("    RQ --> REV[Review]\n", "    RQ --> REV\n    REV[Review]\n")
+        self.assertEqual(codes(later), [])
+
     def test_duplicate_label(self) -> None:
         dup = MODEL.replace("    REV -.->|rework| COD\n", "    REV -.->|rework| COD\n    REV --> C2[Code]\n")
         self.assertIn("system-model-label-duplicate", codes(dup))
