@@ -4,7 +4,7 @@ evidence_review = "Reviewed brief"
 integration_audit = "Verified"
 last_verified = "2026-10-20"
 independent_review = "Confirmed"
-current_use = ["README.md", "report/01_the_illusion.md", "report/02_broken_mechanics.md", "report/03_the_aftermath.md", "REFERENCES.md"]
+current_use = ["README.md", "report/01_the_illusion.md", "report/02_broken_mechanics.md", "report/03_the_aftermath.md", "REFERENCES.md", "report/appendices/mechanism-hypotheses.md"]
 +++
 
 # GitClear: historical code-change and clone signals
@@ -66,6 +66,7 @@ Limitations include selection, unbalanced/changing samples, proprietary classifi
 - `report/02_broken_mechanics.md`: Ch6 context/reuse/agent scenario, with observed proxies separated from proposed mechanisms.
 - `report/03_the_aftermath.md`: Ch8 dependent summary bounds the review-automation scenario without a measured net-burden claim.
 - `README.md`: separate Evidence Map navigation; `REFERENCES.md`: pinned full citation/access.
+- `report/appendices/mechanism-hypotheses.md` (new in #147 C2 matrices, 2026-12-16): a `Cannot distinguish` / `Weak` row in the DES-1 matrix and one sentence in the Design node text, quoting the derived moved-line and clone-commit shares above. The register is a non-resetting `Current use` path.
 - [Issue #59 trace](../../governance/reviews/issue-59-2026-10-20-gitclear-audit.md): every occurrence, numbers/units, interpretation and placement; protocol outcome **No protocol change**.
 
 ## Repository integration audit

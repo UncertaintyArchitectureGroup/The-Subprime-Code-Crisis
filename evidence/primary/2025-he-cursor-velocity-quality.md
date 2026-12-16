@@ -238,6 +238,9 @@ Mellon University.
   Code, Review and Test evidence matrices (COD-1 `Cannot distinguish` / `Weak` (`cmu-vasilescu-group`); REV-1 (mechanism and consequences) `Cannot distinguish` / `Weak` (`cmu-vasilescu-group`); TST-1 `Cannot distinguish` / `Weak` (`cmu-vasilescu-group`)) and the
   assessment sentences that name this source; see the
   [C1 implementation record](../../governance/reviews/issue-146-2026-11-29-c1-implementation.md).
+  Added in #147 C2 matrices, 2026-12-16: a `Cannot distinguish` / `Weak` row in the
+  DES-1 matrix and one sentence in the Design node text. The register is a
+  non-resetting `Current use` path.
 
 ## Repository integration audit
 

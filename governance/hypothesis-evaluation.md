@@ -515,7 +515,11 @@ example, before/after vendor telemetry) stays grey literature.
 data is at most `Weak` for any hypothesis that the result could promote,
 whatever its size or design. The cap also applies to Chen–Stratton (P-2026-04):
 the authors analyse Jellyfish customer telemetry under a data partnership with a
-vendor that sells engineering analytics (maintainer decision of 2026-12-16). A news item, blog post or summary that reports
+vendor that sells engineering analytics (maintainer decision of 2026-12-16). It
+also applies to Hoffmann et al. (P-2024-07): two of the authors are listed with
+Microsoft Corporation and GitHub Inc., the study uses GitHub's proprietary Copilot
+usage and eligibility data and acknowledges financial and administrative support
+from GitHub (maintainer decision of 2026-12-16, #147). A news item, blog post or summary that reports
 someone else's study is not a matrix row: find and register the study itself.
 The author's own essays and versions of the same dataset share one family and one
 row, as above.

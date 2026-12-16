@@ -5,7 +5,7 @@ integration_audit = "Verified"
 last_verified = "2026-12-16"
 verification_id = "issue-147-2026-12-16-c2-final-verification-review"
 independent_review = "Confirmed"
-current_use = ["REFERENCES.md"]
+current_use = ["REFERENCES.md", "report/appendices/mechanism-hypotheses.md"]
 +++
 
 # Rahman, Begoug and Shihab: how measurement choices change the verdict on the survival of agent-attributed code
@@ -409,6 +409,11 @@ datasets"), so the range of verdicts shown describes this cohort only.
 
 - `REFERENCES.md`: bibliography entry added in #147 batch 7. No report, README,
   map, protocol, hypothesis-register or attribution use.
+- `report/appendices/mechanism-hypotheses.md` (new in #147 C2 matrices, 2026-12-16): rows in the
+  evidence matrices of DES-1 and the dated assessment in the node text. The
+  register is a non-resetting `Current use` path; any earlier sentence in this
+  brief that says it has no hypothesis-register use describes the state before
+  that date.
 
 ## Repository integration audit
 

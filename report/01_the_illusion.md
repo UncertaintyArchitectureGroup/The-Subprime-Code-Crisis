@@ -214,7 +214,7 @@ The proposed remedy, [REQ-2](appendices/mechanism-hypotheses.md#requirements--re
 
 The product/domain and engineering owners should agree on the acceptable behavior and necessary quality floor; they also bear the costs of defining and maintaining it. Work can be more valuable with **less specification prose** if the required shared meaning, decision rights, and correct behavior survive. What matters is the accepted rule and the team's ability to maintain it.
 
-**Evidence boundary:** both REQ-1 and REQ-2 remain **Open** in the [requirements card](appendices/mechanism-hypotheses.md#requirements--req-1-and-req-2). The recovery-policy example demonstrates a plausible propagation failure and a way to test for it. It establishes neither the incidence of that failure nor a measured benefit of independent acceptance checks. These unanswered comparisons belong to [research issue #90](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/90), not to an assumed result of this chapter rewrite.
+**Evidence boundary:** the current verdicts for REQ-1 and REQ-2, with the evidence behind them, are recorded in the [requirements card](appendices/mechanism-hypotheses.md#requirements--req-1-and-req-2), and this chapter does not restate them; neither hypothesis has been tested in delivery settings. The recovery-policy example illustrates a plausible propagation failure and a way to test for it. Neither the example nor the card gives the incidence of that failure or a measured benefit of independent acceptance checks. These unanswered comparisons belong to [research issue #90](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/90), not to an assumed result of this chapter rewrite.
 
 ### The handoff that matters
 

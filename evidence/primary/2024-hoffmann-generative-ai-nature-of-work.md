@@ -5,7 +5,7 @@ integration_audit = "Verified"
 last_verified = "2026-12-16"
 verification_id = "issue-147-2026-12-16-c2-final-verification-review"
 independent_review = "Confirmed"
-current_use = ["REFERENCES.md"]
+current_use = ["REFERENCES.md", "report/appendices/mechanism-hypotheses.md"]
 +++
 
 # Hoffmann, Boysel, Nagle, Peng and Xu: shares of coding and project-management activity among top open-source maintainers at GitHub's eligibility threshold for free Copilot access (2022 to 2024)
@@ -635,6 +635,11 @@ above. No conflict statement.
   appendix table, row A9, marked "Not used"). That is a description of
   another source's figure, not a use of this source; whether it refers to this
   paper or another version was not checked.
+- `report/appendices/mechanism-hypotheses.md` (new in #147 C2 matrices, 2026-12-16): rows in the
+  evidence matrices of INT-1 and the dated assessment in the node text. The
+  register is a non-resetting `Current use` path; any earlier sentence in this
+  brief that says it has no hypothesis-register use describes the state before
+  that date.
 
 ## Repository integration audit
 

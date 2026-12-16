@@ -816,13 +816,17 @@ rules. It restates the cards' verdicts and assigns none.
 ### System model
 
 - Clusters covered and date: C1 (Code, Review, Test), 2026-11-30, #163 Phase 2b.
-  Design upstream and Integration downstream appear only as boundaries; C2 and
-  C3 add their links.
+  Integration downstream appears only as a boundary; C3 adds its links. C2
+  (Intent, Requirements, Design), 2026-12-16, #147, adds the three upstream
+  nodes and their links.
 - Diagram:
 
 ```mermaid
 flowchart LR
-    DES[Design] -->|selected work| COD[Code]
+    INT[Intent] -->|admitted initiatives| REQ[Requirements]
+    REQ -->|requirements and acceptance examples| DES[Design]
+    REQ -->|specifications and unresolved assumptions| COD[Code]
+    DES -->|selected work| COD
     COD -->|candidate changes, PRs| RQ[(Review queue)]
     RQ --> REV[Review]
     REV -->|admitted changes| TST[Test]
@@ -834,7 +838,10 @@ flowchart LR
 
 | Link (from → to) | What flows or waits | Effect when the upstream node speeds up | Supporting hypothesis ID and verdict, or inferred |
 | --- | --- | --- | --- |
-| Design → Code | Selected tasks and specifications | Not assessed in C1 | inferred |
+| Intent → Requirements | Admitted initiatives | Not measured; market proxies (launches, survival, project starts) point both ways | inferred (INT-1 is Open) |
+| Requirements → Design | Requirements, constraints and acceptance examples | Not measured | inferred |
+| Requirements → Code | Specifications and the assumptions they leave unresolved | In one controlled task, code written without a written specification failed more hidden tests while its authors over-estimated its correctness, which is consistent with unresolved assumptions passing unnoticed into code; frequency in delivery and a comparison with work without an LLM are not measured | REQ-1, Provisional support, for that one link in one task; the rest inferred |
+| Design → Code | Selected tasks and the structure they must fit | Not measured; structure after adoption is measured by proxies in both directions, later change effort once on a small system | inferred (DES-1 is Open) |
 | Code → Review queue | Candidate changes (PRs), their number and size | More PRs arrive, and activity grows faster than later-stage completion; larger PRs are a descriptive observation (Faros, He et al.) | COD-1 (activity versus delivery output), Provisional support for this association; COD-1 (correct accepted useful change), Provisional support; PR size descriptive, not covered by a verdict |
 | Review queue → Review | Waiting changes | With adoption, changes wait longer before and after the first comment (association, not volume-linked); the link to upstream volume is inferred | REV-1 (review-process component), Provisional support (association only); volume link inferred (REV-1 demand/capacity mechanism is Open) |
 | Review → Code | Change requests and rework | With adoption, more comments per PR (association, not volume-linked) | REV-1 (review-process component), Provisional support (comments per PR); the volume link and the rework consequence are inferred |
@@ -914,6 +921,39 @@ pre-existing trend or selection (ALT-5), could be tested by a public study or
 edition that reports a pre-trend test; that is a hoop test of the association
 and would not confirm the mechanism. The report records these as open questions;
 no pilot or data collection is planned.
+
+### Summary of findings — C2 (Intent, Requirements, Design)
+
+| Hypothesis | Outcome | Verdict | Direction | Certainty | Downgrades | Triangulated | Supporting families | Test type | What would change it |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| INT-1 | Need-to-admission fit and realised value per invested effort, per evaluated initiative | Open | Open | Not assessed | — | — | 0 | Straw in the wind | Admission decisions observed with justification and incentive, and value per effort for admitted and stopped initiatives |
+| INT-2 | Value or useful learning per invested effort under explicit hypotheses, owners and stop criteria | Open | Open | Not assessed | — | — | 0 | None available | A comparison of the defined practice with actual selection, with decision cost |
+| REQ-1 | Semantic errors and rework from unresolved assumptions in quickly drafted or implicit requirements (measured only as hidden-test failures and over-estimated correctness in one controlled task) | Provisional support | Supports | Very low | indirectness, imprecision | no | 1 | Straw in the wind | Independently identified mistaken assumptions followed to semantic rework in delivery, against practice without the assistance; lower rework with assisted specifications would weaken it |
+| REQ-2 | Semantic errors or rework per change with total effort under independently grounded examples, oracles and traceability | Open | Open | Not assessed | — | — | 0 | Straw in the wind | The independent-check practice compared with actual checking, with total effort; no reduction, or a burden above the benefit, would weaken it |
+| DES-1 | Later change or maintenance effort for comparable work after faster local implementation | Open | Open | Not assessed | — | — | 0 | Straw in the wind | Coupling and later change effort measured in the same systems with assessment and ownership recorded; stable or lower later effort under that exposure would weaken it |
+| DES-2 | Later change, maintenance or recovery burden with total cost under a specified design intervention | Open | Open | Not assessed | — | — | 0 | None available | A specified intervention compared with equivalent capability without it, at an agreed horizon, with its cost |
+
+### Evidence gap map — C2 (Intent, Requirements, Design)
+
+Written for #147 on 2026-12-16 from the C2 matrices, method fields and summary
+of findings above. It assigns no verdict and changes no matrix row. Row counts
+are per matrix; a source can appear in several matrices.
+
+| Hypothesis | Outcome the hypothesis needs | Rows: Supports / Weakens / Cannot distinguish | Strongest test from public evidence | What the public evidence cannot tell apart | Route |
+| --- | --- | --- | --- | --- | --- |
+| INT-1 | Need-to-admission fit and value per invested effort | 0 / 0 / 8 | Straw in the wind | Weakly justified admission against cheap useful experiments (ALT-3) and against effects that follow selection or another change (ALT-5); no source observes justification or value | Primary data or a new study: admission decisions with justification, and later value for admitted and stopped initiatives |
+| INT-2 | Value or learning per invested effort under the defined practice | 0 / 0 / 2 | None available | Whether the practice helps at all; stated accountability is not an outcome | Primary data: the practice against actual selection |
+| REQ-1 | Semantic errors and rework from unresolved assumptions | 1 / 0 / 10 | Straw in the wind | Propagation caused by fast drafting against ambiguity that any practice would leave; adequate drafts (ALT-1) against drafts whose gaps surface later | A new study or primary data: mistaken assumptions identified independently and followed to rework, with and without assisted drafting |
+| REQ-2 | Semantic errors or rework per change, with total effort | 0 / 0 / 7 | Straw in the wind | A benefit of independent grounding against a benefit of any written obligations; benefit against cost (ALT-6b); specification as remedy against specification as a marker of hard work | A new study or primary data: the independent-check practice against actual checking, with effort |
+| DES-1 | Later change or maintenance effort for comparable work | 0 / 0 / 11 | Straw in the wind | Added coupling against purposeful added functionality; no later cost (ALT-1) against a cost not yet visible at six months or on small systems; task assignment (ALT-5) | Primary data or a new study: coupling, later effort and ownership in the same systems over a declared horizon |
+| DES-2 | Later burden and total cost under a specified intervention | 0 / 0 / 3 | None available | Whether boundaries or checks lower later burden; immediate acceptance is not later burden | Primary data: a specified intervention against equivalent capability without it |
+
+**Hypotheses that need primary data (C2).** From the test types: INT-2 and DES-2
+have no available test from public evidence. INT-1, REQ-1, REQ-2 and DES-1 have
+only straws in the wind, and their direct tests need data that no registered
+source has. No C2 hypothesis has its needed outcome measured directly by a
+registered public source. The report records these as open questions; no pilot
+or data collection is planned.
 
 ## Cross-cutting mechanisms
 
