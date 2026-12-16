@@ -677,7 +677,15 @@ register keeps one [system model](templates.md#system-model) under a heading
 without a hypothesis ID: nodes, the flows and queues between them, where the
 constraint sits, how it moves, and the reinforcing and balancing loops. Every
 link names its supporting hypothesis ID and verdict, or is marked `inferred`.
-Each cluster updates the model; the C4 whole-thesis verdict is written against
+The validator checks the model's graph (#181): every diagram link has one table
+row and every row a diagram link (a bidirectional link such as `<-->` needs a row
+for each direction, and a table without a readable Mermaid diagram fails), no diagram node is left without a link and no
+two nodes share a label, every support cell names a hypothesis ID or `inferred`,
+and a citation written `<ID> (<part>), <verdict>` (or with ` is `, ` has ` or
+`: `, with the verdict capitalised as in the register) names an existing matrix part and its current verdict. Citations in other
+wordings, and IDs that have no matrix yet, are not checked; unrecognised Mermaid
+syntax fails the check. It does not check that a link is causally right or that
+the hypothesis supports it; review does. Each cluster updates the model; the C4 whole-thesis verdict is written against
 it.
 
 ## Node output for the playbook
