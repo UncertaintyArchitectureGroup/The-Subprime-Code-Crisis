@@ -240,6 +240,31 @@ now. The front matter of the brief and the work record now carry
 `Confirmed`. The reviewer notes that the cluster's model-diversity check is
 not provided by this review.
 
+## Quotes and numbers check (E7) — 2026-12-16
+
+The author ran `tools/claim_check.py` on the final brief before the pull
+request was marked ready for review. The reviews of this batch did not run it.
+
+```text
+python3 tools/claim_check.py evidence/primary/2025-ye-genai-effort-reallocation-firm-value.md --source <plain-text copy of the original>
+Sections checked: Research question, design and population; Directly observed findings; Source-author interpretation; Source strength; Limitations, conflicts and external validity
+Original text SHA-256 a1ba28a55b9e7c89e504b46a2aa071b43f49fa62e53b1e601c0b77f5f505bf5f
+Quotes: 15 found, 0 not found, 0 not checked
+Numbers: 197 found, 4 not found, 0 not checked
+```
+
+The plain-text copy is the `pdftotext` extraction that review 2 read. Each
+miss was checked by hand:
+
+- −5 (twice) and −3: quarter and month labels on the axis of the rendered
+  Figure 4, which is an image and not in the text extraction; the brief
+  says the estimates are from the rendered figure.
+- 49.4%: a repository computation, 12,858 / 26,026, from the matched and
+  total developer counts the paper reports.
+
+This is the author's run, not an independent review, and it does not change
+the outcome of review 2.
+
 ## What remains
 
 
