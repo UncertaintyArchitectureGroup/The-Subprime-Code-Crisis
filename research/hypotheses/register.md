@@ -147,7 +147,9 @@ with retrospective pre-registration. Seven verdicts are unchanged. By maintainer
 decision, two take the derived value: REV-2 (tested AI review aids) becomes
 `Open`, because certainty `Very low` is too low to reject it, and TST-2 becomes
 `Provisional support` at `Very low` certainty, for lower false-alarm burden only.
-These are not systematic searches of every node.
+These are not systematic searches of every node. On 2026-12-12 #177 adds the
+cross-cutting card HUM-3 (comprehension asymmetry at nodes and handoffs) with
+three parts, each starting `Open`; this adds a card and assesses no evidence.
 No full-chain **Plausible — triangulated** verdict
 is assigned. Under the derived verdicts, that verdict needs `Supports` rows of at
 least `Moderate` strength from two independence families with different study
@@ -918,7 +920,7 @@ no pilot or data collection is planned.
 These cards inherit the common baseline, measurement and decision rules above.
 They connect node outcomes without turning one proxy into several findings.
 Their **2026-10-22 starting verdicts are Open** for both mechanism and proposed
-remedy; the existing evidence map supplies adjacent observations where named,
+remedy (HUM-3 was added on 2026-12-12 and starts `Open` on that date); the existing evidence map supplies adjacent observations where named,
 not a completed assessment of these causal links.
 
 <!-- include: MKT-1/card.md -->
@@ -926,6 +928,8 @@ not a completed assessment of these causal links.
 <!-- include: HUM-1/card.md -->
 
 <!-- include: HUM-2/card.md -->
+
+<!-- include: HUM-3/card.md -->
 
 <!-- include: DEBT-1/card.md -->
 
