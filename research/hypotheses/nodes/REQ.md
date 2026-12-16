@@ -42,21 +42,24 @@ levels with the LLM always present, so it does not say that fast drafting
 raises the problem against work without an LLM; no stakeholder could be asked;
 semantic rework and delivery settings were not measured; and the tasks were
 designed to contain ambiguities, so the study cannot say how often real
-requirements do.
+requirements do. The card's falsifier concerns clearer specifications drafted
+with AI assistance; Onagh and Nayebi's templates were written by the
+participants, so their contrast neither meets nor tests it.
 
 Ten further rows cannot distinguish. Three bear on a precondition: Pasquale et
 al. (one consulting project) find that two of three models' drafts had fewer
 syntactic defects than the analysts', with stories that depended on unwritten
 analyst knowledge missing and somewhat higher semantic rejection rates than the
-analysts' (3 of 19 stories against 3 of 13, 4 of 20 and 4 of 14), and the
+analysts' (rates of 15.79% against 23.08%, 20% and 28.57%, which correspond to
+3 of 19 stories against 3 of 13, 4 of 20 and 4 of 14), and the
 drafts were not used for development; Broccia et al. find that novices with
 ChatGPT detected seeded requirement smells about 8% less accurately in F1, with
 overlapping intervals, where the LLM assists inspection, not drafting; Li et al.
 report both more explicit assumptions and tools that lose project context.
 Krishna et al., Hymel and Johnson, Ronanki et al. and Salgado Neto et al. rate
 documents and observe nothing after the draft; all four give some weak support
-to ALT-1 for drafting quality or form (Salgado Neto et al. very weakly, for the
-documentation step only). Ulloa et al. report the exposure (drafting and
+to ALT-1 for drafting quality or form (Ronanki et al. and Salgado Neto et al. very
+weakly, for text quality and for the documentation step only). Ulloa et al. report the exposure (drafting and
 refining documents is the most reported use, 73%). Agarwal, Singhal et al.
 report that drafting a spec with an agent clarified intent for some
 participants. Hill reads the presence of a specification as a marker of task
@@ -129,7 +132,8 @@ the [evaluation method](../../governance/hypothesis-evaluation.md#mechanism-test
 - Outcome: semantic errors or rework per change, with total effort.
 - Test type: straw in the wind. The nearest evidence is one controlled task
   with self-written obligations, no effort measure and no comparison with
-  actual checking; the independently grounded practice itself has no test.
+  actual checking. That is a straw for a weaker, self-written form only; the
+  independently grounded practice itself has no test.
   Every row is `Cannot distinguish`.
 - System links: fewer propagated assumptions lower rework returned from Test and
   Review to Code; the added specification work sits in Requirements (inferred).

@@ -318,6 +318,7 @@ unobserved use of AI. No funding statement.
   register is a non-resetting `Current use` path; any earlier sentence in this
   brief that says it has no hypothesis-register use describes the state before
   that date.
+- Note of 2026-12-16 (#147 follow-up): the register's Intent text states that the solo share of the daily Top 10 fell (0.491 to 0.453, Table A7), where the INT-1 row of this brief says "no gain in solo representation at the top".
 
 ## Repository integration audit
 

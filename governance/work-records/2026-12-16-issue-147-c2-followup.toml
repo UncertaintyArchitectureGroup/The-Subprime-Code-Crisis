@@ -1,0 +1,22 @@
+record_version = 1
+title = "Issue #147 (C2): wording follow-up to the C2 matrices after the second independent review"
+primary_flow = "Hypothesis assessment under governance/hypothesis-evaluation.md: wording corrections to the node text of INT, REQ and DES from non-material review findings; no row, strength, verdict or source state changes"
+human_decision = "C2 (#147) is the active cluster in the live plan #143. The maintainer merged the C2 matrices (PR #203) on 2026-12-16 after being told that the non-material findings of the second review were left for a separate change. No new decision is needed: no verdict, rule or source state changes."
+independent_review = "Review unavailable"
+
+[changelog]
+decision = "Updated"
+reason = "Readers see added qualifiers and figures in the Intent, Requirements and Design text of the register and one reworded report sentence."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "doctrine", "repository-architecture", "reader-navigation", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
+
+[synchronization.non_applicable]
+contributor-guidance = "No contributor mechanics, template or obligation changes."
+doctrine = "No term, claim class, claim boundary or attribution text changes."
+repository-architecture = "Uses the existing card layout, register build and review-record layers."
+reader-navigation = "No heading, anchor or navigation changes."
+source-registry = "evidence/SOURCES.md is unchanged; no state, date or Current use changes."
+evidence-indexes = "No classification or index entry changes."
+references = "REFERENCES.md is unchanged."
+protocols = "No protocol text relies on the changed sentences."

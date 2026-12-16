@@ -640,6 +640,7 @@ above. No conflict statement.
   register is a non-resetting `Current use` path; any earlier sentence in this
   brief that says it has no hypothesis-register use describes the state before
   that date.
+- Note of 2026-12-16 (#147 follow-up): the maintainer decided on 2026-12-16 that the E3 strength cap applies to this source (`governance/hypothesis-evaluation.md`, caps paragraph). The sentences in this brief that leave that question open predate the decision.
 
 ## Repository integration audit
 

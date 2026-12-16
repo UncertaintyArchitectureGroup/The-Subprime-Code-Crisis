@@ -40,7 +40,8 @@ point both ways.
   own account. Coupling, assessment and ownership were not measured.
 - Structure after adoption. Agarwal et al. estimate higher cognitive complexity
   per repository-month after agent adoption (+34.85% and +42.87% in two matched
-  panels) and He et al. a persistent complexity rise after Cursor adoption, of
+  panels; in one, the complexity coefficient is already raised two months
+  before adoption) and He et al. a persistent complexity rise after Cursor adoption, of
   which about 9% remains as a direct effect after codebase-size controls, with a
   model-based (GMM) estimate that higher complexity and warnings lower later
   lines added. In the same models higher lines added had no significant effect
@@ -48,7 +49,8 @@ point both ways.
   significant direct effect on warnings (He et al., §4.2); the rise is largely
   tied to codebase growth. GitClear's descriptive series for 2020 to 2024, from
   a vendor of code analytics and with no measure of AI exposure, has the share
-  of moved lines falling (24.65% in 2021 to 9.47% in 2024) and commits that
+  of moved lines falling (24.65% in 2021 to 9.47% in 2024, derived from the report's appendix counts;
+  its main table prints 24.8% and 9.5%) and commits that
   contain a cloned block rising (0.70% in 2020 to 6.66% in 2024). These point
   in the card's direction on proxies only in part: static complexity is
   not coupling, later lines added are not change effort, and the card itself
@@ -71,13 +73,16 @@ point both ways.
   estimate rests on an intent classifier, and Rahman et al.'s approximation on
   other data gives 0.68 or 1.37 depending on the classifier, neither
   significant. Line survival and commit counts are not effort.
-- Boundaries. Ghimire and Damian find that agent-assisted commits add imports
-  that break stated dependency rules with an odds ratio of 2.6 (0.7 to 10.2, on
-  14 breaks). Eun et al.'s baseline has an agent editing outside the expected
+- Boundaries. In an exploratory within-project comparison, Ghimire and Damian
+  report an odds ratio of 2.6 (0.7 to 10.2, on 14 confirmed breaks) for
+  agent-assisted commits adding imports that break stated dependency rules; the
+  authors call it an early signal, not evidence of a difference or of its
+  absence. Eun et al.'s baseline has an agent editing outside the expected
   scope in one repository, with no human comparator.
 
 No row is `Supports` or `Weakens`: the nearest favourable and unfavourable
-results are on proxies, and DES-1 stays untested on its own endpoint. He et al.
+results are on proxies, and DES-1 stays untested for the mechanism it names (coupling
+outrunning assessment, then later effort at architectural scale). He et al.
 was rated `Moderate` by both blind raters (a quasi-experimental design with
 indirect fit, read from a brief without a strength checklist); the independent
 reviewer derived `Weak`, because the brief states selection and confounding

@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-16 — #147: wording follow-up to the C2 matrices
+
+- Applies the non-material findings of the second independent review of the C2 matrices to the Intent, Requirements and Design text of the hypothesis register: qualifiers and figures are added (Cao and Bhatia's survival estimates with controls, the derivation of the GitClear and Pasquale figures, a pre-adoption coefficient in Agarwal et al., "early signal" for Ghimire and Damian) and four sentences are reworded. No row, direction, strength or verdict changes.
+- The Requirements "Evidence boundary" sentence in the report says again that REQ-2 remains `Open`; it still points to the requirements card for REQ-1.
+- Four briefs gain a dated note under their repository locations (P-2024-07, P-2026-18, P-2026-19, P-2026-23). No source changes state.
+
 ## 2026-12-16 — #147: C2 evidence matrices (Intent, Requirements, Design)
 
 - The hypothesis register gains evidence matrices for INT-1, INT-2, REQ-1, REQ-2, DES-1 and DES-2 (42 rows from 30 `Verified` sources), with method fields, verdicts by function, detection metrics and intervention candidates for the three nodes, a C2 summary of findings, a C2 evidence gap map and the three nodes in the system model.

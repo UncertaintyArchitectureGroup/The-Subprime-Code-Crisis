@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "67dcb6685b48b15680ff14a1633a48c778591da125cbeb7a2008a8d5afe314cd",
+    "digest": "9c10c74b17a2a7bada1f43e935ff6d74f4b278290e0f6a50976c5eabb67af9d5",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "4ae7748c0b98c36e25bc55025ff473601b924edc7e5dde1ecd277d2d4903d0b4"
+        "sha256": "61b5d3f66923afff66c076e67fffd6c5db91fbda36694295843a958795a34388"
       },
       {
         "path": "CITATION.cff",
@@ -357,7 +357,7 @@
       {
         "path": "evidence/primary/2024-hoffmann-generative-ai-nature-of-work.md",
         "identity_mode": "content",
-        "sha256": "f22b3902c62193e12b93703a4adc7d37c34f2adc59369cc7784e2302fa478fe1"
+        "sha256": "f7558ddd522e939e024d212255c9c8f51a2be959049635201c72067c35dc3f91"
       },
       {
         "path": "evidence/primary/2024-krishna-llm-srs-drafting.md",
@@ -567,7 +567,7 @@
       {
         "path": "evidence/primary/2026-kim-generative-ai-solo-entrepreneurship.md",
         "identity_mode": "content",
-        "sha256": "b4fcc6b09fc3db87996057090df3c1db3726040ff99618959ed9792acd91be34"
+        "sha256": "59d00a7c725bb2123dba177f5f55b60f009a1ad67e89cdd43d70406b3b1cb7ef"
       },
       {
         "path": "evidence/primary/2026-larsen-architectural-smells-agentic-adoption.md",
@@ -587,7 +587,7 @@
       {
         "path": "evidence/primary/2026-onagh-specification-explicitness.md",
         "identity_mode": "content",
-        "sha256": "cc27e02de3e7fe665feaf29911ba6dfb721d13ccb6cb09af85175b556170529a"
+        "sha256": "291b3ee008bd7919bd2a9e51a1f15b0bac8e5e96c1118ff8e8811ee33c2d3563"
       },
       {
         "path": "evidence/primary/2026-rahman-fate-of-agent-authored-code.md",
@@ -617,7 +617,7 @@
       {
         "path": "evidence/primary/2026-tufano-spec-driven-test-generation.md",
         "identity_mode": "content",
-        "sha256": "073780866c27593fc8b336f1dcbee3add610d36e82c17e05bd6c4d9013a07920"
+        "sha256": "b9761b4edc210b2c4fe8e56912a16084485b0a0e88e9a8f171c5bc67cfa2a679"
       },
       {
         "path": "evidence/primary/2026-writing-code-vs-shipping-code.md",
@@ -1333,6 +1333,11 @@
         "path": "governance/reviews/issue-147-2026-12-16-c2-final-verification-review.md",
         "identity_mode": "content",
         "sha256": "17158b1581dcd188c35620cf90e9c7277bede05a4f0fee5ac0e76fa9b441fd12"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-16-c2-followup-implementation.md",
+        "identity_mode": "content",
+        "sha256": "73249546933f80df5b5b4c1d964e152630ba0800dc61bdabf7bda82323f18393"
       },
       {
         "path": "governance/reviews/issue-147-2026-12-16-c2-intake-batch-14-implementation.md",
@@ -2280,6 +2285,11 @@
         "sha256": "8c353b71023e48fac4c30792c892fe531b8f9faaee1ce40197130b7fa96ded29"
       },
       {
+        "path": "governance/work-records/2026-12-16-issue-147-c2-followup.toml",
+        "identity_mode": "content",
+        "sha256": "68749295b2713823a8615bae9e3487ca9a668865f468c017dd204b4cc25b25e7"
+      },
+      {
         "path": "governance/work-records/2026-12-16-issue-147-c2-intake-batch-14.toml",
         "identity_mode": "content",
         "sha256": "50b9d615959f89de8ac7d5fee55109364e31ac763fc8acb1faf90c00983869c2"
@@ -2332,7 +2342,7 @@
       {
         "path": "report/01_the_illusion.md",
         "identity_mode": "content",
-        "sha256": "5dc9d94596ebc079a52921c4ca4aa17b87c9c3491889b5c752b8d0d2787f003f"
+        "sha256": "b805b4dfcf990b69661f14a723e48e736d1084620ef0b38ce7f9024cff9d4226"
       },
       {
         "path": "report/02_broken_mechanics.md",
@@ -2352,7 +2362,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "871b5f779c6c4480c5eb6751c57fed0b963ea7ffa920d6ec1a2785a38887b554"
+        "sha256": "9d717140a3e44d7ad32352a7e14ae84650698baa56468900499d3d6eaa4573f5"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -2852,7 +2862,7 @@
       {
         "path": "research/hypotheses/nodes/DES.md",
         "identity_mode": "content",
-        "sha256": "19f212b70e398f3812a565edde659acc2575e2e9d292b6e914bce94cb9d1b223"
+        "sha256": "a6184e594c2af81a4fb9124ff49c4cd749403c32f4587c6f77c3605915a05ada"
       },
       {
         "path": "research/hypotheses/nodes/ECO.md",
@@ -2862,7 +2872,7 @@
       {
         "path": "research/hypotheses/nodes/INT.md",
         "identity_mode": "content",
-        "sha256": "313440e71ce422e6d7b629b623a67b936c82fea749f2b3e2b6483af427a59517"
+        "sha256": "825d7090d9221650789edf54df8e6fea39e6bfd9f68cd327c85591c915cf9f94"
       },
       {
         "path": "research/hypotheses/nodes/INTG.md",
@@ -2877,7 +2887,7 @@
       {
         "path": "research/hypotheses/nodes/REQ.md",
         "identity_mode": "content",
-        "sha256": "e1c8b7e7a46be4e4768b041e690de08877cbc2207d2b55b6629539ec3cb139d0"
+        "sha256": "a4253dd54cfdf0e2bbe383f228169d32fa11c81a84c759ab96c318e568f88963"
       },
       {
         "path": "research/hypotheses/nodes/REV.md",
@@ -6412,6 +6422,13 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-147-2026-12-16-c2-followup-implementation.md",
+      "title": "Issue #147 (C2): follow-up to the matrices, author's record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-147-2026-12-16-c2-intake-batch-14-implementation.md",
       "title": "Issue #147, C2 intake batch 14 — Flow A implementation record",
       "instructions": [
@@ -7730,6 +7747,13 @@
     {
       "path": "governance/work-records/2026-12-16-issue-147-c2-final-verification.toml",
       "title": "governance/work-records/2026-12-16-issue-147-c2-final-verification.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-16-issue-147-c2-followup.toml",
+      "title": "governance/work-records/2026-12-16-issue-147-c2-followup.toml",
       "instructions": [
         "AGENTS.md"
       ]
