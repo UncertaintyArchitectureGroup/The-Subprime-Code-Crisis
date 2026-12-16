@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "2b69830330b890cd4e1d2d3e5ff5f60fa0ba5a96bbc60ec0cf643a6a8c204d49",
+    "digest": "8755e65d28c9201ccb1d4101c9bf7cd4f4994e9c4d9756b5a797aa91953e465c",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "6a3c663c74ffd2df4c2e7ec1a0fc726e249fab7fd898d67531e1ebd7317ef176"
+        "sha256": "ec09db0674526f15ff0e475d15ce701d0a13d8e8f67896032339afb5454a4c5a"
       },
       {
         "path": "CITATION.cff",
@@ -202,7 +202,7 @@
       {
         "path": "REFERENCES.md",
         "identity_mode": "content",
-        "sha256": "e81f45c101d1be1c4afa6562f110dfa50c939b212fcbac80eed8b3286fd2f349"
+        "sha256": "611db89f76237f29211cb84d0efd401342c5d0ae72cecd398896fae6552b34e0"
       },
       {
         "path": "SCOPE.md",
@@ -232,7 +232,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "f67f6caa5d64f95fc0a5758cef29d99d72696b2d27b0d5a8799bab13a0562716"
+        "sha256": "e58cf6beb6b26e13a8a471399ad3ccb3da3cba54642bc0e208e56675edf6b28c"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -405,6 +405,11 @@
         "sha256": "cff25a135901dfd83d79eac2a008545257d76d85fde6d5101a6300993ef9df7c"
       },
       {
+        "path": "evidence/primary/2025-li-vibe-coding-product-teams.md",
+        "identity_mode": "content",
+        "sha256": "1e99a6666cf21f6fef41526fdb3d907d4dbbb6f313cc6733318571ad472a3701"
+      },
+      {
         "path": "evidence/primary/2025-mckinsey-ai-adoption-value.md",
         "identity_mode": "content",
         "sha256": "8e2a4fbd9ac4681c66522e545706137b2df40da01a18ede7ec2f6480977a7a02"
@@ -520,6 +525,11 @@
         "sha256": "67cfaf620d3a1c138b7d1274b5fa4c30dc53c1adacb331d80b24c0c3534e03e4"
       },
       {
+        "path": "evidence/primary/2026-kim-generative-ai-solo-entrepreneurship.md",
+        "identity_mode": "content",
+        "sha256": "600451ed83f55c4aa7d6811c3e286c27b789e16a14fb858169203e372a7660d6"
+      },
+      {
         "path": "evidence/primary/2026-linux-foundation-oss-genai-survey.md",
         "identity_mode": "content",
         "sha256": "555c03a3463f62b41ec6e8efe599184ae9965afba169343fbea28a3540373506"
@@ -557,7 +567,7 @@
       {
         "path": "evidence/primary/README.md",
         "identity_mode": "content",
-        "sha256": "35ebf571d93918bca947201a43b7ed60c56bf4dd76a92493b769829c480200e6"
+        "sha256": "94211fafe46914a7941ccea94186a447e08820795a46f8bbfa916a2212461eba"
       },
       {
         "path": "evidence/secondary/2023-boeckeler-genai-delivery.md",
@@ -1098,6 +1108,21 @@
         "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-5-review-2.md",
         "identity_mode": "content",
         "sha256": "9e8e58cca12943dd0c5b0c3736a603101be483ad661194a768db481ff4bb1b4d"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-6-implementation.md",
+        "identity_mode": "content",
+        "sha256": "2414172bec3a3f6103be1cbbd6ebc6419bd7a899335b76cb8afdd41e662d8f5a"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-6-review-1.md",
+        "identity_mode": "content",
+        "sha256": "0cc3352d006297c21a15f6700032ba58f2d85fbc60db34328c753a180d9cae5a"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-6-review-2.md",
+        "identity_mode": "content",
+        "sha256": "12ef3cb7b8a97636d626d28dc90c36f3af5e6906826e1f4bd3490cf440039efc"
       },
       {
         "path": "governance/reviews/issue-153-2026-11-29-batch-b-implementation.md",
@@ -1913,6 +1938,11 @@
         "path": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-5.toml",
         "identity_mode": "content",
         "sha256": "f80dbab7d1167358c559b49d41303d50ccc64eac25c88a9ccce5f4f3a469ae92"
+      },
+      {
+        "path": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-6.toml",
+        "identity_mode": "content",
+        "sha256": "e0a59b26d39942683d23f72a132bbea7d64f3e280180bdf9722f0d0a62726398"
       },
       {
         "path": "governance/work-records/2026-12-15-issue-181-c1-rederivation.toml",
@@ -3700,6 +3730,28 @@
       "brief_path": "evidence/primary/2025-ulloa-product-manager-genai-delegation.md"
     },
     {
+      "id": "P-2026-23",
+      "path": "evidence/SOURCES.md",
+      "source": "Kim, Kang & Song, [*Generative AI Fuels Solo Entrepreneurship, but Teams Still Lead at the Top*](https://arxiv.org/abs/2605.10291v1), arXiv v1, 11 May 2026; working paper",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "In progress",
+      "last_verified": "—",
+      "can_support": "160,143 Product Hunt launches, April 2020 to July 2025: launches rose after the ChatGPT release date, solo launches more than team launches (pooled difference-in-differences 0.264; one significant pre-release year); the share not updated on the platform within 12 months rose from 95.1% to 97% among solo launches (text; the coefficient printed in Figure 4 is 0.009); teams' share of the daily Top 10 rose 3.3 points (95% interval 0.9 to 5.6); AI use is not observed, exposure is a date, and neither value, learning nor effort is measured",
+      "current_use": "`REFERENCES.md`",
+      "brief_path": "evidence/primary/2026-kim-generative-ai-solo-entrepreneurship.md"
+    },
+    {
+      "id": "P-2025-18",
+      "path": "evidence/SOURCES.md",
+      "source": "Li, Hou, Lin, Zhu, Cao & El Ali, [*Vibe Coding in Product Teams*](https://arxiv.org/abs/2509.10652v3), arXiv v3, 1 May 2026 (v1: 12 September 2025); preprint",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "In progress",
+      "last_verified": "—",
+      "can_support": "Interviews with 22 product team members who use vibe coding tools (May to June 2025): reported fast prototypes for early testing, rare production use, manual debugging, responsibility described as staying human; taking on more work and settling for first-draft output are reported for some participants without counts, and participants describe making assumptions and constraints explicit before generating (five named in Figure 1); stated practices and concerns only, no counts per theme, no outcome or comparison",
+      "current_use": "`REFERENCES.md`",
+      "brief_path": "evidence/primary/2025-li-vibe-coding-product-teams.md"
+    },
+    {
       "id": "D-2022-01",
       "path": "evidence/SOURCES.md",
       "source": "Eirini Kalliamvakou / GitHub, Research: quantifying GitHub Copilot’s impact on developer productivity and happiness; publication/version qualifications in brief",
@@ -4555,6 +4607,13 @@
       ]
     },
     {
+      "path": "evidence/primary/2025-li-vibe-coding-product-teams.md",
+      "title": "Li et al.: interviews with 22 product team members about vibe coding",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "evidence/primary/2025-mckinsey-ai-adoption-value.md",
       "title": "McKinsey: AI use, enterprise EBIT and high performers",
       "instructions": [
@@ -4711,6 +4770,13 @@
     {
       "path": "evidence/primary/2026-kaufman-llm-assertion-judgment.md",
       "title": "Kaufman et al.: programmers judging LLM-generated assertions, with and without comments",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "evidence/primary/2026-kim-generative-ai-solo-entrepreneurship.md",
+      "title": "Kim, Kang and Song: product launches on Product Hunt before and after ChatGPT, solo founders against teams",
       "instructions": [
         "AGENTS.md"
       ]
@@ -5523,6 +5589,27 @@
     {
       "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-5-review-2.md",
       "title": "Issue #147, C2 intake batch 5: independent review 2",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-6-implementation.md",
+      "title": "Issue #147, C2 intake batch 6 — Flow A implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-6-review-1.md",
+      "title": "Issue #147, C2 intake batch 6: independent review 1",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-6-review-2.md",
+      "title": "Issue #147, C2 intake batch 6: independent review 2",
       "instructions": [
         "AGENTS.md"
       ]
@@ -6664,6 +6751,13 @@
     {
       "path": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-5.toml",
       "title": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-5.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-6.toml",
+      "title": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-6.toml",
       "instructions": [
         "AGENTS.md"
       ]
