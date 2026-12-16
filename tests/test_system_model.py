@@ -62,7 +62,7 @@ class SystemModelTest(unittest.TestCase):
         self.assertEqual(codes(no_matrix), [])
         typo = MODEL.replace("COD-1 (activity), Provisional support", "COD-1 (activty), Provisional support")
         self.assertEqual(codes(typo), ["system-model-part-unknown"])
-        has_form = MODEL.replace("COD-1 (activity), Provisional support", "COD-1 (activity) has open")
+        has_form = MODEL.replace("COD-1 (activity), Provisional support", "COD-1 (activity) has Open")
         self.assertEqual(codes(has_form), ["system-model-verdict-mismatch"])
         is_form = MODEL.replace("REV-1 (process) is Open", "REV-1 (process) is Provisional support")
         self.assertEqual(codes(is_form), ["system-model-verdict-mismatch"])
