@@ -40,4 +40,17 @@ Briefs, a dated note under *Repository locations using the source* only: P-2024-
 
 ## Checks
 
-Recorded in the pull request and the work record.
+At the head before the review records: `python3 -m tools.repository_validator` passed; `python3 -m tools.evidence_state_check` passed; `python3 tools/hypothesis_register.py check` matched; Repository Intelligence fresh; Repository Gate passed against `22f3148`; 298 tests passed.
+
+## Independent review, 2026-12-16
+
+Three part reviews by `claude-sonnet-5-5` in clean read-only worktrees, filed verbatim, each `Confirmed` with non-material findings only:
+[part A](issue-147-2026-12-16-c2-followup-review-part-a.md) and
+[part C](issue-147-2026-12-16-c2-followup-review-part-c.md) at head `98a9fc2`;
+[part B](issue-147-2026-12-16-c2-followup-review-part-b.md) at head `58795d6`.
+
+- A first part-B session at `98a9fc2` returned an outcome without reading the mandatory files in full and said so. Its outcome is not used and its report is not filed. Two of its points were checked by the author and applied in `58795d6` before the second session: the specifications in Onagh and Nayebi's study were written by the participants in templates the authors supplied (the node text had said the templates were written by the participants), and this record now says that a clause was deleted from the chapter sentence. `58795d6` changes only `research/hypotheses/nodes/REQ.md`, this record and the two generated files, so parts A and C, which cover other files, were not repeated.
+- Limits the reviewers state: the original of P-2026-01 could not be opened (part A checked the Demirer sentence against the brief only); part A did not read lines 1 to 254 of `governance/hypothesis-evaluation.md`, and part C did not read its strength-rubric section (no strength is changed here). None of the reviews is the model-diversity check.
+- After the reviewed heads this record gains this section and the Checks paragraph, the three reports are added and the work-record outcome is set; no other file changes.
+
+Non-material findings left open, for each file's next change: say that Cao and Bhatia's 2021 coefficient is not significant (A, N1); a dated note in the P-2025-17 brief for the accountability wording (A, N2); "in the two template conditions" in the falsifier sentence, the three Requirements changes named in the changelog, and the review record named in the P-2026-19 note (B, 1 to 3); name the IDE-first panel in the Agarwal clause and "in scanned commit sets" for the GitClear clone figure (C, 1 and 4). C, 2: the reason P-2025-03 is not entered in DES-1 is better stated as no later change effort by others and no structure measure.

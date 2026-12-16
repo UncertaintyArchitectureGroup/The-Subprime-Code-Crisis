@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "7d30baa17483b3bc56f326f66d589b346b20e8bafb7f1d2933e18a0161c0e4f3",
+    "digest": "ad22f39ddc3ff52b3338e079e1d90f3ab82b86a7d173c649daacfc7907b2aeb8",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -1337,7 +1337,22 @@
       {
         "path": "governance/reviews/issue-147-2026-12-16-c2-followup-implementation.md",
         "identity_mode": "content",
-        "sha256": "861294bca1e0642feecf6df88fc82647acaef1289dcbad0ca1fed8a3457fddeb"
+        "sha256": "f4d8ad78a3feaa6fa8c7b583d9f4bd3ccd4101e265e1cb44f6d3120d87670e6c"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-16-c2-followup-review-part-a.md",
+        "identity_mode": "content",
+        "sha256": "b4e88fa02ec4d8a94a0f57b7e1713a1992761581cc1fb91fd6af00f0d22f7aec"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-16-c2-followup-review-part-b.md",
+        "identity_mode": "content",
+        "sha256": "2345ca59397fc5027acd365e279c5337b9ab9e35c7e9a3c721cdd7b92636b2f8"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-16-c2-followup-review-part-c.md",
+        "identity_mode": "content",
+        "sha256": "b61b2c0c7ce9f67aaa3faca9c400e5ca7db5e5608e11d093fbabc39f964e690b"
       },
       {
         "path": "governance/reviews/issue-147-2026-12-16-c2-intake-batch-14-implementation.md",
@@ -2287,7 +2302,7 @@
       {
         "path": "governance/work-records/2026-12-16-issue-147-c2-followup.toml",
         "identity_mode": "content",
-        "sha256": "68749295b2713823a8615bae9e3487ca9a668865f468c017dd204b4cc25b25e7"
+        "sha256": "aa1ffc16018fde97596065d6509c72f555ed0bcdf48f83f578ba5e90f11f67a6"
       },
       {
         "path": "governance/work-records/2026-12-16-issue-147-c2-intake-batch-14.toml",
@@ -6424,6 +6439,27 @@
     {
       "path": "governance/reviews/issue-147-2026-12-16-c2-followup-implementation.md",
       "title": "Issue #147 (C2): follow-up to the matrices, author's record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-16-c2-followup-review-part-a.md",
+      "title": "Issue #147 (C2 follow-up): independent review, part A",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-16-c2-followup-review-part-b.md",
+      "title": "Issue #147 (C2 follow-up): independent review, part B",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-16-c2-followup-review-part-c.md",
+      "title": "Issue #147 (C2 follow-up): independent review, part C",
       "instructions": [
         "AGENTS.md"
       ]
