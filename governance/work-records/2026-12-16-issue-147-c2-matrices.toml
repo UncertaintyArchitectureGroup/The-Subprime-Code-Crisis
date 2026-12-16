@@ -5,7 +5,12 @@ human_decision = "C2 (#147) is the active cluster in the live plan #143. The mai
 # Review round 1 (2026-12-16, claude-sonnet-5-5, three part reviews of d834ff8): Corrections required in each
 # part (two material findings: P-2026-01 missing from INT-1; P-2026-19 wrongly Supports for REQ-2). Corrections
 # applied. Records: governance/reviews/issue-147-2026-12-16-c2-matrices-review-part-{a,b,c}.md.
-independent_review = "Corrections required"
+# Review round 2 (2026-12-16, claude-sonnet-5-5, three part reviews of the corrected head 8a4bacc, sessions
+# other than round 1): Confirmed in each part; non-material findings only, not applied after the reviewed
+# head and carried in the implementation record. Records:
+# governance/reviews/issue-147-2026-12-16-c2-matrices-second-review-part-{a,b,c}.md. The model-diversity
+# check (governance/independent-review.md) is not provided by any of these reviews.
+independent_review = "Confirmed"
 
 [changelog]
 decision = "Updated"

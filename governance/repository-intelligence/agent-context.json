@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "defecf9ab1deddbae6089b1a8c2eaa66d6a1a8a57967c4cdd8da9c01981ed82c",
+    "digest": "ba104918a6e2e4128297b957dbe55689ea2fe8b6408d3cba651365d24bff9d67",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -1357,7 +1357,7 @@
       {
         "path": "governance/reviews/issue-147-2026-12-16-c2-matrices-implementation.md",
         "identity_mode": "content",
-        "sha256": "bfdda80b309e4ddb344a362fc592478f058c83c7ba680d13dca20a22b0199711"
+        "sha256": "90d39ca2f80477843dfadb55cada7d31a9fdfcddad3a7e1d823e348faabafb1b"
       },
       {
         "path": "governance/reviews/issue-147-2026-12-16-c2-matrices-review-part-a.md",
@@ -1373,6 +1373,21 @@
         "path": "governance/reviews/issue-147-2026-12-16-c2-matrices-review-part-c.md",
         "identity_mode": "content",
         "sha256": "bb085b449c85ec7749057e0d0c083287fad642dc30d4bf965b4fbc389e63c1b7"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-16-c2-matrices-second-review-part-a.md",
+        "identity_mode": "content",
+        "sha256": "4fb2df3c84ae55e65695ded549b76eb69b0b455bb45b032013c225c18290d84e"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-16-c2-matrices-second-review-part-b.md",
+        "identity_mode": "content",
+        "sha256": "71170398a8189c7f65739d2d12771d25317d898222dcbc24de227e832bfe587a"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-16-c2-matrices-second-review-part-c.md",
+        "identity_mode": "content",
+        "sha256": "ff33dcd0f1ddf3efeed9dc46a47778ee37243eeba08d9815c25f128b6e8b2169"
       },
       {
         "path": "governance/reviews/issue-147-2026-12-16-c2-preregistration.md",
@@ -2267,7 +2282,7 @@
       {
         "path": "governance/work-records/2026-12-16-issue-147-c2-matrices.toml",
         "identity_mode": "content",
-        "sha256": "afcd6b2de6043ca3f11410505d8158f6a04b253c851bd7500d8075a4a8f06aa7"
+        "sha256": "785f282050e7cbaf2da161145f468e8ca15922fc5b6d64a8e25317e15e60b174"
       },
       {
         "path": "governance/work-records/2026-12-16-issue-181-e3-chen-rev2.toml",
@@ -2492,7 +2507,7 @@
       {
         "path": "research/hypotheses/DES-1/state.toml",
         "identity_mode": "content",
-        "sha256": "672344d6547830d8b19ec2d0df1c28233f68c4223675a716239a9e7e785cbe4f"
+        "sha256": "26a7e06bfa06ea5046777b55ad2276d797a0e95f3d7cf2da7a0a06ab5ea32201"
       },
       {
         "path": "research/hypotheses/DES-1/statement.md",
@@ -2507,7 +2522,7 @@
       {
         "path": "research/hypotheses/DES-2/state.toml",
         "identity_mode": "content",
-        "sha256": "f40e5abd4bc85fbfcda760815d4497fd3ff66f77d7016054403843c09ee9181b"
+        "sha256": "4a1b06a8b19103f77e36c1888f8f7af3f7e5e58a78605d236b063bf614335b4b"
       },
       {
         "path": "research/hypotheses/DES-2/statement.md",
@@ -2622,7 +2637,7 @@
       {
         "path": "research/hypotheses/INT-1/state.toml",
         "identity_mode": "content",
-        "sha256": "0639d5d95bc3dc809378a02e32a199affbcff9f7865e09172c077062ae812c7f"
+        "sha256": "de847c8e0369e296eb5016b9302913cb874d38e22f6f462b9161e01e88275c66"
       },
       {
         "path": "research/hypotheses/INT-1/statement.md",
@@ -2637,7 +2652,7 @@
       {
         "path": "research/hypotheses/INT-2/state.toml",
         "identity_mode": "content",
-        "sha256": "014d06302d4c5c35b816737948e0cdda1f5a8fbaa2b26803ac992581cb000d0e"
+        "sha256": "8167b709a81112fb6cbe1789d8f868fffcee77cddde729eadb5e9903280c0314"
       },
       {
         "path": "research/hypotheses/INT-2/statement.md",
@@ -2707,7 +2722,7 @@
       {
         "path": "research/hypotheses/REQ-1/state.toml",
         "identity_mode": "content",
-        "sha256": "c00b1b10fbe341aa7b48537a385646761ce1eab4b5f8b267a1a6d058dbef5232"
+        "sha256": "278249deea6d16b8062601b717afe8456344f6b9fa0831165c4cb35286c0a5ea"
       },
       {
         "path": "research/hypotheses/REQ-1/statement.md",
@@ -2722,7 +2737,7 @@
       {
         "path": "research/hypotheses/REQ-2/state.toml",
         "identity_mode": "content",
-        "sha256": "d569ae6fbe2dbb3d20af8169636266a85b574d0c98450b2969857afca8e01dc6"
+        "sha256": "86346ea2d5dbc8a9f9c1bed49e2034de7adf877a91d7b566f46a68bded18a570"
       },
       {
         "path": "research/hypotheses/REQ-2/statement.md",
@@ -6443,6 +6458,27 @@
     {
       "path": "governance/reviews/issue-147-2026-12-16-c2-matrices-review-part-c.md",
       "title": "Issue #147 (C2 matrices): independent review, part C (Design)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-16-c2-matrices-second-review-part-a.md",
+      "title": "Issue #147 (C2 matrices): second independent review, part A (Intent)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-16-c2-matrices-second-review-part-b.md",
+      "title": "Issue #147 (C2 matrices): second independent review, part B (Requirements)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-16-c2-matrices-second-review-part-c.md",
+      "title": "Issue #147 (C2 matrices): second independent review, part C (Design)",
       "instructions": [
         "AGENTS.md"
       ]

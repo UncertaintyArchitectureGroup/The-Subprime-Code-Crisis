@@ -226,3 +226,53 @@ Non-material findings:
 
 The corrected head goes to a second review. Under the round limit, a second
 `Corrections required` on this change puts the decision with the maintainer.
+
+## Second independent review, 2026-12-16
+
+Three part reviews of the corrected head `8a4bacc`, by `claude-sonnet-5-5` in
+sessions other than the first round's, each returned `Confirmed` with
+non-material findings only. The reports are filed verbatim:
+[part A](issue-147-2026-12-16-c2-matrices-second-review-part-a.md),
+[part B](issue-147-2026-12-16-c2-matrices-second-review-part-b.md),
+[part C](issue-147-2026-12-16-c2-matrices-second-review-part-c.md).
+Each reviewer reports the whole of `evidence/SOURCES.md` and every brief of its
+part read in full. Limits the reviewers state: the original of P-2026-01 could
+not be opened (part A checked that row and sentence against the brief only);
+part B did not read lines 1 to 218 of `governance/hypothesis-evaluation.md`
+and did not run the Repository Gate (parts A and C ran it); published
+versions and replication packages were not opened. None of the reviews is the
+model-diversity check.
+
+No content was changed after the reviewed head: this commit adds the three
+reports, this section, the work-record outcome and the workflow fields of the
+six state files. The non-material findings are therefore not applied here and
+are carried, for the maintainer to accept or to send to a follow-up change:
+
+- Part A. N1: give Cao and Bhatia's survival figures as 3.5 and 5.8 points for
+  partial and full exposure, with the venture-control figures (3.1, not
+  significant, and 5.1) and the 2021 yearly coefficient against 2023 and 2024.
+  N2: dated notes in the P-2024-07 brief (E3 decided) and the P-2026-23 brief
+  (solo share of the daily Top 10 fell). N3: "slightly on SourceForge" and
+  "new non-incumbent cohorts" in the Demirer sentence. N4: INT-2 system link
+  names Design, which the model reaches only through Requirements. N5: record
+  that P-2026-12 was considered for INT-1 and not entered. N6: Ulloa et al.
+  concern accountability for AI-assisted work, not for admission decisions.
+- Part B. 1: dated notes in the P-2026-19 and P-2026-18 briefs for the REQ-2
+  reading. 2: REQ-2 test type is `Straw in the wind` although no row bears on
+  the remedy as specified (`None available`, or a qualifying clause). 3: the
+  P-2023-04 brief also enters ALT-1 as very weak. 4: say that the REQ-1
+  falsifier concerns AI-assisted drafting, which Onagh and Nayebi's
+  participant-written templates do not test. 5: Pasquale et al. print rates;
+  the story counts are derived. 6: "one or two stories" in the P-2025-16
+  brief. 7: model diversity.
+- Part C. 1: "report … an early signal" instead of "find" for Ghimire and
+  Damian's odds ratio. 2: DES-1 is untested for its mechanism, not on its
+  endpoint (Borg et al. measure the endpoint once). 3: the strengths of
+  P-2025-12, P-2026-02 and P-2025-04 are derived from prose, because these
+  briefs predate the strength checklist and carry no DES-1 line. 4: the
+  GitClear shares are derived from appendix counts (the main table prints
+  24.8% and 9.5%). 5: one of Agarwal et al.'s panels has a raised complexity
+  coefficient two months before adoption. 6: record that P-2025-03 was
+  screened for DES-1 and not entered.
+
+None of these changes a row, a direction, a strength or a verdict.
