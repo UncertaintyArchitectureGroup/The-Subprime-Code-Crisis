@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "b830155aa4189b84f1a097d225b8d94d8bdb93e7e4b5184bb27b4eaf45d6c8f9",
+    "digest": "7f679d412e5e2e18a553a5dc4c2a73c12c409b0dace5f9d61f62553edfbe77f3",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -342,7 +342,7 @@
       {
         "path": "evidence/primary/2024-asam-heller-genai-startup-funding.md",
         "identity_mode": "content",
-        "sha256": "daf0fbef4ca0e5c73c84dff8c3cef7ef30c1f16f7f1453f0fccf40373ab4a111"
+        "sha256": "faf3d40bea4e033915e8f84c453557356d4b4f1f84c864cd9dde225d0e67828e"
       },
       {
         "path": "evidence/primary/2024-cihan-automated-code-review.md",
@@ -357,7 +357,7 @@
       {
         "path": "evidence/primary/2024-hoffmann-generative-ai-nature-of-work.md",
         "identity_mode": "content",
-        "sha256": "507fea49da713c6291b4ef26fdca78646f2b44d5d71f0b8ac8463b101d9e9346"
+        "sha256": "bd0de41380be47e15112183e9578a4965e2df89e342f20cbb353c01d603a2809"
       },
       {
         "path": "evidence/primary/2024-krishna-llm-srs-drafting.md",
@@ -1302,7 +1302,7 @@
       {
         "path": "governance/reviews/issue-147-2026-12-16-c2-intake-batch-14-implementation.md",
         "identity_mode": "content",
-        "sha256": "72baeaa24887651e71e6ba6c4045a0671162ff60a5abae5d607c6459ba530b0b"
+        "sha256": "9f50cff8e8ce7d20d1cf84df2c7f7aa607884050b37d055c03fd9aab413bb495"
       },
       {
         "path": "governance/reviews/issue-147-2026-12-16-c2-intake-batch-14-review-1.md",

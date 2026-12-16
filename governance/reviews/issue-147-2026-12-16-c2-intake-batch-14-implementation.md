@@ -193,10 +193,10 @@ originals before applying it.
 | Finding | Action | Check against the original |
 | --- | --- | --- |
 | M1 (P-2024-06: robustness checks reported one-sidedly for ALT-5) | Applied. Two findings added: the developer-count estimate with the attention terms (Table A15) and the checks that keep the funding estimate (Table A8, Panel A, columns I and II; Table A19; Table A16, Panel C). The ALT-5 row, the first repository-interpretation paragraph and the confounding item now state both sides; the label stays `Supports (for part of the headline magnitude; weak)` and the row says the support is weak and mixed | Every value read in the tables of the text copy. Beyond the reviewer's list, the new finding also reports the attention interaction that is significant at the 10% level in one column of Table A15 (−0.041, 0.024) and the March 2023 term at the 10% level in one column (−0.386, 0.219), which sit beside the paper's statement that it does "not observe attention-driven effects" |
-| M2 (ALT-5 labelled differently in the two briefs) | Applied. P-2024-07 ALT-5 is now `Supports (for part of the headline magnitude; weak)`, with the difference-in-discontinuities and optimal-bandwidth estimates; both rows use the same treatment | 0.032 and −0.033 (Table C8, Panel A), 0.023 and −0.051 (Table C3), as already in the brief's findings |
+| M2 (ALT-5 labelled differently in the two briefs) | Applied. P-2024-07 ALT-5 is now `Supports (for part of the headline magnitude; weak)`, with the difference-in-discontinuities and optimal-bandwidth estimates; both rows use the same treatment. Review 2 (M3) found the row one-sided; correction round 2 added the checks that leave the estimates near the main ones | 0.032 and −0.033 (Table C8, Panel A), 0.023 and −0.051 (Table C3), as already in the brief's findings |
 | N1 | Applied in the P-2024-06 brief and `CHANGELOG.md` ("where possible") | — |
 | N2 | Applied: Tables 2 to 5 are on printed pages 26 to 29 | Footer of each page read by per-page extraction |
-| N3 | Applied, with "comparison groups'" in the plural, because the figure has two comparison groups | Brief text on Figure A2 |
+| N3 | Applied. The plural "comparison groups'" used in round 1 was wrong (Figure A2 has one comparison series) and was corrected to the singular in round 2 (N16) | Brief text on Figure A2 |
 | N4 | Applied | Appendix A.1: "Second, Figure A2 plots the raw data on key funding outcomes" |
 | N5 | Applied: the cohort fixed-effects estimate is labelled a different specification and is no longer counted among the checks for ALT-5 | Table A11 and Appendix B.1, as already quoted |
 | N6 | Applied in both dependence notes | Acknowledgement of P-2024-06 |
@@ -245,6 +245,33 @@ Author's position on the remaining findings:
   series) and the lower end of the Table A19 range (0.331, not 0.440).
 - Neither finding changes a registry state, a number in `evidence/SOURCES.md`
   or the direction for a C2 card (INT-1 and ALT-3 stay `Cannot distinguish`).
+
+## Correction round 2 (2026-12-16, after the maintainer's decision)
+
+The maintainer chose "correct, third review" on the round-limit decision
+(project thread, 2026-12-16). Each finding of review 2 was checked against
+the originals (`pdftotext -layout` text of both PDFs) before the change.
+
+| Finding | Action | Checked in the original |
+| --- | --- | --- |
+| M3 | Applied with the reviewer's text: the P-2024-07 ALT-5 row now also lists the checks that leave the estimates near the main ones, and ends "The support is weak and mixed, as for P-2024-06." | Table C2: 0.054, 0.052, 0.054 and −0.100, −0.107, −0.110. Table C3: 0.043 and 0.023; −0.100 and −0.051. Table C7: 0.038, 0.042, −0.099, −0.083. Table C6 at 1%: −0.112. Table C8 Panel A: 0.032 and −0.033 |
+| M4 | Applied in four places, with one change to the reviewer's text: the range is "about 62% to 79%", not "62% to 78%". The reviewer's range covers four of the six Table A15 columns; the two columns with terms for both software groups (−0.458 and −0.500) match Table 3 column V (−0.630) and give 73% and 79%. The finding now names all three Table 3 baselines and the six ratios | Table A15: −0.442, −0.442, −0.400, −0.355, −0.458, −0.500. Table 3: −0.579 (0.133), −0.568 (0.139), −0.630 (0.142). Ratios 76.3, 77.8, 69.1, 62.5, 72.7 and 79.4 percent |
+| N14 | Applied: "0.331 (0.084) to 0.712 (0.110)"; "(positive means sooner funding)" added after "Cox models" | Table A19: 0.440 (0.082), 0.331 (0.084), 0.712 (0.110), 0.682 (0.108) |
+| N15 | Applied: "listed with Microsoft Corporation and GitHub Inc. on the title page" | Title page |
+| N16 | Applied: singular "comparison group's"; the N3 row above is corrected | Figure A2, Panel A (two series) |
+| N17 | Applied: locator "(Appendix B.3, Table A16, Panel C)"; "A significant estimate remains in each check"; heading "Other checks the paper reports in support of its reading" | The "limited effects" sentence is in Appendix B.3; Table A8 Panel A −5.754 is larger than the headline |
+| N18 | Applied in both briefs with the reviewer's wording | Acknowledgement footnote of P-2024-06: "Manuel Hoffmann", "Frank Nagle" |
+| N19 | Applied: "one of its comparability checks" | Appendix A.1: "To warrant comparability … several additional tests" |
+| N20 | "about 0.115 or lower" applied. For the second point the text is "the baseline of 0.434 printed in Table 2", not the reviewer's "the comparison group's baseline mean": the note to Table 2 as read does not say what the Baseline row is, so the brief does not assert it | Table 2: Baseline 0.434; 1 − 0.885 = 0.115 |
+
+No registry state, no number in `evidence/SOURCES.md` and no direction label
+changed. Checks on the corrected text: validator, evidence-state check,
+Repository Intelligence verify and gate (base `17701c6`) pass. Claim check:
+P-2024-06 43 quotes found, 0 not found; 344 numbers found, 47 not found (the
+39 figure reads recorded before, plus eight computed ratios in the Table A15 finding: 62% and 79% in its
+heading and 76%, 78%, 69%, 62%, 73%, 79% in its text). P-2024-07 41 quotes, 0 not found;
+317 numbers found, 45 not found, unchanged. The third independent review is to be filed as
+`governance/reviews/issue-147-2026-12-16-c2-intake-batch-14-review-3.md`.
 
 ## What remains
 

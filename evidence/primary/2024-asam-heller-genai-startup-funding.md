@@ -60,7 +60,8 @@ paper does by business field, and also studies venture financing, but on
 Product Hunt launches with PitchBook data and from 2022Q4; P-2026-23 (Kim,
 Kang and Song) uses the ChatGPT release and Product Hunt. No data are shared
 with any of them as far as the text read shows. The acknowledgements thank
-Manuel Hoffmann and Frank Nagle, two authors of P-2024-07, for comments. All five rest on a dated
+Manuel Hoffmann and Frank Nagle, the names of two authors of P-2024-07, for
+comments and discussions. All five rest on a dated
 event and a group-level exposure, so a change that affected software or AI
 ventures at the same time would bias them alike; P-2025-20 and this paper
 both observe financing of new ventures and should not be counted as
@@ -193,27 +194,30 @@ possess more domain-specific capabilities".
   measures as rising "in early 2023": "the attention rates oscillate at
   relatively low levels in 2021 and 2022, before surging in early 2023."
   (§4.3, Figure 5).
-- **The developer-count estimate changes little with the attention terms
-  (favourable to the authors' reading).** Locator: Appendix B.3 and Table
+- **The developer-count estimate stays negative and significant with the
+  attention terms, at about 62% to 79% of the matching Table 3 estimates
+  (favourable to the authors' reading in sign and significance).** Locator: Appendix B.3 and Table
   A15. With the attention terms of Table 4 added, the estimate for the
   number of software developers is −0.442 (0.164), −0.442 (0.171), −0.400
   (0.179, 5% level), −0.355 (0.186, 10% level), −0.458 (0.175) and −0.500
-  (0.192), against −0.579 (0.133) in Table 3. The interaction of the treated
+  (0.192), against −0.579 (0.133) in the full sample, −0.568 (0.139) for
+  software startups and −0.630 (0.142) with terms for both software groups
+  in Table 3 (ratios 76%, 78%, 69%, 62%, 73% and 79%). The interaction of the treated
   group with investor attention is −0.034 (0.023) and −0.031 (0.024), not
   significant, and −0.041 (0.024, 10% level) in the column with terms for
   both software groups; the term for rounds after March 2023 is −0.327
   (0.208), −0.386 (0.219, 10% level) and −0.222 (0.220). Quote (Appendix
   B.3): "we do not observe attention-driven effects." Quote (§4.3): "we find
   no significant effects of the market sentiment on employment dynamics".
-- **Other checks that keep the funding estimate (favourable to the authors'
-  reading).** Locator: Table A8, Panel A, columns I and II; Table A19; Table
+- **Other checks the paper reports in support of its reading (favourable to
+  the authors' reading).** Locator: Table A8, Panel A, columns I and II; Table A19; Table
   A16, Panel C. Against non-software startups only (8,521 startups): −5.754
   (0.849) with the public release and −5.099 (0.803) with the technical
-  release. Cox models with the term for rounds after March 2023: 0.221
+  release. Cox models (positive means sooner funding) with the term for rounds after March 2023: 0.221
   (0.062), 0.213 (0.063), 0.205 (0.078) and 0.233 (0.078) for the treated
   group, and 0.021 (0.060) and 0.023 (0.060), not significant, for other
-  software startups; the terms for rounds after March 2023 are 0.440
-  (0.082) to 0.712 (0.110) for the treated group and 0.346 (0.091) and 0.332
+  software startups; the terms for rounds after March 2023 are 0.331
+  (0.084) to 0.712 (0.110) for the treated group and 0.346 (0.091) and 0.332
   (0.091) for other software startups. With broader measures of the venture
   capital cycle in place of the release date (Table A16, Panel C), the
   interaction of the treated group with the measure is positive: 0.013
@@ -239,13 +243,13 @@ possess more domain-specific capabilities".
   A16, Panel B, the other software term is −1.265 at the 10% level in one
   of two columns.
 - **Raw time to funding: the gap opens mainly through a rise in the
-  comparison groups' mean time to funding.** Locator: Figure A2, Panel A (rendered and read; values read off
+  comparison group's mean time to funding.** Locator: Figure A2, Panel A (rendered and read; values read off
   the figure, approximate). Indexed to Q1 2021 = 100, the mean time to
   funding of treated startups stays between about 98 and 108 from 2020Q1 to
   2023Q1 and falls to about 94 and 88 in 2023Q2 and 2023Q3. For other
   startups it rises from about 101 in 2021Q3 to about 112 in 2021Q4, about
   116 to 119 in the second half of 2022, and about 133 to 134 in 2023Q2 and
-  2023Q3. The paper cites this figure only as one of its pre-treatment checks
+  2023Q3. The paper cites this figure only as one of its comparability checks
   (Appendix A.1) and does not discuss its post-release pattern.
 - **Event study: pre-release estimates include zero; post-release estimates
   are negative and their 90% intervals reach about zero.** Locator: Appendix
@@ -436,8 +440,8 @@ remains in each case, under the paper's assumptions. With
 incorporation-cohort fixed effects the estimate is about a quarter of the
 headline, but that is a different specification (cohort fixed effects replace
 time-of-funding fixed effects), and the difference may be mechanical. The
-checks do not all point one way: the developer-count estimate changes little
-with the attention terms (Table A15), and the estimate against non-software
+checks do not all point one way: the developer-count estimate stays significant
+with the attention terms, at about 62% to 79% of its baseline (Table A15), and the estimate against non-software
 startups only is larger than the headline (Table A8, Panel A).
 
 Second, in the raw series (Figure A2, Panel A) the treated group's time to
@@ -495,7 +499,7 @@ admission step, without its selection-quality or value step.
 | INT-1 | Cannot distinguish (indirect; weak) | The card concerns admission of weakly justified initiatives where selection rewards activity, and predicts poorer need-to-admission fit or lower realised value per invested effort. The source's nearest observation is that investors funded startups in software-developing fields (including AI fields) sooner after the Copilot release, relative to other startups, with fewer developers at funding. Faster funding fits both the authors' productivity reading and faster admission by investors in a market that rewarded AI and coding-intensive ventures, which the authors themselves name ("herding", weaker screening in hot markets). Justification, screening quality, survival and value are not measured; unfunded startups are not observed; exposure is a business field, not use. Funding speed is not selection quality or realised value. |
 | ALT-3 | Cannot distinguish (indirect; weak) | The card says changed scope, useful experiments or counting explain an activity-to-output gap. The source has no activity-to-output gap to explain: it measures time to a funding decision and staff at that date. Reaching a funding round sooner with fewer developers is compatible with cheaper building of prototypes, which ALT-3 would read as useful experimentation, but nothing about what was built, learnt or stopped is observed. |
 | ALT-4 | Context | The card places a gap after delivery in demand, discovery or adoption. The source shows a different demand: investors' attention to AI, which explains part of the funding-speed estimate for both software groups. User demand and adoption are not measured. |
-| ALT-5 | Supports (for part of the headline magnitude; weak) | The card predicts that an apparent effect shrinks under a more credible comparison or follows another change. In the paper's own tables the funding-time estimate falls to about half without rounds after March 2023 and to about two thirds with an attention control; the comparison group of other software startups also speeds up against non-software startups; the developer count has positive pre-release estimates; and the treated fields include AI. Against this, the developer-count estimate changes little with the attention terms (Table A15), and the paper reads its venture-cycle checks as showing limited sentiment effects on the treated group (§4.3, Table A16, Panel C). A smaller significant estimate remains in each check, so the source does not show that the whole difference is due to these changes. The support is weak and mixed. The estimate with cohort fixed effects (about a quarter of the headline) is a different specification and is not counted here. |
+| ALT-5 | Supports (for part of the headline magnitude; weak) | The card predicts that an apparent effect shrinks under a more credible comparison or follows another change. In the paper's own tables the funding-time estimate falls to about half without rounds after March 2023 and to about two thirds with an attention control; the comparison group of other software startups also speeds up against non-software startups; the developer count has positive pre-release estimates; and the treated fields include AI. Against this, the developer-count estimate stays significant with the attention terms, at about 62% to 79% of its baseline, and the paper finds no significant attention interaction for it in two of three columns (Table A15), and the paper reads its venture-cycle checks as showing limited sentiment effects on the treated group (Appendix B.3, Table A16, Panel C). A significant estimate remains in each check, so the source does not show that the whole difference is due to these changes. The support is weak and mixed. The estimate with cohort fixed effects (about a quarter of the headline) is a different specification and is not counted here. |
 | ALT-1 | Context | Fewer software developers at funding is compatible with a tool supplying some development work. Quality, review, understanding and later outcomes are not measured, so successful substitution is not shown. |
 | H0-A | Context | The source reports an organisation-level milestone (funding) reached sooner, not implementation speed against the rest of delivery. It does not compare gains across delivery stages. |
 | HUM-1 | Context | The authors argue that founders' technical and entrepreneurial experience is a complement to generative AI. The source measures degrees and prior founding, not understanding, learning or ownership, and the subgroup differences are not tested. |
@@ -546,7 +550,7 @@ INT-1 or ALT-3.
   taken into account the estimate falls to about half (Table A16, Panel A)
   or two thirds (Table 4). With cohort fixed effects in place of
   time-of-funding fixed effects, a different specification, it is about a
-  quarter (Table A11). The developer-count estimate changes little with
+  quarter (Table A11). The developer-count estimate stays significant with
   the attention terms (Table A15). The comparison group of other software startups speeds up
   against non-software startups (−2.020, Table A8). In the event study
   (Figure A4, 90% intervals) post-release intervals reach about zero; for
