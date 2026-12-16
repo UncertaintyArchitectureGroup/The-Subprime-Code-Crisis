@@ -1,0 +1,17 @@
+record_version = 1
+title = "Issue #181: E3 cap applied to Chen–Stratton; REV-2 grading re-checked"
+primary_flow = "Approved governance change procedure (#181 follow-up: maintainer answers to the pilot's open questions); matrix rows in C1 change strength; no source state changes"
+human_decision = "On 2026-12-16 the maintainer answered the pilot's open questions: \"1 давай перевіримо знову 2/ так 3/ так\". (1) re-check the REV-2 (specified combination) grading; (2) apply the E3 cap to Chen–Stratton; (3) schedule the graph check and update #143, handled separately."
+independent_review = "Review unavailable"
+
+[changelog]
+decision = "Updated"
+reason = "Records the wider E3 cap, three row strength changes and the confirmed REV-2 grading."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "report", "source-registry", "reader-navigation"]
+
+[synchronization.non_applicable]
+contributor-guidance = "No contributor mechanics change."
+source-registry = "No source changes state. The register is a non-resetting Current use path; the brief's dated bearings are left to its next Flow C, as the rating record states."
+reader-navigation = "No navigation changes."

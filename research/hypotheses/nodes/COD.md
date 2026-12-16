@@ -188,6 +188,15 @@ They change no verdict and no matrix row. Certainty grades the existing verdict
   review effort per item may fall while the review queue count rises
   (inferred).
 
+**E3 cap for Chen–Stratton, maintainer decision of 2026-12-16.** The maintainer
+decided that the E3 cap on vendor data covers Chen–Stratton (P-2026-04), whose
+data are Jellyfish customer telemetry supplied under a data partnership. Its
+`Supports` row in the matrix below is therefore `Weak`, not `Moderate`. Two blind
+raters on different models (E6) both rated it `Weak`
+([rating record](../../governance/reviews/issue-181-2026-12-16-strength-rating.md)).
+The certainty start follows study design and is unchanged. Certainty stays
+`Very low`, and the derived verdict stays **Provisional support**.
+
 <!-- include: COD-1/matrix-correct-accepted-useful-change.md -->
 
 **Narrowed COD-1, maintainer decision of 2026-12-12.** The maintainer chose to

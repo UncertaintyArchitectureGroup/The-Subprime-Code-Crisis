@@ -1395,12 +1395,21 @@ They change no verdict and no matrix row. Certainty grades the existing verdict
   review effort per item may fall while the review queue count rises
   (inferred).
 
+**E3 cap for Chen–Stratton, maintainer decision of 2026-12-16.** The maintainer
+decided that the E3 cap on vendor data covers Chen–Stratton (P-2026-04), whose
+data are Jellyfish customer telemetry supplied under a data partnership. Its
+`Supports` row in the matrix below is therefore `Weak`, not `Moderate`. Two blind
+raters on different models (E6) both rated it `Weak`
+([rating record](../../governance/reviews/issue-181-2026-12-16-strength-rating.md)).
+The certainty start follows study design and is unchanged. Certainty stays
+`Very low`, and the derived verdict stays **Provisional support**.
+
 **Evidence matrix — COD-1 (correct accepted useful change) — verdict: Provisional support**
 
 | Source | Direction | Strength | Independence family |
 | --- | --- | --- | --- |
 | P-2026-01 | Supports | Moderate | nber-github-cohorts |
-| P-2026-04 | Supports | Moderate | jellyfish-firm-telemetry |
+| P-2026-04 | Supports | Weak | jellyfish-firm-telemetry |
 | P-2025-11 | Supports | Weak | faros-vendor-telemetry |
 | P-2026-12 | Weakens | Weak | cmu-vasilescu-group |
 | P-2025-12 | Cannot distinguish | Weak | cmu-vasilescu-group |
@@ -1842,11 +1851,21 @@ They change no verdict and no matrix row.
   from Code (COD-2); missed defects would move work to Test and Operation
   (inferred).
 
+**E3 cap for Chen–Stratton, maintainer decision of 2026-12-16.** The maintainer
+decided that the E3 cap on vendor data covers Chen–Stratton (P-2026-04),
+Jellyfish customer telemetry supplied under a data partnership. Its rows in both
+REV-1 matrices below are therefore `Weak`, not `Moderate`. Two blind raters on
+different models (E6) both rated them `Weak`
+([rating record](../../governance/reviews/issue-181-2026-12-16-strength-rating.md)).
+The certainty start follows study design and is unchanged. REV-1
+(review-process component) keeps **Provisional support** at `Very low`, and the
+demand/capacity mechanism stays **Open**.
+
 **Evidence matrix — REV-1 (review-process component) — verdict: Provisional support**
 
 | Source | Direction | Strength | Independence family |
 | --- | --- | --- | --- |
-| P-2026-04 | Supports | Moderate | jellyfish-firm-telemetry |
+| P-2026-04 | Supports | Weak | jellyfish-firm-telemetry |
 | P-2026-12 | Supports | Moderate | cmu-vasilescu-group |
 | P-2025-11 | Supports | Weak | faros-vendor-telemetry |
 | P-2026-16 | Supports | Weak | linux-foundation-survey |
@@ -1861,7 +1880,7 @@ They change no verdict and no matrix row.
 
 | Source | Direction | Strength | Independence family |
 | --- | --- | --- | --- |
-| P-2026-04 | Cannot distinguish | Moderate | jellyfish-firm-telemetry |
+| P-2026-04 | Cannot distinguish | Weak | jellyfish-firm-telemetry |
 | P-2026-12 | Cannot distinguish | Moderate | cmu-vasilescu-group |
 | P-2025-02 | Weakens | Weak | metr-horizon |
 | P-2026-13 | Cannot distinguish | Weak | kaufman-assertion-study |
