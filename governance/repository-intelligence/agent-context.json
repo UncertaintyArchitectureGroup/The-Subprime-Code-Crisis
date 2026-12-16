@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "fc62e58790f43d3513a06090e0a711345ffc629f14938a78d27c521ea63c146b",
+    "digest": "2dcea526f48510e5a78ce972f4c9331f42bf3bbeaea84ac2dc41c0dae28baf7e",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "ea548df4e74e17036e93f6f0713f170e8b8cbcb2bd629d2c964da9db3f8e1c0a"
+        "sha256": "dda1e085d2958c8b48f53c2538f245e3dfd3cd29c04371e28a180d75df232fc8"
       },
       {
         "path": "CITATION.cff",
@@ -582,7 +582,7 @@
       {
         "path": "governance/hypothesis-evaluation.md",
         "identity_mode": "content",
-        "sha256": "40aed415a4a502e1f6e19cefea1c185df08e16e1ea25177239e2a36e9d2475de"
+        "sha256": "a5fee18d2632821c2d587c3677bf95f901d078c759bb9b787de9988f019792f7"
       },
       {
         "path": "governance/independent-review.md",
@@ -607,7 +607,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "a719bf3d02002b56c8ca4d07406bcebc3dcac65805d584e79c6076fcb2256cbe"
+        "sha256": "248f0cd72cd5d227b5dfe96edbdc75172f3622ceb2e13af7e26d96f03bddd447"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -1148,6 +1148,11 @@
         "path": "governance/reviews/issue-181-2026-12-15-phase3-review.md",
         "identity_mode": "content",
         "sha256": "5a55d7cec675655f8b2b6991c6d4a6d7a9754312669659c2193cee977f407208"
+      },
+      {
+        "path": "governance/reviews/issue-181-2026-12-16-strength-rating.md",
+        "identity_mode": "content",
+        "sha256": "b8a72220799b7a8c74a8a26d8793d02cd6dc0e5df2284591364fbef83e498c7c"
       },
       {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
@@ -1735,6 +1740,11 @@
         "sha256": "af231580f41d4b2c182488d3815c273b6c6ba48857f21679a557d058ec83fe5f"
       },
       {
+        "path": "governance/work-records/2026-12-16-issue-181-e3-chen-rev2.toml",
+        "identity_mode": "content",
+        "sha256": "91c2f84a082200d22d26cbfa09a4dab126e2993db8ca4120d19dbd203b313f2f"
+      },
+      {
         "path": "governance/work-records/2026-12-16-issue-181-system-model-check.toml",
         "identity_mode": "content",
         "sha256": "60432056a6bdb685846aaef5510b25ce05eb8342ba0f6bb96c2d6b1e0b183b4a"
@@ -1792,7 +1802,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "938c7130032507cc27c4911db60213c317c84254909032e36cb7f8c61ccbd943"
+        "sha256": "f9d135b0d0611cadf9f45f4dff2f5f7bc4e92048dd63339e3b8e2453431ce612"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -1887,7 +1897,7 @@
       {
         "path": "research/hypotheses/COD-1/matrix-correct-accepted-useful-change.md",
         "identity_mode": "content",
-        "sha256": "f0c51ceebdd1afc0acad26af164bfd06637b79c90ebec54ff693b3a69726a682"
+        "sha256": "4d695484381e85e104a046565ccf1f077de56155fcf8e8ea2e73436cf230b666"
       },
       {
         "path": "research/hypotheses/COD-1/state.toml",
@@ -2152,12 +2162,12 @@
       {
         "path": "research/hypotheses/REV-1/matrix-demand-capacity-mechanism.md",
         "identity_mode": "content",
-        "sha256": "5cf1d61b1f7b17265d8b9072dee6b3d3b105860c6fe8b02ebc0adf14ac4a5921"
+        "sha256": "0e996a75c255223267997ab4a53f14a9623d56b93e2d0e46d68453ef93591ccf"
       },
       {
         "path": "research/hypotheses/REV-1/matrix-review-process-component.md",
         "identity_mode": "content",
-        "sha256": "de238d61a526b5a122e7c100a53e3f7beb08159a5412523906b64293b670368b"
+        "sha256": "da567f4c7c9ce83fda0276d1bfd7b0ec461a510f0378dd63cefe7e357b9dd1d7"
       },
       {
         "path": "research/hypotheses/REV-1/state.toml",
@@ -2242,7 +2252,7 @@
       {
         "path": "research/hypotheses/nodes/COD.md",
         "identity_mode": "content",
-        "sha256": "08350d35c77fa69720fdb41e7c52059a186b3ae85fa36a1437ac9f846a8a2a45"
+        "sha256": "2902fc86377af6a77aded2ab9e2a87742ba6926864d333251f30af7c38a81328"
       },
       {
         "path": "research/hypotheses/nodes/DEP.md",
@@ -2282,7 +2292,7 @@
       {
         "path": "research/hypotheses/nodes/REV.md",
         "identity_mode": "content",
-        "sha256": "da3f4b9b525d9f65f1398a60cb6252d254aaa11ce0ead5371afdea109d17347e"
+        "sha256": "b44a9360b9d017e3bd58e37107ace1492b9ac9eb6f732457c968faceb6edcd19"
       },
       {
         "path": "research/hypotheses/nodes/TST.md",
@@ -5267,6 +5277,13 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-181-2026-12-16-strength-rating.md",
+      "title": "Issue #181: E3 cap for Chen–Stratton and REV-2 re-grading (2026-12-16)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
       "title": "#4 — final source verification after accepted main",
       "instructions": [
@@ -6081,6 +6098,13 @@
     {
       "path": "governance/work-records/2026-12-15-issue-181-phase3-rating-and-claim-check.toml",
       "title": "governance/work-records/2026-12-15-issue-181-phase3-rating-and-claim-check.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-16-issue-181-e3-chen-rev2.toml",
+      "title": "governance/work-records/2026-12-16-issue-181-e3-chen-rev2.toml",
       "instructions": [
         "AGENTS.md"
       ]
