@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "730519f365166cb55ac19554d5ae70be2c1936aafdd0f9a1a487c427ce6e7f51",
+    "digest": "e04427d92450c878d6a36bfd501c3801a77ef496c56d89caafa848e5031f1e6a",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "f9074fb9a8252a57255698f2fdbaff0ab871999cef860cb548c47e0c12687fc5"
+        "sha256": "319343b2a90769c51f58ce21a80a3d66a28c5b8be975d13edead031e8c035c60"
       },
       {
         "path": "CITATION.cff",
@@ -202,7 +202,7 @@
       {
         "path": "REFERENCES.md",
         "identity_mode": "content",
-        "sha256": "c47e2462a01179ce08f96e9154d45a8675eeb390c4b7e80691d4318259253b4c"
+        "sha256": "dd17bb456b1d34620e2dbc5056d46829b9ba9f720382dcf999b17d632d80db47"
       },
       {
         "path": "SCOPE.md",
@@ -232,7 +232,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "e77de9833ad05990ffeb0530ab078904f91cf4aa81110581a858d43dd9c89288"
+        "sha256": "c910052f3572feb28e129d937f1a7a74d6730ff6853a8c8c3c72dbebf38b17d8"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -505,6 +505,11 @@
         "sha256": "0cd19ce9ed841ba6e67aa5257f7020951dfcf09612e5b8a3be23fd119bd97f46"
       },
       {
+        "path": "evidence/primary/2026-hill-specification-artifacts-defects.md",
+        "identity_mode": "content",
+        "sha256": "5139e4ce5b15c44facce1b33dd2d810b7876ae417812731cd602eadf8c4f58c5"
+      },
+      {
         "path": "evidence/primary/2026-kaufman-llm-assertion-judgment.md",
         "identity_mode": "content",
         "sha256": "67cfaf620d3a1c138b7d1274b5fa4c30dc53c1adacb331d80b24c0c3534e03e4"
@@ -542,7 +547,7 @@
       {
         "path": "evidence/primary/README.md",
         "identity_mode": "content",
-        "sha256": "a06724875b21f187cd6934d9e1f4e059b6182c6e845fc7d26c4d503b30dfaf57"
+        "sha256": "f17ef6d188aa58b2825cdbb60dc5228470ef077a4e3dc57530603a47f88b783e"
       },
       {
         "path": "evidence/secondary/2023-boeckeler-genai-delivery.md",
@@ -1053,6 +1058,21 @@
         "path": "governance/reviews/issue-147-2026-12-14-c2-intake-batch-3-review-3.md",
         "identity_mode": "content",
         "sha256": "f7e7c73b2f2cc78f841e79364bb7775c22062164e2399409b28a4d708ff282b9"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-4-implementation.md",
+        "identity_mode": "content",
+        "sha256": "4aa998eb6db4f95f49006b5bde344ab230cd703364bdb62ef2c249bcda3d77f0"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-4-review-1.md",
+        "identity_mode": "content",
+        "sha256": "ee14f001770eddfc3ec7bbddacdb261e8b9ee0fb49a13f654509a47c5a0af571"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-4-review-2.md",
+        "identity_mode": "content",
+        "sha256": "b7a7990f4dd4d380780a321887f48da08f943f210f40e6cdc4d45892aa459362"
       },
       {
         "path": "governance/reviews/issue-153-2026-11-29-batch-b-implementation.md",
@@ -1858,6 +1878,11 @@
         "path": "governance/work-records/2026-12-14-issue-181-harness-rules.toml",
         "identity_mode": "content",
         "sha256": "606ed7284d15d470c6006c6f2b6bbfe20aa9b51738b9d75bae34088d91cdeca3"
+      },
+      {
+        "path": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-4.toml",
+        "identity_mode": "content",
+        "sha256": "c44ddbcfb17435429baa12a314863284ad687a61f0364873521740ef446a2a54"
       },
       {
         "path": "governance/work-records/2026-12-15-issue-181-c1-rederivation.toml",
@@ -3612,6 +3637,17 @@
       "brief_path": "evidence/primary/2026-agarwal-spec-driven-development-practice.md"
     },
     {
+      "id": "P-2026-21",
+      "path": "evidence/SOURCES.md",
+      "source": "Hill, [*Specification Artifacts in Open-Source Pull Request Workflows Do Not Reduce Defects*](https://doi.org/10.4230/LIPIcs.ESEM.2026.84), ESEM 2026 (LIPIcs), article 84, published 5 October 2026",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "In progress",
+      "last_verified": "—",
+      "can_support": "Observational study of 88,052 pull requests in 119 open-source repositories: no protective association detected between specification artifacts (97.5% issue or ticket references) and SZZ-traced defects or rework after matching (−0.6 pp, p = 0.133; +0.5 pp, p = 0.146; no intervals); not a test of spec-driven tools or of independently grounded oracles, and not an equivalence result",
+      "current_use": "`REFERENCES.md`",
+      "brief_path": "evidence/primary/2026-hill-specification-artifacts-defects.md"
+    },
+    {
       "id": "D-2022-01",
       "path": "evidence/SOURCES.md",
       "source": "Eirini Kalliamvakou / GitHub, Research: quantifying GitHub Copilot’s impact on developer productivity and happiness; publication/version qualifications in brief",
@@ -4607,6 +4643,13 @@
       ]
     },
     {
+      "path": "evidence/primary/2026-hill-specification-artifacts-defects.md",
+      "title": "Hill: specification artifacts in open-source pull requests and defects",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "evidence/primary/2026-kaufman-llm-assertion-judgment.md",
       "title": "Kaufman et al.: programmers judging LLM-generated assertions, with and without comments",
       "instructions": [
@@ -5372,6 +5415,27 @@
     {
       "path": "governance/reviews/issue-147-2026-12-14-c2-intake-batch-3-review-3.md",
       "title": "Issue #147, C2 intake batch 3 — independent review 3",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-4-implementation.md",
+      "title": "Issue #147, C2 intake batch 4 — Flow A implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-4-review-1.md",
+      "title": "Issue #147, C2 intake batch 4 — independent review 1",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-4-review-2.md",
+      "title": "Issue #147, C2 intake batch 4 — independent review 2 (repeat)",
       "instructions": [
         "AGENTS.md"
       ]
@@ -6499,6 +6563,13 @@
     {
       "path": "governance/work-records/2026-12-14-issue-181-harness-rules.toml",
       "title": "governance/work-records/2026-12-14-issue-181-harness-rules.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-4.toml",
+      "title": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-4.toml",
       "instructions": [
         "AGENTS.md"
       ]
