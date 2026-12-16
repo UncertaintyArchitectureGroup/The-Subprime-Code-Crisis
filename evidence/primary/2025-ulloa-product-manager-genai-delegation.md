@@ -1,0 +1,300 @@
++++
+source_ids = ["P-2025-17"]
+evidence_review = "Reviewed brief"
+integration_audit = "In progress"
+last_verified = "—"
+independent_review = "Confirmed"
+current_use = ["REFERENCES.md"]
++++
+
+# Ulloa et al.: how product managers at Microsoft decide what to delegate to generative AI
+
+## Current state — 2026-12-15, #147 C2 intake batch 5
+
+Registered and briefed under Flow A in [#147](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/147)
+(C2 candidate K25, routed "Accept for Flow A" in the
+[C2 Candidate Register](../../governance/reviews/issue-147-2026-12-01-c2-candidates.json)).
+Evidence review is **Reviewed brief**. Integration audit is **In progress**:
+this PR does not propose `Verified`; final verification is left to a separate
+PR at the end of the C2 intake. The front-matter value
+`independent_review = "Confirmed"` records the outcome of
+[independent review 2](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-5-review-2.md),
+which followed the corrections from review 1. See the
+[batch 5 implementation record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-5-implementation.md).
+
+Each finding below carries a locator and a verbatim quote, as the method
+change approved in [#181](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/181)
+(E7) will require.
+
+## Citation, version and access
+
+Mara Ulloa (Northwestern University and Microsoft), Jenna L. Butler, Sankeerti
+Haniyur, Barrett Amos and Advait Sarkar (Microsoft), Courtney Miller (Carnegie
+Mellon University and Microsoft) and Margaret-Anne Storey (University of
+Victoria and Microsoft). *Product Manager Practices for Delegating Work to
+Generative AI: "Accountability must not be delegated to non-human actors"*.
+[arXiv:2510.02504v1](https://arxiv.org/abs/2510.02504v1), 2 October 2025, the
+only version listed on 2026-12-15. The PDF carries a placeholder conference
+header ("Conference'17, July 2017, Washington, DC, USA"), so no venue is
+established. A published version was not searched for.
+
+Independence note: Courtney Miller is also a co-author of P-2025-12 (a
+different question, with different data). A surname search of the registry on
+2026-12-15 found no other author of this paper.
+
+**P-2025-17; primary empirical research; survey, telemetry and interviews in
+one company.** Reviewed object: arXiv **v1**. Read on 2026-12-15: the abstract
+page and the v1 PDF (12 pages), downloaded with `curl` and converted with
+`pdftotext` in both modes; the whole text up to the reference list was read.
+Figures 1 to 4 were read only through their captions and the text that cites
+them; the bar values inside the figures were not read. The document linked
+from footnote 1 (survey, interview guide and a methods diagram) was not
+opened.
+
+## Research question, design and population
+
+Research questions (§1): current adoption, use cases, benefits and barriers
+(RQ1); "RQ2: What values shape which tasks PMs delegate to GenAI?"; and "RQ3: How
+are PM delegation practices and the PM role itself evolving as GenAI becomes
+integrated into their workflows?"
+
+- **Setting (§3, §3.1).** Microsoft, April to June 2025. "Microsoft also
+  designs GenAI tools, provides licenses for its employees and usage is
+  encouraged company-wide."
+- **Survey (§3.2.1).** "We emailed the survey to 5,111 PMs in one Microsoft
+  division. Over a 21-day period, 885 PMs (17%) took an average of 13 minutes
+  to complete it". It was piloted with 44 product managers in the authors'
+  own division.
+- **Telemetry (§3.2.1, §3.2.3).** 731 respondents consented to the use of
+  their Microsoft 365 Copilot usage logs; Table 1 describes these 731 (604
+  individual contributors and 127 people managers), not all 885.
+- **Interviews (§3.2.2).** 15 semi-structured interviews "with early
+  consenting survey respondents", sampled purposively.
+- **Analysis (§3.3).** Descriptive percentages; §3.3.2 names "inferential
+  tests (ANOVA, Mann–Whitney U)", and the results report one rank correlation
+  and one analysis of variance for self-reported against logged use, with no
+  Mann–Whitney result. Reflexive thematic analysis: the interviews were coded
+  by the author who ran them, with the codebook refined in team meetings; for
+  open survey answers, "Three questions were double-coded by two authors; the
+  remaining questions were coded by one researcher" (§3.3.1). The authors
+  state that
+  this method makes "inter-rater reliability metrics incompatible with the
+  method".
+- **What is measured.** Reported use, beliefs and reasons. No task output,
+  specification, decision or product outcome is measured, and no group that
+  delegates is compared with one that does not.
+
+## Directly observed findings
+
+- **Use is frequent (self-report, partly checked).** Locator: §4.1.1. Quote:
+  "A majority of ICs reported using GenAI daily or almost daily (62%), with
+  16% indicating usage 1–3 times per week". Self-report against logged query
+  counts: "a positive correlation coefficient of 0.37"; the analysis of
+  variance across self-report groups gave "an F-value of 6.58 with a p-value <
+  0.00001".
+- **What it is used for.** Locator: §4.1.1. Quote: "73% of respondents
+  reported using it for drafting or refining documents, 52% use it for
+  summarizing documents and 33% use it for writing emails or external
+  communications." Prototyping and writing code: 12%.
+- **Perceived time saving and quality (favourable).** Locator: §4.1.2 and
+  §4.1.4 (body text on page 6, below Figure 4). Quote: "81% of ICs selected
+  'Strongly Agree' or 'Agree' in response to the statement Using GenAI often
+  saves me time". §4.1.4: "the
+  majority of IC PMs (72%) also believe that GenAI improves the quality of
+  their work."
+- **Effort not reported as lower (adverse to a net saving).** Locator: §4.1.4
+  (body text, page 6). Quote: "However, the effort required to do their work hasn't
+  decreased for most PMs (56%)." The wording of the survey item is not given
+  in the text.
+- **Barriers.** Locator: §4.1.3. Quote: "47% of IC PMs cited concerns about
+  output quality or inaccuracies, and 37% reported insufficient time to
+  experiment." One quarter selected "none". In the coded open answers, "22
+  participants said quality isn't good enough", and the listed issues include
+  "high overhead (e.g., validating output) making use impractical". For
+  managers (multi-select) the text reads: "The most reported was difficulty
+  integrating GenAI tools into existing workflows, cited by 77 managers (51%
+  of 150). Next was not enough time to experiment / adopt new processes
+  (55%), followed by concern about accuracy or bias (54%)." The paper calls
+  51% the most reported although the two items it lists next are higher.
+  Seven respondents wrote
+  that they could give no example of time saved (§4.1.2).
+- **Risk awareness against practice.** Locator: §4.1.4 (body text, page 6).
+  Quote: "67% reported being aware of ethical considerations (such as bias,
+  misinformation, etc) in these tools, but only 49% said they regularly take
+  steps to mitigate these issues." The same paragraph: "almost a third of IC
+  PMs (30%)" said they have ethical concerns about using GenAI.
+- **Specifications are among the tasks delegated with hesitation (stated
+  practice).** Locator: §4.2.1. Quote: "Participants more readily delegated
+  low-accountability tasks to GenAI, but hesitated with high-accountability
+  work such as writing specifications or journey maps." No count accompanies
+  this statement. Specifications are also delegated: one respondent (P84,
+  §4.1.2) said GenAI "has helped me [turn] brainstorming notes into product
+  spec requirements", and the most common reported use is drafting or
+  refining documents (73%). Two respondents refer to drafting specifications
+  with GenAI as current practice while arguing against it: P440 (§4.2.1)
+  speaks of "our current focus on using GenAI to replace PM thought work
+  (using GenAI for specs, strategies)", and P236 (§4.3.4) advises "Stop using
+  AI to draft specs or to create messages."
+- **Accountability is described as staying with the person.** Locator: §4.2.1.
+  Quote (P640): "accountability must not be delegated to non-human actors."
+  Quote (P547): "it's posted under my name, any mistakes made by GenAI reflect
+  poorly upon me." Quote (P805): "I can't trust the outputs unless I have a
+  way to quickly validate that the work done by AI is correct."
+- **Unrevised output moves work to colleagues (one respondent's report).**
+  Locator: §4.2.2. Quote (P128): "I have worked with colleagues that have very
+  clearly used GenAI without revising, and there is a lot of labor (on my
+  part) involved in improving the quality of their contributions."
+- **Worry about loss of judgment (respondents' concern, not a measured
+  loss).** Locator: §4.2.2. Quote (P329): "I worry that we'll get to the point
+  of AI talking to each other... and PMs no longer building the product
+  judgment and core skills."
+- **Organisational pressure.** Locator: §4.2.3. Quote: "ICs reported generally
+  feeling supported, while 1 in 4 managers cited leadership pressure to drive
+  adoption." Quote (P59): "we are getting more performative posturing than
+  actual innovation." §4.1.1: 47% of individual contributors reported being
+  encouraged by their manager to use GenAI.
+- **Roles.** Locator: §4.3.4. Quote: "In the survey, 91 (12%) ICs reported
+  using GenAI for prototyping and coding."
+
+## Derived calculations
+
+Recomputed by script. 885 / 5,111 = 17.3%; 731 / 885 = 82.6% consented to
+telemetry. Table 1: role (604 + 127) and experience counts each sum to 731;
+gender counts sum to 726 and country counts to 712, and the country
+percentages as printed sum to 102%; education counts sum to 1,249 because
+respondents could name more than one field. The use-frequency categories for
+individual contributors in §4.1.1 (62%, 16%, 3% and two of "less than 1%") sum
+to about 82%; the text does not say where the rest are. The paper states no
+denominator for the percentages described as "of ICs". If 150, the base of the managers' multi-select item
+in §4.1.3, is the number of manager respondents, 735 individual contributors
+remain among the 885, and 91 / 735 = 12.4% agrees with the printed "91 (12%)"
+(§4.3.4); the base per item is still not stated. Table 1 describes only the
+731 who consented to telemetry and is not the base. These are the brief's
+observations about the printed figures, not errors the authors acknowledge.
+
+## Source-author interpretation
+
+The authors present a "Selective Delegation Framework" in which identity,
+accountability and personal and social dynamics, at individual, team and
+organisational level, shape what is delegated (§4.2). §5.1: "This makes it
+clear that GenAI is no panacea". §5.2: "in our investigation GenAI was
+perceived as a threat to their professional identity". They recommend staged
+adoption that starts from workers' values.
+
+## Repository interpretation
+
+A large survey in one division of a company that builds and promotes the
+tools, with a 17% response. It describes what the people who own intent and
+requirements say they do: use GenAI often, mostly for documents, including
+specifications; report that it saves time (81%) while 56% do not report lower
+effort; and say they keep accountability for the result and hesitate to hand
+over specifications. All of
+this is stated belief and stated practice. The paper does not show that
+accountable ownership was in fact kept, that withheld tasks were done better,
+or that delegated drafts were worse. The time-saving and effort figures sit
+side by side without the item wording, so the gap between them cannot be
+interpreted beyond noting it. The statements about colleagues' unrevised
+output, pressure and skill loss are individual quotations selected by the
+authors and carry no frequency.
+
+## Hypothesis cards this source bears on (AC-2)
+
+| Card | Direction | Why |
+| --- | --- | --- |
+| INT-2 | Context | The card's remedy is explicit problem and value hypotheses, decision owners and stop criteria, compared with actual selection. The source reports that product managers say decision accountability stays with them; it compares no practice and measures no value or learning. The register's "may support the ownership condition in INT-2/REQ-2" is not adopted as a direction, because nothing is compared. |
+| REQ-2 | Context | Some respondents say they validate output before relying on it and hesitate to delegate specifications; the cost of validating appears among the reported barriers ("high overhead (e.g., validating output) making use impractical"). No independent-check practice is defined or compared, and no propagation outcome is measured. |
+| REQ-1 | Context | The exposure exists in this setting: drafting and refining documents is the most reported use (73%), one respondent describes turning notes into specification requirements, and two others refer to drafting specifications with GenAI as current practice. One respondent reports extra work from colleagues' unrevised output. Neither unresolved assumptions nor semantic rework is measured. |
+| H0-B | Context | 81% agree GenAI often saves time, while §4.1.4 says effort has not decreased for 56%. Both are perceptions; the item wording and the joint distribution are not given. |
+| HUM-1 | Context | Respondents voice concern about losing judgment and core skills. This is a stated worry, not an observed change in capability. |
+
+**Source hypothesis comparison.** INT-2 and REQ-2 predict better outcomes
+where ownership and independent checks are explicit; ALT-1 predicts that
+delegation supplies the function adequately without them. The source observes
+that owners in one AI-forward company report keeping accountability and
+delegating selectively, which each account can accommodate: it is what a team
+would report if ownership mattered, and also what it would report if
+delegation were already adequate for the tasks it chose to hand over. The
+source has no outcome on which the accounts differ.
+
+## Source strength
+
+- Source kind: study (preprint; no venue established).
+- Design (studies): descriptive, survey or case study. Cross-sectional survey
+  with usage telemetry and interviews; no comparison group.
+- Selection: Major concern. One division of one company that encourages use;
+  17% response; telemetry and interviews from those who consented, interviews
+  from early consenters.
+- Confounding: Major concern. No comparison is attempted; reported practices
+  cannot be separated from company culture, role or enthusiasm for the tools.
+- Measurement validity: Minor concern. The survey was piloted and self-reported
+  frequency was checked against logs (correlation 0.37, a modest agreement);
+  the constructs of interest are perceptions, which self-report measures
+  directly; interviews were coded by one author and the open survey
+  questions by one researcher each except three that were double-coded, with team
+  consensus and no agreement statistic.
+- Precision and reported uncertainty: Major concern. Percentages without
+  intervals; denominators for the individual-contributor percentages are not
+  stated per item.
+- Conflict of interest: Major concern. Every author lists a Microsoft
+  affiliation (three together with a university), the company makes the tools
+  studied, and the paper has no funding or conflict statement.
+- Transparency of data, method or code: Major concern. Footnote 1 (§3.2.1)
+  reads "This is a link to the survey, interview guide, and a methods
+  diagram"; the link goes to an online document that was not opened (its
+  host is not reachable from this environment). No data or codebook is
+  offered in the text read, and the instruments are not archived.
+- Grey literature only: Not applicable.
+- Design class and number of major concerns (strength itself is derived per
+  hypothesis, with fit, beside each matrix row): descriptive; five major
+  concerns.
+
+## What the source does not establish
+
+That delegating or withholding specification work changes specification
+quality, product outcomes or rework; that accountability is retained in
+practice; that time is saved, or how much; that skills are being lost; how
+product managers outside this division or company behave; how the picture has
+changed since mid-2025.
+
+## Limitations, conflicts and external validity
+
+Authors (§6): "we conducted our investigation in a single company, which may
+limit generalizability"; "the culture at the company we recruited from
+strongly encourages GenAI usage"; question design, researcher inexperience and
+"the possibility of self-reporting bias during interviews". Not discussed by
+the authors: the 17% response and who chose to answer; the authors' employer
+as maker of the tools. Approved by Microsoft's review board (§3). No funding
+statement.
+
+## Repository locations using the source
+
+- `REFERENCES.md`: bibliography entry added in #147 batch 5. No report, README,
+  map, protocol, hypothesis-register or attribution use.
+
+## Repository integration audit
+
+- Source ID and exact version: P-2025-17, arXiv v1 (2025-10-02), read
+  2026-12-15.
+- Search on 2026-12-15: "2510.02504", "Ulloa", "Delegating Work to
+  Generative", "Selective Delegation" across `report/`, `README.md`,
+  `protocols/`, `REFERENCES.md`, `evidence/`,
+  `TERMINOLOGY_AND_ATTRIBUTION.md`, `GLOSSARY.md` and `DOCTRINE.md` at the base
+  `14b889e`. No use before this PR; the #147 discovery records mention the
+  candidate.
+- Trace and script: [batch 5 implementation record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-5-implementation.md).
+- Protocol outcome: **No protocol change**.
+- Integration status: **In progress**; `Last verified` —. Not proposed as
+  `Verified` in this PR.
+
+## Independent review
+
+- Primary agent: #147 batch 5 implementer (Claude Fable 5.2, this session).
+- Proposed independent reviewer: a different model (Claude Opus 5.5) in a clean
+  session without the author's notes, opening the originals.
+- Review 1 (Claude Opus 5.5, head `1684379`): **Corrections required**;
+  [record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-5-review-1.md).
+  The findings are applied in this text.
+- Review 2 (Claude Opus 5.5, head `db23523`): **Confirmed**;
+  [record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-5-review-2.md).
+  Its non-material observations were applied afterwards without a further
+  review.
