@@ -16,7 +16,7 @@ Requirements (`research/hypotheses/nodes/REQ.md`):
 
 - Part B, 2. The REQ-2 test type stays `Straw in the wind`, as pre-registered, with the clause that it is a straw for a weaker, self-written form only.
 - 3. Ronanki et al. is named beside Salgado Neto et al. as very weak support for ALT-1.
-- 4. One sentence says that the REQ-1 falsifier concerns specifications drafted with AI assistance, which Onagh and Nayebi's participant-written templates neither meet nor test.
+- 4. One sentence says that the REQ-1 falsifier concerns specifications drafted with AI assistance, which Onagh and Nayebi's contrast neither meets nor tests: the participants wrote the specifications themselves, in templates the authors supplied.
 - 5. Pasquale et al.'s printed rates are given, with the story counts they correspond to.
 
 Design (`research/hypotheses/nodes/DES.md`):
@@ -26,7 +26,7 @@ Design (`research/hypotheses/nodes/DES.md`):
 - 4. The GitClear shares are marked as derived from appendix counts, with the main table's 24.8% and 9.5%.
 - 5. One of Agarwal et al.'s two panels has a raised complexity coefficient two months before adoption.
 
-Report (`report/01_the_illusion.md`, Requirements, *Evidence boundary*): "REQ-2 remains **Open**" is restored and "in practice" is added after "incidence of that failure" (chapter-sentence review, findings 2 and 3). The sentence names no source and states nothing about REQ-1's evidence.
+Report (`report/01_the_illusion.md`, Requirements, *Evidence boundary*): "REQ-2 remains **Open**" is restored, the clause "and this chapter does not restate them" is deleted, and "in practice" is added after "incidence of that failure" (chapter-sentence review, findings 2 and 3). The sentence names no source and states nothing about REQ-1's evidence.
 
 Briefs, a dated note under *Repository locations using the source* only: P-2024-07 (E3 decided), P-2026-23 (solo share of the Top 10), P-2026-19 and P-2026-18 (REQ-2 entry). Front matter, states, dates and `Current use` are unchanged.
 

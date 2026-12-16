@@ -43,8 +43,9 @@ raises the problem against work without an LLM; no stakeholder could be asked;
 semantic rework and delivery settings were not measured; and the tasks were
 designed to contain ambiguities, so the study cannot say how often real
 requirements do. The card's falsifier concerns clearer specifications drafted
-with AI assistance; Onagh and Nayebi's templates were written by the
-participants, so their contrast neither meets nor tests it.
+with AI assistance; in Onagh and Nayebi's study the participants wrote the
+specifications themselves, in templates the authors supplied, so that contrast
+neither meets nor tests it.
 
 Ten further rows cannot distinguish. Three bear on a precondition: Pasquale et
 al. (one consulting project) find that two of three models' drafts had fewer

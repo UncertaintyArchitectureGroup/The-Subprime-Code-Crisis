@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "9c10c74b17a2a7bada1f43e935ff6d74f4b278290e0f6a50976c5eabb67af9d5",
+    "digest": "7d30baa17483b3bc56f326f66d589b346b20e8bafb7f1d2933e18a0161c0e4f3",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -1337,7 +1337,7 @@
       {
         "path": "governance/reviews/issue-147-2026-12-16-c2-followup-implementation.md",
         "identity_mode": "content",
-        "sha256": "73249546933f80df5b5b4c1d964e152630ba0800dc61bdabf7bda82323f18393"
+        "sha256": "861294bca1e0642feecf6df88fc82647acaef1289dcbad0ca1fed8a3457fddeb"
       },
       {
         "path": "governance/reviews/issue-147-2026-12-16-c2-intake-batch-14-implementation.md",
@@ -2362,7 +2362,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "9d717140a3e44d7ad32352a7e14ae84650698baa56468900499d3d6eaa4573f5"
+        "sha256": "684ce0b613fa79e65a2530e8344106cc6d168ac25a344ee0b9b34920cdad7e9a"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -2887,7 +2887,7 @@
       {
         "path": "research/hypotheses/nodes/REQ.md",
         "identity_mode": "content",
-        "sha256": "a4253dd54cfdf0e2bbe383f228169d32fa11c81a84c759ab96c318e568f88963"
+        "sha256": "104f7cfb59a1416cf07927a9847b53df89480afcf9433d8bc01d8126d41aa6de"
       },
       {
         "path": "research/hypotheses/nodes/REV.md",
