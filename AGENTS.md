@@ -93,7 +93,10 @@ conflicts with this file, this file wins and the conflict is escalated.
   whenever any Source ID, brief or registry row is in scope; every file that
   cites a Source ID in scope when that source's use or status may change; and
   `CONTRIBUTING.md` when it opens a PR. It need not read the rest of step 4. A
-  role file may add reading but never remove an item named here. A session
+  role file may add reading but never remove an item named here, with one
+  exception: the `strength-rater` changes no source's use or status, does not
+  read files that cite an in-scope source, and reads `evidence/SOURCES.md` for
+  identity and state only, so that its rating stays blind (E6). A session
   without a role, whose role file is absent, whose work a role file does not
   cover, or whose scope is uncertain follows step 4 in full. The start-of-work
   declaration names the role.
@@ -196,9 +199,11 @@ evidence families with different sources of bias (a macro/micro pair is one
 example) can triangulate it when their outcomes and mechanisms fit; two citations
 alone cannot. From 2026-12-14 a new or changed matrix uses
 [derived verdicts](governance/hypothesis-evaluation.md#derived-verdicts) (#181,
-E1–E5, E8): the verdict follows from the rows, triangulation needs two families of
+E1–E8): the verdict follows from the rows, triangulation needs two families of
 at least `Moderate` strength with different designs, a recorded disconfirmation
-search and certainty at least `Moderate`, and the hypothesis is pre-registered. Record study quality, dependence, uncertainty,
+search and certainty at least `Moderate`, and the hypothesis is pre-registered.
+Row strength is rated blind by two raters (E6), and a brief's quotes and numbers
+are checked by code against the original's text when it is available (E7). Record study quality, dependence, uncertainty,
 counterevidence, alternatives and the reason for the verdict. A single rigorous
 study can establish its bounded finding. Hypothesis verdicts remain separate
 from claim classes, source states and independent-review outcomes; they never
