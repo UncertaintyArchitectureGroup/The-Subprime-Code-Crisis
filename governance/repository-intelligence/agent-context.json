@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "8a86e234445ad954d75fc05d709ba26907ea4d295de46e4e39af9920f649e08e",
+    "digest": "edda6e05c08aa28ec4d1fb07ade59d15a199c2463b678d84ce522cfed104493e",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -1152,7 +1152,7 @@
       {
         "path": "governance/reviews/issue-181-2026-12-16-strength-rating.md",
         "identity_mode": "content",
-        "sha256": "41b88b8a093f2b167862649b3d91b03340878e89b280b37c30329e73551fa55b"
+        "sha256": "b3a6aecca16dd1efe6272da3346a876433b1980ed181bc18eb6386a6186f653f"
       },
       {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
@@ -1742,7 +1742,7 @@
       {
         "path": "governance/work-records/2026-12-16-issue-181-e3-chen-rev2.toml",
         "identity_mode": "content",
-        "sha256": "3bf8afaae216fd8a34c35bb299af42d19fb68e599c41ba43036e962fa4560780"
+        "sha256": "4df751e98b1019b4bc6cedd25e42b45ee2fbc548a0b277b67947b33d33174d40"
       },
       {
         "path": "governance/work-records/README.md",
@@ -1797,7 +1797,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "5348428a5516d84dd6255ed47fb05e45f68273859e4cc773241bd1ca5fc98386"
+        "sha256": "f9d135b0d0611cadf9f45f4dff2f5f7bc4e92048dd63339e3b8e2453431ce612"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -2247,7 +2247,7 @@
       {
         "path": "research/hypotheses/nodes/COD.md",
         "identity_mode": "content",
-        "sha256": "61633bc5efe436439977c9a53ac953c13451eeb12da7a65408e2b58a3bc83de5"
+        "sha256": "2902fc86377af6a77aded2ab9e2a87742ba6926864d333251f30af7c38a81328"
       },
       {
         "path": "research/hypotheses/nodes/DEP.md",
@@ -2287,7 +2287,7 @@
       {
         "path": "research/hypotheses/nodes/REV.md",
         "identity_mode": "content",
-        "sha256": "af373893b8cebdd8f142f870c6c96e6db2e7480c5a4006e8d46f7be5f4be22c9"
+        "sha256": "b44a9360b9d017e3bd58e37107ace1492b9ac9eb6f732457c968faceb6edcd19"
       },
       {
         "path": "research/hypotheses/nodes/TST.md",

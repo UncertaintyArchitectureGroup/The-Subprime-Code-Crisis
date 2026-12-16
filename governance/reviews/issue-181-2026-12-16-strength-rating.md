@@ -34,7 +34,7 @@ Limits of this rating:
 - **No checklist.** The brief has no source strength checklist in the template's form, so both raters took the concern marks from its prose.
 - **Partial reading.** Rater B did not read the full role reading minimum (`DOCTRINE.md`, `GLOSSARY.md`, all of `AGENTS.md`).
 
-Both raters derived `Weak` with and without the cap for two of the three pairs. For REV-1 (review-process component), rater A's uncapped value was `Moderate`, so the cap decides that row.
+Both raters derived `Weak` with and without the cap for two of the three pairs. For REV-1 (review-process component), rater A's uncapped value was `Moderate`, so in rater A's rating the cap decides that row; rater B derived `Weak` without it.
 
 ### Result
 
@@ -53,7 +53,7 @@ Two graders on different models (claude-sonnet-5-5 and claude-fable-5-2), neithe
 | Certainty | `Very low` | `Very low` | `Very low` |
 | Derived verdict | `Open` | `Open` | `Open` |
 
-Both graders confirm `Very low` and `Open`. Both say `Low`, and so `Weakened / rejected within scope`, would need either random assignment in Kaufman et al. confirmed from the original (start `High`) or indirectness judged not very serious. Both find the second hard to defend, because no row tests the combination or measures ownership or total review-path cost.
+Both graders confirm `Very low` and `Open`. For grader A and the current assessment, `Low` (and so `Weakened / rejected within scope`) would need either random assignment in Kaufman et al. confirmed from the original (start `High`) or indirectness judged not very serious. Under grader B's downgrades, even a `High` start would still give `Very low`. Review 2 opened the original and found no random assignment stated. Both graders find a lighter indirectness judgement hard to defend, because no row tests the combination or measures ownership or total review-path cost.
 
 The start stays `Moderate`: the rule takes the best design among the rows that carry the direction, and Kaufman et al. carries `Weakens`. Grader B adds imprecision and grader A adds risk of bias, each below the floor. Neither changes the certainty, so the assessment line is not edited. Both are recorded here for the owning cluster.
 
@@ -62,3 +62,5 @@ The grading is confirmed: REV-2 (specified combination) stays `Open`, graded `Ve
 ## Independent review
 
 Review 1 (clean session, claude-sonnet-5-5): `Corrections required`. One material finding: the E3 sentence created a general class wider than the maintainer's answer, with a rationale the brief does not support. Corrected: the rule now names only P-2026-04, with the brief's own conflict mark. Three non-material findings were also corrected: the superseded 2026-11-30 strength note in the COD node, a `governance/memory.md` line on the stale brief bearings, and that surface in the work record.
+
+Review 2 (clean session, claude-fable-5-2): `Confirmed`. This model was also rater B and grader B above. It did not author the changes, but it is not the model `research/models.yaml` assigns to the reviewer role. The reviewer re-derived all three strengths and the REV-2 certainty from the rubric and the two originals (Chen–Stratton, Kaufman et al.). Its non-material findings are corrected: earlier dated `Moderate` mentions in the COD and REV nodes are marked as history, and two sentences of this record and the work record's changelog reason are made exact. It also asked that the maintainer's answer be recorded on #181, which is done there.

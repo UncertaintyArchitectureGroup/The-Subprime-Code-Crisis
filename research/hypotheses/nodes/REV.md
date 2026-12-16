@@ -304,7 +304,8 @@ different models (E6) both rated them `Weak`
 ([rating record](../../governance/reviews/issue-181-2026-12-16-strength-rating.md)).
 The certainty start follows study design and is unchanged. REV-1
 (review-process component) keeps **Provisional support** at `Very low`, and the
-demand/capacity mechanism stays **Open**.
+demand/capacity mechanism stays **Open**. Earlier dated paragraphs of this node
+that call these rows or the Chen–Stratton family `Moderate` are history.
 
 <!-- include: REV-1/matrix-review-process-component.md -->
 

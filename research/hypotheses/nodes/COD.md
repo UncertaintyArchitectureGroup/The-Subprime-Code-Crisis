@@ -196,7 +196,9 @@ data are Jellyfish customer telemetry supplied under a data partnership. Its
 raters on different models (E6) both rated it `Weak`
 ([rating record](../../governance/reviews/issue-181-2026-12-16-strength-rating.md)).
 The certainty start follows study design and is unchanged. Certainty stays
-`Very low`, and the derived verdict stays **Provisional support**.
+`Very low`, and the derived verdict stays **Provisional support**. Earlier dated
+paragraphs of this node that call this row or the Chen–Stratton family
+`Moderate` are history.
 
 <!-- include: COD-1/matrix-correct-accepted-useful-change.md -->
 
