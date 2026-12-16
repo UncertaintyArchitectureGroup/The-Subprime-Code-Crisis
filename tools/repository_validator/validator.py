@@ -7,6 +7,7 @@ import re
 
 from .contract import RepositoryContract, load_contract
 from .evidence_matrix import HYPOTHESIS_REGISTER, validate_evidence_matrices
+from .hypothesis_cards import register_issues
 from .markdown import (
     extract_headings,
     heading_lines,
@@ -54,6 +55,7 @@ class RepositoryValidator:
         issues.extend(self._validate_status_model())
         issues.extend(self._validate_source_registry())
         issues.extend(self._validate_evidence_matrices())
+        issues.extend(Issue(path, code, message) for path, code, message in register_issues(self.root))
         unique = {
             (issue.path, issue.code, issue.message, issue.line): issue
             for issue in issues

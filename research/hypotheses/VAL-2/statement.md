@@ -1,0 +1,1 @@
+**VAL-2:** Outcome-led experiments, useful simplification and paced change improve time to benefit, including decisions not to ship. Compare the specified practice with actual user-feedback and release decisions, counting research/delay costs. No meaningful user or useful-learning benefit, missed beneficial opportunities or greater total burden weakens the remedy.

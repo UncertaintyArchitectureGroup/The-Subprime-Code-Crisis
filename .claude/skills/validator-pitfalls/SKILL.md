@@ -8,6 +8,8 @@ adapted: false
 # Validator pitfalls
 
 ## Hypothesis register
+- `report/appendices/mechanism-hypotheses.md` is generated. Edit `research/hypotheses/` (cards, statements, matrix files, node prose in `nodes/`, the rest in `register.md`) and run `python3 tools/hypothesis_register.py build`; an edit made only in the register fails the validator (`hypothesis-register-stale`). Validator line numbers point into the built register: find the text there, then fix it in the file that holds it.
+- A new hypothesis needs its folder, a `state.toml` and an include line in `register.md` or a node file; a file that no include names, or two includes of one file, fail the build.
 - Any card text naming `Plausible — triangulated` (any dash, any case) needs, in the same card, a matrix with that verdict for the hypothesis ID named in that sentence. A negated mention ("no `Plausible — triangulated` verdict") fails too: name the ID in the sentence, or write such text outside the cards.
 - An ID named only for contrast in the verdict sentence takes the mention. Write each verdict with its own ID.
 - A colon ends a sentence: "COD-1: Open. COD-2: Plausible — triangulated." attributes the mention to every ID in the paragraph.
@@ -29,6 +31,7 @@ The trusted gate runs with the base branch's policy. A PR that adds a new kind o
 python3 -m unittest discover -s tests -p 'test_*.py'
 python3 -m tools.repository_validator
 python3 -m tools.evidence_state_check
+python3 tools/hypothesis_register.py check
 python3 tools/repository_intelligence.py --config governance/repository-intelligence-config.json build
 python3 tools/repository_intelligence.py --config governance/repository-intelligence-config.json verify
 python3 tools/repository_gate.py --policy-root . --candidate-root . --repo . --base <main sha> --head HEAD
