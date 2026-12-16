@@ -295,6 +295,11 @@ A source appearing here is not automatically peer reviewed, independently valida
 - Ghimire & Damian. [*Does the Agent's Map Match the Territory? Architectural Claims in AI Agent Context Files and Their Fit with the Code*](https://arxiv.org/abs/2611.29916v1). arXiv v1, submitted 23 November 2026.
 - [Evidence brief](evidence/primary/2026-ghimire-agent-context-files-architecture.md) records that written dependency rules were often untrue of the code when written, that the comparison of agent-assisted and other commits rests on 14 confirmed breaks with an interval that includes no difference, and that no effort or maintenance outcome is measured.
 
+### P-2025-19 — Evolving code written with or without AI assistants
+
+- Borg, Hewett, Hagatulah, Couderc, Söderberg, Graham, Kini & Farley. [*Echoes of AI: Investigating the Downstream Effects of AI Assistants on Software Maintainability*](https://arxiv.org/abs/2507.00788v3). arXiv v3, 26 February 2026 (v1: 1 July 2025). A published version is recorded in Empirical Software Engineering (DOI 10.1007/s10664-026-10889-1); it was not read.
+- [Evidence brief](evidence/primary/2025-borg-echoes-of-ai-maintainability.md) records that the randomised second phase found no significant difference in the time other developers needed to extend the code, with an interval from 90 minutes faster to 38 minutes slower and power for large effects only; that use of AI in the first phase was not randomised; and that coupling, architecture and effects beyond one hand-off are not measured.
+
 ## Primary documentary sources
 
 ### D-2022-01 — GitHub: the scope of its Copilot productivity claim
