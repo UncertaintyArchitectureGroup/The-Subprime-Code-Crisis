@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-16 — #147: C2 source intake, final verification
+
+- The 26 sources registered by the C2 intake (P-2023-04, P-2024-04 to P-2024-07, P-2025-15 to P-2025-21, P-2026-17 to P-2026-30) move from integration audit `In progress` to `Verified` / 2026-12-16, proposed for independent review. The audit rechecked each source's current version, searched every repository use, and ran the quotes-and-numbers check for the batches reviewed before that check existed.
+- Two wording corrections from the last batch review: the briefs of P-2024-06 and P-2024-07 now state more fully how far each robustness check moves the estimates. No direction, verdict, matrix row, report text or protocol changed.
+
 ## 2026-12-16 — #147: C2 source intake, batch 14 (Intent)
 
 - Register C2 candidates K48 as P-2024-06 (Asam and Heller) and K62 as P-2024-07 (Hoffmann, Boysel, Nagle, Peng and Xu) with evidence briefs, index entries and bibliography entries; each finding carries a locator and, where possible, a verbatim quote. Both files were supplied by the maintainer, because SSRN refuses automated access; each is identified by file hash.

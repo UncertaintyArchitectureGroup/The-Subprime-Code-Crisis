@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "27b1ebc0e675bbf44f168ab0a8674b4928e3606d1892473bcd6ffdf282e28380",
+    "digest": "286ccf35e42feffb24aae8c329a13df561997c79a233e2590f641f50f468604c",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "a140b16774ab88dc07c6a3a01a7ab5ecd9c3ba689b32eddf7a4776b51e9b77c6"
+        "sha256": "d40716a584fc7f9bc0d7d6c484fc0ff6ab22f892b6057038d41db9d37be6402c"
       },
       {
         "path": "CITATION.cff",
@@ -232,7 +232,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "11b8c3f8033bdd6e682f83b0f483099bdae026a52a6d364dadaaaec252395cb2"
+        "sha256": "bd36056bdab6aebc43c52ca8c821da78722df2032e8439abd95abf16988300c6"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -337,12 +337,12 @@
       {
         "path": "evidence/primary/2023-ronanki-chatgpt-requirements-elicitation.md",
         "identity_mode": "content",
-        "sha256": "e67a72cd7fed5e1a6b1fb601f77e9556cc8d44a22ca13f41e97878cc50797386"
+        "sha256": "16594697a79d22168556b30813f07f00f9be7987e60270931b6818c83714fac1"
       },
       {
         "path": "evidence/primary/2024-asam-heller-genai-startup-funding.md",
         "identity_mode": "content",
-        "sha256": "3f347fdde01f7d06aa8961e32540dac61b95f608dee77e2a9b78d697ef83f7ac"
+        "sha256": "2d8f6e8aa10ada926fea9f1ba82d1bf90e37f0aca529a8a48b4f2fb2eba18aeb"
       },
       {
         "path": "evidence/primary/2024-cihan-automated-code-review.md",
@@ -357,12 +357,12 @@
       {
         "path": "evidence/primary/2024-hoffmann-generative-ai-nature-of-work.md",
         "identity_mode": "content",
-        "sha256": "330f07721e472a7caba0ad8c258b8eedbef357f4553e8b5bc10ba09df4d564c8"
+        "sha256": "1ff45728255a78cf5e0829cb5ed5142402c14fad01e75ab00183d4442dee930c"
       },
       {
         "path": "evidence/primary/2024-krishna-llm-srs-drafting.md",
         "identity_mode": "content",
-        "sha256": "76851fcaee96a9edb5f38a35ee9eeb00d04244dc0f43006579bd0e240cdc2c08"
+        "sha256": "b40c3c4ef67d3f728d7dec295f3208cd5a4263ce4b574740f18a36c3d70d9f56"
       },
       {
         "path": "evidence/primary/2024-stackoverflow-ai-attitudes.md",
@@ -372,17 +372,17 @@
       {
         "path": "evidence/primary/2024-yeverechyahu-copilot-open-source-innovation.md",
         "identity_mode": "content",
-        "sha256": "32b4ab0539e9d2a0ad7373b97dd10e3a4c5bc4e243af37d97fb1fac3eac9de80"
+        "sha256": "675b120db1b47a62dbb73a03c96ff4e0b0f1548621fa0eb41b728e15c4fb5bc7"
       },
       {
         "path": "evidence/primary/2025-borg-echoes-of-ai-maintainability.md",
         "identity_mode": "content",
-        "sha256": "85c72f8873349c45aff0fc0034adcff813100c17cf8f15ecc1cd07db60af599d"
+        "sha256": "48f74b79f3d2371c5b9052ed8a96aedcf1b2c81c20e2534db8674161d3922d05"
       },
       {
         "path": "evidence/primary/2025-cao-ai-coding-digital-entrepreneurship.md",
         "identity_mode": "content",
-        "sha256": "8939805328b0fd6c89e2837c214696438d46fddea666865a9bc3701364e141b3"
+        "sha256": "889e2561e85ecd7e21fdb4bf948531644d84bb0db6d9d01db65ba9cc1caf354b"
       },
       {
         "path": "evidence/primary/2025-chen-agent-vs-copilot.md",
@@ -427,12 +427,12 @@
       {
         "path": "evidence/primary/2025-hymel-llm-vs-expert-requirements.md",
         "identity_mode": "content",
-        "sha256": "cff25a135901dfd83d79eac2a008545257d76d85fde6d5101a6300993ef9df7c"
+        "sha256": "5b726189529811e49311c30abfa13aa2bdb739161b7caecc1aaee961746b9db6"
       },
       {
         "path": "evidence/primary/2025-li-vibe-coding-product-teams.md",
         "identity_mode": "content",
-        "sha256": "1e99a6666cf21f6fef41526fdb3d907d4dbbb6f313cc6733318571ad472a3701"
+        "sha256": "97b5d4f78282835f6e79a3d2cd9cb809e4a1e7581db8035557fe5df4b01cbb54"
       },
       {
         "path": "evidence/primary/2025-mckinsey-ai-adoption-value.md",
@@ -457,7 +457,7 @@
       {
         "path": "evidence/primary/2025-pasquale-llm-requirements-specification-consulting.md",
         "identity_mode": "content",
-        "sha256": "3501a1a3b495376c09f5514c921eaf537ed386d0db66812e5532951d04a0c5d2"
+        "sha256": "5f0d1ee5dd5ded43929aac89fdb7db8e74f896ec4de86f1cc4adaa9460a1da8c"
       },
       {
         "path": "evidence/primary/2025-stray-nav-copilot-longitudinal.md",
@@ -467,7 +467,7 @@
       {
         "path": "evidence/primary/2025-ulloa-product-manager-genai-delegation.md",
         "identity_mode": "content",
-        "sha256": "1ce6220110ecadc1aa8a95738436230e8ecaf249f1a7e0a9840ac99d39455739"
+        "sha256": "44d5189a1c416bcd008ff6791a66a765350cd0d623644be175489110d9c4796d"
       },
       {
         "path": "evidence/primary/2025-xu-copilot-oss-activity.md",
@@ -477,7 +477,7 @@
       {
         "path": "evidence/primary/2025-ye-genai-effort-reallocation-firm-value.md",
         "identity_mode": "content",
-        "sha256": "ce7340f1e4189ff08adbefb28eb6e669c35276c2e52edb0fc3fad57731ba2fe2"
+        "sha256": "a3f2b7f4809ef5f27cbb9d8ccb06d59d2e0d244562f686782adb6db87c07ea64"
       },
       {
         "path": "evidence/primary/2026-agarwal-agent-adoption.md",
@@ -487,7 +487,7 @@
       {
         "path": "evidence/primary/2026-agarwal-spec-driven-development-practice.md",
         "identity_mode": "content",
-        "sha256": "222eadb14e8b16ba8ed8b08dcccc37427e37fe5a0b8d947dcc51b261c78c712c"
+        "sha256": "c54d73639400168929eb962355a7f7846040c41ac47fbfc2014bf129dfe010c6"
       },
       {
         "path": "evidence/primary/2026-ai-impacts-skill-formation.md",
@@ -517,7 +517,7 @@
       {
         "path": "evidence/primary/2026-broccia-llm-requirements-inspection.md",
         "identity_mode": "content",
-        "sha256": "16951612df41cc0d4d16faba00f82511b8d2eaffe200bd20b7cb67eefe274a62"
+        "sha256": "fa91714cae6043dc9cc3d504a50c8350ee753bcb1ef20325a0f07e4dcbc9b179"
       },
       {
         "path": "evidence/primary/2026-chen-stratton-firm-production.md",
@@ -537,7 +537,7 @@
       {
         "path": "evidence/primary/2026-eun-boundary-contracts-pilot.md",
         "identity_mode": "content",
-        "sha256": "d3345c17b5c4174b27632f61aaf3a39b230aa901a1773a90ec8bba95d61e4777"
+        "sha256": "05ea34e3b766802ffbc3d9540db832a5cbca24db9a77614a5ddca252d8ee4faa"
       },
       {
         "path": "evidence/primary/2026-gardella-pair-programming-retention.md",
@@ -547,7 +547,7 @@
       {
         "path": "evidence/primary/2026-ghimire-agent-context-files-architecture.md",
         "identity_mode": "content",
-        "sha256": "4e89ca5388ae980ba54039c2839c769276cf03247155b8b7461751d2d9aee22f"
+        "sha256": "3dd5446c620cbc02353967845aa69881e75f7cb1217e956fbd17b98a3f7a706d"
       },
       {
         "path": "evidence/primary/2026-he-enterprise-2x-mandate.md",
@@ -557,7 +557,7 @@
       {
         "path": "evidence/primary/2026-hill-specification-artifacts-defects.md",
         "identity_mode": "content",
-        "sha256": "5139e4ce5b15c44facce1b33dd2d810b7876ae417812731cd602eadf8c4f58c5"
+        "sha256": "cd998dbe73720e14b28bde10f949967726d7037ce9e45a14e98aa79df687d3ea"
       },
       {
         "path": "evidence/primary/2026-kaufman-llm-assertion-judgment.md",
@@ -567,12 +567,12 @@
       {
         "path": "evidence/primary/2026-kim-generative-ai-solo-entrepreneurship.md",
         "identity_mode": "content",
-        "sha256": "a8c08afee59fcb7adeeea2009107b5e27f6cc1a4a085a3312bdefc8ea1541767"
+        "sha256": "7b3052208134827d7374d4d80644b61e2a922a62370e6c81039e4035614f25bc"
       },
       {
         "path": "evidence/primary/2026-larsen-architectural-smells-agentic-adoption.md",
         "identity_mode": "content",
-        "sha256": "a3bec4380f42252da85525ace6c8aaef6c6bc5bb93455a162fbbc9cd411d7636"
+        "sha256": "f24bc64be31fe6a5572859d1de4731ee4e66401edb71fb8514c3d187e015cc7b"
       },
       {
         "path": "evidence/primary/2026-linux-foundation-oss-genai-survey.md",
@@ -587,27 +587,27 @@
       {
         "path": "evidence/primary/2026-onagh-specification-explicitness.md",
         "identity_mode": "content",
-        "sha256": "646086405759d2168e60b6c35facaf5e1c5d2f04d10f4ce96c9dcd8d9178139f"
+        "sha256": "4a76a7d8f2444fdce6dd41330b9b4831c210182ee4e3f0f218aaebcf0fa91f00"
       },
       {
         "path": "evidence/primary/2026-rahman-fate-of-agent-authored-code.md",
         "identity_mode": "content",
-        "sha256": "b237422ae316ea941b6e0b383b676ddf80b556b5c3fc1cd3d959bfe01c6b7b58"
+        "sha256": "471950679eeca9b56d020014b177be0a0fe2c76cd055e344019345306d7dcf11"
       },
       {
         "path": "evidence/primary/2026-rahman-survival-measurement-choices.md",
         "identity_mode": "content",
-        "sha256": "7cb10f13b962a99b77e4e74be7a05f5a092b8f81d8ebe3716eae30b3bef3aa97"
+        "sha256": "3b1652b6bed428ccbafed08f6035d301d0c15cf8120c254805f6c6b358fab101"
       },
       {
         "path": "evidence/primary/2026-salgado-neto-ai-supported-requirements-elicitation.md",
         "identity_mode": "content",
-        "sha256": "78fcb87cb98e40a5e8934b2cdc92160f0ad869fcaaf44f5a691e77d9a271a668"
+        "sha256": "40800dfc492f886dad78b8fe3e740bb44a70622d2df3e7d81f2a6668d5964897"
       },
       {
         "path": "evidence/primary/2026-sawada-maintenance-of-agent-generated-files.md",
         "identity_mode": "content",
-        "sha256": "4ee5502338b56c6a9a1ea80a76d103e74f359b189fafc61a676d86d17c0c67a0"
+        "sha256": "98dacf4069777715ca2c60c6f14cd193d6d4b102b4fa6f76d72a7be9bc217b3b"
       },
       {
         "path": "evidence/primary/2026-singh-deferred-ai-hints.md",
@@ -617,7 +617,7 @@
       {
         "path": "evidence/primary/2026-tufano-spec-driven-test-generation.md",
         "identity_mode": "content",
-        "sha256": "b1e8ae69a166adb159faa0a24170721d96cca2518963da06d29179214d99720a"
+        "sha256": "5759570ca31f7f0a7d1927a290cdaeb3906f03b2d19b8f2b96ab0279a914db5d"
       },
       {
         "path": "evidence/primary/2026-writing-code-vs-shipping-code.md",
@@ -627,7 +627,7 @@
       {
         "path": "evidence/primary/2026-xia-post-merge-fate-of-agentic-code.md",
         "identity_mode": "content",
-        "sha256": "aa24a52da15460b0af9a1d602bc3c492ab78a46abadbbc88e103091a4601b362"
+        "sha256": "dcdc1cd66478eab6189069c6bfb8c57617b528b941493e3f4fc7126aaa7a2a26"
       },
       {
         "path": "evidence/primary/README.md",
@@ -737,7 +737,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "866c8fc9e915d4c5cc53038fe8b605718369b403e6bdf3214d7c1e6bc355aa14"
+        "sha256": "59c91189211b06c6c5b76c66d37c808fde4dca98d5f0a9326835d070137b60e4"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -1298,6 +1298,11 @@
         "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-9-review-1.md",
         "identity_mode": "content",
         "sha256": "f65d0d0d617a4d6506a9c369387b785890d4e1e14b1f6af00930885211fbbe3d"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-16-c2-final-verification-implementation.md",
+        "identity_mode": "content",
+        "sha256": "33518d3e3b79f7d6113d60164533311354882e9f17a62c3c2e26b8fe506a7e0a"
       },
       {
         "path": "governance/reviews/issue-147-2026-12-16-c2-intake-batch-14-implementation.md",
@@ -2188,6 +2193,11 @@
         "path": "governance/work-records/2026-12-15-issue-181-phase3-rating-and-claim-check.toml",
         "identity_mode": "content",
         "sha256": "af231580f41d4b2c182488d3815c273b6c6ba48857f21679a557d058ec83fe5f"
+      },
+      {
+        "path": "governance/work-records/2026-12-16-issue-147-c2-final-verification.toml",
+        "identity_mode": "content",
+        "sha256": "3576428f9d908715470572853a3f85c3aae5baab95c84b276e051d528f2b71d4"
       },
       {
         "path": "governance/work-records/2026-12-16-issue-147-c2-intake-batch-14.toml",
@@ -3848,8 +3858,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Ronanki, Berger & Horkoff, [*Investigating ChatGPT's Potential to Assist in Requirements Elicitation Processes*](https://arxiv.org/abs/2307.07381v1), arXiv v1, 14 July 2023; SEAA 2023 per arXiv comments, not checked",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "In progress",
-      "last_verified": "—",
+      "integration_audit": "Verified",
+      "last_verified": "2026-12-16",
       "can_support": "Small blind expert rating: ChatGPT answers to six general requirements questions scored above the expert average in 38 of 42 cells; lowest on unambiguity and feasibility; no test, no specific system",
       "current_use": "`REFERENCES.md`",
       "brief_path": "evidence/primary/2023-ronanki-chatgpt-requirements-elicitation.md"
@@ -3859,8 +3869,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Krishna, Gaur, Verma & Jalote, [*Using LLMs in Software Requirements Specifications: An Empirical Evaluation*](https://arxiv.org/abs/2404.17842v1), arXiv v1, 27 April 2024; RE@Next! 2024 per arXiv comments, not checked",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "In progress",
-      "last_verified": "—",
+      "integration_audit": "Verified",
+      "last_verified": "2026-12-16",
       "can_support": "One system, three SRS documents rated by four reviewers: human first draft rated best overall, LLM drafts close on several criteria; drafting 7–47× faster than self-reported human writing; no downstream outcome",
       "current_use": "`REFERENCES.md`",
       "brief_path": "evidence/primary/2024-krishna-llm-srs-drafting.md"
@@ -3870,8 +3880,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Hymel & Johnson (Crowdbotics), [*Analysis of LLMs vs Human Experts in Requirements Engineering*](https://arxiv.org/abs/2501.19297v2), arXiv v2, 4 February 2025 (v1: 31 January 2025); preprint, sponsor-run",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "In progress",
-      "last_verified": "—",
+      "integration_audit": "Verified",
+      "last_verified": "2026-12-16",
       "can_support": "Sponsor-run paired rating (n = 50): idea owners rated a GPT-4 draft +1.1 of 10 more aligned than a one-hour freelance draft; no significant difference in perceived completeness (not an equivalence test); generation cost only; fixed document labels",
       "current_use": "`REFERENCES.md`",
       "brief_path": "evidence/primary/2025-hymel-llm-vs-expert-requirements.md"
@@ -3881,8 +3891,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Pasquale, Ragone, Piemontese & Amiri Darban, [*Exploring the Use of LLMs for Requirements Specification in an IT Consulting Company*](https://arxiv.org/abs/2507.19113v1), arXiv v1, 25 July 2025; RE 2025 Industrial Innovation Track per arXiv comments, not checked",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "In progress",
-      "last_verified": "—",
+      "integration_audit": "Verified",
+      "last_verified": "2026-12-16",
       "can_support": "One company, one feature: LLM-drafted user stories had fewer syntactic defects for two of three models, higher semantic rejection rates than analysts for all three, and gaps where analyst knowledge was unwritten; time saving is one analyst's estimate",
       "current_use": "`REFERENCES.md`",
       "brief_path": "evidence/primary/2025-pasquale-llm-requirements-specification-consulting.md"
@@ -3892,8 +3902,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Broccia, Frattini, Arora, ter Beek, Fantechi, Vogelsang & Ferrari, [*Human-AI Collaboration in Requirements Engineering: Evidence of the Negative Effect of LLMs on Requirements Inspection*](https://arxiv.org/abs/2608.21298v1), arXiv v1, 21 August 2026; preprint",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "In progress",
-      "last_verified": "—",
+      "integration_audit": "Verified",
+      "last_verified": "2026-12-16",
       "can_support": "Crossover experiment with 34 students: with ChatGPT, requirements-smell detection about 8% F1 lower (intervals overlap) and no credible time difference; reported smaller later gain for the ChatGPT-first group is not identifiable from the manuscript",
       "current_use": "`REFERENCES.md`",
       "brief_path": "evidence/primary/2026-broccia-llm-requirements-inspection.md"
@@ -3903,8 +3913,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Tufano, McClure, Cambronero, Cheng, Shi, Wei, Chen, Ivančić, Dalloro & Rondon (Google), [*Grounding AI Agents in Contracts: An Empirical Evaluation of Spec-Driven Test Generation*](https://arxiv.org/abs/2608.17177v2), arXiv v2, 21 August 2026 (v1: 17 August 2026); SpecOps '26 per manuscript, not checked",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "In progress",
-      "last_verified": "—",
+      "integration_audit": "Verified",
+      "last_verified": "2026-12-16",
       "can_support": "Vendor-run paired comparison on 90 internal bugs: an agent that first writes a contract from the code detected 63.2% against 53.4% with five runs (not significant with one or two), at 1.38× tokens; contract not independently grounded",
       "current_use": "`REFERENCES.md`",
       "brief_path": "evidence/primary/2026-tufano-spec-driven-test-generation.md"
@@ -3914,8 +3924,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Onagh & Nayebi, [*How Specification Explicitness Shapes Failure in LLM-Generated Code*](https://arxiv.org/abs/2611.20195v1), arXiv v1, 15 November 2026; ICSE 2026 per arXiv comments, not checked",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "In progress",
-      "last_verified": "—",
+      "integration_audit": "Verified",
+      "last_verified": "2026-12-16",
       "can_support": "Randomised experiment (n = 72): a constraint-complete template before LLM coding cut mean hidden-test failures from 21.5 to 11.4 of 33 (adjusted contrast not significant after correction); without written obligations participants over-estimated correctness by about 23 points; time not reported",
       "current_use": "`REFERENCES.md`",
       "brief_path": "evidence/primary/2026-onagh-specification-explicitness.md"
@@ -3925,8 +3935,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Agarwal, Singhal, Macvean, Vasilescu & Breaux, [*Spec-Driven Development as Prescribed and as Practiced*](https://arxiv.org/abs/2608.25202v5), arXiv v5, 16 November 2026 (v1: 25 August 2026); preprint",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "In progress",
-      "last_verified": "—",
+      "integration_audit": "Verified",
+      "last_verified": "2026-12-16",
       "can_support": "Descriptive mixed-methods study (21 interviews, 154 coded Reddit records, 266 repositories): how spec-driven development is practised with agents, with reported costs, drift and decay; in the sample 81.5% of spec files have one recorded commit and 98.3% one author; no outcome or comparison group, so it cannot show an effect of the practice",
       "current_use": "`REFERENCES.md`",
       "brief_path": "evidence/primary/2026-agarwal-spec-driven-development-practice.md"
@@ -3936,8 +3946,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Hill, [*Specification Artifacts in Open-Source Pull Request Workflows Do Not Reduce Defects*](https://doi.org/10.4230/LIPIcs.ESEM.2026.84), ESEM 2026 (LIPIcs), article 84, published 5 October 2026",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "In progress",
-      "last_verified": "—",
+      "integration_audit": "Verified",
+      "last_verified": "2026-12-16",
       "can_support": "Observational study of 88,052 pull requests in 119 open-source repositories: no protective association detected between specification artifacts (97.5% issue or ticket references) and SZZ-traced defects or rework after matching (−0.6 pp, p = 0.133; +0.5 pp, p = 0.146; no intervals); not a test of spec-driven tools or of independently grounded oracles, and not an equivalence result",
       "current_use": "`REFERENCES.md`",
       "brief_path": "evidence/primary/2026-hill-specification-artifacts-defects.md"
@@ -3947,8 +3957,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Salgado Neto, Araujo & de Souza Santos, [*Collaborative and AI-Supported Requirements Elicitation: An Empirical Study*](https://arxiv.org/abs/2606.24060v1), arXiv v1, 23 June 2026; preprint",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "In progress",
-      "last_verified": "—",
+      "integration_audit": "Verified",
+      "last_verified": "2026-12-16",
       "can_support": "Exploratory comparison of four requirements documents for one fictitious scenario (group without AI, group on a platform with AI synthesis, model only, discussion transcript plus model), each rated by the same two specialists: the manual document was rated lowest on all seven criteria and the two discussion-plus-model documents highest or joint highest on overall quality; one document per condition, scale and blinding not stated, no test, nothing observed after the document",
       "current_use": "`REFERENCES.md`",
       "brief_path": "evidence/primary/2026-salgado-neto-ai-supported-requirements-elicitation.md"
@@ -3958,8 +3968,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Ulloa, Butler, Haniyur, Miller, Amos, Sarkar & Storey, [*Product Manager Practices for Delegating Work to Generative AI*](https://arxiv.org/abs/2510.02504v1), arXiv v1, 2 October 2025; preprint",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "In progress",
-      "last_verified": "—",
+      "integration_audit": "Verified",
+      "last_verified": "2026-12-16",
       "can_support": "Survey of 885 Microsoft product managers (17% response, one division), usage logs for 731 and 15 interviews: reported frequent use, mostly for documents; 81% agree it often saves time while the text says effort has not decreased for 56%; respondents say they keep accountability and hesitate to delegate specifications; stated beliefs and practices only, no outcome or comparison; authors affiliated with the tool maker",
       "current_use": "`REFERENCES.md`",
       "brief_path": "evidence/primary/2025-ulloa-product-manager-genai-delegation.md"
@@ -3969,8 +3979,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Kim, Kang & Song, [*Generative AI Fuels Solo Entrepreneurship, but Teams Still Lead at the Top*](https://arxiv.org/abs/2605.10291v1), arXiv v1, 11 May 2026; working paper",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "In progress",
-      "last_verified": "—",
+      "integration_audit": "Verified",
+      "last_verified": "2026-12-16",
       "can_support": "160,143 Product Hunt launches, April 2020 to July 2025: launches rose after the ChatGPT release date, solo launches more than team launches (pooled difference-in-differences 0.264; one significant pre-release year); the share not updated on the platform within 12 months rose from 95.1% to 97% among solo launches (text; the coefficient printed in Figure 4 is 0.009); teams' share of the daily Top 10 rose 3.3 points (95% interval 0.9 to 5.6); AI use is not observed, exposure is a date, and neither value, learning nor effort is measured",
       "current_use": "`REFERENCES.md`",
       "brief_path": "evidence/primary/2026-kim-generative-ai-solo-entrepreneurship.md"
@@ -3980,8 +3990,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Li, Hou, Lin, Zhu, Cao & El Ali, [*Vibe Coding in Product Teams*](https://arxiv.org/abs/2509.10652v3), arXiv v3, 1 May 2026 (v1: 12 September 2025); preprint",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "In progress",
-      "last_verified": "—",
+      "integration_audit": "Verified",
+      "last_verified": "2026-12-16",
       "can_support": "Interviews with 22 product team members who use vibe coding tools (May to June 2025): reported fast prototypes for early testing, rare production use, manual debugging, responsibility described as staying human; taking on more work and settling for first-draft output are reported for some participants without counts, and participants describe making assumptions and constraints explicit before generating (five named in Figure 1); stated practices and concerns only, no counts per theme, no outcome or comparison",
       "current_use": "`REFERENCES.md`",
       "brief_path": "evidence/primary/2025-li-vibe-coding-product-teams.md"
@@ -3991,8 +4001,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Rahman, Begoug & Shihab, [*Will It Survive? Deciphering the Fate of AI Agent-Authored Code in Open Source*](https://arxiv.org/abs/2601.16809v3), arXiv v3, 14 November 2026 (v1: 23 January 2026); preprint under review",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "In progress",
-      "last_verified": "—",
+      "integration_audit": "Verified",
+      "last_verified": "2026-12-16",
       "can_support": "648,959 lines added by 2,794 merged pull requests in 215 open-source repositories, followed at least five months: in the paper's line-level designs agent-attributed lines are not modified sooner than human lines in the same repositories; with each pull request weighted equally they are modified later (hazard ratio 0.83, 95% interval 0.75 to 0.93), from Copilot and Codex, not Devin over the whole period (0.95, 0.82 to 1.11); among pull requests merged from 16 May 2025 Devin lines are also modified later (0.61, 0.44 to 0.84; 133 pull requests); unweighted, no line-level difference is significant in the main designs (one exception within repository and task type), and within repository and merge month the supervised-assistant estimate is 0.96 (0.74 to 1.24); the outcome is the first change to a line, not effort; merged pull requests only; same cohort and authors as P-2026-25",
       "current_use": "`REFERENCES.md`",
       "brief_path": "evidence/primary/2026-rahman-fate-of-agent-authored-code.md"
@@ -4002,8 +4012,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Rahman, Begoug & Shihab, [*Revisiting the Survival of Agent-Attributed Code: How Measurement Choices Decide the Verdict*](https://arxiv.org/abs/2611.21784v2), arXiv v2, 19 November 2026 (v1: 16 November 2026); preprint",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "In progress",
-      "last_verified": "—",
+      "integration_audit": "Verified",
+      "last_verified": "2026-12-16",
       "can_support": "Re-measurement of the P-2026-24 cohort (644,177 lines) over 88 specifications: for Devin, 15 of 22 across-repository specifications report earlier modification with errors that treat lines as independent and 3 with errors clustered by repository, no more than permuted labels give, and within 31 shared repositories nothing is detectable (only hazard ratios below 0.32 or above 3.13 would be); for human-supervised agents the direction (retained longer) holds and exceeds chance, with Copilot the one agent whose interval excludes 1; keyword intent rules agree with manual labels at kappa 0.38, language models at 0.69 to 0.72; corrected defect-fix shares overlap across groups; people make 87.7% of later modifying commits to agent code; survival of lines is not effort; not independent of P-2026-24",
       "current_use": "`REFERENCES.md`",
       "brief_path": "evidence/primary/2026-rahman-survival-measurement-choices.md"
@@ -4013,8 +4023,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Xia & Miller, [*Do These Violent Delights Have Violent Ends? Measuring the Post-Merge Fate of Agentic Code*](https://arxiv.org/abs/2607.09902v1), arXiv v1, 10 July 2026; preprint",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "In progress",
-      "last_verified": "—",
+      "integration_audit": "Verified",
+      "last_verified": "2026-12-16",
       "can_support": "Merged commits in 182 open-source repositories with sustained agent use, May 2025 to May 2026, compared within repository: lines from agentic commits show no significant difference from human lines in modification or removal (hazard ratio 1.11, 95% interval 0.85 to 1.45; a null, not equivalence); they are modified or removed more often by commits classified as corrective (1.49, 1.05 to 2.12) and as bug fixes (1.51, 1.06 to 2.16), lower bounds near 1 (Table IV reports 18 intent estimates with no stated adjustment for multiple comparisons), and less often by style and management commits; agentic commits add more static-analysis findings per changed line (1.14 and 1.51 for Semgrep, 1.10 and 1.15 for dependency findings); a month's corrective commit share rises with the previous month's agentic share (odds ratio 1.08, 1.05 to 1.12; human commits 1.09); across 177 projects a higher no-review rate goes with a higher hazard ratio for overall termination of agentic lines (1.75, 1.01 to 3.04) in an exploratory model that explains 6% of the variation; intent labels were validated by one author on 100 commits; agentic commits make close to half of the changes to agentic lines; effort, cost and coupling are not measured; the paper's generation-review asymmetry is an argument the authors say they do not measure",
       "current_use": "`REFERENCES.md`",
       "brief_path": "evidence/primary/2026-xia-post-merge-fate-of-agentic-code.md"
@@ -4024,8 +4034,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Sawada, Shirai, Kashiwa, Yamaguchi, Iwata & Iida, [*To What Extent Does Agent-generated Code Require Maintenance? An Empirical Study*](https://arxiv.org/abs/2605.06464v2), arXiv v2, 9 May 2026 (v1: 7 May 2026); accepted at EASE 2026 according to the arXiv comment, proceedings version not read",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "In progress",
-      "last_verified": "—",
+      "integration_audit": "Verified",
+      "last_verified": "2026-12-16",
       "can_support": "508 files created by coding agents and 508 created by people in the same 100 open-source repositories and period, with 1,543 and 1,695 later commits, described without a statistical test or interval: by the plots, agent-created files receive about half as many commits in the first month, and the gap narrows from the fourth; feature commits are the largest type for agent-created files (21.78%) and fixes for human-created files (16.76%), by an automatic classifier not checked on this sample; people make 83.21% of later commits to agent-created files; file role, size and importance are uncontrolled and Codex is excluded; the authors name avoidance of code that is hard to comprehend and unused files as alternative explanations; commits are not effort; drawn from the same dataset as P-2026-24 and P-2026-25",
       "current_use": "`REFERENCES.md`",
       "brief_path": "evidence/primary/2026-sawada-maintenance-of-agent-generated-files.md"
@@ -4035,8 +4045,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Larsen & Moghaddam, [*Mining Architectural Quality Under Agentic AI Adoption: A Causal Study of Java Repositories*](https://arxiv.org/abs/2606.13298v1), arXiv v1, 11 June 2026; accepted manuscript for SEAA 2026 according to the paper, proceedings version not read",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "In progress",
-      "last_verified": "—",
+      "integration_audit": "Verified",
+      "last_verified": "2026-12-16",
       "can_support": "Staggered difference-in-differences on 151 open-source Java repositories (74 with markers of agentic tool adoption, 77 matched controls), six months before and after adoption: architectural smell counts show no significant change (+1.1%, 95% interval about −8.1% to +11.2%; a null, not equivalence) while lines of code grow (+12.8%, +4.2% to +22.0%) and package count grows (+9.7%), so smells per thousand lines fall (−6.7%), which the authors call a denominator effect and not an improvement; one smell type rises in count (+5.8%) before multiplicity correction and not after; coupling metrics show no significant change; 29 of 180 matched repositories were lost (16 treatment, 13 control), the 24 lost in the Arcan analysis concentrated among the largest projects, and under worst-case attrition bounds the density effect is not distinguishable from zero; treatment is a repository-level marker, not the share of agent-written code; later effort, ownership and design intent are not measured",
       "current_use": "`REFERENCES.md`",
       "brief_path": "evidence/primary/2026-larsen-architectural-smells-agentic-adoption.md"
@@ -4046,8 +4056,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Eun, Chung, Park, Lee, Hong & Jung, [*Toward Bounding Coding-Agent Autonomy in Software Maintenance: A Pilot Study of Boundary Contracts*](https://arxiv.org/abs/2611.01265v1), arXiv v1, submitted 31 October 2026; accepted at the JAWS 2 workshop (ASE 2026) according to the arXiv comment, workshop version not read",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "In progress",
-      "last_verified": "—",
+      "integration_audit": "Verified",
+      "last_verified": "2026-12-16",
       "can_support": "Pilot by the method's authors (all at one professional services firm) on 40 maintenance tasks they built in one unnamed enterprise repository: the same Codex-based agent, given a prepared file that marks artifacts as editable, inspect-only, required or protected, selects the expected edit scope more closely (macro F1 0.440 to 0.682) and produces more patches that pass the study's strict review (9 to 18 of 40), with 22 of 40 still failing; one run per task, no statistical test, coding by LLM-assisted review with one manual check, patches not assessed by running the test suite; the authors say the effect of role information is not separated from better file localization and that the pilot does not establish general effectiveness; later burden, human effort and the cost of preparing boundaries are not measured; no data are available",
       "current_use": "`REFERENCES.md`",
       "brief_path": "evidence/primary/2026-eun-boundary-contracts-pilot.md"
@@ -4057,8 +4067,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Ghimire & Damian, [*Does the Agent's Map Match the Territory? Architectural Claims in AI Agent Context Files and Their Fit with the Code*](https://arxiv.org/abs/2611.29916v1), arXiv v1, submitted 23 November 2026; preprint",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "In progress",
-      "last_verified": "—",
+      "integration_audit": "Verified",
+      "last_verified": "2026-12-16",
       "can_support": "41,090 path claims and 184 dependency rules from 3,602 agent context files in 3,346 open-source projects, checked against code and history with human-reviewed checkers over a median window of 67 days: an estimated 2.2% of path claims are real errors (READMEs 3.5%), and 61% of claims that went stale were fixed; 33 of 184 dependency rules (18%) were confirmed broken on the day they were written, mostly by code older than the rule, and nearly all stayed broken, a lower bound because the checker misses some breaks; new rule breaks were rare (14 confirmed in 7,480 commits); in an exploratory comparison agent-assisted commits broke rules more often than other commits (0.29% against 0.16% pooled; within-project odds ratio 2.6, 95% interval 0.7 to 10.2), which the authors call an early signal and not evidence of a difference or of its absence; whether agents follow the files, and any effort or maintenance outcome, are not measured",
       "current_use": "`REFERENCES.md`",
       "brief_path": "evidence/primary/2026-ghimire-agent-context-files-architecture.md"
@@ -4068,8 +4078,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Borg, Hewett, Hagatulah, Couderc, Söderberg, Graham, Kini & Farley, [*Echoes of AI: Investigating the Downstream Effects of AI Assistants on Software Maintainability*](https://arxiv.org/abs/2507.00788v3), arXiv v3, 26 February 2026 (v1: 1 July 2025); preprint of a preregistered study; the published journal version (Empirical Software Engineering, DOI 10.1007/s10664-026-10889-1) was not read",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "In progress",
-      "last_verified": "—",
+      "integration_audit": "Verified",
+      "last_verified": "2026-12-16",
       "can_support": "Two-phase experiment with 151 valid submissions, late 2024: 76 valid solutions (from 75 participants; one submitted twice) added a feature to a small Java application with AI assistants (39, by stated habit and preference, not randomised) or without (37); of 225 others randomly assigned to extend one of those solutions without AI, 75 submitted valid solutions, by group 40 and 35, and 24 Task 1 solutions were not evolved; no significant difference in time to evolve the code (median 136 against 173 minutes; difference −37, 95% interval −90 to +38; p = 0.56), in the CodeHealth score, in test coverage or in perceived productivity; 75 of a planned 128 participants, so the authors read the result as evidence against large effects only and as inconclusive for small or moderate ones; a Bayesian model gives a small CodeHealth gain (+0.10, credible interval +0.02 to +0.19, stable across the priors tried) for code first written by habitual AI users, on a metric owned by the first author's employer; in the non-randomised first phase participants with AI had a 30.7% shorter median completion time; coupling, architecture, ownership, more than one hand-off and coding agents are not studied",
       "current_use": "`REFERENCES.md`",
       "brief_path": "evidence/primary/2025-borg-echoes-of-ai-maintainability.md"
@@ -4079,8 +4089,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Cao & Bhatia, [*AI Coding Tools and Digital Entrepreneurship: The Role of Software Expertise*](https://arxiv.org/abs/2511.06545v3), arXiv v3, 8 September 2026 (v1: 9 November 2025); working paper; only v3 was read",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "In progress",
-      "last_verified": "—",
+      "integration_audit": "Verified",
+      "last_verified": "2026-12-16",
       "can_support": "Difference-in-differences across 310 product categories scored by a language model for exposure to AI coding, Product Hunt first-time launches 2021Q1 to 2024Q4 (41,487 ventures; 33,155 in venture-level models): after 2022Q4 exposed categories have more launches (coefficient 0.205 on the log count, which the paper gives as 21%), a share of software-experienced founders higher by 5.1 percentage points (the 2021 pre-period coefficient is of similar size and not significant), one-year survival lower by 3.5 and 5.8 percentage points for partial and full exposure (3.1, not significant, and 5.1 with venture controls; the 2021 survival coefficient has the same sign and about half the size, not significant, so the decline measured from 2021 would be about half as large), and more venture financing among one-year survivors (yearly estimates rising from 2021 to 2024, so a continuing prior trend is not excluded), concentrated among ventures with a software-experienced founder (not significant without one in the main table; significant under full exposure without one in one robustness table); no venture's use of AI tools is observed, other generative AI tools spread from the same quarter, survival is a website-traffic threshold and financing is analysed only among survivors; same platform as P-2026-23, so the two are not independent observations of entry; market entry, not selection of work inside organisations",
       "current_use": "`REFERENCES.md`",
       "brief_path": "evidence/primary/2025-cao-ai-coding-digital-entrepreneurship.md"
@@ -4090,8 +4100,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Yeverechyahu, Mayya & Oestreicher-Singer, [*The Impact of Large Language Models on Open-Source Innovation: Evidence from GitHub Copilot*](https://arxiv.org/abs/2409.08379v4), arXiv v4, 24 May 2026 (v1: 12 September 2024); working paper; only v4 was read",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "In progress",
-      "last_verified": "—",
+      "integration_audit": "Verified",
+      "last_verified": "2026-12-16",
       "can_support": "Difference-in-differences between 1,187 matched pairs of Python packages (language supported by GitHub Copilot) and R packages (not supported), quarterly commits October 2019 to late 2022: 6.8, 5.5 and 4.9 more commits per package and quarter by three estimators (39.55%, 31.89% and 28.40% of the pre-launch mean, as printed); a within-Python comparison with 2016 to 2018 gives 4.6, 4.3 and 3.4 (27.13%, 25.31%, 20.07%); commits of both reported types rise under two classifications (adds a function or not; code development or maintenance by a language model reading commit messages, 79.5% agreement with human annotators), and the rise in counts is larger for the routine type, significantly so in the two-way fixed-effects triple-difference tests for both language pairs (not tested for the synthetic estimator or the within-Python design); in logarithms the routine type rises more for Python against R (0.397 against 0.186 by the function classification; 0.259 against 0.191 by the message classification, with overlapping intervals) and the coefficients are close for Rust against Haskell (0.099 against 0.094; 0.114 against 0.093), with no test of the logarithmic difference reported; estimates by type are less precise in the within-Python design; the cross-language event study shows pre-launch estimates rising towards the launch, with every 99% interval including zero; four major concerns including measurement, since the function rule has no reported check; use of Copilot is not observed, exposure is the package's language, and value, correctness and reasons for a commit are not measured; open-source packages before chat assistants and agents",
       "current_use": "`REFERENCES.md`",
       "brief_path": "evidence/primary/2024-yeverechyahu-copilot-open-source-innovation.md"
@@ -4101,8 +4111,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Ye, [*Task Efficiency and Signaling in the Age of GenAI: Effort Reallocation and Firm Value Effects*](https://shiwei-ye.github.io/files/aivalue.pdf), working paper dated 3 September 2025 on the author's site (file sha256 prefix `bf8b55b422181867`, downloaded 2026-12-15); a linked later version was not opened",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "In progress",
-      "last_verified": "—",
+      "integration_audit": "Verified",
+      "last_verified": "2026-12-16",
       "can_support": "Difference-in-differences among 26,026 developer accounts pushing to public repositories of 1,281 US public firms, January 2021 to December 2023, by a language-based exposure score from a language model (top quartile against the rest), around general availability of GitHub Copilot in June 2022: no significant change in starting new firm-owned public projects (−0.0021, t = −1.42, approximate 95% interval −0.0050 to +0.0008; number of projects −0.0012, t = −0.39), a significant fall for junior developers (−0.0065, t = −2.66) and no significant change for senior ones (total 0.0006, t = 0.32); new projects by high-exposure developers receive more stars (0.4382 in logs, t = 2.21; 1,995 repositories) and a higher stock-reaction value of about 8% at the 10% level (0.0796, t = 1.68; 0.0747, t = 1.64, not significant, with a repository control), larger for junior teams; more coding activity for high-exposure developers (0.0116 and 0.0574), with three of five pre-launch quarterly estimates of similar size in the event-study figure for coding quantity; high-exposure developers leave the sample at a higher rate afterwards; use of AI tools is not observed, starts are public repositories only, value is a three-day stock reaction by a method not read here, and justification, cost and use of projects are not measured",
       "current_use": "`REFERENCES.md`",
       "brief_path": "evidence/primary/2025-ye-genai-effort-reallocation-firm-value.md"
@@ -4112,8 +4122,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Asam and Heller, [*Generative AI and Firm-level Productivity: Evidence from Startup Funding and Employment Dynamics*](https://doi.org/10.2139/ssrn.4877505), working paper, SSRN 4877505; the text states no date or version (file supplied by the maintainer on 2026-12-16, 74 pages, PDF created 23 March 2026, sha256 prefix `ead389ddafa78f0e`); the 2024 version screened in Flow E under a shorter title was not read",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "In progress",
-      "last_verified": "—",
+      "integration_audit": "Verified",
+      "last_verified": "2026-12-16",
       "can_support": "Difference-in-differences among 21,834 funded startups (Crunchbase and Revelio Labs data), by whether their business-field tags mark them as software-developing, around the release of GitHub Copilot: after the June 2022 public release the treated group reached its first funding round sooner (−4.793 months, standard error 0.669, against all other startups; −3.843, 0.690, against other software startups) and had fewer software developers at that round (−0.579, 0.133); the funding estimate is about half as large without rounds announced after March 2023 (−2.169, 0.836) and smaller with a control for investor attention to AI (−3.084, 0.800), still significant; other software startups also sped up against non-software startups (−2.020, 0.665); use of Copilot is not observed, the treated tags include artificial intelligence and machine learning, only funded startups are in the sample, and funding speed is an investor's timing, not selection quality, realised value or learning",
       "current_use": "`REFERENCES.md`",
       "brief_path": "evidence/primary/2024-asam-heller-genai-startup-funding.md"
@@ -4123,8 +4133,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Hoffmann, Boysel, Nagle, Peng and Xu, [*Generative AI and the Nature of Work*](https://doi.org/10.2139/ssrn.5007084), Harvard Business School Working Paper 25-021, version of 18 April 2025, SSRN 5007084 (file supplied by the maintainer on 2026-12-16, 75 pages, sha256 prefix `d303f0132f13bb24`); other versions and the research brief screened in Flow E were not read",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "In progress",
-      "last_verified": "—",
+      "integration_audit": "Verified",
+      "last_verified": "2026-12-16",
       "can_support": "Regression discontinuity at the rank threshold for GitHub's free Copilot access for maintainers of top open-source repositories, weekly public activity from 2022 to 2024; estimates are for eligibility, not use (eligibility raises ever-use by 0.061, standard error 0.023, on a baseline of 0.100): the coding share of public events is higher by 0.054 (0.002; 12.4% of the baseline) and the project-management share lower by 0.100 (0.002; 24.9%); the size varies by a factor of more than two across the paper's own bandwidth, winsorisation and difference-in-discontinuities checks (coding 0.022 to 0.058 in the tables) and the plotted discontinuity is smaller than the printed one; no quarter before general access is shown; two of five authors are listed with Microsoft Corporation and GitHub Inc., GitHub gave financial and administrative support and the eligibility and usage data are proprietary to GitHub; shares of event counts are not time, effort, value or selection quality, and private work is not observed",
       "current_use": "`REFERENCES.md`",
       "brief_path": "evidence/primary/2024-hoffmann-generative-ai-nature-of-work.md"
@@ -6238,6 +6248,13 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-147-2026-12-16-c2-final-verification-implementation.md",
+      "title": "Issue #147 (C2) final verification of the intake sources — implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-147-2026-12-16-c2-intake-batch-14-implementation.md",
       "title": "Issue #147, C2 intake batch 14 — Flow A implementation record",
       "instructions": [
@@ -7479,6 +7496,13 @@
     {
       "path": "governance/work-records/2026-12-15-issue-181-phase3-rating-and-claim-check.toml",
       "title": "governance/work-records/2026-12-15-issue-181-phase3-rating-and-claim-check.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-16-issue-147-c2-final-verification.toml",
+      "title": "governance/work-records/2026-12-16-issue-147-c2-final-verification.toml",
       "instructions": [
         "AGENTS.md"
       ]

@@ -26,6 +26,7 @@
 
 ## Evidence
 
+- 2026-12-16: C2 intake complete (#147; PRs #178 to #201): 26 sources registered and briefed, final verification proposed in one PR ([record](reviews/issue-147-2026-12-16-c2-final-verification-implementation.md)). The snapshot counts above predate the intake. C2 matrices follow under derived verdicts (#181).
 - 2026-11-29: #136 closed (PR #150, independent review of PR #137 `Confirmed`, [record](reviews/issue-136-2026-11-28-independent-review.md)). R0 #145 closed (PRs #151, #154; 73 candidates). #153 closed (PRs #155, #156; 22 sources registered, 21 `Verified`; P-2024-02 remains under #157).
 - 2026-11-29 to 2026-11-30: C1 matrices (PR #159), final verification of 17 sources (#164), METR horizon and Chen–Stratton Flow C (#158; PRs #160, #161, #166).
 - 2026-11-30: #163 Phase 1 verification events and non-resetting register (#167), Phase 2a method texts (#168), Phase 2b direction and certainty with C1 summary of findings (#169), certainty floor (#170), C1 evidence gap map (#171).

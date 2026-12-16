@@ -1,13 +1,29 @@
 +++
 source_ids = ["P-2025-21"]
 evidence_review = "Reviewed brief"
-integration_audit = "In progress"
-last_verified = "—"
+integration_audit = "Verified"
+last_verified = "2026-12-16"
+verification_id = "issue-147-2026-12-16-c2-final-verification-review"
 independent_review = "Confirmed"
 current_use = ["REFERENCES.md"]
 +++
 
 # Ye: coding activity, new firm-owned projects and their market value for developers at US public firms around the general release of GitHub Copilot (2021 to 2023)
+
+## Final verification proposal — 2026-12-16, #147 (C2)
+
+This section supersedes the state sentences of the dated section below.
+Integration audit is proposed as **Verified** with `Last verified` 2026-12-16 in
+the final verification PR of the C2 intake
+([implementation record](../../governance/reviews/issue-147-2026-12-16-c2-final-verification-implementation.md)).
+The proposal stands only if the independent review of the head that carries
+it is `Confirmed` (record `governance/reviews/issue-147-2026-12-16-c2-final-verification-review.md`,
+which is also the `verification_id`) and the PR merges as a merge commit.
+
+- Version check on 2026-12-16: the file at the author's address has the same SHA-256 prefix `bf8b55b422181867` as the copy read; the later version the page links to was not opened, as the registry row says.
+- Uses found on 2026-12-16: `REFERENCES.md`, the registry row and the primary
+  index entry. No report, README, protocol or hypothesis-register text uses
+  this source yet.
 
 ## Current state — 2026-12-15, #147 C2 intake batch 13
 
@@ -423,8 +439,11 @@ from the Erasmus Trustfonds". No conflict statement.
   discovery records mention the candidate.
 - Trace and script: [batch 13 implementation record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-13-implementation.md).
 - Protocol outcome: **No protocol change**.
-- Integration status: **In progress**; `Last verified` —. Not proposed as
-  `Verified` in this PR.
+- Search repeated on 2026-12-16 for the Source ID, the first author's name, the
+  title and the version identifier across the tracked files: the uses are
+  `REFERENCES.md`, the registry row and the primary index entry.
+- Integration status: **Verified** proposed, `Last verified` 2026-12-16 (see the
+  first section). It was **In progress** from registration until then.
 
 ## Independent review
 
@@ -438,3 +457,6 @@ from the Erasmus Trustfonds". No conflict statement.
   [record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-13-review-2.md).
   Its non-material observations O1 to O6 were applied afterwards without a
   further review.
+- Final verification (2026-12-16): independent review of the head that carries
+  `Verified`, by a model that wrote neither this brief nor the change;
+  record `governance/reviews/issue-147-2026-12-16-c2-final-verification-review.md`.

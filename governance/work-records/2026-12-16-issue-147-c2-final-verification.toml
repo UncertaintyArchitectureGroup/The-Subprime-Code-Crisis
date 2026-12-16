@@ -1,0 +1,27 @@
+record_version = 1
+title = "Issue #147 (C2): final verification of the 26 sources registered by the C2 intake"
+primary_flow = "Flow A — Add source, final step (integration audit to Verified) by the separate final verification PR path, for P-2023-04, P-2024-04, P-2024-05, P-2024-06, P-2024-07, P-2025-15, P-2025-16, P-2025-17, P-2025-18, P-2025-19, P-2025-20, P-2025-21, P-2026-17, P-2026-18, P-2026-19, P-2026-20, P-2026-21, P-2026-22, P-2026-23, P-2026-24, P-2026-25, P-2026-26, P-2026-27, P-2026-28, P-2026-29 and P-2026-30"
+human_decision = "C2 (#147) is the active cluster in the live plan #143; the maintainer's instruction of 2026-12-12 in the project thread approved the Flow A intake of the 26 accepted C2 candidates, of which final verification is the last step; each intake PR stated that final verification follows in a separate PR at the end of the intake."
+independent_review = "Corrections required"
+# Pre-review placeholder. This head introduces Verified transitions (26 sources
+# -> Verified / 2026-12-16) while the independent review of this head is still to
+# be recorded at governance/reviews/issue-147-2026-12-16-c2-final-verification-review.md. Only a record-only commit may set
+# the value to "Confirmed". The Repository Gate is expected to fail on this
+# head by design (status-model.md, same-PR final verification).
+
+[changelog]
+decision = "Updated"
+reason = "Changes source states readers see in the Source Registry: the 26 sources registered by the C2 intake move from In progress to the proposed Verified / 2026-12-16, pending independent review."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "doctrine", "repository-architecture", "reader-navigation", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
+
+[synchronization.non_applicable]
+contributor-guidance = "No rule, obligation or template changes; the existing final verification procedure is applied."
+doctrine = "No term, claim class, claim boundary or attribution text changes; DOCTRINE.md, GLOSSARY.md and TERMINOLOGY_AND_ATTRIBUTION.md are unchanged."
+repository-architecture = "Uses the existing registry, brief and review-record layers."
+reader-navigation = "README.md, report navigation and every anchor other files link to are unchanged."
+evidence-indexes = "No classification or index entry changes; the primary index carries no source states."
+references = "REFERENCES.md is unchanged; the bibliography entries of the 26 sources were checked and need no change."
+report = "The sources are not used in the report; no hypothesis card, verdict, matrix or claim changes."
+protocols = "No protocol relies on these sources; protocol outcome No protocol change for every source."

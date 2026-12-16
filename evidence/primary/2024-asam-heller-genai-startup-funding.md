@@ -1,13 +1,29 @@
 +++
 source_ids = ["P-2024-06"]
 evidence_review = "Reviewed brief"
-integration_audit = "In progress"
-last_verified = "—"
+integration_audit = "Verified"
+last_verified = "2026-12-16"
+verification_id = "issue-147-2026-12-16-c2-final-verification-review"
 independent_review = "Confirmed"
 current_use = ["REFERENCES.md"]
 +++
 
 # Asam and Heller: time to first funding and software developers at first funding for startups in software-developing business fields around the release of GitHub Copilot (Crunchbase, first rounds 2020 to 2023)
+
+## Final verification proposal — 2026-12-16, #147 (C2)
+
+This section supersedes the state sentences of the dated section below.
+Integration audit is proposed as **Verified** with `Last verified` 2026-12-16 in
+the final verification PR of the C2 intake
+([implementation record](../../governance/reviews/issue-147-2026-12-16-c2-final-verification-implementation.md)).
+The proposal stands only if the independent review of the head that carries
+it is `Confirmed` (record `governance/reviews/issue-147-2026-12-16-c2-final-verification-review.md`,
+which is also the `verification_id`) and the PR merges as a merge commit.
+
+- Version check on 2026-12-16: not possible: SSRN refuses automated requests, so the abstract page was not reopened; the version read is the PDF the maintainer supplied on 2026-12-16 (SHA-256 prefix `ead389ddafa78f0e`).
+- Uses found on 2026-12-16: `REFERENCES.md`, the registry row and the primary
+  index entry. No report, README, protocol or hypothesis-register text uses
+  this source yet.
 
 ## Current state — 2026-12-16, #147 C2 intake batch 14
 
@@ -203,7 +219,12 @@ possess more domain-specific capabilities".
   (0.179, 5% level), −0.355 (0.186, 10% level), −0.458 (0.175) and −0.500
   (0.192), against −0.579 (0.133) in the full sample, −0.568 (0.139) for
   software startups and −0.630 (0.142) with terms for both software groups
-  in Table 3 (ratios 76%, 78%, 69%, 62%, 73% and 79%). The interaction of the treated
+  in Table 3 (ratios 76%, 78%, 69%, 62.5%, 73% and 79%; the
+  three columns with the attention interaction use fewer observations than
+  the Table 3 columns they are compared with, 15,977, 12,299 and 15,977
+  against 18,295, 14,139 and 18,295, and Table A15 does not state its release
+  date, so the pairing with Table 3's public-release columns is the
+  repository's). The interaction of the treated
   group with investor attention is −0.034 (0.023) and −0.031 (0.024), not
   significant, and −0.041 (0.024, 10% level) in the column with terms for
   both software groups; the term for rounds after March 2023 is −0.327
@@ -500,7 +521,7 @@ admission step, without its selection-quality or value step.
 | INT-1 | Cannot distinguish (indirect; weak) | The card concerns admission of weakly justified initiatives where selection rewards activity, and predicts poorer need-to-admission fit or lower realised value per invested effort. The source's nearest observation is that investors funded startups in software-developing fields (including AI fields) sooner after the Copilot release, relative to other startups, with fewer developers at funding. Faster funding fits both the authors' productivity reading and faster admission by investors in a market that rewarded AI and coding-intensive ventures, which the authors themselves name ("herding", weaker screening in hot markets). Justification, screening quality, survival and value are not measured; unfunded startups are not observed; exposure is a business field, not use. Funding speed is not selection quality or realised value. |
 | ALT-3 | Cannot distinguish (indirect; weak) | The card says changed scope, useful experiments or counting explain an activity-to-output gap. The source has no activity-to-output gap to explain: it measures time to a funding decision and staff at that date. Reaching a funding round sooner with fewer developers is compatible with cheaper building of prototypes, which ALT-3 would read as useful experimentation, but nothing about what was built, learnt or stopped is observed. |
 | ALT-4 | Context | The card places a gap after delivery in demand, discovery or adoption. The source shows a different demand: investors' attention to AI, which explains part of the funding-speed estimate for both software groups. User demand and adoption are not measured. |
-| ALT-5 | Supports (for part of the headline magnitude; weak) | The card predicts that an apparent effect shrinks under a more credible comparison or follows another change. In the paper's own tables the funding-time estimate falls to about half without rounds after March 2023 and to about two thirds with an attention control; the comparison group of other software startups also speeds up against non-software startups; the developer count has positive pre-release estimates; and the treated fields include AI. Against this, the developer-count estimate stays significant with the attention terms, at about 62% to 79% of its baseline, and the paper finds no significant attention interaction for it in two of three columns (Table A15), and the paper reads its venture-cycle checks as showing limited sentiment effects on the treated group (Appendix B.3, Table A16, Panel C). A significant estimate remains in each check, so the source does not show that the whole difference is due to these changes. The support is weak and mixed. The estimate with cohort fixed effects (about a quarter of the headline) is a different specification and is not counted here. |
+| ALT-5 | Supports (for part of the headline magnitude; weak) | The card predicts that an apparent effect shrinks under a more credible comparison or follows another change. In the paper's own tables the funding-time estimate falls to about half without rounds after March 2023 and to about two thirds with an attention control; the comparison group of other software startups also speeds up against non-software startups; the developer count has positive pre-release estimates; and the treated fields include AI. Against this, the developer-count estimate also falls with the attention terms, to about 62% to 79% of its baseline (the funding estimate falls to 53% to 73% of its Table 2 baseline in the four Table 4 columns without terms for other software startups), but stays significant, and its attention interaction is not significant in two of three columns and significant at the 10% level in the third (Table A15); the paper reads its venture-cycle checks as showing limited sentiment effects on the treated group (Appendix B.3, Table A16, Panel C). A significant estimate remains in each check that re-estimates the Copilot term (Panel C replaces it with other measures), so the source does not show that the whole difference is due to these changes. The support is weak and mixed. The estimate with cohort fixed effects (about a quarter of the headline) is a different specification and is not counted here. |
 | ALT-1 | Context | Fewer software developers at funding is compatible with a tool supplying some development work. Quality, review, understanding and later outcomes are not measured, so successful substitution is not shown. |
 | H0-A | Context | The source reports an organisation-level milestone (funding) reached sooner, not implementation speed against the rest of delivery. It does not compare gains across delivery stages. |
 | HUM-1 | Context | The authors argue that founders' technical and entrepreneurial experience is a complement to generative AI. The source measures degrees and prior founding, not understanding, learning or ownership, and the subgroup differences are not tested. |
@@ -552,7 +573,7 @@ INT-1 or ALT-3.
   or two thirds (Table 4). With cohort fixed effects in place of
   time-of-funding fixed effects, a different specification, it is about a
   quarter (Table A11). The developer-count estimate stays significant with
-  the attention terms (Table A15). The comparison group of other software startups speeds up
+  the attention terms, at about 62% to 79% of its baseline (Table A15). The comparison group of other software startups speeds up
   against non-software startups (−2.020, Table A8). In the event study
   (Figure A4, 90% intervals) post-release intervals reach about zero; for
   the developer count all six pre-release estimates are positive (Figure
@@ -648,8 +669,11 @@ supported by the European Union – NextGenerationEU, Mission 4, Component
   `GLOSSARY.md` and `DOCTRINE.md` at the base `17701c6`: no hit. The #147
   discovery records mention the candidate.
 - Protocol outcome: **No protocol change**.
-- Integration status: **In progress**; `Last verified` —. Not proposed as
-  `Verified` in this PR.
+- Search repeated on 2026-12-16 for the Source ID, the first author's name, the
+  title and the version identifier across the tracked files: the uses are
+  `REFERENCES.md`, the registry row and the primary index entry.
+- Integration status: **Verified** proposed, `Last verified` 2026-12-16 (see the
+  first section). It was **In progress** from registration until then.
 
 ## Independent review
 
@@ -664,3 +688,6 @@ supported by the European Union – NextGenerationEU, Mission 4, Component
   the round limit ([record](../../governance/reviews/issue-147-2026-12-16-c2-intake-batch-14-review-3.md)). Its five non-material observations (N21 to
   N25) are not applied in this change; they are carried to the final
   verification of the C2 intake.
+- Final verification (2026-12-16): independent review of the head that carries
+  `Verified`, by a model that wrote neither this brief nor the change;
+  record `governance/reviews/issue-147-2026-12-16-c2-final-verification-review.md`.

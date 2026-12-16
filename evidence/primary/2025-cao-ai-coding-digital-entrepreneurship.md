@@ -1,13 +1,29 @@
 +++
 source_ids = ["P-2025-20"]
 evidence_review = "Reviewed brief"
-integration_audit = "In progress"
-last_verified = "—"
+integration_audit = "Verified"
+last_verified = "2026-12-16"
+verification_id = "issue-147-2026-12-16-c2-final-verification-review"
 independent_review = "Confirmed"
 current_use = ["REFERENCES.md"]
 +++
 
 # Cao and Bhatia: first-time venture launches, one-year survival and financing by product-category exposure to AI coding (Product Hunt, 2021 to 2024)
+
+## Final verification proposal — 2026-12-16, #147 (C2)
+
+This section supersedes the state sentences of the dated section below.
+Integration audit is proposed as **Verified** with `Last verified` 2026-12-16 in
+the final verification PR of the C2 intake
+([implementation record](../../governance/reviews/issue-147-2026-12-16-c2-final-verification-implementation.md)).
+The proposal stands only if the independent review of the head that carries
+it is `Confirmed` (record `governance/reviews/issue-147-2026-12-16-c2-final-verification-review.md`,
+which is also the `verification_id`) and the PR merges as a merge commit.
+
+- Version check on 2026-12-16: arXiv 2511.06545 lists v3 (8 September 2026) as the current version, which is the version read.
+- Uses found on 2026-12-16: `REFERENCES.md`, the registry row and the primary
+  index entry. No report, README, protocol or hypothesis-register text uses
+  this source yet.
 
 ## Current state — 2026-12-15, #147 C2 intake batch 12
 
@@ -345,8 +361,11 @@ statement.
   discovery records mention the candidate.
 - Trace and script: [batch 12 implementation record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-12-implementation.md).
 - Protocol outcome: **No protocol change**.
-- Integration status: **In progress**; `Last verified` —. Not proposed as
-  `Verified` in this PR.
+- Search repeated on 2026-12-16 for the Source ID, the first author's name, the
+  title and the version identifier across the tracked files: the uses are
+  `REFERENCES.md`, the registry row and the primary index entry.
+- Integration status: **Verified** proposed, `Last verified` 2026-12-16 (see the
+  first section). It was **In progress** from registration until then.
 
 ## Independent review
 
@@ -362,3 +381,6 @@ statement.
 - Review 3 (Claude Opus 5.5, head `b25cb86`): **Confirmed**;
   [record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-12-review-3.md).
   Of its non-material observations, 1, 4 and 6 were applied afterwards\n  without a further review; 2 and 3 were not applied; 5 was not accepted\n  (see the implementation record).
+- Final verification (2026-12-16): independent review of the head that carries
+  `Verified`, by a model that wrote neither this brief nor the change;
+  record `governance/reviews/issue-147-2026-12-16-c2-final-verification-review.md`.
