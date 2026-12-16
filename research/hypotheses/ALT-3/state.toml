@@ -1,0 +1,9 @@
+id = "ALT-3"
+kind = "alternative"
+title = "Task mix, experimentation and measurement"
+cluster = ""
+# Workflow fields: set by the hypothesis-steward when it next works on this hypothesis.
+# review_rounds is added once a review round is recorded.
+stage = "not-recorded"
+next_action = ""
+blocked_on = ""
