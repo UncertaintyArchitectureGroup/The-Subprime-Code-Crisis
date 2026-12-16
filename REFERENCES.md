@@ -260,6 +260,16 @@ A source appearing here is not automatically peer reviewed, independently valida
 - Li, Hou, Lin, Zhu, Cao & El Ali. [*Vibe Coding in Product Teams: Reconfiguring AI-Assisted Workflows, Prototyping, and Collaboration*](https://arxiv.org/abs/2509.10652v3). arXiv v3, 1 May 2026 (v1: 12 September 2025).
 - [Evidence brief](evidence/primary/2025-li-vibe-coding-product-teams.md) records that the results are statements by 22 self-selected tool users without counts per theme, and that the speed-against-reflection tension is the authors' synthesis.
 
+### P-2026-24 — Survival of agent-attributed lines after merge
+
+- Rahman, Begoug & Shihab. [*Will It Survive? Deciphering the Fate of AI Agent-Authored Code in Open Source*](https://arxiv.org/abs/2601.16809v3). arXiv v3, 14 November 2026.
+- [Evidence brief](evidence/primary/2026-rahman-fate-of-agent-authored-code.md) records that the outcome is the first change to a line and not later effort, that the favourable result depends on weighting pull requests equally, on the agent and on when the pull requests were merged, and that the same authors re-measure the cohort in P-2026-25.
+
+### P-2026-25 — Measurement choices and the survival verdict
+
+- Rahman, Begoug & Shihab. [*Revisiting the Survival of Agent-Attributed Code: How Measurement Choices Decide the Verdict*](https://arxiv.org/abs/2611.21784v2). arXiv v2, 19 November 2026.
+- [Evidence brief](evidence/primary/2026-rahman-survival-measurement-choices.md) records that the paper shares its cohort and authors with P-2026-24, that its null result for Devin has low power, and that its re-runs of other studies' designs are approximations on different data.
+
 ## Primary documentary sources
 
 ### D-2022-01 — GitHub: the scope of its Copilot productivity claim

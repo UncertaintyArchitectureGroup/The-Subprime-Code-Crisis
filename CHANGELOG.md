@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-15 — #147: C2 source intake, batch 7 (Design)
+
+- Register C2 candidates K41 as P-2026-24 and K42 as P-2026-25 (both Rahman, Begoug and Shihab) with evidence briefs, index entries and bibliography entries; each finding carries a locator and a verbatim quote.
+- The first follows lines added by merged agent and human pull requests in 215 repositories and finds agent-attributed lines not modified sooner, and later for two agents when pull requests are weighted equally. The second re-measures the same cohort and shows that tracking, counting, clustering and the intent classifier change the verdict, most of all for Devin. The two share authors and data and count as one evidence family; neither measures later effort.
+- Both are `Reviewed brief` with integration audit `In progress`; `Verified` is not proposed here. No verdict, matrix row, report text or protocol changed.
+
 ## 2026-12-15 — #147: C2 source intake, batch 6 (Intent)
 
 - Register C2 candidates K23 as P-2026-23 (Kim, Kang and Song) and K24 as P-2025-18 (Li et al.) with evidence briefs, index entries and bibliography entries; each finding carries a locator and a verbatim quote.
