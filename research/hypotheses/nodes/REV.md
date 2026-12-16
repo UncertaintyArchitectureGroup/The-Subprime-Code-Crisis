@@ -296,6 +296,17 @@ They change no verdict and no matrix row.
   from Code (COD-2); missed defects would move work to Test and Operation
   (inferred).
 
+**E3 cap for Chen–Stratton, maintainer decision of 2026-12-16.** The maintainer
+decided that the E3 cap on vendor data covers Chen–Stratton (P-2026-04),
+Jellyfish customer telemetry supplied under a data partnership. Its rows in both
+REV-1 matrices below are therefore `Weak`, not `Moderate`. Two blind raters on
+different models (E6) both rated them `Weak`
+([rating record](../../governance/reviews/issue-181-2026-12-16-strength-rating.md)).
+The certainty start follows study design and is unchanged. REV-1
+(review-process component) keeps **Provisional support** at `Very low`, and the
+demand/capacity mechanism stays **Open**. Earlier dated paragraphs of this node
+that call these rows or the Chen–Stratton family `Moderate` are history.
+
 <!-- include: REV-1/matrix-review-process-component.md -->
 
 <!-- include: REV-1/matrix-demand-capacity-mechanism.md -->

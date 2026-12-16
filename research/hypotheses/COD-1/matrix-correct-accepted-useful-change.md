@@ -3,7 +3,7 @@
 | Source | Direction | Strength | Independence family |
 | --- | --- | --- | --- |
 | P-2026-01 | Supports | Moderate | nber-github-cohorts |
-| P-2026-04 | Supports | Moderate | jellyfish-firm-telemetry |
+| P-2026-04 | Supports | Weak | jellyfish-firm-telemetry |
 | P-2025-11 | Supports | Weak | faros-vendor-telemetry |
 | P-2026-12 | Weakens | Weak | cmu-vasilescu-group |
 | P-2025-12 | Cannot distinguish | Weak | cmu-vasilescu-group |

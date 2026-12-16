@@ -16,6 +16,8 @@
 
 ## Decisions
 
+- 2026-12-16: E3 cap applied to Chen–Stratton (P-2026-04); its three C1 rows are now `Weak` in the register. The brief's *hypothesis bearings* still say `Moderate` (dated 2026-11-30). Its next Flow C must update them.
+
 - 2026-11-28 defaults, overridable: research before chapters 6–17; node issues kept as sub-issues; V1–V6 as one proposal; #143 successor plan; #54 pilot after C1 (superseded 2026-11-30: no pilot; the work prepares an analysis and a report); another Claude model in a clean session without author notes counts as independent reviewer (to be made canonical via #144).
 
 ## Evidence

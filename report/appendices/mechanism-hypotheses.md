@@ -1332,7 +1332,8 @@ maintainer supplied the 19 November PDF, and its event-study plots were read
 For COD-1 they do not weaken the row: PRs opened are flat before adoption,
 while commits and resolved issues drift upward within their intervals, which
 would shrink the completion estimate more than the PR estimate. COD-1 keeps
-**Provisional support** and the row stays `Supports` / `Moderate`. P-2026-04 is
+**Provisional support** and the row stays `Supports` / `Moderate` (superseded:
+`Weak` under the E3 cap, 2026-12-16, see below). P-2026-04 is
 proposed `Reviewed brief` / `Verified` / 2026-11-30 in that change
 ([record](../../governance/reviews/issue-158-2026-11-30-chen-stratton-final-implementation.md)).
 
@@ -1395,12 +1396,23 @@ They change no verdict and no matrix row. Certainty grades the existing verdict
   review effort per item may fall while the review queue count rises
   (inferred).
 
+**E3 cap for Chen–Stratton, maintainer decision of 2026-12-16.** The maintainer
+decided that the E3 cap on vendor data covers Chen–Stratton (P-2026-04), whose
+data are Jellyfish customer telemetry supplied under a data partnership. Its
+`Supports` row in the matrix below is therefore `Weak`, not `Moderate`. Two blind
+raters on different models (E6) both rated it `Weak`
+([rating record](../../governance/reviews/issue-181-2026-12-16-strength-rating.md)).
+The certainty start follows study design and is unchanged. Certainty stays
+`Very low`, and the derived verdict stays **Provisional support**. Earlier dated
+paragraphs of this node that call this row or the Chen–Stratton family
+`Moderate` are history.
+
 **Evidence matrix — COD-1 (correct accepted useful change) — verdict: Provisional support**
 
 | Source | Direction | Strength | Independence family |
 | --- | --- | --- | --- |
 | P-2026-01 | Supports | Moderate | nber-github-cohorts |
-| P-2026-04 | Supports | Moderate | jellyfish-firm-telemetry |
+| P-2026-04 | Supports | Weak | jellyfish-firm-telemetry |
 | P-2025-11 | Supports | Weak | faros-vendor-telemetry |
 | P-2026-12 | Weakens | Weak | cmu-vasilescu-group |
 | P-2025-12 | Cannot distinguish | Weak | cmu-vasilescu-group |
@@ -1842,11 +1854,22 @@ They change no verdict and no matrix row.
   from Code (COD-2); missed defects would move work to Test and Operation
   (inferred).
 
+**E3 cap for Chen–Stratton, maintainer decision of 2026-12-16.** The maintainer
+decided that the E3 cap on vendor data covers Chen–Stratton (P-2026-04),
+Jellyfish customer telemetry supplied under a data partnership. Its rows in both
+REV-1 matrices below are therefore `Weak`, not `Moderate`. Two blind raters on
+different models (E6) both rated them `Weak`
+([rating record](../../governance/reviews/issue-181-2026-12-16-strength-rating.md)).
+The certainty start follows study design and is unchanged. REV-1
+(review-process component) keeps **Provisional support** at `Very low`, and the
+demand/capacity mechanism stays **Open**. Earlier dated paragraphs of this node
+that call these rows or the Chen–Stratton family `Moderate` are history.
+
 **Evidence matrix — REV-1 (review-process component) — verdict: Provisional support**
 
 | Source | Direction | Strength | Independence family |
 | --- | --- | --- | --- |
-| P-2026-04 | Supports | Moderate | jellyfish-firm-telemetry |
+| P-2026-04 | Supports | Weak | jellyfish-firm-telemetry |
 | P-2026-12 | Supports | Moderate | cmu-vasilescu-group |
 | P-2025-11 | Supports | Weak | faros-vendor-telemetry |
 | P-2026-16 | Supports | Weak | linux-foundation-survey |
@@ -1861,7 +1884,7 @@ They change no verdict and no matrix row.
 
 | Source | Direction | Strength | Independence family |
 | --- | --- | --- | --- |
-| P-2026-04 | Cannot distinguish | Moderate | jellyfish-firm-telemetry |
+| P-2026-04 | Cannot distinguish | Weak | jellyfish-firm-telemetry |
 | P-2026-12 | Cannot distinguish | Moderate | cmu-vasilescu-group |
 | P-2025-02 | Weakens | Weak | metr-horizon |
 | P-2026-13 | Cannot distinguish | Weak | kaufman-assertion-study |
