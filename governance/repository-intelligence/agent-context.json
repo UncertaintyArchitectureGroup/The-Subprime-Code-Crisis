@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "3d7efa99fc0c1160ca117713911a37b8456fbc30bfbca709d1d2a020a7d636fa",
+    "digest": "3314421f1f1b8da010931441253adbfd200e879b470bcab2357a1a5ad0caaf76",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -1305,6 +1305,31 @@
         "sha256": "33518d3e3b79f7d6113d60164533311354882e9f17a62c3c2e26b8fe506a7e0a"
       },
       {
+        "path": "governance/reviews/issue-147-2026-12-16-c2-final-verification-review-2.md",
+        "identity_mode": "content",
+        "sha256": "713d4933376612843b52cdb255c200abce779c7f0fef3e5c7581664850013c60"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-16-c2-final-verification-review-part-a.md",
+        "identity_mode": "content",
+        "sha256": "fb5e1841370319eb842a0fa85de9f44bcd4d8044f932724470a650bde7339c37"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-16-c2-final-verification-review-part-b.md",
+        "identity_mode": "content",
+        "sha256": "aebca5714470701237ea89fe4386bcde0fe1d1b00464088e15f49ee061b3e5c4"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-16-c2-final-verification-review-part-c.md",
+        "identity_mode": "content",
+        "sha256": "78dd425118de993ad84d3b4949f0af491e1ead6c5e64cb5eef37f7109aa17d26"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-16-c2-final-verification-review-part-d.md",
+        "identity_mode": "content",
+        "sha256": "d2fd0405a26f38490bbc190203fcd4089d994f3333372b145bc8e4563dc56c36"
+      },
+      {
         "path": "governance/reviews/issue-147-2026-12-16-c2-final-verification-review.md",
         "identity_mode": "content",
         "sha256": "17158b1581dcd188c35620cf90e9c7277bede05a4f0fee5ac0e76fa9b441fd12"
@@ -2202,7 +2227,7 @@
       {
         "path": "governance/work-records/2026-12-16-issue-147-c2-final-verification.toml",
         "identity_mode": "content",
-        "sha256": "59d25331be5326bdce2b254c24cb83233d81665c5fec7d62491246296c81f077"
+        "sha256": "8c353b71023e48fac4c30792c892fe531b8f9faaee1ce40197130b7fa96ded29"
       },
       {
         "path": "governance/work-records/2026-12-16-issue-147-c2-intake-batch-14.toml",
@@ -6255,6 +6280,41 @@
     {
       "path": "governance/reviews/issue-147-2026-12-16-c2-final-verification-implementation.md",
       "title": "Issue #147 (C2) final verification of the intake sources — implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-16-c2-final-verification-review-2.md",
+      "title": "Independent review 2: issue #147 (C2) final verification of 26 intake sources",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-16-c2-final-verification-review-part-a.md",
+      "title": "Independent review, final verification of the C2 intake: part A",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-16-c2-final-verification-review-part-b.md",
+      "title": "Independent review, final verification of the C2 intake sources: part B (issue #147)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-16-c2-final-verification-review-part-c.md",
+      "title": "Independent review, part C: final verification of P-2026-25 to P-2026-29 (issue #147, C2)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-16-c2-final-verification-review-part-d.md",
+      "title": "Independent review, final verification of the C2 intake, Part D (file as `governance/reviews/issue-147-2026-12-16-c2-final-verification-review-part-d.md`)",
       "instructions": [
         "AGENTS.md"
       ]

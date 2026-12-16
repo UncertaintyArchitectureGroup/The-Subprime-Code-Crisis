@@ -5,6 +5,11 @@ human_decision = "C2 (#147) is the active cluster in the live plan #143; the mai
 independent_review = "Confirmed"
 # Record-only commit (2026-12-16): the independent review of head daede27 (Claude Sonnet 5.5)
 # returned Confirmed; see governance/reviews/issue-147-2026-12-16-c2-final-verification-review.md.
+# Second record-only commit (2026-12-16): review 1 did not read DOCTRINE.md, GLOSSARY.md and
+# evidence/README.md. Review 2 (full rule reading; full review of P-2026-20, P-2026-21, P-2024-06,
+# P-2024-07; no material finding) could not read the other 22 briefs in full and returned Unresolved
+# disagreement for that reason alone. Four part reviews with complete reading (parts A to D, the other
+# 22 sources) each returned Confirmed on daede27. Records: ...-review-2.md and ...-review-part-{a,b,c,d}.md.
 # The comment lines below describe the pre-review state as history.
 # Pre-review placeholder. This head introduces Verified transitions (26 sources
 # -> Verified / 2026-12-16) while the independent review of this head is still to
