@@ -36,8 +36,8 @@ at the Top*. [arXiv:2605.10291v1](https://arxiv.org/abs/2605.10291v1), 11 May
 searched for.
 
 Dependence note: the C2 Candidate Register describes this study as a
-"Partial replication of K22's entry finding (same platform)". K22 is another
-accepted candidate, not yet registered. The two use the same platform and
+"Partial replication of K22's entry finding (same platform)". K22 is
+registered as P-2025-20 (#147 batch 12). The two use the same platform and
 must not be counted as independent observations of entry.
 
 **P-2026-23; primary empirical research; before-and-after comparison of two
