@@ -250,3 +250,24 @@ is applied by recording the outcome: the front matter of the brief and the
 work record now carry `Confirmed`. Observations 1, 2 and 4 are optional and
 were not applied, so the reviewed text of the findings is unchanged. The
 model-diversity check is not provided by this review.
+
+## Quotes and numbers check (E7) — 2026-12-16
+
+The author ran `tools/claim_check.py` on the final brief before the pull
+request was marked ready for review. The reviews of this batch did not run it.
+
+```text
+python3 tools/claim_check.py evidence/primary/2025-borg-echoes-of-ai-maintainability.md --source <plain-text copy of the original>
+Sections checked: Research question, design and population; Directly observed findings; Source-author interpretation; Source strength; Limitations, conflicts and external validity
+Original text SHA-256 79c3e9b7f5dd509a718eed904b80321aedf34001fb0705f2efc1c0d7d40bef8f
+Quotes: 47 found, 0 not found, 0 not checked
+Numbers: 157 found, 1 not found, 0 not checked
+  line 354: number not found: 150
+```
+
+The plain-text copy is the `pdftotext` extraction of arXiv 2507.00788v3 that
+review 3 read. The one miss, 150, is a repository computation, not a number
+the paper prints: the paper reports that 75 of the 225 assigned participants
+submitted valid Task 2 solutions (§4.1.2), and 225 − 75 = 150. This is the
+author's run, not an independent review, and it does not change the outcome
+of review 3.
