@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "c103c82e12d9b4a20c994b6f5f4a5fc545e4818e8079dd932c4549b2cfedec9b",
+    "digest": "b830155aa4189b84f1a097d225b8d94d8bdb93e7e4b5184bb27b4eaf45d6c8f9",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -1302,12 +1302,17 @@
       {
         "path": "governance/reviews/issue-147-2026-12-16-c2-intake-batch-14-implementation.md",
         "identity_mode": "content",
-        "sha256": "6bc1065e52a1fc2ad66073273b9f8fef0974d606408a6486518d43a9853fc9d3"
+        "sha256": "72baeaa24887651e71e6ba6c4045a0671162ff60a5abae5d607c6459ba530b0b"
       },
       {
         "path": "governance/reviews/issue-147-2026-12-16-c2-intake-batch-14-review-1.md",
         "identity_mode": "content",
         "sha256": "97daa5657f79656ba6de264a50e80be821bc72035583c8e3ba8896fe30918282"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-16-c2-intake-batch-14-review-2.md",
+        "identity_mode": "content",
+        "sha256": "d60a3e2d359faa3e94ecde4c74300cb25db582ea734e1d6c510326ce87490d58"
       },
       {
         "path": "governance/reviews/issue-153-2026-11-29-batch-b-implementation.md",
@@ -6237,6 +6242,13 @@
     {
       "path": "governance/reviews/issue-147-2026-12-16-c2-intake-batch-14-review-1.md",
       "title": "Independent review record: issue #147, C2 intake batch 14 (P-2024-06 and P-2024-07)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-16-c2-intake-batch-14-review-2.md",
+      "title": "Independent review record: issue #147, C2 intake batch 14 (P-2024-06 and P-2024-07), round 2",
       "instructions": [
         "AGENTS.md"
       ]

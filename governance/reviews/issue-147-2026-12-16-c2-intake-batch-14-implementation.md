@@ -218,6 +218,34 @@ material (it was applied either way), and the use of `Corrections required`
 as a pre-review placeholder, which the reviewer accepts here and calls a gap
 in the rules.
 
+## Review 2 — 2026-12-16
+
+[Review 2](issue-147-2026-12-16-c2-intake-batch-14-review-2.md) (reviewer
+`claude-sonnet-5-5`, fresh session, reviewed commit `08a527a`) returned
+**Corrections required** a second time: two material findings (M3, M4) and
+seven non-material ones (N14 to N20). Of the round-1 findings it found 11
+resolved, two resolved with a defect introduced by the correction (M1, N3)
+and two partly resolved (M2, N10). It confirmed the claim-check counts and
+found no defect in states, registry or hashes.
+
+Under the round limit (`governance/independent-review.md`, #163 M9) the
+author does not start a third round alone. No correction from review 2 is
+applied in this commit; the findings and the positions below go to the
+maintainer.
+
+Author's position on the remaining findings:
+
+- M3 and M4 are accepted. Both concern the ALT-5 rows that correction round 1
+  rewrote: the P-2024-07 row lists only the checks that shrink the estimate,
+  and the P-2024-06 row says the developer-count estimate "changes little"
+  when it falls to about 62% to 78% of its baseline. The reviewer's
+  replacement texts use numbers already in the briefs' findings.
+- N14 to N20 are accepted, including two errors the author introduced in
+  round 1: the plural "comparison groups'" (Figure A2 has one comparison
+  series) and the lower end of the Table A19 range (0.331, not 0.440).
+- Neither finding changes a registry state, a number in `evidence/SOURCES.md`
+  or the direction for a C2 card (INT-1 and ALT-3 stay `Cannot distinguish`).
+
 ## What remains
 
 - Independent review of this batch by a model that authored no part of it.
