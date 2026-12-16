@@ -131,8 +131,8 @@ independent reviewer is asked to sample them.
    repository's reading of the rendered figures.
 4. **E3 cap for P-2024-07: left to the maintainer.** The rubric caps at `Weak`
    "a study that a vendor runs on its own customers' or users' data" for any
-   hypothesis the result could promote. Here two of five authors are employed
-   by Microsoft and GitHub, GitHub gave "financial and administrative
+   hypothesis the result could promote. Here two of five authors are listed
+   with Microsoft Corporation and GitHub Inc., GitHub gave "financial and administrative
    support", the treatment is GitHub's own free-access programme, and the
    eligibility and usage data are "proprietary to GitHub". Three authors are
    at Harvard Business School, and the paper does not say who ran the
@@ -176,10 +176,47 @@ Search on 2026-12-16 at base `17701c6` across `report/`, `README.md`,
 | Location | Claim | Source locator | Check |
 | --- | --- | --- | --- |
 | `evidence/SOURCES.md`, P-2024-06 row | −4.793 (0.669) and −3.843 (0.690) months; −0.579 (0.133) developers; −2.169 (0.836) without rounds after March 2023; −3.084 (0.800) with the attention control; −2.020 (0.665) for other software against non-software; 21,834 startups | Tables 2, 3, 4, A8 and A16; §3.2 | Each value read in the brief's findings and found in the text copy by the claim check |
-| `evidence/SOURCES.md`, P-2024-07 row | 0.061 (0.023) on 0.100; 0.054 (0.002), 12.4%; −0.100 (0.002), 24.9%; coding 0.022 to 0.054 across checks | Tables 1, 2, C3, C6 and C8 | Each value read in the brief's findings and found in the text copy by the claim check |
+| `evidence/SOURCES.md`, P-2024-07 row | 0.061 (0.023) on 0.100; 0.054 (0.002), 12.4%; −0.100 (0.002), 24.9%; coding 0.022 to 0.058 across the tables | Tables 1, 2, C3, C6 and C8 | Each value read in the brief's findings and found in the text copy by the claim check |
 | `REFERENCES.md`, `evidence/primary/README.md`, `CHANGELOG.md` | Qualitative summaries of the same findings and limits | As above | Wording compared with the briefs; no number added |
 
 Protocol outcome for both sources: **No protocol change**.
+
+## Correction round 1 — 2026-12-16
+
+[Review 1](issue-147-2026-12-16-c2-intake-batch-14-review-1.md) (reviewer
+`claude-sonnet-5-5`, reviewed commit `d0fc486`) returned **Corrections
+required**: two material findings (M1, M2) and non-material findings N1 to
+N13. It found no defect in states, registry, hashes or arithmetic. The
+calling session checked each finding and each proposed text against the
+originals before applying it.
+
+| Finding | Action | Check against the original |
+| --- | --- | --- |
+| M1 (P-2024-06: robustness checks reported one-sidedly for ALT-5) | Applied. Two findings added: the developer-count estimate with the attention terms (Table A15) and the checks that keep the funding estimate (Table A8, Panel A, columns I and II; Table A19; Table A16, Panel C). The ALT-5 row, the first repository-interpretation paragraph and the confounding item now state both sides; the label stays `Supports (for part of the headline magnitude; weak)` and the row says the support is weak and mixed | Every value read in the tables of the text copy. Beyond the reviewer's list, the new finding also reports the attention interaction that is significant at the 10% level in one column of Table A15 (−0.041, 0.024) and the March 2023 term at the 10% level in one column (−0.386, 0.219), which sit beside the paper's statement that it does "not observe attention-driven effects" |
+| M2 (ALT-5 labelled differently in the two briefs) | Applied. P-2024-07 ALT-5 is now `Supports (for part of the headline magnitude; weak)`, with the difference-in-discontinuities and optimal-bandwidth estimates; both rows use the same treatment | 0.032 and −0.033 (Table C8, Panel A), 0.023 and −0.051 (Table C3), as already in the brief's findings |
+| N1 | Applied in the P-2024-06 brief and `CHANGELOG.md` ("where possible") | — |
+| N2 | Applied: Tables 2 to 5 are on printed pages 26 to 29 | Footer of each page read by per-page extraction |
+| N3 | Applied, with "comparison groups'" in the plural, because the figure has two comparison groups | Brief text on Figure A2 |
+| N4 | Applied | Appendix A.1: "Second, Figure A2 plots the raw data on key funding outcomes" |
+| N5 | Applied: the cohort fixed-effects estimate is labelled a different specification and is no longer counted among the checks for ALT-5 | Table A11 and Appendix B.1, as already quoted |
+| N6 | Applied in both dependence notes | Acknowledgement of P-2024-06 |
+| N7 | Applied | Figure 5 of P-2024-07, rendered and read by the calling session |
+| N8 | Applied in Derived calculations, in the calling session's wording | Recomputed: 1 − 0.434 = 0.566; 1 − 0.885 = 0.115 |
+| N9 | Applied: the winsorisation finding now gives all three columns of Table C6; the registry row says "0.022 to 0.058 in the tables" | Table C6: 0.058, 0.044, 0.022; −0.112, −0.089, −0.070 |
+| N10 | Applied in the brief, the registry row, the index, `REFERENCES.md`, `CHANGELOG.md` and decision 4 above: the two authors are "listed with" Microsoft Corporation and GitHub Inc. The reviewer's proposed text names "Shuyi Xu"; the title page says Kevin Xu, so that name was not used | Title page |
+| N11, N12 | Applied | Figure C4 values as read by both the brief author and the reviewer; §5.2: "up to 10% and 27% in absolute terms" |
+| N13 | Applied in part: COD-1, REV-1 and the other node cards are named as not applied, and the list says that cards not named were not assessed | — |
+
+After the corrections the claim check gives, for P-2024-06, 43 quotes found,
+0 not found, 340 numbers found and 39 not found (the same figure values as
+before); for P-2024-07, 41 quotes found, 0 not found, 317 numbers found and
+45 not found (the earlier 43 and two more figure values added by N11 and
+N12, "11.5%" and "0.062").
+
+The reviewer also left two points for the maintainer: whether M2 is
+material (it was applied either way), and the use of `Corrections required`
+as a pre-review placeholder, which the reviewer accepts here and calls a gap
+in the rules.
 
 ## What remains
 

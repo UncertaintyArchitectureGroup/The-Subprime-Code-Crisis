@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "24913e3f4c5f781479661e4de8a80c2863d003b650ca357c125ff1338b5315ef",
+    "digest": "c103c82e12d9b4a20c994b6f5f4a5fc545e4818e8079dd932c4549b2cfedec9b",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "0dee15001bd49811b5382774869f5f40d0cae09205e3078a294b4cd8f2132d03"
+        "sha256": "a140b16774ab88dc07c6a3a01a7ab5ecd9c3ba689b32eddf7a4776b51e9b77c6"
       },
       {
         "path": "CITATION.cff",
@@ -202,7 +202,7 @@
       {
         "path": "REFERENCES.md",
         "identity_mode": "content",
-        "sha256": "d16e06826797d490d5464d4d69c83e058aa2a854b3e053c8a12f6a6bf59f62f1"
+        "sha256": "53cacca4f168e60259d0c057c917048e56c7961481750f3b30789f127ee1653c"
       },
       {
         "path": "SCOPE.md",
@@ -232,7 +232,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "bdf913aa52dbcd1da707d5a8c458de493a8f057c03f6a1b4f55f96522486775c"
+        "sha256": "11b8c3f8033bdd6e682f83b0f483099bdae026a52a6d364dadaaaec252395cb2"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -342,7 +342,7 @@
       {
         "path": "evidence/primary/2024-asam-heller-genai-startup-funding.md",
         "identity_mode": "content",
-        "sha256": "2fc78389713b8f55205f0ab0c40f29c534ca42b73facf719bd48979ffcaaea33"
+        "sha256": "daf0fbef4ca0e5c73c84dff8c3cef7ef30c1f16f7f1453f0fccf40373ab4a111"
       },
       {
         "path": "evidence/primary/2024-cihan-automated-code-review.md",
@@ -357,7 +357,7 @@
       {
         "path": "evidence/primary/2024-hoffmann-generative-ai-nature-of-work.md",
         "identity_mode": "content",
-        "sha256": "3e86ff44e2fe80b62aca2764c11d0f56feabd804e422d2fafa9c3e438b9c39a9"
+        "sha256": "507fea49da713c6291b4ef26fdca78646f2b44d5d71f0b8ac8463b101d9e9346"
       },
       {
         "path": "evidence/primary/2024-krishna-llm-srs-drafting.md",
@@ -632,7 +632,7 @@
       {
         "path": "evidence/primary/README.md",
         "identity_mode": "content",
-        "sha256": "8ebcd76873f53c0702ad60d86cd8011c748ca17193b2fd98bfe166c99eba503c"
+        "sha256": "9a642801e682a71b30703e41831420b8957f6faa72c638f1a4200c0e8386ee90"
       },
       {
         "path": "evidence/secondary/2023-boeckeler-genai-delivery.md",
@@ -1302,7 +1302,12 @@
       {
         "path": "governance/reviews/issue-147-2026-12-16-c2-intake-batch-14-implementation.md",
         "identity_mode": "content",
-        "sha256": "71799a8264dc629d0156a6664d27f8af90b0dc2da9d3bbc599383f342daa5386"
+        "sha256": "6bc1065e52a1fc2ad66073273b9f8fef0974d606408a6486518d43a9853fc9d3"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-16-c2-intake-batch-14-review-1.md",
+        "identity_mode": "content",
+        "sha256": "97daa5657f79656ba6de264a50e80be821bc72035583c8e3ba8896fe30918282"
       },
       {
         "path": "governance/reviews/issue-153-2026-11-29-batch-b-implementation.md",
@@ -4110,7 +4115,7 @@
       "evidence_review": "Reviewed brief",
       "integration_audit": "In progress",
       "last_verified": "—",
-      "can_support": "Regression discontinuity at the rank threshold for GitHub's free Copilot access for maintainers of top open-source repositories, weekly public activity from 2022 to 2024; estimates are for eligibility, not use (eligibility raises ever-use by 0.061, standard error 0.023, on a baseline of 0.100): the coding share of public events is higher by 0.054 (0.002; 12.4% of the baseline) and the project-management share lower by 0.100 (0.002; 24.9%); the size varies by a factor of more than two across the paper's own bandwidth, winsorisation and difference-in-discontinuities checks (coding 0.022 to 0.054) and the plotted discontinuity is smaller than the printed one; no quarter before general access is shown; two of five authors work for Microsoft and GitHub, GitHub gave financial and administrative support and the eligibility and usage data are proprietary to GitHub; shares of event counts are not time, effort, value or selection quality, and private work is not observed",
+      "can_support": "Regression discontinuity at the rank threshold for GitHub's free Copilot access for maintainers of top open-source repositories, weekly public activity from 2022 to 2024; estimates are for eligibility, not use (eligibility raises ever-use by 0.061, standard error 0.023, on a baseline of 0.100): the coding share of public events is higher by 0.054 (0.002; 12.4% of the baseline) and the project-management share lower by 0.100 (0.002; 24.9%); the size varies by a factor of more than two across the paper's own bandwidth, winsorisation and difference-in-discontinuities checks (coding 0.022 to 0.058 in the tables) and the plotted discontinuity is smaller than the printed one; no quarter before general access is shown; two of five authors are listed with Microsoft Corporation and GitHub Inc., GitHub gave financial and administrative support and the eligibility and usage data are proprietary to GitHub; shares of event counts are not time, effort, value or selection quality, and private work is not observed",
       "current_use": "`REFERENCES.md`",
       "brief_path": "evidence/primary/2024-hoffmann-generative-ai-nature-of-work.md"
     },
@@ -6225,6 +6230,13 @@
     {
       "path": "governance/reviews/issue-147-2026-12-16-c2-intake-batch-14-implementation.md",
       "title": "Issue #147, C2 intake batch 14 — Flow A implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-16-c2-intake-batch-14-review-1.md",
+      "title": "Independent review record: issue #147, C2 intake batch 14 (P-2024-06 and P-2024-07)",
       "instructions": [
         "AGENTS.md"
       ]

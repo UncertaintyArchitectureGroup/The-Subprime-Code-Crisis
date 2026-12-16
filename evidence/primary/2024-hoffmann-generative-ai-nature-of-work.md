@@ -56,6 +56,8 @@ registered source as far as the text states. Shared people and settings:
 - Sida Peng is an author of P-2023-01 (Peng, Kalliamvakou, Cihon and Demirer),
   registered here, which this paper cites. The acknowledgement thanks Peter
   Cihon of GitHub, a co-author of P-2023-01.
+- The acknowledgements of P-2024-06 (Asam and Heller), registered here,
+  thank Manuel Hoffmann and Frank Nagle for comments. No data are shared.
 - P-2026-16 (Boysel and Lai, Linux Foundation Research), registered here, has
   an author of the same name, Sam Boysel, with a Linux Foundation affiliation
   there. That source is a survey, not these data.
@@ -181,7 +183,8 @@ exploitation (H3); lower-ability workers respond more (H4a, H4b).
   +11.5%, +9%, +6.5%, +2.5%, +2.5% and +4%. Project management: about −8%,
   −24%, −27%, −23%, −19.5%, −9%, −9.5% and −8%. The intervals are very narrow.
   Quote: "stabilize around 2.5 percent for coding and 8 percent for project
-  management." The figure starts at quarter 1 after general access, so it
+  management." The text gives the third-quarter peak as "up to 10% and 27% in
+  absolute terms"; the figure reads about 11.5% for coding. The figure starts at quarter 1 after general access, so it
   shows nothing about the period before. Values read off the figure are
   approximate.
 - **The sign holds across the robustness checks; the size varies by a factor
@@ -189,8 +192,9 @@ exploitation (H3); lower-ability workers respond more (H4a, H4b).
   0.052 to 0.054, project management −0.100 to −0.110 (Table C2). Bandwidths
   chosen by the optimal methods (Table C3): coding 0.043 at ±47 ranks and
   0.023 at ±35 (9.4% and 5.2%); project management −0.100 at ±51 and −0.051 at
-  ±38 (−28.2% and −15.0%). Winsorisation at 10%: 0.022 (4.6%) and −0.070
-  (−20.8%) (Table C6). Matching: 0.038 and 0.042 with controls; −0.099 and
+  ±38 (−28.2% and −15.0%). Winsorisation at 1%, 5% and 10%: coding 0.058 (12.1%), 0.044 (9.2%) and
+  0.022 (4.6%); project management −0.112 (−31.2%), −0.089 (−25.6%) and
+  −0.070 (−20.8%) (Table C6). Matching: 0.038 and 0.042 with controls; −0.099 and
   −0.083 (Table C7). Difference-in-discontinuities, comparing a year before
   and a year after general access for developers ranked below zero in its
   first week against developers never eligible in the first year: coding 0.032
@@ -202,7 +206,11 @@ exploitation (H3); lower-ability workers respond more (H4a, H4b).
   0.050 and project management about −0.076, −0.080, −0.115, −0.132 and
   −0.142. All intervals exclude zero. At the main bandwidth with a linear fit,
   Figure C4 shows about 0.027 for coding, about half of the 0.054 in Table 2.
-  Figure C3 (quadratic) prints 0.0508 (0.0031) and −0.1143 (0.0026). Values
+  Figure C3 (quadratic) prints 0.0508 (0.0031) and −0.1143 (0.0026). Figure
+  C4 at 100% of the bandwidth reads about −0.114 for project management with
+  a linear fit and about 0.062 for coding with a quadratic fit, against
+  −0.100 (Table 2) and 0.0508 (Figure C3); the paper does not reconcile
+  these. Values
   read off figures are approximate. Quote: "the results are robust to
   different bandwidth selections and functional forms".
 - **Students eligible for free access show smaller shifts in the same
@@ -298,9 +306,10 @@ Recomputed by script (repository computations; the paper's inputs).
 - Intent-to-treat divided by the first stage on ever use (Wald ratio,
   indicative: the first stage is a cross-section, the outcomes a panel): 0.054
   / 0.061 = 0.89 for the coding share and −0.100 / 0.061 = −1.64 for the
-  project-management share. A rise of 0.89 from a baseline of 0.434 would
-  exceed 1, and a fall of 1.64 from a baseline of 0.402 would go below 0;
-  neither is possible for a share. If eligibility acted only through measured
+  project-management share. A fall of 1.64 is impossible for any share. A rise of 0.89 exceeds the
+  available headroom if the baseline of the developers moved to use equals
+  the population mean of 0.434 (1 − 0.434 = 0.566); it is possible only if
+  their baseline is about 0.11 or lower. If eligibility acted only through measured
   use, it could not produce the printed intent-to-treat effects. The paper
   reports no scaled estimate in a table.
 - F values: (6.896 / 1.574)² = 19.2 against a printed 18.0; (0.061 / 0.023)² =
@@ -434,7 +443,7 @@ this PR.
 | Card | Direction | Why |
 | --- | --- | --- |
 | INT-1 | Cannot distinguish (indirect; weak) | The card predicts that cheaper implementation admits more weakly justified initiatives where selection rewards activity, with lower realised value per invested effort. The source's nearest observations are more contact with repositories and languages new to the developer (Table 3) and a small rise in the share of repository creation (Figure 5). Those are exposure counts, not admitted initiatives; justification, the selection practice, effort and value are not measured; open-source maintainers choose their own work; and the treatment is eligibility, with a first stage too small to carry the estimates through measured use alone. |
-| ALT-3 | Cannot distinguish (indirect; weak) | The card says changed work scope, useful experiments or counting differences explain a gap between activity and output. The source shows that the mix of recorded events changes with eligibility (a higher share of pushes, lower shares of review and most issue events, more new repositories), so event counts before and after do not count the same kind of work. It measures no output or usefulness against which a gap could be judged. |
+| ALT-3 | Cannot distinguish (indirect; weak) | The card says changed work scope, useful experiments or counting differences explain a gap between activity and output. The source shows that the mix of recorded events changes with eligibility (a higher share of pushes, lower shares of review requests, issue subscriptions, assignments and pull-request reviews, more new repositories), so event counts before and after do not count the same kind of work. It measures no output or usefulness against which a gap could be judged. |
 | COD-1 | Cannot distinguish (indirect; weak) | The card compares candidate coding activity with correct, accepted, useful change. The source has a higher coding share and a higher pull request acceptance rate (0.036; 0.014 with controls), but the coding rise is in pushes, which do not pass through pull request acceptance, and the share of pull requests opened falls. Correctness and usefulness are not measured. |
 | H0-A | Cannot distinguish (indirect; weak) | The card predicts that implementation gains exceed gains elsewhere in delivery. The shift towards coding events is what the authors' model predicts when coding becomes cheaper relative to other work, but no cost, time or capacity is measured, and the same shift fits a change in what developers prefer to do. |
 | REV-1 | Context | Eligible maintainers spend a smaller share of their events on reviewing pull requests and requesting review (Figure 5) and interact with fewer distinct collaborators (Table A8). REV-1 concerns review demand from AI-assisted work against review capacity; the source measures neither demand, waits nor review quality, and here the tool goes to maintainers, who also review other people's pull requests. |
@@ -442,8 +451,8 @@ this PR.
 | HUM-2 | Context | The authors motivate the study by overburdened maintainers. Hours, workload and exhaustion are not measured. |
 | ALT-1 | Context | The quality proxies (pull request acceptance, fewer critical CVEs) are compatible with adequate capability when the tool is available. Their scope is undefined and they are not measures of delivered useful change. |
 | ALT-2 | Context | The effects peak in the third quarter and shrink after the fourth (Figure 4), which the authors relate to the re-check of eligibility after one year; ineligible developers could also trial or buy the tool, or receive it from an employer from February 2023. That is a change in the contrast between groups, not an observed adaptation. |
-| ALT-5 | Context | The design compares developers on either side of a ranking threshold; effects differ by four proxies the paper calls ability; and the size of the effects relative to the first stage leaves open whether something other than access differs at the threshold. |
-| MKT-1 | Context | The paper, two of whose authors work for the tool's vendor, extends its results to firms, organisational hierarchies and a $468 million figure, beyond what it measured. No decision based on these claims is observed. |
+| ALT-5 | Supports (for part of the headline magnitude; weak) | The card predicts that an apparent effect shrinks under a more credible comparison. In the paper's own tables the coding estimate is 0.032 in the difference-in-discontinuities design (59% of the main 0.054) and 0.023 at the narrower optimal bandwidth (43%); project management is −0.033 (33%) and −0.051 (51%). Effects differ by four proxies the paper calls ability, and the size of the effects relative to the first stage leaves open whether something other than access differs at the threshold. The sign holds and every interval excludes zero in each check, so the source does not show that the whole difference is due to such causes. The same treatment is given to P-2024-06. |
+| MKT-1 | Context | The paper, two of whose authors are listed with the tool's vendor (Microsoft Corporation and GitHub Inc.), extends its results to firms, organisational hierarchies and a $468 million figure, beyond what it measured. No decision based on these claims is observed. |
 
 Cards not borne on: INT-2, COD-2, REV-2, HUM-3, H0-B and ALT-4, because the
 source tests no remedy, measures no volume per receiver, no attenuation of
@@ -505,8 +514,8 @@ realised value.
   not match its standard error (Table A7). Estimates vary by more than a
   factor of two across bandwidths and polynomials, and the figures disagree
   with the tables. This judgement is the repository's.
-- Conflict of interest: Major concern. Sida Peng is employed by Microsoft and
-  Kevin Xu by GitHub; the paper says Copilot "was built collaboratively between
+- Conflict of interest: Major concern. The title page lists Sida Peng with
+  Microsoft Corporation and Kevin Xu with GitHub Inc.; the paper says Copilot "was built collaboratively between
   OpenAI and Microsoft/GitHub". The
   acknowledgement reads: "The authors are grateful for financial and
   administrative support from GitHub". Copilot usage and eligibility data are

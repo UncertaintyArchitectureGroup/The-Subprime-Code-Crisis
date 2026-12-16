@@ -323,7 +323,7 @@ A source appearing here is not automatically peer reviewed, independently valida
 ### P-2024-07 — Activity shares of open-source maintainers at the free-Copilot eligibility threshold
 
 - Hoffmann, Boysel, Nagle, Peng and Xu. [*Generative AI and the Nature of Work*](https://doi.org/10.2139/ssrn.5007084). Harvard Business School Working Paper 25-021, version of 18 April 2025; SSRN 5007084. File supplied by the maintainer on 2026-12-16 (sha256 prefix `d303f0132f13bb24`). Other versions were not read.
-- [Evidence brief](evidence/primary/2024-hoffmann-generative-ai-nature-of-work.md) records that maintainers eligible for free access had a higher share of coding events and a lower share of project-management events on public GitHub; that the estimates are for eligibility and not use, and vary more than twofold across the paper's own checks; that two authors work for Microsoft and GitHub and the data are GitHub's; and that time, effort, private work, value and selection quality are not measured.
+- [Evidence brief](evidence/primary/2024-hoffmann-generative-ai-nature-of-work.md) records that maintainers eligible for free access had a higher share of coding events and a lower share of project-management events on public GitHub; that the estimates are for eligibility and not use, and vary more than twofold across the paper's own checks; that two authors are listed with Microsoft Corporation and GitHub Inc. and the data are GitHub's; and that time, effort, private work, value and selection quality are not measured.
 
 ## Primary documentary sources
 
