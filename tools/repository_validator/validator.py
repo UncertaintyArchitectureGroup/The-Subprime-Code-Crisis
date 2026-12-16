@@ -7,6 +7,8 @@ import re
 
 from .contract import RepositoryContract, load_contract
 from .evidence_matrix import HYPOTHESIS_REGISTER, validate_evidence_matrices
+from .hypothesis_cards import register_issues
+from .system_model import validate_system_model
 from .markdown import (
     extract_headings,
     heading_lines,
@@ -54,6 +56,8 @@ class RepositoryValidator:
         issues.extend(self._validate_status_model())
         issues.extend(self._validate_source_registry())
         issues.extend(self._validate_evidence_matrices())
+        issues.extend(self._validate_system_model())
+        issues.extend(Issue(path, code, message) for path, code, message in register_issues(self.root))
         unique = {
             (issue.path, issue.code, issue.message, issue.line): issue
             for issue in issues
@@ -239,6 +243,15 @@ class RepositoryValidator:
             else:
                 seen[record.source_id] = record.line
         return issues
+
+    def _validate_system_model(self) -> list[Issue]:
+        path = self._path(HYPOTHESIS_REGISTER)
+        if not path.is_file():
+            return []
+        return [
+            Issue(HYPOTHESIS_REGISTER, issue.code, issue.message, issue.line)
+            for issue in validate_system_model(path.read_text(encoding="utf-8"))
+        ]
 
     def _validate_evidence_matrices(self) -> list[Issue]:
         path = self._path(HYPOTHESIS_REGISTER)

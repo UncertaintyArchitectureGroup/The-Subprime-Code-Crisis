@@ -1,0 +1,22 @@
+record_version = 1
+title = "Issue #181 phase 3: blind double rating (E6) and quotes and numbers checked by code (E7)"
+primary_flow = "Approved governance change procedure (#181 phase 3: E6 and E7); no source state changes"
+human_decision = "On 2026-12-14 the maintainer approved the #181 plan, phases 1 to 3 (\"1. Так 2. Так 3. Так 4. Так. Роби.\"), recorded in #181. Phase 3 continued after the C1 pilot merged (#190) with no objection from the maintainer. On 2026-12-15, after three rounds of independent review returned Corrections required and all findings were corrected, the maintainer chose to accept the PR as corrected without a fourth review (decision card answer \"Accept as corrected\")."
+# Independent review 1 (clean session, claude-sonnet-5-5): Corrections required (2 material, 4 minor); corrections applied.
+# Review 2 (clean session, claude-sonnet-5-5): Corrections required (1 material: the reading exception belongs in AGENTS.md); correction applied, not reviewed again.
+# Codex review on PR #197: three findings, fixed in 22f38b5. Review 3 (clean session, claude-sonnet-5-5): Corrections required (1 material: default section selection); corrected, not reviewed again.
+# Record: governance/reviews/issue-181-2026-12-15-phase3-review.md
+independent_review = "Corrections required"
+
+[changelog]
+decision = "Updated"
+reason = "Records the E6 and E7 rules, the strength-rater role and the two new tools."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "report", "source-registry", "reader-navigation"]
+
+[synchronization.non_applicable]
+report = "No report text, matrix, strength or verdict changes; E6 applies to rows changed after this merge."
+source-registry = "No source is registered or changes state; claim_check reads briefs and changes none."
+reader-navigation = "No navigation file changes beyond the harness overview in .claude/README.md."
+contributor-guidance = "CONTRIBUTING.md mechanics are unchanged; the new checks are stated in the playbooks and AGENTS.md."

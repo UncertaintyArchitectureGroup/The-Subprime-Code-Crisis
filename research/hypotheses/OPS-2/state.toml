@@ -1,0 +1,10 @@
+id = "OPS-2"
+kind = "node"
+title = "Operation"
+cluster = "C3"
+owning_issue = 97
+# Workflow fields: set by the hypothesis-steward when it next works on this hypothesis.
+# review_rounds is added once a review round is recorded.
+stage = "not-recorded"
+next_action = ""
+blocked_on = ""

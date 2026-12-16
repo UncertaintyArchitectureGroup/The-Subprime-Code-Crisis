@@ -17,17 +17,17 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "8318c6dea725050cfa430da293c88121bd3d78f8221e20e4c0af76ee6b75a777",
+    "digest": "1e1c3779ca4d13c8ca34e4ac3d271ceb7de79dec5db7ecd3fec1ea84bd3a0e0f",
     "inputs": [
       {
         "path": ".claude/README.md",
         "identity_mode": "content",
-        "sha256": "326fe9bb4eb6d4e26f8d0405d619e2ccda9ef93110780f4742def98a6091c4ca"
+        "sha256": "f8bc95de2d422c714485792863123391e4fea5bdddd499c7447ede4feb40de27"
       },
       {
         "path": ".claude/agents/decision-digest.md",
         "identity_mode": "content",
-        "sha256": "4c782146a12ab15d540a93c13c3ac8ae1ab4b58606dae578a57dd28ea08eb14f"
+        "sha256": "0a4d56b008e335d3b415bbf91974256e8af35f78c6f058ee21019d6b385ca636"
       },
       {
         "path": ".claude/agents/evidence-scout.md",
@@ -42,7 +42,7 @@
       {
         "path": ".claude/agents/hypothesis-steward.md",
         "identity_mode": "content",
-        "sha256": "bdb2d65dd98ccbb29807624ee7322b5d5cfa810fc7ffb507b8951f3da5b051d7"
+        "sha256": "79e724cc32efb128b5a5cddf8d093ac439f3da7d857615776994537da1cd7d92"
       },
       {
         "path": ".claude/agents/independent-reviewer.md",
@@ -58,6 +58,11 @@
         "path": ".claude/agents/source-reviewer.md",
         "identity_mode": "content",
         "sha256": "0bc60ae2c71416cee61f3f68522979e59b9b0a6839ded65aec7743159949d61f"
+      },
+      {
+        "path": ".claude/agents/strength-rater.md",
+        "identity_mode": "content",
+        "sha256": "3426b2343464bbadd3ccd565b5ff417b27a2e6669111d4da3dcb2117e4115d7d"
       },
       {
         "path": ".claude/skills/SOURCES.md",
@@ -82,12 +87,12 @@
       {
         "path": ".claude/skills/flow-a-intake/SKILL.md",
         "identity_mode": "content",
-        "sha256": "883b51d48a89cdf7593f91f29867fdcf59afdbdadc70ddc0c05a007049d849e9"
+        "sha256": "9cd2a2f1c66f6ebe52099f9aa351da1d850531f84a94cccd500129e6d4edae51"
       },
       {
         "path": ".claude/skills/independent-review/SKILL.md",
         "identity_mode": "content",
-        "sha256": "0906d89330711e7f3f7b17c3bcaa8d76fb38843bfc0deaf346ceda5d71c1493a"
+        "sha256": "6dc0fd24542741bca284626c40381dc0842ffb0a3124ef044dbfc3bb1ab2a5b6"
       },
       {
         "path": ".claude/skills/pre-mortem/SKILL.md",
@@ -112,7 +117,7 @@
       {
         "path": ".claude/skills/validator-pitfalls/SKILL.md",
         "identity_mode": "content",
-        "sha256": "d237989a987c79c93306e5d0735e93e594ff32bff5c286a91b0fe26bff12cf45"
+        "sha256": "cd3c9b66b40787453c6d71d20965d3322503517295b66b966c330ab9e1ac8a62"
       },
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -147,7 +152,7 @@
       {
         "path": "AGENTS.md",
         "identity_mode": "content",
-        "sha256": "bcc1d2de2334ce7e45dfc8951693e35a7fe18c1c6f58a50fe1594a2a11191bd8"
+        "sha256": "fb563f08e0842247a29b3f41581ca2f2bf23127e7dd1f393859d5b09ea4f9385"
       },
       {
         "path": "ARTIFACT_MODEL.md",
@@ -157,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "a6d0935967c2124c81e4f5a19277bf6bfe5cd847dc748eb0f7e0af05c6461e7b"
+        "sha256": "916552a5333ebb2fd61b947b5b0c319efcf7114f08d61f258863291fbb54165d"
       },
       {
         "path": "CITATION.cff",
@@ -167,7 +172,7 @@
       {
         "path": "CLAUDE.md",
         "identity_mode": "content",
-        "sha256": "c925280d6a614c8e0e6911b1be2173e494d7c46fc32e2d86dafb7ea5016c856e"
+        "sha256": "ed72e01255b61925e8831e2bc336861e155587dae4810b90c364cd53ea5b3589"
       },
       {
         "path": "CONTRIBUTING.md",
@@ -692,17 +697,17 @@
       {
         "path": "governance/evidence-review.md",
         "identity_mode": "content",
-        "sha256": "c336147e08771a2a9f9137f7d4b3199f5ded7680b457e19eef97fe4662c245f0"
+        "sha256": "292f1f6d799d13933a3f5f94397815cc8ca76c6a549e93fcd96bfd77b9213984"
       },
       {
         "path": "governance/hypothesis-evaluation.md",
         "identity_mode": "content",
-        "sha256": "7f7486a0799827119e8132f6d2489c4b34f11c5449ea2a4afc46519eb698a44b"
+        "sha256": "a5fee18d2632821c2d587c3677bf95f901d078c759bb9b787de9988f019792f7"
       },
       {
         "path": "governance/independent-review.md",
         "identity_mode": "content",
-        "sha256": "d71506c3f6c33a38b611f63a90034fb4153bdeedf6e5a1373be49306b3753880"
+        "sha256": "e78ed9859b56a36408fe6705d290ce0ff919d6f31799774c9edd039b45c0c220"
       },
       {
         "path": "governance/integration-audit.md",
@@ -722,7 +727,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "a719bf3d02002b56c8ca4d07406bcebc3dcac65805d584e79c6076fcb2256cbe"
+        "sha256": "248f0cd72cd5d227b5dfe96edbdc75172f3622ceb2e13af7e26d96f03bddd447"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -1460,6 +1465,21 @@
         "sha256": "fa9410bda989bfebcee0f2d8cb9f649e5cbdeab2b87183e368e3a70e7c74e2af"
       },
       {
+        "path": "governance/reviews/issue-181-2026-12-15-hypothesis-cards-review.md",
+        "identity_mode": "content",
+        "sha256": "2cfdf7bcfe7571fa07ee7baefe0049dc5e8b7ba4105d776613d197574a6cfb8b"
+      },
+      {
+        "path": "governance/reviews/issue-181-2026-12-15-phase3-review.md",
+        "identity_mode": "content",
+        "sha256": "5a55d7cec675655f8b2b6991c6d4a6d7a9754312669659c2193cee977f407208"
+      },
+      {
+        "path": "governance/reviews/issue-181-2026-12-16-strength-rating.md",
+        "identity_mode": "content",
+        "sha256": "b8a72220799b7a8c74a8a26d8793d02cd6dc0e5df2284591364fbef83e498c7c"
+      },
+      {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
         "identity_mode": "content",
         "sha256": "9887da42ea614c861d594eb26a8aec57a9bd0458fd8a4ff2365e61c3fa422a33"
@@ -2100,6 +2120,26 @@
         "sha256": "ac3c9fbd497a6d40256e3a66b1f4f10ffb6783342952f6a0981a7cbf90704ba1"
       },
       {
+        "path": "governance/work-records/2026-12-15-issue-181-hypothesis-cards.toml",
+        "identity_mode": "content",
+        "sha256": "384be23af1d20bc0db1b437dfc35733fd6ecf73afa2f435346d0ffbea8a36015"
+      },
+      {
+        "path": "governance/work-records/2026-12-15-issue-181-phase3-rating-and-claim-check.toml",
+        "identity_mode": "content",
+        "sha256": "af231580f41d4b2c182488d3815c273b6c6ba48857f21679a557d058ec83fe5f"
+      },
+      {
+        "path": "governance/work-records/2026-12-16-issue-181-e3-chen-rev2.toml",
+        "identity_mode": "content",
+        "sha256": "91c2f84a082200d22d26cbfa09a4dab126e2993db8ca4120d19dbd203b313f2f"
+      },
+      {
+        "path": "governance/work-records/2026-12-16-issue-181-system-model-check.toml",
+        "identity_mode": "content",
+        "sha256": "60432056a6bdb685846aaef5510b25ce05eb8342ba0f6bb96c2d6b1e0b183b4a"
+      },
+      {
         "path": "governance/work-records/README.md",
         "identity_mode": "content",
         "sha256": "23b6a23e11c7ef8791537c19f6d4b1161bf68208a0fdce39ace0e4168d1e3540"
@@ -2152,7 +2192,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "37d58024e99456e2c05e5150f72aebc551e510b2cfd6ca0153a3a4ac7837bdb6"
+        "sha256": "f9d135b0d0611cadf9f45f4dff2f5f7bc4e92048dd63339e3b8e2453431ce612"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -2170,14 +2210,504 @@
         "sha256": "3f39181bd9c301d0c09667eb63d562c134cea13bace44bfa318f60d5e83b26e7"
       },
       {
+        "path": "research/hypotheses/ALT-1/card.md",
+        "identity_mode": "content",
+        "sha256": "8347d2ccc8c1a91472a372e4c5520349bd4c8d9d892cd82f89ad795378ab55ec"
+      },
+      {
+        "path": "research/hypotheses/ALT-1/state.toml",
+        "identity_mode": "content",
+        "sha256": "c241892ffdb1e05ce29bb9b1e7a440916c538e61c966e2ed446433f550a0faac"
+      },
+      {
+        "path": "research/hypotheses/ALT-2/card.md",
+        "identity_mode": "content",
+        "sha256": "11a5c092d13d49f1769b5579d9f92a5732fb466c03344492773c9b5aee645ec6"
+      },
+      {
+        "path": "research/hypotheses/ALT-2/state.toml",
+        "identity_mode": "content",
+        "sha256": "e8f5c6012052de304db32c357e278f60fa6877fc8921bf66a4c7d1c51d9a978d"
+      },
+      {
+        "path": "research/hypotheses/ALT-3/card.md",
+        "identity_mode": "content",
+        "sha256": "dd27346847562a0ab311731a06c9b3d1970cb7b88affbf7b2ea2a05ac25e2a9c"
+      },
+      {
+        "path": "research/hypotheses/ALT-3/state.toml",
+        "identity_mode": "content",
+        "sha256": "d1ee3aae2a89f8e6cba007f8b6a11fd3a1e941a20d133c48056703a434b09467"
+      },
+      {
+        "path": "research/hypotheses/ALT-4/card.md",
+        "identity_mode": "content",
+        "sha256": "6321531bed04c9325c483852c659d3c33fd3650dfdb097c266907c229b2644bf"
+      },
+      {
+        "path": "research/hypotheses/ALT-4/state.toml",
+        "identity_mode": "content",
+        "sha256": "e1918caa91356b306d21fcc036de7822c115d830bb929b16aca623642290462e"
+      },
+      {
+        "path": "research/hypotheses/ALT-5/card.md",
+        "identity_mode": "content",
+        "sha256": "eb953747f52f02bc9b9f1bbaaf68172f58f5945ba22aea3c7abb5e51fd61ef21"
+      },
+      {
+        "path": "research/hypotheses/ALT-5/state.toml",
+        "identity_mode": "content",
+        "sha256": "9e92b2e0985984ee9bcf09188010aae65d6ea05c07ffc7a832dd8199da34c507"
+      },
+      {
+        "path": "research/hypotheses/ALT-6/card.md",
+        "identity_mode": "content",
+        "sha256": "9172d514c81757414400f1004b5fdbdf83b9f468863466a8acd80a314efd7302"
+      },
+      {
+        "path": "research/hypotheses/ALT-6/state.toml",
+        "identity_mode": "content",
+        "sha256": "8c3179800cd14e975a10af5a85cf2a71b377145b0f6d0cb217d23eba68539059"
+      },
+      {
+        "path": "research/hypotheses/BAL-1/card.md",
+        "identity_mode": "content",
+        "sha256": "195515c58d34c2e345d9d17318f0df56bbbbe5bb56f59f63923a4368836e5f94"
+      },
+      {
+        "path": "research/hypotheses/BAL-1/state.toml",
+        "identity_mode": "content",
+        "sha256": "ff09d42c82492ae645bd6f04194f8a3cda68cae83ecd5bbb5a138bf7eb385c3d"
+      },
+      {
+        "path": "research/hypotheses/COD-1/matrix-activity-versus-delivery-output.md",
+        "identity_mode": "content",
+        "sha256": "973dc05bad142fb4bf64fed3468a8abca5d6d33ff5d1b09d856c017367e78c0a"
+      },
+      {
+        "path": "research/hypotheses/COD-1/matrix-correct-accepted-useful-change.md",
+        "identity_mode": "content",
+        "sha256": "4d695484381e85e104a046565ccf1f077de56155fcf8e8ea2e73436cf230b666"
+      },
+      {
+        "path": "research/hypotheses/COD-1/state.toml",
+        "identity_mode": "content",
+        "sha256": "1c23f23fe4f172c3cec311278bbf5b991ab6cf12f13d3b3bfb1415e6f8d34b8f"
+      },
+      {
+        "path": "research/hypotheses/COD-1/statement.md",
+        "identity_mode": "content",
+        "sha256": "9e17f92395484872ad03178a8b1bb3959c28c1fc672d781c985ceee2ac48394b"
+      },
+      {
+        "path": "research/hypotheses/COD-2/matrix-main.md",
+        "identity_mode": "content",
+        "sha256": "e2e516b3fa09405d259a83b71f8bfea009d5a97e02c61b2d17f11d98836a46ad"
+      },
+      {
+        "path": "research/hypotheses/COD-2/state.toml",
+        "identity_mode": "content",
+        "sha256": "ce5f1eb028d3b02839e38331afc15bfb1ca5365a7168957bacf0a9804d3461af"
+      },
+      {
+        "path": "research/hypotheses/COD-2/statement.md",
+        "identity_mode": "content",
+        "sha256": "4a0dc95b01e8d0543dd0e7d77efb7bb5570ba37af40e5ac13909def19e62b7f3"
+      },
+      {
+        "path": "research/hypotheses/DEBT-1/card.md",
+        "identity_mode": "content",
+        "sha256": "b0294efbaeccc10d10bd800cbf6aa5fe28335ce5e6759bd0db669cb4ac32e369"
+      },
+      {
+        "path": "research/hypotheses/DEBT-1/state.toml",
+        "identity_mode": "content",
+        "sha256": "88af61dbe3445bb463b8df0803a70d1f3ec52fa69f63084c5bbf6f1073275dfb"
+      },
+      {
+        "path": "research/hypotheses/DEP-1/state.toml",
+        "identity_mode": "content",
+        "sha256": "67561de7f4df474da4c51c2731652cdbab34b8fcf2e6306c4f9b0912da1f4e1b"
+      },
+      {
+        "path": "research/hypotheses/DEP-1/statement.md",
+        "identity_mode": "content",
+        "sha256": "c77199bd51733ef2b2573a0832c2106f88552ec306247332e31d3954d15bff47"
+      },
+      {
+        "path": "research/hypotheses/DEP-2/state.toml",
+        "identity_mode": "content",
+        "sha256": "13909f4ef178e29c4293068daa4c708733058fac81088cc24efba9e097a82bdf"
+      },
+      {
+        "path": "research/hypotheses/DEP-2/statement.md",
+        "identity_mode": "content",
+        "sha256": "ba6ba0364e3ba90153e33ef3de3cbf11051204ff609d9648244e9aefb2526b56"
+      },
+      {
+        "path": "research/hypotheses/DES-1/state.toml",
+        "identity_mode": "content",
+        "sha256": "da9bba6fc86d1e1eb6dcc78cda7b75182749094074ba1873b6c95adc705a995c"
+      },
+      {
+        "path": "research/hypotheses/DES-1/statement.md",
+        "identity_mode": "content",
+        "sha256": "d275350b4f6492d68c0cffa6afff36e7e15c3cbad2f27ae30cb8f8b998ca1337"
+      },
+      {
+        "path": "research/hypotheses/DES-2/state.toml",
+        "identity_mode": "content",
+        "sha256": "3acdc305b2ff4de3ba57705c8db16d5875ac4f9992c3734a9fa2c61bfedde67c"
+      },
+      {
+        "path": "research/hypotheses/DES-2/statement.md",
+        "identity_mode": "content",
+        "sha256": "8901edaec8ef7793db7545af54c011c0242f52cb9aae23014ee8ea855e5e5d20"
+      },
+      {
+        "path": "research/hypotheses/ECO-1/state.toml",
+        "identity_mode": "content",
+        "sha256": "6aa2549d1ec420fefb28ace2d67e56939fae619d03497bb0529d685957b3a948"
+      },
+      {
+        "path": "research/hypotheses/ECO-1/statement.md",
+        "identity_mode": "content",
+        "sha256": "7a2419d86286828e48e1acb8235159cd78d0561d9d4ace4532a835e5d995521f"
+      },
+      {
+        "path": "research/hypotheses/ECO-2/state.toml",
+        "identity_mode": "content",
+        "sha256": "c056e6f3e0b2c94a10313e0d9ff3d0df3039f4a1ea1ea920582085dcdd0e6ee8"
+      },
+      {
+        "path": "research/hypotheses/ECO-2/statement.md",
+        "identity_mode": "content",
+        "sha256": "8c2d025f178be533907c6e165ae8c3a18f6fc6b4f5ed346ffa4ea14fc325a13a"
+      },
+      {
+        "path": "research/hypotheses/H0-A/card.md",
+        "identity_mode": "content",
+        "sha256": "394a144d56231f3015dccea990f399531f6ccf5f6d64a24ca856e16a6b56380a"
+      },
+      {
+        "path": "research/hypotheses/H0-A/state.toml",
+        "identity_mode": "content",
+        "sha256": "310ef0098b5c2b7f95974976b766de26ecd4d3ca23650f455d207e26ec91a4d5"
+      },
+      {
+        "path": "research/hypotheses/H0-B/card.md",
+        "identity_mode": "content",
+        "sha256": "decf6cdbbc139e582eb51ba1e393ddc28bc1c2f2fb2184a79b024af49cda11f1"
+      },
+      {
+        "path": "research/hypotheses/H0-B/state.toml",
+        "identity_mode": "content",
+        "sha256": "e1c27ab2e16be64f3f02f9a137a46cb5d326add91a6142f87d4b322956f8b27a"
+      },
+      {
+        "path": "research/hypotheses/H0-C/card.md",
+        "identity_mode": "content",
+        "sha256": "a08b5d54234d2c45d8c133290c49258918251a7bb5a766dc3479b1267ed0a69d"
+      },
+      {
+        "path": "research/hypotheses/H0-C/state.toml",
+        "identity_mode": "content",
+        "sha256": "fc81eb0a8245bc1ed1791c3a0fa034f551fbb8ff875de99bc7d7ef6aa1cc3d1c"
+      },
+      {
+        "path": "research/hypotheses/H0-D/card.md",
+        "identity_mode": "content",
+        "sha256": "a0208f976207a5e6230a0efa12376e93a79f7eb84930802da95efd5dff94a8fa"
+      },
+      {
+        "path": "research/hypotheses/H0-D/state.toml",
+        "identity_mode": "content",
+        "sha256": "36c5bd219033f94545a7b84a15558c4f6963cce408dd3decc2f58189de5c8909"
+      },
+      {
+        "path": "research/hypotheses/H0-R/card.md",
+        "identity_mode": "content",
+        "sha256": "64ec34df89276f01f11f82024f03351665c33c7dea4493f4400070a3864537a3"
+      },
+      {
+        "path": "research/hypotheses/H0-R/state.toml",
+        "identity_mode": "content",
+        "sha256": "39d6b5d6259dc6c62fd86765858d259f26fa72f1e679a529f9411284205e9312"
+      },
+      {
+        "path": "research/hypotheses/HUM-1/card.md",
+        "identity_mode": "content",
+        "sha256": "ed7a565887c99d9476034e4cb7d304e9be024b03af2a47f73b3b30a2565c1a9a"
+      },
+      {
+        "path": "research/hypotheses/HUM-1/state.toml",
+        "identity_mode": "content",
+        "sha256": "694cb01747b407ce6a961a62c057a25b9282a1a80ee8a4970052160aee6dcbb1"
+      },
+      {
+        "path": "research/hypotheses/HUM-2/card.md",
+        "identity_mode": "content",
+        "sha256": "f5d9f46466c5899f6c2faf60e1db95be2f6b9ee3c12b5d87419628064bc6d033"
+      },
+      {
+        "path": "research/hypotheses/HUM-2/state.toml",
+        "identity_mode": "content",
+        "sha256": "f0dc5639bcdca061700ea580f686224d8994e9095dc2fb13932e4b205abe8768"
+      },
+      {
+        "path": "research/hypotheses/INT-1/state.toml",
+        "identity_mode": "content",
+        "sha256": "6ce0dc0175f6c8f2ae1a101f31e13c192253f23f8cb26fa4f0ba45f86a20295c"
+      },
+      {
+        "path": "research/hypotheses/INT-1/statement.md",
+        "identity_mode": "content",
+        "sha256": "9eef3809106227423eec8cd831d654edf331ac74c7284bbd95489da7696bd74d"
+      },
+      {
+        "path": "research/hypotheses/INT-2/state.toml",
+        "identity_mode": "content",
+        "sha256": "4907a16e8fcb5e0e8ffd0c103662915528f7991226f969a7b5c24d47755f9be3"
+      },
+      {
+        "path": "research/hypotheses/INT-2/statement.md",
+        "identity_mode": "content",
+        "sha256": "de47e3ea9695d40db8c70658ca6280524b38943361927250ce5eda78f1f5be14"
+      },
+      {
+        "path": "research/hypotheses/INTG-1/state.toml",
+        "identity_mode": "content",
+        "sha256": "605104272402162c0dd07e00f768a3948e05befeafe8d439daea140b8f7c59cc"
+      },
+      {
+        "path": "research/hypotheses/INTG-1/statement.md",
+        "identity_mode": "content",
+        "sha256": "16213000080ee5af706d9e2dab5f65f02571075f8f5bb9aef0b4164410022b0b"
+      },
+      {
+        "path": "research/hypotheses/INTG-2/state.toml",
+        "identity_mode": "content",
+        "sha256": "6c47102fd19d2fccbe8e697d5f129fab764dc14380a8c86556cd83a36b82d45b"
+      },
+      {
+        "path": "research/hypotheses/INTG-2/statement.md",
+        "identity_mode": "content",
+        "sha256": "ec5971e1f44d26b9b3376a075422de64838c2141b08ea0331536cada04dc5240"
+      },
+      {
+        "path": "research/hypotheses/MKT-1/card.md",
+        "identity_mode": "content",
+        "sha256": "ca5dfaf00be54fb52f712329bdd78314c55968fcbb67d3cfa601df32a25d7cc5"
+      },
+      {
+        "path": "research/hypotheses/MKT-1/state.toml",
+        "identity_mode": "content",
+        "sha256": "f5bcb77925bc3c3f67d59e389b605df8cd18e67a762eb17f403b1b43acdc4971"
+      },
+      {
+        "path": "research/hypotheses/OPS-1/state.toml",
+        "identity_mode": "content",
+        "sha256": "eee1832f0e965091e066fdfc77cc0b60693901bdcba4bb5e5cb53982032aca77"
+      },
+      {
+        "path": "research/hypotheses/OPS-1/statement.md",
+        "identity_mode": "content",
+        "sha256": "7913d659762925616552db327afa8ffbd05b85d74ed15c3ee74049f36a8a047d"
+      },
+      {
+        "path": "research/hypotheses/OPS-2/state.toml",
+        "identity_mode": "content",
+        "sha256": "1f2d43bd694392ef96e12682ae3e0ef90f8bc5dcd9d420a77951699799e429c0"
+      },
+      {
+        "path": "research/hypotheses/OPS-2/statement.md",
+        "identity_mode": "content",
+        "sha256": "4da95620c62a1387d9caad3eb584bb9fcf60aee3c3d91ec34b1c6cd84c4f3886"
+      },
+      {
+        "path": "research/hypotheses/README.md",
+        "identity_mode": "content",
+        "sha256": "532ae3a5dc16c9401a15ed935137f1b7ae69583241901889084ebaeeb7ffa52c"
+      },
+      {
+        "path": "research/hypotheses/REQ-1/state.toml",
+        "identity_mode": "content",
+        "sha256": "6be2ab706e301f13d14f1f8bd2408eebdfdf759e2819101c01643517a031db89"
+      },
+      {
+        "path": "research/hypotheses/REQ-1/statement.md",
+        "identity_mode": "content",
+        "sha256": "9d4e907e8338f58c7585eb96f13bd3e82c25d0a32dea95991c6436e02746211c"
+      },
+      {
+        "path": "research/hypotheses/REQ-2/state.toml",
+        "identity_mode": "content",
+        "sha256": "0b6c98e58a0d2d5748766d444fa506c0055c66c0908c2b153a6c361bce669c9d"
+      },
+      {
+        "path": "research/hypotheses/REQ-2/statement.md",
+        "identity_mode": "content",
+        "sha256": "bd3c3988e21c327a475146aca2aa903cfe8a7e80012e1435d57e25be0c3e6cae"
+      },
+      {
+        "path": "research/hypotheses/REV-1/matrix-demand-capacity-mechanism.md",
+        "identity_mode": "content",
+        "sha256": "0e996a75c255223267997ab4a53f14a9623d56b93e2d0e46d68453ef93591ccf"
+      },
+      {
+        "path": "research/hypotheses/REV-1/matrix-review-process-component.md",
+        "identity_mode": "content",
+        "sha256": "da567f4c7c9ce83fda0276d1bfd7b0ec461a510f0378dd63cefe7e357b9dd1d7"
+      },
+      {
+        "path": "research/hypotheses/REV-1/state.toml",
+        "identity_mode": "content",
+        "sha256": "1c34d72a8cbfacce10aaa75d231cef671aa7c79650bcee56d9892f066ceebe68"
+      },
+      {
+        "path": "research/hypotheses/REV-1/statement.md",
+        "identity_mode": "content",
+        "sha256": "70c277ec7ee468a03f5218d186574d5b10ddf364284aa3b96aeab9095c7382fa"
+      },
+      {
+        "path": "research/hypotheses/REV-2/matrix-specified-combination.md",
+        "identity_mode": "content",
+        "sha256": "215c4959446920db14a7b466c636313f4a39e0d132dd17df0286acdb1d055007"
+      },
+      {
+        "path": "research/hypotheses/REV-2/matrix-tested-ai-review-aids.md",
+        "identity_mode": "content",
+        "sha256": "744f46e96e6bd0f477fc0beb4563e01525fcd9f0f280741723e60413099f98c9"
+      },
+      {
+        "path": "research/hypotheses/REV-2/state.toml",
+        "identity_mode": "content",
+        "sha256": "d8a8d4963cce1a70897a44c8654f4c05a96166b2636eb236be2bf9537189741a"
+      },
+      {
+        "path": "research/hypotheses/REV-2/statement.md",
+        "identity_mode": "content",
+        "sha256": "c10847a480be469cf69120c8d4087787d6dc534902f86cee7b7eccb536693a4f"
+      },
+      {
+        "path": "research/hypotheses/TST-1/matrix-main.md",
+        "identity_mode": "content",
+        "sha256": "2aaec6bba976adb71e20498b160e2f630c6e80b248dabcbccab4083bfdfe8209"
+      },
+      {
+        "path": "research/hypotheses/TST-1/state.toml",
+        "identity_mode": "content",
+        "sha256": "3d9dddc7619d4e74a70c4d794e04f0a67f261854cb2d3b099d935d54f0f869ed"
+      },
+      {
+        "path": "research/hypotheses/TST-1/statement.md",
+        "identity_mode": "content",
+        "sha256": "89b637b98a2c4eaafda1d123d8ea6c36650fdbbd290fa8415224f1c58b01d689"
+      },
+      {
+        "path": "research/hypotheses/TST-2/matrix-main.md",
+        "identity_mode": "content",
+        "sha256": "d21b7f5dcc951c5e8a61090bfbb9bbb8bbbb19b4089c8c106c72f49ff9af3e84"
+      },
+      {
+        "path": "research/hypotheses/TST-2/state.toml",
+        "identity_mode": "content",
+        "sha256": "c0fa9ae1620dab7ae56a0eaae3bf45e182ce240d5389a8f3af781ff892ee9de7"
+      },
+      {
+        "path": "research/hypotheses/TST-2/statement.md",
+        "identity_mode": "content",
+        "sha256": "c7e2cfac02ea99f2ecc1af8ba305706e64e6cf4591e96590e3d09c9e9cfd2cd6"
+      },
+      {
+        "path": "research/hypotheses/VAL-1/state.toml",
+        "identity_mode": "content",
+        "sha256": "d87ddd933a9beaf3c7a3dcc6bac467e09f6aed68e0cb05e85e90c295ee8d3708"
+      },
+      {
+        "path": "research/hypotheses/VAL-1/statement.md",
+        "identity_mode": "content",
+        "sha256": "8b29bb86f599515eb3ab36efdaeec120b82cbdf0aaf1352f8e1dade01775fbb0"
+      },
+      {
+        "path": "research/hypotheses/VAL-2/state.toml",
+        "identity_mode": "content",
+        "sha256": "f69b7871f9fc798582dd442b0dcf4a9409522bc5591fcfac1fc55635cb7b8d7e"
+      },
+      {
+        "path": "research/hypotheses/VAL-2/statement.md",
+        "identity_mode": "content",
+        "sha256": "26fae6d89f95f50022e1f7bc402b715eb34e169a5e279d256b95901d73e907de"
+      },
+      {
+        "path": "research/hypotheses/nodes/COD.md",
+        "identity_mode": "content",
+        "sha256": "2902fc86377af6a77aded2ab9e2a87742ba6926864d333251f30af7c38a81328"
+      },
+      {
+        "path": "research/hypotheses/nodes/DEP.md",
+        "identity_mode": "content",
+        "sha256": "5c7b16b8bc4e3b6514dd660140a592b5d9aa9d672674dbe72150fb972b24d98d"
+      },
+      {
+        "path": "research/hypotheses/nodes/DES.md",
+        "identity_mode": "content",
+        "sha256": "49259aa1a3d9f680b44aa4212d50be88144876488b58be86ac32f791b03e29af"
+      },
+      {
+        "path": "research/hypotheses/nodes/ECO.md",
+        "identity_mode": "content",
+        "sha256": "b9b0323de0710fb3b7bd2fbf0383651f5b0598c869f94151b99d8f7d3430e74f"
+      },
+      {
+        "path": "research/hypotheses/nodes/INT.md",
+        "identity_mode": "content",
+        "sha256": "edf62c42ffb3a74798f60cb465c8501469d8143959eba536b525d9e113a79e2e"
+      },
+      {
+        "path": "research/hypotheses/nodes/INTG.md",
+        "identity_mode": "content",
+        "sha256": "89f1208e35bfbb46837f0eb71c97188ac1189cbf16c4c44a68011c9266f33498"
+      },
+      {
+        "path": "research/hypotheses/nodes/OPS.md",
+        "identity_mode": "content",
+        "sha256": "891aa74fb96f8ef48b4068e69a93b0c6b81020118ffa1d35b237db701136018f"
+      },
+      {
+        "path": "research/hypotheses/nodes/REQ.md",
+        "identity_mode": "content",
+        "sha256": "ad894e746339a962363364c8695bf352d1b49d430e4f12295d9304ee978979a5"
+      },
+      {
+        "path": "research/hypotheses/nodes/REV.md",
+        "identity_mode": "content",
+        "sha256": "b44a9360b9d017e3bd58e37107ace1492b9ac9eb6f732457c968faceb6edcd19"
+      },
+      {
+        "path": "research/hypotheses/nodes/TST.md",
+        "identity_mode": "content",
+        "sha256": "3d8c3750f128f73e133b5bda8b5822c29fa2099020ef990afa3f58ba8fea9924"
+      },
+      {
+        "path": "research/hypotheses/nodes/VAL.md",
+        "identity_mode": "content",
+        "sha256": "58fcafc8b4b9e8f702c65f2944c344f3b3a1ffaabe9fe4d6a650a63f1f5c1889"
+      },
+      {
+        "path": "research/hypotheses/register.md",
+        "identity_mode": "content",
+        "sha256": "9f7bb950e051f2e675e5c69f472a58c16bb46c1a4607c98ccb55d2df44ac2065"
+      },
+      {
         "path": "research/models.yaml",
         "identity_mode": "content",
-        "sha256": "f42a11a238c69fda3068240b2c0a4930cef776a2c8b07a4454a240ede6b9705b"
+        "sha256": "5a1e76328562585cb239ed9e52f1903da03d436caba6eda70fe1619c06073d51"
       },
       {
         "path": "research/workflow.yaml",
         "identity_mode": "content",
-        "sha256": "0d7b5713125cbbe72660e5ae0b87b64afc091ae30096e3282902346519fa1061"
+        "sha256": "f08ca9db99ffe118053c7a9d690497c4a32a06fd70316ebf8e476d2150309a66"
       },
       {
         "path": "tests/.gitignore",
@@ -2222,12 +2752,22 @@
       {
         "path": "tests/test_agent_harness.py",
         "identity_mode": "content",
-        "sha256": "0ea5a4ba03fe6a94772088b8e13070710cfcf4793d6aa43e0194d5bedb386bd8"
+        "sha256": "a631cbb0ddc1d3df0365175599d17c92244658a7e829289e2a25be5667481bb7"
+      },
+      {
+        "path": "tests/test_claim_check.py",
+        "identity_mode": "content",
+        "sha256": "e715ef432764e3295be0b26bd721926d6728830570c33a5a2bb5137484e3cffd"
       },
       {
         "path": "tests/test_evidence_state_integrity.py",
         "identity_mode": "content",
         "sha256": "a4d2a28e073cef84a43c30035d7abe2e4bdd301e70ccd4119d6461838cb86670"
+      },
+      {
+        "path": "tests/test_hypothesis_cards.py",
+        "identity_mode": "content",
+        "sha256": "5e2e083ddd6efe1bc4fae910c58006560137c7df0abfd2eb7ba2c9dac1779b72"
       },
       {
         "path": "tests/test_merge_tree_check.py",
@@ -2240,6 +2780,11 @@
         "sha256": "3786506e40b1a09a09d1b2a3ae19241a623e62e4e16040209792b2e26d1ef370"
       },
       {
+        "path": "tests/test_rating_compare.py",
+        "identity_mode": "content",
+        "sha256": "2e26cd1812a7bb36e73c76ac2641da7475245fff6fa15ac23a80aa17c13e5104"
+      },
+      {
         "path": "tests/test_repository_gate.py",
         "identity_mode": "content",
         "sha256": "f4581fe381829c777a4d443387c25a3e0706505e9bb3758e2792d57b1c7e15f7"
@@ -2248,6 +2793,11 @@
         "path": "tests/test_repository_intelligence.py",
         "identity_mode": "content",
         "sha256": "25a83ea4ccb388248f495b920b7bb38feb1d864856e509a79ebd72b41c1208b5"
+      },
+      {
+        "path": "tests/test_system_model.py",
+        "identity_mode": "content",
+        "sha256": "b2d37896ae4e390e3eb5014bc65e3a44f14d458de821e99613c6fe9bef677b61"
       },
       {
         "path": "tests/test_tco_sensitivity.py",
@@ -2280,6 +2830,11 @@
         "sha256": "be5884a1e2e6a9dc2d5199d65efca8a37ca06a609f6b50869830412f15668571"
       },
       {
+        "path": "tools/claim_check.py",
+        "identity_mode": "content",
+        "sha256": "277f22a0275e36383c418dc5eb378c2f67084e3dd24231c8fa1094393c5dc837"
+      },
+      {
         "path": "tools/evidence_state_check.py",
         "identity_mode": "content",
         "sha256": "c63bc5f4040bc37efed634b072e79f1da67c1286f76a791b15a73d082cb3362b"
@@ -2290,9 +2845,19 @@
         "sha256": "2ebc0d37866908390e4ccf817d7acb4546734a06d5983e4b6bee5ccb0e7e59cd"
       },
       {
+        "path": "tools/hypothesis_register.py",
+        "identity_mode": "content",
+        "sha256": "7a1f7215dc2521ceee81d75fbe307ffbe8055c27802226384f484def8b87f4a0"
+      },
+      {
         "path": "tools/merge_tree_check.py",
         "identity_mode": "content",
         "sha256": "3b6bfd66c20707259216bbfeabef5a30ef2be00a03b4318517124a61b66be723"
+      },
+      {
+        "path": "tools/rating_compare.py",
+        "identity_mode": "content",
+        "sha256": "0baa1462bdbd1e1d31bff300992da1f3aa7a4b0b2cd825f713c7a653e51d0f1c"
       },
       {
         "path": "tools/repository_gate.py",
@@ -2335,6 +2900,11 @@
         "sha256": "ca00c01b4d2313044d02266b59eceac194b4f00f1d6077759c5ed31e6baf0b02"
       },
       {
+        "path": "tools/repository_validator/hypothesis_cards.py",
+        "identity_mode": "content",
+        "sha256": "17065bfc879dd007741c35e93c3c44dd4e1a672addb491644ff8778b26b7d0ff"
+      },
+      {
         "path": "tools/repository_validator/markdown.py",
         "identity_mode": "content",
         "sha256": "30d52b7ad71ad4f2d4c8984eb2f447fc0176bdb636c5cc08b6544164aa37197a"
@@ -2345,9 +2915,14 @@
         "sha256": "5261fc43638be7b32f053b74b700f3a3518d71c2b41a183d80bc043092f1def9"
       },
       {
+        "path": "tools/repository_validator/system_model.py",
+        "identity_mode": "content",
+        "sha256": "7e82a3b9a70a803aab312ca5db3e48c396ba41d1a2700eabd1bdf0e04b4102f7"
+      },
+      {
         "path": "tools/repository_validator/validator.py",
         "identity_mode": "content",
-        "sha256": "08ec384e3e1307eca2a1d67f91a5a44bc82a92631273a727f92ac60ac378a5fc"
+        "sha256": "594ff26642d9b842b1eaa3d0fe30e16015dcbbcff8fda3103ea67f4b74ae411f"
       },
       {
         "path": "tools/tco_sensitivity.py",
@@ -3825,6 +4400,13 @@
     {
       "path": ".claude/agents/source-reviewer.md",
       "title": "Source reviewer",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": ".claude/agents/strength-rater.md",
+      "title": "Strength rater",
       "instructions": [
         "AGENTS.md"
       ]
@@ -5790,6 +6372,27 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-181-2026-12-15-hypothesis-cards-review.md",
+      "title": "Issue #181 item 3: hypothesis cards, independent review record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-181-2026-12-15-phase3-review.md",
+      "title": "Issue #181 phase 3: independent review record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-181-2026-12-16-strength-rating.md",
+      "title": "Issue #181: E3 cap for Chen–Stratton and REV-2 re-grading (2026-12-16)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
       "title": "#4 — final source verification after accepted main",
       "instructions": [
@@ -6686,6 +7289,34 @@
       ]
     },
     {
+      "path": "governance/work-records/2026-12-15-issue-181-hypothesis-cards.toml",
+      "title": "governance/work-records/2026-12-15-issue-181-hypothesis-cards.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-15-issue-181-phase3-rating-and-claim-check.toml",
+      "title": "governance/work-records/2026-12-15-issue-181-phase3-rating-and-claim-check.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-16-issue-181-e3-chen-rev2.toml",
+      "title": "governance/work-records/2026-12-16-issue-181-e3-chen-rev2.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-16-issue-181-system-model-check.toml",
+      "title": "governance/work-records/2026-12-16-issue-181-system-model-check.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/work-records/README.md",
       "title": "Machine-readable work records",
       "instructions": [
@@ -6784,6 +7415,692 @@
       ]
     },
     {
+      "path": "research/hypotheses/ALT-1/card.md",
+      "title": "research/hypotheses/ALT-1/card.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/ALT-1/state.toml",
+      "title": "research/hypotheses/ALT-1/state.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/ALT-2/card.md",
+      "title": "research/hypotheses/ALT-2/card.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/ALT-2/state.toml",
+      "title": "research/hypotheses/ALT-2/state.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/ALT-3/card.md",
+      "title": "research/hypotheses/ALT-3/card.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/ALT-3/state.toml",
+      "title": "research/hypotheses/ALT-3/state.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/ALT-4/card.md",
+      "title": "research/hypotheses/ALT-4/card.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/ALT-4/state.toml",
+      "title": "research/hypotheses/ALT-4/state.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/ALT-5/card.md",
+      "title": "research/hypotheses/ALT-5/card.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/ALT-5/state.toml",
+      "title": "research/hypotheses/ALT-5/state.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/ALT-6/card.md",
+      "title": "research/hypotheses/ALT-6/card.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/ALT-6/state.toml",
+      "title": "research/hypotheses/ALT-6/state.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/BAL-1/card.md",
+      "title": "research/hypotheses/BAL-1/card.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/BAL-1/state.toml",
+      "title": "research/hypotheses/BAL-1/state.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/COD-1/matrix-activity-versus-delivery-output.md",
+      "title": "research/hypotheses/COD-1/matrix-activity-versus-delivery-output.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/COD-1/matrix-correct-accepted-useful-change.md",
+      "title": "research/hypotheses/COD-1/matrix-correct-accepted-useful-change.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/COD-1/state.toml",
+      "title": "research/hypotheses/COD-1/state.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/COD-1/statement.md",
+      "title": "research/hypotheses/COD-1/statement.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/COD-2/matrix-main.md",
+      "title": "research/hypotheses/COD-2/matrix-main.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/COD-2/state.toml",
+      "title": "research/hypotheses/COD-2/state.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/COD-2/statement.md",
+      "title": "research/hypotheses/COD-2/statement.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/DEBT-1/card.md",
+      "title": "research/hypotheses/DEBT-1/card.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/DEBT-1/state.toml",
+      "title": "research/hypotheses/DEBT-1/state.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/DEP-1/state.toml",
+      "title": "research/hypotheses/DEP-1/state.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/DEP-1/statement.md",
+      "title": "research/hypotheses/DEP-1/statement.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/DEP-2/state.toml",
+      "title": "research/hypotheses/DEP-2/state.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/DEP-2/statement.md",
+      "title": "research/hypotheses/DEP-2/statement.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/DES-1/state.toml",
+      "title": "research/hypotheses/DES-1/state.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/DES-1/statement.md",
+      "title": "research/hypotheses/DES-1/statement.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/DES-2/state.toml",
+      "title": "research/hypotheses/DES-2/state.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/DES-2/statement.md",
+      "title": "research/hypotheses/DES-2/statement.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/ECO-1/state.toml",
+      "title": "research/hypotheses/ECO-1/state.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/ECO-1/statement.md",
+      "title": "research/hypotheses/ECO-1/statement.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/ECO-2/state.toml",
+      "title": "research/hypotheses/ECO-2/state.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/ECO-2/statement.md",
+      "title": "research/hypotheses/ECO-2/statement.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/H0-A/card.md",
+      "title": "research/hypotheses/H0-A/card.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/H0-A/state.toml",
+      "title": "research/hypotheses/H0-A/state.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/H0-B/card.md",
+      "title": "research/hypotheses/H0-B/card.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/H0-B/state.toml",
+      "title": "research/hypotheses/H0-B/state.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/H0-C/card.md",
+      "title": "research/hypotheses/H0-C/card.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/H0-C/state.toml",
+      "title": "research/hypotheses/H0-C/state.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/H0-D/card.md",
+      "title": "research/hypotheses/H0-D/card.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/H0-D/state.toml",
+      "title": "research/hypotheses/H0-D/state.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/H0-R/card.md",
+      "title": "research/hypotheses/H0-R/card.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/H0-R/state.toml",
+      "title": "research/hypotheses/H0-R/state.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/HUM-1/card.md",
+      "title": "research/hypotheses/HUM-1/card.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/HUM-1/state.toml",
+      "title": "research/hypotheses/HUM-1/state.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/HUM-2/card.md",
+      "title": "research/hypotheses/HUM-2/card.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/HUM-2/state.toml",
+      "title": "research/hypotheses/HUM-2/state.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/INT-1/state.toml",
+      "title": "research/hypotheses/INT-1/state.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/INT-1/statement.md",
+      "title": "research/hypotheses/INT-1/statement.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/INT-2/state.toml",
+      "title": "research/hypotheses/INT-2/state.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/INT-2/statement.md",
+      "title": "research/hypotheses/INT-2/statement.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/INTG-1/state.toml",
+      "title": "research/hypotheses/INTG-1/state.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/INTG-1/statement.md",
+      "title": "research/hypotheses/INTG-1/statement.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/INTG-2/state.toml",
+      "title": "research/hypotheses/INTG-2/state.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/INTG-2/statement.md",
+      "title": "research/hypotheses/INTG-2/statement.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/MKT-1/card.md",
+      "title": "research/hypotheses/MKT-1/card.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/MKT-1/state.toml",
+      "title": "research/hypotheses/MKT-1/state.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/OPS-1/state.toml",
+      "title": "research/hypotheses/OPS-1/state.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/OPS-1/statement.md",
+      "title": "research/hypotheses/OPS-1/statement.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/OPS-2/state.toml",
+      "title": "research/hypotheses/OPS-2/state.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/OPS-2/statement.md",
+      "title": "research/hypotheses/OPS-2/statement.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/README.md",
+      "title": "Hypothesis cards",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/REQ-1/state.toml",
+      "title": "research/hypotheses/REQ-1/state.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/REQ-1/statement.md",
+      "title": "research/hypotheses/REQ-1/statement.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/REQ-2/state.toml",
+      "title": "research/hypotheses/REQ-2/state.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/REQ-2/statement.md",
+      "title": "research/hypotheses/REQ-2/statement.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/REV-1/matrix-demand-capacity-mechanism.md",
+      "title": "research/hypotheses/REV-1/matrix-demand-capacity-mechanism.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/REV-1/matrix-review-process-component.md",
+      "title": "research/hypotheses/REV-1/matrix-review-process-component.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/REV-1/state.toml",
+      "title": "research/hypotheses/REV-1/state.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/REV-1/statement.md",
+      "title": "research/hypotheses/REV-1/statement.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/REV-2/matrix-specified-combination.md",
+      "title": "research/hypotheses/REV-2/matrix-specified-combination.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/REV-2/matrix-tested-ai-review-aids.md",
+      "title": "research/hypotheses/REV-2/matrix-tested-ai-review-aids.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/REV-2/state.toml",
+      "title": "research/hypotheses/REV-2/state.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/REV-2/statement.md",
+      "title": "research/hypotheses/REV-2/statement.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/TST-1/matrix-main.md",
+      "title": "research/hypotheses/TST-1/matrix-main.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/TST-1/state.toml",
+      "title": "research/hypotheses/TST-1/state.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/TST-1/statement.md",
+      "title": "research/hypotheses/TST-1/statement.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/TST-2/matrix-main.md",
+      "title": "research/hypotheses/TST-2/matrix-main.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/TST-2/state.toml",
+      "title": "research/hypotheses/TST-2/state.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/TST-2/statement.md",
+      "title": "research/hypotheses/TST-2/statement.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/VAL-1/state.toml",
+      "title": "research/hypotheses/VAL-1/state.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/VAL-1/statement.md",
+      "title": "research/hypotheses/VAL-1/statement.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/VAL-2/state.toml",
+      "title": "research/hypotheses/VAL-2/state.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/VAL-2/statement.md",
+      "title": "research/hypotheses/VAL-2/statement.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/nodes/COD.md",
+      "title": "research/hypotheses/nodes/COD.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/nodes/DEP.md",
+      "title": "research/hypotheses/nodes/DEP.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/nodes/DES.md",
+      "title": "research/hypotheses/nodes/DES.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/nodes/ECO.md",
+      "title": "research/hypotheses/nodes/ECO.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/nodes/INT.md",
+      "title": "research/hypotheses/nodes/INT.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/nodes/INTG.md",
+      "title": "research/hypotheses/nodes/INTG.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/nodes/OPS.md",
+      "title": "research/hypotheses/nodes/OPS.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/nodes/REQ.md",
+      "title": "research/hypotheses/nodes/REQ.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/nodes/REV.md",
+      "title": "research/hypotheses/nodes/REV.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/nodes/TST.md",
+      "title": "research/hypotheses/nodes/TST.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/nodes/VAL.md",
+      "title": "research/hypotheses/nodes/VAL.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/register.md",
+      "title": "SDLC rebalancing: functions, outcomes and testable hypotheses",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "research/models.yaml",
       "title": "research/models.yaml",
       "instructions": [
@@ -6861,8 +8178,22 @@
       ]
     },
     {
+      "path": "tests/test_claim_check.py",
+      "title": "tests/test_claim_check.py",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "tests/test_evidence_state_integrity.py",
       "title": "tests/test_evidence_state_integrity.py",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "tests/test_hypothesis_cards.py",
+      "title": "tests/test_hypothesis_cards.py",
       "instructions": [
         "AGENTS.md"
       ]
@@ -6882,6 +8213,13 @@
       ]
     },
     {
+      "path": "tests/test_rating_compare.py",
+      "title": "tests/test_rating_compare.py",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "tests/test_repository_gate.py",
       "title": "tests/test_repository_gate.py",
       "instructions": [
@@ -6891,6 +8229,13 @@
     {
       "path": "tests/test_repository_intelligence.py",
       "title": "tests/test_repository_intelligence.py",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "tests/test_system_model.py",
+      "title": "tests/test_system_model.py",
       "instructions": [
         "AGENTS.md"
       ]
@@ -6938,6 +8283,13 @@
       ]
     },
     {
+      "path": "tools/claim_check.py",
+      "title": "tools/claim_check.py",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "tools/evidence_state_check.py",
       "title": "tools/evidence_state_check.py",
       "instructions": [
@@ -6952,8 +8304,22 @@
       ]
     },
     {
+      "path": "tools/hypothesis_register.py",
+      "title": "tools/hypothesis_register.py",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "tools/merge_tree_check.py",
       "title": "tools/merge_tree_check.py",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "tools/rating_compare.py",
+      "title": "tools/rating_compare.py",
       "instructions": [
         "AGENTS.md"
       ]
@@ -7015,6 +8381,13 @@
       ]
     },
     {
+      "path": "tools/repository_validator/hypothesis_cards.py",
+      "title": "tools/repository_validator/hypothesis_cards.py",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "tools/repository_validator/markdown.py",
       "title": "tools/repository_validator/markdown.py",
       "instructions": [
@@ -7024,6 +8397,13 @@
     {
       "path": "tools/repository_validator/registry.py",
       "title": "tools/repository_validator/registry.py",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "tools/repository_validator/system_model.py",
+      "title": "tools/repository_validator/system_model.py",
       "instructions": [
         "AGENTS.md"
       ]
