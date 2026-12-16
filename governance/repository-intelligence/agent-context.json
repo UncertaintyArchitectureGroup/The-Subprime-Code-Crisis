@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "0585b6a32255d5acf96a061e663ed85d61f0c1b364d28f28408e332d513fa2fb",
+    "digest": "a14c395c9b2777bfde3edfe2a2415c83b3fe51456cdcd6c47439f5d3514e8d36",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "2a453c41bf5dcc967b28a9163b3166ef1d4634184c99cb54fea152844dc1e6d5"
+        "sha256": "e90f4cea20ca7ee33dfd98a270f0ba934e4a2834138b37b146b32dba1085050e"
       },
       {
         "path": "CITATION.cff",
@@ -202,7 +202,7 @@
       {
         "path": "REFERENCES.md",
         "identity_mode": "content",
-        "sha256": "e6606b72fc4891ac23da15a8d8b0d9a9e20b9a766e2c3553efd3dc1a45a84f03"
+        "sha256": "f4e2ab581faf8eef381df58d5a8c2e016fa4a4c4f7e730265d07ee62df352480"
       },
       {
         "path": "SCOPE.md",
@@ -232,7 +232,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "ac02cdd495d854a7f26d5bc1b9e7413d4da721e1c4ccc91f40ac8e64c5c97ab5"
+        "sha256": "d3ca2e8f956513ae467bc7a81d875f9ef8ce9fb3202e67a49b3f1cb45cdda87c"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -505,6 +505,11 @@
         "sha256": "381f479ff09872fb202e1059ddaa316363713dcda9fc43688843c0ceb9885d04"
       },
       {
+        "path": "evidence/primary/2026-eun-boundary-contracts-pilot.md",
+        "identity_mode": "content",
+        "sha256": "d3345c17b5c4174b27632f61aaf3a39b230aa901a1773a90ec8bba95d61e4777"
+      },
+      {
         "path": "evidence/primary/2026-gardella-pair-programming-retention.md",
         "identity_mode": "content",
         "sha256": "a5a584f29e2c4460616a28f7fa0b2f45e83fa3746d8597653cffcd3d2a531b12"
@@ -528,6 +533,11 @@
         "path": "evidence/primary/2026-kim-generative-ai-solo-entrepreneurship.md",
         "identity_mode": "content",
         "sha256": "600451ed83f55c4aa7d6811c3e286c27b789e16a14fb858169203e372a7660d6"
+      },
+      {
+        "path": "evidence/primary/2026-larsen-architectural-smells-agentic-adoption.md",
+        "identity_mode": "content",
+        "sha256": "a3bec4380f42252da85525ace6c8aaef6c6bc5bb93455a162fbbc9cd411d7636"
       },
       {
         "path": "evidence/primary/2026-linux-foundation-oss-genai-survey.md",
@@ -587,7 +597,7 @@
       {
         "path": "evidence/primary/README.md",
         "identity_mode": "content",
-        "sha256": "2cf140ecad613e15edafa55979329da5fee4050808adfffa6f414c3bc97bb5f7"
+        "sha256": "38d6184949fb812736c1fd1e8d6dff2a2380d9db6d259bf3e5c135d3b5886747"
       },
       {
         "path": "evidence/secondary/2023-boeckeler-genai-delivery.md",
@@ -1173,6 +1183,16 @@
         "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-8-review-2.md",
         "identity_mode": "content",
         "sha256": "0e3cec2b2b1030ef01825d949ee48fb6a8e530539c22e0284e99004174255518"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-9-implementation.md",
+        "identity_mode": "content",
+        "sha256": "e8167df8db174840c5ed7fa58507645f58e5c2aeae0fa31fb05451396efd1d56"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-9-review-1.md",
+        "identity_mode": "content",
+        "sha256": "f65d0d0d617a4d6506a9c369387b785890d4e1e14b1f6af00930885211fbbe3d"
       },
       {
         "path": "governance/reviews/issue-153-2026-11-29-batch-b-implementation.md",
@@ -2003,6 +2023,11 @@
         "path": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-8.toml",
         "identity_mode": "content",
         "sha256": "2420faa99834b2dab2d4f806e5807b9462c939d86cfbf5b686505ed2bafb35a6"
+      },
+      {
+        "path": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-9.toml",
+        "identity_mode": "content",
+        "sha256": "f9f13cfb69601605abb39edda09a39765713521d5c1f009c740b24cad1762f4d"
       },
       {
         "path": "governance/work-records/2026-12-15-issue-181-c1-rederivation.toml",
@@ -3856,6 +3881,28 @@
       "brief_path": "evidence/primary/2026-sawada-maintenance-of-agent-generated-files.md"
     },
     {
+      "id": "P-2026-28",
+      "path": "evidence/SOURCES.md",
+      "source": "Larsen & Moghaddam, [*Mining Architectural Quality Under Agentic AI Adoption: A Causal Study of Java Repositories*](https://arxiv.org/abs/2606.13298v1), arXiv v1, 11 June 2026; accepted manuscript for SEAA 2026 according to the paper, proceedings version not read",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "In progress",
+      "last_verified": "—",
+      "can_support": "Staggered difference-in-differences on 151 open-source Java repositories (74 with markers of agentic tool adoption, 77 matched controls), six months before and after adoption: architectural smell counts show no significant change (+1.1%, 95% interval about −8.1% to +11.2%; a null, not equivalence) while lines of code grow (+12.8%, +4.2% to +22.0%) and package count grows (+9.7%), so smells per thousand lines fall (−6.7%), which the authors call a denominator effect and not an improvement; one smell type rises in count (+5.8%) before multiplicity correction and not after; coupling metrics show no significant change; 29 of 180 matched repositories were lost (16 treatment, 13 control), the 24 lost in the Arcan analysis concentrated among the largest projects, and under worst-case attrition bounds the density effect is not distinguishable from zero; treatment is a repository-level marker, not the share of agent-written code; later effort, ownership and design intent are not measured",
+      "current_use": "`REFERENCES.md`",
+      "brief_path": "evidence/primary/2026-larsen-architectural-smells-agentic-adoption.md"
+    },
+    {
+      "id": "P-2026-29",
+      "path": "evidence/SOURCES.md",
+      "source": "Eun, Chung, Park, Lee, Hong & Jung, [*Toward Bounding Coding-Agent Autonomy in Software Maintenance: A Pilot Study of Boundary Contracts*](https://arxiv.org/abs/2611.01265v1), arXiv v1, submitted 31 October 2026; accepted at the JAWS 2 workshop (ASE 2026) according to the arXiv comment, workshop version not read",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "In progress",
+      "last_verified": "—",
+      "can_support": "Pilot by the method's authors (all at one professional services firm) on 40 maintenance tasks they built in one unnamed enterprise repository: the same Codex-based agent, given a prepared file that marks artifacts as editable, inspect-only, required or protected, selects the expected edit scope more closely (macro F1 0.440 to 0.682) and produces more patches that pass the study's strict review (9 to 18 of 40), with 22 of 40 still failing; one run per task, no statistical test, coding by LLM-assisted review with one manual check, patches not assessed by running the test suite; the authors say the effect of role information is not separated from better file localization and that the pilot does not establish general effectiveness; later burden, human effort and the cost of preparing boundaries are not measured; no data are available",
+      "current_use": "`REFERENCES.md`",
+      "brief_path": "evidence/primary/2026-eun-boundary-contracts-pilot.md"
+    },
+    {
       "id": "D-2022-01",
       "path": "evidence/SOURCES.md",
       "source": "Eirini Kalliamvakou / GitHub, Research: quantifying GitHub Copilot’s impact on developer productivity and happiness; publication/version qualifications in brief",
@@ -4851,6 +4898,13 @@
       ]
     },
     {
+      "path": "evidence/primary/2026-eun-boundary-contracts-pilot.md",
+      "title": "Eun et al.: a pilot of explicit edit boundaries for a coding agent on 40 maintenance tasks",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "evidence/primary/2026-gardella-pair-programming-retention.md",
       "title": "Gardella et al.: Copilot versus a human pair partner, and a one-week retest",
       "instructions": [
@@ -4881,6 +4935,13 @@
     {
       "path": "evidence/primary/2026-kim-generative-ai-solo-entrepreneurship.md",
       "title": "Kim, Kang and Song: product launches on Product Hunt before and after ChatGPT, solo founders against teams",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "evidence/primary/2026-larsen-architectural-smells-agentic-adoption.md",
+      "title": "Larsen and Moghaddam: architectural smells after agentic tool adoption in 151 Java repositories",
       "instructions": [
         "AGENTS.md"
       ]
@@ -5784,6 +5845,20 @@
     {
       "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-8-review-2.md",
       "title": "Issue #147, C2 intake batch 8: independent review 2",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-9-implementation.md",
+      "title": "Issue #147, C2 intake batch 9 — Flow A implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-9-review-1.md",
+      "title": "Issue #147, C2 intake batch 9: independent review 1",
       "instructions": [
         "AGENTS.md"
       ]
@@ -6946,6 +7021,13 @@
     {
       "path": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-8.toml",
       "title": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-8.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-9.toml",
+      "title": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-9.toml",
       "instructions": [
         "AGENTS.md"
       ]
