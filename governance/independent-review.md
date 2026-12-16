@@ -38,7 +38,13 @@ As applicable, independently inspect:
 - evidence brief and evidence-directory index;
 - source identity, status transitions, `Last verified`, and `Current use`;
 - claim-to-source trace and relationship classifications;
-- attributed numbers, units, calculations, uncertainty, and diagrams;
+- attributed numbers, units, calculations, uncertainty, and diagrams; when the
+  original's text is available, run the
+  [quotes and numbers check](evidence-review.md#quotes-and-numbers-check)
+  (`tools/claim_check.py`) and report its result, or `not checked` and why;
+- for derived matrices, the [blind double rating](hypothesis-evaluation.md#derived-verdicts)
+  record (E6): both ratings, the resolution of each disagreement, and the
+  agreed or resolved values in the matrix;
 - report argument fit, README/maps, protocol implications, synchronization, and completion checklists;
 - human approval and decision record for substantive work.
 - for SDLC hypotheses, improvement claims or controls: the complete node-outcome

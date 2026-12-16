@@ -84,7 +84,7 @@ class AgentHarnessTest(unittest.TestCase):
 
     def test_checking_roles(self) -> None:
         checking = {r for r, f in self.models.items() if f.get("checks_author") == "true"}
-        self.assertEqual(checking, {"red-team", "independent-reviewer"})
+        self.assertEqual(checking, {"red-team", "independent-reviewer", "strength-rater"})
 
     def test_role_files_carry_reading_minimum(self) -> None:
         for path in AGENTS_DIR.glob("*.md"):

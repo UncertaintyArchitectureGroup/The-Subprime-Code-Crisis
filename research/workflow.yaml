@@ -32,16 +32,22 @@ stages:
   - id: intake
     role: source-reviewer
     skills: [flow-a-intake, validator-pitfalls]
-    does: "Flow A (or C) for accepted candidates: registration, original read, brief with source strength checklist, repository-wide audit."
+    does: "Flow A (or C) for accepted candidates: registration, original read, brief with source strength checklist, quotes and numbers checked with tools/claim_check.py against a plain-text copy of the original kept outside the repository (E7), repository-wide audit."
     playbooks: [governance/status-model.md, governance/evidence-review.md, governance/integration-audit.md, governance/templates.md]
     output: "briefs under evidence/, registry rows in evidence/SOURCES.md"
     gate: "Independent review Confirmed before any Verified transition."
+  - id: rate
+    role: strength-rater
+    does: "E6 blind double rating: for every row to be added to or changed in a derived matrix, two strength-rater runs on two different models, neither the author's, rate Strength from the brief and the pre-registration record, without the matrix value; tools/rating_compare.py gives agreement and disagreements; the independent reviewer or the maintainer resolves each disagreement, and the more cautious value applies until then."
+    playbooks: [governance/hypothesis-evaluation.md]
+    output: "rating record governance/reviews/issue-<n>-<date>-strength-rating.md with both tables, resolutions and the agreement rate"
+    gate: "none here; independent review checks the record (E6)"
   - id: assess
     role: hypothesis-steward
     skills: [systems-thinking, constraint-first, validator-pitfalls]
-    does: "Matrix rows with rubric-derived strength (E3 caps), assessment line ending 'derived: yes' with the record lines the verdict requires (Pre-registration; Disconfirmation above Provisional support; Triangulation for triangulated: yes; an override only with a maintainer decision), summary-of-findings row, CMO, test type, system links and node output; calibrated wording (E8). The validator computes the verdict (E1, E2)."
+    does: "Matrix rows with the agreed or resolved strength from the rate stage (E6, E3 caps), assessment line ending 'derived: yes' with the record lines the verdict requires (Pre-registration; Disconfirmation above Provisional support; Triangulation for triangulated: yes; an override only with a maintainer decision), summary-of-findings row, CMO, test type, system links and node output; calibrated wording (E8). The validator computes the verdict (E1, E2)."
     playbooks: [governance/hypothesis-evaluation.md, governance/templates.md]
-    output: "hypothesis card in report/appendices/mechanism-hypotheses.md"
+    output: "statement or card, matrix files and state.toml in research/hypotheses/<ID>/, built into report/appendices/mechanism-hypotheses.md with tools/hypothesis_register.py build"
     gate: "Repository validator passes."
   - id: red-team
     role: red-team

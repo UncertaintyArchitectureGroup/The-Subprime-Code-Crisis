@@ -1,0 +1,1 @@
+**INTG-2:** Smaller batches, explicit contracts and continuous integration reduce that burden enough to preserve net gains. Compare a specified intervention with the actual baseline, including contract/CI maintenance and extra coordination. No meaningful improvement in useful system delivery per total effort, or new failures/costs that erase the benefit, weakens the remedy.
