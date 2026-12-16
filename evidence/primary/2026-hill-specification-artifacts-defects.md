@@ -1,13 +1,30 @@
 +++
 source_ids = ["P-2026-21"]
 evidence_review = "Reviewed brief"
-integration_audit = "In progress"
-last_verified = "—"
-independent_review = "Corrections required"
+integration_audit = "Verified"
+last_verified = "2026-12-16"
+verification_id = "issue-147-2026-12-16-c2-final-verification-review"
+independent_review = "Confirmed"
 current_use = ["REFERENCES.md"]
 +++
 
 # Hill: specification artifacts in open-source pull requests and defects
+
+## Final verification proposal — 2026-12-16, #147 (C2)
+
+This section supersedes the state sentences of the dated section below.
+Integration audit is proposed as **Verified** with `Last verified` 2026-12-16 in
+the final verification PR of the C2 intake
+([implementation record](../../governance/reviews/issue-147-2026-12-16-c2-final-verification-implementation.md)).
+The proposal stands only if the independent review of the head that carries
+it is `Confirmed` (record `governance/reviews/issue-147-2026-12-16-c2-final-verification-review.md`,
+which is also the `verification_id`) and the PR merges as a merge commit.
+
+- Version check on 2026-12-16: the DOI 10.4230/LIPIcs.ESEM.2026.84 resolves to the publisher's page with the same title and the publication date 5 October 2026; no later version is listed.
+- Uses found on 2026-12-16: `REFERENCES.md`, the registry row and the primary
+  index entry. No report, README, protocol or hypothesis-register text uses
+  this source yet.
+- The intake reviews of this brief returned `Corrections required` twice and the maintainer accepted the corrected text with that limit on 2026-12-15; the final verification review therefore reviews this brief in full against the original.
 
 ## Current state — 2026-12-15, #147 C2 intake batch 4
 
@@ -287,8 +304,11 @@ in advance. No funding statement.
   [28]), not the proceedings paper.
 - Trace and script: [batch 4 implementation record](../../governance/reviews/issue-147-2026-12-15-c2-intake-batch-4-implementation.md).
 - Protocol outcome: **No protocol change**.
-- Integration status: **In progress**; `Last verified` —. Not proposed as
-  `Verified` in this PR.
+- Search repeated on 2026-12-16 for the Source ID, the first author's name, the
+  title and the version identifier across the tracked files: the uses are
+  `REFERENCES.md`, the registry row and the primary index entry.
+- Integration status: **Verified** proposed, `Last verified` 2026-12-16 (see the
+  first section). It was **In progress** from registration until then.
 
 ## Independent review
 
@@ -304,3 +324,6 @@ in advance. No funding statement.
   Its findings are applied in this text and have not been reviewed again.
 - Second `Corrections required` on this change: the maintainer decides what
   follows.
+- Final verification (2026-12-16): independent review of the head that carries
+  `Verified`, by a model that wrote neither this brief nor the change;
+  record `governance/reviews/issue-147-2026-12-16-c2-final-verification-review.md`.

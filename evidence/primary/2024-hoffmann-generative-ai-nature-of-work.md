@@ -1,13 +1,29 @@
 +++
 source_ids = ["P-2024-07"]
 evidence_review = "Reviewed brief"
-integration_audit = "In progress"
-last_verified = "—"
+integration_audit = "Verified"
+last_verified = "2026-12-16"
+verification_id = "issue-147-2026-12-16-c2-final-verification-review"
 independent_review = "Confirmed"
 current_use = ["REFERENCES.md"]
 +++
 
 # Hoffmann, Boysel, Nagle, Peng and Xu: shares of coding and project-management activity among top open-source maintainers at GitHub's eligibility threshold for free Copilot access (2022 to 2024)
+
+## Final verification proposal — 2026-12-16, #147 (C2)
+
+This section supersedes the state sentences of the dated section below.
+Integration audit is proposed as **Verified** with `Last verified` 2026-12-16 in
+the final verification PR of the C2 intake
+([implementation record](../../governance/reviews/issue-147-2026-12-16-c2-final-verification-implementation.md)).
+The proposal stands only if the independent review of the head that carries
+it is `Confirmed` (record `governance/reviews/issue-147-2026-12-16-c2-final-verification-review.md`,
+which is also the `verification_id`) and the PR merges as a merge commit.
+
+- Version check on 2026-12-16: not possible: SSRN refuses automated requests, so the abstract page was not reopened; the version read is the PDF the maintainer supplied on 2026-12-16 (SHA-256 prefix `d303f0132f13bb24`).
+- Uses found on 2026-12-16: `REFERENCES.md`, the registry row and the primary
+  index entry. No report, README, protocol or hypothesis-register text uses
+  this source yet.
 
 ## Current state — 2026-12-16, #147 C2 intake batch 14
 
@@ -453,7 +469,7 @@ this PR.
 | HUM-2 | Context | The authors motivate the study by overburdened maintainers. Hours, workload and exhaustion are not measured. |
 | ALT-1 | Context | The quality proxies (pull request acceptance, fewer critical CVEs) are compatible with adequate capability when the tool is available. Their scope is undefined and they are not measures of delivered useful change. |
 | ALT-2 | Context | The effects peak in the third quarter and shrink after the fourth (Figure 4), which the authors relate to the re-check of eligibility after one year; ineligible developers could also trial or buy the tool, or receive it from an employer from February 2023. That is a change in the contrast between groups, not an observed adaptation. |
-| ALT-5 | Supports (for part of the headline magnitude; weak) | The card predicts that an apparent effect shrinks under a more credible comparison. In the paper's own tables the coding estimate is 0.032 in the difference-in-discontinuities design (59% of the main 0.054) and 0.023 at the narrower coverage-error-optimal bandwidth (43%); project management is −0.033 (33%) and −0.051 (51%). Against this, other checks leave the estimates close to the main ones: kernels give coding 0.052 to 0.054 and project management −0.100 to −0.110 (Table C2); the mean-squared-error-optimal bandwidth gives 0.043 and −0.100 (Table C3); matching gives 0.038 and 0.042 for coding and −0.099 and −0.083 for project management (Table C7); and winsorisation at 1% gives a larger project-management estimate, −0.112 (Table C6). Effects differ by four proxies the paper calls ability, and the size of the effects relative to the first stage leaves open whether something other than access differs at the threshold. The sign holds and every interval excludes zero in each check, so the source does not show that the whole difference is due to such causes. The support is weak and mixed, as for P-2024-06. |
+| ALT-5 | Supports (for part of the headline magnitude; weak) | The card predicts that an apparent effect shrinks under a more credible comparison. In the paper's own tables the coding estimate is 0.032 in the difference-in-discontinuities design (59% of the main 0.054) and 0.023 at the narrower coverage-error-optimal bandwidth (43%); project management is −0.033 (33%) and −0.051 (51%). Against this, several other checks leave the estimates close to the main ones: kernels give coding 0.052 to 0.054 and project management −0.100 to −0.110 (Table C2); the mean-squared-error-optimal bandwidth gives 0.043 and −0.100 (Table C3); matching gives 0.038 and 0.042 for coding and −0.099 and −0.083 for project management (Table C7); and winsorisation gives coding 0.058, 0.044 and 0.022 and project management −0.112, −0.089 and −0.070 at 1%, 5% and 10% (Table C6; at 10% the estimates are 41% and 70% of the main ones). Effects differ by four proxies the paper calls ability, and the size of the effects relative to the first stage leaves open whether something other than access differs at the threshold. The sign holds and every interval excludes zero in each check, so the source does not show that the whole difference is due to such causes. The support is weak and mixed, as for P-2024-06. |
 | MKT-1 | Context | The paper, two of whose authors are listed with the tool's vendor (Microsoft Corporation and GitHub Inc.), extends its results to firms, organisational hierarchies and a $468 million figure, beyond what it measured. No decision based on these claims is observed. |
 
 Cards not borne on: INT-2, COD-2, REV-2, HUM-3, H0-B and ALT-4, because the
@@ -632,8 +648,11 @@ above. No conflict statement.
   P-2026-16 (Boysel and Lai) and the Chen–Stratton figure description above.
   The #147 discovery records mention the candidate.
 - Protocol outcome: **No protocol change**.
-- Integration status: **In progress**; `Last verified` —. Not proposed as
-  `Verified` in this PR.
+- Search repeated on 2026-12-16 for the Source ID, the first author's name, the
+  title and the version identifier across the tracked files: the uses are
+  `REFERENCES.md`, the registry row and the primary index entry.
+- Integration status: **Verified** proposed, `Last verified` 2026-12-16 (see the
+  first section). It was **In progress** from registration until then.
 
 ## Independent review
 
@@ -648,3 +667,6 @@ above. No conflict statement.
   the round limit ([record](../../governance/reviews/issue-147-2026-12-16-c2-intake-batch-14-review-3.md)). Its five non-material observations (N21 to
   N25) are not applied in this change; they are carried to the final
   verification of the C2 intake.
+- Final verification (2026-12-16): independent review of the head that carries
+  `Verified`, by a model that wrote neither this brief nor the change;
+  record `governance/reviews/issue-147-2026-12-16-c2-final-verification-review.md`.

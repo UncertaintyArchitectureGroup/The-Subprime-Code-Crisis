@@ -1,13 +1,29 @@
 +++
 source_ids = ["P-2025-15"]
 evidence_review = "Reviewed brief"
-integration_audit = "In progress"
-last_verified = "—"
+integration_audit = "Verified"
+last_verified = "2026-12-16"
+verification_id = "issue-147-2026-12-16-c2-final-verification-review"
 independent_review = "Confirmed"
 current_use = ["REFERENCES.md"]
 +++
 
 # Hymel and Johnson: GPT-4 and freelance experts drafting initial requirements
+
+## Final verification proposal — 2026-12-16, #147 (C2)
+
+This section supersedes the state sentences of the dated section below.
+Integration audit is proposed as **Verified** with `Last verified` 2026-12-16 in
+the final verification PR of the C2 intake
+([implementation record](../../governance/reviews/issue-147-2026-12-16-c2-final-verification-implementation.md)).
+The proposal stands only if the independent review of the head that carries
+it is `Confirmed` (record `governance/reviews/issue-147-2026-12-16-c2-final-verification-review.md`,
+which is also the `verification_id`) and the PR merges as a merge commit.
+
+- Version check on 2026-12-16: arXiv 2501.19297 lists v2 (4 February 2025) as the current version, which is the version read.
+- Uses found on 2026-12-16: `REFERENCES.md`, the registry row and the primary
+  index entry. No report, README, protocol or hypothesis-register text uses
+  this source yet.
 
 ## Current state — 2026-12-12, #147 C2 intake batch 1
 
@@ -201,8 +217,11 @@ description is not in the paper and is not adopted here.
   records mention the candidate.
 - Trace and script: [batch 1 implementation record](../../governance/reviews/issue-147-2026-12-12-c2-intake-batch-1-implementation.md).
 - Protocol outcome: **No protocol change**.
-- Integration status: **In progress**; `Last verified` —. Not proposed as
-  `Verified` in this PR.
+- Search repeated on 2026-12-16 for the Source ID, the first author's name, the
+  title and the version identifier across the tracked files: the uses are
+  `REFERENCES.md`, the registry row and the primary index entry.
+- Integration status: **Verified** proposed, `Last verified` 2026-12-16 (see the
+  first section). It was **In progress** from registration until then.
 
 ## Independent review
 
@@ -217,3 +236,6 @@ description is not in the paper and is not adopted here.
   further review.
 - The review confirms the brief and registration; it does not verify the
   source, whose integration audit stays `In progress`.
+- Final verification (2026-12-16): independent review of the head that carries
+  `Verified`, by a model that wrote neither this brief nor the change;
+  record `governance/reviews/issue-147-2026-12-16-c2-final-verification-review.md`.

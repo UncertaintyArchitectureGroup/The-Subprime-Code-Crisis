@@ -1,13 +1,30 @@
 +++
 source_ids = ["P-2026-20"]
 evidence_review = "Reviewed brief"
-integration_audit = "In progress"
-last_verified = "—"
-independent_review = "Corrections required"
+integration_audit = "Verified"
+last_verified = "2026-12-16"
+verification_id = "issue-147-2026-12-16-c2-final-verification-review"
+independent_review = "Confirmed"
 current_use = ["REFERENCES.md"]
 +++
 
 # Agarwal, Singhal et al.: spec-driven development as prescribed and as practised
+
+## Final verification proposal — 2026-12-16, #147 (C2)
+
+This section supersedes the state sentences of the dated section below.
+Integration audit is proposed as **Verified** with `Last verified` 2026-12-16 in
+the final verification PR of the C2 intake
+([implementation record](../../governance/reviews/issue-147-2026-12-16-c2-final-verification-implementation.md)).
+The proposal stands only if the independent review of the head that carries
+it is `Confirmed` (record `governance/reviews/issue-147-2026-12-16-c2-final-verification-review.md`,
+which is also the `verification_id`) and the PR merges as a merge commit.
+
+- Version check on 2026-12-16: arXiv 2608.25202 lists v5 (16 November 2026) as the current version, which is the version read.
+- Uses found on 2026-12-16: `REFERENCES.md`, the registry row and the primary
+  index entry. No report, README, protocol or hypothesis-register text uses
+  this source yet.
+- The intake reviews of this brief returned `Corrections required` three times and the maintainer accepted the corrected text with that limit on 2026-12-15; the final verification review therefore reviews this brief in full against the original.
 
 ## Current state — 2026-12-14, #147 C2 intake batch 3
 
@@ -315,8 +332,11 @@ that author family and is not an independent family alongside them.
   P-2025-12 and P-2026-12 (see the note on independence above).
 - Trace and script: [batch 3 implementation record](../../governance/reviews/issue-147-2026-12-14-c2-intake-batch-3-implementation.md).
 - Protocol outcome: **No protocol change**.
-- Integration status: **In progress**; `Last verified` —. Not proposed as
-  `Verified` in this PR.
+- Search repeated on 2026-12-16 for the Source ID, the first author's name, the
+  title and the version identifier across the tracked files: the uses are
+  `REFERENCES.md`, the registry row and the primary index entry.
+- Integration status: **Verified** proposed, `Last verified` 2026-12-16 (see the
+  first section). It was **In progress** from registration until then.
 
 ## Independent review
 
@@ -333,3 +353,6 @@ that author family and is not an independent family alongside them.
   2026-12-15): **Corrections required**, one material finding;
   [record](../../governance/reviews/issue-147-2026-12-14-c2-intake-batch-3-review-3.md).
   Its findings are applied in this text and have not been reviewed again.
+- Final verification (2026-12-16): independent review of the head that carries
+  `Verified`, by a model that wrote neither this brief nor the change;
+  record `governance/reviews/issue-147-2026-12-16-c2-final-verification-review.md`.
