@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-16 — #181: system-model graph check
+
+- Maintainer decision of 2026-12-16 (answer 3: schedule the deferred check). The repository validator checks the register's system model (`tools/repository_validator/system_model.py`). The Mermaid diagram and the link table must list the same links, no diagram node may be left without a link, no two nodes may share a label, every support cell must name a hypothesis ID or say `inferred`, and a citation `<ID> (<part>), <verdict>` (or with ` is `, ` has `, `: `) must name an existing matrix part and its current verdict. Other wordings and IDs without a matrix are not checked. A bidirectional link (`<-->`) needs a row for each direction, and a link table without a readable Mermaid diagram fails. The current C1 model passes unchanged. `governance/hypothesis-evaluation.md` (*System links*), the validator-pitfalls skill and `.claude/README.md` describe the check; `tests/test_system_model.py` covers it. The check cannot judge whether a link is causally right; review still does.
+
 ## 2026-12-16 — #181: E3 cap for Chen–Stratton; REV-2 grading re-checked
 
 - Maintainer decision of 2026-12-16. The E3 cap in `governance/hypothesis-evaluation.md` now names Chen–Stratton (P-2026-04): the authors analyse Jellyfish customer telemetry under a data partnership with an engineering-analytics vendor. Other sources with vendor-supplied data need their own decision. Its three `Moderate` rows (COD-1 correct accepted useful change; REV-1 review-process component; REV-1 demand/capacity mechanism) become `Weak`. Two blind raters on different models (E6), in a second round from a copy of the brief with its earlier row values removed, both rated all three `Weak` (3 of 3 agreed); a first round was discarded because the raters could see those values. No derived verdict changes. Record: `governance/reviews/issue-181-2026-12-16-strength-rating.md`.
