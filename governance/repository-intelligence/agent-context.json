@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "183247d10de6ee1ebd9f0c6a1b778d57f7d0ff890ecdc6657a091bb5c5b6af1b",
+    "digest": "cedead0722f24182ef361821ea9c133352f0b3fd38bf6278756337e40d36bb4c",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -607,7 +607,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "248f0cd72cd5d227b5dfe96edbdc75172f3622ceb2e13af7e26d96f03bddd447"
+        "sha256": "866c8fc9e915d4c5cc53038fe8b605718369b403e6bdf3214d7c1e6bc355aa14"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -763,6 +763,11 @@
         "path": "governance/reviews/issue-136-2026-11-28-independent-review.md",
         "identity_mode": "content",
         "sha256": "40f51c6c33f35678ee1c2a43f72ff3c7c5f0eab71d9f4b3eca229ab5de67f1c1"
+      },
+      {
+        "path": "governance/reviews/issue-143-2026-12-12-handoff-refresh-review.md",
+        "identity_mode": "content",
+        "sha256": "8b89d1daabb5acffb41c23bda4349dc910b6fc6e4f1504f7f8eab35926e5643e"
       },
       {
         "path": "governance/reviews/issue-144-2026-11-28-implementation.md",
@@ -1718,6 +1723,11 @@
         "path": "governance/work-records/2026-12-01-issue-147-c2-discovery.toml",
         "identity_mode": "content",
         "sha256": "f9afff0081eb37d764fa4bf111cf04959805782fc65be0f7af9cd0c19c69f331"
+      },
+      {
+        "path": "governance/work-records/2026-12-12-issue-143-handoff-refresh.toml",
+        "identity_mode": "content",
+        "sha256": "47129927b9145f98b751ac2db54a651e2e46b411c7d7d68c33eaa7bfc6b84452"
       },
       {
         "path": "governance/work-records/2026-12-12-issue-146-narrowed-c1-hypotheses.toml",
@@ -4768,6 +4778,13 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-143-2026-12-12-handoff-refresh-review.md",
+      "title": "Issue #143 — handoff refresh: independent review",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-144-2026-11-28-implementation.md",
       "title": "Issue #144 implementation assessment — V1–V6",
       "instructions": [
@@ -6100,6 +6117,13 @@
     {
       "path": "governance/work-records/2026-12-01-issue-147-c2-discovery.toml",
       "title": "governance/work-records/2026-12-01-issue-147-c2-discovery.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-12-issue-143-handoff-refresh.toml",
+      "title": "governance/work-records/2026-12-12-issue-143-handoff-refresh.toml",
       "instructions": [
         "AGENTS.md"
       ]
