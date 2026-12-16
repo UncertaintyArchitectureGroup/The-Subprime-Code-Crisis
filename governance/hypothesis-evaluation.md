@@ -676,7 +676,8 @@ without a hypothesis ID: nodes, the flows and queues between them, where the
 constraint sits, how it moves, and the reinforcing and balancing loops. Every
 link names its supporting hypothesis ID and verdict, or is marked `inferred`.
 The validator checks the model's graph (#181): every diagram link has one table
-row and every row a diagram link, no diagram node is left without a link and no
+row and every row a diagram link (a bidirectional link such as `<-->` needs a row
+for each direction, and a table without a readable Mermaid diagram fails), no diagram node is left without a link and no
 two nodes share a label, every support cell names a hypothesis ID or `inferred`,
 and a citation written `<ID> (<part>), <verdict>` (or with ` is `, ` has ` or
 `: `, with the verdict capitalised as in the register) names an existing matrix part and its current verdict. Citations in other

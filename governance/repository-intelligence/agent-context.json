@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "7f9cde434ad4c662a23f081f7ac72901c93f3e0da29230e1735a5c70ce89cb3a",
+    "digest": "a0b0726c10e2e7e1b056f550d3d45bcbb753ded35fff9f16787223463092d610",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -117,7 +117,7 @@
       {
         "path": ".claude/skills/validator-pitfalls/SKILL.md",
         "identity_mode": "content",
-        "sha256": "94372bf61093f21f12ae4111ee975bc796fafedb3d8117811afb4c305b263c91"
+        "sha256": "cd3c9b66b40787453c6d71d20965d3322503517295b66b966c330ab9e1ac8a62"
       },
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "f02864e31c0b877e8aa8a596239d4088509f44ddc810a107217208d37cddb023"
+        "sha256": "ea548df4e74e17036e93f6f0713f170e8b8cbcb2bd629d2c964da9db3f8e1c0a"
       },
       {
         "path": "CITATION.cff",
@@ -582,7 +582,7 @@
       {
         "path": "governance/hypothesis-evaluation.md",
         "identity_mode": "content",
-        "sha256": "14b8dc3ca5e0a18e23afb8b8e6803ae34848bc9c466ef02d5ad20a08ab92f304"
+        "sha256": "40aed415a4a502e1f6e19cefea1c185df08e16e1ea25177239e2a36e9d2475de"
       },
       {
         "path": "governance/independent-review.md",
@@ -1737,7 +1737,7 @@
       {
         "path": "governance/work-records/2026-12-16-issue-181-system-model-check.toml",
         "identity_mode": "content",
-        "sha256": "e819e993180e46d576444355444c2922cc2236fd9713dcb0bd4824acf5246c96"
+        "sha256": "0abf6f4c9961bd465a0d41af204a9d4ec54a47b34d075673fc746cd78b82be52"
       },
       {
         "path": "governance/work-records/README.md",
@@ -2397,7 +2397,7 @@
       {
         "path": "tests/test_system_model.py",
         "identity_mode": "content",
-        "sha256": "2394fe8c192dba748a8fe99221812f939e12d8b0cfe607689307ce411c5ad0bf"
+        "sha256": "b2d37896ae4e390e3eb5014bc65e3a44f14d458de821e99613c6fe9bef677b61"
       },
       {
         "path": "tests/test_tco_sensitivity.py",
@@ -2517,7 +2517,7 @@
       {
         "path": "tools/repository_validator/system_model.py",
         "identity_mode": "content",
-        "sha256": "c1b1be3f2374e6fd439fff1a18362b2fb17b805c163a09cb36662e45cc0634c6"
+        "sha256": "7e82a3b9a70a803aab312ca5db3e48c396ba41d1a2700eabd1bdf0e04b4102f7"
       },
       {
         "path": "tools/repository_validator/validator.py",

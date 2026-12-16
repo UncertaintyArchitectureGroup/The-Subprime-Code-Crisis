@@ -21,7 +21,8 @@ that every verdict the table cites matches the evidence matrix it names:
   its matrices have the same verdict. An ID that has no matrix yet is not checked.
 
 Other wordings ("COD-1 (a) and (b), …", "not Open") are not checked. Diagram
-lines may use `-->`, `-.->`, `==>`, `---`, `<-->`, `--x`, `--o`, `~~~`, edge
+lines may use `-->`, `-.->`, `==>`, `---`, `<-->` (and `<==>`, `<-.->`, each
+read as two links, one per direction), `--x`, `--o`, `~~~`, edge
 labels (`|text|` or `-- text -->`), chains, `&`, node shapes `[ ]`, `[( )]`,
 `([ ])`, `(( ))`, `( )`, `{ }`, quoted labels, `subgraph`/`end`, `style`,
 `class`, `classDef`, `direction` and `%%` comments; anything else fails as
@@ -30,7 +31,8 @@ and edge text in `-- text -->` must not contain `-`. A label may be given at a
 node's first or a later use. Only the first Mermaid block in the section is
 read; rows and diagram links are matched by label, ignoring case; only the
 table's first and last columns are checked. Other codes:
-`system-model-table-missing`, `system-model-row-link`.
+`system-model-table-missing`, `system-model-diagram-missing` (a link table
+with no readable Mermaid block), `system-model-row-link`.
 
 It cannot check that a link is causally right or that a hypothesis supports it;
 review checks those.
@@ -57,7 +59,7 @@ _SHAPE = (
 )
 _NODE_RE = re.compile(r"^\s*(?P<id>[A-Za-z][A-Za-z0-9_]*)\s*(?:" + _SHAPE + r")?\s*$")
 _ARROW_RE = re.compile(
-    r"\s*(?:<-->|<==>|-{2,}>|-\.+->|={2,}>|-{3,}|-\.+-|={3,}|--x|--o|~~~)\s*(?:\|[^|]*\|)?\s*"
+    r"\s*(<-->|<==>|<-\.+->|-{2,}>|-\.+->|={2,}>|-{3,}|-\.+-|={3,}|--x|--o|~~~)\s*(?:\|[^|]*\|)?\s*"
 )
 _TEXT_ARROW_RE = re.compile(r"--\s+[^->|]+?\s+-->|-\.\s+[^.|]+?\s+\.->|==\s+[^=|]+?\s+==>")
 _SKIP_LINE_RE = re.compile(r"^(?:flowchart|graph|subgraph|end|direction|style|class|classDef|linkStyle|click)\b")
@@ -139,15 +141,18 @@ def validate_system_model(text: str) -> tuple[ModelIssue, ...]:
         if not stripped or _SKIP_LINE_RE.match(stripped):
             continue
         stripped = _TEXT_ARROW_RE.sub(" --> ", stripped)
-        groups = [g for g in _ARROW_RE.split(stripped)]
+        parts = _ARROW_RE.split(stripped)
+        groups, arrows = parts[0::2], parts[1::2]
         chain: list[list[str]] = []
         for group in groups:
             ids = [node(token, number) for token in group.split("&")]
             chain.append([i for i in ids if i])
-        for left, right in zip(chain, chain[1:]):
+        for left, right, arrow in zip(chain, chain[1:], arrows):
             for a in left:
                 for b in right:
                     edges.append((a, b, number))
+                    if arrow.startswith("<"):  # bidirectional: both directions need a row
+                        edges.append((b, a, number))
 
     seen_labels: dict[str, str] = {}
     for node_id, label in labels.items():
@@ -209,6 +214,8 @@ def validate_system_model(text: str) -> tuple[ModelIssue, ...]:
             if len(by_id[hyp]) == 1 and verdict not in by_id[hyp]:
                 issues.append(ModelIssue("system-model-verdict-mismatch", f"{cells[0]}: {hyp} is {next(iter(by_id[hyp]))}, not {verdict}", number))
 
+    if header_seen and not labels:
+        issues.append(ModelIssue("system-model-diagram-missing", "the system model has a link table but no readable Mermaid diagram"))
     if labels and not header_seen:
         issues.append(ModelIssue("system-model-table-missing", "the system model has a diagram but no link table"))
     for key, number in diagram.items():

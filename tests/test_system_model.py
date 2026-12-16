@@ -108,6 +108,18 @@ class SystemModelTest(unittest.TestCase):
         dup = MODEL.replace("    REV -.->|rework| COD\n", "    REV -.->|rework| COD\n    REV --> C2[Code]\n")
         self.assertIn("system-model-label-duplicate", codes(dup))
 
+    def test_bidirectional_link_needs_both_rows(self) -> None:
+        both = MODEL.replace("    REV -.->|rework| COD\n", "    REV <-->|rework| COD\n")
+        self.assertEqual(codes(both), ["system-model-row-missing"])
+        with_reverse = both.replace("| Review → Code |", "| Code → Review | x | y | inferred |\n| Review → Code |")
+        self.assertEqual(codes(with_reverse), [])
+
+    def test_table_without_diagram(self) -> None:
+        start, end = MODEL.index("```mermaid"), MODEL.index("```\n\n|") + 4
+        self.assertEqual(codes(MODEL[:start] + MODEL[end:]), ["system-model-diagram-missing"])
+        unfenced = MODEL.replace("```mermaid", "```")
+        self.assertEqual(codes(unfenced), ["system-model-diagram-missing"])
+
     def test_repository_model_passes(self) -> None:
         text = (ROOT / "report/appendices/mechanism-hypotheses.md").read_text(encoding="utf-8")
         self.assertEqual(validate_system_model(text), ())
