@@ -1,0 +1,10 @@
+id = "VAL-2"
+kind = "node"
+title = "Realized user outcomes"
+cluster = "C4"
+owning_issue = 98
+# Workflow fields: set by the hypothesis-steward when it next works on this hypothesis.
+# review_rounds is added once a review round is recorded.
+stage = "not-recorded"
+next_action = ""
+blocked_on = ""

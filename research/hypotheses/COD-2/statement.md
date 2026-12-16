@@ -1,0 +1,1 @@
+**COD-2:** Task selection and constrained change size improve useful completion relative to total generation/verification effort. Define eligible tasks and the size intervention before results, retaining rejected/failed tasks in accounting. No improvement in correct useful completion per total effort, or fragmentation/coordination costs that erase the gain, weakens this remedy.

@@ -18,6 +18,8 @@ An evidence-governed research synthesis on how AI-assisted development changes s
 python3 -m unittest discover -s tests -p 'test_*.py'
 python3 -m tools.repository_validator
 python3 -m tools.evidence_state_check
+python3 tools/hypothesis_register.py build   # after editing research/hypotheses/
+python3 tools/hypothesis_register.py status  # stage, verdicts, next action per hypothesis
 python3 tools/repository_intelligence.py --config governance/repository-intelligence-config.json build
 python3 tools/repository_intelligence.py --config governance/repository-intelligence-config.json verify
 python3 tools/repository_gate.py --policy-root . --candidate-root . --repo . --base <main sha> --head HEAD
@@ -25,7 +27,7 @@ python3 tools/repository_gate.py --policy-root . --candidate-root . --repo . --b
 
 ## Where things live
 - `evidence/SOURCES.md`: canonical source registry; briefs under `evidence/*/`.
-- `report/appendices/mechanism-hypotheses.md`: hypothesis register, matrices, system model.
+- `report/appendices/mechanism-hypotheses.md`: hypothesis register, matrices, system model. Generated from `research/hypotheses/` (one folder per hypothesis with `state.toml`); edit there and run `python3 tools/hypothesis_register.py build`.
 - `governance/`: playbooks, templates, review records (`reviews/`), work records (`work-records/`), dated handoff (`memory.md`).
 - `tools/`, `tests/`: validator, gate, RI and their tests.
 

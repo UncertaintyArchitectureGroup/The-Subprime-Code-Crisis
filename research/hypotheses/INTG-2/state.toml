@@ -1,0 +1,10 @@
+id = "INTG-2"
+kind = "node"
+title = "Integration"
+cluster = "C3"
+owning_issue = 95
+# Workflow fields: set by the hypothesis-steward when it next works on this hypothesis.
+# review_rounds is added once a review round is recorded.
+stage = "not-recorded"
+next_action = ""
+blocked_on = ""
