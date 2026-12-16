@@ -230,6 +230,11 @@ A source appearing here is not automatically peer reviewed, independently valida
 - Onagh & Nayebi. [*How Specification Explicitness Shapes Failure in LLM-Generated Code*](https://arxiv.org/abs/2611.20195v1). arXiv v1, 15 November 2026; ICSE 2026 per arXiv comments, not checked.
 - [Evidence brief](evidence/primary/2026-onagh-specification-explicitness.md) records the designed ambiguity of the tasks, the hidden tests written by the authors, the correction that removes significance from the adjusted contrast and the reversal, not removal, of the calibration gap.
 
+### P-2026-20 — Spec-driven development with agents as practised
+
+- Agarwal, Singhal, Macvean, Vasilescu & Breaux. [*Spec-Driven Development as Prescribed and as Practiced*](https://arxiv.org/abs/2608.25202v5). arXiv v5, 16 November 2026 (v1: 25 August 2026); preprint.
+- [Evidence brief](evidence/primary/2026-agarwal-spec-driven-development-practice.md) records that the study is descriptive, that benefits and costs are practitioner reports which participants could not separate from model improvement, and that commit counts cannot show specification decay.
+
 ## Primary documentary sources
 
 ### D-2022-01 — GitHub: the scope of its Copilot productivity claim
