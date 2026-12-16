@@ -513,11 +513,9 @@ example, before/after vendor telemetry) stays grey literature.
 
 **Caps (#181, E3).** A study that a vendor runs on its own customers' or users'
 data is at most `Weak` for any hypothesis that the result could promote,
-whatever its size or design. The same cap applies when other authors analyse such
-data that the vendor supplies under a data partnership, as for Chen–Stratton
-(P-2026-04, Jellyfish customer telemetry; maintainer decision of 2026-12-16),
-because the vendor selects the customers, defines the measures and benefits from
-the result. A news item, blog post or summary that reports
+whatever its size or design. The cap also applies to Chen–Stratton (P-2026-04):
+the authors analyse Jellyfish customer telemetry under a data partnership with a
+vendor that sells engineering analytics (maintainer decision of 2026-12-16). A news item, blog post or summary that reports
 someone else's study is not a matrix row: find and register the study itself.
 The author's own essays and versions of the same dataset share one family and one
 row, as above.

@@ -2,7 +2,7 @@
 
 ## 2026-12-16 — #181: E3 cap for Chen–Stratton; REV-2 grading re-checked
 
-- Maintainer decision of 2026-12-16. The E3 cap in `governance/hypothesis-evaluation.md` now also covers other authors' analyses of data that a vendor supplies from its own customers under a data partnership, and names Chen–Stratton (P-2026-04, Jellyfish telemetry). Its three `Moderate` rows (COD-1 correct accepted useful change; REV-1 review-process component; REV-1 demand/capacity mechanism) become `Weak`. Two blind raters on different models (E6) both rated all three `Weak` (3 of 3 agreed). No derived verdict changes. Record: `governance/reviews/issue-181-2026-12-16-strength-rating.md`.
+- Maintainer decision of 2026-12-16. The E3 cap in `governance/hypothesis-evaluation.md` now names Chen–Stratton (P-2026-04): the authors analyse Jellyfish customer telemetry under a data partnership with an engineering-analytics vendor. Other sources with vendor-supplied data need their own decision. Its three `Moderate` rows (COD-1 correct accepted useful change; REV-1 review-process component; REV-1 demand/capacity mechanism) become `Weak`. Two blind raters on different models (E6) both rated all three `Weak` (3 of 3 agreed). No derived verdict changes. Record: `governance/reviews/issue-181-2026-12-16-strength-rating.md`.
 - At the maintainer's request, REV-2 (specified combination) was re-graded blind by two graders on different models. Both confirm certainty `Very low` and the derived `Open`; the assessment is unchanged.
 
 ## 2026-12-15 — #181: hypothesis register split into per-hypothesis cards

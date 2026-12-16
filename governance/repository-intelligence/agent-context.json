@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "21731a630abb546917348d5996bb5f67e679b4366cbb0f5148779be8dd6e102c",
+    "digest": "8a86e234445ad954d75fc05d709ba26907ea4d295de46e4e39af9920f649e08e",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "96e5b61275faa7c7d97e0a7b549f46da728f36e84a0051bd3880f900395992c8"
+        "sha256": "bdc26e66ce3261ed21d7068985542fa194b5651a7430d7cbc8ee5fef12ce8abc"
       },
       {
         "path": "CITATION.cff",
@@ -582,7 +582,7 @@
       {
         "path": "governance/hypothesis-evaluation.md",
         "identity_mode": "content",
-        "sha256": "1159e09866bdb20b30fc18238f701e6d829bca95fbc9b5237cd9a09029306099"
+        "sha256": "7ca8cbde8a18be5f21f1694f56f75377910668b33126586109382ec359c00df2"
       },
       {
         "path": "governance/independent-review.md",
@@ -607,7 +607,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "a719bf3d02002b56c8ca4d07406bcebc3dcac65805d584e79c6076fcb2256cbe"
+        "sha256": "248f0cd72cd5d227b5dfe96edbdc75172f3622ceb2e13af7e26d96f03bddd447"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -1152,7 +1152,7 @@
       {
         "path": "governance/reviews/issue-181-2026-12-16-strength-rating.md",
         "identity_mode": "content",
-        "sha256": "ac06bbd0cbb79bcd1ecf624c9b657604a53691c61efbbd983de6708ff4baf44b"
+        "sha256": "41b88b8a093f2b167862649b3d91b03340878e89b280b37c30329e73551fa55b"
       },
       {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
@@ -1742,7 +1742,7 @@
       {
         "path": "governance/work-records/2026-12-16-issue-181-e3-chen-rev2.toml",
         "identity_mode": "content",
-        "sha256": "e140929fd243450d9d4b15becfbcfd353f8bf12c9ef9461ce34e754bb93d61bb"
+        "sha256": "3bf8afaae216fd8a34c35bb299af42d19fb68e599c41ba43036e962fa4560780"
       },
       {
         "path": "governance/work-records/README.md",
@@ -1797,7 +1797,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "693f3581908fafeb7b4b73dd8d398f176616f4a943fdf71a9273a2cf5953a81d"
+        "sha256": "5348428a5516d84dd6255ed47fb05e45f68273859e4cc773241bd1ca5fc98386"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -2247,7 +2247,7 @@
       {
         "path": "research/hypotheses/nodes/COD.md",
         "identity_mode": "content",
-        "sha256": "d71c959a03964d72222542cba4531f0ad90a8453dbd3bc61863162f82726776b"
+        "sha256": "61633bc5efe436439977c9a53ac953c13451eeb12da7a65408e2b58a3bc83de5"
       },
       {
         "path": "research/hypotheses/nodes/DEP.md",

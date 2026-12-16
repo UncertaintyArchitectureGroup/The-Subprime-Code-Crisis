@@ -125,7 +125,8 @@ maintainer supplied the 19 November PDF, and its event-study plots were read
 For COD-1 they do not weaken the row: PRs opened are flat before adoption,
 while commits and resolved issues drift upward within their intervals, which
 would shrink the completion estimate more than the PR estimate. COD-1 keeps
-**Provisional support** and the row stays `Supports` / `Moderate`. P-2026-04 is
+**Provisional support** and the row stays `Supports` / `Moderate` (superseded:
+`Weak` under the E3 cap, 2026-12-16, see below). P-2026-04 is
 proposed `Reviewed brief` / `Verified` / 2026-11-30 in that change
 ([record](../../governance/reviews/issue-158-2026-11-30-chen-stratton-final-implementation.md)).
 

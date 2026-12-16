@@ -4,7 +4,7 @@ Owning issue: #181, under the maintainer's answers of 2026-12-16 to the question
 
 ## 1. E3 cap for Chen–Stratton (P-2026-04)
 
-`governance/hypothesis-evaluation.md` *Caps (#181, E3)* now says that the cap also covers other authors' analyses of data a vendor supplies from its own customers under a data partnership, and names P-2026-04 (Jellyfish customer telemetry). The cap previously named only studies that a vendor runs itself.
+`governance/hypothesis-evaluation.md` *Caps (#181, E3)* now names P-2026-04: the authors analyse Jellyfish customer telemetry under a data partnership with a vendor that sells engineering analytics. The rule names only this decided case and creates no general class. Any other source with vendor-supplied data needs its own decision. For example, P-2026-01 (NBER, GitHub cohorts with Microsoft-recorded usage signals) and P-2026-12 (He et al., enterprise panel) keep their rows; they were not assessed against the cap here.
 
 ### E6 blind double rating
 
@@ -40,7 +40,7 @@ Both raters derived `Weak` with and without the cap for two of the three pairs. 
 
 The three rows are now `Weak`. The derived verdicts are unchanged: COD-1 (correct accepted useful change) and REV-1 (review-process component) stay `Provisional support` at `Very low`, and REV-1 (demand/capacity mechanism) stays `Open`. The certainty start follows study design and is not changed by the cap. The summary-of-findings rows do not change, because their supporting-family counts do not depend on strength.
 
-The brief's bearings section records the 2026-11-30 values. The brief is not edited here: the register is a non-resetting `Current use` path (`AGENTS.md`, M2), and the change of row strength is recorded in the register and in this record. Updating the brief's bearings is left to its next Flow C.
+The brief's bearings section records the 2026-11-30 values. The brief is not edited here: the register is a non-resetting `Current use` path (`AGENTS.md`, M2), and the change of row strength is recorded in the register and in this record. Updating the brief's bearings is left to its next Flow C; `governance/memory.md` records this.
 
 ## 2. REV-2 (specified combination): blind re-grading of certainty
 
@@ -58,3 +58,7 @@ Both graders confirm `Very low` and `Open`. Both say `Low`, and so `Weakened / r
 The start stays `Moderate`: the rule takes the best design among the rows that carry the direction, and Kaufman et al. carries `Weakens`. Grader B adds imprecision and grader A adds risk of bias, each below the floor. Neither changes the certainty, so the assessment line is not edited. Both are recorded here for the owning cluster.
 
 The grading is confirmed: REV-2 (specified combination) stays `Open`, graded `Very low`.
+
+## Independent review
+
+Review 1 (clean session, claude-sonnet-5-5): `Corrections required`. One material finding: the E3 sentence created a general class wider than the maintainer's answer, with a rationale the brief does not support. Corrected: the rule now names only P-2026-04, with the brief's own conflict mark. Three non-material findings were also corrected: the superseded 2026-11-30 strength note in the COD node, a `governance/memory.md` line on the stale brief bearings, and that surface in the work record.
