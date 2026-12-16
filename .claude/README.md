@@ -215,7 +215,7 @@ Two further rules (phase 3 of #181) check the inputs to that derivation rather t
 - **E6, blind double rating.** Each added or changed row's strength is rated twice, by `strength-rater` on two different models, without the matrix value. `tools/rating_compare.py` reports the agreement rate, Cohen's kappa and each disagreement; the independent reviewer or the maintainer resolves disagreements, and the more cautious value applies until then.
 - **E7, quotes and numbers checked by code.** `tools/claim_check.py` checks a brief's quotes and attributed numbers against a plain-text copy of the original kept outside the repository. A quote not found is a finding, a number not found is checked by hand, and no copy means `not checked`, never a pass.
 
-A check of the system-model graph (links, loops, orphan nodes) was planned with E6 and E7 and is deferred.
+The validator also checks the system-model graph: the diagram and the link table must describe the same links, no node may be left without a link, and every verdict the table cites must match its matrix.
 
 ## 5a. Hypothesis cards
 

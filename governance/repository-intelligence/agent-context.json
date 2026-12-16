@@ -17,12 +17,12 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "35d20cf003110e6901d0920bf3cb23e74ff01e946768b1beee62f6ba40c65ca4",
+    "digest": "6fe72d90bdc98d68d544f5851a90da5fdd0f48fc4f1515b9ffe805270c6b9597",
     "inputs": [
       {
         "path": ".claude/README.md",
         "identity_mode": "content",
-        "sha256": "7017dd63c14bad1ddaf709c12e6a4d51a1536e3ffd32550077a5efd13eb1f678"
+        "sha256": "f8bc95de2d422c714485792863123391e4fea5bdddd499c7447ede4feb40de27"
       },
       {
         "path": ".claude/agents/decision-digest.md",
@@ -117,7 +117,7 @@
       {
         "path": ".claude/skills/validator-pitfalls/SKILL.md",
         "identity_mode": "content",
-        "sha256": "58d5adaa8a8b37846f762bd9cd483b59f00b386f338c71d0667203cb58c07d14"
+        "sha256": "7ff454b75b978ac8a0c007f875ea03839a037fe53bf93e28eb375a1a9f6cee09"
       },
       {
         "path": ".github/ISSUE_TEMPLATE/research-input.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "3054d3717887afb2d9cc77ac9d804886079ccfc64f18f22daa1d5d5ee5162c58"
+        "sha256": "dd1442366f8eef487ed724adfeffcfcefc1a956078fbabc488c51058269b2dd0"
       },
       {
         "path": "CITATION.cff",
@@ -582,7 +582,7 @@
       {
         "path": "governance/hypothesis-evaluation.md",
         "identity_mode": "content",
-        "sha256": "7aa1991afd362c73d0c97929577514e9f8d993f858d2e1017a98d91f1b81c185"
+        "sha256": "a91c7a00a8d3573a0e344e4d92fe4740a7270a83eef69c7541cf225dce99d855"
       },
       {
         "path": "governance/independent-review.md",
@@ -1735,6 +1735,11 @@
         "sha256": "af231580f41d4b2c182488d3815c273b6c6ba48857f21679a557d058ec83fe5f"
       },
       {
+        "path": "governance/work-records/2026-12-16-issue-181-system-model-check.toml",
+        "identity_mode": "content",
+        "sha256": "cef82656eaa9cbd65352d638b81b052c334866e0def1946513d00633d2f0b835"
+      },
+      {
         "path": "governance/work-records/README.md",
         "identity_mode": "content",
         "sha256": "23b6a23e11c7ef8791537c19f6d4b1161bf68208a0fdce39ace0e4168d1e3540"
@@ -2390,6 +2395,11 @@
         "sha256": "25a83ea4ccb388248f495b920b7bb38feb1d864856e509a79ebd72b41c1208b5"
       },
       {
+        "path": "tests/test_system_model.py",
+        "identity_mode": "content",
+        "sha256": "78e4d5758491466e4f198755b973c4d42fd65578f8cc05bcda36cad64599bc9e"
+      },
+      {
         "path": "tests/test_tco_sensitivity.py",
         "identity_mode": "content",
         "sha256": "47ad65b8fea4a4781bc501b6b72659a7c0ae34819a8dd235c9a9d1badaecd5a2"
@@ -2505,9 +2515,14 @@
         "sha256": "5261fc43638be7b32f053b74b700f3a3518d71c2b41a183d80bc043092f1def9"
       },
       {
+        "path": "tools/repository_validator/system_model.py",
+        "identity_mode": "content",
+        "sha256": "6351d0946c449c4a7a823f4ae96eea739b51e3285d2b70a33bd062831db7b2a7"
+      },
+      {
         "path": "tools/repository_validator/validator.py",
         "identity_mode": "content",
-        "sha256": "53a0160db226bfa93ceb5c25e13f29f68d22aa16f01811abfd01989d07f3c1de"
+        "sha256": "594ff26642d9b842b1eaa3d0fe30e16015dcbbcff8fda3103ea67f4b74ae411f"
       },
       {
         "path": "tools/tco_sensitivity.py",
@@ -6071,6 +6086,13 @@
       ]
     },
     {
+      "path": "governance/work-records/2026-12-16-issue-181-system-model-check.toml",
+      "title": "governance/work-records/2026-12-16-issue-181-system-model-check.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/work-records/README.md",
       "title": "Machine-readable work records",
       "instructions": [
@@ -6988,6 +7010,13 @@
       ]
     },
     {
+      "path": "tests/test_system_model.py",
+      "title": "tests/test_system_model.py",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "tests/test_tco_sensitivity.py",
       "title": "tests/test_tco_sensitivity.py",
       "instructions": [
@@ -7144,6 +7173,13 @@
     {
       "path": "tools/repository_validator/registry.py",
       "title": "tools/repository_validator/registry.py",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "tools/repository_validator/system_model.py",
+      "title": "tools/repository_validator/system_model.py",
       "instructions": [
         "AGENTS.md"
       ]

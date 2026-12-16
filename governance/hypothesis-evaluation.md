@@ -675,7 +675,12 @@ register keeps one [system model](templates.md#system-model) under a heading
 without a hypothesis ID: nodes, the flows and queues between them, where the
 constraint sits, how it moves, and the reinforcing and balancing loops. Every
 link names its supporting hypothesis ID and verdict, or is marked `inferred`.
-Each cluster updates the model; the C4 whole-thesis verdict is written against
+The validator checks the model's graph (#181): every diagram link has one table
+row and every row a diagram link, no diagram node is left without a link, every
+support cell names a hypothesis ID or `inferred`, and a cited
+`<ID> (<part>), <verdict>` matches that matrix's current verdict. It does not
+check that a link is causally right or that the hypothesis supports it; review
+does. Each cluster updates the model; the C4 whole-thesis verdict is written against
 it.
 
 ## Node output for the playbook

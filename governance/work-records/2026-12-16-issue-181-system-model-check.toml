@@ -1,0 +1,18 @@
+record_version = 1
+title = "Issue #181: system-model graph check"
+primary_flow = "Approved governance change procedure (#181 phase 3 item, deferred and then scheduled by the maintainer); validator check only; no content changes"
+human_decision = "On 2026-12-16 the maintainer answered \"3/ так\" to scheduling the deferred system-model graph check (recorded on #181, issuecomment-7776686945)."
+independent_review = "Review unavailable"
+
+[changelog]
+decision = "Updated"
+reason = "Records the new validator check of the system model."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "report", "source-registry", "reader-navigation"]
+
+[synchronization.non_applicable]
+report = "No register text changes; the current system model passes the new check unchanged."
+contributor-guidance = "CONTRIBUTING.md mechanics are unchanged; the rule is stated in the evaluation playbook and the validator-pitfalls skill."
+source-registry = "No source changes."
+reader-navigation = "No navigation changes."
