@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "edda6e05c08aa28ec4d1fb07ade59d15a199c2463b678d84ce522cfed104493e",
+    "digest": "b8988624335576bafbd66a9902fd78f39c5fc14c099366656bc87351c2b5ff18",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "bdc26e66ce3261ed21d7068985542fa194b5651a7430d7cbc8ee5fef12ce8abc"
+        "sha256": "743d96837184b033c760c78de64dd936e22584dcca328ffe40c5f86ccfc40149"
       },
       {
         "path": "CITATION.cff",
@@ -1152,7 +1152,7 @@
       {
         "path": "governance/reviews/issue-181-2026-12-16-strength-rating.md",
         "identity_mode": "content",
-        "sha256": "b3a6aecca16dd1efe6272da3346a876433b1980ed181bc18eb6386a6186f653f"
+        "sha256": "3f017150baf00ac9b5d6050b22ef5cae4736f122a0180926ecede7293dffa2b6"
       },
       {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
@@ -1742,7 +1742,7 @@
       {
         "path": "governance/work-records/2026-12-16-issue-181-e3-chen-rev2.toml",
         "identity_mode": "content",
-        "sha256": "4df751e98b1019b4bc6cedd25e42b45ee2fbc548a0b277b67947b33d33174d40"
+        "sha256": "d148227df7be37bf615671e330a9b01fac69ca8a9397bbe0411edfbd8a469496"
       },
       {
         "path": "governance/work-records/README.md",

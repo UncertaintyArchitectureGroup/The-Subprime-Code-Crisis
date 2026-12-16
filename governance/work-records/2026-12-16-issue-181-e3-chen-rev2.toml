@@ -4,8 +4,10 @@ primary_flow = "Approved governance change procedure (#181 follow-up: maintainer
 human_decision = "On 2026-12-16 the maintainer answered the pilot's open questions: \"1 давай перевіримо знову 2/ так 3/ так\". (1) re-check the REV-2 (specified combination) grading; (2) apply the E3 cap to Chen–Stratton; (3) schedule the graph check and update #143, handled separately."
 # Independent review (clean session, claude-sonnet-5-5): Corrections required (1 material: E3 wording wider than the decision; 3 minor); corrections applied.
 # Review 2 (clean session, claude-fable-5-2, also rater B and grader B; not the role's assigned model): Confirmed; its non-material findings corrected.
+# Codex review of PR #199 (2026-12-16): the E6 ratings were not blind (the brief shows the earlier values) and review 2 was not on the assigned model. Ratings redone from a sanitized brief copy (3 of 3 Weak).
+# Review 3 (clean session, claude-sonnet-5-5): Corrections required (stale RI context; record wording); corrections applied. Second Corrections required: the maintainer decides.
 # Record: governance/reviews/issue-181-2026-12-16-strength-rating.md
-independent_review = "Confirmed"
+independent_review = "Corrections required"
 
 [changelog]
 decision = "Updated"
