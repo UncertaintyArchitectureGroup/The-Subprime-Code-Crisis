@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-15 — #147: C2 source intake, batch 10 (Design)
+
+- Register C2 candidate K68 as P-2026-30 (Ghimire and Damian) with an evidence brief, index entry and bibliography entry; each finding carries a locator and a verbatim quote.
+- The paper checks what developers write for coding agents about their architecture against the code of 3,346 projects: locations are mostly accurate, while close to a fifth of dependency rules were already broken when written. Its comparison of agent-assisted and other commits is exploratory and does not show a significant difference.
+- `Reviewed brief` with integration audit `In progress`; `Verified` is not proposed here. No verdict, matrix row, report text or protocol changed.
+
 ## 2026-12-15 — #147: C2 source intake, batch 9 (Design)
 
 - Register C2 candidates K40 as P-2026-28 (Larsen and Moghaddam) and K64 as P-2026-29 (Eun et al.) with evidence briefs, index entries and bibliography entries; each finding carries a locator and a verbatim quote.
