@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "7bd6668cdfd7fe3ab5e87a65568d31be35559ba55814b2c544bcb6a243905c90",
+    "digest": "27b1ebc0e675bbf44f168ab0a8674b4928e3606d1892473bcd6ffdf282e28380",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "a6417138a5fc13be6ed4dafb6f5ad56dea77cbbe238f0edd943359f7043da413"
+        "sha256": "a140b16774ab88dc07c6a3a01a7ab5ecd9c3ba689b32eddf7a4776b51e9b77c6"
       },
       {
         "path": "CITATION.cff",
@@ -202,7 +202,7 @@
       {
         "path": "REFERENCES.md",
         "identity_mode": "content",
-        "sha256": "7702806ec8f2173502bea25c0fbab2ea6a586e3213581c0f13dade4a08f06724"
+        "sha256": "53cacca4f168e60259d0c057c917048e56c7961481750f3b30789f127ee1653c"
       },
       {
         "path": "SCOPE.md",
@@ -232,7 +232,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "e6acb705eb8f6e49576426075e1adaf0e8bd90983170e37154983604d87e048f"
+        "sha256": "11b8c3f8033bdd6e682f83b0f483099bdae026a52a6d364dadaaaec252395cb2"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -340,6 +340,11 @@
         "sha256": "e67a72cd7fed5e1a6b1fb601f77e9556cc8d44a22ca13f41e97878cc50797386"
       },
       {
+        "path": "evidence/primary/2024-asam-heller-genai-startup-funding.md",
+        "identity_mode": "content",
+        "sha256": "3f347fdde01f7d06aa8961e32540dac61b95f608dee77e2a9b78d697ef83f7ac"
+      },
+      {
         "path": "evidence/primary/2024-cihan-automated-code-review.md",
         "identity_mode": "content",
         "sha256": "2174951e994ca336b036abd5ae5731907a757808cc7ab29d19efddfdf4897405"
@@ -348,6 +353,11 @@
         "path": "evidence/primary/2024-dora-accelerate-state-of-devops.md",
         "identity_mode": "content",
         "sha256": "1616f9fd344a02db5900531a85ee71be80ba8472fcb087f0d78caabddbff24c3"
+      },
+      {
+        "path": "evidence/primary/2024-hoffmann-generative-ai-nature-of-work.md",
+        "identity_mode": "content",
+        "sha256": "330f07721e472a7caba0ad8c258b8eedbef357f4553e8b5bc10ba09df4d564c8"
       },
       {
         "path": "evidence/primary/2024-krishna-llm-srs-drafting.md",
@@ -622,7 +632,7 @@
       {
         "path": "evidence/primary/README.md",
         "identity_mode": "content",
-        "sha256": "3dddb96c2cb94f240ac75415045e8d9d71f47c3c35a5c672b392ccee796c9013"
+        "sha256": "9a642801e682a71b30703e41831420b8957f6faa72c638f1a4200c0e8386ee90"
       },
       {
         "path": "evidence/secondary/2023-boeckeler-genai-delivery.md",
@@ -1288,6 +1298,26 @@
         "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-9-review-1.md",
         "identity_mode": "content",
         "sha256": "f65d0d0d617a4d6506a9c369387b785890d4e1e14b1f6af00930885211fbbe3d"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-16-c2-intake-batch-14-implementation.md",
+        "identity_mode": "content",
+        "sha256": "95ebc402fb2f318aea8aebeb0f5604a81e3b495b45a44245c07c865c998208ec"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-16-c2-intake-batch-14-review-1.md",
+        "identity_mode": "content",
+        "sha256": "97daa5657f79656ba6de264a50e80be821bc72035583c8e3ba8896fe30918282"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-16-c2-intake-batch-14-review-2.md",
+        "identity_mode": "content",
+        "sha256": "d60a3e2d359faa3e94ecde4c74300cb25db582ea734e1d6c510326ce87490d58"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-16-c2-intake-batch-14-review-3.md",
+        "identity_mode": "content",
+        "sha256": "be423b30f54bc302d7b52efca2c3a23cdb6a40659a2f0a1604f6edf54e1b902e"
       },
       {
         "path": "governance/reviews/issue-153-2026-11-29-batch-b-implementation.md",
@@ -2158,6 +2188,11 @@
         "path": "governance/work-records/2026-12-15-issue-181-phase3-rating-and-claim-check.toml",
         "identity_mode": "content",
         "sha256": "af231580f41d4b2c182488d3815c273b6c6ba48857f21679a557d058ec83fe5f"
+      },
+      {
+        "path": "governance/work-records/2026-12-16-issue-147-c2-intake-batch-14.toml",
+        "identity_mode": "content",
+        "sha256": "50b9d615959f89de8ac7d5fee55109364e31ac763fc8acb1faf90c00983869c2"
       },
       {
         "path": "governance/work-records/2026-12-16-issue-181-e3-chen-rev2.toml",
@@ -4073,6 +4108,28 @@
       "brief_path": "evidence/primary/2025-ye-genai-effort-reallocation-firm-value.md"
     },
     {
+      "id": "P-2024-06",
+      "path": "evidence/SOURCES.md",
+      "source": "Asam and Heller, [*Generative AI and Firm-level Productivity: Evidence from Startup Funding and Employment Dynamics*](https://doi.org/10.2139/ssrn.4877505), working paper, SSRN 4877505; the text states no date or version (file supplied by the maintainer on 2026-12-16, 74 pages, PDF created 23 March 2026, sha256 prefix `ead389ddafa78f0e`); the 2024 version screened in Flow E under a shorter title was not read",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "In progress",
+      "last_verified": "—",
+      "can_support": "Difference-in-differences among 21,834 funded startups (Crunchbase and Revelio Labs data), by whether their business-field tags mark them as software-developing, around the release of GitHub Copilot: after the June 2022 public release the treated group reached its first funding round sooner (−4.793 months, standard error 0.669, against all other startups; −3.843, 0.690, against other software startups) and had fewer software developers at that round (−0.579, 0.133); the funding estimate is about half as large without rounds announced after March 2023 (−2.169, 0.836) and smaller with a control for investor attention to AI (−3.084, 0.800), still significant; other software startups also sped up against non-software startups (−2.020, 0.665); use of Copilot is not observed, the treated tags include artificial intelligence and machine learning, only funded startups are in the sample, and funding speed is an investor's timing, not selection quality, realised value or learning",
+      "current_use": "`REFERENCES.md`",
+      "brief_path": "evidence/primary/2024-asam-heller-genai-startup-funding.md"
+    },
+    {
+      "id": "P-2024-07",
+      "path": "evidence/SOURCES.md",
+      "source": "Hoffmann, Boysel, Nagle, Peng and Xu, [*Generative AI and the Nature of Work*](https://doi.org/10.2139/ssrn.5007084), Harvard Business School Working Paper 25-021, version of 18 April 2025, SSRN 5007084 (file supplied by the maintainer on 2026-12-16, 75 pages, sha256 prefix `d303f0132f13bb24`); other versions and the research brief screened in Flow E were not read",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "In progress",
+      "last_verified": "—",
+      "can_support": "Regression discontinuity at the rank threshold for GitHub's free Copilot access for maintainers of top open-source repositories, weekly public activity from 2022 to 2024; estimates are for eligibility, not use (eligibility raises ever-use by 0.061, standard error 0.023, on a baseline of 0.100): the coding share of public events is higher by 0.054 (0.002; 12.4% of the baseline) and the project-management share lower by 0.100 (0.002; 24.9%); the size varies by a factor of more than two across the paper's own bandwidth, winsorisation and difference-in-discontinuities checks (coding 0.022 to 0.058 in the tables) and the plotted discontinuity is smaller than the printed one; no quarter before general access is shown; two of five authors are listed with Microsoft Corporation and GitHub Inc., GitHub gave financial and administrative support and the eligibility and usage data are proprietary to GitHub; shares of event counts are not time, effort, value or selection quality, and private work is not observed",
+      "current_use": "`REFERENCES.md`",
+      "brief_path": "evidence/primary/2024-hoffmann-generative-ai-nature-of-work.md"
+    },
+    {
       "id": "D-2022-01",
       "path": "evidence/SOURCES.md",
       "source": "Eirini Kalliamvakou / GitHub, Research: quantifying GitHub Copilot’s impact on developer productivity and happiness; publication/version qualifications in brief",
@@ -4837,6 +4894,13 @@
       ]
     },
     {
+      "path": "evidence/primary/2024-asam-heller-genai-startup-funding.md",
+      "title": "Asam and Heller: time to first funding and software developers at first funding for startups in software-developing business fields around the release of GitHub Copilot (Crunchbase, first rounds 2020 to 2023)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "evidence/primary/2024-cihan-automated-code-review.md",
       "title": "Cihan et al.: an LLM review tool in one company",
       "instructions": [
@@ -4846,6 +4910,13 @@
     {
       "path": "evidence/primary/2024-dora-accelerate-state-of-devops.md",
       "title": "DORA 2024: announced AI-adoption estimates; report not yet read",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "evidence/primary/2024-hoffmann-generative-ai-nature-of-work.md",
+      "title": "Hoffmann, Boysel, Nagle, Peng and Xu: shares of coding and project-management activity among top open-source maintainers at GitHub's eligibility threshold for free Copilot access (2022 to 2024)",
       "instructions": [
         "AGENTS.md"
       ]
@@ -6167,6 +6238,34 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-147-2026-12-16-c2-intake-batch-14-implementation.md",
+      "title": "Issue #147, C2 intake batch 14 — Flow A implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-16-c2-intake-batch-14-review-1.md",
+      "title": "Independent review record: issue #147, C2 intake batch 14 (P-2024-06 and P-2024-07)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-16-c2-intake-batch-14-review-2.md",
+      "title": "Independent review record: issue #147, C2 intake batch 14 (P-2024-06 and P-2024-07), round 2",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-16-c2-intake-batch-14-review-3.md",
+      "title": "Independent review record: issue #147, C2 intake batch 14 (P-2024-06 and P-2024-07), round 3",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-153-2026-11-29-batch-b-implementation.md",
       "title": "Issue #153 phase 1, Batch B — Flow A implementation record",
       "instructions": [
@@ -7380,6 +7479,13 @@
     {
       "path": "governance/work-records/2026-12-15-issue-181-phase3-rating-and-claim-check.toml",
       "title": "governance/work-records/2026-12-15-issue-181-phase3-rating-and-claim-check.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-16-issue-147-c2-intake-batch-14.toml",
+      "title": "governance/work-records/2026-12-16-issue-147-c2-intake-batch-14.toml",
       "instructions": [
         "AGENTS.md"
       ]

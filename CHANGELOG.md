@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-16 — #147: C2 source intake, batch 14 (Intent)
+
+- Register C2 candidates K48 as P-2024-06 (Asam and Heller) and K62 as P-2024-07 (Hoffmann, Boysel, Nagle, Peng and Xu) with evidence briefs, index entries and bibliography entries; each finding carries a locator and, where possible, a verbatim quote. Both files were supplied by the maintainer, because SSRN refuses automated access; each is identified by file hash.
+- The first compares funded startups by business field around the release of GitHub Copilot: those tagged as software-developing reached a first funding round sooner afterwards and with fewer software developers; the estimate is about half as large without rounds after March 2023, and use of Copilot is not observed. The second compares open-source maintainers just above and below the rank threshold for free Copilot access: eligible maintainers show a higher share of coding and a lower share of project-management events; the estimates are for eligibility, vary more than twofold across the paper's own checks, and come from a study with two authors listed with Microsoft Corporation and GitHub Inc., on GitHub's data.
+- `Reviewed brief` with integration audit `In progress`; `Verified` is not proposed here. No verdict, matrix row, report text or protocol changed.
+
 ## 2026-12-15 — #147: C2 source intake, batch 13 (Intent)
 
 - Register C2 candidate K61 as P-2025-21 (Ye) with an evidence brief, index entry and bibliography entry; each finding carries a locator and a verbatim quote. The reviewed object is a working paper on the author's site, identified by file hash.

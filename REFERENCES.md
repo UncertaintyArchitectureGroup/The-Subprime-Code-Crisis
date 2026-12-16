@@ -315,6 +315,16 @@ A source appearing here is not automatically peer reviewed, independently valida
 - Ye. [*Task Efficiency and Signaling in the Age of GenAI: Effort Reallocation and Firm Value Effects*](https://shiwei-ye.github.io/files/aivalue.pdf). Working paper dated 3 September 2025, author's site; file downloaded 2026-12-15 (sha256 prefix `bf8b55b422181867`). A linked later version was not opened.
 - [Evidence brief](evidence/primary/2025-ye-genai-effort-reallocation-firm-value.md) records that developers with higher language-based exposure did not start significantly more firm-owned public projects after June 2022 and junior ones started fewer; that projects they started received more stars and, at the 10% level in one specification, a higher stock-reaction value; and that use of AI tools, private work, and the justification, cost and use of projects are not measured.
 
+### P-2024-06 — Time to first funding for software-developing startups after GitHub Copilot's release
+
+- Asam and Heller. [*Generative AI and Firm-level Productivity: Evidence from Startup Funding and Employment Dynamics*](https://doi.org/10.2139/ssrn.4877505). Working paper, SSRN 4877505; no date or version stated in the text. File supplied by the maintainer on 2026-12-16 (PDF created 23 March 2026, sha256 prefix `ead389ddafa78f0e`). The 2024 version was not read.
+- [Evidence brief](evidence/primary/2024-asam-heller-genai-startup-funding.md) records that startups tagged as software-developing reached their first funding round sooner after the release than other startups and had fewer software developers at that round; that the funding estimate is about half as large without rounds announced after March 2023; and that use of Copilot, unfunded startups, selection quality and realised value are not measured.
+
+### P-2024-07 — Activity shares of open-source maintainers at the free-Copilot eligibility threshold
+
+- Hoffmann, Boysel, Nagle, Peng and Xu. [*Generative AI and the Nature of Work*](https://doi.org/10.2139/ssrn.5007084). Harvard Business School Working Paper 25-021, version of 18 April 2025; SSRN 5007084. File supplied by the maintainer on 2026-12-16 (sha256 prefix `d303f0132f13bb24`). Other versions were not read.
+- [Evidence brief](evidence/primary/2024-hoffmann-generative-ai-nature-of-work.md) records that maintainers eligible for free access had a higher share of coding events and a lower share of project-management events on public GitHub; that the estimates are for eligibility and not use, and vary more than twofold across the paper's own checks; that two authors are listed with Microsoft Corporation and GitHub Inc. and the data are GitHub's; and that time, effort, private work, value and selection quality are not measured.
+
 ## Primary documentary sources
 
 ### D-2022-01 — GitHub: the scope of its Copilot productivity claim
