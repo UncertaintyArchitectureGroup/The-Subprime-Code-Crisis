@@ -3,7 +3,7 @@ source_ids = ["P-2024-06"]
 evidence_review = "Reviewed brief"
 integration_audit = "In progress"
 last_verified = "—"
-independent_review = "Corrections required"
+independent_review = "Confirmed"
 current_use = ["REFERENCES.md"]
 +++
 
@@ -17,8 +17,9 @@ Registered and briefed under Flow A in [#147](https://github.com/UncertaintyArch
 Evidence review is **Reviewed brief**. Integration audit is **In progress**:
 this PR does not propose `Verified`; final verification is left to a separate
 PR at the end of the C2 intake. The front-matter value
-`independent_review = "Corrections required"` is the pre-review placeholder
-used in this intake; it is replaced by the outcome of the independent review.
+`independent_review = "Confirmed"` records the outcome of the third
+independent review ([record](../../governance/reviews/issue-147-2026-12-16-c2-intake-batch-14-review-3.md)); reviews 1 and 2 returned
+`Corrections required`.
 
 Each finding below carries a locator and, where possible, a verbatim quote (E7,
 [#181](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/181)).
@@ -656,4 +657,10 @@ supported by the European Union – NextGenerationEU, Mission 4, Component
   `claude-opus-5-5`).
 - Proposed independent reviewer: a different model in a clean session
   without the author's notes, opening the original.
-- Outcome: pending; recorded here and in the front matter after the review.
+- Independent reviewer: Claude Sonnet 5.5 (`claude-sonnet-5-5`), three clean
+  sessions.
+- Outcome: `Confirmed` in review 3 on commit `14a9d92`, after
+  `Corrections required` in reviews 1 and 2 and the maintainer's decision at
+  the round limit ([record](../../governance/reviews/issue-147-2026-12-16-c2-intake-batch-14-review-3.md)). Its five non-material observations (N21 to
+  N25) are not applied in this change; they are carried to the final
+  verification of the C2 intake.

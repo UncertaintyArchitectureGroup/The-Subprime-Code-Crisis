@@ -2,8 +2,8 @@ record_version = 1
 title = "Issue #147 C2 intake batch 14: Flow A registration and briefs for two Intent candidates (K48, K62)"
 primary_flow = "Flow A — Add source, for P-2024-06 and P-2024-07"
 human_decision = "C2 (#147) is the active cluster in the live plan #143; the maintainer's instruction of 2026-12-12 in the project thread approved the Flow A intake of the 26 accepted C2 candidates in reviewed batches, and the maintainer supplied both source files on 2026-12-16."
-independent_review = "Corrections required"
-# Pre-review placeholder; replaced by the outcome of the independent review.
+independent_review = "Confirmed"
+# Reviews 1 and 2 returned Corrections required; after the maintainer's round-limit decision, review 3 on head 14a9d92 returned Confirmed.
 
 [changelog]
 decision = "Updated"

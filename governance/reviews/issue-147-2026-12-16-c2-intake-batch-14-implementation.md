@@ -273,9 +273,43 @@ heading and 76%, 78%, 69%, 62%, 73%, 79% in its text). P-2024-07 41 quotes, 0 no
 317 numbers found, 45 not found, unchanged. The third independent review is to be filed as
 `governance/reviews/issue-147-2026-12-16-c2-intake-batch-14-review-3.md`.
 
+## Review 3 (2026-12-16)
+
+The third independent review (claude-sonnet-5-5, fresh clean session, on
+`14a9d92`) is filed verbatim as
+`governance/reviews/issue-147-2026-12-16-c2-intake-batch-14-review-3.md`.
+Outcome: **Confirmed**. It found M3, M4 and N14 to N20 resolved, judged both
+departures from the round-2 reviewer's text correct on the originals, and
+listed five non-material observations (N21 to N25) on which the outcome does
+not depend.
+
+After the review the author changed only status text: `independent_review` is
+`Confirmed` in both briefs' front matter and in the work record, and the
+"Current state" and "Independent review" passages of both briefs name the
+outcome. No finding text, number, direction or registry row changed after the
+reviewed commit.
+
+N21 to N25 are accepted by the author but **not applied here**, so that the
+confirmed text stays the text that merges. They are carried to the final
+verification PR of the C2 intake, which is reviewed in full:
+
+- N21: the P-2024-06 ALT-5 row should say a significant estimate remains "in
+  each check that re-estimates the Copilot term (Panel C replaces it with
+  other measures)".
+- N22: the Table A15 finding should print 62.5%, the smaller samples of the
+  three attention-interaction columns, and that Table A15 does not state its
+  release date.
+- N23: the P-2024-07 ALT-5 row should give all three winsorisation columns of
+  Table C6, not only the 1% column.
+- N24: the P-2024-06 ALT-5 row should say the developer-count estimate falls
+  by a proportion similar to the funding estimate, and should not attribute
+  the column count to the paper.
+- N25: the "Review 2" section above quotes the reviewer's superseded range
+  "62% to 78%"; correction round 2 uses 62% to 79% over six columns.
+
 ## What remains
 
-- Independent review of this batch by a model that authored no part of it.
+- N21 to N25 above, in the final verification PR.
 - The maintainer's decision on the E3 cap for P-2024-07 before any matrix row
   uses it.
 - Final verification of all C2 intake sources in a separate PR; both sources

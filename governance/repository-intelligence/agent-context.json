@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "7f679d412e5e2e18a553a5dc4c2a73c12c409b0dace5f9d61f62553edfbe77f3",
+    "digest": "27b1ebc0e675bbf44f168ab0a8674b4928e3606d1892473bcd6ffdf282e28380",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -342,7 +342,7 @@
       {
         "path": "evidence/primary/2024-asam-heller-genai-startup-funding.md",
         "identity_mode": "content",
-        "sha256": "faf3d40bea4e033915e8f84c453557356d4b4f1f84c864cd9dde225d0e67828e"
+        "sha256": "3f347fdde01f7d06aa8961e32540dac61b95f608dee77e2a9b78d697ef83f7ac"
       },
       {
         "path": "evidence/primary/2024-cihan-automated-code-review.md",
@@ -357,7 +357,7 @@
       {
         "path": "evidence/primary/2024-hoffmann-generative-ai-nature-of-work.md",
         "identity_mode": "content",
-        "sha256": "bd0de41380be47e15112183e9578a4965e2df89e342f20cbb353c01d603a2809"
+        "sha256": "330f07721e472a7caba0ad8c258b8eedbef357f4553e8b5bc10ba09df4d564c8"
       },
       {
         "path": "evidence/primary/2024-krishna-llm-srs-drafting.md",
@@ -1302,7 +1302,7 @@
       {
         "path": "governance/reviews/issue-147-2026-12-16-c2-intake-batch-14-implementation.md",
         "identity_mode": "content",
-        "sha256": "9f50cff8e8ce7d20d1cf84df2c7f7aa607884050b37d055c03fd9aab413bb495"
+        "sha256": "95ebc402fb2f318aea8aebeb0f5604a81e3b495b45a44245c07c865c998208ec"
       },
       {
         "path": "governance/reviews/issue-147-2026-12-16-c2-intake-batch-14-review-1.md",
@@ -1313,6 +1313,11 @@
         "path": "governance/reviews/issue-147-2026-12-16-c2-intake-batch-14-review-2.md",
         "identity_mode": "content",
         "sha256": "d60a3e2d359faa3e94ecde4c74300cb25db582ea734e1d6c510326ce87490d58"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-16-c2-intake-batch-14-review-3.md",
+        "identity_mode": "content",
+        "sha256": "be423b30f54bc302d7b52efca2c3a23cdb6a40659a2f0a1604f6edf54e1b902e"
       },
       {
         "path": "governance/reviews/issue-153-2026-11-29-batch-b-implementation.md",
@@ -2187,7 +2192,7 @@
       {
         "path": "governance/work-records/2026-12-16-issue-147-c2-intake-batch-14.toml",
         "identity_mode": "content",
-        "sha256": "243815a5328325437ca1945fecd96ace94eebb2ea4363d1c91faa71cda02e211"
+        "sha256": "50b9d615959f89de8ac7d5fee55109364e31ac763fc8acb1faf90c00983869c2"
       },
       {
         "path": "governance/work-records/2026-12-16-issue-181-e3-chen-rev2.toml",
@@ -6249,6 +6254,13 @@
     {
       "path": "governance/reviews/issue-147-2026-12-16-c2-intake-batch-14-review-2.md",
       "title": "Independent review record: issue #147, C2 intake batch 14 (P-2024-06 and P-2024-07), round 2",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-16-c2-intake-batch-14-review-3.md",
+      "title": "Independent review record: issue #147, C2 intake batch 14 (P-2024-06 and P-2024-07), round 3",
       "instructions": [
         "AGENTS.md"
       ]
