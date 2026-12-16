@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "a0b0726c10e2e7e1b056f550d3d45bcbb753ded35fff9f16787223463092d610",
+    "digest": "fc62e58790f43d3513a06090e0a711345ffc629f14938a78d27c521ea63c146b",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -1737,7 +1737,7 @@
       {
         "path": "governance/work-records/2026-12-16-issue-181-system-model-check.toml",
         "identity_mode": "content",
-        "sha256": "0abf6f4c9961bd465a0d41af204a9d4ec54a47b34d075673fc746cd78b82be52"
+        "sha256": "60432056a6bdb685846aaef5510b25ce05eb8342ba0f6bb96c2d6b1e0b183b4a"
       },
       {
         "path": "governance/work-records/README.md",

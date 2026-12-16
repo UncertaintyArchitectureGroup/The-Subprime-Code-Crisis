@@ -1,7 +1,7 @@
 record_version = 1
 title = "Issue #181: system-model graph check"
 primary_flow = "Approved governance change procedure (#181 phase 3 item, deferred and then scheduled by the maintainer); validator check only; no content changes"
-human_decision = "On 2026-12-16 the maintainer answered \"3/ так\" to scheduling the deferred system-model graph check (recorded on #181, issuecomment-7776686945)."
+human_decision = "On 2026-12-16 the maintainer answered \"3/ так\" to scheduling the deferred system-model graph check (recorded on #181, issuecomment-7776686945). After two rounds of independent review returned Corrections required and all findings, and the two Codex findings, were corrected, the maintainer chose to accept the PR as corrected without a third review (decision card answer \"Accept as corrected\", 2026-12-16)."
 # Independent review (clean session, claude-sonnet-5-5): Corrections required (2 material: a mistyped part passed silently; the docs claimed more citation coverage than the parser had; 5 minor); corrections applied.
 # Review 2 (clean session, claude-sonnet-5-5): Corrections required (1 material: case-insensitive verdicts read prose such as "has open questions" as a citation; 5 minor); corrections applied, not reviewed again. After two rounds the maintainer decides.
 # Codex review of PR #200 (2026-12-16, two P2): bidirectional links recorded one direction only; a table with no diagram skipped every check. Both fixed with tests.
