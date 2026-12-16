@@ -22,6 +22,7 @@
 - 2026-11-30: M1–M12 approved on #163. Edition 1 waits for the complete analysis of every SDLC node; order is method, C1–C4, system view, playbook (#165), then E1. M5 applied additively; retiring the six verdict labels awaits a decision.
 - 2026-11-30: the work prepares an analysis and a report, not a pilot; #54 pilot design removed (#173) and #54 closed.
 - 2026-12-01: C2 started ("Починай"); maintainer chose a third Independent Search Review and then merged #174 with round 3 unreviewed.
+- 2026-12-16: E3 cap applied to Chen–Stratton (P-2026-04); its three C1 rows are now `Weak` in the register. The brief's *hypothesis bearings* still say `Moderate` (dated 2026-11-30). Its next Flow C must update them.
 
 ## Evidence
 

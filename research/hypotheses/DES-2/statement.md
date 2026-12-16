@@ -1,0 +1,1 @@
+**DES-2:** Suitable boundaries, simpler designs, knowledgeable ownership and architectural checks reduce later burden without erasing useful gains. Specify the actual intervention and compare equivalent capabilities. No meaningful later improvement, or larger total cost than the benefit at the agreed horizon, weakens it; design-document volume is not success.
