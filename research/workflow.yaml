@@ -47,7 +47,7 @@ stages:
     skills: [systems-thinking, constraint-first, validator-pitfalls]
     does: "Matrix rows with the agreed or resolved strength from the rate stage (E6, E3 caps), assessment line ending 'derived: yes' with the record lines the verdict requires (Pre-registration; Disconfirmation above Provisional support; Triangulation for triangulated: yes; an override only with a maintainer decision), summary-of-findings row, CMO, test type, system links and node output; calibrated wording (E8). The validator computes the verdict (E1, E2)."
     playbooks: [governance/hypothesis-evaluation.md, governance/templates.md]
-    output: "hypothesis card in report/appendices/mechanism-hypotheses.md"
+    output: "statement or card, matrix files and state.toml in research/hypotheses/<ID>/, built into report/appendices/mechanism-hypotheses.md with tools/hypothesis_register.py build"
     gate: "Repository validator passes."
   - id: red-team
     role: red-team
