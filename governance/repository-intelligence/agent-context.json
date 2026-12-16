@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "970069040ff0eeb46f35e97fd5c2a99229034bbefde35c331ef810ff1dc7bd1e",
+    "digest": "e04427d92450c878d6a36bfd501c3801a77ef496c56d89caafa848e5031f1e6a",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "b7bc7a517f8071342157a2769158d39689ccff90e33607ac2bb532a5c81af144"
+        "sha256": "319343b2a90769c51f58ce21a80a3d66a28c5b8be975d13edead031e8c035c60"
       },
       {
         "path": "CITATION.cff",
@@ -652,7 +652,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "248f0cd72cd5d227b5dfe96edbdc75172f3622ceb2e13af7e26d96f03bddd447"
+        "sha256": "866c8fc9e915d4c5cc53038fe8b605718369b403e6bdf3214d7c1e6bc355aa14"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -808,6 +808,11 @@
         "path": "governance/reviews/issue-136-2026-11-28-independent-review.md",
         "identity_mode": "content",
         "sha256": "40f51c6c33f35678ee1c2a43f72ff3c7c5f0eab71d9f4b3eca229ab5de67f1c1"
+      },
+      {
+        "path": "governance/reviews/issue-143-2026-12-12-handoff-refresh-review.md",
+        "identity_mode": "content",
+        "sha256": "8b89d1daabb5acffb41c23bda4349dc910b6fc6e4f1504f7f8eab35926e5643e"
       },
       {
         "path": "governance/reviews/issue-144-2026-11-28-implementation.md",
@@ -1228,6 +1233,21 @@
         "path": "governance/reviews/issue-163-2026-11-30-phase3-gap-map-review-2.md",
         "identity_mode": "content",
         "sha256": "89d7e3cb770a31f114109827d89aa357aad12ad5ff4dead8b0703ac8ce2eb28a"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-12-hum-3-card-review-1.md",
+        "identity_mode": "content",
+        "sha256": "7a7a6716556ef2d32c7235e702b9b6802df7634e0151b222992cc1101fe322a6"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-12-hum-3-card-review-2.md",
+        "identity_mode": "content",
+        "sha256": "34dbca77d0e0953b6069ef9ea9512000726961be0be5daaa902aeeef5c2f303b"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-12-hum-3-card-review-3.md",
+        "identity_mode": "content",
+        "sha256": "894d7ad9f120450d459978c84940e1e4ab065111b0be8974554d760ff43328a0"
       },
       {
         "path": "governance/reviews/issue-181-2026-12-14-derived-verdicts-review-1.md",
@@ -1815,6 +1835,11 @@
         "sha256": "f9afff0081eb37d764fa4bf111cf04959805782fc65be0f7af9cd0c19c69f331"
       },
       {
+        "path": "governance/work-records/2026-12-12-issue-143-handoff-refresh.toml",
+        "identity_mode": "content",
+        "sha256": "47129927b9145f98b751ac2db54a651e2e46b411c7d7d68c33eaa7bfc6b84452"
+      },
+      {
         "path": "governance/work-records/2026-12-12-issue-146-narrowed-c1-hypotheses.toml",
         "identity_mode": "content",
         "sha256": "fc3a14f2e0f471f83b6cf26e17612b1d0d0775ae0bd7109f15f5249bc833ae3d"
@@ -1828,6 +1853,11 @@
         "path": "governance/work-records/2026-12-12-issue-147-c2-intake-batch-2.toml",
         "identity_mode": "content",
         "sha256": "83646630f159a0eee564747b860653c82b755a740c5a0da021dd2a1da6becde8"
+      },
+      {
+        "path": "governance/work-records/2026-12-12-issue-177-hum-3-card.toml",
+        "identity_mode": "content",
+        "sha256": "4bdada4f8d3e178428e557222f523a16709546f941e416ea7e8a3c816304cf7b"
       },
       {
         "path": "governance/work-records/2026-12-14-issue-147-c2-intake-batch-3.toml",
@@ -1932,7 +1962,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "f9d135b0d0611cadf9f45f4dff2f5f7bc4e92048dd63339e3b8e2453431ce612"
+        "sha256": "1c7875e50386126cd1ee7aa3207998d17f4a4a0603fb3ccfac6940122c78e27d"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -2195,6 +2225,16 @@
         "sha256": "f0dc5639bcdca061700ea580f686224d8994e9095dc2fb13932e4b205abe8768"
       },
       {
+        "path": "research/hypotheses/HUM-3/card.md",
+        "identity_mode": "content",
+        "sha256": "5f7cbf274eaebe0066f39b9231ff2b3bc18f00144eea4495267353f711d8dee4"
+      },
+      {
+        "path": "research/hypotheses/HUM-3/state.toml",
+        "identity_mode": "content",
+        "sha256": "d01fa235ee5018d87d366719653bb23b5957f0379e6cf47bf74a70c9ecea62b3"
+      },
+      {
         "path": "research/hypotheses/INT-1/state.toml",
         "identity_mode": "content",
         "sha256": "6ce0dc0175f6c8f2ae1a101f31e13c192253f23f8cb26fa4f0ba45f86a20295c"
@@ -2437,7 +2477,7 @@
       {
         "path": "research/hypotheses/register.md",
         "identity_mode": "content",
-        "sha256": "9f7bb950e051f2e675e5c69f472a58c16bb46c1a4607c98ccb55d2df44ac2065"
+        "sha256": "cd8762e977b267237b23c4b1e7b52de00e5cde8f0e963bb7ddc8fd100662114e"
       },
       {
         "path": "research/models.yaml",
@@ -5030,6 +5070,13 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-143-2026-12-12-handoff-refresh-review.md",
+      "title": "Issue #143 — handoff refresh: independent review",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-144-2026-11-28-implementation.md",
       "title": "Issue #144 implementation assessment — V1–V6",
       "instructions": [
@@ -5613,6 +5660,27 @@
     {
       "path": "governance/reviews/issue-163-2026-11-30-phase3-gap-map-review-2.md",
       "title": "Issue #163 Phase 3 gap map — independent review 2 (head 5803559)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-12-hum-3-card-review-1.md",
+      "title": "Issue #177 — HUM-3 card: independent review 1 and correction round 1",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-12-hum-3-card-review-2.md",
+      "title": "Issue #177 — HUM-3 card: independent review 2 (delta only)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-12-hum-3-card-review-3.md",
+      "title": "Issue #177 — HUM-3 card: independent review 3 (delta only)",
       "instructions": [
         "AGENTS.md"
       ]
@@ -6437,6 +6505,13 @@
       ]
     },
     {
+      "path": "governance/work-records/2026-12-12-issue-143-handoff-refresh.toml",
+      "title": "governance/work-records/2026-12-12-issue-143-handoff-refresh.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/work-records/2026-12-12-issue-146-narrowed-c1-hypotheses.toml",
       "title": "governance/work-records/2026-12-12-issue-146-narrowed-c1-hypotheses.toml",
       "instructions": [
@@ -6453,6 +6528,13 @@
     {
       "path": "governance/work-records/2026-12-12-issue-147-c2-intake-batch-2.toml",
       "title": "governance/work-records/2026-12-12-issue-147-c2-intake-batch-2.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-12-issue-177-hum-3-card.toml",
+      "title": "governance/work-records/2026-12-12-issue-177-hum-3-card.toml",
       "instructions": [
         "AGENTS.md"
       ]
@@ -6964,6 +7046,20 @@
     {
       "path": "research/hypotheses/HUM-2/state.toml",
       "title": "research/hypotheses/HUM-2/state.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/HUM-3/card.md",
+      "title": "research/hypotheses/HUM-3/card.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/HUM-3/state.toml",
+      "title": "research/hypotheses/HUM-3/state.toml",
       "instructions": [
         "AGENTS.md"
       ]
