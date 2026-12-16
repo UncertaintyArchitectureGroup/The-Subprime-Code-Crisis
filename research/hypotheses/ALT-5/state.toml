@@ -1,0 +1,9 @@
+id = "ALT-5"
+kind = "alternative"
+title = "Selection, heterogeneity and external changes"
+cluster = ""
+# Workflow fields: set by the hypothesis-steward when it next works on this hypothesis.
+# review_rounds is added once a review round is recorded.
+stage = "not-recorded"
+next_action = ""
+blocked_on = ""
