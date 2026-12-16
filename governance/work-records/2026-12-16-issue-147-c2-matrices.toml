@@ -10,6 +10,8 @@ human_decision = "C2 (#147) is the active cluster in the live plan #143. The mai
 # head and carried in the implementation record. Records:
 # governance/reviews/issue-147-2026-12-16-c2-matrices-second-review-part-{a,b,c}.md. The model-diversity
 # check (governance/independent-review.md) is not provided by any of these reviews.
+# One chapter sentence was changed after 8a4bacc (it no longer restates the REQ verdicts); that edit was
+# reviewed alone at 3b38425: Confirmed (governance/reviews/issue-147-2026-12-16-c2-matrices-chapter-sentence-review.md).
 independent_review = "Confirmed"
 
 [changelog]

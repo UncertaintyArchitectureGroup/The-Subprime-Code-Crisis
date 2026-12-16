@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "63528c528a5485a574e6368e469513b69ae2177da6b005fbd27183d5f06a5d88",
+    "digest": "67dcb6685b48b15680ff14a1633a48c778591da125cbeb7a2008a8d5afe314cd",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -1355,9 +1355,14 @@
         "sha256": "be423b30f54bc302d7b52efca2c3a23cdb6a40659a2f0a1604f6edf54e1b902e"
       },
       {
+        "path": "governance/reviews/issue-147-2026-12-16-c2-matrices-chapter-sentence-review.md",
+        "identity_mode": "content",
+        "sha256": "af01d8680b19b681ed8c0a266f05e0c4acc53d388dfb9e3db299b570ed6972cb"
+      },
+      {
         "path": "governance/reviews/issue-147-2026-12-16-c2-matrices-implementation.md",
         "identity_mode": "content",
-        "sha256": "a2745489f4cc07348df48e468c12430a6c7b57c3c2e06cabae4c373c0834b98f"
+        "sha256": "af014a87444abbaa84a5408c789fd1517bd9715a20522f5a52aa855289da85ca"
       },
       {
         "path": "governance/reviews/issue-147-2026-12-16-c2-matrices-review-part-a.md",
@@ -2282,7 +2287,7 @@
       {
         "path": "governance/work-records/2026-12-16-issue-147-c2-matrices.toml",
         "identity_mode": "content",
-        "sha256": "785f282050e7cbaf2da161145f468e8ca15922fc5b6d64a8e25317e15e60b174"
+        "sha256": "d7e315371b7c11b0073dda9028666881b0e02a916b3ac423c7dd9715829b7100"
       },
       {
         "path": "governance/work-records/2026-12-16-issue-181-e3-chen-rev2.toml",
@@ -6430,6 +6435,13 @@
     {
       "path": "governance/reviews/issue-147-2026-12-16-c2-intake-batch-14-review-3.md",
       "title": "Independent review record: issue #147, C2 intake batch 14 (P-2024-06 and P-2024-07), round 3",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-16-c2-matrices-chapter-sentence-review.md",
+      "title": "Issue #147 (C2 matrices): independent review of the chapter-sentence edit",
       "instructions": [
         "AGENTS.md"
       ]

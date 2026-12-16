@@ -292,5 +292,8 @@ judged the point sound. The sentence now points to the requirements card for
 the current verdicts and does not restate them, so the chapter does not rely
 on the source and no source state changes. This is one content edit after the
 head the second review confirmed; it was sent to a separate review of that
-edit alone, recorded below.
-
+edit alone (`claude-sonnet-5-5`, head `3b38425`), which returned `Confirmed`
+with non-material findings only:
+[record](issue-147-2026-12-16-c2-matrices-chapter-sentence-review.md). Its
+finding 1 (this pointer) is applied here; findings 2 and 3 (wording of the
+sentence) are carried with the second review's non-material findings.
