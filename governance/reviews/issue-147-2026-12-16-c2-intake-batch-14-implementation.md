@@ -1,0 +1,190 @@
+# Issue #147, C2 intake batch 14 — Flow A implementation record
+
+Date: 2026-12-16. Owning issue: [#147](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/147).
+Owner plan: [#143](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/143).
+Branch `issue-147-c2-intake-batch-14`, from `origin/main` `17701c6` (batches 1
+to 13 are merged). Input: the
+[C2 Candidate Register](issue-147-2026-12-01-c2-candidates.json).
+Model: the [batch 13 implementation record](issue-147-2026-12-15-c2-intake-batch-13-implementation.md).
+
+This is the author's record, written before independent review. It does not
+state that anything is reviewed, verified, merged or ready for merge.
+
+## Start-of-work declaration
+
+- Active issue and live master plan: #147 (C2); #143.
+- Roles: `source-reviewer` (two sessions on `claude-opus-5-5`, one per source)
+  wrote the briefs from the originals; the calling session
+  (`claude-fable-5-2`, working as `hypothesis-steward` for #147) registered the
+  sources, wrote the shared files and this record, and checked the registry
+  wording against the briefs and the originals. The independent review is by a
+  model that authored neither part.
+- Maintainer approval: the maintainer's instruction of 2026-12-12 in the
+  project thread (Flow A intake of the 26 accepted C2 candidates in reviewed
+  batches). The maintainer supplied both PDFs on 2026-12-16 for this purpose.
+- Selected primary flow: **Flow A — Add source**, for two objects.
+- Files in scope: two new briefs under `evidence/primary/`;
+  `evidence/SOURCES.md`; `evidence/primary/README.md`; `REFERENCES.md`;
+  `CHANGELOG.md`; this record; the work record
+  `governance/work-records/2026-12-16-issue-147-c2-intake-batch-14.toml`; RI
+  output.
+- Source IDs in scope: P-2024-06 and P-2024-07.
+- Evidence review required: Yes. Integration audit required: Yes; started
+  here, not completed to `Verified`.
+- Content synchronization assessment required: Yes.
+- Independent reviewer available: Yes, a different model in a clean session.
+- Substantive-change discussion potentially required: No finding touched a
+  report claim, verdict, protocol, map or attribution text. One question is
+  left for the maintainer (decision 4 below).
+
+Out of scope: report text, hypothesis cards, verdicts, evidence matrices,
+protocols, maps and `governance/memory.md`. No matrix row is written.
+
+## Duplicate and version check against the registry
+
+Searched `evidence/SOURCES.md`, `REFERENCES.md` and `evidence/` on 2026-12-16
+for "4877505", "Heller", "Asam", "5007084", "Hoffmann", "Boysel" and "Nature
+of Work". Neither object is registered. One existing brief names "Hoffmann et
+al." (`evidence/primary/2026-chen-stratton-firm-production.md`, appendix
+table row A9), as one of several studies plotted in a figure of P-2026-04,
+marked "Not used". That row describes another source's figure and attributes
+no number to this paper; whether the plotted study is this paper or another
+version was not checked.
+
+IDs follow the year of first posting, as for P-2024-05: both papers were first
+posted on SSRN in 2024 according to the Candidate Register. The posting dates
+themselves were not checked here, because SSRN refuses automated access.
+
+## Access method and its limits
+
+- SSRN returns "Content Blocked" to automated requests, so the maintainer
+  downloaded both PDFs and attached them in the project thread on 2026-12-16.
+  The files were unpacked outside the repository and are not committed.
+- P-2024-06: `ssrn-4877505.pdf`, 74 pages, sha256
+  `ead389ddafa78f0e305f701f3a0e33416cbf8f9b754b1c023142ad22e8f54c8b`, PDF
+  creation date 23 March 2026. The text states no date or version.
+- P-2024-07: `ssrn-5007084.pdf`, 75 pages, sha256
+  `d303f0132f13bb24cd2acbf34675cf7793de1bd991dc0e834bd31be70b290f35`, PDF
+  creation date 23 April 2025; the title page says "This version: April 18,
+  2025".
+- The SSRN abstract pages were not opened. Whether SSRN serves the same file to
+  other readers, and what other versions exist, is therefore not verified.
+- Text was extracted with `pdftotext`; figures were rendered with `pdftoppm`
+  and read as images.
+
+## Per-source record
+
+| Candidate | Source ID | Version read | Brief | What the Flow E screening had read |
+| --- | --- | --- | --- | --- |
+| K48 | P-2024-06 | Undated working paper, PDF of 23 March 2026, titled "… Startup Funding and Employment Dynamics", authors Asam and Heller | `evidence/primary/2024-asam-heller-genai-startup-funding.md` | The abstract of a 2024 version titled "… Startup Funding Dynamics", authors Heller and Asam |
+| K62 | P-2024-07 | Harvard Business School Working Paper 25-021, version of 18 April 2025 | `evidence/primary/2024-hoffmann-generative-ai-nature-of-work.md` | An MIT IDE research brief, not the working paper |
+
+In both cases the object reviewed is not the text that was screened. Each
+brief describes only the version read.
+
+## Quotes and numbers check (E7)
+
+`python3 tools/claim_check.py <brief> --source <pdftotext copy>`, final runs by
+the source-reviewer sessions and repeated by the calling session. Sections
+checked in both: Research question, design and population; Directly observed
+findings; Source-author interpretation; Source strength; Limitations,
+conflicts and external validity.
+
+| Source | Text copy SHA-256 | Quotes found / not found | Numbers found / not found |
+| --- | --- | --- | --- |
+| P-2024-06 | `bae2cdaee1bb500a9f26411c4f742057d95da8c687f64c2458ff8aa762e110df` | 40 / 0 | 270 / 39 |
+| P-2024-07 | `a5b2dd87335b7c5d064da4ce3b31718e60343f8fc693877927e84e3ea260db3c` | 40 / 0 | 301 / 43 |
+
+Numbers not found, as checked by hand by the brief authors:
+
+- P-2024-06: all 39 are values read off rendered figures (Figures A2, A3, A4,
+  A5 and 6), each marked approximate in the brief.
+- P-2024-07: 37 are values read off rendered figures (Figures 3, 4, 5, A3 and
+  C4), each marked approximate; "above 400" summarises the printed 435.7 and
+  557.5; −33.3% is a computed value labelled as such; and "04" is part of the
+  Source ID P-2026-04, not a number from the paper.
+
+The calling session did not repeat the hand-check of each figure value; the
+independent reviewer is asked to sample them.
+
+## Decisions and judgment calls
+
+1. **Directions for the C2 cards.** Both briefs give INT-1 `Cannot
+   distinguish` (indirect) and ALT-3 `Cannot distinguish` (indirect). The
+   Flow E screening expected K48 to favour ALT-3 or ALT-4 through a value
+   proxy and K62 to discriminate INT-1 from ALT-3. After the full read
+   neither does: time to first funding is an investor's timing and moves with
+   investor attention to AI, and shares of public event counts and counts of
+   repositories newly touched are not admitted initiatives, selection quality
+   or realised value.
+2. **ALT-5 for P-2024-06 is `Supports` (for part of the headline magnitude;
+   weak).** The paper's own checks cut the headline estimate to about half
+   and leave it significant. `Cannot distinguish` is the more cautious
+   alternative; the reviewer is asked to challenge this.
+3. **Repository readings marked as such.** In the P-2024-06 brief, two
+   readings are the repository's and not the authors': that a growing flow of
+   new startups in the treated fields would make treated firms younger at
+   funding among startups funded in the same month, and that the falling
+   cohort coefficients in Figure A5 are also what a sample ending in 2023Q3
+   would produce. In the P-2024-07 brief, the comparison of the plotted
+   discontinuities (Figures 3 and C4) with the printed estimates is the
+   repository's reading of the rendered figures.
+4. **E3 cap for P-2024-07: left to the maintainer.** The rubric caps at `Weak`
+   "a study that a vendor runs on its own customers' or users' data" for any
+   hypothesis the result could promote. Here two of five authors are employed
+   by Microsoft and GitHub, GitHub gave "financial and administrative
+   support", the treatment is GitHub's own free-access programme, and the
+   eligibility and usage data are "proprietary to GitHub". Three authors are
+   at Harvard Business School, and the paper does not say who ran the
+   analysis. The rule as written names one decided case (P-2026-04) and
+   creates no general class, so the brief records the facts and does not
+   decide. No matrix row is written here, so nothing depends on the answer in
+   this PR.
+5. **Conflict of interest.** P-2024-06 states none and has public funding;
+   the brief marks the item `No concern` with the note used earlier in this
+   intake (the strict reading of the rubric counts an unstated item as
+   `Major concern`). The open question for the cluster's final verification
+   stands. P-2024-07 is marked `Major concern`.
+6. **Precision for P-2024-07 is `Major concern`.** Clustering by developer is
+   not stated although the unit is a developer-week, and the printed
+   first-stage F values differ widely between the per-developer and the weekly
+   data. This is the brief author's judgment; the reviewer is asked to
+   challenge it.
+7. **Inconsistencies inside the papers** are recorded in each brief's
+   limitations and are not resolved: group shares against table sample sizes,
+   a mislabelled table reference and two definitions of "hot market" in
+   P-2024-06; developer and observation counts that differ between text and
+   tables, an F value that does not match its coefficient and standard error,
+   and one coefficient that does not match its relative effect in P-2024-07.
+8. **Pre-review placeholder.** Both briefs and the work record carry
+   `independent_review = "Corrections required"` until the review outcome is
+   recorded, as in earlier batches; the validator accepts no "pending" value.
+
+## Repository-wide search and claim-to-source trace
+
+Search on 2026-12-16 at base `17701c6` across `report/`, `README.md`,
+`protocols/`, `REFERENCES.md`, `evidence/`, `research/`,
+`TERMINOLOGY_AND_ATTRIBUTION.md`, `GLOSSARY.md` and `DOCTRINE.md`:
+
+- P-2024-06 ("4877505", "Heller", "Asam", "Startup Funding", "Firm-level
+  Productivity"): no use outside this batch's files and the #147 discovery
+  records.
+- P-2024-07 ("5007084", "Hoffmann", "Boysel", "Nature of Work"): no use
+  outside this batch's files, the #147 discovery records and the descriptive
+  mention in the P-2026-04 brief noted above.
+
+| Location | Claim | Source locator | Check |
+| --- | --- | --- | --- |
+| `evidence/SOURCES.md`, P-2024-06 row | −4.793 (0.669) and −3.843 (0.690) months; −0.579 (0.133) developers; −2.169 (0.836) without rounds after March 2023; −3.084 (0.800) with the attention control; −2.020 (0.665) for other software against non-software; 21,834 startups | Tables 2, 3, 4, A8 and A16; §3.2 | Each value read in the brief's findings and found in the text copy by the claim check |
+| `evidence/SOURCES.md`, P-2024-07 row | 0.061 (0.023) on 0.100; 0.054 (0.002), 12.4%; −0.100 (0.002), 24.9%; coding 0.022 to 0.054 across checks | Tables 1, 2, C3, C6 and C8 | Each value read in the brief's findings and found in the text copy by the claim check |
+| `REFERENCES.md`, `evidence/primary/README.md`, `CHANGELOG.md` | Qualitative summaries of the same findings and limits | As above | Wording compared with the briefs; no number added |
+
+Protocol outcome for both sources: **No protocol change**.
+
+## What remains
+
+- Independent review of this batch by a model that authored no part of it.
+- The maintainer's decision on the E3 cap for P-2024-07 before any matrix row
+  uses it.
+- Final verification of all C2 intake sources in a separate PR; both sources
+  stay `Reviewed brief` / `In progress` until then.
