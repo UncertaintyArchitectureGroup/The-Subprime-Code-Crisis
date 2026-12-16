@@ -1,0 +1,28 @@
+record_version = 1
+title = "Issue #177: cross-cutting hypothesis card HUM-3 (comprehension asymmetry at nodes and handoffs)"
+primary_flow = "Hypothesis definition under governance/hypothesis-evaluation.md: a new cross-cutting card with three parts, each starting Open; no Flow A-E source work, no matrix assessed and no source state change"
+human_decision = "On 2026-12-12 the maintainer proposed the hypothesis, asked for an issue with the research plan (#177) and approved the order of work that includes this card (\"Роби\"). Earlier the same day the maintainer approved a cross-cutting card with separate parts for mechanism and remedy, starting Open (\"Так оформи\")."
+# Independent review 1 (Claude Opus 5.5, clean session, head 85ff598): Corrections required, seven blocking and five non-material findings; correction round 1 applied (governance/reviews/issue-177-2026-12-12-hum-3-card-review-1.md). 
+# Independent review 2 (Claude Opus 5.5, clean session, delta 85ff598..bae63ea): Corrections required, three blocking and five non-material findings (governance/reviews/issue-177-2026-12-12-hum-3-card-review-2.md); raised to the maintainer under the round limit.
+# Maintainer decision 2026-12-12 (decision card, "Виправити, третє рев'ю"): correct and run a third review of the delta. Findings F1-F8 applied; 
+# Independent review 3 (Claude Opus 5.5, clean session, delta aa92550..2747daf): Confirmed, four non-material observations (governance/reviews/issue-177-2026-12-12-hum-3-card-review-3.md). Each earlier round's corrections were reviewed by the following round.
+independent_review = "Confirmed"
+
+[changelog]
+decision = "Updated"
+reason = "Adds a hypothesis card to the register."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "reader-navigation", "doctrine", "repository-architecture", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
+
+[synchronization.non_applicable]
+governance = "No rule or playbook changes; the existing card, verdict and comparison rules are applied."
+contributor-guidance = "No contributor rule changes."
+reader-navigation = "README claim map and report chapters are not changed; HUM-3 is Open and carries no reader-facing claim yet."
+doctrine = "No principle, claim class or canonical term changed."
+repository-architecture = "No artifact role changed."
+source-registry = "No source state, Current use path or registry row changed (the register is already listed in Current use for every source named; under M2 it is a non-resetting path, and no matrix row is added)."
+evidence = "No evidence brief changed."
+evidence-indexes = "No evidence classification or index changed."
+references = "No bibliography change."
+protocols = "No protocol text changed."
