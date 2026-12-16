@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "07e2ae2eb799bf45c5d99f314a185b70bc0c1b6e4b2689c1072f82d75cf65b21",
+    "digest": "0585b6a32255d5acf96a061e663ed85d61f0c1b364d28f28408e332d513fa2fb",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "416b8462eecd0e7bc99200140b34d3c302f97ce1bd3e33a48f366f21095e9ced"
+        "sha256": "2a453c41bf5dcc967b28a9163b3166ef1d4634184c99cb54fea152844dc1e6d5"
       },
       {
         "path": "CITATION.cff",
@@ -202,7 +202,7 @@
       {
         "path": "REFERENCES.md",
         "identity_mode": "content",
-        "sha256": "0fa6c5dd6c66bdece5f765f6f2256cf62b6a5913b543d70370fa70850551a0eb"
+        "sha256": "e6606b72fc4891ac23da15a8d8b0d9a9e20b9a766e2c3553efd3dc1a45a84f03"
       },
       {
         "path": "SCOPE.md",
@@ -232,7 +232,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "256de54f54f5184110d40c115093bf6a868b45d52d1db4dfc22fd57df431bd8e"
+        "sha256": "ac02cdd495d854a7f26d5bc1b9e7413d4da721e1c4ccc91f40ac8e64c5c97ab5"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -560,6 +560,11 @@
         "sha256": "78fcb87cb98e40a5e8934b2cdc92160f0ad869fcaaf44f5a691e77d9a271a668"
       },
       {
+        "path": "evidence/primary/2026-sawada-maintenance-of-agent-generated-files.md",
+        "identity_mode": "content",
+        "sha256": "4ee5502338b56c6a9a1ea80a76d103e74f359b189fafc61a676d86d17c0c67a0"
+      },
+      {
         "path": "evidence/primary/2026-singh-deferred-ai-hints.md",
         "identity_mode": "content",
         "sha256": "6013ad86c8ece425752a5e8d91d1c3384ca32d86d931a7fbf6c6347186ead1a4"
@@ -575,9 +580,14 @@
         "sha256": "6a096b088de2405a2423bb1821a0bcff6de8200ae9ab8ff6db1d6fd725f8c9a9"
       },
       {
+        "path": "evidence/primary/2026-xia-post-merge-fate-of-agentic-code.md",
+        "identity_mode": "content",
+        "sha256": "aa24a52da15460b0af9a1d602bc3c492ab78a46abadbbc88e103091a4601b362"
+      },
+      {
         "path": "evidence/primary/README.md",
         "identity_mode": "content",
-        "sha256": "e2a6a6e305cedfbac885c9fe84e965aace4ea740e08532bb134d27dfd96d72bd"
+        "sha256": "2cf140ecad613e15edafa55979329da5fee4050808adfffa6f414c3bc97bb5f7"
       },
       {
         "path": "evidence/secondary/2023-boeckeler-genai-delivery.md",
@@ -1148,6 +1158,21 @@
         "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-7-review-2.md",
         "identity_mode": "content",
         "sha256": "508851c0e1f01247af1f75c43cac8441833df5d79794927096b09a7f3a1d28ae"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-8-implementation.md",
+        "identity_mode": "content",
+        "sha256": "63f3c2d85351d6a9dddc5fdff2adbef6847707d5ae9b84aa6c1653fd35540410"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-8-review-1.md",
+        "identity_mode": "content",
+        "sha256": "3f026a0db94610a11c20403321855520efed60645c22a223b305e61e56a1fdc9"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-8-review-2.md",
+        "identity_mode": "content",
+        "sha256": "0e3cec2b2b1030ef01825d949ee48fb6a8e530539c22e0284e99004174255518"
       },
       {
         "path": "governance/reviews/issue-153-2026-11-29-batch-b-implementation.md",
@@ -1973,6 +1998,11 @@
         "path": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-7.toml",
         "identity_mode": "content",
         "sha256": "6c47ca151c0679736725239cd1538ce4620fee663c60477e8d8d6d0ba56cb653"
+      },
+      {
+        "path": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-8.toml",
+        "identity_mode": "content",
+        "sha256": "2420faa99834b2dab2d4f806e5807b9462c939d86cfbf5b686505ed2bafb35a6"
       },
       {
         "path": "governance/work-records/2026-12-15-issue-181-c1-rederivation.toml",
@@ -3804,6 +3834,28 @@
       "brief_path": "evidence/primary/2026-rahman-survival-measurement-choices.md"
     },
     {
+      "id": "P-2026-26",
+      "path": "evidence/SOURCES.md",
+      "source": "Xia & Miller, [*Do These Violent Delights Have Violent Ends? Measuring the Post-Merge Fate of Agentic Code*](https://arxiv.org/abs/2607.09902v1), arXiv v1, 10 July 2026; preprint",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "In progress",
+      "last_verified": "—",
+      "can_support": "Merged commits in 182 open-source repositories with sustained agent use, May 2025 to May 2026, compared within repository: lines from agentic commits show no significant difference from human lines in modification or removal (hazard ratio 1.11, 95% interval 0.85 to 1.45; a null, not equivalence); they are modified or removed more often by commits classified as corrective (1.49, 1.05 to 2.12) and as bug fixes (1.51, 1.06 to 2.16), lower bounds near 1 (Table IV reports 18 intent estimates with no stated adjustment for multiple comparisons), and less often by style and management commits; agentic commits add more static-analysis findings per changed line (1.14 and 1.51 for Semgrep, 1.10 and 1.15 for dependency findings); a month's corrective commit share rises with the previous month's agentic share (odds ratio 1.08, 1.05 to 1.12; human commits 1.09); across 177 projects a higher no-review rate goes with a higher hazard ratio for overall termination of agentic lines (1.75, 1.01 to 3.04) in an exploratory model that explains 6% of the variation; intent labels were validated by one author on 100 commits; agentic commits make close to half of the changes to agentic lines; effort, cost and coupling are not measured; the paper's generation-review asymmetry is an argument the authors say they do not measure",
+      "current_use": "`REFERENCES.md`",
+      "brief_path": "evidence/primary/2026-xia-post-merge-fate-of-agentic-code.md"
+    },
+    {
+      "id": "P-2026-27",
+      "path": "evidence/SOURCES.md",
+      "source": "Sawada, Shirai, Kashiwa, Yamaguchi, Iwata & Iida, [*To What Extent Does Agent-generated Code Require Maintenance? An Empirical Study*](https://arxiv.org/abs/2605.06464v2), arXiv v2, 9 May 2026 (v1: 7 May 2026); accepted at EASE 2026 according to the arXiv comment, proceedings version not read",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "In progress",
+      "last_verified": "—",
+      "can_support": "508 files created by coding agents and 508 created by people in the same 100 open-source repositories and period, with 1,543 and 1,695 later commits, described without a statistical test or interval: by the plots, agent-created files receive about half as many commits in the first month, and the gap narrows from the fourth; feature commits are the largest type for agent-created files (21.78%) and fixes for human-created files (16.76%), by an automatic classifier not checked on this sample; people make 83.21% of later commits to agent-created files; file role, size and importance are uncontrolled and Codex is excluded; the authors name avoidance of code that is hard to comprehend and unused files as alternative explanations; commits are not effort; drawn from the same dataset as P-2026-24 and P-2026-25",
+      "current_use": "`REFERENCES.md`",
+      "brief_path": "evidence/primary/2026-sawada-maintenance-of-agent-generated-files.md"
+    },
+    {
       "id": "D-2022-01",
       "path": "evidence/SOURCES.md",
       "source": "Eirini Kalliamvakou / GitHub, Research: quantifying GitHub Copilot’s impact on developer productivity and happiness; publication/version qualifications in brief",
@@ -4876,6 +4928,13 @@
       ]
     },
     {
+      "path": "evidence/primary/2026-sawada-maintenance-of-agent-generated-files.md",
+      "title": "Sawada et al.: later commits to files created by coding agents and by people in 100 repositories",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "evidence/primary/2026-singh-deferred-ai-hints.md",
       "title": "Singh et al.: deferred AI assistance in a hint-writing exercise",
       "instructions": [
@@ -4892,6 +4951,13 @@
     {
       "path": "evidence/primary/2026-writing-code-vs-shipping-code.md",
       "title": "Writing Code vs. Shipping Code — September 2026 revision",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "evidence/primary/2026-xia-post-merge-fate-of-agentic-code.md",
+      "title": "Xia and Miller: what happens to agentic and human code after merge in 182 repositories",
       "instructions": [
         "AGENTS.md"
       ]
@@ -5697,6 +5763,27 @@
     {
       "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-7-review-2.md",
       "title": "Issue #147, C2 intake batch 7: independent review 2",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-8-implementation.md",
+      "title": "Issue #147, C2 intake batch 8 — Flow A implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-8-review-1.md",
+      "title": "Issue #147, C2 intake batch 8: independent review 1",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-8-review-2.md",
+      "title": "Issue #147, C2 intake batch 8: independent review 2",
       "instructions": [
         "AGENTS.md"
       ]
@@ -6852,6 +6939,13 @@
     {
       "path": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-7.toml",
       "title": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-7.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-8.toml",
+      "title": "governance/work-records/2026-12-15-issue-147-c2-intake-batch-8.toml",
       "instructions": [
         "AGENTS.md"
       ]
