@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-15 — #147: C2 source intake, batch 13 (Intent)
+
+- Register C2 candidate K61 as P-2025-21 (Ye) with an evidence brief, index entry and bibliography entry; each finding carries a locator and a verbatim quote. The reviewed object is a working paper on the author's site, identified by file hash.
+- The paper compares developers at US public firms by how well AI coding tools serve the languages they used: after GitHub Copilot's general release they do not start significantly more firm-owned public projects, and junior ones start fewer; projects they start receive more stars and a weakly higher market-based value. Use of AI tools is not observed, more exposed developers leave the sample at a higher rate, and the paper's claim of no prior trend does not match its own figure for the quantity of coding activity.
+- `Reviewed brief` with integration audit `In progress`; `Verified` is not proposed here. No verdict, matrix row, report text or protocol changed.
+
 ## 2026-12-15 — #147: C2 source intake, batch 12 (Intent)
 
 - Register C2 candidates K22 as P-2025-20 (Cao and Bhatia) and K49 as P-2024-05 (Yeverechyahu, Mayya and Oestreicher-Singer) with evidence briefs, index entries and bibliography entries; each finding carries a locator and a verbatim quote.
