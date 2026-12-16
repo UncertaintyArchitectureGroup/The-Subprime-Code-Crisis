@@ -307,3 +307,43 @@ changes have not been reviewed again:
 | 4 (K22: "advantage") | Applied. |
 | 5 (K22: 14,042 against 14,041) | Not accepted. The review says 14,042 does not occur in the paper; it is the number of observations in the descriptive table for surviving ventures (Table 2, Panel B), and the brief's ratio uses it. The regressions use 14,041, which the brief gives two lines later. |
 | 6 (K22: "no differential change") | Applied, with the coefficients from Appendix Table A4. |
+
+## Quotes and numbers check (E7) — 2026-12-16
+
+The author ran `tools/claim_check.py` on both final briefs before the pull
+request was marked ready for review. The reviews of this batch did not run
+it. In both runs the sections checked were: Research question, design and
+population; Directly observed findings; Source-author interpretation; Source
+strength; Limitations, conflicts and external validity. The plain-text copies
+are the `pdftotext` extractions that review 3 read.
+
+```text
+evidence/primary/2025-cao-ai-coding-digital-entrepreneurship.md (P-2025-20)
+Original text SHA-256 7007350e2078f1915fb508386ec812074bfd56aac5b38dc5e909ca15860b0e16
+Quotes: 15 found, 0 not found, 0 not checked
+Numbers: 92 found, 1 not found, 0 not checked
+
+evidence/primary/2024-yeverechyahu-copilot-open-source-innovation.md (P-2024-05)
+Original text SHA-256 34f59a939086f6c6555d9ebc2855081af10917ecc42b0564c281356dfdad552e
+Quotes: 21 found, 0 not found, 0 not checked
+Numbers: 184 found, 6 not found, 0 not checked
+```
+
+Each miss was checked by hand against the original:
+
+- P-2025-20, −0.015: a repository computation, the lower end of the 95%
+  interval 0.022 ± 1.96 × 0.019 from the estimate and standard error the
+  paper prints; the brief marks it "about".
+- P-2024-05, 1,652: a repository computation, 2,000 − 348, from the pool of
+  2,000 packages and the 348 excluded Python packages the paper reports.
+- P-2024-05, −3.5: read off the rendered Figure 4; the brief says the values
+  are read off the figure and approximate.
+- P-2024-05, 95% (twice): the interval level in the legend of Figure 5
+  ("95% CI"), which is an image and not in the text extraction; confirmed on
+  the rendered figure.
+- P-2024-05, 79.5%: printed as "79.50%" in the paper's agreement table.
+- P-2024-05, 400: a repository computation, 200 Python plus 200 R commit
+  comments.
+
+This is the author's run, not an independent review, and it does not change
+the outcome of review 3.
