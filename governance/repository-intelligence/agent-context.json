@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "853105150f7bc978f4c9cda23abde2b4a82c3586354b50b70f0693c0aed96c86",
+    "digest": "77c1563e039678d9ae91d47fb1b1cf7797948bdc8107511844a3db288df4c856",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -1162,7 +1162,7 @@
       {
         "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-12-implementation.md",
         "identity_mode": "content",
-        "sha256": "6ccf963f42dce24003d8abca20bf243525b48133feebfa7c8db1c90245e2e280"
+        "sha256": "87b0d1982be3c4f44bc190142249c3e2ee3076156f2df4403aa17549288f12e3"
       },
       {
         "path": "governance/reviews/issue-147-2026-12-15-c2-intake-batch-12-review-1.md",
