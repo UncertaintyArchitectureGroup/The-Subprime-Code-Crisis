@@ -5,7 +5,7 @@ integration_audit = "Verified"
 last_verified = "2026-12-16"
 verification_id = "issue-147-2026-12-16-c2-final-verification-review"
 independent_review = "Confirmed"
-current_use = ["REFERENCES.md"]
+current_use = ["REFERENCES.md", "report/appendices/mechanism-hypotheses.md"]
 +++
 
 # Tufano et al.: test generation by an agent that first writes a contract for the code
@@ -212,6 +212,11 @@ statement; all authors at Google.
 
 - `REFERENCES.md`: bibliography entry added in #147 batch 2. No report, README,
   map, protocol, hypothesis-register or attribution use.
+- `report/appendices/mechanism-hypotheses.md` (new in #147 C2 matrices, 2026-12-16): rows in the
+  evidence matrices of REQ-2 and the dated assessment in the node text. The
+  register is a non-resetting `Current use` path; any earlier sentence in this
+  brief that says it has no hypothesis-register use describes the state before
+  that date.
 
 ## Repository integration audit
 

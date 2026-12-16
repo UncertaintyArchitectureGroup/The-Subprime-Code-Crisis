@@ -26,6 +26,7 @@
 
 ## Evidence
 
+- 2026-12-16: C2 matrices proposed (#147; [record](reviews/issue-147-2026-12-16-c2-matrices-implementation.md)): REQ-1 and REQ-2 `Provisional support` at `Very low` (one randomised task experiment, P-2026-19); INT-1, INT-2, DES-1, DES-2 `Open`. The C1 verdict line in the snapshot above also predates the #181 re-derivation. The 26 intake sources are `Verified` (PR #202; 84 of 90). Open for the maintainer: unstated conflict-of-interest items in C2 briefs, E3 for P-2026-18 and P-2025-17, the model-diversity check, #147 AC-1.
 - 2026-12-16: C2 intake complete (#147; PRs #178 to #201): 26 sources registered and briefed, final verification proposed in one PR ([record](reviews/issue-147-2026-12-16-c2-final-verification-implementation.md)). The snapshot counts above predate the intake. C2 matrices follow under derived verdicts (#181).
 - 2026-11-29: #136 closed (PR #150, independent review of PR #137 `Confirmed`, [record](reviews/issue-136-2026-11-28-independent-review.md)). R0 #145 closed (PRs #151, #154; 73 candidates). #153 closed (PRs #155, #156; 22 sources registered, 21 `Verified`; P-2024-02 remains under #157).
 - 2026-11-29 to 2026-11-30: C1 matrices (PR #159), final verification of 17 sources (#164), METR horizon and Chen–Stratton Flow C (#158; PRs #160, #161, #166).

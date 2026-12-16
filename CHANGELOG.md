@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-16 — #147: C2 evidence matrices (Intent, Requirements, Design)
+
+- The hypothesis register gains evidence matrices for INT-1, INT-2, REQ-1, REQ-2, DES-1 and DES-2 (40 rows from 28 `Verified` sources), with method fields, verdicts by function, detection metrics and intervention candidates for the three nodes, a C2 summary of findings, a C2 evidence gap map and the three nodes in the system model.
+- REQ-1 and REQ-2 move from `Open` to `Provisional support` at `Very low` certainty, each for one narrow part observed in one randomised task experiment (P-2026-19): requirements left implicit became wrong behaviour that the author did not notice, and self-written obligations lowered hidden-test failures. Neither is tested in delivery settings, and effort was not measured. INT-1, INT-2, DES-1 and DES-2 stay `Open`; their rows cannot distinguish the hypotheses from their rivals.
+- Every row's strength was rated twice, blind, by two models other than the author's (39 of 40 agree; the one difference carries the more cautious value). The pre-registration is retrospective.
+- The E3 strength cap now names Hoffmann et al. (P-2024-07), by maintainer decision. The 26 C2 sources list the register as a use; no source changes state. One report sentence on the Requirements verdicts is updated.
+
 ## 2026-12-16 — #147: C2 source intake, final verification
 
 - The 26 sources registered by the C2 intake (P-2023-04, P-2024-04 to P-2024-07, P-2025-15 to P-2025-21, P-2026-17 to P-2026-30) move from integration audit `In progress` to `Verified` / 2026-12-16, proposed for independent review. The audit rechecked each source's current version, searched every repository use, and ran the quotes-and-numbers check for the batches reviewed before that check existed.

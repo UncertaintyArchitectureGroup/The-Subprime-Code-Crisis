@@ -1,0 +1,23 @@
+record_version = 1
+title = "Issue #147 (C2): evidence matrices, derived verdicts and node output for Intent, Requirements and Design"
+primary_flow = "Hypothesis assessment under governance/hypothesis-evaluation.md (evidence matrices, derived verdicts E1 to E8, method fields, node output) for INT-1, INT-2, REQ-1, REQ-2, DES-1 and DES-2; no source state changes"
+human_decision = "C2 (#147) is the active cluster in the live plan #143. The maintainer's instruction of 2026-12-12 in the project thread approved the order: Flow A intake of the 26 accepted C2 candidates, then the C2 matrices. The maintainer approved the derived-verdict method and agent harness (#181) and asked that every new matrix follow it. On 2026-12-16 the maintainer merged the final verification (PR #202) and agreed that the E3 cap applies to P-2024-07 as it does to P-2026-04 (project thread: \"згоден з послабленням доказів\")."
+# Pre-review placeholder: the independent review of this change is recorded under
+# governance/reviews/issue-147-2026-12-16-c2-matrices-review.md once it exists.
+independent_review = "Review unavailable"
+
+[changelog]
+decision = "Updated"
+reason = "Readers see two changed verdicts (REQ-1 and REQ-2 move from Open to Provisional support at Very low certainty), six new evidence matrices, a C2 summary of findings and gap map, and one more source named under the E3 strength cap."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "doctrine", "repository-architecture", "reader-navigation", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
+
+[synchronization.non_applicable]
+contributor-guidance = "No contributor mechanics, template or obligation changes; one decided case is added to the existing E3 cap sentence."
+doctrine = "No term, claim class, claim boundary or attribution text changes; DOCTRINE.md, GLOSSARY.md and TERMINOLOGY_AND_ATTRIBUTION.md are unchanged."
+repository-architecture = "Uses the existing per-hypothesis card layout, register build and review-record layers."
+reader-navigation = "README.md, report navigation and every anchor other files link to are unchanged; new register headings are additions."
+evidence-indexes = "No classification or index entry changes; the primary index carries no uses or states."
+references = "REFERENCES.md is unchanged; every cited source already has its entry."
+protocols = "No protocol relies on these verdicts yet; the intervention candidates are proposals in the register and change no protocol text."

@@ -3,8 +3,8 @@ kind = "node"
 title = "Intent"
 cluster = "C2"
 owning_issue = 89
-# Workflow fields: set by the hypothesis-steward when it next works on this hypothesis.
+# Workflow fields: set by the hypothesis-steward on 2026-12-16 (#147, C2 matrices).
 # review_rounds is added once a review round is recorded.
-stage = "not-recorded"
-next_action = ""
+stage = "review"
+next_action = "Independent review of the C2 matrices (#147); then update #143"
 blocked_on = ""
