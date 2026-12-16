@@ -265,6 +265,8 @@ One empirical synthesis belongs in R1 Chapter1; R2 Chapter7 links there and deve
 
 The source does not establish universal review overload, fixed verification capacity, declining quality, security harm, vendor intent, industry collapse or net enterprise TCO loss. Useful release gains, efficient selection and successful review/intake adaptation are compatible with the evidence. No raw-data replication was performed; numerical checks verify published cells, units and calculations.
 
+Added in #147 C2 matrices, 2026-12-16: a `Cannot distinguish` / `Weak` row in the INT-1 matrix of the [mechanism appendix](../../report/appendices/mechanism-hypotheses.md) and one sentence in the Intent node text, on the marketplace analysis above. The register is a non-resetting `Current use` path.
+
 ## Review and integration state
 
 Flow C, with pre-edit treatment [6310154890](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/63#issuecomment-6310154890), following the maintainer's authorized correction/hypothesis scope. Primary Astra; independent reviewer `/root/astra_review_issue63` inspected originals and all dependent surfaces without implementing. Initial outcome **Corrections required** on Sol candidate ef5b228/tree809141fe. Corrected-candidate outcome **Confirmed**, 21 October 2026, on `317bc1a3103840866f7d353c29b55ec001cfebd0`, tree `b45614fcee03100bc58d643c5626229250755d43`, for source, argument and all-use integration scope. The dated audit preserves the correction trail. Acceptance does not establish merge or final source verification.

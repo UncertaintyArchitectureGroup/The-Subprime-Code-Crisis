@@ -26,8 +26,8 @@ as `Cannot distinguish`, as in the C1 matrices.
 
 *DES-1.* No `Verified` source measures structural exposure (coupling or
 dependencies) apart from later change effort and follows both, with assessment
-and ownership recorded. The ten rows fall into four groups, and results point
-both ways.
+and ownership recorded. The eleven rows fall into four groups, and results
+point both ways.
 
 - Later change effort, measured once. Borg et al. randomised the second phase of
   a hand-off experiment (151 valid submissions, one 2 KLoC Java application): other
@@ -43,10 +43,19 @@ both ways.
   panels) and He et al. a persistent complexity rise after Cursor adoption, of
   which about 9% remains as a direct effect after codebase-size controls, with a
   model-based (GMM) estimate that higher complexity and warnings lower later
-  lines added. These are the card's direction on proxies: static complexity is
+  lines added. In the same models higher lines added had no significant effect
+  on warnings or complexity, and with codebase size controlled adoption had no
+  significant direct effect on warnings (He et al., §4.2); the rise is largely
+  tied to codebase growth. GitClear's descriptive series for 2020 to 2024, from
+  a vendor of code analytics and with no measure of AI exposure, has the share
+  of moved lines falling (24.65% in 2021 to 9.47% in 2024) and commits that
+  contain a cloned block rising (0.70% in 2020 to 6.66% in 2024). These point
+  in the card's direction on proxies only in part: static complexity is
   not coupling, later lines added are not change effort, and the card itself
   says static complexity alone measures neither human load nor money-valued
-  debt. The two share one author family. Larsen and Moghaddam find, in 151 Java
+  debt. Agarwal et al. and He et al. share one author family, and Agarwal et al.
+  also draw on the AIDev dataset, so that row is not independent of the three
+  AIDev rows below. Larsen and Moghaddam find, in 151 Java
   repositories, output growing (+12.8% lines) with no significant change in
   architectural smell counts over six months (+1.1%, interval −8.1% to +11.2%),
   which is against a large early structural effect and is not evidence of none.
@@ -70,15 +79,20 @@ both ways.
 No row is `Supports` or `Weakens`: the nearest favourable and unfavourable
 results are on proxies, and DES-1 stays untested on its own endpoint. He et al.
 was rated `Moderate` by both blind raters (a quasi-experimental design with
-indirect fit); a `Cannot distinguish` row does not enter the derivation.
+indirect fit, read from a brief without a strength checklist); the independent
+reviewer derived `Weak`, because the brief states selection and confounding
+limits and the rubric counts an unstated item as a major concern, and the row
+carries `Weak`. A `Cannot distinguish` row does not enter the derivation.
 
 *DES-2.* One source specifies and compares an intervention. In Eun et al.'s
 pilot (40 maintenance tasks, one repository), explicit edit boundaries for a
-coding agent raised strictly acceptable patches from 9 to 18 of 40; later burden and the
+coding agent were followed by an increase in strictly acceptable patches from 9
+to 18 of 40, and the authors say the study cannot separate boundary roles from
+better localisation; later burden and the
 cost of preparing the boundaries were not measured, the assessment was prepared
 within the study, and 22 of 40 patches still failed. Ghimire and Damian find
-written architectural rules often untrue of the code when written (33 of 184
-confirmed) and compare no outcome with and without rules. Xia and Miller do not
+written architectural rules untrue of the code when written in about one rule
+in five (33 of 184 confirmed) and compare no outcome with and without rules. Xia and Miller do not
 study the remedy. DES-2 is a hypothesis without a test at its horizon.
 
 **Method fields, #147 (C2), 2026-12-16.** These restate the card in the fields of
@@ -100,8 +114,9 @@ the [evaluation method](../../governance/hypothesis-evaluation.md#mechanism-test
   Repository proxies point in both directions. Routing: primary data, or a new study that measures
   coupling, later effort and ownership in the same systems.
 - System links: upstream, Requirements and Intent decide what is built;
-  downstream, structure sets the size and risk of later Code and Review work and
-  the retained obligations that DEBT-1 tracks (inferred).
+  downstream, structure sets the size and risk of later Code work (inferred);
+  effects on Review load and on the retained obligations that DEBT-1 tracks are
+  inferred and not drawn in the system model.
 
 *DES-2.*
 
@@ -114,8 +129,9 @@ the [evaluation method](../../governance/hypothesis-evaluation.md#mechanism-test
 - Test type: none available. The one comparison of a boundary intervention
   measures immediate patch acceptance, not later burden. Routing: primary data,
   the intervention against equivalent capability without it, with its cost.
-- System links: checked boundaries lower rework returned to Code and the review
-  load per change (inferred).
+- System links: checked boundaries keep later Code work smaller (inferred);
+  effects on rework and review load are inferred and not drawn in the system
+  model.
 
 <!-- include: DES-1/matrix-main.md -->
 
@@ -123,9 +139,10 @@ the [evaluation method](../../governance/hypothesis-evaluation.md#mechanism-test
 
 *Measures DES-1 and DES-2 lack.* DES-1 needs output and coupling measured apart
 from later change effort in the same systems, with a record of whether
-assessment and ownership changed; its ten rows cannot distinguish. DES-2 needs
-later burden and total cost under a specified intervention; its three rows
-measure immediate acceptance or the truth of written rules.
+assessment and ownership changed; its eleven rows cannot distinguish. DES-2
+needs later burden and total cost under a specified intervention; its three
+rows are one pilot of immediate acceptance, one check of written rules, and one
+source (Xia and Miller) that does not study the remedy.
 
 **Verdicts by function (Design)**
 
@@ -151,6 +168,6 @@ measure immediate acceptance or the truth of written rules.
 
 | Intervention | Function supplied | Evidence grade | Target metric and direction | Cost and preconditions | Protocol layer | Experiment (baseline, comparison, duration, stop rule) |
 | --- | --- | --- | --- | --- | --- | --- |
-| Dependency rules checked in CI (DES-2) | Define boundaries and invariants | Proposed (DES-2 is Open; written rules were often untrue of the code in one study) | Boundary violations down; change spread not rising | Rules must be derived from the code and kept current; CI time | Protocol 2 | Baseline: violations over 8 weeks with the check in report-only mode; comparison: the next quarter with the check blocking; stop if rules are weakened to pass |
+| Dependency rules checked in CI (DES-2) | Define boundaries and invariants | Proposed (DES-2 is Open; about one written rule in five was untrue of the code in one study) | Boundary violations down; change spread not rising | Rules must be derived from the code and kept current; CI time | Protocol 2 | Baseline: violations over 8 weeks with the check in report-only mode; comparison: the next quarter with the check blocking; stop if rules are weakened to pass |
 | Explicit edit boundaries for agent tasks (DES-2) | Keep changes local | Proposed (DES-2 is Open; one pilot, immediate acceptance only) | Change spread down; later change effort not rising | Someone prepares and maintains the boundaries; that cost is unmeasured | Protocol 2 | Baseline: one quarter of agent tasks; comparison: tasks with stated boundaries; one quarter, recording preparation time; stop if acceptance does not improve |
 | Named owner and a fixed-class change test per module | Knowledgeable ownership; preserve changeability | Proposed | Later change effort and unfamiliar-change success | Owner time; a defined change class | Protocol 2 | Baseline: two quarters; comparison: next two quarters; stop if effort rises in owned modules as elsewhere |

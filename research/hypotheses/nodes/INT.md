@@ -26,21 +26,29 @@ as `Cannot distinguish`, as in the C1 matrices.
 
 *INT-1.* No `Verified` source observes an admission decision with its
 justification, the selection incentive, the effort invested or the value realised.
-Six quantitative sources measure neighbours. On Product Hunt, Cao and Bhatia find
+Seven quantitative sources measure neighbours. On Product Hunt, Cao and Bhatia find
 launches up by about a fifth in categories exposed to AI coding and one-year
-survival down by 3.5 to 5.8 percentage points, with financing among survivors
+survival down by 3.5 to 5.8 percentage points (the 2021 pre-period coefficient
+has the same sign and about half the size), with financing among survivors
 moving the other way; Kim, Kang and Song find more launches after ChatGPT, most
-from single makers, a slightly higher share not updated within 12 months and no
-gain in solo representation at the top. The two use one platform and are one
+from single makers, a slightly higher share not updated within 12 months and a
+lower solo share of the daily Top 10 (0.491 to 0.453). The two use one platform and are one
 family. More entry with lower survival is the direction the card predicts on a
-proxy, and it is also what cheaper experimentation (ALT-3) predicts. Ye finds
+proxy, and it is also what cheaper experimentation (ALT-3) predicts. Demirer, Musolff
+and Yang's separate marketplace series (four catalogues, usage for three) are
+of the same kind: entry rises on iOS and SourceForge, a decline reverses on
+Android and Chrome's growth starts before the agentic period, while over three
+months new cohorts' iOS rating totals are roughly stable, Android download
+totals rise modestly and Chrome's usage proxy declines on an earlier trend;
+demand, discovery, entry selection and lag are competing readings. Ye finds
 that starts of firm-owned public projects do not rise significantly and that
 projects started by high-exposure developers have more stars and a higher
 market-based value (at the 10% level in one of two specifications): on these
 proxies the direction is against the card's prediction. Asam and Heller find
 startups in software-developing fields funded sooner and with fewer developers
-after the Copilot release; funding speed is not selection quality, and about half
-of the estimate is tied to rounds after March 2023 and to investor attention.
+after the Copilot release; funding speed is not selection quality; the estimate
+is about half as large without rounds after March 2023, and about two thirds
+remain with an investor-attention control.
 Yeverechyahu et al. (commit mix in open-source packages) and Hoffmann et al.
 (activity shares of maintainers eligible for free Copilot; vendor-affiliated
 authors, strength capped under E3) measure a change in the recorded mix of work,
@@ -71,11 +79,12 @@ the [evaluation method](../../governance/hypothesis-evaluation.md#mechanism-test
   evaluated initiative, with stopped initiatives included.
 - Test type: straw in the wind. Market and repository proxies (launches,
   survival, project starts, funding speed, activity mix) point in both
-  directions and none measures justification or value. Routing: primary data, or
+  directions and none measures justification or value; the directions on
+  proxies are recorded in the text only, and every row is `Cannot distinguish`. Routing: primary data, or
   a new study that observes admission decisions and later value.
-- System links: downstream, admitted initiatives become Requirements and Design
-  work; upstream, market incentives (MKT-1) and outcomes (VAL-1) are owned
-  elsewhere (inferred).
+- System links: downstream, admitted initiatives become Requirements work
+  (inferred). Market incentives (MKT-1) and outcomes (VAL-1) are owned by other
+  cards and are not drawn in the system model.
 
 *INT-2.*
 
@@ -97,7 +106,7 @@ the [evaluation method](../../governance/hypothesis-evaluation.md#mechanism-test
 
 *Measures INT-1 and INT-2 lack.* INT-1 needs admission decisions observed with
 their justification and incentive, and value per invested effort for admitted and
-stopped initiatives; its seven rows cannot distinguish. INT-2 needs the defined
+stopped initiatives; its eight rows cannot distinguish. INT-2 needs the defined
 practice compared with actual selection on value, learning and decision cost; its
 two rows report stated accountability only.
 

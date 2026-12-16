@@ -177,6 +177,7 @@ Selection, imperfect PR/configuration attribution, unknown actual exposure/inten
 - `report/01_the_illusion.md`: Ch1 adoption-mode table and limitations, transition/conclusion/references; legacy Ch4 structural-risk hypothesis and bounded cross-reference; **new Ch5 Design** bounded structural indicators and explicitly unmeasured future ownership/cost comparison.
 - `README.md`: Evidence Map brief navigation.
 - `REFERENCES.md`: versioned citation, conference metadata/access boundary and brief link.
+- `report/appendices/mechanism-hypotheses.md`: C1 matrix rows (#146); added in #147 C2 matrices, 2026-12-16, a `Cannot distinguish` / `Weak` row in the DES-1 matrix and one sentence in the Design node text. The register is a non-resetting `Current use` path.
 
 Detailed coefficients stay in this brief; the report retains the heterogeneous activity/structure result without repeating a false per-unit rate. The [#58 trace](../../governance/reviews/issue-58-2026-10-20-xu-agarwal-audit.md) records all-use and placement checks. **No protocol change:** local complexity/review/quality controls remain diagnostic proposed practices, not validated thresholds from this study.
 

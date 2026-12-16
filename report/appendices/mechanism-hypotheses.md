@@ -1178,21 +1178,29 @@ as `Cannot distinguish`, as in the C1 matrices.
 
 *INT-1.* No `Verified` source observes an admission decision with its
 justification, the selection incentive, the effort invested or the value realised.
-Six quantitative sources measure neighbours. On Product Hunt, Cao and Bhatia find
+Seven quantitative sources measure neighbours. On Product Hunt, Cao and Bhatia find
 launches up by about a fifth in categories exposed to AI coding and one-year
-survival down by 3.5 to 5.8 percentage points, with financing among survivors
+survival down by 3.5 to 5.8 percentage points (the 2021 pre-period coefficient
+has the same sign and about half the size), with financing among survivors
 moving the other way; Kim, Kang and Song find more launches after ChatGPT, most
-from single makers, a slightly higher share not updated within 12 months and no
-gain in solo representation at the top. The two use one platform and are one
+from single makers, a slightly higher share not updated within 12 months and a
+lower solo share of the daily Top 10 (0.491 to 0.453). The two use one platform and are one
 family. More entry with lower survival is the direction the card predicts on a
-proxy, and it is also what cheaper experimentation (ALT-3) predicts. Ye finds
+proxy, and it is also what cheaper experimentation (ALT-3) predicts. Demirer, Musolff
+and Yang's separate marketplace series (four catalogues, usage for three) are
+of the same kind: entry rises on iOS and SourceForge, a decline reverses on
+Android and Chrome's growth starts before the agentic period, while over three
+months new cohorts' iOS rating totals are roughly stable, Android download
+totals rise modestly and Chrome's usage proxy declines on an earlier trend;
+demand, discovery, entry selection and lag are competing readings. Ye finds
 that starts of firm-owned public projects do not rise significantly and that
 projects started by high-exposure developers have more stars and a higher
 market-based value (at the 10% level in one of two specifications): on these
 proxies the direction is against the card's prediction. Asam and Heller find
 startups in software-developing fields funded sooner and with fewer developers
-after the Copilot release; funding speed is not selection quality, and about half
-of the estimate is tied to rounds after March 2023 and to investor attention.
+after the Copilot release; funding speed is not selection quality; the estimate
+is about half as large without rounds after March 2023, and about two thirds
+remain with an investor-attention control.
 Yeverechyahu et al. (commit mix in open-source packages) and Hoffmann et al.
 (activity shares of maintainers eligible for free Copilot; vendor-affiliated
 authors, strength capped under E3) measure a change in the recorded mix of work,
@@ -1223,11 +1231,12 @@ the [evaluation method](../../governance/hypothesis-evaluation.md#mechanism-test
   evaluated initiative, with stopped initiatives included.
 - Test type: straw in the wind. Market and repository proxies (launches,
   survival, project starts, funding speed, activity mix) point in both
-  directions and none measures justification or value. Routing: primary data, or
+  directions and none measures justification or value; the directions on
+  proxies are recorded in the text only, and every row is `Cannot distinguish`. Routing: primary data, or
   a new study that observes admission decisions and later value.
-- System links: downstream, admitted initiatives become Requirements and Design
-  work; upstream, market incentives (MKT-1) and outcomes (VAL-1) are owned
-  elsewhere (inferred).
+- System links: downstream, admitted initiatives become Requirements work
+  (inferred). Market incentives (MKT-1) and outcomes (VAL-1) are owned by other
+  cards and are not drawn in the system model.
 
 *INT-2.*
 
@@ -1253,6 +1262,7 @@ the [evaluation method](../../governance/hypothesis-evaluation.md#mechanism-test
 | P-2025-20 | Cannot distinguish | Weak | product-hunt-launches |
 | P-2025-21 | Cannot distinguish | Weak | ye-firm-developers |
 | P-2026-23 | Cannot distinguish | Weak | product-hunt-launches |
+| P-2026-01 | Cannot distinguish | Weak | nber-github-cohorts |
 | P-2025-18 | Cannot distinguish | Weak | li-vibe-coding-interviews |
 
 **Assessment —** direction: Open · certainty: Not assessed · derived: yes
@@ -1268,7 +1278,7 @@ the [evaluation method](../../governance/hypothesis-evaluation.md#mechanism-test
 
 *Measures INT-1 and INT-2 lack.* INT-1 needs admission decisions observed with
 their justification and incentive, and value per invested effort for admitted and
-stopped initiatives; its seven rows cannot distinguish. INT-2 needs the defined
+stopped initiatives; its eight rows cannot distinguish. INT-2 needs the defined
 practice compared with actual selection on value, learning and decision cost; its
 two rows report stated accountability only.
 
@@ -1317,73 +1327,88 @@ two rows report stated accountability only.
 
 **Starting verdict, 2026-10-22:** REQ-1 **Open**; REQ-2 **Open**. The logical possibility of a shared mistaken assumption does not establish its frequency or an AI-caused increase. No direct full comparison is assessed here. Next owner: [#90](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/90), coordinated with #94 for the oracle link.
 
-**Assessment after #147 (C2), 2026-12-16:** REQ-1 and REQ-2 move from `Open` to
-**Provisional support** at `Very low` certainty, each for a narrow part. The
-verdicts are derived from the matrices below under the #181 rules: one `Supports`
-row at any strength yields `Provisional support`. Only sources that were
-`Verified` on this date are used; each linked brief owns the figures below, and
-the [implementation record](../../governance/reviews/issue-147-2026-12-16-c2-matrices-implementation.md)
+**Assessment after #147 (C2), 2026-12-16:** REQ-1 moves from `Open` to
+**Provisional support** at `Very low` certainty, for one narrow part. REQ-2
+remains **Open**. The verdicts are derived from the matrices below under the
+#181 rules: one `Supports` row at any strength yields `Provisional support`.
+Only sources that were `Verified` on this date are used; each linked brief owns
+the figures below, and the
+[implementation record](../../governance/reviews/issue-147-2026-12-16-c2-matrices-implementation.md)
 lists every source considered. A brief's `Context` bearing is entered in a matrix
 as `Cannot distinguish`, as in the C1 matrices.
 
-*REQ-1.* One source observes the step from unresolved assumptions to wrong
-behaviour. In Onagh and Nayebi's randomised experiment (72 participants, two
-tasks built with latent ambiguities), participants who prompted an LLM without a
-written specification failed 21.54 of 33 hidden behavioural tests on average and
-over-estimated the correctness of their code by about 23 percentage points; with
-the fullest template the mean was 11.38. The adjusted contrast (IRR 0.48, 95% CI
-0.24 to 0.93) is not significant after the paper's own correction (Holm-adjusted
-p = 0.205). The support is for one link only: requirements left implicit became
-wrong behaviour that the author did not notice. The comparison is between
-specification levels with the LLM always present, so it does not say that fast
-drafting raises the problem against work without an LLM, and semantic rework was
-not measured. The tasks were designed to contain ambiguities, so the study cannot
-say how often real requirements do.
+*REQ-1.* One source bears on the step from unresolved assumptions to unnoticed
+failure. In Onagh and Nayebi's randomised experiment (72 participants, two
+tasks built with latent ambiguities), participants who gave the LLM no written
+specification failed 21.54 of 33 hidden tests that encode the authors' intended
+rules, on average, and over-estimated the correctness of their code by about 23
+percentage points; with the fullest template the mean was 11.38. The unadjusted
+group test is significant (F(2, 69) = 26.77, p < 0.001); the adjusted contrast
+(IRR 0.48, 95% CI 0.24 to 0.93) is not after the paper's own correction
+(Holm-adjusted p = 0.205), and the gap between the two analyses is unexplained.
+This is consistent with unresolved assumptions passing unnoticed into code. The
+support is for that one link only. The comparison is between specification
+levels with the LLM always present, so it does not say that fast drafting
+raises the problem against work without an LLM; no stakeholder could be asked;
+semantic rework and delivery settings were not measured; and the tasks were
+designed to contain ambiguities, so the study cannot say how often real
+requirements do.
 
 Ten further rows cannot distinguish. Three bear on a precondition: Pasquale et
-al. (one consulting project) find LLM drafts well formed, with stories that
-depended on unwritten analyst knowledge missing and somewhat higher semantic
-rejection rates than the analysts' (a difference of one or two stories), and the
+al. (one consulting project) find that two of three models' drafts had fewer
+syntactic defects than the analysts', with stories that depended on unwritten
+analyst knowledge missing and somewhat higher semantic rejection rates than the
+analysts' (3 of 19 stories against 3 of 13, 4 of 20 and 4 of 14), and the
 drafts were not used for development; Broccia et al. find that novices with
 ChatGPT detected seeded requirement smells about 8% less accurately in F1, with
 overlapping intervals, where the LLM assists inspection, not drafting; Li et al.
 report both more explicit assumptions and tools that lose project context.
 Krishna et al., Hymel and Johnson, Ronanki et al. and Salgado Neto et al. rate
-documents and observe nothing after the draft; the first three give some weak
-support to ALT-1 for drafting quality or form. Ulloa et al. report the exposure
-(drafting and refining documents is the most reported use, 73%). Agarwal,
-Singhal et al. report that drafting a spec with an agent clarified intent for
-some participants. Hill reads the presence of a specification as a marker of
-task complexity. None measures unresolved assumptions together with later
-semantic rework.
+documents and observe nothing after the draft; all four give some weak support
+to ALT-1 for drafting quality or form (Salgado Neto et al. very weakly, for the
+documentation step only). Ulloa et al. report the exposure (drafting and
+refining documents is the most reported use, 73%). Agarwal, Singhal et al.
+report that drafting a spec with an agent clarified intent for some
+participants. Hill reads the presence of a specification as a marker of task
+complexity. None measures unresolved assumptions together with later semantic
+rework.
 
-*REQ-2.* The same experiment supports one part of the remedy: writing
-constraints, invariants, negative requirements and edge cases before generation
-roughly halved hidden-test failures (21.54 to 11.38 of 33; not significant after
-correction), while a lighter template changed little (19.67; IRR 0.95, 0.50 to
-1.82). The support is partial. The obligations were the participant's own, not
-independently grounded; time was not reported, so "at acceptable total effort"
-is untested; the comparator is no written specification, not actual baseline
-checking; even with the fullest template about a third of hidden tests failed;
-and regressions after a requirement change occurred in 4 of 24 submissions
-against 2 of 24 (odds ratio 2.22, 0.39 to 17.35).
+*REQ-2.* No `Verified` source tests the card's remedy: examples or oracles
+grounded independently of the implementer's and the model's own reading,
+compared with actual checking. All seven rows cannot distinguish, and three
+come near it with a different treatment.
 
-Six further rows cannot distinguish. Hill's observational study of open-source
-pull requests finds no detected reduction in defects (matched estimate −0.6
-points, p = 0.133) and a higher within-author rework rate for pull requests with
-a specification (+1.2 points, p = 0.001; matched +0.5 points, p = 0.146), with
-confounding by indication named by the author; the treatment is a reference to
-an issue or ticket in 97.5% of cases, not the card's independently grounded
-oracle, so the result is not entered as `Weakens`. Agarwal, Singhal et al. report
-that most participants described specs as making agent work more reliable and
-could not separate that from model improvement, and that nearly all verified
-code through agent-written tests. Tufano et al. (Google; vendor study) find that
-an agent that first writes a contract detected more real bugs with five runs
-(63.2% against 53.4%, p = 0.0352) at 1.38 times the tokens; the contract is the
-agent's own reading of the code, not independent grounding. Ulloa et al. report
-validation as practice and as a barrier. Krishna et al. and Salgado Neto et al.
-apply no independent check. ALT-6b is undecided for this remedy: no source
-reports its human cost.
+- A weaker, self-written form. In Onagh and Nayebi's experiment, writing
+  constraints, invariants, negative requirements and edge cases before
+  generation went with about half the hidden-test failures (21.54 to 11.38 of
+  33; the unadjusted group test is significant, the adjusted contrast is not
+  after the paper's correction), while a lighter template changed little
+  (19.67; IRR 0.95, 0.50 to 1.82). The obligations were the participant's own,
+  not independently grounded; time was not reported; the comparator is no
+  written specification, not actual baseline checking; with the fullest
+  template about a third of hidden tests still failed; and regressions after a
+  requirement change occurred in 4 of 24 submissions against 2 of 24 (odds
+  ratio 2.22, 0.39 to 17.35). The brief entered this as partial support; the
+  independent review of 2026-12-16 found that reading inconsistent with the
+  two rows below, and the row is entered as `Cannot distinguish`.
+- A ticket reference. Hill's observational study of open-source pull requests
+  finds no detected reduction in defects (matched estimate −0.6 points,
+  p = 0.133) and a higher within-author rework rate for pull requests with a
+  specification (+1.2 points, p = 0.001; matched +0.5 points, p = 0.146), with
+  confounding by indication named by the author; the treatment is a reference
+  to an issue or ticket in 97.5% of cases, so the result is not entered as
+  `Weakens`.
+- The agent's own contract. Tufano et al. (Google; vendor study) find that an
+  agent that first writes a contract detected more real bugs with five runs
+  (63.2% against 53.4%, p = 0.0352) at 1.38 times the tokens; the contract is
+  the agent's own reading of the code.
+
+Agarwal, Singhal et al. report that most participants described specs as
+making agent work more reliable and could not separate that from model
+improvement, and that nearly all verified code through agent-written tests.
+Ulloa et al. report validation as practice and as a barrier. Krishna et al. and
+Salgado Neto et al. apply no independent check. ALT-6b is undecided for this
+remedy: no source measures its human cost.
 
 **Method fields, #147 (C2), 2026-12-16.** These restate the card in the fields of
 the [evaluation method](../../governance/hypothesis-evaluation.md#mechanism-test-type-and-system-links).
@@ -1397,9 +1422,10 @@ the [evaluation method](../../governance/hypothesis-evaluation.md#mechanism-test
 - Mechanism: unresolved assumptions pass into generated code and tests, and the
   author over-estimates correctness, so the error is found late.
 - Outcome: semantic errors and semantic rework per assigned change.
-- Test type: straw in the wind. One controlled task observes implicit
-  requirements becoming unnoticed wrong behaviour; no source measures rework in
-  delivery or compares with work without an LLM.
+- Test type: straw in the wind. In one controlled task, code written without a
+  written specification failed more hidden tests while its authors
+  over-estimated its correctness; no source measures rework in delivery or
+  compares with work without an LLM.
 - System links: upstream, Intent supplies the goal (INT-1); downstream,
   unresolved assumptions reach Code and Test, where jointly generated tests may
   share them (TST-1) (inferred).
@@ -1411,8 +1437,10 @@ the [evaluation method](../../governance/hypothesis-evaluation.md#mechanism-test
 - Mechanism: obligations stated and checked independently of the implementer's
   and the model's reading catch mistaken assumptions before acceptance.
 - Outcome: semantic errors or rework per change, with total effort.
-- Test type: straw in the wind. One controlled task, with self-written
-  obligations, no effort measure and no comparison with actual checking.
+- Test type: straw in the wind. The nearest evidence is one controlled task
+  with self-written obligations, no effort measure and no comparison with
+  actual checking; the independently grounded practice itself has no test.
+  Every row is `Cannot distinguish`.
 - System links: fewer propagated assumptions lower rework returned from Test and
   Review to Code; the added specification work sits in Requirements (inferred).
 
@@ -1436,11 +1464,11 @@ the [evaluation method](../../governance/hypothesis-evaluation.md#mechanism-test
 
 **Pre-registration —** record: retrospective · date: 2026-12-16 · post hoc: none
 
-**Evidence matrix — REQ-2 — verdict: Provisional support**
+**Evidence matrix — REQ-2 — verdict: Open**
 
 | Source | Direction | Strength | Independence family |
 | --- | --- | --- | --- |
-| P-2026-19 | Supports | Weak | onagh-specification-experiment |
+| P-2026-19 | Cannot distinguish | Weak | onagh-specification-experiment |
 | P-2026-20 | Cannot distinguish | Weak | cmu-vasilescu-group |
 | P-2026-21 | Cannot distinguish | Weak | hill-pr-specification |
 | P-2026-18 | Cannot distinguish | Weak | google-contract-test-generation |
@@ -1448,37 +1476,35 @@ the [evaluation method](../../governance/hypothesis-evaluation.md#mechanism-test
 | P-2024-04 | Cannot distinguish | Weak | krishna-srs-drafting |
 | P-2026-22 | Cannot distinguish | Weak | salgado-neto-elicitation |
 
-**Assessment —** direction: Supports · certainty: Very low · start: High · downgrades: indirectness, imprecision · triangulated: no · derived: yes
+**Assessment —** direction: Open · certainty: Not assessed · derived: yes
 
-**Pre-registration —** record: retrospective · date: 2026-12-16 · post hoc: none
-
-*Measures REQ-1 and REQ-2 lack.* For both, certainty starts at `High` (the one
+*Measures REQ-1 and REQ-2 lack.* For REQ-1, certainty starts at `High` (the one
 `Supports` row is a randomised experiment) and is lowered to `Very low`:
 indirectness, two levels (a designed task with the LLM always present, hidden
 tests that encode the authors' intended rules, no delivery setting, no rework or
-effort measure, and for REQ-2 self-written obligations and no comparison with
-actual checking), and imprecision, one level (24 participants per condition; the
+effort measure), and imprecision, one level (24 participants per condition; the
 adjusted contrast is not significant after correction, and its interval is much
 wider than the group means suggest, unexplained). The pre-registration is
 retrospective. The strength of the P-2026-19 row for REQ-1 was rated `Moderate`
-by one blind rater and `Weak` by the other; the more cautious value stands until
-the difference is resolved (E6), and the derived verdict is the same under either.
-REQ-1 needs independently identified mistaken assumptions followed to semantic
-rework, against requirements practice without the assistance. REQ-2 needs the
-independent-check practice compared with actual checking, with total effort.
+by one blind rater and `Weak` by the other; the independent review of
+2026-12-16 resolved it as `Weak`, because the fit is indirect, and the derived
+verdict is the same under either value. REQ-1 needs independently identified
+mistaken assumptions followed to semantic rework, against requirements practice
+without the assistance. REQ-2 needs the independent-check practice compared with
+actual checking, with total effort; its seven rows cannot distinguish.
 
 **Verdicts by function (Requirements)**
 
 | Function | Verdict | Matrix label |
 | --- | --- | --- |
-| Discover ambiguity, edge cases and conflicting domain assumptions | Provisional support at Very low certainty, for implicit requirements becoming unnoticed wrong behaviour in one controlled task (2026-12-16) | REQ-1 |
-| Negotiate scope, constraints and meaningful acceptance examples | Provisional support at Very low certainty, for self-written obligations lowering hidden-test failures in one controlled task (2026-12-16) | REQ-2 |
+| Discover ambiguity, edge cases and conflicting domain assumptions | Provisional support at Very low certainty, for one link in one controlled task: without a written specification, generated code failed more hidden tests and its authors over-estimated its correctness (2026-12-16) | REQ-1 |
+| Negotiate scope, constraints and meaningful acceptance examples | Open | REQ-2 |
 | Build shared meaning and retain ownership of consequential decisions | Open | — (no Requirements hypothesis) |
 | Preserve intent-to-design/code/test traceability and feed corrections back | Open | — (traceability in REQ-2 is untested) |
 
-**Detection metrics (Requirements).** Both hypotheses have only `Provisional
-support` at `Very low` certainty, so these are framed as "measure this to find
-out".
+**Detection metrics (Requirements).** REQ-1 has only `Provisional support` at
+`Very low` certainty and REQ-2 is `Open`, so these are framed as "measure this
+to find out".
 
 | Metric | Exact definition and unit | Data source | Problem signal (direction) | Leading or lagging | Minimum window | Gaming risk |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1492,8 +1518,8 @@ out".
 
 | Intervention | Function supplied | Evidence grade | Target metric and direction | Cost and preconditions | Protocol layer | Experiment (baseline, comparison, duration, stop rule) |
 | --- | --- | --- | --- | --- | --- | --- |
-| Write constraints, invariants, negative requirements and edge cases before generation (REQ-2) | Discover ambiguity and edge cases | Proposed (REQ-2 has Provisional support at Very low certainty; one controlled task, effort unmeasured) | Semantic rework share down | Time to write the obligations, which the supporting study did not report; a domain owner who can answer questions | Protocol 2 | Baseline: semantic rework over two quarters; comparison: changes with written obligations; two quarters, recording time spent; stop if rework does not fall or total time rises without a fall |
-| Acceptance examples from the domain owner, written apart from the implementing session (REQ-2) | Meaningful acceptance examples | Proposed (the independent-grounding part of REQ-2 is untested) | Escaped requirement violations down | Domain-owner time | Protocol 2 | Baseline: escaped violations over two quarters; comparison: changes with independent examples; two quarters; stop if no fall |
+| Write constraints, invariants, negative requirements and edge cases before generation (REQ-2) | Discover ambiguity and edge cases | Proposed (REQ-2 is Open; one controlled task with self-written obligations, effort unmeasured) | Semantic rework share down | Time to write the obligations, which the supporting study did not report; a domain owner who can answer questions | Protocol 2 | Baseline: semantic rework over two quarters; comparison: changes with written obligations; two quarters, recording time spent; stop if rework does not fall or total time rises without a fall |
+| Acceptance examples from the domain owner, written apart from the implementing session (REQ-2) | Meaningful acceptance examples | Proposed (REQ-2 is Open; independent grounding is untested) | Escaped requirement violations down | Domain-owner time | Protocol 2 | Baseline: escaped violations over two quarters; comparison: changes with independent examples; two quarters; stop if no fall |
 | Ask for a correctness prediction before acceptance and compare it with independent checks | Retain ownership of consequential decisions | Proposed | Gap between predicted and checked correctness down | Independent checks must exist | Protocol 2 | Baseline: one month of predictions; comparison: next quarter; stop if the gap does not narrow |
 
 ### Design — DES-1 and DES-2
@@ -1524,8 +1550,8 @@ as `Cannot distinguish`, as in the C1 matrices.
 
 *DES-1.* No `Verified` source measures structural exposure (coupling or
 dependencies) apart from later change effort and follows both, with assessment
-and ownership recorded. The ten rows fall into four groups, and results point
-both ways.
+and ownership recorded. The eleven rows fall into four groups, and results
+point both ways.
 
 - Later change effort, measured once. Borg et al. randomised the second phase of
   a hand-off experiment (151 valid submissions, one 2 KLoC Java application): other
@@ -1541,10 +1567,19 @@ both ways.
   panels) and He et al. a persistent complexity rise after Cursor adoption, of
   which about 9% remains as a direct effect after codebase-size controls, with a
   model-based (GMM) estimate that higher complexity and warnings lower later
-  lines added. These are the card's direction on proxies: static complexity is
+  lines added. In the same models higher lines added had no significant effect
+  on warnings or complexity, and with codebase size controlled adoption had no
+  significant direct effect on warnings (He et al., §4.2); the rise is largely
+  tied to codebase growth. GitClear's descriptive series for 2020 to 2024, from
+  a vendor of code analytics and with no measure of AI exposure, has the share
+  of moved lines falling (24.65% in 2021 to 9.47% in 2024) and commits that
+  contain a cloned block rising (0.70% in 2020 to 6.66% in 2024). These point
+  in the card's direction on proxies only in part: static complexity is
   not coupling, later lines added are not change effort, and the card itself
   says static complexity alone measures neither human load nor money-valued
-  debt. The two share one author family. Larsen and Moghaddam find, in 151 Java
+  debt. Agarwal et al. and He et al. share one author family, and Agarwal et al.
+  also draw on the AIDev dataset, so that row is not independent of the three
+  AIDev rows below. Larsen and Moghaddam find, in 151 Java
   repositories, output growing (+12.8% lines) with no significant change in
   architectural smell counts over six months (+1.1%, interval −8.1% to +11.2%),
   which is against a large early structural effect and is not evidence of none.
@@ -1568,15 +1603,20 @@ both ways.
 No row is `Supports` or `Weakens`: the nearest favourable and unfavourable
 results are on proxies, and DES-1 stays untested on its own endpoint. He et al.
 was rated `Moderate` by both blind raters (a quasi-experimental design with
-indirect fit); a `Cannot distinguish` row does not enter the derivation.
+indirect fit, read from a brief without a strength checklist); the independent
+reviewer derived `Weak`, because the brief states selection and confounding
+limits and the rubric counts an unstated item as a major concern, and the row
+carries `Weak`. A `Cannot distinguish` row does not enter the derivation.
 
 *DES-2.* One source specifies and compares an intervention. In Eun et al.'s
 pilot (40 maintenance tasks, one repository), explicit edit boundaries for a
-coding agent raised strictly acceptable patches from 9 to 18 of 40; later burden and the
+coding agent were followed by an increase in strictly acceptable patches from 9
+to 18 of 40, and the authors say the study cannot separate boundary roles from
+better localisation; later burden and the
 cost of preparing the boundaries were not measured, the assessment was prepared
 within the study, and 22 of 40 patches still failed. Ghimire and Damian find
-written architectural rules often untrue of the code when written (33 of 184
-confirmed) and compare no outcome with and without rules. Xia and Miller do not
+written architectural rules untrue of the code when written in about one rule
+in five (33 of 184 confirmed) and compare no outcome with and without rules. Xia and Miller do not
 study the remedy. DES-2 is a hypothesis without a test at its horizon.
 
 **Method fields, #147 (C2), 2026-12-16.** These restate the card in the fields of
@@ -1598,8 +1638,9 @@ the [evaluation method](../../governance/hypothesis-evaluation.md#mechanism-test
   Repository proxies point in both directions. Routing: primary data, or a new study that measures
   coupling, later effort and ownership in the same systems.
 - System links: upstream, Requirements and Intent decide what is built;
-  downstream, structure sets the size and risk of later Code and Review work and
-  the retained obligations that DEBT-1 tracks (inferred).
+  downstream, structure sets the size and risk of later Code work (inferred);
+  effects on Review load and on the retained obligations that DEBT-1 tracks are
+  inferred and not drawn in the system model.
 
 *DES-2.*
 
@@ -1612,16 +1653,18 @@ the [evaluation method](../../governance/hypothesis-evaluation.md#mechanism-test
 - Test type: none available. The one comparison of a boundary intervention
   measures immediate patch acceptance, not later burden. Routing: primary data,
   the intervention against equivalent capability without it, with its cost.
-- System links: checked boundaries lower rework returned to Code and the review
-  load per change (inferred).
+- System links: checked boundaries keep later Code work smaller (inferred);
+  effects on rework and review load are inferred and not drawn in the system
+  model.
 
 **Evidence matrix — DES-1 — verdict: Open**
 
 | Source | Direction | Strength | Independence family |
 | --- | --- | --- | --- |
 | P-2025-19 | Cannot distinguish | Weak | borg-echoes-experiment |
-| P-2025-12 | Cannot distinguish | Moderate | cmu-vasilescu-group |
+| P-2025-12 | Cannot distinguish | Weak | cmu-vasilescu-group |
 | P-2026-02 | Cannot distinguish | Weak | cmu-vasilescu-group |
+| P-2025-04 | Cannot distinguish | Weak | gitclear-vendor-telemetry |
 | P-2026-28 | Cannot distinguish | Weak | larsen-arcan-java |
 | P-2026-26 | Cannot distinguish | Weak | xia-miller-agents-in-the-wild |
 | P-2026-25 | Cannot distinguish | Weak | aidev-agent-prs |
@@ -1644,9 +1687,10 @@ the [evaluation method](../../governance/hypothesis-evaluation.md#mechanism-test
 
 *Measures DES-1 and DES-2 lack.* DES-1 needs output and coupling measured apart
 from later change effort in the same systems, with a record of whether
-assessment and ownership changed; its ten rows cannot distinguish. DES-2 needs
-later burden and total cost under a specified intervention; its three rows
-measure immediate acceptance or the truth of written rules.
+assessment and ownership changed; its eleven rows cannot distinguish. DES-2
+needs later burden and total cost under a specified intervention; its three
+rows are one pilot of immediate acceptance, one check of written rules, and one
+source (Xia and Miller) that does not study the remedy.
 
 **Verdicts by function (Design)**
 
@@ -1672,7 +1716,7 @@ measure immediate acceptance or the truth of written rules.
 
 | Intervention | Function supplied | Evidence grade | Target metric and direction | Cost and preconditions | Protocol layer | Experiment (baseline, comparison, duration, stop rule) |
 | --- | --- | --- | --- | --- | --- | --- |
-| Dependency rules checked in CI (DES-2) | Define boundaries and invariants | Proposed (DES-2 is Open; written rules were often untrue of the code in one study) | Boundary violations down; change spread not rising | Rules must be derived from the code and kept current; CI time | Protocol 2 | Baseline: violations over 8 weeks with the check in report-only mode; comparison: the next quarter with the check blocking; stop if rules are weakened to pass |
+| Dependency rules checked in CI (DES-2) | Define boundaries and invariants | Proposed (DES-2 is Open; about one written rule in five was untrue of the code in one study) | Boundary violations down; change spread not rising | Rules must be derived from the code and kept current; CI time | Protocol 2 | Baseline: violations over 8 weeks with the check in report-only mode; comparison: the next quarter with the check blocking; stop if rules are weakened to pass |
 | Explicit edit boundaries for agent tasks (DES-2) | Keep changes local | Proposed (DES-2 is Open; one pilot, immediate acceptance only) | Change spread down; later change effort not rising | Someone prepares and maintains the boundaries; that cost is unmeasured | Protocol 2 | Baseline: one quarter of agent tasks; comparison: tasks with stated boundaries; one quarter, recording preparation time; stop if acceptance does not improve |
 | Named owner and a fixed-class change test per module | Knowledgeable ownership; preserve changeability | Proposed | Later change effort and unfamiliar-change success | Owner time; a defined change class | Protocol 2 | Baseline: two quarters; comparison: next two quarters; stop if effort rises in owned modules as elsewhere |
 
@@ -2830,7 +2874,7 @@ flowchart LR
 | --- | --- | --- | --- |
 | Intent → Requirements | Admitted initiatives | Not measured; market proxies (launches, survival, project starts) point both ways | inferred (INT-1 is Open) |
 | Requirements → Design | Requirements, constraints and acceptance examples | Not measured | inferred |
-| Requirements → Code | Specifications and the assumptions they leave unresolved | In one controlled task, requirements left implicit became wrong behaviour that the author did not notice; frequency in delivery and a comparison with work without an LLM are not measured | REQ-1, Provisional support, for that one link in one task; the rest inferred |
+| Requirements → Code | Specifications and the assumptions they leave unresolved | In one controlled task, code written without a written specification failed more hidden tests while its authors over-estimated its correctness, which is consistent with unresolved assumptions passing unnoticed into code; frequency in delivery and a comparison with work without an LLM are not measured | REQ-1, Provisional support, for that one link in one task; the rest inferred |
 | Design → Code | Selected tasks and the structure they must fit | Not measured; structure after adoption is measured by proxies in both directions, later change effort once on a small system | inferred (DES-1 is Open) |
 | Code → Review queue | Candidate changes (PRs), their number and size | More PRs arrive, and activity grows faster than later-stage completion; larger PRs are a descriptive observation (Faros, He et al.) | COD-1 (activity versus delivery output), Provisional support for this association; COD-1 (correct accepted useful change), Provisional support; PR size descriptive, not covered by a verdict |
 | Review queue → Review | Waiting changes | With adoption, changes wait longer before and after the first comment (association, not volume-linked); the link to upstream volume is inferred | REV-1 (review-process component), Provisional support (association only); volume link inferred (REV-1 demand/capacity mechanism is Open) |
@@ -2919,7 +2963,7 @@ no pilot or data collection is planned.
 | INT-1 | Need-to-admission fit and realised value per invested effort, per evaluated initiative | Open | Open | Not assessed | — | — | 0 | Straw in the wind | Admission decisions observed with justification and incentive, and value per effort for admitted and stopped initiatives |
 | INT-2 | Value or useful learning per invested effort under explicit hypotheses, owners and stop criteria | Open | Open | Not assessed | — | — | 0 | None available | A comparison of the defined practice with actual selection, with decision cost |
 | REQ-1 | Semantic errors and rework from unresolved assumptions in quickly drafted or implicit requirements (measured only as hidden-test failures and over-estimated correctness in one controlled task) | Provisional support | Supports | Very low | indirectness, imprecision | no | 1 | Straw in the wind | Independently identified mistaken assumptions followed to semantic rework in delivery, against practice without the assistance; lower rework with assisted specifications would weaken it |
-| REQ-2 | Semantic errors or rework per change with total effort under independently grounded examples, oracles and traceability (measured only as hidden-test failures with self-written obligations in one controlled task) | Provisional support | Supports | Very low | indirectness, imprecision | no | 1 | Straw in the wind | The independent-check practice compared with actual checking, with total effort; no reduction, or a burden above the benefit, would weaken it |
+| REQ-2 | Semantic errors or rework per change with total effort under independently grounded examples, oracles and traceability | Open | Open | Not assessed | — | — | 0 | Straw in the wind | The independent-check practice compared with actual checking, with total effort; no reduction, or a burden above the benefit, would weaken it |
 | DES-1 | Later change or maintenance effort for comparable work after faster local implementation | Open | Open | Not assessed | — | — | 0 | Straw in the wind | Coupling and later change effort measured in the same systems with assessment and ownership recorded; stable or lower later effort under that exposure would weaken it |
 | DES-2 | Later change, maintenance or recovery burden with total cost under a specified design intervention | Open | Open | Not assessed | — | — | 0 | None available | A specified intervention compared with equivalent capability without it, at an agreed horizon, with its cost |
 
@@ -2931,11 +2975,11 @@ are per matrix; a source can appear in several matrices.
 
 | Hypothesis | Outcome the hypothesis needs | Rows: Supports / Weakens / Cannot distinguish | Strongest test from public evidence | What the public evidence cannot tell apart | Route |
 | --- | --- | --- | --- | --- | --- |
-| INT-1 | Need-to-admission fit and value per invested effort | 0 / 0 / 7 | Straw in the wind | Weakly justified admission against cheap useful experiments (ALT-3) and against effects that follow selection or another change (ALT-5); no source observes justification or value | Primary data or a new study: admission decisions with justification, and later value for admitted and stopped initiatives |
+| INT-1 | Need-to-admission fit and value per invested effort | 0 / 0 / 8 | Straw in the wind | Weakly justified admission against cheap useful experiments (ALT-3) and against effects that follow selection or another change (ALT-5); no source observes justification or value | Primary data or a new study: admission decisions with justification, and later value for admitted and stopped initiatives |
 | INT-2 | Value or learning per invested effort under the defined practice | 0 / 0 / 2 | None available | Whether the practice helps at all; stated accountability is not an outcome | Primary data: the practice against actual selection |
 | REQ-1 | Semantic errors and rework from unresolved assumptions | 1 / 0 / 10 | Straw in the wind | Propagation caused by fast drafting against ambiguity that any practice would leave; adequate drafts (ALT-1) against drafts whose gaps surface later | A new study or primary data: mistaken assumptions identified independently and followed to rework, with and without assisted drafting |
-| REQ-2 | Semantic errors or rework per change, with total effort | 1 / 0 / 6 | Straw in the wind | A benefit of independent grounding against a benefit of any written obligations; benefit against cost (ALT-6b); specification as remedy against specification as a marker of hard work | A new study or primary data: the independent-check practice against actual checking, with effort |
-| DES-1 | Later change or maintenance effort for comparable work | 0 / 0 / 10 | Straw in the wind | Added coupling against purposeful added functionality; no later cost (ALT-1) against a cost not yet visible at six months or on small systems; task assignment (ALT-5) | Primary data or a new study: coupling, later effort and ownership in the same systems over a declared horizon |
+| REQ-2 | Semantic errors or rework per change, with total effort | 0 / 0 / 7 | Straw in the wind | A benefit of independent grounding against a benefit of any written obligations; benefit against cost (ALT-6b); specification as remedy against specification as a marker of hard work | A new study or primary data: the independent-check practice against actual checking, with effort |
+| DES-1 | Later change or maintenance effort for comparable work | 0 / 0 / 11 | Straw in the wind | Added coupling against purposeful added functionality; no later cost (ALT-1) against a cost not yet visible at six months or on small systems; task assignment (ALT-5) | Primary data or a new study: coupling, later effort and ownership in the same systems over a declared horizon |
 | DES-2 | Later burden and total cost under a specified intervention | 0 / 0 / 3 | None available | Whether boundaries or checks lower later burden; immediate acceptance is not later burden | Primary data: a specified intervention against equivalent capability without it |
 
 **Hypotheses that need primary data (C2).** From the test types: INT-2 and DES-2

@@ -115,7 +115,7 @@ One disagreement:
 
 The raters differ on two points. Fit: rater A reads hidden-test failures in generated code, including unsupported-assumption failures, as a direct enough measure of semantic error; rater B reads the exposure (how explicit a specification is, with the LLM always present) and the outcome (hidden-test failures in a task) as indirect. Major concerns: rater A counts one (measurement validity); rater B counts the conflict-of-interest item as a second, because the brief marks it `No concern` while saying that no funding statement was found. Under E6 the independent reviewer or the maintainer chooses and records why. The matrix carries `Weak`. The derived verdict for REQ-1 is `Provisional support` under either value, and the certainty grade does not depend on row strength.
 
-Resolution: see *Resolution of the disagreement* at the end of this record.
+Resolution: see *Resolution of the disagreement* below.
 
 Both raters agree on `Moderate` for P-2025-12 against DES-1 (a quasi-experimental design with no major concern stated in the brief's prose, and indirect fit; rule 2). That row's direction is `Cannot distinguish`, so its strength does not enter the derivation.
 
@@ -128,10 +128,42 @@ Both raters agree on `Moderate` for P-2025-12 against DES-1 (a quasi-experimenta
 - **E3 cap beyond the decided cases.** The raters differ on whether the cap would also apply to P-2025-17 (Microsoft authors surveying Microsoft product managers, with telemetry) and both say it would apply to P-2026-18 (Google authors, Google's model and internal code). The rule names only decided cases (P-2026-04, P-2024-07) besides its general sentence; every row of these two sources is `Weak` by derivation, so no value depends on the question. It is left for the maintainer.
 - **Model diversity.** Both raters are Claude-family models. The once-per-cluster check by a human or a model outside the Claude family (`governance/independent-review.md`) is not provided by this record.
 
-## Result
+## Result before the first review
 
 The 40 rows carry the agreed values, and `Weak` for the one row in disagreement: 39 rows `Weak`, one `Moderate` (P-2025-12 against DES-1).
 
+## Addition after the first independent review (2026-12-16)
+
+The first independent review (parts A and C) found two registered sources that belong in the matrices: P-2026-01 against INT-1 and P-2025-04 against DES-1. Both rows were rated twice, blind, in fresh sessions of the same two models, with the same instructions and scopes. The brief copies were cut to the current review sections only: for P-2026-01, from *Identity, access and disclosures* to the end of *Marketplace analysis*; for P-2025-04, from *Citation, edition and access* to the end of *Internal discrepancies and interpretations*. A search of the two copies found no hypothesis ID and no strength word. Both briefs predate the strength checklist, so the raters took the concern marks from prose. Both raters reported seeing no prior strength value. The values the reviewers proposed for these rows (`Weak`) were not given to the raters.
+
+Rater A (`strength-rater`, claude-sonnet-5-5):
+
+| Source ID | Hypothesis | Strength | Reason |
+| --- | --- | --- | --- |
+| P-2026-01 | INT-1 | Weak | Matched pre-activity comparison with controls and interrupted time series for agent outcomes. It is observational, not randomised. The brief says adoption and trace selection and calendar shocks "remain material", and these count as major concerns. It does not state code or data availability, which I counted as a `Major concern`. Uncertainty is reported (SEs). There is no vendor-on-own-customers cap, because the data are public GitHub histories and the Microsoft ties are disclosed relationships. The fit is a neighbour only: commits, repositories, releases and marketplace entry proxies stand in for INT-1's need-to-admission fit and realised value per effort. The design would not be `Strong` because of the major concerns, so the indirect-fit route to `Moderate` is closed. Derivation falls to rule 3, `Weak`. |
+| P-2025-04 | DES-1 | Weak | Descriptive 2020–24 historical trends with no AI/no-AI comparator, no exposure identification and no reported intervals. Major concerns are selection (vendor-selected, changing sample), confounding, measurement (proxy metrics) and transparency (proprietary classification, no code or data inspection). Fit is a neighbour only: churn, copy/paste and moved-line shares are not later change or maintenance effort. The E3 cap also applies: GitClear's CEO analyses its own customers' repository data and sells the analytics and review products the result could promote. Rules 3 and E3 both give `Weak`. |
+
+Rater B (`strength-rater`, claude-opus-5-5):
+
+| Source ID | Hypothesis | Strength | Reason |
+| --- | --- | --- | --- |
+| P-2026-01 | INT-1 | Weak | Design: quasi-experimental, using matched difference-in-differences with year-earlier controls (interrupted time series for the async agent outcomes). Uncertainty is reported (standard errors). Major concerns from the brief's prose: selection (who adopted, and whose activity left a trace, "remain material"), confounding (calendar shocks, changing tools; magnitudes fall sharply under sensitivity checks) and transparency (data or code availability is not stated, so it counts as Major). Minor concerns: measurement (a GitHub release is not a deployment or value) and conflict of interest (Microsoft relationships and data, but this is not a study run by a vendor). Fit: indirect. It measures only neighbours (commits, PRs, repositories, releases, abandonment, marketplace proxies), not need-to-admission fit or realised value per effort. Rule 3, so Weak. No E3 cap applies. |
+| P-2025-04 | DES-1 | Weak | Design: descriptive historical trends with no AI-exposure comparator. Major concerns: selection (vendor-selected, changing sample), confounding (no exposure identified; project and task mix), precision (no confidence intervals), conflict of interest (the author sells the analytics and review products) and transparency (proprietary classification, clone backfill, no data or code). Measurement is a Minor-to-Major concern: churn, moved and clone lines are proxies, not effort. Fit: indirect. It measures only neighbouring structural proxies, not later change or maintenance effort. Rule 3, so Weak. The E3 vendor cap probably applies too (opted-in data of the vendor's commercial users, with a result that promotes its product). It does not change the value. |
+
+`python3 tools/rating_compare.py`: rated by both 2; agreed 2 (100%). With the first 40 pairs, cluster C2 has 42 pairs rated by both and 41 agreed (97.6%).
+
+Reading limits of these two sessions: as above, neither read `evidence/SOURCES.md` in full; rater A read the rubric and *Derived verdicts* sections from the playbook and did not open the `validator-pitfalls` skill as a file; rater B's read of the scopes file returned all six sections. Both raters say the E3 cap applies, or probably applies, to P-2025-04 (GitClear analyses its customers' repositories and sells analytics); the rule's general sentence covers a vendor study on its own customers' data, and the value is `Weak` by derivation in any case.
+
 ## Resolution of the disagreement
 
-Not resolved when this record was written. `Weak` applies to P-2026-19 against REQ-1 until the independent reviewer or the maintainer chooses (E6).
+**P-2026-19 against REQ-1: `Weak`.** Resolved by the independent reviewer of part B (claude-sonnet-5-5, 2026-12-16, [review](issue-147-2026-12-16-c2-matrices-review-part-b.md), section *Resolution of the rating disagreement*). Reasons, in short: the source has one major concern, so `Moderate` would need direct fit; the fit is indirect, because the study varies how explicit a participant-written specification is, with the LLM always present, has no AI drafting of requirements and no actual-practice comparator, and measures hidden-test failures in a designed task, not semantic rework in delivery; the brief itself marks the row indirect, the assessment line lowers certainty two levels for indirectness, and rater A called the same outcome a neighbour for REQ-2. The reviewer did not adopt rater B's count of the unstated conflict-of-interest item as a major concern, and the choice does not depend on it. The reviewer also notes that the retrospective scope lists hidden-test failures as a neighbour for REQ-2 and is silent for REQ-1, the likely cause of the difference; the scope was not edited.
+
+After the same review, the P-2026-19 row of REQ-2 changed direction from `Supports` to `Cannot distinguish` (review part B, finding F1). Its strength (`Weak`, both raters) is unchanged. No new rating was run for it: the row is new in this change, and both raters rated the pair without being given any direction, so the rating does not depend on the direction that changed.
+
+## Reviewer's value that differs from the raters
+
+**P-2025-12 against DES-1.** Both raters gave `Moderate`. The independent reviewer of part C derived `Weak` ([review](issue-147-2026-12-16-c2-matrices-review-part-c.md), finding 2): the brief has no strength checklist, the rubric counts an unstated item as a major concern, and the brief states selection, matching, unobserved-confounder and contamination limits; with one major concern and indirect fit the rubric gives `Weak`. Under the rubric's last paragraph the author resolves the difference: the row carries `Weak`, the more cautious value. The row is `Cannot distinguish`, so no derivation changes.
+
+## Result after the first review
+
+42 rows, all `Weak`.

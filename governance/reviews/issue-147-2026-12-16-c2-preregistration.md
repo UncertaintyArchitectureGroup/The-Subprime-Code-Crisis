@@ -86,4 +86,6 @@ Sources already known when this was written: the 26 sources of the C2 intake (P-
 
 ## Post hoc changes
 
-- None. The whole record is retrospective, which is the disclosure E5 asks for; no criterion was changed after a matrix row was written.
+- None to a criterion. The whole record is retrospective, which is the disclosure E5 asks for; no population, exposure, comparator, outcome, prediction or falsifier was changed after a matrix row was written.
+- 2026-12-16: the expected test type for DES-1 named a controlled hand-off experiment as a hoop. The assessment reads Borg et al. (P-2025-19) as a straw in the wind, after its results were seen, because the study had power for large effects only on a system too small for architectural effects. This changes an expectation, not a criterion; DES-1 is `Open` and carries no assessment grade.
+- 2026-12-16: two sources were added to the known lists after the first independent review: P-2026-01 (INT-1) and P-2025-04 (DES-1).

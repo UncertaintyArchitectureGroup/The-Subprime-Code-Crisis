@@ -18,10 +18,12 @@ independent review.
 
 ## What changed
 
-1. **Six matrices**, all `derived: yes`: `research/hypotheses/{INT-1,INT-2,REQ-1,REQ-2,DES-1,DES-2}/matrix-main.md`, 40 rows.
-2. **Verdicts.** REQ-1 and REQ-2 move from `Open` to `Provisional support` at
-   `Very low` certainty, each from one `Supports` row (P-2026-19). INT-1, INT-2,
-   DES-1 and DES-2 stay `Open` with their rows visible.
+1. **Six matrices**, all `derived: yes`: `research/hypotheses/{INT-1,INT-2,REQ-1,REQ-2,DES-1,DES-2}/matrix-main.md`, 42 rows (40 before the first review).
+2. **Verdicts.** REQ-1 moves from `Open` to `Provisional support` at
+   `Very low` certainty, from one `Supports` row (P-2026-19). INT-1, INT-2,
+   REQ-2, DES-1 and DES-2 stay `Open` with their rows visible. (The first
+   proposal also gave REQ-2 `Provisional support`; see *First independent
+   review* below.)
 3. **Node text** in `research/hypotheses/nodes/{INT,REQ,DES}.md`: dated
    assessment, method fields (context, mechanism, outcome, test type, system
    links), measures lacking, verdicts by function, detection metrics and
@@ -38,14 +40,16 @@ independent review.
    thread ("згоден з послабленням доказів", in answer to the question whether the
    cap should apply as for Chen–Stratton). The rule names this one further
    decided case and creates no general class.
-7. **Uses.** The 26 C2 sources gain the register path in `current_use`, in their
-   registry row and in their brief's *Repository locations* list. The register
+7. **Uses.** The 26 C2 sources and P-2025-04 gain the register path in
+   `current_use`, in their registry row and in their brief's list of
+   repository locations. The register
    is a non-resetting `Current use` path (`governance/status-model.md`), so no
-   state, date or `verification_id` changes. P-2026-02 and P-2025-12 already
-   list the register.
+   state, date or `verification_id` changes. P-2026-01, P-2026-02 and
+   P-2025-12 already list the register; their briefs gain a dated note of the
+   new row.
 8. **Report.** One sentence in `report/01_the_illusion.md` (Requirements,
    *Evidence boundary*) said that REQ-1 and REQ-2 remain `Open`; it now states
-   the two verdicts with their certainty and scope. It names no source. The
+   REQ-1's verdict with its certainty and scope and that REQ-2 remains `Open`. It names no source. The
    Intent and Design boundary sentences already say `Open` and are unchanged.
 
 ## How rows were chosen
@@ -55,19 +59,32 @@ independent review.
   INT, REQ or DES hypothesis (none does). Two earlier `Verified` sources were
   added to DES-1 because they measure structure after adoption and the Design
   card already points to one of them: P-2026-02 (Agarwal et al.) and P-2025-12
-  (He et al.). Other C1 sources were not searched again for C2 bearings; that
-  is a limit of this change.
+  (He et al.). After the first review, every other registered brief was
+  screened by script for Intent terms (marketplace, new application, venture,
+  startup, initiative, portfolio, prioritisation), Requirements terms
+  (requirement, specification, acceptance criteria, ambiguity) and Design terms
+  (architecture, coupling, dependency, complexity, maintainability, clone,
+  duplication, refactoring), and the hits were read. Two sources were added:
+  P-2026-01 (Demirer et al., marketplace entry and usage series) to INT-1 and
+  P-2025-04 (GitClear, moved-line and clone series) to DES-1. The other hits
+  are review-history text, enterprise spending surveys, or uses of these words
+  for something else (for example "specification" as a regression
+  specification). The screen is by keyword, so a bearing phrased otherwise can
+  be missed.
 - **Bearing to row.** Each brief's section *Hypothesis cards this source bears
   on* gives a direction for each card. A `Supports` or `Cannot distinguish`
   bearing is entered as written. A `Context` bearing is entered as
   `Cannot distinguish`: the matrix has four directions and no `Context` value,
   and the C1 matrices did the same (for example P-2026-13 in TST-1). 20 of the
-  40 rows come from `Context` bearings: Li et al. in INT-1; both INT-2 rows;
+  42 rows come from `Context` bearings: Li et al. in INT-1; both INT-2 rows;
   all ten `Cannot distinguish` rows of REQ-1 (the briefs give `Context` for
   every REQ-1 row other than P-2026-19); P-2024-04,
   P-2025-17, P-2026-18 and P-2026-22 in REQ-2; P-2026-29 in DES-1; P-2026-30
-  and P-2026-26 in DES-2. P-2026-02 and P-2025-12 have no DES bearing in their
-  briefs; their rows are this record's judgement, checked by review.
+  and P-2026-26 in DES-2. P-2026-02, P-2025-12, P-2025-04 and P-2026-01 have no C2
+  bearing in their briefs; their rows are this record's judgement, checked by
+  review. One row departs from its brief: P-2026-19 against REQ-2 is entered
+  as `Cannot distinguish`, where the brief says `Supports (partial; indirect;
+  weak)`; the brief's bearing is left for its next Flow C.
 - **No row from a register hint.** Several Candidate Register notes said "may
   support" or "may weaken". The briefs did not adopt them as directions, and
   the matrices follow the briefs.
@@ -92,32 +109,33 @@ also draws on AIDev, and keeps the author-family label it already has). Xia and
 Miller (P-2026-26) use a different dataset; Courtney Miller is also a co-author
 of P-2025-12, a link by name that the brief records; the row keeps its own
 label, and no verdict depends on it because DES-1 and DES-2 have no `Supports`
-row. Each matrix with a `Supports` row has one supporting family.
+row. P-2026-01 keeps its C1 label `nber-github-cohorts`; P-2025-04 is
+`gitclear-vendor-telemetry`. The one matrix with a `Supports` row (REQ-1) has
+one supporting family.
 
 ## Strength (E6) and caps (E3)
 
 Every row was rated twice, blind, by `strength-rater` on claude-sonnet-5-5 and
-claude-opus-5-5: 39 of 40 agree
+claude-opus-5-5: 41 of 42 agree
 ([record](issue-147-2026-12-16-strength-rating.md)). The one disagreement,
-P-2026-19 against REQ-1 (`Moderate` and `Weak`), carries `Weak` until the
-independent reviewer or the maintainer resolves it. P-2025-12 against DES-1 is
-`Moderate` by both raters. The E3 cap for P-2024-07 does not change its value:
+P-2026-19 against REQ-1 (`Moderate` and `Weak`), was resolved as `Weak` by the
+independent reviewer of part B. P-2025-12 against DES-1 is `Moderate` by both
+raters and `Weak` by the independent reviewer of part C; the row carries
+`Weak`, as the rating record explains. All 42 rows are `Weak`. The E3 cap for P-2024-07 does not change its value:
 both raters derive `Weak` without it.
 
 ## Assessment lines
 
-- **REQ-1 and REQ-2:** direction `Supports`; start `High`, because the one
+- **REQ-1:** direction `Supports`; start `High`, because the one
   `Supports` row is a randomised experiment; downgrades `indirectness` (two
   levels: a designed task with the LLM always present, hidden tests that encode
-  the authors' intended rules, no delivery setting, no rework or effort measure,
-  and for REQ-2 self-written obligations with no comparison with actual
-  checking) and `imprecision` (one level: 24 participants per condition, the
+  the authors' intended rules, no delivery setting, no rework or effort measure) and `imprecision` (one level: 24 participants per condition, the
   adjusted contrast not significant after the paper's correction); certainty
   `Very low`; `triangulated: no`. Three levels for two reasons lies within the
   validator's bounds. No disconfirmation line is needed at `Provisional
   support` (E4); the C2 Flow E search of 2026-12-01 looked for contrary and
   null items, and those accepted are among the rows.
-- **INT-1, INT-2, DES-1, DES-2:** `Open`, `Not assessed`, with no
+- **INT-1, INT-2, REQ-2, DES-1, DES-2:** `Open`, `Not assessed`, with no
   pre-registration line, as the workflow says for an `Open` matrix.
 - **Pre-registration:** `retrospective`, dated 2026-12-16, `post hoc: none`.
 
@@ -139,15 +157,19 @@ and the card states no effect size.
 
 ## Open items for the maintainer
 
-1. **Resolution of the one rating disagreement**, if the independent reviewer
-   does not resolve it.
+1. **REQ-2.** The reviewer of part B offers an alternative that only the
+   maintainer can choose: keep P-2026-19 as `Supports` for REQ-2 on an explicit
+   decision that accepts a broader reading of the remedy. The author took the
+   reviewer's preferred fix, so REQ-2 is `Open`.
 2. **Unstated conflict-of-interest items.** Several C2 briefs mark the item
    `No concern` for university authors with no funding or conflict statement;
    the rubric's literal rule counts an unstated item as a major concern. No row
    value depends on it today. The briefs are not edited here.
 3. **E3 beyond the decided cases:** P-2026-18 (Google authors, Google's model
-   and code) and P-2025-17 (Microsoft authors, Microsoft respondents). Their
-   rows are `Weak` by derivation.
+   and code), P-2025-17 (Microsoft authors, Microsoft respondents) and
+   P-2025-04 (GitClear, its customers' repositories). Their rows are `Weak` by
+   derivation. The brief of P-2024-07 still presents its E3 question as open;
+   it is decided and the brief is not edited here.
 4. **Model diversity.** Author, raters and reviewer are Claude-family models.
    The once-per-cluster check by a human or a model outside that family is not
    provided.
@@ -155,3 +177,52 @@ and the card states no effect size.
    in single briefs) and the stale bearings of P-2026-04: unchanged here.
 6. **#147 AC-1** (node inventories with the actual baseline in #89, #90, #91)
    is not addressed by this change.
+
+## First independent review, 2026-12-16
+
+Three part reviews on claude-sonnet-5-5 in a clean worktree at `d834ff8`, each
+with the briefs of its node read in full:
+[part A, Intent](issue-147-2026-12-16-c2-matrices-review-part-a.md),
+[part B, Requirements](issue-147-2026-12-16-c2-matrices-review-part-b.md),
+[part C, Design](issue-147-2026-12-16-c2-matrices-review-part-c.md). Each
+returned `Corrections required`. Part C found no material finding and withheld
+`Confirmed` because long registry cells outside its part were cut in its
+display. This is review round one for the change.
+
+Material findings and what was done:
+
+- **Part A, finding 1.** P-2026-01 was missing from INT-1. Added as
+  `Cannot distinguish` / `Weak` (rated blind twice), with one sentence in the
+  node text written from the brief's marketplace section. The sentence keeps
+  the Android increase visible, which the reviewer's proposed wording ("early
+  usage not up") would have dropped. The other briefs were screened, as
+  described above.
+- **Part B, finding F1.** P-2026-19 was `Supports` for REQ-2 although its
+  treatment (self-written obligations) is not the independently grounded
+  remedy, while Hill and Tufano were not given a direction for the same kind
+  of mismatch. The row is now `Cannot distinguish`, REQ-2 is `Open`, and the
+  summary, gap map, node text, function and intervention rows, changelog and
+  report sentence follow.
+
+Non-material findings:
+
+- Part A: 2 (INT-1 test type: kept, with the reviewer's added clause), 3 (Kim
+  wording), 4 (Cao: the pre-period coefficient is added; the venture-control
+  figures the reviewer cites were not added, because the author did not
+  re-verify them), 5 (Asam and Heller wording), 7 (system-link sentence):
+  applied. 6 (stale E3 text in the P-2024-07 brief): not applied, listed above.
+- Part B: F2 (resolution recorded), F3 (hedged wording for the REQ-1 link in
+  the node text, function row, system-model row and changelog), F4 (Pasquale
+  counts), F5 (ALT-1 sentence), F6 ("measures"), F7 (significance wording):
+  applied. F8 (scope silent on hidden-test failures for REQ-1): recorded in
+  the rating record; the scope is not edited.
+- Part C: 1 (He et al.'s null and size-control results added), 2 (reviewer's
+  `Weak` for P-2025-12 recorded and adopted), 3 (Eun wording), 4 ("about one
+  rule in five"), 5 (DES-2 rows described), 6 (system links reworded to the
+  model's one link), 7 (AIDev dependence of P-2026-02 stated), 8a (P-2025-04
+  added as a row, rated blind twice), 8b (post hoc note in the
+  pre-registration), 8c (dated notes in the P-2025-12 and P-2026-02 briefs):
+  applied.
+
+The corrected head goes to a second review. Under the round limit, a second
+`Corrections required` on this change puts the decision with the maintainer.

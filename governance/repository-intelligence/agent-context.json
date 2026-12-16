@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "b21879369bab95d2689c524260a40964f945fea7f18ea8c2addef266f789d25a",
+    "digest": "defecf9ab1deddbae6089b1a8c2eaa66d6a1a8a57967c4cdd8da9c01981ed82c",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "a046431f088550038f3d935694d3936505525615d9df6b523d374dcaf0301a71"
+        "sha256": "c9cb7189692d8f8067259386cff43153c45cb70348f22b7327491ad1982b941e"
       },
       {
         "path": "CITATION.cff",
@@ -232,7 +232,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "3dcc757e480fdf9d20ebc42b7aba92f5ec659deaf48592ecdd5e00582e032458"
+        "sha256": "05d0067a736389a7242ba19eeaf253689c222aa62c47c43ad457b692354a1f99"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -412,7 +412,7 @@
       {
         "path": "evidence/primary/2025-gitclear-code-quality.md",
         "identity_mode": "content",
-        "sha256": "dcfb508750adf5526ffbfcb763afb69dbe8351ecfe69ed230b18b2fe24a17c89"
+        "sha256": "1b414c4699d7d1bb5034da76efafa01b480f974f89eb76c0214be948cd4f3fd0"
       },
       {
         "path": "evidence/primary/2025-gitclear-developer-output.md",
@@ -422,7 +422,7 @@
       {
         "path": "evidence/primary/2025-he-cursor-velocity-quality.md",
         "identity_mode": "content",
-        "sha256": "efe889b83f4155c80e02c476e32a8d4012d8a76dae0be0ea5502e5873ef0da9a"
+        "sha256": "31cbcbdcab29ab9cfc6d469601793fae6d7953a980f0d7265288b11a98a9481b"
       },
       {
         "path": "evidence/primary/2025-hymel-llm-vs-expert-requirements.md",
@@ -482,7 +482,7 @@
       {
         "path": "evidence/primary/2026-agarwal-agent-adoption.md",
         "identity_mode": "content",
-        "sha256": "d4ce994e9220b5b87d53ab4cb7fd37ec62629c716f4a2165f0c66d1504e95304"
+        "sha256": "5670fd26175f70a3a892b5513913af456dbbf62da1c5e1047878a94a75e0a061"
       },
       {
         "path": "evidence/primary/2026-agarwal-spec-driven-development-practice.md",
@@ -622,7 +622,7 @@
       {
         "path": "evidence/primary/2026-writing-code-vs-shipping-code.md",
         "identity_mode": "content",
-        "sha256": "6a096b088de2405a2423bb1821a0bcff6de8200ae9ab8ff6db1d6fd725f8c9a9"
+        "sha256": "a555d1021bd5562be48d7aedda2f7dc316e5bc4b9feee7413d732a0c173a6df2"
       },
       {
         "path": "evidence/primary/2026-xia-post-merge-fate-of-agentic-code.md",
@@ -737,7 +737,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "c039455f6c074e97c83fcc6ec9a0bf8999523df9976b48c2f99562137a8e1b06"
+        "sha256": "8158a18bf2aff2cba41aec17c7f560baa1b46107b784b64d498d9911e0e68815"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -1357,17 +1357,32 @@
       {
         "path": "governance/reviews/issue-147-2026-12-16-c2-matrices-implementation.md",
         "identity_mode": "content",
-        "sha256": "2fa239a011ca36acd1f6455dcca34a488730ba8d37f134fdf920bfaf6b7b2f64"
+        "sha256": "bfdda80b309e4ddb344a362fc592478f058c83c7ba680d13dca20a22b0199711"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-16-c2-matrices-review-part-a.md",
+        "identity_mode": "content",
+        "sha256": "0dd294f5919587eb44e79843ee8d6b5b7e1ed9e5e29af2643258435b47ccc0c9"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-16-c2-matrices-review-part-b.md",
+        "identity_mode": "content",
+        "sha256": "2da0ea62c4af651eb6a3c9be04f366a2feda0361298bca757b268861e9444c1e"
+      },
+      {
+        "path": "governance/reviews/issue-147-2026-12-16-c2-matrices-review-part-c.md",
+        "identity_mode": "content",
+        "sha256": "bb085b449c85ec7749057e0d0c083287fad642dc30d4bf965b4fbc389e63c1b7"
       },
       {
         "path": "governance/reviews/issue-147-2026-12-16-c2-preregistration.md",
         "identity_mode": "content",
-        "sha256": "682fa7005c8db308e4d282fe1538add98204811582619ddbf5ed3e531a0c405c"
+        "sha256": "426820126045625d5c3e2fee9a1c1210ea6635984da853809e7a4840903b5da0"
       },
       {
         "path": "governance/reviews/issue-147-2026-12-16-strength-rating.md",
         "identity_mode": "content",
-        "sha256": "2d5c03af91a7bec9275d6a04a6910f800f3d688cd0396d1726b7310c42b2cabb"
+        "sha256": "e82e054c279937a15de2a39ea2de7b5da37be748c25f7e1e09e3e03c07cdcd03"
       },
       {
         "path": "governance/reviews/issue-153-2026-11-29-batch-b-implementation.md",
@@ -2252,7 +2267,7 @@
       {
         "path": "governance/work-records/2026-12-16-issue-147-c2-matrices.toml",
         "identity_mode": "content",
-        "sha256": "e111a3a9f5086149603e1a031daf3e1e31366ed08b3fe2bac23920bd2e75c3ae"
+        "sha256": "afcd6b2de6043ca3f11410505d8158f6a04b253c851bd7500d8075a4a8f06aa7"
       },
       {
         "path": "governance/work-records/2026-12-16-issue-181-e3-chen-rev2.toml",
@@ -2297,7 +2312,7 @@
       {
         "path": "report/01_the_illusion.md",
         "identity_mode": "content",
-        "sha256": "577fb0e9a6a31d5eb3600d32e1c44d8cfe7cd9abcbaee4e6a7f63aedf3c1b63d"
+        "sha256": "50fe7e1787dcf70b53cc35648de0ff52f4311e089624a653f337487f9eed30f5"
       },
       {
         "path": "report/02_broken_mechanics.md",
@@ -2317,7 +2332,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "7f227d4681d7d93082b0334b6be4eafd8196030a56e5fa4f35a6711033968da4"
+        "sha256": "871b5f779c6c4480c5eb6751c57fed0b963ea7ffa920d6ec1a2785a38887b554"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -2472,12 +2487,12 @@
       {
         "path": "research/hypotheses/DES-1/matrix-main.md",
         "identity_mode": "content",
-        "sha256": "7171d932c29ab1c9bb63a5a3b98977c98cc84200f1123e89925065140e4f9400"
+        "sha256": "19573d9497447afa568afb1ce96cf48fb93c5291b0feb0a644792437078f212d"
       },
       {
         "path": "research/hypotheses/DES-1/state.toml",
         "identity_mode": "content",
-        "sha256": "fb49f2b1e8dd8f2c7959367fe5b11375f68e0cc3d274b10550b087abd91386b1"
+        "sha256": "672344d6547830d8b19ec2d0df1c28233f68c4223675a716239a9e7e785cbe4f"
       },
       {
         "path": "research/hypotheses/DES-1/statement.md",
@@ -2492,7 +2507,7 @@
       {
         "path": "research/hypotheses/DES-2/state.toml",
         "identity_mode": "content",
-        "sha256": "3de7167580e7e80e950fc8df338ec5ec0d21dadf58e8071ec8ae59b8993ed86f"
+        "sha256": "f40e5abd4bc85fbfcda760815d4497fd3ff66f77d7016054403843c09ee9181b"
       },
       {
         "path": "research/hypotheses/DES-2/statement.md",
@@ -2602,12 +2617,12 @@
       {
         "path": "research/hypotheses/INT-1/matrix-main.md",
         "identity_mode": "content",
-        "sha256": "2f8dfe5a3f85bddd9b8d1d584b5a367c46eacefa5049fde3dbb4581c0aaa0b19"
+        "sha256": "67ea8c1db216cee562813488dc4a567fbc31cff46cae0e59d9096acc6a8a03fd"
       },
       {
         "path": "research/hypotheses/INT-1/state.toml",
         "identity_mode": "content",
-        "sha256": "dd709d915cb571bab4a301e1c12a67b8d0769f887a1a04b738370ab56f784232"
+        "sha256": "0639d5d95bc3dc809378a02e32a199affbcff9f7865e09172c077062ae812c7f"
       },
       {
         "path": "research/hypotheses/INT-1/statement.md",
@@ -2622,7 +2637,7 @@
       {
         "path": "research/hypotheses/INT-2/state.toml",
         "identity_mode": "content",
-        "sha256": "e170551328fead59735b236ac714d5b2854c7b46ab447436dbef9a462e80b729"
+        "sha256": "014d06302d4c5c35b816737948e0cdda1f5a8fbaa2b26803ac992581cb000d0e"
       },
       {
         "path": "research/hypotheses/INT-2/statement.md",
@@ -2692,7 +2707,7 @@
       {
         "path": "research/hypotheses/REQ-1/state.toml",
         "identity_mode": "content",
-        "sha256": "c7036235c49c7436d66f84b16c5a9fa9a61f4df23b0c8099bdb53315b5039642"
+        "sha256": "c00b1b10fbe341aa7b48537a385646761ce1eab4b5f8b267a1a6d058dbef5232"
       },
       {
         "path": "research/hypotheses/REQ-1/statement.md",
@@ -2702,12 +2717,12 @@
       {
         "path": "research/hypotheses/REQ-2/matrix-main.md",
         "identity_mode": "content",
-        "sha256": "63ed446618e96b1c994766f07be2ca8a724f6a05104391a2c5c95492597aafa2"
+        "sha256": "083607ba3f6db0e1a4ad608eddc676f7182a42c2f5eec36fe0cdcb21d02498ef"
       },
       {
         "path": "research/hypotheses/REQ-2/state.toml",
         "identity_mode": "content",
-        "sha256": "64cc2b7bef5f9884db4a98ea29cdcab726bddb2339012b8f217c802bbcadc77d"
+        "sha256": "d569ae6fbe2dbb3d20af8169636266a85b574d0c98450b2969857afca8e01dc6"
       },
       {
         "path": "research/hypotheses/REQ-2/statement.md",
@@ -2817,7 +2832,7 @@
       {
         "path": "research/hypotheses/nodes/DES.md",
         "identity_mode": "content",
-        "sha256": "925c7a35c9a8bbee9527f36444f7d8bcf2546d7aaacdcf0af5cd4ae8816b2a6d"
+        "sha256": "19f212b70e398f3812a565edde659acc2575e2e9d292b6e914bce94cb9d1b223"
       },
       {
         "path": "research/hypotheses/nodes/ECO.md",
@@ -2827,7 +2842,7 @@
       {
         "path": "research/hypotheses/nodes/INT.md",
         "identity_mode": "content",
-        "sha256": "5fd429d0b77951c6c18b2d7f18452e866a09c501a0b1e130d7ef7d7ac666d5e6"
+        "sha256": "313440e71ce422e6d7b629b623a67b936c82fea749f2b3e2b6483af427a59517"
       },
       {
         "path": "research/hypotheses/nodes/INTG.md",
@@ -2842,7 +2857,7 @@
       {
         "path": "research/hypotheses/nodes/REQ.md",
         "identity_mode": "content",
-        "sha256": "a91be2036c17dcbdd1c06fe17adb9bf9669c5bc39f5750c24b38e79d244fb4cc"
+        "sha256": "e1c8b7e7a46be4e4768b041e690de08877cbc2207d2b55b6629539ec3cb139d0"
       },
       {
         "path": "research/hypotheses/nodes/REV.md",
@@ -2862,7 +2877,7 @@
       {
         "path": "research/hypotheses/register.md",
         "identity_mode": "content",
-        "sha256": "a871e6d30aca7467cf2ee9200ba542a651ea2597fe69b58d70edf8cd5fde04b0"
+        "sha256": "c88a7c682858e8d57d7edf038183fa95b75cd4cc44939557f2f82779b09f3918"
       },
       {
         "path": "research/models.yaml",
@@ -3666,7 +3681,7 @@
       "integration_audit": "Verified",
       "last_verified": "2026-10-20",
       "can_support": "Descriptive 2020–24 code-operation and sampled clone-commit signals; not identified AI causation, hard context limits or universal maintainability outcomes",
-      "current_use": "`README.md` Evidence Map; `report/01_the_illusion.md` Ch1/Ch4 and relying summaries; `report/02_broken_mechanics.md` Ch6; `report/03_the_aftermath.md` Ch8 boundary; `REFERENCES.md`",
+      "current_use": "`README.md` Evidence Map; `report/01_the_illusion.md` Ch1/Ch4 and relying summaries; `report/02_broken_mechanics.md` Ch6; `report/03_the_aftermath.md` Ch8 boundary; `REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2025-gitclear-code-quality.md"
     },
     {
@@ -6407,6 +6422,27 @@
     {
       "path": "governance/reviews/issue-147-2026-12-16-c2-matrices-implementation.md",
       "title": "Issue #147 (C2): evidence matrices for Intent, Requirements and Design — implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-16-c2-matrices-review-part-a.md",
+      "title": "Issue #147 (C2 matrices): independent review, part A (Intent)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-16-c2-matrices-review-part-b.md",
+      "title": "Issue #147 (C2 matrices): independent review, part B (Requirements)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-147-2026-12-16-c2-matrices-review-part-c.md",
+      "title": "Issue #147 (C2 matrices): independent review, part C (Design)",
       "instructions": [
         "AGENTS.md"
       ]
