@@ -2,7 +2,7 @@
 
 ## 2026-12-16 — #181: system-model graph check
 
-- Maintainer decision of 2026-12-16 (answer 3: schedule the deferred check). The repository validator checks the register's system model (`tools/repository_validator/system_model.py`). The Mermaid diagram and the link table must list the same links, no diagram node may be left without a link, every support cell must name a hypothesis ID or say `inferred`, and a cited `<ID> (<part>), <verdict>` or `… is <verdict>` must match that matrix's current verdict. The current C1 model passes unchanged. `governance/hypothesis-evaluation.md` (*System links*), the validator-pitfalls skill and `.claude/README.md` describe the check; `tests/test_system_model.py` covers it. The check cannot judge whether a link is causally right; review still does.
+- Maintainer decision of 2026-12-16 (answer 3: schedule the deferred check). The repository validator checks the register's system model (`tools/repository_validator/system_model.py`). The Mermaid diagram and the link table must list the same links, no diagram node may be left without a link, no two nodes may share a label, every support cell must name a hypothesis ID or say `inferred`, and a citation `<ID> (<part>), <verdict>` (or with ` is `, ` has `, `: `) must name an existing matrix part and its current verdict. Other wordings and IDs without a matrix are not checked. The current C1 model passes unchanged. `governance/hypothesis-evaluation.md` (*System links*), the validator-pitfalls skill and `.claude/README.md` describe the check; `tests/test_system_model.py` covers it. The check cannot judge whether a link is causally right; review still does.
 
 ## 2026-12-15 — #181: hypothesis register split into per-hypothesis cards
 

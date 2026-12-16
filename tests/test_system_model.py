@@ -58,8 +58,12 @@ class SystemModelTest(unittest.TestCase):
     def test_cited_verdicts_must_match_matrices(self) -> None:
         wrong = MODEL.replace("COD-1 (activity), Provisional support", "COD-1 (activity), Open")
         self.assertEqual(codes(wrong), ["system-model-verdict-mismatch"])
-        unknown = MODEL.replace("COD-1 (activity), Provisional support", "COD-9 (activity), Provisional support")
-        self.assertEqual(codes(unknown), ["system-model-unknown-hypothesis"])
+        no_matrix = MODEL.replace("COD-1 (activity), Provisional support", "ALT-2 is Open")
+        self.assertEqual(codes(no_matrix), [])
+        typo = MODEL.replace("COD-1 (activity), Provisional support", "COD-1 (activty), Provisional support")
+        self.assertEqual(codes(typo), ["system-model-part-unknown"])
+        has_form = MODEL.replace("COD-1 (activity), Provisional support", "COD-1 (activity) has open")
+        self.assertEqual(codes(has_form), ["system-model-verdict-mismatch"])
         is_form = MODEL.replace("REV-1 (process) is Open", "REV-1 (process) is Provisional support")
         self.assertEqual(codes(is_form), ["system-model-verdict-mismatch"])
 
@@ -68,8 +72,28 @@ class SystemModelTest(unittest.TestCase):
         self.assertEqual(codes(empty), ["system-model-support-missing"])
 
     def test_unreadable_diagram_line(self) -> None:
-        bad = MODEL.replace("    RQ --> REV[Review]\n", "    RQ --> REV[Review]\n    RQ <--> COD\n")
+        bad = MODEL.replace("    RQ --> REV[Review]\n", "    RQ --> REV[Review]\n    RQ --> [broken\n")
         self.assertIn("system-model-diagram-line", codes(bad))
+
+    def test_mermaid_variants(self) -> None:
+        diagram = (
+            "    %% comment\n"
+            "    subgraph S[Delivery]\n"
+            "    COD[\"Code\"] -- changes --> RQ([Review queue]) --> REV{Review}; %% chain\n"
+            "    end\n"
+            "    REV -.->|rework| COD\n"
+            "    style REV fill:#fff\n"
+        )
+        start = MODEL.index("flowchart LR\n") + len("flowchart LR\n")
+        end = MODEL.index("```\n\n|")
+        variant = MODEL[:start] + diagram + MODEL[end:]
+        self.assertEqual(codes(variant), [])
+        fan = MODEL.replace("    REV -.->|rework| COD\n", "    REV -.->|rework| COD & RQ\n")
+        self.assertEqual(codes(fan), ["system-model-row-missing"])
+
+    def test_duplicate_label(self) -> None:
+        dup = MODEL.replace("    REV -.->|rework| COD\n", "    REV -.->|rework| COD\n    REV --> C2[Code]\n")
+        self.assertIn("system-model-label-duplicate", codes(dup))
 
     def test_repository_model_passes(self) -> None:
         text = (ROOT / "report/appendices/mechanism-hypotheses.md").read_text(encoding="utf-8")

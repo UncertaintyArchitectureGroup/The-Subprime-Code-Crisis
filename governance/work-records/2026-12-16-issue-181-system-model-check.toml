@@ -2,7 +2,9 @@ record_version = 1
 title = "Issue #181: system-model graph check"
 primary_flow = "Approved governance change procedure (#181 phase 3 item, deferred and then scheduled by the maintainer); validator check only; no content changes"
 human_decision = "On 2026-12-16 the maintainer answered \"3/ так\" to scheduling the deferred system-model graph check (recorded on #181, issuecomment-7776686945)."
-independent_review = "Review unavailable"
+# Independent review (clean session, claude-sonnet-5-5): Corrections required (2 material: a mistyped part passed silently; the docs claimed more citation coverage than the parser had; 5 minor); corrections applied.
+# The "update #143" half of the maintainer's answer 3 is an issue comment, not a repository change.
+independent_review = "Corrections required"
 
 [changelog]
 decision = "Updated"

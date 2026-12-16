@@ -12,10 +12,23 @@ that every verdict the table cites matches the evidence matrix it names:
 - every diagram node takes part in at least one edge (`system-model-orphan-node`);
 - every support cell either cites a hypothesis ID or contains `inferred`
   (`system-model-support-missing`);
-- a cited `<ID> (<part>), <verdict>` or `<ID> (<part>) is <verdict>` names an
-  existing matrix and its current verdict (`system-model-unknown-hypothesis`,
-  `system-model-verdict-mismatch`). An ID without a part is checked only when
-  all of its matrices carry the same verdict.
+- two diagram nodes do not share a label (`system-model-label-duplicate`);
+- a citation `<ID> (<part>)<sep><verdict>`, where `<sep>` is `, `, ` is `,
+  ` has ` or `: ` (any case, any dash in "Plausible — triangulated"), matches
+  that matrix's current verdict (`system-model-verdict-mismatch`), and a part
+  names an existing matrix part (`system-model-part-unknown`). An ID without a
+  part is checked only when it has exactly one matrix. An ID that has no matrix
+  yet is not checked.
+
+Other wordings ("COD-1 (a) and (b), …", "not Open") are not checked. Diagram
+lines may use `-->`, `-.->`, `==>`, `---`, `<-->`, `--x`, `--o`, `~~~`, edge
+labels (`|text|` or `-- text -->`), chains, `&`, node shapes `[ ]`, `[( )]`,
+`([ ])`, `(( ))`, `( )`, `{ }`, quoted labels, `subgraph`/`end`, `style`,
+`class`, `classDef`, `direction` and `%%` comments; anything else fails as
+`system-model-diagram-line`. Only the first Mermaid block in the section is
+read; rows and diagram links are matched by label, ignoring case; only the
+table's first and last columns are checked. Other codes:
+`system-model-table-missing`, `system-model-row-link`.
 
 It cannot check that a link is causally right or that a hypothesis supports it;
 review checks those.
@@ -36,16 +49,23 @@ VERDICTS = (
 )
 _SECTION_RE = re.compile(r"^### System model\s*$", re.M)
 _NEXT_HEADING_RE = re.compile(r"^#{1,3} ", re.M)
-_NODE_RE = re.compile(r"\b([A-Za-z][A-Za-z0-9_]*)\s*(?:\[\(([^)\]]+)\)\]|\[\"?([^\]\"]+)\"?\]|\(\"?([^)\"]+)\"?\))")
-_EDGE_RE = re.compile(
-    r"^\s*([A-Za-z][A-Za-z0-9_]*)(?:\s*(?:\[\([^)\]]*\)\]|\[[^\]]*\]|\([^)]*\)))?\s*"
-    r"(-->|-\.->|==>)\s*(?:\|[^|]*\|\s*)?"
-    r"([A-Za-z][A-Za-z0-9_]*)(?:\s*(?:\[\([^)\]]*\)\]|\[[^\]]*\]|\([^)]*\)))?\s*$"
+_SHAPE = (
+    r"\(\[(?P<a>[^\]]*)\]\)|\[\((?P<b>[^)]*)\)\]|\(\((?P<c>[^)]*)\)\)|\{(?P<d>[^}]*)\}"
+    r"|\[\"(?P<e>[^\"]*)\"\]|\[(?P<f>[^\]]*)\]|\(\"(?P<g>[^\"]*)\"\)|\((?P<h>[^)]*)\)"
 )
+_NODE_RE = re.compile(r"^\s*(?P<id>[A-Za-z][A-Za-z0-9_]*)\s*(?:" + _SHAPE + r")?\s*$")
+_ARROW_RE = re.compile(
+    r"\s*(?:<-->|<==>|-{2,}>|-\.+->|={2,}>|-{3,}|-\.+-|={3,}|--x|--o|~~~)\s*(?:\|[^|]*\|)?\s*"
+)
+_TEXT_ARROW_RE = re.compile(r"--\s+[^->|]+?\s+-->|-\.\s+[^.|]+?\s+\.->|==\s+[^=|]+?\s+==>")
+_SKIP_LINE_RE = re.compile(r"^(?:flowchart|graph|subgraph|end|direction|style|class|classDef|linkStyle|click)\b")
 _MATRIX_RE = re.compile(r"^\*\*Evidence matrix — (.+?) — verdict: (.+?)\*\*\s*$", re.M)
 _VERDICT_ALT = "|".join(re.escape(v) for v in VERDICTS)
 _CITE_RE = re.compile(
-    r"\b([A-Z]{2,5}-\d+)(?: \(([^)]*)\))?(?:, | is )(" + _VERDICT_ALT + r")\b"
+    r"\b([A-Z]{2,5}-\d+)(?: \(([^)]*)\))?(?:, | is | has |: )("
+    + _VERDICT_ALT.replace("—", "[-–—]").replace("\\ ", " ")
+    + r")\b",
+    re.I,
 )
 _ID_RE = re.compile(r"\b(?:[A-Z]{2,5}|H0)-(?:\d+|[A-Z])\b")
 
@@ -88,6 +108,22 @@ def validate_system_model(text: str) -> tuple[ModelIssue, ...]:
     labels: dict[str, str] = {}
     edges: list[tuple[str, str, int]] = []
     in_block = False
+
+    def node(token: str, number: int) -> str | None:
+        match = _NODE_RE.match(token)
+        if not match:
+            issues.append(ModelIssue("system-model-diagram-line", f"node not understood: {token.strip()}", number))
+            return None
+        label = next((v for k, v in match.groupdict().items() if k != "id" and v is not None), None)
+        if label is not None:
+            label = " ".join(label.replace("<br/>", " ").split())
+            previous = labels.get(match.group("id"))
+            if previous is None:
+                labels[match.group("id")] = label
+        else:
+            labels.setdefault(match.group("id"), match.group("id"))
+        return match.group("id")
+
     for offset, line in enumerate(lines):
         number = first_line + offset
         stripped = line.strip()
@@ -96,18 +132,28 @@ def validate_system_model(text: str) -> tuple[ModelIssue, ...]:
             continue
         if in_block and stripped.startswith("```"):
             break
-        if not in_block or not stripped or stripped.startswith(("flowchart", "graph", "%%")):
+        if not in_block:
             continue
-        for node in _NODE_RE.finditer(stripped):
-            label = next(group for group in node.groups()[1:] if group)
-            labels.setdefault(node.group(1), label.strip())
-        edge = _EDGE_RE.match(stripped)
-        if edge:
-            edges.append((edge.group(1), edge.group(3), number))
-        elif _NODE_RE.fullmatch(stripped):
-            continue  # a node declared on its own line
-        else:
-            issues.append(ModelIssue("system-model-diagram-line", f"diagram line not understood: {stripped}", number))
+        stripped = re.sub(r"%%.*$", "", stripped).strip().rstrip(";").strip()
+        if not stripped or _SKIP_LINE_RE.match(stripped):
+            continue
+        stripped = _TEXT_ARROW_RE.sub(" --> ", stripped)
+        groups = [g for g in _ARROW_RE.split(stripped)]
+        chain: list[list[str]] = []
+        for group in groups:
+            ids = [node(token, number) for token in group.split("&")]
+            chain.append([i for i in ids if i])
+        for left, right in zip(chain, chain[1:]):
+            for a in left:
+                for b in right:
+                    edges.append((a, b, number))
+
+    seen_labels: dict[str, str] = {}
+    for node_id, label in labels.items():
+        key = _norm(label)
+        if key in seen_labels:
+            issues.append(ModelIssue("system-model-label-duplicate", f"nodes {seen_labels[key]} and {node_id} share the label {label}"))
+        seen_labels.setdefault(key, node_id)
 
     used = {node for a, b, _ in edges for node in (a, b)}
     for node, label in labels.items():
@@ -147,20 +193,20 @@ def validate_system_model(text: str) -> tuple[ModelIssue, ...]:
         if "inferred" not in support.lower() and not _ID_RE.search(support):
             issues.append(ModelIssue("system-model-support-missing", f"{cells[0]}: name a hypothesis ID and verdict, or mark it inferred", number))
         for cite in _CITE_RE.finditer(support):
-            hyp, part, verdict = cite.group(1), cite.group(2), cite.group(3)
+            hyp, part = cite.group(1), cite.group(2)
+            verdict = next(v for v in VERDICTS if _norm(v.replace("—", "-")) == _norm(re.sub("[–—]", "-", cite.group(3))))
+            if hyp not in by_id:
+                continue  # no matrix yet: the citation cannot be checked here
             if part is not None:
                 label = f"{hyp} ({part})"
                 if label in verdicts:
                     if verdicts[label] != verdict:
                         issues.append(ModelIssue("system-model-verdict-mismatch", f"{cells[0]}: {label} is {verdicts[label]}, not {verdict}", number))
                     continue
-                if hyp not in by_id:
-                    issues.append(ModelIssue("system-model-unknown-hypothesis", f"{cells[0]}: no matrix for {label}", number))
+                if any(lab.startswith(hyp + " (") for lab in verdicts):
+                    issues.append(ModelIssue("system-model-part-unknown", f"{cells[0]}: {hyp} has no matrix part ({part})", number))
                     continue
-                # A parenthesis that is not a matrix part: fall through to the ID check.
-            if hyp not in by_id:
-                issues.append(ModelIssue("system-model-unknown-hypothesis", f"{cells[0]}: no matrix for {hyp}", number))
-            elif len(by_id[hyp]) == 1 and verdict not in by_id[hyp]:
+            if len(by_id[hyp]) == 1 and verdict not in by_id[hyp]:
                 issues.append(ModelIssue("system-model-verdict-mismatch", f"{cells[0]}: {hyp} is {next(iter(by_id[hyp]))}, not {verdict}", number))
 
     if labels and not header_seen:
