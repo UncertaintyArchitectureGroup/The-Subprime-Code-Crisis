@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "ba104918a6e2e4128297b957dbe55689ea2fe8b6408d3cba651365d24bff9d67",
+    "digest": "63528c528a5485a574e6368e469513b69ae2177da6b005fbd27183d5f06a5d88",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "c9cb7189692d8f8067259386cff43153c45cb70348f22b7327491ad1982b941e"
+        "sha256": "4ae7748c0b98c36e25bc55025ff473601b924edc7e5dde1ecd277d2d4903d0b4"
       },
       {
         "path": "CITATION.cff",
@@ -1357,7 +1357,7 @@
       {
         "path": "governance/reviews/issue-147-2026-12-16-c2-matrices-implementation.md",
         "identity_mode": "content",
-        "sha256": "90d39ca2f80477843dfadb55cada7d31a9fdfcddad3a7e1d823e348faabafb1b"
+        "sha256": "a2745489f4cc07348df48e468c12430a6c7b57c3c2e06cabae4c373c0834b98f"
       },
       {
         "path": "governance/reviews/issue-147-2026-12-16-c2-matrices-review-part-a.md",
@@ -2327,7 +2327,7 @@
       {
         "path": "report/01_the_illusion.md",
         "identity_mode": "content",
-        "sha256": "50fe7e1787dcf70b53cc35648de0ff52f4311e089624a653f337487f9eed30f5"
+        "sha256": "5dc9d94596ebc079a52921c4ca4aa17b87c9c3491889b5c752b8d0d2787f003f"
       },
       {
         "path": "report/02_broken_mechanics.md",

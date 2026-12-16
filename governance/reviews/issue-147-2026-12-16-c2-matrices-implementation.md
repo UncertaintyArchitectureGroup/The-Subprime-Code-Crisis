@@ -49,7 +49,9 @@ independent review.
    new row.
 8. **Report.** One sentence in `report/01_the_illusion.md` (Requirements,
    *Evidence boundary*) said that REQ-1 and REQ-2 remain `Open`; it now states
-   REQ-1's verdict with its certainty and scope and that REQ-2 remains `Open`. It names no source. The
+   REQ-1's verdict with its certainty and scope and that REQ-2 remains `Open`. It names no source. (Superseded
+   on the same day: the sentence now points to the card and restates no verdict;
+   see the last section.) The
    Intent and Design boundary sentences already say `Open` and are unchanged.
 
 ## How rows were chosen
@@ -276,3 +278,19 @@ are carried, for the maintainer to accept or to send to a follow-up change:
   screened for DES-1 and not entered.
 
 None of these changes a row, a direction, a strength or a verdict.
+
+## After the second review: the chapter sentence, 2026-12-16
+
+An automated review comment on PR #203 pointed out that the changed "Evidence
+boundary" sentence in `report/01_the_illusion.md` (Requirements) restated the
+REQ-1 verdict and its basis, which rests on P-2026-19 alone, while that
+source's `Current use` lists the register and not the chapter; the status
+model says a material chapter change that relies on a source triggers Flow D.
+The author checked `governance/status-model.md` (Flow D, *Hypothesis register
+uses*) and `governance/integration-audit.md` (implicit dependencies) and
+judged the point sound. The sentence now points to the requirements card for
+the current verdicts and does not restate them, so the chapter does not rely
+on the source and no source state changes. This is one content edit after the
+head the second review confirmed; it was sent to a separate review of that
+edit alone, recorded below.
+
