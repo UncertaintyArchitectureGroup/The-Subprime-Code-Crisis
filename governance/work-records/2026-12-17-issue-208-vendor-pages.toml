@@ -13,7 +13,14 @@ human_decision = "On a decision card on 2026-12-17 the maintainer chose \"Regist
 # page: "Corrections required": five items of the D-2026-09 brief are not visible in the PDF. They
 # are now labelled as read in the HTML fetch only; that fix is not yet reviewed.
 # Record: governance/reviews/issue-208-2026-12-17-vendor-pages-review-2.md
-independent_review = "Corrections required"
+# Third review, 2026-12-17, head 462e5ee, claude-sonnet-5-5: "Confirmed" for that exact head and the
+# proposed Verified / 2026-12-17 state of D-2026-08, D-2026-09 and D-2026-10, relying on the first
+# review for D-2026-08 and D-2026-10. Limits: five labelled items of the D-2026-09 brief, its
+# canonical-link and no-date statements and the word "large" were read in the HTML fetch only and
+# opened by no independent reviewer; the review's non-material findings are not applied, so that only
+# this record, the review report and the regenerated index follow the confirmed head.
+# Record: governance/reviews/issue-208-2026-12-17-vendor-pages-review.md
+independent_review = "Confirmed"
 
 [changelog]
 decision = "Updated"
