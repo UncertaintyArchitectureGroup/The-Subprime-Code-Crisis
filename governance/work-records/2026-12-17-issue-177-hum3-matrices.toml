@@ -21,7 +21,16 @@ human_decision = "The maintainer asked for issue #177 with this plan on 2026-12-
 # time from briefs with source strength checklists (#208 AC-4): 17 of 18 rows agree, one open difference
 # (P-2026-14 mechanism) carries the more cautious Weak; card text updated; four non-material findings of
 # round three applied. None of this is reviewed yet.
-independent_review = "Corrections required"
+# Review round 4 (2026-12-17, delta 1d106bf..5fadb6f, claude-sonnet-5-5, other session): Confirmed, no
+# material finding. The reviewer resolved the open blind-rating difference (P-2026-14 mechanism) at Weak
+# under E6; the matrix already carries Weak. The resolution is in the report only: the card, rating record,
+# implementation record, CHANGELOG and memory still say the difference is open, because after Confirmed
+# only a record-only commit may follow. Four non-material findings and one observation on the P-2026-14
+# brief are not applied, for the same reason. Limits: the reviewer is the same model as blind rater A (other
+# session); originals of P-2026-12, P-2026-10 and P-2026-08 were not opened in this round; the reviewer
+# proposes one clarifying sentence for the rubric, which is the maintainer's decision. Record:
+# governance/reviews/issue-177-2026-12-17-hum3-matrices-fourth-review.md.
+independent_review = "Confirmed"
 
 [changelog]
 decision = "Updated"
