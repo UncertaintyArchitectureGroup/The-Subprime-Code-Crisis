@@ -25,7 +25,12 @@ human_decision = "The maintainer asked for this issue on 2026-12-17 (\"Так р
 # Recorded gap: the conflict-of-interest "Major concern" marks of P-2026-05, P-2026-07 and
 # P-2026-16 rest on company product pages that are not yet registered sources (maintainer
 # decision of 2026-12-17: registered in the next PR, before ratings are re-run).
-independent_review = "Corrections required"
+# Seventh review (fixed sentences, delta d4e22d7..6ab7e5b, ordered by the maintainer on a decision
+# card: "One more short check"), 2026-12-17, claude-sonnet-5-5: "Confirmed" for that delta. Its one
+# non-material wording point (implementation record, "on no decision card") is not applied, so that
+# only this record, the review report and the regenerated index follow the confirmed head.
+# Record: governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-seventh-review-fixed-sentences.md
+independent_review = "Confirmed"
 
 [changelog]
 decision = "Updated"
