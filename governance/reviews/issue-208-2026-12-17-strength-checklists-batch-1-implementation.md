@@ -11,9 +11,9 @@ The blind strength ratings for the HUM-3 matrices (#177) were run twice and diff
 
 1. `governance/hypothesis-evaluation.md`, *Concerns*: a blank checklist item, or a brief without the checklist, is `Major concern` for that item. What the source itself leaves unstated is marked by four rules (conflict of interest, precision, several results, other items; the second decision card and the author's proposed readings are listed under A1 below):
    - **Conflict of interest**: no funding or conflict statement is `Minor concern`; `Major concern` only where a vendor or sponsor link is visible. This is the maintainer's decision of 2026-12-17 (decision card in the project thread: "No statement is a minor concern; major only if a vendor or sponsor link is visible.").
-   - **Precision**: an interval or standard error is reported uncertainty; a test statistic or p-value alone is `Minor concern`; no measure is `Major concern`; a source with several results is marked per named result. This is the author's proposal. The maintainer has not decided it; merging the PR decides it.
+   - **Precision**: an interval or standard error is reported uncertainty; a test statistic or p-value alone is `Minor concern`; no measure is `Major concern`; a source with several results is marked per named result. This was the author's proposal; the maintainer approved it on a decision card on 2026-12-17 (see *Automated review and maintainer approvals* below).
    - **Other items** the source does not state stay `Major concern`, as before.
-2. `governance/status-model.md`, Flow D: a new paragraph says that adding the checklist to a `Verified` brief, with nothing else changed, does not by itself trigger Flow D; the owning issue's independent review checks each item. This is the author's proposal. The other reading, a full Flow D with a re-audit of every use of each of the 56 sources, was not taken because the checklist changes no claim that repository text relies on. Merging the PR decides it.
+2. `governance/status-model.md`, Flow D: a new paragraph says that adding the checklist to a `Verified` brief, with nothing else changed, does not by itself trigger Flow D; the owning issue's independent review checks each item. This is the author's proposal. The other reading, a full Flow D with a re-audit of every use of each of the 56 sources, was not taken because the checklist changes no claim that repository text relies on. The maintainer approved the paragraph on a decision card on 2026-12-17 (see *Automated review and maintainer approvals* below).
 3. `governance/templates.md`, `.claude/skills/flow-a-intake/SKILL.md` and `.claude/agents/strength-rater.md` point to the rule.
 
 ## Checklists (AC-2)
@@ -95,7 +95,7 @@ Not applied:
 - A5: locators for P-2024-03 measurement validity, P-2026-11 conflict of interest, P-2026-16 confounding and the P-2025-11 grey items, for which the reviewer gave no checked location.
 - A8: "No conflict is evident." in unchanged text of the P-2026-11 brief; brief text outside the checklist is not changed here.
 - B N-4: additions to P-2026-05 selection and precision; B N-8: "the paper reports no …" wording in P-2026-07 and P-2026-08.
-- A7: the reviewer notes that `AGENTS.md` asks for explicit maintainer approval of a workflow change. The status-model paragraph and the precision and several-results rules are proposals; the PR says so, and the maintainer decides by merging or not.
+- A7: the reviewer notes that `AGENTS.md` asks for explicit maintainer approval of a workflow change. The status-model paragraph and the precision and several-results rules were proposals at that head. The maintainer approved them explicitly on 2026-12-17 (see *Automated review and maintainer approvals* below).
 
 Further gaps in the briefs that the reviewers noticed (not fixed here): P-2025-02 says the internal-PR runs were "scored by maintainers", while the original has contractors and maintainers scoring, with different agreement; P-2026-05 does not record the recruitment route or that the Figure 6 bars are 95% intervals; P-2026-13 does not record the exclusion of 18 of 737 stimuli or snowball sampling; P-2026-14 does not record course extra credit or the degree mix; P-2026-15 does not record that Hedges' g is reported with 95% intervals; P-2026-10 does not record "convenience sampling".
 
@@ -123,9 +123,25 @@ Ordered by the maintainer on a decision card ("Short third review"). Reviewer: c
 
 The one replaced bullet is **not reviewed** by an independent reviewer. The next step is the maintainer's.
 
+## Automated review and maintainer approvals (2026-12-17, after head `547ef8e`)
+
+An automated review by the Codex bot on PR #209 raised two findings. The author checked both against `AGENTS.md` and found both correct.
+
+1. **Rule changes need the maintainer's explicit approval before merge.** `AGENTS.md` asks for prior discussion and explicit maintainer approval of a playbook change that alters an obligation, gate, status or transition. The PR had said that merging decides the author's proposals. The four proposed rule texts were put to the maintainer on a decision card on 2026-12-17:
+   1. Precision: an interval or standard error counts as reported uncertainty; a p-value alone is a minor concern and the source is at most Moderate; no measure at all is a major concern.
+   2. Several results: when one paper has results of different quality, the checklist marks each result, and a matrix row uses the marks of the result it relies on.
+   3. Conflict of interest: a job taken at a company after the work does not count; funding stated without a separate conflict statement is no concern when no such company link is visible.
+   4. Status: adding a strength checklist to a verified source summary, with nothing else changed, does not reset its verified status.
+
+   The maintainer chose "Approve all four". The rule texts in `governance/hypothesis-evaluation.md` and `governance/status-model.md`, the `CHANGELOG.md` entry and the work record now cite this approval in place of "the author's proposal". No rule content changes. Two glosses on the maintainer's words "sells tools of the kind studied" stay marked in the rule as the author's readings (the product need not be the one studied; a service counts when it is of that kind); they were not on the card.
+2. **Company product pages used in three conflict-of-interest items are not registered sources.** The items for P-2026-05 (`https://claude.com/pricing`), P-2026-07 (`https://cloud.tencent.com/product/acc`) and P-2026-16 (`https://www.redhat.com/en/technologies/management/ansible/automation-coding-assistant`) each cite a page the author opened on 2026-12-17. None of the three pages has a Source ID, a registry row or a brief, so the fact that each company sells a tool of the kind studied does not yet trace to a registered source (`AGENTS.md`, *Every material factual claim must trace to a registered source*). On a decision card on 2026-12-17 the maintainer chose "Register before re-rating" ("PR 209 merges with the gap noted. Pages are registered in the next PR, before ratings are re-run."), against registering the pages inside this PR and against dropping the pages. **Recorded gap:** until that PR merges, the `Major concern` marks for conflict of interest in P-2026-05, P-2026-07 and P-2026-16 rest on unregistered pages. No blind rating and no matrix row uses these three marks before the pages are registered through Flow A and the items cite their Source IDs.
+
+These edits change only who decided the rules and the record of the gap. They were made after the fourth review's head, so a fifth, short review of this delta follows before the work record claims `Confirmed` again.
+
 ## Not done here
 
 - AC-3 result is in the review record. AC-4 (re-run of the HUM-3 blind rating), AC-5 (the other 40 briefs) and AC-6 (aligning the 26 existing checklists with the new rule) follow.
+- The three company product pages are not registered here. They are registered through Flow A in the next PR, before the HUM-3 blind rating is re-run (maintainer decision of 2026-12-17).
 - The model-diversity check is not provided: drafting, authoring and review all ran on Claude-family models.
 
 ## Checks

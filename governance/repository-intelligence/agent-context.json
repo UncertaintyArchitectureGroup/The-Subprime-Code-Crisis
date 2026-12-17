@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "5fb06682c4e068771fcc2c2e4cac4cadc4427aa0c2c9a1b25eb53a0ef46f8fcc",
+    "digest": "bba4154dd290d927d81672dfd588653b98300521ea905b9e8428390c0993d805",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "ce01152e93f60788bff6f0c65da8f78e78d351aa78b7b4e20ea02b216baa99d2"
+        "sha256": "386fbc4ded4067bd3baa4d1e0a25e7741208a8de90c6ebb7a19467f8f691db87"
       },
       {
         "path": "CITATION.cff",
@@ -712,7 +712,7 @@
       {
         "path": "governance/hypothesis-evaluation.md",
         "identity_mode": "content",
-        "sha256": "e7faeed4e4325782470534421711b0bd6bff41a24690a8524a85cb75ac5a4afb"
+        "sha256": "6800501964bdceefc2af321859ad53db0a9ae666d23b073dc92431adde1e46e8"
       },
       {
         "path": "governance/independent-review.md",
@@ -1642,7 +1642,7 @@
       {
         "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-implementation.md",
         "identity_mode": "content",
-        "sha256": "ae63973b6fe0d669bbea109f9278f7d2582c498d708e73242c2225788dbb27ec"
+        "sha256": "7c00dd156a6539afbb5e088715db19d8ac5d81a82eb76143ea91d17db8f1dba8"
       },
       {
         "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-review-part-a.md",
@@ -1892,7 +1892,7 @@
       {
         "path": "governance/status-model.md",
         "identity_mode": "content",
-        "sha256": "3d9cf8e7de2e382ecf8e85a6f64073113d6a065632bb3ec7375cb03dc0c05dbd"
+        "sha256": "a841efb49c70852f9c38303ab9302ceba7dcb418ca7e7587d54c6004ea17c54d"
       },
       {
         "path": "governance/synchronization-matrix.toml",
@@ -2372,7 +2372,7 @@
       {
         "path": "governance/work-records/2026-12-17-issue-208-strength-checklists-batch-1.toml",
         "identity_mode": "content",
-        "sha256": "edbfccb2547b375ec340a32b43ff07fd49497fb84c910b7f2998476ce0e39ae0"
+        "sha256": "3893ef00a9fcac089317a6393c43da4d0ec0100486fd35edf1d552aee6f7f159"
       },
       {
         "path": "governance/work-records/README.md",

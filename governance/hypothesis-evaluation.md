@@ -505,8 +505,8 @@ What the source itself leaves unstated is marked by these rules (#208):
   brief writes "not stated" and names where it looked; it does not write that
   there is no funding or no conflict. The maintainer decided the first reading
   below on a second decision card on 2026-12-17 ("Major only if the company
-  sells tools of the kind studied."); the other two are the author's proposals
-  in #208 and stand once the maintainer merges them:
+  sells tools of the kind studied.") and approved the other two on a decision
+  card on 2026-12-17 ("Approve all four", #208):
   - a link counts when the vendor or sponsor sells tools of the kind the study
     evaluates (the maintainer's words; the product need not be the one
     studied, and a service counts when it is of that kind, which are the
@@ -525,13 +525,13 @@ What the source itself leaves unstated is marked by these rules (#208):
   is `Minor concern`. A result with no measure of uncertainty is `Major concern`.
   For derivation rule 1, a result with an interval or standard error has
   reported uncertainty; a result with a test statistic or p-value alone does
-  not, and such a source derives at most `Moderate`. This sub-rule is the
-  author's proposal in #208 and stands once the maintainer merges it.
+  not, and such a source derives at most `Moderate`. The maintainer approved
+  this rule on a decision card on 2026-12-17 ("Approve all four", #208).
 - **Several results.** Where a source reports several results whose design,
   confounding or uncertainty reporting differ, the design bullet and the confounding and precision
   items give a class or mark for each named result, the last bullet gives a count for
-  each, and a matrix row takes those of the result it relies on (author's
-  proposal in #208, as above).
+  each, and a matrix row takes those of the result it relies on (approved by
+  the maintainer on the same decision card, 2026-12-17).
 - **Other items.** Where the source does not say who was selected or who
   dropped out, what else changed, or whether data, method or code can be
   inspected, the item is `Major concern`, and the brief writes "not stated".
