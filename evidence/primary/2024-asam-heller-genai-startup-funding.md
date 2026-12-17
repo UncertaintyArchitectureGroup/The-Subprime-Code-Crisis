@@ -595,14 +595,15 @@ INT-1 or ALT-3.
   study uses 90% intervals.
 - Conflict of interest: No concern. Authors at a public research institute
   and a university; funding from the European Union's NextGenerationEU
-  programme (GRINS project). The paper has no conflict-of-interest
-  statement. Under the strict reading of the rubric an unstated item counts
-  as a major concern; that question is open for the maintainer across this
-  intake.
+  programme (GRINS project). A conflict-of-interest statement is not
+  stated: none was found in the text read, which was read in full. No
+  vendor or sponsor link is visible: the data providers (Crunchbase, Revelio
+  Labs) supply data and are not described as selling AI coding tools, so a
+  funding statement without a conflict statement is no concern.
 - Transparency of data, method or code: Major concern. Commercial data
-  (Crunchbase, Revelio Labs); no data or code availability statement was
-  found in the text. Several tables and captions are inconsistent (see
-  Limitations).
+  (Crunchbase, Revelio Labs); data or code availability is not stated: no
+  data or code availability statement was found in the text. Several tables
+  and captions are inconsistent (see Limitations).
 - Grey literature only: Not applicable.
 - Design class and number of major concerns (strength itself is derived per
   hypothesis, with fit, beside each matrix row): quasi-experimental; four

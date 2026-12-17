@@ -253,7 +253,17 @@ source has no outcome on which the accounts differ.
   stated per item.
 - Conflict of interest: Major concern. Every author lists a Microsoft
   affiliation (three together with a university), the company makes the tools
-  studied, and the paper has no funding or conflict statement.
+  studied, and funding and conflicts of interest are not stated: no funding,
+  acknowledgement or conflict statement was found in the v1 PDF up to the
+  reference list. Product and judgment: the tool whose use is logged is
+  "M365 Copilot" (§3.2.1), and the paper states that "Microsoft also
+  designs GenAI tools" (§3.1) and reports participants describing their
+  organisation as "customer zero" and as building tools "for customers"
+  (§4.2.3; read in the
+  original on 2026-12-17, v1 PDF; not recorded elsewhere in this brief). An
+  employer that makes and offers to customers tools of the kind studied is a
+  visible vendor link, which makes this a major concern whatever the
+  direction of the results.
 - Transparency of data, method or code: Major concern. Footnote 1 (§3.2.1)
   reads "This is a link to the survey, interview guide, and a methods
   diagram"; the link goes to an online document that was not opened (its

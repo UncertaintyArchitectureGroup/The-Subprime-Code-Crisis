@@ -402,6 +402,14 @@ architecture over time, in either direction.
   delivery services among other offerings". The paper adds that "no
   commercial interests compromised the scientific rigor of the study design,
   data collection, or analysis". Public and foundation funding is stated.
+  Products and judgment: Equal Experts offers "AI-accelerated software
+  delivery services", a service of the kind the study evaluates (development
+  with AI assistants), which makes this a major concern whatever the
+  direction of the results. CodeScene sells the analysis tool used to measure
+  the CodeHealth outcome ("CodeScene is a commercial tool", Data Availability
+  Statement; read in the original on 2026-12-17, v3 Declarations; not
+  recorded elsewhere in this brief); the paper does not say that it sells AI
+  coding assistants, so that link alone would not meet the rule.
 - Transparency of data, method or code: Minor concern. Preregistered; a
   replication package with anonymised data and analysis scripts is linked;
   it was not opened in this review, and deviations from the registered

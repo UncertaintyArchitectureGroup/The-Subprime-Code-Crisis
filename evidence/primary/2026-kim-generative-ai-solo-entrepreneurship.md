@@ -252,15 +252,19 @@ the rise to cheaper implementation as distinct from other changes after 2022.
 
 - Source kind: study (working paper, not peer reviewed as far as the text
   shows).
-- Design (studies): quasi-experimental. Difference-in-differences and event
-  study around a release date, comparing two groups that were both exposed;
-  before-and-after comparisons for the other outcomes.
+- Design (studies): quasi-experimental for the entry and distinctiveness
+  results: difference-in-differences and event study around a release date,
+  comparing two groups that were both exposed (Tables A2 to A5). Descriptive
+  for the one-shot and rank-tier results: before-and-after comparisons
+  within each group (Figure 4) or of the team share of the ranked places
+  (Tables A6 and A7), with no comparison group.
 - Selection: Major concern. How the 160,143 launches were obtained and
   whether they are every launch in the window is not stated; the ranking
   analyses use 22,405 and 58,353 launches (42% and 55% of the Table A1
   totals) without a stated reason; one platform whose users choose to launch
   there.
-- Confounding: Major concern. Exposure is a calendar date; no untreated
+- Confounding: Major concern for the entry, distinctiveness, one-shot and
+  rank-tier results alike. Exposure is a calendar date; no untreated
   group; a significant pre-release difference in 2021; no control for platform
   changes or other shocks. In the entry model month fixed effects absorb a
   shock common to both groups, but not one that affects solo and team
@@ -275,20 +279,32 @@ the rise to cheaper implementation as distinct from other changes after 2022.
   are in the analysed sample; persistence is the absence of an
   update post; team size is the number of makers listed; some table figures
   disagree with the text.
-- Precision and reported uncertainty: Minor concern. Standard errors,
-  p-values and intervals are reported for the main estimates; 128 group-month
-  observations for the entry model; no estimate for the one-shot figures
-  beyond those printed in Figure 4.
-- Conflict of interest: No concern. University authors who, as far as the
-  paper shows, sell nothing the result promotes; the paper has no funding or
-  conflict statement.
+- Precision and reported uncertainty: Minor concern for the entry and
+  distinctiveness estimates: standard errors and p-values are reported (for
+  example 0.264, standard error 0.040, Table A2); 128 group-month
+  observations for the entry model. Minor concern for the one-shot result:
+  Figure 4 prints a coefficient and p-value per group (b = 0.009, p < 0.001;
+  b = 0.004, p < 0.05) and no interval or standard error for the coefficient
+  (the quarterly shares plotted in Figure 4 carry 95% Wilson intervals, and
+  Appendix B2 says standard errors are clustered by entry quarter but does not
+  print them), and there is no estimate beyond those printed in Figure 4. Minor concern for the rank-tier
+  results: 95% intervals are reported, and they are wide relative to the
+  estimates (Top 10 change 0.033, [0.009, 0.056]; Top 30 [0.000, 0.029];
+  Table A6).
+- Conflict of interest: Minor concern. Funding and conflicts of interest are
+  not stated: the paper has no funding or conflict statement (none on the
+  title page or in the end matter of the v1 PDF; read in the original on
+  2026-12-17; not recorded elsewhere in this brief). University authors; no
+  vendor or sponsor link is visible.
 - Transparency of data, method or code: Major concern. No data or code is
   offered, and how the platform data were collected is not described in the
   text read.
 - Grey literature only: Not applicable.
 - Design class and number of major concerns (strength itself is derived per
-  hypothesis, with fit, beside each matrix row): quasi-experimental; four
-  major concerns.
+  hypothesis, with fit, beside each matrix row): quasi-experimental for the
+  entry and distinctiveness results, descriptive for the one-shot and
+  rank-tier results; four major concerns (selection, confounding,
+  measurement, transparency) for each.
 
 ## What the source does not establish
 

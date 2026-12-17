@@ -237,13 +237,15 @@ does not decide between them.
 ## Source strength
 
 - Source kind: study (peer-reviewed symposium paper, practice track).
-- Design (studies): observational with controls. Within-author fixed effects
+- Design (studies): observational with controls for both the matched and
+  the within-author estimates. Within-author fixed effects
   and propensity score matching on pull-request risk features; no
   manipulation.
 - Selection: Major concern. Purposive sample of open-source repositories,
   enriched for specification practice; sample extended while no effect was
   evident (§4.1.1); quality scores on a non-random subsample.
-- Confounding: Major concern. Confounding by indication (harder tasks get
+- Confounding: Major concern for the matched and the within-author
+  estimates alike. Confounding by indication (harder tasks get
   specifications) is the author's own explanation of the raw association;
   matching addresses measured complexity only, and task selection within a
   developer remains (§7.2).
@@ -252,19 +254,26 @@ does not decide between them.
   misattribution; rework is inferred from titles and file overlap; AI tagging
   has 24.2% recall; quality scores agree only moderately with human ratings
   on 38 pull requests.
-- Precision and reported uncertainty: Minor concern. Large sample and
-  intervals for within-author estimates; the primary matched estimates carry
-  p-values only; no correction across the five hypotheses; analyses are post
-  hoc (§7.4).
-- Conflict of interest: No concern. Independent researcher who sells nothing
-  the result promotes, as far as the paper shows; no funding or conflict
-  statement was found, which earlier briefs also mark No concern.
+- Precision and reported uncertainty: Minor concern for the matched
+  estimates, which the author treats as primary: they carry p-values only,
+  with no interval or standard error (§5.1, §5.6.9). Minor concern for the
+  within-author estimates: large sample and narrow intervals (for example
+  [+0.005, +0.024] for defects, Table 4), but no correction across the five
+  hypotheses, and analyses are post hoc (§7.4); the same limits apply to the
+  matched estimates.
+- Conflict of interest: Minor concern. Funding and conflicts of interest are
+  not stated: no funding or conflict statement was found in the front
+  matter or the end matter of the proceedings PDF; read in the original on
+  2026-12-17; not recorded elsewhere in this brief. The author is an
+  independent researcher; the paper names no employer, client or sponsor, so
+  no vendor or sponsor link is visible.
 - Transparency of data, method or code: No concern. Dataset and replication
   package are deposited (not opened).
 - Grey literature only: Not applicable.
 - Design class and number of major concerns (strength itself is derived per
   hypothesis, with fit, beside each matrix row): observational with controls;
-  three major concerns.
+  three major concerns (selection, confounding, measurement) for the matched
+  and for the within-author estimates alike.
 
 ## What the source does not establish
 

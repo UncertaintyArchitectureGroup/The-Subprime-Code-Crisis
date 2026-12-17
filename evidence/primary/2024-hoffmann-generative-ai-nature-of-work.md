@@ -539,13 +539,19 @@ realised value.
   administrative support from GitHub". Copilot usage and eligibility data are
   "proprietary to GitHub" and were linked to public activity "In
   collaboration with GitHub". Harvard Business School provided funding "in
-  part". The paper has no conflict-of-interest statement. Its results are
-  favourable to the vendor's product (more core work, more exploration, fewer
-  critical CVEs, a $468 million estimate).
+  part". A conflict-of-interest statement is not stated: none was found in
+  the title page, the acknowledgement, sections 1 to 7 or the appendices
+  read. The product is GitHub Copilot, the tool the study evaluates; the
+  paper states that developers outside the programme pay $10 a month after a
+  free trial (§2.2). Judgment: a vendor link (author affiliations, financial
+  support, proprietary data) to a company that sells the tool studied, which
+  makes this a major concern whatever the direction of the results. Its
+  results are favourable to the vendor's product (more core work, more
+  exploration, fewer critical CVEs, a $468 million estimate).
 - Transparency of data, method or code: Major concern. The usage and
   eligibility data are proprietary; the threshold is normalised "so as not to
-  publicly disclose program details"; no data or code availability statement
-  was found; complier estimates and one comment result are described but not
+  publicly disclose program details"; data or code availability is not
+  stated (no availability statement was found); complier estimates and one comment result are described but not
   shown. Sample sizes, periods (June 2022 to June 2023 in §1, July 2022 to July
   2023 in the tables) and estimates differ between text, tables and figures.
 - Grey literature only: Not applicable.
