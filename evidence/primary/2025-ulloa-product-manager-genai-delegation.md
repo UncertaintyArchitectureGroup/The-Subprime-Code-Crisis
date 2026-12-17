@@ -256,7 +256,7 @@ source has no outcome on which the accounts differ.
   studied, and funding and conflicts of interest are not stated: no funding,
   acknowledgement or conflict statement was found in the v1 PDF up to the
   reference list. Product and judgment: the tool whose use is logged is
-  Microsoft 365 Copilot (§3.2.1), and the paper states that "Microsoft also
+  "M365 Copilot" (§3.2.1), and the paper states that "Microsoft also
   designs GenAI tools" (§3.1) and reports participants describing their
   organisation as "customer zero" and as building tools "for customers"
   (§4.2.3; read in the

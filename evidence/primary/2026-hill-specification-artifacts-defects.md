@@ -263,7 +263,8 @@ does not decide between them.
   matched estimates.
 - Conflict of interest: Minor concern. Funding and conflicts of interest are
   not stated: no funding or conflict statement was found in the front
-  matter or the end matter of the proceedings PDF. The author is an
+  matter or the end matter of the proceedings PDF; read in the original on
+  2026-12-17; not recorded elsewhere in this brief. The author is an
   independent researcher; the paper names no employer, client or sponsor, so
   no vendor or sponsor link is visible.
 - Transparency of data, method or code: No concern. Dataset and replication

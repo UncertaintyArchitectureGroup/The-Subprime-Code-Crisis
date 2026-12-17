@@ -307,8 +307,8 @@ two.
   groups alike; the intent classifier was not validated against manual
   labels. That the outcome is a proxy for later effort is a matter of fit to
   the hypothesis, recorded in the cards above.
-- Precision and reported uncertainty: Minor concern. Intervals are reported
-  throughout; standard errors are clustered by PR, not by repository; Cursor
+- Precision and reported uncertainty: Minor concern. Intervals are reported for the survival results (the intent comparison
+  gives a chi-square statistic and Cramér's V without an interval); standard errors are clustered by PR, not by repository; Cursor
   and Claude Code have fewer than 50 PRs each; many sensitivity analyses
   without correction, which the authors acknowledge.
 - Conflict of interest: Minor concern. Funding and conflicts of interest are

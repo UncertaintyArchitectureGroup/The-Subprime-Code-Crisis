@@ -2,7 +2,11 @@ record_version = 1
 title = "Issue #208 AC-6: strength checklists of 20 C2 briefs aligned with the rule for unstated items; five held back until company pages are registered"
 primary_flow = "Alignment of existing source strength checklists with a changed rubric rule under governance/status-model.md (Source strength checklist); no finding, quote, number, locator, interpretation or state changes; no matrix, strength or verdict changes"
 human_decision = "Issue #208 with AC-6 was approved by the maintainer on 2026-12-17 (\"Так роби\"); after PR #211 the maintainer wrote \"Роби далі\". Five briefs are held back under the maintainer's decision of 2026-12-17 on a decision card (\"Register before re-rating\")."
-independent_review = "Review unavailable"
+# First review, 2026-12-17, head 64a1d30, claude-sonnet-5-5, two parts: part A "Confirmed"; part B
+# "Corrections required" (two material findings: P-2026-26 link in the data source; P-2026-23 one-shot
+# interval sentence). Corrections applied with the reviewers' texts.
+# Records: governance/reviews/issue-208-2026-12-17-c2-checklists-alignment-review-part-{a,b}.md
+independent_review = "Corrections required"
 
 [changelog]
 decision = "Updated"

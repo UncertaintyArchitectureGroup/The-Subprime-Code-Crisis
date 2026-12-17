@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "6439cb2063e65da8e7c391e9a3d7e6f664b212bd63c13de68a03fa3ac15875bf",
+    "digest": "36901906c672d37e95bffabf58f4bdf7acb157f2705321d20016d4bb04891c26",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -472,7 +472,7 @@
       {
         "path": "evidence/primary/2025-pasquale-llm-requirements-specification-consulting.md",
         "identity_mode": "content",
-        "sha256": "60f5071e870b247345e7a6bba7007b9c5e56b68310daf9e99feec7ec4d8c1f8a"
+        "sha256": "9341756efe34253b31db530a7ed2ac570aa4704ce1728e69bd33dd8c22b2449d"
       },
       {
         "path": "evidence/primary/2025-stray-nav-copilot-longitudinal.md",
@@ -482,7 +482,7 @@
       {
         "path": "evidence/primary/2025-ulloa-product-manager-genai-delegation.md",
         "identity_mode": "content",
-        "sha256": "fab4d65d86be576e425e4d59b41aff1e81d4bf6c586d8c20750caeeb8f05c0b6"
+        "sha256": "540cbf89a63ce93bf8774bb6e1a4a4c65b96c7e8ec9abdccad5f618601005811"
       },
       {
         "path": "evidence/primary/2025-xu-copilot-oss-activity.md",
@@ -492,7 +492,7 @@
       {
         "path": "evidence/primary/2025-ye-genai-effort-reallocation-firm-value.md",
         "identity_mode": "content",
-        "sha256": "493801600614d4178ee264be07e12dc9ba3737e93ec2f4579637d5328ee283e5"
+        "sha256": "2585e4de0452a45d61a86882cc1844d7458c14c7d443d30e764061bf1362101f"
       },
       {
         "path": "evidence/primary/2026-agarwal-agent-adoption.md",
@@ -502,7 +502,7 @@
       {
         "path": "evidence/primary/2026-agarwal-spec-driven-development-practice.md",
         "identity_mode": "content",
-        "sha256": "8f69fc857e367ba97eea5dc32742e4dd35de2934543abc6ac2725d573a21577f"
+        "sha256": "8bd808965a23ce73981f1664ed07c24120eacfce3cf4bd60d11bf9ee82fd236d"
       },
       {
         "path": "evidence/primary/2026-ai-impacts-skill-formation.md",
@@ -572,7 +572,7 @@
       {
         "path": "evidence/primary/2026-hill-specification-artifacts-defects.md",
         "identity_mode": "content",
-        "sha256": "6ed509c3f77bbea1453c7f586dc6d7e33adb4d30d8bea601cfd196151319fbdf"
+        "sha256": "13d026270912f793aec1bbe632576d4802c0efffc94c5fa3f6f1972474ef2994"
       },
       {
         "path": "evidence/primary/2026-kaufman-llm-assertion-judgment.md",
@@ -582,7 +582,7 @@
       {
         "path": "evidence/primary/2026-kim-generative-ai-solo-entrepreneurship.md",
         "identity_mode": "content",
-        "sha256": "959c36da522b5bce1b1e62f59b205e8865d3ee3c2859943137999fc041550dbc"
+        "sha256": "03f3f2c3f220db79bb597103171072e6834192229730562df3b35ff6d744b94f"
       },
       {
         "path": "evidence/primary/2026-larsen-architectural-smells-agentic-adoption.md",
@@ -607,7 +607,7 @@
       {
         "path": "evidence/primary/2026-rahman-fate-of-agent-authored-code.md",
         "identity_mode": "content",
-        "sha256": "415336ec5f8b4813b7e9b413b1bec86e89226e16ca3e9b22b0b0908b738b084f"
+        "sha256": "8fdc4ecd4d1d86c81bf8c802507d4808546412bae9ed3034189f32856cb7badc"
       },
       {
         "path": "evidence/primary/2026-rahman-survival-measurement-choices.md",
@@ -642,7 +642,7 @@
       {
         "path": "evidence/primary/2026-xia-post-merge-fate-of-agentic-code.md",
         "identity_mode": "content",
-        "sha256": "039f9c008f702a9a7e38558e1a94878ddf750ffb5ca3b4eaaaf334a0c355e278"
+        "sha256": "c820f5a89b491ffd6b2c61b526480407fbb9118e406da1484c574a0f5b5bdd2a"
       },
       {
         "path": "evidence/primary/README.md",
@@ -1722,7 +1722,17 @@
       {
         "path": "governance/reviews/issue-208-2026-12-17-c2-checklists-alignment-implementation.md",
         "identity_mode": "content",
-        "sha256": "d9decff09deab913f1c70b25154a5390e0b25adbb31e194b1f54f7c40ac241e0"
+        "sha256": "51f4d1698de67b5d7ddf913b75f0e3a3694a23e26d489773ff5fb90a19798727"
+      },
+      {
+        "path": "governance/reviews/issue-208-2026-12-17-c2-checklists-alignment-review-part-a.md",
+        "identity_mode": "content",
+        "sha256": "17b99594b4f0bd6a20be28be8edf33775bda021a818019071f8182baf5a5480b"
+      },
+      {
+        "path": "governance/reviews/issue-208-2026-12-17-c2-checklists-alignment-review-part-b.md",
+        "identity_mode": "content",
+        "sha256": "2ec9cae71992c84ceeb3bf0255d33e2361c2f6ae57eea1a804c2c0eabf656d8c"
       },
       {
         "path": "governance/reviews/issue-208-2026-12-17-rule-2-clause-implementation.md",
@@ -2517,7 +2527,7 @@
       {
         "path": "governance/work-records/2026-12-17-issue-208-c2-checklists-alignment.toml",
         "identity_mode": "content",
-        "sha256": "848fb86bad12b444c8ffe69d1d89c60dff50af6d5f0bc195e89a58d41802727b"
+        "sha256": "7ab49240d0231d14bd10cd6c1eff2f2cffb88beea94f8213c490aa516b7ff14c"
       },
       {
         "path": "governance/work-records/2026-12-17-issue-208-rule-2-clause.toml",
@@ -7236,6 +7246,20 @@
     {
       "path": "governance/reviews/issue-208-2026-12-17-c2-checklists-alignment-implementation.md",
       "title": "Issue #208, AC-6: the C2 strength checklists checked against the rule for unstated items (implementation record)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-208-2026-12-17-c2-checklists-alignment-review-part-a.md",
+      "title": "Issue #208 AC-6 (C2 checklists aligned with the rule): independent review, part A",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-208-2026-12-17-c2-checklists-alignment-review-part-b.md",
+      "title": "Issue #208 AC-6 (C2 checklists aligned with the rule): independent review, part B",
       "instructions": [
         "AGENTS.md"
       ]

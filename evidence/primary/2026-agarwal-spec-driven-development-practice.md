@@ -288,11 +288,12 @@ specified.
   elsewhere in this brief). The paper does not say
   whether any studied tool is Google's; Appendix C lists Gemini CLI as the
   agent Conductor supports, and the judge model is gemini-2.5-pro. Product
-  and judgment: a sponsor link (Google) is visible, but whether Google sells
-  tools or a service of the kind the study examines (spec-driven development
-  tools and the coding agents they drive) is not stated in the paper or in a
-  registered source, so the item is not marked major, and the more cautious
-  of the marks left open is kept.
+  and judgment: a sponsor link (Google) is visible, but neither the paper nor
+  a registered source says that Google sells tools or a service of the kind
+  the study examines (spec-driven development tools and the coding agents
+  they drive), so the item is not marked major. The mark stays
+  `Minor concern` as on 2026-12-16, and a registered source on Google's
+  products could change it.
 - Transparency of data, method or code: Minor concern. Replication package and
   dataset released (not opened); transcripts withheld to protect participants.
 - Grey literature only: Not applicable (research preprint).

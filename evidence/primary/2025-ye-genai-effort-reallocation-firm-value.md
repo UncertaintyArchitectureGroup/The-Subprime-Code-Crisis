@@ -372,8 +372,7 @@ separate the accounts.
   intervals. The value result
   is at the 10% level in one specification and unmarked in the other.
 - Conflict of interest: No concern. University author; the acknowledgement
-  names a visit to another university and financial support from a
-  university trust fund (title-page footnote; read in the original on
+  names a visit to another university and financial support from the Erasmus Trustfonds (title-page footnote; read in the original on
   2026-12-17, the PDF with sha256 prefix `bf8b55b422181867`; not recorded
   elsewhere in this brief). A conflict-of-interest statement is not stated:
   none was found in the title page or the text read. No vendor or sponsor

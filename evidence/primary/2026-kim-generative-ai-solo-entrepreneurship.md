@@ -284,14 +284,17 @@ the rise to cheaper implementation as distinct from other changes after 2022.
   example 0.264, standard error 0.040, Table A2); 128 group-month
   observations for the entry model. Minor concern for the one-shot result:
   Figure 4 prints a coefficient and p-value per group (b = 0.009, p < 0.001;
-  b = 0.004, p < 0.05) and no interval or standard error, and there is no
-  estimate beyond those printed in Figure 4. Minor concern for the rank-tier
+  b = 0.004, p < 0.05) and no interval or standard error for the coefficient
+  (the quarterly shares plotted in Figure 4 carry 95% Wilson intervals, and
+  Appendix B2 says standard errors are clustered by entry quarter but does not
+  print them), and there is no estimate beyond those printed in Figure 4. Minor concern for the rank-tier
   results: 95% intervals are reported, and they are wide relative to the
   estimates (Top 10 change 0.033, [0.009, 0.056]; Top 30 [0.000, 0.029];
   Table A6).
 - Conflict of interest: Minor concern. Funding and conflicts of interest are
   not stated: the paper has no funding or conflict statement (none on the
-  title page or in the end matter of the v1 PDF). University authors; no
+  title page or in the end matter of the v1 PDF; read in the original on
+  2026-12-17; not recorded elsewhere in this brief). University authors; no
   vendor or sponsor link is visible.
 - Transparency of data, method or code: Major concern. No data or code is
   offered, and how the platform data were collected is not described in the

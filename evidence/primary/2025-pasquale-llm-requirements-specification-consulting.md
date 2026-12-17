@@ -193,10 +193,12 @@ after such drafts are used, because the drafts were not used for development.
   on 2026-12-17, v1 PDF; not recorded elsewhere in this brief) whose
   analysts write the
   specifications used as the comparator; it does not say that Fincons sells
-  LLM-based specification tools or services. Whether its consulting counts as
-  a service of the kind the study evaluates is not settled by the paper, so
-  the item is not marked major, and the more cautious of the marks left open
-  is kept.
+  LLM-based specification tools or services. Neither the paper nor a registered source says that Fincons sells a
+  service of the kind the study evaluates (LLM-assisted requirements
+  specification), so the item is not marked major. An author's internship at
+  the company studied and a funding statement without a conflict statement
+  are visible; the mark stays `Minor concern` as on 2026-12-16, and a
+  registered source on Fincons could change it.
 - Transparency of data, method or code: Minor concern. Prompts and templates
   are in an online appendix (not opened); "The data used in this study is not
   fully publicly available due to privacy and confidentiality reasons."
