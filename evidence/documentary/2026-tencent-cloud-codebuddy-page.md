@@ -45,8 +45,16 @@ archived copy was made, so the live content can differ later.
 Read on 2026-12-17 from a direct download (`curl -sL`, HTTP 200, final URL
 `https://cloud.tencent.com/product/acc`, fetched 2026-12-17T12:13:07Z, 73,169
 bytes, SHA-256 `a2ed353e40b133932a1b3510f76434722c125c916e3695b7ab611298104acdb1`). The hash identifies one fetch: an earlier fetch on the same day had the same size, the same visible text and a different SHA-256. Later on 2026-12-17 plain requests from the same environment received only a script challenge page of about 25,000 bytes without the product text, so the page cannot always be re-read by direct download. A second copy for independent review: the maintainer opened the page in a browser on 2026-12-17 and supplied a PDF print of it (7 pages, created 2026-12-17T12:33:40Z by Safari, 5,041,810 bytes, SHA-256 `4807925540642d61aa1e1750980290080c23c7b1072f1103b6f8788b3afb2e7e`), kept outside the repository. Its extracted text writes some characters as look-alike code points (for example "⽴" for "立"), so exact-string search on it needs normalisation.
-The quoted text is in the served HTML and its meta description; nothing had to
-be taken from scripts. English glosses, in italics, are the author's translations. An
+The quoted text is in the served HTML of the 12:13:07Z fetch and its meta
+description; nothing had to be taken from scripts. **Two copies, two reaches.**
+The maintainer's PDF shows the page as printed: the header block, the buttons,
+the promotion card with clipped text, the product forms and features. It does
+not show link targets, the meta description or the site-wide header menu, and
+the promotion card's title and second line are cut by ellipses. Five items
+below were therefore read in the served HTML of the 12:13:07Z fetch only and
+are not visible in the maintainer's PDF; each is marked "(HTML fetch only)".
+No independent reviewer has opened that HTML original. The one fact this
+source is used for does not rely on any of the five. English glosses, in italics, are the author's translations. An
 English Tencent Cloud page for the same product (`www.tencentcloud.com/products/acc`)
 returned only a script challenge, which was not run, so no alternate is
 recorded.
@@ -66,21 +74,27 @@ read date.
   completion, unit tests, intelligent review*; the list continues with a
   knowledge base, project understanding and an MCP server).
 - Header buttons: "立即选购" (gloss: *buy now*; the link goes to Tencent
-  Cloud's purchase site, `buy.cloud.tencent.com/aipay?operation_type=new_buy`),
+  Cloud's purchase site, `buy.cloud.tencent.com/aipay?operation_type=new_buy`
+  (HTML fetch only: the link target)),
   "立即下载" (*download now*) and "企业版登录" (*enterprise edition login*).
 - Header promotion card "限时 · 双倍 Credits" (gloss: *limited time, double
-  credits*): "活动期间新购/续费/扩容，按账号数与订阅时长赠送等量积分" (gloss:
+  credits*; HTML fetch only: the PDF shows the title clipped as "限时 · 双…"):
+  "活动期间新购/续费/扩容，按账号数与订阅时长赠送等量积分" (gloss:
   *during the promotion, new purchases, renewals and expansions receive bonus
-  credits by number of accounts and subscription length*). The card's action
-  label is "产品定价" (*product pricing*); its link goes to another product
-  page (`cloud.tencent.com/product/workbuddy-enterprise`). The page shows no
-  prices. The site-wide navigation menu has a "定价" (*pricing*) link; the
-  page itself has no price.
+  credits by number of accounts and subscription length*; HTML fetch only: the
+  words "订阅时长", *subscription length*, which the PDF clips; "活动期间新购/续费/扩容"
+  and "赠送等量积分" are in both copies). The card's action
+  label is "产品定价" (*product pricing*, in both copies); its link goes to
+  another product page (`cloud.tencent.com/product/workbuddy-enterprise`; HTML
+  fetch only: the link target). The page shows no prices (both copies). The
+  site-wide navigation menu has a "定价" (*pricing*) link (HTML fetch only;
+  the PDF does not show the menu); the page itself has no price.
 - Section "产品形态" (*product forms*): "CodeBuddy IDE", "CodeBuddy 插件"
   (*plug-in*) and "CodeBuddy Code（CLI）".
 - Section "产品特性" (*product features*), "腾讯混元模型": "基于腾讯混元代码模型"
   (gloss: *based on the Tencent Hunyuan code model*).
-- Meta description: "腾讯云代码助手，是一款辅助编码工具，基于混元代码大模型"
+- Meta description (HTML fetch only; a print does not carry it):
+  "腾讯云代码助手，是一款辅助编码工具，基于混元代码大模型"
   (gloss: *Tencent Cloud code assistant is a coding aid based on the Hunyuan
   code large model*).
 - The page also states that more than 50% of Tencent's internal R&D staff use
@@ -190,7 +204,9 @@ does not apply.
 - Finding, corrected in the same change: the item said the page has "a
   pricing section and a purchase button". The purchase button is on the page.
   There is no pricing section and no price: "产品定价" (*product pricing*) is
-  the action label of a promotion card that links to a different product page.
+  the action label of a promotion card; in the HTML fetch the card links to a
+  different product page (the link target is not visible in the maintainer's
+  PDF).
   The item now reads "with a purchase button and a promotion for new
   purchases, renewals and expansions; the page shows no prices". The mark
   (`Major concern`) and the count do not change.

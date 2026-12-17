@@ -291,6 +291,14 @@ Reviewer: claude-sonnet-5-5, a new session, clean read-only worktree. Report, fi
 - The caller's attempt to start a repeat review that would read the page through WebFetch was blocked by the session's automatic permission mode and was not retried. On a decision card on 2026-12-17 the maintainer chose "I will upload the page", against leaving D-2026-09 unverified and against allowing the web reading tool, and supplied a PDF print of the page made in a browser (7 pages, created 2026-12-17T12:33:40Z by Safari, 5,041,810 bytes, SHA-256 `4807925540642d61aa1e1750980290080c23c7b1072f1103b6f8788b3afb2e7e`). The PDF is kept outside the repository. The caller checked that its text carries the header block, the three buttons, the promotion card with the label "产品定价", the product forms and no price; `pdftotext` writes some characters as look-alike code points.
 - Next: a repeat review of the D-2026-09 items against the maintainer's copy, and of these edits.
 
+## Second independent review (2026-12-17, head `fa57d34`)
+
+Reviewer: claude-sonnet-5-5, a new session, clean read-only worktree; it read the maintainer's PDF and did not fetch the Tencent URL. Report, filed verbatim: [second review](issue-208-2026-12-17-vendor-pages-review-2.md). Outcome: `Corrections required` (the first on this change).
+
+- The PDF's hash, size, page count and creation time match the record. It confirms what the P-2026-07 sentence and the registry row rely on: the header block with the listed capabilities, the buttons "立即选购", "立即下载" and "企业版登录", the promotion text "新购/续费/扩容", the label "产品定价", the product forms, the model reference and that no price is shown. The corrected P-2026-07 sentence is accurate to the print.
+- One material finding: the brief listed as verbatim page content five items that the print does not show (the promotion card's full title and the words "订阅时长", both clipped; the two link targets; the meta description; the site-wide "定价" menu link). Applied as the reviewer's first option: *Citation, version and access* now says what each copy reaches, and each of the five items is marked "(HTML fetch only)". None of the five is used by the checklist sentence or the registry row. Finding 2 (non-material) is covered by the same labels; the audit bullet on the card link is labelled too. Finding 3 needs no change.
+- These edits are not yet reviewed; a third, short review of the edited D-2026-09 lines follows.
+
 ## Checks run on this head
 
 Listed with results in the report to the caller. The validator's check for
