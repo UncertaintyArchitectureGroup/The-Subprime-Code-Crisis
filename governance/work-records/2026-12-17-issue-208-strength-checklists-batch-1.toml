@@ -9,7 +9,10 @@ human_decision = "The maintainer asked for this issue on 2026-12-17 (\"Так р
 # Third review (delta 1823e64..27e4b2f, ordered by the maintainer), 2026-12-17: the three
 # disputed marks hold; "Corrections required" for one sentence of facts in P-2026-14, whose
 # replacement is applied and not reviewed. The next step is the maintainer's.
-independent_review = "Corrections required"
+# Fourth review (one bullet, delta 27e4b2f..15cf4ac, ordered by the maintainer on a decision card:
+# "Check that one sentence"), 2026-12-17, claude-sonnet-5-5: "Confirmed" for that delta.
+# Record: governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-fourth-review-one-bullet.md
+independent_review = "Confirmed"
 
 [changelog]
 decision = "Updated"
