@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-17 — #177: HUM-3 evidence matrices (comprehension asymmetry)
+
+- The cross-cutting card HUM-3 gains an evidence matrix for each of its three parts (18 rows from 13 `Verified` sources, no new search), with method fields, a summary of findings and an evidence gap map.
+- The premise (more new content per receiving person) moves from `Open` to `Provisional support` at `Very low` certainty, for one handoff in one firm: in He et al. (P-2026-12) pull requests per reviewer and pull-request size both rose. Content per reviewer is not measured as such and the series is not attributed to AI use. The mechanism (comprehension as the binding limit) and the remedy stay `Open`: no registered source measures them.
+- Every row's strength was rated twice, blind, by two models other than the author's (16 of 18 agree; the two differences are unresolved and carry the more cautious value; all rows are `Weak`). The pre-registration is retrospective.
+- The gap map routes all three parts to primary data or a new study and names the measure each needs. No source changes state; no report chapter changes.
+
 ## 2026-12-16 — #147: wording follow-up to the C2 matrices
 
 - Applies the non-material findings of the second independent review of the C2 matrices to the Intent, Requirements and Design text of the hypothesis register: qualifiers and figures are added (Cao and Bhatia's survival estimates with controls, the derivation of the GitClear and Pasquale figures, a pre-adoption coefficient in Agarwal et al., "early signal" for Ghimire and Damian) and four sentences are reworded. No row, direction, strength or verdict changes.

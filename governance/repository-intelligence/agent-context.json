@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "ad22f39ddc3ff52b3338e079e1d90f3ab82b86a7d173c649daacfc7907b2aeb8",
+    "digest": "05627c3fb5499c44bc8da7d2794d3c45f67ba8e3533e035beca3bc8d81668bf3",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "61b5d3f66923afff66c076e67fffd6c5db91fbda36694295843a958795a34388"
+        "sha256": "673980289ffc6cfdc75c6c6d36efa2f55044876bcc9c7bbdfc42489a625bcc21"
       },
       {
         "path": "CITATION.cff",
@@ -737,7 +737,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "8158a18bf2aff2cba41aec17c7f560baa1b46107b784b64d498d9911e0e68815"
+        "sha256": "94e443e056073dc667367d4501da5279adfef9937f0e4ed1ac019d8f4cce1498"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -1600,6 +1600,21 @@
         "sha256": "894d7ad9f120450d459978c84940e1e4ab065111b0be8974554d760ff43328a0"
       },
       {
+        "path": "governance/reviews/issue-177-2026-12-17-hum3-matrices-implementation.md",
+        "identity_mode": "content",
+        "sha256": "86824efd6efd864013843a738019ec126940ad470647a492c5c334705477b925"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-17-hum3-preregistration.md",
+        "identity_mode": "content",
+        "sha256": "ff91a0547ccfa22a7c4fcf4f62e67ed66eefb5d793a3ca544373798b9457d936"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-17-hum3-strength-rating.md",
+        "identity_mode": "content",
+        "sha256": "36c424c4b134eb261d039a8b0ccae021be21d49397ec479e6cb7eafa1db5ecf6"
+      },
+      {
         "path": "governance/reviews/issue-181-2026-12-14-derived-verdicts-review-1.md",
         "identity_mode": "content",
         "sha256": "a55fbe99cf263a440b0c933478f833980d195126d229d1c2a4c834f5a8ec7459"
@@ -2325,6 +2340,11 @@
         "sha256": "60432056a6bdb685846aaef5510b25ce05eb8342ba0f6bb96c2d6b1e0b183b4a"
       },
       {
+        "path": "governance/work-records/2026-12-17-issue-177-hum3-matrices.toml",
+        "identity_mode": "content",
+        "sha256": "271e16624a8f34c1e2758b9a771fedb96df7f829314a1efb947418c52238e8a9"
+      },
+      {
         "path": "governance/work-records/README.md",
         "identity_mode": "content",
         "sha256": "23b6a23e11c7ef8791537c19f6d4b1161bf68208a0fdce39ace0e4168d1e3540"
@@ -2377,7 +2397,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "684ce0b613fa79e65a2530e8344106cc6d168ac25a344ee0b9b34920cdad7e9a"
+        "sha256": "190e996ad3c9c910e480d4425c76987013e8d5d3c6e688d51e999a1499e99ae8"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -2652,12 +2672,27 @@
       {
         "path": "research/hypotheses/HUM-3/card.md",
         "identity_mode": "content",
-        "sha256": "5f7cbf274eaebe0066f39b9231ff2b3bc18f00144eea4495267353f711d8dee4"
+        "sha256": "74409bf77e57d84d6fc10db107faf049480da0605051763029c6bd31e9237a2c"
+      },
+      {
+        "path": "research/hypotheses/HUM-3/matrix-mechanism.md",
+        "identity_mode": "content",
+        "sha256": "d511a410a827b7e84551b92e6f8ab6ddcd178a1731d4c0cb1389e60e8015d9db"
+      },
+      {
+        "path": "research/hypotheses/HUM-3/matrix-premise.md",
+        "identity_mode": "content",
+        "sha256": "236ff8cce80e30e4c70ae39ff527c665c172c99957fc45848425f86bb0221857"
+      },
+      {
+        "path": "research/hypotheses/HUM-3/matrix-remedy.md",
+        "identity_mode": "content",
+        "sha256": "58d98d7ce592a37ac116bdc5e2299b93f4f1dc4475529675e29f886cb42108f4"
       },
       {
         "path": "research/hypotheses/HUM-3/state.toml",
         "identity_mode": "content",
-        "sha256": "d01fa235ee5018d87d366719653bb23b5957f0379e6cf47bf74a70c9ecea62b3"
+        "sha256": "35c29ca936919d6022fd01dbd29d98cb656b484be99e40632154aa5b18c648bc"
       },
       {
         "path": "research/hypotheses/INT-1/matrix-main.md",
@@ -2922,7 +2957,7 @@
       {
         "path": "research/hypotheses/register.md",
         "identity_mode": "content",
-        "sha256": "c88a7c682858e8d57d7edf038183fa95b75cd4cc44939557f2f82779b09f3918"
+        "sha256": "65ed2fbad1d4ac218a92927cad523770d6c0e0e3f955ba021cceb89883620126"
       },
       {
         "path": "research/models.yaml",
@@ -6808,6 +6843,27 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-177-2026-12-17-hum3-matrices-implementation.md",
+      "title": "Issue #177 (HUM-3): evidence matrices for the three parts — implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-17-hum3-preregistration.md",
+      "title": "Issue #177 (HUM-3): retrospective pre-registration for the three parts of the comprehension-asymmetry card (2026-12-17)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-17-hum3-strength-rating.md",
+      "title": "Issue #177 (HUM-3): blind double rating of matrix-row strength (2026-12-17)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-181-2026-12-14-derived-verdicts-review-1.md",
       "title": "Issue #181 — phase 2 derived verdicts PR, independent review 1",
       "instructions": [
@@ -7823,6 +7879,13 @@
       ]
     },
     {
+      "path": "governance/work-records/2026-12-17-issue-177-hum3-matrices.toml",
+      "title": "governance/work-records/2026-12-17-issue-177-hum3-matrices.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/work-records/README.md",
       "title": "Machine-readable work records",
       "instructions": [
@@ -8280,6 +8343,27 @@
     {
       "path": "research/hypotheses/HUM-3/card.md",
       "title": "research/hypotheses/HUM-3/card.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/HUM-3/matrix-mechanism.md",
+      "title": "research/hypotheses/HUM-3/matrix-mechanism.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/HUM-3/matrix-premise.md",
+      "title": "research/hypotheses/HUM-3/matrix-premise.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/HUM-3/matrix-remedy.md",
+      "title": "research/hypotheses/HUM-3/matrix-remedy.md",
       "instructions": [
         "AGENTS.md"
       ]

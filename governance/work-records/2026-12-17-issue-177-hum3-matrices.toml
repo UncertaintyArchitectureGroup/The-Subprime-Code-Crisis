@@ -1,0 +1,23 @@
+record_version = 1
+title = "Issue #177 (HUM-3): evidence matrices, derived verdicts and gap-map routing for the three parts of the comprehension-asymmetry card"
+primary_flow = "Hypothesis assessment under governance/hypothesis-evaluation.md (evidence matrices, derived verdicts E1 to E8, method fields, gap map) for the premise, mechanism and remedy of HUM-3; no source state changes and no new search"
+human_decision = "The maintainer asked for issue #177 with this plan on 2026-12-12 and approved the order of work (\"Роби\"). On 2026-12-17, after merging the C2 matrices (PR #203, PR #204), the maintainer told the project thread to start (\"Так почитай\", read by the project coordinator as \"Так починай\": start #177, the HUM-3 matrices)."
+independent_review = "Not requested"
+
+[changelog]
+decision = "Updated"
+reason = "Readers see one changed verdict (the HUM-3 premise moves from Open to Provisional support at Very low certainty), three new evidence matrices, a HUM-3 summary of findings and a HUM-3 gap map."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "doctrine", "repository-architecture", "reader-navigation", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
+
+[synchronization.non_applicable]
+contributor-guidance = "No contributor mechanics, template or obligation changes."
+doctrine = "No term, claim class, claim boundary or attribution text changes; DOCTRINE.md, GLOSSARY.md and TERMINOLOGY_AND_ATTRIBUTION.md are unchanged."
+repository-architecture = "Uses the existing per-hypothesis card layout, register build and review-record layers."
+reader-navigation = "README.md, report navigation and every anchor other files link to are unchanged; new register headings are additions."
+source-registry = "No registry row changes: all 13 sources already list the register as a use, and no state, date or verification identifier changes."
+evidence = "No brief changes: no quote, number, bearing or location list is edited."
+evidence-indexes = "No classification or index entry changes."
+references = "REFERENCES.md is unchanged; every cited source already has its entry."
+protocols = "No protocol relies on these verdicts; the gap map routes and decides no data collection."
