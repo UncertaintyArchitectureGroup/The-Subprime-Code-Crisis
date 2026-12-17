@@ -317,6 +317,7 @@ TCO increase, competitive advantage or ROI follows from this quiz result alone.
   Anthropic ethics review. Anthropic sells AI models and AI coding assistants,
   the kind of tool studied (the sale is not recorded elsewhere in this brief
   and was not read in the original; the company's pricing page,
+  [D-2026-08](../documentary/2026-anthropic-claude-pricing-page.md),
   https://claude.com/pricing, opened on 2026-12-17, lists the coding assistant
   Claude Code in its paid plans); the tested assistant was GPT-4o, not an
   Anthropic model, and the rule does not require it to be. These are

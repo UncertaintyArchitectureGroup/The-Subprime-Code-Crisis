@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-17 — #208: three company product pages registered as sources
+
+- Three vendor product pages are registered as documentary sources: D-2026-08 (Anthropic pricing page), D-2026-09 (Tencent Cloud CodeBuddy page) and D-2026-10 (Red Hat automation coding assistant page). Each supports one fact only: that the company, on the day the page was read, offers or sells a tool of a given kind. The conflict-of-interest items of P-2026-05, P-2026-07 and P-2026-16 now cite them.
+- One sentence in the P-2026-07 item is corrected: the Tencent page has a purchase button and a purchase promotion, not a pricing section. No mark, source state of a study, matrix row or verdict changes.
+
 ## 2026-12-17 — #208: strength rule for unstated items; checklists for 16 briefs
 
 - The source strength rubric now says how to mark what a source leaves unstated. A source with no funding or conflict-of-interest statement is a `Minor concern`; it is a `Major concern` only where a vendor or sponsor link is visible and the company sells tools of the kind the study evaluates (maintainer decisions of 2026-12-17). A result with a p-value but no interval or standard error is a `Minor concern`, and a result with no measure of uncertainty a `Major concern` (approved by the maintainer on 2026-12-17).

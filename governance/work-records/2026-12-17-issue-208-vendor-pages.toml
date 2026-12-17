@@ -1,0 +1,23 @@
+record_version = 1
+title = "Issue #208: three company product pages registered as documentary sources (D-2026-08, D-2026-09, D-2026-10)"
+primary_flow = "Flow A intake of three primary documentary sources with same-PR final verification; three source strength checklist items in Verified briefs gain a Source ID link and one has a wording correction; no state change to P-2026-05, P-2026-07 or P-2026-16, no matrix or verdict change"
+human_decision = "On a decision card on 2026-12-17 the maintainer chose \"Register before re-rating\" (\"PR 209 merges with the gap noted. Pages are registered in the next PR, before ratings are re-run.\") for the three company product pages cited in conflict-of-interest items of the strength checklists merged in PR #209."
+# No independent review has taken place yet. The briefs carry the proposed Verified state under the
+# same-PR final verification rule; this value stays non-Confirmed until the record-only commit.
+independent_review = "Review unavailable"
+
+[changelog]
+decision = "Updated"
+reason = "Three new documentary sources are registered and three conflict-of-interest items now cite them; one item's wording about a product page is corrected."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "doctrine", "repository-architecture", "reader-navigation", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
+
+[synchronization.non_applicable]
+governance = "No playbook, rule or template changes."
+contributor-guidance = "No contributor instruction changes."
+doctrine = "No term, claim class, claim boundary or attribution text changes."
+repository-architecture = "Uses the existing brief layout and the existing checklist template."
+reader-navigation = "README.md, report navigation and existing anchors are unchanged; the new brief headings are additions."
+report = "No report text, matrix row, strength or verdict changes; the register is not rebuilt."
+protocols = "No protocol relies on the checklists or on the three pages."

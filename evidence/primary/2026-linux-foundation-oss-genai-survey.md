@@ -241,6 +241,7 @@ between the accounts, and mostly shows where to measure. Strength if used: weak.
   reachable). Red Hat sells a generative-AI coding assistant, included in its
   Ansible Automation Platform subscription (Red Hat product page "Automation
   coding assistant", formerly Red Hat Ansible Lightspeed,
+  [D-2026-10](../documentary/2026-red-hat-automation-coding-assistant-page.md),
   https://www.redhat.com/en/technologies/management/ansible/automation-coding-assistant,
   opened on 2026-12-17: "The coding assistant service is included with your
   Ansible Automation Platform subscription"), which is a tool of the kind the

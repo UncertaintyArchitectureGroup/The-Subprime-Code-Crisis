@@ -203,8 +203,10 @@ labour or lifecycle value.
   original on 2026-12-17; not recorded elsewhere in this brief); it does not
   say that Tencent sells static-analysis or LLM tools. Tencent's sale of such a
   tool: Tencent Cloud sells CodeBuddy, an LLM-based code assistant whose listed
-  capabilities include code completion and code review, with a pricing section
-  and a purchase button (Tencent Cloud product page,
+  capabilities include code completion and code review, with a purchase button
+  and a promotion for new purchases, renewals and expansions; the page shows
+  no prices (Tencent Cloud product page,
+  [D-2026-09](../documentary/2026-tencent-cloud-codebuddy-page.md),
   https://cloud.tencent.com/product/acc, in Chinese, opened on 2026-12-17; the
   author's reading of the page). The study evaluates LLM-based techniques for
   analysing code, so the author judges this a tool of the kind studied. Four

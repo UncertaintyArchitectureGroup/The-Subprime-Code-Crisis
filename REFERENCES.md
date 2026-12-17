@@ -391,6 +391,21 @@ A source appearing here is not automatically peer reviewed, independently valida
 - Elle Shwer / GitHub. [*Code review in the age of AI: Why developers will always own the merge button*](https://github.blog/ai-and-ml/generative-ai/code-review-in-the-age-of-ai-why-developers-will-always-own-the-merge-button/). GitHub Blog, 14 July 2025.
 - Vendor post promoting Copilot code review. [Documentary brief](evidence/documentary/2025-github-code-review-ownership.md): review as quality gate and shared ownership; unquantified interview basis.
 
+### D-2026-08 — Anthropic: Claude plans that include Claude Code
+
+- Anthropic. [*Plans & pricing*](https://claude.com/pricing). Product and pricing page, no displayed date; read 17 December 2026.
+- [Documentary brief](evidence/documentary/2026-anthropic-claude-pricing-page.md): the paid plans list Claude Code and the API section lists model prices; used only for a conflict-of-interest item (P-2026-05); vendor's own page, not earlier availability or effectiveness.
+
+### D-2026-09 — Tencent Cloud: the CodeBuddy code assistant
+
+- Tencent Cloud. [*腾讯云代码助手* (CodeBuddy)](https://cloud.tencent.com/product/acc). Product page in Chinese, no displayed date; read 17 December 2026.
+- [Documentary brief](evidence/documentary/2026-tencent-cloud-codebuddy-page.md): an AI code assistant based on Tencent's large code model, with a purchase button; used only for a conflict-of-interest item (P-2026-07); vendor's own page, no prices shown, not static-analysis tools or effectiveness.
+
+### D-2026-10 — Red Hat: the automation coding assistant
+
+- Red Hat. [*Red Hat Automation coding assistant*](https://www.redhat.com/en/technologies/management/ansible/automation-coding-assistant). Product page, no displayed date; read 17 December 2026.
+- [Documentary brief](evidence/documentary/2026-red-hat-automation-coding-assistant-page.md): a generative-AI coding assistant included in the Ansible Automation Platform subscription; used only for a conflict-of-interest item (P-2026-16); vendor's own page, not earlier availability or effectiveness.
+
 ## Secondary evidence and industry context
 
 ### S-2025-01 — Retired moving Deloitte series citation
