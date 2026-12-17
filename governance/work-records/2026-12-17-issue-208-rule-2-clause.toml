@@ -5,7 +5,14 @@ human_decision = "On a decision card on 2026-12-17 that quoted the sentence in f
 # First review, 2026-12-17, head 5802926, claude-sonnet-5-5: "Corrections required", one material finding
 # (the records misstated why the P-2026-13 row in REV-2 differs). Corrections applied with the reviewer's
 # texts. Record: governance/reviews/issue-208-2026-12-17-rule-2-clause-review-1.md
-independent_review = "Corrections required"
+# Second review, 2026-12-17, head f113bd5, claude-sonnet-5-5 (the same model as the first review, other
+# session): "Confirmed", no material finding. Its two non-material findings on the implementation record
+# (that record did not itself use the words "the other reading"; the checklist says "no interval in the
+# brief", and the original was not opened) are not applied, so that only this record, the review report
+# and the regenerated index follow the confirmed head. Limits: the reviewer could not see the decision
+# card, the project thread or the PR body; no original was opened.
+# Record: governance/reviews/issue-208-2026-12-17-rule-2-clause-review.md
+independent_review = "Confirmed"
 
 [changelog]
 decision = "Updated"
