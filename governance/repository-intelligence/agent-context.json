@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "a193c44d1da830815fb920f5542e21e1bdb4692bd45db953d916d8bc58e8ce8a",
+    "digest": "65c7065bf98c80d0f891a1dae2fa18760fa2e1795efbad22e9b0ea4442ca597f",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -712,7 +712,7 @@
       {
         "path": "governance/hypothesis-evaluation.md",
         "identity_mode": "content",
-        "sha256": "41a723d725df904944e1463e33ccb1b9a74791266b8bc33aab3e5701c45f4b70"
+        "sha256": "79c26c44a290e72aa41fa84c6a44f595d6bb480abd33f91ff0b5f876bf162f42"
       },
       {
         "path": "governance/independent-review.md",
@@ -1637,7 +1637,7 @@
       {
         "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-implementation.md",
         "identity_mode": "content",
-        "sha256": "ff99aec1a13d715fc218fc51c8de5755b44458eb531c0938df7e134ec9e74d06"
+        "sha256": "61c55453a546ed2c6ca9d9aff5cfbddcb7c63e53c5717fb62f277e776132ab91"
       },
       {
         "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-review-part-a.md",
@@ -2347,7 +2347,7 @@
       {
         "path": "governance/work-records/2026-12-17-issue-208-strength-checklists-batch-1.toml",
         "identity_mode": "content",
-        "sha256": "0a8c47aac2f2358146250536387c83d8f52087622c4ca1ca7d6332a02ac84168"
+        "sha256": "31b46d6c103d867847ac1a9443ea64a16a824775890a098fcfff34953dffb3f8"
       },
       {
         "path": "governance/work-records/README.md",

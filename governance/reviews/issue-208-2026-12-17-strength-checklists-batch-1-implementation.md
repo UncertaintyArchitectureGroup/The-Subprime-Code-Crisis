@@ -79,7 +79,7 @@ Reviewer: claude-sonnet-5-5, three part reviews in a clean read-only worktree. R
 
 Material findings and what was done:
 
-- **A1. The conflict-of-interest rule said more than the maintainer decided.** The author had added "whose product or service the result could promote" to the decided wording. The rule now gives the decision in its own words and lists three readings as the author's proposals. The first (a link counts when the company sells a product or service of the kind the study evaluates) was put to the maintainer on a decision card on 2026-12-17; **no answer is recorded here yet.** Two marks depend on it and are unconfirmed until then: P-2026-16 (sponsor Red Hat; `Minor`) and P-2026-11 (one author at a company; `Minor`). If the maintainer chooses the plain reading, both become `Major`, and P-2026-11 then has two major concerns.
+- **A1. The conflict-of-interest rule said more than the maintainer decided.** The author had added "whose product or service the result could promote" to the decided wording. The rule now gives the decision in its own words and lists three readings as the author's proposals. The first (a link counts when the company sells a product or service of the kind the study evaluates) was put to the maintainer on a decision card on 2026-12-17. The maintainer chose it (option "Only links that could gain": "Major only if the company sells tools of the kind studied. Needs a judgment per source."), against "Any vendor or sponsor link". The rule text records this. Two marks depended on it and stay `Minor`: P-2026-16 (sponsor Red Hat; the brief records no sponsor product of the kind studied) and P-2026-11 (one author at a company; the brief records no product).
 - **A2. The precision rule and derivation rule 1 disagreed.** The reviewer's sentence is added: a p-value alone is not reported uncertainty for rule 1, and such a source derives at most `Moderate`. The template names the per-result mark.
 - **B1. P-2026-08 design class.** Changed to descriptive (retrospective paired comparison), with the reviewer's text, consistent with P-2026-07.
 - **B2. P-2026-12 confounding and design class by result.** The reviewer's three texts are applied: Table IV is observational with controls; confounding is `Major` for the review-load and review-share series, which now have two major concerns. The rubric gains a general "several results" rule for this.
@@ -99,7 +99,7 @@ Not applied:
 
 Further gaps in the briefs that the reviewers noticed (not fixed here): P-2025-02 says the internal-PR runs were "scored by maintainers", while the original has contractors and maintainers scoring, with different agreement; P-2026-05 does not record the recruitment route or that the Figure 6 bars are 95% intervals; P-2026-13 does not record the exclusion of 18 of 737 stimuli or snowball sampling; P-2026-14 does not record course extra credit or the degree mix; P-2026-15 does not record that Hedges' g is reported with 95% intervals; P-2026-10 does not record "convenience sampling".
 
-These corrections are **not reviewed**. A second review of the corrected head follows once the maintainer has answered the decision card.
+A second review of the corrected head follows.
 
 ## Not done here
 

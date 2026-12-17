@@ -503,9 +503,10 @@ What the source itself leaves unstated is marked by these rules (#208):
   sponsor link is visible, for example in the author affiliations, the data
   source or the acknowledged support (maintainer decision of 2026-12-17). The
   brief writes "not stated" and names where it looked; it does not write that
-  there is no funding or no conflict. Three readings of that decision are the
-  author's proposals in #208; the first was put to the maintainer on a decision
-  card on 2026-12-17, and all three stand once the maintainer merges them:
+  there is no funding or no conflict. The maintainer decided the first reading
+  below on a second decision card on 2026-12-17 ("Major only if the company
+  sells tools of the kind studied."); the other two are the author's proposals
+  in #208 and stand once the maintainer merges them:
   - a link counts when the vendor or sponsor sells a product or service of the
     kind the study evaluates, so that the result could promote it (study item
     6); the product need not be the one studied;
