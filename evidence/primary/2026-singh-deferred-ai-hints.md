@@ -138,12 +138,11 @@ demonstrated added value. Strength if used: weak.
   which may confound quality (§5); GPT hint quality varied (§5).
 - Measurement validity: Minor concern. Hint quality uses a two-level rubric
   with κ = 0.78. Pre-test (ten introductory items) and post-test (six items,
-  maximum 10) are not isomorphic. Perception figures were not read.
-- Precision and reported uncertainty: Minor concern. The hint-quality result
-  carries a standard error (Deferred β̂ = 1.096, SE 0.37, p = 0.003); the
-  learning null is a p-value with means and SDs only (p = 0.18; Table 2), with
-  no interval; the time and Level 1 results are p-values only. No effect sizes
-  are reported.
+  maximum 10) are not isomorphic. Perception figures were not read (§3, §4).
+- Precision and reported uncertainty: Hint-quality result: reported SE
+  (Deferred β̂ = 1.096, SE 0.37, p = 0.003), `Minor concern` (wide). Learning
+  null (Table 2) and time and Level 1 results: p-values only, `Minor concern`.
+  No effect sizes are reported.
 - Conflict of interest: Minor concern. No acknowledgements, funding or ethics
   statement appears in the HTML text, so funding and conflicts are not stated.
   Affiliations: University of Texas at Austin, University of Michigan, Learning

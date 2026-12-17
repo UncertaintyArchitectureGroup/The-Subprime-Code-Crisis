@@ -200,11 +200,11 @@ is therefore not independent corroboration.
   independent researchers graded each submitted solution", fully agreeing on 79%
   of submissions; §4.4 does not state that grading was blind to condition.
 - Precision and reported uncertainty: Minor concern. Relied-on results are
-  given as means, SDs, t and p (§5), e.g. retention authoring t(67) = 1.13,
-  p = .262; no interval for the difference is recorded. §5 says 95% confidence
-  intervals are reported for each condition, not for the difference (read in
-  the original on 2026-12-17, §5 opening paragraph; not recorded elsewhere in
-  this brief).
+  given as means, SDs, t and p (§5), e.g. retention authoring t(67) = 1.13, p =
+  .262; no interval for the difference is recorded. §5 says that means, SDs and
+  95-percentile confidence intervals are reported for each condition; an
+  interval for the difference is not stated (read in the original on
+  2026-12-17, §5 opening paragraph; not recorded elsewhere in this brief).
 - Conflict of interest: Minor concern. Funding not stated: no funding
   statement appears in the arXiv text; acknowledgements thank the coding camps.
   Affiliations are universities; no vendor link is visible.

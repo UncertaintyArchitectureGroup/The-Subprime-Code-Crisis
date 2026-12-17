@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "cfd3fc54dfc47ab3273935e48c5558b680975e24fa1cfaeadd2fb520d9a7f6a8",
+    "digest": "a193c44d1da830815fb920f5542e21e1bdb4692bd45db953d916d8bc58e8ce8a",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -327,7 +327,7 @@
       {
         "path": "evidence/primary/2023-kazemitabaar-novice-code-generators.md",
         "identity_mode": "content",
-        "sha256": "7007b2c7d27288ea70d5165ade1538b1bc99b9ea2ea3eba5a9eae0eeb6518ee4"
+        "sha256": "1a575ce7a47238c15d246a53ebbaed5fadda3bbf5b0facdb41357b886577bbf1"
       },
       {
         "path": "evidence/primary/2023-mckinsey-developer-task-study.md",
@@ -347,7 +347,7 @@
       {
         "path": "evidence/primary/2024-cihan-automated-code-review.md",
         "identity_mode": "content",
-        "sha256": "ca934591e6e33ff89c982b6d62057910ea7b2506c8e669b42988626874157f51"
+        "sha256": "e8c21fcc0ef7e16a086124fdf43c0fe24b22b42b7c1cb66f103c2a1bfa0595c1"
       },
       {
         "path": "evidence/primary/2024-dora-accelerate-state-of-devops.md",
@@ -407,7 +407,7 @@
       {
         "path": "evidence/primary/2025-faros-ai-productivity-paradox.md",
         "identity_mode": "content",
-        "sha256": "124926557a4972ddf6fdb1a248744f7c39f379b81bd291110b91401ff4855a14"
+        "sha256": "5e5f5d1c5944bf307196cbad010040dc359a6a1c11610cc93908f3203d602567"
       },
       {
         "path": "evidence/primary/2025-gitclear-code-quality.md",
@@ -452,7 +452,7 @@
       {
         "path": "evidence/primary/2025-metr-task-horizon.md",
         "identity_mode": "content",
-        "sha256": "8a0416b4c846f3e7d9dd5c1fb4419ddd82679ead66dbcff41b6c15983ce47ba8"
+        "sha256": "53e3e2faff4f67702ceb089dd6e42dc000a04cac5adba0f4fc8a6275f792b23e"
       },
       {
         "path": "evidence/primary/2025-pasquale-llm-requirements-specification-consulting.md",
@@ -472,7 +472,7 @@
       {
         "path": "evidence/primary/2025-xu-copilot-oss-activity.md",
         "identity_mode": "content",
-        "sha256": "56573a68c3727c92d8e62b7a7b6a5565dcf0642b98c8b116d494718e7779b83a"
+        "sha256": "4d744baa88fe3b870ffa171f5bb1ac85692717fe808b30fefd4c281207ca214b"
       },
       {
         "path": "evidence/primary/2025-ye-genai-effort-reallocation-firm-value.md",
@@ -492,7 +492,7 @@
       {
         "path": "evidence/primary/2026-ai-impacts-skill-formation.md",
         "identity_mode": "content",
-        "sha256": "bcad76761f2537b32ed18b14dc2a450c948073711de4182a5cd706f6bd5b6972"
+        "sha256": "082fa58546efd5428ddad4d0b54d5f0146ea80cd156ed6d5a87c66443801cc03"
       },
       {
         "path": "evidence/primary/2026-anthropic-employment-and-organization.md",
@@ -507,12 +507,12 @@
       {
         "path": "evidence/primary/2026-balepur-agent-comprehension.md",
         "identity_mode": "content",
-        "sha256": "06f25e21ad800fc459f7457cee8750dd13f6e4de4c60744f436f0bbc2f6976dd"
+        "sha256": "9b732476c9737832df0bfd6c268d703b57e82a1460d99845c831a4cc59083839"
       },
       {
         "path": "evidence/primary/2026-bergh-chatgpt-retention-ownership.md",
         "identity_mode": "content",
-        "sha256": "547eacd7071e40f81ed12b6434cc7f363e224189e91bea469598ae79f0c21837"
+        "sha256": "ff1dd89b87c39fff795fad99bb14d7186f21b070eea2ef816b0cb71c574e446e"
       },
       {
         "path": "evidence/primary/2026-broccia-llm-requirements-inspection.md",
@@ -527,7 +527,7 @@
       {
         "path": "evidence/primary/2026-crupi-manual-vs-automated-review.md",
         "identity_mode": "content",
-        "sha256": "71bc924afcdb46b0b0ce692c27c5dc7e896aa2a13e97410917778d50797e1d27"
+        "sha256": "3bb38096b928ca9e0b383cdce3358696140dd2ed5c81f147f0de0433cc20fd2d"
       },
       {
         "path": "evidence/primary/2026-du-llm-static-false-positives.md",
@@ -542,7 +542,7 @@
       {
         "path": "evidence/primary/2026-gardella-pair-programming-retention.md",
         "identity_mode": "content",
-        "sha256": "d5fd32ddc8cd353f9616b61bab792bc4231d2a27a761c3ad9fe1c9dd16b57e2d"
+        "sha256": "cccf1848259cae072b5dcce148cbe403bc204ee748f2d6a3b3915c3df50f7c5a"
       },
       {
         "path": "evidence/primary/2026-ghimire-agent-context-files-architecture.md",
@@ -552,7 +552,7 @@
       {
         "path": "evidence/primary/2026-he-enterprise-2x-mandate.md",
         "identity_mode": "content",
-        "sha256": "a2e85235d081e5dce13b126e0d1ed16a40e8c108fc4d02dda6db4305573cb86f"
+        "sha256": "93927bad28ff819360cb1a3b1b9ccf51afb328513f875b12f88aee089c01bcc4"
       },
       {
         "path": "evidence/primary/2026-hill-specification-artifacts-defects.md",
@@ -562,7 +562,7 @@
       {
         "path": "evidence/primary/2026-kaufman-llm-assertion-judgment.md",
         "identity_mode": "content",
-        "sha256": "7a266867858fb0222b18a83b5926b12e1eb02e9afad63fb57acdd608ae1734c7"
+        "sha256": "740857a8ecc3fae69194197f54b4a79eb8ad24cd1a4a62c7113c9d69214a8574"
       },
       {
         "path": "evidence/primary/2026-kim-generative-ai-solo-entrepreneurship.md",
@@ -577,7 +577,7 @@
       {
         "path": "evidence/primary/2026-linux-foundation-oss-genai-survey.md",
         "identity_mode": "content",
-        "sha256": "2ad70f5687f6a807ccc14e30a02cf7ac0fdff3acdc0a2f17bc46124373fef551"
+        "sha256": "d0e515efa8d432d8e393a4b92e328888fd03db08d290e6546d274fe81745273d"
       },
       {
         "path": "evidence/primary/2026-metr-productivity-design-update.md",
@@ -612,7 +612,7 @@
       {
         "path": "evidence/primary/2026-singh-deferred-ai-hints.md",
         "identity_mode": "content",
-        "sha256": "e9512ec5ed500e193dd728aee815616b3ab3185d767feaa10688c6449394b0b8"
+        "sha256": "3cdf1035ad243e84c4bd1e35d582cdac495eabd6af9c9b5f1f59154c42b41b2f"
       },
       {
         "path": "evidence/primary/2026-tufano-spec-driven-test-generation.md",
@@ -712,7 +712,7 @@
       {
         "path": "governance/hypothesis-evaluation.md",
         "identity_mode": "content",
-        "sha256": "b54482d7aea7111e78383bb92b2f421ba813a15af57dad915d34e5bd66cab83e"
+        "sha256": "41a723d725df904944e1463e33ccb1b9a74791266b8bc33aab3e5701c45f4b70"
       },
       {
         "path": "governance/independent-review.md",
@@ -737,7 +737,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "34ebb9d299af5dc4844aff649a131aabaf8c10d1aefbe671455b61e24cc52d24"
+        "sha256": "cd8fde866129a6b1d7c0ec64b256847ff57d8bd03f72704749ffd3306868eae2"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -1637,7 +1637,22 @@
       {
         "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-implementation.md",
         "identity_mode": "content",
-        "sha256": "90e08588388f297e8ad208c8293c82fdfcc5101d0033d9e8fad9adaf477c1c22"
+        "sha256": "ff99aec1a13d715fc218fc51c8de5755b44458eb531c0938df7e134ec9e74d06"
+      },
+      {
+        "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-review-part-a.md",
+        "identity_mode": "content",
+        "sha256": "938cae4c992a4c873f1b2d85e220161b996f8335f6909d530c080f226a4df475"
+      },
+      {
+        "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-review-part-b.md",
+        "identity_mode": "content",
+        "sha256": "373434bd4dd18780129784f37d90c8c1d5a3e2cc6c6bbfdd60fcb1243b023bfd"
+      },
+      {
+        "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-review-part-c.md",
+        "identity_mode": "content",
+        "sha256": "1f606e6be0e8cc612129d6fd1a31f98418da16678b23e72c787255697b4d4e20"
       },
       {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
@@ -1852,7 +1867,7 @@
       {
         "path": "governance/status-model.md",
         "identity_mode": "content",
-        "sha256": "2f651da8ecfed0267b1334a53ef1f802b2a2013fe6af5a80974c25b28259bdfb"
+        "sha256": "3d9cf8e7de2e382ecf8e85a6f64073113d6a065632bb3ec7375cb03dc0c05dbd"
       },
       {
         "path": "governance/synchronization-matrix.toml",
@@ -1862,7 +1877,7 @@
       {
         "path": "governance/templates.md",
         "identity_mode": "content",
-        "sha256": "8b904a05c2b92358df170978a1b85e49bd00f0cc3c1e8e4304349afafc059d36"
+        "sha256": "bc22f1983ff5900ae9130c7f873522ead4031a99b7e7a7ffc026963030f663f1"
       },
       {
         "path": "governance/work-records/2026-08-04-evidence-state-integrity.toml",
@@ -2332,7 +2347,7 @@
       {
         "path": "governance/work-records/2026-12-17-issue-208-strength-checklists-batch-1.toml",
         "identity_mode": "content",
-        "sha256": "d18891121534fd240bf024e656553405391fe9059ec5077e7d723f4c3a0c1b31"
+        "sha256": "0a8c47aac2f2358146250536387c83d8f52087622c4ca1ca7d6332a02ac84168"
       },
       {
         "path": "governance/work-records/README.md",
@@ -6869,6 +6884,27 @@
     {
       "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-implementation.md",
       "title": "Issue #208: strength rule for unstated items and checklists for 16 briefs (batch 1), author's record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-review-part-a.md",
+      "title": "Issue #208 (strength checklists, batch 1): independent review, part A",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-review-part-b.md",
+      "title": "Issue #208 (strength checklists, batch 1): independent review, part B",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-review-part-c.md",
+      "title": "Issue #208 (strength checklists, batch 1): independent review, part C",
       "instructions": [
         "AGENTS.md"
       ]

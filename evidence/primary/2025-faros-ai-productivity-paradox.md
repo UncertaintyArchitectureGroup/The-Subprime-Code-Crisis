@@ -183,7 +183,8 @@ family but only with weak strength given the inspectable method.
     company count, the counts behind the percentages, and a unit or subject
     for "PR review time increases 91%". The team comparison has no concurrent
     control and is confounded with time, tool and team changes; no uncertainty
-    is given beyond the p < 0.05 reporting filter.
+    measure is recorded in this brief beyond the p < 0.05 reporting filter
+    (page not reopened on 2026-12-17; host not reachable).
   - Objectivity and conflict of interest: Major concern. Faros AI sells
     engineering-intelligence and AI-ROI analytics, the report promotes those
     products, and the data are its own customers'. Only metrics with p < 0.05

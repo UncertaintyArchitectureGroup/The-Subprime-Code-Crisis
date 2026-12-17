@@ -198,15 +198,20 @@ independent team and population.
 - Measurement validity: Minor concern. Unit-test grading and cued recall of
   one's own code scored by three blind markers fit the outcomes; ownership is
   self-report; HRV retained only 25–36% of intervals (§5.2).
-- Precision and reported uncertainty: Minor concern. The recall results carry
-  test statistics, p-values and effect sizes (t(53.0) = 2.68, p = .010,
-  g = 0.71; t(52.9) = 2.91, p = .005, g = 0.77; Table 4) without an interval
-  in the brief. The authorship rating has an interval, and it is wide (OR 13.4,
-  95% CI 4.0–44.8). Holm correction applied.
-- Conflict of interest: Minor concern. Support is disclosed: "This project was
-  supported by a Google.org GAIR/GARA grant" (partial quote); Google sells AI
-  tools. The tool studied is ChatGPT, not a Google product, and the control
-  used Google search with AI Overviews disabled. All authors at UNSW Sydney.
+- Precision and reported uncertainty: Minor concern for the recall results,
+  which carry test statistics, p-values and effect sizes (t(53.0) = 2.68, p =
+  .010, g = 0.71; t(52.9) = 2.91, p = .005, g = 0.77; Table 4) without an
+  interval in the brief. Minor concern for the authorship rating, whose
+  interval is reported and wide (OR 13.4, 95% CI 4.0–44.8). Holm correction
+  applied.
+- Conflict of interest: Major concern. Support is disclosed: "This project was
+  supported by a Google.org GAIR/GARA grant" (partial quote; Acknowledgements;
+  the grant contributed to participant compensation). Google sells AI tools, so
+  a link to a vendor whose product category the result could promote is visible
+  in the acknowledged support, which the rubric's *Concerns* paragraph marks
+  `Major concern`. The tool studied is ChatGPT, not a Google product, and the
+  control used Google search with AI Overviews disabled; the brief records no
+  alleged influence. All authors at UNSW Sydney.
 - Transparency of data, method or code: Major concern. Method and analysis are
   described in detail and the survey instrument is appended, but no
   data or code availability statement is given; data were "stored in
@@ -216,8 +221,8 @@ independent team and population.
   stated.
 - Grey literature only: Not applicable.
 - Design class and number of major concerns (strength itself is derived per
-  hypothesis, with fit, beside each matrix row): randomised; one major concern
-  (transparency).
+  hypothesis, with fit, beside each matrix row): randomised; two major concerns
+  (transparency, conflict of interest).
 
 ## What the source does not establish
 

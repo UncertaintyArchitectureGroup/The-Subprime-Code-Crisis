@@ -166,7 +166,7 @@ later period. Strength if used: weak (one firm, unadjusted, short horizon).
 - Confounding: Major concern. Closure time before versus after tool
   introduction, with no adjustment for PR size or other confounders described.
   The authors note summer seasonality as a threat; concurrent changes cannot be
-  excluded.
+  excluded (§IV-C.3; §VI-B).
 - Measurement validity: Minor concern. Comment resolution is a usefulness
   proxy, and closure time is elapsed time, not active labour. Surveys are
   self-report. The model behind the tool is named inconsistently (GPT-4-32K in
@@ -174,7 +174,8 @@ later period. Strength if used: weak (one firm, unadjusted, short horizon).
 - Precision and reported uncertainty: Minor concern. The overall closure-time
   rise is reported with p < 0.001 only, without an interval or standard error;
   human comments per PR are "reported not significant" (§IV-C.4) without an
-  interval; per-project results carry no uncertainty in this brief.
+  interval; per-project results have t-test p-values in the original (read in
+  the original on 2026-12-17, §IV-C.3), no interval.
 - Conflict of interest: Minor concern. Four authors work at Beko, the adopting
   firm; the paper states that "Some authors of this paper are part of Beko's
   software development organization" and that one is in a managerial position

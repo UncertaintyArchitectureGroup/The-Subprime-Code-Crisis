@@ -241,23 +241,26 @@ concern different outcomes (task correctness versus comprehension).
   assign users one of two prompt-based ai using GPT-4.1" (§3, partial quote).
 - Selection: Major concern. 59 CS students at two US colleges; five who failed
   attention checks were dropped, leaving 54 (§3). The number assigned to each
-  condition, and the condition of those dropped, are not stated, which the
-  rubric counts as a major concern.
+  condition, and the condition of those dropped, are not stated, which leaves
+  'who dropped out' (rubric study item 2) unstated by condition; marked `Major
+  concern` on that ground.
 - Confounding: Minor concern. Assignment was random; the comparator is a
   restricted chatbot, not unassisted work; the extension stage gave everyone
-  the chatbot; one agent setup (Aider-based, as extracted).
+  the chatbot; one agent setup (Aider-based, as extracted) (§3; Figure 1
+  caption).
 - Measurement validity: Minor concern. Twelve comprehension questions about the
   user's own code fit the outcome; the initial task is rubric-scored with an
   LLM, and the questions are LLM-generated and checked by the authors (as
-  extracted).
-- Precision and reported uncertainty: Minor concern. The comprehension result
-  is reported as "(Cohen, 2013, p<0.002, Cohen's d>0.80)" (Figure 1 caption),
-  a bound, with per-type p and d in Table 7; the Figure 4 group means and
-  intervals were not read, so their width is not known. The path model gives
-  standard errors for the extension effect (total effect 0.038, SE 0.103).
+  extracted) (§3; Figure 1 caption).
+- Precision and reported uncertainty: Minor concern for the comprehension
+  result, which is reported as "(Cohen, 2013, p<0.002, Cohen's d>0.80)" (Figure
+  1 caption), a bound, with per-type p and d in Table 7; the Figure 4 group
+  means and intervals were not read, so their width is not known. Minor concern
+  for the extension result: the path model gives a standard error (total effect
+  0.038, SE 0.103), wide relative to the estimate.
 - Conflict of interest: No concern. Public funding: "This material is based
   upon work supported by the National Science Foundation" (partial quote);
-  university affiliations; no conflict statement was seen.
+  university affiliations; no conflict statement was seen (Acknowledgements).
 - Transparency of data, method or code: No concern. The paper links a
   repository (https://github.com/nbalepur/impaired-programming, footnote 1)
   and states that the authors "release data where users are associated with a

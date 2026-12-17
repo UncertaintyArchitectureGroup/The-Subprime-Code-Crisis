@@ -228,10 +228,11 @@ between the accounts, and mostly shows where to measure. Strength if used: weak.
   AI-generated" PRs (Figure 2 label, p. 10), while the cover calls it "AI
   slop"; time savings are retrospective self-estimates.
 - Precision and reported uncertainty: Major concern. The only stated
-  uncertainty is a margin of error of ±6.41% at 95% confidence for n = 234
-  (p. 29), which does not apply to items with smaller n; the relied-on items
-  (for example review time, n = 174; time savings, n = 96) have no interval,
-  and several values are chart-only.
+  uncertainty is a margin of error of ±6.41% at 95% confidence for n = 234 (p.
+  29), which does not apply to items with smaller n; the relied-on items (for
+  example review time, n = 174; time savings, n = 96) have no interval, and
+  several values are chart-only. Per result: margin of error for n = 234 items;
+  none for the review-time (n = 174) and time-savings (n = 96) results.
 - Conflict of interest: Minor concern. Sponsorship is disclosed: the report
   page credits Red Hat as sponsor and lists LF Research, Futurewei, OpenSSF
   and LF AI & Data as participating organizations; the foreword is by a Red

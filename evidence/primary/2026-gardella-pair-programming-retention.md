@@ -189,7 +189,8 @@ advantage did not carry into the unaided retest. Strength if used: weak.
   interval is wide, CI [−16.86, 7.46]; the retest-change result is p_adj = .054.
 - Conflict of interest: No concern. Acknowledged support: a UVA fellowship, NSF
   NRT (1829004), NSF GRFP (1842490) and the Commonwealth Cyber Initiative
-  (GR102900); university affiliations; no vendor link is visible.
+  (GR102900); university affiliations; no vendor link is visible
+  (Acknowledgements).
 - Transparency of data, method or code: Minor concern. Online appendices at
   Zenodo 10.5281/zenodo.19665253 (not opened) hold study materials such as
   screening tasks, task folders and questionnaire items (read in the original

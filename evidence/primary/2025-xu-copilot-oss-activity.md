@@ -180,8 +180,10 @@ Table 13's middle quartiles differ (+.1115 and −.0381 coefficients); bottom-qu
 - Conflict of interest: Minor concern. No study-specific funding/conflict
   declaration was identified in the inspected paper: not stated. Affiliation:
   Tilburg University. Data were collected through GitHub's API (read in the
-  original on 2026-12-17, §3.2, p11; not recorded elsewhere in this brief); no
-  vendor funding or supplied data is visible.
+  original on 2026-12-17, §3.2, p11; not recorded elsewhere in this brief); The
+  authors report interviews with Microsoft employees (§3.1, footnote 13; read
+  in the original on 2026-12-17); no funding or supplied data from the vendor
+  is visible.
 - Transparency of data, method or code: Major concern. Method and tables are
   reported in detail, but no data or code availability is stated (searched in
   the original PDF v3 on 2026-12-17; not recorded elsewhere in this brief). No

@@ -318,10 +318,12 @@ TCO increase, competitive advantage or ROI follows from this quiz result alone.
   the intervention studied; the tested assistant was GPT-4o, not an Anthropic
   model. These are disclosures, not evidence of improper influence.
 - Transparency of data, method or code: Minor concern. The author repository
-  (commit `bae6eab7b80ab652d612ff9a9ee2d72dddd754aa`) holds 52
-  transcript files, but no participant quiz-score or analysis-exclusion
-  fields; the preregistration could not be opened; no raw outcome replication
-  is possible.
+  (commit `bae6eab7b80ab652d612ff9a9ee2d72dddd754aa`) holds 52 transcript
+  files, but no participant quiz-score or analysis-exclusion fields; the
+  paper's Data Availability statement (App. B.2) offers the annotated
+  transcripts only (read in the original on 2026-12-17; not recorded elsewhere
+  in this brief); the preregistration could not be opened; the brief claims no
+  raw outcome replication.
 - Grey literature only: Not applicable.
 - Design class and number of major concerns (strength itself is derived per
   hypothesis, with fit, beside each matrix row): randomised; one major

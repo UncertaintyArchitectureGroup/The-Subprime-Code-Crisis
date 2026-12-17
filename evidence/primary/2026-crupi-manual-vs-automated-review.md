@@ -171,9 +171,11 @@ value.
 ## Source strength
 
 - Source kind: study.
-- Design (studies): observational with controls. A retrospective paired
+- Design (studies): descriptive, survey or case study. A retrospective paired
   comparison: human and ChatGPT-4 Turbo reviews of the same merged PRs; no
-  intervention assigned (§3).
+  intervention assigned, and the paper reports no control for confounders
+  beyond using the same changes for both reviewers (§3; §6 names controlled
+  experiments as future work).
 - Selection: Minor concern. Projects by stated criteria (46 repositories);
   739 sampled human comments, 292 discarded, 447 valid from 179 PRs (§3.1,
   Table 1). Merged, non-bot PRs in Python and Java only.
@@ -190,15 +192,16 @@ value.
   §3.2.2, §4; not recorded elsewhere in this brief).
 - Conflict of interest: No concern. Public funding: "We acknowledge the
   financial support of the Swiss National Science Foundation for the PARSED
-  project" (partial quote); all authors at Università della Svizzera italiana.
+  project" (partial quote; Acknowledgment); all authors at Università della
+  Svizzera italiana.
 - Transparency of data, method or code: No concern. §3: "All code and data used
   in our study is publicly available", citing a replication package on GitHub
   (reference [44]; repository not opened) (read in the original on 2026-12-17,
   §3, §4.2, §6; not recorded elsewhere in this brief).
 - Grey literature only: Not applicable.
 - Design class and number of major concerns (strength itself is derived per
-  hypothesis, with fit, beside each matrix row): observational with controls;
-  one major concern.
+  hypothesis, with fit, beside each matrix row): descriptive (retrospective
+  paired comparison); one major concern.
 
 ## What the source does not establish
 

@@ -102,7 +102,7 @@ paragraph says.
 - Selection:
 - Confounding:
 - Measurement validity:
-- Precision and reported uncertainty:
+- Precision and reported uncertainty: (a mark per named result where the source reports uncertainty differently)
 - Conflict of interest:
 - Transparency of data, method or code:
 - Grey literature only: producer authority; method stated; objectivity; date and currency; cites own sources:

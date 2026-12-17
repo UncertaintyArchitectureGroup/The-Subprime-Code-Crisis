@@ -499,23 +499,41 @@ item that the brief leaves blank, or a brief without the checklist, counts as
 What the source itself leaves unstated is marked by these rules (#208):
 
 - **Conflict of interest.** A source with no funding or conflict-of-interest
-  statement is `Minor concern`. It is `Major concern` only where a link to a
-  vendor or sponsor whose product or service the result could promote is
-  visible, for example in the author affiliations, the data source or the
-  acknowledged support (maintainer decision of 2026-12-17). The brief writes
-  "not stated" and names where it looked; it does not write that there is no
-  funding or no conflict.
+  statement is `Minor concern`. It is `Major concern` only where a vendor or
+  sponsor link is visible, for example in the author affiliations, the data
+  source or the acknowledged support (maintainer decision of 2026-12-17). The
+  brief writes "not stated" and names where it looked; it does not write that
+  there is no funding or no conflict. Three readings of that decision are the
+  author's proposals in #208; the first was put to the maintainer on a decision
+  card on 2026-12-17, and all three stand once the maintainer merges them:
+  - a link counts when the vendor or sponsor sells a product or service of the
+    kind the study evaluates, so that the result could promote it (study item
+    6); the product need not be the one studied;
+  - a link that is visible only through an affiliation taken up after the
+    work, where the source says where the work was done, does not count;
+  - a funding statement without a separate conflict-of-interest statement is
+    `No concern` when no such link is visible.
+
+  The same rules mark the grey-literature item "Objectivity and conflict of
+  interest". An E3 cap applies whatever the mark.
 - **Precision.** An interval or a standard error for the result the brief
   relies on is reported uncertainty; its width decides between `No concern` and
   a concern. A test statistic or p-value without an interval or standard error
   is `Minor concern`. A result with no measure of uncertainty is `Major concern`.
-  Where a source reports several results with different uncertainty reporting,
-  the item gives a mark for each named result, and a matrix row takes the mark
-  of the result it relies on. This sub-rule is the author's proposal in #208
-  and stands once the maintainer merges it.
-- **Other items.** Where the source does not say who was selected, what else
-  changed, or whether data, method or code can be inspected, the item is
-  `Major concern`, and the brief writes "not stated".
+  For derivation rule 1, a result with an interval or standard error has
+  reported uncertainty; a result with a test statistic or p-value alone does
+  not, and such a source derives at most `Moderate`. This sub-rule is the
+  author's proposal in #208 and stands once the maintainer merges it.
+- **Several results.** Where a source reports several results whose design,
+  confounding or uncertainty reporting differ, the design bullet and the item
+  give a class or mark for each named result, the last bullet gives a count for
+  each, and a matrix row takes those of the result it relies on (author's
+  proposal in #208, as above).
+- **Other items.** Where the source does not say who was selected or who
+  dropped out, what else changed, or whether data, method or code can be
+  inspected, the item is `Major concern`, and the brief writes "not stated".
+  Items not named here follow the first rule of this paragraph: unstated by the
+  source and not recorded in the brief is `Major concern`.
 
 A mark is taken from what the brief records. A rater does not fill a gap from
 memory of the paper.

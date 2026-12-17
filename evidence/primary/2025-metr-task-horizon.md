@@ -257,13 +257,14 @@ Appraises arXiv v4 as recorded in the #158 sections above.
   resource constraints and further differences from real work (App. B.2).
   Internal-PR solutions were scored by maintainers "as if they were pull
   requests" (App. C.2).
-- Precision and reported uncertainty: Major concern. The doubling time has a
-  95% bootstrapped interval, 207 days, 95% CI 166–240 days, from 10,000
+- Precision and reported uncertainty: Minor concern for the doubling time;
+  Major concern for the internal-PR scoring times. The doubling time has a 95%
+  bootstrapped interval, 207 days, 95% CI 166–240 days, from 10,000
   hierarchical bootstrap samples (§3.2). The internal-PR scoring means that the
-  register rows use (3.5 and 8 minutes per run) carry no standard deviation,
-  range or interval (read in the original on 2026-12-17, App. C.2; not recorded
-  elsewhere in this brief). The authors' forecast bands omit trend-change and
-  external-validity uncertainty (§5).
+  register rows use (3.5 and 8 minutes per run) are reported without a standard
+  deviation, range or interval (read in the original on 2026-12-17, App. C.2;
+  not recorded elsewhere in this brief). The authors' forecast bands omit
+  trend-change and external-validity uncertainty (§5).
 - Conflict of interest: Minor concern. Project-specific funding is not stated
   in v4 (acknowledgments; App. J). Footnotes mark one contributor as affiliated
   with Anthropic and one with Ohm Chip, with work done at METR. METR's
@@ -275,7 +276,8 @@ Appraises arXiv v4 as recorded in the #158 sections above.
 - Grey literature only: Not applicable.
 - Design class and number of major concerns (strength itself is derived per
   hypothesis, with fit, beside each matrix row): descriptive; two major
-  concerns.
+  concerns for the internal-PR result that the register rows use (selection,
+  precision), one for the doubling-time result (selection).
 
 ## Flow C state — 2026-11-29, #146 (C1): later arXiv versions not yet reviewed (history)
 
