@@ -9,7 +9,7 @@ The blind strength ratings for the HUM-3 matrices (#177) were run twice and diff
 
 ## Rule changes (AC-1)
 
-1. `governance/hypothesis-evaluation.md`, *Concerns*: a blank checklist item, or a brief without the checklist, is `Major concern` for that item. What the source itself leaves unstated is marked by four rules (conflict of interest, precision, several results, other items; the second decision card and the author's proposed readings are listed under A1 below):
+1. `governance/hypothesis-evaluation.md`, *Concerns*: a blank checklist item, or a brief without the checklist, is `Major concern` for that item. What the source itself leaves unstated is marked by four rules (conflict of interest, precision, several results, other items; the second decision card and the readings approved on 2026-12-17 are listed under *Automated review and maintainer approvals* below):
    - **Conflict of interest**: no funding or conflict statement is `Minor concern`; `Major concern` only where a vendor or sponsor link is visible. This is the maintainer's decision of 2026-12-17 (decision card in the project thread: "No statement is a minor concern; major only if a vendor or sponsor link is visible.").
    - **Precision**: an interval or standard error is reported uncertainty; a test statistic or p-value alone is `Minor concern`; no measure is `Major concern`; a source with several results is marked per named result. This was the author's proposal; the maintainer approved it on a decision card on 2026-12-17 (see *Automated review and maintainer approvals* below).
    - **Other items** the source does not state stay `Major concern`, as before.
@@ -137,6 +137,14 @@ An automated review by the Codex bot on PR #209 raised two findings. The author 
 2. **Company product pages used in three conflict-of-interest items are not registered sources.** The items for P-2026-05 (`https://claude.com/pricing`), P-2026-07 (`https://cloud.tencent.com/product/acc`) and P-2026-16 (`https://www.redhat.com/en/technologies/management/ansible/automation-coding-assistant`) each cite a page the author opened on 2026-12-17. None of the three pages has a Source ID, a registry row or a brief, so the fact that each company sells a tool of the kind studied does not yet trace to a registered source (`AGENTS.md`, *Every material factual claim must trace to a registered source*). On a decision card on 2026-12-17 the maintainer chose "Register before re-rating" ("PR 209 merges with the gap noted. Pages are registered in the next PR, before ratings are re-run."), against registering the pages inside this PR and against dropping the pages. **Recorded gap:** until that PR merges, the `Major concern` marks for conflict of interest in P-2026-05, P-2026-07 and P-2026-16 rest on unregistered pages. No blind rating and no matrix row uses these three marks before the pages are registered through Flow A and the items cite their Source IDs.
 
 These edits change only who decided the rules and the record of the gap. They were made after the fourth review's head, so a fifth, short review of this delta follows before the work record claims `Confirmed` again.
+
+## Fifth independent review, approval records (2026-12-17, head `31824b8`)
+
+Reviewer: claude-sonnet-5-5, a new session, clean read-only worktree, scope `547ef8e..31824b8`. Report, filed verbatim: [fifth review](issue-208-2026-12-17-strength-checklists-batch-1-fifth-review-approval-records.md). Outcome: `Corrections required`.
+
+- The delta changes no rule content, and the gap statement is accurate.
+- One material finding: the status-model paragraph is attributed to the maintainer in full, while the approved card item covers only its first rule (adding a checklist to a `Verified` brief, with nothing else changed, does not reset it). The paragraph's other sentences (aligning an existing checklist, the proviso, the derived-row check, the review duties, the recording duty) were not on the card. The statements in the section above that the maintainer approved "the paragraph" are therefore too wide at this head.
+- Non-material findings 3, 4 and 5 are applied (this record's rule summary, the gap named in the work record, the card ordinals). Finding 2 (details of the rubric rules that were not on the card) and finding 1 are put to the maintainer on decision cards; the rule texts are not changed until the maintainer answers.
 
 ## Not done here
 
