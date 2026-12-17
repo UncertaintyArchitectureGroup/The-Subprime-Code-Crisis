@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "c3a01f4a3a9589363a8535afa180ab9e697895fb39df8c705e7a8625c3502462",
+    "digest": "0aa06fc58db8ff45e69ed34bf0ae5828ec818dfa426400fe88e6f737b05f56b6",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -1615,6 +1615,11 @@
         "sha256": "894d7ad9f120450d459978c84940e1e4ab065111b0be8974554d760ff43328a0"
       },
       {
+        "path": "governance/reviews/issue-177-2026-12-17-hum3-matrices-fifth-review.md",
+        "identity_mode": "content",
+        "sha256": "1495f41dde3e1f303e9c0315cdffb23e9bd9f8a000375d130b0e59d84b320f23"
+      },
+      {
         "path": "governance/reviews/issue-177-2026-12-17-hum3-matrices-fourth-review.md",
         "identity_mode": "content",
         "sha256": "335cb24dc044094f44890c0b210f47bc0f842c428b07bdf92660c5f3da473fa5"
@@ -2487,7 +2492,7 @@
       {
         "path": "governance/work-records/2026-12-17-issue-177-hum3-matrices.toml",
         "identity_mode": "content",
-        "sha256": "113fce6e1090cab592e7945e4409a1e884098c3e132181dd05c84746c38d833f"
+        "sha256": "23df5cef92ccd68a1c577ae23800168f3c76a31140fe11169313d12afae366b4"
       },
       {
         "path": "governance/work-records/2026-12-17-issue-208-strength-checklists-batch-1.toml",
@@ -7047,6 +7052,13 @@
     {
       "path": "governance/reviews/issue-177-2026-12-12-hum-3-card-review-3.md",
       "title": "Issue #177 — HUM-3 card: independent review 3 (delta only)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-17-hum3-matrices-fifth-review.md",
+      "title": "Issue #177 (HUM-3 matrices): fifth independent review (repeat of the delta review with the full mandatory reading)",
       "instructions": [
         "AGENTS.md"
       ]

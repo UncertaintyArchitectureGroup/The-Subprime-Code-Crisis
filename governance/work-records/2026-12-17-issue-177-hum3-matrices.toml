@@ -30,6 +30,15 @@ human_decision = "The maintainer asked for issue #177 with this plan on 2026-12-
 # session); originals of P-2026-12, P-2026-10 and P-2026-08 were not opened in this round; the reviewer
 # proposes one clarifying sentence for the rubric, which is the maintainer's decision. Record:
 # governance/reviews/issue-177-2026-12-17-hum3-matrices-fourth-review.md.
+# Review round 5 (2026-12-17, same delta, head 7f68703, claude-sonnet-5-5, other session): Confirmed, no
+# material finding. It repeats round 4, whose reviewer had not read AGENTS.md, DOCTRINE.md and GLOSSARY.md
+# because the author's task brief wrongly left them out; this reviewer read them in full, formed its findings
+# before reading the round-4 report, and also chose Weak for P-2026-14 mechanism. It opened the originals of
+# P-2026-12, P-2026-14, P-2026-10 and P-2026-08. Its five non-material findings are not applied (after
+# Confirmed only a record-only commit may follow); among them: "every brief had a checklist" in the card,
+# CHANGELOG and memory is true only of the 13 briefs rated, and "four non-material findings" above means four
+# points. It notes two small inaccuracies in the round-4 report. Record:
+# governance/reviews/issue-177-2026-12-17-hum3-matrices-fifth-review.md.
 independent_review = "Confirmed"
 
 [changelog]
