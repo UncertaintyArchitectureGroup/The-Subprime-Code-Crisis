@@ -211,6 +211,43 @@ genAI users, n = 96, maintainers included; review-time increases from
 maintainers, n = 174), so it cannot net one against the other or discriminate
 between the accounts, and mostly shows where to measure. Strength if used: weak.
 
+## Source strength
+
+- Source kind: study (institutional research report, not peer reviewed; it
+  reports a survey design, so the study items apply).
+- Design (studies): descriptive, survey or case study. Self-selected
+  45-question web survey, fielded April–June 2026; no comparison group.
+- Selection: Major concern. Convenience distribution through Linux Foundation
+  and partner channels (p. 29); "234 qualified respondents" with screening
+  criteria not described; no weighting described; item non-response, with
+  denominators from n = 96 to 234.
+- Confounding: Major concern. No comparison is attempted; reports cannot be
+  separated from respondents' role, project size or views of the tools.
+- Measurement validity: Major concern. All quantities are respondent estimates,
+  not observed project data; the 25% headline item combines "low-quality and/or
+  AI-generated" PRs (Figure 2 label, p. 10), while the cover calls it "AI
+  slop"; time savings are retrospective self-estimates.
+- Precision and reported uncertainty: Major concern. The only stated
+  uncertainty is a margin of error of ±6.41% at 95% confidence for n = 234
+  (p. 29), which does not apply to items with smaller n; the relied-on items
+  (for example review time, n = 174; time savings, n = 96) have no interval,
+  and several values are chart-only.
+- Conflict of interest: Minor concern. Sponsorship is disclosed: the report
+  page credits Red Hat as sponsor and lists LF Research, Futurewei, OpenSSF
+  and LF AI & Data as participating organizations; the foreword is by a Red
+  Hat author. Whether the report has a separate conflict-of-interest statement
+  is not recorded in this brief; original not reopened on 2026-12-17 (host
+  not reachable). The brief records no product of a sponsor that the result
+  could promote.
+- Transparency of data, method or code: Minor concern. Method summary on p. 29
+  (instrument period, channels, respondent count, margin of error); the
+  underlying dataset is pointed to a Zenodo community (not opened); screening
+  criteria are not described.
+- Grey literature only: Not applicable.
+- Design class and number of major concerns (strength itself is derived per
+  hypothesis, with fit, beside each matrix row): descriptive; four major
+  concerns (selection, confounding, measurement validity, precision).
+
 ## What the source does not establish
 
 Observed review times or PR quality; representativeness of OSS maintainers; the

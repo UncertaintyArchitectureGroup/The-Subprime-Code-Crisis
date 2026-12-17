@@ -148,6 +148,49 @@ reading only for elapsed time, not active labour, and the study measured neither
 detection nor ownership. ALT-2 (transitional adaptation) is not testable: no
 later period. Strength if used: weak (one firm, unadjusted, short horizon).
 
+## Source strength
+
+- Source kind: study (arXiv v2 preprint; ICSE 2025 SEIP comment; proceedings
+  version not opened).
+- Design (studies): descriptive, survey or case study. Industrial case study in
+  one company, with an unadjusted before/after comparison of closure time
+  (independent-samples t-test) and two surveys (research questions in §III-B).
+- Selection: Major concern. One company, Beko; three focus projects of ten.
+  Beko was chosen because it had used the tool for a long time, and the three
+  projects because they adopted it earliest; the other seven adopted later and
+  had little data (read in the original on 2026-12-17, §III-A; not recorded
+  elsewhere in this brief). The per-PR survey covers 38 PRs rated by ten
+  authors and the general survey 22 respondents; response rates are not stated
+  (*Limitations*). An outlier threshold covering 93% of PRs and a main-branch
+  filter were applied.
+- Confounding: Major concern. Closure time before versus after tool
+  introduction, with no adjustment for PR size or other confounders described.
+  The authors note summer seasonality as a threat; concurrent changes cannot be
+  excluded.
+- Measurement validity: Minor concern. Comment resolution is a usefulness
+  proxy, and closure time is elapsed time, not active labour. Surveys are
+  self-report. The model behind the tool is named inconsistently (GPT-4-32K in
+  §III-A and §VI-C, GPT-4 Turbo in §I).
+- Precision and reported uncertainty: Minor concern. The overall closure-time
+  rise is reported with p < 0.001 only, without an interval or standard error;
+  human comments per PR are "reported not significant" (§IV-C.4) without an
+  interval; per-project results carry no uncertainty in this brief.
+- Conflict of interest: Minor concern. Four authors work at Beko, the adopting
+  firm; the paper states that "Some authors of this paper are part of Beko's
+  software development organization" and that one is in a managerial position
+  (§VI-B), mitigated by non-practitioner authors writing results. No author
+  link to the tool vendor is visible in this brief. The v2 acknowledgements
+  name support from the ITEA4 GENIUS project.
+- Transparency of data, method or code: Minor concern. Data analysis scripts,
+  survey questions and results are shared in a Zenodo replication package (not
+  opened); whether the pull-request data themselves are shared is not stated
+  (read in the original on 2026-12-17, §III-E and its footnote; not recorded
+  elsewhere in this brief).
+- Grey literature only: Not applicable.
+- Design class and number of major concerns (strength itself is derived per
+  hypothesis, with fit, beside each matrix row): descriptive (case study); two
+  major concerns (selection, confounding).
+
 ## What the source does not establish
 
 Causal effect of the tool; defect detection, security or ownership outcomes;

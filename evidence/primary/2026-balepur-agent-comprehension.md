@@ -234,6 +234,41 @@ immediate comprehension result; weak for everything else.
 agent over a copilot; the two share an author but not data, and their results
 concern different outcomes (task correctness versus comprehension).
 
+## Source strength
+
+- Source kind: study (preprint; no venue).
+- Design (studies): randomised. Between-subjects user study; "we randomly
+  assign users one of two prompt-based ai using GPT-4.1" (§3, partial quote).
+- Selection: Major concern. 59 CS students at two US colleges; five who failed
+  attention checks were dropped, leaving 54 (§3). The number assigned to each
+  condition, and the condition of those dropped, are not stated, which the
+  rubric counts as a major concern.
+- Confounding: Minor concern. Assignment was random; the comparator is a
+  restricted chatbot, not unassisted work; the extension stage gave everyone
+  the chatbot; one agent setup (Aider-based, as extracted).
+- Measurement validity: Minor concern. Twelve comprehension questions about the
+  user's own code fit the outcome; the initial task is rubric-scored with an
+  LLM, and the questions are LLM-generated and checked by the authors (as
+  extracted).
+- Precision and reported uncertainty: Minor concern. The comprehension result
+  is reported as "(Cohen, 2013, p<0.002, Cohen's d>0.80)" (Figure 1 caption),
+  a bound, with per-type p and d in Table 7; the Figure 4 group means and
+  intervals were not read, so their width is not known. The path model gives
+  standard errors for the extension effect (total effect 0.038, SE 0.103).
+- Conflict of interest: No concern. Public funding: "This material is based
+  upon work supported by the National Science Foundation" (partial quote);
+  university affiliations; no conflict statement was seen.
+- Transparency of data, method or code: No concern. The paper links a
+  repository (https://github.com/nbalepur/impaired-programming, footnote 1)
+  and states that the authors "release data where users are associated with a
+  randomized ID" (read in the original on 2026-12-17, v1 HTML, footnote 1 and
+  Appendix A.1; not recorded elsewhere in this brief). The repository was not
+  opened.
+- Grey literature only: Not applicable.
+- Design class and number of major concerns (strength itself is derived per
+  hypothesis, with fit, beside each matrix row): randomised; one major concern
+  (selection).
+
 ## What the source does not establish
 
 Durable learning loss; effects versus unassisted work; effects for experienced

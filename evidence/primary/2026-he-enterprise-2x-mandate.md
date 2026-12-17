@@ -281,6 +281,51 @@ but the three share authors, research group and measurement approach; a matrix
 should record them as one author family and not count them as independent
 confirmations of each other's framing.
 
+## Source strength
+
+- Source kind: study.
+- Design (studies): quasi-experimental. Staggered difference-in-differences
+  with developer fixed effects and several estimators for authored PRs per
+  developer (§III-C; Table I, Table VII). The review-load and review-share
+  series are one firm's descriptive time series (§III-C, §IV-C); the Table IV
+  per-PR estimates are regressions on the non-randomized `created-by-ai` label.
+- Selection: Minor concern. Adoption is self-selected and not randomized; the
+  estimation sample is "the 564 developers with at least three active months
+  (451 adopters and 113 never-adopters)" of 802 (§III-B); one AI-forward
+  company with uncapped budgets and a public target. The `created-by-ai`
+  label may select safer changes.
+- Confounding: Minor concern. The mandate coincides with adoption; handled by
+  calendar-month fixed effects (the preferred model), several estimators and a
+  flat pre-trend; Callaway–Sant'Anna +0.162 is not significant (Table VII).
+  Model releases are not separable from calendar trends. The review series are
+  reported descriptively, not modelled (§III-C).
+- Measurement validity: Minor concern. The outcome is authored PRs, not
+  merged PRs or value (footnote 3, footnote 6); merge, revert and fix rates are
+  short-horizon proxies; bots are a large share of review rows; late
+  auto-approval biases per-PR latency estimates toward zero.
+- Precision and reported uncertainty: Minor concern for the Table I and
+  Table IV estimates; Major concern for the review-load and review-share
+  series. Tables I and IV give
+  coefficients with significance stars; standard errors are clustered by
+  developer (Table I) or author (Table IV) but not printed (read in the
+  original on 2026-12-17, Table I and Table IV captions; not recorded
+  elsewhere in this brief). The load per reviewer (2.0×) and the review-share
+  figures carry no interval (read in the original on 2026-12-17, §IV-C; not
+  recorded elsewhere in this brief).
+- Conflict of interest: Minor concern. No funding or acknowledgements
+  statement appears in the text read. Footnote 1: "The company's role was
+  limited to data sharing; it did not participate in the analysis or
+  writing". No company employee is an author. Hao He is now at Microsoft
+  (work done at CMU).
+- Transparency of data, method or code: Minor concern. The data are
+  proprietary; the analysis code is public.
+- Grey literature only: Not applicable.
+- Design class and number of major concerns (strength itself is derived per
+  hypothesis, with fit, beside each matrix row): quasi-experimental for the
+  throughput result, descriptive for the review-load series; no major
+  concern for the Table I and Table IV estimates, one major concern
+  (precision) for the review-load and review-share series.
+
 ## What the source does not establish
 
 A causal mandate effect; that the gain generalizes to other firms or legacy

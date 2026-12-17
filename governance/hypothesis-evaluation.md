@@ -509,8 +509,10 @@ What the source itself leaves unstated is marked by these rules (#208):
   relies on is reported uncertainty; its width decides between `No concern` and
   a concern. A test statistic or p-value without an interval or standard error
   is `Minor concern`. A result with no measure of uncertainty is `Major concern`.
-  This sub-rule is the author's proposal in #208 and stands once the maintainer
-  merges it.
+  Where a source reports several results with different uncertainty reporting,
+  the item gives a mark for each named result, and a matrix row takes the mark
+  of the result it relies on. This sub-rule is the author's proposal in #208
+  and stands once the maintainer merges it.
 - **Other items.** Where the source does not say who was selected, what else
   changed, or whether data, method or code can be inspected, the item is
   `Major concern`, and the brief writes "not stated".

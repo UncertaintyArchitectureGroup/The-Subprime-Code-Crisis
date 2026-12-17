@@ -183,6 +183,42 @@ n = 55), weak beyond it. It resembles the registered
 [Shen–Tamkin study](2026-ai-impacts-skill-formation.md) in outcome type but is an
 independent team and population.
 
+## Source strength
+
+- Source kind: study (preprint; no venue).
+- Design (studies): randomised. Controlled classroom experiment; students
+  "pseudo-randomly assigned" (§3.3) to balance gender, AI n = 31, No AI n = 28.
+- Selection: Minor concern. Self-selected participants from one first-year
+  cohort at one university (§6). Four excluded after assignment, two per group,
+  with reasons stated, leaving 55 analysed (AI 29, No AI 26).
+- Confounding: Minor concern. Assignment balances groups, but how students used
+  GenAI was not controlled (15 of 29 copied the task into ChatGPT), time on
+  task differed (about 16.4 versus 24.1 min, Table 3), and task order was fixed
+  (§6). The control is web search, not unaided work.
+- Measurement validity: Minor concern. Unit-test grading and cued recall of
+  one's own code scored by three blind markers fit the outcomes; ownership is
+  self-report; HRV retained only 25–36% of intervals (§5.2).
+- Precision and reported uncertainty: Minor concern. The recall results carry
+  test statistics, p-values and effect sizes (t(53.0) = 2.68, p = .010,
+  g = 0.71; t(52.9) = 2.91, p = .005, g = 0.77; Table 4) without an interval
+  in the brief. The authorship rating has an interval, and it is wide (OR 13.4,
+  95% CI 4.0–44.8). Holm correction applied.
+- Conflict of interest: Minor concern. Support is disclosed: "This project was
+  supported by a Google.org GAIR/GARA grant" (partial quote); Google sells AI
+  tools. The tool studied is ChatGPT, not a Google product, and the control
+  used Google search with AI Overviews disabled. All authors at UNSW Sydney.
+- Transparency of data, method or code: Major concern. Method and analysis are
+  described in detail and the survey instrument is appended, but no
+  data or code availability statement is given; data were "stored in
+  university-managed secure storage and analysed in de-identified form" (read
+  in the original on 2026-12-17, v1 HTML §3.2 and Appendix A, and a search of
+  the v1 PDF text; not recorded elsewhere in this brief). Data and code: not
+  stated.
+- Grey literature only: Not applicable.
+- Design class and number of major concerns (strength itself is derived per
+  hypothesis, with fit, beside each matrix row): randomised; one major concern
+  (transparency).
+
 ## What the source does not establish
 
 Durable retention beyond 48 hours; loss of previously held skill; team or

@@ -646,6 +646,75 @@ and the REV-2 sentence names both AI-review shares (Figure 8B); the old → new
 trace is in that record's *Inventory addition (2026-11-30)*.
 **Protocol outcome: No protocol change.**
 
+## Source strength
+
+Appraises the 19 November 2026 edition reviewed in the current section above.
+
+- Source kind: study (Job Market Paper; journal acceptance or completed peer
+  review not established).
+- Design (studies): quasi-experimental. Firm-month staggered
+  difference-in-differences event study with two-way fixed effects,
+  firm-clustered standard errors and not-yet-adopters as the comparison group
+  (§4.2, pp.28–29). Adoption is not randomized.
+- Selection: Major concern. Selected consenting Jellyfish customers, mostly
+  medium-to-large established firms, that must have both Jira and GitHub data
+  (§2.2, p.12). Larger firms adopt earlier for both tools; for agents, digital
+  service operators adopt earlier and software-as-input and older firms later
+  (Table 4, p.62). Agent adoption reaches about 98% of sample firms by
+  mid-2026, so few not-yet-adopters remain in the last calendar months (Figure
+  2B, p.50). Merge-time outcomes are means over merged PRs only (Figure A22
+  notes, p.90).
+- Confounding: Major concern. Adoption timing is nonrandom and correlated with
+  firm size. The authors' argument that remaining confounders would bias
+  estimates upward and similarly across outcomes is an argument, not a test
+  (pp.29–30). A pre-trend test result is stated in the text only for added
+  lines (p = 0.624; §4.4, p.32), and alternative estimators are reported only
+  for lines of code (App. Fig. A7). The merge-time pre-period drifts upward:
+  all seven coefficients are negative and two of seven intervals exclude zero
+  (Figure 7A, p.55). The Figure 7C–D decomposition has no pre-period. Stricter
+  review standards remain a source-native alternative (an interviewee reports
+  "new rules requiring senior engineer approval for AI-generated code", p.5).
+- Measurement validity: Major concern. Outcomes are firm totals divided by
+  engineers active in Jellyfish in that firm-month, not per labor-hour, with
+  endogenous active-worker denominators (Figure 3 notes, p.51). Merge, wait
+  and "active review" times are elapsed calendar time, not reviewer labor
+  (Figure 7 notes, p.55). Jira resolution is a completion proxy; code content
+  is not observed (p.10); the one quality outcome, Jira bug reports, is a
+  coarse proxy; the model's "bug rate" is a comment share (App. G.2). Adoption
+  and take-up signals are incomplete, and the authors call take-up lower
+  bounds (§2.4, pp.15–16). The task-size label is compressed (App. Fig. A10),
+  and backlog size has two definitions (§3.5 against Figure 7).
+- Precision and reported uncertainty: Minor concern. Event-study coefficients
+  have firm-clustered standard errors, and the intervals are wide: merge time
+  +1.99 days (SE 0.64) on 3.56 days, about +20.7% to +91.1% (Figure 7A, p.55);
+  resolved issues +13.7%, about −3.2% to +30.6% (Figure 4B, p.52); both
+  intervals are this brief's derivations. SEs for the wait and post-comment
+  times are not printed; their intervals are read from the plot (Figure 7C).
+  Outcome-specific sample sizes are not reported, and month-12 coefficients
+  rest on fewer firms (estimates "become noisy past that time", p.29). The
+  model's SEs "assume the covariances between the moments are zero" (Table 5,
+  p.63).
+- Conflict of interest: Major concern. The data are Jellyfish customer
+  telemetry under a Jellyfish data partnership, and "The manuscript was
+  reviewed by the data partner solely to verify that it does not disclose
+  proprietary information" (title page). Stated funding: Stripe Economics of
+  AI Fellowship; Harvard Kennedy School's Stone Program; Schmidt Sciences AI at
+  Work. Both authors list Harvard. The rubric's E3 cap names this source
+  (`governance/hypothesis-evaluation.md`, "Caps (#181, E3)", maintainer
+  decision of 2026-12-16).
+- Transparency of data, method or code: Major concern. The records are
+  proprietary; data and code were not obtained, and there is "no raw-data
+  access" (*Limitations*). Whether the paper has a data or code availability
+  statement is not recorded in this brief; original not reopened on 2026-12-17
+  (`fion.ac` refused by the egress proxy). Method gaps: outcome-specific sample
+  sizes, the meaning of "Pooled β" and the aggregation behind the event-study
+  baselines are not stated (*Reporting ambiguities* 8 and 9).
+- Grey literature only: Not applicable.
+- Design class and number of major concerns (strength itself is derived per
+  hypothesis, with fit, beside each matrix row): quasi-experimental; five
+  major concerns (selection, confounding, measurement validity, conflict of
+  interest, transparency).
+
 ## Flow C re-review attempt — 2026-11-29, #158: blocked by access (history)
 
 **Dated note, 2026-11-29.** [#158](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/158)
