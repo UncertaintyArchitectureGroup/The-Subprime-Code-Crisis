@@ -492,8 +492,69 @@ design (study item 1) is assessed with the study items; the grey-literature
 items apply only to sources without one.
 
 **Concerns.** Each study item 2–7 and each grey-literature item 1–5 is marked
-`No concern`, `Minor concern`, `Major concern` or `Not applicable`. A missing
-or unstated item counts as `Major concern`.
+`No concern`, `Minor concern`, `Major concern` or `Not applicable`. A checklist
+item that the brief leaves blank, or a brief without the checklist, counts as
+`Major concern` for that item.
+
+What the source itself leaves unstated is marked by these rules (#208):
+
+- **Conflict of interest.** A source with no funding or conflict-of-interest
+  statement is `Minor concern`. It is `Major concern` only where a vendor or
+  sponsor link is visible, for example in the author affiliations, the data
+  source or the acknowledged support (maintainer decision of 2026-12-17). The
+  brief writes "not stated" and names where it looked; it does not write that
+  there is no funding or no conflict. The maintainer decided the first reading
+  below on a second decision card on 2026-12-17 ("Major only if the company
+  sells tools of the kind studied.") and approved the other two on a decision
+  card on 2026-12-17 ("Approve all four", #208). On a further decision card
+  on 2026-12-17 ("Approve all four details") the maintainer approved the details of these
+  rules that the earlier card did not show: the product need not be the one
+  studied and a service counts when it is of that kind; the condition "where
+  the source says where the work was done"; "test statistic" beside "p-value"
+  in the precision rule; and, for several results, the trigger and the
+  per-result class and count. On a further decision card on 2026-12-17
+  ("Approve both duties") the maintainer approved the two duties for the brief
+  in this bullet: that it writes "not stated" and names where it looked and
+  does not write that there is no funding or no conflict, and that it records
+  the product and the judgment for each source. The readings:
+  - a link counts when the vendor or sponsor sells tools of the kind the study
+    evaluates (the maintainer's words); the product need not be the one
+    studied, and a service counts when it is of that kind (approved on
+    "Approve all four details"). The brief records the product and the
+    judgment for each source (study item 6);
+  - a link that is visible only through an affiliation taken up after the
+    work, where the source says where the work was done, does not count;
+  - a funding statement without a separate conflict-of-interest statement is
+    `No concern` when no such link is visible.
+
+  The same rules mark the grey-literature item "Objectivity and conflict of
+  interest". An E3 cap applies whatever the mark.
+- **Precision.** An interval or a standard error for the result the brief
+  relies on is reported uncertainty; its width decides between `No concern` and
+  a concern. A test statistic or p-value without an interval or standard error
+  is `Minor concern`. A result with no measure of uncertainty is `Major concern`.
+  For derivation rule 1, a result with an interval or standard error has
+  reported uncertainty; a result with a test statistic or p-value alone does
+  not, and such a source derives at most `Moderate`. The maintainer approved
+  this rule on a decision card on 2026-12-17 ("Approve all four", #208), and
+  "test statistic" beside "p-value" on the card "Approve all four details". The
+  sentence "its width decides between `No concern` and a concern" restates the
+  base rubric item 5 and is not part of that approval.
+- **Several results.** Where a source reports several results whose design,
+  confounding or uncertainty reporting differ, the design bullet and the confounding and precision
+  items give a class or mark for each named result, the last bullet gives a count for
+  each, and a matrix row takes those of the result it relies on (approved by
+  the maintainer on the decision card "Approve all four" and, for the trigger,
+  class and count, on the card "Approve all four details", both 2026-12-17).
+- **Other items.** Where the source does not say who was selected or who
+  dropped out, what else changed, or whether data, method or code can be
+  inspected, the item is `Major concern`, and the brief writes "not stated".
+  Items not named here follow the rule in the first paragraph above: an item
+  that the source does not state and the brief does not record is
+  `Major concern`.
+
+A mark is taken from what the brief records. A rater does not fill a gap from
+memory of the paper.
 
 **Derivation, first match wins:**
 

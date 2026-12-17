@@ -166,6 +166,42 @@ capability. The source cannot distinguish them: the absolute retest difference i
 imprecise and the decrement is marginal. It does show that an initial AI
 advantage did not carry into the unaided retest. Strength if used: weak.
 
+## Source strength
+
+- Source kind: study.
+- Design (studies): quasi-experimental. A within-subjects controlled study:
+  each participant worked with the human partner and alone with Copilot,
+  counterbalanced over eight permutations (§3.4). §3.4 says the permutations
+  were "counterbalanced (rotated) across participants"; random allocation is
+  not stated (read in the original on 2026-12-17, §3.4; not recorded elsewhere
+  in this brief).
+- Selection: Minor concern. Small volunteer sample at one selective US
+  university: 62 prospective participants, 25 screened, two ineligible, one
+  dropout, 22 completed (§3.1, §6).
+- Confounding: Minor concern. Counterbalanced order handles order and task-pool
+  effects in design; possible emotion carry-over (§6); the comparator is a human
+  pair partner, not solo unassisted work.
+- Measurement validity: Minor concern. Retest of the same tasks measures recall
+  of solved problems rather than transfer; HumanEval tasks the tool solves
+  reliably; fixed 20-minute tasks (§3.3, §6).
+- Precision and reported uncertainty: Minor concern. 95% CIs from wild cluster
+  bootstrap are reported (Tables 1–2), but with n = 22 the absolute retest
+  interval is wide, CI [−16.86, 7.46]; the retest-change result is p_adj = .054.
+- Conflict of interest: No concern. Acknowledged support: a UVA fellowship, NSF
+  NRT (1829004), NSF GRFP (1842490) and the Commonwealth Cyber Initiative
+  (GR102900); university affiliations; no vendor link is visible
+  (Acknowledgements).
+- Transparency of data, method or code: Minor concern. Online appendices at
+  Zenodo 10.5281/zenodo.19665253 (not opened) hold study materials such as
+  screening tasks, task folders and questionnaire items (read in the original
+  on 2026-12-17, §3.1, §3.2, §3.5, §3.6.5; not recorded elsewhere in this
+  brief). Per-participant data are not in the text, and their availability is
+  not stated.
+- Grey literature only: Not applicable.
+- Design class and number of major concerns (strength itself is derived per
+  hypothesis, with fit, beside each matrix row): quasi-experimental (within-
+  subjects, counterbalanced); no major concerns.
+
 ## What the source does not establish
 
 A retention deficit or equivalence; transfer to new tasks; effects versus solo

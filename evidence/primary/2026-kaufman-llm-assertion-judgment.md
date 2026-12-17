@@ -192,6 +192,47 @@ false-confidence pattern for under-specified comments, which favours the
 alternative for this aid. Strength if used: moderate within the task (86
 participants, pre-registered RQ2), weak for production review.
 
+## Source strength
+
+- Source kind: study (preprint; no venue).
+- Design (studies): quasi-experimental. Controlled online experiment with
+  correctness and comment conditions varied within participants; stimuli
+  "balanced within and across participants" (as extracted). Random allocation
+  of stimuli is not stated (read in the original on 2026-12-17, v1 HTML §3.1;
+  not recorded elsewhere in this brief).
+- Selection: Minor concern. 86 of 106 submissions retained under inclusion
+  criteria (§5); recruited at three US public universities and through
+  software-company contacts; 66.3% professional developers. Recruited through
+  email lists and Slack channels at three public universities and snowball
+  sampling seeded by software-company contacts (§5); US universities and
+  company contacts only (§9).
+- Confounding: No concern. Correct and incorrect postconditions and the five
+  comment conditions come from the same 26 HumanEval functions and are balanced
+  within and across participants, so the comparisons are within the same task
+  set (§3.1, §3.1.1).
+- Measurement validity: Minor concern. Judging a single `assert` postcondition
+  of a small HumanEval function is a direct measure of judgment accuracy in
+  this task, but not of production review; GPT-3.5-turbo-era comments;
+  HumanEval single functions with single assertions (§9); confidence on a 0–5
+  scale with no formal calibration metric.
+- Precision and reported uncertainty: Minor concern. The relied-on results
+  carry a p-value and odds ratio ("(p < 0.001, OR = 2.94)", §6.1; "(p = 0.037,
+  OR = 0.58)", abstract) but no interval in the brief; mixed-effects models; no
+  multiple-comparison correction (§4.1).
+- Conflict of interest: No concern. Public funding: "This work is supported by
+  the National Science Foundation under grant no. CCF-2210243." University
+  affiliations only (Acknowledgements).
+- Transparency of data, method or code: No concern. RQ2 pre-registered on OSF;
+  the source states that "Our stimuli, pre-registration, data, analysis
+  scripts, and results are available at a repository on the Open Science
+  Framework" (read in the original on 2026-12-17, v1 HTML, section "Data
+  Availability"; not recorded elsewhere in this brief). The OSF repository was
+  not opened.
+- Grey literature only: Not applicable.
+- Design class and number of major concerns (strength itself is derived per
+  hypothesis, with fit, beside each matrix row): quasi-experimental; no major
+  concerns.
+
 ## What the source does not establish
 
 That all explanation formats fail; effects with current models, realistic code or

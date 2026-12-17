@@ -281,6 +281,64 @@ but the three share authors, research group and measurement approach; a matrix
 should record them as one author family and not count them as independent
 confirmations of each other's framing.
 
+## Source strength
+
+- Source kind: study.
+- Design (studies): quasi-experimental. Staggered difference-in-differences
+  with developer fixed effects and several estimators for authored PRs per
+  developer (§III-C; Table I, Table VII). The review-load and review-share
+  series are one firm's descriptive time series (§III-C, §IV-C); the Table IV
+  per-PR estimates are observational regressions with author and calendar-month
+  fixed effects and size and file controls on the non-randomized
+  `created-by-ai` label (§III-C, Eq. 4; read in the original on 2026-12-17; not
+  recorded elsewhere in this brief).
+- Selection: Minor concern. Adoption is self-selected and not randomized; the
+  estimation sample is "the 564 developers with at least three active months
+  (451 adopters and 113 never-adopters)" of 802 (§III-B); one AI-forward
+  company with uncapped budgets and a public target. The `created-by-ai`
+  label may select safer changes.
+- Confounding: Minor concern for the Table I and Table IV estimates; Major
+  concern for the review-load and review-share series. The mandate coincides
+  with adoption; the Table I estimates handle it by calendar-month fixed
+  effects (the preferred model), several estimators and a flat pre-trend;
+  Callaway–Sant'Anna +0.162 is not significant (Table VII). Model releases are
+  not separable from calendar trends. The review series are one
+  organization-wide time series, reported descriptively and not modelled
+  (§III-C); the source does not say how the mandate, model releases or other
+  changes over the same months were handled for them.
+- Measurement validity: Minor concern. The outcome is authored PRs, not
+  merged PRs or value (footnote 3, footnote 6); merge, revert and fix rates are
+  short-horizon proxies; bots are a large share of review rows; late
+  auto-approval biases per-PR latency estimates toward zero.
+- Precision and reported uncertainty: Minor concern for the Table I and
+  Table IV estimates; Major concern for the review-load and review-share
+  series. Tables I and IV give
+  coefficients with significance stars; standard errors are clustered by
+  developer (Table I) or author (Table IV) but not printed (read in the
+  original on 2026-12-17, Table I and Table IV captions; not recorded
+  elsewhere in this brief). The load per reviewer (2.0×) and the review-share
+  figures carry no interval (read in the original on 2026-12-17, §IV-C; not
+  recorded elsewhere in this brief).
+- Conflict of interest: Minor concern. Funding is not stated: no funding or
+  acknowledgements statement appears in the arXiv v3 text (read 2026-12-17).
+  Footnote 1: "The company's role was limited to data sharing; it did not
+  participate in the analysis or writing". No company employee is an author.
+  The company offers a software-as-a-service platform whose products include AI
+  features and provides commercial AI coding tools to its engineers; the paper
+  does not say that it sells AI coding tools (§III-A, read in the original on
+  2026-12-17; not recorded elsewhere in this brief). Hao He is now at Microsoft
+  (work done at CMU).
+- Transparency of data, method or code: Minor concern. The data are proprietary
+  and cannot be shared; the statistical analysis code is public (Data
+  Availability statement, read in the original on 2026-12-17).
+- Grey literature only: Not applicable.
+- Design class and number of major concerns (strength itself is derived per
+  hypothesis, with fit, beside each matrix row): quasi-experimental for the
+  throughput result (Table I), observational with controls for the Table IV
+  per-PR estimates, descriptive for the review-load and review-share series; no
+  major concern for the Table I and Table IV estimates; two major concerns
+  (confounding, precision) for the review-load and review-share series.
+
 ## What the source does not establish
 
 A causal mandate effect; that the gain generalizes to other firms or legacy

@@ -171,6 +171,56 @@ the lost recall is acceptable to the owner, which the source does not decide.
 Strength if used: moderate for false-alarm reduction on this dataset; weak for
 labour or lifecycle value.
 
+## Source strength
+
+- Source kind: study.
+- Design (studies): descriptive, survey or case study. Industrial evaluation
+  study: four LLMs, four prompting strategies, two hybrid techniques and four
+  learning-based baselines run on one labelled dataset of 433 alarms (§3,
+  Table 1, Tables 2–4).
+- Selection: Major concern. Alarms from one business line, three bug types,
+  September 2024 to June 2025, mostly C/C++ (Table 1). Unresolved or
+  context-incomplete cases were removed during labelling; the dataset is 76%
+  false positives against about 90% including excluded records. The number of
+  excluded alarms is not stated (read in the original on 2026-12-17, §3.1 and
+  §4.2; not recorded elsewhere in this brief).
+- Confounding: Minor concern. All methods run on the same alarms; LLM
+  randomness handled by three runs and a majority vote (§6). The
+  learning-based baselines were trained on public data, not on the company's
+  alarms.
+- Measurement validity: Minor concern. FPR_R and recall measure what they
+  claim, but labels rest on internal reviewers without agreement statistics
+  (§6). Manual effort is an interview estimate (§4.2), and the claim that
+  explanations cut reviewer time (§5.1.1) has no method described.
+- Precision and reported uncertainty: Major concern. Tables 2–4 give point
+  values only, with no interval, standard deviation or test, and no variance
+  across the three runs (read in the original on 2026-12-17, §4.1 and
+  Tables 2–4; not recorded elsewhere in this brief).
+- Conflict of interest: Major concern. Four authors are Tencent employees
+  (affiliation 2) and the data are Tencent's. The paper describes Tencent as
+  covering 'social media, digital entertainment, and cloud computing' (§1) and
+  BkCheck as developed by 'Tencent's CodeCC platform' (§3.1, read in the
+  original on 2026-12-17; not recorded elsewhere in this brief); it does not
+  say that Tencent sells static-analysis or LLM tools. Tencent's sale of such a
+  tool: Tencent Cloud sells CodeBuddy, an LLM-based code assistant whose listed
+  capabilities include code completion and code review, with a pricing section
+  and a purchase button (Tencent Cloud product page,
+  https://cloud.tencent.com/product/acc, in Chinese, opened on 2026-12-17; the
+  author's reading of the page). The study evaluates LLM-based techniques for
+  analysing code, so the author judges this a tool of the kind studied. Four
+  authors (Du, Zou, Peng, Lou, Fudan University) wrote LLM4PFA, the best
+  technique evaluated. Funding not stated: no funding or acknowledgements
+  statement appears in the paper (read in the original on 2026-12-17).
+- Transparency of data, method or code: Minor concern. The dataset is not
+  released for confidentiality; methods and detailed results are in a
+  replication package (read in the original on 2026-12-17, §1 and reference
+  list; not recorded elsewhere in this brief). The analyzer BkCheck is
+  proprietary.
+- Grey literature only: Not applicable.
+- Design class and number of major concerns (strength itself is derived per
+  hypothesis, with fit, beside each matrix row): descriptive (industrial
+  evaluation on one dataset); three major concerns.
+
 ## What the source does not establish
 
 Measured reviewer time savings; acceptability of the missed true bugs;

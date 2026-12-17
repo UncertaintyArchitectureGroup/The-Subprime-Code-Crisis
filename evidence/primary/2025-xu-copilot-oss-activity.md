@@ -151,6 +151,48 @@ Use the appendix subgroup regressions for subgroup effects; Table 6's core-by-tr
 
 Table 13's middle quartiles differ (+.1115 and −.0381 coefficients); bottom-quartile +43.5% cannot describe all peripheral contributors. Top-quartile PR change is inconclusive (Table 14, p=.147). Reviewed-repository count rises for the top quartile (Table 12, β=.0530, p=.006); that also measures activity, not review hours.
 
+## Source strength
+
+- Source kind: study.
+- Design (studies): quasi-experimental. Difference-in-differences on Copilot's
+  2021 technical-preview language support, with unit and month effects and
+  unit-clustered standard errors (§3.4, pp15–16).
+- Selection: Minor concern. 2,755 Microsoft-owned OSS repositories (1,660
+  treatment, 1,095 control) and a separately filtered panel of 1,699
+  contributors (§§3.1–3.2, pp10–12). Exposure is language availability, not
+  randomized or individually observed use; footnote 14's contributor-filter
+  wording is ambiguous.
+- Confounding: Minor concern. Identification relies on comparable
+  counterfactual trends and no confounding language-specific shock (§3.4). The
+  event study, matching and omitted-variable sensitivity (§5, pp18–20; Appendix
+  pp28–29) address particular concerns without eliminating them.
+- Measurement validity: Major concern. The title claims lower productivity
+  through technical debt and maintenance burden, but outcomes are log(1+count)
+  activity counts; rework is follow-up commits after initial PR submission, not
+  a per-PR defect rate; reviews are formal PR reviews, not time; individual
+  Copilot use is unobserved (Table 2/§3.3, pp12–14). Counts do not measure
+  hours, defects or functional correctness.
+- Precision and reported uncertainty: Minor concern. Coefficients with SEs are
+  reported (Table 5, p16; Tables 11–14, p29), and 95% intervals are derived in
+  this brief. Some relied-on results are imprecise: commits meet only p<.10, and
+  core-quartile reviews +6.5%; −0.9 to +14.4%, includes zero. Table 6 (p18)
+  prints β=.142 with SE=.408 and stars that do not agree on their face.
+- Conflict of interest: Minor concern. No study-specific funding/conflict
+  declaration was identified in the inspected paper: not stated. Affiliation:
+  Tilburg University. Data were collected through GitHub's API (read in the
+  original on 2026-12-17, §3.2, p11; not recorded elsewhere in this brief). The
+  authors report interviews with Microsoft employees (§3.1, p. 11 body text and
+  footnote 10, p. 10; read in the original on 2026-12-17); no funding or
+  supplied data from the vendor is visible.
+- Transparency of data, method or code: Major concern. Method and tables are
+  reported in detail, but no data or code availability is stated (searched in
+  the original PDF v3 on 2026-12-17; not recorded elsewhere in this brief). No
+  raw-data or analysis-code reproduction was performed.
+- Grey literature only: Not applicable.
+- Design class and number of major concerns (strength itself is derived per
+  hypothesis, with fit, beside each matrix row): quasi-experimental; two major
+  concerns.
+
 ## Interpretations, limitations and conflicts
 
 **Source-author interpretation:** Activity redistribution and PR rework indicate maintenance burden/technical debt. **Repository interpretation:** The pattern motivates testing displacement of development work by review, while preserving positive project activity. It does not identify review work as the cause of reduced commits or establish net project productivity loss.

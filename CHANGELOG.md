@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-17 — #208: strength rule for unstated items; checklists for 16 briefs
+
+- The source strength rubric now says how to mark what a source leaves unstated. A source with no funding or conflict-of-interest statement is a `Minor concern`; it is a `Major concern` only where a vendor or sponsor link is visible and the company sells tools of the kind the study evaluates (maintainer decisions of 2026-12-17). A result with a p-value but no interval or standard error is a `Minor concern`, and a result with no measure of uncertainty a `Major concern` (approved by the maintainer on 2026-12-17).
+- Sixteen briefs written before the checklist existed gain a source strength checklist (P-2023-03, P-2024-03, P-2025-02, P-2025-03, P-2025-11, P-2026-04, P-2026-05, P-2026-07, P-2026-08, P-2026-10 to P-2026-16). No finding, source state, matrix row or verdict changes.
+- The status model says that adding the checklist to a `Verified` brief, with nothing else changed, does not reset the source (approved by the maintainer on 2026-12-17).
+
 ## 2026-12-16 — #147: wording follow-up to the C2 matrices
 
 - Applies the non-material findings of the second independent review of the C2 matrices to the Intent, Requirements and Design text of the hypothesis register: qualifiers and figures are added (Cao and Bhatia's survival estimates with controls, the derivation of the GitClear and Pasquale figures, a pre-adoption coefficient in Agarwal et al., "early signal" for Ghimire and Damian) and four sentences are reworded. No row, direction, strength or verdict changes.
