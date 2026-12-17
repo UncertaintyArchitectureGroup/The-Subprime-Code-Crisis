@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "0aa06fc58db8ff45e69ed34bf0ae5828ec818dfa426400fe88e6f737b05f56b6",
+    "digest": "30ed751c43e9db38445dce2237f0b6a4a7d9f39f471f545c927aebbc294be2c1",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "3fbb084b99c55012d47e60e28642edbbeaee9c36f79f4b431aaed584f58e37f0"
+        "sha256": "6008866b7ccf9fd7ed5ef51425f9c90b7c6896f547d66e6a24a25f32ac354388"
       },
       {
         "path": "CITATION.cff",
@@ -727,7 +727,7 @@
       {
         "path": "governance/hypothesis-evaluation.md",
         "identity_mode": "content",
-        "sha256": "d4ea830a96609f81fd38f44d8e6ef7061ef99f2fb08d365dc1902c9ecb7865d3"
+        "sha256": "fd079f81f265c618c2da961eaaebae25faef1565a456fd7b78043a8b92c8cfd9"
       },
       {
         "path": "governance/independent-review.md",
@@ -752,7 +752,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "8875c438eeafa24d12856b91066a6b0a976262a0f8c3119e5b284bd3d66872ce"
+        "sha256": "a678f18c4c5b768e5a70fc6d3ea87417e8c2cd61ad5493d713e5c1e12d2bf51b"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -1720,6 +1720,21 @@
         "sha256": "b8a72220799b7a8c74a8a26d8793d02cd6dc0e5df2284591364fbef83e498c7c"
       },
       {
+        "path": "governance/reviews/issue-208-2026-12-17-rule-2-clause-implementation.md",
+        "identity_mode": "content",
+        "sha256": "a699f814e0756a9dda3aecf27e19d8254ce4d7bc04c3e29ff55e5d37c41eb5b1"
+      },
+      {
+        "path": "governance/reviews/issue-208-2026-12-17-rule-2-clause-review-1.md",
+        "identity_mode": "content",
+        "sha256": "607ca290aeb3990f374214d4e2bcb5f3c3410c9819d60036016789a525335abd"
+      },
+      {
+        "path": "governance/reviews/issue-208-2026-12-17-rule-2-clause-review.md",
+        "identity_mode": "content",
+        "sha256": "c10f70fe85b6f7d84eccfc6e48e9733c0503b910bec7718ab43b2a880d4ed71d"
+      },
+      {
         "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-fifth-review-approval-records.md",
         "identity_mode": "content",
         "sha256": "f206fde97214425af439890cd011345966ee7a658bf9be835c82247c024da226"
@@ -2495,6 +2510,11 @@
         "sha256": "23df5cef92ccd68a1c577ae23800168f3c76a31140fe11169313d12afae366b4"
       },
       {
+        "path": "governance/work-records/2026-12-17-issue-208-rule-2-clause.toml",
+        "identity_mode": "content",
+        "sha256": "b4c93ec6537af5487f33f1e6caea5a645c2b00825f3aafdc570773507d514a71"
+      },
+      {
         "path": "governance/work-records/2026-12-17-issue-208-strength-checklists-batch-1.toml",
         "identity_mode": "content",
         "sha256": "13534c82233077e38017c5d056ed9ac1f3b0bec195f7f45fa7e80a3b41429ca5"
@@ -2557,7 +2577,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "113d6a54e57949745b9d0e9437b5b10ae4c070c580cf2aa83f9a02c09ebff176"
+        "sha256": "af395ac7af35484bac91cf650f698040a67c745695fbf123444c17d93e1e453e"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -2832,7 +2852,7 @@
       {
         "path": "research/hypotheses/HUM-3/card.md",
         "identity_mode": "content",
-        "sha256": "5f3555495d5a44f5fc7b2b0d82cc1c2328fe7ec83f0ba456046e2726881e3cc0"
+        "sha256": "7b4fd5cf3d34fb701462df65c2dd8bb404197f7879bc6bd31f2a489a0ae14eed"
       },
       {
         "path": "research/hypotheses/HUM-3/matrix-mechanism.md",
@@ -7204,6 +7224,27 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-208-2026-12-17-rule-2-clause-implementation.md",
+      "title": "Issue #208: one clause of the source strength rule made explicit, and the HUM-3 card wording that follows (implementation record)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-208-2026-12-17-rule-2-clause-review-1.md",
+      "title": "Issue #208 (rule 2 clause and HUM-3 card wording): independent review",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-208-2026-12-17-rule-2-clause-review.md",
+      "title": "Issue #208 (rule 2 clause and HUM-3 card wording): second independent review",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-fifth-review-approval-records.md",
       "title": "Issue #208 (strength checklists, batch 1): fifth independent review (approval records)",
       "instructions": [
@@ -8284,6 +8325,13 @@
     {
       "path": "governance/work-records/2026-12-17-issue-177-hum3-matrices.toml",
       "title": "governance/work-records/2026-12-17-issue-177-hum3-matrices.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-17-issue-208-rule-2-clause.toml",
+      "title": "governance/work-records/2026-12-17-issue-208-rule-2-clause.toml",
       "instructions": [
         "AGENTS.md"
       ]

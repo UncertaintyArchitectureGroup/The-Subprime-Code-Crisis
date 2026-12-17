@@ -1,0 +1,33 @@
+record_version = 1
+title = "Issue #208: one clause of the source strength rule made explicit (what \"a design that would be Strong but with indirect fit\" requires), and the HUM-3 card wording that follows"
+primary_flow = "Governance change to the source strength rubric in governance/hypothesis-evaluation.md with the maintainer's prior approval, plus wording corrections in the HUM-3 card from the fourth and fifth reviews of PR #207; no source state change, no matrix row, strength, verdict or certainty change"
+human_decision = "On a decision card on 2026-12-17 that quoted the sentence in full, the maintainer chose \"Add the stricter sentence\" (question: \"Decide how to rate a randomised study that reports only p-values and measures a neighbouring outcome.\"). The card's stated reason that nothing on main needs re-rating was wrong for at least one row outside HUM-3 (P-2026-13, REV-2 tested AI review aids); the implementation record says so and the maintainer is told with the PR."
+# First review, 2026-12-17, head 5802926, claude-sonnet-5-5: "Corrections required", one material finding
+# (the records misstated why the P-2026-13 row in REV-2 differs). Corrections applied with the reviewer's
+# texts. Record: governance/reviews/issue-208-2026-12-17-rule-2-clause-review-1.md
+# Second review, 2026-12-17, head f113bd5, claude-sonnet-5-5 (the same model as the first review, other
+# session): "Confirmed", no material finding. Its two non-material findings on the implementation record
+# (that record did not itself use the words "the other reading"; the checklist says "no interval in the
+# brief", and the original was not opened) are not applied, so that only this record, the review report
+# and the regenerated index follow the confirmed head. Limits: the reviewer could not see the decision
+# card, the project thread or the PR body; no original was opened.
+# Record: governance/reviews/issue-208-2026-12-17-rule-2-clause-review.md
+independent_review = "Confirmed"
+
+[changelog]
+decision = "Updated"
+reason = "Readers of the method see one new sentence in the source strength rule, and the HUM-3 card now records how the one blind-rating difference was resolved."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "doctrine", "repository-architecture", "reader-navigation", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
+
+[synchronization.non_applicable]
+contributor-guidance = "The rater role file, the templates and the Flow A skill do not restate the clause; no contributor instruction changes."
+doctrine = "No term, claim class, claim boundary or attribution text changes."
+repository-architecture = "No layout or tool changes."
+reader-navigation = "No heading, anchor or navigation changes."
+source-registry = "No registry row changes."
+evidence = "No brief changes."
+evidence-indexes = "No classification or index entry changes."
+references = "REFERENCES.md is unchanged."
+protocols = "No protocol relies on the strength rule."
