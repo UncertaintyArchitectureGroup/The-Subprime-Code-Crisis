@@ -17,6 +17,10 @@ human_decision = "The maintainer asked for issue #177 with this plan on 2026-12-
 # added in round two asserted an absence that P-2026-12 contradicts). The reviewer's exact replacement is
 # applied after 1d106bf and NOT reviewed. Records:
 # governance/reviews/issue-177-2026-12-17-hum3-matrices-third-review-part-{a,b,c}.md.
+# After round 3 (2026-12-17): main merged into the branch (PR #209, PR #210); strength rated blind a third
+# time from briefs with source strength checklists (#208 AC-4): 17 of 18 rows agree, one open difference
+# (P-2026-14 mechanism) carries the more cautious Weak; card text updated; four non-material findings of
+# round three applied. None of this is reviewed yet.
 independent_review = "Corrections required"
 
 [changelog]

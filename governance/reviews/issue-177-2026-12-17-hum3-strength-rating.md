@@ -4,7 +4,152 @@ Owning issue: [#177](https://github.com/UncertaintyArchitectureGroup/The-Subprim
 
 The rows' author is claude-fable-5-2. Fable is the `strength-rater` role's alternate model, so, as `research/models.yaml` prescribes, `opus` took its place: rater A is the role's default model (claude-sonnet-5-5) and rater B is claude-opus-5-5. Neither authored the rows.
 
-## Two runs, and which one is recorded
+## Third run, 2026-12-17, after #208: the rating of record
+
+**Why a third run.** The first two runs differed on three of 18 pairs, and the second run's two disagreements both came from briefs without a source strength checklist (see *Limits* below). Issue #208 changed the inputs: the rubric's *Concerns* rules for what a source leaves unstated (maintainer decisions of 2026-12-17), a checklist in each of the twelve briefs that had none (PR #209), and three registered product pages behind three conflict-of-interest marks (PR #210). #208 AC-4 asks for the rating to be repeated from those inputs. The raters' instructions, the briefs and the rubric all changed, so this run replaces the second run as the rating of record. The author knew the earlier values when starting it; the raters did not.
+
+**Materials and blindness.** As in the second run, with these differences:
+
+- Each rater worked in a clean detached checkout of `main` at `51b85a7` (after PR #209 and PR #210), which has no HUM-3 matrix, with the same list of paths not to open.
+- The sanitized brief copies were rebuilt by the same script from the briefs at `51b85a7`; every one of the 13 now has a `## Source strength` checklist. The same pre-registration copy was used.
+- The raters were told to take every concern mark from the checklist as written, not to re-mark an item from the prose, to apply the rubric's rule for a blank item, and, where a checklist gives a class, marks or a count per named result (rubric, *Concerns*, "Several results"), to use those of the result named for the pair. The sentence of the second run about applying "missing or unstated" literally was removed, because the rubric now says how unstated items are marked.
+- **Results named for the pairs** (the author's statement of which result of the source each row relies on, taken from the card's text): `P-2026-12 | HUM-3 premise`, the organisation-level review-load series (PR volume, reviewer pool, load per reviewer, median PR size); `P-2026-12 | HUM-3 mechanism`, the organisation-level review-share series (shares of PRs with human, substantive human and automated review); `P-2026-12 | HUM-3 remedy`, the same review-share series; `P-2025-02 | HUM-3 mechanism`, the internal-PR scoring exercise. No result was named for the other 14 pairs.
+- Same partition into three sessions per rater, same models: rater A claude-sonnet-5-5, rater B claude-opus-5-5. The tables below join the three sessions of each rater, verbatim, followed by each session's reading statement, verbatim.
+
+**Limits of the third run.**
+
+- No result was named for `P-2026-14 | HUM-3 mechanism`, although that brief's precision item distinguishes the comprehension result from the extension result. Rater B says its value depends on which result the row relies on. The card's row relies on the comprehension result.
+- The copy of P-2026-04 still contains lower-case strength words for other hypotheses (COD-1, REV-1, REV-2); rater B's group 1 session reported seeing them and not using them.
+- The raters read `evidence/SOURCES.md` only for the in-scope rows, and some read the `validator-pitfalls` skill from the text the harness supplied, not from disk.
+- The pre-registration copy still contains the lists of neighbouring measures written with the sources known.
+- Both raters are Claude-family models.
+
+### Rater A, third run (`strength-rater`, claude-sonnet-5-5)
+
+| Source ID | Hypothesis | Strength | Reason |
+| --- | --- | --- | --- |
+| P-2026-12 | HUM-3 premise | Weak | Descriptive single-firm time series (review-load series), no comparison; 2 major concerns (confounding, precision); fit is a neighbour (PRs per reviewer and median PR size are reported separately, not new content per receiver); rule 3 (descriptive, 2+ majors); no E3 cap (no vendor link). |
+| P-2025-11 | HUM-3 premise | Weak | Grey/vendor literature with a stated summary method that includes a before/after comparison; 2 major concerns (objectivity and conflict of interest, cites own sources); fit is a neighbour (PR size and count per developer, review time; no content per receiver); fails rule 2 (more than one major), so rule 3; E3 vendor-on-own-customers cap also applies. |
+| P-2026-16 | HUM-3 premise | Weak | Descriptive self-selected survey, no comparison; 5 major concerns (selection, confounding, measurement validity, precision, conflict of interest); fit is a neighbour (self-reported volume and review time); rule 3. |
+| P-2026-04 | HUM-3 premise | Weak | Quasi-experimental staggered DiD; 5 major concerns (selection, confounding, measurement validity, conflict of interest, transparency); rule 1 and rule 2 fail on majors, so rule 3 whatever the fit; E3 cap names P-2026-04 (Jellyfish customer telemetry), so Weak in any case. |
+| P-2026-12 | HUM-3 mechanism | Weak | Descriptive single-firm review-share series, no comparison; 2 major concerns (confounding, precision); fit is direct for the share of PRs with human and automated review but not for active checking time or later understanding or detection; rule 3 (descriptive, 2+ majors). |
+| P-2025-11 | HUM-3 mechanism | Weak | Grey/vendor literature with comparison, 2 major concerns (objectivity and conflict of interest, cites own sources); fit is a neighbour (review time without active time, company-level null); rule 3; E3 vendor cap also applies. |
+| P-2026-16 | HUM-3 mechanism | Weak | Descriptive self-selected survey, 5 major concerns (selection, confounding, measurement validity, precision, conflict of interest); fit is a neighbour (self-reported review burden and review time); rule 3. |
+| P-2026-04 | HUM-3 mechanism | Weak | Quasi-experimental DiD, 5 major concerns (selection, confounding, measurement validity, conflict of interest, transparency); fit is a neighbour (elapsed merge, wait and review time, not active time or understanding); rule 3, and the E3 cap for P-2026-04 also applies. |
+| P-2026-12 | HUM-3 remedy | Weak | Descriptive single-firm review-share series (automated and human review shares), no comparison; 2 major concerns (confounding, precision); fit is a neighbour (automated-review coverage shares, not intake time, later understanding or detection, or total effort against an unchanged workflow); rule 3. |
+| P-2025-02 | HUM-3 mechanism | Weak | Descriptive case study (internal-PR scoring exercise, five issues). Two major concerns for this result: selection and precision (scoring means reported with no SD, range or interval). Fit is neighbour: time to score a change against time to write it, with no volume per receiver or later understanding. Rule 3 matched, so Weak. No E3 cap. |
+| P-2026-05 | HUM-3 mechanism | Weak | Randomised study with one major concern, conflict of interest (Anthropic link; Anthropic sells coding assistants). Fit is neighbour: immediate individual quiz after AI-assisted work, with no volume measure. Rules 1 and 2 fail because the design has a major concern and the fit is indirect, so it is not a "would be Strong" design. Rule 3 matched, so Weak. No E3 cap. |
+| P-2026-14 | HUM-3 mechanism | Moderate | Randomised study with zero major concerns (all marks No or Minor). Fit is neighbour: understanding of the agent's own code after AI-assisted work, with no volume per receiver or checking-time measure. Rule 1 fails on indirect fit. Rule 2 (design that would be Strong but with indirect fit) matched, so Moderate. The comprehension result carries only p-values and d, so it could not exceed Moderate even with direct fit. This is the least certain row, because that precision point could push a strict reader to Weak. No E3 cap. |
+| P-2026-15 | HUM-3 mechanism | Weak | Randomised classroom experiment with two major concerns: transparency (no data or code statement) and conflict of interest (Google.org grant; Google sells AI tools). Fit is neighbour: immediate and 48-hour recall and ownership of own code, with no volume measure. Rule 3 matched (two or more major concerns, neighbour outcome), so Weak. No E3 cap, because this is not a vendor-run study on its own customers' data. |
+| P-2026-13 | HUM-3 remedy | Weak | Quasi-experimental controlled experiment with 0 major concerns (precision is Minor: p-values and odds ratios, no interval). Fit is a neighbour: accuracy and time in a laboratory assertion-judgement task, with no intake time against later detection or total effort. Rule 1 fails on fit and on reported uncertainty. Rule 2 fails because the fit is indirect and the design would not derive Strong, since a p-value alone is not reported uncertainty. Rule 3 matches (measures only a neighbouring outcome). No E3 cap applies (publicly funded university study). |
+| P-2024-03 | HUM-3 remedy | Weak | Descriptive case study (one firm, unadjusted before/after) with 2 major concerns (selection, confounding). Fit is a neighbour: comment resolution and PR closure time, with no later understanding or detection measure. Rules 1 and 2 fail, and rule 3 matches. No E3 cap applies (not a vendor-run study). |
+| P-2026-08 | HUM-3 remedy | Weak | Descriptive retrospective paired comparison with 1 major concern (precision: counts only, no interval or test). Fit is a neighbour: agreement of an automated reviewer with human recommendations. Rules 1 and 2 fail (descriptive design, indirect fit). Rule 3 matches. No E3 cap applies. |
+| P-2026-17 | HUM-3 remedy | Weak | Quasi-experimental crossover with 2 major concerns (confounding, precision). Fit is a neighbour: detection of seeded smells in a requirements document, with no intake time or later understanding. Rule 1 fails (major concerns, neighbour fit). Rule 2 fails (more than one major concern, indirect fit). Rule 3 matches. No E3 cap applies. |
+| P-2026-07 | HUM-3 remedy | Weak | Descriptive industrial evaluation with 3 major concerns (selection, precision, conflict of interest). Fit is a neighbour: alarm volume removed with recall, with manual time only an interview estimate. Rules 1 and 2 fail, and rule 3 matches. The E3 vendor-data cap is also relevant (Tencent data and employees, per the brief's conflict item) but changes nothing, since the row is already Weak. |
+
+Reading statements of rater A's three sessions in the third run, verbatim.
+
+Group 1:
+
+> Files read: I read `AGENTS.md`, the role file, the validator-pitfalls skill (supplied in the prompt), `DOCTRINE.md`, `GLOSSARY.md`, `evidence/README.md`, the *Source strength rubric* and *Derived verdicts* sections of `governance/hypothesis-evaluation.md`, `/tmp/rate4/prereg.md` and the four briefs in full. Two of these were not displayed in full:
+> - **GLOSSARY and `evidence/README.md`:** the first pass was truncated, so I re-read GLOSSARY from line 225 onward and `evidence/README.md` in full.
+> - **`evidence/SOURCES.md`:** I read only its header and the four in-scope rows, cut to 400 characters per row, so I did not read all of it. I did not use its `Current use` column.
+>
+> I saw no prior strength value for these pairs anywhere.
+>
+> Model ID: claude-sonnet-5-5
+
+Group 2:
+
+> I read these files in full: `/tmp/rate4/g2.txt`, `strength-rater.md`, `AGENTS.md`, `DOCTRINE.md`, `GLOSSARY.md`, `evidence/README.md`, the *Source strength rubric* and *Derived verdicts* sections of `governance/hypothesis-evaluation.md`, the four in-scope brief copies, and the HUM-3 sections and header of `/tmp/rate4/prereg.md`. I read only the four in-scope identity rows of `evidence/SOURCES.md`, not the whole file. I also did not read `.claude/skills/validator-pitfalls/SKILL.md` from the worktree, since its text was already in my context. I saw no prior strength value for these pairs anywhere.
+>
+> Model ID: claude-sonnet-5-5
+
+Group 3:
+
+> I read in full: `AGENTS.md`, `DOCTRINE.md`, `GLOSSARY.md`, `evidence/README.md`, `evidence/SOURCES.md` (identity and state only), `.claude/agents/strength-rater.md`, the validator-pitfalls skill, `/tmp/rate4/prereg.md` (header plus HUM-3 remedy section, and the other sections as they were in the single file), the five sanitized briefs (P-2026-13, P-2024-03, P-2026-08, P-2026-17, P-2026-07), and the *Source strength rubric* and *Derived verdicts* sections of `governance/hypothesis-evaluation.md` (lines 454-704). I did not read the rest of `governance/hypothesis-evaluation.md`. I did not see any prior strength value for these pairs anywhere.
+>
+> Model ID: claude-sonnet-5-5
+
+### Rater B, third run (`strength-rater`, claude-opus-5-5)
+
+| Source ID | Hypothesis | Strength | Reason |
+| --- | --- | --- | --- |
+| P-2026-12 | HUM-3 premise | Weak | Design: descriptive (the checklist classes the organisation-level review-load series as one firm's descriptive time series). 2 major concerns: confounding and precision (no interval on the 2.0x load or the series). Fit: neighbour. PRs per reviewer is a count of changes without their size, and median PR size is size without receivers, so content per receiver is not measured directly. Rule 3 matched (descriptive with 2 or more major concerns and neighbour fit). No E3 cap. |
+| P-2025-11 | HUM-3 premise | Weak | Design: grey/vendor literature with a stated summary method that includes a comparison. 2 major concerns: objectivity/conflict of interest and cites own sources. Fit: neighbour (merged PRs per developer is total output per author; +154% PR size is size without receivers). Rule 2 fails (more than one major concern), so rule 3 matched. E3 cap also applies (vendor analysing its own customers' data): at most Weak. |
+| P-2026-16 | HUM-3 premise | Weak | Design: descriptive survey, no comparison group. 5 major concerns: selection, confounding, measurement validity, precision and conflict of interest. Fit: neighbour (self-reported contribution volume). Rule 3 matched. No E3 cap. |
+| P-2026-04 | HUM-3 premise | Weak | Design: quasi-experimental (staggered DiD event study). 5 major concerns: selection, confounding, measurement validity, conflict of interest and transparency. Fit: neighbour (PRs, commits and lines per active worker are total output per author; lines per PR is size without receivers). Rules 1 and 2 fail (more than one major concern), so rule 3 matched. E3 cap applies (Chen–Stratton, named in the rubric): at most Weak. |
+| P-2026-12 | HUM-3 mechanism | Weak | Design: descriptive (the checklist classes the organisation-level review-share series as one firm's descriptive time series). 2 major concerns: confounding and precision. Fit: at best direct for one response (share of PRs with human, substantive human and automated review, which approximates coverage by human and automated checks), with no volume scaling, active time, understanding or detection. Rule 3 matched (a descriptive design is Weak even with direct fit; it also has 2 or more major concerns). No E3 cap. |
+| P-2025-11 | HUM-3 mechanism | Weak | Design: grey/vendor literature with a stated method that includes a comparison. 2 major concerns: objectivity/conflict of interest and cites own sources. Fit: neighbour ("PR review time +91%" is elapsed time without active time, and has no unit). Rule 3 matched. E3 cap also applies (vendor's own customer data): at most Weak. |
+| P-2026-16 | HUM-3 mechanism | Weak | Design: descriptive survey, no comparison group. 5 major concerns: selection, confounding, measurement validity, precision and conflict of interest. Fit: neighbour (self-reported review burden and longer review periods). Rule 3 matched. No E3 cap. |
+| P-2026-04 | HUM-3 mechanism | Weak | Design: quasi-experimental. 5 major concerns: selection, confounding, measurement validity, conflict of interest and transparency. Fit: at best direct for elapsed waiting only (wait to first human comment). It does not scale with content per receiver and has no active checking time, understanding or detection; merge and "active review" time are elapsed, which is a neighbour. Rule 2 fails (more than one major concern), so rule 3 matched. E3 cap applies (Chen–Stratton): at most Weak. |
+| P-2026-12 | HUM-3 remedy | Weak | Design: descriptive (organisation-level review-share series). 2 major concerns: confounding and precision. Fit: neighbour (automated and human review coverage shares only; no intake time, later understanding or detection, or total effort against the unchanged workflow). Rule 3 matched. No E3 cap. |
+| P-2025-02 | HUM-3 mechanism | Weak | Descriptive design (the internal-PR scoring exercise). 2 major concerns for that result: selection and precision (the scoring means have no SD, range or interval). Neighbour fit: it compares time to score with time to write and has no volume-per-receiver measure. Matched rule 3, as descriptive with indirect fit and two or more major concerns. No E3 cap. |
+| P-2026-05 | HUM-3 mechanism | Weak | Randomised design. 1 major concern: conflict of interest (Anthropic affiliation; Anthropic sells AI coding tools). Precision is d and p only, so uncertainty is not reported under rule 1. Neighbour fit: immediate understanding after AI-assisted work, with no volume measure. Rule 2 does not match: its first clause needs direct fit, and the design would not be Strong. Matched rule 3, as neighbouring outcome only. No E3 cap: it is not a vendor study on its own customers' or users' data. |
+| P-2026-14 | HUM-3 mechanism | Weak | Randomised design, 0 major concerns. The comprehension result has a p bound and a d bound but no interval or SE, so uncertainty is not reported under rule 1. Neighbour fit: comprehension after AI-assisted work, with no volume measure. Rule 2 does not match: the design would not be Strong and fit is indirect. Matched rule 3, as neighbouring outcome only. No E3 cap. If the row relies on the extension result instead (it has an SE), the design would be Strong with indirect fit, which gives Moderate under rule 2. |
+| P-2026-15 | HUM-3 mechanism | Weak | Randomised design (pseudo-random assignment). 2 major concerns: conflict of interest (Google.org grant) and transparency (no data or code statement). Neighbour fit: recall and ownership after AI-assisted work, with no volume measure. Matched rule 3, as two or more major concerns and neighbouring outcome only. No E3 cap. |
+| P-2026-13 | HUM-3 remedy | Weak | Quasi-experimental, 0 major concerns. Precision is Minor: p-values and odds ratios with no interval, so the result has no reported uncertainty, rule 1 cannot match and the design would not be Strong. Fit is a neighbour (accuracy and time in a laboratory judgement task). Rule 2 needs direct fit for a non-Strong design, so rule 3 matches (neighbouring outcome only). No E3 cap. |
+| P-2024-03 | HUM-3 remedy | Weak | Descriptive case study (unadjusted before/after), 2 major concerns (selection, confounding). Fit is a neighbour (comment resolution, PR closure time). Rule 3 matches (descriptive with 2 or more major concerns, neighbouring outcome). No E3 cap: no vendor link visible. |
+| P-2026-08 | HUM-3 remedy | Weak | Descriptive retrospective paired comparison, 1 major concern (precision). Fit is a neighbour (automated reviewer's agreement with human recommendations). Rule 3 matches (descriptive design, neighbouring outcome only). No E3 cap. |
+| P-2026-17 | HUM-3 remedy | Weak | Quasi-experimental crossover, 2 major concerns (confounding, precision). Fit is a neighbour (detection of seeded smells in a document). Rule 3 matches (2 or more major concerns, neighbouring outcome). No E3 cap. |
+| P-2026-07 | HUM-3 remedy | Weak | Descriptive industrial evaluation, 3 major concerns (selection, precision, conflict of interest: Tencent employees and data, and Tencent sells CodeBuddy). Fit is a neighbour (false alarms removed, with recall). Rule 3 matches (3 major concerns, neighbouring outcome). The E3 vendor-data cap would also hold this at Weak at most, so it does not change the result. |
+
+Reading statements of rater B's three sessions in the third run, verbatim.
+
+Group 1:
+
+> Files read in full:
+> - `/tmp/rate4/wt/.claude/agents/strength-rater.md`
+> - `.claude/skills/validator-pitfalls/SKILL.md` (supplied in context)
+> - `/tmp/rate4/wt/AGENTS.md`
+> - `/tmp/rate4/wt/DOCTRINE.md`
+> - `/tmp/rate4/wt/GLOSSARY.md`
+> - `/tmp/rate4/wt/evidence/README.md`
+> - From `/tmp/rate4/wt/governance/hypothesis-evaluation.md`: *Source strength rubric* and *Derived verdicts* (lines 454–704)
+> - `/tmp/rate4/prereg.md`: header plus the three HUM-3 sections (the file holds nothing else)
+> - Brief copies `/tmp/rate4/briefs/P-2026-12.md`, `P-2025-11.md`, `P-2026-16.md` and `P-2026-04.md`, including each `## Source strength` checklist
+>
+> `/tmp/rate4/wt/evidence/SOURCES.md` was not read in full. I checked it only for the four in-scope rows and its header, using identity and state only. The grep returned whole rows, so I saw the start of the `Current use` column but did not use it.
+>
+> Prior strength values: I saw none for any HUM-3 pair. The P-2026-04 brief copy still has a section, "Repository interpretation and hypothesis bearings", that gives earlier strength words for other hypotheses ("supports, moderate" for COD-1; "cannot distinguish, moderate" for REV-1; "cannot distinguish, weak" for REV-2). None of them concerns HUM-3, and I did not use them.
+>
+> Model ID: claude-opus-5-5. This is not the row author's model (claude-fable-5-2).
+
+Group 2:
+
+> Files read in full: the role file `.claude/agents/strength-rater.md`, the `validator-pitfalls` skill, `AGENTS.md`, `DOCTRINE.md`, `GLOSSARY.md`, `evidence/README.md`, the *Source strength rubric* and *Derived verdicts* sections of `governance/hypothesis-evaluation.md` (all lines from line 454 to line 704), the header and HUM-3 sections of `/tmp/rate4/prereg.md`, and the four brief copies `/tmp/rate4/briefs/P-2025-02.md`, `P-2026-05.md`, `P-2026-14.md` and `P-2026-15.md`. All paths are in `/tmp/rate4/wt` except the `/tmp/rate4` files. From `evidence/SOURCES.md` I read only the identity and state cells of the four in-scope rows. I saw no prior strength value for these pairs anywhere. The P-2025-02 brief names earlier REV-1 register rows, with no strength value and nothing for HUM-3.
+>
+> claude-opus-5-5 (I did not write the rows; they were written by claude-fable-5-2)
+
+Group 3:
+
+> Files read in full: `.claude/agents/strength-rater.md`, `.claude/skills/validator-pitfalls/SKILL.md` (as loaded), `AGENTS.md`, `DOCTRINE.md`, `GLOSSARY.md`, `evidence/README.md`, `governance/hypothesis-evaluation.md` *Source strength rubric* and *Derived verdicts* (lines 454–703, every line), `/tmp/rate4/prereg.md` (header and HUM-3 remedy; the premise and mechanism sections were in view because the file was read whole), and `/tmp/rate4/briefs/` P-2026-13, P-2024-03, P-2026-08, P-2026-17 and P-2026-07. In `evidence/SOURCES.md` I read the header and the five in-scope rows (the output was cut to 400–500 characters per row), for identity and state only. No prior strength value for these pairs appeared anywhere I looked.
+>
+> claude-opus-5-5
+
+### Agreement in the third run
+
+`python3 tools/rating_compare.py`: rated by both 18; agreed 17 (94.4%); Cohen's kappa 0.000. Agreement rate for HUM-3: 17 of 18. The kappa is zero because 35 of the 36 values are `Weak`; the rate, not the kappa, describes how often the raters matched.
+
+### Disagreement in the third run
+
+| Pair | Rater A | Rater B | Value in the matrix | State |
+| --- | --- | --- | --- | --- |
+| P-2026-14, HUM-3 mechanism | Moderate | Weak | Weak | **Not resolved.** The more cautious value applies until the independent reviewer or the maintainer chooses (E6) |
+
+What the two differ on, from their reasons. Both take a randomised design, no major concern and indirect fit from the checklist. Rater A applies the second clause of derivation rule 2 ("a design that would be `Strong` but with indirect fit") and gives `Moderate`, noting that the precision point "could push a strict reader to Weak". Rater B reads "would be `Strong`" as meeting every condition of rule 1 except fit, including reported uncertainty; the comprehension result has p-values and an effect-size bound but no interval or standard error, which the rubric's precision rule does not count as reported uncertainty, so that clause does not match and rule 3 gives `Weak`. The difference is a reading of the rubric, not a difference in marks. Rater B gave `Weak` to P-2026-13 for the remedy on the same reading, and rater A reached `Weak` there too, with the same reason. The row's direction is `Cannot distinguish`, so it does not enter the derivation with either value.
+
+### The three runs compared
+
+| | First run (briefs without checklists; values from the author's note) | Second run (same inputs; filed) | Third run (checklists and the new rule; filed) |
+| --- | --- | --- | --- |
+| Pairs agreed | 17 of 18 | 16 of 18 | 17 of 18 |
+| Pairs that differed | P-2026-12 mechanism | P-2026-12 premise; P-2026-13 remedy | P-2026-14 mechanism |
+| Cause given in the reasons | not recorded | concern marks taken from prose differed between raters | one clause of derivation rule 2 read in two ways; the marks are the same |
+
+Every pair on which an earlier run differed is `Weak` from both raters in the third run. The raters' concern marks no longer differ on any pair: where the reasons name the major concerns, both raters name the same ones. The matrix values do not change: all 18 rows were `Weak` and remain `Weak`. One run of two raters is not a test of stability over repeated runs with the new inputs; that would need the third run to be repeated.
+
+## The first two runs (history; superseded as the rating of record by the third run)
 
 The rating was run twice on 2026-12-17 with the same instructions, the same sanitized brief copies and the same pairs.
 
@@ -13,7 +158,7 @@ The rating was run twice on 2026-12-17 with the same instructions, the same sani
 
 The two runs differ on three pairs. In the second run `P-2026-12 | HUM-3 premise` is `Moderate` (A) and `Weak` (B), `P-2026-12 | HUM-3 mechanism` is `Weak` from both, and `P-2026-13 | HUM-3 remedy` is `Weak` (A) and `Moderate` (B). The rerun was made to recover the lost text, not because of any value; the author knew the first run's values when starting it, and the raters did not. The matrices carry the second run's values with the more cautious value for each disagreement, which for all three pairs is `Weak`, the lowest value either run produced. The independent reviewers later resolved both second-run differences at `Weak` (below). The instability between runs is itself a limit of this rating and is left for the reviewer and the maintainer to weigh.
 
-## Materials and blindness
+## Materials and blindness (second run)
 
 - **Scopes.** The pre-registration is retrospective. The raters were given a copy of [`issue-177-2026-12-17-hum3-preregistration.md`](issue-177-2026-12-17-hum3-preregistration.md) as a file outside the repository: population, exposure, comparator, outcome with direct and neighbouring measures, falsifier, rivals and expected test type for each part. It holds no row direction, strength or verdict.
 - **Briefs.** Each rater read sanitized copies of the 13 briefs outside the repository. A script removed the front matter; the sections *Final verification proposal*, *Current state*, *Hypothesis cards this source bears on*, *Repository locations using the source*, *Repository integration audit*, *Independent review*, *Repository use and placement* and the dated checkpoint, reset and comparison-history sections; and any line that carries a backticked strength value, a direction label followed by a strength, or a quoted matrix row.
@@ -22,7 +167,7 @@ The two runs differ on three pairs. In the second run `P-2026-12 | HUM-3 premise
 - **Decisions given to the raters.** The rubric's E3 caps paragraph as written, and the rubric's sentence that a missing or unstated item counts as a major concern, to be applied literally, with the count said in the reason where a brief marks an unstated item `No concern`.
 - **Partition.** The 18 pairs were rated in three sessions per rater: group 1, the code-review sources (9 pairs); group 2, the self-check sources (4 pairs); group 3, the remedy sources (5 pairs). The tables below join the three sessions of each rater, verbatim, followed by each session's reading statement, verbatim.
 
-## Limits
+## Limits (second run)
 
 - Of the 13 briefs only P-2026-17 has a *Source strength* checklist. For the other 12 the raters took the concern marks from the briefs' prose, and they did not always take the same marks: the two disagreements below both come from that.
 - The raters read `evidence/SOURCES.md` only for the in-scope rows, and `governance/hypothesis-evaluation.md` only for the rubric and derived-verdict sections, as their instructions allowed. Some read the `validator-pitfalls` skill from the text the harness supplied, not from disk.
@@ -31,7 +176,7 @@ The two runs differ on three pairs. In the second run `P-2026-12 | HUM-3 premise
 - The pre-registration given to the raters contained lists of neighbouring measures that the author wrote with the sources known; the raters' fit judgements follow those lists (found by the independent review, part C).
 - Both raters are Claude-family models. This rating is not a check by a different model family.
 
-## Rater A (`strength-rater`, claude-sonnet-5-5)
+## Rater A, second run (`strength-rater`, claude-sonnet-5-5)
 
 | Source ID | Hypothesis | Strength | Reason |
 | --- | --- | --- | --- |
@@ -74,7 +219,7 @@ Group 3:
 >
 > Model ID: claude-sonnet-5-5
 
-## Rater B (`strength-rater`, claude-opus-5-5)
+## Rater B, second run (`strength-rater`, claude-opus-5-5)
 
 | Source ID | Hypothesis | Strength | Reason |
 | --- | --- | --- | --- |
@@ -117,11 +262,11 @@ Group 3:
 >
 > claude-opus-5-5
 
-## Agreement
+## Agreement (second run)
 
 `python3 tools/rating_compare.py`: rated by both 18; agreed 16 (88.9%); Cohen's kappa -0.059. Agreement rate for HUM-3: 16 of 18. The kappa is near zero because 33 of the 36 values are `Weak`, so almost all agreement is what chance would give with these marginals; the rate, not the kappa, describes how often the raters matched.
 
-## Disagreements and their resolution
+## Disagreements and their resolution (second run)
 
 | Pair | Rater A | Rater B | Value in the matrix | State |
 | --- | --- | --- | --- | --- |

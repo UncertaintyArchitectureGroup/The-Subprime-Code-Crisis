@@ -3317,15 +3317,16 @@ per core contributor rose 6.5% with an interval that includes zero (−0.9% to
 +14.4%), and the number of repositories each core contributor reviewed rose
 (β = .0530, p = .006). They count reviews, not content. It is not entered as
 a row here and is left to the matrix update of AC-6, where it needs a blind
-double rating (E6). The difference is small: the brief records no definition of how the
+double rating (E6). The difference between He et al. and the other three is small: the brief records no definition of how the
 reviewer pool was counted, so this row adds little to the per-author rows.
 
-The two blind raters differed on the strength of the He et al. row for this
-part (`Moderate` and `Weak`). The independent review of 2026-12-17 resolved
-the difference at `Weak` (E6): the series behind the 2.0 times is descriptive,
-has no comparison group or reported uncertainty, and fits the outcome only
-indirectly; and, read literally, the paper's missing funding statement
-counts as an unstated item. The verdict is the same with either value.
+Strength was rated blind three times on 2026-12-17 (E6). In the rating of
+record, made after every brief had a source strength checklist (#208), both
+raters gave the He et al. row `Weak` for this part: the series behind the 2.0
+times is descriptive, with two major concerns (confounding and precision), and
+fits the outcome only indirectly. An earlier run, made from briefs without
+checklists, had `Moderate` and `Weak` for this row. The verdict is the same
+with either value.
 
 **Evidence matrix — HUM-3 (premise: volume per receiver) — verdict: Provisional support**
 
@@ -3364,9 +3365,10 @@ distinguish.
   experiment find lower understanding of one's own AI-assisted work, in short
   sessions with students, novices or online participants: lower immediate
   unassisted quiz performance (P-2026-05), lower comprehension of one's own
-  code with an editing agent than with a restricted chatbot (P-2026-14), on three of four question types, with no
-  difference on questions about changing the code and no total difference in
-  a later extension task, and
+  code with an editing agent than with a restricted chatbot (P-2026-14), on three of four question types, with no detected
+  difference on questions about changing the code (0.741 against 0.750) and no
+  detected total difference in a later extension task (0.038, p = .712;
+  everyone used the chatbot there), and
   lower cued recall immediately and at 48 hours (P-2026-15, the
   pseudo-randomised one; no difference in the loss between the two tests was
   detected, p = .391, which is not an equivalence test). None varies the volume of generated content accepted
@@ -3376,14 +3378,14 @@ distinguish.
   and users who accepted file by file (0.615, n = 6; 0.777, n = 7). HUM-1
   predicts the same results without a volume mechanism.
 - Three registered studies of learning with AI assistance found no clear
-  later difference or an imprecise one, and none varies volume. In
+  difference on a later or post-test measure, or an imprecise one, and none varies volume. In
   Kazemitabaar et al. (P-2023-03) young novices' unaided tests were not
   significantly different with a code generator: the one-week point estimates
   favour it on all three tests (authoring 59.1% against 49.8%), the immediate
   ones are mixed (authoring 61.3% against 62.9%, multiple choice 49.3%
   against 42.0%), and errors per authoring task at one week were higher with
   it (1.58 against 0.99, p = .042). In Gardella et al. (P-2026-10; 22
-  novices, the same tasks retested, a human-pair comparator) the one-week
+  novice or intermediate participants, the same tasks retested, a human-pair comparator) the one-week
   retest change was worse with Copilot (marginally significant after
   adjustment, p = .054), mostly because the first-session score was higher
   with it, and the absolute retest difference was imprecise (adjusted
@@ -3399,6 +3401,16 @@ distinguish.
   between generation time and comprehension time, which that exercise does not
   measure. REV-1 counts the same exercise as `Weakens`, because its claim
   concerns checking time against task time; this card's claim does not.
+
+In the rating of record the two blind raters differed on one row of this part,
+Balepur et al. (P-2026-14): `Moderate` and `Weak`. They agree that the design
+is randomised, that the checklist has no major concern and that the fit is
+indirect. They differ on whether a result reported with p-values and an
+effect-size bound, without an interval or standard error, is "a design that
+would be `Strong`" in the rubric's second derivation rule. The more cautious
+value, `Weak`, applies until the independent review or the maintainer resolves
+the difference (E6). The row is `Cannot distinguish`, so the verdict is the
+same with either value.
 
 **Evidence matrix — HUM-3 (mechanism: comprehension as the binding limit, and its consequences) — verdict: Open**
 
@@ -3461,10 +3473,10 @@ understanding or detection. Six rows come near with a different outcome.
 - Smaller batches, automated tests before handoff and verification returned to
   the author have no registered test in this framing.
 
-The two blind raters differed on the strength of the Kaufman et al. row
-(`Weak` and `Moderate`). The independent review of 2026-12-17 resolved the
-difference at `Weak` (E6), because the paper reports the comment contrast and
-the response times without intervals or standard errors. A
+In the rating of record both blind raters gave the Kaufman et al. row `Weak`,
+because the paper reports the comment contrast and the response times without
+intervals or standard errors and the fit is indirect. An earlier run, made
+from briefs without checklists, had `Weak` and `Moderate` for this row. A
 `Cannot distinguish` row does not enter the derivation.
 
 **Evidence matrix — HUM-3 (remedy: verifiable compression) — verdict: Open**

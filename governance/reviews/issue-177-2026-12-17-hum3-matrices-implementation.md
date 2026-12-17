@@ -162,18 +162,22 @@ Labels already used in the register are kept: `cmu-vasilescu-group`
 ## Strength (E6) and caps (E3)
 
 Every row was rated twice, blind, by `strength-rater` on claude-sonnet-5-5 and
-claude-opus-5-5 ([record](issue-177-2026-12-17-hum3-strength-rating.md)): 16
-of 18 pairs agree, all on `Weak`. Two pairs differed: P-2026-12 for the
-premise (`Moderate` and `Weak`) and P-2026-13 for the remedy (`Weak` and
-`Moderate`). The independent reviewers of parts A and C resolved both at
-`Weak` on 2026-12-17, so all 18 rows are `Weak`. Neither difference changes a verdict: under E1 a `Supports`
-row gives `Provisional support` at any strength, and a `Cannot distinguish`
-row does not enter the derivation.
+claude-opus-5-5 ([record](issue-177-2026-12-17-hum3-strength-rating.md)). The
+rating of record is the third run, made on 2026-12-17 after #208 gave every
+brief a source strength checklist and the rubric its rules for unstated items:
+17 of 18 pairs agree, all on `Weak`. One pair differs: P-2026-14 for the
+mechanism (`Moderate` and `Weak`), on a reading of the second clause of
+derivation rule 2, not on a concern mark. It is **not resolved**; the more
+cautious value, `Weak`, is in the matrix until the independent review or the
+maintainer chooses (E6). All 18 rows are `Weak`, as before. The difference
+changes no verdict: a `Cannot distinguish` row does not enter the derivation.
 
-The rating was run twice because the first run's reports were lost before
-they were filed; the record explains this and gives the first run's values as
-the author noted them. The two runs differ on three pairs. The matrices use
-the second run, whose reports are filed, with the cautious value.
+Earlier runs (history). The first run's reports were lost before they were
+filed; the second run, from the same briefs without checklists, had 16 of 18
+pairs agreeing and two differences (P-2026-12 for the premise, P-2026-13 for
+the remedy), which the first independent review resolved at `Weak`. Both of
+those pairs are `Weak` from both raters in the third run. The record compares
+the three runs.
 
 The E3 cap applies to P-2026-04 (decided case) and, as a vendor study of its
 own customers' data, to P-2025-11; both rows are `Weak` by derivation as well.
@@ -344,3 +348,33 @@ worktree at `1d106bf`, each covering only the changes since `ab8ba54`:
     participants"; "later difference" is not established for P-2026-11's
     post-test; one favourable detail of P-2023-03 (fewer skipped tasks) is
     not mentioned.
+
+## Re-rating after #208 (AC-4 of #208), 2026-12-17
+
+After PR #209 (rule for unstated items; checklists for 16 briefs) and PR #210
+(three product pages registered) merged, `main` (`51b85a7`) was merged into
+this branch and the blind double rating was repeated from the new inputs; see
+*Strength (E6) and caps (E3)* above and the
+[rating record](issue-177-2026-12-17-hum3-strength-rating.md). No matrix row,
+direction, strength or verdict changes.
+
+Card text changed in the same commit:
+
+- The two paragraphs that reported the earlier raters' differences (He et al.
+  for the premise, Kaufman et al. for the remedy) now report the rating of
+  record. The sentence that a missing funding statement counts, read
+  literally, as an unstated item is removed: the rubric no longer says so.
+- A new paragraph before the mechanism matrix reports the one open difference
+  (Balepur et al.).
+- Four non-material findings of the third review are applied with the
+  reviewers' texts: part A, F2 ("The difference between He et al. and the
+  other three is small"); part B, N1 ("no detected difference", with the
+  figures 0.741 against 0.750 and 0.038, p = .712, checked against the
+  P-2026-14 brief); part B, N3 ("22 novice or intermediate participants",
+  checked against the P-2026-10 brief; "no clear difference on a later or
+  post-test measure, or an imprecise one").
+- Still not applied: part A, F1 and F3 and the carry-over on Faros's
+  pull-request size; part B, N2 and the P-2023-03 detail of N3.
+
+These changes are not reviewed. The earlier unreviewed sentence (third review,
+part C, finding 1) is also still unreviewed.
