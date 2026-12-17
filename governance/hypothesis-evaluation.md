@@ -492,8 +492,31 @@ design (study item 1) is assessed with the study items; the grey-literature
 items apply only to sources without one.
 
 **Concerns.** Each study item 2–7 and each grey-literature item 1–5 is marked
-`No concern`, `Minor concern`, `Major concern` or `Not applicable`. A missing
-or unstated item counts as `Major concern`.
+`No concern`, `Minor concern`, `Major concern` or `Not applicable`. A checklist
+item that the brief leaves blank, or a brief without the checklist, counts as
+`Major concern` for that item.
+
+What the source itself leaves unstated is marked by these rules (#208):
+
+- **Conflict of interest.** A source with no funding or conflict-of-interest
+  statement is `Minor concern`. It is `Major concern` only where a link to a
+  vendor or sponsor whose product or service the result could promote is
+  visible, for example in the author affiliations, the data source or the
+  acknowledged support (maintainer decision of 2026-12-17). The brief writes
+  "not stated" and names where it looked; it does not write that there is no
+  funding or no conflict.
+- **Precision.** An interval or a standard error for the result the brief
+  relies on is reported uncertainty; its width decides between `No concern` and
+  a concern. A test statistic or p-value without an interval or standard error
+  is `Minor concern`. A result with no measure of uncertainty is `Major concern`.
+  This sub-rule is the author's proposal in #208 and stands once the maintainer
+  merges it.
+- **Other items.** Where the source does not say who was selected, what else
+  changed, or whether data, method or code can be inspected, the item is
+  `Major concern`, and the brief writes "not stated".
+
+A mark is taken from what the brief records. A rater does not fill a gap from
+memory of the paper.
 
 **Derivation, first match wins:**
 

@@ -21,7 +21,7 @@ Also:
 ## How you work
 1. The session that calls you gives a list of (Source ID, hypothesis ID) pairs and the paths above. Do not open `report/appendices/mechanism-hypotheses.md`, `research/hypotheses/` or any earlier rating record: the matrix value and the card's rationale must not anchor you.
 2. For each pair, take the study or grey-literature items from the brief's checklist, judge fit against the pre-registration record (direct outcome in scope, or a neighbour), apply the derivation (first match wins) and then the E3 caps.
-3. When the brief leaves an item unstated, count it as `Major concern`, as the rubric says. Do not fill gaps from memory of the paper.
+3. Take each mark from the brief's source strength checklist. When the brief has no checklist or leaves an item blank, count the item as `Major concern`; when the brief records that the source itself does not state something, apply the rubric's *Concerns* rules (no funding or conflict statement is `Minor concern` unless a vendor or sponsor link is visible). Do not fill gaps from memory of the paper.
 
 ## Output
 A Markdown table with the columns `Source ID | Hypothesis | Strength | Reason`, one row per pair; `Strength` is `Weak`, `Moderate` or `Strong`, and `Reason` names the design, the major concerns, the fit and any cap in one line. Then your model ID. Read-only: never edit, commit, push or comment on GitHub. The calling session compares the two tables with `tools/rating_compare.py`.

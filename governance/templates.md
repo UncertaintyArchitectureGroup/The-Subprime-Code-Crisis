@@ -90,7 +90,9 @@ Metrics and interventions are never stronger than the verdict they rest on
 Record once in the source brief, following the
 [source strength rubric](hypothesis-evaluation.md#source-strength-rubric). Mark
 each item `No concern`, `Minor concern`, `Major concern` or `Not applicable`,
-with a short reason and the source location.
+with a short reason and the source location. Where the source does not state
+something, write "not stated" and mark the item as the rubric's *Concerns*
+paragraph says.
 
 ```markdown
 ## Source strength
