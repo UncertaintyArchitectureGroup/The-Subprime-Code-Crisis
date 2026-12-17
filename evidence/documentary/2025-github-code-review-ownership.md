@@ -130,6 +130,49 @@ register's two-function definition of Review and is prior art for that framing
 basis is unstated; the one number has no method. Strength, if a cluster uses it:
 weak context.
 
+## Source strength
+
+- Source kind: grey or vendor literature. A first-party vendor blog post by a
+  GitHub product manager, informed by interviews whose number, selection and
+  method are not stated (Documentary purpose and scope).
+- Design (studies): Not applicable. Product-team commentary; see the
+  grey-literature items.
+- Selection: Not applicable (grey literature; see "method stated" below).
+- Confounding: Not applicable (grey literature; see "method stated" below).
+- Measurement validity: Not applicable (grey literature; see "method stated"
+  below).
+- Precision and reported uncertainty: Not applicable (grey literature; see
+  "method stated" below).
+- Conflict of interest: Not applicable (grey literature; see "objectivity"
+  below).
+- Transparency of data, method or code: Not applicable (grey literature; see
+  "cites own sources" below).
+- Grey literature only:
+  - Producer authority and track record: Minor concern. Elle Shwer, Senior
+    Product Manager, GitHub, on the GitHub Blog (Citation, version and
+    access); a vendor product team, not a research publication. Track record
+    is not stated in the brief.
+  - Method stated: Major concern. The post rests on GitHub's "in-depth
+    interviews"; their number, selection and method are not stated, and the
+    "roughly a third" figure has no count, measure or comparison (Documentary
+    purpose and scope; Documented content).
+  - Objectivity and conflict of interest: Major concern. GitHub sells Copilot
+    code review and the post promotes it, closing with a call to action for
+    it; the interview findings inform the product (Documentary purpose and
+    scope; Limitations, conflicts and external validity). Product: Copilot
+    code review; judgment: a vendor's own post about its own product, as the
+    post itself says.
+  - Date and currency: Minor concern. Displayed date 14 July 2025; July 2025
+    tools (Citation, version and access; Limitations, conflicts and external
+    validity).
+  - Cites own sources: Major concern. Neither the interviews nor a source for
+    the "roughly a third" figure is given (Documented content; Derived
+    findings).
+- Design class and number of major concerns (strength itself is derived per
+  hypothesis, with fit, beside each matrix row): grey or vendor literature
+  without a stated method; three major concerns (method stated, objectivity,
+  cites own sources).
+
 ## What the source does not establish
 
 That human review currently delivers defect detection or shared understanding in

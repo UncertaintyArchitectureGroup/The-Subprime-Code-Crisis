@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "fb27943fb5656fa131ea979502decc22e70f6cbabc1e5b3d0e5c3868aaed593b",
+    "digest": "d2b76760de616bba48251c87c4bccf4ba53ed3453050b7730b279488cba92a86",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "e74c38f19b0d6a9c17ab3edc64f8f3435443f35ae49401f92f5e2d90bdb15e3a"
+        "sha256": "61cff1fcf20c8a2cc12cbf97d190e91818ab8ced3ef0c394af03eed895648013"
       },
       {
         "path": "CITATION.cff",
@@ -282,7 +282,7 @@
       {
         "path": "evidence/documentary/2025-github-code-review-ownership.md",
         "identity_mode": "content",
-        "sha256": "e218feccba4971dc38c740e3d4c7a9c6108a445bc8d6d4061156dda8d93418bd"
+        "sha256": "98d74ee84a035aa60bf3daa828c9f2cc034d201d81f4a55bb706f605fb9f8c8b"
       },
       {
         "path": "evidence/documentary/2025-microsoft-fy25q2-ai-run-rate.md",
@@ -337,7 +337,7 @@
       {
         "path": "evidence/primary/2023-copilot-task-productivity.md",
         "identity_mode": "content",
-        "sha256": "e781ef727858f9b5c46c9f1191c5d69e069337a5625b6cec3c04f2000993a16b"
+        "sha256": "6bac79b705e7819cffb94f50ed7c7ff3071ad7db7e325efa9c4e2aec33763576"
       },
       {
         "path": "evidence/primary/2023-kazemitabaar-novice-code-generators.md",
@@ -402,7 +402,7 @@
       {
         "path": "evidence/primary/2025-chen-agent-vs-copilot.md",
         "identity_mode": "content",
-        "sha256": "7e0456fcb333c9a94797e15920ab0f5399a2a57f0f37588df8564f168c032e7e"
+        "sha256": "625ebbcf9dbe6ce9ddbf47ccf475c270060eddb365e34bb8bc86207997f720ca"
       },
       {
         "path": "evidence/primary/2025-cloudzero-ai-budget-intentions.md",
@@ -417,7 +417,7 @@
       {
         "path": "evidence/primary/2025-dora-ai-assisted-development.md",
         "identity_mode": "content",
-        "sha256": "3398fe1eaf387a55e8c3cbfb76edc94765a65f45a35974d27b2516cfb5f28469"
+        "sha256": "c2745d5e44bb5500fd3b4639b71535f838256bb621a6884d159d7a3a01fa2c2c"
       },
       {
         "path": "evidence/primary/2025-faros-ai-productivity-paradox.md",
@@ -427,7 +427,7 @@
       {
         "path": "evidence/primary/2025-gitclear-code-quality.md",
         "identity_mode": "content",
-        "sha256": "1b414c4699d7d1bb5034da76efafa01b480f974f89eb76c0214be948cd4f3fd0"
+        "sha256": "7f4caaa08e85105c4fb8caccb46ba35617aad795e943458df061ba16f462b253"
       },
       {
         "path": "evidence/primary/2025-gitclear-developer-output.md",
@@ -437,7 +437,7 @@
       {
         "path": "evidence/primary/2025-he-cursor-velocity-quality.md",
         "identity_mode": "content",
-        "sha256": "31cbcbdcab29ab9cfc6d469601793fae6d7953a980f0d7265288b11a98a9481b"
+        "sha256": "508e77ff85d30778cefc6dd24296ea7d61f6c14224adf02ef4c294205a728484"
       },
       {
         "path": "evidence/primary/2025-hymel-llm-vs-expert-requirements.md",
@@ -462,7 +462,7 @@
       {
         "path": "evidence/primary/2025-metr-experienced-developer-productivity.md",
         "identity_mode": "content",
-        "sha256": "ed72002c5b956d763061bdd1eaabc62f36282fa235f80eb18e4c18deda61d12d"
+        "sha256": "a5dda154be90a97cb5c4911648c79598f2fe852698489a1905fbc12410328127"
       },
       {
         "path": "evidence/primary/2025-metr-task-horizon.md",
@@ -477,7 +477,7 @@
       {
         "path": "evidence/primary/2025-stray-nav-copilot-longitudinal.md",
         "identity_mode": "content",
-        "sha256": "732588ca847f05026c582a41cbdf17d5891dfd81026c515330a02abfc1f18499"
+        "sha256": "5f5e16fb229b1dc7823c32768a240b58785df8b059682fa45b64da493696f11d"
       },
       {
         "path": "evidence/primary/2025-ulloa-product-manager-genai-delegation.md",
@@ -497,7 +497,7 @@
       {
         "path": "evidence/primary/2026-agarwal-agent-adoption.md",
         "identity_mode": "content",
-        "sha256": "5670fd26175f70a3a892b5513913af456dbbf62da1c5e1047878a94a75e0a061"
+        "sha256": "5e10fc58b3c404e32e58603d10a554681b05f22bcdbe8354873dab4f544cd3af"
       },
       {
         "path": "evidence/primary/2026-agarwal-spec-driven-development-practice.md",
@@ -517,7 +517,7 @@
       {
         "path": "evidence/primary/2026-armesto-orchestrated-delivery.md",
         "identity_mode": "content",
-        "sha256": "7221ee58fae485c94f445ffde4c50a278e01ef395005063cb11f29cc5faf43ff"
+        "sha256": "c093aeb5a6e973cb13b87dd610d9fa6da8b3825226fb7f1c9132f0ff231ac810"
       },
       {
         "path": "evidence/primary/2026-balepur-agent-comprehension.md",
@@ -597,7 +597,7 @@
       {
         "path": "evidence/primary/2026-metr-productivity-design-update.md",
         "identity_mode": "content",
-        "sha256": "da20df1f7694ba85c9c7c3b06d7e81ea8f91f7b6788c6ae0795357d20b5e0ff4"
+        "sha256": "0d912f3660c9d7ca32c5b748bf57f622deb5ec93c4ba1924a3c392c7d319b440"
       },
       {
         "path": "evidence/primary/2026-onagh-specification-explicitness.md",
@@ -637,7 +637,7 @@
       {
         "path": "evidence/primary/2026-writing-code-vs-shipping-code.md",
         "identity_mode": "content",
-        "sha256": "a555d1021bd5562be48d7aedda2f7dc316e5bc4b9feee7413d732a0c173a6df2"
+        "sha256": "3a4ca47e2c638cf83d042f428058bceb18b2a0a98b0899c9cb7699f088ed9e52"
       },
       {
         "path": "evidence/primary/2026-xia-post-merge-fate-of-agentic-code.md",
@@ -752,7 +752,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "56adbc1e4d217674065869b177b751eaa6a52ba17360cc40a2a4a01148eaefaf"
+        "sha256": "816f390baa6b8f18f178186d50df3403323084245d4ba09b01bfd3fbdc538e0f"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -1815,6 +1815,11 @@
         "sha256": "7fec5d9b8e79bd3bf6908fef354b792d23d701d02a928fa8e39c2124626ef806"
       },
       {
+        "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-2-implementation.md",
+        "identity_mode": "content",
+        "sha256": "11cd7251a3639375bb688b3b74af254c527653c4bc2847d55979a6df29c38297"
+      },
+      {
         "path": "governance/reviews/issue-208-2026-12-17-vendor-pages-implementation.md",
         "identity_mode": "content",
         "sha256": "3438686a9e59d5d68b8e61e139649db17569197c5647a7dfaf16b760d8bf66f1"
@@ -2543,6 +2548,11 @@
         "path": "governance/work-records/2026-12-17-issue-208-strength-checklists-batch-1.toml",
         "identity_mode": "content",
         "sha256": "13534c82233077e38017c5d056ed9ac1f3b0bec195f7f45fa7e80a3b41429ca5"
+      },
+      {
+        "path": "governance/work-records/2026-12-17-issue-208-strength-checklists-batch-2.toml",
+        "identity_mode": "content",
+        "sha256": "614b85d8f995600b5b7259f8a42502be04e13b1a5990b499879475f23c66856f"
       },
       {
         "path": "governance/work-records/2026-12-17-issue-208-vendor-pages.toml",
@@ -7382,6 +7392,13 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-2-implementation.md",
+      "title": "Issue #208, AC-5, batch 2: source strength checklists for 12 briefs cited by the C1 and C2 matrices (implementation record)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-208-2026-12-17-vendor-pages-implementation.md",
       "title": "Issue #208 — Flow A registration of three vendor product pages (implementation record)",
       "instructions": [
@@ -8399,6 +8416,13 @@
     {
       "path": "governance/work-records/2026-12-17-issue-208-strength-checklists-batch-1.toml",
       "title": "governance/work-records/2026-12-17-issue-208-strength-checklists-batch-1.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-17-issue-208-strength-checklists-batch-2.toml",
+      "title": "governance/work-records/2026-12-17-issue-208-strength-checklists-batch-2.toml",
       "instructions": [
         "AGENTS.md"
       ]

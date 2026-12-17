@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-17 — #208: strength checklists for 12 more briefs
+
+- Twelve briefs that the C1 and C2 evidence matrices cite now carry a source strength checklist: P-2026-01, P-2025-10, P-2025-12, P-2026-02, P-2023-01, P-2025-01, P-2026-03, P-2025-14, P-2025-13, P-2026-09, D-2025-11 and P-2025-04. No finding, state, matrix row or verdict changes. For three of them the original could not be opened, and the items that needed it say so.
+
 ## 2026-12-17 — #208: C2 strength checklists aligned with the rule for unstated items
 
 - The source strength checklists of 20 briefs from the C2 intake now follow the rule of 2026-12-17: a source with no funding or conflict-of-interest statement is `Minor concern` (nine briefs move from `No concern`), the item says "not stated" and where the reader looked, and three briefs carry marks per result. No finding, state, matrix row or verdict changes.

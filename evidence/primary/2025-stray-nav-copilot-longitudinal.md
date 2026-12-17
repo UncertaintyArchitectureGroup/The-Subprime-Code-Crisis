@@ -176,6 +176,48 @@ reach delivery; a null activity effect means the premise is absent here rather t
 contradicted downstream. ALT-5 is supported by the pre-adoption gap. Strength if
 used: weak (39 developers, descriptive tests, early adoption).
 
+## Source strength
+
+- Source kind: study (arXiv v2; HICSS-59 proceedings version not opened).
+- Design (studies): descriptive, survey or case study. A longitudinal
+  mixed-methods case study at one organization: Mann–Whitney U tests of 25
+  Copilot users against 14 non-users before and after the organizational
+  launch date, Spearman correlations with perceived productivity, a survey and
+  13 interviews; neither a difference-in-differences nor a time-series model
+  is used (Research question, design and population).
+- Selection: Major concern. Developers volunteered for licences; 39 of 63
+  survey respondents who shared GitHub usernames remained after cleaning;
+  users were significantly more active than non-users before adoption (§4.1;
+  §5.1).
+- Confounding: Major concern. The organizational launch date is the adoption
+  point, with no individual adoption dates, and the group comparisons are not
+  adjusted for other changes over the 105 weeks (Research question, design and
+  population).
+- Measurement validity: Minor concern. Commit-based activity (non-merge
+  commits, insertions, deletions) after duplicate removal, 95th-percentile
+  trimming and zero-filling of inactive weeks measures activity, not delivery
+  or quality; the code-quality statement has no described method, values or
+  test (Directly observed findings, §3, §4.1); perceptions are self-reported.
+- Precision and reported uncertainty: Minor concern. Test statistics and
+  p-values without intervals: p < 0.00555 for the pre-existing difference
+  (§4.1), ρ ≈ 0.17, p = 0.40 for the strongest correlation, Bonferroni
+  correction over six tests (α = 0.0083).
+- Conflict of interest: No concern. Funding statement: Research Council of
+  Norway, projects TransformIT and Kairos; University of Oslo and SINTEF
+  affiliations; no vendor or sponsor link is visible. A separate
+  conflict-of-interest statement is not stated: the Acknowledgments thank NAV
+  IT and participants only (read in the original on 2026-12-17, v2 PDF,
+  Acknowledgments; not recorded elsewhere in this brief).
+- Transparency of data, method or code: Minor concern. The scripts for mining,
+  cleaning, analysis, tests and plots are public on figshare (read in the
+  original on 2026-12-17, v2 PDF, Appendix A; not recorded elsewhere in this
+  brief); whether the commit, survey or interview data can be inspected is not
+  stated.
+- Grey literature only: Not applicable.
+- Design class and number of major concerns (strength itself is derived per
+  hypothesis, with fit, beside each matrix row): descriptive (case study); two
+  major concerns (selection, confounding).
+
 ## What the source does not establish
 
 That Copilot has no effect (no equivalence margin); any code-quality result (the

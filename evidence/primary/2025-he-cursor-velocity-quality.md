@@ -214,6 +214,58 @@ structure metrics, OSS repositories, MSR 2026). The two share authors, research
 group, data family and measurement approach. A matrix must place them in **one
 independence family**; they do not triangulate each other.
 
+## Source strength
+
+- Source kind: study (arXiv v3; arXiv journal reference MSR '26; the ACM
+  version was not opened).
+- Design (studies): (a) Table 2 and §4.1.1 estimates: quasi-experimental,
+  staggered difference-in-differences of 806 treated repositories against
+  1,380 propensity-matched never-adopters, intent-to-treat on observable
+  adoption (Research question, design and population). (b) §4.2 and Table 3
+  estimates: observational with controls, dynamic panel GMM with codebase-size
+  controls, 14,755 observations per model.
+- Selection: Minor concern. Treatment is observable adoption, a committed
+  Cursor configuration file; usage intensity is unknown; controls are
+  propensity-matched; observable-adoption selection and imperfect matching are
+  stated limits (§3.5).
+- Confounding: (a) Minor concern. Matched never-adopters and staggered timing;
+  unobserved confounders, model and version heterogeneity and contamination of
+  controls by other assistants remain (§3.5). (b) Minor concern. Codebase-size
+  growth is controlled and absorbs most variance in warnings and complexity;
+  Sargan p 0.248 / 0.141 / 0.633 / 0.639 and AR(2) p 0.734 / 0.438 / 0.393 /
+  0.330 are reported (Table 3); the path from complexity to later slowdown
+  rests on GMM assumptions (Repository interpretation).
+- Measurement validity: Minor concern. Velocity is commits and lines added;
+  quality is SonarQube static-analysis warnings, duplicate-line density and
+  code complexity, proxies for maintainability, not measured defects, review
+  labour, understanding or cost (Repository interpretation).
+- Precision and reported uncertainty: (a) No concern. Table 2 prints each
+  estimate with its standard error, for example warnings 0.2644 (0.0511) and
+  complexity 0.3481 (0.0538), and the ± percentages beside them (the column
+  head is "Estimate (Std. Error)": read in the original on 2026-12-17, v3 PDF,
+  Table 2; not recorded elsewhere in this brief); lines added, ±13.7%, is
+  wider. (b) No concern. Table 3 prints standard errors in parentheses, for
+  example −0.718 (0.098) and −0.588 (0.092).
+- Conflict of interest: Minor concern. Funding (Acknowledgments): NSF awards;
+  research awards from Google and the Digital Infrastructure Fund for
+  Vasilescu's and Agarwal's work; Google Cloud research credits for
+  BigQuery-based analysis. All authors at Carnegie Mellon University. A
+  conflict-of-interest statement is not stated: none appears beside the Data
+  Availability and Acknowledgments sections (read in the original on
+  2026-12-17, v3 PDF p. 11; not recorded elsewhere in this brief). A sponsor
+  link to Google is visible. The brief says that Google sells AI coding tools,
+  but the paper does not say so and no registered source records what Google
+  sells, so no product or judgment is recorded here: the product question is
+  open, and the mark stays at the rule's default.
+- Transparency of data, method or code: No concern. A replication package is
+  deposited at Zenodo 10.5281/zenodo.18368661 (Citation, version and access;
+  not opened); the repositories studied are public GitHub projects.
+- Grey literature only: Not applicable.
+- Design class and number of major concerns (strength itself is derived per
+  hypothesis, with fit, beside each matrix row): (a) quasi-experimental for
+  the difference-in-differences estimates; no major concerns. (b)
+  observational with controls for the GMM estimates; no major concerns.
+
 ## What the source does not establish
 
 Effects in proprietary or enterprise code; effects of other tools or later
