@@ -150,6 +150,8 @@ decision, two take the derived value: REV-2 (tested AI review aids) becomes
 These are not systematic searches of every node. On 2026-12-12 #177 adds the
 cross-cutting card HUM-3 (comprehension asymmetry at nodes and handoffs) with
 three parts, each starting `Open`; this adds a card and assesses no evidence.
+On 2026-12-17 #177 assessed the three parts: the premise has `Provisional
+support` at `Very low` certainty, and the mechanism and remedy stay `Open`.
 No full-chain **Plausible — triangulated** verdict
 is assigned. Under the derived verdicts, that verdict needs `Supports` rows of at
 least `Moderate` strength from two independence families with different study
@@ -955,7 +957,7 @@ source has. No C2 hypothesis has its needed outcome measured directly by a
 registered public source. The report records these as open questions; no pilot
 or data collection is planned.
 
-### Summary of findings — HUM-3 (comprehension asymmetry)
+### Summary of findings — comprehension asymmetry (cross-cutting card)
 
 | Hypothesis | Outcome | Verdict | Direction | Certainty | Downgrades | Triangulated | Supporting families | Test type | What would change it |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -963,7 +965,7 @@ or data collection is planned.
 | HUM-3 (mechanism: comprehension as the binding limit, and its consequences) | Waiting, checking depth, coverage and displaced work scaled to volume per receiver, then later understanding and detection | Open | Open | Not assessed | — | — | 0 | None available | Active checking time and later understanding measured against volume per receiver; preserved understanding and detection at higher volume without more waiting or checking time would weaken it |
 | HUM-3 (remedy: verifiable compression) | Intake time with later understanding or detection and total effort under one specified remedy | Open | Open | Not assessed | — | — | 0 | None available | One remedy compared with the unchanged AI-assisted workflow, with displaced costs counted |
 
-### Evidence gap map — HUM-3 (comprehension asymmetry)
+### Evidence gap map — comprehension asymmetry (cross-cutting card)
 
 Written for #177 on 2026-12-17 from the HUM-3 matrices and method fields. It
 assigns no verdict and changes no matrix row. Row counts are per matrix; a

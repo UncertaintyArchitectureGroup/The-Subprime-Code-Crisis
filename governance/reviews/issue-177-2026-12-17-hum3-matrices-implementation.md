@@ -52,11 +52,37 @@ independent review.
   report review load, review time, comprehension of one's own AI-assisted
   work, or a tool placed on the receiving side.
 - **Considered and not entered.** P-2025-01 (METR, experienced developers) for
-  the mechanism: its brief records no measure of checking time against
-  volume. P-2025-10 (DORA 2025), P-2026-24 and P-2026-25 for the premise: none
-  has a measure per receiver. The screen was made by reading, not by an
-  exhaustive script, so a bearing can have been missed; the bounded search of
-  AC-4 and the Flow A intake of AC-6 come later and can add rows.
+  the mechanism: its brief records no measure of checking time. The reviewer
+  of part B reports, from a reading it calls unverified, that the original may
+  give a time breakdown that includes time reviewing AI output, not scaled to
+  volume per receiver; this is to be checked against the original in AC-4 or
+  AC-6 and entered as `Cannot distinguish` after E6 if it fits. P-2025-10
+  (DORA 2025), P-2026-24 and P-2026-25 for the premise: none has a measure per
+  receiver. The screen was made by reading, not by an exhaustive script, so a
+  bearing can have been missed; the bounded search of AC-4 and the Flow A
+  intake of AC-6 come later and can add rows.
+- **Named by the first review and not entered** (each would be `Cannot
+  distinguish`, so no verdict depends on it; a new row needs a blind double
+  rating, which is left to the matrix update of AC-6):
+  - P-2023-03 (Kazemitabaar et al.) and P-2026-10 (Gardella et al.), for the
+    mechanism: later unaided tests after learning with AI assistance, with no
+    significant or an imprecise difference. They do not vary or measure
+    volume per receiver. Because they are the null and mixed counterpart of
+    the three adverse self-check rows, the card text now reports them beside
+    those rows.
+  - P-2026-13 (Kaufman et al.), for the mechanism: it is a row for the remedy
+    (AI-written explanation); for the mechanism it measures judging single
+    assertions, with no volume.
+  - P-2026-26 (Xia and Miller), for the mechanism: an exploratory association
+    between a no-review rate and later burden; the authors say they do not
+    measure the generation and review argument.
+  - P-2025-03, P-2025-12, P-2026-09, P-2025-10 and P-2026-01, which are rows
+    of the REV-1 mechanism matrix: none scales a review outcome to content per
+    receiver.
+  - P-2026-18 and P-2026-09, for the remedy: the nearest to "automated tests
+    or checks before handoff" and to a changed review and validation
+    workflow; neither measures a receiver's intake with a remedy against the
+    unchanged workflow.
 - **One source outside C1.** AC-3 says "already registered C1 sources". Twelve
   of the 13 were registered for C1; P-2026-17 (Broccia et al.) was registered
   in the C2 intake and is `Verified`. It is entered because it tests a tool on
@@ -69,9 +95,14 @@ independent review.
   per receiver at one handoff (pull requests per reviewer about 2.0 times, and
   median pull-request size from 35 to 61 lines). The pre-registration lists
   these as neighbours of the direct outcome, which is why certainty is `Very
-  low` and the test type is a straw in the wind. P-2025-11, P-2026-04 and
-  P-2026-16 are `Cannot distinguish`: they report volume per author or
-  self-reported volume, with no count of receivers.
+  low` and the test type is a straw in the wind. P-2025-11 and P-2026-04 are
+  `Cannot distinguish`: they report volume per author, with no count of
+  receivers. P-2026-16 is `Cannot distinguish`: the receivers themselves
+  report more volume, as a share of respondents and not as a measured amount.
+  The rule used: a row is `Supports` only where the source gives a count on
+  the receiving side. The reviewer of part A notes that the difference is
+  thin, because how the reviewer pool was counted is not recorded; the card
+  says so.
 - **Mechanism.** All eight rows are `Cannot distinguish`. The code-review
   sources observe elapsed time and coverage, not scaled to content and without
   later understanding. The three randomised studies of understanding after
@@ -101,10 +132,10 @@ Labels already used in the register are kept: `cmu-vasilescu-group`
 
 Every row was rated twice, blind, by `strength-rater` on claude-sonnet-5-5 and
 claude-opus-5-5 ([record](issue-177-2026-12-17-hum3-strength-rating.md)): 16
-of 18 pairs agree, all on `Weak`. Two pairs differ and are unresolved:
-P-2026-12 for the premise (`Moderate` and `Weak`) and P-2026-13 for the remedy
-(`Weak` and `Moderate`). Both rows carry the more cautious value, so all 18
-rows are `Weak`. Neither difference changes a verdict: under E1 a `Supports`
+of 18 pairs agree, all on `Weak`. Two pairs differed: P-2026-12 for the
+premise (`Moderate` and `Weak`) and P-2026-13 for the remedy (`Weak` and
+`Moderate`). The independent reviewers of parts A and C resolved both at
+`Weak` on 2026-12-17, so all 18 rows are `Weak`. Neither difference changes a verdict: under E1 a `Supports`
 row gives `Provisional support` at any strength, and a `Cannot distinguish`
 row does not enter the derivation.
 
@@ -119,7 +150,9 @@ own customers' data, to P-2025-11; both rows are `Weak` by derivation as well.
 ## Assessment lines
 
 - **Premise:** direction `Supports`; start `Moderate`, because the one
-  `Supports` row is a quasi-experimental panel; downgrades `indirectness` (the
+  `Supports` row comes from a quasi-experimental panel (the supporting
+  series itself is descriptive, which `indirectness` carries, and a `Very low`
+  start would give the same level); downgrades `indirectness` (the
   per-reviewer ratio is a descriptive firm-level series of counts, content per
   reviewer is not computed as one measure, and it is one handoff in one firm)
   and `risk of bias` (the pre-registration is retrospective, adoption was not
@@ -127,7 +160,7 @@ own customers' data, to P-2025-11; both rows are `Weak` by derivation as well.
   low`; `triangulated: no`. No disconfirmation line is needed at `Provisional
   support` (E4).
 - **Mechanism and remedy:** `Open`, `Not assessed`.
-- **Pre-registration:** `retrospective`, dated 2026-12-17, `post hoc: none`.
+- **Pre-registration:** `retrospective`, dated 2026-12-17. `post hoc` names the lists of neighbouring measures, which were written after the results were known (first review, part C); `risk of bias` is already among the downgrades.
 
 ## AC-5: routing
 
@@ -149,8 +182,8 @@ statement, not a decision to collect data: the maintainer's decision of
 
 ## Open items for the maintainer
 
-1. **Two unresolved rating differences** (above). The independent reviewer or
-   the maintainer chooses; the cautious value applies until then.
+1. **The two rating differences** are resolved at `Weak` by the independent
+   reviewers; the maintainer can decide otherwise.
 2. **Unstated conflict-of-interest items.** The P-2026-12 difference comes
    from the rubric's rule that an unstated item is a major concern, applied to
    a brief written before the strength checklist existed. Twelve of the 13
@@ -162,3 +195,42 @@ statement, not a decision to collect data: the maintainer's decision of
 5. **Remaining #177 criteria:** AC-4 (bounded Flow E search), AC-6 (Flow A
    intake and matrix update), AC-7 (per-node lines in #147, #148, #149) and
    AC-8.
+
+## First independent review, 2026-12-17
+
+Three part reviews on claude-sonnet-5-5 in a clean worktree at `540cd22`, each
+with the briefs of its part read in full:
+[part A, code-review sources](issue-177-2026-12-17-hum3-matrices-review-part-a.md)
+(`Confirmed`, seven non-material findings),
+[part B, self-check sources](issue-177-2026-12-17-hum3-matrices-review-part-b.md)
+(`Corrections required`) and
+[part C, remedy sources](issue-177-2026-12-17-hum3-matrices-review-part-c.md)
+(`Corrections required`). This is review round one for the change. No row,
+strength or verdict changed.
+
+Material findings and what was done:
+
+- **Part B, F1.** Null and mixed results on later understanding (P-2023-03,
+  P-2026-10) were not shown beside the three adverse self-check rows. The
+  reviewer's fix (b) was taken: the card reports both, and this record lists
+  them with the reason they are not rows. The sentence on Gardella et al.
+  gives both the marginal relative result and the imprecise absolute one,
+  from the brief.
+- **Part C, F1.** The lists of neighbouring measures in the retrospective
+  pre-registration were written with the results known, and the card used
+  one as the reason for not entering two rows as `Weakens`. The record now
+  says so under *Post hoc changes*, the premise matrix names it under
+  `post hoc`, and the card gives the reviewer's substantive reason for
+  `Cannot distinguish` instead.
+
+Non-material findings: all applied (part A, 1 to 7; part B, F2 to F6; part C,
+F2 to F4), with these differences from the proposed wording. Part A, 2: the
+card says that the brief records no definition of the reviewer pool; the
+reviewer's own ratio (3.1 / 2.09) is not put in the card, because it is the
+reviewer's derivation. Part A, 4 and part C, F4: the sources are listed above
+and not entered as rows. Part C, F5 (three paraphrased "verbatim" quotes in
+the P-2024-03 brief) is outside this change and is left for that brief's next
+change.
+
+Both E6 differences were resolved by the reviewers at `Weak`: P-2026-12 for
+the premise (part A) and P-2026-13 for the remedy (part C).

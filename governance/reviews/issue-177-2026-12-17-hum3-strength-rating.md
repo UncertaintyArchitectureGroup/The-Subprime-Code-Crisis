@@ -11,7 +11,7 @@ The rating was run twice on 2026-12-17 with the same instructions, the same sani
 - **First run.** The six rater reports were returned to the author's session, and the session's working context was then compacted before the reports were filed. Only the author's note of the values survived; the raters' reasons did not. That note says: 17 of 18 pairs agreed; `P-2026-12 | HUM-3 premise` was `Moderate` from both raters; `P-2026-12 | HUM-3 mechanism` was `Weak` (A) and `Moderate` (B); all other pairs, including `P-2026-13 | HUM-3 remedy`, were `Weak` from both. This note is the author's recollection, not rater output, and it is not evidence of a rating.
 - **Second run.** Because a rating record must hold both raters' tables, the six sessions were run again in new clean sessions. Their reports are filed below verbatim and are the rating of record.
 
-The two runs differ on three pairs. In the second run `P-2026-12 | HUM-3 premise` is `Moderate` (A) and `Weak` (B), `P-2026-12 | HUM-3 mechanism` is `Weak` from both, and `P-2026-13 | HUM-3 remedy` is `Weak` (A) and `Moderate` (B). The rerun was made to recover the lost text, not because of any value; the author knew the first run's values when starting it, and the raters did not. The matrices carry the second run's values with the more cautious value for each disagreement, which for all three pairs is `Weak`, the lowest value either run produced. The instability between runs is itself a limit of this rating and is left for the reviewer and the maintainer to weigh.
+The two runs differ on three pairs. In the second run `P-2026-12 | HUM-3 premise` is `Moderate` (A) and `Weak` (B), `P-2026-12 | HUM-3 mechanism` is `Weak` from both, and `P-2026-13 | HUM-3 remedy` is `Weak` (A) and `Moderate` (B). The rerun was made to recover the lost text, not because of any value; the author knew the first run's values when starting it, and the raters did not. The matrices carry the second run's values with the more cautious value for each disagreement, which for all three pairs is `Weak`, the lowest value either run produced. The independent reviewers later resolved both second-run differences at `Weak` (below). The instability between runs is itself a limit of this rating and is left for the reviewer and the maintainer to weigh.
 
 ## Materials and blindness
 
@@ -28,6 +28,7 @@ The two runs differ on three pairs. In the second run `P-2026-12 | HUM-3 premise
 - The raters read `evidence/SOURCES.md` only for the in-scope rows, and `governance/hypothesis-evaluation.md` only for the rubric and derived-verdict sections, as their instructions allowed. Some read the `validator-pitfalls` skill from the text the harness supplied, not from disk.
 - Rater A's group 1 session read the P-2026-04 copy to line 520 of 1030; it says the rest is history of earlier editions.
 - Two runs of the same raters on the same materials gave different values for three of 18 pairs (see above).
+- The pre-registration given to the raters contained lists of neighbouring measures that the author wrote with the sources known; the raters' fit judgements follow those lists (found by the independent review, part C).
 - Both raters are Claude-family models. This rating is not a check by a different model family.
 
 ## Rater A (`strength-rater`, claude-sonnet-5-5)
@@ -120,12 +121,12 @@ Group 3:
 
 `python3 tools/rating_compare.py`: rated by both 18; agreed 16 (88.9%); Cohen's kappa -0.059. Agreement rate for HUM-3: 16 of 18. The kappa is near zero because 33 of the 36 values are `Weak`, so almost all agreement is what chance would give with these marginals; the rate, not the kappa, describes how often the raters matched.
 
-## Disagreements and their state
+## Disagreements and their resolution
 
 | Pair | Rater A | Rater B | Value in the matrix | State |
 | --- | --- | --- | --- | --- |
-| P-2026-12, HUM-3 premise | Moderate | Weak | Weak | Unresolved; the cautious value applies until the independent reviewer or the maintainer chooses |
-| P-2026-13, HUM-3 remedy | Weak | Moderate | Weak | Unresolved; the cautious value applies until the independent reviewer or the maintainer chooses |
+| P-2026-12, HUM-3 premise | Moderate | Weak | Weak | Resolved at `Weak` by the independent reviewer of part A, 2026-12-17 ([report](issue-177-2026-12-17-hum3-matrices-review-part-a.md), *E6 resolution*): the supporting series is descriptive, with no comparison group or reported uncertainty, the fit is indirect, and the paper has no funding statement |
+| P-2026-13, HUM-3 remedy | Weak | Moderate | Weak | Resolved at `Weak` by the independent reviewer of part C, 2026-12-17 ([report](issue-177-2026-12-17-hum3-matrices-review-part-c.md), *E6 resolution*): the comment contrast and response times are reported without intervals or standard errors, so precision is unstated; the reviewer does not rely on rater A's reason |
 
 What the two differ on, from their reasons:
 

@@ -9,4 +9,4 @@
 
 **Assessment —** direction: Supports · certainty: Very low · start: Moderate · downgrades: indirectness, risk of bias · triangulated: no · derived: yes
 
-**Pre-registration —** record: retrospective · date: 2026-12-17 · post hoc: none
+**Pre-registration —** record: retrospective · date: 2026-12-17 · post hoc: lists of neighbouring measures written after the results were known

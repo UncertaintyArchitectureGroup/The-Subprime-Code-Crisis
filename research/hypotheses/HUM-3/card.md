@@ -166,12 +166,17 @@ lines added per pull request (agents: −221.8, standard error 239.0, at month
 a self-report. No registered source measures volume per receiver at any
 handoff other than code to review, so "at every node" stays an extrapolation.
 
-The two blind raters differ on the strength of the He et al. row for this
-part (`Moderate` and `Weak`): the brief records that the paper has no funding
-or acknowledgements statement, and one rater counted that unstated item as a
-major concern, as the rubric says. The more cautious value, `Weak`, stands
-until the difference is resolved (E6). The verdict is the same with either
-value.
+The He et al. row is `Supports` because it is the one source that gives a
+count on the receiving side (pull requests per reviewer); the other three
+report output per author or a self-report. The difference is small: the brief records no definition of how the
+reviewer pool was counted, so this row adds little to the per-author rows.
+
+The two blind raters differed on the strength of the He et al. row for this
+part (`Moderate` and `Weak`). The independent review of 2026-12-17 resolved
+the difference at `Weak` (E6): the series behind the 2.0 times is descriptive,
+has no comparison group or reported uncertainty, and fits the outcome only
+indirectly; the paper has no funding statement. The verdict is the same with
+either value.
 
 <!-- include: HUM-3/matrix-premise.md -->
 
@@ -193,14 +198,30 @@ distinguish.
   checking to automation" and the second as "wait longer" was done after the
   results were known. He et al.'s short-horizon quality proxies that are not
   worse fit ALT-1 as well.
-- Self-check. Three randomised studies find lower understanding of one's own
-  AI-assisted work: lower immediate unassisted quiz performance (P-2026-05),
-  lower comprehension of one's own code with an editing agent than with a
-  restricted chatbot (P-2026-14) and lower cued recall immediately and at 48
-  hours (P-2026-15). None varies or measures the volume of generated content
-  accepted per unit of time, so HUM-1 predicts the same results without a
-  volume mechanism.
-- Against a simple reading: in METR's internal exercise (P-2025-02) scoring a
+- Self-check. Two randomised studies and one pseudo-randomised classroom
+  experiment find lower understanding of one's own AI-assisted work, in short
+  sessions with students, novices or online participants: lower immediate
+  unassisted quiz performance (P-2026-05), lower comprehension of one's own
+  code with an editing agent than with a restricted chatbot (P-2026-14) and
+  lower cued recall immediately and at 48 hours (P-2026-15, the
+  pseudo-randomised one). None varies the volume of generated content accepted
+  per unit of time. P-2026-14 reports about 1.5 times as many lines in the
+  agent arm's final code, which is confounded with who wrote it, and an
+  exploratory comprehension difference between users who auto-accepted edits
+  and users who accepted file by file (0.615, n = 6; 0.777, n = 7). HUM-1
+  predicts the same results without a volume mechanism.
+- Two registered studies of learning with AI assistance did not find a clear
+  later difference, and neither varies volume. In Kazemitabaar et al.
+  (P-2023-03) young novices' unaided tests, immediately and after one week,
+  were not significantly different with a code generator, with point
+  estimates in its favour. In Gardella et al. (P-2026-10) the one-week retest
+  was worse relative to the first session with Copilot than with a human
+  partner (marginally significant after adjustment, p = .054), and the
+  absolute retest difference was imprecise (adjusted p = .529). Neither is a
+  matrix row; the implementation record says why.
+- Against a simple reading: in METR's internal exercise (P-2025-02), five
+  issues in one repository, scored by hand and compared with human completion
+  time, scoring a
   pull request was faster than implementing it. The asymmetry claimed here is
   between generation time and comprehension time, which that exercise does not
   measure.
@@ -225,21 +246,32 @@ understanding or detection. Six rows come near with a different outcome.
   average pull-request closure rising from 5 hours 52 minutes to 8 hours 20
   minutes, unadjusted, with projects moving in different directions. Du et
   al. (P-2026-07) report hybrid LLM filtering that removed 94–98% of false
-  static-analysis alarms with recall of 0.75 to 0.88 in one firm, with time
-  savings taken from interviews. He et al. observe automated review replacing
+  static-analysis alarms with recall of 0.75 to 0.88 in one firm (the
+  authors' own technique; the other hybrid removed 84–96%), with recall below
+  the firm's 90% threshold and time savings taken from interviews. In Crupi et
+  al. about 43% of 269 sampled additional comments from the tool were
+  meaningful, and the authors treat the tool as an addition to human review,
+  not a replacement. He et al. observe automated review replacing
   human coverage, without a comparison. The first two point against this
   remedy on a neighbouring outcome, the next two are mixed, and none measures
-  the receiver's intake time with later understanding, detection or ownership.
-  Agreement with human comments and detection of seeded smells are neighbours
-  in the pre-registered scope, which is why the Crupi and Broccia rows are not
-  entered as `Weakens`.
+  later understanding, detection or ownership; Broccia et al. measure
+  inspection time and same-session detection. Neither Crupi et al. nor
+  Broccia et al. compares the receiver with and without the tool against the
+  unchanged AI-assisted workflow on intake time with later detection: the
+  first measures the tool's agreement with human comments, with no receiver
+  and no time, and the second is inspection of documents not produced by AI,
+  with overlapping intervals. The rows are therefore `Cannot distinguish`.
+  The list of neighbouring outcomes in the retrospective record was written
+  after these results were known. A `Weakens` entry at `Weak` would not
+  change the verdict.
 - Smaller batches, automated tests before handoff and verification returned to
   the author have no registered test in this framing.
 
-The two blind raters differ on the strength of the Kaufman et al. row
-(`Weak` and `Moderate`); the more cautious value stands until the difference
-is resolved (E6), and a `Cannot distinguish` row does not enter the
-derivation.
+The two blind raters differed on the strength of the Kaufman et al. row
+(`Weak` and `Moderate`). The independent review of 2026-12-17 resolved the
+difference at `Weak` (E6), because the paper reports the comment contrast and
+the response times without intervals or standard errors. A
+`Cannot distinguish` row does not enter the derivation.
 
 <!-- include: HUM-3/matrix-remedy.md -->
 
@@ -249,7 +281,7 @@ derivation.
 
 - Context: a handoff where one accountable person receives output produced
   upstream with AI assistance. Not expected where changes get smaller or fewer
-  are admitted.
+  changes are admitted.
 - Mechanism: AI assistance raises the amount produced per author, and the
   number of receivers grows more slowly.
 - Outcome: new content per receiving person and period.

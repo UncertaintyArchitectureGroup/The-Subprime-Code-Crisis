@@ -2,7 +2,11 @@ record_version = 1
 title = "Issue #177 (HUM-3): evidence matrices, derived verdicts and gap-map routing for the three parts of the comprehension-asymmetry card"
 primary_flow = "Hypothesis assessment under governance/hypothesis-evaluation.md (evidence matrices, derived verdicts E1 to E8, method fields, gap map) for the premise, mechanism and remedy of HUM-3; no source state changes and no new search"
 human_decision = "The maintainer asked for issue #177 with this plan on 2026-12-12 and approved the order of work (\"Роби\"). On 2026-12-17, after merging the C2 matrices (PR #203, PR #204), the maintainer told the project thread to start (\"Так почитай\", read by the project coordinator as \"Так починай\": start #177, the HUM-3 matrices)."
-independent_review = "Not requested"
+# Review round 1 (2026-12-17, claude-sonnet-5-5, three part reviews of 540cd22): part A Confirmed with
+# non-material findings; parts B and C Corrections required (one material finding each: null and mixed
+# self-check results not shown; neighbour lists written post hoc). Corrections applied. Records:
+# governance/reviews/issue-177-2026-12-17-hum3-matrices-review-part-{a,b,c}.md.
+independent_review = "Corrections required"
 
 [changelog]
 decision = "Updated"

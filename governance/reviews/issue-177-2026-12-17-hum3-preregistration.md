@@ -2,7 +2,7 @@
 
 Owning issue: [#177](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/177). Rule: `governance/hypothesis-evaluation.md`, *Derived verdicts*, E5 and E6. Author: claude-fable-5-2 (hypothesis-steward role; the role's assigned model is `opus`, and the session that ran the C2 work continued as steward).
 
-**This record is retrospective.** The card's predictions were written on 2026-12-12 (PR #178) before any matrix row, but every source below was registered and its results were known to the author before that date or before this record. Each assessed HUM-3 matrix therefore carries `record: retrospective` on its `Pre-registration` line. The criteria below restate the card (`research/hypotheses/HUM-3/card.md`) in the template's fields and add no condition that the card does not state. They were written before any matrix row, strength or verdict for HUM-3, and they are the scope given to the two blind strength raters (E6).
+**This record is retrospective.** The card's predictions were written on 2026-12-12 (PR #178) before any matrix row, but every source below was registered and its results were known to the author before that date or before this record. Each assessed HUM-3 matrix therefore carries `record: retrospective` on its `Pre-registration` line. The criteria below restate the card (`research/hypotheses/HUM-3/card.md`) in the template's fields. They were written before any matrix row, strength or verdict for HUM-3, and they are the scope given to the two blind strength raters (E6).
 
 Sources already known when this was written: P-2024-03, P-2025-02, P-2025-11, P-2026-04, P-2026-05, P-2026-07, P-2026-08, P-2026-12, P-2026-13, P-2026-14, P-2026-15, P-2026-16 and P-2026-17. The card's own text names several of them as adjacent observations and records that reading P-2026-04 as "wait longer" and P-2026-12 as "hand checking to automation" was done after the results were known.
 
@@ -47,4 +47,4 @@ Sources already known when this was written: P-2024-03, P-2025-02, P-2025-11, P-
 
 ## Post hoc changes
 
-None at the time of writing.
+The "Neighbours" lists in the three parts were written after the results of the sources named above were known; they are not in the card. They are a post hoc judgement, not a pre-registered condition (found by the independent review of 2026-12-17, part C). The premise matrix therefore names this under `post hoc` on its pre-registration line, and its assessment names `risk of bias` among its downgrades.
