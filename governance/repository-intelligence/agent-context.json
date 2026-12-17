@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "f3d2aa68b1c3e258913fa01a7cedd15af8e07bf0aabd2c37ac1798dd5d33c27d",
+    "digest": "3b97105d9b3f1d9972223f4dc237a24b38949c1088b14e58c864a20aa7e874d4",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "386fbc4ded4067bd3baa4d1e0a25e7741208a8de90c6ebb7a19467f8f691db87"
+        "sha256": "51d2ddb9d50b1867fefe1ee36032864c5bc285dab350b9acb8aef160d1a2504d"
       },
       {
         "path": "CITATION.cff",
@@ -202,7 +202,7 @@
       {
         "path": "REFERENCES.md",
         "identity_mode": "content",
-        "sha256": "53cacca4f168e60259d0c057c917048e56c7961481750f3b30789f127ee1653c"
+        "sha256": "17b7560d6851e04613381addf8fbc4a1a2b8d41f1056a765e2183d078ec66a35"
       },
       {
         "path": "SCOPE.md",
@@ -232,7 +232,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "05d0067a736389a7242ba19eeaf253689c222aa62c47c43ad457b692354a1f99"
+        "sha256": "d0cdf9bf785583e010e93169b2ddbffe34e5537a007809d584720cff7d9d6c71"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -295,9 +295,24 @@
         "sha256": "2f94d4e67feff38b09ddb8594fc4e41362caa5ef3d20fa04f08626c9b95d11de"
       },
       {
+        "path": "evidence/documentary/2026-anthropic-claude-pricing-page.md",
+        "identity_mode": "content",
+        "sha256": "66dde1a4ca7dc6589eeb543e0ef5196d46ce99b325cc78f0447297c79b73fec2"
+      },
+      {
+        "path": "evidence/documentary/2026-red-hat-automation-coding-assistant-page.md",
+        "identity_mode": "content",
+        "sha256": "276321547857732bffa1a237d47eab30603a667972a880510545a2a11bbbb8df"
+      },
+      {
+        "path": "evidence/documentary/2026-tencent-cloud-codebuddy-page.md",
+        "identity_mode": "content",
+        "sha256": "e444a668e1b11b1022da816f61ff1f25edc54ba3d55799f07b116cbb443c3cd0"
+      },
+      {
         "path": "evidence/documentary/README.md",
         "identity_mode": "content",
-        "sha256": "647224aa582f93c2fd6854cddaf80dce2d902ce7ba4bbeb25b9450d7e686a679"
+        "sha256": "122fd9856b5c58584f6326e2399d2beb6766e946ec815b3c5a2155f36cad036b"
       },
       {
         "path": "evidence/documentary/project-provenance.md",
@@ -492,7 +507,7 @@
       {
         "path": "evidence/primary/2026-ai-impacts-skill-formation.md",
         "identity_mode": "content",
-        "sha256": "1a1cae54318677072a5c2acceaabd3ea5aacd12d8fe8e9a1a11b911ada1e3b7a"
+        "sha256": "cf5a2b1e58377d21c31c8666881d25f9f33f646bfb8718cbeca7c0222e97e79f"
       },
       {
         "path": "evidence/primary/2026-anthropic-employment-and-organization.md",
@@ -532,7 +547,7 @@
       {
         "path": "evidence/primary/2026-du-llm-static-false-positives.md",
         "identity_mode": "content",
-        "sha256": "0c944f77e2a13141e2fdc4418a92fddb724e5595f0bf3de8df133bf55ea3154c"
+        "sha256": "567cb752774a86d4445869ad7d15f0292d7717d6171ca6d0e9583e8622d53860"
       },
       {
         "path": "evidence/primary/2026-eun-boundary-contracts-pilot.md",
@@ -577,7 +592,7 @@
       {
         "path": "evidence/primary/2026-linux-foundation-oss-genai-survey.md",
         "identity_mode": "content",
-        "sha256": "871c24bacd8b891a6488bd3e85fa60bbbd677bbd4fc4aef8716e806e0a5a2372"
+        "sha256": "1ae78f01118baa91829a96f6468f2abca9f95cf8dbe5a9d232d885c07f7e92e2"
       },
       {
         "path": "evidence/primary/2026-metr-productivity-design-update.md",
@@ -737,7 +752,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "531c36a667fb8997eb7fd7908f6218aa3a739cff7ccff475d3e0e90781d7d9b7"
+        "sha256": "c0881c7cec90b5928dcb32a0aa1d87cb77861117885a722069257370d40b8228"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -1695,6 +1710,26 @@
         "sha256": "7fec5d9b8e79bd3bf6908fef354b792d23d701d02a928fa8e39c2124626ef806"
       },
       {
+        "path": "governance/reviews/issue-208-2026-12-17-vendor-pages-implementation.md",
+        "identity_mode": "content",
+        "sha256": "3438686a9e59d5d68b8e61e139649db17569197c5647a7dfaf16b760d8bf66f1"
+      },
+      {
+        "path": "governance/reviews/issue-208-2026-12-17-vendor-pages-review-1.md",
+        "identity_mode": "content",
+        "sha256": "b49c117833a3036cdc73ae84e14410062895f276f3b3979d55bf0e936dfcae34"
+      },
+      {
+        "path": "governance/reviews/issue-208-2026-12-17-vendor-pages-review-2.md",
+        "identity_mode": "content",
+        "sha256": "bb0e752bfd3f96996c72a5e611ddc98fdbc24446eb70bc5800edaea4f051f14b"
+      },
+      {
+        "path": "governance/reviews/issue-208-2026-12-17-vendor-pages-review.md",
+        "identity_mode": "content",
+        "sha256": "2ce3404519299f00e896d4f998628e5e9a83ae54f4b5ab79e0b1b71861becc8f"
+      },
+      {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
         "identity_mode": "content",
         "sha256": "9887da42ea614c861d594eb26a8aec57a9bd0458fd8a4ff2365e61c3fa422a33"
@@ -2388,6 +2423,11 @@
         "path": "governance/work-records/2026-12-17-issue-208-strength-checklists-batch-1.toml",
         "identity_mode": "content",
         "sha256": "13534c82233077e38017c5d056ed9ac1f3b0bec195f7f45fa7e80a3b41429ca5"
+      },
+      {
+        "path": "governance/work-records/2026-12-17-issue-208-vendor-pages.toml",
+        "identity_mode": "content",
+        "sha256": "28ca36ef4880dddba1523b64272454087efe5aa3e5df9a0041d19eb95d023c0d"
       },
       {
         "path": "governance/work-records/README.md",
@@ -4532,6 +4572,39 @@
       "brief_path": "evidence/documentary/2025-github-code-review-ownership.md"
     },
     {
+      "id": "D-2026-08",
+      "path": "evidence/SOURCES.md",
+      "source": "Anthropic, [*Plans & pricing*](https://claude.com/pricing), Claude product and pricing page, no displayed date, read 2026-12-17 (no archived copy)",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "Verified",
+      "last_verified": "2026-12-17",
+      "can_support": "Only that Anthropic, on the read date, sells an AI coding assistant (Claude Code, listed in its paid plans) and API access to its models; vendor's own page; not earlier availability, use, market share or effectiveness",
+      "current_use": "`evidence/primary/2026-ai-impacts-skill-formation.md` (conflict-of-interest item); `REFERENCES.md`",
+      "brief_path": "evidence/documentary/2026-anthropic-claude-pricing-page.md"
+    },
+    {
+      "id": "D-2026-09",
+      "path": "evidence/SOURCES.md",
+      "source": "Tencent Cloud, [*腾讯云代码助手* (CodeBuddy)](https://cloud.tencent.com/product/acc), product page in Chinese, no displayed date, read 2026-12-17 (no archived copy)",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "Verified",
+      "last_verified": "2026-12-17",
+      "can_support": "Only that Tencent Cloud, on the read date, offers and sells (purchase button, promotion for new purchases, renewals and expansions) an AI code assistant based on its own large code model, with code completion and review among listed capabilities; vendor's own page, no prices shown; not static-analysis tools, earlier availability, use or effectiveness",
+      "current_use": "`evidence/primary/2026-du-llm-static-false-positives.md` (conflict-of-interest item); `REFERENCES.md`",
+      "brief_path": "evidence/documentary/2026-tencent-cloud-codebuddy-page.md"
+    },
+    {
+      "id": "D-2026-10",
+      "path": "evidence/SOURCES.md",
+      "source": "Red Hat, [*Red Hat Automation coding assistant*](https://www.redhat.com/en/technologies/management/ansible/automation-coding-assistant), product page, no displayed date, read 2026-12-17 (no archived copy)",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "Verified",
+      "last_verified": "2026-12-17",
+      "can_support": "Only that Red Hat, on the read date, offers a generative-AI coding assistant for Ansible code, included in its Ansible Automation Platform subscription (model-provider charges separate); vendor's own page; not earlier availability, price, use or effectiveness",
+      "current_use": "`evidence/primary/2026-linux-foundation-oss-genai-survey.md` (conflict-of-interest item); `REFERENCES.md`",
+      "brief_path": "evidence/documentary/2026-red-hat-automation-coding-assistant-page.md"
+    },
+    {
       "id": "S-2025-01",
       "path": "evidence/SOURCES.md",
       "source": "Deloitte enterprise-survey series, legacy moving URL (retired citation)",
@@ -5041,6 +5114,27 @@
     {
       "path": "evidence/documentary/2025-openai-codex-launch-review-boundary.md",
       "title": "OpenAI: Codex launch and human review",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "evidence/documentary/2026-anthropic-claude-pricing-page.md",
+      "title": "Anthropic: the Claude pricing page lists Claude Code in its paid plans",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "evidence/documentary/2026-red-hat-automation-coding-assistant-page.md",
+      "title": "Red Hat: the product page for its automation coding assistant",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "evidence/documentary/2026-tencent-cloud-codebuddy-page.md",
+      "title": "Tencent Cloud: the product page for its AI code assistant CodeBuddy (腾讯云代码助手)",
       "instructions": [
         "AGENTS.md"
       ]
@@ -7006,6 +7100,34 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-208-2026-12-17-vendor-pages-implementation.md",
+      "title": "Issue #208 — Flow A registration of three vendor product pages (implementation record)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-208-2026-12-17-vendor-pages-review-1.md",
+      "title": "Issue #208 (vendor product pages D-2026-08 to D-2026-10): independent review",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-208-2026-12-17-vendor-pages-review-2.md",
+      "title": "Issue #208 (vendor product pages D-2026-08 to D-2026-10): second independent review",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-208-2026-12-17-vendor-pages-review.md",
+      "title": "Issue #208 (vendor product pages D-2026-08 to D-2026-10): third independent review",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
       "title": "#4 — final source verification after accepted main",
       "instructions": [
@@ -7974,6 +8096,13 @@
     {
       "path": "governance/work-records/2026-12-17-issue-208-strength-checklists-batch-1.toml",
       "title": "governance/work-records/2026-12-17-issue-208-strength-checklists-batch-1.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-17-issue-208-vendor-pages.toml",
+      "title": "governance/work-records/2026-12-17-issue-208-vendor-pages.toml",
       "instructions": [
         "AGENTS.md"
       ]

@@ -1,0 +1,39 @@
+record_version = 1
+title = "Issue #208: three company product pages registered as documentary sources (D-2026-08, D-2026-09, D-2026-10)"
+primary_flow = "Flow A intake of three primary documentary sources with same-PR final verification; three source strength checklist items in Verified briefs gain a Source ID link and one has a wording correction; no state change to P-2026-05, P-2026-07 or P-2026-16, no matrix or verdict change"
+human_decision = "On a decision card on 2026-12-17 the maintainer chose \"Register before re-rating\" (\"PR 209 merges with the gap noted. Pages are registered in the next PR, before ratings are re-run.\") for the three company product pages cited in conflict-of-interest items of the strength checklists merged in PR #209. After the first review could not open the Tencent page (script challenge), the maintainer chose \"I will upload the page\" on a decision card on 2026-12-17 and supplied a PDF print of the page for the reviewer."
+# The briefs carry the proposed Verified state under the same-PR final verification rule; this value
+# stays non-Confirmed until the record-only commit.
+# First review, 2026-12-17, head 506f7c8, claude-sonnet-5-5: "Unresolved disagreement" with no
+# material finding: D-2026-08 and D-2026-10 confirmed against the pages; the Tencent page
+# (D-2026-09) served the reviewer only a script challenge page. Its non-material fixes are applied
+# and not yet reviewed.
+# Record: governance/reviews/issue-208-2026-12-17-vendor-pages-review-1.md
+# Second review, 2026-12-17, head fa57d34, claude-sonnet-5-5, on the maintainer's PDF of the Tencent
+# page: "Corrections required": five items of the D-2026-09 brief are not visible in the PDF. They
+# are now labelled as read in the HTML fetch only; that fix is not yet reviewed.
+# Record: governance/reviews/issue-208-2026-12-17-vendor-pages-review-2.md
+# Third review, 2026-12-17, head 462e5ee, claude-sonnet-5-5: "Confirmed" for that exact head and the
+# proposed Verified / 2026-12-17 state of D-2026-08, D-2026-09 and D-2026-10, relying on the first
+# review for D-2026-08 and D-2026-10. Limits: five labelled items of the D-2026-09 brief, its
+# canonical-link and no-date statements and the word "large" were read in the HTML fetch only and
+# opened by no independent reviewer; the review's non-material findings are not applied, so that only
+# this record, the review report and the regenerated index follow the confirmed head.
+# Record: governance/reviews/issue-208-2026-12-17-vendor-pages-review.md
+independent_review = "Confirmed"
+
+[changelog]
+decision = "Updated"
+reason = "Three new documentary sources are registered and three conflict-of-interest items now cite them; one item's wording about a product page is corrected."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "doctrine", "repository-architecture", "reader-navigation", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
+
+[synchronization.non_applicable]
+governance = "No playbook, rule or template changes."
+contributor-guidance = "No contributor instruction changes."
+doctrine = "No term, claim class, claim boundary or attribution text changes."
+repository-architecture = "Uses the existing brief layout and the existing checklist template."
+reader-navigation = "README.md, report navigation and existing anchors are unchanged; the new brief headings are additions."
+report = "No report text, matrix row, strength or verdict changes; the register is not rebuilt."
+protocols = "No protocol relies on the checklists or on the three pages."

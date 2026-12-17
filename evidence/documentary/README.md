@@ -37,6 +37,14 @@ Each brief should include:
 - [Microsoft FY25Q2 AI-business run rate](2025-microsoft-fy25q2-ai-run-rate.md) —29 January 2025 issuer statement; overall AI business, not Copilot revenue or customer ROI.
 - [GitHub on code review and ownership](2025-github-code-review-ownership.md) — D-2025-11, 14 July 2025 vendor post; review as quality gate and shared ownership, unquantified interview basis (#153).
 
+## Vendor product pages for conflict-of-interest items — issue #208
+
+Each page is undated, read on 2026-12-17, and supports one fact: that the company sells a product of the named kind on that date (D-2026-08 also: that it sells model access through its API). None supports effectiveness, market share or earlier availability.
+
+- **D-2026-08** — [Anthropic: the Claude pricing page lists Claude Code in its paid plans](2026-anthropic-claude-pricing-page.md). Cited in the P-2026-05 conflict-of-interest item.
+- **D-2026-09** — [Tencent Cloud: the product page for its AI code assistant CodeBuddy](2026-tencent-cloud-codebuddy-page.md). Cited in the P-2026-07 conflict-of-interest item.
+- **D-2026-10** — [Red Hat: the product page for its automation coding assistant](2026-red-hat-automation-coding-assistant-page.md). Cited in the P-2026-16 conflict-of-interest item.
+
 The canonical source identities and statuses are maintained in [`../SOURCES.md`](../SOURCES.md).
 
 ## Management expectations and decisions — issue #100
