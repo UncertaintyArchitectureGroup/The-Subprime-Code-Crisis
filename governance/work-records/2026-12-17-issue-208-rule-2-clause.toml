@@ -2,7 +2,10 @@ record_version = 1
 title = "Issue #208: one clause of the source strength rule made explicit (what \"a design that would be Strong but with indirect fit\" requires), and the HUM-3 card wording that follows"
 primary_flow = "Governance change to the source strength rubric in governance/hypothesis-evaluation.md with the maintainer's prior approval, plus wording corrections in the HUM-3 card from the fourth and fifth reviews of PR #207; no source state change, no matrix row, strength, verdict or certainty change"
 human_decision = "On a decision card on 2026-12-17 that quoted the sentence in full, the maintainer chose \"Add the stricter sentence\" (question: \"Decide how to rate a randomised study that reports only p-values and measures a neighbouring outcome.\"). The card's stated reason that nothing on main needs re-rating was wrong for at least one row outside HUM-3 (P-2026-13, REV-2 tested AI review aids); the implementation record says so and the maintainer is told with the PR."
-independent_review = "Review unavailable"
+# First review, 2026-12-17, head 5802926, claude-sonnet-5-5: "Corrections required", one material finding
+# (the records misstated why the P-2026-13 row in REV-2 differs). Corrections applied with the reviewer's
+# texts. Record: governance/reviews/issue-208-2026-12-17-rule-2-clause-review-1.md
+independent_review = "Corrections required"
 
 [changelog]
 decision = "Updated"
