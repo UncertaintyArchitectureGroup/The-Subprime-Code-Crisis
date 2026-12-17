@@ -4,9 +4,18 @@ primary_flow = "Alignment of existing source strength checklists with a changed 
 human_decision = "Issue #208 with AC-6 was approved by the maintainer on 2026-12-17 (\"Так роби\"); after PR #211 the maintainer wrote \"Роби далі\". Five briefs are held back under the maintainer's decision of 2026-12-17 on a decision card (\"Register before re-rating\")."
 # First review, 2026-12-17, head 64a1d30, claude-sonnet-5-5, two parts: part A "Confirmed"; part B
 # "Corrections required" (two material findings: P-2026-26 link in the data source; P-2026-23 one-shot
-# interval sentence). Corrections applied with the reviewers' texts.
+# interval sentence). Corrections applied with the reviewers' texts, except part A finding 3 and part B
+# finding 5, which are not applied (see the implementation record); of part B finding 4 only the suggested
+# Rahman sentence is applied.
 # Records: governance/reviews/issue-208-2026-12-17-c2-checklists-alignment-review-part-{a,b}.md
-independent_review = "Corrections required"
+# Second review, 2026-12-17, head 650ca71, claude-sonnet-5-5 (other session), delta only: "Confirmed", no
+# material finding. Its finding 1 is the comment correction above; its optional finding 2 (a further open
+# point in the implementation record) is not applied, so that only this record, the review report and the
+# regenerated index follow the confirmed head. Limits: the originals of P-2024-06 and P-2024-07 were opened
+# by no reviewer (SSRN refuses automated access); the second review did not re-open five originals; what
+# the data host named in P-2026-26 sells is not in a registered source.
+# Record: governance/reviews/issue-208-2026-12-17-c2-checklists-alignment-review.md
+independent_review = "Confirmed"
 
 [changelog]
 decision = "Updated"

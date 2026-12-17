@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "36901906c672d37e95bffabf58f4bdf7acb157f2705321d20016d4bb04891c26",
+    "digest": "fb27943fb5656fa131ea979502decc22e70f6cbabc1e5b3d0e5c3868aaed593b",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -1735,6 +1735,11 @@
         "sha256": "2ec9cae71992c84ceeb3bf0255d33e2361c2f6ae57eea1a804c2c0eabf656d8c"
       },
       {
+        "path": "governance/reviews/issue-208-2026-12-17-c2-checklists-alignment-review.md",
+        "identity_mode": "content",
+        "sha256": "990293fffaf992bd0ecf7918f6f75f084458c879a18594bfab0e15d50ac207ed"
+      },
+      {
         "path": "governance/reviews/issue-208-2026-12-17-rule-2-clause-implementation.md",
         "identity_mode": "content",
         "sha256": "a699f814e0756a9dda3aecf27e19d8254ce4d7bc04c3e29ff55e5d37c41eb5b1"
@@ -2527,7 +2532,7 @@
       {
         "path": "governance/work-records/2026-12-17-issue-208-c2-checklists-alignment.toml",
         "identity_mode": "content",
-        "sha256": "7ab49240d0231d14bd10cd6c1eff2f2cffb88beea94f8213c490aa516b7ff14c"
+        "sha256": "be2fd1a86d194d08972d39b12d265824bb14ed12f06bb3d075161033e67e9950"
       },
       {
         "path": "governance/work-records/2026-12-17-issue-208-rule-2-clause.toml",
@@ -7260,6 +7265,13 @@
     {
       "path": "governance/reviews/issue-208-2026-12-17-c2-checklists-alignment-review-part-b.md",
       "title": "Issue #208 AC-6 (C2 checklists aligned with the rule): independent review, part B",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-208-2026-12-17-c2-checklists-alignment-review.md",
+      "title": "Issue #208 AC-6 (C2 checklists aligned with the rule): second independent review",
       "instructions": [
         "AGENTS.md"
       ]
