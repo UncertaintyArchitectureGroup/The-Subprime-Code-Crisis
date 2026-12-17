@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "eb21e839b4f4d6c9e6e24386dbae0492a0c16810b5bac91009cd59faf4dd6a0e",
+    "digest": "89b5d86270b4bde65778d899ca0f3a2ce6a859103e631949381f84a1199cc3d3",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -532,7 +532,7 @@
       {
         "path": "evidence/primary/2026-du-llm-static-false-positives.md",
         "identity_mode": "content",
-        "sha256": "12bb924c3e6b2f28d57c568fb946513cd0eeb97933a6b53d9b857971b42d253b"
+        "sha256": "0c944f77e2a13141e2fdc4418a92fddb724e5595f0bf3de8df133bf55ea3154c"
       },
       {
         "path": "evidence/primary/2026-eun-boundary-contracts-pilot.md",
@@ -577,7 +577,7 @@
       {
         "path": "evidence/primary/2026-linux-foundation-oss-genai-survey.md",
         "identity_mode": "content",
-        "sha256": "3671656922d913b5c674acf5baf50a4792951cc39216ef7e92b5f552890cc1d3"
+        "sha256": "871c24bacd8b891a6488bd3e85fa60bbbd677bbd4fc4aef8716e806e0a5a2372"
       },
       {
         "path": "evidence/primary/2026-metr-productivity-design-update.md",
@@ -1637,7 +1637,7 @@
       {
         "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-implementation.md",
         "identity_mode": "content",
-        "sha256": "d1af932984f5ad2f36f189f949c5b16a615bd940dc3a125b87dc6db324859441"
+        "sha256": "4b506d51ec91a30db1f57f88e88a209cbd43370198310941d3c43f9257c23e26"
       },
       {
         "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-review-part-a.md",

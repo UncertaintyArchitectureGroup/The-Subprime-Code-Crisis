@@ -31,7 +31,7 @@ Each of the 16 briefs gains one `## Source strength` section in the template's f
 | P-2025-11 | grey or vendor literature | n/a | n/a | n/a | n/a | n/a | n/a | 2 (grey items: objectivity, cites own sources) |
 | P-2026-04 | quasi-experimental | Major | Major | Major | Minor | Major | Major | 5 |
 | P-2026-05 | randomised | Minor | No | Minor | Minor | Major | Minor | 1 |
-| P-2026-07 | descriptive | Major | Minor | Minor | Major | Minor | Minor | 2 |
+| P-2026-07 | descriptive | Major | Minor | Minor | Major | Major | Minor | 3 |
 | P-2026-08 | descriptive (retrospective paired comparison) | Minor | Minor | Minor | Major | No | No | 1 |
 | P-2026-10 | quasi-experimental | Minor | Minor | Minor | Minor | No | Minor | 0 |
 | P-2026-11 | randomised | Major | Minor | Minor | Minor | Minor | Minor | 1 |
@@ -103,13 +103,13 @@ Further gaps in the briefs that the reviewers noticed (not fixed here): P-2025-0
 
 Reviewer: claude-sonnet-5-5, three part reviews in new sessions in a clean read-only worktree. Reports, filed verbatim: [part A](issue-208-2026-12-17-strength-checklists-batch-1-second-review-part-a.md), [part B](issue-208-2026-12-17-strength-checklists-batch-1-second-review-part-b.md), [part C](issue-208-2026-12-17-strength-checklists-batch-1-second-review-part-c.md). Outcome of each part: `Corrections required`. Every material finding of the first review is reported resolved. Each part has one new material finding, and each is one mark:
 
-- **P-2026-16, conflict of interest** (part A): `Minor` → `Major`, because the sponsor sells a generative-AI coding assistant. Applied with the reviewer's text; the count is now five. The product fact rests on the reviewer's reading of the sponsor's page through a helper model; the author could not open the page (host not allowed).
-- **P-2026-07, conflict of interest** (part B): `Major` → `Minor`, because neither the brief nor the paper records that the authors' employer sells static-analysis or LLM tools. Applied with the reviewer's text (its option b); the count is now two. Neither the reviewer nor the author could open a page of that company (hosts not allowed), so this mark records an absence of a record, not a finding that no such product exists.
+- **P-2026-16, conflict of interest** (part A): `Minor` → `Major`, because the sponsor sells a generative-AI coding assistant. Applied with the reviewer's text; the count is now five. After the maintainer allowed the host, the author opened the sponsor's product page on 2026-12-17 and put the page and its sentence into the item in place of the helper-model reading.
+- **P-2026-07, conflict of interest** (part B): the recorded reasons for `Major` did not meet the rule, because neither the brief nor the paper records that the authors' employer sells static-analysis or LLM tools. The reviewer gave two texts: keep `Major` if a page showing such a sale is opened and cited, otherwise `Minor`. After the maintainer allowed the host, the author opened the company's product page for an LLM-based code assistant on 2026-12-17, so the first text is applied with that page filled in: the mark stays `Major` and the count stays three. Whether an LLM code assistant is "of the kind studied" for a study of LLM-based false-positive reduction is the author's judgment, for the third review.
 - **P-2026-14, selection** (part C): `Major` → `Minor`, because the dropped participants are identified and are 5 of 59. Applied with the reviewer's text; the count is now zero.
 
 Non-material findings applied, with the reviewers' texts: part A 2 to 7 (the decided reading in the maintainer's words, the "other items" reference, the two entry-point files, the template, the P-2026-04 and P-2026-11 conflict items, this record's rule summary); part B 2 to 5 (P-2026-05, P-2025-03 locator, P-2026-12 addition, `governance/memory.md`); part C 2 to 4 (`governance/memory.md`, `CHANGELOG.md`, this record). For P-2026-05 the author opened the company's pricing page on 2026-12-17 and recorded it in the item, in place of the reviewer's placeholder.
 
-Round limit: this is the second `Corrections required` on this change, so `governance/independent-review.md` gives the next step to the maintainer. The question was put to the maintainer on a decision card on 2026-12-17. The corrections above are applied and **not reviewed**.
+Round limit: this is the second `Corrections required` on this change, so `governance/independent-review.md` gives the next step to the maintainer. On a decision card on 2026-12-17 the maintainer chose "Short third review" ("A reviewer checks only the changed items."), against accepting without review and a full third review.
 
 ## Not done here
 

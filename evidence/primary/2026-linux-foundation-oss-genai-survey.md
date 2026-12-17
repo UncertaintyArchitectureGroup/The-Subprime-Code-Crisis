@@ -239,10 +239,13 @@ between the accounts, and mostly shows where to measure. Strength if used: weak.
   author. Whether the report has a separate conflict-of-interest statement is
   not recorded in this brief; original not reopened on 2026-12-17 (host not
   reachable). Red Hat sells a generative-AI coding assistant, included in its
-  Ansible Automation Platform subscription (Red Hat product page, read through
-  a helper model on 2026-12-17), which is a tool of the kind the survey asks
-  about, so the link counts under the decided reading (maintainer decision card
-  of 2026-12-17).
+  Ansible Automation Platform subscription (Red Hat product page "Automation
+  coding assistant", formerly Red Hat Ansible Lightspeed,
+  https://www.redhat.com/en/technologies/management/ansible/automation-coding-assistant,
+  opened on 2026-12-17: "The coding assistant service is included with your
+  Ansible Automation Platform subscription"), which is a tool of the kind the
+  survey asks about, so the link counts under the decided reading (maintainer
+  decision card of 2026-12-17).
 - Transparency of data, method or code: Minor concern. Method summary on p. 29
   (instrument period, channels, respondent count, margin of error); the
   underlying dataset is pointed to a Zenodo community (not opened); screening
