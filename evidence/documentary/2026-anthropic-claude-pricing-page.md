@@ -39,7 +39,7 @@ discretion; no archived copy was made, so the live content can differ later.
 **D-2026-08; primary documentary source.** A first-party vendor product and
 pricing page. Read on 2026-12-17 from a direct download (`curl -sL`, HTTP 200,
 final URL `https://claude.com/pricing`, fetched 2026-12-17T12:13:06Z, 1,482,430
-bytes, SHA-256 `84013e7e80e5b3557c929188c834a16607dd68374a085df8bf1d775d5fb9cd40`).
+bytes, SHA-256 `84013e7e80e5b3557c929188c834a16607dd68374a085df8bf1d775d5fb9cd40`). Served bytes differ between fetches (same size, different SHA-256); the visible text did not differ across the fetches compared on 2026-12-17. The hash identifies one fetch.
 The needed text is in the served HTML; nothing had to be taken from scripts.
 The download and its plain-text copy are kept outside the repository; hashes
 are in the implementation record.

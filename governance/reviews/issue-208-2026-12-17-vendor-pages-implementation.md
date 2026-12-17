@@ -281,6 +281,15 @@ own sources `Not applicable`. One major concern each.
 6. **Classification and ID year.** Documentary (first-party product page) and
    2026 (year read, no displayed date).
 
+## First independent review (2026-12-17, head `506f7c8`)
+
+Reviewer: claude-sonnet-5-5, a new session, clean read-only worktree. Report, filed verbatim: [first review](issue-208-2026-12-17-vendor-pages-review-1.md). Outcome: `Unresolved disagreement`, with no material finding.
+
+- D-2026-08 and D-2026-10: the reviewer fetched both pages and confirmed every fact, quote and locator.
+- D-2026-09: the reviewer's plain requests to the Tencent page received only a script challenge page (about ten attempts), so it could not open the original. Every quote and locator matched the copy saved on 2026-12-17 for PR #209, which the reviewer counts as corroboration, not as an independent original. The caller repeated three plain requests after the review and also received the challenge page; no attempt was made to get past the challenge. The source-reviewer's fetch at 12:13:07Z is recorded with its response headers (`content-length: 73169`).
+- Non-material findings 1, 3, 4 and 5 are applied: each brief now says that the hash identifies one fetch; the D-2026-09 brief flags "智能评审" as a translation judgment, names the site-wide "定价" navigation link (checked in the fetched HTML) and records the challenge page; the documentary index names the second fact D-2026-08 supports. Finding 2 needs no change.
+- Next: a repeat review of the D-2026-09 items and of these edits. Where direct download returns the challenge page, the reviewer may read the page through WebFetch (a helper-model reading from another network, the method earlier documentary briefs record) and must say which copy and date it read.
+
 ## Checks run on this head
 
 Listed with results in the report to the caller. The validator's check for

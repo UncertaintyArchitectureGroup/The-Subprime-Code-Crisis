@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "7551d4619d6ad3822df22fcda5b356240f3cb6384d7421c80b3401d100d137f5",
+    "digest": "9d69b0ee4ba558cb511b05caeb236bef95e6a91e2ac59fd4eae68644d06f3863",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -297,22 +297,22 @@
       {
         "path": "evidence/documentary/2026-anthropic-claude-pricing-page.md",
         "identity_mode": "content",
-        "sha256": "08771522f400306b974bdded8787acf360c72b4d38dfaef30c2806c458adf183"
+        "sha256": "66dde1a4ca7dc6589eeb543e0ef5196d46ce99b325cc78f0447297c79b73fec2"
       },
       {
         "path": "evidence/documentary/2026-red-hat-automation-coding-assistant-page.md",
         "identity_mode": "content",
-        "sha256": "0926706fa0507ddb097201da3bcd0248d57ad9978785e3d925b6eb64be08df15"
+        "sha256": "276321547857732bffa1a237d47eab30603a667972a880510545a2a11bbbb8df"
       },
       {
         "path": "evidence/documentary/2026-tencent-cloud-codebuddy-page.md",
         "identity_mode": "content",
-        "sha256": "7f602d2b69b75563eafc58f37e49e0122da0b15444ce9d21eeb056f11bea1179"
+        "sha256": "001dec7fe3f85d9d8ad5e866b919a4681fd6ffb6c75f1fa2366b12662024723c"
       },
       {
         "path": "evidence/documentary/README.md",
         "identity_mode": "content",
-        "sha256": "a0f5d07586b89a9467d44df44df6086dc6eb9e620452d226cfd352f83a4ab9fe"
+        "sha256": "122fd9856b5c58584f6326e2399d2beb6766e946ec815b3c5a2155f36cad036b"
       },
       {
         "path": "evidence/documentary/project-provenance.md",
@@ -1712,7 +1712,12 @@
       {
         "path": "governance/reviews/issue-208-2026-12-17-vendor-pages-implementation.md",
         "identity_mode": "content",
-        "sha256": "defc68b6b6b3e41a316a6c8c58092b0e6503b5da3e48bc08fe6a2f0ab8d12799"
+        "sha256": "8027ae651a6a53a6f2992da909c57902358544a010ca7cc4f4204495f975168c"
+      },
+      {
+        "path": "governance/reviews/issue-208-2026-12-17-vendor-pages-review-1.md",
+        "identity_mode": "content",
+        "sha256": "b49c117833a3036cdc73ae84e14410062895f276f3b3979d55bf0e936dfcae34"
       },
       {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
@@ -2412,7 +2417,7 @@
       {
         "path": "governance/work-records/2026-12-17-issue-208-vendor-pages.toml",
         "identity_mode": "content",
-        "sha256": "58a61b4404eafc9477be3c1ab4e5ecb5c76bbec815b6519323b4b4e381f17db9"
+        "sha256": "66b6ce38155ee0ab27249e4050bc77086331c258818ad6d52e57908848fffcba"
       },
       {
         "path": "governance/work-records/README.md",
@@ -7087,6 +7092,13 @@
     {
       "path": "governance/reviews/issue-208-2026-12-17-vendor-pages-implementation.md",
       "title": "Issue #208 — Flow A registration of three vendor product pages (implementation record)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-208-2026-12-17-vendor-pages-review-1.md",
+      "title": "Issue #208 (vendor product pages D-2026-08 to D-2026-10): independent review",
       "instructions": [
         "AGENTS.md"
       ]

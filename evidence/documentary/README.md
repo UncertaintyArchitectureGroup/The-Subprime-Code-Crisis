@@ -39,7 +39,7 @@ Each brief should include:
 
 ## Vendor product pages for conflict-of-interest items — issue #208
 
-Each page is undated, read on 2026-12-17, and supports one fact: that the company sells a product of the named kind on that date. None supports effectiveness, market share or earlier availability.
+Each page is undated, read on 2026-12-17, and supports one fact: that the company sells a product of the named kind on that date (D-2026-08 also: that it sells model access through its API). None supports effectiveness, market share or earlier availability.
 
 - **D-2026-08** — [Anthropic: the Claude pricing page lists Claude Code in its paid plans](2026-anthropic-claude-pricing-page.md). Cited in the P-2026-05 conflict-of-interest item.
 - **D-2026-09** — [Tencent Cloud: the product page for its AI code assistant CodeBuddy](2026-tencent-cloud-codebuddy-page.md). Cited in the P-2026-07 conflict-of-interest item.

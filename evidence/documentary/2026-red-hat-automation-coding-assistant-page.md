@@ -39,7 +39,7 @@ Red Hat, *Red Hat Automation coding assistant* (page title),
 **D-2026-10; primary documentary source.** A first-party vendor product page.
 Read on 2026-12-17 from a direct download (`curl -sL`, HTTP 200, final URL as
 above, fetched 2026-12-17T12:13:09Z, 479,723 bytes, SHA-256
-`11d1fadc3a65b4ffbe92ef76fd6685ff667811163923d03ccb88155d6b6a4a39`). The quoted
+`11d1fadc3a65b4ffbe92ef76fd6685ff667811163923d03ccb88155d6b6a4a39`). Served bytes differ between fetches (same size, different SHA-256); the visible text did not differ across the fetches compared on 2026-12-17. The hash identifies one fetch. The quoted
 text is in the served HTML; nothing had to be taken from scripts.
 
 ## Documentary purpose and scope

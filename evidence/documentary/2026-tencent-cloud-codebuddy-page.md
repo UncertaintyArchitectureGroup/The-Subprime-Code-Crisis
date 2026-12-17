@@ -44,7 +44,7 @@ archived copy was made, so the live content can differ later.
 **D-2026-09; primary documentary source.** A first-party vendor product page.
 Read on 2026-12-17 from a direct download (`curl -sL`, HTTP 200, final URL
 `https://cloud.tencent.com/product/acc`, fetched 2026-12-17T12:13:07Z, 73,169
-bytes, SHA-256 `a2ed353e40b133932a1b3510f76434722c125c916e3695b7ab611298104acdb1`).
+bytes, SHA-256 `a2ed353e40b133932a1b3510f76434722c125c916e3695b7ab611298104acdb1`). The hash identifies one fetch: an earlier fetch on the same day had the same size, the same visible text and a different SHA-256. Later on 2026-12-17 plain requests from the same environment received only a script challenge page of about 25,000 bytes without the product text, so the page cannot always be re-read by direct download.
 The quoted text is in the served HTML and its meta description; nothing had to
 be taken from scripts. English glosses, in italics, are the author's translations. An
 English Tencent Cloud page for the same product (`www.tencentcloud.com/products/acc`)
@@ -74,7 +74,8 @@ read date.
   credits by number of accounts and subscription length*). The card's action
   label is "产品定价" (*product pricing*); its link goes to another product
   page (`cloud.tencent.com/product/workbuddy-enterprise`). The page shows no
-  prices.
+  prices. The site-wide navigation menu has a "定价" (*pricing*) link; the
+  page itself has no price.
 - Section "产品形态" (*product forms*): "CodeBuddy IDE", "CodeBuddy 插件"
   (*plug-in*) and "CodeBuddy Code（CLI）".
 - Section "产品特性" (*product features*), "腾讯混元模型": "基于腾讯混元代码模型"
@@ -121,8 +122,8 @@ recorded there, and is not established by this page.
 The page is Tencent Cloud's own marketing of its product (documented commercial
 interest, not alleged misconduct). It is a live page in Chinese, without a
 displayed date and without an archived copy; the English glosses are
-translations and the reading of "大模型" as a large language model is a
-translation judgment.
+translations, and the readings of "大模型" as a large language model and of
+"智能评审" (intelligent review) as code review are translation judgments.
 
 ## Source strength
 
