@@ -217,6 +217,7 @@ statement; all authors at Google.
   register is a non-resetting `Current use` path; any earlier sentence in this
   brief that says it has no hypothesis-register use describes the state before
   that date.
+- Note of 2026-12-16 (#147 follow-up): the register enters P-2026-19 for REQ-2 as `Cannot distinguish`, as it does this source; the comparison with P-2026-19 in this brief predates that entry.
 
 ## Repository integration audit
 

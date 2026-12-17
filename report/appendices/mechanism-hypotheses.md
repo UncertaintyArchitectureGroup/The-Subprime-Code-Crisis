@@ -1180,17 +1180,19 @@ as `Cannot distinguish`, as in the C1 matrices.
 justification, the selection incentive, the effort invested or the value realised.
 Seven quantitative sources measure neighbours. On Product Hunt, Cao and Bhatia find
 launches up by about a fifth in categories exposed to AI coding and one-year
-survival down by 3.5 to 5.8 percentage points (the 2021 pre-period coefficient
-has the same sign and about half the size), with financing among survivors
+survival down by 3.5 and 5.8 percentage points for partial and full exposure
+(3.1, not significant, and 5.1 with venture controls; the 2021 yearly
+coefficient has the same sign, −1.7 points against −3.3 and −3.4 for 2023 and
+2024), with financing among survivors
 moving the other way; Kim, Kang and Song find more launches after ChatGPT, most
 from single makers, a slightly higher share not updated within 12 months and a
 lower solo share of the daily Top 10 (0.491 to 0.453). The two use one platform and are one
 family. More entry with lower survival is the direction the card predicts on a
 proxy, and it is also what cheaper experimentation (ALT-3) predicts. Demirer, Musolff
 and Yang's separate marketplace series (four catalogues, usage for three) are
-of the same kind: entry rises on iOS and SourceForge, a decline reverses on
+of the same kind: entry rises on iOS and slightly on SourceForge, a decline reverses on
 Android and Chrome's growth starts before the agentic period, while over three
-months new cohorts' iOS rating totals are roughly stable, Android download
+months new non-incumbent cohorts' iOS rating totals are roughly stable, Android download
 totals rise modestly and Chrome's usage proxy declines on an earlier trend;
 demand, discovery, entry selection and lag are competing readings. Ye finds
 that starts of firm-owned public projects do not rise significantly and that
@@ -1213,7 +1215,7 @@ quality.
 *INT-2.* No `Verified` source defines the practice (explicit problem and value
 hypotheses, decision owners, stop criteria) and compares it with actual
 selection. Ulloa et al. (a survey of product managers at Microsoft) report that
-respondents say decision accountability stays with them; Li et al. report that
+respondents say accountability for AI-assisted work stays with them; Li et al. report that
 participants tie ownership to setting intent and that some describe weaker felt
 ownership of AI-drafted work. Both are stated practice without an outcome.
 
@@ -1249,7 +1251,7 @@ the [evaluation method](../../governance/hypothesis-evaluation.md#mechanism-test
 - Test type: none available. No `Verified` source compares the practice with
   actual selection. Routing: primary data, the practice against actual selection
   with decision cost counted.
-- System links: earlier stops lower the load on Requirements and Design
+- System links: earlier stops lower the load on Requirements and, through it, Design
   (inferred).
 
 **Evidence matrix — INT-1 — verdict: Open**
@@ -1352,21 +1354,25 @@ levels with the LLM always present, so it does not say that fast drafting
 raises the problem against work without an LLM; no stakeholder could be asked;
 semantic rework and delivery settings were not measured; and the tasks were
 designed to contain ambiguities, so the study cannot say how often real
-requirements do.
+requirements do. The card's falsifier concerns clearer specifications drafted
+with AI assistance; in Onagh and Nayebi's study the participants wrote the
+specifications themselves, in templates the authors supplied, so that contrast
+neither meets nor tests it.
 
 Ten further rows cannot distinguish. Three bear on a precondition: Pasquale et
 al. (one consulting project) find that two of three models' drafts had fewer
 syntactic defects than the analysts', with stories that depended on unwritten
 analyst knowledge missing and somewhat higher semantic rejection rates than the
-analysts' (3 of 19 stories against 3 of 13, 4 of 20 and 4 of 14), and the
+analysts' (rates of 15.79% against 23.08%, 20% and 28.57%, which correspond to
+3 of 19 stories against 3 of 13, 4 of 20 and 4 of 14), and the
 drafts were not used for development; Broccia et al. find that novices with
 ChatGPT detected seeded requirement smells about 8% less accurately in F1, with
 overlapping intervals, where the LLM assists inspection, not drafting; Li et al.
 report both more explicit assumptions and tools that lose project context.
 Krishna et al., Hymel and Johnson, Ronanki et al. and Salgado Neto et al. rate
 documents and observe nothing after the draft; all four give some weak support
-to ALT-1 for drafting quality or form (Salgado Neto et al. very weakly, for the
-documentation step only). Ulloa et al. report the exposure (drafting and
+to ALT-1 for drafting quality or form (Ronanki et al. and Salgado Neto et al. very
+weakly, for text quality and for the documentation step only). Ulloa et al. report the exposure (drafting and
 refining documents is the most reported use, 73%). Agarwal, Singhal et al.
 report that drafting a spec with an agent clarified intent for some
 participants. Hill reads the presence of a specification as a marker of task
@@ -1439,7 +1445,8 @@ the [evaluation method](../../governance/hypothesis-evaluation.md#mechanism-test
 - Outcome: semantic errors or rework per change, with total effort.
 - Test type: straw in the wind. The nearest evidence is one controlled task
   with self-written obligations, no effort measure and no comparison with
-  actual checking; the independently grounded practice itself has no test.
+  actual checking. That is a straw for a weaker, self-written form only; the
+  independently grounded practice itself has no test.
   Every row is `Cannot distinguish`.
 - System links: fewer propagated assumptions lower rework returned from Test and
   Review to Code; the added specification work sits in Requirements (inferred).
@@ -1564,7 +1571,8 @@ point both ways.
   own account. Coupling, assessment and ownership were not measured.
 - Structure after adoption. Agarwal et al. estimate higher cognitive complexity
   per repository-month after agent adoption (+34.85% and +42.87% in two matched
-  panels) and He et al. a persistent complexity rise after Cursor adoption, of
+  panels; in one, the complexity coefficient is already raised two months
+  before adoption) and He et al. a persistent complexity rise after Cursor adoption, of
   which about 9% remains as a direct effect after codebase-size controls, with a
   model-based (GMM) estimate that higher complexity and warnings lower later
   lines added. In the same models higher lines added had no significant effect
@@ -1572,7 +1580,8 @@ point both ways.
   significant direct effect on warnings (He et al., §4.2); the rise is largely
   tied to codebase growth. GitClear's descriptive series for 2020 to 2024, from
   a vendor of code analytics and with no measure of AI exposure, has the share
-  of moved lines falling (24.65% in 2021 to 9.47% in 2024) and commits that
+  of moved lines falling (24.65% in 2021 to 9.47% in 2024, derived from the report's appendix counts;
+  its main table prints 24.8% and 9.5%) and commits that
   contain a cloned block rising (0.70% in 2020 to 6.66% in 2024). These point
   in the card's direction on proxies only in part: static complexity is
   not coupling, later lines added are not change effort, and the card itself
@@ -1595,13 +1604,16 @@ point both ways.
   estimate rests on an intent classifier, and Rahman et al.'s approximation on
   other data gives 0.68 or 1.37 depending on the classifier, neither
   significant. Line survival and commit counts are not effort.
-- Boundaries. Ghimire and Damian find that agent-assisted commits add imports
-  that break stated dependency rules with an odds ratio of 2.6 (0.7 to 10.2, on
-  14 breaks). Eun et al.'s baseline has an agent editing outside the expected
+- Boundaries. In an exploratory within-project comparison, Ghimire and Damian
+  report an odds ratio of 2.6 (0.7 to 10.2, on 14 confirmed breaks) for
+  agent-assisted commits adding imports that break stated dependency rules; the
+  authors call it an early signal, not evidence of a difference or of its
+  absence. Eun et al.'s baseline has an agent editing outside the expected
   scope in one repository, with no human comparator.
 
 No row is `Supports` or `Weakens`: the nearest favourable and unfavourable
-results are on proxies, and DES-1 stays untested on its own endpoint. He et al.
+results are on proxies, and DES-1 stays untested for the mechanism it names (coupling
+outrunning assessment, then later effort at architectural scale). He et al.
 was rated `Moderate` by both blind raters (a quasi-experimental design with
 indirect fit, read from a brief without a strength checklist); the independent
 reviewer derived `Weak`, because the brief states selection and confounding

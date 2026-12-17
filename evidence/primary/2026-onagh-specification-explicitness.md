@@ -245,6 +245,7 @@ benefit of a template.
   register is a non-resetting `Current use` path; any earlier sentence in this
   brief that says it has no hypothesis-register use describes the state before
   that date.
+- Note of 2026-12-16 (#147 follow-up): the register enters this source for REQ-2 as `Cannot distinguish`, because the obligations are self-written and not independently grounded, following the independent review of 2026-12-16; the REQ-2 row of this brief records the earlier partial-support reading.
 
 ## Repository integration audit
 

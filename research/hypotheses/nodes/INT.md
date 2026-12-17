@@ -28,17 +28,19 @@ as `Cannot distinguish`, as in the C1 matrices.
 justification, the selection incentive, the effort invested or the value realised.
 Seven quantitative sources measure neighbours. On Product Hunt, Cao and Bhatia find
 launches up by about a fifth in categories exposed to AI coding and one-year
-survival down by 3.5 to 5.8 percentage points (the 2021 pre-period coefficient
-has the same sign and about half the size), with financing among survivors
+survival down by 3.5 and 5.8 percentage points for partial and full exposure
+(3.1, not significant, and 5.1 with venture controls; the 2021 yearly
+coefficient has the same sign, −1.7 points against −3.3 and −3.4 for 2023 and
+2024), with financing among survivors
 moving the other way; Kim, Kang and Song find more launches after ChatGPT, most
 from single makers, a slightly higher share not updated within 12 months and a
 lower solo share of the daily Top 10 (0.491 to 0.453). The two use one platform and are one
 family. More entry with lower survival is the direction the card predicts on a
 proxy, and it is also what cheaper experimentation (ALT-3) predicts. Demirer, Musolff
 and Yang's separate marketplace series (four catalogues, usage for three) are
-of the same kind: entry rises on iOS and SourceForge, a decline reverses on
+of the same kind: entry rises on iOS and slightly on SourceForge, a decline reverses on
 Android and Chrome's growth starts before the agentic period, while over three
-months new cohorts' iOS rating totals are roughly stable, Android download
+months new non-incumbent cohorts' iOS rating totals are roughly stable, Android download
 totals rise modestly and Chrome's usage proxy declines on an earlier trend;
 demand, discovery, entry selection and lag are competing readings. Ye finds
 that starts of firm-owned public projects do not rise significantly and that
@@ -61,7 +63,7 @@ quality.
 *INT-2.* No `Verified` source defines the practice (explicit problem and value
 hypotheses, decision owners, stop criteria) and compares it with actual
 selection. Ulloa et al. (a survey of product managers at Microsoft) report that
-respondents say decision accountability stays with them; Li et al. report that
+respondents say accountability for AI-assisted work stays with them; Li et al. report that
 participants tie ownership to setting intent and that some describe weaker felt
 ownership of AI-drafted work. Both are stated practice without an outcome.
 
@@ -97,7 +99,7 @@ the [evaluation method](../../governance/hypothesis-evaluation.md#mechanism-test
 - Test type: none available. No `Verified` source compares the practice with
   actual selection. Routing: primary data, the practice against actual selection
   with decision cost counted.
-- System links: earlier stops lower the load on Requirements and Design
+- System links: earlier stops lower the load on Requirements and, through it, Design
   (inferred).
 
 <!-- include: INT-1/matrix-main.md -->
