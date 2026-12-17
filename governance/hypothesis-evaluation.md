@@ -537,7 +537,7 @@ What the source itself leaves unstated is marked by these rules (#208):
   reported uncertainty; a result with a test statistic or p-value alone does
   not, and such a source derives at most `Moderate`. In derivation rule 2, 'a
   design that would be `Strong` but with indirect fit' means a result that meets
-  every condition of rule 1 except direct fit, including reported uncertainty; a
+  every condition of rule 1 except fit, including reported uncertainty; a
   result with a test statistic or p-value alone and indirect fit does not match
   that clause and derives `Weak` unless another clause of rule 2 applies. The
   maintainer approved

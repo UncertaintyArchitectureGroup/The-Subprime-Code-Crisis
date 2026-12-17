@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "44d1e38bef912240991611504fa2d26c458f6479d6c176a493d6e5fddd5a012a",
+    "digest": "7086b84027ad9dab4d601eee72bddbf047fa6da1ce77a314ea43d2c3d5f1603f",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -727,7 +727,7 @@
       {
         "path": "governance/hypothesis-evaluation.md",
         "identity_mode": "content",
-        "sha256": "a28f04141ed90284cae2ace63246a90924f30503292e888f41d3887e474bb911"
+        "sha256": "c551ae73502b86c2e90d1e4fae20ea1ad55c648974fb78c9d1fac71b360fd207"
       },
       {
         "path": "governance/independent-review.md",
@@ -1722,7 +1722,7 @@
       {
         "path": "governance/reviews/issue-208-2026-12-17-rule-2-clause-implementation.md",
         "identity_mode": "content",
-        "sha256": "4dd514056fa380a67146b972685897bf6d3346bd76c31586a0e261f3a43e8c47"
+        "sha256": "6ebedd29486a31362b33328846087c949eca62af7b3a4acee76b87d9d9726e9a"
       },
       {
         "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-fifth-review-approval-records.md",

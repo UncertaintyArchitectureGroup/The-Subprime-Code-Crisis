@@ -7,9 +7,9 @@
 
 1. **Rule sentence.** In `governance/hypothesis-evaluation.md`, *Source strength rubric*, *Concerns*, the *Precision* bullet gains one sentence after "...derives at most `Moderate`.":
 
-   > In derivation rule 2, 'a design that would be `Strong` but with indirect fit' means a result that meets every condition of rule 1 except direct fit, including reported uncertainty; a result with a test statistic or p-value alone and indirect fit does not match that clause and derives `Weak` unless another clause of rule 2 applies.
+   > In derivation rule 2, 'a design that would be `Strong` but with indirect fit' means a result that meets every condition of rule 1 except fit, including reported uncertainty; a result with a test statistic or p-value alone and indirect fit does not match that clause and derives `Weak` unless another clause of rule 2 applies.
 
-   Reason: in the HUM-3 blind rating of record the two raters differed on one row (P-2026-14, mechanism) only because they read this clause differently. The fourth and the fifth independent review of PR #207 each chose the stricter reading and proposed this sentence (the text here is the fifth review's). The bullet also gains one sentence that records the approval.
+   Reason: in the HUM-3 blind rating of record the two raters differed on one row (P-2026-14, mechanism) only because they read this clause differently. The fourth and the fifth independent review of PR #207 each chose the stricter reading and proposed this sentence (the text here is the fourth review's, which is the text the decision card showed; the fifth review's differs by one word, "except direct fit"). The bullet also gains one sentence that records the approval.
 
 2. **Maintainer decision.** The sentence was shown in full on a decision card on 2026-12-17 with the question "Decide how to rate a randomised study that reports only p-values and measures a neighbouring outcome." and the options "Add the stricter sentence", "Count the design only" and "Leave the rule as is". The maintainer chose "Add the stricter sentence".
 
