@@ -101,7 +101,10 @@ independent review.
   - P-2026-18 and P-2026-09, for the remedy: the nearest to "automated tests
     or checks before handoff" and to a changed review and validation
     workflow; neither measures a receiver's intake with a remedy against the
-    unchanged workflow. The same holds for P-2026-19 and P-2026-29.
+    unchanged workflow. Neither P-2026-19 (two specification templates against unchanged
+    AI-assisted practice, outcome hidden-test failures, no receiver) nor
+    P-2026-29 (an agent with and without a contract, no person reviewing)
+    measures a receiver's intake.
   - D-2025-11 (GitHub), for the remedy: a vendor commentary on AI
     pre-review, entered as `Cannot distinguish` / `Weak` in the REV-1 and
     REV-2 matrices; it would be the same here.
@@ -301,3 +304,43 @@ and commented reviews per reviewer) are for that brief's next Flow C.
 Both reviewers of the E6 pairs in round two again chose `Weak`. The part A
 reviewer does not rely on the missing funding statement; the card now words
 that reason as a literal reading.
+
+## Third independent review (delta), 2026-12-17
+
+Ordered by the maintainer under the round limit (decision card in the project
+thread, 2026-12-17: "Third review of the fixes"). Three delta reviews on
+claude-sonnet-5-5, in sessions other than the earlier rounds, in a clean
+worktree at `1d106bf`, each covering only the changes since `ab8ba54`:
+[part A](issue-177-2026-12-17-hum3-matrices-third-review-part-a.md)
+(`Confirmed`),
+[part B](issue-177-2026-12-17-hum3-matrices-third-review-part-b.md)
+(`Confirmed`) and
+[part C](issue-177-2026-12-17-hum3-matrices-third-review-part-c.md)
+(`Corrections required`, one material finding).
+
+- **Part C, 1 (material).** The sentence "None of the five studies reviews
+  output known to be produced with AI assistance" was the author's shortened
+  version of the second reviewer's text; without the words "by a receiver
+  using the tool" it is contradicted by He et al., who observe AI-labelled
+  pull requests under review. The card now carries the third reviewer's exact
+  replacement. Part C, 3: the P-2026-19 and P-2026-29 entry above was
+  replaced with the reviewer's text. These two edits were made after
+  `1d106bf` and are **not reviewed**.
+- **Non-material findings of parts A and B, not applied**, so that no further
+  unreviewed text is added; they are for the next change to the card:
+  - Part A, F1: the Xu et al. counts are log counts per contributor-month with
+    the contributor's own pull-request count controlled; the P-2025-03 brief
+    does not record this.
+  - Part A, F2: "The difference is small" should read "The difference between
+    He et al. and the other three is small".
+  - Part A, F3: the separator in the registry cell of P-2026-11.
+  - Part A, carry-over: Faros's pull-request size is per pull request, not
+    per author.
+  - Part B, N1: "no difference" for two nonsignificant results of P-2026-14
+    should read "no detected difference", with the figures.
+  - Part B, N2: the unverified Figure 8 lead for P-2026-14 is in this record
+    and not on the card.
+  - Part B, N3: "22 novices" should read "22 novice or intermediate
+    participants"; "later difference" is not established for P-2026-11's
+    post-test; one favourable detail of P-2023-03 (fewer skipped tasks) is
+    not mentioned.

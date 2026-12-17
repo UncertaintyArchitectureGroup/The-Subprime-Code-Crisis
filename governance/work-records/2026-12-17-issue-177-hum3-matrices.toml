@@ -12,6 +12,11 @@ human_decision = "The maintainer asked for issue #177 with this plan on 2026-12-
 # Corrections applied after ab8ba54 and NOT reviewed. Two rounds returned Corrections required, so the
 # maintainer decides under the round limit. Records:
 # governance/reviews/issue-177-2026-12-17-hum3-matrices-second-review-part-{a,b,c}.md.
+# Review round 3 (2026-12-17, delta only, ordered by the maintainer; claude-sonnet-5-5, other sessions,
+# head 1d106bf): parts A and B Confirmed; part C Corrections required (one material finding: one sentence
+# added in round two asserted an absence that P-2026-12 contradicts). The reviewer's exact replacement is
+# applied after 1d106bf and NOT reviewed. Records:
+# governance/reviews/issue-177-2026-12-17-hum3-matrices-third-review-part-{a,b,c}.md.
 independent_review = "Corrections required"
 
 [changelog]

@@ -3449,8 +3449,11 @@ understanding or detection. Six rows come near with a different outcome.
   unchanged AI-assisted workflow on intake time with later detection: the
   first measures the tool's agreement with human comments, with no receiver
   and no time, and the second is inspection of documents not produced by AI,
-  with overlapping intervals. None of the five studies reviews output known
-  to be produced with AI assistance, which is the remedy's own context. The
+  with overlapping intervals. Crupi et al., Broccia et al., Cihan et al. and Du et al. do not review
+  output known to be produced with AI assistance by a receiver using the
+  tool, which is the remedy's own context; He et al. observe AI-labelled
+  pull requests under automated and human review, without comparing
+  receivers with and without a tool. The
   rows are therefore `Cannot distinguish`.
   The list of neighbouring outcomes in the retrospective record was written
   after these results were known. A `Weakens` entry at `Weak` would not

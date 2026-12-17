@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "9065aa8b04f6b57c49a543d116e43d35dfae6e09f40a4d984abadf0a2e7d5ad6",
+    "digest": "4abf7d25d9f3bfc3464db3462478120c8ef9e025667c9ff9a5f02687ac2f5f55",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -1602,7 +1602,7 @@
       {
         "path": "governance/reviews/issue-177-2026-12-17-hum3-matrices-implementation.md",
         "identity_mode": "content",
-        "sha256": "d94a5c97fec0f2ddf545f0cf583eeb7a190bdce656afd95912523219d5736ac7"
+        "sha256": "be7d246f1664478bc06d1b43c984847242d0453e1d43cc9372eb6ec03f465d4f"
       },
       {
         "path": "governance/reviews/issue-177-2026-12-17-hum3-matrices-review-part-a.md",
@@ -1633,6 +1633,21 @@
         "path": "governance/reviews/issue-177-2026-12-17-hum3-matrices-second-review-part-c.md",
         "identity_mode": "content",
         "sha256": "aa40bb243d73352b4491ec6de3d5ab097080ec1832474fd4d3c6b38bbe0e030d"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-17-hum3-matrices-third-review-part-a.md",
+        "identity_mode": "content",
+        "sha256": "fa44194006b1ae9e9daa791ab18e2283b686860802ad40c337fdab81fc06d110"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-17-hum3-matrices-third-review-part-b.md",
+        "identity_mode": "content",
+        "sha256": "c7c4ceb8c5010de12914161e797908c9ba05731991d0699ae2436a35414fbe82"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-17-hum3-matrices-third-review-part-c.md",
+        "identity_mode": "content",
+        "sha256": "41093cb2256f7a6435648604c2aab203213dd1e0e9b64e1b715e5fab49c0fcb0"
       },
       {
         "path": "governance/reviews/issue-177-2026-12-17-hum3-preregistration.md",
@@ -2372,7 +2387,7 @@
       {
         "path": "governance/work-records/2026-12-17-issue-177-hum3-matrices.toml",
         "identity_mode": "content",
-        "sha256": "82139fde72fcad6961561f836241cadc87ff9a3b274453a5abe8fab5f65ad91f"
+        "sha256": "7a518b3429143075248c1bd8bea643f337975af06d8a54e03ebefda3248a424c"
       },
       {
         "path": "governance/work-records/README.md",
@@ -2427,7 +2442,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "99d314565dabdb64b9c1f6206203d9cf45e9aee8b73cdce19540f9baeb323942"
+        "sha256": "41d44f71fccc3ac208fd1baf609e6313f3a36ce223a3cb9f39c302ad7ad2fb50"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -2702,7 +2717,7 @@
       {
         "path": "research/hypotheses/HUM-3/card.md",
         "identity_mode": "content",
-        "sha256": "404c27ae50e1225a01d4a2dd0995971e0088f4f0fd88c14747dd21e92785604c"
+        "sha256": "cb5ebfe1484e70059de43083b285db850d771f6d8253f38c52e534e9a024ee3a"
       },
       {
         "path": "research/hypotheses/HUM-3/matrix-mechanism.md",
@@ -6917,6 +6932,27 @@
     {
       "path": "governance/reviews/issue-177-2026-12-17-hum3-matrices-second-review-part-c.md",
       "title": "Issue #177 (HUM-3 matrices): second independent review, part C",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-17-hum3-matrices-third-review-part-a.md",
+      "title": "Issue #177 (HUM-3 matrices): third independent review (delta), part A",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-17-hum3-matrices-third-review-part-b.md",
+      "title": "Issue #177 (HUM-3 matrices): third independent review (delta), part B",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-17-hum3-matrices-third-review-part-c.md",
+      "title": "Issue #177 (HUM-3 matrices): third independent review (delta), part C",
       "instructions": [
         "AGENTS.md"
       ]
