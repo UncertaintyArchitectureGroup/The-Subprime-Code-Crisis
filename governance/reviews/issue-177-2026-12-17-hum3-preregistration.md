@@ -47,4 +47,4 @@ Sources already known when this was written: P-2024-03, P-2025-02, P-2025-11, P-
 
 ## Post hoc changes
 
-The "Neighbours" lists in the three parts were written after the results of the sources named above were known; they are not in the card. They are a post hoc judgement, not a pre-registered condition (found by the independent review of 2026-12-17, part C). The premise matrix therefore names this under `post hoc` on its pre-registration line, and its assessment names `risk of bias` among its downgrades.
+The "Neighbours" lists and the "Expected strongest test type" in the three parts were written after the results of the sources named above were known; they are not in the card. They are a post hoc judgement, not a pre-registered condition (found by the independent reviews of 2026-12-17: part C in the first round, part A in the second). The premise matrix therefore names this under `post hoc` on its pre-registration line, and its assessment names `risk of bias` among its downgrades.

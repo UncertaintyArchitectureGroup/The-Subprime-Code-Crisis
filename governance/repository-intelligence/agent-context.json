@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "e8a3d54b25b67c694ca7c64fd80a4701a9b8edf003ad8d858c23ac6e4fd36879",
+    "digest": "9065aa8b04f6b57c49a543d116e43d35dfae6e09f40a4d984abadf0a2e7d5ad6",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "80c18b24f7e55983ae58c25e2c76d1f1b1210feb05814a78e26f4337f723b82c"
+        "sha256": "1e41eec3c06dbf20d2027202f35673c2b2fb6d956464947d0c175c4f71d7f6c6"
       },
       {
         "path": "CITATION.cff",
@@ -232,7 +232,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "05d0067a736389a7242ba19eeaf253689c222aa62c47c43ad457b692354a1f99"
+        "sha256": "c0581c0c6867e84e71f3eadcc8bacaa9f6da003b4eaf894f8d8dccd9b6843c0c"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -612,7 +612,7 @@
       {
         "path": "evidence/primary/2026-singh-deferred-ai-hints.md",
         "identity_mode": "content",
-        "sha256": "6013ad86c8ece425752a5e8d91d1c3384ca32d86d931a7fbf6c6347186ead1a4"
+        "sha256": "2f4129c4d3a1339e9134b6c69685fd54c9d849fa11758afcdc48c40fba0723ab"
       },
       {
         "path": "evidence/primary/2026-tufano-spec-driven-test-generation.md",
@@ -1602,7 +1602,7 @@
       {
         "path": "governance/reviews/issue-177-2026-12-17-hum3-matrices-implementation.md",
         "identity_mode": "content",
-        "sha256": "1ce44c25c2b2b1acc5be0f12dae82bcb0d2e42d3e6752323a45e2bec72a24d9f"
+        "sha256": "d94a5c97fec0f2ddf545f0cf583eeb7a190bdce656afd95912523219d5736ac7"
       },
       {
         "path": "governance/reviews/issue-177-2026-12-17-hum3-matrices-review-part-a.md",
@@ -1620,9 +1620,24 @@
         "sha256": "20d11d4983223f3260ed854d7273df4d2fd017464ac9ddb5fd68ac9563224c24"
       },
       {
+        "path": "governance/reviews/issue-177-2026-12-17-hum3-matrices-second-review-part-a.md",
+        "identity_mode": "content",
+        "sha256": "8ada448318dcaef6063bf978f63a6e145102fe4f45739c37fd5f6a0ebe86f6b8"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-17-hum3-matrices-second-review-part-b.md",
+        "identity_mode": "content",
+        "sha256": "231f5cfa310782f16188e794f01a1c27f772796240723a4d76b42d7115ad44b2"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-17-hum3-matrices-second-review-part-c.md",
+        "identity_mode": "content",
+        "sha256": "aa40bb243d73352b4491ec6de3d5ab097080ec1832474fd4d3c6b38bbe0e030d"
+      },
+      {
         "path": "governance/reviews/issue-177-2026-12-17-hum3-preregistration.md",
         "identity_mode": "content",
-        "sha256": "7dc449704a7f33c35c1fb7a4b93111f4d9061397656e233f887c9a3078042bd8"
+        "sha256": "06471d189a5007f8c6df4a2703ac7860cf06619835ba3956451adcb6b59b324b"
       },
       {
         "path": "governance/reviews/issue-177-2026-12-17-hum3-strength-rating.md",
@@ -2357,7 +2372,7 @@
       {
         "path": "governance/work-records/2026-12-17-issue-177-hum3-matrices.toml",
         "identity_mode": "content",
-        "sha256": "c4d39478110f5b10c5fb93c855180c6edefd0cc59353bb2db5119f4e75b25a0a"
+        "sha256": "82139fde72fcad6961561f836241cadc87ff9a3b274453a5abe8fab5f65ad91f"
       },
       {
         "path": "governance/work-records/README.md",
@@ -2412,7 +2427,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "29528cca717155b408dd07a7125c549a33916a2793210dba72eaed6da7db701f"
+        "sha256": "99d314565dabdb64b9c1f6206203d9cf45e9aee8b73cdce19540f9baeb323942"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -2687,7 +2702,7 @@
       {
         "path": "research/hypotheses/HUM-3/card.md",
         "identity_mode": "content",
-        "sha256": "f90acc8d8996943f0ee5d729676449a9ab2ebb3652712a64a479440f60d04eb8"
+        "sha256": "404c27ae50e1225a01d4a2dd0995971e0088f4f0fd88c14747dd21e92785604c"
       },
       {
         "path": "research/hypotheses/HUM-3/matrix-mechanism.md",
@@ -2697,7 +2712,7 @@
       {
         "path": "research/hypotheses/HUM-3/matrix-premise.md",
         "identity_mode": "content",
-        "sha256": "1c4cb7e76dd72b0d3d2cc280934589eb3adfa6195f50616892c000c46f7a83ef"
+        "sha256": "c0cb15f1c3d6ae604ed350e632b29de57203769241be76070cf3f79a349c4c75"
       },
       {
         "path": "research/hypotheses/HUM-3/matrix-remedy.md",
@@ -3985,7 +4000,7 @@
       "integration_audit": "Verified",
       "last_verified": "2026-11-29",
       "can_support": "One course: deferred AI improved hint quality versus no AI at more time; no significant learning difference after attrition and matching",
-      "current_use": "`REFERENCES.md`",
+      "current_use": "`REFERENCES.md`, `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2026-singh-deferred-ai-hints.md"
     },
     {
@@ -6881,6 +6896,27 @@
     {
       "path": "governance/reviews/issue-177-2026-12-17-hum3-matrices-review-part-c.md",
       "title": "Issue #177 (HUM-3 matrices): independent review, part C",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-17-hum3-matrices-second-review-part-a.md",
+      "title": "Issue #177 (HUM-3 matrices): second independent review, part A",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-17-hum3-matrices-second-review-part-b.md",
+      "title": "Issue #177 (HUM-3 matrices): second independent review, part B",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-17-hum3-matrices-second-review-part-c.md",
+      "title": "Issue #177 (HUM-3 matrices): second independent review, part C",
       "instructions": [
         "AGENTS.md"
       ]

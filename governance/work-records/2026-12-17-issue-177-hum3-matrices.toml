@@ -6,6 +6,12 @@ human_decision = "The maintainer asked for issue #177 with this plan on 2026-12-
 # non-material findings; parts B and C Corrections required (one material finding each: null and mixed
 # self-check results not shown; neighbour lists written post hoc). Corrections applied. Records:
 # governance/reviews/issue-177-2026-12-17-hum3-matrices-review-part-{a,b,c}.md.
+# Review round 2 (2026-12-17, claude-sonnet-5-5, other sessions, three part reviews of ab8ba54): part C
+# Confirmed; parts A and B Corrections required (one material finding each, both in text added by the
+# round-one corrections: P-2025-03 not considered for the premise; the P-2023-03 sentence misstated).
+# Corrections applied after ab8ba54 and NOT reviewed. Two rounds returned Corrections required, so the
+# maintainer decides under the round limit. Records:
+# governance/reviews/issue-177-2026-12-17-hum3-matrices-second-review-part-{a,b,c}.md.
 independent_review = "Corrections required"
 
 [changelog]
@@ -20,8 +26,6 @@ contributor-guidance = "No contributor mechanics, template or obligation changes
 doctrine = "No term, claim class, claim boundary or attribution text changes; DOCTRINE.md, GLOSSARY.md and TERMINOLOGY_AND_ATTRIBUTION.md are unchanged."
 repository-architecture = "Uses the existing per-hypothesis card layout, register build and review-record layers."
 reader-navigation = "README.md, report navigation and every anchor other files link to are unchanged; new register headings are additions."
-source-registry = "No registry row changes: all 13 sources already list the register as a use, and no state, date or verification identifier changes."
-evidence = "No brief changes: no quote, number, bearing or location list is edited."
 evidence-indexes = "No classification or index entry changes."
 references = "REFERENCES.md is unchanged; every cited source already has its entry."
 protocols = "No protocol relies on these verdicts; the gap map routes and decides no data collection."

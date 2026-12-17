@@ -5,7 +5,7 @@
 - The cross-cutting card HUM-3 gains an evidence matrix for each of its three parts (18 rows from 13 `Verified` sources, no new search), with method fields, a summary of findings and an evidence gap map.
 - The premise (more new content per receiving person) moves from `Open` to `Provisional support` at `Very low` certainty, for one handoff in one firm: in He et al. (P-2026-12) pull requests per reviewer and pull-request size both rose. Content per reviewer is not measured as such and the series is not attributed to AI use. The mechanism (comprehension as the binding limit) and the remedy stay `Open`: no registered source measures them.
 - Every row's strength was rated twice, blind, by two models other than the author's (16 of 18 agree; independent review resolved the two differences to the more cautious value; all rows are `Weak`). The pre-registration is retrospective.
-- The gap map routes all three parts to primary data or a new study and names the measure each needs. No source changes state; no report chapter changes.
+- The gap map routes all three parts to primary data or a new study and names the measure each needs. No source changes state; no report chapter changes. One more source (P-2026-11) lists the register as a use.
 
 ## 2026-12-16 — #147: wording follow-up to the C2 matrices
 

@@ -37,8 +37,12 @@ independent review.
 5. **Records:** the retrospective
    [pre-registration](issue-177-2026-12-17-hum3-preregistration.md) and the
    [strength-rating record](issue-177-2026-12-17-hum3-strength-rating.md).
-6. **Uses.** All 13 sources already list the register as a use, so no
-   `current_use`, registry row or brief changes. No report chapter changes.
+6. **Uses.** All 13 row sources already list the register as a use. After
+   the second review the card also names P-2026-11 (Singh et al.), which did
+   not: its `current_use`, registry row and brief location list gain the
+   register path. The register is a non-resetting `Current use` path
+   (`governance/status-model.md`), so no state, date or `verification_id`
+   changes. No report chapter changes.
 
 ## How rows were chosen
 
@@ -58,18 +62,33 @@ independent review.
   volume per receiver; this is to be checked against the original in AC-4 or
   AC-6 and entered as `Cannot distinguish` after E6 if it fits. P-2025-10
   (DORA 2025), P-2026-24 and P-2026-25 for the premise: none has a measure per
-  receiver. The screen was made by reading, not by an exhaustive script, so a
+  receiver. P-2025-03 (Xu et al.) is the exception that the first screen
+  missed: it has receiving-side counts (reviews per core contributor, +6.5%
+  with an interval that includes zero; repositories reviewed per core
+  contributor, up). They count reviews, not content. The card now reports
+  them beside the He et al. row; the row itself is left to AC-6. The screen was made by reading, not by an exhaustive script, so a
   bearing can have been missed; the bounded search of AC-4 and the Flow A
   intake of AC-6 come later and can add rows.
 - **Named by the first review and not entered** (each would be `Cannot
   distinguish`, so no verdict depends on it; a new row needs a blind double
   rating, which is left to the matrix update of AC-6):
   - P-2023-03 (Kazemitabaar et al.) and P-2026-10 (Gardella et al.), for the
-    mechanism: later unaided tests after learning with AI assistance, with no
-    significant or an imprecise difference. They do not vary or measure
-    volume per receiver. Because they are the null and mixed counterpart of
-    the three adverse self-check rows, the card text now reports them beside
-    those rows.
+    mechanism, and P-2026-11 (Singh et al.), named by the second review:
+    later unaided tests after learning with AI assistance, with no
+    significant or an imprecise difference. They fit the same neighbouring
+    measure as the three self-check rows that are entered (understanding
+    after AI-assisted work, without a volume measure), so there is no reason
+    of substance to keep them out; they were missed by the first screen. The
+    card reports them beside the three adverse rows, and they are to be
+    entered at the AC-6 matrix update after a blind double rating. Until
+    then the matrix shows the adverse self-check studies and the prose shows
+    the null and mixed ones, which is an asymmetry the reader should know.
+  - P-2026-14, §5.3 and Figure 8 of the original (reported by the second
+    reviewer of part B from an unverified reading): an exploratory regression
+    of comprehension on final-code size among agent users. The brief does
+    not record it. To do: read the original, record it in the brief at its
+    next change, and if it stands decide direction and strength through E6.
+    It could bear on the mechanism verdict.
   - P-2026-13 (Kaufman et al.), for the mechanism: it is a row for the remedy
     (AI-written explanation); for the mechanism it measures judging single
     assertions, with no volume.
@@ -82,7 +101,13 @@ independent review.
   - P-2026-18 and P-2026-09, for the remedy: the nearest to "automated tests
     or checks before handoff" and to a changed review and validation
     workflow; neither measures a receiver's intake with a remedy against the
-    unchanged workflow.
+    unchanged workflow. The same holds for P-2026-19 and P-2026-29.
+  - D-2025-11 (GitHub), for the remedy: a vendor commentary on AI
+    pre-review, entered as `Cannot distinguish` / `Weak` in the REV-1 and
+    REV-2 matrices; it would be the same here.
+  - The family label `bergh-novice-rct` (P-2026-15) says "rct" for a
+    pseudo-randomised study. The label is shared with other matrices and is
+    left unchanged here.
 - **One source outside C1.** AC-3 says "already registered C1 sources". Twelve
   of the 13 were registered for C1; P-2026-17 (Broccia et al.) was registered
   in the C2 intake and is `Verified`. It is entered because it tests a tool on
@@ -111,11 +136,14 @@ independent review.
   contrary observation and measures something else; it is named in the card
   text so that it stays visible.
 - **Remedy.** All six rows are `Cannot distinguish`. P-2026-08 and P-2026-17
-  point against "AI tools for the receiving role" on outcomes that the
-  pre-registration lists as neighbours (agreement with human comments,
-  detection of seeded smells), so they are not entered as `Weakens`; the card
-  says so. P-2026-08 is `Weakens` in REV-2, where agreement with human review
-  is nearer to that card's outcome.
+  point against "AI tools for the receiving role" but are not entered as
+  `Weakens`: Crupi et al. measure a tool's agreement with human comments on
+  ordinary merged pull requests, with no receiver and no time, and Broccia et
+  al. compare receivers with and without the tool on documents not produced
+  by AI, with overlapping intervals and no later outcome. The list of
+  neighbouring outcomes in the pre-registration record was written after the
+  results were known. P-2026-08 is `Weakens` in REV-2, where agreement with
+  human review is nearer to that card's outcome.
 
 ## Independence families
 
@@ -160,7 +188,7 @@ own customers' data, to P-2025-11; both rows are `Weak` by derivation as well.
   low`; `triangulated: no`. No disconfirmation line is needed at `Provisional
   support` (E4).
 - **Mechanism and remedy:** `Open`, `Not assessed`.
-- **Pre-registration:** `retrospective`, dated 2026-12-17. `post hoc` names the lists of neighbouring measures, which were written after the results were known (first review, part C); `risk of bias` is already among the downgrades.
+- **Pre-registration:** `retrospective`, dated 2026-12-17. `post hoc` names the lists of neighbouring measures and the expected test type, which were written after the results were known (first review, part C; second review, part A); `risk of bias` is already among the downgrades.
 
 ## AC-5: routing
 
@@ -234,3 +262,42 @@ change.
 
 Both E6 differences were resolved by the reviewers at `Weak`: P-2026-12 for
 the premise (part A) and P-2026-13 for the remedy (part C).
+
+## Second independent review, 2026-12-17
+
+Three part reviews on claude-sonnet-5-5, in sessions other than round one, in
+a clean worktree at `ab8ba54`:
+[part A](issue-177-2026-12-17-hum3-matrices-second-review-part-a.md)
+(`Corrections required`),
+[part B](issue-177-2026-12-17-hum3-matrices-second-review-part-b.md)
+(`Corrections required`) and
+[part C](issue-177-2026-12-17-hum3-matrices-second-review-part-c.md)
+(`Confirmed`, four non-material findings). This is review round two. Two
+rounds have returned `Corrections required`, so under the round limit of
+`governance/independent-review.md` the maintainer decides how to proceed. No
+row, strength or verdict is questioned by either round; both material
+findings of round two concern text added by the round-one corrections.
+
+Material findings and what was done (applied after the reviewed head
+`ab8ba54`, so **not yet reviewed**):
+
+- **Part A, F1.** P-2025-03 has receiving-side counts and was not considered
+  for the premise, and the card said He et al. was "the one source". The
+  reviewer's fix (a) was applied from the brief's figures; the source is
+  listed above.
+- **Part B, F1.** The sentence on P-2023-03 said the point estimates favoured
+  the generator "immediately and after one week"; the immediate ones are
+  mixed, and an adverse detail was left out. The bullet was replaced with the
+  reviewer's text after each figure was checked against the three briefs.
+
+Non-material findings: applied (part A, F2 to F5; part B, F2 option (b), F3,
+F4, F5, F6; part C, 1 to 4), with these differences. Part C, 2: the words
+"even exact ones" were not added, because the author did not check them.
+Part A, F6 and part B, F7 are recorded above or left for the briefs' next
+change: facts in the original of P-2026-12 that its brief does not record
+(the share of AI-authored pull requests, lines changed per developer-month,
+and commented reviews per reviewer) are for that brief's next Flow C.
+
+Both reviewers of the E6 pairs in round two again chose `Weak`. The part A
+reviewer does not rely on the missing funding statement; the card now words
+that reason as a literal reading.

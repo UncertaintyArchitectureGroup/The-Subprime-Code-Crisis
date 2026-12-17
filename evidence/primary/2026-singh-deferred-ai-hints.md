@@ -4,7 +4,7 @@ evidence_review = "Reviewed brief"
 integration_audit = "Verified"
 last_verified = "2026-11-29"
 independent_review = "Confirmed"
-current_use = ["REFERENCES.md"]
+current_use = ["REFERENCES.md", "report/appendices/mechanism-hypotheses.md"]
 +++
 
 # Singh et al.: deferred AI assistance in a hint-writing exercise
@@ -136,6 +136,10 @@ HTML text (an honor code is mentioned in §3.1). No conflict is evident.
 
 - `REFERENCES.md`: bibliography entry added in #153 Batch B. No report, README,
   map, protocol or attribution use.
+- `report/appendices/mechanism-hypotheses.md` (new in #177, 2026-12-17): named
+  in the text of the HUM-3 card (mechanism, self-check) as one of three studies
+  with no clear later difference; not a matrix row. The register is a
+  non-resetting `Current use` path, so no state or date changes.
 
 ## Repository integration audit
 

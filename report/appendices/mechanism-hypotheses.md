@@ -3302,22 +3302,30 @@ merged pull requests per developer with adoption, which are measures per
 author with no count of receivers. Chen and Stratton (P-2026-04) find more
 pull requests per worker after agent adoption and no significant change in
 lines added per pull request (agents: −221.8, standard error 239.0, at month
-12), again without a measure per receiver. In the Linux Foundation survey
+12; about −57% to +20% of the baseline mean, so imprecise), again without a
+measure per receiver. In the Linux Foundation survey
 (P-2026-16) 59% of maintainers report increased contribution volume, which is
 a self-report. No registered source measures volume per receiver at any
 handoff other than code to review, so "at every node" stays an extrapolation.
 
-The He et al. row is `Supports` because it is the one source that gives a
-count on the receiving side (pull requests per reviewer); the other three
-report output per author or a self-report. The difference is small: the brief records no definition of how the
+The He et al. row is `Supports` because it is the one of these four sources
+that gives a count on the receiving side (pull requests per reviewer); the
+other three report output per author or a self-report. One further registered
+source, Xu et al. (P-2025-03), has receiving-side counts from a
+language-availability difference-in-differences: formal pull-request reviews
+per core contributor rose 6.5% with an interval that includes zero (−0.9% to
++14.4%), and the number of repositories each core contributor reviewed rose
+(β = .0530, p = .006). They count reviews, not content. It is not entered as
+a row here and is left to the matrix update of AC-6, where it needs a blind
+double rating (E6). The difference is small: the brief records no definition of how the
 reviewer pool was counted, so this row adds little to the per-author rows.
 
 The two blind raters differed on the strength of the He et al. row for this
 part (`Moderate` and `Weak`). The independent review of 2026-12-17 resolved
 the difference at `Weak` (E6): the series behind the 2.0 times is descriptive,
 has no comparison group or reported uncertainty, and fits the outcome only
-indirectly; the paper has no funding statement. The verdict is the same with
-either value.
+indirectly; and, read literally, the paper's missing funding statement
+counts as an unstated item. The verdict is the same with either value.
 
 **Evidence matrix — HUM-3 (premise: volume per receiver) — verdict: Provisional support**
 
@@ -3330,9 +3338,9 @@ either value.
 
 **Assessment —** direction: Supports · certainty: Very low · start: Moderate · downgrades: indirectness, risk of bias · triangulated: no · derived: yes
 
-**Pre-registration —** record: retrospective · date: 2026-12-17 · post hoc: lists of neighbouring measures written after the results were known
+**Pre-registration —** record: retrospective · date: 2026-12-17 · post hoc: lists of neighbouring measures and the expected test type written after the results were known
 
-*Mechanism and consequences.* No registered source measures comprehension rate
+*Mechanism and consequences.* No registered brief records a measure of comprehension rate
 or active checking time against volume per receiver, so every row cannot
 distinguish.
 
@@ -3343,7 +3351,9 @@ distinguish.
   and no increase in the developer-level revert rate. Chen and Stratton find
   longer elapsed merge time relative to not-yet-adopters, with an upward
   drift before adoption. Faros reports review time up 91%, and maintainers in
-  the Linux Foundation survey report longer review. These are three of the
+  the Linux Foundation survey report longer review (64% of large-project
+  maintainers, 46% of small; the shares reporting reduced review time are
+  chart-only, and for solo maintainers they approach or exceed the increase). These are three of the
   card's four responses observed as elapsed time and coverage shares. None is
   scaled to content per receiver, none measures active checking time, and none
   follows later understanding or detection. Reading the first as "hand
@@ -3354,29 +3364,41 @@ distinguish.
   experiment find lower understanding of one's own AI-assisted work, in short
   sessions with students, novices or online participants: lower immediate
   unassisted quiz performance (P-2026-05), lower comprehension of one's own
-  code with an editing agent than with a restricted chatbot (P-2026-14) and
+  code with an editing agent than with a restricted chatbot (P-2026-14), on three of four question types, with no
+  difference on questions about changing the code and no total difference in
+  a later extension task, and
   lower cued recall immediately and at 48 hours (P-2026-15, the
-  pseudo-randomised one). None varies the volume of generated content accepted
+  pseudo-randomised one; no difference in the loss between the two tests was
+  detected, p = .391, which is not an equivalence test). None varies the volume of generated content accepted
   per unit of time. P-2026-14 reports about 1.5 times as many lines in the
   agent arm's final code, which is confounded with who wrote it, and an
   exploratory comprehension difference between users who auto-accepted edits
   and users who accepted file by file (0.615, n = 6; 0.777, n = 7). HUM-1
   predicts the same results without a volume mechanism.
-- Two registered studies of learning with AI assistance did not find a clear
-  later difference, and neither varies volume. In Kazemitabaar et al.
-  (P-2023-03) young novices' unaided tests, immediately and after one week,
-  were not significantly different with a code generator, with point
-  estimates in its favour. In Gardella et al. (P-2026-10) the one-week retest
-  was worse relative to the first session with Copilot than with a human
-  partner (marginally significant after adjustment, p = .054), and the
-  absolute retest difference was imprecise (adjusted p = .529). Neither is a
+- Three registered studies of learning with AI assistance found no clear
+  later difference or an imprecise one, and none varies volume. In
+  Kazemitabaar et al. (P-2023-03) young novices' unaided tests were not
+  significantly different with a code generator: the one-week point estimates
+  favour it on all three tests (authoring 59.1% against 49.8%), the immediate
+  ones are mixed (authoring 61.3% against 62.9%, multiple choice 49.3%
+  against 42.0%), and errors per authoring task at one week were higher with
+  it (1.58 against 0.99, p = .042). In Gardella et al. (P-2026-10; 22
+  novices, the same tasks retested, a human-pair comparator) the one-week
+  retest change was worse with Copilot (marginally significant after
+  adjustment, p = .054), mostly because the first-session score was higher
+  with it, and the absolute retest difference was imprecise (adjusted
+  p = .529). In Singh et al. (P-2026-11; one graduate course, hints written
+  with deferred or on-demand AI) the post-test difference was not significant
+  (p = .18; the on-demand AI group's mean was lowest, 4.75 against 5.70
+  without AI), with 35 of 97 post-tests missing. None of the three is a
   matrix row; the implementation record says why.
 - Against a simple reading: in METR's internal exercise (P-2025-02), five
   issues in one repository, scored by hand and compared with human completion
   time, scoring a
   pull request was faster than implementing it. The asymmetry claimed here is
   between generation time and comprehension time, which that exercise does not
-  measure.
+  measure. REV-1 counts the same exercise as `Weakens`, because its claim
+  concerns checking time against task time; this card's claim does not.
 
 **Evidence matrix — HUM-3 (mechanism: comprehension as the binding limit, and its consequences) — verdict: Open**
 
@@ -3398,8 +3420,10 @@ unchanged AI-assisted workflow on intake time together with later
 understanding or detection. Six rows come near with a different outcome.
 
 - AI-written explanation. In Kaufman et al. (P-2026-13) generated comments gave
-  no overall accuracy benefit and lengthened responses (94.3 s with no comment
-  against 105.3–114.5 s with one) in one laboratory task. This is what the
+  no overall accuracy benefit, and estimated mean responses were longer with
+  a comment (94.3 s with no comment against 105.3–114.5 s with one; p = 0.022
+  for the comment condition overall, with no pairwise tests or intervals
+  printed) in one laboratory task. This is what the
   card predicts for a representation that cannot be checked against the
   artifact, and it is one task with no later outcome.
 - AI tools for the receiving role. Crupi et al. (P-2026-08) find that ChatGPT's
@@ -3425,7 +3449,9 @@ understanding or detection. Six rows come near with a different outcome.
   unchanged AI-assisted workflow on intake time with later detection: the
   first measures the tool's agreement with human comments, with no receiver
   and no time, and the second is inspection of documents not produced by AI,
-  with overlapping intervals. The rows are therefore `Cannot distinguish`.
+  with overlapping intervals. None of the five studies reviews output known
+  to be produced with AI assistance, which is the remedy's own context. The
+  rows are therefore `Cannot distinguish`.
   The list of neighbouring outcomes in the retrospective record was written
   after these results were known. A `Weakens` entry at `Weak` would not
   change the verdict.
