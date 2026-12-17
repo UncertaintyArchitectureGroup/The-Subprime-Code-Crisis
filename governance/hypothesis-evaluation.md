@@ -535,11 +535,18 @@ What the source itself leaves unstated is marked by these rules (#208):
   is `Minor concern`. A result with no measure of uncertainty is `Major concern`.
   For derivation rule 1, a result with an interval or standard error has
   reported uncertainty; a result with a test statistic or p-value alone does
-  not, and such a source derives at most `Moderate`. The maintainer approved
+  not, and such a source derives at most `Moderate`. In derivation rule 2, 'a
+  design that would be `Strong` but with indirect fit' means a result that meets
+  every condition of rule 1 except direct fit, including reported uncertainty; a
+  result with a test statistic or p-value alone and indirect fit does not match
+  that clause and derives `Weak` unless another clause of rule 2 applies. The
+  maintainer approved
   this rule on a decision card on 2026-12-17 ("Approve all four", #208), and
   "test statistic" beside "p-value" on the card "Approve all four details". The
   sentence "its width decides between `No concern` and a concern" restates the
-  base rubric item 5 and is not part of that approval.
+  base rubric item 5 and is not part of that approval. The maintainer approved
+  the sentence on derivation rule 2 on a decision card on 2026-12-17 ("Add the
+  stricter sentence", #208).
 - **Several results.** Where a source reports several results whose design,
   confounding or uncertainty reporting differ, the design bullet and the confounding and precision
   items give a class or mark for each named result, the last bullet gives a count for

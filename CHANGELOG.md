@@ -1,11 +1,17 @@
 # Changelog
 
+## 2026-12-17 — #208: one clause of the source strength rule made explicit
+
+- The source strength rubric now says what "a design that would be `Strong` but with indirect fit" requires: every condition of the first derivation rule except direct fit, including reported uncertainty. A result reported with a test statistic or p-value alone, measured on a neighbouring outcome, derives `Weak` unless another clause of the second rule applies. The maintainer approved the sentence on 2026-12-17. No HUM-3 strength changes. Matrices rated before their briefs had strength checklists are not rated again here; at least one row (Kaufman et al., P-2026-13, REV-2 tested AI review aids, `Moderate`) was derived on the other reading of this clause and is due for a new blind rating.
+- The HUM-3 card records that the one blind-rating difference (Balepur et al., P-2026-14, mechanism) was resolved at `Weak` by independent review, and says that the rating of record was made after each of the 13 briefs rated had a strength checklist.
+
 ## 2026-12-17 — #177: HUM-3 evidence matrices (comprehension asymmetry)
 
 - The cross-cutting card HUM-3 gains an evidence matrix for each of its three parts (18 rows from 13 `Verified` sources, no new search), with method fields, a summary of findings and an evidence gap map.
 - The premise (more new content per receiving person) moves from `Open` to `Provisional support` at `Very low` certainty, for one handoff in one firm: in He et al. (P-2026-12) pull requests per reviewer and pull-request size both rose. Content per reviewer is not measured as such and the series is not attributed to AI use. The mechanism (comprehension as the binding limit) and the remedy stay `Open`: no registered source measures them.
-- Every row's strength was rated twice, blind, by two models other than the author's (17 of 18 agree in the rating made after every brief had a strength checklist; the one difference carries the more cautious value until it is resolved; all rows are `Weak`). The pre-registration is retrospective.
+- Every row's strength was rated twice, blind, by two models other than the author's (17 of 18 agree in the rating made after each of the 13 briefs rated had a strength checklist; the one difference was resolved at the more cautious value by independent review; all rows are `Weak`). The pre-registration is retrospective.
 - The gap map routes all three parts to primary data or a new study and names the measure each needs. No source changes state; no report chapter changes. One more source (P-2026-11) lists the register as a use.
+
 ## 2026-12-17 — #208: three company product pages registered as sources
 
 - Three vendor product pages are registered as documentary sources: D-2026-08 (Anthropic pricing page), D-2026-09 (Tencent Cloud CodeBuddy page) and D-2026-10 (Red Hat automation coding assistant page). Each supports one fact only: that the company, on the day the page was read, offers or sells a tool of a given kind. The conflict-of-interest items of P-2026-05, P-2026-07 and P-2026-16 now cite them.

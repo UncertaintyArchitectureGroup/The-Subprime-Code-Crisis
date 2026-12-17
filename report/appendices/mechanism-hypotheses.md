@@ -3320,8 +3320,7 @@ a row here and is left to the matrix update of AC-6, where it needs a blind
 double rating (E6). The difference between He et al. and the other three is small: the brief records no definition of how the
 reviewer pool was counted, so this row adds little to the per-author rows.
 
-Strength was rated blind three times on 2026-12-17 (E6). In the rating of
-record, made after every brief had a source strength checklist (#208), both
+Strength was rated blind in three runs on 2026-12-17 (E6); the reports of the first were lost, so two runs are filed. In the rating of record, made after each of the 13 briefs rated had a source strength checklist (#208), both
 raters gave the He et al. row `Weak` for this part: the series behind the 2.0
 times is descriptive, with two major concerns (confounding and precision), and
 fits the outcome only indirectly. An earlier run, made from briefs without
@@ -3407,10 +3406,7 @@ Balepur et al. (P-2026-14): `Moderate` and `Weak`. They agree that the design
 is randomised, that the checklist has no major concern and that the fit is
 indirect. They differ on whether a result reported with p-values and an
 effect-size bound, without an interval or standard error, is "a design that
-would be `Strong`" in the rubric's second derivation rule. The more cautious
-value, `Weak`, applies until the independent review or the maintainer resolves
-the difference (E6). The row is `Cannot distinguish`, so the verdict is the
-same with either value.
+would be `Strong`" in the rubric's second derivation rule. The independent review of 2026-12-17 (fourth review, repeated as the fifth) resolved the difference at `Weak` (E6): the comprehension result is reported with p-values and an effect-size bound, without an interval or standard error, so it does not meet the reported-uncertainty condition of the first derivation rule, and the second clause of the second rule does not apply; with indirect fit the third rule gives `Weak`. The row is `Cannot distinguish`, so the verdict is the same with either value.
 
 **Evidence matrix — HUM-3 (mechanism: comprehension as the binding limit, and its consequences) — verdict: Open**
 
