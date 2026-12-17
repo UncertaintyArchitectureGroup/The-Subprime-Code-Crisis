@@ -314,9 +314,13 @@ TCO increase, competitive advantage or ROI follows from this quiz result alone.
 - Conflict of interest: Major concern. The first author works within the
   Anthropic Fellows Program and the second lists Anthropic; acknowledgments
   name the Anthropic Safety Fellows Program; Appendix A.1 describes internal
-  Anthropic ethics review. Anthropic makes AI models, and AI assistance is
-  the intervention studied; the tested assistant was GPT-4o, not an Anthropic
-  model. These are disclosures, not evidence of improper influence.
+  Anthropic ethics review. Anthropic sells AI models and AI coding assistants,
+  the kind of tool studied (the sale is not recorded elsewhere in this brief
+  and was not read in the original; the company's pricing page,
+  https://claude.com/pricing, opened on 2026-12-17, lists the coding assistant
+  Claude Code in its paid plans); the tested assistant was GPT-4o, not an
+  Anthropic model, and the rule does not require it to be. These are
+  disclosures, not evidence of improper influence.
 - Transparency of data, method or code: Minor concern. The author repository
   (commit `bae6eab7b80ab652d612ff9a9ee2d72dddd754aa`) holds 52 transcript
   files, but no participant quiz-score or analysis-exclusion fields; the

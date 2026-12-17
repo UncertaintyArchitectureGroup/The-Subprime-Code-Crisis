@@ -9,7 +9,7 @@ The blind strength ratings for the HUM-3 matrices (#177) were run twice and diff
 
 ## Rule changes (AC-1)
 
-1. `governance/hypothesis-evaluation.md`, *Concerns*: a blank checklist item, or a brief without the checklist, is `Major concern` for that item. What the source itself leaves unstated is marked by three rules:
+1. `governance/hypothesis-evaluation.md`, *Concerns*: a blank checklist item, or a brief without the checklist, is `Major concern` for that item. What the source itself leaves unstated is marked by four rules (conflict of interest, precision, several results, other items; the second decision card and the author's proposed readings are listed under A1 below):
    - **Conflict of interest**: no funding or conflict statement is `Minor concern`; `Major concern` only where a vendor or sponsor link is visible. This is the maintainer's decision of 2026-12-17 (decision card in the project thread: "No statement is a minor concern; major only if a vendor or sponsor link is visible.").
    - **Precision**: an interval or standard error is reported uncertainty; a test statistic or p-value alone is `Minor concern`; no measure is `Major concern`; a source with several results is marked per named result. This is the author's proposal. The maintainer has not decided it; merging the PR decides it.
    - **Other items** the source does not state stay `Major concern`, as before.
@@ -18,7 +18,7 @@ The blind strength ratings for the HUM-3 matrices (#177) were run twice and diff
 
 ## Checklists (AC-2)
 
-The table shows the marks after the corrections of the first review (see below).
+The table shows the marks after the corrections of both reviews (see below).
 
 Each of the 16 briefs gains one `## Source strength` section in the template's form. Marks, in the order selection, confounding, measurement validity, precision, conflict of interest, transparency:
 
@@ -31,15 +31,15 @@ Each of the 16 briefs gains one `## Source strength` section in the template's f
 | P-2025-11 | grey or vendor literature | n/a | n/a | n/a | n/a | n/a | n/a | 2 (grey items: objectivity, cites own sources) |
 | P-2026-04 | quasi-experimental | Major | Major | Major | Minor | Major | Major | 5 |
 | P-2026-05 | randomised | Minor | No | Minor | Minor | Major | Minor | 1 |
-| P-2026-07 | descriptive | Major | Minor | Minor | Major | Major | Minor | 3 |
+| P-2026-07 | descriptive | Major | Minor | Minor | Major | Minor | Minor | 2 |
 | P-2026-08 | descriptive (retrospective paired comparison) | Minor | Minor | Minor | Major | No | No | 1 |
 | P-2026-10 | quasi-experimental | Minor | Minor | Minor | Minor | No | Minor | 0 |
 | P-2026-11 | randomised | Major | Minor | Minor | Minor | Minor | Minor | 1 |
 | P-2026-12 | quasi-experimental (Table I); observational with controls (Table IV); descriptive (review series) | Minor | Minor for Tables I and IV; Major for the review series | Minor | Minor for Tables I and IV; Major for the review series | Minor | Minor | 0 or 2 by result |
 | P-2026-13 | quasi-experimental | Minor | No | Minor | Minor | No | No | 0 |
-| P-2026-14 | randomised | Major | Minor | Minor | Minor | No | No | 1 |
+| P-2026-14 | randomised | Minor | Minor | Minor | Minor | No | No | 0 |
 | P-2026-15 | randomised | Minor | Minor | Minor | Minor | Major | Major | 2 |
-| P-2026-16 | descriptive (survey) | Major | Major | Major | Major | Minor | Minor | 4 |
+| P-2026-16 | descriptive (survey) | Major | Major | Major | Major | Major | Minor | 5 |
 
 Placement: before `## What the source does not establish`, or the nearest equivalent where a brief has no such second-level heading (P-2025-02 after the v4 re-review; P-2025-03 before *Interpretations, limitations and conflicts*; P-2026-04 at the end of the current edition's section; P-2026-05 before *Limitations and what is not established*).
 
@@ -55,7 +55,7 @@ Judgments the drafting sessions were least sure of, for the reviewer:
 - P-2026-11: selection `Major` rests on the learning outcome; the hint-quality result is less affected.
 - P-2026-12: confounding `Minor` although the review series are not modelled.
 - P-2026-15, P-2023-03: transparency between `Minor` and `Major`.
-- P-2026-16: conflict of interest `Minor` with a disclosed sponsor.
+- P-2026-16: conflict of interest with a disclosed sponsor (first `Minor`; `Major` after the second review).
 - P-2025-11: classed as grey literature; producer authority `Minor` although the track record is not recorded.
 
 ## Gaps in the briefs noticed while drafting (not fixed here)
@@ -79,7 +79,7 @@ Reviewer: claude-sonnet-5-5, three part reviews in a clean read-only worktree. R
 
 Material findings and what was done:
 
-- **A1. The conflict-of-interest rule said more than the maintainer decided.** The author had added "whose product or service the result could promote" to the decided wording. The rule now gives the decision in its own words and lists three readings as the author's proposals. The first (a link counts when the company sells a product or service of the kind the study evaluates) was put to the maintainer on a decision card on 2026-12-17. The maintainer chose it (option "Only links that could gain": "Major only if the company sells tools of the kind studied. Needs a judgment per source."), against "Any vendor or sponsor link". The rule text records this. Two marks depended on it and stay `Minor`: P-2026-16 (sponsor Red Hat; the brief records no sponsor product of the kind studied) and P-2026-11 (one author at a company; the brief records no product).
+- **A1. The conflict-of-interest rule said more than the maintainer decided.** The author had added "whose product or service the result could promote" to the decided wording. The rule now gives the decision in its own words and lists three readings as the author's proposals. The first (a link counts when the company sells a product or service of the kind the study evaluates) was put to the maintainer on a decision card on 2026-12-17. The maintainer chose it (option "Only links that could gain": "Major only if the company sells tools of the kind studied. Needs a judgment per source."), against "Any vendor or sponsor link". The rule text records this. Two marks depended on it: P-2026-11 stays `Minor` (one author at a company; no product of the kind studied is recorded), and P-2026-16 was first kept `Minor` and became `Major` after the second review (below).
 - **A2. The precision rule and derivation rule 1 disagreed.** The reviewer's sentence is added: a p-value alone is not reported uncertainty for rule 1, and such a source derives at most `Moderate`. The template names the per-result mark.
 - **B1. P-2026-08 design class.** Changed to descriptive (retrospective paired comparison), with the reviewer's text, consistent with P-2026-07.
 - **B2. P-2026-12 confounding and design class by result.** The reviewer's three texts are applied: Table IV is observational with controls; confounding is `Major` for the review-load and review-share series, which now have two major concerns. The rubric gains a general "several results" rule for this.
@@ -94,12 +94,22 @@ Not applied:
 - A5: locators for P-2024-03 measurement validity, P-2026-11 conflict of interest, P-2026-16 confounding and the P-2025-11 grey items, for which the reviewer gave no checked location.
 - A8: "No conflict is evident." in unchanged text of the P-2026-11 brief; brief text outside the checklist is not changed here.
 - B N-4: additions to P-2026-05 selection and precision; B N-8: "the paper reports no …" wording in P-2026-07 and P-2026-08.
-- C-F3: the reviewer would mark P-2026-14 selection `Minor` under the literal clause; the mark stays `Major` on the ground "who dropped out" (now named in the rule), and the next review judges it.
 - A7: the reviewer notes that `AGENTS.md` asks for explicit maintainer approval of a workflow change. The status-model paragraph and the precision and several-results rules are proposals; the PR says so, and the maintainer decides by merging or not.
 
 Further gaps in the briefs that the reviewers noticed (not fixed here): P-2025-02 says the internal-PR runs were "scored by maintainers", while the original has contractors and maintainers scoring, with different agreement; P-2026-05 does not record the recruitment route or that the Figure 6 bars are 95% intervals; P-2026-13 does not record the exclusion of 18 of 737 stimuli or snowball sampling; P-2026-14 does not record course extra credit or the degree mix; P-2026-15 does not record that Hedges' g is reported with 95% intervals; P-2026-10 does not record "convenience sampling".
 
-A second review of the corrected head follows.
+
+## Second independent review (2026-12-17, head `1823e64`)
+
+Reviewer: claude-sonnet-5-5, three part reviews in new sessions in a clean read-only worktree. Reports, filed verbatim: [part A](issue-208-2026-12-17-strength-checklists-batch-1-second-review-part-a.md), [part B](issue-208-2026-12-17-strength-checklists-batch-1-second-review-part-b.md), [part C](issue-208-2026-12-17-strength-checklists-batch-1-second-review-part-c.md). Outcome of each part: `Corrections required`. Every material finding of the first review is reported resolved. Each part has one new material finding, and each is one mark:
+
+- **P-2026-16, conflict of interest** (part A): `Minor` → `Major`, because the sponsor sells a generative-AI coding assistant. Applied with the reviewer's text; the count is now five. The product fact rests on the reviewer's reading of the sponsor's page through a helper model; the author could not open the page (host not allowed).
+- **P-2026-07, conflict of interest** (part B): `Major` → `Minor`, because neither the brief nor the paper records that the authors' employer sells static-analysis or LLM tools. Applied with the reviewer's text (its option b); the count is now two. Neither the reviewer nor the author could open a page of that company (hosts not allowed), so this mark records an absence of a record, not a finding that no such product exists.
+- **P-2026-14, selection** (part C): `Major` → `Minor`, because the dropped participants are identified and are 5 of 59. Applied with the reviewer's text; the count is now zero.
+
+Non-material findings applied, with the reviewers' texts: part A 2 to 7 (the decided reading in the maintainer's words, the "other items" reference, the two entry-point files, the template, the P-2026-04 and P-2026-11 conflict items, this record's rule summary); part B 2 to 5 (P-2026-05, P-2025-03 locator, P-2026-12 addition, `governance/memory.md`); part C 2 to 4 (`governance/memory.md`, `CHANGELOG.md`, this record). For P-2026-05 the author opened the company's pricing page on 2026-12-17 and recorded it in the item, in place of the reviewer's placeholder.
+
+Round limit: this is the second `Corrections required` on this change, so `governance/independent-review.md` gives the next step to the maintainer. The question was put to the maintainer on a decision card on 2026-12-17. The corrections above are applied and **not reviewed**.
 
 ## Not done here
 

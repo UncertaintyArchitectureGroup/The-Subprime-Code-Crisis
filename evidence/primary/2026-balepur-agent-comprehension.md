@@ -239,11 +239,16 @@ concern different outcomes (task correctness versus comprehension).
 - Source kind: study (preprint; no venue).
 - Design (studies): randomised. Between-subjects user study; "we randomly
   assign users one of two prompt-based ai using GPT-4.1" (§3, partial quote).
-- Selection: Major concern. 59 CS students at two US colleges; five who failed
-  attention checks were dropped, leaving 54 (§3). The number assigned to each
-  condition, and the condition of those dropped, are not stated, which leaves
-  'who dropped out' (rubric study item 2) unstated by condition; marked `Major
-  concern` on that ground.
+- Selection: Minor concern. 59 CS students at two US colleges; five who failed
+  attention checks or comprehension quizzes were dropped, leaving 54 (§3,
+  §3.5). The source identifies who was dropped (users who failed the checks)
+  but does not state the condition of those five or the number assigned to each
+  condition; "Our sample size (n=27)" (§5) is the only per-condition figure,
+  and the original does not say it is per condition (read in the original on
+  2026-12-17, §3.5 and §5; not recorded elsewhere in this brief). Attrition by
+  condition cannot be checked, which limits but does not remove the comparison;
+  marked `Minor concern`, not `Major concern`, because the dropped users are
+  identified and are 5 of 59.
 - Confounding: Minor concern. Assignment was random; the comparator is a
   restricted chatbot, not unassisted work; the extension stage gave everyone
   the chatbot; one agent setup (Aider-based, as extracted) (§3; Figure 1
@@ -269,8 +274,7 @@ concern different outcomes (task correctness versus comprehension).
   opened.
 - Grey literature only: Not applicable.
 - Design class and number of major concerns (strength itself is derived per
-  hypothesis, with fit, beside each matrix row): randomised; one major concern
-  (selection).
+  hypothesis, with fit, beside each matrix row): randomised; no major concerns.
 
 ## What the source does not establish
 

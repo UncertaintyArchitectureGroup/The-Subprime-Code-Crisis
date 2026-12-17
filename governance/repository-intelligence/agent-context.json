@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "65c7065bf98c80d0f891a1dae2fa18760fa2e1795efbad22e9b0ea4442ca597f",
+    "digest": "eb21e839b4f4d6c9e6e24386dbae0492a0c16810b5bac91009cd59faf4dd6a0e",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -62,7 +62,7 @@
       {
         "path": ".claude/agents/strength-rater.md",
         "identity_mode": "content",
-        "sha256": "42d5c0c6821aad8b8adf1cca6740a3a2d95f1b8464dd2db31951700f7fd68d43"
+        "sha256": "ce6e914301aab421184da2771abfa4f2323327be83f314f6058eb2b330bff3fa"
       },
       {
         "path": ".claude/skills/SOURCES.md",
@@ -87,7 +87,7 @@
       {
         "path": ".claude/skills/flow-a-intake/SKILL.md",
         "identity_mode": "content",
-        "sha256": "7eab242507a089a5706a1d6a9b90ce05229362ee9f6656f087842b2f4995acfe"
+        "sha256": "deca20424418dd3e073dfa4b7715d02668c55d69c9bb0f3507c739794589a7db"
       },
       {
         "path": ".claude/skills/independent-review/SKILL.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "ec31816687a73eb860664ba51590f3264ec909597e7473dfb527382b2e2997be"
+        "sha256": "ce01152e93f60788bff6f0c65da8f78e78d351aa78b7b4e20ea02b216baa99d2"
       },
       {
         "path": "CITATION.cff",
@@ -472,7 +472,7 @@
       {
         "path": "evidence/primary/2025-xu-copilot-oss-activity.md",
         "identity_mode": "content",
-        "sha256": "4d744baa88fe3b870ffa171f5bb1ac85692717fe808b30fefd4c281207ca214b"
+        "sha256": "be247a6c5b615681e6c6c3fcf909deac1d6a04bbb328f4fe450b4385475dc6a1"
       },
       {
         "path": "evidence/primary/2025-ye-genai-effort-reallocation-firm-value.md",
@@ -492,7 +492,7 @@
       {
         "path": "evidence/primary/2026-ai-impacts-skill-formation.md",
         "identity_mode": "content",
-        "sha256": "082fa58546efd5428ddad4d0b54d5f0146ea80cd156ed6d5a87c66443801cc03"
+        "sha256": "1a1cae54318677072a5c2acceaabd3ea5aacd12d8fe8e9a1a11b911ada1e3b7a"
       },
       {
         "path": "evidence/primary/2026-anthropic-employment-and-organization.md",
@@ -507,7 +507,7 @@
       {
         "path": "evidence/primary/2026-balepur-agent-comprehension.md",
         "identity_mode": "content",
-        "sha256": "9b732476c9737832df0bfd6c268d703b57e82a1460d99845c831a4cc59083839"
+        "sha256": "3d39aa462b8bbbb6dd0c03188db47ba4e05d07687b682b70d5a491e0bf191d9c"
       },
       {
         "path": "evidence/primary/2026-bergh-chatgpt-retention-ownership.md",
@@ -522,7 +522,7 @@
       {
         "path": "evidence/primary/2026-chen-stratton-firm-production.md",
         "identity_mode": "content",
-        "sha256": "90f205fc7eb1dd8be0adab57ece25baa8a300c18f4c6961ea60302a9696c3eff"
+        "sha256": "0721f75fc82d9d76a072b9810adb62bb2652d6f60ff2787182ea290935050608"
       },
       {
         "path": "evidence/primary/2026-crupi-manual-vs-automated-review.md",
@@ -532,7 +532,7 @@
       {
         "path": "evidence/primary/2026-du-llm-static-false-positives.md",
         "identity_mode": "content",
-        "sha256": "787f9a62b8e8633a612c302c51c55cc7d7417f1aa5ca338f5a987e84f78239dd"
+        "sha256": "12bb924c3e6b2f28d57c568fb946513cd0eeb97933a6b53d9b857971b42d253b"
       },
       {
         "path": "evidence/primary/2026-eun-boundary-contracts-pilot.md",
@@ -552,7 +552,7 @@
       {
         "path": "evidence/primary/2026-he-enterprise-2x-mandate.md",
         "identity_mode": "content",
-        "sha256": "93927bad28ff819360cb1a3b1b9ccf51afb328513f875b12f88aee089c01bcc4"
+        "sha256": "b5dc8b9b7f795454acce7abee48e422b1703e473e3fef8e6228588f903691830"
       },
       {
         "path": "evidence/primary/2026-hill-specification-artifacts-defects.md",
@@ -577,7 +577,7 @@
       {
         "path": "evidence/primary/2026-linux-foundation-oss-genai-survey.md",
         "identity_mode": "content",
-        "sha256": "d0e515efa8d432d8e393a4b92e328888fd03db08d290e6546d274fe81745273d"
+        "sha256": "3671656922d913b5c674acf5baf50a4792951cc39216ef7e92b5f552890cc1d3"
       },
       {
         "path": "evidence/primary/2026-metr-productivity-design-update.md",
@@ -612,7 +612,7 @@
       {
         "path": "evidence/primary/2026-singh-deferred-ai-hints.md",
         "identity_mode": "content",
-        "sha256": "3cdf1035ad243e84c4bd1e35d582cdac495eabd6af9c9b5f1f59154c42b41b2f"
+        "sha256": "6d5798e3788d70adc199a19272c3a45745ed875485df350da7680cc01691cff0"
       },
       {
         "path": "evidence/primary/2026-tufano-spec-driven-test-generation.md",
@@ -712,7 +712,7 @@
       {
         "path": "governance/hypothesis-evaluation.md",
         "identity_mode": "content",
-        "sha256": "79c26c44a290e72aa41fa84c6a44f595d6bb480abd33f91ff0b5f876bf162f42"
+        "sha256": "e7faeed4e4325782470534421711b0bd6bff41a24690a8524a85cb75ac5a4afb"
       },
       {
         "path": "governance/independent-review.md",
@@ -737,7 +737,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "cd8fde866129a6b1d7c0ec64b256847ff57d8bd03f72704749ffd3306868eae2"
+        "sha256": "531c36a667fb8997eb7fd7908f6218aa3a739cff7ccff475d3e0e90781d7d9b7"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -1637,7 +1637,7 @@
       {
         "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-implementation.md",
         "identity_mode": "content",
-        "sha256": "61c55453a546ed2c6ca9d9aff5cfbddcb7c63e53c5717fb62f277e776132ab91"
+        "sha256": "d1af932984f5ad2f36f189f949c5b16a615bd940dc3a125b87dc6db324859441"
       },
       {
         "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-review-part-a.md",
@@ -1653,6 +1653,21 @@
         "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-review-part-c.md",
         "identity_mode": "content",
         "sha256": "1f606e6be0e8cc612129d6fd1a31f98418da16678b23e72c787255697b4d4e20"
+      },
+      {
+        "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-second-review-part-a.md",
+        "identity_mode": "content",
+        "sha256": "a4bd617b5d777d564fac65d3094fec9868e9795d7a2dda6b641d8070cbf9b3ca"
+      },
+      {
+        "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-second-review-part-b.md",
+        "identity_mode": "content",
+        "sha256": "5e49c8464f4e090aefb2d1af62ea09c65ff0cbe9e29ba544e8200884533487e9"
+      },
+      {
+        "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-second-review-part-c.md",
+        "identity_mode": "content",
+        "sha256": "b27858d5e104ea8721e390ea045b06105e662f8b671cb3273eccb3cfcd039910"
       },
       {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
@@ -1877,7 +1892,7 @@
       {
         "path": "governance/templates.md",
         "identity_mode": "content",
-        "sha256": "bc22f1983ff5900ae9130c7f873522ead4031a99b7e7a7ffc026963030f663f1"
+        "sha256": "e8343dc4d7a1705a1f3a573cc3de3795639a220a330d8e59458eac0045f60403"
       },
       {
         "path": "governance/work-records/2026-08-04-evidence-state-integrity.toml",
@@ -2347,7 +2362,7 @@
       {
         "path": "governance/work-records/2026-12-17-issue-208-strength-checklists-batch-1.toml",
         "identity_mode": "content",
-        "sha256": "31b46d6c103d867847ac1a9443ea64a16a824775890a098fcfff34953dffb3f8"
+        "sha256": "1c9e496babfa3cf753983c9c6f27513a8fd2efeff19baaaa49b8ff2c85c5f7bc"
       },
       {
         "path": "governance/work-records/README.md",
@@ -6905,6 +6920,27 @@
     {
       "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-review-part-c.md",
       "title": "Issue #208 (strength checklists, batch 1): independent review, part C",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-second-review-part-a.md",
+      "title": "Issue #208 (strength checklists, batch 1): second independent review, part A",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-second-review-part-b.md",
+      "title": "Issue #208 (strength checklists, batch 1): second independent review, part B",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-second-review-part-c.md",
+      "title": "Issue #208 (strength checklists, batch 1): second independent review, part C",
       "instructions": [
         "AGENTS.md"
       ]

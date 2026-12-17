@@ -98,7 +98,7 @@ paragraph says.
 ## Source strength
 
 - Source kind: study / grey or vendor literature
-- Design (studies): randomised / quasi-experimental / observational with controls / descriptive, survey or case study
+- Design (studies): randomised / quasi-experimental / observational with controls / descriptive, survey or case study (a class per named result where designs differ)
 - Selection:
 - Confounding:
 - Measurement validity:
@@ -106,7 +106,7 @@ paragraph says.
 - Conflict of interest:
 - Transparency of data, method or code:
 - Grey literature only: producer authority; method stated; objectivity; date and currency; cites own sources:
-- Design class and number of major concerns (strength itself is derived per hypothesis, with fit, beside each matrix row):
+- Design class and number of major concerns (a count per named result where marks differ; strength itself is derived per hypothesis, with fit, beside each matrix row):
 ```
 
 Fit for each hypothesis is judged next to its matrix row, not here.

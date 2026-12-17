@@ -697,11 +697,13 @@ Appraises the 19 November 2026 edition reviewed in the current section above.
 - Conflict of interest: Major concern. The data are Jellyfish customer
   telemetry under a Jellyfish data partnership, and "The manuscript was
   reviewed by the data partner solely to verify that it does not disclose
-  proprietary information" (title page). Stated funding: Stripe Economics of
-  AI Fellowship; Harvard Kennedy School's Stone Program; Schmidt Sciences AI at
+  proprietary information" (title page). Stated funding: Stripe Economics of AI
+  Fellowship; Harvard Kennedy School's Stone Program; Schmidt Sciences AI at
   Work. Both authors list Harvard. The rubric's E3 cap names this source
   (`governance/hypothesis-evaluation.md`, "Caps (#181, E3)", maintainer
-  decision of 2026-12-16).
+  decision of 2026-12-16). Jellyfish sells engineering-analytics products,
+  which the rubric's E3 cap treats as the vendor link of this study (maintainer
+  decision of 2026-12-16); the link counts under the decided reading.
 - Transparency of data, method or code: Major concern. The records are
   proprietary; data and code were not obtained, and there is "no raw-data
   access" (*Limitations*). Whether the paper has a data or code availability

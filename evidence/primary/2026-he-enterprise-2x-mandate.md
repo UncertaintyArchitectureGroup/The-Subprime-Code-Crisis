@@ -323,7 +323,11 @@ confirmations of each other's framing.
   acknowledgements statement appears in the arXiv v3 text (read 2026-12-17).
   Footnote 1: "The company's role was limited to data sharing; it did not
   participate in the analysis or writing". No company employee is an author.
-  Hao He is now at Microsoft (work done at CMU).
+  The company offers a software-as-a-service platform whose products include AI
+  features and provides commercial AI coding tools to its engineers; the paper
+  does not say that it sells AI coding tools (§III-A, read in the original on
+  2026-12-17; not recorded elsewhere in this brief). Hao He is now at Microsoft
+  (work done at CMU).
 - Transparency of data, method or code: Minor concern. The data are proprietary
   and cannot be shared; the statistical analysis code is public (Data
   Availability statement, read in the original on 2026-12-17).

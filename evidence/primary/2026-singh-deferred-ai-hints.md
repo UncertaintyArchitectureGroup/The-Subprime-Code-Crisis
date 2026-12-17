@@ -146,8 +146,10 @@ demonstrated added value. Strength if used: weak.
 - Conflict of interest: Minor concern. No acknowledgements, funding or ethics
   statement appears in the HTML text, so funding and conflicts are not stated.
   Affiliations: University of Texas at Austin, University of Michigan, Learning
-  Data Insights and KAIST; no link to a product the result could promote is
-  visible in this brief.
+  Data Insights and KAIST; no link to a company that sells tools of the kind
+  studied is visible in this brief (the Learning Data Insights site lists no
+  product or service; read by the second reviewer through a helper model,
+  stored copy of 2026-10-22).
 - Transparency of data, method or code: Minor concern. A footnote links an OSF
   record with the hints dataset, rubric details, task instructions and GPT-4
   prompts (not opened); whether test scores or analysis code are shared is not

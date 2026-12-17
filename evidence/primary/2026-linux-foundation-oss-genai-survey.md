@@ -233,21 +233,25 @@ between the accounts, and mostly shows where to measure. Strength if used: weak.
   example review time, n = 174; time savings, n = 96) have no interval, and
   several values are chart-only. Per result: margin of error for n = 234 items;
   none for the review-time (n = 174) and time-savings (n = 96) results.
-- Conflict of interest: Minor concern. Sponsorship is disclosed: the report
-  page credits Red Hat as sponsor and lists LF Research, Futurewei, OpenSSF
-  and LF AI & Data as participating organizations; the foreword is by a Red
-  Hat author. Whether the report has a separate conflict-of-interest statement
-  is not recorded in this brief; original not reopened on 2026-12-17 (host
-  not reachable). The brief records no product of a sponsor that the result
-  could promote.
+- Conflict of interest: Major concern. Sponsorship is disclosed: the report
+  page credits Red Hat as sponsor and lists LF Research, Futurewei, OpenSSF and
+  LF AI & Data as participating organizations; the foreword is by a Red Hat
+  author. Whether the report has a separate conflict-of-interest statement is
+  not recorded in this brief; original not reopened on 2026-12-17 (host not
+  reachable). Red Hat sells a generative-AI coding assistant, included in its
+  Ansible Automation Platform subscription (Red Hat product page, read through
+  a helper model on 2026-12-17), which is a tool of the kind the survey asks
+  about, so the link counts under the decided reading (maintainer decision card
+  of 2026-12-17).
 - Transparency of data, method or code: Minor concern. Method summary on p. 29
   (instrument period, channels, respondent count, margin of error); the
   underlying dataset is pointed to a Zenodo community (not opened); screening
   criteria are not described.
 - Grey literature only: Not applicable.
 - Design class and number of major concerns (strength itself is derived per
-  hypothesis, with fit, beside each matrix row): descriptive; four major
-  concerns (selection, confounding, measurement validity, precision).
+  hypothesis, with fit, beside each matrix row): descriptive; five major
+  concerns (selection, confounding, measurement validity, precision, conflict
+  of interest).
 
 ## What the source does not establish
 

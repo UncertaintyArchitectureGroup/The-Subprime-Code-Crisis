@@ -196,10 +196,17 @@ labour or lifecycle value.
   values only, with no interval, standard deviation or test, and no variance
   across the three runs (read in the original on 2026-12-17, §4.1 and
   Tables 2–4; not recorded elsewhere in this brief).
-- Conflict of interest: Major concern. Four authors are Tencent employees and
-  the data are Tencent's; four authors (Du, Zou, Peng, Lou) wrote LLM4PFA, the
-  best technique evaluated. Funding not stated: no funding or
-  acknowledgements statement appears in the text read.
+- Conflict of interest: Minor concern. Four authors are Tencent employees
+  (affiliation 2) and the data are Tencent's. The paper describes Tencent as
+  covering 'social media, digital entertainment, and cloud computing' (§1) and
+  BkCheck as developed by 'Tencent's CodeCC platform' (§3.1, read in the
+  original on 2026-12-17; not recorded elsewhere in this brief); it does not
+  say that Tencent sells static-analysis or LLM tools. Mark: Minor concern,
+  because no vendor link of the kind the rule counts is recorded. Four authors
+  (Du, Zou, Peng, Lou, Fudan University) wrote LLM4PFA, the best technique
+  evaluated; this is recorded as a limitation, not marked as a concern. Funding
+  not stated: no funding or acknowledgements statement appears in the paper
+  (read in the original on 2026-12-17).
 - Transparency of data, method or code: Minor concern. The dataset is not
   released for confidentiality; methods and detailed results are in a
   replication package (read in the original on 2026-12-17, §1 and reference
@@ -208,7 +215,7 @@ labour or lifecycle value.
 - Grey literature only: Not applicable.
 - Design class and number of major concerns (strength itself is derived per
   hypothesis, with fit, beside each matrix row): descriptive (industrial
-  evaluation on one dataset); three major concerns.
+  evaluation on one dataset); two major concerns.
 
 ## What the source does not establish
 

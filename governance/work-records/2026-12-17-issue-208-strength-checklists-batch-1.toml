@@ -3,7 +3,10 @@ title = "Issue #208: rule for unstated items in the source strength rubric and s
 primary_flow = "Method change under governance/hypothesis-evaluation.md (source strength rubric, Concerns) and additions to 16 Verified briefs (source strength checklist only); no source state changes, no new source and no matrix or verdict change"
 human_decision = "The maintainer asked for this issue on 2026-12-17 (\"Так роби\") and told the project thread to fix the checklist problem before further review of the HUM-3 matrices (\"І відповідно - зупини трете ревью, спочатку це треба виправити\"). On 2026-12-17 the maintainer chose on a decision card: \"No statement is a minor concern; major only if a vendor or sponsor link is visible.\" On a second decision card on 2026-12-17 the maintainer chose \"Only links that could gain\" (\"Major only if the company sells tools of the kind studied. Needs a judgment per source.\"). The precision and several-results rules, two further readings of the funding rule and the status-model paragraph are the author's proposals and are decided by the merge."
 # First review, 2026-12-17, head 7f79422, claude-sonnet-5-5: parts A, B and C each
-# returned "Corrections required". The corrections are applied and not yet reviewed.
+# returned "Corrections required". Second review, 2026-12-17, head 1823e64, claude-sonnet-5-5,
+# new sessions: every first-round material finding resolved; parts A, B and C each returned
+# "Corrections required" for one mark. Those corrections are applied and not yet reviewed.
+# Round limit reached: the next step is the maintainer's.
 independent_review = "Corrections required"
 
 [changelog]

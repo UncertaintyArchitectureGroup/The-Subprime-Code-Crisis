@@ -507,9 +507,11 @@ What the source itself leaves unstated is marked by these rules (#208):
   below on a second decision card on 2026-12-17 ("Major only if the company
   sells tools of the kind studied."); the other two are the author's proposals
   in #208 and stand once the maintainer merges them:
-  - a link counts when the vendor or sponsor sells a product or service of the
-    kind the study evaluates, so that the result could promote it (study item
-    6); the product need not be the one studied;
+  - a link counts when the vendor or sponsor sells tools of the kind the study
+    evaluates (the maintainer's words; the product need not be the one
+    studied, and a service counts when it is of that kind, which are the
+    author's readings in #208). The brief records the product and the judgment
+    for each source (study item 6);
   - a link that is visible only through an affiliation taken up after the
     work, where the source says where the work was done, does not count;
   - a funding statement without a separate conflict-of-interest statement is
@@ -526,15 +528,16 @@ What the source itself leaves unstated is marked by these rules (#208):
   not, and such a source derives at most `Moderate`. This sub-rule is the
   author's proposal in #208 and stands once the maintainer merges it.
 - **Several results.** Where a source reports several results whose design,
-  confounding or uncertainty reporting differ, the design bullet and the item
-  give a class or mark for each named result, the last bullet gives a count for
+  confounding or uncertainty reporting differ, the design bullet and the confounding and precision
+  items give a class or mark for each named result, the last bullet gives a count for
   each, and a matrix row takes those of the result it relies on (author's
   proposal in #208, as above).
 - **Other items.** Where the source does not say who was selected or who
   dropped out, what else changed, or whether data, method or code can be
   inspected, the item is `Major concern`, and the brief writes "not stated".
-  Items not named here follow the first rule of this paragraph: unstated by the
-  source and not recorded in the brief is `Major concern`.
+  Items not named here follow the rule in the first paragraph above: an item
+  that the source does not state and the brief does not record is
+  `Major concern`.
 
 A mark is taken from what the brief records. A rater does not fill a gap from
 memory of the paper.
