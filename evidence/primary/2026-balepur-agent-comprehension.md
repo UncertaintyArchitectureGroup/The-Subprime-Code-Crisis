@@ -243,12 +243,12 @@ concern different outcomes (task correctness versus comprehension).
   attention checks or comprehension quizzes were dropped, leaving 54 (§3,
   §3.5). The source identifies who was dropped (users who failed the checks)
   but does not state the condition of those five or the number assigned to each
-  condition; "Our sample size (n=27)" (§5) is the only per-condition figure,
-  and the original does not say it is per condition (read in the original on
-  2026-12-17, §3.5 and §5; not recorded elsewhere in this brief). Attrition by
-  condition cannot be checked, which limits but does not remove the comparison;
-  marked `Minor concern`, not `Major concern`, because the dropped users are
-  identified and are 5 of 59.
+  condition before they were dropped; the figure legends give n=27 for each of
+  the two groups (Figure 1 legend; Figure 4 legend), that is 54 after dropping
+  (read in the original on 2026-12-17, §3.5, Figures 1, 2 and 4; not recorded
+  elsewhere in this brief). Attrition by condition cannot be checked, which
+  limits but does not remove the comparison; marked `Minor concern`, not `Major
+  concern`, because the dropped users are identified and are 5 of 59.
 - Confounding: Minor concern. Assignment was random; the comparator is a
   restricted chatbot, not unassisted work; the extension stage gave everyone
   the chatbot; one agent setup (Aider-based, as extracted) (§3; Figure 1

@@ -72,6 +72,7 @@ These are facts the briefs do not record. Each is a possible Flow D correction f
 - P-2026-11: the hint-quality sample and the OSF data link are not recorded.
 - P-2026-12: unprinted standard errors are not recorded.
 - P-2026-15: the 95% intervals in Figures 2 and 9 and the inter-rater check are not recorded.
+- P-2026-14: the brief says the paper does not state how many users were assigned to each condition; the figure legends give n=27 per group (Figure 1 and Figure 4 legends).
 
 ## First independent review (2026-12-17, head `7f79422`)
 
@@ -110,6 +111,17 @@ Reviewer: claude-sonnet-5-5, three part reviews in new sessions in a clean read-
 Non-material findings applied, with the reviewers' texts: part A 2 to 7 (the decided reading in the maintainer's words, the "other items" reference, the two entry-point files, the template, the P-2026-04 and P-2026-11 conflict items, this record's rule summary); part B 2 to 5 (P-2026-05, P-2025-03 locator, P-2026-12 addition, `governance/memory.md`); part C 2 to 4 (`governance/memory.md`, `CHANGELOG.md`, this record). For P-2026-05 the author opened the company's pricing page on 2026-12-17 and recorded it in the item, in place of the reviewer's placeholder.
 
 Round limit: this is the second `Corrections required` on this change, so `governance/independent-review.md` gives the next step to the maintainer. On a decision card on 2026-12-17 the maintainer chose "Short third review" ("A reviewer checks only the changed items."), against accepting without review and a full third review.
+
+## Third independent review, delta only (2026-12-17, head `27e4b2f`)
+
+Ordered by the maintainer on a decision card ("Short third review"). Reviewer: claude-sonnet-5-5, a new session, clean read-only worktree, scope `1823e64..27e4b2f`. Report, filed verbatim: [third review](issue-208-2026-12-17-strength-checklists-batch-1-third-review-delta.md). Outcome: `Corrections required`.
+
+- Every second-review finding is reported resolved. The three disputed marks hold: P-2026-16 conflict of interest `Major`, P-2026-07 conflict of interest `Major`, P-2026-14 selection `Minor`. The reviewer checked the saved copies of the three product pages against the items.
+- One material finding: the P-2026-14 selection text that the second reviewer supplied said that "n=27" is not stated per condition. The figure legends state n=27 for each group. The mark and count do not change. The third reviewer's replacement text is applied; the author checked the two legends and the §5 sentence in the PDF text of arXiv 2607.26375v1 on 2026-12-17.
+- One non-material finding (a sentence outside the checklist in the same brief) is added to the gap list above.
+- The reviewer notes that it read the rubric section and the template section in part, not to their ends, and that a strict reading of its task would make its outcome `Review unavailable`. The author records this as a limit of the third review.
+
+The one replaced bullet is **not reviewed** by an independent reviewer. The next step is the maintainer's.
 
 ## Not done here
 

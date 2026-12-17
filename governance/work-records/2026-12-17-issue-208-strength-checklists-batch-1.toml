@@ -6,7 +6,9 @@ human_decision = "The maintainer asked for this issue on 2026-12-17 (\"Так р
 # returned "Corrections required". Second review, 2026-12-17, head 1823e64, claude-sonnet-5-5,
 # new sessions: every first-round material finding resolved; parts A, B and C each returned
 # "Corrections required" for one mark. Those corrections are applied and not yet reviewed.
-# Round limit reached: the next step is the maintainer's.
+# Third review (delta 1823e64..27e4b2f, ordered by the maintainer), 2026-12-17: the three
+# disputed marks hold; "Corrections required" for one sentence of facts in P-2026-14, whose
+# replacement is applied and not reviewed. The next step is the maintainer's.
 independent_review = "Corrections required"
 
 [changelog]
