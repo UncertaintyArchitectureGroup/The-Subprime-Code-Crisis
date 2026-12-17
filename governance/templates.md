@@ -90,21 +90,23 @@ Metrics and interventions are never stronger than the verdict they rest on
 Record once in the source brief, following the
 [source strength rubric](hypothesis-evaluation.md#source-strength-rubric). Mark
 each item `No concern`, `Minor concern`, `Major concern` or `Not applicable`,
-with a short reason and the source location.
+with a short reason and the source location. Where the source does not state
+something, write "not stated" and mark the item as the rubric's *Concerns*
+paragraph says.
 
 ```markdown
 ## Source strength
 
 - Source kind: study / grey or vendor literature
-- Design (studies): randomised / quasi-experimental / observational with controls / descriptive, survey or case study
+- Design (studies): randomised / quasi-experimental / observational with controls / descriptive, survey or case study (a class per named result where designs differ)
 - Selection:
 - Confounding:
 - Measurement validity:
-- Precision and reported uncertainty:
+- Precision and reported uncertainty: (a mark per named result where the source reports uncertainty differently)
 - Conflict of interest:
 - Transparency of data, method or code:
 - Grey literature only: producer authority; method stated; objectivity; date and currency; cites own sources:
-- Design class and number of major concerns (strength itself is derived per hypothesis, with fit, beside each matrix row):
+- Design class and number of major concerns (a count per named result where marks differ; strength itself is derived per hypothesis, with fit, beside each matrix row):
 ```
 
 Fit for each hypothesis is judged next to its matrix row, not here.

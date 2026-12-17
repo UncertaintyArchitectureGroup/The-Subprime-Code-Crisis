@@ -118,6 +118,48 @@ relative to cost. The source shows better artifacts but no learning difference a
 more time, which does not discriminate on learning and leans toward insufficient
 demonstrated added value. Strength if used: weak.
 
+## Source strength
+
+- Source kind: study (arXiv v1 preprint; no venue).
+- Design (studies): randomised. 97 students randomized to Baseline (no AI),
+  AI-assistance and Deferred AI-assistance in one four-week online graduate
+  course.
+- Selection: Major concern. 35 of 97 post-tests are missing because "a
+  printing mistake in the syllabus caused some to infer that it was optional";
+  the remaining 62 (20 / 27 / 15) were reduced by propensity score matching to
+  55 (20 / 20 / 15) (§4). Full-sample pre-test differences were marginal (p =
+  0.09). This attrition affects the learning outcome; the hint-quality model
+  uses the final hints of students in both weeks with student as a random
+  effect, so it does not depend on the post-test (read in the original on
+  2026-12-17, §4, hint quality; not recorded elsewhere in this brief). One
+  course at one institution.
+- Confounding: Minor concern. Assignment was randomized. Deferred students
+  spent more time (Week 1 median 27.68 min against 11.13 and 11.60, p = 0.02),
+  which may confound quality (§5); GPT hint quality varied (§5).
+- Measurement validity: Minor concern. Hint quality uses a two-level rubric
+  with κ = 0.78. Pre-test (ten introductory items) and post-test (six items,
+  maximum 10) are not isomorphic. Perception figures were not read (§3, §4).
+- Precision and reported uncertainty: Hint-quality result: reported SE
+  (Deferred β̂ = 1.096, SE 0.37, p = 0.003), `Minor concern` (wide). Learning
+  null (Table 2) and time and Level 1 results: p-values only, `Minor concern`.
+  No effect sizes are reported.
+- Conflict of interest: Minor concern. No acknowledgements, funding or ethics
+  statement appears in the HTML text, so funding and conflicts are not stated.
+  Affiliations: University of Texas at Austin, University of Michigan, Learning
+  Data Insights and KAIST; no link to a company that sells tools of the kind
+  studied is visible in this brief (the Learning Data Insights site lists no
+  product or service; read by the second reviewer through a helper model,
+  stored copy of 2026-10-22).
+- Transparency of data, method or code: Minor concern. A footnote links an OSF
+  record with the hints dataset, rubric details, task instructions and GPT-4
+  prompts (not opened); whether test scores or analysis code are shared is not
+  stated (read in the original on 2026-12-17, §4, "Sample Statistics",
+  footnote 2; not recorded elsewhere in this brief).
+- Grey literature only: Not applicable.
+- Design class and number of major concerns (strength itself is derived per
+  hypothesis, with fit, beside each matrix row): randomised; one major concern
+  (selection).
+
 ## What the source does not establish
 
 Learning gains or equivalence; superiority of deferral over on-demand AI in overall

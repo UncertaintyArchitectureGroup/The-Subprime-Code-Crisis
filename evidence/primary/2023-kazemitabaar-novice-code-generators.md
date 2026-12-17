@@ -182,6 +182,41 @@ within young novices; no transfer to professionals. Dependence: the #111 registe
 notes this study is included in a meta-analysis lead (D04, not registered), which
 is therefore not independent corroboration.
 
+## Source strength
+
+- Source kind: study.
+- Design (studies): randomised. Matched groups on a Scratch pre-test, with
+  random assignment within pairs (§4.2); between-subjects.
+- Selection: Minor concern. 90 learners aged 10–17 started, 21 dropped out, 69
+  completed (Codex 33, Baseline 36); pre-test balance among completers 62.7%
+  versus 60%, p = .67 (§4.2). Recruitment was through coding camps, only
+  completers are analysed, and the paper reports no common factors among the
+  21 who dropped out (read in the original on 2026-12-17, §4.2; not recorded
+  elsewhere in this brief).
+- Confounding: Minor concern. Random assignment; remote sessions with
+  experimenter assistance by the first three authors (§4.1); fixed topic order
+  for both groups (§7).
+- Measurement validity: Minor concern. Simple correctness rubric (§7); "two
+  independent researchers graded each submitted solution", fully agreeing on 79%
+  of submissions; §4.4 does not state that grading was blind to condition.
+- Precision and reported uncertainty: Minor concern. Relied-on results are
+  given as means, SDs, t and p (§5), e.g. retention authoring t(67) = 1.13, p =
+  .262; no interval for the difference is recorded. §5 says that means, SDs and
+  95-percentile confidence intervals are reported for each condition; an
+  interval for the difference is not stated (read in the original on
+  2026-12-17, §5 opening paragraph; not recorded elsewhere in this brief).
+- Conflict of interest: Minor concern. Funding not stated: no funding
+  statement appears in the arXiv text; acknowledgements thank the coding camps.
+  Affiliations are universities; no vendor link is visible.
+- Transparency of data, method or code: Minor concern. Method described in
+  detail (§4). The source code of the study environment, Coding Steps, is
+  public on GitHub (read in the original on 2026-12-17, §3 opening paragraph;
+  not recorded elsewhere in this brief); availability of participant data is
+  not stated.
+- Grey literature only: Not applicable.
+- Design class and number of major concerns (strength itself is derived per
+  hypothesis, with fit, beside each matrix row): randomised; no major concerns.
+
 ## What the source does not establish
 
 Equivalence of learning; durable retention beyond one week; effects for adults,

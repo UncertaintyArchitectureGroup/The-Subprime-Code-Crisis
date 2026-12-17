@@ -152,6 +152,56 @@ the direction matches; data families differ (Faros customers versus Jellyfish
 customers versus marketplace data), so the matrix may count it as a separate
 family but only with weak strength given the inspectable method.
 
+## Source strength
+
+- Source kind: grey or vendor literature. A vendor's analysis of its own
+  customers' telemetry, published as a report page and not peer reviewed; the
+  team comparison is a within-team before/after on adoption quarters without a
+  concurrent control. The rubric keeps a comparison reported without a stated
+  design, such as before/after vendor telemetry, as grey literature.
+- Design (studies): Not applicable. Correlational and before/after telemetry
+  summary; see the grey-literature items.
+- Selection: Not applicable (grey literature; see "method stated" below).
+- Confounding: Not applicable (grey literature; see "method stated" below).
+- Measurement validity: Not applicable (grey literature; see "method stated"
+  below).
+- Precision and reported uncertainty: Not applicable (grey literature; see
+  "method stated" below).
+- Conflict of interest: Not applicable (grey literature; see "objectivity"
+  below).
+- Transparency of data, method or code: Not applicable (grey literature; see
+  "cites own sources" below).
+- Grey literature only:
+  - Producer authority and track record: Minor concern. Faros AI, byline
+    "Faros Research", a vendor with access to customer telemetry; not peer
+    reviewed. Track record not recorded in this brief; original not reopened
+    on 2026-12-17 (host not reachable).
+  - Method stated: Minor concern. The page states the sample ("over 10,000
+    developers across 1,255 teams"), sources, period (up to two years per
+    company, aggregated by quarter), Spearman rank correlations with metrics
+    standardized per company, and the team comparison rule. Not stated: the
+    company count, the counts behind the percentages, and a unit or subject
+    for "PR review time increases 91%". The team comparison has no concurrent
+    control and is confounded with time, tool and team changes; no uncertainty
+    measure is recorded in this brief beyond the p < 0.05 reporting filter
+    (page not reopened on 2026-12-17; host not reachable).
+  - Objectivity and conflict of interest: Major concern. Faros AI sells
+    engineering-intelligence and AI-ROI analytics, the report promotes those
+    products, and the data are its own customers'. Only metrics with p < 0.05
+    and data from at least six companies are reported, which favours larger
+    effects. Funding not stated. The rubric's E3 cap for a study that a vendor
+    runs on its own customers' data applies to this kind of source.
+  - Date and currency: Minor concern. Page dated 23 July 2025, data as of June
+    2025; adoption above 60% weekly active users only in the last two to three
+    quarters; later Faros reports exist as separate evidence objects.
+  - Cites own sources: Major concern. The findings rest on the vendor's own
+    customer telemetry, which cannot be inspected; the full report was not
+    read, and only the summary method on the page is inspectable.
+- Design class and number of major concerns (strength itself is derived per
+  hypothesis, with fit, beside each matrix row): grey or vendor literature
+  with a stated summary method that includes a comparison; two major concerns
+  (objectivity, cites own sources).
+
 ## What the source does not establish
 
 A causal effect of AI; that review is the binding constraint; absence of a

@@ -233,6 +233,52 @@ than production assurance; conference publication does not enlarge it. No
 verdict rests on these rows. Legacy H3/H4 and comparison C8 are unchanged in
 substance; their locators now name v4. **Protocol outcome: No protocol change.**
 
+## Source strength
+
+Appraises arXiv v4 as recorded in the #158 sections above.
+
+- Source kind: study.
+- Design (studies): descriptive, survey or case study. Benchmark measurement:
+  agent success fitted to human-baseline task length, and the trend of that
+  horizon over model releases (§3.1, §3.2); the internal-PR exercise is a small
+  manual comparison of maintainers and contractors on five issues (App. C.2).
+- Selection: Major concern. The task suite (HCAST, RE-Bench, SWAA) is chosen by
+  the authors; baseliners are "skilled professionals" and the authors filter
+  to successful runs (App. C.1.4); the internal-PR exercise uses five issues
+  from one internal repository (App. C.2).
+- Confounding: Minor concern. Scaffold and elicitation effort differ between
+  models; RE-Bench baseliners had AI access (App. C.1.2); baseliners have much
+  less context than average employees (App. E.3). The authors discuss
+  elicitation, weighting and extrapolation sensitivity (v1 §§6–8, App. B–D)
+  and control for task length in the messiness analysis (§4).
+- Measurement validity: Minor concern. The horizon is a fitted human-baseline
+  task length at a chosen success level, not agent elapsed time, a defect rate
+  or required review time (abstract, §3.1). Scoring is automatic, with lax
+  resource constraints and further differences from real work (App. B.2).
+  Internal-PR solutions were scored by maintainers "as if they were pull
+  requests" (App. C.2).
+- Precision and reported uncertainty: Minor concern for the doubling time;
+  Major concern for the internal-PR scoring times. The doubling time has a 95%
+  bootstrapped interval, 207 days, 95% CI 166–240 days, from 10,000
+  hierarchical bootstrap samples (§3.2). The internal-PR scoring means that the
+  register rows use (3.5 and 8 minutes per run) are reported without a standard
+  deviation, range or interval (read in the original on 2026-12-17, App. C.2;
+  not recorded elsewhere in this brief). The authors' forecast bands omit
+  trend-change and external-validity uncertainty (§5).
+- Conflict of interest: Minor concern. Project-specific funding is not stated
+  in v4 (acknowledgments; App. J). Footnotes mark one contributor as affiliated
+  with Anthropic and one with Ohm Chip, with work done at METR. METR's
+  organizational disclosures (free tokens and access from AI companies) are
+  not backdated into project funding.
+- Transparency of data, method or code: Minor concern. Method and task suite
+  are described in detail; code and data for "some of the core figures" are to
+  be supplementary material; the full codebase is not published (App. I).
+- Grey literature only: Not applicable.
+- Design class and number of major concerns (strength itself is derived per
+  hypothesis, with fit, beside each matrix row): descriptive; two major
+  concerns for the internal-PR result that the register rows use (selection,
+  precision), one for the doubling-time result (selection).
+
 ## Flow C state — 2026-11-29, #146 (C1): later arXiv versions not yet reviewed (history)
 
 **Dated note, 2026-11-29.** The repeat independent review of the #146 (C1)

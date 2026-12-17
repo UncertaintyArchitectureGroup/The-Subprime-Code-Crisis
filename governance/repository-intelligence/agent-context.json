@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "4abf7d25d9f3bfc3464db3462478120c8ef9e025667c9ff9a5f02687ac2f5f55",
+    "digest": "ae6665cffe67da1914c8ff860bf91744676aaba2c308530bf678a39c3e931209",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -62,7 +62,7 @@
       {
         "path": ".claude/agents/strength-rater.md",
         "identity_mode": "content",
-        "sha256": "3426b2343464bbadd3ccd565b5ff417b27a2e6669111d4da3dcb2117e4115d7d"
+        "sha256": "ce6e914301aab421184da2771abfa4f2323327be83f314f6058eb2b330bff3fa"
       },
       {
         "path": ".claude/skills/SOURCES.md",
@@ -87,7 +87,7 @@
       {
         "path": ".claude/skills/flow-a-intake/SKILL.md",
         "identity_mode": "content",
-        "sha256": "9cd2a2f1c66f6ebe52099f9aa351da1d850531f84a94cccd500129e6d4edae51"
+        "sha256": "deca20424418dd3e073dfa4b7715d02668c55d69c9bb0f3507c739794589a7db"
       },
       {
         "path": ".claude/skills/independent-review/SKILL.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "1e41eec3c06dbf20d2027202f35673c2b2fb6d956464947d0c175c4f71d7f6c6"
+        "sha256": "66b4a6e17c2d7ea129b09c49fc94d32a1da68e6a023bdaf41db2e79ea520aaf8"
       },
       {
         "path": "CITATION.cff",
@@ -202,7 +202,7 @@
       {
         "path": "REFERENCES.md",
         "identity_mode": "content",
-        "sha256": "53cacca4f168e60259d0c057c917048e56c7961481750f3b30789f127ee1653c"
+        "sha256": "17b7560d6851e04613381addf8fbc4a1a2b8d41f1056a765e2183d078ec66a35"
       },
       {
         "path": "SCOPE.md",
@@ -232,7 +232,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "c0581c0c6867e84e71f3eadcc8bacaa9f6da003b4eaf894f8d8dccd9b6843c0c"
+        "sha256": "afe1ffb5f62a98f0d709955f9b0ee5593998416288e3c78c187160c6dca3fd25"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -295,9 +295,24 @@
         "sha256": "2f94d4e67feff38b09ddb8594fc4e41362caa5ef3d20fa04f08626c9b95d11de"
       },
       {
+        "path": "evidence/documentary/2026-anthropic-claude-pricing-page.md",
+        "identity_mode": "content",
+        "sha256": "66dde1a4ca7dc6589eeb543e0ef5196d46ce99b325cc78f0447297c79b73fec2"
+      },
+      {
+        "path": "evidence/documentary/2026-red-hat-automation-coding-assistant-page.md",
+        "identity_mode": "content",
+        "sha256": "276321547857732bffa1a237d47eab30603a667972a880510545a2a11bbbb8df"
+      },
+      {
+        "path": "evidence/documentary/2026-tencent-cloud-codebuddy-page.md",
+        "identity_mode": "content",
+        "sha256": "e444a668e1b11b1022da816f61ff1f25edc54ba3d55799f07b116cbb443c3cd0"
+      },
+      {
         "path": "evidence/documentary/README.md",
         "identity_mode": "content",
-        "sha256": "647224aa582f93c2fd6854cddaf80dce2d902ce7ba4bbeb25b9450d7e686a679"
+        "sha256": "122fd9856b5c58584f6326e2399d2beb6766e946ec815b3c5a2155f36cad036b"
       },
       {
         "path": "evidence/documentary/project-provenance.md",
@@ -327,7 +342,7 @@
       {
         "path": "evidence/primary/2023-kazemitabaar-novice-code-generators.md",
         "identity_mode": "content",
-        "sha256": "d752cd3915967c37fec7bcc5ef9af6157197173cd0ca0fdbdf4d8be1a44a30ef"
+        "sha256": "1a575ce7a47238c15d246a53ebbaed5fadda3bbf5b0facdb41357b886577bbf1"
       },
       {
         "path": "evidence/primary/2023-mckinsey-developer-task-study.md",
@@ -347,7 +362,7 @@
       {
         "path": "evidence/primary/2024-cihan-automated-code-review.md",
         "identity_mode": "content",
-        "sha256": "2174951e994ca336b036abd5ae5731907a757808cc7ab29d19efddfdf4897405"
+        "sha256": "e8c21fcc0ef7e16a086124fdf43c0fe24b22b42b7c1cb66f103c2a1bfa0595c1"
       },
       {
         "path": "evidence/primary/2024-dora-accelerate-state-of-devops.md",
@@ -407,7 +422,7 @@
       {
         "path": "evidence/primary/2025-faros-ai-productivity-paradox.md",
         "identity_mode": "content",
-        "sha256": "e9ddfc4ba905d9abcc5f4439b861085421b368fdff3e1f9575c307d363850799"
+        "sha256": "5e5f5d1c5944bf307196cbad010040dc359a6a1c11610cc93908f3203d602567"
       },
       {
         "path": "evidence/primary/2025-gitclear-code-quality.md",
@@ -452,7 +467,7 @@
       {
         "path": "evidence/primary/2025-metr-task-horizon.md",
         "identity_mode": "content",
-        "sha256": "741a5426ee6aa500945e11ad9daf9f3472dbf20929984b3ba28db7a6de7c6f87"
+        "sha256": "53e3e2faff4f67702ceb089dd6e42dc000a04cac5adba0f4fc8a6275f792b23e"
       },
       {
         "path": "evidence/primary/2025-pasquale-llm-requirements-specification-consulting.md",
@@ -472,7 +487,7 @@
       {
         "path": "evidence/primary/2025-xu-copilot-oss-activity.md",
         "identity_mode": "content",
-        "sha256": "2627d3df800da3259dff97b78f54de21ff4690384cade3fcc66ae9f5a8829fc4"
+        "sha256": "be247a6c5b615681e6c6c3fcf909deac1d6a04bbb328f4fe450b4385475dc6a1"
       },
       {
         "path": "evidence/primary/2025-ye-genai-effort-reallocation-firm-value.md",
@@ -492,7 +507,7 @@
       {
         "path": "evidence/primary/2026-ai-impacts-skill-formation.md",
         "identity_mode": "content",
-        "sha256": "8fc2d5be818a92bbecdc5df383118088c736cdff5f8fa3e365edc4c1b5fc5b36"
+        "sha256": "cf5a2b1e58377d21c31c8666881d25f9f33f646bfb8718cbeca7c0222e97e79f"
       },
       {
         "path": "evidence/primary/2026-anthropic-employment-and-organization.md",
@@ -507,12 +522,12 @@
       {
         "path": "evidence/primary/2026-balepur-agent-comprehension.md",
         "identity_mode": "content",
-        "sha256": "f1e7f51c0cf3d564418dd5e5e8beec453bb9cb8b6b340191b3531943a9e45201"
+        "sha256": "b3952fcb00550657c0ef04a6315f5f50257081e69b68481068666b2b8cef9edf"
       },
       {
         "path": "evidence/primary/2026-bergh-chatgpt-retention-ownership.md",
         "identity_mode": "content",
-        "sha256": "85bacbe60de4e59ee4f9d2aa47fffde1b7dc914830807e887c63b69c49127aa8"
+        "sha256": "ff1dd89b87c39fff795fad99bb14d7186f21b070eea2ef816b0cb71c574e446e"
       },
       {
         "path": "evidence/primary/2026-broccia-llm-requirements-inspection.md",
@@ -522,17 +537,17 @@
       {
         "path": "evidence/primary/2026-chen-stratton-firm-production.md",
         "identity_mode": "content",
-        "sha256": "2d0b1f12ff3bfc60cdc5d089e427395a9b59441b87cfe06b72736c214fea680a"
+        "sha256": "0721f75fc82d9d76a072b9810adb62bb2652d6f60ff2787182ea290935050608"
       },
       {
         "path": "evidence/primary/2026-crupi-manual-vs-automated-review.md",
         "identity_mode": "content",
-        "sha256": "a82b400c984977570cba22c0ec70a354d261524330ec373f71302869015df8bc"
+        "sha256": "3bb38096b928ca9e0b383cdce3358696140dd2ed5c81f147f0de0433cc20fd2d"
       },
       {
         "path": "evidence/primary/2026-du-llm-static-false-positives.md",
         "identity_mode": "content",
-        "sha256": "381f479ff09872fb202e1059ddaa316363713dcda9fc43688843c0ceb9885d04"
+        "sha256": "567cb752774a86d4445869ad7d15f0292d7717d6171ca6d0e9583e8622d53860"
       },
       {
         "path": "evidence/primary/2026-eun-boundary-contracts-pilot.md",
@@ -542,7 +557,7 @@
       {
         "path": "evidence/primary/2026-gardella-pair-programming-retention.md",
         "identity_mode": "content",
-        "sha256": "a5a584f29e2c4460616a28f7fa0b2f45e83fa3746d8597653cffcd3d2a531b12"
+        "sha256": "cccf1848259cae072b5dcce148cbe403bc204ee748f2d6a3b3915c3df50f7c5a"
       },
       {
         "path": "evidence/primary/2026-ghimire-agent-context-files-architecture.md",
@@ -552,7 +567,7 @@
       {
         "path": "evidence/primary/2026-he-enterprise-2x-mandate.md",
         "identity_mode": "content",
-        "sha256": "0cd19ce9ed841ba6e67aa5257f7020951dfcf09612e5b8a3be23fd119bd97f46"
+        "sha256": "b5dc8b9b7f795454acce7abee48e422b1703e473e3fef8e6228588f903691830"
       },
       {
         "path": "evidence/primary/2026-hill-specification-artifacts-defects.md",
@@ -562,7 +577,7 @@
       {
         "path": "evidence/primary/2026-kaufman-llm-assertion-judgment.md",
         "identity_mode": "content",
-        "sha256": "67cfaf620d3a1c138b7d1274b5fa4c30dc53c1adacb331d80b24c0c3534e03e4"
+        "sha256": "740857a8ecc3fae69194197f54b4a79eb8ad24cd1a4a62c7113c9d69214a8574"
       },
       {
         "path": "evidence/primary/2026-kim-generative-ai-solo-entrepreneurship.md",
@@ -577,7 +592,7 @@
       {
         "path": "evidence/primary/2026-linux-foundation-oss-genai-survey.md",
         "identity_mode": "content",
-        "sha256": "555c03a3463f62b41ec6e8efe599184ae9965afba169343fbea28a3540373506"
+        "sha256": "1ae78f01118baa91829a96f6468f2abca9f95cf8dbe5a9d232d885c07f7e92e2"
       },
       {
         "path": "evidence/primary/2026-metr-productivity-design-update.md",
@@ -612,7 +627,7 @@
       {
         "path": "evidence/primary/2026-singh-deferred-ai-hints.md",
         "identity_mode": "content",
-        "sha256": "2f4129c4d3a1339e9134b6c69685fd54c9d849fa11758afcdc48c40fba0723ab"
+        "sha256": "4f88a60b034c6962ef2f7b69f99e5ef5bdce1fc207eb86272cb21a188853d93e"
       },
       {
         "path": "evidence/primary/2026-tufano-spec-driven-test-generation.md",
@@ -712,7 +727,7 @@
       {
         "path": "governance/hypothesis-evaluation.md",
         "identity_mode": "content",
-        "sha256": "e8b48fbf65bf68b78feda204137c1fd778f67d7228cb40b002c4b0bfc3e31949"
+        "sha256": "d4ea830a96609f81fd38f44d8e6ef7061ef99f2fb08d365dc1902c9ecb7865d3"
       },
       {
         "path": "governance/independent-review.md",
@@ -737,7 +752,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "da7f577648252fc046329877c73489be350c412c55ec17c68f7a4316b4f71e6d"
+        "sha256": "2085a8db2170ddd2092594dea33d298d587688b3cd041e86ebbe12f77abfec0b"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -1695,6 +1710,86 @@
         "sha256": "b8a72220799b7a8c74a8a26d8793d02cd6dc0e5df2284591364fbef83e498c7c"
       },
       {
+        "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-fifth-review-approval-records.md",
+        "identity_mode": "content",
+        "sha256": "f206fde97214425af439890cd011345966ee7a658bf9be835c82247c024da226"
+      },
+      {
+        "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-fourth-review-one-bullet.md",
+        "identity_mode": "content",
+        "sha256": "cc9c368510bfcd6e1a84efcc559820352cf9eaae207ed918ca2b22830a9fb7c1"
+      },
+      {
+        "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-implementation.md",
+        "identity_mode": "content",
+        "sha256": "3648cde52ee05ca38a9528606874cd85fc242d979c0d63c275203722dbb76285"
+      },
+      {
+        "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-review-part-a.md",
+        "identity_mode": "content",
+        "sha256": "938cae4c992a4c873f1b2d85e220161b996f8335f6909d530c080f226a4df475"
+      },
+      {
+        "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-review-part-b.md",
+        "identity_mode": "content",
+        "sha256": "373434bd4dd18780129784f37d90c8c1d5a3e2cc6c6bbfdd60fcb1243b023bfd"
+      },
+      {
+        "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-review-part-c.md",
+        "identity_mode": "content",
+        "sha256": "1f606e6be0e8cc612129d6fd1a31f98418da16678b23e72c787255697b4d4e20"
+      },
+      {
+        "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-second-review-part-a.md",
+        "identity_mode": "content",
+        "sha256": "a4bd617b5d777d564fac65d3094fec9868e9795d7a2dda6b641d8070cbf9b3ca"
+      },
+      {
+        "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-second-review-part-b.md",
+        "identity_mode": "content",
+        "sha256": "5e49c8464f4e090aefb2d1af62ea09c65ff0cbe9e29ba544e8200884533487e9"
+      },
+      {
+        "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-second-review-part-c.md",
+        "identity_mode": "content",
+        "sha256": "b27858d5e104ea8721e390ea045b06105e662f8b671cb3273eccb3cfcd039910"
+      },
+      {
+        "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-seventh-review-fixed-sentences.md",
+        "identity_mode": "content",
+        "sha256": "f07efc9a59be97d8c9599203f92b68ec75653a0f8b5a7e0952e1e07bd26c0475"
+      },
+      {
+        "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-sixth-review-approval-records.md",
+        "identity_mode": "content",
+        "sha256": "d9d1400de1878f620906722ade2ce7200a1e91870b260d516a65c480089d68fe"
+      },
+      {
+        "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-third-review-delta.md",
+        "identity_mode": "content",
+        "sha256": "7fec5d9b8e79bd3bf6908fef354b792d23d701d02a928fa8e39c2124626ef806"
+      },
+      {
+        "path": "governance/reviews/issue-208-2026-12-17-vendor-pages-implementation.md",
+        "identity_mode": "content",
+        "sha256": "3438686a9e59d5d68b8e61e139649db17569197c5647a7dfaf16b760d8bf66f1"
+      },
+      {
+        "path": "governance/reviews/issue-208-2026-12-17-vendor-pages-review-1.md",
+        "identity_mode": "content",
+        "sha256": "b49c117833a3036cdc73ae84e14410062895f276f3b3979d55bf0e936dfcae34"
+      },
+      {
+        "path": "governance/reviews/issue-208-2026-12-17-vendor-pages-review-2.md",
+        "identity_mode": "content",
+        "sha256": "bb0e752bfd3f96996c72a5e611ddc98fdbc24446eb70bc5800edaea4f051f14b"
+      },
+      {
+        "path": "governance/reviews/issue-208-2026-12-17-vendor-pages-review.md",
+        "identity_mode": "content",
+        "sha256": "2ce3404519299f00e896d4f998628e5e9a83ae54f4b5ab79e0b1b71861becc8f"
+      },
+      {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
         "identity_mode": "content",
         "sha256": "9887da42ea614c861d594eb26a8aec57a9bd0458fd8a4ff2365e61c3fa422a33"
@@ -1907,7 +2002,7 @@
       {
         "path": "governance/status-model.md",
         "identity_mode": "content",
-        "sha256": "56f00533eda5e9d965421bba5fe80499c6f6ea03036f992794e7b47e3548a258"
+        "sha256": "cc8b0f0c0de4a07b017060bf96227f589a5024fe8cdf62c72ea52aa0b4357a30"
       },
       {
         "path": "governance/synchronization-matrix.toml",
@@ -1917,7 +2012,7 @@
       {
         "path": "governance/templates.md",
         "identity_mode": "content",
-        "sha256": "94b52312b312bc9059424a153a66b8c1730f94d62403712edbd6377ce1435e07"
+        "sha256": "e8343dc4d7a1705a1f3a573cc3de3795639a220a330d8e59458eac0045f60403"
       },
       {
         "path": "governance/work-records/2026-08-04-evidence-state-integrity.toml",
@@ -2388,6 +2483,16 @@
         "path": "governance/work-records/2026-12-17-issue-177-hum3-matrices.toml",
         "identity_mode": "content",
         "sha256": "7a518b3429143075248c1bd8bea643f337975af06d8a54e03ebefda3248a424c"
+      },
+      {
+        "path": "governance/work-records/2026-12-17-issue-208-strength-checklists-batch-1.toml",
+        "identity_mode": "content",
+        "sha256": "13534c82233077e38017c5d056ed9ac1f3b0bec195f7f45fa7e80a3b41429ca5"
+      },
+      {
+        "path": "governance/work-records/2026-12-17-issue-208-vendor-pages.toml",
+        "identity_mode": "content",
+        "sha256": "28ca36ef4880dddba1523b64272454087efe5aa3e5df9a0041d19eb95d023c0d"
       },
       {
         "path": "governance/work-records/README.md",
@@ -4547,6 +4652,39 @@
       "brief_path": "evidence/documentary/2025-github-code-review-ownership.md"
     },
     {
+      "id": "D-2026-08",
+      "path": "evidence/SOURCES.md",
+      "source": "Anthropic, [*Plans & pricing*](https://claude.com/pricing), Claude product and pricing page, no displayed date, read 2026-12-17 (no archived copy)",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "Verified",
+      "last_verified": "2026-12-17",
+      "can_support": "Only that Anthropic, on the read date, sells an AI coding assistant (Claude Code, listed in its paid plans) and API access to its models; vendor's own page; not earlier availability, use, market share or effectiveness",
+      "current_use": "`evidence/primary/2026-ai-impacts-skill-formation.md` (conflict-of-interest item); `REFERENCES.md`",
+      "brief_path": "evidence/documentary/2026-anthropic-claude-pricing-page.md"
+    },
+    {
+      "id": "D-2026-09",
+      "path": "evidence/SOURCES.md",
+      "source": "Tencent Cloud, [*腾讯云代码助手* (CodeBuddy)](https://cloud.tencent.com/product/acc), product page in Chinese, no displayed date, read 2026-12-17 (no archived copy)",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "Verified",
+      "last_verified": "2026-12-17",
+      "can_support": "Only that Tencent Cloud, on the read date, offers and sells (purchase button, promotion for new purchases, renewals and expansions) an AI code assistant based on its own large code model, with code completion and review among listed capabilities; vendor's own page, no prices shown; not static-analysis tools, earlier availability, use or effectiveness",
+      "current_use": "`evidence/primary/2026-du-llm-static-false-positives.md` (conflict-of-interest item); `REFERENCES.md`",
+      "brief_path": "evidence/documentary/2026-tencent-cloud-codebuddy-page.md"
+    },
+    {
+      "id": "D-2026-10",
+      "path": "evidence/SOURCES.md",
+      "source": "Red Hat, [*Red Hat Automation coding assistant*](https://www.redhat.com/en/technologies/management/ansible/automation-coding-assistant), product page, no displayed date, read 2026-12-17 (no archived copy)",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "Verified",
+      "last_verified": "2026-12-17",
+      "can_support": "Only that Red Hat, on the read date, offers a generative-AI coding assistant for Ansible code, included in its Ansible Automation Platform subscription (model-provider charges separate); vendor's own page; not earlier availability, price, use or effectiveness",
+      "current_use": "`evidence/primary/2026-linux-foundation-oss-genai-survey.md` (conflict-of-interest item); `REFERENCES.md`",
+      "brief_path": "evidence/documentary/2026-red-hat-automation-coding-assistant-page.md"
+    },
+    {
       "id": "S-2025-01",
       "path": "evidence/SOURCES.md",
       "source": "Deloitte enterprise-survey series, legacy moving URL (retired citation)",
@@ -5056,6 +5194,27 @@
     {
       "path": "evidence/documentary/2025-openai-codex-launch-review-boundary.md",
       "title": "OpenAI: Codex launch and human review",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "evidence/documentary/2026-anthropic-claude-pricing-page.md",
+      "title": "Anthropic: the Claude pricing page lists Claude Code in its paid plans",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "evidence/documentary/2026-red-hat-automation-coding-assistant-page.md",
+      "title": "Red Hat: the product page for its automation coding assistant",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "evidence/documentary/2026-tencent-cloud-codebuddy-page.md",
+      "title": "Tencent Cloud: the product page for its AI code assistant CodeBuddy (腾讯云代码助手)",
       "instructions": [
         "AGENTS.md"
       ]
@@ -7021,6 +7180,118 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-fifth-review-approval-records.md",
+      "title": "Issue #208 (strength checklists, batch 1): fifth independent review (approval records)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-fourth-review-one-bullet.md",
+      "title": "Issue #208 (strength checklists, batch 1): fourth independent review (one bullet)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-implementation.md",
+      "title": "Issue #208: strength rule for unstated items and checklists for 16 briefs (batch 1), author's record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-review-part-a.md",
+      "title": "Issue #208 (strength checklists, batch 1): independent review, part A",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-review-part-b.md",
+      "title": "Issue #208 (strength checklists, batch 1): independent review, part B",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-review-part-c.md",
+      "title": "Issue #208 (strength checklists, batch 1): independent review, part C",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-second-review-part-a.md",
+      "title": "Issue #208 (strength checklists, batch 1): second independent review, part A",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-second-review-part-b.md",
+      "title": "Issue #208 (strength checklists, batch 1): second independent review, part B",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-second-review-part-c.md",
+      "title": "Issue #208 (strength checklists, batch 1): second independent review, part C",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-seventh-review-fixed-sentences.md",
+      "title": "Issue #208 (strength checklists, batch 1): seventh independent review (fixed sentences)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-sixth-review-approval-records.md",
+      "title": "Issue #208 (strength checklists, batch 1): sixth independent review (approval records, second delta)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-third-review-delta.md",
+      "title": "Issue #208 (strength checklists, batch 1): third independent review (delta)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-208-2026-12-17-vendor-pages-implementation.md",
+      "title": "Issue #208 — Flow A registration of three vendor product pages (implementation record)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-208-2026-12-17-vendor-pages-review-1.md",
+      "title": "Issue #208 (vendor product pages D-2026-08 to D-2026-10): independent review",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-208-2026-12-17-vendor-pages-review-2.md",
+      "title": "Issue #208 (vendor product pages D-2026-08 to D-2026-10): second independent review",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-208-2026-12-17-vendor-pages-review.md",
+      "title": "Issue #208 (vendor product pages D-2026-08 to D-2026-10): third independent review",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
       "title": "#4 — final source verification after accepted main",
       "instructions": [
@@ -7989,6 +8260,20 @@
     {
       "path": "governance/work-records/2026-12-17-issue-177-hum3-matrices.toml",
       "title": "governance/work-records/2026-12-17-issue-177-hum3-matrices.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-17-issue-208-strength-checklists-batch-1.toml",
+      "title": "governance/work-records/2026-12-17-issue-208-strength-checklists-batch-1.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-17-issue-208-vendor-pages.toml",
+      "title": "governance/work-records/2026-12-17-issue-208-vendor-pages.toml",
       "instructions": [
         "AGENTS.md"
       ]

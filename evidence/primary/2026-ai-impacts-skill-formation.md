@@ -289,6 +289,51 @@ recovery, then useful user outcomes and lifecycle economics. None of those later
 effects is measured here. No claim of debt growth, cognitive overload, burnout,
 TCO increase, competitive advantage or ROI follows from this quiz result alone.
 
+## Source strength
+
+- Source kind: study.
+- Design (studies): randomised. Between-subject randomized study on an online
+  coding-interview platform (§§4–5).
+- Selection: Minor concern. 58 invited, 53 completed all three stages, one
+  excluded after assignment; 52 analyzed, 26 per arm (§5.2.1; Table 1). The
+  exclusion is attributed to preregistered criteria, but the preregistration
+  (OSF w49e7) returned HTTP 403. Population: Python users with prior AI
+  experience and no prior Trio use (§4.3).
+- Confounding: No concern. Random assignment for the overall quiz result; v2
+  corrects the balance table (§5.2.1; Table 1). The interaction patterns and
+  the copying comparison (§6) are not randomized and are not the result relied
+  on.
+- Measurement validity: Minor concern. Immediate unassisted quiz of 14
+  questions, 27 points, seven concepts (§4.2); no delayed retention or
+  independent code-writing test. The Figure 20 caption mentions code writing,
+  which §4.2 excludes.
+- Precision and reported uncertainty: Minor concern. The headline gives
+  Cohen's d = 0.738, p = .010 (§5.2.2; Figure 6); plotted intervals are not
+  numerically tabulated. The 4.15-point difference on a 27-point quiz is
+  described as 17%, which arithmetic does not give (§5.2.2).
+- Conflict of interest: Major concern. The first author works within the
+  Anthropic Fellows Program and the second lists Anthropic; acknowledgments
+  name the Anthropic Safety Fellows Program; Appendix A.1 describes internal
+  Anthropic ethics review. Anthropic sells AI models and AI coding assistants,
+  the kind of tool studied (the sale is not recorded elsewhere in this brief
+  and was not read in the original; the company's pricing page,
+  [D-2026-08](../documentary/2026-anthropic-claude-pricing-page.md),
+  https://claude.com/pricing, opened on 2026-12-17, lists the coding assistant
+  Claude Code in its paid plans); the tested assistant was GPT-4o, not an
+  Anthropic model, and the rule does not require it to be. These are
+  disclosures, not evidence of improper influence.
+- Transparency of data, method or code: Minor concern. The author repository
+  (commit `bae6eab7b80ab652d612ff9a9ee2d72dddd754aa`) holds 52 transcript
+  files, but no participant quiz-score or analysis-exclusion fields; the
+  paper's Data Availability statement (App. B.2) offers the annotated
+  transcripts only (read in the original on 2026-12-17; not recorded elsewhere
+  in this brief); the preregistration could not be opened; the brief claims no
+  raw outcome replication.
+- Grey literature only: Not applicable.
+- Design class and number of major concerns (strength itself is derived per
+  hypothesis, with fit, beside each matrix row): randomised; one major
+  concern.
+
 ## Limitations and what is not established
 
 - Small, selected participant sample; unfamiliar-library tasks and one assistant

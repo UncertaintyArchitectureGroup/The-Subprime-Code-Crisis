@@ -6,6 +6,16 @@
 - The premise (more new content per receiving person) moves from `Open` to `Provisional support` at `Very low` certainty, for one handoff in one firm: in He et al. (P-2026-12) pull requests per reviewer and pull-request size both rose. Content per reviewer is not measured as such and the series is not attributed to AI use. The mechanism (comprehension as the binding limit) and the remedy stay `Open`: no registered source measures them.
 - Every row's strength was rated twice, blind, by two models other than the author's (16 of 18 agree; independent review resolved the two differences to the more cautious value; all rows are `Weak`). The pre-registration is retrospective.
 - The gap map routes all three parts to primary data or a new study and names the measure each needs. No source changes state; no report chapter changes. One more source (P-2026-11) lists the register as a use.
+## 2026-12-17 — #208: three company product pages registered as sources
+
+- Three vendor product pages are registered as documentary sources: D-2026-08 (Anthropic pricing page), D-2026-09 (Tencent Cloud CodeBuddy page) and D-2026-10 (Red Hat automation coding assistant page). Each supports one fact only: that the company, on the day the page was read, offers or sells a tool of a given kind. The conflict-of-interest items of P-2026-05, P-2026-07 and P-2026-16 now cite them.
+- One sentence in the P-2026-07 item is corrected: the Tencent page has a purchase button and a purchase promotion, not a pricing section. No mark, source state of a study, matrix row or verdict changes.
+
+## 2026-12-17 — #208: strength rule for unstated items; checklists for 16 briefs
+
+- The source strength rubric now says how to mark what a source leaves unstated. A source with no funding or conflict-of-interest statement is a `Minor concern`; it is a `Major concern` only where a vendor or sponsor link is visible and the company sells tools of the kind the study evaluates (maintainer decisions of 2026-12-17). A result with a p-value but no interval or standard error is a `Minor concern`, and a result with no measure of uncertainty a `Major concern` (approved by the maintainer on 2026-12-17).
+- Sixteen briefs written before the checklist existed gain a source strength checklist (P-2023-03, P-2024-03, P-2025-02, P-2025-03, P-2025-11, P-2026-04, P-2026-05, P-2026-07, P-2026-08, P-2026-10 to P-2026-16). No finding, source state, matrix row or verdict changes.
+- The status model says that adding the checklist to a `Verified` brief, with nothing else changed, does not reset the source (approved by the maintainer on 2026-12-17).
 
 ## 2026-12-16 — #147: wording follow-up to the C2 matrices
 
