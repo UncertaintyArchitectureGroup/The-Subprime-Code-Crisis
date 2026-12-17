@@ -1,0 +1,58 @@
+record_version = 1
+title = "Issue #177 (HUM-3): evidence matrices, derived verdicts and gap-map routing for the three parts of the comprehension-asymmetry card"
+primary_flow = "Hypothesis assessment under governance/hypothesis-evaluation.md (evidence matrices, derived verdicts E1 to E8, method fields, gap map) for the premise, mechanism and remedy of HUM-3; no source state changes and no new search"
+human_decision = "The maintainer asked for issue #177 with this plan on 2026-12-12 and approved the order of work (\"Роби\"). On 2026-12-17, after merging the C2 matrices (PR #203, PR #204), the maintainer told the project thread to start (\"Так почитай\", read by the project coordinator as \"Так починай\": start #177, the HUM-3 matrices)."
+# Review round 1 (2026-12-17, claude-sonnet-5-5, three part reviews of 540cd22): part A Confirmed with
+# non-material findings; parts B and C Corrections required (one material finding each: null and mixed
+# self-check results not shown; neighbour lists written post hoc). Corrections applied. Records:
+# governance/reviews/issue-177-2026-12-17-hum3-matrices-review-part-{a,b,c}.md.
+# Review round 2 (2026-12-17, claude-sonnet-5-5, other sessions, three part reviews of ab8ba54): part C
+# Confirmed; parts A and B Corrections required (one material finding each, both in text added by the
+# round-one corrections: P-2025-03 not considered for the premise; the P-2023-03 sentence misstated).
+# Corrections applied after ab8ba54 and NOT reviewed. Two rounds returned Corrections required, so the
+# maintainer decides under the round limit. Records:
+# governance/reviews/issue-177-2026-12-17-hum3-matrices-second-review-part-{a,b,c}.md.
+# Review round 3 (2026-12-17, delta only, ordered by the maintainer; claude-sonnet-5-5, other sessions,
+# head 1d106bf): parts A and B Confirmed; part C Corrections required (one material finding: one sentence
+# added in round two asserted an absence that P-2026-12 contradicts). The reviewer's exact replacement is
+# applied after 1d106bf and NOT reviewed. Records:
+# governance/reviews/issue-177-2026-12-17-hum3-matrices-third-review-part-{a,b,c}.md.
+# After round 3 (2026-12-17): main merged into the branch (PR #209, PR #210); strength rated blind a third
+# time from briefs with source strength checklists (#208 AC-4): 17 of 18 rows agree, one open difference
+# (P-2026-14 mechanism) carries the more cautious Weak; card text updated; four non-material findings of
+# round three applied. None of this is reviewed yet.
+# Review round 4 (2026-12-17, delta 1d106bf..5fadb6f, claude-sonnet-5-5, other session): Confirmed, no
+# material finding. The reviewer resolved the open blind-rating difference (P-2026-14 mechanism) at Weak
+# under E6; the matrix already carries Weak. The resolution is in the report only: the card, rating record,
+# implementation record, CHANGELOG and memory still say the difference is open, because after Confirmed
+# only a record-only commit may follow. Four non-material findings and one observation on the P-2026-14
+# brief are not applied, for the same reason. Limits: the reviewer is the same model as blind rater A (other
+# session); originals of P-2026-12, P-2026-10 and P-2026-08 were not opened in this round; the reviewer
+# proposes one clarifying sentence for the rubric, which is the maintainer's decision. Record:
+# governance/reviews/issue-177-2026-12-17-hum3-matrices-fourth-review.md.
+# Review round 5 (2026-12-17, same delta, head 7f68703, claude-sonnet-5-5, other session): Confirmed, no
+# material finding. It repeats round 4, whose reviewer had not read AGENTS.md, DOCTRINE.md and GLOSSARY.md
+# because the author's task brief wrongly left them out; this reviewer read them in full, formed its findings
+# before reading the round-4 report, and also chose Weak for P-2026-14 mechanism. It opened the originals of
+# P-2026-12, P-2026-14, P-2026-10 and P-2026-08. Its five non-material findings are not applied (after
+# Confirmed only a record-only commit may follow); among them: "every brief had a checklist" in the card,
+# CHANGELOG and memory is true only of the 13 briefs rated, and "four non-material findings" above means four
+# points. It notes two small inaccuracies in the round-4 report. Record:
+# governance/reviews/issue-177-2026-12-17-hum3-matrices-fifth-review.md.
+independent_review = "Confirmed"
+
+[changelog]
+decision = "Updated"
+reason = "Readers see one changed verdict (the HUM-3 premise moves from Open to Provisional support at Very low certainty), three new evidence matrices, a HUM-3 summary of findings and a HUM-3 gap map."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "doctrine", "repository-architecture", "reader-navigation", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
+
+[synchronization.non_applicable]
+contributor-guidance = "No contributor mechanics, template or obligation changes."
+doctrine = "No term, claim class, claim boundary or attribution text changes; DOCTRINE.md, GLOSSARY.md and TERMINOLOGY_AND_ATTRIBUTION.md are unchanged."
+repository-architecture = "Uses the existing per-hypothesis card layout, register build and review-record layers."
+reader-navigation = "README.md, report navigation and every anchor other files link to are unchanged; new register headings are additions."
+evidence-indexes = "No classification or index entry changes."
+references = "REFERENCES.md is unchanged; every cited source already has its entry."
+protocols = "No protocol relies on these verdicts; the gap map routes and decides no data collection."

@@ -11,11 +11,10 @@ codes faster than humans can review") is located from 2025
 ([R0](../../governance/reviews/issue-145-2026-11-28-discovery-report.md));
 P-2026-12 states the review case directly. The card has three parts that can
 receive different answers. **Starting verdicts, 2026-12-12: Open** for each
-part. No evidence matrix is assessed yet; its evidence matrices, test type,
-context–mechanism–outcome fields and system links are pending under #177
-(AC-3, AC-5), as for a card pending application under the evidence matrix
-rule. The sources named below are adjacent observations, not a completed
-assessment.
+part. The parts were assessed on 2026-12-17 from sources registered by then
+(see *Assessment after #177*, below): the premise has **Provisional support**
+at `Very low` certainty, for the code-to-review handoff in one firm; the
+mechanism and the remedy remain **Open**.
 
 **Part 1 — premise (volume per receiver).** *Prediction:* at a node or handoff
 where AI assistance is used upstream, the volume of new content that one
@@ -136,26 +135,229 @@ lines. `U` means unmeasured in registered sources.
 | Integration, deployment, operation (operator) | Changes per release; alerts and diagnoses per operator | U | Pipelines, monitoring | None registered | C3 [#148](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/148) |
 | User outcomes and economics (owner) | Shipped changes to evaluate per decision | U | Product telemetry | None registered | C4 [#149](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/149) |
 
-**Adjacent observations and their limits (not an assessment).**
+**Assessment after #177 (AC-3 and AC-5), 2026-12-17.** The verdicts are derived
+from the three matrices below under the #181 rules. Only sources that were
+`Verified` on this date are used; each linked brief owns the figures. The
+[pre-registration record](../../governance/reviews/issue-177-2026-12-17-hum3-preregistration.md)
+is retrospective, the strengths come from the
+[blind double rating](../../governance/reviews/issue-177-2026-12-17-hum3-strength-rating.md),
+and the
+[implementation record](../../governance/reviews/issue-177-2026-12-17-hum3-matrices-implementation.md)
+says how rows were chosen. No search for new sources was made for these
+matrices; the bounded search is a later step of #177.
 
-- For part 1 the registered observations cover the code-to-review handoff
-  only. "At every node" is an extrapolation until each cluster fills its line.
-- For part 2 no registered source measures comprehension rate or active
-  checking time against volume. Reading Chen–Stratton (P-2026-04) as "wait
-  longer" and He et al. (P-2026-12) as "hand checking to automation" was done
-  after the results were known and is retrospective. He et al. also report
-  short-horizon quality proxies that are not worse, which fits ALT-1 as well.
-- Against a simple reading of part 2: in METR's internal exercise (P-2025-02)
-  scoring a PR was faster than implementing it. The asymmetry claimed here is
+*Premise.* One source observes both components of volume per receiver at one
+handoff. In He et al.'s one-firm panel (P-2026-12), pull-request volume grew
+3.1 times while the reviewer pool grew 1.5 times, which the authors give as a
+load per reviewer of about 2.0 times, and median pull-request size rose from 35
+to 61 lines; the developer-level model has average pull-request size higher
+with adoption. This is consistent with more new content per reviewer where AI
+use rose. The support is narrow: the per-reviewer ratio is a descriptive
+firm-level series of pull-request counts, not attributed to AI use; content
+per reviewer is not computed as one measure; adoption was not randomised; and
+it is one AI-forward firm. Three rows cannot distinguish. Faros's vendor
+telemetry (P-2025-11) reports average pull-request size up 154% and 98% more
+merged pull requests per developer with adoption, which are measures per
+author with no count of receivers. Chen and Stratton (P-2026-04) find more
+pull requests per worker after agent adoption and no significant change in
+lines added per pull request (agents: −221.8, standard error 239.0, at month
+12; about −57% to +20% of the baseline mean, so imprecise), again without a
+measure per receiver. In the Linux Foundation survey
+(P-2026-16) 59% of maintainers report increased contribution volume, which is
+a self-report. No registered source measures volume per receiver at any
+handoff other than code to review, so "at every node" stays an extrapolation.
+
+The He et al. row is `Supports` because it is the one of these four sources
+that gives a count on the receiving side (pull requests per reviewer); the
+other three report output per author or a self-report. One further registered
+source, Xu et al. (P-2025-03), has receiving-side counts from a
+language-availability difference-in-differences: formal pull-request reviews
+per core contributor rose 6.5% with an interval that includes zero (−0.9% to
++14.4%), and the number of repositories each core contributor reviewed rose
+(β = .0530, p = .006). They count reviews, not content. It is not entered as
+a row here and is left to the matrix update of AC-6, where it needs a blind
+double rating (E6). The difference between He et al. and the other three is small: the brief records no definition of how the
+reviewer pool was counted, so this row adds little to the per-author rows.
+
+Strength was rated blind three times on 2026-12-17 (E6). In the rating of
+record, made after every brief had a source strength checklist (#208), both
+raters gave the He et al. row `Weak` for this part: the series behind the 2.0
+times is descriptive, with two major concerns (confounding and precision), and
+fits the outcome only indirectly. An earlier run, made from briefs without
+checklists, had `Moderate` and `Weak` for this row. The verdict is the same
+with either value.
+
+<!-- include: HUM-3/matrix-premise.md -->
+
+*Mechanism and consequences.* No registered brief records a measure of comprehension rate
+or active checking time against volume per receiver, so every row cannot
+distinguish.
+
+- Waiting and coverage at code review. He et al. report the share of pull
+  requests with any human review falling from 89% to 68%, substantive human
+  review from about 39% to about 21% and automated review rising from about
+  19% to about 84%, with longer review lead time for AI-labelled pull requests
+  and no increase in the developer-level revert rate. Chen and Stratton find
+  longer elapsed merge time relative to not-yet-adopters, with an upward
+  drift before adoption. Faros reports review time up 91%, and maintainers in
+  the Linux Foundation survey report longer review (64% of large-project
+  maintainers, 46% of small; the shares reporting reduced review time are
+  chart-only, and for solo maintainers they approach or exceed the increase). These are three of the
+  card's four responses observed as elapsed time and coverage shares. None is
+  scaled to content per receiver, none measures active checking time, and none
+  follows later understanding or detection. Reading the first as "hand
+  checking to automation" and the second as "wait longer" was done after the
+  results were known. He et al.'s short-horizon quality proxies that are not
+  worse fit ALT-1 as well.
+- Self-check. Two randomised studies and one pseudo-randomised classroom
+  experiment find lower understanding of one's own AI-assisted work, in short
+  sessions with students, novices or online participants: lower immediate
+  unassisted quiz performance (P-2026-05), lower comprehension of one's own
+  code with an editing agent than with a restricted chatbot (P-2026-14), on three of four question types, with no detected
+  difference on questions about changing the code (0.741 against 0.750) and no
+  detected total difference in a later extension task (0.038, p = .712;
+  everyone used the chatbot there), and
+  lower cued recall immediately and at 48 hours (P-2026-15, the
+  pseudo-randomised one; no difference in the loss between the two tests was
+  detected, p = .391, which is not an equivalence test). None varies the volume of generated content accepted
+  per unit of time. P-2026-14 reports about 1.5 times as many lines in the
+  agent arm's final code, which is confounded with who wrote it, and an
+  exploratory comprehension difference between users who auto-accepted edits
+  and users who accepted file by file (0.615, n = 6; 0.777, n = 7). HUM-1
+  predicts the same results without a volume mechanism.
+- Three registered studies of learning with AI assistance found no clear
+  difference on a later or post-test measure, or an imprecise one, and none varies volume. In
+  Kazemitabaar et al. (P-2023-03) young novices' unaided tests were not
+  significantly different with a code generator: the one-week point estimates
+  favour it on all three tests (authoring 59.1% against 49.8%), the immediate
+  ones are mixed (authoring 61.3% against 62.9%, multiple choice 49.3%
+  against 42.0%), and errors per authoring task at one week were higher with
+  it (1.58 against 0.99, p = .042). In Gardella et al. (P-2026-10; 22
+  novice or intermediate participants, the same tasks retested, a human-pair comparator) the one-week
+  retest change was worse with Copilot (marginally significant after
+  adjustment, p = .054), mostly because the first-session score was higher
+  with it, and the absolute retest difference was imprecise (adjusted
+  p = .529). In Singh et al. (P-2026-11; one graduate course, hints written
+  with deferred or on-demand AI) the post-test difference was not significant
+  (p = .18; the on-demand AI group's mean was lowest, 4.75 against 5.70
+  without AI), with 35 of 97 post-tests missing. None of the three is a
+  matrix row; the implementation record says why.
+- Against a simple reading: in METR's internal exercise (P-2025-02), five
+  issues in one repository, scored by hand and compared with human completion
+  time, scoring a
+  pull request was faster than implementing it. The asymmetry claimed here is
   between generation time and comprehension time, which that exercise does not
-  measure.
-- For part 3: in Kaufman et al. (P-2026-13) generated comments gave no overall
-  accuracy benefit and lengthened responses (94.3 s with no comment against
-  105.3–114.5 s with one). This bears on prose explanations in one laboratory
-  task, not on the other four remedies.
+  measure. REV-1 counts the same exercise as `Weakens`, because its claim
+  concerns checking time against task time; this card's claim does not.
+
+In the rating of record the two blind raters differed on one row of this part,
+Balepur et al. (P-2026-14): `Moderate` and `Weak`. They agree that the design
+is randomised, that the checklist has no major concern and that the fit is
+indirect. They differ on whether a result reported with p-values and an
+effect-size bound, without an interval or standard error, is "a design that
+would be `Strong`" in the rubric's second derivation rule. The more cautious
+value, `Weak`, applies until the independent review or the maintainer resolves
+the difference (E6). The row is `Cannot distinguish`, so the verdict is the
+same with either value.
+
+<!-- include: HUM-3/matrix-mechanism.md -->
+
+*Remedy.* No registered source compares any of the five remedies with the
+unchanged AI-assisted workflow on intake time together with later
+understanding or detection. Six rows come near with a different outcome.
+
+- AI-written explanation. In Kaufman et al. (P-2026-13) generated comments gave
+  no overall accuracy benefit, and estimated mean responses were longer with
+  a comment (94.3 s with no comment against 105.3–114.5 s with one; p = 0.022
+  for the comment condition overall, with no pairwise tests or intervals
+  printed) in one laboratory task. This is what the
+  card predicts for a representation that cannot be checked against the
+  artifact, and it is one task with no later outcome.
+- AI tools for the receiving role. Crupi et al. (P-2026-08) find that ChatGPT's
+  review matched 10% of 447 human recommendations (23% with partial matches).
+  Broccia et al. (P-2026-17) find novices with ChatGPT detecting seeded
+  requirement smells about 8% less accurately in F1, with overlapping
+  intervals, and no credible time difference. Cihan et al. (P-2024-03) report,
+  for one firm's LLM review tool, 73.8% of automated comments resolved and
+  average pull-request closure rising from 5 hours 52 minutes to 8 hours 20
+  minutes, unadjusted, with projects moving in different directions. Du et
+  al. (P-2026-07) report hybrid LLM filtering that removed 94–98% of false
+  static-analysis alarms with recall of 0.75 to 0.88 in one firm (the
+  authors' own technique; the other hybrid removed 84–96%), with recall below
+  the firm's 90% threshold and time savings taken from interviews. In Crupi et
+  al. about 43% of 269 sampled additional comments from the tool were
+  meaningful, and the authors treat the tool as an addition to human review,
+  not a replacement. He et al. observe automated review replacing
+  human coverage, without a comparison. The first two point against this
+  remedy on a neighbouring outcome, the next two are mixed, and none measures
+  later understanding, detection or ownership; Broccia et al. measure
+  inspection time and same-session detection. Neither Crupi et al. nor
+  Broccia et al. compares the receiver with and without the tool against the
+  unchanged AI-assisted workflow on intake time with later detection: the
+  first measures the tool's agreement with human comments, with no receiver
+  and no time, and the second is inspection of documents not produced by AI,
+  with overlapping intervals. Crupi et al., Broccia et al., Cihan et al. and Du et al. do not review
+  output known to be produced with AI assistance by a receiver using the
+  tool, which is the remedy's own context; He et al. observe AI-labelled
+  pull requests under automated and human review, without comparing
+  receivers with and without a tool. The
+  rows are therefore `Cannot distinguish`.
+  The list of neighbouring outcomes in the retrospective record was written
+  after these results were known. A `Weakens` entry at `Weak` would not
+  change the verdict.
+- Smaller batches, automated tests before handoff and verification returned to
+  the author have no registered test in this framing.
+
+In the rating of record both blind raters gave the Kaufman et al. row `Weak`,
+because the paper reports the comment contrast and the response times without
+intervals or standard errors and the fit is indirect. An earlier run, made
+from briefs without checklists, had `Weak` and `Moderate` for this row. A
+`Cannot distinguish` row does not enter the derivation.
+
+<!-- include: HUM-3/matrix-remedy.md -->
+
+**Method fields, #177, 2026-12-17.**
+
+*Premise.*
+
+- Context: a handoff where one accountable person receives output produced
+  upstream with AI assistance. Not expected where changes get smaller or fewer
+  changes are admitted.
+- Mechanism: AI assistance raises the amount produced per author, and the
+  number of receivers grows more slowly.
+- Outcome: new content per receiving person and period.
+- Test type: straw in the wind. One firm's series has pull requests per
+  reviewer and pull-request size both rising; content per reviewer is not
+  measured as such and the series is not attributed to AI use.
+- System links: Code to Review, the one handoff with registered observations
+  (inferred for every other handoff).
+
+*Mechanism and consequences.*
+
+- Context: handoffs and self-checks where the premise holds and no substitute
+  was shown to supply the checking function beforehand.
+- Mechanism: the receiver's comprehension rate limits the node; the team waits,
+  checks less deeply, hands checking to automation or displaces other work.
+- Outcome: the four responses scaled to volume per receiver, then later
+  understanding and detection.
+- Test type: none available. Waiting, coverage and understanding are observed
+  separately; none is measured against volume per receiver. Every row is
+  `Cannot distinguish`.
+- System links: shallower checking would lower later understanding (HUM-1) and
+  detection (REV-1, TST-1), and displaced work links to HUM-2 (inferred).
+
+*Remedy.*
+
+- Context: receivers given one specified way of reducing what they must read.
+- Mechanism: a representation that can be checked against the artifact replaces
+  reading without moving the verification elsewhere.
+- Outcome: intake time with later understanding or detection, and total effort.
+- Test type: none available. Every row is `Cannot distinguish`.
+- System links: each remedy displaces work to another role or node (ALT-6b)
+  (inferred).
 
 **Next.** [#177](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/177)
-owns the matrices from registered C1 sources, a bounded Flow E search, the gap
-map routing and the Flow A intake of accepted sources. Parts with no public
-test are routed to primary data or a new published study; no pilot or data
+still owns a bounded Flow E search and the Flow A intake of accepted sources,
+after which these matrices are updated. Parts with no public test are routed
+to primary data or a new published study in the gap map; no pilot or data
 collection is planned.
