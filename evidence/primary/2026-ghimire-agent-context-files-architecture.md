@@ -243,9 +243,12 @@ DES-2's "architectural checks" would have to be specified.
   context file in a public dataset; rules that can be checked by imports are
   about half of the rule sentences, and recall of rule finding was not
   measured, as the authors state.
-- Confounding: Major concern. "RQ3 is observational and supports no causal
-  claim." Only project is held fixed; what a commit changes, its size and
-  its author are not controlled.
+- Confounding: Major concern for the commit comparison. "RQ3 is
+  observational and supports no causal claim." Only project is held fixed;
+  what a commit changes, its size and its author are not controlled. Not
+  applicable for the path-claim and rule-status results, which are
+  descriptive measurements of whether written claims and rules match the
+  code and estimate no effect of an exposure.
 - Measurement validity: Minor concern. The checker was reviewed in both
   directions and misses some breaks (5 of 40); a language model proposed
   labels and one author set them; the second reviewer "saw the first
@@ -253,8 +256,11 @@ DES-2's "architectural checks" would have to be specified.
   group is not stated; agent detection by traces was checked on a sample.
 - Precision and reported uncertainty: Major concern for the commit
   comparison. Intervals are reported and are very wide (0.7 to 10.2 on 14
-  events); one project can move the estimate. The path-claim estimates have
-  narrow intervals.
+  events); one project can move the estimate. No concern for the path-claim
+  estimates, which have narrow intervals (2.2%, 1.9% to 2.6%; READMEs 3.5%,
+  2.7% to 4.6%). Major concern for the rule-status results (33 of 184 rules
+  broken when written; 4 broken later), which carry no measure of
+  uncertainty; the count is a lower bound (5 missed breaks in a sample of 40).
 - Conflict of interest: No concern. University authors; the paper states
   "Funding. Not applicable." and that the authors "have no competing
   interests".
@@ -263,8 +269,10 @@ DES-2's "architectural checks" would have to be specified.
   was not opened in this review.
 - Grey literature only: Not applicable.
 - Design class and number of major concerns (strength itself is derived per
-  hypothesis, with fit, beside each matrix row): observational with controls;
-  two major concerns.
+  hypothesis, with fit, beside each matrix row): observational with controls
+  for the commit comparison, two major concerns (confounding, precision);
+  descriptive for the path-claim results, no major concern; descriptive for
+  the rule-status results, one major concern (precision).
 
 ## What the source does not establish
 

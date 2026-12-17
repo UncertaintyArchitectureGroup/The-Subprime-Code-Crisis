@@ -311,9 +311,10 @@ two.
   throughout; standard errors are clustered by PR, not by repository; Cursor
   and Claude Code have fewer than 50 PRs each; many sensitivity analyses
   without correction, which the authors acknowledge.
-- Conflict of interest: No concern. University authors who, as far as the
-  paper shows, sell nothing the result promotes; the paper has no funding or
-  conflict statement.
+- Conflict of interest: Minor concern. Funding and conflicts of interest are
+  not stated: the paper has no funding or conflict statement (its
+  Acknowledgement section concerns AI-assisted manuscript revision only).
+  University authors; no vendor or sponsor link is visible.
 - Transparency of data, method or code: Minor concern. The source data are a
   public dataset and the paper says data, audit and scripts are available at
   an anonymised link; the link was not opened in this review.

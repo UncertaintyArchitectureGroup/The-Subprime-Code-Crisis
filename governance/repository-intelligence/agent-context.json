@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "30ed751c43e9db38445dce2237f0b6a4a7d9f39f471f545c927aebbc294be2c1",
+    "digest": "6439cb2063e65da8e7c391e9a3d7e6f664b212bd63c13de68a03fa3ac15875bf",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "6008866b7ccf9fd7ed5ef51425f9c90b7c6896f547d66e6a24a25f32ac354388"
+        "sha256": "e74c38f19b0d6a9c17ab3edc64f8f3435443f35ae49401f92f5e2d90bdb15e3a"
       },
       {
         "path": "CITATION.cff",
@@ -357,7 +357,7 @@
       {
         "path": "evidence/primary/2024-asam-heller-genai-startup-funding.md",
         "identity_mode": "content",
-        "sha256": "557f0fa8ec6de20e2dfb568a9f6538475bf404d451293d738b6a3984dbad9455"
+        "sha256": "6253ff6a7c54456077ace4ed53f6f1678a949b10adc18ca18fa480215c1576aa"
       },
       {
         "path": "evidence/primary/2024-cihan-automated-code-review.md",
@@ -372,12 +372,12 @@
       {
         "path": "evidence/primary/2024-hoffmann-generative-ai-nature-of-work.md",
         "identity_mode": "content",
-        "sha256": "f7558ddd522e939e024d212255c9c8f51a2be959049635201c72067c35dc3f91"
+        "sha256": "dacf3a8995f07b35ae3fff7b562439eae60618cd7ce52218cfc493cfeb66c345"
       },
       {
         "path": "evidence/primary/2024-krishna-llm-srs-drafting.md",
         "identity_mode": "content",
-        "sha256": "e4a3adc0a35d596a012efa03df7bacca48ea53e99e8b86737f85f2733beca57f"
+        "sha256": "489fd321e1ad4f8dd812056c3f9921c4c8135e3d6faf7a8ec3e4477baccb567f"
       },
       {
         "path": "evidence/primary/2024-stackoverflow-ai-attitudes.md",
@@ -387,17 +387,17 @@
       {
         "path": "evidence/primary/2024-yeverechyahu-copilot-open-source-innovation.md",
         "identity_mode": "content",
-        "sha256": "e9c48d4219dfc42893711fea9569ff90df0528280280667658dcd59f71b14c82"
+        "sha256": "da73a9beba103fe39c91db969bf3993e6165cf25aec019ec77a80a583d105e4f"
       },
       {
         "path": "evidence/primary/2025-borg-echoes-of-ai-maintainability.md",
         "identity_mode": "content",
-        "sha256": "5c5667140d791daedbf69da14033ad04b835efd0bdb36ef770c55d3fca1b48c7"
+        "sha256": "bc4cdb0ba0d01d0deb3765729cb9cbe330672876aa8c78c9d0d55dd9a4d44cdd"
       },
       {
         "path": "evidence/primary/2025-cao-ai-coding-digital-entrepreneurship.md",
         "identity_mode": "content",
-        "sha256": "2575ac5ecd633305a7c828be6a39337f7f98663bf43f5bce975645517aa05d66"
+        "sha256": "7f6ef346df35adfd63b118b89cee9a7d1b7193ffb0ccfbf4c54419d86aca1f55"
       },
       {
         "path": "evidence/primary/2025-chen-agent-vs-copilot.md",
@@ -472,7 +472,7 @@
       {
         "path": "evidence/primary/2025-pasquale-llm-requirements-specification-consulting.md",
         "identity_mode": "content",
-        "sha256": "d5577266c16a7e55beb61571a1217a4c409df9b49f05c152b8d00817044b824a"
+        "sha256": "60f5071e870b247345e7a6bba7007b9c5e56b68310daf9e99feec7ec4d8c1f8a"
       },
       {
         "path": "evidence/primary/2025-stray-nav-copilot-longitudinal.md",
@@ -482,7 +482,7 @@
       {
         "path": "evidence/primary/2025-ulloa-product-manager-genai-delegation.md",
         "identity_mode": "content",
-        "sha256": "341af22bdef1d8500ca179cb51cacd5b7bbf88349ab85541c2d92bd0612c8ed0"
+        "sha256": "fab4d65d86be576e425e4d59b41aff1e81d4bf6c586d8c20750caeeb8f05c0b6"
       },
       {
         "path": "evidence/primary/2025-xu-copilot-oss-activity.md",
@@ -492,7 +492,7 @@
       {
         "path": "evidence/primary/2025-ye-genai-effort-reallocation-firm-value.md",
         "identity_mode": "content",
-        "sha256": "cad5dd0019503970062460bae03bcee48a344bf40d90cf450785bdf45e35924f"
+        "sha256": "493801600614d4178ee264be07e12dc9ba3737e93ec2f4579637d5328ee283e5"
       },
       {
         "path": "evidence/primary/2026-agarwal-agent-adoption.md",
@@ -502,7 +502,7 @@
       {
         "path": "evidence/primary/2026-agarwal-spec-driven-development-practice.md",
         "identity_mode": "content",
-        "sha256": "a638015f59337db8558b3316bd24500e386ff3601585bafa0bedc68b0395da17"
+        "sha256": "8f69fc857e367ba97eea5dc32742e4dd35de2934543abc6ac2725d573a21577f"
       },
       {
         "path": "evidence/primary/2026-ai-impacts-skill-formation.md",
@@ -532,7 +532,7 @@
       {
         "path": "evidence/primary/2026-broccia-llm-requirements-inspection.md",
         "identity_mode": "content",
-        "sha256": "9d830fbc9ba807e1152bf13b76a7a7d9db4753773098f3849531e47f68e9acc1"
+        "sha256": "cb0cb5e025ba0cc942dbb1c54d091645c5567b324c6039ce4bbcfa73861ba1c3"
       },
       {
         "path": "evidence/primary/2026-chen-stratton-firm-production.md",
@@ -562,7 +562,7 @@
       {
         "path": "evidence/primary/2026-ghimire-agent-context-files-architecture.md",
         "identity_mode": "content",
-        "sha256": "de0fa9f2cefac0c35020bb9cc57757ed3d88a34dcc79af6e9e0ee393157b7401"
+        "sha256": "e7d9e5822b1591d9f1cd072f266d19eaa2f45b47048296aca60b65e8cbe8eebb"
       },
       {
         "path": "evidence/primary/2026-he-enterprise-2x-mandate.md",
@@ -572,7 +572,7 @@
       {
         "path": "evidence/primary/2026-hill-specification-artifacts-defects.md",
         "identity_mode": "content",
-        "sha256": "b1a331c9767fbe4c44d350d1d5821a1ba2152122d3f081fc71e9be7f7246d58e"
+        "sha256": "6ed509c3f77bbea1453c7f586dc6d7e33adb4d30d8bea601cfd196151319fbdf"
       },
       {
         "path": "evidence/primary/2026-kaufman-llm-assertion-judgment.md",
@@ -582,12 +582,12 @@
       {
         "path": "evidence/primary/2026-kim-generative-ai-solo-entrepreneurship.md",
         "identity_mode": "content",
-        "sha256": "59d00a7c725bb2123dba177f5f55b60f009a1ad67e89cdd43d70406b3b1cb7ef"
+        "sha256": "959c36da522b5bce1b1e62f59b205e8865d3ee3c2859943137999fc041550dbc"
       },
       {
         "path": "evidence/primary/2026-larsen-architectural-smells-agentic-adoption.md",
         "identity_mode": "content",
-        "sha256": "ab3a808d84cd0638ae8a1a870540dc4a3a2c1adddff72ec5e9f7ccef57e1c954"
+        "sha256": "19415d627a27358740ff73b4f82e9e7028179a154aab6dd19b06ee48c0222eb9"
       },
       {
         "path": "evidence/primary/2026-linux-foundation-oss-genai-survey.md",
@@ -602,17 +602,17 @@
       {
         "path": "evidence/primary/2026-onagh-specification-explicitness.md",
         "identity_mode": "content",
-        "sha256": "291b3ee008bd7919bd2a9e51a1f15b0bac8e5e96c1118ff8e8811ee33c2d3563"
+        "sha256": "39eef37954e62a72afbacae5b053fc20dcee6ada703ddcf81f01eb7e580114a7"
       },
       {
         "path": "evidence/primary/2026-rahman-fate-of-agent-authored-code.md",
         "identity_mode": "content",
-        "sha256": "9cbf2c0eda85ed7555c8956695d16e7e8b53fcf8f53b1e5e5b813e22f049ec73"
+        "sha256": "415336ec5f8b4813b7e9b413b1bec86e89226e16ca3e9b22b0b0908b738b084f"
       },
       {
         "path": "evidence/primary/2026-rahman-survival-measurement-choices.md",
         "identity_mode": "content",
-        "sha256": "15819e5856d5982d955790770ccb2abef90b0fe829cb44a953763d5ec1d10b7f"
+        "sha256": "d9bae82010c30f1cd034ce711efc4fd266f82833f962760513ec691623772890"
       },
       {
         "path": "evidence/primary/2026-salgado-neto-ai-supported-requirements-elicitation.md",
@@ -622,7 +622,7 @@
       {
         "path": "evidence/primary/2026-sawada-maintenance-of-agent-generated-files.md",
         "identity_mode": "content",
-        "sha256": "020c1a2e632d9def33fe1facdc23179add3fcfd17c923db32bfad07b8cb118d8"
+        "sha256": "eee59a5dd9deeac0db4d1439f80534970a141249677f4f9f2f92f608696528b6"
       },
       {
         "path": "evidence/primary/2026-singh-deferred-ai-hints.md",
@@ -642,7 +642,7 @@
       {
         "path": "evidence/primary/2026-xia-post-merge-fate-of-agentic-code.md",
         "identity_mode": "content",
-        "sha256": "a349a5b618616c6212befb86b429b67a78675d86189f0bc8e6799111486bdd64"
+        "sha256": "039f9c008f702a9a7e38558e1a94878ddf750ffb5ca3b4eaaaf334a0c355e278"
       },
       {
         "path": "evidence/primary/README.md",
@@ -752,7 +752,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "a678f18c4c5b768e5a70fc6d3ea87417e8c2cd61ad5493d713e5c1e12d2bf51b"
+        "sha256": "56adbc1e4d217674065869b177b751eaa6a52ba17360cc40a2a4a01148eaefaf"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -1720,6 +1720,11 @@
         "sha256": "b8a72220799b7a8c74a8a26d8793d02cd6dc0e5df2284591364fbef83e498c7c"
       },
       {
+        "path": "governance/reviews/issue-208-2026-12-17-c2-checklists-alignment-implementation.md",
+        "identity_mode": "content",
+        "sha256": "d9decff09deab913f1c70b25154a5390e0b25adbb31e194b1f54f7c40ac241e0"
+      },
+      {
         "path": "governance/reviews/issue-208-2026-12-17-rule-2-clause-implementation.md",
         "identity_mode": "content",
         "sha256": "a699f814e0756a9dda3aecf27e19d8254ce4d7bc04c3e29ff55e5d37c41eb5b1"
@@ -2508,6 +2513,11 @@
         "path": "governance/work-records/2026-12-17-issue-177-hum3-matrices.toml",
         "identity_mode": "content",
         "sha256": "23df5cef92ccd68a1c577ae23800168f3c76a31140fe11169313d12afae366b4"
+      },
+      {
+        "path": "governance/work-records/2026-12-17-issue-208-c2-checklists-alignment.toml",
+        "identity_mode": "content",
+        "sha256": "848fb86bad12b444c8ffe69d1d89c60dff50af6d5f0bc195e89a58d41802727b"
       },
       {
         "path": "governance/work-records/2026-12-17-issue-208-rule-2-clause.toml",
@@ -7224,6 +7234,13 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-208-2026-12-17-c2-checklists-alignment-implementation.md",
+      "title": "Issue #208, AC-6: the C2 strength checklists checked against the rule for unstated items (implementation record)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-208-2026-12-17-rule-2-clause-implementation.md",
       "title": "Issue #208: one clause of the source strength rule made explicit, and the HUM-3 card wording that follows (implementation record)",
       "instructions": [
@@ -8325,6 +8342,13 @@
     {
       "path": "governance/work-records/2026-12-17-issue-177-hum3-matrices.toml",
       "title": "governance/work-records/2026-12-17-issue-177-hum3-matrices.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-17-issue-208-c2-checklists-alignment.toml",
+      "title": "governance/work-records/2026-12-17-issue-208-c2-checklists-alignment.toml",
       "instructions": [
         "AGENTS.md"
       ]

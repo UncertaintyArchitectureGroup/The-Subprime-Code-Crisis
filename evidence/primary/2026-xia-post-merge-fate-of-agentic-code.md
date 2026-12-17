@@ -301,9 +301,10 @@ covariate and not by task difficulty.
   and clustered by repository; the main corrective estimates have lower
   bounds close to 1; a proportional-hazards violation in the corrective
   model is reported with a robustness check.
-- Conflict of interest: No concern. University authors who, as far as the
-  paper shows, sell nothing the result promotes; the paper has no funding or
-  conflict statement.
+- Conflict of interest: Minor concern. Funding and conflicts of interest are
+  not stated: the paper has no funding or conflict statement (none in the
+  front matter or end matter of the v1 PDF). University authors; no vendor
+  or sponsor link is visible.
 - Transparency of data, method or code: Minor concern. An artifact
   repository is cited; it was not opened in this review. The language model
   used for reclassification is named.

@@ -184,7 +184,19 @@ after such drafts are used, because the drafts were not used for development.
 - Precision and reported uncertainty: Major concern. 13 to 20 stories per
   producer; no intervals or tests.
 - Conflict of interest: Minor concern. One author interned at the company
-  studied; public regional funding (TITANUX project, Apulia Region).
+  studied; public regional funding (TITANUX project, Apulia Region). The
+  funding statement is in section VIII, Acknowledgment (read in the original
+  on 2026-12-17, v1 PDF; not recorded elsewhere in this brief); a
+  conflict-of-interest statement is not stated (none in the v1 PDF). Product
+  and judgment: the paper describes Fincons Group as an IT consultancy
+  "specializing in digital transformation" (footnote 1; read in the original
+  on 2026-12-17, v1 PDF; not recorded elsewhere in this brief) whose
+  analysts write the
+  specifications used as the comparator; it does not say that Fincons sells
+  LLM-based specification tools or services. Whether its consulting counts as
+  a service of the kind the study evaluates is not settled by the paper, so
+  the item is not marked major, and the more cautious of the marks left open
+  is kept.
 - Transparency of data, method or code: Minor concern. Prompts and templates
   are in an online appendix (not opened); "The data used in this study is not
   fully publicly available due to privacy and confidentiality reasons."

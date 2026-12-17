@@ -1,0 +1,24 @@
+record_version = 1
+title = "Issue #208 AC-6: strength checklists of 20 C2 briefs aligned with the rule for unstated items; five held back until company pages are registered"
+primary_flow = "Alignment of existing source strength checklists with a changed rubric rule under governance/status-model.md (Source strength checklist); no finding, quote, number, locator, interpretation or state changes; no matrix, strength or verdict changes"
+human_decision = "Issue #208 with AC-6 was approved by the maintainer on 2026-12-17 (\"Так роби\"); after PR #211 the maintainer wrote \"Роби далі\". Five briefs are held back under the maintainer's decision of 2026-12-17 on a decision card (\"Register before re-rating\")."
+independent_review = "Review unavailable"
+
+[changelog]
+decision = "Updated"
+reason = "Readers of 20 evidence briefs see changed conflict-of-interest marks or per-result marks in the source strength checklist."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "doctrine", "repository-architecture", "reader-navigation", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
+
+[synchronization.non_applicable]
+governance = "No playbook, rule or template changes."
+contributor-guidance = "No contributor instruction changes."
+doctrine = "No term, claim class, claim boundary or attribution text changes."
+repository-architecture = "Uses the existing checklist template."
+reader-navigation = "No heading, anchor or navigation changes."
+source-registry = "No registry row, state or date changes."
+evidence-indexes = "No classification or index entry changes."
+references = "REFERENCES.md is unchanged."
+report = "No report text, matrix row, strength or verdict changes; the register is not rebuilt."
+protocols = "No protocol relies on the checklists."

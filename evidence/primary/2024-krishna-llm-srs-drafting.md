@@ -192,8 +192,13 @@ observes nothing after the draft, so it cannot weigh against REQ-1.
   statistic and form criteria only (§III-E).
 - Precision and reported uncertainty: Major concern. No interval, variance or
   test; rating values only in figures.
-- Conflict of interest: No concern. No funding statement; academic authors, one
-  also at Wadhwani AI.
+- Conflict of interest: Minor concern. Funding and conflicts of interest are
+  not stated: the paper has no funding statement, and the v1 PDF has no
+  acknowledgement or conflict-of-interest statement in its front or end
+  matter (read in the original on 2026-12-17, v1 PDF; not recorded elsewhere
+  in this brief). Academic authors at IIIT Delhi, one also at Wadhwani AI,
+  which the paper does not describe; no vendor of LLM or requirements tools
+  is visible among the affiliations.
 - Transparency of data, method or code: Minor concern. Prompts and chats are
   said to be in a public GitHub repository (not opened); ratings are not
   tabulated.

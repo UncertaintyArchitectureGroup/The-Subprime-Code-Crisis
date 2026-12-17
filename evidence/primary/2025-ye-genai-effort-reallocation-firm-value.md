@@ -373,11 +373,15 @@ separate the accounts.
   is at the 10% level in one specification and unmarked in the other.
 - Conflict of interest: No concern. University author; the acknowledgement
   names a visit to another university and financial support from a
-  university trust fund. The paper has no conflict-of-interest statement.
-  Under the strict reading of the rubric an unstated item counts as a major
-  concern; that question is open for the maintainer across this intake.
-- Transparency of data, method or code: Major concern. No data or code
-  availability statement was found. The value method is in an unregistered
+  university trust fund (title-page footnote; read in the original on
+  2026-12-17, the PDF with sha256 prefix `bf8b55b422181867`; not recorded
+  elsewhere in this brief). A conflict-of-interest statement is not stated:
+  none was found in the title page or the text read. No vendor or sponsor
+  link is visible, so a funding statement without a conflict statement is
+  no concern.
+- Transparency of data, method or code: Major concern. Data or code
+  availability is not stated: no data or code availability statement was
+  found. The value method is in an unregistered
   companion paper; one robustness analysis is described as unreported.
   Table IA1 defines a repository novelty score from GPT-4o that no reported
   table uses. The

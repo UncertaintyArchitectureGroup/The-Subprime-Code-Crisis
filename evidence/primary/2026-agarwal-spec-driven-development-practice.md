@@ -282,9 +282,17 @@ specified.
   without intervals, standard errors or tests; the judged sample is 1,000 documents; several document
   types draw most files from one repository.
 - Conflict of interest: Minor concern. One Google author and a Google research
-  gift alongside NSF and university funding (§IX). The paper does not say
+  gift alongside NSF and university funding (§IX). A conflict-of-interest
+  statement is not stated (none in the v5 PDF beside the §IX
+  acknowledgments; read in the original on 2026-12-17, v5 PDF; not recorded
+  elsewhere in this brief). The paper does not say
   whether any studied tool is Google's; Appendix C lists Gemini CLI as the
-  agent Conductor supports, and the judge model is gemini-2.5-pro.
+  agent Conductor supports, and the judge model is gemini-2.5-pro. Product
+  and judgment: a sponsor link (Google) is visible, but whether Google sells
+  tools or a service of the kind the study examines (spec-driven development
+  tools and the coding agents they drive) is not stated in the paper or in a
+  registered source, so the item is not marked major, and the more cautious
+  of the marks left open is kept.
 - Transparency of data, method or code: Minor concern. Replication package and
   dataset released (not opened); transcripts withheld to protect participants.
 - Grey literature only: Not applicable (research preprint).
