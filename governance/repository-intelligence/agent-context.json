@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "9d69b0ee4ba558cb511b05caeb236bef95e6a91e2ac59fd4eae68644d06f3863",
+    "digest": "84a2c3373674ce122139597c09872cb3408d34be5014743422dcdfe88b999492",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -307,7 +307,7 @@
       {
         "path": "evidence/documentary/2026-tencent-cloud-codebuddy-page.md",
         "identity_mode": "content",
-        "sha256": "001dec7fe3f85d9d8ad5e866b919a4681fd6ffb6c75f1fa2366b12662024723c"
+        "sha256": "f3745f8db5bce30d2e28e8d697280a4d13c73353dea69e1e970d42f8d0218e8b"
       },
       {
         "path": "evidence/documentary/README.md",
@@ -1712,7 +1712,7 @@
       {
         "path": "governance/reviews/issue-208-2026-12-17-vendor-pages-implementation.md",
         "identity_mode": "content",
-        "sha256": "8027ae651a6a53a6f2992da909c57902358544a010ca7cc4f4204495f975168c"
+        "sha256": "2afab65dc0b3ccd2e47fc6d726bf8b0fc6510426a0bda246a9cdf3f3809e8b82"
       },
       {
         "path": "governance/reviews/issue-208-2026-12-17-vendor-pages-review-1.md",
@@ -2417,7 +2417,7 @@
       {
         "path": "governance/work-records/2026-12-17-issue-208-vendor-pages.toml",
         "identity_mode": "content",
-        "sha256": "66b6ce38155ee0ab27249e4050bc77086331c258818ad6d52e57908848fffcba"
+        "sha256": "736f42255f62c6052a01d1d4ef9a0cafc03f3fd1f6f6925fc94a125622798dff"
       },
       {
         "path": "governance/work-records/README.md",

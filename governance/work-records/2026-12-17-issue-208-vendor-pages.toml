@@ -1,7 +1,7 @@
 record_version = 1
 title = "Issue #208: three company product pages registered as documentary sources (D-2026-08, D-2026-09, D-2026-10)"
 primary_flow = "Flow A intake of three primary documentary sources with same-PR final verification; three source strength checklist items in Verified briefs gain a Source ID link and one has a wording correction; no state change to P-2026-05, P-2026-07 or P-2026-16, no matrix or verdict change"
-human_decision = "On a decision card on 2026-12-17 the maintainer chose \"Register before re-rating\" (\"PR 209 merges with the gap noted. Pages are registered in the next PR, before ratings are re-run.\") for the three company product pages cited in conflict-of-interest items of the strength checklists merged in PR #209."
+human_decision = "On a decision card on 2026-12-17 the maintainer chose \"Register before re-rating\" (\"PR 209 merges with the gap noted. Pages are registered in the next PR, before ratings are re-run.\") for the three company product pages cited in conflict-of-interest items of the strength checklists merged in PR #209. After the first review could not open the Tencent page (script challenge), the maintainer chose \"I will upload the page\" on a decision card on 2026-12-17 and supplied a PDF print of the page for the reviewer."
 # The briefs carry the proposed Verified state under the same-PR final verification rule; this value
 # stays non-Confirmed until the record-only commit.
 # First review, 2026-12-17, head 506f7c8, claude-sonnet-5-5: "Unresolved disagreement" with no
