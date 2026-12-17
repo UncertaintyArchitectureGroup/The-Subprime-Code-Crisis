@@ -154,8 +154,8 @@ Reviewer: claude-sonnet-5-5, a new session, clean read-only worktree, scope `547
 Reviewer: claude-sonnet-5-5, a new session, clean read-only worktree, scope `31824b8..d4e22d7`. Report, filed verbatim: [sixth review](issue-208-2026-12-17-strength-checklists-batch-1-sixth-review-approval-records.md). Outcome: `Corrections required`, with no material finding: the delta changes no rule content, the fifth review's material finding is resolved in substance, and the reviewer holds the outcome on five non-material wording findings about how the approvals are attributed.
 
 - Findings 1, 2, 3, 4 (a) to (c) and 5 are applied with the reviewer's texts (the two approval sentences in `governance/status-model.md`, the work record's `human_decision`, three attribution sentences in the rubric, this record's cross-references).
-- Finding 4 (d) names two duties for brief writers in the rubric that are on no decision card ("The brief writes "not stated" and names where it looked; it does not write that there is no funding or no conflict." and "The brief records the product and the judgment for each source"). They are put to the maintainer on a decision card.
-- These fixes are **not reviewed**. Round limit: the next step is the maintainer's.
+- Finding 4 (d) names two duties for brief writers in the rubric that are on no decision card ("The brief writes "not stated" and names where it looked; it does not write that there is no funding or no conflict." and "The brief records the product and the judgment for each source"). They were put to the maintainer on a decision card on 2026-12-17, which quoted both sentences; the maintainer chose "Approve both duties", against removing both sentences. The *Conflict of interest* bullet records this approval. No rule content changes.
+- Round limit: on a decision card on 2026-12-17 the maintainer chose "One more short check" ("A reviewer checks the fixed sentences."), against accepting with a noted limit. A seventh, short review of the delta from `d4e22d7` follows.
 
 ## Not done here
 
