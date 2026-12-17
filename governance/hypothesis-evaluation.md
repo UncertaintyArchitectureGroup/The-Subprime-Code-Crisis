@@ -506,11 +506,16 @@ What the source itself leaves unstated is marked by these rules (#208):
   there is no funding or no conflict. The maintainer decided the first reading
   below on a second decision card on 2026-12-17 ("Major only if the company
   sells tools of the kind studied.") and approved the other two on a decision
-  card on 2026-12-17 ("Approve all four", #208):
+  card on 2026-12-17 ("Approve all four", #208). On a further decision card on 2026-12-17
+  ("Approve all four details") the maintainer approved the details of these
+  rules that the earlier card did not show: the product need not be the one
+  studied and a service counts when it is of that kind; the condition "where
+  the source says where the work was done"; "test statistic" beside "p-value"
+  in the precision rule; and, for several results, the trigger and the
+  per-result class and count. The readings:
   - a link counts when the vendor or sponsor sells tools of the kind the study
     evaluates (the maintainer's words; the product need not be the one
-    studied, and a service counts when it is of that kind, which are the
-    author's readings in #208). The brief records the product and the judgment
+    studied, and a service counts when it is of that kind). The brief records the product and the judgment
     for each source (study item 6);
   - a link that is visible only through an affiliation taken up after the
     work, where the source says where the work was done, does not count;
