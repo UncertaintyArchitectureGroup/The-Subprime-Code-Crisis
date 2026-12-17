@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "8eeee232367c2a30af55857d91f7d06c7782fcba3d29c40ba7b24ca9ddf4e172",
+    "digest": "1e4425e1196a36503aa48c556ad949df64ed77ffb85e4f8a93eb40b31b00033f",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -712,7 +712,7 @@
       {
         "path": "governance/hypothesis-evaluation.md",
         "identity_mode": "content",
-        "sha256": "1f8a74390754ac9725891f9548368e130a484c1fa341eaac0bf0479f83973751"
+        "sha256": "3f33acbefe233786c0e99bac1c5b40530c7ba9c408630cb5341bc4e951465781"
       },
       {
         "path": "governance/independent-review.md",
@@ -1647,7 +1647,7 @@
       {
         "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-implementation.md",
         "identity_mode": "content",
-        "sha256": "baa27fc8986378ee7c16d62ea379b389fbffd4a7f6dcb4efb8c9ff319473cf3c"
+        "sha256": "75dab976a1aeee2a8a3e396210d1e09acc5e6c48a93015f693bd8cfd81265c79"
       },
       {
         "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-review-part-a.md",
@@ -1678,6 +1678,11 @@
         "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-second-review-part-c.md",
         "identity_mode": "content",
         "sha256": "b27858d5e104ea8721e390ea045b06105e662f8b671cb3273eccb3cfcd039910"
+      },
+      {
+        "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-sixth-review-approval-records.md",
+        "identity_mode": "content",
+        "sha256": "d9d1400de1878f620906722ade2ce7200a1e91870b260d516a65c480089d68fe"
       },
       {
         "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-third-review-delta.md",
@@ -1897,7 +1902,7 @@
       {
         "path": "governance/status-model.md",
         "identity_mode": "content",
-        "sha256": "8b6b5288addc2b144bc20a23a4073001a445794a44f19095cc5ce187fb10748a"
+        "sha256": "cc8b0f0c0de4a07b017060bf96227f589a5024fe8cdf62c72ea52aa0b4357a30"
       },
       {
         "path": "governance/synchronization-matrix.toml",
@@ -2377,7 +2382,7 @@
       {
         "path": "governance/work-records/2026-12-17-issue-208-strength-checklists-batch-1.toml",
         "identity_mode": "content",
-        "sha256": "44928dc82c6a24c344bf5dd245231ace34437f42d31f657db07fa55b66bbda28"
+        "sha256": "fd6018606a76c485bf732687a7d8a8b85b098ea2c9263dead80ae9df92a122e8"
       },
       {
         "path": "governance/work-records/README.md",
@@ -6970,6 +6975,13 @@
     {
       "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-second-review-part-c.md",
       "title": "Issue #208 (strength checklists, batch 1): second independent review, part C",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-1-sixth-review-approval-records.md",
+      "title": "Issue #208 (strength checklists, batch 1): sixth independent review (approval records, second delta)",
       "instructions": [
         "AGENTS.md"
       ]
