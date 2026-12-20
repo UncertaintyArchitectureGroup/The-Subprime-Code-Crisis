@@ -2,7 +2,16 @@ record_version = 1
 title = "Issue #208 AC-5, batch 4: source strength checklists added to 20 Verified documentary and secondary briefs"
 primary_flow = "Adding the source strength checklist to Verified briefs written before it existed, under governance/status-model.md (Source strength checklist); no finding, quote, number, locator, interpretation or state changes; no matrix, strength or verdict changes"
 human_decision = "Issue #208 with AC-5 was approved by the maintainer on 2026-12-17 (\"Так роби\", \"Роби далі\"). On 2026-12-20 the maintainer merged PR #219 (\"Злив\"), after the remaining batches had been announced as the next step."
-independent_review = "Review unavailable"
+# First review at head 556848b, four parts (claude-sonnet-5-5): A, B and C Corrections required, D Confirmed.
+# Three objectivity marks changed (D-2024-04 and D-2025-09 to Major concern, S-2025-04 to Minor concern)
+# and wording fixes were applied. Second review (short check, claude-sonnet-5-5) at head 9550371: Confirmed.
+# It leaves five optional wording points (N1 to N5) unapplied as recorded limits; applying one would need
+# another check. Limits: originals not opened except those the first reviewers opened; one model family;
+# part C did not read two skill files from disk; the questions left to the maintainer (whether to cite
+# D-2026-16 for Google, whether an unnamed product suffices for Major concern, and the others in the
+# implementation record). Only this record, the review report and the regenerated index follow the confirmed head.
+# Record: governance/reviews/issue-208-2026-12-20-strength-checklists-batch-4-second-review.md
+independent_review = "Confirmed"
 
 [changelog]
 decision = "Updated"
