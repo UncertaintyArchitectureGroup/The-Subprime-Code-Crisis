@@ -201,9 +201,9 @@ paragraphs of this node that call this row or the Chen–Stratton family
 `Moderate` are history.
 
 **Blind re-rating from the checklists, 2026-12-20 (#208, AC-7).** Every row of
-the matrix below was rated again by two blind raters on different models (E6),
+the matrix below was rated again by blind raters on different models (E6),
 from the briefs' source strength checklists ([rating record](../../governance/reviews/issue-208-2026-12-20-c1-strength-rating.md)).
-The two raters agreed on every row. Six rows change. The NBER row
+The first two raters (claude-sonnet-5-5 and claude-opus-5-5) agreed on every row. Rater B's model authored C1 rows, so a third rater on claude-haiku-5-5 rated every row too, and the pair that meets E6's non-author condition (the first and the third) agrees on every row of this matrix except Balepur et al. (P-2026-14), which the third rater gave `Weak` on the initial-task reading; the independent reviewer's resolution below stands. Six rows change. The NBER row
 (P-2026-01) is now `Weak`, not `Moderate`: its GitHub activity estimates carry
 two major concerns in the checklist (selection, conflict of interest), and
 commits against releases is a neighbouring measure for this part. Five
@@ -296,7 +296,7 @@ step.
 
 **Blind re-rating from the checklists, 2026-12-20 (#208, AC-7).** The marks
 table above is history: the briefs now carry source strength checklists, and
-two blind raters on different models rated every row of the matrix below from
+blind raters on different models rated every row of the matrix below from
 them ([rating record](../../governance/reviews/issue-208-2026-12-20-c1-strength-rating.md)).
 They agreed on every row. One row changes: the NBER row (P-2026-01) is now
 `Weak`, not `Moderate`. Its fit is direct, but its GitHub activity estimates

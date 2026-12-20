@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "15bf712c3cf25a0badff0d9207dc22fd2af324f8cfc74b33fb05d5005208e849",
+    "digest": "b81d79f742989d24bd3c99af94ece82f098ebf8a8fc41ffc0c2750f1012ebb65",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "b9544cbd56d9e159a46721b6031db26707cc6f902092eec169ff7f69c2423ad0"
+        "sha256": "50ae5ba6dab1170dc25c97b2a940488bb432e8c6fbea6bbba65156f75908bf95"
       },
       {
         "path": "CITATION.cff",
@@ -1882,7 +1882,7 @@
       {
         "path": "governance/reviews/issue-208-2026-12-20-c1-rerating-implementation.md",
         "identity_mode": "content",
-        "sha256": "9cf2ba009d4a9cf850fef63986df0e2c4ed27ad17afdf6ef462f0c97383373b9"
+        "sha256": "f48fdc7db701a9c6e1829ec907a77cbb31a966c3cba2966aafc9cbeff307dc39"
       },
       {
         "path": "governance/reviews/issue-208-2026-12-20-c1-rerating-review-1.md",
@@ -1907,7 +1907,7 @@
       {
         "path": "governance/reviews/issue-208-2026-12-20-c1-strength-rating.md",
         "identity_mode": "content",
-        "sha256": "abb57b69ab8c75e15da43d5b7bdf3d86cbe5955f4533d0f108eb42393ca33319"
+        "sha256": "0e0676701e5e18770d240120dd055f82ab797c3f10370664752f6826f2c6480b"
       },
       {
         "path": "governance/reviews/issue-208-2026-12-20-company-pages-implementation.md",
@@ -2727,7 +2727,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "2885b5fccf0a8f347688f0e018dd0293a2b85e7abed431dc5deb63855fc823c0"
+        "sha256": "933a01e654d7a20c3573bdd89389e70f7d0b9b5b4e24e9b7b13285c346bc37e5"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -3232,7 +3232,7 @@
       {
         "path": "research/hypotheses/nodes/COD.md",
         "identity_mode": "content",
-        "sha256": "04bde0e2f3f8493262b318f1e140400a23e0e96a06c65a7b59f95663392f7441"
+        "sha256": "0db027cc6b050725cb7765ec5a31b7b5a632a0beeaef108a11f7fc63f6226bc6"
       },
       {
         "path": "research/hypotheses/nodes/DEP.md",
@@ -3272,7 +3272,7 @@
       {
         "path": "research/hypotheses/nodes/REV.md",
         "identity_mode": "content",
-        "sha256": "af35f520b515ffa18276a5033169061c7164d3de750d5614f97b867a2dd2eb7e"
+        "sha256": "8109101941a922e8981974e7d0cebbb69639426f74239896124da16576e7abf5"
       },
       {
         "path": "research/hypotheses/nodes/TST.md",

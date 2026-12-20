@@ -7,7 +7,7 @@ Branch `issue-208-c1-rerating`, from `main` at `52fde9c`.
 This is the author's record, written before independent review. It does not
 state that anything is reviewed, verified, merged or ready for merge.
 
-**Current state after the first review (2026-12-20).** The sections from *What was done* to *Least-sure judgments* describe the change as first submitted (head `c39b421`). Where they differ from the section *First independent review and corrections* below, that section is current: ten rows change strength, not eight; P-2026-13 is `Weak` and P-2026-14 `Moderate`; eight briefs, not three, carry superseded dated matrix values; both REV-2 matrices are `Not assessed`; open points 1 and 2 are resolved by the reviewer.
+**Current state after the first review (2026-12-20).** The sections from *What was done* to *Least-sure judgments* describe the change as first submitted (head `c39b421`). Where they differ from the section *First independent review and corrections* below, that section is current: ten rows change strength, not eight; P-2026-13 is `Weak` and P-2026-14 `Moderate`; eight briefs, not three, carry superseded dated matrix values; both REV-2 matrices are `Not assessed`; open points 1 and 2 are resolved by the reviewer. The section *Automated review finding on rater B, and a third rater* below is also current: there are three raters of record (18 sessions); the declaration's 'twelve sessions of record' and the 'rated twice, blind, on two models … 69 of 69' statement in *What was done* describe raters A and B as first submitted.
 
 Author: thread session, model ID `claude-fable-5-2` (hypothesis-steward work;
 the role's assigned model is `opus`, and the session that ran the earlier #208
@@ -208,7 +208,7 @@ review 1 resolved. Rater C gives P-2026-13 for REV-2 (tested AI review aids)
 accepted useful change) `Weak` on the initial-task reading and says the
 extension reading would derive `Moderate`; the matrix holds `Moderate`, the
 reviewer's choice of reading. No matrix value, verdict, card text or register
-text is changed. Changed files: the rating record (second paragraph, *Outcome*,
+text is changed. Changed files: the rating record (the paragraph *Third rater* at the top, *Outcome*,
 *Resolutions*, *Limits*, a new section with rater C's tables), this record,
 the work record, the change log entry, `governance/memory.md` and the
 regenerated index.

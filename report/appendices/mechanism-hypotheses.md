@@ -1940,9 +1940,9 @@ paragraphs of this node that call this row or the Chen–Stratton family
 `Moderate` are history.
 
 **Blind re-rating from the checklists, 2026-12-20 (#208, AC-7).** Every row of
-the matrix below was rated again by two blind raters on different models (E6),
+the matrix below was rated again by blind raters on different models (E6),
 from the briefs' source strength checklists ([rating record](../../governance/reviews/issue-208-2026-12-20-c1-strength-rating.md)).
-The two raters agreed on every row. Six rows change. The NBER row
+The first two raters (claude-sonnet-5-5 and claude-opus-5-5) agreed on every row. Rater B's model authored C1 rows, so a third rater on claude-haiku-5-5 rated every row too, and the pair that meets E6's non-author condition (the first and the third) agrees on every row of this matrix except Balepur et al. (P-2026-14), which the third rater gave `Weak` on the initial-task reading; the independent reviewer's resolution below stands. Six rows change. The NBER row
 (P-2026-01) is now `Weak`, not `Moderate`: its GitHub activity estimates carry
 two major concerns in the checklist (selection, conflict of interest), and
 commits against releases is a neighbouring measure for this part. Five
@@ -2060,7 +2060,7 @@ step.
 
 **Blind re-rating from the checklists, 2026-12-20 (#208, AC-7).** The marks
 table above is history: the briefs now carry source strength checklists, and
-two blind raters on different models rated every row of the matrix below from
+blind raters on different models rated every row of the matrix below from
 them ([rating record](../../governance/reviews/issue-208-2026-12-20-c1-strength-rating.md)).
 They agreed on every row. One row changes: the NBER row (P-2026-01) is now
 `Weak`, not `Moderate`. Its fit is direct, but its GitHub activity estimates
@@ -2435,9 +2435,9 @@ demand/capacity mechanism stays **Open**. Earlier dated paragraphs of this node
 that call these rows or the Chen–Stratton family `Moderate` are history.
 
 **Blind re-rating from the checklists, 2026-12-20 (#208, AC-7).** Every row of
-the four Review matrices below was rated again by two blind raters on different
+the four Review matrices below was rated again by blind raters on different
 models (E6), from the briefs' source strength checklists ([rating record](../../governance/reviews/issue-208-2026-12-20-c1-strength-rating.md)).
-The raters agreed on every row. Three rows change. In REV-1 (demand/capacity
+The first two raters (claude-sonnet-5-5 and claude-opus-5-5) agreed on every row. Rater B's model authored C1 rows, so a third rater on claude-haiku-5-5 rated every row too, and the pair that meets E6's non-author condition (the first and the third) agrees on every row of these four matrices except Kaufman et al. (P-2026-13) in REV-2 (tested AI review aids), which the third rater gave `Weak`, the value chosen below. Three rows change. In REV-1 (demand/capacity
 mechanism and quality/ownership consequences) the He et al. row (P-2026-12) is
 now `Weak`, not `Moderate`: it relies on the organisation-level review-load and
 review-share series, which are descriptive with two major concerns
@@ -2451,9 +2451,7 @@ stays **Open**; the 2026-12-15 grading paragraph below it is history. Unchanged:
 He et al.'s row in REV-1 (review-process component) stays `Moderate` (Table IV:
 observational with controls, no major concern, direct fit). In REV-2 (tested AI
 review aids) the Kaufman et al. row (P-2026-13) is now `Weak`, not `Moderate`,
-and the Crupi et al. row stays `Weak`. Both blind raters judged Kaufman et al.'s
-fit direct and gave `Moderate`, each noting that an indirect reading gives
-`Weak`; the independent reviewer chose the indirect reading on 2026-12-20,
+and the Crupi et al. row stays `Weak`. The first two blind raters judged Kaufman et al.'s fit direct and gave `Moderate`, each noting that an indirect reading gives `Weak`, and the third rater gave `Weak` on the indirect reading; the independent reviewer chose the indirect reading on 2026-12-20,
 because the card itself lists assertion judgment among the neighbouring
 measures of this part (summary of findings, evidence gap map and the 2026-12-12
 marks table) and a result with a p-value and odds ratio but no interval does
