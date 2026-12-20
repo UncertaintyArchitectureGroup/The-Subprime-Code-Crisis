@@ -406,6 +406,36 @@ A source appearing here is not automatically peer reviewed, independently valida
 - Red Hat. [*Red Hat Automation coding assistant*](https://www.redhat.com/en/technologies/management/ansible/automation-coding-assistant). Product page, no displayed date; read 17 December 2026.
 - [Documentary brief](evidence/documentary/2026-red-hat-automation-coding-assistant-page.md): a generative-AI coding assistant included in the Ansible Automation Platform subscription; used only for a conflict-of-interest item (P-2026-16); vendor's own page, not earlier availability or effectiveness.
 
+### D-2026-11 — Notion: Notion AI
+
+- Notion Labs. [*Meet your AI team*](https://www.notion.com/product/ai). Product page, no displayed date; read 20 December 2026.
+- [Documentary brief](evidence/documentary/2026-notion-ai-product-page.md): Notion AI offered in Business and Enterprise plans with monthly credits (no price on the page) for work on pages, documents, tasks and databases; the page does not say that Notion AI writes software code or builds applications or prototypes; used only for a conflict-of-interest item (P-2025-18); vendor's own page.
+
+### D-2026-12 — KPMG in Korea: consulting services
+
+- 삼정KPMG (KPMG in Korea). [*Consulting Service*](https://kpmg.com/kr/ko/services/consulting.html). Services page in Korean, no displayed date; read 20 December 2026.
+- [Documentary brief](evidence/documentary/2026-kpmg-korea-consulting-services-page.md): consulting including enterprise application building and AI adoption services; no coding-agent tool or service named; used only for a conflict-of-interest item (P-2026-29); firm's own page.
+
+### D-2026-13 — Strateegia: the collaborative AI platform
+
+- strateegia. [*strateegia.digital*](https://strateegia.digital/en). English home page, no displayed date; read 20 December 2026.
+- [Documentary brief](evidence/documentary/2026-strateegia-platform-page.md): a collaborative AI platform offered with plans and pricing; no operator named; used only for a conflict-of-interest item (P-2026-22).
+
+### D-2026-14 — Fincons Group: GenAI application modernisation
+
+- Fincons Group. [*The power of GenAI for application modernisation*](https://www.finconsgroup.com/offering/proprietary-solutions/genai/the-power-of-genai-for-application-modernisation.kl). Product page, no displayed date; read 20 December 2026.
+- [Documentary brief](evidence/documentary/2026-fincons-genai-application-modernisation-page.md): a generative-AI engine that generates code, test cases and documentation of existing applications for clients; used only for a conflict-of-interest item (P-2025-16); vendor's own page, not effectiveness.
+
+### D-2026-15 — LogicStar: coding agents and their measurement
+
+- LogicStar AG. [*LogicStar | Transform your SDLC with agents*](https://logicstar.ai/). Company home page, no displayed date; read 20 December 2026.
+- [Documentary brief](evidence/documentary/2026-logicstar-home-page.md): coding agents and measurement of agents' work offered to customers; used only for a conflict-of-interest item (P-2026-26); vendor's own page, not effectiveness.
+
+### D-2026-16 — Google Cloud: Gemini for business
+
+- Google Cloud. [*Gemini for business*](https://cloud.google.com/gemini). Product and pricing page, no displayed date; read 20 December 2026.
+- [Documentary brief](evidence/documentary/2026-google-cloud-gemini-for-business-page.md): priced plans that include Google Antigravity, an agentic development platform for software engineers, and API access to Gemini models; used only for conflict-of-interest items (P-2025-10, P-2025-12, P-2026-18, P-2026-20); vendor's own page, not earlier availability or effectiveness.
+
 ## Secondary evidence and industry context
 
 ### S-2025-01 — Retired moving Deloitte series citation

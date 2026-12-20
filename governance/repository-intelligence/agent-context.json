@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "20a01a32ea9f82ca49ed479476162346c0190192649085c580875d83444d01cc",
+    "digest": "baab519069fcca2206766469128a148426a2154049f61a6a4ac7cab6a9139131",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "ce903bf18310b6732b9090dcafe6e032ae8ffc92d158f596387127824ff33bdb"
+        "sha256": "101f7b748eeac6d33794a4b45988514dc10b1bf19522130b2a98c13c7d20b268"
       },
       {
         "path": "CITATION.cff",
@@ -202,7 +202,7 @@
       {
         "path": "REFERENCES.md",
         "identity_mode": "content",
-        "sha256": "17b7560d6851e04613381addf8fbc4a1a2b8d41f1056a765e2183d078ec66a35"
+        "sha256": "563c4befb3c128f9eb8de4f319febb5dc3b3e9896a2e961635ff08f9f59c0b82"
       },
       {
         "path": "SCOPE.md",
@@ -232,7 +232,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "afe1ffb5f62a98f0d709955f9b0ee5593998416288e3c78c187160c6dca3fd25"
+        "sha256": "85f5f28d94e98da3c5b03d0fcc9c25e4b23103f55357c91365bc4f8017f3213e"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -300,9 +300,39 @@
         "sha256": "66dde1a4ca7dc6589eeb543e0ef5196d46ce99b325cc78f0447297c79b73fec2"
       },
       {
+        "path": "evidence/documentary/2026-fincons-genai-application-modernisation-page.md",
+        "identity_mode": "content",
+        "sha256": "6ed3ea981d9ae4d82db0e1cd0b1583d211aa5c77c142ecafa2a918576b205113"
+      },
+      {
+        "path": "evidence/documentary/2026-google-cloud-gemini-for-business-page.md",
+        "identity_mode": "content",
+        "sha256": "43acc41239402e229fd979cdd32cbf0568454031ce3c29f70c3a1d2efa6dfdb0"
+      },
+      {
+        "path": "evidence/documentary/2026-kpmg-korea-consulting-services-page.md",
+        "identity_mode": "content",
+        "sha256": "e80e7a4cfe2c85cf56d6648e9ba9402577120d5279cd291e5458c953718aa032"
+      },
+      {
+        "path": "evidence/documentary/2026-logicstar-home-page.md",
+        "identity_mode": "content",
+        "sha256": "3b924f5e42629405419888a02cf37dab730d8afd4265aa4c10e4aa8b72991c43"
+      },
+      {
+        "path": "evidence/documentary/2026-notion-ai-product-page.md",
+        "identity_mode": "content",
+        "sha256": "ca89778ad10eb5eb45404f50ec36063d39b02ce6e172ed768fdd7b4945d82701"
+      },
+      {
         "path": "evidence/documentary/2026-red-hat-automation-coding-assistant-page.md",
         "identity_mode": "content",
         "sha256": "276321547857732bffa1a237d47eab30603a667972a880510545a2a11bbbb8df"
+      },
+      {
+        "path": "evidence/documentary/2026-strateegia-platform-page.md",
+        "identity_mode": "content",
+        "sha256": "0930c51fd28d2c6df634be3970ce1d200b8a3efcd3402f376b1b29b60b65e5cc"
       },
       {
         "path": "evidence/documentary/2026-tencent-cloud-codebuddy-page.md",
@@ -312,7 +342,7 @@
       {
         "path": "evidence/documentary/README.md",
         "identity_mode": "content",
-        "sha256": "122fd9856b5c58584f6326e2399d2beb6766e946ec815b3c5a2155f36cad036b"
+        "sha256": "e98255114f2f7f715f5351486b0284671dd66d46f7b27c297c17e1be9a5b94d5"
       },
       {
         "path": "evidence/documentary/project-provenance.md",
@@ -417,7 +447,7 @@
       {
         "path": "evidence/primary/2025-dora-ai-assisted-development.md",
         "identity_mode": "content",
-        "sha256": "c2745d5e44bb5500fd3b4639b71535f838256bb621a6884d159d7a3a01fa2c2c"
+        "sha256": "03758811b22f44fd59956945a468d3f3a9d3b331e25489eaf171d8aede3ddfbe"
       },
       {
         "path": "evidence/primary/2025-faros-ai-productivity-paradox.md",
@@ -437,7 +467,7 @@
       {
         "path": "evidence/primary/2025-he-cursor-velocity-quality.md",
         "identity_mode": "content",
-        "sha256": "508e77ff85d30778cefc6dd24296ea7d61f6c14224adf02ef4c294205a728484"
+        "sha256": "0708c858a04f8cf178a4b3bde0e1442c477327f0d353b46635e2242dc1545581"
       },
       {
         "path": "evidence/primary/2025-hymel-llm-vs-expert-requirements.md",
@@ -447,7 +477,7 @@
       {
         "path": "evidence/primary/2025-li-vibe-coding-product-teams.md",
         "identity_mode": "content",
-        "sha256": "e5a3151798e3b077602adf99ace437ba37b102a90add7d7a2cd93a32d0646e29"
+        "sha256": "46ffe4d6de32001833d2ea6eea92fa4a3d9d28aa8c654f51389e63604eaa7f25"
       },
       {
         "path": "evidence/primary/2025-mckinsey-ai-adoption-value.md",
@@ -472,7 +502,7 @@
       {
         "path": "evidence/primary/2025-pasquale-llm-requirements-specification-consulting.md",
         "identity_mode": "content",
-        "sha256": "9341756efe34253b31db530a7ed2ac570aa4704ce1728e69bd33dd8c22b2449d"
+        "sha256": "d0024cae2e39d3cb3fa24d2cb0d828dc277de3cec272252750596fe7d8251550"
       },
       {
         "path": "evidence/primary/2025-stray-nav-copilot-longitudinal.md",
@@ -502,7 +532,7 @@
       {
         "path": "evidence/primary/2026-agarwal-spec-driven-development-practice.md",
         "identity_mode": "content",
-        "sha256": "8bd808965a23ce73981f1664ed07c24120eacfce3cf4bd60d11bf9ee82fd236d"
+        "sha256": "69dfaaef5b12bd66ed818ce9562a7104c70ec7abb8f086de4b33f09cc2231f31"
       },
       {
         "path": "evidence/primary/2026-ai-impacts-skill-formation.md",
@@ -552,7 +582,7 @@
       {
         "path": "evidence/primary/2026-eun-boundary-contracts-pilot.md",
         "identity_mode": "content",
-        "sha256": "4dd1657a4e43a84f8473802e3b275f7351c14159a8e4bb2e1519be65212fcb67"
+        "sha256": "cc809e90e0f5ba0296a36d541a7eafb010a4749d4a38df586bb24b55d3a43f42"
       },
       {
         "path": "evidence/primary/2026-gardella-pair-programming-retention.md",
@@ -617,7 +647,7 @@
       {
         "path": "evidence/primary/2026-salgado-neto-ai-supported-requirements-elicitation.md",
         "identity_mode": "content",
-        "sha256": "9273ff9486f2dc9db5b5e2a514261c7e119934385eab103cd940e7ee1547a6e9"
+        "sha256": "fd7878d371ba50e51fe1bb8a31fef5211b4ac057e304b80efea312fb551b4590"
       },
       {
         "path": "evidence/primary/2026-sawada-maintenance-of-agent-generated-files.md",
@@ -632,7 +662,7 @@
       {
         "path": "evidence/primary/2026-tufano-spec-driven-test-generation.md",
         "identity_mode": "content",
-        "sha256": "b9761b4edc210b2c4fe8e56912a16084485b0a0e88e9a8f171c5bc67cfa2a679"
+        "sha256": "f3504df9f49ea064de06250129dce0a5d8210a3117e2b9fc9083532120d92cf7"
       },
       {
         "path": "evidence/primary/2026-writing-code-vs-shipping-code.md",
@@ -642,7 +672,7 @@
       {
         "path": "evidence/primary/2026-xia-post-merge-fate-of-agentic-code.md",
         "identity_mode": "content",
-        "sha256": "c820f5a89b491ffd6b2c61b526480407fbb9118e406da1484c574a0f5b5bdd2a"
+        "sha256": "b82a21bbe04a6ac348be7c9f422224ad5f7fb7519118a5ed312c2fff09eb4500"
       },
       {
         "path": "evidence/primary/README.md",
@@ -752,7 +782,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "681ad39b12ec3313efdbbb058c202ab1fc369d999f1915e5b3707ef3bc31da0e"
+        "sha256": "0e2b3e1a4717f6cea2a2e35e5c8bce71e21ab4257a6aacde894299d6f55a3c1c"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -1850,6 +1880,31 @@
         "sha256": "2ce3404519299f00e896d4f998628e5e9a83ae54f4b5ab79e0b1b71861becc8f"
       },
       {
+        "path": "governance/reviews/issue-208-2026-12-20-company-pages-implementation.md",
+        "identity_mode": "content",
+        "sha256": "d0e7541af280b962ee0538638a4ecb64189c9dbaa9d664ebb56bde3ec2511f4e"
+      },
+      {
+        "path": "governance/reviews/issue-208-2026-12-20-company-pages-review-part-a.md",
+        "identity_mode": "content",
+        "sha256": "37470ff57fe0e43e041886423c098c6b23f56b0265c393ba801395aa646ad17a"
+      },
+      {
+        "path": "governance/reviews/issue-208-2026-12-20-company-pages-review-part-b.md",
+        "identity_mode": "content",
+        "sha256": "860ed5c217369409057911ea26ac74e8cc9f97e83150dd8bb5072e678aeb11f0"
+      },
+      {
+        "path": "governance/reviews/issue-208-2026-12-20-company-pages-review.md",
+        "identity_mode": "content",
+        "sha256": "aee87b72f0817d5c7984e171bf5dfcc166c047af7d472eb0da7de9ffbdf6144c"
+      },
+      {
+        "path": "governance/reviews/issue-208-2026-12-20-company-pages-second-review.md",
+        "identity_mode": "content",
+        "sha256": "dea983005102d485006fb6c5726ec747a4df54c02ed6f3adfa57364683ae04e8"
+      },
+      {
         "path": "governance/reviews/issue-208-2026-12-20-strength-checklists-batch-2-second-review.md",
         "identity_mode": "content",
         "sha256": "84339da31f4259ae81b7a05a2bb543928da078b5d802c7178cbad1637e31e4bb"
@@ -2578,6 +2633,11 @@
         "path": "governance/work-records/2026-12-17-issue-208-vendor-pages.toml",
         "identity_mode": "content",
         "sha256": "28ca36ef4880dddba1523b64272454087efe5aa3e5df9a0041d19eb95d023c0d"
+      },
+      {
+        "path": "governance/work-records/2026-12-20-issue-208-company-pages.toml",
+        "identity_mode": "content",
+        "sha256": "411f8a4cdf882c4a6c4a9aa05e7742016a7978e04e8827b101bcb85f2fa97945"
       },
       {
         "path": "governance/work-records/README.md",
@@ -4770,6 +4830,72 @@
       "brief_path": "evidence/documentary/2026-red-hat-automation-coding-assistant-page.md"
     },
     {
+      "id": "D-2026-11",
+      "path": "evidence/SOURCES.md",
+      "source": "Notion Labs, [*Meet your AI team*](https://www.notion.com/product/ai), Notion AI product page, no displayed date, read 2026-12-20 (no archived copy)",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "Verified",
+      "last_verified": "2026-12-20",
+      "can_support": "Only that Notion Labs, on the read date, offers Notion AI, a generative-AI product for pages, documents, tasks and databases in a Notion workspace, in a Free trial and in Business and Enterprise plans with monthly per-member credits (the page shows no price); the page does not say it writes software code or builds applications or prototypes; vendor's own page; not earlier availability, other products, use or effectiveness",
+      "current_use": "`evidence/primary/2025-li-vibe-coding-product-teams.md` (conflict-of-interest item); `REFERENCES.md`",
+      "brief_path": "evidence/documentary/2026-notion-ai-product-page.md"
+    },
+    {
+      "id": "D-2026-12",
+      "path": "evidence/SOURCES.md",
+      "source": "삼정KPMG (KPMG in Korea), [*Consulting Service*](https://kpmg.com/kr/ko/services/consulting.html), services page in Korean, no displayed date, read 2026-12-20 (no archived copy)",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "Verified",
+      "last_verified": "2026-12-20",
+      "can_support": "Only that KPMG in Korea, on the read date, offers clients consulting that includes enterprise application design and building applying new technologies such as AI, and an AI adoption and building service; the page names no coding-agent tool or service; firm's own page; not earlier offers, other services, prices or effectiveness",
+      "current_use": "`evidence/primary/2026-eun-boundary-contracts-pilot.md` (conflict-of-interest item); `REFERENCES.md`",
+      "brief_path": "evidence/documentary/2026-kpmg-korea-consulting-services-page.md"
+    },
+    {
+      "id": "D-2026-13",
+      "path": "evidence/SOURCES.md",
+      "source": "strateegia, [*strateegia.digital*](https://strateegia.digital/en), the platform's English home page, no displayed date, read 2026-12-20 (no archived copy)",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "Verified",
+      "last_verified": "2026-12-20",
+      "can_support": "Only that Strateegia, on the read date, is offered as a collaborative AI platform that synthesises discussion into content, with plans and pricing (no price shown as text); the page names no operator; not who runs it, any link to CESAR School, earlier offers or effectiveness",
+      "current_use": "`evidence/primary/2026-salgado-neto-ai-supported-requirements-elicitation.md` (conflict-of-interest item); `REFERENCES.md`",
+      "brief_path": "evidence/documentary/2026-strateegia-platform-page.md"
+    },
+    {
+      "id": "D-2026-14",
+      "path": "evidence/SOURCES.md",
+      "source": "Fincons Group, [*The power of GenAI for application modernisation*](https://www.finconsgroup.com/offering/proprietary-solutions/genai/the-power-of-genai-for-application-modernisation.kl), product page, no displayed date, read 2026-12-20 (no archived copy)",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "Verified",
+      "last_verified": "2026-12-20",
+      "can_support": "Only that Fincons, on the read date, offers clients a generative-AI engine and method for modernising applications that generates code, test cases and functional and technical documentation of existing applications; vendor's own page, no prices; not requirements-specification tools, earlier availability, use or effectiveness",
+      "current_use": "`evidence/primary/2025-pasquale-llm-requirements-specification-consulting.md` (conflict-of-interest item); `REFERENCES.md`",
+      "brief_path": "evidence/documentary/2026-fincons-genai-application-modernisation-page.md"
+    },
+    {
+      "id": "D-2026-15",
+      "path": "evidence/SOURCES.md",
+      "source": "LogicStar AG, [*Transform your SDLC with agents*](https://logicstar.ai/), company home page, no displayed date, read 2026-12-20 (no archived copy)",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "Verified",
+      "last_verified": "2026-12-20",
+      "can_support": "Only that LogicStar, on the read date, offers customers coding agents (bug fixing, review, auto-merge, a \"software factory\") and a platform and engagements that measure coding agents' work, including after merge; vendor's own page, no prices; does not mention the dashboard P-2026-26 uses; not earlier offers, use or effectiveness",
+      "current_use": "`evidence/primary/2026-xia-post-merge-fate-of-agentic-code.md` (conflict-of-interest item); `REFERENCES.md`",
+      "brief_path": "evidence/documentary/2026-logicstar-home-page.md"
+    },
+    {
+      "id": "D-2026-16",
+      "path": "evidence/SOURCES.md",
+      "source": "Google Cloud, [*Gemini for business*](https://cloud.google.com/gemini), product and pricing page, no displayed date, read 2026-12-20 (no archived copy)",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "Verified",
+      "last_verified": "2026-12-20",
+      "can_support": "Only that Google, on the read date, sells in priced Google Cloud plans an agentic development platform for software engineers (Google Antigravity) and access to Gemini models through an API; vendor's own page; not the models or tools the studies used, earlier availability, use or effectiveness",
+      "current_use": "`evidence/primary/2025-dora-ai-assisted-development.md` (conflict-of-interest item); `evidence/primary/2025-he-cursor-velocity-quality.md` (conflict-of-interest item); `evidence/primary/2026-agarwal-spec-driven-development-practice.md` (conflict-of-interest item); `evidence/primary/2026-tufano-spec-driven-test-generation.md` (conflict-of-interest item); `REFERENCES.md`",
+      "brief_path": "evidence/documentary/2026-google-cloud-gemini-for-business-page.md"
+    },
+    {
       "id": "S-2025-01",
       "path": "evidence/SOURCES.md",
       "source": "Deloitte enterprise-survey series, legacy moving URL (retired citation)",
@@ -5291,8 +5417,50 @@
       ]
     },
     {
+      "path": "evidence/documentary/2026-fincons-genai-application-modernisation-page.md",
+      "title": "Fincons Group: the product page for its GenAI application-modernisation engine",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "evidence/documentary/2026-google-cloud-gemini-for-business-page.md",
+      "title": "Google Cloud: the \"Gemini for business\" page (agents, agentic coding, models and plans)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "evidence/documentary/2026-kpmg-korea-consulting-services-page.md",
+      "title": "KPMG in Korea (Samjong KPMG): the consulting services page",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "evidence/documentary/2026-logicstar-home-page.md",
+      "title": "LogicStar: the company's home page (coding agents and agent measurement)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "evidence/documentary/2026-notion-ai-product-page.md",
+      "title": "Notion: the product page for Notion AI",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "evidence/documentary/2026-red-hat-automation-coding-assistant-page.md",
       "title": "Red Hat: the product page for its automation coding assistant",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "evidence/documentary/2026-strateegia-platform-page.md",
+      "title": "Strateegia: the platform's English home page",
       "instructions": [
         "AGENTS.md"
       ]
@@ -7461,6 +7629,41 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-208-2026-12-20-company-pages-implementation.md",
+      "title": "Issue #208 — Flow A registration of six company pages for conflict-of-interest items (implementation record)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-208-2026-12-20-company-pages-review-part-a.md",
+      "title": "Issue #208 (company pages): independent review, part A (six new documentary sources)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-208-2026-12-20-company-pages-review-part-b.md",
+      "title": "Issue #208 (company pages): independent review, part B (nine citing briefs)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-208-2026-12-20-company-pages-review.md",
+      "title": "Issue #208 (company pages): independent review (third, short check; confirming record)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-208-2026-12-20-company-pages-second-review.md",
+      "title": "Issue #208 (company pages): second independent review",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-208-2026-12-20-strength-checklists-batch-2-second-review.md",
       "title": "Issue #208 AC-5 (strength checklists, batch 2): second independent review",
       "instructions": [
@@ -8478,6 +8681,13 @@
     {
       "path": "governance/work-records/2026-12-17-issue-208-vendor-pages.toml",
       "title": "governance/work-records/2026-12-17-issue-208-vendor-pages.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-20-issue-208-company-pages.toml",
+      "title": "governance/work-records/2026-12-20-issue-208-company-pages.toml",
       "instructions": [
         "AGENTS.md"
       ]

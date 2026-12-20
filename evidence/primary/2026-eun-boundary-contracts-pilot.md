@@ -235,18 +235,39 @@ candidate remedy and a first signal.
   part of the edit-selection gain may reflect repository conventions encoded
   in both.
 - Precision and reported uncertainty: Major concern. No interval or test;
-  one run per task and condition.
-- Conflict of interest: Major concern. All authors work at a professional
-  services firm and evaluate a method of their own; the paper has no funding
-  or conflict statement, and whether the firm offers the method to clients
-  is not stated.
+  one run per task and condition; no measure of uncertainty is reported.
+- Conflict of interest: Minor concern. Funding and conflicts of interest are
+  not stated: the paper has no funding or conflict statement (Limitations,
+  conflicts and external validity). All six authors list KPMG Korea, a
+  professional services firm, and evaluate a method of their own, so a
+  company link is visible in the author affiliations. Whether the firm
+  offers Boundary Contracts, or coding-agent services, to clients is not
+  stated in the paper. Product and judgment: KPMG in Korea offers clients
+  consulting that includes "Enterprise Application 설계 및 구축" (gloss, the
+  author's: *enterprise application design and building*), applying "AI 등
+  신기술" (*new technologies such as AI*), and an AI adoption and building
+  service; the page does not mention coding agents, AI coding tools,
+  software maintenance or a method like Boundary Contracts, and does not say
+  whether AI is used as a tool in building the applications (KPMG in Korea
+  consulting services page,
+  [D-2026-12](../documentary/2026-kpmg-korea-consulting-services-page.md),
+  https://kpmg.com/kr/ko/services/consulting.html, in Korean, opened on
+  2026-12-20; the author's reading of the page). The study evaluates a method
+  that bounds what a coding agent may edit in software maintenance; the
+  author judges that the registered page shows no tool or service of that
+  kind, so the item is not marked major. The mark is the rule's default for a
+  missing statement, `Minor concern`; it was `Major concern` under the
+  earlier reading that counted the unstated item as major. A registered
+  source showing that the firm offers such a tool or service would make it
+  `Major concern` and the count of major concerns five.
 - Transparency of data, method or code: Major concern. The repository, tasks,
-  contracts, gold records and patches are not available, and no data
-  statement is given.
+  contracts, gold records and patches are not available, and a
+  data-availability statement is not stated (none in the v1 PDF).
 - Grey literature only: Not applicable.
 - Design class and number of major concerns (strength itself is derived per
-  hypothesis, with fit, beside each matrix row): quasi-experimental; five
-  major concerns.
+  hypothesis, with fit, beside each matrix row): quasi-experimental; four
+  major concerns (selection, measurement validity, precision,
+  transparency).
 
 ## What the source does not establish
 

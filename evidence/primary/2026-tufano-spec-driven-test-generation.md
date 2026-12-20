@@ -170,29 +170,78 @@ the extra step is worth its cost.
 ## Source strength
 
 - Source kind: study (industrial research group; workshop paper).
-- Design (studies): quasi-experimental. Paired comparison of two
-  configurations on the same 90 bugs with the same model and harness; no random
-  assignment is involved because every bug receives both.
+- Design (studies): the source reports several results whose design,
+  confounding or uncertainty reporting differ. (a) Bug detection and
+  structural coverage, (c) LLM-judged test quality and (d) token cost:
+  quasi-experimental. Paired comparison of two configurations on the same 90
+  bugs with the same model and harness; no random assignment is involved
+  because every bug receives both. (b) The association between contract
+  coverage and bug detection within the spec-driven agent's runs (151 of 275
+  against 34 of 175): descriptive, an association across runs with no
+  comparison condition.
 - Selection: Minor concern. Bugs filtered to single-file fixes with
   reproducible failures from one company's repository (§4.1).
-- Confounding: Minor concern. Same model, tools and bugs; the conditions
-  differ by the specification phase. That phase adds planning steps and 38%
-  more tokens, so the effect of the contract's content is not separated from
-  extra planning or computation; no other scaffolding technique was compared
-  (§7).
+- Confounding: (a), (c) and (d) Minor concern. Same model, tools and bugs;
+  the conditions differ by the specification phase. That phase adds planning
+  steps and 38% more tokens, so the effect of the contract's content is not
+  separated from extra planning or computation; no other scaffolding
+  technique was compared (§7). (b) Major concern. Whether runs with and
+  without a covering contract differ in other ways, such as the difficulty
+  of the bug, which could raise both contract coverage and detection, is not
+  stated in §5.3.1 or §6 (threats to validity) of the v2 PDF (read in the
+  original on 2026-12-20).
 - Measurement validity: Minor concern. Detection is executed and objective;
   quality and contract coverage are judged by a model of the same family (§6).
-- Precision and reported uncertainty: Minor concern. Intervals and tests are
-  reported; the main difference is significant only at four and five runs, and
-  five budgets are tested without correction.
-- Conflict of interest: Major concern. All authors are employed by the vendor
-  of the model and agent evaluated.
+- Precision and reported uncertainty: (a) Minor concern. Bootstrap intervals
+  per agent and paired tests are reported (McNemar for detection, Wilcoxon
+  for coverage), with no interval for the difference; the detection
+  difference is significant only at four and five runs, and five budgets are
+  tested without correction. Table 3 prints per-agent intervals for coverage,
+  for example branch coverage 46.4% [39.6%, 53.3%] and 48.9% [41.4%, 56.4%]
+  (read in the original on 2026-12-20, v2 PDF, §5.1.3, Table 3; the brief
+  records the coverage p-values, not these intervals). (b) Minor concern.
+  Contract coverage is given with intervals (78.9% [70.0%, 86.7%] at five
+  runs), and its association with detection with Fisher's exact test (p =
+  3.62 × 10^−14) and a phi coefficient of 0.35, without an interval for the
+  association (read in the original on 2026-12-20, v2 PDF, §5.3.1; the
+  brief records the 78.9% but not its interval, the Fisher test or the phi
+  coefficient). (c) Major concern. The judged shares
+  (77.8% against the baseline, 56.7% against the developer-written suites)
+  carry no interval or test; the paper reports the judge's "high
+  self-agreement (≥90%)" across its five runs (read in the original on
+  2026-12-20, v2 PDF, §5.2; not recorded elsewhere in this brief), which is
+  the judge's consistency, not the uncertainty of the shares. (d) Major
+  concern. The token totals (Table 4) carry no measure of uncertainty.
+- Conflict of interest: Major concern. All authors are employed by Google,
+  the data are Google's internal bugs, and both agents run on a Google model
+  (Gemini 3 Flash, judged by Gemini 3.1 Pro). Funding and conflicts of
+  interest are not stated: the v2 PDF has no funding, acknowledgement or
+  conflict-of-interest statement, its conclusions being followed directly by
+  the references (read in the original on 2026-12-20; the brief records "No
+  funding statement"). Product and judgment: Google sells access to Gemini
+  models through an API and, in paid Google Cloud plans, Google Antigravity,
+  "our agentic development platform built for software engineers"; in the
+  same Engineering tab, a list headed "Gemini helps your team:" names "Write
+  and fix tests before release" (Google Cloud
+  page,
+  [D-2026-16](../documentary/2026-google-cloud-gemini-for-business-page.md),
+  https://cloud.google.com/gemini, opened on 2026-12-20; the page names
+  Gemini 4 models, not Gemini 3 Flash). The study evaluates an LLM agent that
+  writes tests, so the author judges these tools of the kind studied; with
+  the authors' employer as their seller, this is a major concern for every
+  result, whatever its direction. The mark is unchanged.
 - Transparency of data, method or code: Major concern. Internal bugs, code and
-  prompts; nothing is released.
+  prompts; nothing is released, and a data- or code-availability statement
+  is not stated (none in the v2 PDF; read in the original on 2026-12-20).
 - Grey literature only: Not applicable.
 - Design class and number of major concerns (strength itself is derived per
-  hypothesis, with fit, beside each matrix row): quasi-experimental; two major
-  concerns.
+  hypothesis, with fit, beside each matrix row): (a) bug detection and
+  coverage: quasi-experimental; two major concerns (conflict of interest,
+  transparency). (b) contract coverage and detection: descriptive; three
+  major concerns (confounding, conflict of interest, transparency). (c)
+  LLM-judged quality: quasi-experimental; three major concerns (precision,
+  conflict of interest, transparency). (d) token cost: quasi-experimental;
+  three major concerns (precision, conflict of interest, transparency).
 
 ## What the source does not establish
 

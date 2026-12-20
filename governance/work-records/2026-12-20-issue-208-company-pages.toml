@@ -1,0 +1,38 @@
+record_version = 1
+title = "Issue #208: six company pages registered as documentary sources (D-2026-11 to D-2026-16) and nine conflict-of-interest items judged on them"
+primary_flow = "Flow A intake of six primary documentary sources with same-PR final verification; the source strength checklists of nine Verified briefs change (five conflict-of-interest marks rise to Major concern, three fall to Minor concern, one is aligned with the rule and stays Major concern); no state change to any primary brief, no matrix row, strength or verdict change"
+human_decision = "On a decision card on 2026-12-17 the maintainer chose \"Register before re-rating\" (company pages are registered as sources before ratings are re-run). On 2026-12-17 the maintainer answered \"Так роби\" to opening network access to the sites of Google (Gemini), Crowdbotics, Notion, KPMG, Fincons, LogicStar and Strateegia, and approved the access change on 2026-12-20."
+# The briefs carry the proposed Verified state under the same-PR final verification rule; this value
+# stays non-Confirmed until the record-only commit.
+# First review, 2026-12-20, head ab4284a, claude-sonnet-5-5, two parts: part A (six new sources)
+# "Corrections required" with two material findings; part B (nine citing briefs) "Confirmed" with
+# seven non-material findings. Records: governance/reviews/issue-208-2026-12-20-company-pages-review-part-a.md
+# and -review-part-b.md
+# Second review, 2026-12-20, head 63dd9a8, claude-sonnet-5-5: "Corrections required" (one material
+# wording finding in the implementation record, five non-material). Under the round limit the
+# maintainer chose "Fix, then one short check" on a decision card on 2026-12-20.
+# Record: governance/reviews/issue-208-2026-12-20-company-pages-second-review.md
+# Third review (short check), 2026-12-20, head 4038408, claude-sonnet-5-5: "Confirmed" for that exact
+# head and the proposed Verified / 2026-12-20 state of D-2026-11 to D-2026-16, relying on the first
+# and second reviews for content the last diff did not touch. Limits: the DORA report, Collov AI and
+# Crowdbotics were opened by no reviewer; four reading questions are left to the maintainer; all
+# reviews are by one model in separate sessions; the branch was stacked on the batch-2 branch when
+# reviewed. Only this record, the review report and the regenerated index follow the confirmed head.
+# Record: governance/reviews/issue-208-2026-12-20-company-pages-review.md
+independent_review = "Confirmed"
+
+[changelog]
+decision = "Updated"
+reason = "Six new documentary sources are registered and the conflict-of-interest marks of nine evidence briefs change."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "doctrine", "repository-architecture", "reader-navigation", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
+
+[synchronization.non_applicable]
+governance = "No playbook, rule or template changes."
+contributor-guidance = "No contributor instruction changes."
+doctrine = "No term, claim class, claim boundary or attribution text changes."
+repository-architecture = "Uses the existing brief layout and the existing checklist template."
+reader-navigation = "README.md, report navigation and existing anchors are unchanged; the new brief headings are additions."
+report = "No report text, matrix row, strength or verdict changes; the register is not rebuilt."
+protocols = "No protocol relies on the checklists or on the six pages."

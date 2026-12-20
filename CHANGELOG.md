@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-20 — #208: six company pages registered; conflict-of-interest marks judged on them
+
+- Six first-party company pages are registered as documentary sources: D-2026-11 (Notion AI), D-2026-12 (KPMG in Korea, consulting services), D-2026-13 (Strateegia), D-2026-14 (Fincons, GenAI for application modernisation), D-2026-15 (LogicStar) and D-2026-16 (Google Cloud, Gemini for business). Each supports only what the company offers or sells on the day it was read.
+- The conflict-of-interest mark in the source strength checklist rises to `Major concern` for P-2025-16, P-2026-26, P-2025-12, P-2025-10 and P-2026-20, and falls to `Minor concern` for P-2025-18, P-2026-29 and P-2026-22, whose checklists are now aligned with the rule of 2026-12-17; P-2026-18 is aligned and stays `Major concern`. No finding, state, matrix row or verdict changes.
+- P-2025-15 still waits: the Crowdbotics site could not be opened.
+
 ## 2026-12-17 — #208: strength checklists for 12 more briefs
 
 - Twelve briefs that the C1 and C2 evidence matrices cite now carry a source strength checklist: P-2026-01, P-2025-10, P-2025-12, P-2026-02, P-2023-01, P-2025-01, P-2026-03, P-2025-14, P-2025-13, P-2026-09, D-2025-11 and P-2025-04. No finding, state, matrix row or verdict changes. For four of them (P-2026-01, P-2025-10, P-2026-03, D-2025-11) the original could not be opened, and the items that needed it say so.

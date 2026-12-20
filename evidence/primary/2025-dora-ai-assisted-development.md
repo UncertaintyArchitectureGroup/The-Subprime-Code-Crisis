@@ -229,23 +229,31 @@ DORA reports share a programme and method and form **one independence family**.
   the effect sizes and intervals are in figures not inspected (Directly
   observed findings), so their width is not recorded; original not opened on
   2026-12-17.
-- Conflict of interest: Minor concern. DORA is a Google Cloud research
+- Conflict of interest: Major concern. DORA is a Google Cloud research
   programme and the report lists platinum and gold sponsors, names not in the
   extract; no funding statement was found in the pages read, and a
   conflict-of-interest statement is not stated in them (Limitations, conflicts
-  and external validity). A producer link to Google is visible. The brief says
-  that Google sells AI coding tools, but neither the pages read nor a
-  registered source records what Google sells, so no product or judgment is
-  recorded here: the product question is open, and the mark stays at the
-  rule's default for an unstated statement.
+  and external validity). A producer link to Google is visible. Product and
+  judgment: Google sells, in paid Google Cloud plans, Google Antigravity,
+  "our agentic development platform built for software engineers", offered
+  as "enterprise AI coding", and access to Gemini models through an API
+  (Google Cloud page,
+  [D-2026-16](../documentary/2026-google-cloud-gemini-for-business-page.md),
+  https://cloud.google.com/gemini, opened on 2026-12-20). The report studies
+  AI-assisted software development, so the author judges the producer a
+  seller of tools of the kind studied, which makes this a major concern
+  whatever the direction of the results. The sponsors' products are not
+  recorded. The mark rises from `Minor concern` (2026-12-17) and the count
+  of major concerns from four to five.
 - Transparency of data, method or code: Major concern. The methodology chapter
   and the appendix (from p. 138) are unread; whether data, method details or
   code can be inspected is not stated in the brief; original not opened on
   2026-12-17.
 - Grey literature only: Not applicable (the source reports a survey design).
 - Design class and number of major concerns (strength itself is derived per
-  hypothesis, with fit, beside each matrix row): descriptive (survey); four
-  major concerns (selection, confounding, measurement, transparency).
+  hypothesis, with fit, beside each matrix row): descriptive (survey); five
+  major concerns (selection, confounding, measurement, conflict of interest,
+  transparency).
 
 ## What the source does not establish
 

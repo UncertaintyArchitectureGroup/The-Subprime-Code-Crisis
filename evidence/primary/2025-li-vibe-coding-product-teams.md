@@ -250,28 +250,59 @@ them.
   AI-tool communities, required to be hands-on users; 22 chosen by the researchers from 50 respondents; nine of
   22 are designers.
 - Confounding: Major concern. No comparison; reports cannot be separated from
-  enthusiasm for or investment in the tools, role, or employer.
+  enthusiasm for or investment in the tools, role, or employer; how such
+  influences were handled is not stated in §3 (method) or §5.5 (study
+  limitations) of the v3 PDF (read in the original on 2026-12-20).
 - Measurement validity: Minor concern. Interviews fit the stated questions
   about perceptions and practice; coding by five researchers with consensus
   and no agreement statistic; themes are illustrated mostly by single quotes.
 - Precision and reported uncertainty: Major concern. No counts per theme;
   "some", "many" and "participants" are not quantified, apart from the
-  identifiers in Figure 1 and Table 4.
-- Conflict of interest: Major concern. Two authors list company affiliations
-  (Notion Labs, Collov AI), the first author's first affiliation ("Cake
-  Researcher") is not explained, and the paper has no funding or conflict
-  statement,
-  so whether a producer sells something the result promotes is unstated; the
-  rubric counts an unstated item as a major concern. No conflict is known or
-  alleged, and the findings include adverse ones.
+  identifiers in Figure 1 and Table 4; no measure of uncertainty is reported.
+- Conflict of interest: Minor concern. Funding and conflicts of interest are
+  not stated: the v3 PDF has no funding, acknowledgement or
+  conflict-of-interest statement, and its closing "Positionality and AI
+  usage disclosure statement" describes the team and its use of tools and
+  language models (read in the original on 2026-12-20, v3 PDF, end matter;
+  the brief records that statement's disclosure of language-model use and
+  "No funding statement"). Two authors list company affiliations, Notion
+  Labs (Hou) and Collov AI (Lin), and the first author's first affiliation
+  ("Cake Researcher") is not explained, so a company link is visible in the
+  author affiliations. The tools the study evaluates are vibe coding tools
+  that generate code and prototypes; the paper names Cursor, Replit, Bolt,
+  V0, Lovable and Figma Make (§4.1.1, Stage 2, and Table 3; read in the
+  original on 2026-12-20, v3 PDF; not recorded elsewhere in this brief), not
+  a Notion or Collov product. Product and judgment, Notion Labs: Notion
+  offers Notion AI, in a Free trial and in Business and Enterprise plans with
+  monthly credits (the page shows no price), a generative-AI product "working
+  directly in your pages, docs, tasks, and databases", whose agents "create
+  and edit pages and databases"; the page does not say that Notion AI writes
+  software code or builds applications or prototypes (it says the Notion
+  Agent "can build, edit, and take action" and a banner reads "New: Agent can
+  build forms"; the author reads these as building pages and forms inside
+  Notion, not software applications) (Notion product page,
+  [D-2026-11](../documentary/2026-notion-ai-product-page.md),
+  https://www.notion.com/product/ai, opened on 2026-12-20). The author judges
+  that this is not a tool of the kind the study evaluates, so the Notion
+  link does not make the item major. Collov AI: what it sells is not stated
+  in the paper and is not recorded in a registered source; its site could
+  not be opened from this environment on 2026-12-20, so that question is
+  open. On the paper and the registered sources the mark is the rule's
+  default for a missing statement, `Minor concern`; it was `Major concern`
+  under the earlier reading that counted the unstated item as major. If a
+  registered page shows that Collov AI sells tools of the kind studied, the
+  mark becomes `Major concern` and the count of major concerns rises from
+  four to five.
 - Transparency of data, method or code: Major concern. The interview guide
   and code manual are said to be in supplementary material, which is not in
   the arXiv PDF and not among ancillary files on the abstract page, so it
-  could not be inspected; transcripts are not shared.
+  could not be inspected; transcripts are not shared, and a data-availability
+  statement is not stated (none in the v3 PDF; read in the original on
+  2026-12-20).
 - Grey literature only: Not applicable.
 - Design class and number of major concerns (strength itself is derived per
-  hypothesis, with fit, beside each matrix row): descriptive; five major
-  concerns.
+  hypothesis, with fit, beside each matrix row): descriptive; four major
+  concerns (selection, confounding, precision, transparency).
 
 ## What the source does not establish
 
