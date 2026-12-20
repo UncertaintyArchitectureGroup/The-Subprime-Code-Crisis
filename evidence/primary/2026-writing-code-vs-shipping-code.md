@@ -259,6 +259,95 @@ For new non-incumbent cohorts over three months, iOS rating totals are roughly s
 
 Demand, discovery/attention, entry selection, lag and changes in app scope/value are competing explanations. The proxies omit much enterprise software and consumer surplus. Neither flat ratings nor lower Chrome usage identifies a causal AI-to-value loss, and the Android increase must remain visible.
 
+## Source strength
+
+- Source kind: study (NBER working paper, September 2026 revision; the cover
+  says it has not undergone the NBER publication review process).
+- Design (studies): (a) GitHub activity estimates (Table 6, PDF35, and the
+  online-appendix sensitivity tables): quasi-experimental, a matched event
+  study with one-to-one pre-activity matching and controls observed one
+  calendar year earlier (Section 5, Appendix D, PDF24–30/95–97). (b)
+  Agent-authored async estimates: interrupted time series, in which agent
+  outcomes are zero before adoption and for controls by definition (same
+  locators); classed here as quasi-experimental, with no comparison group for
+  the agent-authored outcome. (c) Marketplace analysis: descriptive (Section
+  7.2, Figure 11, Appendix C7/D7, PDF45–49/89–92/101). The production-model
+  calibration (Sections 3 and 6.3, Appendix D8) is a model result fitted to
+  the autocomplete estimates, not a separate design, and takes no class or
+  count here.
+- Selection: Major concern. Adoption is not randomized and is detected from
+  signals that differ in completeness and meaning (Table 2, PDF20).
+  Activity-span restrictions, a final six-calendar-week trim, pre-period
+  positive-outcome requirements and unbalanced follow-up change the eligible
+  population (Section 5, Appendix D). Outcome samples differ: release
+  matched-pair units are 1,609 / 8,912 / no async estimate against commit
+  units of 14,279 / 140,118 / 114,104 for autocomplete/sync/async (Table OA6,
+  PDF98). The 521,329 pre-match records are not a unique-person count (Section
+  4.3, Table OA4). The marketplace cohorts are new non-incumbent products in
+  four catalogs, with usage series for three (Section 7.2).
+- Confounding: (a) Minor concern. Calendar shocks and changing tools remain;
+  matching, pre-trends, placebos and sensitivity checks are reported. The
+  pooled sync commit estimate of 153.2% falls to 97.2% without activity-span
+  restrictions (Table OA7, PDF128) and to 85.5% with contemporaneous controls
+  (OA11, PDF132), keeping its sign. (b) Major concern. There is no comparison
+  outcome: agent outcomes are zero before adoption and for controls by
+  definition, so other changes after adoption are not separated from the tool.
+  (c) Major concern. Descriptive series; demand, discovery/attention, entry
+  selection, lag and changes in app scope/value are competing explanations;
+  Chrome's entry growth starts before the agentic period and its usage proxy
+  declines on a trend predating it (Section 7.2).
+- Measurement validity: Minor concern. Outcomes are weekly activity normalized
+  by each developer's pre-period mean, so estimates average proportional
+  individual changes (Section 5). A release counts a recently contributed-to
+  repository with at least one GitHub release that week, not a verified
+  deployment, feature authorship, quality or consumer value (Appendix C4,
+  PDF82–83). The marketplace proxies are iOS ratings, Android lower-bound
+  install buckets and a running maximum of Chrome current-user counts (Section
+  7.2). Review hours, maintainability and escaped defects are not measured
+  (Section 6.2).
+- Precision and reported uncertainty: (a) No concern. Table 6 prints a
+  standard error beside each estimate, clustered by developer (PDF35; Section
+  5); for pooled sync releases, 19.8 (2.9), the brief's derived normal
+  approximation is 14.1 to 25.5%. The autocomplete release estimate, 9.0
+  (5.0), is wide: its derived approximation of −0.8 to 18.8% includes zero, a
+  Minor concern for that estimate. (b) Minor concern. Standard errors are
+  clustered by developer (Section 5). Table 6 prints standard errors beside
+  the pooled async row, for example commits 60.7 (2.4) (PDF35), but the brief
+  does not say that this row is the agent-authored interrupted-time-series
+  estimate; original not opened on 2026-12-17 (the publisher host was refused
+  by the proxy), so the mark stays at Minor concern. (c) Major concern. An
+  interval, standard error or test for the marketplace series is not stated in
+  the brief; original not opened on 2026-12-17.
+- Conflict of interest: Major concern. Funding: Mack Institute at Wharton and
+  Chicago AI Incubator (cover). The official NBER page discloses Demirer's and
+  Musolff's prior Microsoft postdoctoral positions and paid consulting, and
+  Microsoft supplied internal tool-use information (Identity, access and
+  disclosures). A separate conflict-of-interest statement in the paper is not
+  stated in the brief. Product: GitHub Copilot and agent tools; the exposure
+  signals include Copilot subscriptions and Microsoft-recorded agent usage
+  (Table 2, PDF20). Registered sources record that the tool is sold: the
+  P-2024-07 brief (Treatment, §2.2 of that paper) records that developers pay
+  $10 a month for Copilot after a free trial, and the D-2025-11 brief records
+  that GitHub sells Copilot code review. Judgment: a vendor link through the
+  data source and the authors' disclosed Microsoft roles, to Microsoft and
+  GitHub, which the P-2024-07 brief records as the vendor of Copilot ("built
+  collaboratively between OpenAI and Microsoft/GitHub"), a company that sells
+  AI coding tools of the kind the study evaluates.
+- Transparency of data, method or code: Minor concern. The method is set out
+  in the 134-page paper and its appendices (Appendix C4, Appendix D); the
+  activity data are public GitHub histories and the marketplace catalogs,
+  while the Microsoft tool-use information is internal. Whether data or code
+  are available is not stated in the brief; original not opened on 2026-12-17.
+  No raw-data replication was performed (Repository use and non-findings).
+- Grey literature only: Not applicable.
+- Design class and number of major concerns (strength itself is derived per
+  hypothesis, with fit, beside each matrix row): (a) GitHub activity
+  estimates: quasi-experimental; two major concerns (selection, conflict of
+  interest). (b) Agent-authored async estimates: quasi-experimental
+  (interrupted time series); three major concerns (selection, confounding,
+  conflict of interest). (c) Marketplace analysis: descriptive; four major
+  concerns (selection, confounding, precision, conflict of interest).
+
 ## Repository use and non-findings
 
 One empirical synthesis belongs in R1 Chapter1; R2 Chapter7 links there and develops conditional tests. README summarizes the source boundary; the [mechanism appendix](../../report/appendices/mechanism-hypotheses.md) separates estimates, model results and repository assumptions. Exact cells/sensitivity belong here, not in repeated chapter narratives. The [Astra occurrence audit](../../governance/reviews/issue-63-2026-10-21-astra-review.md) maps every active use and the older historical statements.

@@ -199,6 +199,54 @@ is predicted by H0-B and by ALT-2 (early instability while teams adapt); a
 cross-sectional survey cannot tell them apart. Same entity as P-2024-02: the two
 DORA reports share a programme and method and form **one independence family**.
 
+## Source strength
+
+- Source kind: study (survey report, v. 2025.2, with first-party companion
+  posts; not peer reviewed). Pages 1–51 read; the methodology chapter and the
+  appendix are unread (Citation, version and access).
+- Design (studies): descriptive, survey or case study. A cross-sectional
+  global survey of "nearly 5,000" technology professionals fielded 13 June to
+  21 July 2025; AI adoption is a factor from exploratory factor analysis and
+  team profiles come from cluster analysis (Research question, design and
+  population; p. 36: "a snapshot, not a video of a dynamic process").
+- Selection: Major concern. Respondents and adoption are self-selected
+  (Limitations, conflicts and external validity). How respondents were
+  recruited and who did not respond is not stated in the brief; original not
+  opened on 2026-12-17 (the report host was refused by the proxy, and the
+  methodology chapter lies in the unread pages).
+- Confounding: Major concern. Cross-sectional associations from separate
+  annual samples (p. 36; ALT-2 row). How other differences between higher and
+  lower adopters were handled is not stated in the brief (estimation details
+  are in the unread methodology chapter); original not opened on 2026-12-17.
+- Measurement validity: Major concern. The outcomes are self-reported survey
+  constructs (Limitations, conflicts and external validity): throughput is
+  "how many changes can move through the system over a period of time" and
+  instability names change fail rate and rework rate (p. 13), measured by
+  survey items, not by delivery records; the extracted layout of the third
+  factors is unclear (p. 13).
+- Precision and reported uncertainty: Minor concern. Estimates are reported
+  with 89% credible intervals (Research question, design and population), but
+  the effect sizes and intervals are in figures not inspected (Directly
+  observed findings), so their width is not recorded; original not opened on
+  2026-12-17.
+- Conflict of interest: Minor concern. DORA is a Google Cloud research
+  programme and the report lists platinum and gold sponsors, names not in the
+  extract; no funding statement was found in the pages read, and a
+  conflict-of-interest statement is not stated in them (Limitations, conflicts
+  and external validity). A producer link to Google is visible. The brief says
+  that Google sells AI coding tools, but neither the pages read nor a
+  registered source records what Google sells, so no product or judgment is
+  recorded here: the product question is open, and the mark stays at the
+  rule's default for an unstated statement.
+- Transparency of data, method or code: Major concern. The methodology chapter
+  and the appendix (from p. 138) are unread; whether data, method details or
+  code can be inspected is not stated in the brief; original not opened on
+  2026-12-17.
+- Grey literature only: Not applicable (the source reports a survey design).
+- Design class and number of major concerns (strength itself is derived per
+  hypothesis, with fit, beside each matrix row): descriptive (survey); four
+  major concerns (selection, confounding, measurement, transparency).
+
 ## What the source does not establish
 
 Causal effects of AI adoption; magnitudes adopted in this repository; that the

@@ -150,6 +150,45 @@ The estimand concerns permission to use AI, not mandatory use on every task. The
 
 **Repository interpretation:** The result challenges a presumption of automatic acceleration in this setting. Together with Peng it shows different measured effects across different tasks, populations and tool vintages; it does not identify which difference caused the contrast. The perception result motivates objective measurement, not a claim that all users' reports are wrong.
 
+## Source strength
+
+- Source kind: study (arXiv v2 preprint with a first-party author report).
+- Design (studies): randomised. Issue-level randomization, AI allowed versus
+  disallowed, for 16 developers (§2.2).
+- Selection: Minor concern. Developer selection was nonrandom: experienced
+  developers in familiar mature repositories, paid $150/hour (§§2.1–2.2; §2).
+  Of the issues, 246 completed are analysed; 13 unfinished (7 disallowed, 6
+  allowed) and 24 intentionally dropped issues are reported (Appendix C.3.3),
+  and all issues of three developers whose participation stopped are excluded
+  (G.6); sensitivity checks under completion restrictions retain a slowdown.
+- Confounding: No concern. Randomization is within developers at issue level,
+  with log-linear adjustment for predicted difficulty/time (Appendix D.2).
+- Measurement validity: Minor concern. Active implementation time, primarily
+  self-reported, with post-review time imputed for 27 issues from each
+  condition's mean (§2.3, C.3.4); a screen-recorded time check retains a
+  slowdown; team lead time and other reviewers' hours are not measured.
+- Precision and reported uncertainty: Minor concern. +19% task time with a 95%
+  CI of +2 to +39% (Figure 1; Appendix D.2; the interval as restated in the
+  February 2026 update): reported, excluding zero and wide relative to the
+  estimate; the data/code README displays HC3 bounds of 0.013–0.394 for 0.188,
+  a slight difference not adjudicated (Interval provenance).
+- Conflict of interest: Minor concern. Funding and conflicts of interest are
+  not stated for this study: the paper's §5 Acknowledgments thank
+  participants, reviewers and staff and name no funder, and no
+  conflict-of-interest statement appears in the paper (read in the original on
+  2026-12-17, v2 PDF, §5; not recorded elsewhere in this brief). The author
+  report FAQ describes METR as a donation-funded nonprofit (author report FAQ,
+  read 2026-10-20; not reopened on 2026-12-17, metr.org refused by the proxy);
+  that describes the organisation and is not a funding statement for this
+  study. No vendor or sponsor link is visible.
+- Transparency of data, method or code: No concern. The early-study data/code
+  README is public on GitHub (Interval provenance); no raw-data or code
+  reanalysis was performed.
+- Grey literature only: Not applicable.
+- Design class and number of major concerns (strength itself is derived per
+  hypothesis, with fit, beside each matrix row): randomised; no major
+  concerns.
+
 ## Limitations, conflicts and claims not established
 
 Selection was nonrandom; developers knew their repositories well; the sample was small, paid and restricted to early-2025 tooling. Self-reported time, task clustering and incomplete lifecycle coverage matter. Compensation was $150/hour (§2). METR describes itself as a donation-funded nonprofit with an AI-R&D measurement mission (author report FAQ). The paper's acknowledgments identify assistance, not a specific vendor grant; this review does not infer undisclosed funding.
