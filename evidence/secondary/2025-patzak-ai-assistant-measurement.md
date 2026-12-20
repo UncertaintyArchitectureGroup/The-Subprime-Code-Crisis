@@ -89,6 +89,54 @@ bottleneck shift occurs or that the metrics improve decisions.
 **Source hypothesis comparison.** Not applicable: no observation. Strength if
 used in a matrix: weak context.
 
+## Source strength
+
+- Source kind: grey or vendor literature. An executive essay on a vendor's
+  blog proposing a measurement approach; it presents no study data, and its
+  only number refers to a linked AWS post about developer experience at
+  Amazon, not to AI assistants, which is not reviewed here (Purpose, scope
+  and method; Documented statements).
+- Design (studies): Not applicable. A measurement proposal without a study
+  of its own; see the grey-literature items.
+- Selection: Not applicable (grey literature; see "method stated" below).
+- Confounding: Not applicable (grey literature; see "method stated" below).
+- Measurement validity: Not applicable (grey literature; see "method stated"
+  below).
+- Precision and reported uncertainty: Not applicable (grey literature; see
+  "method stated" below).
+- Conflict of interest: Not applicable (grey literature; see "objectivity"
+  below).
+- Transparency of data, method or code: Not applicable (grey literature; see
+  "cites own sources" below).
+- Grey literature only:
+  - Producer authority and track record: Minor concern. Matthias Patzak, AWS
+    Executive in Residence, on the AWS Enterprise Strategy blog; not peer
+    reviewed (Citation, version and access). Track record is not stated in
+    the brief.
+  - Method stated: Major concern. The essay recommends a cost metric, outcome
+    metrics and A/B comparison of similar teams over two to three release
+    cycles, but applies none of them and presents no study data (Purpose,
+    scope and method); customer observations are anecdotal (Limitations,
+    conflicts and external validity).
+  - Objectivity and conflict of interest: Major concern. AWS sells AI coding
+    tools and the essay promotes Kiro, AWS's specification-driven IDE; "No
+    funding statement beyond authorship by an AWS employee" (Limitations,
+    conflicts and external validity). Product: Kiro; judgment: a vendor's own
+    post promoting its own AI development tool, of the kind the essay
+    discusses (AI assistants in software development), as the brief records,
+    so `Major concern`.
+  - Date and currency: Minor concern. Displayed 29 October 2025, page
+    metadata modified 5 November 2025; what changed is unknown and the text
+    reviewed is the current page (Citation, version and access).
+  - Cites own sources: Minor concern. The 15.9% figure is cited to a linked
+    AWS post, which concerns developer experience at Amazon rather than AI
+    assistants and is not reviewed or adopted (Documented statements); the
+    customer observations are anecdotal (Limitations, conflicts and external
+    validity), and the brief records no other cited source.
+- Design class and number of major concerns (strength itself is derived per
+  hypothesis, with fit, beside each matrix row): grey or vendor literature
+  without a stated method; two major concerns (method stated, objectivity).
+
 ## What the source does not establish
 
 That bottlenecks shift in any measured population; that CTS-SW tracks value;

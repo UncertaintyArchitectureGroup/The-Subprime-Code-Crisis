@@ -102,6 +102,58 @@ C1–C4 (#146–#149); no matrix or verdict is set here.
 the essay reports no observation. It is compatible with all of them. Matrix
 strength, if a cluster includes it, should be recorded as weak context, not support.
 
+## Source strength
+
+- Source kind: grey or vendor literature. A practitioner essay on a
+  consultancy's blog that presents no new data; its one number is attributed
+  to a 2023 GitHub survey, which is not reviewed here (Purpose, scope and
+  method). It reports no study of its own.
+- Design (studies): Not applicable. An argument essay without a research
+  design; see the grey-literature items.
+- Selection: Not applicable (grey literature; see "method stated" below).
+- Confounding: Not applicable (grey literature; see "method stated" below).
+- Measurement validity: Not applicable (grey literature; see "method stated"
+  below).
+- Precision and reported uncertainty: Not applicable (grey literature; see
+  "method stated" below).
+- Conflict of interest: Not applicable (grey literature; see "objectivity"
+  below).
+- Transparency of data, method or code: Not applicable (grey literature; see
+  "cites own sources" below).
+- Grey literature only:
+  - Producer authority and track record: Minor concern. Birgitta Böckeler /
+    Thoughtworks, on the Thoughtworks Insights blog; not peer reviewed; no
+    author role is shown on the page (Citation, version and access). Track
+    record is not stated in the brief.
+  - Method stated: Major concern. The essay presents no new data; no sample,
+    period, metric or analysis is stated for its argument, which the brief
+    records as the author's interpretation (Purpose, scope and method;
+    Source-author interpretation).
+  - Objectivity and conflict of interest: Major concern. The essay is
+    practitioner opinion from a consultancy that sells software-delivery and
+    AI services, published on that consultancy's blog; "No funding statement
+    is given" (Limitations, conflicts and external validity; Citation,
+    version and access). Product: Thoughtworks software-delivery and AI
+    services, as the brief names them; judgment: a visible link to a producer
+    that sells services of the kind the essay discusses (software delivery
+    with generative AI coding assistants), so `Major concern`. The brief
+    records this as commercial context and does not record that the essay
+    promotes a named offering.
+  - Date and currency: Minor concern. Displayed date 29 November 2023, no
+    update date shown; the 2023 wording rests only on the current page
+    carrying the 2023 date; the tool generation is 2023 assistants, and agents
+    and later tools are outside its scope (Citation, version and access;
+    Limitations, conflicts and external validity).
+  - Cites own sources: Minor concern. Its one number, that developers "spend
+    only a little more than 30% of their time on coding", is attributed to a
+    linked GitHub blog post dated 2023-06-13, a second-hand vendor survey
+    number not reviewed here; the brief records no other cited source
+    (Purpose, scope and method; Documented content; Limitations, conflicts
+    and external validity).
+- Design class and number of major concerns (strength itself is derived per
+  hypothesis, with fit, beside each matrix row): grey or vendor literature
+  without a stated method; two major concerns (method stated, objectivity).
+
 ## What the source does not establish
 
 Any measured effect of AI tools; the size or prevalence of downstream

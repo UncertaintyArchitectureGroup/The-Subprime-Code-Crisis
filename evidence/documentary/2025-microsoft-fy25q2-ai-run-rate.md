@@ -38,6 +38,63 @@ original survey results and separate from user value. It cannot corroborate the
 execution-mandate hypothesis. Distinct from the already reviewed FY2024 annual
 filing D-2024-03; no annual-filing identity, figures or accepted uses change.
 
+## Source strength
+
+- Source kind: grey or vendor literature. The issuer's quarterly earnings
+  release, "Original investor communication, not an enterprise-productivity
+  study" (heading paragraph).
+- Design (studies): Not applicable. No research design; see the
+  grey-literature items.
+- Selection: Not applicable (grey literature; see "method stated" below).
+- Confounding: Not applicable (grey literature; see "method stated" below).
+- Measurement validity: Not applicable (grey literature; see "method stated"
+  below).
+- Precision and reported uncertainty: Not applicable (grey literature; see
+  "method stated" below).
+- Conflict of interest: Not applicable (grey literature; see "objectivity"
+  below).
+- Transparency of data, method or code: Not applicable (grey literature; see
+  "cites own sources" below).
+- Grey literature only:
+  - Producer authority and track record: No concern for what Microsoft
+    stated. Microsoft's FY25Q2 earnings release of 29 January 2025, with the
+    opening quotation attributed to Satya Nadella, chairman and CEO
+    (heading paragraph; Documentary finding); first-hand for what the
+    company stated. It is "an issuer's statement, not an independently
+    reconstructed revenue segment" (Documentary finding).
+  - Method stated: Major concern. The brief records the reported scope
+    (overall AI business) and that an annualized run rate "is not quarterly
+    revenue or a full year's recognized revenue" (Documentary finding), but
+    not how "AI business" or the run rate is defined or calculated. In the
+    release the phrases "AI business" and "run rate" each appear once,
+    inside the quotation, with no definition, product scope or calculation
+    (read in the original on 2026-12-20, FY25Q2 press release page, opening
+    quotations and full page text; not recorded elsewhere in this brief).
+  - Objectivity and conflict of interest: Major concern. "The company has a
+    commercial interest in its AI offering; that fact does not establish
+    dishonest intent" (Documentary finding). A funding or conflict
+    statement: not stated in the brief (not applicable to an earnings
+    release). Product: Microsoft's AI business, as the release itself names
+    it; judgment: a vendor's own report about the sales of its own AI
+    products, a favourable performance figure on which the interest bears.
+    The repository uses it as "short supplier-side context", "separate from
+    user value" (Interpretation and placement).
+  - Date and currency: No concern. Dated 29 January 2025 and covering the
+    quarter ended 31 December 2024; a point-in-time figure used as such;
+    inspected 20 October 2026 UTC, and an earnings-transcript URL that
+    failed retrieval is not used (heading paragraph).
+  - Cites own sources: Major concern. The figure comes without supporting
+    data or a reconciliation to a reported segment ("not an independently
+    reconstructed revenue segment", Documentary finding). The release page's
+    notice says "All information is unaudited unless otherwise noted or
+    accompanied by an audit opinion" (read in the original on 2026-12-20,
+    FY25Q2 press release page, "IMPORTANT NOTICE TO USERS"; not recorded
+    elsewhere in this brief).
+- Design class and number of major concerns (strength itself is derived per
+  hypothesis, with fit, beside each matrix row): grey or vendor literature,
+  a first-party earnings release without a stated method for the figure;
+  three major concerns (method stated, objectivity, cites own sources).
+
 ## Repository integration audit
 
 Primary /root (Sol), 2026-10-21, Europe/Warsaw. Primary Flow B for legacy

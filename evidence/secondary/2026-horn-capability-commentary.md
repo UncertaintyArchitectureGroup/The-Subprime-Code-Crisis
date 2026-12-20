@@ -34,6 +34,56 @@ not independently pinned; the report removes the role-based authority claim.
 No IBM endorsement or institutional admission is asserted. The post promotes
 the author's newsletter; no additional funding disclosure was found.
 
+## Source strength
+
+- Source kind: grey or vendor literature. A public personal LinkedIn post,
+  "not empirical research": one person's experience, interpretation and
+  forecast, citing METR, whose task-horizon evidence the brief names as the
+  separately registered P-2025-02 (opening paragraph; Content and
+  evidentiary boundary). It reports no study of its own, and the underlying
+  study is not rated here.
+- Design (studies): Not applicable. Personal experience and forecast; see the
+  grey-literature items.
+- Selection: Not applicable (grey literature; see "method stated" below).
+- Confounding: Not applicable (grey literature; see "method stated" below).
+- Measurement validity: Not applicable (grey literature; see "method stated"
+  below).
+- Precision and reported uncertainty: Not applicable (grey literature; see
+  "method stated" below).
+- Conflict of interest: Not applicable (grey literature; see "objectivity"
+  below).
+- Transparency of data, method or code: Not applicable (grey literature; see
+  "cites own sources" below).
+- Grey literature only:
+  - Producer authority and track record: Minor concern. Andreas Horn, a
+    personal post; his employer role at the posting date was not
+    independently pinned, and the report removes the role-based authority
+    claim (opening paragraph; Content and evidentiary boundary). Track record
+    is not stated in the brief.
+  - Method stated: Major concern. Favorable personal experience with coding
+    agents and an extrapolation of future autonomous task duration; no
+    population or questionnaire, comparator, CI or effect-size reproduction
+    applies (Content and evidentiary boundary).
+  - Objectivity and conflict of interest: Minor concern. The post promotes
+    the author's newsletter, and "no additional funding disclosure was
+    found"; no IBM endorsement or institutional admission is asserted
+    (Content and evidentiary boundary). Product and judgment: the author's
+    newsletter, which the brief does not describe and which is not a tool of
+    the kind the post discusses (coding agents); an employer association is
+    mentioned, but neither the brief nor a registered source records what
+    that employer sells, so the product question is open and the mark is the
+    one for an unstated statement.
+  - Date and currency: Minor concern. JSON-LD `datePublished`
+    2026-02-06T07:09:32.040Z; the visible page is marked edited, and no
+    historical revision, archive or exact edit time was recovered (opening
+    paragraph).
+  - Cites own sources: Minor concern. It cites METR for the capability
+    chart; the brief records no source for the personal experience or the
+    employment and planning forecast (Content and evidentiary boundary).
+- Design class and number of major concerns (strength itself is derived per
+  hypothesis, with fit, beside each matrix row): grey or vendor literature
+  without a stated method; one major concern (method stated).
+
 ## Repository integration audit
 
 Primary /root (Sol), 2026-10-21, Europe/Warsaw. Primary Flow B for legacy

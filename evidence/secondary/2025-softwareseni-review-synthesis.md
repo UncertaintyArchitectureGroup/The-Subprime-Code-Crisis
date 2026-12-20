@@ -43,6 +43,57 @@ promotional page limit inference. This documents commercial context, not alleged
 misconduct. Proposed practices are author recommendations, not validated
 thresholds or universally necessary staffing interventions.
 
+## Source strength
+
+- Source kind: grey or vendor literature. A commercial practitioner
+  synthesis that summarizes different studies and commercial reports; its
+  review-time examples, 91% and 26%, are the article's secondary claims, and
+  the brief names the Faros, Harness and DORA originals in this connection
+  (Source content versus adopted evidence). It has no design of its own, and
+  the underlying studies are not rated here.
+- Design (studies): Not applicable. A summary of other people's studies; see
+  the grey-literature items.
+- Selection: Not applicable (grey literature; see "method stated" below).
+- Confounding: Not applicable (grey literature; see "method stated" below).
+- Measurement validity: Not applicable (grey literature; see "method stated"
+  below).
+- Precision and reported uncertainty: Not applicable (grey literature; see
+  "method stated" below).
+- Conflict of interest: Not applicable (grey literature; see "objectivity"
+  below).
+- Transparency of data, method or code: Not applicable (grey literature; see
+  "cites own sources" below).
+- Grey literature only:
+  - Producer authority and track record: Minor concern. James A. Wondrasek /
+    SoftwareSeni, an unversioned commercial practitioner synthesis (opening
+    paragraph). Track record is not stated in the brief.
+  - Method stated: Major concern. The article combines results of mixed
+    source designs that are not one pooled population (Source content versus
+    adopted evidence; Limitations/interests); how it selected or analysed
+    them is not stated in the brief; original not opened on 2026-12-20 (the
+    publisher host was refused by the proxy).
+  - Objectivity and conflict of interest: Major concern. "SoftwareSeni sells
+    development-team capacity and the current article promotes that service"
+    (Limitations/interests). A funding or conflict-of-interest statement is
+    not stated in the brief; original not opened on 2026-12-20. Product:
+    SoftwareSeni's development-team capacity; judgment: the producer sells a
+    service that the article itself promotes as a response to the
+    review-capacity cost it discusses, counted here as a service of the kind
+    the article evaluates, so `Major concern`.
+  - Date and currency: Minor concern. Visible publication and JSON-LD date
+    11 August 2025; Yoast metadata reports a 2026-09-22 modification; these
+    dates do not establish what the article said in 2025, and no historical
+    snapshot is claimed (opening paragraph).
+  - Cites own sources: Minor concern. The article follows linked reporting
+    on other studies and commercial reports, but following that reporting is
+    not equivalent to reviewing each underlying questionnaire or telemetry
+    design, and no quantitative result is adopted through this source; its
+    examples are 91% and 26%, not an original 2–3× estimate (Source content
+    versus adopted evidence).
+- Design class and number of major concerns (strength itself is derived per
+  hypothesis, with fit, beside each matrix row): grey or vendor literature
+  without a stated method; two major concerns (method stated, objectivity).
+
 ## Repository integration audit
 
 Primary /root (Sol), 2026-10-21, Europe/Warsaw. Primary Flow B for legacy

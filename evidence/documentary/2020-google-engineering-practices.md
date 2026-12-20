@@ -29,6 +29,63 @@ The book describes practices used at Google to sustain a large codebase. Relevan
 
 The inspected material does not substantiate the former repository’s exact $1B TAP cost, $1–3B cumulative platform cost or 10–15/15-plus-year cost timelines. These estimates are withdrawn rather than imputed from corporate R&D. No monetary calculation is adopted from this book. This is an organization-authored account; transferable practice and limitations require local evaluation. Independent funding/audit of those practice claims was not established. The book has multiple chapters/authors and may describe different historical operational snapshots.
 
+## Source strength
+
+- Source kind: grey or vendor literature. First-party engineering
+  documentation, a book edited by Google engineers and published by
+  O'Reilly / Google; "No treatment/control sample or measured AI effect is
+  supplied by these chapters" (Citation, publication and access; Documentary
+  purpose, scope and definitions).
+- Design (studies): Not applicable. No research design; see the
+  grey-literature items.
+- Selection: Not applicable (grey literature; see "method stated" below).
+- Confounding: Not applicable (grey literature; see "method stated" below).
+- Measurement validity: Not applicable (grey literature; see "method stated"
+  below).
+- Precision and reported uncertainty: Not applicable (grey literature; see
+  "method stated" below).
+- Conflict of interest: Not applicable (grey literature; see "objectivity"
+  below).
+- Transparency of data, method or code: Not applicable (grey literature; see
+  "cites own sources" below).
+- Grey literature only:
+  - Producer authority and track record: No concern for the facts used.
+    Titus Winters, Tom Manshreck and Hyrum Wright, eds., O'Reilly / Google,
+    March 2020, describe practices used at Google; the book is first-hand for
+    what Google describes as its own practice, and the repository uses it as
+    "a concrete historical example", not as a measured effect (Citation,
+    publication and access; Interpretation and limits). Track record is not
+    stated in the brief.
+  - Method stated: Major concern. The one number used, "more than four
+    billion individual test cases daily" (Ch23), has no sample, period or
+    counting method recorded in this brief, and the chapters supply no
+    treatment/control sample or measured effect (Documented findings;
+    Documentary purpose, scope and definitions). The practice descriptions
+    (Ch9, Ch19, Ch20) are statements of Google's own process and need no
+    method for that use.
+  - Objectivity and conflict of interest: Minor concern. "This is an
+    organization-authored account"; "Independent funding/audit of those
+    practice claims was not established" (Interpretation and limits). A
+    funding or conflict statement: not stated in the brief; original not
+    opened on 2026-12-20. Product: the brief does not record whether Google
+    sells tools of the kind the chapters describe (TAP, Critique, Tricorder);
+    the product question is open. Judgment: a company describing its own
+    practices is a visible interest; with no product of the kind recorded,
+    the rule gives `Minor concern`.
+  - Date and currency: Minor concern. Published March 2020; "These historical
+    descriptions are not current universal tool specifications", the TAP
+    figure is not "a current run rate", and the chapters "may describe
+    different historical operational snapshots" (Citation, publication and
+    access; Documentary purpose, scope and definitions; Documented findings;
+    Interpretation and limits).
+  - Cites own sources: Major concern. Whether the chapters cite sources for
+    the TAP figure or the practice descriptions is not stated in the brief;
+    original not opened on 2026-12-20.
+- Design class and number of major concerns (strength itself is derived per
+  hypothesis, with fit, beside each matrix row): grey or vendor literature,
+  first-party engineering documentation without a stated method for its one
+  number; two major concerns (method stated, cites own sources).
+
 ## Repository use and placement
 
 Ch2 keeps a bounded engineering example; accounting and scope boundaries are in the cost-context appendix. README provides documentary navigation; REFERENCES corrects the year and gives exact chapter links. The original is not used to calibrate the hypothetical sensitivity model.

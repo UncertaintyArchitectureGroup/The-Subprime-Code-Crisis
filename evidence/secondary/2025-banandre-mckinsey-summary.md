@@ -32,6 +32,57 @@ the same survey twice. No inference about a universal failure share or required
 company-wide overhaul is inherited. Publisher incentives/funding are not disclosed
 in the inspected article; unknown is not proof of bias or misconduct.
 
+## Source strength
+
+- Source kind: grey or vendor literature. Secondary commentary on another
+  organization's survey, McKinsey's 2025 AI report, whose original the brief
+  names as the separately registered P-2025-08; "no separate primary dataset
+  or study methods" (opening paragraph; Findings versus interpretation). The
+  commentary has no design of its own, and the underlying survey is not rated
+  here.
+- Design (studies): Not applicable. A summary of someone else's survey; see
+  the grey-literature items.
+- Selection: Not applicable (grey literature; see "method stated" below).
+- Confounding: Not applicable (grey literature; see "method stated" below).
+- Measurement validity: Not applicable (grey literature; see "method stated"
+  below).
+- Precision and reported uncertainty: Not applicable (grey literature; see
+  "method stated" below).
+- Conflict of interest: Not applicable (grey literature; see "objectivity"
+  below).
+- Transparency of data, method or code: Not applicable (grey literature; see
+  "cites own sources" below).
+- Grey literature only:
+  - Producer authority and track record: Major concern. The brief names only
+    the publisher, Banandre; an author, role or track record is not stated in
+    the brief; original not opened on 2026-12-20 (the publisher host was
+    refused by the proxy). Unversioned secondary commentary (opening
+    paragraph).
+  - Method stated: Major concern. No separate dataset or study method; its
+    infrastructure, leadership and transformation explanations are
+    commentary on another survey, not independently identified causes, and
+    its headline compresses high-performer classification into impact
+    (opening paragraph; Findings versus interpretation).
+  - Objectivity and conflict of interest: Minor concern. "Publisher
+    incentives/funding are not disclosed in the inspected article"
+    (Findings versus interpretation, Repository disposition). Product and
+    judgment: the brief does not record what Banandre sells, so whether it
+    sells tools or a service of the kind the summarised survey evaluates is
+    open, and the mark is the one for an unstated statement; original not
+    opened on 2026-12-20.
+  - Date and currency: Minor concern. Dated 22 November 2025 and
+    unversioned; the complete public article was read on 20 Oct 2026 UTC /
+    21 Oct Europe/Warsaw (opening paragraph).
+  - Cites own sources: Minor concern. It names the McKinsey 2025 AI report as
+    its subject and attributes quotations to McKinsey, which are not adopted
+    without checking the original (Findings versus interpretation); whether
+    it links the report or locates its quotations is not stated in the
+    brief; original not opened on 2026-12-20.
+- Design class and number of major concerns (strength itself is derived per
+  hypothesis, with fit, beside each matrix row): grey or vendor literature
+  without a stated method; two major concerns (producer authority, method
+  stated).
+
 ## Repository integration audit
 
 Primary /root (Sol), 2026-10-21, Europe/Warsaw. Primary Flow B for legacy

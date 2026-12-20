@@ -66,6 +66,66 @@ not establish exclusive originality, a complete lineage, independent development
 influence on other authors, copying, legal priority, or empirical truth of the
 delivery-system mechanism. External article titles are preserved exactly.
 
+## Source strength
+
+- Source kind: grey or vendor literature. "These are first-party documentary
+  records, with no experimental population, treatment, comparator or
+  delivery-effect estimate" (Scope, limits and conflicts). The brief covers
+  three records, D-2026-05, D-2026-06 and D-2026-07; items are marked per
+  record where they differ.
+- Design (studies): Not applicable. No research design; see the
+  grey-literature items.
+- Selection: Not applicable (grey literature; see "method stated" below).
+- Confounding: Not applicable (grey literature; see "method stated" below).
+- Measurement validity: Not applicable (grey literature; see "method stated"
+  below).
+- Precision and reported uncertainty: Not applicable (grey literature; see
+  "method stated" below).
+- Conflict of interest: Not applicable (grey literature; see "objectivity"
+  below).
+- Transparency of data, method or code: Not applicable (grey literature; see
+  "cites own sources" below).
+- Grey literature only:
+  - Producer authority and track record: No concern for the facts used, for
+    each record. D-2026-05 and D-2026-07 are articles by Vitalii Oborskyi on
+    DOU, first-hand for what the author wrote and for the dates DOU
+    displays; "DOU hosts the author's work; hosting is not independent
+    validation". D-2026-06 is GitHub REST metadata, "authoritative for the
+    reported creation field" (Current source-access ledger; Scope, limits
+    and conflicts).
+  - Method stated: Not applicable for the facts used, for each record:
+    authorship, wording, displayed dates and the creation timestamp. The
+    articles' empirical claims "are not revalidated or reused by this audit"
+    (Documentary findings and interpretation).
+  - Objectivity and conflict of interest: D-2026-05 and D-2026-07: Minor
+    concern. The project creator wrote them, and "Articles/comments have
+    direct authorship interest" (Scope, limits and conflicts); the
+    continuity account is "an author-reported continuity account"
+    (Documentary findings and interpretation). A funding or conflict
+    statement: not stated in the brief; originals not opened on 2026-12-20.
+    Product: none recorded in the brief; judgment: the authorship interest
+    bears directly on the continuity account the repository uses, which the
+    brief keeps labelled as author-reported, but no vendor or sponsor
+    selling tools of a kind is shown, so the rule gives `Minor concern`.
+    D-2026-06: Minor concern. A platform-generated field, not authored by
+    the project; a funding or conflict statement is not stated in the brief.
+  - Date and currency: Minor concern for each record. D-2026-05 and
+    D-2026-07: displayed DOU header times with no asserted timezone,
+    "mutable current contents", and neither unchanged text since
+    publication nor the time a link was inserted is established; no
+    contemporaneous archive was inspected (Current source-access ledger;
+    Documentary findings and interpretation; Scope, limits and conflicts).
+    D-2026-06: `created_at` is a fixed UTC timestamp, but "its current
+    visibility field is not a history" (Scope, limits and conflicts).
+  - Cites own sources: Not applicable for the facts used, for each record.
+    First-party and platform records of their own authorship, dates and
+    creation need no source for those facts.
+- Design class and number of major concerns (strength itself is derived per
+  hypothesis, with fit, beside each matrix row): grey or vendor literature,
+  first-party documentary records with no stated method; D-2026-05: no
+  major concerns; D-2026-06: no major concerns; D-2026-07: no major
+  concerns.
+
 ## Repository integration audit
 
 - Owner: Sol; primary Flow B, affected-source integration audit.
