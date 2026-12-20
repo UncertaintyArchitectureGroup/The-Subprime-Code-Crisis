@@ -4,7 +4,12 @@ primary_flow = "Hypothesis assessment under governance/hypothesis-evaluation.md 
 human_decision = "The maintainer approved issue #208 and its order of work on 2026-12-17 (\"Так роби\", \"Роби далі\") and agreed to AC-7, the blind re-rating of the C1 matrices, on 2026-12-17 (\"Так звісно\")."
 # First review, 2026-12-20, head c39b421, claude-sonnet-5-5: "Corrections required" (two material
 # findings, four non-material). Record: governance/reviews/issue-208-2026-12-20-c1-rerating-review-1.md
-# The corrections are applied; the value below is set by a record-only commit after the next review.
+# The corrections are applied.
+# Second review, 2026-12-20, head d54a83a, claude-sonnet-5-5: "Corrections required" (one material
+# finding: one stale sentence in the Review card; one non-material finding on the implementation
+# record). It confirms every matrix value and agrees with both resolutions of the first review.
+# Record: governance/reviews/issue-208-2026-12-20-c1-rerating-review-2.md
+# Round limit reached: the maintainer decides how to proceed.
 independent_review = "Review unavailable"
 
 [changelog]
