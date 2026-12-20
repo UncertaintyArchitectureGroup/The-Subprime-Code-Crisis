@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "b20e5601088c60b12cf9a660bcd14fb3c2c450201221f9e3528373b9d4bdcf36",
+    "digest": "ee78a8fcc45c12538963cfc043fc5a4c71d947cdce24964377785cf02e81288d",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "50ae5ba6dab1170dc25c97b2a940488bb432e8c6fbea6bbba65156f75908bf95"
+        "sha256": "984f71b775b50aee6f4e7ea3b1f3ec794b5433893b3ae1aaffd5f6aa4c868b43"
       },
       {
         "path": "CITATION.cff",
@@ -377,7 +377,7 @@
       {
         "path": "evidence/primary/2023-mckinsey-developer-task-study.md",
         "identity_mode": "content",
-        "sha256": "2bd13aed8fd6e58e8ee36dd3a0984bfc31aa1f7c41ff2dc133303b581ae545c3"
+        "sha256": "7397488da5c7adc6fab0394657660677ae9ff4120bfacca44547a484f932a30c"
       },
       {
         "path": "evidence/primary/2023-ronanki-chatgpt-requirements-elicitation.md",
@@ -412,7 +412,7 @@
       {
         "path": "evidence/primary/2024-stackoverflow-ai-attitudes.md",
         "identity_mode": "content",
-        "sha256": "b4f50edcca331d5b318ff91c89799635ea5e0034682ee2dced7d92e3efba5c0e"
+        "sha256": "265a9e1bbf888192d035c72e246ccd641e34f89ec2045e735f0e42bb35131516"
       },
       {
         "path": "evidence/primary/2024-yeverechyahu-copilot-open-source-innovation.md",
@@ -437,12 +437,12 @@
       {
         "path": "evidence/primary/2025-cloudzero-ai-budget-intentions.md",
         "identity_mode": "content",
-        "sha256": "a85985902998c9295c892e545a5e56986a329730b49fa8fa92a9566776dc5803"
+        "sha256": "16241fbbfcc19714fdf0f70860b4fb19bb05755f9cb817ab4321e0e8ef6343a5"
       },
       {
         "path": "evidence/primary/2025-deloitte-genai-q4.md",
         "identity_mode": "content",
-        "sha256": "85f31ba25e0d44e952364e2e453877ac544eac5c13ac12585f214cd56906efa6"
+        "sha256": "c1bd166131225335c238ef637c00abad42caede7d6296b1b22ba23c165c9ddd5"
       },
       {
         "path": "evidence/primary/2025-dora-ai-assisted-development.md",
@@ -462,7 +462,7 @@
       {
         "path": "evidence/primary/2025-gitclear-developer-output.md",
         "identity_mode": "content",
-        "sha256": "f7fb46aa3b73998a9873fd8d966e30f060c4f55b7001483c87c045692aca1518"
+        "sha256": "de70748cb966e7e7b30c41c52c9e160643824cb8c8856f71e127a87ec497b1a1"
       },
       {
         "path": "evidence/primary/2025-he-cursor-velocity-quality.md",
@@ -482,12 +482,12 @@
       {
         "path": "evidence/primary/2025-mckinsey-ai-adoption-value.md",
         "identity_mode": "content",
-        "sha256": "8e2a4fbd9ac4681c66522e545706137b2df40da01a18ede7ec2f6480977a7a02"
+        "sha256": "6668e5551f0652eea68e5d08eaf14732b7802ca52ec71a05338f829d902ad92d"
       },
       {
         "path": "evidence/primary/2025-menlo-enterprise-ai-spend.md",
         "identity_mode": "content",
-        "sha256": "f669e2998e9e574f6098ed3d04cf19e39d1c9fbe41735a9bb87a06ad6663bcaa"
+        "sha256": "500f6f88dc8cfaac94e6f2efd6fc946da63bcc902309321b682076500606e77e"
       },
       {
         "path": "evidence/primary/2025-metr-experienced-developer-productivity.md",
@@ -542,7 +542,7 @@
       {
         "path": "evidence/primary/2026-anthropic-employment-and-organization.md",
         "identity_mode": "content",
-        "sha256": "8116d8cc7835972aa4b579d562ecc48298e8d929ce67ccf688312f68e851662e"
+        "sha256": "9f60d5da18ed806e177472f657675fb5be185bbf600416cf1362df46536c0d1c"
       },
       {
         "path": "evidence/primary/2026-armesto-orchestrated-delivery.md",
@@ -782,7 +782,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "f671e752a3e6aa165291a1807cb1f3de2d0c8cd2723da10c1f9f73475cb7bb7e"
+        "sha256": "4e0b907d90491e0c19b54f52eac009c7b1d8d470b28248cb1f57a0afaa1ac0ac"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -1950,6 +1950,11 @@
         "sha256": "3ecc8b99d68259db5508e80a76be968e9c8ef0f023400cad3c7e86109dbfa4d0"
       },
       {
+        "path": "governance/reviews/issue-208-2026-12-20-strength-checklists-batch-3-implementation.md",
+        "identity_mode": "content",
+        "sha256": "dbcf1be0d78c1dc0386003b1867caa3bf8b492c082a8bd40a5c43bff8881a226"
+      },
+      {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
         "identity_mode": "content",
         "sha256": "9887da42ea614c861d594eb26a8aec57a9bd0458fd8a4ff2365e61c3fa422a33"
@@ -2678,6 +2683,11 @@
         "path": "governance/work-records/2026-12-20-issue-208-company-pages.toml",
         "identity_mode": "content",
         "sha256": "411f8a4cdf882c4a6c4a9aa05e7742016a7978e04e8827b101bcb85f2fa97945"
+      },
+      {
+        "path": "governance/work-records/2026-12-20-issue-208-strength-checklists-batch-3.toml",
+        "identity_mode": "content",
+        "sha256": "1bceebd90eff5252a861f26672db002a61639c15526dff3448bbb601cd0c4100"
       },
       {
         "path": "governance/work-records/README.md",
@@ -7767,6 +7777,13 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-208-2026-12-20-strength-checklists-batch-3-implementation.md",
+      "title": "Issue #208, AC-5, batch 3: source strength checklists for 8 survey and report briefs (implementation record)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
       "title": "#4 — final source verification after accepted main",
       "instructions": [
@@ -8784,6 +8801,13 @@
     {
       "path": "governance/work-records/2026-12-20-issue-208-company-pages.toml",
       "title": "governance/work-records/2026-12-20-issue-208-company-pages.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-20-issue-208-strength-checklists-batch-3.toml",
+      "title": "governance/work-records/2026-12-20-issue-208-strength-checklists-batch-3.toml",
       "instructions": [
         "AGENTS.md"
       ]

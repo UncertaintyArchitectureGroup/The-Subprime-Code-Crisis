@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-20 — #208: source strength checklists for 8 survey and report briefs
+
+- Eight `Verified` briefs of surveys and reports by consultancies and vendors (P-2023-02, P-2024-01, P-2025-07, P-2025-09, P-2025-05, P-2025-08, P-2025-06, P-2026-06) gain a `## Source strength` section. Nothing else in the briefs changes, and no matrix, strength or verdict changes.
+
 ## 2026-12-20 — #208: C1 evidence matrices rated again, blind, from the checklists
 
 - Three blind raters on different models rated all 69 rows of the nine Code, Review and Test matrices from the briefs' source strength checklists. The two on models that are not recorded as having written any of the rows agreed on 67 of 69 (the third rater's model, haiku, is not named for the role in `research/models.yaml`; the maintainer may reject it); the independent reviewer resolved the two rows on which they differ. Ten rows change strength: the NBER row (P-2026-01) is now `Weak` in both COD-1 matrices; five `Cannot distinguish` rows in COD-1 (correct accepted useful change) are now `Moderate` (P-2026-02, P-2025-01, P-2025-13, P-2026-10, P-2026-14); He et al. (P-2026-12) is `Weak` in REV-1 (demand/capacity mechanism); Crupi et al. (P-2026-08) is `Weak` in REV-2 (specified combination); Kaufman et al. (P-2026-13) is `Weak` in REV-2 (tested AI review aids).
