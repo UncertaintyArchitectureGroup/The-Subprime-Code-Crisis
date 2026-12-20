@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "19f196df05b2b0cee7986e9cb5203854ad462a7f1e0a0a2482d9a537605c84a7",
+    "digest": "b1076255f338b9721474a67425999cdf25de5fa429ba5ecdd02c79c6b76bdc78",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -202,7 +202,7 @@
       {
         "path": "REFERENCES.md",
         "identity_mode": "content",
-        "sha256": "e746b1f997dc7dc12466a39b7a8d588b039d70ad57bb1225f6e4d1cfa01b42c7"
+        "sha256": "0b730cb19822361847d2c3f2e5b0cab6c31ff55335cede66ebdf5a26de814a9b"
       },
       {
         "path": "SCOPE.md",
@@ -232,7 +232,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "b0fae01dd0503b43f9f6be2793e5b4bb5b07594223845d4fd77d91e5f55afee6"
+        "sha256": "85f5f28d94e98da3c5b03d0fcc9c25e4b23103f55357c91365bc4f8017f3213e"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -302,12 +302,12 @@
       {
         "path": "evidence/documentary/2026-fincons-genai-application-modernisation-page.md",
         "identity_mode": "content",
-        "sha256": "5348c1e458204a8c558a0cf5335f325d03ca839a8005b57d4b74585faf105ab7"
+        "sha256": "6ed3ea981d9ae4d82db0e1cd0b1583d211aa5c77c142ecafa2a918576b205113"
       },
       {
         "path": "evidence/documentary/2026-google-cloud-gemini-for-business-page.md",
         "identity_mode": "content",
-        "sha256": "6ac89a78cccc68b420763b106b2cab5dc0a138477fe2317786e49459dbf9c118"
+        "sha256": "43acc41239402e229fd979cdd32cbf0568454031ce3c29f70c3a1d2efa6dfdb0"
       },
       {
         "path": "evidence/documentary/2026-kpmg-korea-consulting-services-page.md",
@@ -317,12 +317,12 @@
       {
         "path": "evidence/documentary/2026-logicstar-home-page.md",
         "identity_mode": "content",
-        "sha256": "754bc5948f2f9f8233a82acf4e61a8c0d8f79fdc426d38bbd57e5969d5ef6613"
+        "sha256": "3b924f5e42629405419888a02cf37dab730d8afd4265aa4c10e4aa8b72991c43"
       },
       {
         "path": "evidence/documentary/2026-notion-ai-product-page.md",
         "identity_mode": "content",
-        "sha256": "2b1fd1c0c0b9d5ca5fabef64ad9c44e7ab2e0496032311badab3f415dfeb11b2"
+        "sha256": "08f6a978a098797c782ab24d6d8738c7a0f590a456fb7f761fe16bc05d6ef913"
       },
       {
         "path": "evidence/documentary/2026-red-hat-automation-coding-assistant-page.md",
@@ -477,7 +477,7 @@
       {
         "path": "evidence/primary/2025-li-vibe-coding-product-teams.md",
         "identity_mode": "content",
-        "sha256": "ad51434d5e7aa8c3e846c54e41ef3c6fd7ca3106025f7759434c228916e60723"
+        "sha256": "46ffe4d6de32001833d2ea6eea92fa4a3d9d28aa8c654f51389e63604eaa7f25"
       },
       {
         "path": "evidence/primary/2025-mckinsey-ai-adoption-value.md",
@@ -502,7 +502,7 @@
       {
         "path": "evidence/primary/2025-pasquale-llm-requirements-specification-consulting.md",
         "identity_mode": "content",
-        "sha256": "85fbcd13f4cd667ce0238c269d5f8e1289b282ef3b415f96ea405525672c8523"
+        "sha256": "d0024cae2e39d3cb3fa24d2cb0d828dc277de3cec272252750596fe7d8251550"
       },
       {
         "path": "evidence/primary/2025-stray-nav-copilot-longitudinal.md",
@@ -532,7 +532,7 @@
       {
         "path": "evidence/primary/2026-agarwal-spec-driven-development-practice.md",
         "identity_mode": "content",
-        "sha256": "4d2483ec6feb9f7b1eb8e227de15c94d4887a71295cee9c7cb936b349b240696"
+        "sha256": "69dfaaef5b12bd66ed818ce9562a7104c70ec7abb8f086de4b33f09cc2231f31"
       },
       {
         "path": "evidence/primary/2026-ai-impacts-skill-formation.md",
@@ -647,7 +647,7 @@
       {
         "path": "evidence/primary/2026-salgado-neto-ai-supported-requirements-elicitation.md",
         "identity_mode": "content",
-        "sha256": "1c4579930377d7cc9e2d60b799608776fe4359a7fc9b6a0e4058c86de9968bec"
+        "sha256": "fd7878d371ba50e51fe1bb8a31fef5211b4ac057e304b80efea312fb551b4590"
       },
       {
         "path": "evidence/primary/2026-sawada-maintenance-of-agent-generated-files.md",
@@ -662,7 +662,7 @@
       {
         "path": "evidence/primary/2026-tufano-spec-driven-test-generation.md",
         "identity_mode": "content",
-        "sha256": "4e2e215d6e3df64c9b32f70952c8d6009666550d61794ecc44e2eaf22f00caf5"
+        "sha256": "f3504df9f49ea064de06250129dce0a5d8210a3117e2b9fc9083532120d92cf7"
       },
       {
         "path": "evidence/primary/2026-writing-code-vs-shipping-code.md",
@@ -672,7 +672,7 @@
       {
         "path": "evidence/primary/2026-xia-post-merge-fate-of-agentic-code.md",
         "identity_mode": "content",
-        "sha256": "e3ff8167eba6d0ae381a862164567fd7972d13d8a0d82cb5474de6ce417558f8"
+        "sha256": "b82a21bbe04a6ac348be7c9f422224ad5f7fb7519118a5ed312c2fff09eb4500"
       },
       {
         "path": "evidence/primary/README.md",
@@ -1882,7 +1882,17 @@
       {
         "path": "governance/reviews/issue-208-2026-12-20-company-pages-implementation.md",
         "identity_mode": "content",
-        "sha256": "ccaff4e8ea15956b56ece6cc86afdf43609da13561ccef19523695ba1d8765e7"
+        "sha256": "20e365a38a6f2b604367adfeb9e8f024e3b3e806ae8e2e1531244c9923340647"
+      },
+      {
+        "path": "governance/reviews/issue-208-2026-12-20-company-pages-review-part-a.md",
+        "identity_mode": "content",
+        "sha256": "37470ff57fe0e43e041886423c098c6b23f56b0265c393ba801395aa646ad17a"
+      },
+      {
+        "path": "governance/reviews/issue-208-2026-12-20-company-pages-review-part-b.md",
+        "identity_mode": "content",
+        "sha256": "860ed5c217369409057911ea26ac74e8cc9f97e83150dd8bb5072e678aeb11f0"
       },
       {
         "path": "governance/reviews/issue-208-2026-12-20-strength-checklists-batch-2-second-review.md",
@@ -2617,7 +2627,7 @@
       {
         "path": "governance/work-records/2026-12-20-issue-208-company-pages.toml",
         "identity_mode": "content",
-        "sha256": "b08817ad156bec74e01d9260f04ecab0a276370386d04a6190bb2b580e23d686"
+        "sha256": "c754bf746aaa61f8a34d574070969cae2166b5cf592edb4d789cbbe95bbfbca2"
       },
       {
         "path": "governance/work-records/README.md",
@@ -4816,7 +4826,7 @@
       "evidence_review": "Reviewed brief",
       "integration_audit": "Verified",
       "last_verified": "2026-12-20",
-      "can_support": "Only that Notion Labs, on the read date, sells Notion AI in its paid plans, a generative-AI product for pages, documents, tasks and databases in a Notion workspace; the page does not say it writes software code or builds applications or prototypes; vendor's own page; not earlier availability, other products, use or effectiveness",
+      "can_support": "Only that Notion Labs, on the read date, offers Notion AI, a generative-AI product for pages, documents, tasks and databases in a Notion workspace, in a Free trial and in Business and Enterprise plans with monthly per-member credits (the page shows no price); the page does not say it writes software code or builds applications or prototypes; vendor's own page; not earlier availability, other products, use or effectiveness",
       "current_use": "`evidence/primary/2025-li-vibe-coding-product-teams.md` (conflict-of-interest item); `REFERENCES.md`",
       "brief_path": "evidence/documentary/2026-notion-ai-product-page.md"
     },
@@ -7611,6 +7621,20 @@
     {
       "path": "governance/reviews/issue-208-2026-12-20-company-pages-implementation.md",
       "title": "Issue #208 — Flow A registration of six company pages for conflict-of-interest items (implementation record)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-208-2026-12-20-company-pages-review-part-a.md",
+      "title": "Issue #208 (company pages): independent review, part A (six new documentary sources)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-208-2026-12-20-company-pages-review-part-b.md",
+      "title": "Issue #208 (company pages): independent review, part B (nine citing briefs)",
       "instructions": [
         "AGENTS.md"
       ]

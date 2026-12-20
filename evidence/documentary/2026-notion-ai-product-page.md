@@ -46,9 +46,9 @@ repository; hashes are in the implementation record.
 
 ## Documentary purpose and scope
 
-Notion's own description of Notion AI, the plans that include it and how it is
-paid for. It is used here for one fact: what generative-AI product Notion Labs
-offers and sells, as of the read date, so that the conflict-of-interest item of
+Notion's own description of Notion AI and the plans that include it. It is used
+here for one fact: what generative-AI product Notion Labs offers, as of the
+read date, so that the conflict-of-interest item of
 P-2025-18 can record the product and judge whether it is of the kind that study
 evaluates.
 
@@ -72,10 +72,13 @@ evaluates.
   amount of Notion AI credits each month." Additional usage is "a separate,
   workspace-managed balance". The page links to a pricing page and to "Contact
   sales"; it shows no prices itself.
-- The only mention of code is the Business-plan item "Workers" (Beta): "Extend
+- The only mention of writing code is the Business-plan item "Workers" (Beta): "Extend
   Notion with custom code to build agent tools, sync external data, and
   trigger Notion workflows from anywhere". The page does not say that Notion
   AI writes software code or builds applications or prototypes.
+- The page also says "Your Notion Agent can build, edit, and take action" and
+  (banner) "Agent can build forms"; the object of "build" is not stated beyond
+  forms, and the page does not describe building software.
 
 ## Derived findings
 
@@ -88,11 +91,14 @@ vendor marketing and are not adopted.
 
 ## Repository interpretation
 
-The page documents that Notion Labs sells a generative-AI product, Notion AI,
-inside its paid plans, and that the product works on pages, documents, tasks
-and databases in a Notion workspace. In the conflict-of-interest item of
+The page documents that Notion Labs offers a generative-AI product, Notion AI,
+in a Free plan (trial) and in Business and Enterprise plans that give each
+member monthly Notion AI credits, with additional usage in a separate
+workspace-managed balance; the page shows no price, and it links to a pricing
+page and to sales contact. It also documents that the product works on pages,
+documents, tasks and databases in a Notion workspace. In the conflict-of-interest item of
 [P-2025-18](../primary/2025-li-vibe-coding-product-teams.md), this is the basis
-for recording what the employer of one author sells; whether that product is
+for recording what the employer of one author offers; whether that product is
 of the kind the study evaluates (vibe coding tools that generate code and
 prototypes) is the judgment recorded in that item.
 
@@ -134,11 +140,11 @@ and without an archived copy, so its content may change.
   - Producer authority and track record: No concern for the fact used. The
     page is on Notion's own domain and describes its own product and plans.
   - Method stated: Not applicable. The page reports no data, sample or
-    analysis; the fact used is a statement of what the product does and how
-    it is paid for.
-  - Objectivity and conflict of interest: Major concern. The producer sells
+    analysis; the fact used is a statement of what the product does and which
+    plans include it.
+  - Objectivity and conflict of interest: Major concern. The producer offers
     the product the page promotes. For the one fact used, what the product is
-    and that it is sold, this interest does not cut against the statement;
+    and that it is offered in plans, this interest does not cut against the statement;
     claims of benefit are promotion and are not adopted. Funding not stated
     (not applicable to a product page).
   - Date and currency: Minor concern. No displayed date, no archived copy;
@@ -161,7 +167,7 @@ does not apply.
 
 - `evidence/primary/2025-li-vibe-coding-product-teams.md`, `## Source
   strength`, item "Conflict of interest" (aligned in #208): the product Notion
-  Labs sells and the judgment that it is not of the kind the study evaluates.
+  Labs offers and the judgment that it is not of the kind the study evaluates.
 - `REFERENCES.md`: bibliography entry added in #208.
 
 ## Repository integration audit

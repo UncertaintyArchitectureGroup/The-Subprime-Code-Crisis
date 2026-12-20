@@ -187,7 +187,8 @@ after such drafts are used, because the drafts were not used for development.
   studied, and the study's data and comparator come from that company;
   public regional funding (TITANUX project, Apulia Region). The
   funding statement is in section VIII, Acknowledgment (read in the original
-  on 2026-12-17, v1 PDF; not recorded elsewhere in this brief); a
+  on 2026-12-17, v1 PDF; the brief's Limitations records the funding without
+  its location); a
   conflict-of-interest statement is not stated (none in the v1 PDF). The
   paper describes Fincons Group as an IT consultancy
   "specializing in digital transformation" (footnote 1; read in the original
@@ -202,7 +203,8 @@ after such drafts are used, because the drafts were not used for development.
   "Request a demo" (Fincons product page,
   [D-2026-14](../documentary/2026-fincons-genai-application-modernisation-page.md),
   https://www.finconsgroup.com/offering/proprietary-solutions/genai/the-power-of-genai-for-application-modernisation.kl,
-  opened on 2026-12-20; the page shows no prices). The study evaluates LLM
+  opened on 2026-12-20; the page shows no prices, and the author reads an
+  offer with a demo request as selling). The study evaluates LLM
   generation of software specification documents (user stories, an Epic and
   functional design specifications) in the company's own project work, so
   the author judges this a service of the kind studied: both use generative

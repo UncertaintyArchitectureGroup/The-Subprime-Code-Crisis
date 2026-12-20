@@ -102,9 +102,10 @@ marketing and are not adopted.
 
 The page documents that Google sells, through Google Cloud plans with listed
 prices, an agentic development platform for software engineers (Google
-Antigravity) whose listed uses include turning requirements into technical
-specifications, reviewing pull requests, running agents across repositories
-and writing and fixing tests, and that it sells access to Gemini models through
+Antigravity); in the same Engineering tab, a list headed "Gemini helps your
+team:" names turning requirements into technical specifications, reviewing
+pull requests, running background agents across repositories and writing and
+fixing tests; and that it sells access to Gemini models through
 an API. In the conflict-of-interest items of
 [P-2025-10](../primary/2025-dora-ai-assisted-development.md),
 [P-2025-12](../primary/2025-he-cursor-velocity-quality.md),
@@ -194,12 +195,14 @@ does not apply.
 - Audit owner: #208 implementer (source-reviewer role).
 - Search on 2026-12-20 across all tracked files: the ID, `cloud.google.com`,
   "Antigravity", "Gemini", "Google sells", "sells AI". Uses of this page: the
-  four checklist items above. Two further texts state without a source that
-  Google sells AI tools: the conflict-of-interest item of P-2026-15 ("Google
-  sells AI tools") and a rating-table cell for P-2025-10 in the COD node text
-  of the hypothesis register ("Google sells AI coding tools"). They do not cite
-  this page and are not changed here; see the implementation record, open
-  points. Other mentions of Gemini are models named by the studies the briefs
+  four checklist items above. Further texts state without a source that
+  Google sells AI tools and do not cite this page: the conflict-of-interest
+  item of P-2026-15 (`evidence/primary/2026-bergh-chatgpt-retention-ownership.md`,
+  two places); the Limitations sections of P-2025-10 and P-2025-12; the
+  P-2024-02 brief (`evidence/primary/2024-dora-accelerate-state-of-devops.md`);
+  and a rating-table cell for P-2025-10 in `research/hypotheses/nodes/COD.md`
+  (generated into the register). They are not changed here; see the
+  implementation record, open points 1 to 3. Other mentions of Gemini are models named by the studies the briefs
   review.
 - Trace: [implementation record](../../governance/reviews/issue-208-2026-12-20-company-pages-implementation.md),
   claims T208C-6 to T208C-9. No numeric use.

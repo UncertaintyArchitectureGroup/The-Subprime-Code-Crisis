@@ -244,7 +244,8 @@ documentation step and says nothing about which card holds downstream.
   `Major concern` and the count of major concerns six.
 - Transparency of data, method or code: Major concern. No data, documents,
   prompts or questionnaire are published or offered, and a data-availability
-  statement is not stated; the models in C and D are not named.
+  statement is not stated (none in the v1 PDF; read in the original on
+  2026-12-20); the models in C and D are not named.
 - Grey literature only: Not applicable.
 - Design class and number of major concerns (strength itself is derived per
   hypothesis, with fit, beside each matrix row): descriptive; five major

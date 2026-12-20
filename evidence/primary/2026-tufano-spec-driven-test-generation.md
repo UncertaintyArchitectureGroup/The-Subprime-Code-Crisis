@@ -188,7 +188,8 @@ the extra step is worth its cost.
   technique was compared (§7). (b) Major concern. Whether runs with and
   without a covering contract differ in other ways, such as the difficulty
   of the bug, which could raise both contract coverage and detection, is not
-  stated.
+  stated in §5.3.1 or §6 (threats to validity) of the v2 PDF (read in the
+  original on 2026-12-20).
 - Measurement validity: Minor concern. Detection is executed and objective;
   quality and contract coverage are judged by a model of the same family (§6).
 - Precision and reported uncertainty: (a) Minor concern. Bootstrap intervals
@@ -202,8 +203,9 @@ the extra step is worth its cost.
   Contract coverage is given with intervals (78.9% [70.0%, 86.7%] at five
   runs), and its association with detection with Fisher's exact test (p =
   3.62 × 10^−14) and a phi coefficient of 0.35, without an interval for the
-  association (read in the original on 2026-12-20, v2 PDF, §5.3.1; not
-  recorded elsewhere in this brief). (c) Major concern. The judged shares
+  association (read in the original on 2026-12-20, v2 PDF, §5.3.1; the
+  brief records the 78.9% but not its interval, the Fisher test or the phi
+  coefficient). (c) Major concern. The judged shares
   (77.8% against the baseline, 56.7% against the developer-written suites)
   carry no interval or test; the paper reports the judge's "high
   self-agreement (≥90%)" across its five runs (read in the original on
@@ -218,8 +220,9 @@ the extra step is worth its cost.
   the references (read in the original on 2026-12-20; the brief records "No
   funding statement"). Product and judgment: Google sells access to Gemini
   models through an API and, in paid Google Cloud plans, Google Antigravity,
-  "our agentic development platform built for software engineers", whose
-  listed uses include "Write and fix tests before release" (Google Cloud
+  "our agentic development platform built for software engineers"; in the
+  same Engineering tab, a list headed "Gemini helps your team:" names "Write
+  and fix tests before release" (Google Cloud
   page,
   [D-2026-16](../documentary/2026-google-cloud-gemini-for-business-page.md),
   https://cloud.google.com/gemini, opened on 2026-12-20; the page names

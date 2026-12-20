@@ -171,7 +171,7 @@ README table, map, protocol or hypothesis card cites any of the six pages.
 
 | Claim ID | Repository text that uses the page | Location | Exact source result | Relationship | Action |
 | --- | --- | --- | --- | --- | --- |
-| T208C-1 | Notion sells Notion AI in its paid plans, "working directly in your pages, docs, tasks, and databases", whose agents "create and edit pages and databases"; the page does not say Notion AI writes code or builds applications or prototypes | P-2025-18, `## Source strength`, Conflict of interest | D-2026-11: both quotes on the page; Notion AI offered in paid plans; no mention of writing software code, apps or prototypes | Direct; the "not of the kind" judgment is the author's | Keep |
+| T208C-1 | Notion offers Notion AI, in a Free trial and in Business and Enterprise plans with monthly credits (the page shows no price), "working directly in your pages, docs, tasks, and databases", whose agents "create and edit pages and databases"; the page does not say Notion AI writes code or builds applications or prototypes | P-2025-18, `## Source strength`, Conflict of interest | D-2026-11: both quotes on the page; Notion AI offered in paid plans; no mention of writing software code, apps or prototypes | Direct; the "not of the kind" judgment is the author's | Keep |
 | T208C-2 | KPMG in Korea offers consulting including "Enterprise Application 설계 및 구축", applying "AI 등 신기술", and an AI adoption and building service; no coding agents, AI coding tools, maintenance or a method like Boundary Contracts | P-2026-29, `## Source strength`, Conflict of interest | D-2026-12: both Korean strings on the page; AI service listed; no coding-agent terms | Direct; glosses and the judgment are the author's | Keep |
 | T208C-3 | Strateegia is offered as "the collaborative artificial intelligence platform" that can "transform information into structured syntheses to support decisions" and "create content with AI", with plans and pricing; no operator named, no price as text | P-2026-22, `## Source strength`, Conflict of interest | D-2026-13: three quotes on the page; plans and pricing link; no company name beyond the brand | Direct | Keep |
 | T208C-4 | Fincons offers a GenAI engine and method for application modernisation with "Automatic generation of readable code, technical documentation and test cases" and "production of the functional and technical documentation of the current state"; "Request a demo"; no prices | P-2025-16, `## Source strength`, Conflict of interest | D-2026-14: all three quotes on the page | Direct; "of the kind" is the author's judgment | Keep |
@@ -246,9 +246,7 @@ aligned in full (precision and transparency wording, "not stated" with the
 place looked). P-2025-15 (Crowdbotics) is unchanged and stays open.
 
 No matrix row strength changes: every row that uses the five raised sources
-is already `Weak` (P-2025-12 in DES-1, TST-1, COD-1, REV-1; P-2026-20 in
-REQ-1, REQ-2; P-2026-18 in REQ-2; P-2025-10 in REV-2, COD-2, COD-1 twice,
-REV-1). The three lowered marks change no derived strength under the rubric,
+is already `Weak` (P-2025-16 in REQ-1; P-2026-26 in DES-1 and DES-2; P-2025-12 in DES-1, TST-1, COD-1 and REV-1; P-2026-20 in REQ-1 and REQ-2; P-2026-18 in REQ-2; P-2025-10 in REV-2, COD-2, COD-1 (two matrices) and REV-1; the three lowered: P-2025-18 in REQ-1, INT-1 and INT-2; P-2026-29 in DES-1 and DES-2; P-2026-22 in REQ-1 and REQ-2). The three lowered marks change no derived strength under the rubric,
 since each brief keeps several major concerns. P-2025-12 result (a) can no
 longer derive `Strong`. Re-rating is for the owning cluster checks (E6).
 
@@ -330,3 +328,22 @@ longer derive `Strong`. Re-rating is for the owning cluster checks (E6).
 Listed with results in the report to the caller. The validator's check for
 exactly one new work record is expected to fail until the caller adds the work
 record.
+
+## First independent review and corrections (2026-12-20)
+
+The first review (claude-sonnet-5-5, head `ab4284a`) was filed in two parts: [part A](issue-208-2026-12-20-company-pages-review-part-a.md) (six new sources), `Corrections required` with two material findings, and [part B](issue-208-2026-12-20-company-pages-review-part-b.md) (nine citing briefs), `Confirmed` with seven non-material findings. Because any correction changes the reviewed head, all findings that carried an exact fix were applied together by claude-fable-5-2, with the reviewers' texts, for one repeat review. No mark, count or design class changed.
+
+| Finding | Where | Correction |
+| --- | --- | --- |
+| A-F1 (material) | D-2026-11 brief, registry row, `REFERENCES.md`, P-2025-18 item, trace T208C-1 | "sells ... in its paid plans" replaced: the page shows a Free trial and Business and Enterprise plans with monthly credits and no price. The same wording ("offers", "plans that include it") replaces "sells" and "paid for" in the brief's purpose, checklist and use sentences. |
+| A-F2 (material) | D-2026-16 brief, integration audit | The list of unsourced "Google sells" texts now names all five places. |
+| A-F3 | D-2026-16 interpretation; P-2026-20 and P-2026-18 items | The uses are attributed to the page's list headed "Gemini helps your team:" in the Engineering tab, not to Antigravity itself. |
+| A-F4, B-5 | D-2026-11; P-2025-18 item | The page's "build" sentences are recorded, with the author's reading. Checked on the page again on 2026-12-20. |
+| A-F6 | work record | "eight" → "nine" evidence briefs. |
+| A-F7 | D-2026-14, D-2026-15 checklists | "sells the offer" → "offers to customers the service". |
+| B-1, B-2, B-3 | P-2025-18, P-2026-18, P-2026-22 | "not stated" now names where the reader looked. |
+| B-4 | P-2026-18, P-2026-26, P-2025-16 | "not recorded elsewhere in this brief" replaced by what the brief does record. |
+| B-6 | P-2026-26, P-2025-16 items | The items now say that the page shows an offer to customers and no price, and that the author reads that as selling. The optional sentence about the name Müller was not added. |
+| B-7 | this record | The paragraph "No matrix row strength changes" lists the rows of all nine sources. |
+
+For the maintainer, from the reviews (reading questions, not findings): whether Fincons' GenAI modernisation offering is "of the kind" for a study of LLM-written requirements (narrow reading: P-2025-16 back to `Minor concern`, count 3); whether an offer without a price counts as "sells" (LogicStar, Fincons); whether KPMG's AI-assisted application building is "of the kind" (broad reading: P-2026-29 `Major concern`, count 5); whether evaluating one vendor's product is itself a link (P-2026-22 would be `Major concern`, count 6). Part B also found, on pages that are not registered, that the Strateegia terms page names an operator in Recife and that the LogicStar dashboard page names LogicStar AI as one of its makers; neither is used here.

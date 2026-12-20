@@ -145,8 +145,8 @@ and without an archived copy, so its content may change.
     page is on Fincons' own domain and describes its own offer.
   - Method stated: Not applicable. The page reports no data, sample or
     analysis; the fact used is a statement of what is offered.
-  - Objectivity and conflict of interest: Major concern. The producer sells
-    the offer the page promotes. For the one fact used, what is offered, this
+  - Objectivity and conflict of interest: Major concern. The producer offers
+    to customers the service the page promotes. For the one fact used, what is offered, this
     interest does not cut against the statement; claims of benefit are
     promotion and are not adopted. Funding not stated (not applicable to a
     product page).

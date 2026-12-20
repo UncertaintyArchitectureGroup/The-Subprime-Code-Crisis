@@ -251,7 +251,8 @@ them.
   22 are designers.
 - Confounding: Major concern. No comparison; reports cannot be separated from
   enthusiasm for or investment in the tools, role, or employer; how such
-  influences were handled is not stated.
+  influences were handled is not stated in §3 (method) or §5.5 (study
+  limitations) of the v3 PDF (read in the original on 2026-12-20).
 - Measurement validity: Minor concern. Interviews fit the stated questions
   about perceptions and practice; coding by five researchers with consensus
   and no agreement statistic; themes are illustrated mostly by single quotes.
@@ -272,10 +273,14 @@ them.
   V0, Lovable and Figma Make (§4.1.1, Stage 2, and Table 3; read in the
   original on 2026-12-20, v3 PDF; not recorded elsewhere in this brief), not
   a Notion or Collov product. Product and judgment, Notion Labs: Notion
-  sells Notion AI in its paid plans, a generative-AI product "working
+  offers Notion AI, in a Free trial and in Business and Enterprise plans with
+  monthly credits (the page shows no price), a generative-AI product "working
   directly in your pages, docs, tasks, and databases", whose agents "create
   and edit pages and databases"; the page does not say that Notion AI writes
-  software code or builds applications or prototypes (Notion product page,
+  software code or builds applications or prototypes (it says the Notion
+  Agent "can build, edit, and take action" and a banner reads "New: Agent can
+  build forms"; the author reads these as building pages and forms inside
+  Notion, not software applications) (Notion product page,
   [D-2026-11](../documentary/2026-notion-ai-product-page.md),
   https://www.notion.com/product/ai, opened on 2026-12-20). The author judges
   that this is not a tool of the kind the study evaluates, so the Notion

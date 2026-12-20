@@ -304,7 +304,8 @@ covariate and not by task difficulty.
 - Conflict of interest: Major concern. Funding and conflicts of interest are
   not stated: the paper has no funding or conflict statement (none in the
   front matter or end matter of the v1 PDF; read in the original on
-  2026-12-17; not recorded elsewhere in this brief). University authors. The
+  2026-12-17; the brief's Limitations records 'No funding statement' without
+  the places checked). University authors. The
   data come from the "Agents in the Wild" dashboard (reference [49], by
   C. Mürtz and M. N. Müller, hosted at insights.logicstar.ai, code under the
   GitHub organisation logic-star-ai), so a company link is visible in the
@@ -317,7 +318,9 @@ covariate and not by task difficulty.
   [D-2026-15](../documentary/2026-logicstar-home-page.md),
   https://logicstar.ai/, opened on 2026-12-20; the page shows no prices and
   invites readers to "Request an evaluation"; it does not mention the
-  dashboard, so the link rests on the hosting domain). The study evaluates
+  dashboard, so the link rests on the hosting domain; the page
+  documents offers to customers and named customer engagements, not a sale or
+  a price, and the author reads that as selling). The study evaluates
   the post-merge fate of code written by coding agents, so the author judges
   these tools and a service of the kind studied, which makes this a major
   concern whatever the direction of the results. The mark rises from

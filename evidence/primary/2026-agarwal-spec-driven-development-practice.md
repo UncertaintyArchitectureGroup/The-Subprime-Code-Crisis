@@ -290,9 +290,9 @@ specified.
   agent Conductor supports, and the judge model is gemini-2.5-pro. Product
   and judgment: a sponsor link (Google) is visible. Google sells, in paid
   Google Cloud plans, Google Antigravity, "our agentic development platform
-  built for software engineers", whose listed uses include "Turn
-  requirements into technical specs" and "Run background agents across
-  repositories" (Google Cloud page,
+  built for software engineers"; in the same Engineering tab, a list headed
+  "Gemini helps your team:" names "Turn requirements into technical specs"
+  and "Run background agents across repositories" (Google Cloud page,
   [D-2026-16](../documentary/2026-google-cloud-gemini-for-business-page.md),
   https://cloud.google.com/gemini, opened on 2026-12-20). The study examines
   spec-driven development tools and the coding agents they drive, so the

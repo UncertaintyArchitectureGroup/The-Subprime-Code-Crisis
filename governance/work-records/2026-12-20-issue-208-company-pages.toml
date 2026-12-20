@@ -8,7 +8,7 @@ independent_review = "Review unavailable"
 
 [changelog]
 decision = "Updated"
-reason = "Six new documentary sources are registered and the conflict-of-interest marks of eight evidence briefs change."
+reason = "Six new documentary sources are registered and the conflict-of-interest marks of nine evidence briefs change."
 
 [synchronization]
 assessed_surfaces = ["governance", "contributor-guidance", "history", "doctrine", "repository-architecture", "reader-navigation", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
