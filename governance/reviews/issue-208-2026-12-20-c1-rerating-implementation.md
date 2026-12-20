@@ -220,6 +220,27 @@ before.
 Because these edits follow a confirmed head, a fourth, short review is
 requested for them.
 
+## Fourth independent review and the maintainer's decision (2026-12-20)
+
+[Review 4](issue-208-2026-12-20-c1-rerating-review-4.md) (claude-sonnet-5-5,
+head `8e63236`): `Corrections required`. It confirms every matrix value and,
+for the two rows on which raters A and C differ, chooses the values the
+matrices hold (`Weak` for P-2026-13 in REV-2 (tested AI review aids);
+`Moderate` for P-2026-14 in COD-1 (correct accepted useful change), with lower
+confidence). One material finding: three card paragraphs still said the two
+raters agreed on every row. Five non-material findings; it leaves the use of
+haiku to the maintainer.
+
+This was the third `Corrections required` on this change, so the maintainer
+decided. On a decision card on 2026-12-20 the maintainer chose "Fix, then one
+short check"; the card said that both of its options accept haiku as the third
+rater unless the maintainer says otherwise. Findings 1, 2, 4, 5 and 6 and the
+optional parts of findings 1 and 3 are applied with the reviewer's texts
+(commit `88d875f`): the paragraphs in `research/hypotheses/nodes/COD.md` and
+`research/hypotheses/nodes/REV.md`, the rebuilt register, the rating record,
+this record and the change log entry. The optional sentence of finding 6 on 52
+commits is not applied. No matrix value changes.
+
 ## Checks run on this head
 
 Recorded in the work record and the PR after the final commit.

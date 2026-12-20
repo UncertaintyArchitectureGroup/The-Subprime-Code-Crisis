@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "b81d79f742989d24bd3c99af94ece82f098ebf8a8fc41ffc0c2750f1012ebb65",
+    "digest": "a40cdd2dd840b3dec4cb775cb622d36ff671fc51f95690d0409061dcfba1e0e5",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -1882,7 +1882,7 @@
       {
         "path": "governance/reviews/issue-208-2026-12-20-c1-rerating-implementation.md",
         "identity_mode": "content",
-        "sha256": "f48fdc7db701a9c6e1829ec907a77cbb31a966c3cba2966aafc9cbeff307dc39"
+        "sha256": "90c1addab1876e80e143aba03268583dc39b33c9be30352b0fd520d80cca7136"
       },
       {
         "path": "governance/reviews/issue-208-2026-12-20-c1-rerating-review-1.md",
@@ -2667,7 +2667,7 @@
       {
         "path": "governance/work-records/2026-12-20-issue-208-c1-rerating.toml",
         "identity_mode": "content",
-        "sha256": "b8b8aeabc1404928a87108989c162971a9c338507ee6ce7b0f07f355c1b93b56"
+        "sha256": "9afdd619e7bd8ecca65f78813bf072caec144d475d045c9422b1c06de72708a3"
       },
       {
         "path": "governance/work-records/2026-12-20-issue-208-company-pages.toml",

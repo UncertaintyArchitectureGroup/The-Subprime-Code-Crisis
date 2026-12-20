@@ -1,7 +1,7 @@
 record_version = 1
 title = "Issue #208 AC-7: blind re-rating of all 69 rows of the nine C1 evidence matrices from the briefs' source strength checklists"
 primary_flow = "Hypothesis assessment under governance/hypothesis-evaluation.md (E6 blind double rating of row strength, E1 derived verdicts) for the Code, Review and Test matrices; no source state changes, no brief changes and no new search"
-human_decision = "The maintainer approved issue #208 and its order of work on 2026-12-17 (\"Так роби\", \"Роби далі\") and agreed to AC-7, the blind re-rating of the C1 matrices, on 2026-12-17 (\"Так звісно\"). After the second review returned \"Corrections required\", the maintainer chose \"Fix, then one short check\" on a decision card on 2026-12-20."
+human_decision = "The maintainer approved issue #208 and its order of work on 2026-12-17 (\"Так роби\", \"Роби далі\") and agreed to AC-7, the blind re-rating of the C1 matrices, on 2026-12-17 (\"Так звісно\"). After the second review returned \"Corrections required\", the maintainer chose \"Fix, then one short check\" on a decision card on 2026-12-20. After the fourth review returned \"Corrections required\", the maintainer again chose \"Fix, then one short check\" on a decision card on 2026-12-20; that card said both of its options accept haiku as the third rater unless the maintainer says otherwise."
 # First review, 2026-12-20, head c39b421, claude-sonnet-5-5: "Corrections required" (two material
 # findings, four non-material). Record: governance/reviews/issue-208-2026-12-20-c1-rerating-review-1.md
 # The corrections are applied.
@@ -30,7 +30,9 @@ human_decision = "The maintainer approved issue #208 and its order of work on 20
 # agreed on every row. Five non-material findings; the use of haiku is left to the maintainer.
 # This is the third "Corrections required" on this change, so the maintainer decides how to proceed.
 # Record: governance/reviews/issue-208-2026-12-20-c1-rerating-review-4.md
-independent_review = "Corrections required"
+# On a decision card on 2026-12-20 the maintainer chose "Fix, then one short check". The fixes are
+# applied (commit 88d875f); a fifth, short review is requested.
+independent_review = "Review unavailable"
 
 [changelog]
 decision = "Updated"
