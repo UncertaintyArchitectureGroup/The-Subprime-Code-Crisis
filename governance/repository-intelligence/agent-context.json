@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "baab519069fcca2206766469128a148426a2154049f61a6a4ac7cab6a9139131",
+    "digest": "b20e5601088c60b12cf9a660bcd14fb3c2c450201221f9e3528373b9d4bdcf36",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "101f7b748eeac6d33794a4b45988514dc10b1bf19522130b2a98c13c7d20b268"
+        "sha256": "50ae5ba6dab1170dc25c97b2a940488bb432e8c6fbea6bbba65156f75908bf95"
       },
       {
         "path": "CITATION.cff",
@@ -782,7 +782,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "0e2b3e1a4717f6cea2a2e35e5c8bce71e21ab4257a6aacde894299d6f55a3c1c"
+        "sha256": "f671e752a3e6aa165291a1807cb1f3de2d0c8cd2723da10c1f9f73475cb7bb7e"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -1880,6 +1880,41 @@
         "sha256": "2ce3404519299f00e896d4f998628e5e9a83ae54f4b5ab79e0b1b71861becc8f"
       },
       {
+        "path": "governance/reviews/issue-208-2026-12-20-c1-rerating-implementation.md",
+        "identity_mode": "content",
+        "sha256": "90c1addab1876e80e143aba03268583dc39b33c9be30352b0fd520d80cca7136"
+      },
+      {
+        "path": "governance/reviews/issue-208-2026-12-20-c1-rerating-review-1.md",
+        "identity_mode": "content",
+        "sha256": "2c3984c02cd5ace548b5ab46cd0a54b5a284c1936f852265992f320b3c593909"
+      },
+      {
+        "path": "governance/reviews/issue-208-2026-12-20-c1-rerating-review-2.md",
+        "identity_mode": "content",
+        "sha256": "5ef4e8deae70273226671f7e2d16fb6a9afe1f2a7de40e658286461353d71d9a"
+      },
+      {
+        "path": "governance/reviews/issue-208-2026-12-20-c1-rerating-review-3.md",
+        "identity_mode": "content",
+        "sha256": "d6076c6336e23ddeae7b5677c85506efc8e2ab0f8719ee04f461720900dfc67f"
+      },
+      {
+        "path": "governance/reviews/issue-208-2026-12-20-c1-rerating-review-4.md",
+        "identity_mode": "content",
+        "sha256": "0408af08ed0ccaf6cdfdbffe1173ca59a3bc55df9244217cfbfd97dd9964f93a"
+      },
+      {
+        "path": "governance/reviews/issue-208-2026-12-20-c1-rerating-review-5.md",
+        "identity_mode": "content",
+        "sha256": "792b43bdf19e075edd09fd819880adda03190011575f8f64c281968602a00a2c"
+      },
+      {
+        "path": "governance/reviews/issue-208-2026-12-20-c1-strength-rating.md",
+        "identity_mode": "content",
+        "sha256": "0e0676701e5e18770d240120dd055f82ab797c3f10370664752f6826f2c6480b"
+      },
+      {
         "path": "governance/reviews/issue-208-2026-12-20-company-pages-implementation.md",
         "identity_mode": "content",
         "sha256": "d0e7541af280b962ee0538638a4ecb64189c9dbaa9d664ebb56bde3ec2511f4e"
@@ -2635,6 +2670,11 @@
         "sha256": "28ca36ef4880dddba1523b64272454087efe5aa3e5df9a0041d19eb95d023c0d"
       },
       {
+        "path": "governance/work-records/2026-12-20-issue-208-c1-rerating.toml",
+        "identity_mode": "content",
+        "sha256": "1817535fb6afe4fe7aeff8ed8eb32b0861a89664e76d2d92651232a7a53e7e2c"
+      },
+      {
         "path": "governance/work-records/2026-12-20-issue-208-company-pages.toml",
         "identity_mode": "content",
         "sha256": "411f8a4cdf882c4a6c4a9aa05e7742016a7978e04e8827b101bcb85f2fa97945"
@@ -2692,7 +2732,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "af395ac7af35484bac91cf650f698040a67c745695fbf123444c17d93e1e453e"
+        "sha256": "933a01e654d7a20c3573bdd89389e70f7d0b9b5b4e24e9b7b13285c346bc37e5"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -2782,12 +2822,12 @@
       {
         "path": "research/hypotheses/COD-1/matrix-activity-versus-delivery-output.md",
         "identity_mode": "content",
-        "sha256": "973dc05bad142fb4bf64fed3468a8abca5d6d33ff5d1b09d856c017367e78c0a"
+        "sha256": "74ba33554173eee460dfea844916cb1bdeb5e35f47101669d8a078f36cc7a5ef"
       },
       {
         "path": "research/hypotheses/COD-1/matrix-correct-accepted-useful-change.md",
         "identity_mode": "content",
-        "sha256": "4d695484381e85e104a046565ccf1f077de56155fcf8e8ea2e73436cf230b666"
+        "sha256": "18e428945dc2b2f0abf312cf4668edd98411ed6f69474dfeb0ad014ec18b4ce6"
       },
       {
         "path": "research/hypotheses/COD-1/state.toml",
@@ -3107,7 +3147,7 @@
       {
         "path": "research/hypotheses/REV-1/matrix-demand-capacity-mechanism.md",
         "identity_mode": "content",
-        "sha256": "0e996a75c255223267997ab4a53f14a9623d56b93e2d0e46d68453ef93591ccf"
+        "sha256": "70e59b344d7a57857e00f36f5be602f41f486c747fc2a5e6a621693139d8d672"
       },
       {
         "path": "research/hypotheses/REV-1/matrix-review-process-component.md",
@@ -3127,12 +3167,12 @@
       {
         "path": "research/hypotheses/REV-2/matrix-specified-combination.md",
         "identity_mode": "content",
-        "sha256": "215c4959446920db14a7b466c636313f4a39e0d132dd17df0286acdb1d055007"
+        "sha256": "e0f58e1be5a64a0abe5c85af6fcc76a9d36c8d7b7f98e237fbe75b0b25c0cc59"
       },
       {
         "path": "research/hypotheses/REV-2/matrix-tested-ai-review-aids.md",
         "identity_mode": "content",
-        "sha256": "744f46e96e6bd0f477fc0beb4563e01525fcd9f0f280741723e60413099f98c9"
+        "sha256": "a653f01252c55f83f14b8ac4cbf05ab6e7d9259646f7bfa05e77fd02d65e8706"
       },
       {
         "path": "research/hypotheses/REV-2/state.toml",
@@ -3197,7 +3237,7 @@
       {
         "path": "research/hypotheses/nodes/COD.md",
         "identity_mode": "content",
-        "sha256": "2902fc86377af6a77aded2ab9e2a87742ba6926864d333251f30af7c38a81328"
+        "sha256": "0db027cc6b050725cb7765ec5a31b7b5a632a0beeaef108a11f7fc63f6226bc6"
       },
       {
         "path": "research/hypotheses/nodes/DEP.md",
@@ -3237,7 +3277,7 @@
       {
         "path": "research/hypotheses/nodes/REV.md",
         "identity_mode": "content",
-        "sha256": "b44a9360b9d017e3bd58e37107ace1492b9ac9eb6f732457c968faceb6edcd19"
+        "sha256": "8109101941a922e8981974e7d0cebbb69639426f74239896124da16576e7abf5"
       },
       {
         "path": "research/hypotheses/nodes/TST.md",
@@ -3252,7 +3292,7 @@
       {
         "path": "research/hypotheses/register.md",
         "identity_mode": "content",
-        "sha256": "64a3e43029e1324b90bca0d938cb3f2b0d6adf5721376a598a2d4bc77d99f20a"
+        "sha256": "cbd4628818d4e9d8a2a05e7706d762e8cea395307968ebac91a9e8a367023fa6"
       },
       {
         "path": "research/models.yaml",
@@ -7629,6 +7669,55 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-208-2026-12-20-c1-rerating-implementation.md",
+      "title": "Issue #208, AC-7 — blind re-rating of the C1 evidence matrices from the checklists (implementation record)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-208-2026-12-20-c1-rerating-review-1.md",
+      "title": "Issue #208 AC-7: independent review of the C1 re-rating",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-208-2026-12-20-c1-rerating-review-2.md",
+      "title": "Issue #208 AC-7: second independent review of the C1 re-rating",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-208-2026-12-20-c1-rerating-review-3.md",
+      "title": "Issue #208 AC-7: third independent review (short check) of the C1 re-rating",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-208-2026-12-20-c1-rerating-review-4.md",
+      "title": "Issue #208 AC-7: fourth independent review (short check) of the C1 re-rating: third rater",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-208-2026-12-20-c1-rerating-review-5.md",
+      "title": "Issue #208 AC-7: fifth independent review (short check) of the C1 re-rating",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-208-2026-12-20-c1-strength-rating.md",
+      "title": "Issue #208, AC-7: blind double rating of every row of the nine C1 matrices (2026-12-20)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-208-2026-12-20-company-pages-implementation.md",
       "title": "Issue #208 — Flow A registration of six company pages for conflict-of-interest items (implementation record)",
       "instructions": [
@@ -8681,6 +8770,13 @@
     {
       "path": "governance/work-records/2026-12-17-issue-208-vendor-pages.toml",
       "title": "governance/work-records/2026-12-17-issue-208-vendor-pages.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-20-issue-208-c1-rerating.toml",
+      "title": "governance/work-records/2026-12-20-issue-208-c1-rerating.toml",
       "instructions": [
         "AGENTS.md"
       ]

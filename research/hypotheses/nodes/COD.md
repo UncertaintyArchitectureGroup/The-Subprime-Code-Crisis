@@ -200,6 +200,29 @@ The certainty start follows study design and is unchanged. Certainty stays
 paragraphs of this node that call this row or the Chen–Stratton family
 `Moderate` are history.
 
+**Blind re-rating from the checklists, 2026-12-20 (#208, AC-7).** Every row of
+the matrix below was rated again by blind raters on different models (E6),
+from the briefs' source strength checklists ([rating record](../../governance/reviews/issue-208-2026-12-20-c1-strength-rating.md)).
+The first two raters (claude-sonnet-5-5 and claude-opus-5-5) agreed on every row. Rater B's model authored C1 rows, so a third rater on claude-haiku-5-5 rated every row too, and the pair that meets E6's non-author condition (the first and the third) agrees on every row of this matrix except Balepur et al. (P-2026-14), which the third rater gave `Weak` on the initial-task reading; the independent reviewer's resolution below stands. Six rows change. The NBER row
+(P-2026-01) is now `Weak`, not `Moderate`: its GitHub activity estimates carry
+two major concerns in the checklist (selection, conflict of interest), and
+commits against releases is a neighbouring measure for this part. Five
+`Cannot distinguish` rows are now `Moderate`, not `Weak`: Agarwal et al.
+(P-2026-02), METR's 2025 trial (P-2025-01), Chen et al. (P-2025-13), Gardella
+et al. (P-2026-10) and Balepur et al. (P-2026-14) are randomised or
+quasi-experimental results with no major concern and reported uncertainty,
+which the rubric rates `Moderate` with indirect fit. For Balepur et al. both
+raters gave `Moderate` on the condition that the row relies on the extension
+result, the only one with a recorded standard error (total effect 0.038, SE
+0.103); the independent reviewer took that reading on 2026-12-20, because the
+brief's own COD-1 entry names that result and the initial-task and
+comprehension results carry no recorded interval. A `Cannot distinguish` row
+counts for no verdict, so these five change nothing but the cell. Every
+supporting row is now `Weak`. `Supports` rows count at any strength (E1), so
+the derived verdict stays **Provisional support** at `Very low`; the certainty
+start follows study design and is unchanged. Earlier dated paragraphs of this
+node that call the NBER row or family `Moderate` are history.
+
 <!-- include: COD-1/matrix-correct-accepted-useful-change.md -->
 
 **Narrowed COD-1, maintainer decision of 2026-12-12.** The maintainer chose to
@@ -270,6 +293,20 @@ step.
   | P-2025-11 | Grey literature: vendor telemetry, comparison without a stated design | — | — | — | — | — | — | Indirect: activity is merged PRs | Weak (grey items: objectivity M, the vendor sells the analytics; own sources not cited M; method stated m, full report unread) |
   | P-2026-12 | Quasi-experimental: staggered difference-in-differences, one firm | m: one AI-forward firm; 451 adopters, 113 never-adopters | M: company-wide "2×" mandate during adoption | m | N | m | m: code public, data proprietary | Indirect: no release or completion outcome | Weak (neighbouring outcome) |
   | P-2025-10 | Survey, cross-sectional | M: self-selected respondents | M | M: self-reported throughput | m: credible intervals reported | m: Google sells AI coding tools | M: methodology chapter unread | Indirect: no activity measure | Weak (survey design) |
+
+**Blind re-rating from the checklists, 2026-12-20 (#208, AC-7).** The marks
+table above is history: the briefs now carry source strength checklists, and
+blind raters on different models rated every row of the matrix below from
+them ([rating record](../../governance/reviews/issue-208-2026-12-20-c1-strength-rating.md)).
+They agreed on every row. One row changes: the NBER row (P-2026-01) is now
+`Weak`, not `Moderate`. Its fit is direct, but its GitHub activity estimates
+carry two major concerns in the checklist (selection, and conflict of interest,
+marked `Major concern` under the #208 rule; the table above has it at minor),
+and the rubric allows `Moderate` at most one. Both supporting rows are now
+`Weak`. `Supports` rows count at any strength (E1), so the derived verdict
+stays **Provisional support** at `Very low`. The sentence 'the convergence
+rests on one `Moderate` row and one `Weak` row' in the verdict bullet of the
+2026-12-12 section above is history: both supporting rows are now `Weak`.
 
 <!-- include: COD-1/matrix-activity-versus-delivery-output.md -->
 

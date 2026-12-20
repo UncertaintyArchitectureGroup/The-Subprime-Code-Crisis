@@ -147,6 +147,9 @@ with retrospective pre-registration. Seven verdicts are unchanged. By maintainer
 decision, two take the derived value: REV-2 (tested AI review aids) becomes
 `Open`, because certainty `Very low` is too low to reject it, and TST-2 becomes
 `Provisional support` at `Very low` certainty, for lower false-alarm burden only.
+On 2026-12-20, #208 rates every C1 matrix row again, blind, from the briefs'
+source strength checklists: ten rows change strength, no verdict changes, and
+both REV-2 matrices take the ungraded `Open` form.
 These are not systematic searches of every node. On 2026-12-12 #177 adds the
 cross-cutting card HUM-3 (comprehension asymmetry at nodes and handoffs) with
 three parts, each starting `Open`; this adds a card and assesses no evidence.
@@ -885,8 +888,8 @@ flowchart LR
 | COD-2 | Correct useful completions per total effort under task selection and change-size limits | Open | Open | Not assessed | — | — | 0 | None available | A comparison of a predefined policy with actual practice that keeps rejected and failed tasks in the count |
 | REV-1 (review-process component) | Review elapsed time per PR with adoption | Provisional support | Supports | Very low | risk of bias, inconsistency | no | 4 | Hoop | Comparable settings where adoption leaves review elapsed time unchanged, or evidence that the pattern comes from selection or pre-existing trends (ALT-5) |
 | REV-1 (demand/capacity mechanism and quality/ownership consequences) | Demand against competent capacity; escaped defects; ownership | Open | Open | Not assessed | — | — | 0 | None available | Independent estimates of review demand and competent capacity, with escaped defects and ownership checks |
-| REV-2 (specified combination) | Detection and ownership at total review-path cost under the specified combination | Open | Open | Very low | indirectness | no | 0 | None available | An evaluation of the specified combination against actual practice |
-| REV-2 (tested AI review aids) | Review detection or judgment accuracy at equal or lower review time, for the tested aids as studied (measured only by neighbours: recommendation overlap, assertion judgment, PR closure time) | Open | Open | Very low | indirectness, imprecision, risk of bias | no | 0 | Straw in the wind | A study in delivery settings where a current AI review aid matches human review on detection at comparable or lower total cost |
+| REV-2 (specified combination) | Detection and ownership at total review-path cost under the specified combination | Open | Open | Not assessed | — | — | 0 | None available | An evaluation of the specified combination against actual practice |
+| REV-2 (tested AI review aids) | Review detection or judgment accuracy at equal or lower review time, for the tested aids as studied (measured only by neighbours: recommendation overlap, assertion judgment, PR closure time) | Open | Open | Not assessed | — | — | 0 | Straw in the wind | A study in delivery settings where a current AI review aid matches human review on detection at comparable or lower total cost |
 | TST-1 | Missed requirement violations with jointly generated code and tests | Open | Open | Not assessed | — | — | 0 | None available | A comparison of jointly generated tests with independently grounded checks |
 | TST-2 | Relevant detection per total checking effort | Provisional support | Supports | Very low | indirectness, risk of bias | no | 1 | Straw in the wind | A study that measures detection, false alarms and human effort together against actual checking |
 

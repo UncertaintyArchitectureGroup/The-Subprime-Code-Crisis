@@ -129,7 +129,7 @@ and fit ALT-6b for those aids. None evaluates the specified combination of AI
 assistance, risk-based review and smaller batches against actual practice, or
 measures escaped defects or ownership, and Crupi et al. leave a complementary role
 open; a weakened verdict for the AI-assistance component was considered and not
-assigned for those reasons. The tested aids showed no measured benefit as studied. (Dated 2026-11-29; since 2026-12-15 REV-2 (tested AI review aids) is `Open`: the rows lean against the aids at `Very low` certainty.) A split
+assigned for those reasons. The tested aids showed no measured benefit as studied. (Dated 2026-11-29; since 2026-12-15 REV-2 (tested AI review aids) is `Open`. Its assessment has been ungraded (`Not assessed`) since 2026-12-20, because no contrary row is `Moderate`.) A split
 REV-2 verdict is a possible future refinement, not a pending decision. Balepur et al.'s exploratory association between
 file-by-file acceptance of agent edits and comprehension (n = 7 versus 6)
 suggests, but does not test, a review practice. Du et al.'s automated triage of
@@ -307,6 +307,31 @@ The certainty start follows study design and is unchanged. REV-1
 demand/capacity mechanism stays **Open**. Earlier dated paragraphs of this node
 that call these rows or the Chen–Stratton family `Moderate` are history.
 
+**Blind re-rating from the checklists, 2026-12-20 (#208, AC-7).** Every row of
+the four Review matrices below was rated again by blind raters on different
+models (E6), from the briefs' source strength checklists ([rating record](../../governance/reviews/issue-208-2026-12-20-c1-strength-rating.md)).
+The first two raters (claude-sonnet-5-5 and claude-opus-5-5) agreed on every row. Rater B's model authored C1 rows, so a third rater on claude-haiku-5-5 rated every row too, and the pair that meets E6's non-author condition (the first and the third) agrees on every row of these four matrices except Kaufman et al. (P-2026-13) in REV-2 (tested AI review aids), which the third rater gave `Weak`, the value chosen below. Three rows change. In REV-1 (demand/capacity
+mechanism and quality/ownership consequences) the He et al. row (P-2026-12) is
+now `Weak`, not `Moderate`: it relies on the organisation-level review-load and
+review-share series, which are descriptive with two major concerns
+(confounding, precision) and measure a neighbouring outcome. The row is
+`Cannot distinguish`, and the part stays **Open**. In REV-2 (specified
+combination) the Crupi et al. row (P-2026-08) is now `Weak`, not `Moderate`: a
+descriptive paired comparison with one major concern (precision) that tests a
+single aid, a neighbouring measure for the combination. No material contrary
+row remains in that matrix, so it takes the ungraded form (`Not assessed`) and
+stays **Open**; the 2026-12-15 grading paragraph below it is history. Unchanged:
+He et al.'s row in REV-1 (review-process component) stays `Moderate` (Table IV:
+observational with controls, no major concern, direct fit). In REV-2 (tested AI
+review aids) the Kaufman et al. row (P-2026-13) is now `Weak`, not `Moderate`,
+and the Crupi et al. row stays `Weak`. The first two blind raters judged Kaufman et al.'s fit direct and gave `Moderate`, each noting that an indirect reading gives `Weak`, and the third rater gave `Weak` on the indirect reading; the independent reviewer chose the indirect reading on 2026-12-20,
+because the card itself lists assertion judgment among the neighbouring
+measures of this part (summary of findings, evidence gap map and the 2026-12-12
+marks table) and a result with a p-value and odds ratio but no interval does
+not meet the clause for a design that would be `Strong`. No material contrary
+row remains in that matrix, so it takes the ungraded form (`Not assessed`) and
+stays **Open**; the 2026-12-15 re-derivation paragraphs below are history.
+
 <!-- include: REV-1/matrix-review-process-component.md -->
 
 <!-- include: REV-1/matrix-demand-capacity-mechanism.md -->
@@ -426,7 +451,7 @@ cost. TST-1 and TST-2: see the Test card. No registered source measures these; t
 
 | Function | Verdict | Matrix label |
 | --- | --- | --- |
-| Quality gate: challenge assumptions, detect defects, assess fit, security and maintainability | Open; for the tested AI review aids as studied, also Open (2026-12-15 re-derivation; the rows lean against them at Very low certainty) | REV-1 (demand/capacity mechanism and quality/ownership consequences); REV-2 (tested AI review aids) |
+| Quality gate: challenge assumptions, detect defects, assess fit, security and maintainability | Open; for the tested AI review aids as studied, also Open (2026-12-15 re-derivation; ungraded since 2026-12-20, because no contrary row is `Moderate`) | REV-1 (demand/capacity mechanism and quality/ownership consequences); REV-2 (tested AI review aids) |
 | Ownership gate: informed responsibility and shared understanding | Open | REV-1 (demand/capacity mechanism and quality/ownership consequences) |
 | Transfer domain context, standards and knowledge; support learning | Open | — (no Review hypothesis; HUM-1 is related) |
 | Coordinate admission and handoff; return changes and risks | Provisional support, for longer elapsed waiting and process observations only | REV-1 (review-process component) |

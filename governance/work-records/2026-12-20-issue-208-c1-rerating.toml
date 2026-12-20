@@ -1,0 +1,63 @@
+record_version = 1
+title = "Issue #208 AC-7: blind re-rating of all 69 rows of the nine C1 evidence matrices from the briefs' source strength checklists"
+primary_flow = "Hypothesis assessment under governance/hypothesis-evaluation.md (E6 blind double rating of row strength, E1 derived verdicts) for the Code, Review and Test matrices; no source state changes, no brief changes and no new search"
+human_decision = "The maintainer approved issue #208 and its order of work on 2026-12-17 (\"Так роби\", \"Роби далі\") and agreed to AC-7, the blind re-rating of the C1 matrices, on 2026-12-17 (\"Так звісно\"). After the second review returned \"Corrections required\", the maintainer chose \"Fix, then one short check\" on a decision card on 2026-12-20. After the fourth review returned \"Corrections required\", the maintainer again chose \"Fix, then one short check\" on a decision card on 2026-12-20; that card said both of its options accept haiku as the third rater unless the maintainer says otherwise."
+# First review, 2026-12-20, head c39b421, claude-sonnet-5-5: "Corrections required" (two material
+# findings, four non-material). Record: governance/reviews/issue-208-2026-12-20-c1-rerating-review-1.md
+# The corrections are applied.
+# Second review, 2026-12-20, head d54a83a, claude-sonnet-5-5: "Corrections required" (one material
+# finding: one stale sentence in the Review card; one non-material finding on the implementation
+# record). It confirms every matrix value and agrees with both resolutions of the first review.
+# Record: governance/reviews/issue-208-2026-12-20-c1-rerating-review-2.md
+# Round limit reached. On a decision card on 2026-12-20 the maintainer chose "Fix, then one short check".
+# Both fixes are applied.
+# Third review (short check), 2026-12-20, head d7828b9, claude-sonnet-5-5: "Confirmed" for that exact
+# head, relying on the first and second reviews for content the last diff did not touch. One
+# non-material wording point is left as a recorded limit on the reviewer's recommendation: the
+# implementation record says review 2 "finds the six findings applied", where review 2 names one
+# exception (the implementation record was not edited in place). Other limits: no originals opened;
+# blindness assessed from the rating record; all raters and reviewers are Claude models and the three
+# reviews ran on rater A's model; the two reviewer-resolved rows (P-2026-13, P-2026-14) stay open to
+# the maintainer. Only this record, the review report and the regenerated index follow the confirmed head.
+# Record: governance/reviews/issue-208-2026-12-20-c1-rerating-review-3.md
+# After the third review the automated review of PR #218 found that rater B's model (claude-opus-5-5)
+# had authored C1 rows. A third rater on claude-haiku-5-5 rated all 69 pairs; it is added to the rating
+# record, with the comparison (rater A against rater C: 67 of 69) and the limits. No matrix value
+# changes. These edits follow the confirmed head, so a fourth, short review is requested.
+# Fourth review (short check), 2026-12-20, head 8e63236, claude-sonnet-5-5: "Corrections required".
+# It confirms every matrix value and chooses the same two values as the first review for the two rows
+# on which raters A and C differ. One material finding: three card paragraphs still say the two raters
+# agreed on every row. Five non-material findings; the use of haiku is left to the maintainer.
+# This is the third "Corrections required" on this change, so the maintainer decides how to proceed.
+# Record: governance/reviews/issue-208-2026-12-20-c1-rerating-review-4.md
+# On a decision card on 2026-12-20 the maintainer chose "Fix, then one short check". The fixes are
+# applied (commit 88d875f); a fifth, short review is requested.
+# Fifth review (short check), 2026-12-20, head a67a526, claude-sonnet-5-5: "Confirmed" for that exact
+# head, relying on reviews 1 to 4 for content the last diff did not touch. One non-material, optional
+# wording point is left as a recorded limit: one sentence in the Code card says "both raters" of
+# Balepur et al. where it means the first two raters. Other limits: no originals opened; blindness
+# assessed from the record; all raters and reviewers are Claude models and the five reviews ran on
+# rater A's model; rater C's model (haiku) is outside research/models.yaml; the two reviewer-resolved
+# rows (P-2026-13, P-2026-14) stay open to the maintainer. Only this record, the review report and the
+# regenerated index follow the confirmed head.
+# Record: governance/reviews/issue-208-2026-12-20-c1-rerating-review-5.md
+independent_review = "Confirmed"
+
+[changelog]
+decision = "Updated"
+reason = "Readers see ten changed row strengths in the C1 matrices and two assessments that move to the ungraded form; no verdict label changes."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "doctrine", "repository-architecture", "reader-navigation", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
+
+[synchronization.non_applicable]
+governance = "No playbook, rule or template changes; one rating record and one implementation record are added."
+contributor-guidance = "No contributor mechanics, template or obligation changes."
+doctrine = "No term, claim class, claim boundary or attribution text changes."
+repository-architecture = "Uses the existing per-hypothesis matrix layout, register build and review-record layers."
+reader-navigation = "README.md, report navigation and every anchor other files link to are unchanged."
+source-registry = "evidence/SOURCES.md is unchanged; no source state or use changes."
+evidence = "No brief is edited. Eight briefs carry dated matrix values (after #146 (C1), 2026-11-29) that this change supersedes: P-2026-01 (COD-1 `Moderate`), P-2026-08 (REV-2 `Moderate`), P-2026-12 (REV-1 mechanism `Moderate`), and P-2026-02, P-2025-01, P-2025-13, P-2026-10 and P-2026-14 (COD-1 `Weak`, now `Moderate`). They are left for each brief's next Flow C and governance/memory.md records it."
+evidence-indexes = "No classification or index entry changes."
+references = "REFERENCES.md is unchanged."
+protocols = "No protocol relies on these row strengths."

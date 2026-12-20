@@ -3,7 +3,7 @@
 | Source | Direction | Strength | Independence family |
 | --- | --- | --- | --- |
 | P-2026-04 | Cannot distinguish | Weak | jellyfish-firm-telemetry |
-| P-2026-12 | Cannot distinguish | Moderate | cmu-vasilescu-group |
+| P-2026-12 | Cannot distinguish | Weak | cmu-vasilescu-group |
 | P-2025-02 | Weakens | Weak | metr-horizon |
 | P-2026-13 | Cannot distinguish | Weak | kaufman-assertion-study |
 | P-2026-01 | Cannot distinguish | Weak | nber-github-cohorts |
