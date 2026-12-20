@@ -69,8 +69,7 @@ The 2023 R&D comparator is 45,427M, not CY2024 R&D. The previous report’s $45.
     issuer reporting and management incentives remain distinct from
     independent AI-effects research; no misconduct is inferred"
     (Interpretation, limitations and incentives). A funding or conflict
-    statement: not stated in the brief (not applicable to an issuer's own
-    filing). Product: the figures used are company-wide expense and cash
+    statement: not stated in the brief; original not opened on 2026-12-20. Product: the figures used are company-wide expense and cash
     lines that evaluate no tool, and the brief does not record what Alphabet
     sells; judgment: the issuer's interest in its own reporting is visible,
     but the condition for `Major concern` (a product of the kind a study

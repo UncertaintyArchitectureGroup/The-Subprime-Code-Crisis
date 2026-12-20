@@ -73,8 +73,9 @@ filing D-2024-03; no annual-filing identity, figures or accepted uses change.
   - Objectivity and conflict of interest: Major concern. "The company has a
     commercial interest in its AI offering; that fact does not establish
     dishonest intent" (Documentary finding). A funding or conflict
-    statement: not stated in the brief (not applicable to an earnings
-    release). Product: Microsoft's AI business, as the release itself names
+    statement: not stated in the brief; none found on the release page (full
+    page text read 2026-12-20, searched for 'conflict', 'funding',
+    'sponsor'). Product: Microsoft's AI business, as the release itself names
     it; judgment: a vendor's own report about the sales of its own AI
     products, a favourable performance figure on which the interest bears.
     The repository uses it as "short supplier-side context", "separate from

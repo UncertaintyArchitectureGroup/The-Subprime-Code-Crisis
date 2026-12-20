@@ -32,10 +32,10 @@ The inspected material does not substantiate the former repository’s exact $1B
 ## Source strength
 
 - Source kind: grey or vendor literature. First-party engineering
-  documentation, a book edited by Google engineers and published by
-  O'Reilly / Google; "No treatment/control sample or measured AI effect is
-  supplied by these chapters" (Citation, publication and access; Documentary
-  purpose, scope and definitions).
+  documentation, a book edited by Titus Winters, Tom Manshreck and Hyrum
+  Wright and published by O'Reilly / Google; "No treatment/control sample or
+  measured AI effect is supplied by these chapters" (Citation, publication and
+  access; Documentary purpose, scope and definitions).
 - Design (studies): Not applicable. No research design; see the
   grey-literature items.
 - Selection: Not applicable (grey literature; see "method stated" below).

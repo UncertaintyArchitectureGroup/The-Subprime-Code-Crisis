@@ -72,7 +72,9 @@ the author's newsletter; no additional funding disclosure was found.
     the kind the post discusses (coding agents); an employer association is
     mentioned, but neither the brief nor a registered source records what
     that employer sells, so the product question is open and the mark is the
-    one for an unstated statement.
+    one for an unstated statement. A funding or conflict-of-interest
+    statement is not stated in the post or its metadata, which the brief
+    inspected on 20 Oct 2026 UTC.
   - Date and currency: Minor concern. JSON-LD `datePublished`
     2026-02-06T07:09:32.040Z; the visible page is marked edited, and no
     historical revision, archive or exact edit time was recovered (opening

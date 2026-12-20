@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "b8ce62eca6646fd8fdc1bafc710d63acaf90f601814882cfd03900b57d3e2040",
+    "digest": "70e8f229e7880cbbaed9b6089dc151365704ee4c943a850a05e0f06ce913beed",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -242,7 +242,7 @@
       {
         "path": "evidence/documentary/2020-google-engineering-practices.md",
         "identity_mode": "content",
-        "sha256": "82ec815b0984740e4d4d29385455c83745df81519e4e0c59eb173cb1fcb71bdd"
+        "sha256": "e5a53e47eb636bf6d3b2eaf7108cbf92124ffa1ec74c4f9089c1f068fcbcd5b1"
       },
       {
         "path": "evidence/documentary/2022-github-copilot-productivity-communication.md",
@@ -252,27 +252,27 @@
       {
         "path": "evidence/documentary/2024-alphabet-financial-context.md",
         "identity_mode": "content",
-        "sha256": "2e31713304a27ec02bf1dfa3b10ef4c91694fe5979e9861081d68496433ccd3e"
+        "sha256": "7f4be5032ce11b8e050ca4422533300cc0131cdb22186d90277c095cd10338ba"
       },
       {
         "path": "evidence/documentary/2024-google-ai-code-share-human-review.md",
         "identity_mode": "content",
-        "sha256": "7ef1bcbfe5681747b01390012259ff0ae882e932b7b3757758c06a3870b207c8"
+        "sha256": "84cc0bf6106f779a75ec99531056fb93e0b95d4c7c7f8b594fa3e7752f1d7998"
       },
       {
         "path": "evidence/documentary/2024-meta-financial-context.md",
         "identity_mode": "content",
-        "sha256": "7484a80fb67b9261f3888e90eda786972d93aec02ff0d1ed412265c0df6c45b0"
+        "sha256": "20bed618e9c6921d07c39eb800d0d2db811fe2b6d3cbe2a87ad80e4e630f25d2"
       },
       {
         "path": "evidence/documentary/2024-microsoft-financial-context.md",
         "identity_mode": "content",
-        "sha256": "a16d4ae9282cca85d59dc6b50cd3c75789fe42da415b60d6690f60fd89cae587"
+        "sha256": "63eef065bc511a8933879ef82bce4ca5c9e37ce633ae30dd971234f4536b7926"
       },
       {
         "path": "evidence/documentary/2025-amazon-generative-ai-workforce-expectation.md",
         "identity_mode": "content",
-        "sha256": "4349c6a5a6c4fdb534243126e1a223fa08083b588452701a46eb691a71f75918"
+        "sha256": "441b5aa8ae47190cf3bba2413f52bcf1c0167df067e182b5a415432fdf6e9859"
       },
       {
         "path": "evidence/documentary/2025-amazon-workforce-action.md",
@@ -287,12 +287,12 @@
       {
         "path": "evidence/documentary/2025-microsoft-fy25q2-ai-run-rate.md",
         "identity_mode": "content",
-        "sha256": "4e4c16acef0d714d512a31ded183de2386cb2a09dc85fe4f0e14f32bb3da69e7"
+        "sha256": "a532377ba5c07f63744641302d92cc25e8e40c7a32b899ea6d0651703b4272fb"
       },
       {
         "path": "evidence/documentary/2025-openai-codex-launch-review-boundary.md",
         "identity_mode": "content",
-        "sha256": "8becdea57876d1bd4bf52fbfeca4a166944c23571d580e856f9e87bd7030e459"
+        "sha256": "e83069c146120e0d6560c2c04bf425cde3a7a89e55a09dfd21b5a7043389ef0e"
       },
       {
         "path": "evidence/documentary/2026-anthropic-claude-pricing-page.md",
@@ -707,17 +707,17 @@
       {
         "path": "evidence/secondary/2025-softwareseni-review-synthesis.md",
         "identity_mode": "content",
-        "sha256": "b84d18bb9447a6a744dc0d6a1c542a07c9e9840e2c461ad91b63d7d2cde5c4f3"
+        "sha256": "ca6867fca7504cee53c498ef35a80305ab1563cfeb932837ee966bb4659d27b4"
       },
       {
         "path": "evidence/secondary/2025-technodiaries-review-anecdote.md",
         "identity_mode": "content",
-        "sha256": "a78e747536710d7c642748c948054e0fd675da1d5b2b23972178a243d2235b33"
+        "sha256": "ca7d2f76e72ff38d0fac974cfd75b1b3b20132f1b8589693cbff4957fbf7b004"
       },
       {
         "path": "evidence/secondary/2026-horn-capability-commentary.md",
         "identity_mode": "content",
-        "sha256": "1b7c6070f0325f7d901343f58977555675d86e6bbac472b1f6a8aba55fededde"
+        "sha256": "0a065fa45e0dbec13eaa0d1ae232d54e4f24e241c10eaadbd4fdb605ae6c16ed"
       },
       {
         "path": "evidence/secondary/2026-horn-engineering-commentary.md",
@@ -727,7 +727,7 @@
       {
         "path": "evidence/secondary/2026-inference-cost-commentary.md",
         "identity_mode": "content",
-        "sha256": "7e3432b54d5d57cbbd67640c8a378706d072d866abafe0e7d08d05e27d278f63"
+        "sha256": "80d60a1b0d7a21d07ea65fb3efcedfaddd6e2970dc3dbb69b6e982bf90127ad6"
       },
       {
         "path": "evidence/secondary/README.md",
@@ -782,7 +782,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "32a119405923c7fa9a76bb5fea9d98418e9ddf6feabcb5fbb2ebb75121eb0e6b"
+        "sha256": "1efbddc8d790ef8296147e9167482b15499d032587307e32a725c82e4edb29cf"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -1972,7 +1972,27 @@
       {
         "path": "governance/reviews/issue-208-2026-12-20-strength-checklists-batch-4-implementation.md",
         "identity_mode": "content",
-        "sha256": "410aa0522565a299bf274cfa55155598cb1e9f9a037cecf58dba725df199f4f4"
+        "sha256": "af169814ed0832987a5b20243b053b470bce87f59ccfc77721ce7d13abe2c55e"
+      },
+      {
+        "path": "governance/reviews/issue-208-2026-12-20-strength-checklists-batch-4-review-part-a.md",
+        "identity_mode": "content",
+        "sha256": "801df441e82231e2c5188905aaa50b79b062c1f69fc5d819e9ff222044339a1f"
+      },
+      {
+        "path": "governance/reviews/issue-208-2026-12-20-strength-checklists-batch-4-review-part-b.md",
+        "identity_mode": "content",
+        "sha256": "5aad3485befa913306f91b0ae40815469d456c383fbf1ea1683937c736d6a5d0"
+      },
+      {
+        "path": "governance/reviews/issue-208-2026-12-20-strength-checklists-batch-4-review-part-c.md",
+        "identity_mode": "content",
+        "sha256": "6cf455f220caec56ec24a57c3cf8af8a311e8c39b90f52132ad9209b711d15aa"
+      },
+      {
+        "path": "governance/reviews/issue-208-2026-12-20-strength-checklists-batch-4-review-part-d.md",
+        "identity_mode": "content",
+        "sha256": "317ad8e1c9dfcb5772d5f67ac55b1e96493faee9f8a60ddfa9d357e93e4f084d"
       },
       {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
@@ -7832,6 +7852,34 @@
     {
       "path": "governance/reviews/issue-208-2026-12-20-strength-checklists-batch-4-implementation.md",
       "title": "Issue #208, AC-5, batch 4: source strength checklists for 11 documentary and 9 secondary briefs (implementation record)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-208-2026-12-20-strength-checklists-batch-4-review-part-a.md",
+      "title": "Issue #208 AC-5 (strength checklists, batch 4): independent review, part A",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-208-2026-12-20-strength-checklists-batch-4-review-part-b.md",
+      "title": "Issue #208 AC-5 (strength checklists, batch 4): independent review, part B",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-208-2026-12-20-strength-checklists-batch-4-review-part-c.md",
+      "title": "Issue #208 AC-5 (strength checklists, batch 4): independent review, part C",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-208-2026-12-20-strength-checklists-batch-4-review-part-d.md",
+      "title": "Issue #208 AC-5 (strength checklists, batch 4): independent review, part D",
       "instructions": [
         "AGENTS.md"
       ]

@@ -55,15 +55,14 @@ Google is an AI user and supplier; this is its own statement, not independent pr
   - Method stated: Major concern. "Denominator construction, measured
     interval, team coverage and a comparative causal design are not supplied
     for the selected metric" (Method and reported observations).
-  - Objectivity and conflict of interest: Minor concern. "Google is an AI
+  - Objectivity and conflict of interest: Major concern. "Google is an AI
     user and supplier; this is its own statement" (Limits, interests and
     dependence). A funding or conflict statement: not stated in the brief;
-    original not opened on 2026-12-20. Product: the brief records that
-    Google supplies AI but not which products, or whether it sells AI tools
-    of the kind the remark describes (code generation); the product question
-    is open. Judgment: a company describing its own results is a visible
-    interest that bears on a favourable code-share figure; with no product
-    of the kind recorded, the rule gives `Minor concern`.
+    original not opened on 2026-12-20. Product: the AI products that Google
+    supplies, which the brief records without naming them. Judgment: an AI
+    supplier's own statement of the share of its new code that AI generates
+    is a vendor link to tools of the kind the remark describes; the product
+    is not named in the brief, a gap to be filled from the original.
   - Date and currency: Minor concern. Remarks dated 29 October 2024; live
     HTML inspected 24 October 2026, with no immutable source-byte
     fingerprint (Identity and access). The share describes Google at that
@@ -73,8 +72,8 @@ Google is an AI user and supplier; this is its own statement, not independent pr
     construction is not supplied (Method and reported observations).
 - Design class and number of major concerns (strength itself is derived per
   hypothesis, with fit, beside each matrix row): grey or vendor literature,
-  a first-party executive statement without a stated method; two major
-  concerns (method stated, cites own sources).
+  a first-party executive statement without a stated method; three major
+  concerns (method stated, objectivity, cites own sources).
 
 ## Repository interpretation
 

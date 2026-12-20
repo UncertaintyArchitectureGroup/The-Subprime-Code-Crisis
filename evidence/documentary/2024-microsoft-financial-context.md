@@ -72,8 +72,8 @@ The amounts belong to FY2024 ending June 30, not the other companies’ CY2024. 
     issuer reporting and management incentives remain distinct from
     independent AI-effects research; no misconduct is inferred"
     (Interpretation, limitations and incentives). A funding or conflict
-    statement: not stated in the brief (not applicable to an issuer's own
-    report). Product: the figures used are company-wide expense and cash
+    statement: not stated in the brief; a reviewer's search of the annual
+    report page on 2026-12-20 for 'conflict of interest' found none. Product: the figures used are company-wide expense and cash
     lines that evaluate no tool, and the brief does not record what
     Microsoft sells; judgment: the issuer's interest in its own reporting is
     visible, but the condition for `Major concern` (a product of the kind a

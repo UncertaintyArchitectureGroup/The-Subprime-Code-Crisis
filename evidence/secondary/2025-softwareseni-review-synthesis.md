@@ -47,7 +47,8 @@ thresholds or universally necessary staffing interventions.
 
 - Source kind: grey or vendor literature. A commercial practitioner
   synthesis that summarizes different studies and commercial reports; its
-  review-time examples, 91% and 26%, are the article's secondary claims, and
+  review-time examples, which include 91% and 26%, are the article's
+  secondary claims, and
   the brief names the Faros, Harness and DORA originals in this connection
   (Source content versus adopted evidence). It has no design of its own, and
   the underlying studies are not rated here.
@@ -72,14 +73,14 @@ thresholds or universally necessary staffing interventions.
     adopted evidence; Limitations/interests); how it selected or analysed
     them is not stated in the brief; original not opened on 2026-12-20 (the
     publisher host was refused by the proxy).
-  - Objectivity and conflict of interest: Major concern. "SoftwareSeni sells
+  - Objectivity and conflict of interest: Minor concern. "SoftwareSeni sells
     development-team capacity and the current article promotes that service"
     (Limitations/interests). A funding or conflict-of-interest statement is
     not stated in the brief; original not opened on 2026-12-20. Product:
-    SoftwareSeni's development-team capacity; judgment: the producer sells a
-    service that the article itself promotes as a response to the
-    review-capacity cost it discusses, counted here as a service of the kind
-    the article evaluates, so `Major concern`.
+    SoftwareSeni's development-team capacity; judgment: a vendor link is
+    visible, but the service sold is development-team capacity, not tools or
+    a service of the kind the article evaluates (the effect of AI coding
+    speed gains on review cost), so `Minor concern`, not `Major concern`.
   - Date and currency: Minor concern. Visible publication and JSON-LD date
     11 August 2025; Yoast metadata reports a 2026-09-22 modification; these
     dates do not establish what the article said in 2025, and no historical
@@ -88,11 +89,11 @@ thresholds or universally necessary staffing interventions.
     on other studies and commercial reports, but following that reporting is
     not equivalent to reviewing each underlying questionnaire or telemetry
     design, and no quantitative result is adopted through this source; its
-    examples are 91% and 26%, not an original 2–3× estimate (Source content
+    examples include 91% and 26%, not an original 2–3× estimate (Source content
     versus adopted evidence).
 - Design class and number of major concerns (strength itself is derived per
   hypothesis, with fit, beside each matrix row): grey or vendor literature
-  without a stated method; two major concerns (method stated, objectivity).
+  without a stated method; one major concern (method stated).
 
 ## Repository integration audit
 

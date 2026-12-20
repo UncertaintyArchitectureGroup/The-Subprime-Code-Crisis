@@ -103,7 +103,9 @@ Practitioner explanation of a Jevons-style demand rebound and budget planning. I
     judgment: the author's practitioner or consulting services, which the
     brief does not describe, so whether they are of the kind the post
     evaluates (AI spending and budget planning) is open, and the mark is the
-    one for an unstated statement.
+    one for an unstated statement. A funding or conflict-of-interest
+    statement is not stated in the post or PDF the brief inspected on
+    2026-10-20.
   - Date and currency: Minor concern. The post displays 2 January 2026; the
     PDF inspected on 2026-10-20 is generated on access, not an immutable
     January artifact (Citation, publication and access).

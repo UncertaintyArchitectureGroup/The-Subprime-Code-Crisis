@@ -54,14 +54,16 @@ Amazon is both an AI user and supplier. This forecast and later action D-2025-10
     brief records no basis for it; the CEO acknowledges "uncertainty about
     the net effect", and favorable operational/product examples accompany it
     (Method and reported observations).
-  - Objectivity and conflict of interest: Minor concern. "Amazon is both an
-    AI user and supplier" (Limits, interests and dependence). A funding or
-    conflict statement: not stated in the brief; original not opened on
-    2026-12-20. Product: the brief does not name which AI products Amazon
-    sells or whether they are of the kind the message discusses; the product
-    question is open. Judgment: an AI supplier's own forecast of AI's effect
-    on its workforce is a visible interest; with no product of the kind
-    recorded, the rule gives `Minor concern`.
+  - Objectivity and conflict of interest: Major concern. "Amazon is both an
+    AI user and supplier" (Limits, interests and dependence); "Favorable
+    operational/product examples accompany the forecast" (Method and
+    reported observations). A funding or conflict statement: not stated in
+    the brief; original not opened on 2026-12-20. Product: the AI products
+    and services that Amazon supplies, which the brief records without
+    naming them. Judgment: an AI supplier's own forecast of AI's effect on
+    its workforce, with product examples attached, is a vendor link to tools
+    of the kind the message discusses; the product is not named in the
+    brief, a gap to be filled from the original.
   - Date and currency: Minor concern. "The inspected rendering exposes no
     exact publication timestamp; June 2025 is discovery context, not an
     authenticated day"; HTML inspected 24 October 2026 (Identity and
@@ -72,8 +74,8 @@ Amazon is both an AI user and supplier. This forecast and later action D-2025-10
     it was stated.
 - Design class and number of major concerns (strength itself is derived per
   hypothesis, with fit, beside each matrix row): grey or vendor literature,
-  a first-party leadership statement with no stated method; no major
-  concerns.
+  a first-party leadership statement with no stated method; one major
+  concern (objectivity).
 
 ## Repository interpretation
 

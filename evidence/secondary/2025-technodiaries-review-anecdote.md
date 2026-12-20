@@ -44,8 +44,8 @@ than an inferred confirming study.
   contains one first-person anecdote, "not empirical survey evidence"
   (opening paragraph; Documented content and limits). It reports no study of
   its own.
-- Design (studies): Not applicable. The author's own unsystematic
-  observation; see the grey-literature items.
+- Design (studies): Not applicable. The author's own first-person account;
+  see the grey-literature items.
 - Selection: Not applicable (grey literature; see "method stated" below).
 - Confounding: Not applicable (grey literature; see "method stated" below).
 - Measurement validity: Not applicable (grey literature; see "method stated"
@@ -70,7 +70,8 @@ than an inferred confirming study.
     records no vendor or sponsor link (Documented content and limits). A
     funding or conflict-of-interest statement is not stated in the brief;
     the member-only remainder was not obtained, and the original was not
-    opened on 2026-12-20 (the publisher host was refused by the proxy).
+    opened on 2026-12-20 (the publisher host was refused by the proxy); the
+    accessible introduction read on 20 Oct 2026 UTC records none.
   - Date and currency: Minor concern. Dated 29 October 2025; the public
     title, date and accessible introduction were read on 20 Oct 2026 UTC /
     21 Oct Europe/Warsaw (opening paragraph).

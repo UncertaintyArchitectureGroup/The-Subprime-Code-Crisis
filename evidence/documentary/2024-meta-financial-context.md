@@ -73,8 +73,7 @@ Derived: 37,256 + 1,969 = **39,225M = $39.225B**, which rounds to the issuer’s
     issuer reporting and management incentives remain distinct from
     independent AI-effects research; no misconduct is inferred"
     (Interpretation, limitations and incentives). A funding or conflict
-    statement: not stated in the brief (not applicable to an issuer's own
-    filing). Product: the figures used are company-wide expense and cash
+    statement: not stated in the brief; original not opened on 2026-12-20. Product: the figures used are company-wide expense and cash
     lines that evaluate no tool, and the brief does not record what Meta
     sells; judgment: the issuer's interest in its own reporting is visible,
     but the condition for `Major concern` (a product of the kind a study

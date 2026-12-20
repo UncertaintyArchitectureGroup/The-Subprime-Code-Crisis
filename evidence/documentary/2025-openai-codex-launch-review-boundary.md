@@ -58,13 +58,13 @@ OpenAI supplies the product and authors the message. A commercial interest is di
   - Objectivity and conflict of interest: Major concern. "OpenAI supplies
     the product and authors the message. A commercial interest is
     disclosed, not treated as misconduct" (Limits, interests and
-    dependence). A funding or conflict statement: not stated in the brief
-    (not applicable to a product announcement). Product: Codex, the subject
+    dependence). A funding or conflict statement: not stated in the brief;
+    original not opened on 2026-12-20. Product: Codex, the subject
     of the announcement as its title says; judgment: a vendor's own
     announcement of its own product. For the one fact used, that the
     message keeps manual review, the interest does not cut against the
-    statement; early-use, product and benchmark claims are promotion and are
-    not adopted.
+    statement; early-use, product and benchmark claims are not adopted
+    (Limits, interests and dependence).
   - Date and currency: Minor concern. Dated 16 May 2025; the inspected
     rendering includes a 3 June 2025 update and an outdated-launch notice;
     HTML inspected 24 October 2026, "not current product documentation"
