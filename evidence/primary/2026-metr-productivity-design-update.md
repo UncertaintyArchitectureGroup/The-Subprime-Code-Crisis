@@ -146,6 +146,41 @@ Both intervals cross zero. Negative signed time changes mean less estimated task
 
 **Repository interpretation:** Put this update immediately beside the historical METR result. It prevents a time-stamped +19% finding from becoming a claim about current tools. It also prevents the opposite error: presenting the later raw estimates as proof of a general speedup or a causal reversal of the earlier experiment.
 
+## Source strength
+
+- Source kind: study (first-party research blog article with original
+  experimental results; not peer reviewed).
+- Design (studies): randomised. AI-allowed versus AI-disallowed work for 57
+  developers, 10 returning and 47 new, across 143 repositories and 800+ tasks
+  ("Details of the productivity study").
+- Selection: Major concern. Reluctance to work without AI, task withholding
+  and differential participation, with lower pay than the earlier trial
+  ($50/hour versus $150) ("Wider adoption of AI tools…"; study details).
+- Confounding: Minor concern. Work is randomized; task mix and concurrent work
+  limit interpretation (study details); departures from the randomized set
+  through task withholding are marked under selection.
+- Measurement validity: Major concern. Concurrent agents complicate time
+  attribution (opening summary; "Wider adoption of AI has made it more
+  difficult to measure task-level productivity", numbered problem 6), and the
+  authors call the experiment an unreliable measure of the present magnitude.
+- Precision and reported uncertainty: Minor concern. Returning developers −18%
+  (95% CI −38 to +9%) and new developers −4% (CI −15 to +9%) (opening results
+  paragraphs): intervals reported, wide, and both cross zero.
+- Conflict of interest: Minor concern. Funding and conflicts of interest are
+  not stated: the article does not supply a separate funding declaration, as
+  recorded in this brief from the full reading of 2026-10-20 (Limitations,
+  conflicts and claims not established); the original was not reopened on
+  2026-12-17 (metr.org refused). Same METR research team as P-2025-01; no
+  vendor or sponsor link is recorded.
+- Transparency of data, method or code: No concern. The article links public
+  early-study and follow-up data/code (Citation, version and acquisition); no
+  reanalysis was performed.
+- Grey literature only: Not applicable (the article reports a randomized
+  design).
+- Design class and number of major concerns (strength itself is derived per
+  hypothesis, with fit, beside each matrix row): randomised; two major
+  concerns (selection, measurement).
+
 ## Limitations, conflicts and claims not established
 
 Selection into participation and submitted tasks, changed compensation ($50/hour versus $150 earlier), task mix and concurrent work limit interpretation (study details). These are substantive identification concerns, not merely wider confidence intervals. The author organization is the same METR research team; the article does not supply a separate funding declaration. Do not infer independence from the original team or unreported vendor sponsorship.

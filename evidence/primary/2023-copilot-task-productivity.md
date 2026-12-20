@@ -146,6 +146,51 @@ The time estimate conditions on completion; assignment and completer counts are 
 
 **Repository interpretation:** This is positive evidence for bounded task acceleration and belongs in the central comparison. The experience analysis does not warrant a universal junior-versus-senior rule. Successful testing is not a measurement of lifecycle quality.
 
+## Source strength
+
+- Source kind: study (arXiv v1 preprint).
+- Design (studies): randomised. 95 developers randomized, 45 to treatment
+  (GitHub Copilot access) and 50 to control (Study Design).
+- Selection: Minor concern. Participants were recruited on Upwork (Study
+  Design); 70 completed the task and survey, 35 per arm, so 10 of 45 treated
+  and 15 of 50 controls are not in that set (Results, first paragraph; the
+  paper's sentence "Thirty-five developers from both the treated and control
+  groups completed the task and survey" is read as 35 per arm, which the
+  Figure 6 histogram heights fit), and five assigned to treatment did not
+  finish tool setup (Study Design); the time estimate conditions on
+  completion.
+- Confounding: No concern. Random assignment; both arms could use other
+  resources (Study Design).
+- Measurement validity: Minor concern. Time from repository creation to the
+  first commit passing all 12 tests, on one standardized JavaScript HTTP
+  server task (Study Design, Classroom paragraphs); code quality is not
+  examined (Discussion).
+- Precision and reported uncertainty: Minor concern. The 55.8% time reduction
+  has a 95% CI of 21–89% and p=0.0017 (Results, Figure 6 paragraph), a wide
+  interval; the success-rate difference of +7 percentage points has a CI of
+  −11 to +25 (Results after Figure 6).
+- Conflict of interest: Major concern. The title block lists Sida Peng at
+  Microsoft Research and Eirini Kalliamvakou and Peter Cihon at GitHub Inc.,
+  and the Microsoft Research Ethics Review Board approved the study (title
+  block; Study Design). Funding and conflicts of interest are not stated: the
+  paper has no funding, acknowledgement or conflict statement (read in the
+  original on 2026-12-17, v1 PDF, title block to references; not recorded
+  elsewhere in this brief). Product: GitHub Copilot, the tool the study
+  evaluates; the paper asks participants the highest monthly price at which
+  they would want to be told of Copilot's release, to learn their willingness
+  to pay for it (read in the original on 2026-12-17, v1 PDF, Results, Figure 8
+  paragraph; not recorded elsewhere in this brief), and the D-2025-11 brief
+  records that GitHub sells Copilot code review. Judgment: author affiliations
+  link the study to the company that sells the tool evaluated.
+- Transparency of data, method or code: Major concern. Data and code
+  availability are not stated: the v1 text has no availability statement (read
+  in the original on 2026-12-17, v1 PDF; not recorded elsewhere in this
+  brief); the method and Table 1 are published.
+- Grey literature only: Not applicable.
+- Design class and number of major concerns (strength itself is derived per
+  hypothesis, with fit, beside each matrix row): randomised; two major
+  concerns (conflict of interest, transparency).
+
 ## Limitations, conflicts and claims not established
 
 Completion conditioning, a single standardized task, freelancer selection, early tool vintage and limited follow-up constrain generalization. The source lists GitHub/Microsoft affiliations and Microsoft ethics approval; this is vendor-linked research, not evidence of misconduct (title block; Study Design). Discussion explicitly leaves code quality unexamined.

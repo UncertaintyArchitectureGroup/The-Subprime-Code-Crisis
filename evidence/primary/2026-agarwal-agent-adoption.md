@@ -164,6 +164,51 @@ Table 2 (p3) reports the following log-scale coefficients, SEs and percentage ch
 
 “Inconclusive” means not significant at the table's 5% threshold, not evidence of exactly zero. The abstract's approximate +18%/+39% shorthand hides mode-specific effects and the IF-warning uncertainty; do not use it as one universal or per-feature rate. LOC adjustment does not turn a repository-month aggregate into a per-feature outcome.
 
+## Source strength
+
+- Source kind: study (arXiv v2; MSR 2026 Mining Challenge paper; equivalence
+  to the proceedings edition not established).
+- Design (studies): quasi-experimental. Propensity and language matching and
+  staggered imputation difference-in-differences with later- and never-adopter
+  comparisons, repository-clustered standard errors and event-study
+  diagnostics, estimated separately for the agent-first (AF, 401 treated / 606
+  controls) and IDE-first (IF, 117 / 73) panels (§3.1, §3.3, pp2–3).
+- Selection: Minor concern. AIDev v3 repositories with ≥10 stars and ≥10
+  agent-attributed PRs (§3.1); first agent use is inferred from
+  branch/login/commit/text signals and AF/IF from detected configuration
+  traces, whose absence is not absence of AI use (§3.1); separate matched
+  panels.
+- Confounding: Minor concern. Matching, LOC and other time-varying covariates
+  and event-study diagnostics are used, and conditional counterfactual-trend
+  assumptions remain (§3.2, §3.3). Isolated significant pre-treatment
+  coefficients for warnings and complexity, with IF complexity already
+  elevated at t=−2, are acknowledged by the authors as a design/data concern
+  (Figure 2, §4, p4); time-varying confounding is not ruled out.
+- Measurement validity: Minor concern. Repository-month commits, lines added
+  and SonarQube warnings, cognitive complexity and duplication/comment density
+  (§3.2); PR and configuration attribution is imperfect and actual exposure
+  and intensity are unknown; the outcomes are not review hours, defect rates,
+  functional correctness or TCO.
+- Precision and reported uncertainty: No concern for the AF estimates and
+  Minor concern for the IF estimates. Table 2 (p3) prints each coefficient
+  with its standard error; the AF commits, lines added, warnings and
+  complexity estimates are significant at p<.001, while the IF standard errors
+  are wider and only complexity and comment density are significant at the 5%
+  level.
+- Conflict of interest: Minor concern. Funding and conflicts of interest are
+  not stated: no study-specific funding or conflict declaration was identified
+  in the inspected text. Authors affiliated with Carnegie Mellon University;
+  no vendor or sponsor link is visible.
+- Transparency of data, method or code: No concern. "The replication package
+  for this study is publicly available" at a GitHub repository (read in the
+  original on 2026-12-17, v2 PDF, abstract, p1; not recorded elsewhere in this
+  brief); the package was not opened, and no replication code or raw data was
+  rerun.
+- Grey literature only: Not applicable.
+- Design class and number of major concerns (strength itself is derived per
+  hypothesis, with fit, beside each matrix row): quasi-experimental; no major
+  concerns.
+
 ## Interpretations, limitations and conflicts
 
 **Source-author interpretation:** Increased structural metrics signal agent-induced complexity debt; prior AI exposure may moderate gains through coordination/review costs. **Repository interpretation:** Positive AF activity and higher complexity can coexist. These estimates motivate a maintainability investigation without measuring its human cost or proving the coordination mechanism.

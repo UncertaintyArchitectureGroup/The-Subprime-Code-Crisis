@@ -49,6 +49,67 @@ The last two fractions reproduce p12; **6.66% is 2024**, not 2025. The block tab
 
 The new-line revision analysis (pp19–20/A7 p31) uses a separate approximately 45-million-new-line subset and two-/four-week windows. It must not be substituted for the all-line churn series. The authors also acknowledge useful AI-assisted consistency work and that some early revision is beneficial (pp9,19,21); higher counts alone cannot establish waste.
 
+## Source strength
+
+- Source kind: grey or vendor literature. A self-published commercial report
+  of descriptive historical trends in the vendor's own data, without
+  identified AI exposure or a counterfactual (Citation, edition and access;
+  Design, population and metric boundaries). The rubric keeps a comparison
+  reported without a stated design, such as before/after vendor telemetry, as
+  grey literature.
+- Design (studies): Not applicable. Year-over-year descriptive comparisons;
+  see the grey-literature items.
+- Selection: Not applicable (grey literature; see "method stated" below).
+- Confounding: Not applicable (grey literature; see "method stated" below).
+- Measurement validity: Not applicable (grey literature; see "method stated"
+  below).
+- Precision and reported uncertainty: Not applicable (grey literature; see
+  "method stated" below).
+- Conflict of interest: Not applicable (grey literature; see "objectivity"
+  below).
+- Transparency of data, method or code: Not applicable (grey literature; see
+  "cites own sources" below).
+- Grey literature only:
+  - Producer authority and track record: Minor concern. William Harding, Lead
+    Researcher/CEO, Alloy.dev Research / GitClear; self-published, peer review
+    not established (Citation, edition and access). Track record is not stated
+    in the brief.
+  - Method stated: Minor concern. Period January 2020–December 2024, data mix
+    of roughly two-thirds opted-in private corporations and one-third OSS (A2,
+    pp26–27), about 211 million changed lines, and metric definitions (A0, A5,
+    A8) are stated. Not handled: actual AI exposure, changing customers and
+    project/task mix (A1, p24), and clone backfill that differs across years
+    (A8, p31). Confidence intervals are not reported for the aggregate
+    comparisons, and some main-table values differ from the A1 counts beyond
+    rounding (Internal discrepancies and interpretations).
+  - Objectivity and conflict of interest: Minor concern. The author is CEO of
+    Alloy.dev Research (PDF cover) and the report is published as GitClear
+    research; Appendix A3 (p. 27) shows that GitClear sells subscriptions to
+    code analytics and a Pull Request Review tool (read in the original on
+    2026-12-17, PDF, A3, p. 27; the brief elsewhere records only "the
+    analytics/review products described in A3 (p27)", without naming them or
+    saying they are sold by subscription). The
+    data are opted-in private corporations' and OSS repositories analysed with
+    a proprietary classification. Funding is not stated: the PDF text has no
+    funding, sponsor or conflict statement (text search of the 34-page PDF on
+    2026-12-17). Product: GitClear code analytics and Pull Request Review
+    tool; judgment: a link is visible, but these are not tools of the kind the
+    study evaluates (AI coding assistants), so the mark stays at `Minor
+    concern`; whether code analytics count as "of the kind" is open for the
+    maintainer.
+  - Date and currency: Minor concern. Published 4 February 2025, edition
+    v2025.2.5, observed data to December 2024; its 2025 rows are projections
+    (Citation, edition and access; Internal discrepancies and
+    interpretations).
+  - Cites own sources: Minor concern. The yearly counts and denominators
+    behind the shares are printed (A1, p24; p12), so the published aggregates
+    can be checked; the raw data, classification and clone backfill are
+    proprietary, and the cited DORA and clone studies are not reviewed here
+    (Internal discrepancies and interpretations).
+- Design class and number of major concerns (strength itself is derived per
+  hypothesis, with fit, beside each matrix row): grey or vendor literature
+  with a stated method that includes a comparison; no major concerns.
+
 ## Internal discrepancies and interpretations
 
 - The main p7 table reports moved 24.8% (2021)/9.5% (2024), and copy/paste 8.3% (2020)/12.3% (2024). Some main-table values differ from A1's counts/shares beyond rounding. Page 10 also uses 16.9%/44% for a decline whose main table has 15.8%/39.9%. Preserve these as source reporting discrepancies, not repaired data.

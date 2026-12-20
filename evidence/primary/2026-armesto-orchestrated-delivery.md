@@ -200,6 +200,55 @@ account, but the source cannot separate H0-R from ALT-2 or from backlog and
 selection changes. Strength if used: weak (descriptive, vendor-authored,
 retrospective).
 
+## Source strength
+
+- Source kind: study (arXiv v1 preprint; retrospective field study by the
+  platform developer).
+- Design (studies): descriptive, survey or case study. A retrospective
+  longitudinal field study of 15 project-version cells (three programs, a
+  traditional baseline and V1–V4), successive and dependent, with no
+  significance tests; the abstract asks for a descriptive, not causal, reading
+  (Research question, design and population; Source-author interpretation).
+- Selection: Major concern. One firm; three modernization programs "chosen
+  because they differ in scale, technology mix, and legacy burden", which the
+  authors say are not a representative sample (read in the original on
+  2026-12-17, v1 PDF, §2.3; not recorded elsewhere in this brief). Whether any
+  program was delivered by a traditional team, or executed again under each
+  platform version, is not stated (Research question, design and population).
+- Confounding: Major concern. Successive configurations at one firm are
+  confounded with learning, time and backlog changes; the versions are
+  cumulative, not ablations or independent replications (§1, §6); the task
+  denominator rises by 83% (Tables 6–8).
+- Measurement validity: Major concern. Cells were compiled from engineering
+  records and practitioner recall without a cell-level provenance matrix
+  (§3.2; §6); effort is modelled from staffing scenarios, "not direct
+  labor-hour logs" (§3.3); issue load counts escapes to validation, not total
+  defects, and coverage is measured at handoff (§4.5, §6).
+- Precision and reported uncertainty: Major concern. No significance tests and
+  no interval or standard error; the sensitivity ranges (Tables 5 and 11) vary
+  staffing weights and leave one project out, and are not uncertainty
+  measures.
+- Conflict of interest: Minor concern. §7 (verbatim): "Both authors hold
+  executive roles at Taller Technologies, the company that developed Chiron."
+  The authors state that this creates incentives toward favourable
+  interpretation and that no independent audit was done; no funding statement
+  appears. A company link is visible in the author affiliations, and the
+  company developed the platform studied, but neither the paper nor a
+  registered source says that Taller Technologies sells Chiron or a delivery
+  service of the kind studied, so no product or judgment is recorded here: the
+  product question is open, and the mark stays at the rule's default.
+- Transparency of data, method or code: Minor concern. The per-project tables
+  for all 15 cells are printed (Tables 6–9; the brief recomputes Table 3 from
+  them) and the method is described; the paper does
+  not say whether the underlying engineering records can be inspected: data
+  availability is not stated (read in the original on
+  2026-12-17, v1 PDF, §3.2, §7 and Appendix A; not recorded elsewhere in this
+  brief).
+- Grey literature only: Not applicable (the source reports a research design).
+- Design class and number of major concerns (strength itself is derived per
+  hypothesis, with fit, beside each matrix row): descriptive; four major
+  concerns (selection, confounding, measurement, precision).
+
 ## What the source does not establish
 
 Causal effects of any configuration or feature; measured labour savings; defect

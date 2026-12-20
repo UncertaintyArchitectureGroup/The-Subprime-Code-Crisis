@@ -176,6 +176,52 @@ downstream outcomes. The source shows a local correctness gain and lower user
 effort, which fits ALT-1 for the measured function, and gives only a
 non-significant hint on understanding. Strength if used: weak.
 
+## Source strength
+
+- Source kind: study (arXiv v2 preprint; no venue).
+- Design (studies): randomised. Within-participant comparison with randomized
+  condition order, 40 minutes per condition, each participant doing one task
+  type in both conditions (Research question, design and population).
+- Selection: Minor concern. 20 students recruited through university mailing
+  lists, all regular GitHub Copilot users and none with coding-agent
+  experience; the six tasks were chosen where OpenHands could not fully solve
+  them alone (Research question, design and population; §3.3). Dropouts are
+  not mentioned.
+- Confounding: Minor concern. Condition order is randomized, but the copilot
+  side used a participant-chosen chat model (§5.3), and each participant did
+  one task type in both conditions.
+- Measurement validity: Minor concern. Correctness is the task outcome on six
+  short tasks; the effort measure is asymmetric (total time with the copilot,
+  instruction-writing time with the agent) and covers correct solutions only
+  (Figure 4 caption; §5.3), so the effort comparison is not an effort effect
+  over all sessions (Derived calculations); experience outcomes are
+  self-reported Likert ratings (Table 2).
+- Precision and reported uncertainty: Minor concern. Correctness 25% (SE 10%)
+  against 60% (SE 11%), p = 0.02, and effort 25.1 min (SE 6.22) against 12.5
+  min (SE 2.8), p = 0.01 (§4.1): standard errors reported and wide for 20
+  participants; the experience and future-use results carry p-values only
+  (Table 2, Table 3). Marks per result: correctness and effort, `Minor
+  concern` (standard errors, wide); experience and future-use results, `Minor
+  concern` (p-values only).
+- Conflict of interest: Minor concern. No funding or conflict-of-interest
+  statement appears; the acknowledgements thank participants and colleagues.
+  Three of four authors (Chen, Brennan, Neubig) list All Hands AI as an
+  affiliation (title page); the paper does not say what the company does, and
+  the brief's statement that it develops OpenHands, the agent studied, is not
+  in the paper (Limitations, conflicts and external validity; Repository
+  interpretation). A company link is visible, but neither
+  the paper nor a registered source says what All Hands AI sells, so no
+  product or judgment is recorded here: the product question is open, and the
+  mark stays at the rule's default.
+- Transparency of data, method or code: Minor concern. Analysis scripts are
+  public on GitHub (read in the original on 2026-12-17, v2 PDF, §4.1 footnote
+  1, p. 9; not recorded elsewhere in this brief); whether the participant data
+  can be inspected is not stated.
+- Grey literature only: Not applicable.
+- Design class and number of major concerns (strength itself is derived per
+  hypothesis, with fit, beside each matrix row): randomised; no major
+  concerns for any named result.
+
 ## What the source does not establish
 
 Effects on review or integration burden; retained developer understanding;
