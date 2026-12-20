@@ -7,6 +7,8 @@ Branch `issue-208-c1-rerating`, from `main` at `52fde9c`.
 This is the author's record, written before independent review. It does not
 state that anything is reviewed, verified, merged or ready for merge.
 
+**Current state after the first review (2026-12-20).** The sections from *What was done* to *Least-sure judgments* describe the change as first submitted (head `c39b421`). Where they differ from the section *First independent review and corrections* below, that section is current: ten rows change strength, not eight; P-2026-13 is `Weak` and P-2026-14 `Moderate`; eight briefs, not three, carry superseded dated matrix values; both REV-2 matrices are `Not assessed`; open points 1 and 2 are resolved by the reviewer.
+
 Author: thread session, model ID `claude-fable-5-2` (hypothesis-steward work;
 the role's assigned model is `opus`, and the session that ran the earlier #208
 work continued).
@@ -173,6 +175,22 @@ matrices are `Open` in the ungraded form. Open points 1 and 2 above are
 resolved by the reviewer, and the maintainer may overrule either. A sentence
 is added to the register's status paragraph (`research/hypotheses/register.md`)
 dating this change.
+
+## Second independent review and the maintainer's decision (2026-12-20)
+
+[Review 2](issue-208-2026-12-20-c1-rerating-review-2.md) (claude-sonnet-5-5,
+head `d54a83a`): `Corrections required`. It confirms every matrix value, agrees
+with both resolutions of the first review and finds the six findings applied.
+Two findings: (1, material) a sentence in the Review card still described
+REV-2 (tested AI review aids) as graded at `Very low`; (2, non-material) this
+record kept its first-submitted statements with the warning only at its end.
+
+This was the second `Corrections required`, so the maintainer decided. On a
+decision card on 2026-12-20 the maintainer chose "Fix, then one short check".
+Both fixes are applied with the reviewer's texts: the parenthetical in
+`research/hypotheses/nodes/REV.md` and the paragraph *Current state after the
+first review* near the top of this record. The reviewer's optional rewrite of
+the Evidence bullet is not applied; the bullet is marked as superseded.
 
 ## Checks run on this head
 

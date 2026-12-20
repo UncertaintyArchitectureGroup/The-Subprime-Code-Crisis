@@ -2256,7 +2256,7 @@ and fit ALT-6b for those aids. None evaluates the specified combination of AI
 assistance, risk-based review and smaller batches against actual practice, or
 measures escaped defects or ownership, and Crupi et al. leave a complementary role
 open; a weakened verdict for the AI-assistance component was considered and not
-assigned for those reasons. The tested aids showed no measured benefit as studied. (Dated 2026-11-29; since 2026-12-15 REV-2 (tested AI review aids) is `Open`: the rows lean against the aids at `Very low` certainty.) A split
+assigned for those reasons. The tested aids showed no measured benefit as studied. (Dated 2026-11-29; since 2026-12-15 REV-2 (tested AI review aids) is `Open`. Its assessment has been ungraded (`Not assessed`) since 2026-12-20, because no contrary row is `Moderate`.) A split
 REV-2 verdict is a possible future refinement, not a pending decision. Balepur et al.'s exploratory association between
 file-by-file acceptance of agent edits and comprehension (n = 7 versus 6)
 suggests, but does not test, a review practice. Du et al.'s automated triage of

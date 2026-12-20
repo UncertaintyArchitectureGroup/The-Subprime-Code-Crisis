@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "704f76ac55ab4cf5f4ebffd55beac4bc4e3b997a776ce56670d1e1b9de13b598",
+    "digest": "b6afd0a4bb9aa2b63f6ac25f01916ef9ab93cccb333658b41db4f5de3075b59f",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -1882,7 +1882,7 @@
       {
         "path": "governance/reviews/issue-208-2026-12-20-c1-rerating-implementation.md",
         "identity_mode": "content",
-        "sha256": "4049b4a505c47b505eb390639b8a36112c17e9c605eacd5ee696e5443c0a24c9"
+        "sha256": "4e36f11e8ad8daff6aee96319a6bb7bbe5ec2cfc7846a18b469b84e67680d982"
       },
       {
         "path": "governance/reviews/issue-208-2026-12-20-c1-rerating-review-1.md",
@@ -2657,7 +2657,7 @@
       {
         "path": "governance/work-records/2026-12-20-issue-208-c1-rerating.toml",
         "identity_mode": "content",
-        "sha256": "b033af48ce06c8e6b257b28b5e58419c205f453d0b24d415bc7a66601c135be6"
+        "sha256": "0008fa34ace56c36e676ffa633ce597c55fb2f62be051d5bb7f48dc6b0b9cd82"
       },
       {
         "path": "governance/work-records/2026-12-20-issue-208-company-pages.toml",
@@ -2717,7 +2717,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "c5ea6e0d85e6f0e187ae18034874a6ab1a7413e2da7eb3b353fb8f95e1004739"
+        "sha256": "2885b5fccf0a8f347688f0e018dd0293a2b85e7abed431dc5deb63855fc823c0"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -3262,7 +3262,7 @@
       {
         "path": "research/hypotheses/nodes/REV.md",
         "identity_mode": "content",
-        "sha256": "deef48704551e8002ba27cf892a476935f125a2186c984109f090517385a1d89"
+        "sha256": "af35f520b515ffa18276a5033169061c7164d3de750d5614f97b867a2dd2eb7e"
       },
       {
         "path": "research/hypotheses/nodes/TST.md",

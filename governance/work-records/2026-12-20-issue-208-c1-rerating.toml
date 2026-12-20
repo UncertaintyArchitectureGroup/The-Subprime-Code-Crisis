@@ -1,7 +1,7 @@
 record_version = 1
 title = "Issue #208 AC-7: blind re-rating of all 69 rows of the nine C1 evidence matrices from the briefs' source strength checklists"
 primary_flow = "Hypothesis assessment under governance/hypothesis-evaluation.md (E6 blind double rating of row strength, E1 derived verdicts) for the Code, Review and Test matrices; no source state changes, no brief changes and no new search"
-human_decision = "The maintainer approved issue #208 and its order of work on 2026-12-17 (\"Так роби\", \"Роби далі\") and agreed to AC-7, the blind re-rating of the C1 matrices, on 2026-12-17 (\"Так звісно\")."
+human_decision = "The maintainer approved issue #208 and its order of work on 2026-12-17 (\"Так роби\", \"Роби далі\") and agreed to AC-7, the blind re-rating of the C1 matrices, on 2026-12-17 (\"Так звісно\"). After the second review returned \"Corrections required\", the maintainer chose \"Fix, then one short check\" on a decision card on 2026-12-20."
 # First review, 2026-12-20, head c39b421, claude-sonnet-5-5: "Corrections required" (two material
 # findings, four non-material). Record: governance/reviews/issue-208-2026-12-20-c1-rerating-review-1.md
 # The corrections are applied.
@@ -9,7 +9,8 @@ human_decision = "The maintainer approved issue #208 and its order of work on 20
 # finding: one stale sentence in the Review card; one non-material finding on the implementation
 # record). It confirms every matrix value and agrees with both resolutions of the first review.
 # Record: governance/reviews/issue-208-2026-12-20-c1-rerating-review-2.md
-# Round limit reached: the maintainer decides how to proceed.
+# Round limit reached. On a decision card on 2026-12-20 the maintainer chose "Fix, then one short check".
+# Both fixes are applied; the value below is set by a record-only commit after that check.
 independent_review = "Review unavailable"
 
 [changelog]
