@@ -310,7 +310,7 @@ that call these rows or the Chen–Stratton family `Moderate` are history.
 **Blind re-rating from the checklists, 2026-12-20 (#208, AC-7).** Every row of
 the four Review matrices below was rated again by two blind raters on different
 models (E6), from the briefs' source strength checklists ([rating record](../../governance/reviews/issue-208-2026-12-20-c1-strength-rating.md)).
-The raters agreed on every row. Two rows change. In REV-1 (demand/capacity
+The raters agreed on every row. Three rows change. In REV-1 (demand/capacity
 mechanism and quality/ownership consequences) the He et al. row (P-2026-12) is
 now `Weak`, not `Moderate`: it relies on the organisation-level review-load and
 review-share series, which are descriptive with two major concerns
@@ -322,16 +322,17 @@ single aid, a neighbouring measure for the combination. No material contrary
 row remains in that matrix, so it takes the ungraded form (`Not assessed`) and
 stays **Open**; the 2026-12-15 grading paragraph below it is history. Unchanged:
 He et al.'s row in REV-1 (review-process component) stays `Moderate` (Table IV:
-observational with controls, no major concern, direct fit), and in REV-2
-(tested AI review aids) the Kaufman et al. row (P-2026-13) stays `Moderate` and
-the Crupi et al. row stays `Weak`. Both raters judged Kaufman et al.'s fit to
-the tested-aids part **direct** (generated comments against no comment, with
-judgment accuracy and response time), where the 2026-12-12 marks table below
-has it indirect; with direct fit a comparison with no major concern is
-`Moderate` although only a p-value is reported. Both raters called this the
-closest call: read as judgment of single assertions outside review, the row
-would be `Weak`, and the part's assessment would take the ungraded form. That
-reading question is left to the independent reviewer and the maintainer.
+observational with controls, no major concern, direct fit). In REV-2 (tested AI
+review aids) the Kaufman et al. row (P-2026-13) is now `Weak`, not `Moderate`,
+and the Crupi et al. row stays `Weak`. Both blind raters judged Kaufman et al.'s
+fit direct and gave `Moderate`, each noting that an indirect reading gives
+`Weak`; the independent reviewer chose the indirect reading on 2026-12-20,
+because the card itself lists assertion judgment among the neighbouring
+measures of this part (summary of findings, evidence gap map and the 2026-12-12
+marks table) and a result with a p-value and odds ratio but no interval does
+not meet the clause for a design that would be `Strong`. No material contrary
+row remains in that matrix, so it takes the ungraded form (`Not assessed`) and
+stays **Open**; the 2026-12-15 re-derivation paragraphs below are history.
 
 <!-- include: REV-1/matrix-review-process-component.md -->
 
@@ -452,7 +453,7 @@ cost. TST-1 and TST-2: see the Test card. No registered source measures these; t
 
 | Function | Verdict | Matrix label |
 | --- | --- | --- |
-| Quality gate: challenge assumptions, detect defects, assess fit, security and maintainability | Open; for the tested AI review aids as studied, also Open (2026-12-15 re-derivation; the rows lean against them at Very low certainty) | REV-1 (demand/capacity mechanism and quality/ownership consequences); REV-2 (tested AI review aids) |
+| Quality gate: challenge assumptions, detect defects, assess fit, security and maintainability | Open; for the tested AI review aids as studied, also Open (2026-12-15 re-derivation; ungraded since 2026-12-20, because no contrary row is `Moderate`) | REV-1 (demand/capacity mechanism and quality/ownership consequences); REV-2 (tested AI review aids) |
 | Ownership gate: informed responsibility and shared understanding | Open | REV-1 (demand/capacity mechanism and quality/ownership consequences) |
 | Transfer domain context, standards and knowledge; support learning | Open | — (no Review hypothesis; HUM-1 is related) |
 | Coordinate admission and handoff; return changes and risks | Provisional support, for longer elapsed waiting and process observations only | REV-1 (review-process component) |

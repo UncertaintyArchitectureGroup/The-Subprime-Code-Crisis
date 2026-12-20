@@ -15,7 +15,7 @@
 | P-2026-03 | Cannot distinguish | Weak | metr-productivity |
 | P-2025-14 | Cannot distinguish | Weak | stray-nav-case |
 | P-2025-13 | Cannot distinguish | Moderate | openhands-agent-study |
-| P-2026-14 | Cannot distinguish | Weak | balepur-comprehension-rct |
+| P-2026-14 | Cannot distinguish | Moderate | balepur-comprehension-rct |
 | P-2026-05 | Cannot distinguish | Weak | shen-tamkin-rct |
 | P-2026-15 | Cannot distinguish | Weak | bergh-novice-rct |
 | P-2026-10 | Cannot distinguish | Moderate | gardella-pairing-study |

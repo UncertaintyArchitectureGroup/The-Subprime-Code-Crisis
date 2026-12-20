@@ -147,6 +147,9 @@ with retrospective pre-registration. Seven verdicts are unchanged. By maintainer
 decision, two take the derived value: REV-2 (tested AI review aids) becomes
 `Open`, because certainty `Very low` is too low to reject it, and TST-2 becomes
 `Provisional support` at `Very low` certainty, for lower false-alarm burden only.
+On 2026-12-20, #208 rates every C1 matrix row again, blind, from the briefs'
+source strength checklists: ten rows change strength, no verdict changes, and
+both REV-2 matrices take the ungraded `Open` form.
 These are not systematic searches of every node. On 2026-12-12 #177 adds the
 cross-cutting card HUM-3 (comprehension asymmetry at nodes and handoffs) with
 three parts, each starting `Open`; this adds a card and assesses no evidence.
@@ -1939,19 +1942,21 @@ paragraphs of this node that call this row or the Chen–Stratton family
 **Blind re-rating from the checklists, 2026-12-20 (#208, AC-7).** Every row of
 the matrix below was rated again by two blind raters on different models (E6),
 from the briefs' source strength checklists ([rating record](../../governance/reviews/issue-208-2026-12-20-c1-strength-rating.md)).
-The two raters agreed on every row. Five rows change. The NBER row
+The two raters agreed on every row. Six rows change. The NBER row
 (P-2026-01) is now `Weak`, not `Moderate`: its GitHub activity estimates carry
 two major concerns in the checklist (selection, conflict of interest), and
-commits against releases is a neighbouring measure for this part. Four
+commits against releases is a neighbouring measure for this part. Five
 `Cannot distinguish` rows are now `Moderate`, not `Weak`: Agarwal et al.
-(P-2026-02), METR's 2025 trial (P-2025-01), Chen et al. (P-2025-13) and
-Gardella et al. (P-2026-10) are randomised or quasi-experimental results with
-no major concern and reported uncertainty, which the rubric rates `Moderate`
-with indirect fit. A `Cannot distinguish` row counts for no verdict, so these
-four change nothing but the cell. Balepur et al. (P-2026-14) stays `Weak`: both
-raters gave `Moderate` only on the condition that the row relies on the one
-result with a standard error, and the card names no such result, so the more
-cautious value is kept until the reviewer or the maintainer decides. Every
+(P-2026-02), METR's 2025 trial (P-2025-01), Chen et al. (P-2025-13), Gardella
+et al. (P-2026-10) and Balepur et al. (P-2026-14) are randomised or
+quasi-experimental results with no major concern and reported uncertainty,
+which the rubric rates `Moderate` with indirect fit. For Balepur et al. both
+raters gave `Moderate` on the condition that the row relies on the extension
+result, the only one with a recorded standard error (total effect 0.038, SE
+0.103); the independent reviewer took that reading on 2026-12-20, because the
+brief's own COD-1 entry names that result and the initial-task and
+comprehension results carry no recorded interval. A `Cannot distinguish` row
+counts for no verdict, so these five change nothing but the cell. Every
 supporting row is now `Weak`. `Supports` rows count at any strength (E1), so
 the derived verdict stays **Provisional support** at `Very low`; the certainty
 start follows study design and is unchanged. Earlier dated paragraphs of this
@@ -1974,7 +1979,7 @@ node that call the NBER row or family `Moderate` are history.
 | P-2026-03 | Cannot distinguish | Weak | metr-productivity |
 | P-2025-14 | Cannot distinguish | Weak | stray-nav-case |
 | P-2025-13 | Cannot distinguish | Moderate | openhands-agent-study |
-| P-2026-14 | Cannot distinguish | Weak | balepur-comprehension-rct |
+| P-2026-14 | Cannot distinguish | Moderate | balepur-comprehension-rct |
 | P-2026-05 | Cannot distinguish | Weak | shen-tamkin-rct |
 | P-2026-15 | Cannot distinguish | Weak | bergh-novice-rct |
 | P-2026-10 | Cannot distinguish | Moderate | gardella-pairing-study |
@@ -2063,7 +2068,9 @@ carry two major concerns in the checklist (selection, and conflict of interest,
 marked `Major concern` under the #208 rule; the table above has it at minor),
 and the rubric allows `Moderate` at most one. Both supporting rows are now
 `Weak`. `Supports` rows count at any strength (E1), so the derived verdict
-stays **Provisional support** at `Very low`.
+stays **Provisional support** at `Very low`. The sentence 'the convergence
+rests on one `Moderate` row and one `Weak` row' in the verdict bullet of the
+2026-12-12 section above is history: both supporting rows are now `Weak`.
 
 **Evidence matrix — COD-1 (activity versus delivery output) — verdict: Provisional support**
 
@@ -2430,7 +2437,7 @@ that call these rows or the Chen–Stratton family `Moderate` are history.
 **Blind re-rating from the checklists, 2026-12-20 (#208, AC-7).** Every row of
 the four Review matrices below was rated again by two blind raters on different
 models (E6), from the briefs' source strength checklists ([rating record](../../governance/reviews/issue-208-2026-12-20-c1-strength-rating.md)).
-The raters agreed on every row. Two rows change. In REV-1 (demand/capacity
+The raters agreed on every row. Three rows change. In REV-1 (demand/capacity
 mechanism and quality/ownership consequences) the He et al. row (P-2026-12) is
 now `Weak`, not `Moderate`: it relies on the organisation-level review-load and
 review-share series, which are descriptive with two major concerns
@@ -2442,16 +2449,17 @@ single aid, a neighbouring measure for the combination. No material contrary
 row remains in that matrix, so it takes the ungraded form (`Not assessed`) and
 stays **Open**; the 2026-12-15 grading paragraph below it is history. Unchanged:
 He et al.'s row in REV-1 (review-process component) stays `Moderate` (Table IV:
-observational with controls, no major concern, direct fit), and in REV-2
-(tested AI review aids) the Kaufman et al. row (P-2026-13) stays `Moderate` and
-the Crupi et al. row stays `Weak`. Both raters judged Kaufman et al.'s fit to
-the tested-aids part **direct** (generated comments against no comment, with
-judgment accuracy and response time), where the 2026-12-12 marks table below
-has it indirect; with direct fit a comparison with no major concern is
-`Moderate` although only a p-value is reported. Both raters called this the
-closest call: read as judgment of single assertions outside review, the row
-would be `Weak`, and the part's assessment would take the ungraded form. That
-reading question is left to the independent reviewer and the maintainer.
+observational with controls, no major concern, direct fit). In REV-2 (tested AI
+review aids) the Kaufman et al. row (P-2026-13) is now `Weak`, not `Moderate`,
+and the Crupi et al. row stays `Weak`. Both blind raters judged Kaufman et al.'s
+fit direct and gave `Moderate`, each noting that an indirect reading gives
+`Weak`; the independent reviewer chose the indirect reading on 2026-12-20,
+because the card itself lists assertion judgment among the neighbouring
+measures of this part (summary of findings, evidence gap map and the 2026-12-12
+marks table) and a result with a p-value and odds ratio but no interval does
+not meet the clause for a design that would be `Strong`. No material contrary
+row remains in that matrix, so it takes the ungraded form (`Not assessed`) and
+stays **Open**; the 2026-12-15 re-derivation paragraphs below are history.
 
 **Evidence matrix — REV-1 (review-process component) — verdict: Provisional support**
 
@@ -2609,13 +2617,11 @@ and smaller batches), which stays `Open`, nor about later models or tools.
 | Source | Direction | Strength | Independence family |
 | --- | --- | --- | --- |
 | P-2026-08 | Weakens | Weak | usi-review-comparison |
-| P-2026-13 | Weakens | Moderate | kaufman-assertion-study |
+| P-2026-13 | Weakens | Weak | kaufman-assertion-study |
 | P-2024-03 | Weakens | Weak | beko-case-study |
 | P-2026-12 | Cannot distinguish | Weak | cmu-vasilescu-group |
 
-**Assessment —** direction: Open · certainty: Very low · start: Moderate · downgrades: indirectness, imprecision, risk of bias · triangulated: no · derived: yes
-
-**Pre-registration —** record: retrospective · date: 2026-12-15 · post hoc: the part was defined on 2026-12-12 around the tested aids, after their results were known
+**Assessment —** direction: Open · certainty: Not assessed · derived: yes
 
 *Hypotheses left `Open` and the measure each lacks (2026-12-12).* COD-2: correct
 useful completions per total effort under a predefined task-selection and
@@ -2632,7 +2638,7 @@ cost. TST-1 and TST-2: see the Test card. No registered source measures these; t
 
 | Function | Verdict | Matrix label |
 | --- | --- | --- |
-| Quality gate: challenge assumptions, detect defects, assess fit, security and maintainability | Open; for the tested AI review aids as studied, also Open (2026-12-15 re-derivation; the rows lean against them at Very low certainty) | REV-1 (demand/capacity mechanism and quality/ownership consequences); REV-2 (tested AI review aids) |
+| Quality gate: challenge assumptions, detect defects, assess fit, security and maintainability | Open; for the tested AI review aids as studied, also Open (2026-12-15 re-derivation; ungraded since 2026-12-20, because no contrary row is `Moderate`) | REV-1 (demand/capacity mechanism and quality/ownership consequences); REV-2 (tested AI review aids) |
 | Ownership gate: informed responsibility and shared understanding | Open | REV-1 (demand/capacity mechanism and quality/ownership consequences) |
 | Transfer domain context, standards and knowledge; support learning | Open | — (no Review hypothesis; HUM-1 is related) |
 | Coordinate admission and handoff; return changes and risks | Provisional support, for longer elapsed waiting and process observations only | REV-1 (review-process component) |
@@ -2989,7 +2995,7 @@ flowchart LR
 | REV-1 (review-process component) | Review elapsed time per PR with adoption | Provisional support | Supports | Very low | risk of bias, inconsistency | no | 4 | Hoop | Comparable settings where adoption leaves review elapsed time unchanged, or evidence that the pattern comes from selection or pre-existing trends (ALT-5) |
 | REV-1 (demand/capacity mechanism and quality/ownership consequences) | Demand against competent capacity; escaped defects; ownership | Open | Open | Not assessed | — | — | 0 | None available | Independent estimates of review demand and competent capacity, with escaped defects and ownership checks |
 | REV-2 (specified combination) | Detection and ownership at total review-path cost under the specified combination | Open | Open | Not assessed | — | — | 0 | None available | An evaluation of the specified combination against actual practice |
-| REV-2 (tested AI review aids) | Review detection or judgment accuracy at equal or lower review time, for the tested aids as studied (measured only by neighbours: recommendation overlap, assertion judgment, PR closure time) | Open | Open | Very low | indirectness, imprecision, risk of bias | no | 0 | Straw in the wind | A study in delivery settings where a current AI review aid matches human review on detection at comparable or lower total cost |
+| REV-2 (tested AI review aids) | Review detection or judgment accuracy at equal or lower review time, for the tested aids as studied (measured only by neighbours: recommendation overlap, assertion judgment, PR closure time) | Open | Open | Not assessed | — | — | 0 | Straw in the wind | A study in delivery settings where a current AI review aid matches human review on detection at comparable or lower total cost |
 | TST-1 | Missed requirement violations with jointly generated code and tests | Open | Open | Not assessed | — | — | 0 | None available | A comparison of jointly generated tests with independently grounded checks |
 | TST-2 | Relevant detection per total checking effort | Provisional support | Supports | Very low | indirectness, risk of bias | no | 1 | Straw in the wind | A study that measures detection, false alarms and human effort together against actual checking |
 

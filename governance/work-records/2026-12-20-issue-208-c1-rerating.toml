@@ -2,12 +2,14 @@ record_version = 1
 title = "Issue #208 AC-7: blind re-rating of all 69 rows of the nine C1 evidence matrices from the briefs' source strength checklists"
 primary_flow = "Hypothesis assessment under governance/hypothesis-evaluation.md (E6 blind double rating of row strength, E1 derived verdicts) for the Code, Review and Test matrices; no source state changes, no brief changes and no new search"
 human_decision = "The maintainer approved issue #208 and its order of work on 2026-12-17 (\"Так роби\", \"Роби далі\") and agreed to AC-7, the blind re-rating of the C1 matrices, on 2026-12-17 (\"Так звісно\")."
-# Not yet reviewed. The value is set by a record-only commit after the independent review.
+# First review, 2026-12-20, head c39b421, claude-sonnet-5-5: "Corrections required" (two material
+# findings, four non-material). Record: governance/reviews/issue-208-2026-12-20-c1-rerating-review-1.md
+# The corrections are applied; the value below is set by a record-only commit after the next review.
 independent_review = "Review unavailable"
 
 [changelog]
 decision = "Updated"
-reason = "Readers see eight changed row strengths in the C1 matrices and one assessment that moves to the ungraded form; no verdict label changes."
+reason = "Readers see ten changed row strengths in the C1 matrices and two assessments that move to the ungraded form; no verdict label changes."
 
 [synchronization]
 assessed_surfaces = ["governance", "contributor-guidance", "history", "doctrine", "repository-architecture", "reader-navigation", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
@@ -19,7 +21,7 @@ doctrine = "No term, claim class, claim boundary or attribution text changes."
 repository-architecture = "Uses the existing per-hypothesis matrix layout, register build and review-record layers."
 reader-navigation = "README.md, report navigation and every anchor other files link to are unchanged."
 source-registry = "evidence/SOURCES.md is unchanged; no source state or use changes."
-evidence = "No brief is edited. Three briefs (P-2026-01, P-2026-08, P-2026-12) carry dated matrix values that this change supersedes; they are left for each brief's next Flow C and governance/memory.md records it."
+evidence = "No brief is edited. Eight briefs carry dated matrix values (after #146 (C1), 2026-11-29) that this change supersedes: P-2026-01 (COD-1 `Moderate`), P-2026-08 (REV-2 `Moderate`), P-2026-12 (REV-1 mechanism `Moderate`), and P-2026-02, P-2025-01, P-2025-13, P-2026-10 and P-2026-14 (COD-1 `Weak`, now `Moderate`). They are left for each brief's next Flow C and governance/memory.md records it."
 evidence-indexes = "No classification or index entry changes."
 references = "REFERENCES.md is unchanged."
 protocols = "No protocol relies on these row strengths."

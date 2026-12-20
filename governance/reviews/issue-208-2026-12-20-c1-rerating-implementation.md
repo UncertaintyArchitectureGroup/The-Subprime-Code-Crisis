@@ -119,6 +119,9 @@ work continued).
 5. COD-1 now has no `Moderate` supporting row in either matrix. The verdict
    stays `Provisional support` under E1. The report's wording about COD-1 was
    not reviewed for tone against this.
+6. P-2025-13 (Chen et al.) is `Moderate` in COD-1 (correct accepted useful
+   change) only while its conflict-of-interest mark is `Minor concern`; the
+   All Hands AI question left with PR #216 decides it (review 1, finding 6).
 
 ## Least-sure judgments
 
@@ -129,6 +132,47 @@ work continued).
   again. The values of record match the discarded ones on 29 of 30 pairs; the
   one that differs is P-2026-14 above.
 - Removing the pre-registration line from REV-2 (specified combination).
+
+## First independent review and corrections (2026-12-20)
+
+[Review 1](issue-208-2026-12-20-c1-rerating-review-1.md) (claude-sonnet-5-5,
+head `c39b421`): `Corrections required`. The sections above describe the change
+as first submitted; where they differ from this section, this section is the
+current state.
+
+1. Material: P-2026-13 in REV-2 (tested AI review aids) is `Weak`, not
+   `Moderate`. The reviewer resolved the fit as indirect under E6. Applied: the
+   row, the assessment line (`Not assessed`), the pre-registration line
+   (removed), the summary row, the Review card paragraph and the
+   verdicts-by-function cell, with the reviewer's texts.
+2. Non-material: P-2026-14 in COD-1 (correct accepted useful change) is
+   `Moderate`, not `Weak`. The reviewer resolved it under E6 and noted that the
+   author's own choice does not satisfy E6. Applied: the row and the Code card
+   paragraph, with the reviewer's text.
+3. Material (a count): the briefs with superseded dated matrix values are
+   eight, not three: P-2026-01 (COD-1 `Moderate`), P-2026-08 (REV-2
+   `Moderate`), P-2026-12 (REV-1 mechanism `Moderate`), and P-2026-02,
+   P-2025-01, P-2025-13, P-2026-10 and P-2026-14 (COD-1 `Weak`, now
+   `Moderate`). The P-2026-13 brief states REV-2 `Weak`, which matches the
+   matrix again. Corrected in the work record and `governance/memory.md`; the
+   "Evidence" bullet above is superseded by this item.
+4. Non-material: the sentence about "one `Moderate` row and one `Weak` row" in
+   the Code card is marked as history, with the reviewer's sentence.
+5. Non-material: two named results did not match the cards' text (P-2026-12 in
+   COD-2; P-2025-12 in TST-1 and REV-1 mechanism). The reviewer's sentences are
+   added to the rating record; no value changes.
+6. Observation: P-2025-13's `Moderate` depends on the conflict-of-interest mark
+   for All Hands AI, which the brief says "develops OpenHands", the tool
+   studied. If the maintainer counts that as a seller of tools of the kind
+   studied, the mark becomes `Major concern` and the row `Weak`. Added to the
+   open points; no verdict depends on it.
+
+State after the corrections: ten rows change strength against `main` (the
+eight above, P-2026-13 and P-2026-14); no verdict label changes; both REV-2
+matrices are `Open` in the ungraded form. Open points 1 and 2 above are
+resolved by the reviewer, and the maintainer may overrule either. A sentence
+is added to the register's status paragraph (`research/hypotheses/register.md`)
+dating this change.
 
 ## Checks run on this head
 

@@ -32,15 +32,17 @@ Where a checklist gives a class or count per result (rubric, *Concerns*, "Severa
 
 The REV-1 (demand/capacity mechanism) and REV-2 (tested AI review aids) rows for P-2026-12 also draw on that source's short-horizon quality proxies (reverts, fix-minus-placebo). The checklist gives no separate class or count for them and the raters were not asked about them. Both rows measure a neighbouring outcome under either result.
 
-No result was named for P-2026-14. Its checklist gives one count for the source, and the brief records an interval or standard error only for the extension path-model result. See *Resolution* below.
+No result was named for P-2026-14. Its checklist gives one count for the source, and the brief records an interval or standard error only for the extension path-model result. See *Resolutions by the independent reviewer* below.
+
+The first independent review found two named results that do not match the cards' text; neither changes a value. The card's COD-2 text relies on median PR size (35 to 61 lines, §IV-A, App. E), a descriptive change-size figure; the value is Weak for this result too, as a neighbour with no policy evaluated. The cards' TST-1 and REV-1 (mechanism) text relies on the authors' interpretation, with no testing or capacity measure; the value is Weak for that and for the Table 2 result.
 
 ## Outcome
 
-`python3 tools/rating_compare.py` on the two tables of record: 69 rated by both, 69 agreed (100%); Cohen's kappa 1.0. Agreement rate for cluster C1 in this record: 69 of 69. Seven rows are `Moderate` for both raters and 62 are `Weak`. One of the seven, P-2026-14 for COD-1 (correct accepted useful change), is conditional for both raters and enters the matrix as `Weak` under the resolution below.
+`python3 tools/rating_compare.py` on the two tables of record: 69 rated by both, 69 agreed (100%); Cohen's kappa 1.0. Agreement rate for cluster C1 in this record: 69 of 69. Seven rows are `Moderate` for both raters and 62 are `Weak`. Two pairs were put to the independent reviewer under E6 and are resolved below: P-2026-14 for COD-1 (correct accepted useful change), conditional for both raters, enters the matrix as `Moderate`; P-2026-13 for REV-2 (tested AI review aids), `Moderate` for both raters with a stated alternative reading, enters the matrix as `Weak`. The matrices therefore hold six `Moderate` rows and 63 `Weak` rows.
 
 ### Rows whose strength changes
 
-| Matrix | Source | Before | Now | Reason (both raters) |
+| Matrix | Source | Before | Now | Reason (both raters, unless the cell says otherwise) |
 | --- | --- | --- | --- | --- |
 | COD-1 (activity versus delivery output) | P-2026-01 | Moderate | Weak | Result (a) is quasi-experimental with two major concerns in the checklist (selection, conflict of interest). Fit is direct, but rule 2 allows at most one major concern. The 2026-12-12 marks had conflict of interest at minor; PR #216 marked it `Major concern` under the #208 rule. |
 | COD-1 (correct accepted useful change) | P-2026-01 | Moderate | Weak | Same two major concerns; and commits against releases is a later-stage proxy, a neighbouring measure for this part. |
@@ -50,40 +52,43 @@ No result was named for P-2026-14. Its checklist gives one count for the source,
 | COD-1 (correct accepted useful change) | P-2026-10 | Weak | Moderate | Quasi-experimental (within-subjects, counterbalanced), no major concern, 95% intervals reported, neighbouring fit: the same clause. |
 | REV-1 (demand/capacity mechanism and quality/ownership consequences) | P-2026-12 | Moderate | Weak | The review-load and review-share series are descriptive with two major concerns (confounding, precision), and they are a neighbouring measure. |
 | REV-2 (specified combination) | P-2026-08 | Moderate | Weak | Descriptive (retrospective paired comparison), one major concern (precision), and a single aid used alone is a neighbouring measure. |
+| COD-1 (correct accepted useful change) | P-2026-14 | Weak | Moderate | Randomised, no major concern, a standard error recorded for the extension result, neighbouring fit: the same clause of rule 2. Both raters, on a condition; resolved by the independent reviewer (below). |
+| REV-2 (tested AI review aids) | P-2026-13 | Moderate | Weak | Quasi-experimental, no major concern, a p-value and odds ratio without an interval, and fit read as neighbouring. Both raters gave `Moderate` on direct fit; resolved to `Weak` by the independent reviewer (below). |
 
-The four rows that rise are all `Cannot distinguish` rows. They rise because the rule-2 clause for a design that would be `Strong` with indirect fit gives `Moderate` to a randomised or quasi-experimental result with no major concern and reported uncertainty, whatever it measures. A `Cannot distinguish` row counts for no verdict (E1), so the rise changes nothing but the cell.
+The five rows that rise are all `Cannot distinguish` rows. They rise because the rule-2 clause for a design that would be `Strong` with indirect fit gives `Moderate` to a randomised or quasi-experimental result with no major concern and reported uncertainty, whatever it measures. A `Cannot distinguish` row counts for no verdict (E1), so the rise changes nothing but the cell.
 
-### Rows that were expected to change and do not
+### Rows that keep their value
 
-- **REV-2 (tested AI review aids), P-2026-13: stays `Moderate`.** The issue text said this row "would derive `Weak` under the current rule", on the 2026-12-12 judgment that its fit is indirect (assertion judgment, not review). Both raters judged the fit **direct** for this part: generated comments against no comment, with judgment accuracy and response time measured. With direct fit the first clause of rule 2 applies (a comparison with at most one major concern), and a p-value without an interval only bars `Strong`. Both raters named this as the closest call and said that if the task is read as the scope's listed neighbour ("judgment of single generated assertions outside review") the row derives `Weak`. The two values agree, so `Moderate` stays in the matrix (E6). The reading question is left to the independent reviewer and the maintainer.
 - **REV-1 (review-process component), P-2026-12: stays `Moderate`.** Table IV is observational with controls, no major concern, direct fit: rule 2.
-- **REV-2 (tested AI review aids), P-2026-08: stays `Weak`**, so that source now has the same strength in both REV-2 matrices. P-2026-13 is `Weak` in the specified-combination matrix (neighbouring fit, no reported uncertainty) and `Moderate` in the tested-aids matrix (direct fit); the difference is one of fit and is what the rubric intends.
+- **REV-2 (tested AI review aids), P-2026-08: stays `Weak`.** After the resolution below, P-2026-08 and P-2026-13 each have the same strength in both REV-2 matrices.
 
-### Resolution: P-2026-14 for COD-1 (correct accepted useful change)
+### Resolutions by the independent reviewer (E6)
 
-Both raters of record gave `Moderate` on a stated condition: that the row relies on the extension path-model result, the only result for which the brief records a standard error (total effect 0.038, SE 0.103). Both said that a row relying on the comprehension result (a p-value bound and a Cohen's d bound) or on the initial-task results derives `Weak`. The first, discarded rater A session gave `Weak` on that second reading. The same raters gave this source `Weak` for REV-1 (demand/capacity mechanism) and REV-2 (specified combination), where they relied on the comprehension result.
+The author put two pairs to the first independent review ([review 1](issue-208-2026-12-20-c1-rerating-review-1.md), claude-sonnet-5-5, the model of rater A, in a separate session that did not rate). Before that review the matrices carried `Moderate` for P-2026-13 and `Weak` for P-2026-14; the reviewer chose the other value in both cases, and the matrices now carry the reviewer's values. The maintainer may overrule either.
 
-The row is `Cannot distinguish`, and the card uses the source for "task time, correctness or learning" in general. No result of this source is set against accepted change, and the card names no single result for the row. Under the precision rule the reported uncertainty must belong to "the result the brief relies on". The author therefore takes the row as resting on the source's task-correctness and comprehension results, for which no interval or standard error is recorded, and keeps the more cautious value: **`Weak`, unchanged**. This is the author's reading of an ambiguous case, not a rater value; the independent reviewer or the maintainer may choose `Moderate`. The brief's open Flow C note (Table 7 "±" values and Figures 4–7 are not yet recorded) may change the inputs; the row is to be rated again after it.
+**P-2026-13 for REV-2 (tested AI review aids): `Weak`.** Both raters judged the fit direct (generated comments against no comment, with judgment accuracy and response time measured) and gave `Moderate` under the first clause of rule 2, each naming this as the closest call and saying that the scope's listed neighbour ("judgment of single generated assertions outside review") would give `Weak`. The reviewer chose the indirect reading: the card itself classes assertion judgment as a neighbouring measure of this part (the summary-of-findings outcome cell, the gap-map paragraph and the 2026-12-12 marks table), the brief says the task is not production review, and the matrix's own assessment named indirectness. With indirect fit, a p-value and odds ratio without an interval does not meet the clause for a design that would be `Strong`, so the row derives `Weak`. #208 had expected this outcome.
+
+**P-2026-14 for COD-1 (correct accepted useful change): `Moderate`.** Both raters of record gave `Moderate` on a stated condition: that the row relies on the extension path-model result, the only result for which the brief records a standard error (total effect 0.038, SE 0.103). The first, discarded rater A session gave `Weak` on the other reading, and the author had kept `Weak` as the more cautious value. The reviewer chose `Moderate`: the brief's own COD-1 entry names the extension comparison, the initial-task means are figure-only and carry no recorded statistic, and the comprehension result is the bearing for other hypotheses, where the same raters rated it `Weak`. The row is `Cannot distinguish` and counts for no verdict. The brief's open Flow C note (Table 7 "±" values and Figures 4–7 are not yet recorded) may change the inputs; the row is to be rated again after it.
 
 ### Derived verdicts
 
 | Matrix | Rows changed | Verdict before | Verdict now |
 | --- | --- | --- | --- |
 | COD-1 (activity versus delivery output) | P-2026-01 to `Weak` | Provisional support | Provisional support: `Supports` rows count at any strength (E1). Both supporting rows are now `Weak`. |
-| COD-1 (correct accepted useful change) | P-2026-01 to `Weak`; four `Cannot distinguish` rows to `Moderate` | Provisional support | Provisional support, for the same reason. Every supporting row is now `Weak`; the one contrary row (P-2026-12) is `Weak` and not material. |
+| COD-1 (correct accepted useful change) | P-2026-01 to `Weak`; five `Cannot distinguish` rows to `Moderate` | Provisional support | Provisional support, for the same reason. Every supporting row is now `Weak`; the one contrary row (P-2026-12) is `Weak` and not material. |
 | COD-2 | none | Open | Open |
 | REV-1 (review-process component) | none | Provisional support | Provisional support |
 | REV-1 (demand/capacity mechanism and quality/ownership consequences) | P-2026-12 to `Weak` (`Cannot distinguish`) | Open | Open |
 | REV-2 (specified combination) | P-2026-08 to `Weak` | Open, graded `Very low` | Open, `Not assessed`: no material contrary row remains, so the matrix takes the ungraded form (E1) and no longer carries a graded assessment or a pre-registration line. |
-| REV-2 (tested AI review aids) | none | Open, graded `Very low` | Open, graded `Very low` |
+| REV-2 (tested AI review aids) | P-2026-13 to `Weak` | Open, graded `Very low` | Open, `Not assessed`: no material contrary row remains, so this matrix also takes the ungraded form and no longer carries a graded assessment or a pre-registration line. That the part was defined after the results were known stays recorded in the Review card. |
 | TST-1 | none | Open | Open |
 | TST-2 | none | Provisional support | Provisional support |
 
-No verdict label changes. One assessment changes form (REV-2, specified combination).
+No verdict label changes. Two assessments change form (both REV-2 matrices).
 
 ## Limits
 
-- **Three rater A sessions were run twice.** The first rater A sessions for groups 2, 4 and 5 reported that they had not read `AGENTS.md`, `DOCTRINE.md`, `GLOSSARY.md` and `evidence/README.md`. The calling session discarded them for that reason, before running their replacements, and ran each group again on the same model with the same instructions and an added sentence that the reading is mandatory. The discarded tables are kept below. They differ from the tables of record on one pair: P-2026-14 for COD-1 (correct accepted useful change) was `Weak` in the discarded session and conditional `Moderate` in its replacement (see *Resolution*). The calling session had seen the discarded values when it ran the replacements; the replacement sessions had not.
+- **Three rater A sessions were run twice.** The first rater A sessions for groups 2, 4 and 5 reported that they had not read `AGENTS.md`, `DOCTRINE.md`, `GLOSSARY.md` and `evidence/README.md`. The calling session discarded them for that reason, before running their replacements, and ran each group again on the same model with the same instructions and an added sentence that the reading is mandatory. The discarded tables are kept below. They differ from the tables of record on one pair: P-2026-14 for COD-1 (correct accepted useful change) was `Weak` in the discarded session and conditional `Moderate` in its replacement (see *Resolutions by the independent reviewer*). The calling session had seen the discarded values when it ran the replacements; the replacement sessions had not.
 - **Partial reading that remains.** Rater A, group 3, read only the checklist and the published-estimates part of the P-2026-04 copy. Rater A, group 6, read only the checklist and opening sections of the P-2026-04 and P-2025-02 copies. Several sessions read `evidence/SOURCES.md` only for the in-scope rows, as instructed, and some of those rows' summary columns were visible; none carries a strength. Several sessions took the `validator-pitfalls` skill from the text the harness loaded, not from disk. Every affected pair is `Weak` for both raters on design and concern count.
 - **Marks are the checklists' marks.** The raters did not re-mark any item. The open reading questions recorded with PR #216 and PR #217 (for example whether an offer without a price counts as "sells", and the strictness of the "Other items" bullet) therefore carry into these values.
 - **Result choices are the author's** (table above).
