@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "ce6dd90add7ed097c84b6f816054720da3a40330cbacc1775f468b2cbe0c3bf3",
+    "digest": "20a01a32ea9f82ca49ed479476162346c0190192649085c580875d83444d01cc",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -1855,6 +1855,11 @@
         "sha256": "84339da31f4259ae81b7a05a2bb543928da078b5d802c7178cbad1637e31e4bb"
       },
       {
+        "path": "governance/reviews/issue-208-2026-12-20-strength-checklists-batch-2-third-review.md",
+        "identity_mode": "content",
+        "sha256": "3ecc8b99d68259db5508e80a76be968e9c8ef0f023400cad3c7e86109dbfa4d0"
+      },
+      {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
         "identity_mode": "content",
         "sha256": "9887da42ea614c861d594eb26a8aec57a9bd0458fd8a4ff2365e61c3fa422a33"
@@ -2567,7 +2572,7 @@
       {
         "path": "governance/work-records/2026-12-17-issue-208-strength-checklists-batch-2.toml",
         "identity_mode": "content",
-        "sha256": "614b85d8f995600b5b7259f8a42502be04e13b1a5990b499879475f23c66856f"
+        "sha256": "aac6606ab029fb4c2ecf57d78126e9d8d98746c77a55016b3e999943f71bfd06"
       },
       {
         "path": "governance/work-records/2026-12-17-issue-208-vendor-pages.toml",
@@ -7458,6 +7463,13 @@
     {
       "path": "governance/reviews/issue-208-2026-12-20-strength-checklists-batch-2-second-review.md",
       "title": "Issue #208 AC-5 (strength checklists, batch 2): second independent review",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-208-2026-12-20-strength-checklists-batch-2-third-review.md",
+      "title": "Issue #208 AC-5 (strength checklists, batch 2): third independent review (short check)",
       "instructions": [
         "AGENTS.md"
       ]

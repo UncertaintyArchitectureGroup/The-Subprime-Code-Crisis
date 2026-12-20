@@ -2,7 +2,7 @@ record_version = 1
 title = "Issue #208 AC-5, batch 2: source strength checklists added to 12 Verified briefs cited by the C1 and C2 matrices"
 primary_flow = "Adding the source strength checklist to Verified briefs written before it existed, under governance/status-model.md (Source strength checklist); no finding, quote, number, locator, interpretation or state changes; no matrix, strength or verdict changes"
 human_decision = "Issue #208 with AC-5 was approved by the maintainer on 2026-12-17 (\"Так роби\"); after PR #211 the maintainer wrote \"Роби далі\", and on 2026-12-17 agreed to AC-7 (\"Так звісно\"), for which these 12 checklists are needed first."
-independent_review = "Review unavailable"
+independent_review = "Confirmed"
 
 [changelog]
 decision = "Updated"
