@@ -51,7 +51,7 @@ The canonical source identities and statuses are maintained in [`../SOURCES.md`]
 
 Each page is undated, read on 2026-12-20, and supports one fact: what the company offers or sells on that date, so that a conflict-of-interest item can record the product and its judgment. None supports effectiveness, market share or earlier availability.
 
-- **D-2026-11** — [Notion: the product page for Notion AI](2026-notion-ai-product-page.md). Cited in the P-2025-18 conflict-of-interest item; the page shows no coding or prototyping product.
+- **D-2026-11** — [Notion: the product page for Notion AI](2026-notion-ai-product-page.md). Cited in the P-2025-18 conflict-of-interest item; the page does not say that Notion AI writes software code or builds applications or prototypes.
 - **D-2026-12** — [KPMG in Korea: the consulting services page](2026-kpmg-korea-consulting-services-page.md), in Korean. Cited in the P-2026-29 conflict-of-interest item; the page names no coding-agent tool or service.
 - **D-2026-13** — [Strateegia: the platform's English home page](2026-strateegia-platform-page.md). Cited in the P-2026-22 conflict-of-interest item; the page names no operator.
 - **D-2026-14** — [Fincons Group: the product page for its GenAI application-modernisation engine](2026-fincons-genai-application-modernisation-page.md). Cited in the P-2025-16 conflict-of-interest item.

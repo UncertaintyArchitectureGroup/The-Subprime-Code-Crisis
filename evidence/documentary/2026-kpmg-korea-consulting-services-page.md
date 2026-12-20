@@ -152,7 +152,7 @@ are translation judgments.
     firm's own services.
   - Method stated: Not applicable. The page reports no data, sample or
     analysis; the fact used is a statement of what services are offered.
-  - Objectivity and conflict of interest: Major concern. The producer sells
+  - Objectivity and conflict of interest: Major concern. The producer offers
     the services the page promotes. For the one fact used, which services are
     offered, this interest does not cut against the statement; claims of
     benefit are promotion and are not adopted. Funding not stated (not

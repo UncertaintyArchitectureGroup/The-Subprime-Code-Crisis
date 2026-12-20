@@ -409,7 +409,7 @@ A source appearing here is not automatically peer reviewed, independently valida
 ### D-2026-11 — Notion: Notion AI
 
 - Notion Labs. [*Meet your AI team*](https://www.notion.com/product/ai). Product page, no displayed date; read 20 December 2026.
-- [Documentary brief](evidence/documentary/2026-notion-ai-product-page.md): Notion AI offered in Business and Enterprise plans with monthly credits (no price on the page) for work on pages, documents, tasks and databases; no coding or prototyping product on the page; used only for a conflict-of-interest item (P-2025-18); vendor's own page.
+- [Documentary brief](evidence/documentary/2026-notion-ai-product-page.md): Notion AI offered in Business and Enterprise plans with monthly credits (no price on the page) for work on pages, documents, tasks and databases; the page does not say that Notion AI writes software code or builds applications or prototypes; used only for a conflict-of-interest item (P-2025-18); vendor's own page.
 
 ### D-2026-12 — KPMG in Korea: consulting services
 

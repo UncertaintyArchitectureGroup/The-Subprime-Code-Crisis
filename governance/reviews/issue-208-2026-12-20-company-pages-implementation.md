@@ -131,7 +131,7 @@ brief:
 
 | Brief | Quotes | Numbers | Items checked by hand |
 | --- | --- | --- | --- |
-| D-2026-11 | 13 found, 0 not found | 0 found, 3 not found | "18", "12", "20": Source ID P-2025-18 and the read date |
+| D-2026-11 | 15 found, 0 not found (re-run on the corrected brief) | 0 found, 3 not found | "18", "12", "20": Source ID P-2025-18 and the read date |
 | D-2026-12 | 7 found, 0 not found | 0 found, 4 not found | "29" (twice), "12", "20": Source ID P-2026-29 and the read date |
 | D-2026-13 | 7 found, 0 not found | 0 found, 5 not found | "22" (three times), "12", "20": Source ID P-2026-22 and the read date |
 | D-2026-14 | 13 found, 0 not found | 1 found, 3 not found | "16", "12", "20": Source ID P-2025-16 and the read date |
@@ -171,15 +171,15 @@ README table, map, protocol or hypothesis card cites any of the six pages.
 
 | Claim ID | Repository text that uses the page | Location | Exact source result | Relationship | Action |
 | --- | --- | --- | --- | --- | --- |
-| T208C-1 | Notion offers Notion AI, in a Free trial and in Business and Enterprise plans with monthly credits (the page shows no price), "working directly in your pages, docs, tasks, and databases", whose agents "create and edit pages and databases"; the page does not say Notion AI writes code or builds applications or prototypes | P-2025-18, `## Source strength`, Conflict of interest | D-2026-11: both quotes on the page; Notion AI offered in paid plans; no mention of writing software code, apps or prototypes | Direct; the "not of the kind" judgment is the author's | Keep |
+| T208C-1 | Notion offers Notion AI, in a Free trial and in Business and Enterprise plans with monthly credits (the page shows no price), "working directly in your pages, docs, tasks, and databases", whose agents "create and edit pages and databases"; the page does not say Notion AI writes code or builds applications or prototypes | P-2025-18, `## Source strength`, Conflict of interest | D-2026-11: both quotes on the page; Notion AI offered in a Free trial and in Business and Enterprise plans with monthly credits, no price on the page; no mention of Notion AI writing software code, apps or prototypes | Direct; the "not of the kind" judgment is the author's | Keep |
 | T208C-2 | KPMG in Korea offers consulting including "Enterprise Application 설계 및 구축", applying "AI 등 신기술", and an AI adoption and building service; no coding agents, AI coding tools, maintenance or a method like Boundary Contracts | P-2026-29, `## Source strength`, Conflict of interest | D-2026-12: both Korean strings on the page; AI service listed; no coding-agent terms | Direct; glosses and the judgment are the author's | Keep |
 | T208C-3 | Strateegia is offered as "the collaborative artificial intelligence platform" that can "transform information into structured syntheses to support decisions" and "create content with AI", with plans and pricing; no operator named, no price as text | P-2026-22, `## Source strength`, Conflict of interest | D-2026-13: three quotes on the page; plans and pricing link; no company name beyond the brand | Direct | Keep |
 | T208C-4 | Fincons offers a GenAI engine and method for application modernisation with "Automatic generation of readable code, technical documentation and test cases" and "production of the functional and technical documentation of the current state"; "Request a demo"; no prices | P-2025-16, `## Source strength`, Conflict of interest | D-2026-14: all three quotes on the page | Direct; "of the kind" is the author's judgment | Keep |
 | T208C-5 | LogicStar offers coding agents ("Automated bug fixing", a review agent, "Auto-merge for safe changes", "Software factory") and measurement "measured on the customer’s own repositories and what happened after merge"; "Request an evaluation"; no prices; dashboard not mentioned | P-2026-26, `## Source strength`, Conflict of interest | D-2026-15: all quotes on the page | Direct; the link to the dashboard rests on the hosting domain, as the item says | Keep |
 | T208C-6 | Google sells, in paid Google Cloud plans, Google Antigravity, "our agentic development platform built for software engineers", as "enterprise AI coding", and Gemini API access | P-2025-10, `## Source strength`, Conflict of interest | D-2026-16: both quotes on the page; paid plans; API access | Direct | Keep |
 | T208C-7 | Google sells Antigravity, "our agentic development platform built for software engineers", as "enterprise AI coding" | P-2025-12, `## Source strength`, Conflict of interest | D-2026-16: as T208C-6 | Direct | Keep |
-| T208C-8 | Antigravity uses include "Turn requirements into technical specs" and "Run background agents across repositories" | P-2026-20, `## Source strength`, Conflict of interest | D-2026-16: both use labels on the page | Direct | Keep |
-| T208C-9 | Google sells Gemini API access and Antigravity, with "Write and fix tests before release"; the page names Gemini 4 models, not Gemini 3 Flash | P-2026-18, `## Source strength`, Conflict of interest | D-2026-16: quote on the page; Gemini 4 named; Gemini 3 Flash not named | Direct | Keep |
+| T208C-8 | In the Engineering tab, a list headed "Gemini helps your team:" names "Turn requirements into technical specs" and "Run background agents across repositories" | P-2026-20, `## Source strength`, Conflict of interest | D-2026-16: both use labels on the page | Direct | Keep |
+| T208C-9 | Google sells Gemini API access and Antigravity; in the same tab the list headed "Gemini helps your team:" names "Write and fix tests before release"; the page names Gemini 4 models, not Gemini 3 Flash | P-2026-18, `## Source strength`, Conflict of interest | D-2026-16: quote on the page; Gemini 4 named; Gemini 3 Flash not named | Direct | Keep |
 | T208C-10 | Bibliography entries D-2026-11 to D-2026-16 | `REFERENCES.md` | Each brief | Direct | Added |
 
 Numbers: no number from any page is used anywhere. Protocol outcome for all
@@ -220,7 +220,7 @@ that is a use of the D source, not of the P source.
 
 All six: grey or vendor literature (no research design); study items `Not
 applicable`; objectivity and conflict of interest `Major concern` (the
-producer sells the product the page promotes); date and currency `Minor
+producer offers or sells the product, service or platform the page promotes); date and currency `Minor
 concern` (no displayed date, no archive, read 2026-12-20); method stated and
 cites own sources `Not applicable`. Producer authority `No concern`, except
 D-2026-13 (`Minor concern`: the page names no operating company). One major
@@ -234,7 +234,7 @@ concern each.
 | P-2026-26 Xia | Minor → Major | 2 → 3 (confounding, measurement, conflict) | Data from a dashboard hosted at `insights.logicstar.ai`; LogicStar offers coding agents and post-merge measurement (D-2026-15) |
 | P-2025-12 He | Minor → Major | (a) 0 → 1; (b) 0 → 1 | Google research awards and Cloud credits; Google sells Antigravity (D-2026-16) |
 | P-2025-10 DORA | Minor → Major | 4 → 5 | Google Cloud programme; Google sells Antigravity and Gemini API (D-2026-16) |
-| P-2026-20 Agarwal | Minor → Major | 3 → 4 (selection, confounding, precision, conflict) | Google author and gift; Antigravity "Turn requirements into technical specs" (D-2026-16) |
+| P-2026-20 Agarwal | Minor → Major | 3 → 4 (selection, confounding, precision, conflict) | Google author and gift; Antigravity; the Engineering-tab list names "Turn requirements into technical specs" (D-2026-16) |
 | P-2026-18 Tufano | Major → Major | per result: (a) 2, (b) 3, (c) 3, (d) 3 | Full alignment with the rule: product and judgment added (D-2026-16); conflict statement not stated; per-result design, confounding and precision marks; transparency adds that no data- or code-availability statement is given |
 | P-2025-18 Li | Major → Minor | 5 → 4 (selection, confounding, precision, transparency) | Full alignment: Notion AI is a workspace AI, not of the kind (D-2026-11); tools studied named from §4.1.1 and Table 3; Collov open |
 | P-2026-29 Eun | Major → Minor | 5 → 4 (selection, measurement, precision, transparency) | Full alignment: the KPMG page shows no coding-agent tool or service (D-2026-12) |
@@ -346,4 +346,10 @@ The first review (claude-sonnet-5-5, head `ab4284a`) was filed in two parts: [pa
 | B-6 | P-2026-26, P-2025-16 items | The items now say that the page shows an offer to customers and no price, and that the author reads that as selling. The optional sentence about the name Müller was not added. |
 | B-7 | this record | The paragraph "No matrix row strength changes" lists the rows of all nine sources. |
 
+Deviations from the reviewers' texts: for B-5 the D-2026-11 bullet is part A's, without the Free-plan "Basic forms" and "Basic sites"; the A-F3 wording in the P-2026-20 and P-2026-18 items is the author's; the A-F1 extras are listed above.
+
 For the maintainer, from the reviews (reading questions, not findings): whether Fincons' GenAI modernisation offering is "of the kind" for a study of LLM-written requirements (narrow reading: P-2025-16 back to `Minor concern`, count 3); whether an offer without a price counts as "sells" (LogicStar, Fincons); whether KPMG's AI-assisted application building is "of the kind" (broad reading: P-2026-29 `Major concern`, count 5); whether evaluating one vendor's product is itself a link (P-2026-22 would be `Major concern`, count 6). Part B also found, on pages that are not registered, that the Strateegia terms page names an operator in Recife and that the LogicStar dashboard page names LogicStar AI as one of its makers; neither is used here.
+
+## Second independent review and the maintainer's decision (2026-12-20)
+
+The [second review](issue-208-2026-12-20-company-pages-second-review.md) (claude-sonnet-5-5, head `63dd9a8`) found every first-review fix applied and returned `Corrections required` with findings R1 to R6: one material (R1: the "Exact source result" cell of trace row T208C-1 still said "paid plans") and five non-material wording points in this record, the D-2026-11 and D-2026-12 briefs, `REFERENCES.md` and the documentary index. Under the round limit the question went to the maintainer on a decision card; on 2026-12-20 the maintainer chose "Fix, then one short check". R1 to R6 were applied with the reviewer's texts, including the optional sentence in the D-2026-12 checklist; in the documentary index the replaced words were "the page shows no coding or prototyping product". No mark, count, design class, state or date changed.

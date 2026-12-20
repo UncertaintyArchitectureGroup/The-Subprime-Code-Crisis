@@ -104,7 +104,7 @@ prototypes) is the judgment recorded in that item.
 
 ## What the source does not establish
 
-- What Notion Labs sold when the P-2025-18 interviews were held (May to June
+- What Notion Labs offered when the P-2025-18 interviews were held (May to June
   2025) or when the paper was written: the page is undated and read only on
   2026-12-20.
 - That Notion sells, or does not sell, any product not described on this

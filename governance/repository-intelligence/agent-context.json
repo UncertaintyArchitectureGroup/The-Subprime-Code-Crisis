@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "b1076255f338b9721474a67425999cdf25de5fa429ba5ecdd02c79c6b76bdc78",
+    "digest": "e1c078bafa04ee9c35891156aef6e443703cd5b7cdb307e632c18ccac94b43ea",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -202,7 +202,7 @@
       {
         "path": "REFERENCES.md",
         "identity_mode": "content",
-        "sha256": "0b730cb19822361847d2c3f2e5b0cab6c31ff55335cede66ebdf5a26de814a9b"
+        "sha256": "563c4befb3c128f9eb8de4f319febb5dc3b3e9896a2e961635ff08f9f59c0b82"
       },
       {
         "path": "SCOPE.md",
@@ -312,7 +312,7 @@
       {
         "path": "evidence/documentary/2026-kpmg-korea-consulting-services-page.md",
         "identity_mode": "content",
-        "sha256": "23f3715837953fea54cd55553647c5eae7b9e801f5f9a029e38fcc879547f524"
+        "sha256": "e80e7a4cfe2c85cf56d6648e9ba9402577120d5279cd291e5458c953718aa032"
       },
       {
         "path": "evidence/documentary/2026-logicstar-home-page.md",
@@ -322,7 +322,7 @@
       {
         "path": "evidence/documentary/2026-notion-ai-product-page.md",
         "identity_mode": "content",
-        "sha256": "08f6a978a098797c782ab24d6d8738c7a0f590a456fb7f761fe16bc05d6ef913"
+        "sha256": "ca89778ad10eb5eb45404f50ec36063d39b02ce6e172ed768fdd7b4945d82701"
       },
       {
         "path": "evidence/documentary/2026-red-hat-automation-coding-assistant-page.md",
@@ -342,7 +342,7 @@
       {
         "path": "evidence/documentary/README.md",
         "identity_mode": "content",
-        "sha256": "ce72ed6ce3b93ba7d75cae01500791624a1fde41ed72aa5afbd627077eaa7ed8"
+        "sha256": "e98255114f2f7f715f5351486b0284671dd66d46f7b27c297c17e1be9a5b94d5"
       },
       {
         "path": "evidence/documentary/project-provenance.md",
@@ -1882,7 +1882,7 @@
       {
         "path": "governance/reviews/issue-208-2026-12-20-company-pages-implementation.md",
         "identity_mode": "content",
-        "sha256": "20e365a38a6f2b604367adfeb9e8f024e3b3e806ae8e2e1531244c9923340647"
+        "sha256": "d0e7541af280b962ee0538638a4ecb64189c9dbaa9d664ebb56bde3ec2511f4e"
       },
       {
         "path": "governance/reviews/issue-208-2026-12-20-company-pages-review-part-a.md",
@@ -1893,6 +1893,11 @@
         "path": "governance/reviews/issue-208-2026-12-20-company-pages-review-part-b.md",
         "identity_mode": "content",
         "sha256": "860ed5c217369409057911ea26ac74e8cc9f97e83150dd8bb5072e678aeb11f0"
+      },
+      {
+        "path": "governance/reviews/issue-208-2026-12-20-company-pages-second-review.md",
+        "identity_mode": "content",
+        "sha256": "dea983005102d485006fb6c5726ec747a4df54c02ed6f3adfa57364683ae04e8"
       },
       {
         "path": "governance/reviews/issue-208-2026-12-20-strength-checklists-batch-2-second-review.md",
@@ -7635,6 +7640,13 @@
     {
       "path": "governance/reviews/issue-208-2026-12-20-company-pages-review-part-b.md",
       "title": "Issue #208 (company pages): independent review, part B (nine citing briefs)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-208-2026-12-20-company-pages-second-review.md",
+      "title": "Issue #208 (company pages): second independent review",
       "instructions": [
         "AGENTS.md"
       ]
