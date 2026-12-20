@@ -24,7 +24,13 @@ human_decision = "The maintainer approved issue #208 and its order of work on 20
 # had authored C1 rows. A third rater on claude-haiku-5-5 rated all 69 pairs; it is added to the rating
 # record, with the comparison (rater A against rater C: 67 of 69) and the limits. No matrix value
 # changes. These edits follow the confirmed head, so a fourth, short review is requested.
-independent_review = "Review unavailable"
+# Fourth review (short check), 2026-12-20, head 8e63236, claude-sonnet-5-5: "Corrections required".
+# It confirms every matrix value and chooses the same two values as the first review for the two rows
+# on which raters A and C differ. One material finding: three card paragraphs still say the two raters
+# agreed on every row. Five non-material findings; the use of haiku is left to the maintainer.
+# This is the third "Corrections required" on this change, so the maintainer decides how to proceed.
+# Record: governance/reviews/issue-208-2026-12-20-c1-rerating-review-4.md
+independent_review = "Corrections required"
 
 [changelog]
 decision = "Updated"

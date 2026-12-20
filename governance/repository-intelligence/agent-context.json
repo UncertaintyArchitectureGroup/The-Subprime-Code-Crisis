@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "2afef0d3be3b1aabcae00f7afd15b7f8458871babba788a0b615ab19b4032fed",
+    "digest": "15bf712c3cf25a0badff0d9207dc22fd2af324f8cfc74b33fb05d5005208e849",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -1900,6 +1900,11 @@
         "sha256": "d6076c6336e23ddeae7b5677c85506efc8e2ab0f8719ee04f461720900dfc67f"
       },
       {
+        "path": "governance/reviews/issue-208-2026-12-20-c1-rerating-review-4.md",
+        "identity_mode": "content",
+        "sha256": "0408af08ed0ccaf6cdfdbffe1173ca59a3bc55df9244217cfbfd97dd9964f93a"
+      },
+      {
         "path": "governance/reviews/issue-208-2026-12-20-c1-strength-rating.md",
         "identity_mode": "content",
         "sha256": "abb57b69ab8c75e15da43d5b7bdf3d86cbe5955f4533d0f108eb42393ca33319"
@@ -2662,7 +2667,7 @@
       {
         "path": "governance/work-records/2026-12-20-issue-208-c1-rerating.toml",
         "identity_mode": "content",
-        "sha256": "10ea0e505a512a77fbdd7ad5fc736a48c242bcbe0dbb1831606cd4e9932fb50b"
+        "sha256": "b8b8aeabc1404928a87108989c162971a9c338507ee6ce7b0f07f355c1b93b56"
       },
       {
         "path": "governance/work-records/2026-12-20-issue-208-company-pages.toml",
@@ -7682,6 +7687,13 @@
     {
       "path": "governance/reviews/issue-208-2026-12-20-c1-rerating-review-3.md",
       "title": "Issue #208 AC-7: third independent review (short check) of the C1 re-rating",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-208-2026-12-20-c1-rerating-review-4.md",
+      "title": "Issue #208 AC-7: fourth independent review (short check) of the C1 re-rating: third rater",
       "instructions": [
         "AGENTS.md"
       ]
