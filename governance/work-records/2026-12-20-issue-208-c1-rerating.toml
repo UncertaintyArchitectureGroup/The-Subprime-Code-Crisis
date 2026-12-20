@@ -10,8 +10,17 @@ human_decision = "The maintainer approved issue #208 and its order of work on 20
 # record). It confirms every matrix value and agrees with both resolutions of the first review.
 # Record: governance/reviews/issue-208-2026-12-20-c1-rerating-review-2.md
 # Round limit reached. On a decision card on 2026-12-20 the maintainer chose "Fix, then one short check".
-# Both fixes are applied; the value below is set by a record-only commit after that check.
-independent_review = "Review unavailable"
+# Both fixes are applied.
+# Third review (short check), 2026-12-20, head d7828b9, claude-sonnet-5-5: "Confirmed" for that exact
+# head, relying on the first and second reviews for content the last diff did not touch. One
+# non-material wording point is left as a recorded limit on the reviewer's recommendation: the
+# implementation record says review 2 "finds the six findings applied", where review 2 names one
+# exception (the implementation record was not edited in place). Other limits: no originals opened;
+# blindness assessed from the rating record; all raters and reviewers are Claude models and the three
+# reviews ran on rater A's model; the two reviewer-resolved rows (P-2026-13, P-2026-14) stay open to
+# the maintainer. Only this record, the review report and the regenerated index follow the confirmed head.
+# Record: governance/reviews/issue-208-2026-12-20-c1-rerating-review-3.md
+independent_review = "Confirmed"
 
 [changelog]
 decision = "Updated"
