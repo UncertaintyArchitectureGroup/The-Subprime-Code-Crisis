@@ -307,6 +307,32 @@ The certainty start follows study design and is unchanged. REV-1
 demand/capacity mechanism stays **Open**. Earlier dated paragraphs of this node
 that call these rows or the Chen–Stratton family `Moderate` are history.
 
+**Blind re-rating from the checklists, 2026-12-20 (#208, AC-7).** Every row of
+the four Review matrices below was rated again by two blind raters on different
+models (E6), from the briefs' source strength checklists ([rating record](../../governance/reviews/issue-208-2026-12-20-c1-strength-rating.md)).
+The raters agreed on every row. Two rows change. In REV-1 (demand/capacity
+mechanism and quality/ownership consequences) the He et al. row (P-2026-12) is
+now `Weak`, not `Moderate`: it relies on the organisation-level review-load and
+review-share series, which are descriptive with two major concerns
+(confounding, precision) and measure a neighbouring outcome. The row is
+`Cannot distinguish`, and the part stays **Open**. In REV-2 (specified
+combination) the Crupi et al. row (P-2026-08) is now `Weak`, not `Moderate`: a
+descriptive paired comparison with one major concern (precision) that tests a
+single aid, a neighbouring measure for the combination. No material contrary
+row remains in that matrix, so it takes the ungraded form (`Not assessed`) and
+stays **Open**; the 2026-12-15 grading paragraph below it is history. Unchanged:
+He et al.'s row in REV-1 (review-process component) stays `Moderate` (Table IV:
+observational with controls, no major concern, direct fit), and in REV-2
+(tested AI review aids) the Kaufman et al. row (P-2026-13) stays `Moderate` and
+the Crupi et al. row stays `Weak`. Both raters judged Kaufman et al.'s fit to
+the tested-aids part **direct** (generated comments against no comment, with
+judgment accuracy and response time), where the 2026-12-12 marks table below
+has it indirect; with direct fit a comparison with no major concern is
+`Moderate` although only a p-value is reported. Both raters called this the
+closest call: read as judgment of single assertions outside review, the row
+would be `Weak`, and the part's assessment would take the ungraded form. That
+reading question is left to the independent reviewer and the maintainer.
+
 <!-- include: REV-1/matrix-review-process-component.md -->
 
 <!-- include: REV-1/matrix-demand-capacity-mechanism.md -->

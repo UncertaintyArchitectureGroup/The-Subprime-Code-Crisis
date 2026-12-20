@@ -1,0 +1,135 @@
+# Issue #208, AC-7 — blind re-rating of the C1 evidence matrices from the checklists (implementation record)
+
+Date: 2026-12-20. Owning issue: [#208](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/208), AC-7.
+Owner plan: [#143](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/143).
+Branch `issue-208-c1-rerating`, from `main` at `52fde9c`.
+
+This is the author's record, written before independent review. It does not
+state that anything is reviewed, verified, merged or ready for merge.
+
+Author: thread session, model ID `claude-fable-5-2` (hypothesis-steward work;
+the role's assigned model is `opus`, and the session that ran the earlier #208
+work continued).
+
+## Start-of-work declaration
+
+- Active issue and live master plan: #208; #143.
+- Role: hypothesis-steward for the matrices; the `strength-rater` role ran the
+  ratings (twelve sessions of record and three discarded ones).
+- Maintainer approvals: the maintainer approved #208 and its order of work
+  ("Так роби", "Роби далі", 2026-12-17) and agreed to AC-7 ("Так звісно",
+  2026-12-17).
+- Selected primary flow: hypothesis assessment under
+  `governance/hypothesis-evaluation.md` (E1, E6); no source state changes and
+  no new search.
+- Files in scope: the matrix files of COD-1, REV-1 and REV-2 under
+  `research/hypotheses/`; `research/hypotheses/nodes/COD.md` and `REV.md`;
+  `research/hypotheses/register.md` (one summary row); the generated
+  `report/appendices/mechanism-hypotheses.md`; the rating record; this record;
+  the work record; `CHANGELOG.md`; `governance/memory.md`; RI output.
+- Source IDs in scope: the 26 sources the nine C1 matrices cite (states
+  unchanged; all `Verified`). No brief is edited.
+- Evidence review required: No (no source or brief changes). Integration
+  audit: the register is a non-resetting `Current use` path (`AGENTS.md`, M2).
+- Content synchronization assessment required: Yes.
+- Independent reviewer: arranged after this record (independent-reviewer role,
+  `sonnet`).
+- Mandatory reading done: `AGENTS.md`, `DOCTRINE.md`, `GLOSSARY.md`,
+  `governance/hypothesis-evaluation.md` (*Source strength rubric*, *Derived
+  verdicts*), `governance/independent-review.md`, the nine matrix files, the
+  Code, Review and Test cards, the earlier rating records
+  (`issue-181-2026-12-16-strength-rating.md`,
+  `issue-177-2026-12-17-hum3-strength-rating.md`) and the checklist of each of
+  the 26 briefs.
+
+## What was done
+
+1. All 69 rows of the nine C1 matrices were rated twice, blind, on two models
+   (claude-sonnet-5-5 and claude-opus-5-5) from sanitized copies of the briefs
+   with their checklists and from scopes restating the cards. Materials,
+   blindness, the scopes text, both tables, the discarded sessions and the
+   limits are in the
+   [rating record](issue-208-2026-12-20-c1-strength-rating.md).
+   `python3 tools/rating_compare.py`: 69 of 69 agree.
+2. Eight rows change strength (table in the rating record): P-2026-01 to
+   `Weak` in both COD-1 matrices; P-2026-02, P-2025-01, P-2025-13 and
+   P-2026-10 to `Moderate` in COD-1 (correct accepted useful change), all
+   `Cannot distinguish`; P-2026-12 to `Weak` in REV-1 (demand/capacity
+   mechanism); P-2026-08 to `Weak` in REV-2 (specified combination).
+3. One row keeps the more cautious value against a conditional agreed value:
+   P-2026-14 in COD-1 (correct accepted useful change) stays `Weak` (rating
+   record, *Resolution*). This is the author's reading and is put to the
+   reviewer.
+4. Verdicts were derived again by the validator. No verdict label changes.
+   REV-2 (specified combination) has no material contrary row left, so its
+   assessment line takes the form `direction: Open · certainty: Not assessed`,
+   its pre-registration line is removed (E5 asks for it on assessed matrices
+   only; COD-2 and TST-1 carry none), and its summary-of-findings row shows
+   `Not assessed`, `—`, `—`.
+5. The Code and Review cards gain three dated paragraphs that state the
+   changes and mark the earlier `Moderate` mentions and the 2026-12-12 marks
+   tables as history. No earlier paragraph is rewritten.
+6. The register was rebuilt (`python3 tools/hypothesis_register.py build`).
+
+## What did not change, and why it matters
+
+- **REV-2 (tested AI review aids), P-2026-13 stays `Moderate`.** #208 named
+  this row as one that "would derive `Weak`". That expectation rested on the
+  2026-12-12 judgment that its fit is indirect. Both blind raters judged the
+  fit direct for this part, each calling it the closest call. The matrix
+  therefore keeps one material contrary row and its graded `Open` at
+  `Very low`. If the reviewer or the maintainer reads the fit as indirect, the
+  row is `Weak` and the matrix takes the ungraded `Open` form; the verdict
+  label is `Open` either way.
+- The scopes given to the raters list "judgment of single generated assertions
+  outside review" as a neighbouring measure for this part, from the card's own
+  wording. Both raters saw that line and still judged the comparison direct,
+  because the part's statement includes "judgment accuracy". The tension is in
+  the card, not introduced here.
+
+## Content synchronization assessment
+
+- Report: the generated register changes (eight cells, one assessment line,
+  one pre-registration line removed, one summary row, three card paragraphs).
+  No chapter text relies on a changed strength: `report/01_the_illusion.md` and
+  `report/02_broken_mechanics.md` name no row strength.
+- Evidence: no brief is edited. Three briefs state dated matrix values that
+  are now superseded: P-2026-01 (line 16, COD-1 `Supports` / `Moderate`),
+  P-2026-08 (lines 16 and 224, REV-2 `Weakens` / `Moderate`) and P-2026-12
+  (lines 16 and 367, REV-1 mechanism `Cannot distinguish` / `Moderate`). They
+  are dated "after #146 (C1), 2026-11-29" and are left for each brief's next
+  Flow C, on the precedent of P-2026-04 (2026-12-16); `governance/memory.md`
+  records this.
+- Source registry, indexes, references, protocols, doctrine, governance rules:
+  unchanged.
+- History: `CHANGELOG.md` and `governance/memory.md` gain one entry each.
+
+## Open points for the maintainer (not changed)
+
+1. Fit of Kaufman et al. (P-2026-13) to REV-2 (tested AI review aids): direct
+   (both raters; row `Moderate`) or indirect (2026-12-12 marks; row `Weak`).
+2. P-2026-14 in COD-1 (correct accepted useful change): `Weak` (kept) or the
+   raters' conditional `Moderate`. The brief's Flow C note is still open.
+3. The rule-2 clause gives `Moderate` to four `Cannot distinguish` rows whose
+   sources measure something else well. This is the rule as written; whether a
+   `Cannot distinguish` row should carry a strength above `Weak` is a question
+   about the rubric, not decided here.
+4. The reading questions left with PR #216 and PR #217 carry into these
+   values, since the raters took the checklist marks as written.
+5. COD-1 now has no `Moderate` supporting row in either matrix. The verdict
+   stays `Provisional support` under E1. The report's wording about COD-1 was
+   not reviewed for tone against this.
+
+## Least-sure judgments
+
+- The result named for each per-result checklist (rating record, table). The
+  P-2026-12 rows in REV-1 (demand/capacity mechanism) and REV-2 (tested aids)
+  also draw on quality proxies that the checklist does not class separately.
+- Discarding three rater A sessions for incomplete reading and running them
+  again. The values of record match the discarded ones on 29 of 30 pairs; the
+  one that differs is P-2026-14 above.
+- Removing the pre-registration line from REV-2 (specified combination).
+
+## Checks run on this head
+
+Recorded in the work record and the PR after the final commit.

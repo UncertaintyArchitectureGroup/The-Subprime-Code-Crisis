@@ -1,0 +1,25 @@
+record_version = 1
+title = "Issue #208 AC-7: blind re-rating of all 69 rows of the nine C1 evidence matrices from the briefs' source strength checklists"
+primary_flow = "Hypothesis assessment under governance/hypothesis-evaluation.md (E6 blind double rating of row strength, E1 derived verdicts) for the Code, Review and Test matrices; no source state changes, no brief changes and no new search"
+human_decision = "The maintainer approved issue #208 and its order of work on 2026-12-17 (\"Так роби\", \"Роби далі\") and agreed to AC-7, the blind re-rating of the C1 matrices, on 2026-12-17 (\"Так звісно\")."
+# Not yet reviewed. The value is set by a record-only commit after the independent review.
+independent_review = "Review unavailable"
+
+[changelog]
+decision = "Updated"
+reason = "Readers see eight changed row strengths in the C1 matrices and one assessment that moves to the ungraded form; no verdict label changes."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "doctrine", "repository-architecture", "reader-navigation", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
+
+[synchronization.non_applicable]
+governance = "No playbook, rule or template changes; one rating record and one implementation record are added."
+contributor-guidance = "No contributor mechanics, template or obligation changes."
+doctrine = "No term, claim class, claim boundary or attribution text changes."
+repository-architecture = "Uses the existing per-hypothesis matrix layout, register build and review-record layers."
+reader-navigation = "README.md, report navigation and every anchor other files link to are unchanged."
+source-registry = "evidence/SOURCES.md is unchanged; no source state or use changes."
+evidence = "No brief is edited. Three briefs (P-2026-01, P-2026-08, P-2026-12) carry dated matrix values that this change supersedes; they are left for each brief's next Flow C and governance/memory.md records it."
+evidence-indexes = "No classification or index entry changes."
+references = "REFERENCES.md is unchanged."
+protocols = "No protocol relies on these row strengths."
