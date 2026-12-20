@@ -32,7 +32,16 @@ human_decision = "The maintainer approved issue #208 and its order of work on 20
 # Record: governance/reviews/issue-208-2026-12-20-c1-rerating-review-4.md
 # On a decision card on 2026-12-20 the maintainer chose "Fix, then one short check". The fixes are
 # applied (commit 88d875f); a fifth, short review is requested.
-independent_review = "Review unavailable"
+# Fifth review (short check), 2026-12-20, head a67a526, claude-sonnet-5-5: "Confirmed" for that exact
+# head, relying on reviews 1 to 4 for content the last diff did not touch. One non-material, optional
+# wording point is left as a recorded limit: one sentence in the Code card says "both raters" of
+# Balepur et al. where it means the first two raters. Other limits: no originals opened; blindness
+# assessed from the record; all raters and reviewers are Claude models and the five reviews ran on
+# rater A's model; rater C's model (haiku) is outside research/models.yaml; the two reviewer-resolved
+# rows (P-2026-13, P-2026-14) stay open to the maintainer. Only this record, the review report and the
+# regenerated index follow the confirmed head.
+# Record: governance/reviews/issue-208-2026-12-20-c1-rerating-review-5.md
+independent_review = "Confirmed"
 
 [changelog]
 decision = "Updated"
