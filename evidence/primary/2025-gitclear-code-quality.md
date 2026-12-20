@@ -86,7 +86,9 @@ The new-line revision analysis (pp19–20/A7 p31) uses a separate approximately 
     Alloy.dev Research (PDF cover) and the report is published as GitClear
     research; Appendix A3 (p. 27) shows that GitClear sells subscriptions to
     code analytics and a Pull Request Review tool (read in the original on
-    2026-12-17, PDF, A3, p. 27; not recorded elsewhere in this brief). The
+    2026-12-17, PDF, A3, p. 27; the brief elsewhere records only "the
+    analytics/review products described in A3 (p27)", without naming them or
+    saying they are sold by subscription). The
     data are opted-in private corporations' and OSS repositories analysed with
     a proprietary classification. Funding is not stated: the PDF text has no
     funding, sponsor or conflict statement (text search of the 34-page PDF on

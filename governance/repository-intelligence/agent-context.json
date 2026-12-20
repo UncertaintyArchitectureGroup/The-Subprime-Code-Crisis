@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "6ed22a9361674a99f2963e6082982e18f4c768debf1d5dfb8183595bde8d7dbc",
+    "digest": "ce6dd90add7ed097c84b6f816054720da3a40330cbacc1775f468b2cbe0c3bf3",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "61cff1fcf20c8a2cc12cbf97d190e91818ab8ced3ef0c394af03eed895648013"
+        "sha256": "ce903bf18310b6732b9090dcafe6e032ae8ffc92d158f596387127824ff33bdb"
       },
       {
         "path": "CITATION.cff",
@@ -427,7 +427,7 @@
       {
         "path": "evidence/primary/2025-gitclear-code-quality.md",
         "identity_mode": "content",
-        "sha256": "96ef211e1ebd223cff321aea03a88dd8f35e09a3dc7761dd19bf3558e91658bc"
+        "sha256": "e504234af843e0a7e7e36b7bf6f0a92fe0f2d7cd1d6e10c5cdf0e5def7c63ce1"
       },
       {
         "path": "evidence/primary/2025-gitclear-developer-output.md",
@@ -752,7 +752,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "816f390baa6b8f18f178186d50df3403323084245d4ba09b01bfd3fbdc538e0f"
+        "sha256": "681ad39b12ec3313efdbbb058c202ab1fc369d999f1915e5b3707ef3bc31da0e"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -1817,7 +1817,7 @@
       {
         "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-2-implementation.md",
         "identity_mode": "content",
-        "sha256": "2db00246e022944c21a224ba3adfcf9c374975b157ce4d16e887a1c7e766e09f"
+        "sha256": "8ddc29a2c05d89fdfd0ab34221561a46d9b96d1884bc44f2e81069868360ba27"
       },
       {
         "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-2-review-part-a.md",
@@ -1848,6 +1848,11 @@
         "path": "governance/reviews/issue-208-2026-12-17-vendor-pages-review.md",
         "identity_mode": "content",
         "sha256": "2ce3404519299f00e896d4f998628e5e9a83ae54f4b5ab79e0b1b71861becc8f"
+      },
+      {
+        "path": "governance/reviews/issue-208-2026-12-20-strength-checklists-batch-2-second-review.md",
+        "identity_mode": "content",
+        "sha256": "84339da31f4259ae81b7a05a2bb543928da078b5d802c7178cbad1637e31e4bb"
       },
       {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
@@ -7446,6 +7451,13 @@
     {
       "path": "governance/reviews/issue-208-2026-12-17-vendor-pages-review.md",
       "title": "Issue #208 (vendor product pages D-2026-08 to D-2026-10): third independent review",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-208-2026-12-20-strength-checklists-batch-2-second-review.md",
+      "title": "Issue #208 AC-5 (strength checklists, batch 2): second independent review",
       "instructions": [
         "AGENTS.md"
       ]
