@@ -36,6 +36,46 @@ tasks. No overtime or causal fear-to-output measure is present in these reviewed
 questions. No longitudinal respondent panel or rising job-fear estimate is
 established by this annual result.
 
+## Source strength
+
+- Source kind: study (original online questionnaire; not peer reviewed;
+  opening paragraph).
+- Design (studies): descriptive, survey or case study. 65,437 qualified
+  responses from 185 countries, fielded 19 May–20 June 2024 (Design and
+  question-level findings).
+- Selection: Major concern. Recruitment mainly through Stack Overflow's own
+  channels; engaged/self-selected users are overrepresented; questions have
+  different response subsets, for example 28,142 professional developers and
+  36,328 respondents in all for AI§3.3 (Design and question-level findings).
+  Nonresponse is not stated in the brief; original not opened on 2026-12-20
+  (the survey host was refused by the proxy).
+- Confounding: Not applicable. The results relied on are question-level
+  shares at one time (AI§3.3, AI§3.1); no comparison, trend or effect is
+  estimated, and the brief records no causal estimate (Design and
+  question-level findings; Interpretation and placement).
+- Measurement validity: Minor concern. The questions measure stated attitudes
+  directly, for example "Do you believe AI is a threat to your current job?";
+  they do not measure task time, realized productivity or overtime (Design and
+  question-level findings).
+- Precision and reported uncertainty: Major concern. The shares are recorded
+  without an interval, standard error or margin of error; whether the source
+  reports any is not stated in the brief; original not opened on 2026-12-20.
+- Conflict of interest: Minor concern. The brief records that "Stack Overflow
+  has commercial AI/community products" (Interpretation and placement) but
+  does not name them, and no registered source states what they are, so
+  whether Stack Overflow sells tools of the kind the AI questions ask about
+  is open. A funding or conflict-of-interest statement is not stated in the
+  brief; original not opened on 2026-12-20.
+- Transparency of data, method or code: Minor concern. The methodology page
+  is published and was read in full (opening paragraph); the brief mentions
+  "The survey dataset" without saying whether it can be obtained
+  (Interpretation and placement); data availability is not stated in the
+  brief; original not opened on 2026-12-20.
+- Grey literature only: Not applicable (the source reports a survey design).
+- Design class and number of major concerns (strength itself is derived per
+  hypothesis, with fit, beside each matrix row): descriptive (survey); two
+  major concerns (selection, precision).
+
 ## Interpretation and placement
 
 **Publisher:** largely favorable attitudes coexist with trust/context concerns.

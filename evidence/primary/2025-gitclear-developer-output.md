@@ -34,6 +34,70 @@ Methods 3/4 use opted-in commercial/OSS GitClear data, not Method 1/2's matched-
 - **Unresolved Method 1 mean:** its method table/text gives +34.1%, consistent with `(2062 / 1538 − 1) × 100 = 34.07%` from rounded printed means. The later average-output summary gives **+7.1%**. The source's displayed mean composite +20.9% uses `(7.1+49.5+6.1)/3`, rather than the method section's mean. No authoritative correction was located. Both locators remain documented; neither Method 1 mean nor the dependent mean composite is adopted as a headline estimate.
 - Method 4's reported +131.1%/+76.3% reproduce, after rounding, the mean and median level ratios above. They are changes in selected monthly added-line output, not a measured doubling in every team's review intake or a throughput multiplier.
 
+## Source strength
+
+- Source kind: grey or vendor literature. A self-published commercial
+  measurement report of descriptive comparisons of output against 2022,
+  without directly measured AI use or a treatment/control comparison
+  (Citation, version and access; Research question, design and sample). The
+  rubric keeps a comparison reported without a stated design as grey
+  literature.
+- Design (studies): Not applicable. Year-over-year descriptive comparisons;
+  see the grey-literature items.
+- Selection: Not applicable (grey literature; see "method stated" below).
+- Confounding: Not applicable (grey literature; see "method stated" below).
+- Measurement validity: Not applicable (grey literature; see "method stated"
+  below).
+- Precision and reported uncertainty: Not applicable (grey literature; see
+  "method stated" below).
+- Conflict of interest: Not applicable (grey literature; see "objectivity"
+  below).
+- Transparency of data, method or code: Not applicable (grey literature; see
+  "cites own sources" below).
+- Grey literature only:
+  - Producer authority and track record: Minor concern. Bill Harding,
+    CEO/Programmer, GitClear; self-published; peer review not established
+    (Citation, version and access). Track record is not stated in the brief;
+    original not opened on 2026-12-20 (the publisher and embed hosts were
+    refused by the proxy).
+  - Method stated: Minor concern. Four methods with population, unit and
+    window are stated: 17,341 GitHub contributors with at least 500 commits
+    in each studied year (Methods 1–2), Diff Delta samples of 132 in 2022 and
+    286 in 2025 (Method 3), and selected developer-month records labelled
+    655 and 3,162 (Method 4) (Research question, design and sample). Not
+    handled: actual AI use, which is not measured; differing cohorts and
+    windows; survival/high-activity selection, task/project and employment
+    changes and time trends (Research question, design and sample;
+    Interpretation, limits and conflicts). Uncertainty intervals are absent,
+    and the Method 1 mean is reported as +34.1% and as +7.1% without an
+    authoritative correction (Calculations and source reporting
+    discrepancy).
+  - Objectivity and conflict of interest: Minor concern. The brief records
+    that "the author leads GitClear, whose product calculates the metric and supplies some of the
+    data"; separate study-funding information was not identified
+    (Interpretation, limits and conflicts). Product and judgment: GitClear's
+    code-measurement product, which calculates Diff Delta; a link is visible,
+    but the brief does not record that GitClear sells AI coding tools, the
+    kind of tool whose spread the report discusses, so the mark stays at
+    `Minor concern`; whether code-measurement products count as "of the
+    kind" is open for the maintainer. A funding or conflict-of-interest
+    statement is not stated in the brief; original not opened on
+    2026-12-20.
+  - Date and currency: Minor concern. The publisher displays last updated
+    1 October 2025, and the page date does not establish an immutable
+    historical version; the 2025 commit counts are a trailing 365 days in
+    September/October 2025, not calendar 2025 (Citation, version and access;
+    Research question, design and sample).
+  - Cites own sources: Minor concern. Medians, means and sample sizes are
+    printed, so the published contrasts can be checked; no raw GitHub/GitClear
+    database, spreadsheet or analysis code was rerun, Diff Delta is
+    proprietary, and the popularity/adoption surveys the author cites are not
+    recorded in the brief (Citation, version and access; Research question, design
+    and sample; Interpretation, limits and conflicts).
+- Design class and number of major concerns (strength itself is derived per
+  hypothesis, with fit, beside each matrix row): grey or vendor literature
+  with a stated method that includes a comparison; no major concerns.
+
 ## Interpretation, limits and conflicts
 
 **Source-author interpretation:** increased output plausibly reflects AI's spread, with maintenance risks and concentrated gains among high-output developers. **Repository interpretation:** the positive activity changes are useful descriptive evidence, and their differing size shows why measurement choice matters. A larger code count does not itself establish more value, more defects or higher maintenance cost. There is no observed senior/junior conversion ratio or tested review-agent performance in this dataset.

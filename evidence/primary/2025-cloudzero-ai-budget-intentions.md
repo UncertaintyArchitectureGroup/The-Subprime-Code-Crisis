@@ -23,6 +23,50 @@ Section01, “Monthly AI budgets are on the rise in 2025”: retrospective **202
 
 The chart titled **“Monthly AI budgets for 2024 vs2025”** labels the **“Over $100,000”** bracket20% for 2024 and45% for 2025; body text describes planned investment. This is distinct from **“$50,001 to $100,000”**. The later Section01 “Key takeaways” says **43% planning $100,000 or more**. Preserve **45% >$100,000 versus43% ≥$100,000** as an unresolved source discrepancy, not an interchangeable statistic. Exact underlying survey-question wording and threshold treatment at exactly$100,000 are not supplied. Counts cannot be reconstructed from rounded percentages/500 without assumptions. The report’s numeric headcount/budget subgroups have further scope/rounding limits; none is imported into the scenario.
 
+## Source strength
+
+- Source kind: study (original commercial survey; peer review not
+  established; Citation, version and access).
+- Design (studies): descriptive, survey or case study. 500 U.S.
+  software-engineering/manager-senior respondents, March 2025 (Method,
+  population, period and uncertainty).
+- Selection: Major concern. "Exact recruitment/response rate, weighting, raw
+  questions/records and uncertainty intervals are unavailable in the
+  inspected report"; the 500 are respondents, not 500 unique organizations;
+  a body subsection discusses employers of 10,000 or more despite the
+  methodology's upper bound (Method, population, period and uncertainty).
+- Confounding: Not applicable. The results relied on are reported mean
+  monthly budgets for 2024 (retrospective) and 2025 (planned) and bracket
+  shares; no effect is estimated, and the derived ratio "is not demonstrated
+  realized growth" (Reported results and exact locator).
+- Measurement validity: Major concern. The exact underlying survey-question
+  wording and the treatment of exactly $100,000 are not supplied; the report
+  gives 45% over $100,000 in the chart and 43% planning $100,000 or more in
+  its key takeaways, an unresolved source discrepancy; the values are
+  respondent reports and plans, not audited bills or coding-only costs
+  (Reported results and exact locator).
+- Precision and reported uncertainty: Major concern. Uncertainty intervals
+  are unavailable in the inspected report; percentages are rounded to whole
+  percent (Method, population, period and uncertainty).
+- Conflict of interest: Minor concern. The "publisher sells cloud-cost
+  tooling and markets it alongside the report" (Interpretations, positive
+  evidence and limits). A funding or conflict-of-interest statement is not
+  stated in the brief; original not opened on 2026-12-20 (the publisher host
+  was refused by the proxy). Product and judgment: cloud-cost tooling, as the
+  brief records. The survey evaluates no tool; it reports AI budgets and
+  intentions, so the author does not judge the tooling to be of the kind the
+  study evaluates and the mark stays at `Minor concern`. The brief records the
+  source-author interpretation "need for cost visibility/optimization" and
+  does not record what the tooling does; whether the tooling is "of the kind"
+  the study evaluates is open for the maintainer.
+- Transparency of data, method or code: Major concern. Raw questions and
+  records, recruitment and weighting are unavailable in the inspected report
+  (Method, population, period and uncertainty).
+- Grey literature only: Not applicable (the source reports a survey design).
+- Design class and number of major concerns (strength itself is derived per
+  hypothesis, with fit, beside each matrix row): descriptive (survey); four
+  major concerns (selection, measurement, precision, transparency).
+
 ## Interpretations, positive evidence and limits
 
 **Source-author interpretation:** rapid adoption, confidence in AI’s benefits, need for cost visibility/optimization. **Repository interpretation:** stated budgets/intentions motivate measuring actual local costs, not a universal cost explosion. This cross-sectional self-report does not identify causal AI ROI, maintenance cost, realized spending, savings from CloudZero, or the effect of any verification control. Commercial interest: publisher sells cloud-cost tooling and markets it alongside the report. Reported positive perceptions are perceptions, not causal outcome measurements; neither positive nor adverse interpretation is adopted as a universal result.

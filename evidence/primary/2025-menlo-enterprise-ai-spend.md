@@ -23,6 +23,57 @@ PDF p2 / “Follow the Money” reports estimated generative-AI spending **$37B 
 
 Derived from rounded reported estimates: `(37 / 11.5 − 1) × 100 = 221.739…%`; level ratio `37 / 11.5 = 3.21739…`. **321.739% of baseline is not a 321.739% increase.** Display +221.7% or about 3.2 times the baseline; do not adopt Markus’s +320% headline. These are not confidence intervals or precise raw-data totals. PDF p12/HTML infrastructure section separates foundation-model APIs $12.5B from total infrastructure $18B; the secondary commentary conflates these. The report itself interprets adoption as valuable growth, not evidence of maintenance waste.
 
+## Source strength
+
+- Source kind: study (self-published original survey/model report; peer
+  review not established; Citation, version and access).
+- Design (studies): descriptive, survey or case study. A survey of 495 U.S.
+  enterprise AI decision-makers with a research firm, 7–25 November 2025, of
+  companies actively using AI; market sizing also uses public information,
+  industry analysis and a bottom-up revenue model (Question, design,
+  population and units). The spending estimates relied on, $37B in 2025
+  against $11.5B in 2024 (PDF p2), are model estimates (Findings and derived
+  result).
+- Selection: Major concern. U.S. enterprises actively using AI only;
+  sampling frame and nonresponse are insufficient for independent
+  reconstruction (Question, design, population and units; Interpretations
+  and limitations).
+- Confounding: Major concern. The spending comparison relied on, $37B in
+  2025 against $11.5B in 2024, is a difference between two years' estimates;
+  footnote 4 revises the 2024 baseline's boundary, and the brief records that
+  "A spending rise can reflect useful adoption, new applications, scale, mix
+  or prices" (Findings and derived result; Interpretations and limitations).
+  How other changes between the two years were handled is not stated in the
+  brief; original not opened on 2026-12-20 (the publisher host was refused by
+  the proxy).
+- Measurement validity: Minor concern. The boundary is stated: foundation
+  models, training/AI infrastructure and applications are included; chips,
+  inference/model serving and embedded AI features are excluded; footnote 4
+  revises the 2024 baseline to exclude inference (Findings and derived
+  result). Private-company revenues are estimates, and the totals are not
+  audited invoices (Question, design, population and units; Interpretations
+  and limitations).
+- Precision and reported uncertainty: Major concern. Uncertainty intervals
+  are insufficient for independent reconstruction (Interpretations and
+  limitations), and no interval or standard error is recorded for the
+  spending estimates (Findings and derived result).
+- Conflict of interest: Minor concern. "Menlo invests in the ecosystem and
+  identifies portfolio companies" (Interpretations and limitations). Product
+  and judgment: the brief records that Menlo "invests in the ecosystem and
+  identifies portfolio companies", not a product or service that Menlo sells; a financial link is visible, but the rule's
+  condition, selling tools of the kind studied, is not shown, so the mark is
+  the one for an unstated conflict statement. Whether an investor's
+  portfolio interest counts is open for the maintainer. A funding or
+  conflict-of-interest statement is not stated in the brief; original not
+  opened on 2026-12-20 (the publisher host was refused by the proxy).
+- Transparency of data, method or code: Major concern. Raw observations and
+  detailed market weights are insufficient for independent reconstruction
+  (Interpretations and limitations).
+- Grey literature only: Not applicable (the source reports a survey design).
+- Design class and number of major concerns (strength itself is derived per
+  hypothesis, with fit, beside each matrix row): descriptive (survey and market model); four major concerns (selection,
+  confounding, precision, transparency).
+
 ## Interpretations and limitations
 
 **Source-author interpretation:** broad adoption, returns and demand; optimistic boom narrative, plus Jevons-style interpretation/predictions. **Repository interpretation:** market context only. A spending rise can reflect useful adoption, new applications, scale, mix or prices; it does not establish code debt, falling net ROI or more required verification work. No matched quality/time/model price index identifies the proposed rebound mechanism.

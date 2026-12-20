@@ -47,6 +47,50 @@ not a claim to have discovered which edition the old author intended.
 No pooled effect across McKinsey/Deloitte, causal comparison, raw-data replication
 or uncertainty interval is supplied here. Rounded categories need not total 100%.
 
+## Source strength
+
+- Source kind: study (original commercial survey, not a peer-reviewed trial;
+  opening paragraph).
+- Design (studies): descriptive, survey or case study. July–September 2024
+  fieldwork; 2,773 senior leaders across 14 countries and six industries;
+  fifteen executive interviews supplement the survey (Identity, question and
+  population; methods pp 7/45).
+- Selection: Major concern. A selected AI-active sample: organizations
+  already used AI daily and had GenAI pilots or daily implementations, and
+  respondents influenced/managed AI decisions; "not representative uptake
+  among all enterprises" (Identity, question and population). Recruitment
+  and response rate are not stated in the brief; original not opened on
+  2026-12-20 (the publisher host was refused by the proxy).
+- Confounding: Not applicable. The results relied on are shares of
+  respondents' answers (p 22 / Figure 6; p 18 / Figure 3); no comparison or
+  effect is estimated, and the brief records that no causal comparison is
+  supplied (Findings and calculations).
+- Measurement validity: Minor concern. ROI is reported against expectations
+  for "one of the organization's most advanced/scaled GenAI initiatives",
+  not measured net profit (p 22 / Figure 6), and the scaling item is a
+  forecast (p 18 / Figure 3); the measures fit stated expectations, not
+  realized returns (Findings and calculations).
+- Precision and reported uncertainty: Major concern. No interval, standard
+  error or margin of error is recorded for these shares (Findings and
+  calculations); whether the report gives any is not stated in the brief;
+  original not opened on 2026-12-20.
+- Conflict of interest: Minor concern. The brief records "Consulting
+  interests" (Interpretation and limits) but no product or service; no
+  registered source states what Deloitte sells, so whether it sells AI tools
+  or a service of the kind the survey evaluates is open. A funding or
+  conflict-of-interest statement is not stated in the brief; original not
+  opened on 2026-12-20.
+- Transparency of data, method or code: Minor concern. The methods (pp 7/45)
+  are published and were read; raw-data replication is not supplied
+  (Findings and calculations), and anonymous case studies are not
+  independently verified (Identity, question and population); data
+  availability is not stated in the brief; original not opened on
+  2026-12-20.
+- Grey literature only: Not applicable (the source reports a survey design).
+- Design class and number of major concerns (strength itself is derived per
+  hypothesis, with fit, beside each matrix row): descriptive (survey); two
+  major concerns (selection, precision).
+
 ## Interpretation and limits
 
 **Authors:** positive pragmatism, sustained commitment and organizational work
