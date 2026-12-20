@@ -2,7 +2,7 @@
 
 ## 2026-12-20 — #208: C1 evidence matrices rated again, blind, from the checklists
 
-- Two blind raters on different models rated all 69 rows of the nine Code, Review and Test matrices from the briefs' source strength checklists and agreed on every row; the independent reviewer resolved two close calls. Ten rows change strength: the NBER row (P-2026-01) is now `Weak` in both COD-1 matrices; five `Cannot distinguish` rows in COD-1 (correct accepted useful change) are now `Moderate` (P-2026-02, P-2025-01, P-2025-13, P-2026-10, P-2026-14); He et al. (P-2026-12) is `Weak` in REV-1 (demand/capacity mechanism); Crupi et al. (P-2026-08) is `Weak` in REV-2 (specified combination); Kaufman et al. (P-2026-13) is `Weak` in REV-2 (tested AI review aids).
+- Three blind raters on different models rated all 69 rows of the nine Code, Review and Test matrices from the briefs' source strength checklists. The two on models that are not recorded as having written any of the rows agreed on 67 of 69; the independent reviewer resolved the two rows on which they differ. Ten rows change strength: the NBER row (P-2026-01) is now `Weak` in both COD-1 matrices; five `Cannot distinguish` rows in COD-1 (correct accepted useful change) are now `Moderate` (P-2026-02, P-2025-01, P-2025-13, P-2026-10, P-2026-14); He et al. (P-2026-12) is `Weak` in REV-1 (demand/capacity mechanism); Crupi et al. (P-2026-08) is `Weak` in REV-2 (specified combination); Kaufman et al. (P-2026-13) is `Weak` in REV-2 (tested AI review aids).
 - No verdict changes. Both REV-2 matrices stay `Open` and are now shown as `Not assessed`, because no material contrary row remains in either.
 
 ## 2026-12-20 — #208: six company pages registered; conflict-of-interest marks judged on them

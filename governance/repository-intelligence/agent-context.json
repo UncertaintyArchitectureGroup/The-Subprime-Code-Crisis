@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "51faee53fd78565c69529a151d2ddec62f3f603f7322b15058aff22eb1b3f278",
+    "digest": "2afef0d3be3b1aabcae00f7afd15b7f8458871babba788a0b615ab19b4032fed",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "14335c4bab9452ddfa4e75bf10e551c79f8656b8dfdd4afffcd203693854940e"
+        "sha256": "b9544cbd56d9e159a46721b6031db26707cc6f902092eec169ff7f69c2423ad0"
       },
       {
         "path": "CITATION.cff",
@@ -782,7 +782,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "6db934eba07580e2b41b6a79bbee4d010f8e8d399b137307352452baf326a530"
+        "sha256": "f671e752a3e6aa165291a1807cb1f3de2d0c8cd2723da10c1f9f73475cb7bb7e"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -1882,7 +1882,7 @@
       {
         "path": "governance/reviews/issue-208-2026-12-20-c1-rerating-implementation.md",
         "identity_mode": "content",
-        "sha256": "4e36f11e8ad8daff6aee96319a6bb7bbe5ec2cfc7846a18b469b84e67680d982"
+        "sha256": "9cf2ba009d4a9cf850fef63986df0e2c4ed27ad17afdf6ef462f0c97383373b9"
       },
       {
         "path": "governance/reviews/issue-208-2026-12-20-c1-rerating-review-1.md",
@@ -1902,7 +1902,7 @@
       {
         "path": "governance/reviews/issue-208-2026-12-20-c1-strength-rating.md",
         "identity_mode": "content",
-        "sha256": "b262f6593b9e37d6aa414850a8f19fea471923492ddfad1091464c288dd66783"
+        "sha256": "abb57b69ab8c75e15da43d5b7bdf3d86cbe5955f4533d0f108eb42393ca33319"
       },
       {
         "path": "governance/reviews/issue-208-2026-12-20-company-pages-implementation.md",
@@ -2662,7 +2662,7 @@
       {
         "path": "governance/work-records/2026-12-20-issue-208-c1-rerating.toml",
         "identity_mode": "content",
-        "sha256": "8158c76700bd66d1c8b43faaed2dbb20831d0a877772936741a5af5b24f411bd"
+        "sha256": "10ea0e505a512a77fbdd7ad5fc736a48c242bcbe0dbb1831606cd4e9932fb50b"
       },
       {
         "path": "governance/work-records/2026-12-20-issue-208-company-pages.toml",

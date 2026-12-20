@@ -192,6 +192,34 @@ Both fixes are applied with the reviewer's texts: the parenthetical in
 first review* near the top of this record. The reviewer's optional rewrite of
 the Evidence bullet is not applied; the bullet is marked as superseded.
 
+## Automated review finding on rater B, and a third rater (2026-12-20)
+
+After the third review (`Confirmed` for head `d7828b9`), the automated review
+of PR #218 raised one finding: rater B ran on claude-opus-5-5, a model that
+authored C1 rows, so the second rating does not meet the non-author condition
+of E6 and of `AGENTS.md`, *Reviewer model*. The finding is correct; the rating
+record had disclosed the authorship but still used the model.
+
+What was done: all 69 pairs were rated a third time on claude-haiku-5-5
+(rater C, six sessions, same prompts, copies and scopes). Rater A against
+rater C: 67 of 69 agree, kappa 0.818. The two differences are the two pairs
+review 1 resolved. Rater C gives P-2026-13 for REV-2 (tested AI review aids)
+`Weak`, the reviewer's value. Rater C gives P-2026-14 for COD-1 (correct
+accepted useful change) `Weak` on the initial-task reading and says the
+extension reading would derive `Moderate`; the matrix holds `Moderate`, the
+reviewer's choice of reading. No matrix value, verdict, card text or register
+text is changed. Changed files: the rating record (second paragraph, *Outcome*,
+*Resolutions*, *Limits*, a new section with rater C's tables), this record,
+the work record, the change log entry, `governance/memory.md` and the
+regenerated index.
+
+Open for the maintainer: haiku is not a model `research/models.yaml` names for
+the `strength-rater` role; and the two reviewer-resolved rows stay open as
+before.
+
+Because these edits follow a confirmed head, a fourth, short review is
+requested for them.
+
 ## Checks run on this head
 
 Recorded in the work record and the PR after the final commit.
