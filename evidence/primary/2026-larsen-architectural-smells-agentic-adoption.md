@@ -278,12 +278,10 @@ deciding between the two.
   intervals, multiplicity-adjusted p-values and a bootstrap are reported;
   the interval for the raw smell count is wide; no estimates are printed for
   the coupling metrics.
-- Conflict of interest: No concern. University authors who, as far as the
-  paper shows, sell nothing the result promotes; the paper has no funding or
-  conflict statement. Under the strict reading of the rubric this unstated
-  item would be a second major concern, which would make the derived
-  strength Weak even with direct fit; the reading is open for the
-  maintainer.
+- Conflict of interest: Minor concern. Funding and conflicts of interest are
+  not stated: the paper has no funding or conflict statement (none in the
+  front matter or end matter of the v1 PDF). University authors; no vendor
+  or sponsor link is visible.
 - Transparency of data, method or code: Minor concern. A replication package
   with the monthly panel is archived on Zenodo; it was not opened in this
   review. The paper says two robustness checks were "Pre-registered" and

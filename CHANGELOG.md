@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-17 — #208: C2 strength checklists aligned with the rule for unstated items
+
+- The source strength checklists of 20 briefs from the C2 intake now follow the rule of 2026-12-17: a source with no funding or conflict-of-interest statement is `Minor concern` (nine briefs move from `No concern`), the item says "not stated" and where the reader looked, and three briefs carry marks per result. No finding, state, matrix row or verdict changes.
+- Five further briefs (P-2025-15, P-2025-18, P-2026-18, P-2026-22, P-2026-29) wait until the company pages their conflict-of-interest marks depend on are registered as sources.
+
 ## 2026-12-17 — #208: one clause of the source strength rule made explicit
 
 - The source strength rubric now says what "a design that would be `Strong` but with indirect fit" requires: every condition of the first derivation rule except direct fit, including reported uncertainty. A result reported with a test statistic or p-value alone, measured on a neighbouring outcome, derives `Weak` unless another clause of the second rule applies. The maintainer approved the sentence on 2026-12-17. No HUM-3 strength changes. Matrices rated before their briefs had strength checklists are not rated again here; at least one row (Kaufman et al., P-2026-13, REV-2 tested AI review aids, `Moderate`) was derived on 2026-12-12 with a p-value and odds ratio counted as reported uncertainty, before the precision rule of 2026-12-17; under that rule and this sentence it would derive `Weak`, and it is due for a new blind rating.

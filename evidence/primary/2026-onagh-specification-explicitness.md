@@ -212,8 +212,11 @@ the design is randomised with one major concern.
   24 per condition; the adjusted main contrast is not significant after
   correction and its interval is much wider than the group means and ANOVA
   suggest, unexplained; eight regression events.
-- Conflict of interest: No concern. Academic authors; no funding statement
-  found.
+- Conflict of interest: Minor concern. Funding and conflicts of interest are
+  not stated: no funding statement was found, and no acknowledgement or
+  conflict statement either (read in the original on 2026-12-17, v1 PDF,
+  front and end matter; not recorded elsewhere in this brief). Academic
+  authors; no vendor or sponsor link is visible.
 - Transparency of data, method or code: Minor concern. A replication package
   is cited but was not opened.
 - Grey literature only: Not applicable.

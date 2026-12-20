@@ -193,9 +193,11 @@ errors or rework) is observed.
 - Precision and reported uncertainty: Major concern. n = 34; intervals for the
   main effect overlap and are shown only in figures; no interval is printed for
   the carryover contrast (§4).
-- Conflict of interest: No concern. No funding or competing-interest statement
-  appears in the manuscript; the authors are at universities and a public
-  research institute.
+- Conflict of interest: Minor concern. Funding and competing interests are not
+  stated: no funding or competing-interest statement appears in the
+  manuscript (front matter and end matter of the v1 PDF); the authors
+  are at universities and a public research institute, and no vendor or
+  sponsor link is visible.
 - Transparency of data, method or code: Minor concern. A replication package
   is cited (doi:10.5281/zenodo.18360108) but was not opened in this review, and
   the manuscript omits the full model terms.

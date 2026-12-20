@@ -313,14 +313,20 @@ cost or taught, so it cannot separate the three.
   conclusions rest on are at the 10% level (partial-exposure survival,
   p = 0.050 without controls and not significant with them; the survival
   moderation, p = 0.057).
-- Conflict of interest: No concern. University authors. The paper has no
-  conflict-of-interest statement; it acknowledges that a data vendor's
-  programme partly funded the data collection. Under the strict reading of
-  the rubric an unstated item counts as a major concern; that question is
-  open for the maintainer across this intake.
+- Conflict of interest: No concern. University authors. A
+  conflict-of-interest statement is not stated: none was found in the title
+  page or the text read. The funding statement, a title-page footnote (read
+  in the original on 2026-12-17, v3 PDF; not recorded elsewhere in this
+  brief), reads "We acknowledge Bright Data’s Bright Initiative for partially
+  funding the data collection." Product and judgment: the paper names Bright
+  Data only as a funder of data collection and does not say that it sells AI
+  coding tools or a service of that kind, so no link of the kind the study
+  evaluates is visible, and a funding statement without a conflict statement
+  is no concern.
 - Transparency of data, method or code: Major concern. Commercial and
-  scraped data; no data or code availability statement was found in the
-  text. The classification prompt is printed in an appendix.
+  scraped data; data or code availability is not stated: no data or code
+  availability statement was found in the text. The classification prompt is
+  printed in an appendix.
 - Grey literature only: Not applicable.
 - Design class and number of major concerns (strength itself is derived per
   hypothesis, with fit, beside each matrix row): quasi-experimental; four

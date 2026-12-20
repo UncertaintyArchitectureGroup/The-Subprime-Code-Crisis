@@ -227,8 +227,11 @@ understanding, so it does not decide between them.
 - Precision and reported uncertainty: Major concern. No interval or test is
   reported for any comparison, and RQ1 gives no numbers.
 - Conflict of interest: No concern. University and college authors funded by
-  public research grants (JSPS and JST), which the paper states; nothing they
-  sell is promoted by the result.
+  public research grants (JSPS and JST), which the paper states in its
+  Acknowledgments. A conflict-of-interest statement is not stated (none in
+  the v2 PDF; read in the original on 2026-12-17; not recorded elsewhere in
+  this brief). No vendor or sponsor link is visible, so a funding statement
+  without a conflict statement is no concern.
 - Transparency of data, method or code: Minor concern. A replication package
   is linked; it was not opened in this review. The plotted values for RQ1 are
   not reported.

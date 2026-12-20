@@ -363,9 +363,10 @@ read.
   bootstrap, Bonferroni correction, permutation tests and minimum detectable
   effects are reported. The Devin comparison is imprecise (31 repositories),
   which the authors state.
-- Conflict of interest: No concern. University authors who, as far as the
-  paper shows, sell nothing the result promotes; they reassess their own
-  earlier study; the paper has no funding or conflict statement.
+- Conflict of interest: Minor concern. Funding and conflicts of interest are
+  not stated: the paper has no funding or conflict statement (none in the
+  front matter or end matter of the v2 PDF). University authors; no vendor
+  or sponsor link is visible. They reassess their own earlier study.
 - Transparency of data, method or code: Minor concern. A replication package
   with data, labels, guides and scripts is cited at a public repository
   ([82]); it was not opened in this review. The language models were called

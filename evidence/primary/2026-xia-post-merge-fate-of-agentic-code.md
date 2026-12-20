@@ -301,9 +301,19 @@ covariate and not by task difficulty.
   and clustered by repository; the main corrective estimates have lower
   bounds close to 1; a proportional-hazards violation in the corrective
   model is reported with a robustness check.
-- Conflict of interest: No concern. University authors who, as far as the
-  paper shows, sell nothing the result promotes; the paper has no funding or
-  conflict statement.
+- Conflict of interest: Minor concern. Funding and conflicts of interest are
+  not stated: the paper has no funding or conflict statement (none in the
+  front matter or end matter of the v1 PDF; read in the original on
+  2026-12-17; not recorded elsewhere in this brief). University authors. The
+  data come from the "Agents in the Wild" dashboard (reference [49], by
+  C. Mürtz and M. N. Müller, hosted at insights.logicstar.ai, code under the
+  GitHub organisation logic-star-ai), so a company link is visible in the
+  data source. Whether that company sells tools or a service of the kind the
+  study evaluates is not stated in the paper and is not recorded in a
+  registered source, so no product or judgment is recorded and the mark stays
+  at the rule's default for an unstated item. If a registered page shows such
+  a product, the mark becomes `Major concern` and the count of major
+  concerns rises from two to three.
 - Transparency of data, method or code: Minor concern. An artifact
   repository is cited; it was not opened in this review. The language model
   used for reclassification is named.

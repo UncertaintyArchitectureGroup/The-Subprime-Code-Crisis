@@ -374,12 +374,15 @@ separate them.
   within-Python estimates are significant at 5% or 10%, and one is not
   marked.
 - Conflict of interest: No concern. University authors; funding from the
-  European Union's Horizon 2020 programme and a university research centre.
-  The paper has no conflict-of-interest statement. Under the strict reading
-  of the rubric an unstated item counts as a major concern; that question
-  is open for the maintainer across this intake.
-- Transparency of data, method or code: Major concern. No data or code
-  availability statement was found in the text. The classification prompt,
+  European Union's Horizon 2020 programme and a university research centre
+  (located on the title page: read in the original on 2026-12-17, v4 PDF;
+  not recorded elsewhere in this brief). A conflict-of-interest
+  statement is not stated: none was found in the title page or the text
+  read. No vendor or sponsor link is visible, so a funding statement without
+  a conflict statement is no concern.
+- Transparency of data, method or code: Major concern. Data or code
+  availability is not stated: no data or code availability statement was
+  found in the text. The classification prompt,
   model settings and function-detection rules are printed in appendices.
 - Grey literature only: Not applicable.
 - Design class and number of major concerns (strength itself is derived per

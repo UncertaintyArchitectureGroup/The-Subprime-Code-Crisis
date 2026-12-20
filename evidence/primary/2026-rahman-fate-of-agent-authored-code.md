@@ -307,13 +307,14 @@ two.
   groups alike; the intent classifier was not validated against manual
   labels. That the outcome is a proxy for later effort is a matter of fit to
   the hypothesis, recorded in the cards above.
-- Precision and reported uncertainty: Minor concern. Intervals are reported
-  throughout; standard errors are clustered by PR, not by repository; Cursor
+- Precision and reported uncertainty: Minor concern. Intervals are reported for the survival results (the intent comparison
+  gives a chi-square statistic and Cramér's V without an interval); standard errors are clustered by PR, not by repository; Cursor
   and Claude Code have fewer than 50 PRs each; many sensitivity analyses
   without correction, which the authors acknowledge.
-- Conflict of interest: No concern. University authors who, as far as the
-  paper shows, sell nothing the result promotes; the paper has no funding or
-  conflict statement.
+- Conflict of interest: Minor concern. Funding and conflicts of interest are
+  not stated: the paper has no funding or conflict statement (its
+  Acknowledgement section concerns AI-assisted manuscript revision only).
+  University authors; no vendor or sponsor link is visible.
 - Transparency of data, method or code: Minor concern. The source data are a
   public dataset and the paper says data, audit and scripts are available at
   an anonymised link; the link was not opened in this review.
