@@ -185,7 +185,7 @@ non-significant hint on understanding. Strength if used: weak.
 - Selection: Minor concern. 20 students recruited through university mailing
   lists, all regular GitHub Copilot users and none with coding-agent
   experience; the six tasks were chosen where OpenHands could not fully solve
-  them alone (Research question, design and population; §5.3). Dropouts are
+  them alone (Research question, design and population; §3.3). Dropouts are
   not mentioned.
 - Confounding: Minor concern. Condition order is randomized, but the copilot
   side used a participant-chosen chat model (§5.3), and each participant did
@@ -200,12 +200,16 @@ non-significant hint on understanding. Strength if used: weak.
   against 60% (SE 11%), p = 0.02, and effort 25.1 min (SE 6.22) against 12.5
   min (SE 2.8), p = 0.01 (§4.1): standard errors reported and wide for 20
   participants; the experience and future-use results carry p-values only
-  (Table 2, Table 3).
+  (Table 2, Table 3). Marks per result: correctness and effort, `Minor
+  concern` (standard errors, wide); experience and future-use results, `Minor
+  concern` (p-values only).
 - Conflict of interest: Minor concern. No funding or conflict-of-interest
   statement appears; the acknowledgements thank participants and colleagues.
-  Three of four authors (Chen, Brennan, Neubig) list All Hands AI, which
-  develops OpenHands, the agent studied (Limitations, conflicts and external
-  validity; Repository interpretation). A company link is visible, but neither
+  Three of four authors (Chen, Brennan, Neubig) list All Hands AI as an
+  affiliation (title page); the paper does not say what the company does, and
+  the brief's statement that it develops OpenHands, the agent studied, is not
+  in the paper (Limitations, conflicts and external validity; Repository
+  interpretation). A company link is visible, but neither
   the paper nor a registered source says what All Hands AI sells, so no
   product or judgment is recorded here: the product question is open, and the
   mark stays at the rule's default.
@@ -216,7 +220,7 @@ non-significant hint on understanding. Strength if used: weak.
 - Grey literature only: Not applicable.
 - Design class and number of major concerns (strength itself is derived per
   hypothesis, with fit, beside each matrix row): randomised; no major
-  concerns.
+  concerns for any named result.
 
 ## What the source does not establish
 

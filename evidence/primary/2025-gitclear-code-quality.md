@@ -82,15 +82,19 @@ The new-line revision analysis (pp19–20/A7 p31) uses a separate approximately 
     (A8, p31). Confidence intervals are not reported for the aggregate
     comparisons, and some main-table values differ from the A1 counts beyond
     rounding (Internal discrepancies and interpretations).
-  - Objectivity and conflict of interest: Major concern. The author leads a
-    company selling the analytics/review products described in A3 (p27), a
-    documented commercial interest; the data are opted-in private
-    corporations' and OSS repositories analysed with a proprietary
-    classification; no separate study-funding declaration was identified
-    (Design, population and metric boundaries; Internal discrepancies and
-    interpretations). Product: the analytics/review products described in A3;
-    judgment: a vendor's own report that describes its own products (A3),
-    whose code-quality findings could promote them.
+  - Objectivity and conflict of interest: Minor concern. The author is CEO of
+    Alloy.dev Research (PDF cover) and the report is published as GitClear
+    research; Appendix A3 (p. 27) shows that GitClear sells subscriptions to
+    code analytics and a Pull Request Review tool (read in the original on
+    2026-12-17, PDF, A3, p. 27; not recorded elsewhere in this brief). The
+    data are opted-in private corporations' and OSS repositories analysed with
+    a proprietary classification. Funding is not stated: the PDF text has no
+    funding, sponsor or conflict statement (text search of the 34-page PDF on
+    2026-12-17). Product: GitClear code analytics and Pull Request Review
+    tool; judgment: a link is visible, but these are not tools of the kind the
+    study evaluates (AI coding assistants), so the mark stays at `Minor
+    concern`; whether code analytics count as "of the kind" is open for the
+    maintainer.
   - Date and currency: Minor concern. Published 4 February 2025, edition
     v2025.2.5, observed data to December 2024; its 2025 rows are projections
     (Citation, edition and access; Internal discrepancies and
@@ -102,8 +106,7 @@ The new-line revision analysis (pp19–20/A7 p31) uses a separate approximately 
     (Internal discrepancies and interpretations).
 - Design class and number of major concerns (strength itself is derived per
   hypothesis, with fit, beside each matrix row): grey or vendor literature
-  with a stated method that includes a comparison; one major concern
-  (objectivity).
+  with a stated method that includes a comparison; no major concerns.
 
 ## Internal discrepancies and interpretations
 

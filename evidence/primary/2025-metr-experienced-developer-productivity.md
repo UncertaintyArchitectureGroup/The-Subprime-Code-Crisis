@@ -172,12 +172,15 @@ The estimand concerns permission to use AI, not mandatory use on every task. The
   February 2026 update): reported, excluding zero and wide relative to the
   estimate; the data/code README displays HC3 bounds of 0.013–0.394 for 0.188,
   a slight difference not adjudicated (Interval provenance).
-- Conflict of interest: No concern. Funding: METR describes itself as a
-  donation-funded nonprofit (author report FAQ); the paper's acknowledgments
-  identify assistance, not a vendor grant. A conflict-of-interest statement is
-  not stated: none appears in the paper (read in the original on 2026-12-17,
-  v2 PDF, §5 Acknowledgments; not recorded elsewhere in this brief). No vendor
-  or sponsor link is visible.
+- Conflict of interest: Minor concern. Funding and conflicts of interest are
+  not stated for this study: the paper's §5 Acknowledgments thank
+  participants, reviewers and staff and name no funder, and no
+  conflict-of-interest statement appears in the paper (read in the original on
+  2026-12-17, v2 PDF, §5; not recorded elsewhere in this brief). The author
+  report FAQ describes METR as a donation-funded nonprofit (author report FAQ,
+  read 2026-10-20; not reopened on 2026-12-17, metr.org refused by the proxy);
+  that describes the organisation and is not a funding statement for this
+  study. No vendor or sponsor link is visible.
 - Transparency of data, method or code: No concern. The early-study data/code
   README is public on GitHub (Interval provenance); no raw-data or code
   reanalysis was performed.

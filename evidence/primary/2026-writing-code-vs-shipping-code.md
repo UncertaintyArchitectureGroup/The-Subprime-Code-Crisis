@@ -311,11 +311,13 @@ Demand, discovery/attention, entry selection, lag and changes in app scope/value
   approximation is 14.1 to 25.5%. The autocomplete release estimate, 9.0
   (5.0), is wide: its derived approximation of −0.8 to 18.8% includes zero, a
   Minor concern for that estimate. (b) Minor concern. Standard errors are
-  clustered by developer (Section 5), but the agent-authored estimates and
-  their standard errors are not stated in the brief; original not opened on
-  2026-12-17 (the publisher host was refused by the proxy). (c) Major concern.
-  An interval, standard error or test for the marketplace series is not stated
-  in the brief; original not opened on 2026-12-17.
+  clustered by developer (Section 5). Table 6 prints standard errors beside
+  the pooled async row, for example commits 60.7 (2.4) (PDF35), but the brief
+  does not say that this row is the agent-authored interrupted-time-series
+  estimate; original not opened on 2026-12-17 (the publisher host was refused
+  by the proxy), so the mark stays at Minor concern. (c) Major concern. An
+  interval, standard error or test for the marketplace series is not stated in
+  the brief; original not opened on 2026-12-17.
 - Conflict of interest: Major concern. Funding: Mack Institute at Wharton and
   Chicago AI Incubator (cover). The official NBER page discloses Demirer's and
   Musolff's prior Microsoft postdoctoral positions and paid consulting, and
@@ -327,8 +329,10 @@ Demand, discovery/attention, entry selection, lag and changes in app scope/value
   P-2024-07 brief (Treatment, §2.2 of that paper) records that developers pay
   $10 a month for Copilot after a free trial, and the D-2025-11 brief records
   that GitHub sells Copilot code review. Judgment: a vendor link through the
-  data source and the authors' disclosed Microsoft roles, to a company that
-  sells AI coding tools of the kind the study evaluates.
+  data source and the authors' disclosed Microsoft roles, to Microsoft and
+  GitHub, which the P-2024-07 brief records as the vendor of Copilot ("built
+  collaboratively between OpenAI and Microsoft/GitHub"), a company that sells
+  AI coding tools of the kind the study evaluates.
 - Transparency of data, method or code: Minor concern. The method is set out
   in the 134-page paper and its appendices (Appendix C4, Appendix D); the
   activity data are public GitHub histories and the marketplace catalogs,

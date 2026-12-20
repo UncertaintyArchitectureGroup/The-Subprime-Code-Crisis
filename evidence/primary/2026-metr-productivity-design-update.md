@@ -167,8 +167,11 @@ Both intervals cross zero. Negative signed time changes mean less estimated task
   (95% CI −38 to +9%) and new developers −4% (CI −15 to +9%) (opening results
   paragraphs): intervals reported, wide, and both cross zero.
 - Conflict of interest: Minor concern. Funding and conflicts of interest are
-  not stated: the article does not supply a separate funding declaration. Same
-  METR research team as P-2025-01; no vendor or sponsor link is recorded.
+  not stated: the article does not supply a separate funding declaration, as
+  recorded in this brief from the full reading of 2026-10-20 (Limitations,
+  conflicts and claims not established); the original was not reopened on
+  2026-12-17 (metr.org refused). Same METR research team as P-2025-01; no
+  vendor or sponsor link is recorded.
 - Transparency of data, method or code: No concern. The article links public
   early-study and follow-up data/code (Citation, version and acquisition); no
   reanalysis was performed.

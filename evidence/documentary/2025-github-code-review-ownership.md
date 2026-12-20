@@ -151,7 +151,7 @@ weak context.
   - Producer authority and track record: Minor concern. Elle Shwer, Senior
     Product Manager, GitHub, on the GitHub Blog (Citation, version and
     access); a vendor product team, not a research publication. Track record
-    is not stated in the brief.
+    is not stated in the post as recorded in this brief.
   - Method stated: Major concern. The post rests on GitHub's "in-depth
     interviews"; their number, selection and method are not stated, and the
     "roughly a third" figure has no count, measure or comparison (Documentary
@@ -160,7 +160,9 @@ weak context.
     code review and the post promotes it, closing with a call to action for
     it; the interview findings inform the product (Documentary purpose and
     scope; Limitations, conflicts and external validity). Product: Copilot
-    code review; judgment: a vendor's own post about its own product, as the
+    code review; the P-2024-07 brief records that developers outside the
+    programme pay $10 a month for Copilot after a free trial (§2.2), and the
+    post itself was not opened on 2026-12-17 (github.blog refused); judgment: a vendor's own post about its own product, as the
     post itself says.
   - Date and currency: Minor concern. Displayed date 14 July 2025; July 2025
     tools (Citation, version and access; Limitations, conflicts and external

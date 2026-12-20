@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "d2b76760de616bba48251c87c4bccf4ba53ed3453050b7730b279488cba92a86",
+    "digest": "6ed22a9361674a99f2963e6082982e18f4c768debf1d5dfb8183595bde8d7dbc",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -282,7 +282,7 @@
       {
         "path": "evidence/documentary/2025-github-code-review-ownership.md",
         "identity_mode": "content",
-        "sha256": "98d74ee84a035aa60bf3daa828c9f2cc034d201d81f4a55bb706f605fb9f8c8b"
+        "sha256": "ae69b61b42c2e97272c6ca619c1a0348e1e06fd07fb9bebfa6b6bc68b77eea54"
       },
       {
         "path": "evidence/documentary/2025-microsoft-fy25q2-ai-run-rate.md",
@@ -337,7 +337,7 @@
       {
         "path": "evidence/primary/2023-copilot-task-productivity.md",
         "identity_mode": "content",
-        "sha256": "6bac79b705e7819cffb94f50ed7c7ff3071ad7db7e325efa9c4e2aec33763576"
+        "sha256": "d0e65b7c7cc1de349631febe62521ce7cf8a342861b3e0ed2e212a6298e085b5"
       },
       {
         "path": "evidence/primary/2023-kazemitabaar-novice-code-generators.md",
@@ -402,7 +402,7 @@
       {
         "path": "evidence/primary/2025-chen-agent-vs-copilot.md",
         "identity_mode": "content",
-        "sha256": "625ebbcf9dbe6ce9ddbf47ccf475c270060eddb365e34bb8bc86207997f720ca"
+        "sha256": "336a383ebff53f8e287bd5ae360b91630794b310dc90bf3c5f7d0f7124e4eb49"
       },
       {
         "path": "evidence/primary/2025-cloudzero-ai-budget-intentions.md",
@@ -427,7 +427,7 @@
       {
         "path": "evidence/primary/2025-gitclear-code-quality.md",
         "identity_mode": "content",
-        "sha256": "7f4caaa08e85105c4fb8caccb46ba35617aad795e943458df061ba16f462b253"
+        "sha256": "96ef211e1ebd223cff321aea03a88dd8f35e09a3dc7761dd19bf3558e91658bc"
       },
       {
         "path": "evidence/primary/2025-gitclear-developer-output.md",
@@ -462,7 +462,7 @@
       {
         "path": "evidence/primary/2025-metr-experienced-developer-productivity.md",
         "identity_mode": "content",
-        "sha256": "a5dda154be90a97cb5c4911648c79598f2fe852698489a1905fbc12410328127"
+        "sha256": "879451d768876d7de661573a64a753116f80039b83cf4a64174303787aa4e99d"
       },
       {
         "path": "evidence/primary/2025-metr-task-horizon.md",
@@ -517,7 +517,7 @@
       {
         "path": "evidence/primary/2026-armesto-orchestrated-delivery.md",
         "identity_mode": "content",
-        "sha256": "c093aeb5a6e973cb13b87dd610d9fa6da8b3825226fb7f1c9132f0ff231ac810"
+        "sha256": "c83585d80d2cb761aa19e2af5675700d586aeceb68ce34eaf1ff22314625a1f7"
       },
       {
         "path": "evidence/primary/2026-balepur-agent-comprehension.md",
@@ -597,7 +597,7 @@
       {
         "path": "evidence/primary/2026-metr-productivity-design-update.md",
         "identity_mode": "content",
-        "sha256": "0d912f3660c9d7ca32c5b748bf57f622deb5ec93c4ba1924a3c392c7d319b440"
+        "sha256": "f9647949808a89f2928c94501332e467b1536a348f2609ef0ad6fbfe01bd8a36"
       },
       {
         "path": "evidence/primary/2026-onagh-specification-explicitness.md",
@@ -637,7 +637,7 @@
       {
         "path": "evidence/primary/2026-writing-code-vs-shipping-code.md",
         "identity_mode": "content",
-        "sha256": "3a4ca47e2c638cf83d042f428058bceb18b2a0a98b0899c9cb7699f088ed9e52"
+        "sha256": "1504b26b3f4a2da5d3514bcda36bcf8d825126591269ca82540312aca01a0dbe"
       },
       {
         "path": "evidence/primary/2026-xia-post-merge-fate-of-agentic-code.md",
@@ -1817,7 +1817,17 @@
       {
         "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-2-implementation.md",
         "identity_mode": "content",
-        "sha256": "11cd7251a3639375bb688b3b74af254c527653c4bc2847d55979a6df29c38297"
+        "sha256": "2db00246e022944c21a224ba3adfcf9c374975b157ce4d16e887a1c7e766e09f"
+      },
+      {
+        "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-2-review-part-a.md",
+        "identity_mode": "content",
+        "sha256": "3c6271d61c96b48999680b9d7cb81d4f80eebf7dc8d324a38c0aa9174d72bc94"
+      },
+      {
+        "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-2-review-part-b.md",
+        "identity_mode": "content",
+        "sha256": "9121e74b60b7c939f15cb8da0befe551560a7e8a0c7aa9264099e3ce2dd1fc80"
       },
       {
         "path": "governance/reviews/issue-208-2026-12-17-vendor-pages-implementation.md",
@@ -7394,6 +7404,20 @@
     {
       "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-2-implementation.md",
       "title": "Issue #208, AC-5, batch 2: source strength checklists for 12 briefs cited by the C1 and C2 matrices (implementation record)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-2-review-part-a.md",
+      "title": "Issue #208 AC-5 (strength checklists, batch 2): independent review, part A",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-208-2026-12-17-strength-checklists-batch-2-review-part-b.md",
+      "title": "Issue #208 AC-5 (strength checklists, batch 2): independent review, part B",
       "instructions": [
         "AGENTS.md"
       ]

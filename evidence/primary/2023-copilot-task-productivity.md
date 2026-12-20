@@ -153,9 +153,12 @@ The time estimate conditions on completion; assignment and completer counts are 
   (GitHub Copilot access) and 50 to control (Study Design).
 - Selection: Minor concern. Participants were recruited on Upwork (Study
   Design); 70 completed the task and survey, 35 per arm, so 10 of 45 treated
-  and 15 of 50 controls are not in that set, and five assigned to treatment
-  did not finish tool setup (Results, first paragraph); the time estimate
-  conditions on completion.
+  and 15 of 50 controls are not in that set (Results, first paragraph; the
+  paper's sentence "Thirty-five developers from both the treated and control
+  groups completed the task and survey" is read as 35 per arm, which the
+  Figure 6 histogram heights fit), and five assigned to treatment did not
+  finish tool setup (Study Design); the time estimate conditions on
+  completion.
 - Confounding: No concern. Random assignment; both arms could use other
   resources (Study Design).
 - Measurement validity: Minor concern. Time from repository creation to the

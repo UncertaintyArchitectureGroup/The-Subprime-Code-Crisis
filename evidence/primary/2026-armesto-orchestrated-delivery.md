@@ -239,8 +239,9 @@ retrospective).
   product question is open, and the mark stays at the rule's default.
 - Transparency of data, method or code: Minor concern. The per-project tables
   for all 15 cells are printed (Tables 6–9; the brief recomputes Table 3 from
-  them) and the method is described; the underlying engineering records are
-  not available and data availability is not stated (read in the original on
+  them) and the method is described; the paper does
+  not say whether the underlying engineering records can be inspected: data
+  availability is not stated (read in the original on
   2026-12-17, v1 PDF, §3.2, §7 and Appendix A; not recorded elsewhere in this
   brief).
 - Grey literature only: Not applicable (the source reports a research design).
