@@ -48,12 +48,14 @@ an estimated failure rate, ROI loss or explained infrastructure deficit.
 ## Source strength
 
 - Source kind: study (original commercial survey/report, not a peer-reviewed
-  experiment; opening paragraph). Named results: (a) the shares relied on,
-  88% (p 3 / Exhibit 1), 39% (p 10) and about 6% (p 13) (Reported results
-  and numeric checks); (b) the authors' relative-weights analysis of 31
-  predictors of high performance (p 15; Interpretation and limits).
-- Design (studies): (a) and (b) descriptive, survey or case study. Online
-  fieldwork 25 June–29 July 2025; 1,993 respondents in 105 countries,
+  experiment; opening paragraph). Named results: (a1) the share reporting
+  regular AI use, 88% (p 3 / Exhibit 1); (a2) the shares attributing EBIT
+  impact to AI, 39% (p 10), and the joint high-performer category, about 6%
+  (p 13) (Reported results and numeric checks); (b) the authors'
+  relative-weights analysis of 31 predictors of high performance (p 15;
+  Interpretation and limits).
+- Design (studies): (a1), (a2) and (b) descriptive, survey or case study.
+  Online fieldwork 25 June–29 July 2025; 1,993 respondents in 105 countries,
   weighted by national GDP; no randomized intervention (printed p 28;
   Version, design and scope).
 - Selection: Major concern. Respondents of varied functions, seniority and
@@ -62,19 +64,22 @@ an estimated failure rate, ROI loss or explained infrastructure deficit.
   original not opened on 2026-12-20 (the publisher host was refused by the
   proxy). The brief notes that selection limits remain (Interpretation and
   limits).
-- Confounding: (a) Not applicable. Shares at one time; no effect is
-  estimated, and `88−6=82` is arithmetic on different constructs, not an
-  estimated rate (Reported results and numeric checks). (b) Major concern.
-  Management practices "correlate with high performance" in cross-sectional
-  responses (Interpretation and limits); beyond the 31 predictors analysed
-  together, how other differences between high performers and others were
-  handled is not stated in the brief; original not opened on 2026-12-20.
+- Confounding: (a1) Not applicable. A share of respondents at one time; no
+  effect is estimated (Reported results and numeric checks). (a2) Major
+  concern. The shares are respondents' own attribution of EBIT impact to AI
+  (Reported results and numeric checks); how other influences on EBIT were
+  separated is not stated in the brief; original not opened on 2026-12-20.
+  (b) Major concern. Management practices "correlate with high performance"
+  in cross-sectional responses (Interpretation and limits); beyond the 31
+  predictors analysed together, how other differences between high
+  performers and others were handled is not stated in the brief; original not
+  opened on 2026-12-20.
 - Measurement validity: Minor concern. The unit is a respondent's account of
   an organization, not an audited census (Version, design and scope); the
   39% is respondents attributing EBIT impact to AI, not audited EBIT, and the
   high-performer threshold is worded "5% or more" on p 13 but "more than 5%"
   in the Exhibit 9 note (Reported results and numeric checks).
-- Precision and reported uncertainty: (a) and (b) Major concern. The 39% has
+- Precision and reported uncertainty: (a1), (a2) and (b) Major concern. The 39% has
   no full response table or interval in the PDF (Reported results and
   numeric checks); no interval, standard error, test statistic or p-value is
   recorded for the other shares or for the relative weights; original not
@@ -82,10 +87,12 @@ an estimated failure rate, ROI loss or explained infrastructure deficit.
 - Conflict of interest: Minor concern. The authors are with QuantumBlack, AI
   by McKinsey (opening paragraph), and the brief records "Commercial
   consulting affiliations and recommendations" (Interpretation and limits)
-  but no product or service; no registered source states what McKinsey
-  sells, so whether it sells AI tools or a service of the kind the survey
-  evaluates is open. A funding or conflict-of-interest statement is not
-  stated in the brief; original not opened on 2026-12-20.
+  but names no product or service. Product and judgment: this brief records
+  no product or service that McKinsey sells, so whether McKinsey sells AI
+  tools or a service of the kind the survey evaluates is open for the
+  maintainer, and the mark is the one for an unstated conflict statement. A
+  funding or conflict-of-interest statement is not stated in the brief;
+  original not opened on 2026-12-20.
 - Transparency of data, method or code: Minor concern. The method is
   published on printed p 28 and was read; respondent-level weights were not
   reanalyzed (Reported results and numeric checks), and whether
@@ -93,9 +100,10 @@ an estimated failure rate, ROI loss or explained infrastructure deficit.
   the brief; original not opened on 2026-12-20.
 - Grey literature only: Not applicable (the source reports a survey design).
 - Design class and number of major concerns (strength itself is derived per
-  hypothesis, with fit, beside each matrix row): (a) descriptive (survey);
-  two major concerns (selection, precision). (b) descriptive (survey); three
-  major concerns (selection, confounding, precision).
+  hypothesis, with fit, beside each matrix row): (a1) descriptive (survey); two major concerns (selection, precision). (a2)
+  descriptive (survey); three major concerns (selection, confounding,
+  precision). (b) descriptive (survey); three major concerns (selection,
+  confounding, precision).
 
 ## Interpretation and limits
 

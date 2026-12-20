@@ -61,10 +61,11 @@ Local time gains coexist with small savings on complex tasks and slower work for
   (Method and reported observations). Product and judgment: implementation
   advice, as recorded in the brief without a locator in the article; whether
   McKinsey sells AI coding tools, or a service of that kind, is not stated in
-  the brief or in a registered source, so the product question is open and
-  the mark is the one for an unstated conflict statement. Whether advice on
-  implementing AI coding tools counts as a service "of the kind" is open for
-  the maintainer.
+  the brief or in a registered source, so the product question is open and no link of the Major kind is shown;
+  the mark is `Minor concern`, the rubric's mark where a funding or conflict
+  statement is not stated and no such link is visible. Whether implementation
+  advice, of which the brief does not say what it implements, counts as a
+  service "of the kind" the study evaluates is open for the maintainer.
 - Transparency of data, method or code: Major concern. Whether data, task
   materials or analysis can be inspected is not stated in the brief, which
   records only that independent replication is not established (Limits,

@@ -92,7 +92,7 @@ Methods 3/4 use opted-in commercial/OSS GitClear data, not Method 1/2's matched-
     printed, so the published contrasts can be checked; no raw GitHub/GitClear
     database, spreadsheet or analysis code was rerun, Diff Delta is
     proprietary, and the popularity/adoption surveys the author cites are not
-    reviewed here (Citation, version and access; Research question, design
+    recorded in the brief (Citation, version and access; Research question, design
     and sample; Interpretation, limits and conflicts).
 - Design class and number of major concerns (strength itself is derived per
   hypothesis, with fit, beside each matrix row): grey or vendor literature

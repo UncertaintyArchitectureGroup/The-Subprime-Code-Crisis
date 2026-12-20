@@ -55,10 +55,10 @@ The chart titled **“Monthly AI budgets for 2024 vs2025”** labels the **“Ov
   was refused by the proxy). Product and judgment: cloud-cost tooling, as the
   brief records. The survey evaluates no tool; it reports AI budgets and
   intentions, so the author does not judge the tooling to be of the kind the
-  study evaluates and the mark stays at `Minor concern`. The source-author
-  interpretation, a "need for cost visibility/optimization", is what such
-  tooling offers; whether that counts as "of the kind" is open for the
-  maintainer.
+  study evaluates and the mark stays at `Minor concern`. The brief records the
+  source-author interpretation "need for cost visibility/optimization" and
+  does not record what the tooling does; whether the tooling is "of the kind"
+  the study evaluates is open for the maintainer.
 - Transparency of data, method or code: Major concern. Raw questions and
   records, recruitment and weighting are unavailable in the inspected report
   (Method, population, period and uncertainty).

@@ -2,6 +2,11 @@ record_version = 1
 title = "Issue #208 AC-5, batch 3: source strength checklists added to 8 Verified survey and report briefs"
 primary_flow = "Adding the source strength checklist to Verified briefs written before it existed, under governance/status-model.md (Source strength checklist); no finding, quote, number, locator, interpretation or state changes; no matrix, strength or verdict changes"
 human_decision = "Issue #208 with AC-5 was approved by the maintainer on 2026-12-17 (\"Так роби\", \"Роби далі\"). On 2026-12-20 the maintainer merged PR #218 (\"Ок змержив\"), after which the remaining checklists were announced as the next step."
+# First review, 2026-12-20, head af6cb88, claude-sonnet-5-5, two parts: both "Corrections required".
+# Material: four sentences the briefs do not support (P-2023-02, P-2025-07, P-2025-08) and two
+# confounding marks (P-2025-08 (a2), P-2025-06: Not applicable -> Major concern). Records:
+# governance/reviews/issue-208-2026-12-20-strength-checklists-batch-3-review-part-a.md and -part-b.md
+# The corrections are applied; a second, short review is requested.
 independent_review = "Review unavailable"
 
 [changelog]

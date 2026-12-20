@@ -86,8 +86,9 @@ Hiring priorities and work organization change while absolute technical hiring c
 - Precision and reported uncertainty: (a) Major concern. The employment and
   hiring shares, for example the junior share of technical departments "from
   21% to 14%" and junior technical hires "from 27% to 9%", carry no interval
-  or standard error (read in the original on 2026-12-20, section "Labor
-  demand at the frontier"; not recorded elsewhere in this brief). (b) and (c)
+  or standard error in the text (read in the original on 2026-12-20, section
+  "Labor demand at the frontier"; not recorded elsewhere in this brief); the
+  Figure 1 image was not inspected. (b) and (c)
   Minor concern. "Bars are 95% confidence intervals from standard errors
   clustered on person" (read in the original on 2026-12-20, Figure 4 note;
   not recorded elsewhere in this brief); the intervals are in a figure that

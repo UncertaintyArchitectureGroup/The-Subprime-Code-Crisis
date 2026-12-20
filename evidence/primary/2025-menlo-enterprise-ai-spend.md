@@ -38,10 +38,14 @@ Derived from rounded reported estimates: `(37 / 11.5 − 1) × 100 = 221.739…%
   sampling frame and nonresponse are insufficient for independent
   reconstruction (Question, design, population and units; Interpretations
   and limitations).
-- Confounding: Not applicable. The result relied on is a market-size
-  estimate for two years within a stated boundary; the source estimates no
-  effect, and the brief uses it as market context only (Findings and derived
-  result; Interpretations and limitations).
+- Confounding: Major concern. The spending comparison relied on, $37B in
+  2025 against $11.5B in 2024, is a difference between two years' estimates;
+  footnote 4 revises the 2024 baseline's boundary, and the brief records that
+  "A spending rise can reflect useful adoption, new applications, scale, mix
+  or prices" (Findings and derived result; Interpretations and limitations).
+  How other changes between the two years were handled is not stated in the
+  brief; original not opened on 2026-12-20 (the publisher host was refused by
+  the proxy).
 - Measurement validity: Minor concern. The boundary is stated: foundation
   models, training/AI infrastructure and applications are included; chips,
   inference/model serving and embedded AI features are excluded; footnote 4
@@ -55,8 +59,8 @@ Derived from rounded reported estimates: `(37 / 11.5 − 1) × 100 = 221.739…%
   spending estimates (Findings and derived result).
 - Conflict of interest: Minor concern. "Menlo invests in the ecosystem and
   identifies portfolio companies" (Interpretations and limitations). Product
-  and judgment: the brief records investment in AI companies, not a product
-  or service that Menlo sells; a financial link is visible, but the rule's
+  and judgment: the brief records that Menlo "invests in the ecosystem and
+  identifies portfolio companies", not a product or service that Menlo sells; a financial link is visible, but the rule's
   condition, selling tools of the kind studied, is not shown, so the mark is
   the one for an unstated conflict statement. Whether an investor's
   portfolio interest counts is open for the maintainer. A funding or
@@ -67,8 +71,8 @@ Derived from rounded reported estimates: `(37 / 11.5 − 1) × 100 = 221.739…%
   (Interpretations and limitations).
 - Grey literature only: Not applicable (the source reports a survey design).
 - Design class and number of major concerns (strength itself is derived per
-  hypothesis, with fit, beside each matrix row): descriptive (survey and
-  market model); three major concerns (selection, precision, transparency).
+  hypothesis, with fit, beside each matrix row): descriptive (survey and market model); four major concerns (selection,
+  confounding, precision, transparency).
 
 ## Interpretations and limitations
 
