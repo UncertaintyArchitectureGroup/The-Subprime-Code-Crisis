@@ -214,18 +214,42 @@ documentation step and says nothing about which card holds downstream.
   the two raters not stated; no agreement statistic; the instrument is not
   published; model-written documents may be recognisable by form.
 - Precision and reported uncertainty: Major concern. Means of two ratings per
-  document and of three participants per group; no interval or test.
-- Conflict of interest: Major concern. No funding or conflict statement, and
-  the paper does not state the authors' relationship to the Strateegia
-  platform it evaluates; the rubric counts an unstated item as a major
-  concern. No conflict is known or alleged.
+  document and of three participants per group; no interval or test; no
+  measure of uncertainty is reported.
+- Conflict of interest: Minor concern. Funding and conflicts of interest are
+  not stated: the paper has no funding, acknowledgement or conflict statement
+  (Limitations, conflicts and external validity). Authors at CESAR School
+  and the University of Calgary. The study evaluates the Strateegia platform
+  and its GPT-powered Writer applet (condition B). The paper gives as its
+  reason for the choice "the availability of the Writer applet", cites a
+  2022 description of the platform by other authors (reference [12]), and
+  does not state who operates the platform or the authors' relationship to
+  it (§III-A; read in the original on 2026-12-20, v1 PDF; the reason, the
+  reference and the operator are not recorded elsewhere in this brief, and
+  the missing relationship statement was recorded in this item before).
+  Product and judgment: Strateegia is offered as "the
+  collaborative artificial intelligence platform" that can "transform
+  information into structured syntheses to support decisions" and "create
+  content with AI", with plans and pricing (Strateegia home page,
+  [D-2026-13](../documentary/2026-strateegia-platform-page.md),
+  https://strateegia.digital/en, opened on 2026-12-20; the page shows no
+  price as text). That is a product of the kind the study evaluates, indeed
+  the product evaluated, but the page names no operator, so neither the
+  paper nor a registered source shows a link between the platform's vendor
+  and the authors, their institutions or any support for the study. Without
+  a visible vendor or sponsor link the item is not marked major: the mark is
+  the rule's default for a missing statement, `Minor concern`; it was `Major
+  concern` under the earlier reading that counted the unstated relationship
+  as major. If a registered source shows such a link, the mark becomes
+  `Major concern` and the count of major concerns six.
 - Transparency of data, method or code: Major concern. No data, documents,
-  prompts or questionnaire are published or offered; the models in C and D
-  are not named.
+  prompts or questionnaire are published or offered, and a data-availability
+  statement is not stated; the models in C and D are not named.
 - Grey literature only: Not applicable.
 - Design class and number of major concerns (strength itself is derived per
-  hypothesis, with fit, beside each matrix row): descriptive; six major
-  concerns.
+  hypothesis, with fit, beside each matrix row): descriptive; five major
+  concerns (selection, confounding, measurement validity, precision,
+  transparency).
 
 ## What the source does not establish
 

@@ -281,25 +281,31 @@ specified.
 - Precision and reported uncertainty: Major concern. Shares are reported
   without intervals, standard errors or tests; the judged sample is 1,000 documents; several document
   types draw most files from one repository.
-- Conflict of interest: Minor concern. One Google author and a Google research
+- Conflict of interest: Major concern. One Google author and a Google research
   gift alongside NSF and university funding (§IX). A conflict-of-interest
   statement is not stated (none in the v5 PDF beside the §IX
   acknowledgments; read in the original on 2026-12-17, v5 PDF; not recorded
   elsewhere in this brief). The paper does not say
   whether any studied tool is Google's; Appendix C lists Gemini CLI as the
   agent Conductor supports, and the judge model is gemini-2.5-pro. Product
-  and judgment: a sponsor link (Google) is visible, but neither the paper nor
-  a registered source says that Google sells tools or a service of the kind
-  the study examines (spec-driven development tools and the coding agents
-  they drive), so the item is not marked major. The mark stays
-  `Minor concern` as on 2026-12-16, and a registered source on Google's
-  products could change it.
+  and judgment: a sponsor link (Google) is visible. Google sells, in paid
+  Google Cloud plans, Google Antigravity, "our agentic development platform
+  built for software engineers", whose listed uses include "Turn
+  requirements into technical specs" and "Run background agents across
+  repositories" (Google Cloud page,
+  [D-2026-16](../documentary/2026-google-cloud-gemini-for-business-page.md),
+  https://cloud.google.com/gemini, opened on 2026-12-20). The study examines
+  spec-driven development tools and the coding agents they drive, so the
+  author judges this a tool of the kind studied, which makes this a major
+  concern whatever the direction of the results. The mark rises from
+  `Minor concern` (2026-12-16 and 2026-12-17) and the count of major
+  concerns from three to four.
 - Transparency of data, method or code: Minor concern. Replication package and
   dataset released (not opened); transcripts withheld to protect participants.
 - Grey literature only: Not applicable (research preprint).
 - Design class and number of major concerns (strength itself is derived per
-  hypothesis, with fit, beside each matrix row): descriptive; three major
-  concerns (selection, confounding, precision).
+  hypothesis, with fit, beside each matrix row): descriptive; four major
+  concerns (selection, confounding, precision, conflict of interest).
 
 ## What the source does not establish
 

@@ -1,0 +1,23 @@
+record_version = 1
+title = "Issue #208: six company pages registered as documentary sources (D-2026-11 to D-2026-16) and nine conflict-of-interest items judged on them"
+primary_flow = "Flow A intake of six primary documentary sources with same-PR final verification; the source strength checklists of nine Verified briefs change (five conflict-of-interest marks rise to Major concern, three fall to Minor concern, one is aligned with the rule and stays Major concern); no state change to any primary brief, no matrix row, strength or verdict change"
+human_decision = "On a decision card on 2026-12-17 the maintainer chose \"Register before re-rating\" (company pages are registered as sources before ratings are re-run). On 2026-12-17 the maintainer answered \"Так роби\" to opening network access to the sites of Google (Gemini), Crowdbotics, Notion, KPMG, Fincons, LogicStar and Strateegia, and approved the access change on 2026-12-20."
+# The briefs carry the proposed Verified state under the same-PR final verification rule; this value
+# stays non-Confirmed until the record-only commit.
+independent_review = "Review unavailable"
+
+[changelog]
+decision = "Updated"
+reason = "Six new documentary sources are registered and the conflict-of-interest marks of eight evidence briefs change."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "doctrine", "repository-architecture", "reader-navigation", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
+
+[synchronization.non_applicable]
+governance = "No playbook, rule or template changes."
+contributor-guidance = "No contributor instruction changes."
+doctrine = "No term, claim class, claim boundary or attribution text changes."
+repository-architecture = "Uses the existing brief layout and the existing checklist template."
+reader-navigation = "README.md, report navigation and existing anchors are unchanged; the new brief headings are additions."
+report = "No report text, matrix row, strength or verdict changes; the register is not rebuilt."
+protocols = "No protocol relies on the checklists or on the six pages."

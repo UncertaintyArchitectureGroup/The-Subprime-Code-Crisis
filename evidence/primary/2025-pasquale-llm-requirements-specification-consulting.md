@@ -183,29 +183,42 @@ after such drafts are used, because the drafts were not used for development.
   mis-computed average column.
 - Precision and reported uncertainty: Major concern. 13 to 20 stories per
   producer; no intervals or tests.
-- Conflict of interest: Minor concern. One author interned at the company
-  studied; public regional funding (TITANUX project, Apulia Region). The
+- Conflict of interest: Major concern. One author interned at the company
+  studied, and the study's data and comparator come from that company;
+  public regional funding (TITANUX project, Apulia Region). The
   funding statement is in section VIII, Acknowledgment (read in the original
   on 2026-12-17, v1 PDF; not recorded elsewhere in this brief); a
-  conflict-of-interest statement is not stated (none in the v1 PDF). Product
-  and judgment: the paper describes Fincons Group as an IT consultancy
+  conflict-of-interest statement is not stated (none in the v1 PDF). The
+  paper describes Fincons Group as an IT consultancy
   "specializing in digital transformation" (footnote 1; read in the original
   on 2026-12-17, v1 PDF; not recorded elsewhere in this brief) whose
   analysts write the
   specifications used as the comparator; it does not say that Fincons sells
-  LLM-based specification tools or services. Neither the paper nor a registered source says that Fincons sells a
-  service of the kind the study evaluates (LLM-assisted requirements
-  specification), so the item is not marked major. An author's internship at
-  the company studied and a funding statement without a conflict statement
-  are visible; the mark stays `Minor concern` as on 2026-12-16, and a
-  registered source on Fincons could change it.
+  LLM-based specification tools or services. Product and judgment: Fincons
+  offers clients a generative-AI engine and method for modernising legacy
+  applications, with "Automatic generation of readable code, technical
+  documentation and test cases" and "production of the functional and
+  technical documentation of the current state", and invites readers to
+  "Request a demo" (Fincons product page,
+  [D-2026-14](../documentary/2026-fincons-genai-application-modernisation-page.md),
+  https://www.finconsgroup.com/offering/proprietary-solutions/genai/the-power-of-genai-for-application-modernisation.kl,
+  opened on 2026-12-20; the page shows no prices). The study evaluates LLM
+  generation of software specification documents (user stories, an Epic and
+  functional design specifications) in the company's own project work, so
+  the author judges this a service of the kind studied: both use generative
+  AI to produce software documentation, although the page describes
+  documentation of existing applications, not specifications of new
+  features, and does not mention requirements. A company link and a service
+  of that kind are both visible, which makes this a major concern whatever
+  the direction of the results. The mark rises from `Minor concern`
+  (2026-12-17) and the count of major concerns from three to four.
 - Transparency of data, method or code: Minor concern. Prompts and templates
   are in an online appendix (not opened); "The data used in this study is not
   fully publicly available due to privacy and confidentiality reasons."
 - Grey literature only: Not applicable.
 - Design class and number of major concerns (strength itself is derived per
-  hypothesis, with fit, beside each matrix row): descriptive; three major
-  concerns.
+  hypothesis, with fit, beside each matrix row): descriptive; four major
+  concerns (selection, confounding, precision, conflict of interest).
 
 ## What the source does not establish
 

@@ -246,25 +246,33 @@ independence family**; they do not triangulate each other.
   Table 2; not recorded elsewhere in this brief); lines added, ±13.7%, is
   wider. (b) No concern. Table 3 prints standard errors in parentheses, for
   example −0.718 (0.098) and −0.588 (0.092).
-- Conflict of interest: Minor concern. Funding (Acknowledgments): NSF awards;
+- Conflict of interest: Major concern. Funding (Acknowledgments): NSF awards;
   research awards from Google and the Digital Infrastructure Fund for
   Vasilescu's and Agarwal's work; Google Cloud research credits for
   BigQuery-based analysis. All authors at Carnegie Mellon University. A
   conflict-of-interest statement is not stated: none appears beside the Data
   Availability and Acknowledgments sections (read in the original on
   2026-12-17, v3 PDF p. 11; not recorded elsewhere in this brief). A sponsor
-  link to Google is visible. The brief says that Google sells AI coding tools,
-  but the paper does not say so and no registered source records what Google
-  sells, so no product or judgment is recorded here: the product question is
-  open, and the mark stays at the rule's default.
+  link to Google is visible. The paper does not say what Google sells.
+  Product and judgment: Google sells, in paid Google Cloud plans, Google
+  Antigravity, "our agentic development platform built for software
+  engineers", offered as "enterprise AI coding" (Google Cloud page,
+  [D-2026-16](../documentary/2026-google-cloud-gemini-for-business-page.md),
+  https://cloud.google.com/gemini, opened on 2026-12-20). The study evaluates
+  the adoption of an AI coding tool (Cursor, not a Google product; the
+  product need not be the one studied), so the author judges this a sponsor
+  that sells tools of the kind studied, which makes this a major concern for
+  both results whatever their direction. The mark rises from `Minor concern`
+  (2026-12-17) and each count of major concerns from none to one.
 - Transparency of data, method or code: No concern. A replication package is
   deposited at Zenodo 10.5281/zenodo.18368661 (Citation, version and access;
   not opened); the repositories studied are public GitHub projects.
 - Grey literature only: Not applicable.
 - Design class and number of major concerns (strength itself is derived per
   hypothesis, with fit, beside each matrix row): (a) quasi-experimental for
-  the difference-in-differences estimates; no major concerns. (b)
-  observational with controls for the GMM estimates; no major concerns.
+  the difference-in-differences estimates; one major concern (conflict of
+  interest). (b) observational with controls for the GMM estimates; one
+  major concern (conflict of interest).
 
 ## What the source does not establish
 
