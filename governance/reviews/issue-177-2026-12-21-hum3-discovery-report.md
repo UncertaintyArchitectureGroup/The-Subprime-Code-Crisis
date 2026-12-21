@@ -15,7 +15,7 @@ Data:
   121 logged queries: Q01–Q51 (primary arm), D01–D42 (disconfirmation arm) and
   Q52–Q79 (correction round). The log carries dates, not times.
 - [`issue-177-2026-12-21-hum3-candidates.json`](issue-177-2026-12-21-hum3-candidates.json):
-  58 works: H01–H53 and F07, F11, F12, F13, F16. Every record carries every
+  59 works: H01–H54 and F07, F11, F12, F13, F16. Every record carries every
   Candidate Register field, its tier, its screening depth and the URL opened;
   a record changed after review lists the change under `corrections`.
 - The arms' own outputs, filed as returned and not edited afterwards:
@@ -32,8 +32,15 @@ Data:
 
 **Status.** Independent Search Review 1 returned `Corrections required` in
 both parts ([part A](issue-177-2026-12-21-hum3-search-review-1-part-a.md),
-[part B](issue-177-2026-12-21-hum3-search-review-1-part-b.md)). This version
-carries the corrections (section 7); it has not been reviewed again. Flow E
+[part B](issue-177-2026-12-21-hum3-search-review-1-part-b.md)); those
+corrections are in section 7. Independent Search Review 2 returned
+`Corrections required` in
+[part B](issue-177-2026-12-21-hum3-search-review-2-part-b.md) and
+`Review unavailable` in
+[part A](issue-177-2026-12-21-hum3-search-review-2-part-a-unavailable.md)
+(the session read none of the mandatory files). This version carries the
+part B corrections (section 8); they and part A's scope have not been reviewed
+again. Flow E
 assigns no verdict; every routing below is provisional and changes no source
 state, matrix, card or report text.
 
@@ -43,9 +50,9 @@ state, matrix, card or report text.
 | --- | --- |
 | All seven query families run in at least one channel | Yes: families 1–5 by the primary arm (Q01–Q51), families 6–7 by the disconfirmation arm (D01–D42). The two arms used one channel (general web index, standard mode); the extended mode named in the strategy was not used by them. The correction round added a second channel (the ESEM 2026 listing and arXiv listing search, Q61–Q65) and four extended-mode queries (Q66–Q69). |
 | At least six logged disconfirmation queries for each part | Part 1: 11; part 2: 14; part 3: 19 (a query may serve two parts; tags in the query log). Coverage per remedy is thin in that arm: remedy 1 one query, remedy 2 one, remedy 5 two with no result opened. The correction round added three queries for remedy 2 and six for remedy 5 (Q70–Q78). |
-| Contrary candidates per part (E4) | Part 1: 0 (null or unstable: F01 = H02, F03 = H05, F04 = H10). Part 2: 0 (no work shows volume absorbed with preserved detection). Part 3: 0 at the card's level (no prose summary or AI aid shown to improve intake with no later loss; no checkable remedy shown to give no gain); against a remedy: 4 (F07; F10 = H23; F11; F14 = H35, Tier B); nearest to contrary: F12 (immediate comprehension with AI-written comments above human-written comments). This count is the disconfirmation arm's, as Independent Search Review 1, part B, stated it; the works added in the correction round are not in it. |
+| Contrary candidates per part (E4) | Part 1: 0 (null or unstable: F01 = H02, F03 = H05, F04 = H10). Part 2: 0 at the card's level (no work shows volume absorbed with preserved detection); null or weakening at a lower level: F01 = H02 (review changes also in control repositories, ALT-5), F05 = H17 (thoroughness unchanged for LLM-labelled code at small, fixed volume), F06 = H21 (no detected comprehension difference, n = 15). Part 3: 0 at the card's level (no prose summary or AI aid shown to improve intake with no later loss; no checkable remedy shown to give no gain); against a remedy or mixed: 4 (F07; F10 = H23, mixed: low acceptance at low cost; F11, a null correlation in a survey whose respondents mostly reported better and faster review with AI; F14 = H35, Tier B); weakening the card's prediction on elapsed intake time only: F08 = H11, F09 = H22; nearest to contrary: F12 (immediate comprehension with AI-written comments above human-written comments). This count is the disconfirmation arm's, as Independent Search Review 1, part B, stated it; the works added in the correction round and by review 2 are not in it. |
 | Snowballing for the three most relevant candidates of families 1, 2 and 5 | Backward: from the reference lists of H01, H04, H02 (family 1), of H22, H35, H11 (family 5) and, for family 2, of H34 only (it contains H29's and H30's references); H29 and H30 were not extracted separately. Forward: by targeted searches only, because no citation index could be reached. This is weaker than the strategy intended. |
-| At most 60 screened candidates | The two arms made 60 screenings (42 + 18; 13 works were screened by both, giving 47 works). The correction round added 11 records after the review named omitted works, so the register holds 58 works from 71 screenings. The cap was exceeded on the review's findings; this is recorded as a change in the strategy. |
+| At most 60 screened candidates | The two arms made 60 screenings (42 + 18; 13 works were screened by both, giving 47 works). The correction round added 11 records after the review named omitted works, so the register held 58 works from 71 screenings. Independent Search Review 2, part B, named one more omitted work (H54), giving 59 works from 72 screenings. The cap was exceeded on the reviews' findings; this is recorded as a change in the strategy. |
 | At most 20 Tier B | 17 Tier B works (15 from the arms, H48 and H53 from the correction round). |
 | Handoffs other than code review: at least two targeted queries each | Requirements, design, test and operation: two each in the primary arm (Q39–Q46), and one extended-mode query each in the correction round (Q66–Q69). |
 
@@ -87,7 +94,7 @@ the result in `routing_note`.
 | H37 | Context only: elapsed time and review-activity correlations for chained changes | changed from Accept |
 | H39 | Context only: merged and non-merged counts and communication after review bots | changed from Accept |
 | H40 | Context only | none |
-| F16 | Context only: a talk abstract without a method; its original is H48 | none |
+| F16 | Context only: a talk abstract without a method; H48, a related study of the same research programme that F16 does not cite, is accepted | none |
 | H41, H42 | Hold: original not opened; the request is in each record | none |
 
 For Tier A the primary arm's rule stands, as its report states it: accept when
@@ -103,13 +110,13 @@ Accept and the difference is in its `routing_note`.
 
 | Routing | Tier A | Tier B | IDs |
 | --- | --- | --- | --- |
-| Accept for Flow A | 32 | 10 | A: H01, H02, H03, H07, H08, H09, H11, H14, H15, H16, H17, H18, H19, H20, H22, H23, H24, H25, H27, H43, H44, H45, H46, H47, H49, H50, H51, H52, F07, F11, F12, F13. B: H29, H30, H31, H32, H33, H34, H35, H38, H48, H53 |
+| Accept for Flow A | 33 | 10 | A: H01, H02, H03, H07, H08, H09, H11, H14, H15, H16, H17, H18, H19, H20, H22, H23, H24, H25, H27, H43, H44, H45, H46, H47, H49, H50, H51, H52, H54, F07, F11, F12, F13. B: H29, H30, H31, H32, H33, H34, H35, H38, H48, H53 |
 | Context only | 7 | 5 | A: H04, H05, H06, H10, H12, H13, H26. B: H36, H37, H39, H40, F16 |
 | Hold | 1 | 2 | H21 (version; D10 of #111); H41, H42 (original not opened) |
 | Reject | 1 | 0 | H28 (an earlier version of the registered P-2024-07, kept as a pointer) |
 | Route to Flow C | 0 | 0 | — |
 
-Forty-two accepted works are far more than one matrix update needs, and each
+Forty-three accepted works are far more than one matrix update needs, and each
 Flow A intake is a reviewed brief. Which of them are taken in, and in what
 order, is a decision for #177 AC-6 and the maintainer; this report proposes no
 intake batch.
@@ -142,7 +149,12 @@ with their locators; Flow A reads the originals. Nothing here is a verdict.
   after agent adoption also appear in control repositories (which favours
   ALT-5), and H03 = F02 finds, within the same reviewers over time, rising
   approval and falling comments for agent pull requests. They measure
-  different contrasts. A companion analysis of the same reviewers (H45, not
+  different contrasts. In a laboratory eye-tracking experiment (H17 = F05; 32
+  practitioners, four small Python files, the LLM label manipulated, not the
+  provenance), thoroughness did not change for code labelled as LLM-generated
+  and fixation time was longer; both arms record this as weakening the 'checks
+  less deeply' response at small, fixed volume; volume was not varied and no
+  later outcome was measured. A companion analysis of the same reviewers (H45, not
   independent of H03) finds no monotonic decline in four lexical measures of
   comment informativeness. H44 reports shorter elapsed review time with more
   AI content at equal size, as an association its authors call confounded;
@@ -170,7 +182,11 @@ with their locators; Flow A reads the originals. Nothing here is a verdict.
     in H11 = F08 (self-selected adopters) and H22 = F09 (vendor-run), and in
     F12 higher immediate comprehension with AI-written comments than with the
     original human-written comments on C/C++ snippets (short-answer questions
-    only; no difference on the debugging task); none has a later detection or
+    only; no difference on the debugging task) and in H54 (Ivie; 32
+    programmers, Copilot-generated code, explanations anchored to code
+    expressions, against a chat-explainer baseline) higher immediate
+    comprehension of the generated code (90.2% against 65.0% correct), with
+    the authors' own tool; none has a later detection or
     understanding outcome, so none shows the absence of a later loss. Without
     a detected change in time: H47 (explanation level, 34 participants,
     human-written code) and H52 (an automated best-practice commenter in an
@@ -178,7 +194,8 @@ with their locators; Flow A reads the originals. Nothing here is a verdict.
     Against: F07 (no time saved and no more high-severity issues found with an
     AI review aid), H23 = F10 (low acceptance of generated comments), F11 (AI
     review use not correlated with less difficulty keeping up with
-    pull-request volume; self-report), H24 (agent suggestions adopted at a
+    pull-request volume, while 78% of respondents reported better and 68%
+    faster review with AI; all self-report), H24 (agent suggestions adopted at a
     lower rate; over half of unadopted ones incorrect or addressed otherwise),
     F13 (descriptions that misstate the change in 1.7% of agent PRs, with a
     longer time to merge, which is elapsed time) and H49 (in a randomised
@@ -231,8 +248,12 @@ no such study exists.
   goes to Flow A.
 - **Channels.** Both arms used one search channel in standard mode; no
   citation index was reachable. Results lean towards arXiv. The two reviewers
-  had no general web search tool, so their reruns used the arXiv listing
-  search and one venue listing; the omissions they found are a lower bound.
+  of review 1 had no general web search tool, so their reruns used the arXiv
+  listing search and one venue listing. Review 2, part B, reran the
+  disconfirmation families in the general index (10 queries) and with
+  `site:arxiv.org` (4 queries) and found one omitted work (H54). The reruns
+  for families 1 to 5 (part A) are not done. The omissions found are a lower
+  bound.
 - **Access.** Many hosts were refused by the environment's proxy and were not
   worked around. Several records rest on a summary of the full text or on an
   abstract page (flagged in `screening_depth`, `opened_url` and
@@ -285,6 +306,19 @@ no such study exists.
 | A-13 | Timing limit added to section 6. |
 | B-N6, B-M13 (wording in the disconfirmation arm's report) | Not applied in that file, which is filed as returned. The corrections are: its part 3 query range includes D13 and its part 2 range D07, both tagged part 1 only; and for remedy 5 (D16, D39) no lead was opened. |
 | A-1(c) | Done in the correction round (industrial wording, a second channel, extended mode). |
+
+## 8. Corrections after Independent Search Review 2, part B
+
+| Finding | What changed |
+| --- | --- |
+| R2-1 (H17 = F05 missing from part 2) | Sentence inserted in section 4, part 2, with the reviewer's text. |
+| R2-2 (contrary count and "Against" list one-sided) | Section 1 row replaced with the reviewer's text; the F11 clause in section 4, part 3, replaced with the reviewer's text. |
+| R2-3 (omitted work, Ivie) | Recorded as H54 (Tier A, Accept for Flow A) by the author of this report from the arXiv PDF; added to sections 1, 3 and 4; the review's queries and other leads are noted in the query log (`review_found`). The reviewer's report calls the PDF 3 pages long; it has 15 (same file hash). The record is the author's own reading, not a searcher's, and no session other than the reviewer's has yet checked it. |
+| R2-4 (F16 called a derivative of H48) | F16's decision reason, routing note and replication, and the section 2 table cell, replaced with the reviewer's texts. |
+| R2-5 (F11 date) | `publication_date` set to 2026-11-13 (arXiv v1). |
+| R2-N1, R2-N3, R2-N4 | H34 and H11 `second_arm` texts and H35 `canonical_url` corrected as given. |
+| R2-N5 (H36 = F15 not named in part 2) | Not applied; the reviewer calls the omission acceptable (elapsed time only, context). |
+| R2-N6 (Nam et al., 2307.08177) | Listed in the query log (`review_found`) as a lead; not a candidate. |
 
 Left for the maintainer: whether the falsifier's reading deviation is
 accepted; whether family 5 or the tier definition governs Tier B remedy

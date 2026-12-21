@@ -228,6 +228,10 @@ reason and date.
   This takes the search past the cap of 60 screened candidates (71 screenings,
   58 works; 17 Tier B, within its cap of 20). Reason: the cap would otherwise
   have kept out works that the review found to be material.
+- **After Independent Search Review 2 (2026-12-21).** Part B of the repeat
+  review named one more omitted Tier A work (H54), which the author of the
+  merged register opened and recorded: 72 screenings, 59 works, 17 Tier B. No
+  further query was run by the search arms.
 - **Tier definition against family 5.** The tier definition limits Tier B to
   the part 2 baseline and ALT-1, while family 5 lists "Tiers A and B, part 3".
   The inconsistency was in the frozen text and is left as written; Tier B

@@ -1285,6 +1285,17 @@
    "2603.13870 (queueing model, no data)",
    "2607.02333 (tool evaluation)",
    "2607.08990 (preference study, no outcome)"
-  ]
+  ],
+  "part_b_review_2": {
+   "note": "Independent Search Review 2, part B, ran 10 general-index queries (W1 to W10) and 4 site:arxiv.org queries (S1 to S4); the query texts are in its report. It named one omitted work, now candidate H54 (2403.02491). The leads below it judged context or lower; they are not recorded as candidates.",
+   "leads": [
+    "2307.08177 (Nam et al., in-IDE LLM explainer against web search; abstract only; code not AI-produced, no detection outcome)",
+    "2601.17627 (symbol churn and message alignment; no size result)",
+    "2511.09223 (7-person preference study)",
+    "2503.09510 (systematic review)",
+    "2510.17894 (systematic review)",
+    "2606.28882 (introductory programming)"
+   ]
+  }
  }
 }

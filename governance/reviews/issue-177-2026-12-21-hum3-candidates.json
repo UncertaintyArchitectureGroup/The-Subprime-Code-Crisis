@@ -602,7 +602,7 @@
    "relevance": "Direct",
    "relationship": "weaken (part 3: AI-written PR description may cut intake time with no measured loss); the card's prediction for a prose summary is tested only on intake time here",
    "hypothesis_comparison": "Part 3 remedy 3 (AI-written summary or explanation; the card predicts verification moves onto the summary and no benefit for a representation that cannot be checked). Rivals ALT-5 (selection of adopters), ALT-6b. Discriminating question: with the summary, do reviewers take less time and detect equally later?",
-   "diagnostic_assessment": "Observed (abstract; introduction): 18,256 PRs collected; in the analysis 17,177 merged or closed PRs with Copilot-for-PRs content against 50,695 without; average treatment effect on the treated under propensity score weighting; Copilot-for-PRs PRs show a reduction of review time by an average of 19.3 hours and a 1.57 times higher likelihood of being merged; 13 categories of supplementary information and seven editorial actions by developers. Review time is defined as PR creation to closure. Direction: a lower elapsed time with the AI-written description, which would weaken the card's prediction of no benefit if it held for intake; elapsed time is not active effort, adoption was self-selected (ALT-5), the tool-use label is a marker tag, and there is no detection, understanding or escaped-defect outcome. Provisional.",
+   "diagnostic_assessment": "Observed (abstract; introduction): 18,256 PRs collected; in the analysis 17,177 merged or closed PRs with Copilot-for-PRs content against 50,695 without, in open-source projects; average treatment effect on the treated under propensity score weighting; Copilot-for-PRs PRs show a reduction of review time by an average of 19.3 hours and a 1.57 times higher likelihood of being merged; 13 categories of supplementary information and seven editorial actions by developers. Review time is defined as PR creation to closure. Direction: a lower elapsed time with the AI-written description, which would weaken the card's prediction of no benefit if it held for intake; elapsed time is not active effort, adoption was self-selected (ALT-5), the tool-use label is a marker tag, and there is no detection, understanding or escaped-defect outcome. Provisional.",
    "inclusion_result": "Included",
    "decision_reason": "Observational comparison of an AI-written summary against no summary on review time and merge likelihood; the main contrary item for prose summaries, with its limits.",
    "proposed_routing": "Accept for Flow A",
@@ -629,7 +629,8 @@
   ],
   "corrections": [
    "Independent Search Review 1, part B, M1, and Independent Search Review 1, part A, finding 5: the disconfirmation arm's remaining fields were copied into second_arm from its raw file (issue-177-2026-12-21-hum3-candidates-arm-disconfirmation.json).",
-   "Independent Search Review 1, part B, N4, and Independent Search Review 1, part A, finding 10: method, sample and canonical_url corrected."
+   "Independent Search Review 1, part B, N4, and Independent Search Review 1, part A, finding 10: method, sample and canonical_url corrected.",
+   "Independent Search Review 2, part B, R2-N3: ', in open-source projects' restored in the second_arm diagnostic."
   ]
  },
  {
@@ -1742,7 +1743,7 @@
    "funding": "Not located",
    "conflicts": "None declared in the text read",
    "scope": "182 GitHub projects, 5 languages, multi-file PRs, comments as the attention proxy.",
-   "external_validity": "Mined proxies for bugs and attention, no AI, public projects.",
+   "external_validity": "Mined proxies for bugs and attention, AI use not measured, collection period not stated, public projects.",
    "replication": "Unavailable",
    "underlying_study": "Rahman et al. 2026 (one study)",
    "expected_direction": "Cannot distinguish",
@@ -1758,7 +1759,8 @@
   "routing_note": "The arms differ (primary: Accept for Flow A; disconfirmation: Context only). Kept as Accept for Flow A under the rule stated in the discovery report: both arms record a relation between size or file position and review attention or risk. Tier B routing rule (strategy, change of 2026-12-21, applied to every Tier B record): reports detection, understanding or checking depth against change size, review rate, reviewer load or position, or tests a remedy on such an outcome; Accept for Flow A (unchanged).",
   "corrections": [
    "Independent Search Review 1, part B, M1, and Independent Search Review 1, part A, finding 5: the disconfirmation arm's remaining fields were copied into second_arm from its raw file (issue-177-2026-12-21-hum3-candidates-arm-disconfirmation.json).",
-   "Independent Search Review 1, part B, N1: second_arm diagnostic corrected."
+   "Independent Search Review 1, part B, N1: second_arm diagnostic corrected.",
+   "Independent Search Review 2, part B, R2-N1: second_arm external validity corrected as under N1."
   ]
  },
  {
@@ -1769,7 +1771,7 @@
    "authors_or_entity": "Marco di Biase, Magiel Bruntink, Arie van Deursen, Alberto Bacchelli",
    "year": 2019
   },
-  "canonical_url": "https://arxiv.org/abs/1805.10978",
+  "canonical_url": "https://doi.org/10.7717/peerj-cs.193 (publisher DOI, as the disconfirmation arm recorded; arXiv copy https://arxiv.org/abs/1805.10978)",
   "canonical_version": "PeerJ Computer Science 5:e193, published 2019-05-13 (the arXiv v2 PDF, 18 January 2020, is the PeerJ article; v1 28 May 2018). Read by the disconfirmation arm from the PDF front matter and confirmed by Independent Search Review 1, part B; the publisher host itself was refused by the proxy.",
   "publication_date": "2020-01-18 (arXiv v2)",
   "search_provenance": {
@@ -1845,7 +1847,8 @@
   "corrections": [
    "Independent Search Review 1, part B, M1, and Independent Search Review 1, part A, finding 5: the disconfirmation arm's remaining fields were copied into second_arm from its raw file (issue-177-2026-12-21-hum3-candidates-arm-disconfirmation.json).",
    "Independent Search Review 1, part A, finding 9: Tier B sentence in relationship replaced.",
-   "Independent Search Review 1, part B, item 4: canonical version, funding and conflicts corrected (the primary arm had recorded the year as not verified and no conflicts declared)."
+   "Independent Search Review 1, part B, item 4: canonical version, funding and conflicts corrected (the primary arm had recorded the year as not verified and no conflicts declared).",
+   "Independent Search Review 2, part B, R2-N4: canonical_url set to the publisher DOI."
   ],
   "routing_note": "Tier B routing rule (strategy, change of 2026-12-21, applied to every Tier B record): reports detection, understanding or checking depth against change size, review rate, reviewer load or position, or tests a remedy on such an outcome; Accept for Flow A (unchanged)."
  },
@@ -2235,7 +2238,7 @@
   },
   "canonical_url": "https://arxiv.org/abs/2611.18939",
   "canonical_version": "arXiv v1 preprint, 2026-11-13",
-  "publication_date": "2026-11-17",
+  "publication_date": "2026-11-13 (arXiv v1)",
   "search_provenance": {
    "queries": [
     "D37"
@@ -2263,7 +2266,8 @@
   "falsifier_category": "against remedy (AI review) / adaptation list",
   "arm": "disconfirmation (falsifier, claude-sonnet-5-5)",
   "corrections": [
-   "Independent Search Review 1, part B, M12 (which opened the PDF): diagnostic completed, version date and conflicts corrected."
+   "Independent Search Review 1, part B, M12 (which opened the PDF): diagnostic completed, version date and conflicts corrected.",
+   "Independent Search Review 2, part B, R2-5: publication date corrected to the arXiv submission date (the abstract page reads 'Submitted on 13 Nov 2026', as that review opened it)."
   ]
  },
  {
@@ -2375,22 +2379,23 @@
   "hypothesis_comparison": "ALT-1 (full reading was never the baseline); part 2 prediction 2 baseline. Discriminating question: what share of baseline review comments concerned defects, and how did usefulness vary with size?",
   "diagnostic_assessment": "Observed (text): 'Only about 15% of comments provided by reviewers indicate a possible defect, much less a blocking defect'; at least 50% of comments concern long-term maintainability; usefulness of comments is lower with more files per review, noticeable only from 20 or more changed files; reviewers new to a code area have about 33% useful comments, rising to about 67% by the third review of the same area; the paper cites other studies for developers spending on average six hours a week reviewing (its ref. [6], Bosu and Carver 2013) and a median of about 24 hours from request to sign-off (its ref. [5], Rigby and Bird 2013); these two are not F16's own data. Direction: the baseline did not centre on defect finding, which fits ALT-1 and weakens the claim that a fall in checking depth would lower detection that was previously being delivered; the size effect on usefulness is a relation, not a detection rate. Position paper with data not shown; method and sample size not given in the text read. Tier B. Provisional.",
   "inclusion_result": "Included",
-  "decision_reason": "Talk abstract by Microsoft authors without method; derivative of H48; kept as context and pointer.",
+  "decision_reason": "Talk abstract by Microsoft authors without method; it reports figures similar to H48 (same Microsoft research programme, shared author Greiler) without citing it, and a share of defect-related comments (about 15%) that H48 does not report; kept as context and pointer.",
   "research_entity": "Microsoft",
   "funding": "Not stated in the text read; the authors are Microsoft employees and the data are Microsoft's",
   "conflicts": "Authors employed by the studied company",
   "scope": "Microsoft engineering teams, comments judged useful by authors, size as number of files.",
   "external_validity": "Single company, short paper with no methods detail, pre-AI.",
-  "replication": "Unavailable; see Bosu, Greiler and Bird (MSR) for a fuller study, opened at abstract level only",
+  "replication": "Unavailable; H48 (Bosu, Greiler and Bird, MSR 2015) is a related study of the same Microsoft research programme with a shared author; F16 does not cite it.",
   "underlying_study": "Czerwonka et al. (one study, short paper)",
   "proposed_routing": "Context only",
   "expected_direction": "Weakens (part 2 baseline via ALT-1)",
   "falsifier_category": "baseline (ALT-1; Tier B)",
   "arm": "disconfirmation (falsifier, claude-sonnet-5-5)",
   "corrections": [
-   "Independent Search Review 1, part B, M9 and M8(d): diagnostic, canonical version and decision reason corrected."
+   "Independent Search Review 1, part B, M9 and M8(d): diagnostic, canonical version and decision reason corrected.",
+   "Independent Search Review 2, part B, R2-4 and R2-N2: decision reason, routing note and replication corrected; F16 does not cite H48 and is not a derivative of it (the earlier wording came from Independent Search Review 1, part B, M8(d))."
   ],
-  "routing_note": "Tier B routing rule (strategy, change of 2026-12-21, applied to every Tier B record): a talk abstract without a method; its original H48 is the accepted record; Context only (unchanged)."
+  "routing_note": "Tier B routing rule (strategy, change of 2026-12-21, applied to every Tier B record): a talk abstract without a method; H48, a related MSR study of the same research programme that F16 does not cite, is the accepted record; Context only (unchanged)."
  },
  {
   "id": "H43",
@@ -2808,5 +2813,43 @@
   "expected_direction": "Supports remedy 5 in non-AI work at a displaced cost (weak design).",
   "arm": "correction round after Independent Search Review 1 (evidence-scout, claude-opus-5-5)",
   "routing_note": "Tier B routing rule (strategy, change of 2026-12-21, applied to every Tier B record): reports detection, understanding or checking depth against change size, review rate, reviewer load or position, or tests a remedy on such an outcome; Accept for Flow A (unchanged)."
+ },
+ {
+  "id": "H54",
+  "tier": "A",
+  "citation": {
+   "title": "Ivie: Lightweight Anchored Explanations of Just-Generated Code",
+   "authors_or_entity": "Litao Yan, Alyssa Hwang, Zhiyuan Wu, Andrew Head (University of Pennsylvania)",
+   "year": 2024
+  },
+  "canonical_url": "https://doi.org/10.1145/3613904.3642239 (publisher DOI as given on the arXiv abstract page; not opened); arXiv copy https://arxiv.org/abs/2403.02491",
+  "canonical_version": "arXiv v1, 4 March 2024 (the only arXiv version); the arXiv comment says '15 pages, 10 figures, to be published in the CHI Conference on Human Factors in Computing Systems (CHI 24)'; the publisher version was not opened.",
+  "publication_date": "2024-03-04 (arXiv v1)",
+  "search_provenance": {
+   "queries": [
+    "review-2 part B own queries S1 and W7"
+   ],
+   "channel": "named by Independent Search Review 2, part B (WebSearch, standard mode; site:arxiv.org and general index); original opened by the author of the merged register (claude-fable-5-2) with curl",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "Full text: arXiv v1 PDF (15 pages) read with pdftotext (sha256 prefix 1e1da9d4c8e03c15), sections 5, 6 and 7.1 and the acknowledgments, plus the abstract page.",
+  "opened_url": "https://arxiv.org/abs/2403.02491; https://arxiv.org/pdf/2403.02491",
+  "relevance": "Direct",
+  "relationship": "Bears on part 3 remedy 3 (AI-written explanation) at the self-check handoff, on AI-produced code: explanations anchored to the generated code gave higher immediate understanding than a chat explainer. May weaken the card's prediction for a prose representation at the level of immediate understanding; the comparator is another AI explanation tool, not the workflow without explanations, and there is no later outcome.",
+  "hypothesis_comparison": "HUM-3 part 3, remedy 3; part 2 prediction 3 (self-check); ALT-6b. Discriminating question: does an AI-written explanation of just-generated code raise the author's understanding of it without loss? Here immediate comprehension was higher with anchored explanations than with chat explanations; volume was not varied and no later detection or understanding was measured.",
+  "diagnostic_assessment": "Observed (Sections 5.1 to 5.3, 6.1 to 6.3, 7.1): within-subjects laboratory study, 32 programmers recruited from academic mailing lists of one computer science department (31% doctoral, 63% master's, 3% bachelor's students; 31% had used Copilot before); two programming tasks of 5 minutes each with Copilot-generated OpenCV code, one with Ivie (explanations placed beside the generated code) and one with the baseline (VS Code with a GPT-based chat explainer), order of tasks and interfaces counterbalanced; both tools used GPT-3.5. Timed comprehension questions after both tasks: 90.2% correct for code seen with Ivie against 65.0% with the baseline (F = 23.6, p < 0.001); answers faster, 2.8 s against 3.6 s on average (F = 9.82, p = 0.011). Time looking at generated code (eye tracking): 3.36 against 4.13 minutes, 'the test did not identify this difference as statistically significant' (F = 4.25, p = 0.14, as printed; not an equivalence test). Task load lower with Ivie on all five NASA-TLX dimensions used (each p < 0.001). Four programmers ended a task in an error state with the baseline and none with Ivie. Direction: higher immediate understanding of AI-produced code with one form of AI-written explanation than with another. Missing: a condition without explanations, professional developers, volume varied, later detection or understanding, defects. The authors name the student sample, the coarse attention measure and the narrow tasks as limits (Section 7.1). Provisional.",
+  "inclusion_result": "Included",
+  "decision_reason": "Controlled human experiment on understanding of AI-generated code with and without one form of AI-written explanation, an outcome on the checking side at the self-check handoff. Tier A routing rule applied: it tests a remedy against a measured understanding outcome, so Accept. Named as an omitted work by Independent Search Review 2, part B (R2-3).",
+  "research_entity": "University of Pennsylvania.",
+  "funding": "No funding statement found in the text read (the acknowledgments thank colleagues only).",
+  "conflicts": "None declared in the text read; the authors evaluate a tool they built.",
+  "scope": "32 student programmers at one university; two 5-minute OpenCV tasks with Copilot-generated code; one session; outcomes: timed comprehension questions, eye-tracked attention, five NASA-TLX items, questionnaire.",
+  "external_validity": "Mostly graduate students, largely unfamiliar with the library; short generated programs and questions on individual API calls; the comparison is between two AI explanation tools; no team handoff, no review by another person.",
+  "replication": "Unavailable.",
+  "underlying_study": "Yan et al., CHI 2024 (arXiv 2403.02491).",
+  "proposed_routing": "Accept for Flow A",
+  "expected_direction": "Weakens the remedy 3 prediction at the level of immediate understanding; cannot distinguish for later loss.",
+  "arm": "added after Independent Search Review 2, part B (named by the reviewer, claude-opus-5-5; opened and recorded by claude-fable-5-2)",
+  "routing_note": "Independent Search Review 2, part B, proposed Accept for Flow A, Tier A; kept. The reviewer's report gives the PDF as 3 pages; the PDF opened here has 15 pages and the same sha256 prefix."
  }
 ]
