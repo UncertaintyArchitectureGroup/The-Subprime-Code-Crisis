@@ -1,0 +1,2072 @@
+[
+ {
+  "id": "H01",
+  "tier": "A",
+  "citation": {
+   "title": "Does the AI Reviewer Alleviate or Aggravate the Maintenance Burden? Evidence from GitHub Copilot Reviewer",
+   "authors_or_entity": "Feiyang (Amber) Xu, Poonacha K. Medappa, Murat M. Tunç (Tilburg University)",
+   "year": 2026
+  },
+  "canonical_url": "https://arxiv.org/abs/2611.22793",
+  "canonical_version": "arXiv v1, 17 November 2026; preprint. Also in ICIS 2026 Proceedings (Future of Work track, paper ICIS2026-2975, online 17 October 2026, AIS eLibrary page opened via WebFetch); the arXiv comment lists WISE, ICIS, INFORMS, CIST, SCECR 2026 presentations. Peer-review status of the full paper not verified.",
+  "publication_date": "2026-11-17 (arXiv v1); 2026-10-17 (ICIS proceedings page)",
+  "search_provenance": {
+   "queries": [
+    "Q03",
+    "Q38",
+    "Q48"
+   ],
+   "channel": "WebSearch (standard) + arXiv abstract page via curl",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "Abstract plus full text (arXiv PDF) results section and Table 2/4 text read at screening depth",
+  "opened_url": "https://arxiv.org/abs/2611.22793; https://arxiv.org/pdf/2611.22793; https://aisel.aisnet.org/icis2026/fow/fow/18/",
+  "relevance": "Direct",
+  "relationship": "May support part 1 (premise) on the receiving side in open source: maintainers review about 10% more PRs and about 14% more comments per PR after the AI reviewer is adopted; contextualizes part 3 (AI tools for the receiving role) because the tool coincides with more submissions and smaller human PRs.",
+  "hypothesis_comparison": "HUM-3 part 1 (volume per receiver) and part 3 remedy 4 (AI tools for the receiving role); part 2 prediction 1 (content vs count) partly, since human PR size fell (additions −14.1%) while PR count rose. Rivals: ALT-5 (adoption of the reviewer is chosen by repositories; concurrent agent growth), ALT-3 (counting bot PRs), ALT-6b (remedy value). Discriminating question: does per-maintainer content to check (count × size) rise after the tool, and does detection or understanding change?",
+  "diagnostic_assessment": "Observed (Section Results, p. 15–16): 'maintainers review approximately 14% more comments per PR and 10% more PRs after treatment'; human- and bot-initiated PR submissions rise by approximately 8% and 5% (Table 7 text); human PRs decrease in size (code additions −14.1%, modified files −33.8%, commits −15.9%); survival analysis: human PRs merge faster (HR about 1.042), bot PRs slower (HR 0.785). Direction: a rise in PRs per maintainer with smaller human PRs, so content per maintainer is not computed and may move less than counts. Missing: content per maintainer, active review time, detection or later understanding. Design: staggered natural experiment on 3,937 Python repositories, adoption chosen by repositories (selection). Provisional.",
+  "inclusion_result": "Included",
+  "decision_reason": "AI-era study that measures receiving-side counts (PRs reviewed per maintainer) with a comparison group; meets Tier A inclusion.",
+  "research_entity": "Tilburg University (Tilburg School of Economics and Management); no link to GitHub stated on the pages read.",
+  "funding": "Not stated on the abstract page read; unknown at screening depth (check in Flow A).",
+  "conflicts": "None declared on the page read; unknown at screening depth.",
+  "scope": "3,937 active Python repositories on GitHub; GitHub Copilot Reviewer rollout in 2025; repository-month panel with leads and lags; outcomes: PR submissions by humans and bots, PRs and comments per maintainer, PR size, time to merge.",
+  "external_validity": "Open-source Python repositories only; maintainers are often owners (authors test exclusions); short horizon after a 2025 product release; AI reviewer adoption is not randomised.",
+  "replication": "Unavailable (no independent replication found).",
+  "underlying_study": "Xu, Medappa & Tunç, Copilot Reviewer natural experiment (arXiv 2611.22793 = ICIS 2026 paper; one study).",
+  "proposed_routing": "Accept for Flow A",
+  "arm": "primary (evidence-scout, claude-opus-5-5)"
+ },
+ {
+  "id": "H02",
+  "tier": "A",
+  "citation": {
+   "title": "Does Working with AI Agents Change How Developers Code, Test, and Review?",
+   "authors_or_entity": "Muhammad Hamza, Dominik Siemon, Wardah Naeem Awan (LUT University)",
+   "year": 2026
+  },
+  "canonical_url": "https://doi.org/10.4230/LIPIcs.ESEM.2026.67",
+  "canonical_version": "ESEM 2026, LIPIcs vol. 394, article 67; Emerging Results, Vision & Reflection track paper (peer-reviewed conference short paper per venue). Opened PDF from drops.dagstuhl.de.",
+  "publication_date": "2026 (ESEM 2026 proceedings; exact online date not recorded)",
+  "search_provenance": {
+   "queries": [
+    "Q04",
+    "Q08"
+   ],
+   "channel": "WebSearch (standard) + Dagstuhl DROPS PDF via curl",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "Full text read at screening depth (abstract, method, Table 4, review-behaviour section and discussion)",
+  "opened_url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol394-esem2026/LIPIcs.ESEM.2026.67/LIPIcs.ESEM.2026.67.pdf",
+  "relevance": "Direct",
+  "relationship": "May weaken part 2 as an AI-attributable response and support ALT-5 (concurrent change): reviews became faster, less detailed and more permissive after agent adoption, but the same shift appears in control repositories.",
+  "hypothesis_comparison": "HUM-3 part 2 ('checks less deeply' response) and prediction 2; part 1 (PR size stable). Rivals: ALT-5 (concurrent ecosystem trend) — this study is designed to separate it; ALT-2. Discriminating question: is shallower review specific to exposed reviewers once a comparable control trend is removed?",
+  "diagnostic_assessment": "Observed (Section on review behaviour; Table 4): within-subject, median inline comments per review 5.0 → 4.0 (−20.0%, padj < 0.001, r = 0.244), median turnaround 20.43 → 16.75 hours (−18.0%), changes-requested share 3.5% → 2.6%; 'None of the four metrics remains significant after DiD validation'; DiD effect sizes negligible (|r| ≤ 0.039 for three metrics). PR size stable under both analyses. Direction: shallower review observed but not attributable to agent adoption in this design; this is non-significance, not equivalence. Missing: volume per reviewer, detection, understanding. Design: 669 developers, 103 treatment repositories, 228 matched control developers from 148 repositories (AIDev); approximately parallel pre-trends (Figure 1). Provisional.",
+  "inclusion_result": "Included",
+  "decision_reason": "AI-era quasi-experiment with a control group that bears directly on the 'checks less deeply' response and on ALT-5.",
+  "research_entity": "LUT University, Finland.",
+  "funding": "Disclosed: Managed AI-powered Software Innovations (MAISA) project, No. 23B3C109YT10 (paper front matter).",
+  "conflicts": "None declared on the pages read.",
+  "scope": "Open-source repositories in the AIDev dataset with agent-authored PRs; 669 developers and 532 reviewers active in both periods; 11 metrics of coding, testing and review behaviour before and after first agent activity.",
+  "external_validity": "Public GitHub projects that adopted agents (selection); review behaviour proxies (comment counts, turnaround, approvals) are not review quality; short-paper track.",
+  "replication": "Unavailable; same dataset family (AIDev) as H03, H05, H07 and others, so not independent of them in data.",
+  "underlying_study": "Hamza, Siemon & Awan, ESEM 2026 article 67.",
+  "proposed_routing": "Accept for Flow A",
+  "arm": "primary (evidence-scout, claude-opus-5-5)",
+  "second_arm": {
+   "id": "F01",
+   "arm": "disconfirmation (falsifier, claude-sonnet-5-5)",
+   "search_provenance": {
+    "queries": [
+     "D02",
+     "D03",
+     "D13",
+     "D33"
+    ],
+    "channel": "WebSearch (standard) to locate; original opened by WebFetch/curl",
+    "date": "2026-12-21"
+   },
+   "canonical_url": "https://doi.org/10.4230/LIPIcs.ESEM.2026.67",
+   "opened_url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol394-esem2026/LIPIcs.ESEM.2026.67/LIPIcs.ESEM.2026.67.pdf (PDF downloaded by curl and read)",
+   "screening_depth": "Abstract plus methods and results (full PDF, 6 pages, read with pdftotext)",
+   "relevance": "Direct",
+   "relationship": "weaken (part 1, at the level of PR size per author); weaken (part 2, attribution of review changes to AI adoption); contextualize",
+   "hypothesis_comparison": "Part 1 prediction 'volume of new content per receiver rises' and its weakening condition 'changes get smaller or fewer are admitted'; part 2 responses (shallower review, faster turnaround). Rivals ALT-5 (concurrent ecosystem change), ALT-2 (adaptation). Discriminating question: does the same before-after review change appear in comparable repositories without agent activity?",
+   "diagnostic_assessment": "Observed (locators: Results, PR Size paragraph; Tables 2 and 5; Section 4.4): 669 treated developers in 103 repositories against 228 control developers, AIDev data, 7 months before and after the first agent-authored PR. PR size: no significant within-subject change (adjusted p = 0.805, r = 0.011); DiD effect +10.5, adjusted p = 0.053, labelled 'No effect' by the authors; 49.8% of developers raised PR size and 50.2% lowered it. Review turnaround median 20.43 to 16.75 hours within-subject (adjusted p < .001) but DiD -1.54 hours, adjusted p = 0.090; inline comments 5.0 to 4.0 within-subject, DiD -1.00, adjusted p = 0.649; approval rate 0.333 to 0.441 within-subject, DiD adjusted p = 0.877; the authors read the review changes as an ecosystem trend also seen in controls. Direction: weakens the premise as far as authored PR size per developer is concerned (stable), and weakens attribution of the part 2 review changes to agent adoption. Missing: reviewer counts or content per receiver (no receiving-side measure), active checking time, later detection or understanding; PR count per developer not among the metrics read. Non-significant DiD is not equivalence; the +10.5 with p = 0.053 is imprecise. Control repositories use a pseudo-adoption date at the median PR date, which the authors flag. Review thoroughness is proxied by comments and approval, not detection. Provisional.",
+   "inclusion_result": "Included",
+   "decision_reason": "Peer-reviewed venue, quasi-experimental comparator, reports null and ecosystem-trend results, directly relevant to premise and to ALT-5.",
+   "proposed_routing": "Accept for Flow A"
+  },
+  "cross_references": [
+   "F01 (the same work, screened independently by the disconfirmation arm; its assessment is kept in second_arm)"
+  ]
+ },
+ {
+  "id": "H03",
+  "tier": "A",
+  "citation": {
+   "title": "Habituation at the Gate: Rising Approval and Declining Scrutiny in Human Review of AI Agent Code",
+   "authors_or_entity": "Haoran Yu, Lifei Liu, Xiaochong Jiang, Yuwen Jia, Su Wang, Pin Qian, Yihang Chen",
+   "year": 2026
+  },
+  "canonical_url": "https://arxiv.org/abs/2606.22721",
+  "canonical_version": "arXiv v1, 21 June 2026; accepted at the KDD 2026 Workshop on Agentic Software Engineering per arXiv comment (workshop version not checked).",
+  "publication_date": "2026-06-21",
+  "search_provenance": {
+   "queries": [
+    "Q28"
+   ],
+   "channel": "WebSearch (standard) + arXiv abstract page via curl",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "Abstract plus full text (arXiv PDF) results on approval, latency and inline comments",
+  "opened_url": "https://arxiv.org/abs/2606.22721; https://arxiv.org/pdf/2606.22721",
+  "relevance": "Direct",
+  "relationship": "May support part 2 (checks less deeply; waits longer) with a within-reviewer design; contradicts ALT-2 as adaptation that preserves scrutiny, but fits ALT-2 read as learning to trust.",
+  "hypothesis_comparison": "HUM-3 part 2, responses 'wait longer' and 'check less deeply', and prediction 2 (rate of checking). Rivals: ALT-2 (calibrated trust as adaptation), ALT-1 (shallow checking was baseline), ALT-5 (calendar trends; the authors control calendar time and contrast human PRs). Discriminating question: does scrutiny per agent PR fall with reviewer experience at flat PR size, and does detection fall with it?",
+  "diagnostic_assessment": "Observed (abstract; results): 400 repeat reviewers, 11,429 reviews over seven months; approval rate 30.1% → 36.8% early vs late (Wilcoxon p < 10^-6); +14.5 pp from first to tenth experience decile; median PR size flat; review latency median 3.9 → 13.5 hours (+3.5×); inline comments −22% (p = 0.0014); comment words per review 18.6 → 13.5 (−28%); human PR approval rates decline over the same period. Direction: shallower checking per PR with longer waiting, at flat size. Missing: volume per reviewer measured against available time, detection, later understanding; comments are a proxy for inspection. Design: observational, AIDev, five-page workshop paper. Provisional.",
+  "inclusion_result": "Included",
+  "decision_reason": "Directly observes two part 2 responses with a within-reviewer comparison and a human-PR contrast.",
+  "research_entity": "Authors as listed; affiliations not shown on the page read (record in Flow A).",
+  "funding": "Not stated on the abstract page read; unknown at screening depth (check in Flow A).",
+  "conflicts": "None declared on the page read; unknown at screening depth.",
+  "scope": "Open-source repositories in AIDev; repeat reviewers of agent PRs (Copilot, Devin, Codex, Cursor); seven months; approval, latency, inline comment volume.",
+  "external_validity": "Open source, agent PRs only; reviewers who repeatedly review agents (selection); short workshop paper; latency is elapsed time, not active effort.",
+  "replication": "Unavailable; AIDev data shared with H02, H05, H07.",
+  "underlying_study": "Yu et al., Habituation at the Gate (arXiv 2606.22721).",
+  "proposed_routing": "Accept for Flow A",
+  "arm": "primary (evidence-scout, claude-opus-5-5)",
+  "second_arm": {
+   "id": "F02",
+   "arm": "disconfirmation (falsifier, claude-sonnet-5-5)",
+   "search_provenance": {
+    "queries": [
+     "D06"
+    ],
+    "channel": "WebSearch (standard) to locate; original opened by WebFetch/curl",
+    "date": "2026-12-21"
+   },
+   "canonical_url": "https://arxiv.org/abs/2606.22721",
+   "opened_url": "https://arxiv.org/pdf/2606.22721 (PDF downloaded by curl and read)",
+   "screening_depth": "Abstract plus methods and results (full PDF, 8 pages, read with pdftotext)",
+   "relevance": "Direct",
+   "relationship": "may support (part 2: shallower checking, longer waiting; against the adaptation-recedes account ALT-2 within 7 months); counterpart of F01 and F11",
+   "hypothesis_comparison": "Part 2 responses 'waits longer' and 'checks less deeply'; ALT-2 (teams adapt, the rise recedes); ALT-5. Discriminating question: does scrutiny per review recover with reviewer experience of agent PRs?",
+   "diagnostic_assessment": "Observed (abstract; Tables 1 and later; Limitations 4.5): within-reviewer analysis of 400 repeat reviewers, 11,429 reviews, AIDev, 7 months. Approval rate 30.1% to 36.8% (Wilcoxon p < 1e-6); change-request rate 11.2% to 5.6%; inline comments per review 1.01 to 0.79 (-22%, p = 0.0014); median review latency 3.9 to 13.5 hours (about 3.5x); median PR size flat; the approval rise is specific to agent PRs (human PR approval fell over the same period). The authors state they cannot establish causality; reviewer composition and agent improvement are named as alternatives. Direction: scrutiny fell rather than recovered over the window, which is the opposite of successful adaptation; but it is a count of comments and approvals, not detection, and no volume-per-receiver or later-understanding measure. Not a null result; recorded as the direct counterpart so the contrary set is not read alone. Provisional.",
+   "inclusion_result": "Included",
+   "decision_reason": "Counterpart to F01/F11/F05 on adaptation; direct within-reviewer longitudinal measure.",
+   "proposed_routing": "Accept for Flow A"
+  },
+  "cross_references": [
+   "F02 (the same work, screened independently by the disconfirmation arm; its assessment is kept in second_arm)"
+  ]
+ },
+ {
+  "id": "H04",
+  "tier": "A",
+  "citation": {
+   "title": "Adoption and Impact of Command-Line AI Coding Agents: A Study of Microsoft's Early 2026 Rollout of Claude Code and GitHub Copilot CLI",
+   "authors_or_entity": "Emerson Murphy-Hill, Jenna Butler, Alexandra Savelieva (Microsoft)",
+   "year": 2026
+  },
+  "canonical_url": "https://arxiv.org/abs/2607.01418",
+  "canonical_version": "arXiv v1, 1 July 2026; preprint.",
+  "publication_date": "2026-07-01",
+  "search_provenance": {
+   "queries": [
+    "Q07"
+   ],
+   "channel": "WebSearch (standard) + arXiv abstract page via curl",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "Abstract plus full text scan for review measures",
+  "opened_url": "https://arxiv.org/abs/2607.01418; https://arxiv.org/pdf/2607.01418",
+  "relevance": "Adjacent",
+  "relationship": "Contextualizes part 1: output per author rises (merged PRs per adopter) at a large firm; no receiving-side measure.",
+  "hypothesis_comparison": "HUM-3 part 1. Rivals: ALT-5 (who adopts; social diffusion is the authors' adoption finding), ALT-3 (merged PR counting). Discriminating question would need PRs or content per reviewer; this source has only per-author output, like registered P-2025-11 and P-2026-04 rows.",
+  "diagnostic_assessment": "Observed (abstract): adopters 'merged roughly 24% more pull requests than they would have otherwise', lift persisting across a four-month window; tens of thousands of engineers. The full text uses reviewer-peer networks only as adoption predictors; no review time, reviewer load or PR size reported in the passages scanned. Direction: cannot distinguish for part 1 (author side only). Provisional.",
+  "inclusion_result": "Included",
+  "decision_reason": "AI-era empirical study relevant to the volume entering review; no receiver measure, so routed as context.",
+  "research_entity": "Microsoft (all three authors).",
+  "funding": "Internal company research (inferred from affiliation; no statement checked).",
+  "conflicts": "Inferred risk: Microsoft owns GitHub, maker of one of the two tools studied.",
+  "scope": "Microsoft engineers, early-2026 rollout of Claude Code and GitHub Copilot CLI; merged PRs per engineer as output proxy; adoption and retention.",
+  "external_validity": "One firm; merged PR counts are not value or content; four-month window.",
+  "replication": "Unavailable.",
+  "underlying_study": "Murphy-Hill, Butler & Savelieva (arXiv 2607.01418).",
+  "proposed_routing": "Context only",
+  "arm": "primary (evidence-scout, claude-opus-5-5)"
+ },
+ {
+  "id": "H05",
+  "tier": "A",
+  "citation": {
+   "title": "Engineering Signals of Human-AI Collaboration in the Agentic Coding Era: A Longitudinal Analysis of 33,228 Pull Requests from vLLM and SGLang ...",
+   "authors_or_entity": "Jiada Li, Xuesong Ye, Olamide Olowoniyi",
+   "year": 2026
+  },
+  "canonical_url": "https://arxiv.org/abs/2608.13884",
+  "canonical_version": "arXiv v1, 14 August 2026; preprint.",
+  "publication_date": "2026-08-14",
+  "search_provenance": {
+   "queries": [
+    "Q01"
+   ],
+   "channel": "WebSearch (standard) + arXiv abstract page via curl",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "Abstract",
+  "opened_url": "https://arxiv.org/abs/2608.13884",
+  "relevance": "Adjacent",
+  "relationship": "May weaken part 1 in its content-per-change form for two projects: PR size 'remained relatively stable across eras' while PR throughput rose; per-reviewer content not measured.",
+  "hypothesis_comparison": "HUM-3 part 1 and prediction 1 (content vs count). Rivals: ALT-3 (project growth and contributor influx), ALT-5. Discriminating question: did content per reviewer rise, given stable PR size and rising authors?",
+  "diagnostic_assessment": "Observed (abstract): PR throughput ×21 (vLLM) and ×17.9 (SGLang); bot-authored PRs <0.2% of growth; median cycle time 1.04 and 0.62 days in latest era; comment density ×4.2 and ×3.8 (bots 15–20% of the increase); PR size relatively stable. Descriptive, two high-growth repositories, eras defined by calendar, AI use not measured per PR. Cannot distinguish AI effect from project growth. Provisional.",
+  "inclusion_result": "Included",
+  "decision_reason": "Descriptive AI-era series with PR size and review-activity signals; no AI exposure measure, so context.",
+  "research_entity": "Authors as listed; affiliations not shown on the page read (record in Flow A).",
+  "funding": "Not stated on the abstract page read; unknown at screening depth (check in Flow A).",
+  "conflicts": "None declared on the page read; unknown at screening depth.",
+  "scope": "All merged PRs of vLLM (Feb 2023–Jun 2026) and SGLang (Jan 2024–Jun 2026); seven engineering metrics by era.",
+  "external_validity": "Two AI-infrastructure projects with extreme growth; descriptive only.",
+  "replication": "Unavailable.",
+  "underlying_study": "Li, Ye & Olowoniyi (arXiv 2608.13884).",
+  "proposed_routing": "Context only",
+  "arm": "primary (evidence-scout, claude-opus-5-5)",
+  "second_arm": {
+   "id": "F03",
+   "arm": "disconfirmation (falsifier, claude-sonnet-5-5)",
+   "search_provenance": {
+    "queries": [
+     "D33"
+    ],
+    "channel": "WebSearch (standard) to locate; original opened by WebFetch/curl",
+    "date": "2026-12-21"
+   },
+   "canonical_url": "https://arxiv.org/abs/2608.13884",
+   "opened_url": "https://arxiv.org/pdf/2608.13884 (PDF downloaded by curl and read)",
+   "screening_depth": "Abstract plus methods and results (full PDF read with pdftotext)",
+   "relevance": "Adjacent",
+   "relationship": "weaken (part 1 per-change size only); cannot distinguish on volume per receiver",
+   "hypothesis_comparison": "Part 1: stable or lower content per change is one weakening route; the card measures content per receiver, so count and receivers matter. Rivals ALT-3 (counting), ALT-5 (growth of the projects). Discriminating question: PR count per reviewer with reviewers counted.",
+   "diagnostic_assessment": "Observed (abstract; Table of era metrics): all merged PRs in vLLM (18,290, 2023-02 to 2026-06) and SGLang (14,938); PR size (median lines and files) 'remained remarkably stable across eras' (era 3 median additions 19 lines vLLM, 22 SGLang; 2 files each); but PR throughput grew 21x in vLLM (38 to 797 merged PRs/month) and 17.9x in SGLang (42 to 743), with bot-authored PRs under 0.2% of the growth; unique authors per month rose monotonically; cycle time era 3 median 1.04 and 0.62 days. Direction: per-change size null; the count of changes rose by an order of magnitude, so this does not weaken the premise and may fit it, but reviewers are not counted. Descriptive only, no AI-exposure measure per developer (eras are dated by tooling milestones), two high-velocity AI-infrastructure repositories, no comparator. Provisional.",
+   "inclusion_result": "Included",
+   "decision_reason": "Null on per-change size with an explicit count rise; useful to keep the per-change and per-receiver measures apart.",
+   "proposed_routing": "Context only"
+  },
+  "cross_references": [
+   "F03 (the same work, screened independently by the disconfirmation arm; its assessment is kept in second_arm)"
+  ]
+ },
+ {
+  "id": "H06",
+  "tier": "A",
+  "citation": {
+   "title": "Novice Developers Produce Larger Review Overhead for Project Maintainers while Vibe Coding",
+   "authors_or_entity": "Syed Ammar Asdaque, Imran Haider, Muhammad Umar Malik, Maryam Abdul Ghafoor, Abdul Ali Bangash",
+   "year": 2026
+  },
+  "canonical_url": "https://arxiv.org/abs/2602.23905",
+  "canonical_version": "arXiv v1, 27 February 2026; accepted to the MSR 2026 Mining Challenge per arXiv comment.",
+  "publication_date": "2026-02-27",
+  "search_provenance": {
+   "queries": [
+    "Q03"
+   ],
+   "channel": "WebSearch (standard) + arXiv abstract page via curl",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "Abstract",
+  "opened_url": "https://arxiv.org/abs/2602.23905",
+  "relevance": "Adjacent",
+  "relationship": "Contextualizes part 1 and part 2: among agent users, lower-experience authors submit larger PRs that draw more review comments and stay open longer; no non-AI comparator.",
+  "hypothesis_comparison": "HUM-3 part 1 and prediction 1 (content against waiting). Rivals: ALT-5 (author experience, not AI, drives size and review burden), ALT-3. Discriminating question: at equal PR counts, does more content per PR give more waiting? The study confounds content with author experience.",
+  "diagnostic_assessment": "Observed (abstract): 22,953 PRs from 1,719 'vibe coders' (AIDev); low-experience group 2.15× more commits and 1.47× more files changed per PR, 4.52× more review comments, 31% lower acceptance, open 5.16× longer. Direction: compatible with content raising waiting, but experience is the contrast, not AI exposure. Provisional.",
+  "inclusion_result": "Included",
+  "decision_reason": "AI-era, relevant to review burden; comparison is between author groups only.",
+  "research_entity": "Authors as listed; affiliations not shown on the page read (record in Flow A).",
+  "funding": "Not stated on the abstract page read; unknown at screening depth (check in Flow A).",
+  "conflicts": "None declared on the page read; unknown at screening depth.",
+  "scope": "AIDev agent PRs; split by author experience; contribution size, comments, acceptance, time open.",
+  "external_validity": "Open source agent PRs; experience classification by the authors; mining challenge paper.",
+  "replication": "Unavailable; AIDev data shared with other candidates.",
+  "underlying_study": "Asdaque et al. (arXiv 2602.23905).",
+  "proposed_routing": "Context only",
+  "arm": "primary (evidence-scout, claude-opus-5-5)"
+ },
+ {
+  "id": "H07",
+  "tier": "A",
+  "citation": {
+   "title": "On Autopilot? An Empirical Study of Human-AI Teaming and Review Practices in Open Source",
+   "authors_or_entity": "Haoyu Gao, Peerachai Banyongrakkul, Hao Guan, Mansooreh Zahedi, Christoph Treude",
+   "year": 2026
+  },
+  "canonical_url": "https://arxiv.org/abs/2601.13754",
+  "canonical_version": "arXiv v1, 20 January 2026; accepted as MSR short paper per arXiv comment.",
+  "publication_date": "2026-01-20",
+  "search_provenance": {
+   "queries": [
+    "Q03",
+    "Q48"
+   ],
+   "channel": "WebSearch (standard) + arXiv abstract page via curl",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "Abstract",
+  "opened_url": "https://arxiv.org/abs/2601.13754",
+  "relevance": "Direct",
+  "relationship": "May support part 2 (human-covered share falls): AI-co-authored PRs from non-owners mostly merge without explicit review; also fits ALT-1 (light review was already usual for some PR types).",
+  "hypothesis_comparison": "HUM-3 part 2 (coverage response; ownership gate). Rivals: ALT-1, ALT-3 (task mix of AI PRs), ALT-5. Discriminating question: is the lower review share specific to AI co-authorship at equal content and author ownership?",
+  "diagnostic_assessment": "Observed (abstract): over 67.5% of AI-co-authored PRs come from contributors without prior code ownership; AI-co-authored PRs merge significantly faster with minimal feedback; those from non-owners receive the least feedback, 'approximately 80% merged without any explicit review', unlike human PRs where non-owners receive the most feedback. Cross-sectional comparison with a human-PR baseline; no volume per reviewer, no detection outcome. Provisional.",
+  "inclusion_result": "Included",
+  "decision_reason": "Measures human review coverage of AI PRs against a human baseline.",
+  "research_entity": "Authors as listed; affiliations not shown on the page read (record in Flow A).",
+  "funding": "Not stated on the abstract page read; unknown at screening depth (check in Flow A).",
+  "conflicts": "None declared on the page read; unknown at screening depth.",
+  "scope": "AIDev dataset extended with code-ownership and human-PR baseline; open source.",
+  "external_validity": "Open source; 'explicit review' as recorded on GitHub; short paper.",
+  "replication": "Partial and dependent: H02/H03 use the same dataset family.",
+  "underlying_study": "Gao et al. (arXiv 2601.13754).",
+  "proposed_routing": "Accept for Flow A",
+  "arm": "primary (evidence-scout, claude-opus-5-5)"
+ },
+ {
+  "id": "H08",
+  "tier": "A",
+  "citation": {
+   "title": "The Impact of Large Language Models (LLMs) on Code Review Process",
+   "authors_or_entity": "Antonio Collante, Samuel Abedu, SayedHassan Khatoonabadi, Ahmad Abdellatif, Ebube Alor, Emad Shihab",
+   "year": 2025
+  },
+  "canonical_url": "https://arxiv.org/abs/2508.11034",
+  "canonical_version": "arXiv v2, 13 November 2025 (v1 14 August 2025); preprint.",
+  "publication_date": "2025-11-13 (v2)",
+  "search_provenance": {
+   "queries": [
+    "Q01",
+    "Q50"
+   ],
+   "channel": "WebSearch (standard) + arXiv abstract page via curl",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "Abstract",
+  "opened_url": "https://arxiv.org/abs/2508.11034",
+  "relevance": "Direct",
+  "relationship": "May contradict part 2's 'wait longer' response within its scope: GPT-assisted PRs had shorter resolution, review and waiting times; fits ALT-5 (which PRs authors choose to assist) and ALT-3 (task mix).",
+  "hypothesis_comparison": "HUM-3 part 2 (waiting) and part 1. Rivals: ALT-5 (selection of PRs and developers into GPT use), ALT-3 (60% optimisation, 26% bug fixing, 12% documentation). Discriminating question: does waiting per unit content change for comparable PRs with and without AI assistance?",
+  "diagnostic_assessment": "Observed (abstract): 25,473 PRs from 9,254 projects; GPT-assisted PRs identified by heuristics to 95% labelling accuracy; median resolution 9 vs 23 hours (more than 60% lower); review time −33%; waiting before acceptance −87%. Direction: contrary to longer waiting, cross-sectional and unadjusted for self-selection in what is shown in the abstract. Missing: per-reviewer volume, detection. Provisional; this is a contrary candidate the falsifier arm should also see.",
+  "inclusion_result": "Included",
+  "decision_reason": "Contrary AI-era observation on review time; meets inclusion.",
+  "research_entity": "Authors as listed; affiliations not shown on the page read (record in Flow A).",
+  "funding": "Not stated on the abstract page read; unknown at screening depth (check in Flow A).",
+  "conflicts": "None declared on the page read; unknown at screening depth.",
+  "scope": "GitHub PRs, 2023–2024 era of GPT use detectable from PR text; review phases timed.",
+  "external_validity": "Only PRs where GPT use is mentioned (disclosure selection); early adopters.",
+  "replication": "Unavailable.",
+  "underlying_study": "Collante et al. (arXiv 2508.11034).",
+  "proposed_routing": "Accept for Flow A",
+  "arm": "primary (evidence-scout, claude-opus-5-5)"
+ },
+ {
+  "id": "H09",
+  "tier": "A",
+  "citation": {
+   "title": "From Human-Centric to Agentic Code Review: The Impact of Different Generations of Generative AI Technology on Review Quality",
+   "authors_or_entity": "Suzhen Zhong, Shayan Noei, Bram Adams, Ying Zou (Queen's University)",
+   "year": 2026
+  },
+  "canonical_url": "https://arxiv.org/abs/2607.13196",
+  "canonical_version": "arXiv v1, 14 July 2026; preprint.",
+  "publication_date": "2026-07-14",
+  "search_provenance": {
+   "queries": [
+    "Q08",
+    "Q36"
+   ],
+   "channel": "WebSearch (standard) + arXiv abstract page via curl",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "Abstract",
+  "opened_url": "https://arxiv.org/abs/2607.13196",
+  "relevance": "Direct",
+  "relationship": "May weaken part 3 remedy 4 (AI tools for the receiving role) as a quality remedy: faster review decisions with agent reviewers, without better review quality.",
+  "hypothesis_comparison": "HUM-3 part 3 remedy 4; part 2 (hand checking to automation). Rivals: ALT-6b (remedy value), ALT-5 (projects choosing adoption practice). Discriminating question: does an AI reviewer shorten intake without lowering detection?",
+  "diagnostic_assessment": "Observed (abstract): 1.02 million reviewed PRs from 207 GitHub projects across human-centric, LLM-assisted and agentic review eras; agent-involved collaboration patterns associated with faster review decisions under two adoption practices; 'these efficiency gains do not translate into better review quality'. Quality metric definition and magnitudes not read at abstract depth. Observational era comparison. Provisional.",
+  "inclusion_result": "Included",
+  "decision_reason": "Large AI-era observational comparison of review efficiency and quality with AI reviewers.",
+  "research_entity": "Authors as listed; affiliations not shown on the page read (record in Flow A). Same first authors as H24.",
+  "funding": "Not stated on the abstract page read; unknown at screening depth (check in Flow A).",
+  "conflicts": "None declared on the page read; unknown at screening depth.",
+  "scope": "207 GitHub projects transitioning across three review eras; reviewer interaction sequences; review efficiency and a review-quality measure.",
+  "external_validity": "Open source; era comparison confounded with calendar changes; quality proxy to be checked.",
+  "replication": "Same group as H24 (2603.15911); not independent.",
+  "underlying_study": "Zhong, Noei, Adams & Zou (arXiv 2607.13196).",
+  "proposed_routing": "Accept for Flow A",
+  "arm": "primary (evidence-scout, claude-opus-5-5)"
+ },
+ {
+  "id": "H10",
+  "tier": "A",
+  "citation": {
+   "title": "3100 Opinions on Code Review in an AI World: Building Causal Theory from Practitioner Discourse",
+   "authors_or_entity": "Shyam Agarwal, Courtney Miller, Christian Kästner, Bogdan Vasilescu (Carnegie Mellon University)",
+   "year": 2026
+  },
+  "canonical_url": "https://arxiv.org/abs/2607.07980",
+  "canonical_version": "arXiv v1, 8 July 2026; preprint.",
+  "publication_date": "2026-07-08",
+  "search_provenance": {
+   "queries": [
+    "Q08",
+    "Q50"
+   ],
+   "channel": "WebSearch (standard) + arXiv abstract page via curl",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "Abstract",
+  "opened_url": "https://arxiv.org/abs/2607.07980",
+  "relevance": "Contextual",
+  "relationship": "Contextualizes parts 1 and 2 and supports ALT-3 as a measurement concern: its motivating mining analysis finds agent PRs reviewed less often and merged faster, but 'the direction of these trends flips under different but equally defensible analysis choices'.",
+  "hypothesis_comparison": "HUM-3 parts 1–2; ALT-3 (counting and specification choices). Discriminating question: which analysis choices produce the coverage and speed differences, and are they stable?",
+  "diagnostic_assessment": "Observed (abstract): agent-authored PRs reviewed less often, merged several times faster and discussed less than human PRs, with sign flips under alternative specifications; main contribution is a causal model (26 constructs, 67 relationships) coded from 3,100 of 38,709 grey-literature documents with an LLM-assisted pipeline. The theory is practitioner opinion, not observation of review. Provisional.",
+  "inclusion_result": "Included",
+  "decision_reason": "Relevant specification-sensitivity observation; main content is coded discourse, so context only.",
+  "research_entity": "Carnegie Mellon University; same group as registered P-2026-12, P-2025-12, P-2026-02 (cmu-vasilescu-group family).",
+  "funding": "Not stated on the abstract page read; unknown at screening depth (check in Flow A).",
+  "conflicts": "None declared on the page read; unknown at screening depth.",
+  "scope": "Public GitHub activity (motivating analysis) and engineering blogs and Reddit threads (theory).",
+  "external_validity": "Grey-literature opinions; mining analysis details not read.",
+  "replication": "Same author family as registered sources; not independent of P-2026-12.",
+  "underlying_study": "Agarwal, Miller, Kästner & Vasilescu (arXiv 2607.07980).",
+  "proposed_routing": "Context only",
+  "arm": "primary (evidence-scout, claude-opus-5-5)",
+  "second_arm": {
+   "id": "F04",
+   "arm": "disconfirmation (falsifier, claude-sonnet-5-5)",
+   "search_provenance": {
+    "queries": [
+     "D03",
+     "D23"
+    ],
+    "channel": "WebSearch (standard) to locate; original opened by WebFetch/curl",
+    "date": "2026-12-21"
+   },
+   "canonical_url": "https://arxiv.org/abs/2607.07980",
+   "opened_url": "https://arxiv.org/pdf/2607.07980 (PDF downloaded by curl and read in part)",
+   "screening_depth": "Abstract plus introduction and Section II (full PDF read in part with pdftotext)",
+   "relevance": "Adjacent",
+   "relationship": "contextualize; weaken (part 1 and 2, stability of repository-mining signs); theory source for part 2 moderators",
+   "hypothesis_comparison": "Part 1 (direction of PR size), part 2 (review depth, load); ALT-3 (operationalisation). Discriminating question: does the sign of the agent-versus-human review difference survive alternative defensible operationalisations?",
+   "diagnostic_assessment": "Observed (abstract; Section II-B): a motivating GitHub analysis finds agent-authored PRs reviewed less often, merged several times faster and discussed less, 'yet the direction of these trends flips under different but equally defensible analysis choices'; the introduction says repository-mining studies report 'opposite signs for basic quantities such as how large agent-authored changes are'; Section V says 'studies conflict on whether AI-authored PRs are larger or smaller and more focused' (the authors' reading of other studies). The empirical component is tertiary; the main product is a 26-construct, 67-relationship theory from 3,100 grey-literature documents coded with an LLM-assisted pipeline, whose central claim is that the team's expertise and review structure set the sign of the AI effect. Direction: weakens confidence that any single sign for PR size or review depth is established; no volume per receiver, no checking time, no detection. Same research group as P-2026-12 (family dependence). Numbers of the motivating analysis not read in full. Provisional.",
+   "inclusion_result": "Included",
+   "decision_reason": "Documents instability of signs across analysis choices and states competing causal stories explicitly; relevant to ALT-3 and part 2 moderators.",
+   "proposed_routing": "Context only"
+  },
+  "cross_references": [
+   "F04 (the same work, screened independently by the disconfirmation arm; its assessment is kept in second_arm)"
+  ]
+ },
+ {
+  "id": "H11",
+  "tier": "A",
+  "citation": {
+   "title": "Generative AI for Pull Request Descriptions: Adoption, Impact, and Developer Interventions",
+   "authors_or_entity": "Tao Xiao, Hideaki Hata, Christoph Treude, Kenichi Matsumoto",
+   "year": 2024
+  },
+  "canonical_url": "https://arxiv.org/abs/2402.08967",
+  "canonical_version": "arXiv v1, 14 February 2024; published in Proc. ACM Softw. Eng. (FSE 2024), vol. 1, article 47 per the PDF footer (publisher version not opened).",
+  "publication_date": "2024-02-14",
+  "search_provenance": {
+   "queries": [
+    "Q08",
+    "Q50"
+   ],
+   "channel": "WebSearch (standard) + arXiv abstract page via curl",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "Abstract plus reference list (snowballing)",
+  "opened_url": "https://arxiv.org/abs/2402.08967; https://arxiv.org/pdf/2402.08967",
+  "relevance": "Direct",
+  "relationship": "May weaken part 3's prediction for prose summaries on the intake-time outcome: PRs with Copilot-generated descriptions needed less review time and were more likely merged; no detection or understanding outcome, so it cannot show verification moved onto the summary or not.",
+  "hypothesis_comparison": "HUM-3 part 3 remedy 3 (AI-written summary). Rivals: ALT-5 (which authors adopt Copilot for PRs), ALT-6b. Discriminating question: with an AI description, is intake shorter at equal later detection?",
+  "diagnostic_assessment": "Observed (abstract): 18,256 PRs with partly AI-written descriptions; 'PRs enhanced by Copilot for PRs require less review time and have a higher likelihood of being merged'; developers often add manual text. Magnitudes not read at abstract depth; observational with matching (entropy balancing is cited in references). Missing: detection, understanding. Provisional.",
+  "inclusion_result": "Included",
+  "decision_reason": "Observational test of an AI-written summary on review time, the intake side of remedy 3.",
+  "research_entity": "Nara Institute of Science and Technology, Shinshu University, Singapore Management University (confirm).",
+  "funding": "Not stated on the abstract page read; unknown at screening depth (check in Flow A).",
+  "conflicts": "None declared on the page read; unknown at screening depth.",
+  "scope": "Open-source GitHub PRs in 2023 using GitHub Copilot for PRs; review time, merge likelihood, developer edits.",
+  "external_validity": "Early adopters of a preview feature; open source; outcome is time and merge, not quality.",
+  "replication": "Unavailable (forward search Q50 found no replication).",
+  "underlying_study": "Xiao, Hata, Treude & Matsumoto, FSE 2024.",
+  "proposed_routing": "Accept for Flow A",
+  "arm": "primary (evidence-scout, claude-opus-5-5)",
+  "second_arm": {
+   "id": "F08",
+   "arm": "disconfirmation (falsifier, claude-sonnet-5-5)",
+   "search_provenance": {
+    "queries": [
+     "D02",
+     "D28",
+     "D40"
+    ],
+    "channel": "WebSearch (standard) to locate; original opened by WebFetch/curl",
+    "date": "2026-12-21"
+   },
+   "canonical_url": "https://doi.org/10.1145/3643773",
+   "opened_url": "https://arxiv.org/pdf/2402.08967 (PDF downloaded by curl and read in part)",
+   "screening_depth": "Abstract plus introduction (full PDF first pages read with pdftotext)",
+   "relevance": "Direct",
+   "relationship": "weaken (part 3: AI-written PR description may cut intake time with no measured loss); the card's prediction for a prose summary is tested only on intake time here",
+   "hypothesis_comparison": "Part 3 remedy 3 (AI-written summary or explanation; the card predicts verification moves onto the summary and no benefit for a representation that cannot be checked). Rivals ALT-5 (selection of adopters), ALT-6b. Discriminating question: with the summary, do reviewers take less time and detect equally later?",
+   "diagnostic_assessment": "Observed (abstract; introduction): 18,256 PRs with AI-generated description parts (Copilot for PRs) against 50,695 PRs without, in open-source projects; Copilot-for-PRs PRs show a reduction of review time by an average of 19.3 hours and a 1.57 times higher likelihood of being merged; 13 categories of supplementary information and seven editorial actions by developers. Review time is defined as PR creation to closure. Direction: a lower elapsed time with the AI-written description, which would weaken the card's prediction of no benefit if it held for intake; elapsed time is not active effort, adoption was self-selected (ALT-5), the tool-use label is a marker tag, and there is no detection, understanding or escaped-defect outcome. Provisional.",
+   "inclusion_result": "Included",
+   "decision_reason": "Observational comparison of an AI-written summary against no summary on review time and merge likelihood; the main contrary item for prose summaries, with its limits.",
+   "proposed_routing": "Accept for Flow A"
+  },
+  "cross_references": [
+   "F08 (the same work, screened independently by the disconfirmation arm; its assessment is kept in second_arm)"
+  ]
+ },
+ {
+  "id": "H12",
+  "tier": "A",
+  "citation": {
+   "title": "Plausible Is Not Enough: Trust and Evidence in AI-Authored Pull Request Review",
+   "authors_or_entity": "Md Shamimur Rahman, Khairul Alam, Banani Roy, Chanchal K. Roy (University of Saskatchewan)",
+   "year": 2026
+  },
+  "canonical_url": "https://arxiv.org/abs/2610.21144",
+  "canonical_version": "arXiv v1, 15 October 2026; preprint.",
+  "publication_date": "2026-10-15",
+  "search_provenance": {
+   "queries": [
+    "Q28"
+   ],
+   "channel": "WebSearch (standard) + arXiv abstract page via curl",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "Abstract",
+  "opened_url": "https://arxiv.org/abs/2610.21144",
+  "relevance": "Adjacent",
+  "relationship": "Contextualizes part 2 prediction 4 and part 3 remedy 2: reviewers report relying less on test coverage and more on their own reasoning and re-execution for AI PRs, and higher evidence requirements; self-report.",
+  "hypothesis_comparison": "HUM-3 part 2 prediction 4 (machine checking), part 3 remedies 2 and 5. Rivals: ALT-1. Discriminating question: do reviewers' actual checking times differ for AI PRs with and without passing tests?",
+  "diagnostic_assessment": "Observed (abstract): 239 practitioners, 31 countries, matched HPR/AIPR questions; 64.9% lower initial trust in AIPRs; own reasoning through critical cases sufficient for approval 55.2% (AIPR) vs 28.5% (HPR), with less reliance on test coverage; 61.1% higher evidence requirements; blocking under residual uncertainty 19.4% → 43.9%; unclear ownership pauses review 29.3% vs 14.6%. Stated practices only. Provisional.",
+  "inclusion_result": "Included",
+  "decision_reason": "Structured survey with stated method on reviewers' checking of AI PRs; bears on machine checking and ownership.",
+  "research_entity": "Authors as listed; affiliations not shown on the page read (record in Flow A).",
+  "funding": "Not stated on the abstract page read; unknown at screening depth (check in Flow A).",
+  "conflicts": "None declared on the page read; unknown at screening depth.",
+  "scope": "Survey of practitioners with code-review experience; self-reported trust and verification practice.",
+  "external_validity": "Self-selected respondents; stated, not observed, behaviour.",
+  "replication": "Same survey as H13 (one underlying study).",
+  "underlying_study": "Rahman, Alam, Roy & Roy 2026 practitioner survey (239 respondents), reported in arXiv 2610.21144 and 2610.11179.",
+  "proposed_routing": "Context only",
+  "arm": "primary (evidence-scout, claude-opus-5-5)"
+ },
+ {
+  "id": "H13",
+  "tier": "A",
+  "citation": {
+   "title": "Who Pays the Review Cost? Triage, Fairness, and Accountability in AI-authored Pull Requests",
+   "authors_or_entity": "Md Shamimur Rahman, Khairul Alam, Banani Roy, Chanchal K. Roy",
+   "year": 2026
+  },
+  "canonical_url": "https://arxiv.org/abs/2610.11179",
+  "canonical_version": "arXiv v1, 8 October 2026; preprint.",
+  "publication_date": "2026-10-08",
+  "search_provenance": {
+   "queries": [
+    "Q02",
+    "Q36"
+   ],
+   "channel": "WebSearch (standard) + arXiv abstract page via curl",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "Abstract",
+  "opened_url": "https://arxiv.org/abs/2610.11179",
+  "relevance": "Adjacent",
+  "relationship": "Same underlying survey as H12; 'reviewability debt' concept (work reviewers absorb when generated code lacks rationale, validation and ownership).",
+  "hypothesis_comparison": "As H12; counts once.",
+  "diagnostic_assessment": "Same 239-respondent survey; respondents describe review effort as conditional on bounded scope, rationale, validation beyond CI and post-merge ownership. Self-report. Provisional.",
+  "inclusion_result": "Excluded",
+  "decision_reason": "Second report of the same survey as H12; recorded and pointed to H12 so the study counts once.",
+  "research_entity": "Authors as listed; affiliations not shown on the page read (record in Flow A).",
+  "funding": "Not stated on the abstract page read; unknown at screening depth (check in Flow A).",
+  "conflicts": "None declared on the page read; unknown at screening depth.",
+  "scope": "As H12.",
+  "external_validity": "As H12.",
+  "replication": "Same study as H12.",
+  "underlying_study": "Same as H12.",
+  "proposed_routing": "Reject",
+  "arm": "primary (evidence-scout, claude-opus-5-5)"
+ },
+ {
+  "id": "H14",
+  "tier": "A",
+  "citation": {
+   "title": "Feeling Easier, Working Harder: Cognitive Load in AI-Assisted Code Comprehension",
+   "authors_or_entity": "Maryangela White, Maximilian Rose, Matthew Buckman, Amy McDonnell, Francisco Ortega, Bianca Trinkenreich",
+   "year": 2026
+  },
+  "canonical_url": "https://arxiv.org/abs/2611.12019",
+  "canonical_version": "arXiv v1, 9 November 2026; accepted to ICSE 2027 per arXiv comment.",
+  "publication_date": "2026-11-09",
+  "search_provenance": {
+   "queries": [
+    "Q21"
+   ],
+   "channel": "WebSearch (standard) + arXiv abstract page via curl",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "Abstract",
+  "opened_url": "https://arxiv.org/abs/2611.12019",
+  "relevance": "Direct",
+  "relationship": "May support part 3's prediction for prose explanations (a subset of readers read the AI's explanation in place of the code) and contextualizes part 2 (objective load rises with AI assistance while perceived load does not).",
+  "hypothesis_comparison": "HUM-3 part 2 (comprehension of others' code by snippet length) and part 3 remedy 3/4. Rivals: ALT-1. Discriminating question: does an AI explanation shorten intake without lowering comprehension of longer code?",
+  "diagnostic_assessment": "Observed (abstract): 3×2 within-subjects, 20 novice CS students, Java snippets of varying lengths with or without AI, then unassisted quiz; AI raised detection-response reaction times by 11.2% (objective workload) with unchanged perceived workload; comprehension high in both conditions, no evidence AI improved it, ceiling effect; some participants skimmed or read AI explanations in place of code. Small novice sample; no delayed outcome. Provisional.",
+  "inclusion_result": "Included",
+  "decision_reason": "Controlled AI-era comprehension study varying code length and AI aid.",
+  "research_entity": "Authors as listed; affiliations not shown on the page read (record in Flow A).",
+  "funding": "Not stated on the abstract page read; unknown at screening depth (check in Flow A).",
+  "conflicts": "None declared on the page read; unknown at screening depth.",
+  "scope": "20 novices; short Java snippets; laboratory; immediate quiz.",
+  "external_validity": "Students, snippets, single session.",
+  "replication": "Unavailable.",
+  "underlying_study": "White et al. (arXiv 2611.12019).",
+  "proposed_routing": "Accept for Flow A",
+  "arm": "primary (evidence-scout, claude-opus-5-5)"
+ },
+ {
+  "id": "H15",
+  "tier": "A",
+  "citation": {
+   "title": "The Comprehension Gap in LLM-Assisted Software Development: An Experiment",
+   "authors_or_entity": "Julian Oertel, Jil Klünder, Regina Hebig",
+   "year": 2026
+  },
+  "canonical_url": "https://arxiv.org/abs/2611.24216",
+  "canonical_version": "arXiv v1, 18 November 2026; preprint.",
+  "publication_date": "2026-11-18",
+  "search_provenance": {
+   "queries": [
+    "Q21"
+   ],
+   "channel": "WebSearch (standard) + arXiv abstract page via curl",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "Abstract",
+  "opened_url": "https://arxiv.org/abs/2611.24216",
+  "relevance": "Direct",
+  "relationship": "May support part 2 prediction 3 (self-check): comprehension of one's own generated code is lower than of self-written code; does not separate HUM-3 from HUM-1 because volume accepted is not varied.",
+  "hypothesis_comparison": "HUM-3 part 2 prediction 3; neighbour HUM-1. Rivals: ALT-1. Discriminating question: does the loss rise with the volume of generated content accepted at equal delegation?",
+  "diagnostic_assessment": "Observed (abstract): crossover, 35 participants (students, academic staff, developers); comprehension task solved on average 20% faster for self-written than generated code and 11% more mutations found; programming tasks significantly faster with the LLM; high reliance and low engagement associated with significantly lower comprehension. Uncertainty for the 20% and 11% figures not given in the abstract. Provisional.",
+  "inclusion_result": "Included",
+  "decision_reason": "Experiment with a detection-type comprehension outcome on one's own AI-assisted work.",
+  "research_entity": "Authors as listed; affiliations not shown on the page read (record in Flow A).",
+  "funding": "Not stated on the abstract page read; unknown at screening depth (check in Flow A).",
+  "conflicts": "None declared on the page read; unknown at screening depth.",
+  "scope": "35 participants, two programming tasks with and without LLM chat, mutation-finding comprehension task.",
+  "external_validity": "Short tasks, mixed population.",
+  "replication": "Unavailable.",
+  "underlying_study": "Oertel, Klünder & Hebig (arXiv 2611.24216).",
+  "proposed_routing": "Accept for Flow A",
+  "arm": "primary (evidence-scout, claude-opus-5-5)"
+ },
+ {
+  "id": "H16",
+  "tier": "A",
+  "citation": {
+   "title": "More Code, Less Understanding? On the Impact of AI Assistants on Developers' Productivity and Code Ownership",
+   "authors_or_entity": "Alberto Martin-Lopez, Rosalia Tufano, Emanuela Guglielmi, Ana B. Sanchez, Ana Lourdes Sanz, Simone Scalabrino, Rocco Oliveto, Sergio Segura, Gabriele Bavota",
+   "year": 2026
+  },
+  "canonical_url": "https://doi.org/10.1109/TSE.2026.3679627",
+  "canonical_version": "IEEE Transactions on Software Engineering, accepted author's version (author's site copy); publisher version not opened.",
+  "publication_date": "2026 (date not shown on the copy read)",
+  "search_provenance": {
+   "queries": [
+    "Q22"
+   ],
+   "channel": "WebSearch (standard) + WebFetch of author-site PDF",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "Full text summary via WebFetch (design, Sections II–IV, Tables VII–VIII); numbers to be checked against the PDF in Flow A",
+  "opened_url": "https://sscalabrino.github.io/files/2026/TSE2026MoreCodeLess.pdf",
+  "relevance": "Direct",
+  "relationship": "May support part 2 prediction 3 (self-check): with AI, more code is completed and fewer questions about one's own code are answered correctly.",
+  "hypothesis_comparison": "HUM-3 part 2 prediction 3; neighbour HUM-1. Rivals: ALT-1. Discriminating question: does the ownership loss scale with the amount of accepted code (completeness more than doubled)?",
+  "diagnostic_assessment": "Observed (WebFetch summary of the author copy, Section III-B, Table VII): 69 participants (34 BSc, 13 MSc, 8 researchers, 14 professionals), crossover with and without Copilot; completeness more than 2× the median with AI; median correct answers 100% (no AI) vs 87.5% (AI); logistic mixed model OR = 0.58, 95% CI [0.38, 0.91], p = 0.016; average marginal effect −5.95 pp [−10.8, −1.1]; professionals and researchers only OR = 0.55 [0.17, 1.79], not significant; answering time median 14 vs 11 min, not robust. Questions generated by an LLM. Provisional.",
+  "inclusion_result": "Included",
+  "decision_reason": "Peer-reviewed controlled experiment on understanding of one's own AI-assisted code with interval estimates.",
+  "research_entity": "Authors as listed; affiliations not shown on the page read (record in Flow A).",
+  "funding": "Not stated on the abstract page read; unknown at screening depth (check in Flow A).",
+  "conflicts": "None declared on the page read; unknown at screening depth.",
+  "scope": "69 participants, eight Java/Python tasks, 75-minute limit, immediate written questions without AI.",
+  "external_validity": "Mostly students; immediate, not delayed; Copilot only.",
+  "replication": "Unavailable.",
+  "underlying_study": "Martin-Lopez et al., TSE 2026 (DOI 10.1109/TSE.2026.3679627).",
+  "proposed_routing": "Accept for Flow A",
+  "arm": "primary (evidence-scout, claude-opus-5-5)"
+ },
+ {
+  "id": "H17",
+  "tier": "A",
+  "citation": {
+   "title": "Same Scrutiny, More Time: Eye Tracking Insights into Reviewing LLM-Labelled Code",
+   "authors_or_entity": "Ranim Khojah, Francisco Gomes de Oliveira Neto, Mazen Mohamad, Julian Frattini, Philipp Leitner",
+   "year": 2026
+  },
+  "canonical_url": "https://arxiv.org/abs/2606.26505",
+  "canonical_version": "arXiv v2, 30 August 2026 (v1 25 June 2026); ASE 2026 proceedings pp. 1170–1181, DOI 10.1145/3832783.3834423 per Chalmers record.",
+  "publication_date": "2026-08-30 (v2)",
+  "search_provenance": {
+   "queries": [
+    "Q23",
+    "Q47"
+   ],
+   "channel": "WebSearch (standard) + Chalmers record via WebFetch + arXiv via curl",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "Abstract plus method section of the arXiv PDF",
+  "opened_url": "https://arxiv.org/abs/2606.26505; https://arxiv.org/pdf/2606.26505; https://research.chalmers.se/en/publication/555365",
+  "relevance": "Direct",
+  "relationship": "May weaken the 'checks less deeply' response for labelled LLM code at small size: thoroughness unchanged and more fixation time; contextualizes part 2 (time cost of reviewing AI code).",
+  "hypothesis_comparison": "HUM-3 part 2 (depth and time per unit content). Rivals: ALT-1. Discriminating question: does checking depth per line of AI code fall when volume and time pressure rise? (Here volume is fixed and small.)",
+  "diagnostic_assessment": "Observed (abstract; Section III): Wizard-of-Oz experiment, 32 practitioners from 20 organisations; four Python files of about 77 ± 10 lines each, up to 10 minutes per PR; Bayesian analysis: thoroughness (saccade measures) did not change, total fixation time on LLM-labelled code was longer; 20 participants described criteria shifts, 14 used the prompt. Posterior magnitudes not yet read. No load manipulation. Provisional.",
+  "inclusion_result": "Included",
+  "decision_reason": "Peer-reviewed experiment on reviewing AI-labelled code with eye tracking.",
+  "research_entity": "Chalmers University of Technology / University of Gothenburg; RISE.",
+  "funding": "Not stated on the abstract page read; unknown at screening depth (check in Flow A).",
+  "conflicts": "None declared on the page read; unknown at screening depth.",
+  "scope": "32 practitioners; four small PRs; laboratory; label manipulation only.",
+  "external_validity": "Small changes, short sessions, label not actual provenance.",
+  "replication": "Unavailable.",
+  "underlying_study": "Khojah et al., ASE 2026.",
+  "proposed_routing": "Accept for Flow A",
+  "arm": "primary (evidence-scout, claude-opus-5-5)",
+  "second_arm": {
+   "id": "F05",
+   "arm": "disconfirmation (falsifier, claude-sonnet-5-5)",
+   "search_provenance": {
+    "queries": [
+     "D08",
+     "D09"
+    ],
+    "channel": "WebSearch (standard) to locate; original opened by WebFetch/curl",
+    "date": "2026-12-21"
+   },
+   "canonical_url": "https://arxiv.org/abs/2606.26505",
+   "opened_url": "https://arxiv.org/pdf/2606.26505 (PDF downloaded by curl and read in part)",
+   "screening_depth": "Abstract plus introduction (full PDF first pages read with pdftotext)",
+   "relevance": "Direct",
+   "relationship": "weaken (part 2: checking depth does not fall for LLM-labelled code); contextualize (adaptation of strategy)",
+   "hypothesis_comparison": "Part 2 response 'checks less deeply per unit of content'; ALT-2. Discriminating question: does the label alone change thoroughness (gaze) or time at equal content?",
+   "diagnostic_assessment": "Observed (abstract; introduction): Wizard-of-Oz experiment, 32 participants reviewing four Python files presented as PRs, code labelled or not labelled LLM-generated, eye tracking with Bayesian analysis and exit interviews. 'Thoroughness (saccade lengths) is comparable'; participants fixated longer on LLM-labelled code (up to 60% more for more complex code); 20 participants said they treated labelled and unlabelled code alike while 12 applied different strategies; 14 used the prompt during review. Direction: no loss of thoroughness measured and more time spent on labelled code, so against the idea that AI provenance by itself shortens checking; but content volume was not varied, no later outcome, no detection result reported in what I read, and the code was not actually AI-produced. Provisional.",
+   "inclusion_result": "Included",
+   "decision_reason": "Experimental null on thoroughness with a time increase; shows reviewers adapting strategy.",
+   "proposed_routing": "Accept for Flow A"
+  },
+  "cross_references": [
+   "F05 (the same work, screened independently by the disconfirmation arm; its assessment is kept in second_arm)"
+  ]
+ },
+ {
+  "id": "H18",
+  "tier": "A",
+  "citation": {
+   "title": "How Readable is Model-generated Code? Examining Readability and Visual Inspection of GitHub Copilot",
+   "authors_or_entity": "Naser Al Madi",
+   "year": 2022
+  },
+  "canonical_url": "https://arxiv.org/abs/2208.14613",
+  "canonical_version": "arXiv v2, 1 September 2022 (v1 31 August 2022); later venue not checked.",
+  "publication_date": "2022-09-01",
+  "search_provenance": {
+   "queries": [
+    "Q47"
+   ],
+   "channel": "WebSearch (standard) + arXiv abstract page via curl",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "Abstract",
+  "opened_url": "https://arxiv.org/abs/2208.14613",
+  "relevance": "Direct",
+  "relationship": "May support part 2 ('checks less deeply'): programmers direct less visual attention to model-generated code of comparable readability.",
+  "hypothesis_comparison": "HUM-3 part 2 (depth per unit content) and prediction 3. Rivals: ALT-1. Discriminating question: is lower attention to generated code associated with lower detection?",
+  "diagnostic_assessment": "Observed (abstract): human experiment, n = 21; model-generated code comparable in complexity and readability to human pair-programmer code; eye tracking shows, 'to a statistically significant level', less visual attention to model-generated code. Small sample; no detection outcome in the abstract. Provisional.",
+  "inclusion_result": "Included",
+  "decision_reason": "AI-era (2022) controlled observation of reading attention to AI code.",
+  "research_entity": "Authors as listed; affiliations not shown on the page read (record in Flow A).",
+  "funding": "Not stated on the abstract page read; unknown at screening depth (check in Flow A).",
+  "conflicts": "None declared on the page read; unknown at screening depth.",
+  "scope": "21 programmers; Copilot-generated vs human-written code; eye tracking and readability.",
+  "external_validity": "Small lab sample; early Copilot.",
+  "replication": "Unavailable; contrast with H17 (labelled code drew more fixation time).",
+  "underlying_study": "Al Madi 2022 (arXiv 2208.14613).",
+  "proposed_routing": "Accept for Flow A",
+  "arm": "primary (evidence-scout, claude-opus-5-5)"
+ },
+ {
+  "id": "H19",
+  "tier": "A",
+  "citation": {
+   "title": "A Study on Developer Behaviors for Validating and Repairing LLM-Generated Code Using Eye Tracking and IDE Actions",
+   "authors_or_entity": "Ningzhi Tang, Meng Chen, Zheng Ning, Aakash Bansal, Yu Huang, Collin McMillan, Toby Jia-Jun Li",
+   "year": 2024
+  },
+  "canonical_url": "https://arxiv.org/abs/2405.16081",
+  "canonical_version": "arXiv v1, 25 May 2024; later venue not checked.",
+  "publication_date": "2024-05-25",
+  "search_provenance": {
+   "queries": [
+    "Q23",
+    "Q25"
+   ],
+   "channel": "WebSearch (standard) + arXiv abstract page via curl",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "Abstract",
+  "opened_url": "https://arxiv.org/abs/2405.16081",
+  "relevance": "Adjacent",
+  "relationship": "Contextualizes part 2 and part 3: knowing that code is LLM-generated raised validation effort and performance; without the label developers often failed to identify LLM origin.",
+  "hypothesis_comparison": "HUM-3 part 2 (depth) and prediction 3. Rivals: ALT-1. Discriminating question: does provenance information trade time for detection?",
+  "diagnostic_assessment": "Observed (abstract): lab study, 28 participants randomly split into provenance-informed and uninformed groups validating and repairing Copilot code in three projects; provenance awareness 'led to improved performance, increased search efforts, more frequent Copilot usage, and higher cognitive workload'. Magnitudes not read. Provisional.",
+  "inclusion_result": "Included",
+  "decision_reason": "Randomised comparison on checking AI-generated code.",
+  "research_entity": "Authors as listed; affiliations not shown on the page read (record in Flow A).",
+  "funding": "Not stated on the abstract page read; unknown at screening depth (check in Flow A).",
+  "conflicts": "None declared on the page read; unknown at screening depth.",
+  "scope": "28 participants; three projects; eye tracking, IDE actions, NASA-TLX.",
+  "external_validity": "Lab; small sample.",
+  "replication": "Related to H17 (label effect); independent groups.",
+  "underlying_study": "Tang et al. (arXiv 2405.16081).",
+  "proposed_routing": "Accept for Flow A",
+  "arm": "primary (evidence-scout, claude-opus-5-5)"
+ },
+ {
+  "id": "H20",
+  "tier": "A",
+  "citation": {
+   "title": "Reading Between the Lines: Modeling User Behavior and Costs in AI-Assisted Programming",
+   "authors_or_entity": "Hussein Mozannar, Gagan Bansal, Adam Fourney, Eric Horvitz",
+   "year": 2022
+  },
+  "canonical_url": "https://arxiv.org/abs/2210.14306",
+  "canonical_version": "arXiv v5, 22 April 2024 (v1 25 October 2022); CHI 2024 per arXiv comment.",
+  "publication_date": "2024-04-22 (v5)",
+  "search_provenance": {
+   "queries": [
+    "Q27"
+   ],
+   "channel": "WebSearch (standard) + arXiv abstract page via curl",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "Abstract plus HTML full text (v5) results on verification time",
+  "opened_url": "https://arxiv.org/abs/2210.14306; https://arxiv.org/html/2210.14306v5",
+  "relevance": "Direct",
+  "relationship": "May support part 2 prediction 3 (self-check): verifying suggestions is the largest time share, and accepted suggestions are often verified later or not completely ('deferring thought').",
+  "hypothesis_comparison": "HUM-3 part 2 prediction 3 and the active-checking-time outcome. Rivals: ALT-1 (verification absorbed within the session). Discriminating question: does verification time per accepted line fall as accepted volume rises?",
+  "diagnostic_assessment": "Observed (HTML v5): 21 programmers labelled their Copilot sessions (CUPS); 'verifying suggestion' state 22.4% of time on average, the top state for 6 participants and at least 10% of session time for all but one; after deferring thought on an accepted suggestion, 53.2% verify immediately afterwards; adjusted mean verification time 15.21 s (median 6.48 s) vs 3.25 s (median 1.99 s) before adjustment. Small sample, retrospective labelling. Provisional.",
+  "inclusion_result": "Included",
+  "decision_reason": "Measures active checking time of AI suggestions by their author.",
+  "research_entity": "Microsoft Research (and MIT for the first author) per the CHI paper; confirm in Flow A.",
+  "funding": "Not stated on the abstract page read; unknown at screening depth (check in Flow A).",
+  "conflicts": "Inferred risk: Microsoft Research authors studying GitHub Copilot (a Microsoft-owned product).",
+  "scope": "21 programmers, coding tasks with Copilot, retrospective state labelling.",
+  "external_validity": "Small sample; 2022 Copilot; completions, not agents.",
+  "replication": "Unavailable.",
+  "underlying_study": "Mozannar et al., CHI 2024.",
+  "proposed_routing": "Accept for Flow A",
+  "arm": "primary (evidence-scout, claude-opus-5-5)"
+ },
+ {
+  "id": "H21",
+  "tier": "A",
+  "citation": {
+   "title": "Faster but Not Wiser: GitHub Copilot Decouples Programming Performance from Code Comprehension in Brownfield Tasks (v1 title: Comprehension-Performance Gap in GenAI-Assisted Brownfield Programming: A Replication and Extension)",
+   "authors_or_entity": "Yunhan Qiao, Md Istiak Hossain Shihab, Summit Haque, Christopher Hundhausen",
+   "year": 2025
+  },
+  "canonical_url": "https://arxiv.org/abs/2511.02922",
+  "canonical_version": "arXiv v3, 27 September 2026 (v1 4 November 2025, v2 11 May 2026); retitled; preprint.",
+  "publication_date": "2026-09-27 (v3)",
+  "search_provenance": {
+   "queries": [
+    "Q21"
+   ],
+   "channel": "WebSearch (standard) + arXiv abstract page via curl",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "Abstract (v3)",
+  "opened_url": "https://arxiv.org/abs/2511.02922",
+  "relevance": "Direct",
+  "relationship": "Screened earlier as D10 in governance/reviews/issue-111-2026-10-23-candidates.json (Held for version reconciliation, owner #93). Current v3: no comprehension improvement with Copilot despite performance gains; fits HUM-1 and part 2 prediction 3 without a volume test.",
+  "hypothesis_comparison": "As D10; HUM-3 part 2 prediction 3. Discriminating question unchanged.",
+  "diagnostic_assessment": "Observed (v3 abstract): within-subjects, 15 graduate students; overall comprehension not improved with Copilot (p = 0.59); exploratory category estimates (ρ = 0.50, ρ = −0.57) not significant after correction; higher-comprehension participants made write-then-view transitions 4.7× more often (p = 0.001). The D10 record gives 18 participants for v1, so the sample changed between versions. Non-significance is not equivalence. Provisional.",
+  "inclusion_result": "Held",
+  "decision_reason": "Earlier candidate D10 (#111) is Held for version reconciliation; v3 now exists with a changed title and sample; the version change is recorded for the D10 owner rather than re-routed here.",
+  "research_entity": "Authors as listed; affiliations not shown on the page read (record in Flow A). See D10 record in #111.",
+  "funding": "Not stated on the abstract page read; unknown at screening depth (check in Flow A).",
+  "conflicts": "None declared on the page read; unknown at screening depth.",
+  "scope": "Graduate students; brownfield feature tasks; immediate comprehension.",
+  "external_validity": "Small student sample.",
+  "replication": "Extension of a Shihab study; same group.",
+  "underlying_study": "Qiao et al. = D10 of #111 (arXiv 2511.02922).",
+  "proposed_routing": "Hold",
+  "arm": "primary (evidence-scout, claude-opus-5-5)",
+  "second_arm": {
+   "id": "F06",
+   "arm": "disconfirmation (falsifier, claude-sonnet-5-5)",
+   "search_provenance": {
+    "queries": [
+     "D10"
+    ],
+    "channel": "WebSearch (standard) to locate; original opened by WebFetch/curl",
+    "date": "2026-12-21"
+   },
+   "canonical_url": "https://arxiv.org/abs/2511.02922",
+   "opened_url": "https://arxiv.org/pdf/2511.02922 (PDF downloaded by curl and read in part)",
+   "screening_depth": "Abstract plus introduction (full PDF first pages read with pdftotext)",
+   "relevance": "Adjacent",
+   "relationship": "weaken (part 2 consequence at self-checking: no detected comprehension loss, imprecise); contextualize for HUM-1. Earlier screening: candidate D10 in governance/reviews/issue-111-2026-10-23-candidates.json (not in the registry)",
+   "hypothesis_comparison": "Part 2 prediction 3 (effect at self-checking) and the link to HUM-1; ALT-1. Discriminating question: does comprehension differ with and without the assistant at equal task time?",
+   "diagnostic_assessment": "Observed (abstract): within-subjects, 15 computer-science graduate students, feature tasks in an unfamiliar codebase with and without Copilot; significant gains in speed and correctness with Copilot; 'no corresponding improvement in overall comprehension (p = 0.59)'; performance gains not significantly associated with comprehension gains; exploratory category estimates (rho = 0.50 for where to modify, rho = -0.57 for explaining how code works) not significant after correction; participants with higher comprehension made write-then-view transitions 4.7 times as often (p = 0.001). Direction: no detected difference in comprehension, not a measured preservation; n = 15, same-session, not an equivalence test; volume of accepted content not varied. Provisional.",
+   "inclusion_result": "Included",
+   "decision_reason": "Null on overall comprehension at self-checking; already screened once (D10); recorded again with pointer.",
+   "proposed_routing": "Context only"
+  },
+  "cross_references": [
+   "F06 (the same work, screened independently by the disconfirmation arm; its assessment is kept in second_arm)"
+  ],
+  "arm_proposed_routing": {
+   "primary": "Hold",
+   "disconfirmation": "Context only"
+  },
+  "routing_note": "The arms differ (primary: Hold; disconfirmation: Context only). Kept as Hold: the work is candidate D10 of the #111 register, held there for version reconciliation, and a third version with a changed title and sample now exists; the version question belongs to D10's owner."
+ },
+ {
+  "id": "H22",
+  "tier": "A",
+  "citation": {
+   "title": "RovoDev Code Reviewer: A Large-Scale Online Evaluation of LLM-based Code Review Automation at Atlassian",
+   "authors_or_entity": "Kla Tantithamthavorn, Yaotian Zou, Andy Wong, Michael Gupta, Zhe Wang, Mike Buller, Ryan Jiang, Matthew Watson, Minwoo Jeong, Kun Chen, Ming Wu",
+   "year": 2026
+  },
+  "canonical_url": "https://arxiv.org/abs/2601.01129",
+  "canonical_version": "arXiv v2, 20 January 2026 (v1 3 January 2026); ICSE 2026 SEIP per arXiv comment (proceedings version not opened).",
+  "publication_date": "2026-01-20 (v2)",
+  "search_provenance": {
+   "queries": [
+    "Q34"
+   ],
+   "channel": "WebSearch (standard) + arXiv abstract page via curl",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "Abstract plus reference list (snowballing)",
+  "opened_url": "https://arxiv.org/abs/2601.01129; https://arxiv.org/pdf/2601.01129",
+  "relevance": "Direct",
+  "relationship": "May weaken part 3's risk for remedy 4 on intake time (PR cycle time down) while showing the human-coverage substitution the card flags (human-written comments down 35.6%); no detection or ownership outcome.",
+  "hypothesis_comparison": "HUM-3 part 3 remedy 4; part 2 (hand checking to automation). Rivals: ALT-6b, ALT-5 (rollout timing and team choice). Discriminating question: faster intake at equal later detection and understanding?",
+  "diagnostic_assessment": "Observed (abstract): one-year offline, online and user-feedback evaluation in Atlassian Bitbucket; 38.70% of generated comments led to code changes; PR cycle time −30.8%; human-written comments −35.6%. Comparison design and uncertainty not read at abstract depth. Missing: detection, escaped defects, reviewer understanding. Provisional.",
+  "inclusion_result": "Included",
+  "decision_reason": "Industrial field evaluation of an AI tool for the receiving role with intake and human-coverage measures.",
+  "research_entity": "Atlassian (authors listed with Atlassian per the paper; Tantithamthavorn also Monash University; confirm).",
+  "funding": "Internal company research (inferred; not checked).",
+  "conflicts": "Inferred risk: the vendor evaluates its own tool.",
+  "scope": "Atlassian internal repositories; one year; comment resolution, PR cycle time, human comment counts.",
+  "external_validity": "One firm, vendor-run; tool-specific.",
+  "replication": "Related to registered P-2024-03 (another firm's tool), not a replication.",
+  "underlying_study": "Tantithamthavorn et al., ICSE SEIP 2026.",
+  "proposed_routing": "Accept for Flow A",
+  "arm": "primary (evidence-scout, claude-opus-5-5)",
+  "second_arm": {
+   "id": "F09",
+   "arm": "disconfirmation (falsifier, claude-sonnet-5-5)",
+   "search_provenance": {
+    "queries": [
+     "D18",
+     "D30",
+     "D32"
+    ],
+    "channel": "WebSearch (standard) to locate; original opened by WebFetch/curl",
+    "date": "2026-12-21"
+   },
+   "canonical_url": "https://doi.org/10.1145/3786583.3786851",
+   "opened_url": "https://arxiv.org/pdf/2601.01129 (PDF downloaded by curl and read in part)",
+   "screening_depth": "Abstract plus introduction (full PDF first pages read with pdftotext)",
+   "relevance": "Direct",
+   "relationship": "weaken (part 3: AI tool for the receiving role, remedy 4, reported with intake benefits and no measured detection loss, vendor-internal); may support the card's caveat that no check of ownership accompanies replacement",
+   "hypothesis_comparison": "Part 3 remedy 4; rivals ALT-6b, ALT-5. Discriminating question: comparison of reviewers with and without the tool on active time and later detection, with displaced costs.",
+   "diagnostic_assessment": "Observed (abstract; RQ answers): one year of offline, online and user-feedback evaluation inside Atlassian, more than 1,900 repositories; 38.70% of generated comments led to code resolution (changes in later commits); PR cycle time decreased by 30.8%; human-written comments decreased by 35.6%; the abstract claims improved software quality ('finding errors with actionable suggestions') without a number. Direction: intake benefit reported (cycle time, fewer human comments) with no defect, escape or understanding outcome; a drop in human comments can mean offloaded checking or reduced checking, and the design does not separate them; comparator and adjustment not read. Funding by the studied company; effect sizes and design details unread. Provisional.",
+   "inclusion_result": "Included",
+   "decision_reason": "Large field evaluation of an AI review tool with intake outcomes; vendor-internal results recorded as a concern, not a ground for exclusion.",
+   "proposed_routing": "Accept for Flow A"
+  },
+  "cross_references": [
+   "F09 (the same work, screened independently by the disconfirmation arm; its assessment is kept in second_arm)"
+  ]
+ },
+ {
+  "id": "H23",
+  "tier": "A",
+  "citation": {
+   "title": "Impact of LLM-based Review Comment Generation in Practice: A Mixed Open-/Closed-source User Study",
+   "authors_or_entity": "Doriane Olewicki, Leuson Da Silva, Suhaib Mujahid, Arezou Amini, Benjamin Mah, Marco Castelluccio, Sarra Habchi, Foutse Khomh, Bram Adams",
+   "year": 2024
+  },
+  "canonical_url": "https://arxiv.org/abs/2411.07091",
+  "canonical_version": "arXiv v1, 11 November 2024; later venue not checked.",
+  "publication_date": "2024-11-11",
+  "search_provenance": {
+   "queries": [
+    "Q34"
+   ],
+   "channel": "WebSearch (standard) + arXiv abstract page via curl",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "Abstract",
+  "opened_url": "https://arxiv.org/abs/2411.07091",
+  "relevance": "Direct",
+  "relationship": "Contextualizes part 3 remedy 4: a small share of AI review comments are accepted; reviewer time to inspect them is measured.",
+  "hypothesis_comparison": "HUM-3 part 3 remedy 4 (displaced cost: time to inspect generated comments). Rivals: ALT-6b. Discriminating question: net intake time and detection with the tool vs without.",
+  "diagnostic_assessment": "Observed (abstract): RevMate in Mozilla and Ubisoft, more than 587 patch reviews; 8.1% and 7.2% of generated comments accepted, 14.6% and 20.5% more marked valuable; refactoring comments accepted more than functional (18.2%/18.6% vs 4.8%/5.2%); extra reviewer time median 43 s per patch; accepted generated comments as likely to yield revisions as human comments (74% vs 73%). No without-tool comparison of detection. Provisional.",
+  "inclusion_result": "Included",
+  "decision_reason": "Live field user study of an AI review aid in two organisations, with time cost.",
+  "research_entity": "Authors as listed; affiliations not shown on the page read (record in Flow A). Co-authors include staff of the two deploying organisations per the abstract's setting (to confirm).",
+  "funding": "Not stated on the abstract page read; unknown at screening depth (check in Flow A).",
+  "conflicts": "Inferred risk: co-authors from the deploying organisations and tool authors.",
+  "scope": "Mozilla (open) and Ubisoft (closed) reviewers using RevMate; acceptance, perceived value, time.",
+  "external_validity": "Two organisations; opt-in reviewers.",
+  "replication": "Unavailable.",
+  "underlying_study": "Olewicki et al. 2024 (arXiv 2411.07091).",
+  "proposed_routing": "Accept for Flow A",
+  "arm": "primary (evidence-scout, claude-opus-5-5)",
+  "second_arm": {
+   "id": "F10",
+   "arm": "disconfirmation (falsifier, claude-sonnet-5-5)",
+   "search_provenance": {
+    "queries": [
+     "D29"
+    ],
+    "channel": "WebSearch (standard) to locate; original opened by WebFetch/curl",
+    "date": "2026-12-21"
+   },
+   "canonical_url": "https://arxiv.org/abs/2411.07091",
+   "opened_url": "https://arxiv.org/abs/2411.07091 (abstract page; numbers from the fetch tool's summary)",
+   "screening_depth": "Abstract page summary only (not downloaded)",
+   "relevance": "Direct",
+   "relationship": "weaken / contextualize (part 3 remedy 4, AI tool for the receiving role, mixed)",
+   "hypothesis_comparison": "Part 3 remedy 4. Discriminating question: share of tool comments that reviewers accept and the time spent per patch against unaided review.",
+   "diagnostic_assessment": "Observed (abstract-page summary only, numbers not checked against the PDF): live use of RevMate by reviewers, more than 587 patch reviews at Mozilla and Ubisoft; 8.1% (Mozilla) and 7.2% (Ubisoft) of generated comments accepted; a further 14.6% and 20.5% marked as valuable tips; refactoring comments accepted more (18.2% and 18.6%) than functional ones (4.8% and 5.2%); median 43 seconds per patch spent inspecting or editing generated comments; accepted generated comments led to later revisions about as often as human ones (74% against 73% at chunk level). Direction: mixed; low acceptance, low cost; no unaided comparator for time or detection. Provisional; the fetch summary may be incomplete.",
+   "inclusion_result": "Included",
+   "decision_reason": "Field user study of an AI review aid; mixed result, relevant to remedy 4.",
+   "proposed_routing": "Accept for Flow A"
+  },
+  "cross_references": [
+   "F10 (the same work, screened independently by the disconfirmation arm; its assessment is kept in second_arm)"
+  ]
+ },
+ {
+  "id": "H24",
+  "tier": "A",
+  "citation": {
+   "title": "Human-AI Synergy in Agentic Code Review",
+   "authors_or_entity": "Suzhen Zhong, Shayan Noei, Ying Zou, Bram Adams",
+   "year": 2026
+  },
+  "canonical_url": "https://arxiv.org/abs/2603.15911",
+  "canonical_version": "arXiv v3, 30 October 2026 (v1 16 March 2026); preprint.",
+  "publication_date": "2026-10-30 (v3)",
+  "search_provenance": {
+   "queries": [
+    "Q04",
+    "Q36",
+    "Q48"
+   ],
+   "channel": "WebSearch (standard) + arXiv abstract page via curl",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "Abstract",
+  "opened_url": "https://arxiv.org/abs/2603.15911",
+  "relevance": "Direct",
+  "relationship": "May support part 2 (more checking effort per AI-generated change: more review rounds) and weakens remedy 4 on suggestion quality; also records review's knowledge-transfer function supplied by humans, not agents.",
+  "hypothesis_comparison": "HUM-3 part 2 (active effort proxy) and part 3 remedy 4; ownership gate. Rivals: ALT-3 (task mix of AI code). Discriminating question: does per-change effort rise for AI code at equal size?",
+  "diagnostic_assessment": "Observed (abstract): 278,790 review conversations in 300 GitHub projects; human reviewers give feedback beyond AI agents, including understanding, testing and knowledge transfer; human reviewers exchange 11.8% more rounds when reviewing AI-generated than human-written code; AI-agent suggestions adopted at a significantly lower rate, over half of unadopted ones incorrect or addressed otherwise. Rounds are a proxy, not time. Provisional.",
+  "inclusion_result": "Included",
+  "decision_reason": "Large AI-era observation of human review effort on AI code and of AI reviewer suggestions.",
+  "research_entity": "Authors as listed; affiliations not shown on the page read (record in Flow A). Same first authors as H09.",
+  "funding": "Not stated on the abstract page read; unknown at screening depth (check in Flow A).",
+  "conflicts": "None declared on the page read; unknown at screening depth.",
+  "scope": "300 open-source projects; review conversations with human and AI reviewers.",
+  "external_validity": "Open source; proxies.",
+  "replication": "Same group as H09; not independent.",
+  "underlying_study": "Zhong, Noei, Zou & Adams (arXiv 2603.15911).",
+  "proposed_routing": "Accept for Flow A",
+  "arm": "primary (evidence-scout, claude-opus-5-5)"
+ },
+ {
+  "id": "H25",
+  "tier": "A",
+  "citation": {
+   "title": "The Impact of Generative AI on Collaborative Open-Source Software Development: Evidence from GitHub Copilot",
+   "authors_or_entity": "Fangchen Song, Ashish Agarwal, Wen Wen",
+   "year": 2024
+  },
+  "canonical_url": "https://arxiv.org/abs/2410.02091",
+  "canonical_version": "arXiv v4, 13 August 2026 (v1 2 October 2024); working paper.",
+  "publication_date": "2026-08-13 (v4)",
+  "search_provenance": {
+   "queries": [
+    "snowball: reference list of H01 (2611.22793) and H04 (2607.01418)"
+   ],
+   "channel": "WebSearch (standard) + arXiv abstract page via curl",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "Abstract (v4)",
+  "opened_url": "https://arxiv.org/abs/2410.02091",
+  "relevance": "Direct",
+  "relationship": "May support part 1 and the 'wait longer' response at project level: Copilot use raises contributions and coordination time; the overall effect on timely merges is positive, which also fits ALT-1 (absorbed).",
+  "hypothesis_comparison": "HUM-3 part 1 and part 2 (waiting). Rivals: ALT-1 (net merges still rise), ALT-5. Discriminating question: does coordination time rise with contribution volume per maintainer, and with what later outcome?",
+  "diagnostic_assessment": "Observed (abstract): GitHub proprietary Copilot usage data with public OSS data; Copilot use increases project-level code contributions by 5.9%, developer coding participation by 3.4%, individual contributions by 2.1%, and is associated with an 8% increase in coordination time and more code discussions; net increase in timely merges; peripheral developers show larger coordination-time increases. Receivers not counted. Provisional.",
+  "inclusion_result": "Included",
+  "decision_reason": "Usage-measured AI exposure with a coordination (waiting) outcome.",
+  "research_entity": "Authors as listed; affiliations not shown on the page read (record in Flow A). Uses GitHub's proprietary Copilot usage data (abstract).",
+  "funding": "Not stated on the abstract page read; unknown at screening depth (check in Flow A).",
+  "conflicts": "Inferred risk: proprietary data access from the vendor (GitHub) — conditions to be checked.",
+  "scope": "Open-source projects on GitHub; Copilot usage; contributions, coordination time, merges.",
+  "external_validity": "Open source; individual Copilot completions era.",
+  "replication": "Unavailable.",
+  "underlying_study": "Song, Agarwal & Wen (arXiv 2410.02091).",
+  "proposed_routing": "Accept for Flow A",
+  "arm": "primary (evidence-scout, claude-opus-5-5)"
+ },
+ {
+  "id": "H26",
+  "tier": "A",
+  "citation": {
+   "title": "A survey of generative AI adoption and perceived productivity among scientists who program",
+   "authors_or_entity": "Gabrielle O'Brien, Alexis Parker, Nasir Eisty, Jeffrey Carver",
+   "year": 2025
+  },
+  "canonical_url": "https://arxiv.org/abs/2512.19644",
+  "canonical_version": "arXiv v3, 9 April 2026 (v1 22 December 2025; earlier title cited by H04 as 'More code, less validation: Risk factors for over-reliance on AI coding tools among scientists').",
+  "publication_date": "2026-04-09 (v3)",
+  "search_provenance": {
+   "queries": [
+    "snowball: reference list of H04 (2607.01418)"
+   ],
+   "channel": "WebSearch (standard) + arXiv abstract page via curl",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "Abstract",
+  "opened_url": "https://arxiv.org/abs/2512.19644",
+  "relevance": "Adjacent",
+  "relationship": "Contextualizes part 2 prediction 3: lines of generated code accepted at once is the strongest predictor of perceived productivity; limited use of testing and review goes with higher perceived productivity.",
+  "hypothesis_comparison": "HUM-3 part 2 prediction 3 (volume accepted per unit time). Rivals: ALT-1. Discriminating question: does understanding fall as accepted volume per acceptance rises? (Not measured.)",
+  "diagnostic_assessment": "Observed (abstract): survey of 868 scientists who program; adoption highest among students and less experienced; inexperience and limited development practices (testing, code review, version control) associated with greater perceived productivity; 'The strongest predictor of perceived productivity is the number of lines of generated code typically accepted at once.' Self-report; no understanding outcome. Provisional.",
+  "inclusion_result": "Included",
+  "decision_reason": "Structured survey relevant to volume accepted in self-checking; no outcome on understanding.",
+  "research_entity": "Authors as listed; affiliations not shown on the page read (record in Flow A).",
+  "funding": "Not stated on the abstract page read; unknown at screening depth (check in Flow A).",
+  "conflicts": "None declared on the page read; unknown at screening depth.",
+  "scope": "Scientists who program; survey.",
+  "external_validity": "Non-professional developers; self-report.",
+  "replication": "Unavailable.",
+  "underlying_study": "O'Brien et al. (arXiv 2512.19644).",
+  "proposed_routing": "Context only",
+  "arm": "primary (evidence-scout, claude-opus-5-5)"
+ },
+ {
+  "id": "H27",
+  "tier": "A",
+  "citation": {
+   "title": "Faster Than the Team, Faster Than the Customer: Tool Integration, Collaboration, and Organisational Lag in AI-Assisted RE",
+   "authors_or_entity": "Jan-Philipp Steghöfer (XITASO GmbH)",
+   "year": 2026
+  },
+  "canonical_url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol394-esem2026/LIPIcs.ESEM.2026.91/LIPIcs.ESEM.2026.91.pdf",
+  "canonical_version": "ESEM 2026, LIPIcs vol. 394, article 91 (per the PDF header 91:13); track not checked.",
+  "publication_date": "2026 (ESEM 2026 proceedings)",
+  "search_provenance": {
+   "queries": [
+    "Q40"
+   ],
+   "channel": "WebSearch (standard) + Dagstuhl DROPS PDF via curl",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "Abstract plus findings section on developer–PO interaction",
+  "opened_url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol394-esem2026/LIPIcs.ESEM.2026.91/LIPIcs.ESEM.2026.91.pdf",
+  "relevance": "Direct",
+  "relationship": "Only candidate found at the requirements handoff that describes the receiver: developers receiving AI-generated stories sometimes react negatively, often do not notice differences, and lose the conversational context; POs report extra review effort. Qualitative support for a requirements-handoff comprehension problem; no volume measure.",
+  "hypothesis_comparison": "HUM-3 part 1 and part 2 at the requirements handoff (handoff line C2 #147). Rivals: ALT-1 (refinement discussion as working substitute), ALT-3. Discriminating question: requirement items per receiving developer and later understanding.",
+  "diagnostic_assessment": "Observed (Section on developer–PO interaction, pp. 91:12–91:13): eight POs interviewed in two rounds (late 2025, spring 2026) plus a 2024 use-case survey at one firm; a PO uploaded an AI story 'without checking, and the developer reacted negatively'; POs reviewed all AI stories while developers gave no specific feedback ('perception asymmetry'); the team 'receives the resulting artefact but not the conversational context'; plausible but incorrect requirements 'requiring additional review effort'; one backlog bootstrap reduced from eight to two hours. Qualitative, one firm, receiver not interviewed directly. Provisional.",
+  "inclusion_result": "Included",
+  "decision_reason": "Fills the requirements-handoff gap with a dated, attributable qualitative industrial study.",
+  "research_entity": "XITASO GmbH (single author, employed by the studied firm).",
+  "funding": "Not checked.",
+  "conflicts": "Inferred: author is employed at the studied firm; an in-house chatbot is among the tools studied.",
+  "scope": "One mid-sized German software firm; eight product owners; AI RE tools including an in-house chatbot and seven commercial tools.",
+  "external_validity": "One firm; PO perspective only; qualitative.",
+  "replication": "Unavailable.",
+  "underlying_study": "Steghöfer, ESEM 2026 article 91.",
+  "proposed_routing": "Accept for Flow A",
+  "arm": "primary (evidence-scout, claude-opus-5-5)"
+ },
+ {
+  "id": "H28",
+  "tier": "A",
+  "citation": {
+   "title": "Generative AI and Distributed Work: Evidence from Open Source Software (earlier version of 'Generative AI and the Nature of Work')",
+   "authors_or_entity": "Manuel Hoffmann, Sam Boysel, Frank Nagle, Sida Peng, Kevin Xu",
+   "year": 2024
+  },
+  "canonical_url": "https://doi.org/10.2139/ssrn.5007084",
+  "canonical_version": "NBER conference paper f207681 dated 8 July 2024 (opened via WebFetch); registered as P-2024-07 in the HBS WP 25-021 version of 18 April 2025.",
+  "publication_date": "2024-07-08 (this copy)",
+  "search_provenance": {
+   "queries": [
+    "Q38"
+   ],
+   "channel": "WebSearch (standard) + WebFetch of conference.nber.org PDF",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "WebFetch summary of the PDF (Section 5.2, Figure A3)",
+  "opened_url": "https://conference.nber.org/conf_papers/f207681.pdf",
+  "relevance": "Adjacent",
+  "relationship": "Already registered (P-2024-07). This earlier version states that treated maintainers 'have to review fewer pull requests' (Figure A3), a receiving-side observation that may weaken part 1 for eligible maintainers; whether the registered version and brief carry it is for the steward.",
+  "hypothesis_comparison": "HUM-3 part 1 (receiving side, maintainers). Rivals: ALT-3, ALT-5. Discriminating question: PRs reviewed per maintainer under Copilot eligibility.",
+  "diagnostic_assessment": "Observed (WebFetch summary; Section 5.2, Figure A3 Panel B): review-related activities mostly negative; no exact coefficient for PR review given in the text; eligibility, not use, is the treatment. Not re-assessed here. Provisional.",
+  "inclusion_result": "Excluded",
+  "decision_reason": "Already registered as P-2024-07 (earlier version of the same work); not taken in again. Pointer for the HUM-3 matrix update: the review-count observation may bear on part 1.",
+  "research_entity": "See the P-2024-07 brief.",
+  "funding": "See P-2024-07 brief.",
+  "conflicts": "See P-2024-07 brief (GitHub support and data).",
+  "scope": "As P-2024-07.",
+  "external_validity": "As P-2024-07.",
+  "replication": "As P-2024-07.",
+  "underlying_study": "P-2024-07 (Hoffmann et al.).",
+  "proposed_routing": "Reject",
+  "arm": "primary (evidence-scout, claude-opus-5-5)"
+ },
+ {
+  "id": "H29",
+  "tier": "B",
+  "citation": {
+   "title": "Investigating Code Review Quality: Do People and Participation Matter?",
+   "authors_or_entity": "Oleksii Kononenko, Olga Baysal, Latifa Guerrouj, Yaxin Cao, Michael W. Godfrey",
+   "year": 2015
+  },
+  "canonical_url": "https://plg.uwaterloo.ca/~migod/papers/2015/icsme15-OleksiiOlgaLatifa.pdf",
+  "canonical_version": "Author PDF; ICSME 2015 per the citation in 2609.22610 (year and venue not printed on the copy read).",
+  "publication_date": "2015 (per citing work)",
+  "search_provenance": {
+   "queries": [
+    "Q13"
+   ],
+   "channel": "WebSearch (standard) + WebFetch of author PDF (curl refused by proxy)",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "WebFetch summary of full text (RQ1–RQ2, Tables I, IIIa, IIIb, IV); numbers to be checked against the PDF in Flow A",
+  "opened_url": "https://plg.uwaterloo.ca/%7Emigod/papers/2015/icsme15-OleksiiOlgaLatifa.pdf",
+  "relevance": "Direct",
+  "relationship": "May support the baseline of part 2 (pre-AI): longer reviewer queues and larger patches go with a higher likelihood that a reviewed change was bug-inducing. Tier B: bears only on the pre-AI baseline of part 2 and on ALT-1; it is never evidence that AI use raised volume or caused a loss.",
+  "hypothesis_comparison": "HUM-3 part 2 baseline and prediction 1 (size in LOC and in files both enter); ALT-1 (if shallow checking under load was already the baseline). Discriminating question: did missed-bug likelihood rise with reviewer queue before AI?",
+  "diagnostic_assessment": "Observed (WebFetch summary; Section IV, Table IIIa): review queue coefficient positive and significant in all four models (Mozilla-all 0.017, Core 0.0204, Firefox 0.038, Firefox for Android 0.045); patch size (LOC) positive and significant (0.102, 0.098, 0.108, 0.115); 54% of reviewed changes were bug-inducing by SZZ (15,188 of 28,127 reviews). Logistic regression, log-transformed predictors; SZZ noise; association, not causal. Provisional.",
+  "inclusion_result": "Included",
+  "decision_reason": "Landmark pre-AI observation of reviewer load and patch size against missed bugs.",
+  "research_entity": "Author PDF hosted at plg.uwaterloo.ca; affiliations not shown in the summary read (record in Flow A).",
+  "funding": "Not checked at screening depth (check in Flow A).",
+  "conflicts": "None declared on the page read; unknown at screening depth.",
+  "scope": "Mozilla mozilla-central, commits 2013; 27,270 commits, 28,127 reviews, 469 reviewers.",
+  "external_validity": "One large open-source project; 2013; bug-inducing changes by SZZ.",
+  "replication": "Partial: related reviewer-load findings in later work; not checked.",
+  "underlying_study": "Kononenko et al., ICSME 2015.",
+  "proposed_routing": "Accept for Flow A",
+  "arm": "primary (evidence-scout, claude-opus-5-5)"
+ },
+ {
+  "id": "H30",
+  "tier": "B",
+  "citation": {
+   "title": "The Impact of Code Review Coverage and Code Review Participation on Software Quality: A Case Study of the Qt, VTK, and ITK Projects",
+   "authors_or_entity": "Shane McIntosh, Yasutaka Kamei, Bram Adams, Ahmed E. Hassan",
+   "year": 2014
+  },
+  "canonical_url": "https://rebels.cs.uwaterloo.ca/papers/msr2014_mcintosh.pdf",
+  "canonical_version": "Author PDF of the MSR 2014 paper; extended journal version (EMSE 2016, 'An empirical study of the impact of modern code review practices on software quality') not opened.",
+  "publication_date": "2014 (MSR '14, 31 May–1 June 2014)",
+  "search_provenance": {
+   "queries": [
+    "Q17"
+   ],
+   "channel": "WebSearch (standard) + WebFetch of author PDF",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "WebFetch summary of full text (RQ1–RQ2, Sections 3–5); numbers to be checked against the PDF in Flow A",
+  "opened_url": "https://rebels.cs.uwaterloo.ca/papers/msr2014_mcintosh.pdf",
+  "relevance": "Direct",
+  "relationship": "May support the baseline of part 2 (pre-AI): 'hasty' approvals faster than 200 lines per hour and approvals without discussion are associated with more post-release defects in some releases. Tier B: bears only on the pre-AI baseline of part 2 and on ALT-1; it is never evidence that AI use raised volume or caused a loss.",
+  "hypothesis_comparison": "HUM-3 part 2 baseline, prediction 2 (rate of checking vs later detection). ALT-1. Discriminating question: is a faster review rate followed by more escaped defects without AI?",
+  "diagnostic_assessment": "Observed (WebFetch summary; Section 4): hasty review (> 200 lines/hour) significant in Qt 5.1.0; lack of discussion significant in all three releases studied; components with no-discussion proportion above 0.71 estimated to have at least two post-release defects in both Qt releases; coverage significant in two of four releases. Component-level regression; post-release defects over six months. Instability later shown by H31. Provisional.",
+  "inclusion_result": "Included",
+  "decision_reason": "Landmark pre-AI association of review rate and participation with escaped defects.",
+  "research_entity": "Queen's University, Kyushu University, Polytechnique Montréal.",
+  "funding": "Not checked at screening depth (check in Flow A).",
+  "conflicts": "None declared on the page read; unknown at screening depth.",
+  "scope": "Qt 5.0.0, Qt 5.1.0, VTK 5.10.0, ITK 4.3.0 components; Gerrit review data.",
+  "external_validity": "Three open-source projects; component level; 2012–2013.",
+  "replication": "Replicated with mixed results by H31 (Krutauz et al. 2020): unstable influence of review measures.",
+  "underlying_study": "McIntosh et al., MSR 2014 (and EMSE 2016 extension).",
+  "proposed_routing": "Accept for Flow A",
+  "arm": "primary (evidence-scout, claude-opus-5-5)"
+ },
+ {
+  "id": "H31",
+  "tier": "B",
+  "citation": {
+   "title": "Do Code Review Measures Explain the Incidence of Post-Release Defects?",
+   "authors_or_entity": "Andrey Krutauz, Tapajit Dey, Peter C. Rigby, Audris Mockus",
+   "year": 2020
+  },
+  "canonical_url": "https://arxiv.org/abs/2005.09217",
+  "canonical_version": "arXiv v1, 19 May 2020; journal publication not verified.",
+  "publication_date": "2020-05-19",
+  "search_provenance": {
+   "queries": [
+    "Q17"
+   ],
+   "channel": "WebSearch (standard) + arXiv abstract page via curl",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "Abstract",
+  "opened_url": "https://arxiv.org/abs/2005.09217",
+  "relevance": "Direct",
+  "relationship": "May weaken the baseline link of part 2 (review measures to escaped defects) and supports ALT-1-type readings: the influence of review measures on post-release defects is unstable and models without them fit as well. Tier B: bears only on the pre-AI baseline of part 2 and on ALT-1; it is never evidence that AI use raised volume or caused a loss.",
+  "hypothesis_comparison": "HUM-3 part 2 baseline; ALT-1. Discriminating question: are review-depth measures stable predictors of escaped defects?",
+  "diagnostic_assessment": "Observed (abstract): replication of McIntosh et al. on Qt and on Google Chrome; 'high instability of the influence of code review measures on defects with the results being highly sensitive to variable selection procedure'; 'Models without code review predictors had as good or better fit'; prior defects, module size and authorship strongest. A null-type replication, not equivalence. Provisional.",
+  "inclusion_result": "Included",
+  "decision_reason": "Independent replication with a null/unstable result on the baseline link.",
+  "research_entity": "Authors as listed; affiliations not shown on the page read (record in Flow A).",
+  "funding": "Not checked at screening depth (check in Flow A).",
+  "conflicts": "None declared on the page read; unknown at screening depth.",
+  "scope": "Qt (original data) and Google Chrome; post-release defects; additive regression and Bayesian networks.",
+  "external_validity": "Two projects; component-level.",
+  "replication": "Replication of H30 (independent group).",
+  "underlying_study": "Krutauz et al. 2020.",
+  "proposed_routing": "Accept for Flow A",
+  "arm": "primary (evidence-scout, claude-opus-5-5)"
+ },
+ {
+  "id": "H32",
+  "tier": "B",
+  "citation": {
+   "title": "Do explicit review strategies improve code review performance? Towards understanding the role of cognitive load",
+   "authors_or_entity": "Pavlína Wurzel Gonçalves, Enrico Fregnan, Tobias Baum, Kurt Schneider, Alberto Bacchelli",
+   "year": 2022
+  },
+  "canonical_url": "https://doi.org/10.1007/s10664-022-10123-8",
+  "canonical_version": "Empirical Software Engineering 27, article 99 (2022); peer-reviewed journal article (publisher page opened via WebFetch).",
+  "publication_date": "2022",
+  "search_provenance": {
+   "queries": [
+    "Q16"
+   ],
+   "channel": "WebSearch (standard) + WebFetch of link.springer.com",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "WebFetch summary of full text (Sections 4.1–5.3); numbers to be checked in Flow A",
+  "opened_url": "https://link.springer.com/10.1007/s10664-022-10123-8",
+  "relevance": "Direct",
+  "relationship": "Contextualizes the baseline of part 2 (detection falls with larger, more defect-dense changes) and part 3 (a checklist lowers load on a large change at extra time). Tier B: bears only on the pre-AI baseline of part 2 and on ALT-1; it is never evidence that AI use raised volume or caused a loss.",
+  "hypothesis_comparison": "HUM-3 part 2 baseline (size vs detection) and part 3 (non-AI structuring aid). ALT-1. Discriminating question: share of defects found by change size in a randomised setting.",
+  "diagnostic_assessment": "Observed (WebFetch summary; Section 5.1): 67 developers from one outsourcing firm, randomised to ad hoc, checklist or guided checklist; mean effectiveness 12.5% (small change, three defects), 7.53% (Large Change A, nine defects), 2.41% (Large Change B, ten defects); checklist lowered cognitive load on Large Change B (p < 0.01); guided checklist took about half an hour longer. Changes differ in more than size; 71.6% novice reviewers. Provisional.",
+  "inclusion_result": "Included",
+  "decision_reason": "Randomised pre-AI review experiment with detection by change size and a structuring remedy.",
+  "research_entity": "Authors as listed; affiliations not shown on the page read (record in Flow A).",
+  "funding": "Not checked at screening depth (check in Flow A).",
+  "conflicts": "None declared on the page read; unknown at screening depth.",
+  "scope": "67 developers (India), jEdit changes with seeded defects, three tasks.",
+  "external_validity": "Mostly novice reviewers; seeded defects; one session.",
+  "replication": "Extends the MSR 2020 version by the same group.",
+  "underlying_study": "Gonçalves et al., EMSE 2022.",
+  "proposed_routing": "Accept for Flow A",
+  "arm": "primary (evidence-scout, claude-opus-5-5)",
+  "second_arm": {
+   "id": "F17",
+   "arm": "disconfirmation (falsifier, claude-sonnet-5-5)",
+   "search_provenance": {
+    "queries": [
+     "D27"
+    ],
+    "channel": "WebSearch (standard) to locate; original opened by WebFetch/curl",
+    "date": "2026-12-21"
+   },
+   "canonical_url": "https://doi.org/10.1007/s10664-022-10123-8",
+   "opened_url": "https://link.springer.com/10.1007/s10664-022-10123-8 (page text via WebFetch; the fetch tool could not read title and author list, which come from the citation line it quoted)",
+   "screening_depth": "Abstract and results (Springer page text; full text not opened)",
+   "relevance": "Adjacent",
+   "relationship": "may support (part 2 baseline: effectiveness fell with change size); weaken in part (very low effectiveness at every size, ALT-1)",
+   "hypothesis_comparison": "Part 2 prediction 2 baseline (effectiveness against change size, Tier B); ALT-1. Discriminating question: how much of the seeded defects do reviewers find at different change sizes?",
+   "diagnostic_assessment": "Observed (page text, abstract-level): controlled experiment with three treatments (ad hoc, checklist, guided checklist), 67 professional Java developers after cleaning, three review tasks (a small change with three defects, two large changes with nine and ten defects); mean effectiveness 12.5% (small change), 7.53% (Large Change A), 2.41% (Large Change B); the checklist beat ad hoc on efficiency only in Large Change B (p < 0.1); guided checklist higher effectiveness in the small change (p < 0.05), vanishing with control variables; the checklist lowered cognitive load in Large Change B (p < 0.01). Direction: baseline detection was low everywhere and lower for larger changes, which the card's prediction 2 needs as a baseline slope but which ALT-1 says is not new; the figures are from the page summary and from a mostly novice-reviewer sample (71.6% do not commonly review). Tier B. Provisional.",
+   "inclusion_result": "Included",
+   "decision_reason": "Tier B experiment giving a baseline of detection against change size and a null for explicit strategies on most outcomes.",
+   "proposed_routing": "Context only"
+  },
+  "cross_references": [
+   "F17 (the same work, screened independently by the disconfirmation arm; its assessment is kept in second_arm)"
+  ],
+  "arm_proposed_routing": {
+   "primary": "Accept for Flow A",
+   "disconfirmation": "Context only"
+  },
+  "routing_note": "The arms differ (primary: Accept for Flow A; disconfirmation: Context only). Kept as Accept for Flow A under the rule stated in the discovery report: a Tier B work is accepted when it reports detection, understanding or checking depth against change size, review rate, reviewer load or position; both arms record detection by change size for this experiment."
+ },
+ {
+  "id": "H33",
+  "tier": "B",
+  "citation": {
+   "title": "First Come First Served: The Impact of File Position on Code Review",
+   "authors_or_entity": "Enrico Fregnan, Larissa Braz, Marco D'Ambros, Gül Çalikli, Alberto Bacchelli",
+   "year": 2022
+  },
+  "canonical_url": "https://arxiv.org/abs/2208.04259",
+  "canonical_version": "arXiv v1, 8 August 2022; ESEC/FSE 2022 per arXiv comment.",
+  "publication_date": "2022-08-08",
+  "search_provenance": {
+   "queries": [
+    "Q18"
+   ],
+   "channel": "WebSearch (standard) + arXiv abstract page via curl",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "Abstract",
+  "opened_url": "https://arxiv.org/abs/2208.04259",
+  "relevance": "Direct",
+  "relationship": "May support the baseline of part 2: attention and detection fall for content presented later in a change (attention is limited within a review). Tier B: bears only on the pre-AI baseline of part 2 and on ALT-1; it is never evidence that AI use raised volume or caused a loss.",
+  "hypothesis_comparison": "HUM-3 part 2 baseline (depth per unit content within larger changes). ALT-1. Discriminating question: does detection fall for later files in multi-file changes?",
+  "diagnostic_assessment": "Observed (abstract): 219,476 PRs from 138 Java projects: files shown earlier receive more comments, controlling for lines added and threads; online experiment with 106 participants: for one of two seeded defects, 64% lower odds of detection when its file is last rather than first; no effect for the other. Provisional.",
+  "inclusion_result": "Included",
+  "decision_reason": "Landmark mining-plus-experiment evidence on limited reviewer attention.",
+  "research_entity": "Authors as listed; affiliations not shown on the page read (record in Flow A).",
+  "funding": "Not checked at screening depth (check in Flow A).",
+  "conflicts": "None declared on the page read; unknown at screening depth.",
+  "scope": "GitHub Java PRs; controlled online experiment.",
+  "external_validity": "Two defects; online participants.",
+  "replication": "Conceptually replicated at larger scale by H34 (different group).",
+  "underlying_study": "Fregnan et al., ESEC/FSE 2022.",
+  "proposed_routing": "Accept for Flow A",
+  "arm": "primary (evidence-scout, claude-opus-5-5)"
+ },
+ {
+  "id": "H34",
+  "tier": "B",
+  "citation": {
+   "title": "Does Order Matter? An Empirical Investigation into the Impact of File Ordering on Code Review Effectiveness",
+   "authors_or_entity": "Md Shamimur Rahman, Zadia Codabux, Chanchal K. Roy",
+   "year": 2026
+  },
+  "canonical_url": "https://arxiv.org/abs/2609.22610",
+  "canonical_version": "arXiv v1, 18 September 2026; preprint.",
+  "publication_date": "2026-09-18",
+  "search_provenance": {
+   "queries": [
+    "Q11",
+    "Q15"
+   ],
+   "channel": "WebSearch (standard) + arXiv abstract page via curl",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "Abstract plus reference list (snowballing)",
+  "opened_url": "https://arxiv.org/abs/2609.22610; https://arxiv.org/pdf/2609.22610",
+  "relevance": "Direct",
+  "relationship": "May support the baseline of part 2 and prediction 1: attention per file is diluted as PR size grows; latent bug rates rise with file position; size has a non-linear relation to latent bugs. Human review without AI as subject. Tier B: bears only on the pre-AI baseline of part 2 and on ALT-1; it is never evidence that AI use raised volume or caused a loss.",
+  "hypothesis_comparison": "HUM-3 part 2 baseline, prediction 1 (content, here files per PR). ALT-1. Discriminating question: does the chance that a file receives any review comment fall with PR size, and with what later defect outcome?",
+  "diagnostic_assessment": "Observed (abstract): 330,343 multi-file PRs, 756,814 file instances, 182 projects, five languages; latent bug rate 56.7% at position 1 vs 61.5% at position 30; PRs of about ten files lowest risk, very small and very large higher; each additional modified file reduces the odds of any review comment by about 8.7% (hurdle model). Associations; period of the PRs and AI-era share not read at abstract depth (to check whether any are AI-assisted). Provisional.",
+  "inclusion_result": "Included",
+  "decision_reason": "Large recent observational test of attention dilution with change size.",
+  "research_entity": "Authors as listed; affiliations not shown on the page read (record in Flow A).",
+  "funding": "Not checked at screening depth (check in Flow A).",
+  "conflicts": "None declared on the page read; unknown at screening depth.",
+  "scope": "GitHub multi-file PRs; latent bug-fixing changes; comments as attention proxy.",
+  "external_validity": "Open source; comment presence as attention proxy.",
+  "replication": "Conceptual replication of H33 by a different group.",
+  "underlying_study": "Rahman, Codabux & Roy (arXiv 2609.22610).",
+  "proposed_routing": "Accept for Flow A",
+  "arm": "primary (evidence-scout, claude-opus-5-5)",
+  "second_arm": {
+   "id": "F18",
+   "arm": "disconfirmation (falsifier, claude-sonnet-5-5)",
+   "search_provenance": {
+    "queries": [
+     "D15"
+    ],
+    "channel": "WebSearch (standard) to locate; original opened by WebFetch/curl",
+    "date": "2026-12-21"
+   },
+   "canonical_url": "https://arxiv.org/abs/2609.22610",
+   "opened_url": "https://arxiv.org/abs/2609.22610 (abstract page; numbers from the fetch tool's summary, not checked in the PDF)",
+   "screening_depth": "Abstract page summary only (not downloaded)",
+   "relevance": "Adjacent",
+   "relationship": "may support / complicate (part 2 baseline: attention dilutes as size grows; part 3 remedy 1: very small PRs also show higher latent bug rates)",
+   "hypothesis_comparison": "Part 2 prediction 2 baseline; part 3 remedy 1. Discriminating question: is review attention per file lower and later defects higher in larger PRs, and is smaller always better?",
+   "diagnostic_assessment": "Observed (abstract-page summary): 330,343 multi-file PRs and 756,814 file instances from 182 GitHub projects in five languages; latent bug rate rises from 56.7% at file position 1 to 61.5% at position 30 (significant, modest); PR size relates non-linearly to latent bug likelihood, with PRs of about ten files lowest risk and both very small and very large ones higher; each additional modified file reduces the odds of any review comment by about 8.7%; the authors describe an 'attention-effectiveness gap'. Direction: attention falls with size (fits the card's baseline slope) while the very smallest PRs are not safest (complicates remedy 1); 'latent bug' is a mined proxy, not detection; no AI. Tier B. Provisional; numbers unverified in the PDF.",
+   "inclusion_result": "Included",
+   "decision_reason": "Large Tier B mining study with a non-monotonic size-risk relation, relevant to the smaller-batches remedy.",
+   "proposed_routing": "Context only"
+  },
+  "cross_references": [
+   "F18 (the same work, screened independently by the disconfirmation arm; its assessment is kept in second_arm)"
+  ],
+  "arm_proposed_routing": {
+   "primary": "Accept for Flow A",
+   "disconfirmation": "Context only"
+  },
+  "routing_note": "The arms differ (primary: Accept for Flow A; disconfirmation: Context only). Kept as Accept for Flow A under the rule stated in the discovery report: both arms record a relation between size or file position and review attention or risk."
+ },
+ {
+  "id": "H35",
+  "tier": "B",
+  "citation": {
+   "title": "The effects of change decomposition on code review — a controlled experiment",
+   "authors_or_entity": "Marco di Biase, Magiel Bruntink, Arie van Deursen, Alberto Bacchelli",
+   "year": 2019
+  },
+  "canonical_url": "https://arxiv.org/abs/1805.10978",
+  "canonical_version": "arXiv v2, 18 January 2020 (v1 28 May 2018); a PeerJ Computer Science version (article cs-193) appears in the search listing; publisher host refused by proxy, not opened, year not verified.",
+  "publication_date": "2020-01-18 (arXiv v2)",
+  "search_provenance": {
+   "queries": [
+    "Q09",
+    "Q15",
+    "Q30",
+    "Q49"
+   ],
+   "channel": "WebSearch (standard) + arXiv abstract page via curl",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "Abstract plus reference list (snowballing)",
+  "opened_url": "https://arxiv.org/abs/1805.10978; https://arxiv.org/pdf/1805.10978",
+  "relevance": "Direct",
+  "relationship": "May weaken part 3 remedy 1 (smaller batches) on detection and understanding: decomposed changes gave fewer wrongly reported issues but no change in defects found or understanding of the rationale. Tier B: bears only on the pre-AI baseline of part 2 and on ALT-1; it is never evidence that AI use raised volume or caused a loss.",
+  "hypothesis_comparison": "HUM-3 part 3 remedy 1; part 2 baseline. ALT-6b. Discriminating question: does splitting a change raise detection or understanding at equal content?",
+  "diagnostic_assessment": "Observed (abstract): controlled experiment, 28 developers (professionals and graduate students), large vs decomposed changes in a pull-based model; decomposition 'leads to fewer wrongly reported issues', increases context-seeking, 'yet impacts neither understanding the change rationale nor the number of found defects'. Small sample: non-significance is not equivalence. Provisional.",
+  "inclusion_result": "Included",
+  "decision_reason": "Only controlled experiment found on the smaller-batch remedy's effect on detection and understanding.",
+  "research_entity": "Authors as listed; affiliations not shown on the page read (record in Flow A).",
+  "funding": "Not checked at screening depth (check in Flow A).",
+  "conflicts": "None declared on the page read; unknown at screening depth.",
+  "scope": "28 participants; one change, large vs decomposed.",
+  "external_validity": "Small sample; one change.",
+  "replication": "Unavailable (forward search Q49 found none).",
+  "underlying_study": "di Biase et al., PeerJ CS 2019.",
+  "proposed_routing": "Accept for Flow A",
+  "arm": "primary (evidence-scout, claude-opus-5-5)",
+  "second_arm": {
+   "id": "F14",
+   "arm": "disconfirmation (falsifier, claude-sonnet-5-5)",
+   "search_provenance": {
+    "queries": [
+     "D05",
+     "D15",
+     "D27"
+    ],
+    "channel": "WebSearch (standard) to locate; original opened by WebFetch/curl",
+    "date": "2026-12-21"
+   },
+   "canonical_url": "https://doi.org/10.7717/peerj-cs.193",
+   "opened_url": "https://arxiv.org/pdf/1805.10978 (PDF downloaded by curl and read in part)",
+   "screening_depth": "Abstract plus methods and results excerpts (full PDF first pages read with pdftotext)",
+   "relevance": "Direct",
+   "relationship": "weaken / contradict-in-part (part 3 remedy 1, smaller batches: no change in defects found or in understanding of rationale); baseline for part 2 (Tier B)",
+   "hypothesis_comparison": "Part 3 remedy 1; part 2 prediction 2 baseline (does detection fall as change size rises?). Rivals ALT-1. Discriminating question: with the same content split into smaller changes, do reviewers find more defects?",
+   "diagnostic_assessment": "Observed (abstract; Results): controlled experiment, pull-based model, 28 developers (professionals and graduate students), large changes against decomposed changes; decomposition 'leads to fewer wrongly reported issues, influences how subjects approach the review (increasing context-seeking), yet impacts neither understanding the change rationale nor the number of found defects'. Direction: no detected effect on defects found or on understanding from smaller batches at equal content, a null of unknown power (n = 28); a benefit on wrongly reported issues. Tier B: baseline mechanism only, not evidence about AI. Not equivalence. Provisional.",
+   "inclusion_result": "Included",
+   "decision_reason": "Tier B landmark controlled experiment on the smaller-batches remedy with null primary outcomes.",
+   "proposed_routing": "Accept for Flow A"
+  },
+  "cross_references": [
+   "F14 (the same work, screened independently by the disconfirmation arm; its assessment is kept in second_arm)"
+  ]
+ },
+ {
+  "id": "H36",
+  "tier": "B",
+  "citation": {
+   "title": "Do Small Code Changes Merge Faster? A Multi-Language Empirical Investigation",
+   "authors_or_entity": "Gunnar Kudrjavets, Nachiappan Nagappan, Ayushi Rastogi",
+   "year": 2022
+  },
+  "canonical_url": "https://arxiv.org/abs/2203.05045",
+  "canonical_version": "arXiv v1, 9 March 2022; MSR 2022 per arXiv comment.",
+  "publication_date": "2022-03-09",
+  "search_provenance": {
+   "queries": [
+    "Q30",
+    "Q31"
+   ],
+   "channel": "WebSearch (standard) + arXiv abstract page via curl",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "Abstract",
+  "opened_url": "https://arxiv.org/abs/2203.05045",
+  "relevance": "Direct",
+  "relationship": "May weaken part 3 remedy 1 (smaller batches) on intake time, and prediction 1 (content scaling waiting): PR size and composition do not relate to time-to-merge. Tier B: bears only on the pre-AI baseline of part 2 and on ALT-1; it is never evidence that AI use raised volume or caused a loss.",
+  "hypothesis_comparison": "HUM-3 part 3 remedy 1; part 2 prediction 1 (waiting scales with content). ALT-1. Discriminating question: does waiting rise with content per change?",
+  "diagnostic_assessment": "Observed (abstract): 845,316 PRs from 100 projects in 10 languages; 'pull request size and composition do not relate to time-to-merge'; confirmed on 401,790 Gerrit and Phabricator reviews. A negative association result; time-to-merge is elapsed time, not active effort or detection. Provisional.",
+  "inclusion_result": "Included",
+  "decision_reason": "Large null result on size versus waiting; contrary to a content-scaled waiting response.",
+  "research_entity": "Authors as listed; affiliations not shown on the page read (record in Flow A).",
+  "funding": "Not checked at screening depth (check in Flow A).",
+  "conflicts": "None declared on the page read; unknown at screening depth.",
+  "scope": "GitHub, Gerrit, Phabricator; time-to-merge vs size.",
+  "external_validity": "Open source; elapsed time only.",
+  "replication": "Same authors' later survey (2311.02489) is related, not a replication.",
+  "underlying_study": "Kudrjavets, Nagappan & Rastogi, MSR 2022.",
+  "proposed_routing": "Context only",
+  "arm": "primary (evidence-scout, claude-opus-5-5)",
+  "second_arm": {
+   "id": "F15",
+   "arm": "disconfirmation (falsifier, claude-sonnet-5-5)",
+   "search_provenance": {
+    "queries": [
+     "D05",
+     "D15"
+    ],
+    "channel": "WebSearch (standard) to locate; original opened by WebFetch/curl",
+    "date": "2026-12-21"
+   },
+   "canonical_url": "https://arxiv.org/abs/2203.05045",
+   "opened_url": "https://arxiv.org/abs/2203.05045 (abstract page; claims from the fetch tool's summary)",
+   "screening_depth": "Abstract page summary only (not downloaded)",
+   "relevance": "Adjacent",
+   "relationship": "weaken (part 2 baseline, Tier B: no relationship of size to time-to-merge; outcome is time, not detection)",
+   "hypothesis_comparison": "Part 2 prediction 1 and 2 baseline (size and checking), part 3 remedy 1 (smaller batches). Discriminating question: does smaller size shorten review? The detection outcome is not covered.",
+   "diagnostic_assessment": "Observed (abstract-page summary): 845,316 PRs in 100 GitHub projects in 10 languages plus 401,790 reviews from Gerrit and Phabricator; the authors hypothesised a moderate correlation of size with time-to-merge and report no relationship of PR size or composition to time-to-merge, holding across language and context. Direction: against a size effect on elapsed time; time-to-merge is not active checking time or detection, so it does not test mechanism or remedy outcomes of the card; coefficients not read. Tier B. Provisional.",
+   "inclusion_result": "Included",
+   "decision_reason": "Tier B null on size and elapsed time; bears on the proxy the card says not to use.",
+   "proposed_routing": "Context only"
+  },
+  "cross_references": [
+   "F15 (the same work, screened independently by the disconfirmation arm; its assessment is kept in second_arm)"
+  ],
+  "arm_proposed_routing": {
+   "primary": "Accept for Flow A",
+   "disconfirmation": "Context only"
+  },
+  "routing_note": "The arms differ (primary: Accept for Flow A; disconfirmation: Context only). Set to Context only under the rule stated in the discovery report: the work relates size to elapsed time to merge only, with no detection, understanding or checking-depth outcome, and the card says elapsed time is a proxy."
+ },
+ {
+  "id": "H37",
+  "tier": "B",
+  "citation": {
+   "title": "How Developers Use Relation Chains in Gerrit-Based Review Ecosystems: An Empirical Study Across Three Open-Source Ecosystems",
+   "authors_or_entity": "Ahmed Belhouchette, Moataz Chouchen, Marouene Chaieb, Mohammad Hamdaqa, Abdelwahab Hamou-Lhadj",
+   "year": 2026
+  },
+  "canonical_url": "https://doi.org/10.4230/LIPIcs.ESEM.2026.26",
+  "canonical_version": "ESEM 2026, LIPIcs vol. 394, article 26; Technical Track paper.",
+  "publication_date": "2026 (ESEM 2026 proceedings)",
+  "search_provenance": {
+   "queries": [
+    "Q31"
+   ],
+   "channel": "WebSearch (standard) + Dagstuhl DROPS PDF via curl",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "Abstract (PDF first page)",
+  "opened_url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol394-esem2026/LIPIcs.ESEM.2026.26/LIPIcs.ESEM.2026.26.pdf",
+  "relevance": "Adjacent",
+  "relationship": "Contextualizes part 3 remedy 1 (stacked smaller changes): chained changes take longer to merge than size-matched solo changes and review effort propagates along chains — a displaced coordination cost. Tier B: bears only on the pre-AI baseline of part 2 and on ALT-1; it is never evidence that AI use raised volume or caused a loss.",
+  "hypothesis_comparison": "HUM-3 part 3 remedy 1 (known risk: more handoffs and coordination). ALT-6b. Discriminating question: total intake effort for a split vs unsplit change.",
+  "diagnostic_assessment": "Observed (abstract): 29,580 relation chains, 401,256 changes, 15 repositories (OpenStack, Wikimedia, ONAP); chain prevalence 5% to 49%, rising in 14 of 15; chain changes median 2.6× longer to merge than size-matched solo changes; base–descendant review activity ρ = 0.43–0.61 in 14–15 of 15 projects; 33.5% of chain members evolve during review. No detection outcome. Provisional.",
+  "inclusion_result": "Included",
+  "decision_reason": "Observed displaced cost of stacked changes, the smaller-batch remedy's named risk.",
+  "research_entity": "ENSI Manouba, Concordia University, Polytechnique Montréal.",
+  "funding": "Not checked at screening depth (check in Flow A).",
+  "conflicts": "None declared on the page read; unknown at screening depth.",
+  "scope": "Gerrit ecosystems; merge time and review activity.",
+  "external_validity": "Three ecosystems; elapsed time.",
+  "replication": "Unavailable.",
+  "underlying_study": "Belhouchette et al., ESEM 2026 article 26.",
+  "proposed_routing": "Accept for Flow A",
+  "arm": "primary (evidence-scout, claude-opus-5-5)"
+ },
+ {
+  "id": "H38",
+  "tier": "B",
+  "citation": {
+   "title": "Test Code Review in the Era of GitHub Actions: A Replication Study",
+   "authors_or_entity": "Hui Sun, Yinan Wu, Wesley K. G. Assunção, Kathryn T. Stolee",
+   "year": 2026
+  },
+  "canonical_url": "https://arxiv.org/abs/2603.15935",
+  "canonical_version": "arXiv v1, 16 March 2026; preprint.",
+  "publication_date": "2026-03-16",
+  "search_provenance": {
+   "queries": [
+    "Q35"
+   ],
+   "channel": "WebSearch (standard) + arXiv abstract page via curl",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "Abstract",
+  "opened_url": "https://arxiv.org/abs/2603.15935",
+  "relevance": "Adjacent",
+  "relationship": "Contextualizes part 2 ('hand checking to automation') and prediction 4 without AI: after CI automation (GitHub Actions), human review of test code fell to a median of zero. Tier B: bears only on the pre-AI baseline of part 2 and on ALT-1; it is never evidence that AI use raised volume or caused a loss.",
+  "hypothesis_comparison": "HUM-3 part 2 response 3 and prediction 4 (machine checking); part 3 remedy 2. ALT-1 (a working substitute). Discriminating question: when automated checks arrive, does human coverage fall, and is detection kept?",
+  "diagnostic_assessment": "Observed (abstract): replication of Spadini et al. on GitHub PRs in six projects; PR model gives more balanced test/production discussion than Gerrit, lower comment density; after GHA adoption 'for PRs involving tests, both review probability and comment density reached a median of zero'. Six projects; no detection outcome. Provisional.",
+  "inclusion_result": "Included",
+  "decision_reason": "Pre-AI-type automation shifting human review coverage; bears on the machine-checking prediction.",
+  "research_entity": "Authors as listed; affiliations not shown on the page read (record in Flow A).",
+  "funding": "Not checked at screening depth (check in Flow A).",
+  "conflicts": "None declared on the page read; unknown at screening depth.",
+  "scope": "Six open-source GitHub projects; before and after GitHub Actions.",
+  "external_validity": "Small project sample.",
+  "replication": "Replication and extension of Spadini et al. (Gerrit).",
+  "underlying_study": "Sun et al. (arXiv 2603.15935).",
+  "proposed_routing": "Accept for Flow A",
+  "arm": "primary (evidence-scout, claude-opus-5-5)"
+ },
+ {
+  "id": "H39",
+  "tier": "B",
+  "citation": {
+   "title": "Quality Gatekeepers: Investigating the Effects of Code Review Bots on Pull Request Activities",
+   "authors_or_entity": "Mairieli Wessel, Alexander Serebrenik, Igor Wiese, Igor Steinmacher, Marco A. Gerosa",
+   "year": 2021
+  },
+  "canonical_url": "https://arxiv.org/abs/2103.13547",
+  "canonical_version": "arXiv v2, 30 March 2022 (v1 25 March 2021); cited as 2022 in H01's reference list; venue not verified.",
+  "publication_date": "2022-03-30 (v2)",
+  "search_provenance": {
+   "queries": [
+    "Q35"
+   ],
+   "channel": "WebSearch (standard) + arXiv abstract page via curl",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "Abstract",
+  "opened_url": "https://arxiv.org/abs/2103.13547",
+  "relevance": "Adjacent",
+  "relationship": "Contextualizes part 3 remedy 2 (automated checks before handoff) and part 2: non-AI review bots increased merged PRs and decreased communication among developers. Tier B: bears only on the pre-AI baseline of part 2 and on ALT-1; it is never evidence that AI use raised volume or caused a loss.",
+  "hypothesis_comparison": "HUM-3 part 3 remedy 2; ownership gate (less communication). ALT-1. Discriminating question: does automation raise throughput at equal detection and understanding?",
+  "diagnostic_assessment": "Observed (abstract): regression discontinuity on 1,194 GitHub projects plus 12 interviews; bot adoption increases monthly merged PRs, decreases monthly non-merged PRs and decreases communication among developers. Magnitudes not read. Provisional.",
+  "inclusion_result": "Included",
+  "decision_reason": "Quasi-experimental baseline for automation at the review handoff.",
+  "research_entity": "Authors as listed; affiliations not shown on the page read (record in Flow A).",
+  "funding": "Not checked at screening depth (check in Flow A).",
+  "conflicts": "None declared on the page read; unknown at screening depth.",
+  "scope": "1,194 GitHub projects adopting code review bots.",
+  "external_validity": "Non-AI bots; open source.",
+  "replication": "Unavailable.",
+  "underlying_study": "Wessel et al. 2021/2022.",
+  "proposed_routing": "Accept for Flow A",
+  "arm": "primary (evidence-scout, claude-opus-5-5)"
+ },
+ {
+  "id": "H40",
+  "tier": "B",
+  "citation": {
+   "title": "Measuring Program Comprehension: A Large-Scale Field Study with Professionals",
+   "authors_or_entity": "Xin Xia, Lingfeng Bao, David Lo, Zhenchang Xing, Ahmed E. Hassan, Shanping Li",
+   "year": 2018
+  },
+  "canonical_url": "https://doi.org/10.1109/TSE.2017.2734091",
+  "canonical_version": "IEEE Transactions on Software Engineering 44 (2018), pp. 951–976; repository record at SMU InK opened (full text not opened).",
+  "publication_date": "2018-10",
+  "search_provenance": {
+   "queries": [
+    "Q19"
+   ],
+   "channel": "WebSearch (standard) + WebFetch of ink.library.smu.edu.sg",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "Abstract (repository record)",
+  "opened_url": "https://ink.library.smu.edu.sg/sis_research/3779",
+  "relevance": "Contextual",
+  "relationship": "Contextualizes part 2's premise that comprehension is a large share of developer time in the baseline. Tier B: bears only on the pre-AI baseline of part 2 and on ALT-1; it is never evidence that AI use raised volume or caused a loss.",
+  "hypothesis_comparison": "HUM-3 part 2 baseline (comprehension as a time sink). ALT-1. Not discriminating between accounts.",
+  "diagnostic_assessment": "Observed (abstract): 78 professional developers, seven projects, 3,148 working hours; about 58% of time on program comprehension; seniors spend less than juniors. Activity inference from interaction data. Provisional.",
+  "inclusion_result": "Included",
+  "decision_reason": "Landmark field measurement of comprehension time; context for the baseline.",
+  "research_entity": "Authors as listed; affiliations not shown on the page read (record in Flow A).",
+  "funding": "Not checked at screening depth (check in Flow A).",
+  "conflicts": "None declared on the page read; unknown at screening depth.",
+  "scope": "78 professional developers, seven projects, 3,148 working hours of interaction data (abstract).",
+  "external_validity": "Pre-AI; 2010s tools.",
+  "replication": "Unavailable at screening depth.",
+  "underlying_study": "Xia et al., TSE 2018.",
+  "proposed_routing": "Context only",
+  "arm": "primary (evidence-scout, claude-opus-5-5)"
+ },
+ {
+  "id": "H41",
+  "tier": "B",
+  "citation": {
+   "title": "The Impact of Design and Code Reviews on Software Quality: An Empirical Study Based on PSP Data",
+   "authors_or_entity": "Chris F. Kemerer, Mark C. Paulk",
+   "year": 2009
+  },
+  "canonical_url": "https://doi.org/10.1109/TSE.2009.27",
+  "canonical_version": "IEEE Transactions on Software Engineering 35(4), 534–550, July/August 2009 (bibliographic record from the Utah TSE index).",
+  "publication_date": "2009-07",
+  "search_provenance": {
+   "queries": [
+    "Q12",
+    "Q20"
+   ],
+   "channel": "WebSearch (standard) + WebFetch",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "Not opened beyond bibliographic metadata",
+  "opened_url": "not opened: tried core.ac.uk/download/12208126.pdf (curl refused by proxy; WebFetch returned Paulk's 2005 PhD dissertation, not the TSE paper, whose review-rate chapter was not in the extracted text), dblp record (bot check, not bypassed), doi.org → ieeexplore.ieee.org/document/4815279 (empty page), Utah TSE bibliography (metadata only)",
+  "relevance": "Direct",
+  "relationship": "Expected to bear on the baseline of part 2 (review rate against defect removal effectiveness in PSP data). Expectation rests on the search listing and the dissertation's background section only. Tier B: bears only on the pre-AI baseline of part 2 and on ALT-1; it is never evidence that AI use raised volume or caused a loss.",
+  "hypothesis_comparison": "HUM-3 part 2 baseline, prediction 2 (rate of checking vs detection). ALT-1.",
+  "diagnostic_assessment": "Not assessed: original not opened. The Paulk dissertation (opened) cites recommended code review rates of 'about 100 LOC/hour (no more than 200 LOC/hour)' from the literature (Section 2.2.1) and states that peer review rates 'may exceed recommended practice for effective reviews' (abstract); these are not the TSE paper's results.",
+  "inclusion_result": "Held",
+  "decision_reason": "Access: original not opened after four copies; candidate stays Held.",
+  "research_entity": "Authors as listed; affiliations not shown on the page read (record in Flow A).",
+  "funding": "Not checked at screening depth (check in Flow A).",
+  "conflicts": "None declared on the page read; unknown at screening depth.",
+  "scope": "PSP course data (not verified).",
+  "external_validity": "Not assessed.",
+  "replication": "Not assessed.",
+  "underlying_study": "Kemerer & Paulk, TSE 2009 (related: Paulk 2005 dissertation).",
+  "proposed_routing": "Hold",
+  "arm": "primary (evidence-scout, claude-opus-5-5)"
+ },
+ {
+  "id": "H42",
+  "tier": "B",
+  "citation": {
+   "title": "Associating working memory capacity and code change ordering with code review performance",
+   "authors_or_entity": "Tobias Baum, Kurt Schneider, Alberto Bacchelli",
+   "year": 2019
+  },
+  "canonical_url": "Empirical Software Engineering 24 (2019), 1762–1798 (citation as given in the reference list of 2609.22610); DOI not established from an opened page",
+  "canonical_version": "Peer-reviewed journal article per citing work; no copy opened.",
+  "publication_date": "2019",
+  "search_provenance": {
+   "queries": [
+    "Q16",
+    "Q18"
+   ],
+   "channel": "WebSearch (standard) + WebFetch",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "Not opened",
+  "opened_url": "not opened: tried tobiasbaum.github.io/rp/memoryCodeOrderAndReview.pdf (curl refused by proxy), zora.uzh.ch record (bot check, not bypassed), merlin.uzh.ch (moved notice), zenodo.org/records/2001923/files/article.pdf (curl refused; WebFetch returned binary), aminer.cn (page failed to load); figshare online material listed but not opened",
+  "relevance": "Direct",
+  "relationship": "Expected to bear on the baseline of part 2 (working memory, change size or complexity and review effectiveness). Expectation rests on the title and citing works only. Tier B: bears only on the pre-AI baseline of part 2 and on ALT-1; it is never evidence that AI use raised volume or caused a loss.",
+  "hypothesis_comparison": "HUM-3 part 2 baseline, prediction 1. ALT-1.",
+  "diagnostic_assessment": "Not assessed: original not opened; no number taken from snippets.",
+  "inclusion_result": "Held",
+  "decision_reason": "Access: no copy opened after five attempts; candidate stays Held.",
+  "research_entity": "Authors as listed; affiliations not shown on the page read (record in Flow A).",
+  "funding": "Not checked at screening depth (check in Flow A).",
+  "conflicts": "None declared on the page read; unknown at screening depth.",
+  "scope": "Not assessed.",
+  "external_validity": "Not assessed.",
+  "replication": "Not assessed.",
+  "underlying_study": "Baum, Schneider & Bacchelli, EMSE 2019.",
+  "proposed_routing": "Hold",
+  "arm": "primary (evidence-scout, claude-opus-5-5)"
+ },
+ {
+  "id": "F07",
+  "tier": "A",
+  "citation": {
+   "title": "Deep Learning-based Code Reviews: A Paradigm Shift or a Double-Edged Sword?",
+   "authors_or_entity": "Rosalia Tufano, Alberto Martin-Lopez, Ahmad Tayeb, Ozren Dabic, Sonia Haiduc, Gabriele Bavota (USI Lugano; Florida State University)",
+   "year": 2024
+  },
+  "canonical_url": "https://arxiv.org/abs/2411.11401",
+  "canonical_version": "arXiv v3 preprint, 2024-11-29 (v1 2024-11-18); publication venue not read",
+  "publication_date": "2024-11-18 (v1)",
+  "search_provenance": {
+   "queries": [
+    "D09",
+    "D12",
+    "D22"
+   ],
+   "channel": "WebSearch (standard) to locate; original opened by WebFetch/curl",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "Abstract plus introduction (full PDF read in part with pdftotext)",
+  "opened_url": "https://arxiv.org/pdf/2411.11401 (PDF downloaded by curl and read in part)",
+  "relevance": "Direct",
+  "relationship": "weaken (part 3: AI tool for the receiving role, remedy 4; and an LLM-written review as a starting point); may support the card's anchoring risk",
+  "hypothesis_comparison": "Part 3 remedies 3 and 4 (AI-written review comments as the thing read; AI tool for the receiver); rivals ALT-6b. Discriminating question: with an automated review as a starting point, do reviewers detect more serious issues in less time than in a manual review?",
+  "diagnostic_assessment": "Observed (abstract; Findings list): controlled experiment, 29 professional developers, over 50 hours of recorded reviews, three treatments including an automated LLM review as a starting point and an idealised automated review. Reviewers considered most LLM-identified issues valid; the automated review gave more low-severity issues found but not more high-severity issues than the manual process; 'the automated support did not result in saved time and did not increase the reviewers' confidence'; reviewers tended to concentrate on the locations the tool pointed to. Direction: against a time benefit and against a high-severity detection benefit in this setting, with an anchoring signal consistent with the card's risk that verification moves onto the aid; effect sizes not read; code was not AI-produced. Provisional.",
+  "inclusion_result": "Included",
+  "decision_reason": "Controlled experiment on an AI review aid with detection and time outcomes, null on time and high-severity detection.",
+  "research_entity": "USI Software Institute (Switzerland); Florida State University",
+  "funding": "Not located in the text read",
+  "conflicts": "None declared in the text read",
+  "scope": "29 professional developers, small programs in several languages, one session each, outputs of a specific LLM review tool.",
+  "external_validity": "Small programs, lab, no delayed outcome, no AI-authored code under review.",
+  "replication": "Unavailable",
+  "underlying_study": "Tufano et al. 2024 (one study)",
+  "proposed_routing": "Accept for Flow A",
+  "expected_direction": "Weakens (remedy 4 value) / Cannot distinguish",
+  "falsifier_category": "against remedy (AI review aid)",
+  "arm": "disconfirmation (falsifier, claude-sonnet-5-5)"
+ },
+ {
+  "id": "F11",
+  "tier": "A",
+  "citation": {
+   "title": "Level Up! AI-Driven Challenges and Adaptations to Code Review Practices",
+   "authors_or_entity": "Kaia Newman, Christian Bird, Jenna Butler, Emerson Murphy-Hill (Carnegie Mellon University; Microsoft)",
+   "year": 2026
+  },
+  "canonical_url": "https://arxiv.org/abs/2611.18939",
+  "canonical_version": "arXiv v1 preprint, 2026-11-17",
+  "publication_date": "2026-11-17",
+  "search_provenance": {
+   "queries": [
+    "D37"
+   ],
+   "channel": "WebSearch (standard) to locate; original opened by WebFetch/curl",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "Abstract plus introduction and findings excerpts (full PDF read in part with pdftotext)",
+  "opened_url": "https://arxiv.org/pdf/2611.18939 (PDF downloaded by curl and read in part)",
+  "relevance": "Direct",
+  "relationship": "contextualize (part 1 premise, self-reported at one company); weaken (part 3 remedy 4: AI review use not associated with easier keeping up); contextualize (part 2 adaptation strategies)",
+  "hypothesis_comparison": "Part 1 (volume per receiver), part 2 responses and adaptation (ALT-2), part 3 remedy 4. Discriminating question: does AI review use go with less difficulty keeping up with PR volume?",
+  "diagnostic_assessment": "Observed (abstract; findings): 24 interviews and a survey of 2,590 developers at one large multinational software company with widespread AI access. AI-assisted authoring increases reviewer burden through lack of author stewardship and PR volume and size; 'AI review usage was not correlated with less difficulty keeping up with PR volume'; strategies rated most useful were organisational support and resourcing for review, pushing review burden upstream, and prioritising reviewer attention on what matters. Direction: supports the burden premise as a self-report (counterpart); against remedy 4 on this outcome; names adaptation strategies but not preserved detection. All measures self-reported; correlation, no comparator. Provisional.",
+  "inclusion_result": "Included",
+  "decision_reason": "Large mixed-methods study from a practitioner population, with a null correlation for the AI review tool and a list of adaptations.",
+  "research_entity": "Carnegie Mellon University; Microsoft",
+  "funding": "Not located; first author's work done during an internship at Microsoft",
+  "conflicts": "Microsoft employees among the authors, studied population is Microsoft",
+  "scope": "One company, interviews and survey, self-reported keeping-up difficulty and burden.",
+  "external_validity": "Single company, self-report, cross-sectional correlation.",
+  "replication": "Unavailable",
+  "underlying_study": "Newman et al. 2026 (one study)",
+  "proposed_routing": "Accept for Flow A",
+  "expected_direction": "Weakens (remedy 4) / Cannot distinguish",
+  "falsifier_category": "against remedy (AI review) / adaptation list",
+  "arm": "disconfirmation (falsifier, claude-sonnet-5-5)"
+ },
+ {
+  "id": "F12",
+  "tier": "A",
+  "citation": {
+   "title": "COMCAT: Leveraging Human Judgment to Improve Automatic Documentation and Summarization",
+   "authors_or_entity": "Skyler Grandel, Scott Thomas Andersen, Yu Huang, Kevin Leach",
+   "year": 2024
+  },
+  "canonical_url": "https://arxiv.org/abs/2407.13648",
+  "canonical_version": "arXiv v1 preprint, 2024-07-18; venue not read",
+  "publication_date": "2024-07-18",
+  "search_provenance": {
+   "queries": [
+    "D36",
+    "D17"
+   ],
+   "channel": "WebSearch (standard) to locate; original opened by WebFetch/curl",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "Abstract plus contributions list (full PDF first pages read with pdftotext)",
+  "opened_url": "https://arxiv.org/pdf/2407.13648 (PDF downloaded by curl and read in part)",
+  "relevance": "Adjacent",
+  "relationship": "weaken (part 3 remedy 3: an AI-written explanation improved comprehension in a human experiment); the tested representation is checkable against the code line by line",
+  "hypothesis_comparison": "Part 3 remedy 3 and the prediction that a prose explanation moves verification onto the explanation. Discriminating question: do readers with the AI explanation understand the code better than readers without, with no loss on a later or independent test?",
+  "diagnostic_assessment": "Observed (abstract; contributions list; numbers as printed): a human-subject study of 30 participants in which the authors' generated comments 'significantly improve developer code comprehension across three indicative software engineering tasks by up to 12% for 87% of participants'; a third study of 32 participants found comments at least as accurate and readable as human comments in 80 to 100% of cases and preferred over standard ChatGPT comments for up to 92% of snippets. Direction: a comprehension gain from AI-written comments on short C/C++ snippets, with the authors' specialised pipeline; the comparator in the 30-participant study (no comment, human comment or plain ChatGPT comment) was not read; no delayed test, no review of AI-produced changes, no active-time measure read. This is the item that most directly weakens the prose-summary prediction, within its narrow scope. Provisional.",
+  "inclusion_result": "Included",
+  "decision_reason": "Human experiment where an AI-generated explanation improved comprehension, contrary to the card's expectation for representations that cannot be checked against the artifact.",
+  "research_entity": "Authors' affiliations not read from the pages opened",
+  "funding": "Not located in the text read",
+  "conflicts": "None declared in the text read; the authors built the evaluated pipeline (as the paper describes it)",
+  "scope": "Three human studies of 24, 30 and 32 participants, C/C++ snippets and files, one pipeline using ChatGPT-3.5.",
+  "external_validity": "Small samples, snippet-level tasks, authors' own tool, immediate measure.",
+  "replication": "Unavailable",
+  "underlying_study": "Grandel et al. 2024 (one study)",
+  "proposed_routing": "Accept for Flow A",
+  "expected_direction": "Weakens (prediction on prose explanation)",
+  "falsifier_category": "explanation improves comprehension",
+  "arm": "disconfirmation (falsifier, claude-sonnet-5-5)"
+ },
+ {
+  "id": "F13",
+  "tier": "A",
+  "citation": {
+   "title": "Analyzing Message-Code Inconsistency in AI Coding Agent-Authored Pull Requests",
+   "authors_or_entity": "Jingzhi Gong, Giovanni Pinna, Yixin Bian, Jie M. Zhang",
+   "year": 2026
+  },
+  "canonical_url": "https://arxiv.org/abs/2601.04886",
+  "canonical_version": "arXiv v2 preprint, 2026-01-26 (v1 2026-01-08)",
+  "publication_date": "2026-01-08 (v1)",
+  "search_provenance": {
+   "queries": [
+    "D38"
+   ],
+   "channel": "WebSearch (standard) to locate; original opened by WebFetch/curl",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "Abstract page summary only (not downloaded)",
+  "opened_url": "https://arxiv.org/abs/2601.04886 (abstract page; numbers from the fetch tool's summary, not checked against the PDF)",
+  "relevance": "Direct",
+  "relationship": "may support (part 3 remedy 3: the card's prediction that verification moves onto the summary); direct counterpart of F08",
+  "hypothesis_comparison": "Part 3 remedy 3; discriminating question: how often does an AI-written description misstate the code, and what does that cost the receiver?",
+  "diagnostic_assessment": "Observed (abstract-page summary only): 23,247 agentic PRs from five agents; high message-code inconsistency in 406 PRs (1.7%); the commonest type, descriptions claiming changes never implemented, 45.4% of the high-inconsistency PRs; those PRs had a 28.3% acceptance rate against 80.0% for the rest, and took 55.8 hours to merge against 16.0 hours (3.5 times). Direction: the description is wrong in a small share of cases and when it is, review time rises and acceptance falls, consistent with reviewers checking the summary against the code; the base rate of 1.7% limits what this says about summaries in general. Provisional; numbers not checked in the PDF.",
+  "inclusion_result": "Included",
+  "decision_reason": "Counterpart to F08: shows the cost of a wrong prose summary.",
+  "research_entity": "Not read from the pages opened",
+  "funding": "Not located",
+  "conflicts": "None declared in the text read",
+  "scope": "Public agent-authored PRs (AIDev-like data), five agents, automated measure plus 974 manual annotations.",
+  "external_validity": "Agent-written descriptions, not human-reviewed summaries; no controlled comparison.",
+  "replication": "Unavailable",
+  "underlying_study": "Gong et al. 2026 (one study)",
+  "proposed_routing": "Accept for Flow A",
+  "expected_direction": "Cannot distinguish (counterpart; supports part 3 prediction)",
+  "falsifier_category": "counterpart to summary-benefit",
+  "arm": "disconfirmation (falsifier, claude-sonnet-5-5)"
+ },
+ {
+  "id": "F16",
+  "tier": "B",
+  "citation": {
+   "title": "Code Reviews Do Not Find Bugs: How the Current Code Review Best Practice Slows Us Down",
+   "authors_or_entity": "Jacek Czerwonka, Michaela Greiler, Jack Tilford (Microsoft)",
+   "year": 2015
+  },
+  "canonical_url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2015/05/PID3556473.pdf",
+  "canonical_version": "Short paper (2 pages) by Microsoft; year not printed in the text read, the URL path indicates 2015 (not verified); venue not stated in the text read",
+  "publication_date": "not printed; URL path 2015",
+  "search_provenance": {
+   "queries": [
+    "D05",
+    "D25"
+   ],
+   "channel": "WebSearch (standard) to locate; original opened by WebFetch/curl",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "Full text (2 pages) read",
+  "opened_url": "https://microsoft.com/en-us/research/wp-content/uploads/2015/05/PID3556473.pdf (PDF downloaded by curl and read)",
+  "relevance": "Direct",
+  "relationship": "weaken (part 2 via ALT-1: full defect-finding reading was never the baseline; Tier B); may support a size relationship for usefulness",
+  "hypothesis_comparison": "ALT-1 (full reading was never the baseline); part 2 prediction 2 baseline. Discriminating question: what share of baseline review comments concerned defects, and how did usefulness vary with size?",
+  "diagnostic_assessment": "Observed (text): 'Only about 15% of comments provided by reviewers indicate a possible defect, much less a blocking defect'; at least 50% of comments concern long-term maintainability; usefulness of comments is lower with more files per review, noticeable only from 20 or more changed files; reviewers new to a code area have about 33% useful comments, rising to about 67% by the third review of the same area; developers spend on average six hours a week reviewing others' changes; median 24 hours from request to sign-off. Direction: the baseline did not centre on defect finding, which fits ALT-1 and weakens the claim that a fall in checking depth would lower detection that was previously being delivered; the size effect on usefulness is a relation, not a detection rate. Position paper with data not shown; method and sample size not given in the text read. Tier B. Provisional.",
+  "inclusion_result": "Included",
+  "decision_reason": "Tier B baseline evidence on what review delivered and how size related to usefulness; method opacity recorded.",
+  "research_entity": "Microsoft",
+  "funding": "Not stated in the text read; the authors are Microsoft employees and the data are Microsoft's",
+  "conflicts": "Authors employed by the studied company",
+  "scope": "Microsoft engineering teams, comments judged useful by authors, size as number of files.",
+  "external_validity": "Single company, short paper with no methods detail, pre-AI.",
+  "replication": "Unavailable; see Bosu, Greiler and Bird (MSR) for a fuller study, opened at abstract level only",
+  "underlying_study": "Czerwonka et al. (one study, short paper)",
+  "proposed_routing": "Context only",
+  "expected_direction": "Weakens (part 2 baseline via ALT-1)",
+  "falsifier_category": "baseline (ALT-1; Tier B)",
+  "arm": "disconfirmation (falsifier, claude-sonnet-5-5)"
+ }
+]

@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "8004027e41683f11cd0b6fdbb015b1476148c85626a53a48e3b3635f4ba64cb5",
+    "digest": "823a2850dca593716729ef3219f1191ee77a57237a890ef5d269ba13d71bd9ce",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -1713,6 +1713,36 @@
         "path": "governance/reviews/issue-177-2026-12-17-hum3-strength-rating.md",
         "identity_mode": "content",
         "sha256": "afa0a936a921f5902c7960717c797891935e6d1e57736ee02600a918f8e20971"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-21-hum3-candidates.json",
+        "identity_mode": "content",
+        "sha256": "1b9a9898c1cdea14d76a4a668accbaf6970231f26b0fd037cb099d837070d523"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-21-hum3-discovery-report.md",
+        "identity_mode": "content",
+        "sha256": "9699646f607f3249f418f05baec6eb461e4235b90d2e9181559a2a03cc89360d"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-21-hum3-queries.json",
+        "identity_mode": "content",
+        "sha256": "5945f537db82282d8e3a58f23df4e2cebed1920fc63eba6cf419941d7a72c5f6"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-21-hum3-search-arm-disconfirmation.md",
+        "identity_mode": "content",
+        "sha256": "d027c45596f85a81d094f0c2078583bb61e1bef8db98c0a8409f70936fe9ae7f"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-21-hum3-search-arm-primary.md",
+        "identity_mode": "content",
+        "sha256": "9e6f9dde21c052a9d0d612b3babbc2aa0fb0569c3caf749fc08bb00c7f599b8b"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-21-hum3-strategy.md",
+        "identity_mode": "content",
+        "sha256": "7ff023e4e542c3965f6a0016c3a6190a2f435e0860744f131fa9161ffdc11df3"
       },
       {
         "path": "governance/reviews/issue-181-2026-12-14-derived-verdicts-review-1.md",
@@ -7498,6 +7528,48 @@
     {
       "path": "governance/reviews/issue-177-2026-12-17-hum3-strength-rating.md",
       "title": "Issue #177 (HUM-3): blind double rating of matrix-row strength (2026-12-17)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-21-hum3-candidates.json",
+      "title": "governance/reviews/issue-177-2026-12-21-hum3-candidates.json",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-21-hum3-discovery-report.md",
+      "title": "Issue #177 HUM-3 — Flow E discovery report (comprehension asymmetry at nodes and handoffs)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-21-hum3-queries.json",
+      "title": "governance/reviews/issue-177-2026-12-21-hum3-queries.json",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-21-hum3-search-arm-disconfirmation.md",
+      "title": "Flow E disconfirmation arm, HUM-3 (issue #177, AC-4): falsifier report",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-21-hum3-search-arm-primary.md",
+      "title": "Issue #177 HUM-3 — Flow E primary arm (families 1–5): scout report",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-21-hum3-strategy.md",
+      "title": "Issue #177 HUM-3 — Flow E search strategy (frozen before screening)",
       "instructions": [
         "AGENTS.md"
       ]

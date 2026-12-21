@@ -1,0 +1,1001 @@
+{
+ "search_date": "2026-12-21",
+ "arms": {
+  "primary": {
+   "role": "evidence-scout",
+   "model": "claude-opus-5-5",
+   "channel": "WebSearch (standard mode) via the agent environment; originals opened with curl (arXiv, Dagstuhl DROPS) and WebFetch (other hosts)",
+   "families": "1 to 5 and snowballing",
+   "notes": [
+    "All queries were run in one channel (WebSearch, standard mode); extended mode was not needed because every family returned arXiv-indexed results. Openings used curl on arxiv.org abstract pages, PDFs and HTML (one try per URL) and WebFetch for non-arXiv hosts.",
+    "Hosts refused by the proxy (not worked around): par.nsf.gov, link.springer.com via idp.springer.com for curl, peerj.com, repository.tudelft.nl, jserd.springeropen.com, ntrs.nasa.gov, userweb.cs.txstate.edu, plg.uwaterloo.ca (curl), zenodo.org (curl), core.ac.uk (curl), tobiasbaum.github.io, api.semanticscholar.org. dblp.org and zora.uzh.ch returned bot-check pages via WebFetch; these were not bypassed.",
+    "Backward snowballing (reference lists extracted from opened PDFs): F1 — H01 (2611.22793), H04 (2607.01418), H02 (ESEM 2026.67); F2 — H34 (2609.22610), whose reference list contains H29 and H30 and the Baum/Bacchelli line, so the references of H29 and H30 were covered through it and through H35's list rather than extracted separately; F5 — H22 (2601.01129), H35 (1805.10978), H11 (2402.08967); also H03 (2606.22721). New works found this way and opened: 2410.02091 (H25), 2512.19644 (H26), 2510.24265 (Afroz et al., survey; screened at abstract, not listed because of the cap and because it is self-report only), 2208.04259 (H33, also found by Q18). Other leads seen in reference lists and not opened: Sadowski et al. 2018 (Google), Rigby & Bird 2013, Thongtanunam & Hassan 2020, Bavota & Russo 2015, Baysal et al. 2016, Heilman et al. 2026 dose-response, Kumar et al. ASE 2025, Li et al. SSRN 5100609.",
+    "Forward snowballing (newer works citing or following the top candidates) was done by targeted searches Q36–Q38 (F1/F2) and Q49–Q50 (F5), because no citation index was reachable (Semantic Scholar API refused). This is weaker than a citation-index forward search and is a limit.",
+    "Works met in results that were already screened in earlier registers were not listed again except where a pointer was useful: 2509.19708 (= D32 of #111), 2605.23135 (= K66 of #147, D01 of #111), 2508.06879 (= R13 of #145), 2604.15222 (= K54 of #147), 2605.01392 (= K06 of #147), 2510.10165 (= C23 of #145, registered P-2025-03), Bacchelli & Bird 2013 (= R10 of #145), 2511.02922 (= D10 of #111; listed as H21 because its version changed). Registered sources met again: P-2026-12, P-2026-01, P-2024-03, P-2025-15, P-2025-16, P-2024-04, P-2025-19, P-2024-07 (earlier version listed as H28).",
+    "Abstracts opened but not listed as candidates (judged at abstract level as lower relevance under the 42-candidate cap; recorded here for traceability): 2601.00753, 2602.17084, 2602.00164, 2602.19441, 2605.22534, 2509.14745, 2601.18749, 2601.17581, 2607.21832, 2601.21276, 2604.00917, 2603.13724, 2412.03693, 2603.25905, 2409.06741, 2102.06909, 2311.02489, 2610.15567, 2205.09428, 2103.08777, 2506.08860, 2404.10703, 1912.10098, 2506.10654, 2601.01514, 2312.17236, 2306.08980, 2406.12553, 2306.09541, 2503.11453, 2504.19037, 2604.13277, 2504.18345, 2606.20598, 2611.10058, 2602.17955, 2203.05045 (listed as H36), 2602.14611, 2505.16339, 2510.05450, 2604.24525, 1807.01851, 2510.18861, 2510.17164, 2412.18843, 2510.10551, 2409.06416, 2611.32374, 2511.01324, 2507.15157, 2509.09975, 2601.19693, 2602.07609, 2601.01233, 2510.24265; ESEM 2026 article 89 (Heander et al.) and Springer s10664-022-10205-7 (WebFetch summary). Several of these (for example 2601.00753, 2602.19441, 2610.15567, 2604.00917, 2603.13724, ESEM 2026.89) could be taken up by the Independent Search Review if it judges the cap allocation wrong.",
+    "Query families 6 and 7 (disconfirmation) belong to the falsifier arm and were not run here; contrary or null works met in this arm are listed anyway (H02, H08, H31, H35, H36, and in part H17)."
+   ]
+  },
+  "disconfirmation": {
+   "role": "falsifier",
+   "model": "claude-sonnet-5-5",
+   "channel": "General web index via WebSearch (standard mode throughout; extended mode not used); originals via WebFetch and curl",
+   "families": "6 and 7",
+   "notes": [
+    "Falsifier arm: families 6 and 7 of the frozen strategy. Parts tagged by the HUM-3 part each query serves (P1 premise, P2 mechanism, P3 remedy); a query may serve two.",
+    "Counts of logged queries by part: P1 = 11, P2 = 14, P3 = 19 (minimum required six each).",
+    "WebFetch of arXiv abstract pages returned summaries by a small model, labelled 'stored copy' by the tool. Numbers in candidate records come from the PDF text (read with pdftotext) where 'opened_url' says PDF, and otherwise from that tool summary of the abstract page, flagged 'abstract-page summary only' in diagnostic_assessment.",
+    "One Springer landing page (s10664-026-10889-1) returned a client error and was not retried (one try per URL). It appeared in D10 results and is unread.",
+    "No query used extended mode. Snowballing (references and citing works of the three best candidates of families 1, 2 and 5) belongs to the scout arm and was not done here.",
+    "Downloaded PDFs were saved each in its own new directory, read with pdftotext (no code run from them), and the directories were deleted afterwards. They sat under /tmp/s177 outside the output directory because the output directory is reserved for the three deliverables."
+   ]
+  }
+ },
+ "queries": [
+  {
+   "id": "Q01",
+   "family": "1",
+   "query": "\"pull request size\" AI assistant empirical study",
+   "channel": "WebSearch (standard mode), general web index",
+   "date": "2026-12-21",
+   "results_note": "arXiv hits: 2509.14745 (Claude Code PRs), 2601.18749, 2608.13884 (vLLM/SGLang PR size stable), 2601.17581, 2508.11034 (GPT-assisted PRs review time)",
+   "arm": "primary"
+  },
+  {
+   "id": "Q02",
+   "family": "1",
+   "query": "\"review workload\" OR \"reviewer load\" AI generated code study",
+   "channel": "WebSearch (standard mode), general web index",
+   "date": "2026-12-21",
+   "results_note": "2610.11179 (survey reviewability debt); rest news/blogs (VentureBeat, IEEE Spectrum, New Stack, dev.to) not opened as pointers",
+   "arm": "primary"
+  },
+  {
+   "id": "Q03",
+   "family": "1",
+   "query": "AI coding agents pull requests \"review burden\" maintainers study",
+   "channel": "WebSearch (standard mode), general web index",
+   "date": "2026-12-21",
+   "results_note": "2601.00753, 2611.22793 (Copilot Reviewer natural experiment), 2601.13754, 2602.17084, 2602.00164, 2602.23905, 2602.19441, 2605.22534",
+   "arm": "primary"
+  },
+  {
+   "id": "Q04",
+   "family": "1",
+   "query": "\"lines per reviewer\" OR \"changes per reviewer\" Copilot OR agent study",
+   "channel": "WebSearch (standard mode), general web index",
+   "date": "2026-12-21",
+   "results_note": "2604.00917 (agent PR dataset, churn), 2603.15911 (human-AI agentic code review rounds), ESEM 2026 paper 67 (Hamza et al., DiD review behaviour), TechRepublic news (pointer, not opened)",
+   "arm": "primary"
+  },
+  {
+   "id": "Q05",
+   "family": "1",
+   "query": "AI generated \"test cases\" volume testers review effort empirical study",
+   "channel": "WebSearch (standard mode), general web index",
+   "date": "2026-12-21",
+   "results_note": "2603.13724 (agent tests in AIDev), 2412.03693 (ChatGPT system test design, developer validation); blogs not opened",
+   "arm": "primary"
+  },
+  {
+   "id": "Q06",
+   "family": "1",
+   "query": "AI generated requirements volume review effort analysts empirical",
+   "channel": "WebSearch (standard mode), general web index",
+   "date": "2026-12-21",
+   "results_note": "registered P-2025-15, P-2025-16, P-2024-04 again; 2603.25905 (RE practitioner survey); 2409.06741 (SLR GenAI RE); 2604.15222 (= K54 of #147)",
+   "arm": "primary"
+  },
+  {
+   "id": "Q07",
+   "family": "1",
+   "query": "Microsoft study AI coding agents pull requests 24% increase field experiment arXiv",
+   "channel": "WebSearch (standard mode), general web index",
+   "date": "2026-12-21",
+   "results_note": "2607.01418 (Microsoft CLI agents rollout, +24% merged PRs per adopter), 2607.21832 (agentic PRs lifecycle); MIT draft_copilot_experiments.pdf (Cui et al. field experiments, pointer); news not opened",
+   "arm": "primary"
+  },
+  {
+   "id": "Q08",
+   "family": "1",
+   "query": "generative AI adoption code review time pull requests per developer difference-in-differences 2026",
+   "channel": "WebSearch (standard mode), general web index",
+   "date": "2026-12-21",
+   "results_note": "P-2026-12 and P-2026-01 (registered) again; 2607.13196 (review eras, 1.02M PRs), 2607.07980 (3100 opinions, CMU), 2402.08967 (Copilot for PRs descriptions), 2509.19708 (= D32 of #111, DeputyDev); ESEM 67 again; CodeRabbit blog not opened",
+   "arm": "primary"
+  },
+  {
+   "id": "Q09",
+   "family": "2",
+   "query": "code review \"defect detection\" \"change size\" empirical",
+   "channel": "WebSearch (standard mode), general web index",
+   "date": "2026-12-21",
+   "results_note": "1805.10978 (di Biase et al., change decomposition experiment); 2102.06909 (Chromium OS missed security defects); Springer s10664-022-10205-7 (WebFetch: review changes vs patch size, Gerrit; not taken further); peerj, par.nsf.gov, TU Delft repository hosts refused by proxy",
+   "arm": "primary"
+  },
+  {
+   "id": "Q10",
+   "family": "2",
+   "query": "\"review rate\" lines per hour inspection effectiveness defects PSP data",
+   "channel": "WebSearch (standard mode), general web index",
+   "date": "2026-12-21",
+   "results_note": "Wikipedia, NASA NTRS, SmartBear docs, course slides only (pointers; NTRS refused)",
+   "arm": "primary"
+  },
+  {
+   "id": "Q11",
+   "family": "2",
+   "query": "\"modern code review\" \"patch size\" defects found empirical",
+   "channel": "WebSearch (standard mode), general web index",
+   "date": "2026-12-21",
+   "results_note": "2609.22610 (file ordering, attention diluted with PR size), 2311.02489 (speed survey), 2610.15567 (repository size, agent vs human PRs), JSERD article (host refused)",
+   "arm": "primary"
+  },
+  {
+   "id": "Q12",
+   "family": "2",
+   "query": "Kemerer Paulk impact of design and code reviews on software quality PSP data review rate 200 LOC per hour",
+   "channel": "WebSearch (standard mode), general web index",
+   "date": "2026-12-21",
+   "results_note": "dblp (bot check), core.ac.uk 12208126 (Paulk 2005 dissertation, opened via WebFetch), Pitt pages; original TSE paper not reached",
+   "arm": "primary"
+  },
+  {
+   "id": "Q13",
+   "family": "2",
+   "query": "\"reviewer workload\" review quality study code review",
+   "channel": "WebSearch (standard mode), general web index",
+   "date": "2026-12-21",
+   "results_note": "zenodo thesis (binary), FAU report, 2312.17236 and 2312.17169 (reviewer recommendation, workload), 2601.01514 (Mozilla group vs individual review requests), Kononenko ICSME15 (host refused)",
+   "arm": "primary"
+  },
+  {
+   "id": "Q14",
+   "family": "2",
+   "query": "code inspection rate \"defects per\" controlled experiment reading rate effectiveness",
+   "channel": "WebSearch (standard mode), general web index",
+   "date": "2026-12-21",
+   "results_note": "Porter et al. TSE (host refused), NASA NTRS (refused), UMD tech report, Springer chapter; no copy opened",
+   "arm": "primary"
+  },
+  {
+   "id": "Q15",
+   "family": "2",
+   "query": "site:arxiv.org code review change size reviewer attention defects missed empirical study",
+   "channel": "WebSearch (standard mode), general web index",
+   "date": "2026-12-21",
+   "results_note": "2609.22610, 1805.10978, 2506.08860, 2404.10703 (file ordering user study), 2205.09428 (missed bugs), 1912.10098, 2103.08777 (MCR SLR)",
+   "arm": "primary"
+  },
+  {
+   "id": "Q16",
+   "family": "2",
+   "query": "site:arxiv.org Baum Bacchelli cognitive load working memory code change size code review performance experiment",
+   "channel": "WebSearch (standard mode), general web index",
+   "date": "2026-12-21",
+   "results_note": "Gonçalves et al. 2022 EMSE (s10664-022-10123-8, opened via WebFetch); Baum et al. 2019 copies (zora bot check, zenodo binary, tobiasbaum.github.io refused)",
+   "arm": "primary"
+  },
+  {
+   "id": "Q17",
+   "family": "2",
+   "query": "McIntosh impact of modern code review coverage participation post-release defects replication",
+   "channel": "WebSearch (standard mode), general web index",
+   "date": "2026-12-21",
+   "results_note": "2005.09217 (Krutauz et al. replication), McIntosh MSR 2014 PDF (opened via WebFetch), Shimagaki ICSE 2016 Sony Mobile (pointer)",
+   "arm": "primary"
+  },
+  {
+   "id": "Q18",
+   "family": "2",
+   "query": "\"Associating working memory capacity and code change ordering with code review performance\"",
+   "channel": "WebSearch (standard mode), general web index",
+   "date": "2026-12-21",
+   "results_note": "Baum et al. 2019 copies: zora, merlin (moved), aminer (failed), zenodo (binary), figshare dataset; 2208.04259 (Fregnan et al. file position), 2506.10654",
+   "arm": "primary"
+  },
+  {
+   "id": "Q19",
+   "family": "3",
+   "query": "\"program comprehension\" time empirical \"lines of code\" field study professionals measuring",
+   "channel": "WebSearch (standard mode), general web index",
+   "date": "2026-12-21",
+   "results_note": "Xia et al. TSE 2018 (SMU InK page opened), Kaestner ESEM11, Corritore 2000",
+   "arm": "primary"
+  },
+  {
+   "id": "Q20",
+   "family": "2",
+   "query": "Kemerer Paulk 2009 IEEE Transactions on Software Engineering \"review rate\" PSP pdf",
+   "channel": "WebSearch (standard mode), general web index",
+   "date": "2026-12-21",
+   "results_note": "Utah TSE bibliography (metadata, DOI 10.1109/TSE.2009.27); doi.org redirect to IEEE Xplore 4815279 returned empty page; DTIC, KiltHub items not about this paper",
+   "arm": "primary"
+  },
+  {
+   "id": "Q21",
+   "family": "3",
+   "query": "reading \"AI-generated code\" comprehension experiment developers",
+   "channel": "WebSearch (standard mode), general web index",
+   "date": "2026-12-21",
+   "results_note": "2504.19037 (CS1 students, LLM code), 2611.12019 (cognitive load, ICSE 2027), 2511.02922 (= D10 of #111, retitled), 2611.24216 (comprehension gap crossover), 2407.03790",
+   "arm": "primary"
+  },
+  {
+   "id": "Q22",
+   "family": "3",
+   "query": "developers understanding of AI generated code delayed retention ownership study 2026",
+   "channel": "WebSearch (standard mode), general web index",
+   "date": "2026-12-21",
+   "results_note": "Martin-Lopez et al. TSE 2026 (author copy opened via WebFetch), 2604.13277 (comprehension debt diaries), P-2025-19 (registered) again; LeadDev, dev.to, Built In, TDS, Substack posts are pointers",
+   "arm": "primary"
+  },
+  {
+   "id": "Q23",
+   "family": "3",
+   "query": "\"cognitive load\" code review eye tracking AI-generated code",
+   "channel": "WebSearch (standard mode), general web index",
+   "date": "2026-12-21",
+   "results_note": "Khojah et al. ASE 2026 (Chalmers record opened via WebFetch), 2405.16081 (eye tracking validation, provenance), 2504.18345, 2606.20598 (biometrics registered report)",
+   "arm": "primary"
+  },
+  {
+   "id": "Q24",
+   "family": "3",
+   "query": "\"knowledge transfer\" OR \"understanding\" code review empirical measure reviewers learn codebase study",
+   "channel": "WebSearch (standard mode), general web index",
+   "date": "2026-12-21",
+   "results_note": "2306.08980 and 2406.12553 (Dorner et al., information diffusion in review), Caulo et al. ICPC 2020 knowledge transfer (USI PDF, pointer), Bacchelli & Bird 2013 (= R10 of #145), Springer s10664-025-10791-2 (not opened), 2312.17236",
+   "arm": "primary"
+  },
+  {
+   "id": "Q25",
+   "family": "4",
+   "query": "developers \"verify\" OR \"validation\" AI generated code time spent study telemetry",
+   "channel": "WebSearch (standard mode), general web index",
+   "date": "2026-12-21",
+   "results_note": "2405.16081 again, 2605.23135 (= K66 of #147 / D01 of #111), 2306.09541 (live programming validation); news (New Stack, ITPro, CIO, dev.to) pointers only",
+   "arm": "primary"
+  },
+  {
+   "id": "Q26",
+   "family": "4",
+   "query": "\"over-reliance\" AI code suggestions acceptance without review experiment",
+   "channel": "WebSearch (standard mode), general web index",
+   "date": "2026-12-21",
+   "results_note": "2306.09541, 2503.11453 (comments drive adoption, JSS), 2503.06195 (SLR), 2309.14049, 2601.21379; Saarland press release and The Register (pointers)",
+   "arm": "primary"
+  },
+  {
+   "id": "Q27",
+   "family": "4",
+   "query": "Mozannar \"Reading Between the Lines\" modeling user behavior costs AI-assisted programming verifying suggestions time",
+   "channel": "WebSearch (standard mode), general web index",
+   "date": "2026-12-21",
+   "results_note": "2210.14306 (CUPS, CHI 2024; HTML v5 opened)",
+   "arm": "primary"
+  },
+  {
+   "id": "Q28",
+   "family": "4",
+   "query": "AI generated code \"passing tests\" reviewer scrutiny trust CI green human review study",
+   "channel": "WebSearch (standard mode), general web index",
+   "date": "2026-12-21",
+   "results_note": "2610.21144 (survey, evidence requirements), 2606.22721 (habituation at the gate), 2611.10058 (action approval survey), 2508.06879 (= R13 of #145); blogs pointers",
+   "arm": "primary"
+  },
+  {
+   "id": "Q29",
+   "family": "4",
+   "query": "\"static typing\" OR \"type checking\" OR \"tests\" review effort AI generated code empirical study",
+   "channel": "WebSearch (standard mode), general web index",
+   "date": "2026-12-21",
+   "results_note": "2602.17955 (TypeScript any in agent PRs; acceptance only, no review effort); Qt, heise, CIO (pointers); no study of review effort against machine checking found",
+   "arm": "primary"
+  },
+  {
+   "id": "Q30",
+   "family": "5",
+   "query": "\"small pull requests\" review outcomes empirical study defects",
+   "channel": "WebSearch (standard mode), general web index",
+   "date": "2026-12-21",
+   "results_note": "1805.10978 again, 2203.05045 (Kudrjavets et al., small changes do not merge faster), 1908.09321, Baysal et al. EMSE 2015 (UBC PDF, pointer), Tampere thesis copy",
+   "arm": "primary"
+  },
+  {
+   "id": "Q31",
+   "family": "5",
+   "query": "\"stacked\" OR \"batch size\" code review defect study pull requests",
+   "channel": "WebSearch (standard mode), general web index",
+   "date": "2026-12-21",
+   "results_note": "ESEM 2026 paper 26 (relation chains in Gerrit; opened), 2601.01514 again, Springer s10664-023-10401-z (not opened); blogs (dev.to, graphite, tekin.co.uk) pointers only",
+   "arm": "primary"
+  },
+  {
+   "id": "Q32",
+   "family": "5",
+   "query": "LLM \"pull request description\" OR \"summary\" reviewer experiment comprehension",
+   "channel": "WebSearch (standard mode), general web index",
+   "date": "2026-12-21",
+   "results_note": "2408.00921 (T5 PR descriptions, benchmark), 2402.08967 again, 2602.14611 (value of PR descriptions), ESEM 2025 industrial talk, FAU thesis (pointer); no controlled experiment of AI summaries with reviewer detection found",
+   "arm": "primary"
+  },
+  {
+   "id": "Q33",
+   "family": "5",
+   "query": "\"AI code review\" tool field study outcomes deployment developers industrial 2026",
+   "channel": "WebSearch (standard mode), general web index",
+   "date": "2026-12-21",
+   "results_note": "2505.16339 (WirelessCar field experiment), 2509.19708 (= D32 of #111), P-2024-03 (registered) again, Chalmers thesis (pointer)",
+   "arm": "primary"
+  },
+  {
+   "id": "Q34",
+   "family": "5",
+   "query": "\"automated code review\" comments usefulness industrial study LLM resolved",
+   "channel": "WebSearch (standard mode), general web index",
+   "date": "2026-12-21",
+   "results_note": "2510.05450 (Atlassian comment resolution), 2604.24525 (Beko bot evaluation limits), 2601.01129 (RovoDev, Atlassian, ICSE SEIP 2026), 2411.07091 (RevMate Mozilla/Ubisoft), 2611.25918",
+   "arm": "primary"
+  },
+  {
+   "id": "Q35",
+   "family": "5",
+   "query": "\"pre-merge\" automated checks reviewer effort study continuous integration code review discussion",
+   "channel": "WebSearch (standard mode), general web index",
+   "date": "2026-12-21",
+   "results_note": "2603.15935 (test code review after GitHub Actions), 1807.01851 (CI and review), 2103.13547 (Wessel et al., review bots RDD), 2308.10078, 2306.09665",
+   "arm": "primary"
+  },
+  {
+   "id": "Q36",
+   "family": "snowball-F1/F2",
+   "query": "\"Investigating code review quality\" Kononenko review queue AI-generated pull requests reviewer workload 2026",
+   "channel": "WebSearch (standard mode), general web index",
+   "date": "2026-12-21",
+   "results_note": "forward search for works using reviewer-queue measures in AI era: P-2026-12 (registered), 2607.13196, 2610.11179, 2601.00753, 2603.15911, 2605.22534 again; DZone, LeadDev report page, LinkedIn post (pointers)",
+   "arm": "primary"
+  },
+  {
+   "id": "Q37",
+   "family": "snowball-F2",
+   "query": "\"hasty review\" OR \"review speed\" \"lines per hour\" AI-assisted pull requests post-release defects 2025 2026",
+   "channel": "WebSearch (standard mode), general web index",
+   "date": "2026-12-21",
+   "results_note": "forward search from McIntosh et al. 2014: only grey literature (DZone, gitconnected, O'Reilly, Osmani blog, Greptile vendor report, LeadDev AI Code Review Report 2026 PDF, CIO, dev.to); no study applying review-rate thresholds to AI-era PRs found",
+   "arm": "primary"
+  },
+  {
+   "id": "Q38",
+   "family": "snowball-F1/F5",
+   "query": "\"Copilot Reviewer\" OR \"AI reviewer\" maintainers workload open source natural experiment citing study 2026",
+   "channel": "WebSearch (standard mode), general web index",
+   "date": "2026-12-21",
+   "results_note": "ICIS 2026 proceedings page of 2611.22793 (same study), NBER conference paper f207681 (earlier version of registered P-2024-07), 2510.10165 (= C23 of #145; registered P-2025-03), New Stack (pointer)",
+   "arm": "primary"
+  },
+  {
+   "id": "Q39",
+   "family": "handoff-requirements",
+   "query": "LLM generated user stories OR requirements specification review effort human reviewers time empirical study",
+   "channel": "WebSearch (standard mode), general web index",
+   "date": "2026-12-21",
+   "results_note": "registered P-2025-16, P-2025-15, P-2024-04 again; 2507.15157 (LLM user stories quality, no receiver measure), 2408.10886; no receiver-side intake measure",
+   "arm": "primary"
+  },
+  {
+   "id": "Q40",
+   "family": "handoff-requirements",
+   "query": "requirements engineers reviewing AI-generated requirements documents volume workload validation study 2026",
+   "channel": "WebSearch (standard mode), general web index",
+   "date": "2026-12-21",
+   "results_note": "ESEM 2026 paper 91 (Steghöfer, XITASO; opened), 2611.32374 (tool prototype), 2511.01324 (RE adoption survey), 2604.15222 (= K54 of #147), 2603.25905, HICSS paper (pointer)",
+   "arm": "primary"
+  },
+  {
+   "id": "Q41",
+   "family": "handoff-design",
+   "query": "software architects reviewing LLM generated design documents OR architecture decision records empirical study",
+   "channel": "WebSearch (standard mode), general web index",
+   "date": "2026-12-21",
+   "results_note": "2403.01709 (LLM design decisions), 2605.01392 (= K06 of #147), 2509.09975 (LLM design document review), 2601.19693 (LLM evaluation of architecture documents), 2602.07609 (ADR violations); all tool-side, no human receiver intake measured",
+   "arm": "primary"
+  },
+  {
+   "id": "Q42",
+   "family": "handoff-design",
+   "query": "design review AI-assisted software architecture human evaluation effort understanding experiment",
+   "channel": "WebSearch (standard mode), general web index",
+   "date": "2026-12-21",
+   "results_note": "2607.28307 (LLM microservice design synthesis), 2609.30334 (focus group), 2604.07830, ESEM 2026 paper 89 (trust-calibrated review of LLM multi-file changes; opened, code review not design); no design-handoff receiver measure found",
+   "arm": "primary"
+  },
+  {
+   "id": "Q43",
+   "family": "handoff-test",
+   "query": "testers QA reviewing AI-generated test cases effort time practitioner study industrial",
+   "channel": "WebSearch (standard mode), general web index",
+   "date": "2026-12-21",
+   "results_note": "2510.18861 (BMW acceptance test generation, survey of time savings), 2510.17164 (tester interviews); blogs pointers; no tester intake measure",
+   "arm": "primary"
+  },
+  {
+   "id": "Q44",
+   "family": "handoff-test",
+   "query": "developers review LLM-generated unit tests understanding maintenance effort user study",
+   "channel": "WebSearch (standard mode), general web index",
+   "date": "2026-12-21",
+   "results_note": "2412.18843 (readability of generated tests, 10 developers), 2408.11710, 2510.10551 (students), 2409.06416 (Ericsson test maintenance); TU Delft hosts refused; no measure of test volume per receiving tester",
+   "arm": "primary"
+  },
+  {
+   "id": "Q45",
+   "family": "handoff-operation",
+   "query": "AI-assisted development deployment frequency incidents on-call operators workload change failure empirical 2026",
+   "channel": "WebSearch (standard mode), general web index",
+   "date": "2026-12-21",
+   "results_note": "Harness State of DevOps Modernization 2026 (vendor survey; = family of C33 of #145, pointer), LeadDev, New Stack, Pragmatic Engineer, diginomica (pointers); no operator-side volume measure",
+   "arm": "primary"
+  },
+  {
+   "id": "Q46",
+   "family": "handoff-operation",
+   "query": "site reliability engineers AI generated changes production incidents diagnosis understanding study",
+   "channel": "WebSearch (standard mode), general web index",
+   "date": "2026-12-21",
+   "results_note": "2511.07424 and 2504.08865 (incidents of AI services, not AI-written changes), InfoWorld, Sourcegraph, Thoughtworks, Google Cloud blog (pointers); gap",
+   "arm": "primary"
+  },
+  {
+   "id": "Q47",
+   "family": "3",
+   "query": "Khojah Leitner \"Same Scrutiny, More Time\" eye tracking LLM-labelled code review arXiv",
+   "channel": "WebSearch (standard mode), general web index",
+   "date": "2026-12-21",
+   "results_note": "2606.26505 (arXiv copy of the ASE 2026 paper; opened), Chalmers full text, 2208.14613 (Al Madi, Copilot readability and visual attention; opened), 2405.16081 again",
+   "arm": "primary"
+  },
+  {
+   "id": "Q48",
+   "family": "1",
+   "query": "reviewers per pull request AI agents open source \"review capacity\" maintainers growth contributors versus reviewers 2026 study",
+   "channel": "WebSearch (standard mode), general web index",
+   "date": "2026-12-21",
+   "results_note": "ICIS page and 2611.22793 again, 2603.15911, 2601.13754, 2601.00753, 2604.00917, 2602.19441; no study computing content per reviewer found",
+   "arm": "primary"
+  },
+  {
+   "id": "Q49",
+   "family": "snowball-F5",
+   "query": "\"change decomposition\" OR \"untangling\" code review experiment reviewers 2024 2025 2026 LLM-generated changes",
+   "channel": "WebSearch (standard mode), general web index",
+   "date": "2026-12-21",
+   "results_note": "forward search from di Biase et al.: PubMed Central and TU Delft copies of the same paper, 2507.16395 (LLM untangling tool, benchmark), 2601.01233; no newer human-reviewer experiment found",
+   "arm": "primary"
+  },
+  {
+   "id": "Q50",
+   "family": "snowball-F5",
+   "query": "\"Copilot for Pull Requests\" OR \"AI-generated PR descriptions\" review time effect study 2025 2026",
+   "channel": "WebSearch (standard mode), general web index",
+   "date": "2026-12-21",
+   "results_note": "forward search from Xiao et al.: 2602.17084 (agent PR description styles), 2607.07980, 2508.11034, SMU InK copy, Crossref record; no controlled replication found",
+   "arm": "primary"
+  },
+  {
+   "id": "Q51",
+   "family": "3",
+   "query": "\"cognitive load\" code review eye tracking",
+   "channel": "WebSearch (standard mode), general web index",
+   "date": "2026-12-21",
+   "results_note": "Exact representative query of family 3 (Q23 was an AI-specific variant): 2603.19855, Weimer TOSEM 2021 (umich PDF, pointer), VISSOFT 2020, 2604.08713 (trust via urgency and reputation), Nature research-intelligence summary, 2504.18345, 2103.08777; no new Tier B candidate taken in under the Tier B cap (14 already listed)",
+   "arm": "primary"
+  },
+  {
+   "id": "D01",
+   "family": "Family 6 (disconfirmation arm)",
+   "hum3_parts": [
+    "P1"
+   ],
+   "query": "AI coding agent pull requests smaller size than human pull requests empirical study",
+   "channel": "WebSearch standard",
+   "date": "2026-12-21",
+   "results_note": "Leads 2601.17581, 2509.14745, 2601.17627, 2607.21832. 2601.17581 opened: reports commit-count difference (Cliff delta 0.5429), files and deletions 'moderate'; no PR line counts on the page; merged PRs only. Not entered (no size direction stated).",
+   "arm": "disconfirmation"
+  },
+  {
+   "id": "D02",
+   "family": "Family 6 (disconfirmation arm)",
+   "hum3_parts": [
+    "P1"
+   ],
+   "query": "Copilot adoption pull request review time decreased no increase reviewer workload empirical",
+   "channel": "WebSearch standard",
+   "date": "2026-12-21",
+   "results_note": "Leads 2402.08967, 2611.22793, 2508.11034, ESEM 2026 paper 67, 2410.02091. Entered F01, F08; 2611.22793 and 2508.11034 opened, not entered (cap).",
+   "arm": "disconfirmation"
+  },
+  {
+   "id": "D03",
+   "family": "Family 6 (disconfirmation arm)",
+   "hum3_parts": [
+    "P1"
+   ],
+   "query": "AI-assisted pull requests fewer changes admitted lines changed per pull request decreased after adoption causal",
+   "channel": "WebSearch standard",
+   "date": "2026-12-21",
+   "results_note": "Leads ESEM 2026 paper 67 (F01), 2601.17581, 2601.13597 (registered P-2026-02), 2511.04427 (P-2025-12), 2607.07980 (F04), 2607.01904 (registered P-2026-12).",
+   "arm": "disconfirmation"
+  },
+  {
+   "id": "D04",
+   "family": "Family 6 (disconfirmation arm)",
+   "hum3_parts": [
+    "P1"
+   ],
+   "query": "AIDev dataset agentic pull requests size reviewed merged review effort arXiv",
+   "channel": "WebSearch standard",
+   "date": "2026-12-21",
+   "results_note": "Leads 2602.09185 (dataset paper), 2605.22534, 2601.18749, 2602.19441. 2605.22534 and 2602.19441 opened at abstract level: merge/reject reasons and collaboration signals, no per-reviewer volume; not entered.",
+   "arm": "disconfirmation"
+  },
+  {
+   "id": "D05",
+   "family": "Family 6 (disconfirmation arm)",
+   "hum3_parts": [
+    "P2"
+   ],
+   "query": "code review effectiveness no relationship change size defects found modern code review study",
+   "channel": "WebSearch standard",
+   "date": "2026-12-21",
+   "results_note": "Leads 1805.10978 (F14), 2610.15567, 2203.05045 (F15), Microsoft PID3556473 (F16). 2610.15567 opened: agent vs human review-comment references to existing code, no size-effect on detection; not entered.",
+   "arm": "disconfirmation"
+  },
+  {
+   "id": "D06",
+   "family": "Family 6 (disconfirmation arm)",
+   "hum3_parts": [
+    "P2"
+   ],
+   "query": "developers adapt reviewing AI-generated code over time longitudinal review practices learning curve",
+   "channel": "WebSearch standard",
+   "date": "2026-12-21",
+   "results_note": "Leads 2606.22721 (F02), 2605.23135 (opened, survey of perceptions, no review data; not entered), 2607.13196 (opened, abstract only), 2607.01904 (registered).",
+   "arm": "disconfirmation"
+  },
+  {
+   "id": "D07",
+   "family": "Family 6 (disconfirmation arm)",
+   "hum3_parts": [
+    "P1"
+   ],
+   "query": "\"pull request\" size agent vs human \"smaller\" OR \"fewer lines\" Claude Code Copilot Codex agent PRs median lines changed",
+   "channel": "WebSearch standard",
+   "date": "2026-12-21",
+   "results_note": "Leads 2601.17627, 2601.17581, 2509.14745, 2604.00917, 2602.02345, 2602.08915. No page opened beyond 2601.17581 (see D01); no result stating agent PRs are smaller with numbers was opened.",
+   "arm": "disconfirmation"
+  },
+  {
+   "id": "D08",
+   "family": "Family 6 (disconfirmation arm)",
+   "hum3_parts": [
+    "P2"
+   ],
+   "query": "review time per line unchanged AI-generated code reviewers eye tracking experiment comprehension no significant difference",
+   "channel": "WebSearch standard",
+   "date": "2026-12-21",
+   "results_note": "Lead Chalmers eye-tracking study 2606.26505 (F05); 2405.16081 and 2411.11401 (F07) also listed.",
+   "arm": "disconfirmation"
+  },
+  {
+   "id": "D09",
+   "family": "Family 6 (disconfirmation arm)",
+   "hum3_parts": [
+    "P2"
+   ],
+   "query": "AI-generated code easier to review OR faster to review controlled experiment reviewers defect detection",
+   "channel": "WebSearch standard",
+   "date": "2026-12-21",
+   "results_note": "Leads 2411.11401 (F07), 2603.15911 and 2607.13196 (opened abstract pages: human reviewers exchanged 11.8% more rounds on AI-generated code; efficiency gains 'do not translate into better review quality'), 2612.00410 (position paper, no data). No controlled experiment showing AI-generated code faster or easier to review was found.",
+   "arm": "disconfirmation"
+  },
+  {
+   "id": "D10",
+   "family": "Family 6 (disconfirmation arm)",
+   "hum3_parts": [
+    "P2"
+   ],
+   "query": "developers AI assistant code comprehension \"no significant difference\" understanding code with vs without AI experiment",
+   "channel": "WebSearch standard",
+   "date": "2026-12-21",
+   "results_note": "Leads 2511.02922 (F06), 2611.24216 (opened abstract page: 35 participants, self-written code about 20% faster to comprehend than generated code; supportive, not entered), 2507.00788 (registered P-2025-19).",
+   "arm": "disconfirmation"
+  },
+  {
+   "id": "D11",
+   "family": "Family 6 (disconfirmation arm)",
+   "hum3_parts": [
+    "P2"
+   ],
+   "query": "review rate lines per hour inspection effectiveness defect detection \"review speed\" empirical code review size effect",
+   "channel": "WebSearch standard",
+   "date": "2026-12-21",
+   "results_note": "Leads: SmartBear/Cohen case-study write-ups (practitioner pages, not opened), 2311.02489 (opened: survey of 75 on review speed beliefs, no outcome data; not entered). No Tier B study of review rate against detection with accessible original found by this query.",
+   "arm": "disconfirmation"
+  },
+  {
+   "id": "D12",
+   "family": "Family 7 (disconfirmation arm)",
+   "hum3_parts": [
+    "P3"
+   ],
+   "query": "LLM pull request summary reviewers experiment improved defect detection review comprehension",
+   "channel": "WebSearch standard",
+   "date": "2026-12-21",
+   "results_note": "Leads 2505.16339 (opened abstract: field study at one firm, qualitative, no numbers; not entered), 2411.11401 (F07). No experiment of a prose PR summary against detection found.",
+   "arm": "disconfirmation"
+  },
+  {
+   "id": "D13",
+   "family": "Family 6 (disconfirmation arm)",
+   "hum3_parts": [
+    "P1"
+   ],
+   "query": "Copilot adopters pull request size lines changed difference-in-differences open source \"pull request size\" no significant change",
+   "channel": "WebSearch standard",
+   "date": "2026-12-21",
+   "results_note": "Leads 2510.10165 (registered P-2025-03), ESEM 2026 paper 67 (F01), 2601.13597 (registered), 2611.22793 (opened, not entered).",
+   "arm": "disconfirmation"
+  },
+  {
+   "id": "D14",
+   "family": "Family 7 (disconfirmation arm)",
+   "hum3_parts": [
+    "P3"
+   ],
+   "query": "AI code review bot comments ignored OR \"no benefit\" OR \"not acted upon\" field study pull requests resolved",
+   "channel": "WebSearch standard",
+   "date": "2026-12-21",
+   "results_note": "Leads 2508.18771 (opened abstract: 16 actions, 22,000+ comments, 178 repos, effectiveness 'varies widely', no percentages on page; not entered), 2412.18531 (registered P-2024-03), 2604.03196 (not opened).",
+   "arm": "disconfirmation"
+  },
+  {
+   "id": "D15",
+   "family": "Family 7 (disconfirmation arm)",
+   "hum3_parts": [
+    "P3"
+   ],
+   "query": "small pull requests \"no effect\" OR overhead OR \"no significant\" review quality batch size code review empirical stacked",
+   "channel": "WebSearch standard",
+   "date": "2026-12-21",
+   "results_note": "Leads 2203.05045 (F15), 2609.22610 (F18), 1805.10978 (F14), ESEM 2026 paper 26 (not opened), practitioner posts (not opened).",
+   "arm": "disconfirmation"
+  },
+  {
+   "id": "D16",
+   "family": "Family 7 (disconfirmation arm)",
+   "hum3_parts": [
+    "P3"
+   ],
+   "query": "self-review author checking own code effectiveness study \"self-review\" defects detection vs peer review experiment",
+   "channel": "WebSearch standard",
+   "date": "2026-12-21",
+   "results_note": "Leads 2204.10107 (retro-inspection experience report), KIT pair-programming-versus-peer-review report, practitioner pages. None opened. Gap: no accessible empirical study of author self-review effectiveness against peer review identified for remedy 5.",
+   "arm": "disconfirmation"
+  },
+  {
+   "id": "D17",
+   "family": "Family 7 (disconfirmation arm)",
+   "hum3_parts": [
+    "P3"
+   ],
+   "query": "LLM code explanation improves code comprehension randomized experiment developers explanations of code changes",
+   "channel": "WebSearch standard",
+   "date": "2026-12-21",
+   "results_note": "Leads 2408.00686, 2510.17894, 2511.03549, 2508.01523 (opened abstract: 15 developers, qualitative 'supported comprehension', no numbers; not entered), 2606.28882 (not opened). ComCat 2407.13648 reached through D36.",
+   "arm": "disconfirmation"
+  },
+  {
+   "id": "D18",
+   "family": "Family 7 (disconfirmation arm)",
+   "hum3_parts": [
+    "P3"
+   ],
+   "query": "AI code review tool reduced defects OR escaped bugs field study deployment industrial results human reviewers",
+   "channel": "WebSearch standard",
+   "date": "2026-12-21",
+   "results_note": "Leads 2412.18531 (registered), 2509.19708 (opened abstract: DeputyDev, PR review cycle time -31.8%, 300 engineers; vendor-internal; not entered), Atlassian blog, 2601.01129 (F09 via D30).",
+   "arm": "disconfirmation"
+  },
+  {
+   "id": "D19",
+   "family": "Family 6 (disconfirmation arm)",
+   "hum3_parts": [
+    "P2"
+   ],
+   "query": "reviewer workload review quality empirical study number of reviews per reviewer defects missed code review overload",
+   "channel": "WebSearch standard",
+   "date": "2026-12-21",
+   "results_note": "Leads 2312.17236 (opened: reviewer recommendation, workload concentration; no detection outcome; not entered), ICSME 2015 Waterloo paper, 2102.06909 (not opened), 2606.04716 (peer review of papers, out of scope). No study relating reviewer workload to detection accessible.",
+   "arm": "disconfirmation"
+  },
+  {
+   "id": "D20",
+   "family": "Family 6 (disconfirmation arm)",
+   "hum3_parts": [
+    "P2"
+   ],
+   "query": "\"Reviewing Beyond the Change\" repository size agent human pull requests review",
+   "channel": "WebSearch standard",
+   "date": "2026-12-21",
+   "results_note": "Lead 2610.15567 (opened, see D05). GitHub blog items are practitioner pages, not opened.",
+   "arm": "disconfirmation"
+  },
+  {
+   "id": "D21",
+   "family": "Family 6 (disconfirmation arm)",
+   "hum3_parts": [
+    "P2"
+   ],
+   "query": "developers verify AI-generated code effectively experiment detect bugs in AI suggestions reviewers caught errors high detection rate",
+   "channel": "WebSearch standard",
+   "date": "2026-12-21",
+   "results_note": "Leads 2612.00410 (position paper), 2611.10058, 2612.04471 (opened: controlled experiment on one scientific computation, agreement of checks 'within 1%', argues for independent verification routes; not a human-checking study; not entered). No study showing high human detection of AI errors found.",
+   "arm": "disconfirmation"
+  },
+  {
+   "id": "D22",
+   "family": "Family 7 (disconfirmation arm)",
+   "hum3_parts": [
+    "P3"
+   ],
+   "query": "AI review aid code review controlled experiment reviewers found more defects with LLM assistance shorter time",
+   "channel": "WebSearch standard",
+   "date": "2026-12-21",
+   "results_note": "Lead 2411.11401 (F07) returned by every variant.",
+   "arm": "disconfirmation"
+  },
+  {
+   "id": "D23",
+   "family": "Family 6 (disconfirmation arm)",
+   "hum3_parts": [
+    "P1"
+   ],
+   "query": "agentic pull requests review latency merge rate compared to human pull requests reviewer burden maintainers study 2026",
+   "channel": "WebSearch standard",
+   "date": "2026-12-21",
+   "results_note": "Leads 2605.22534, 2601.00753, 2602.19441, 2602.00164 (all opened at abstract level, no volume-per-receiver measure; not entered), 2607.07980 (F04), 2610.11179 (opened: survey of 239, qualitative; not entered).",
+   "arm": "disconfirmation"
+  },
+  {
+   "id": "D24",
+   "family": "Family 6 (disconfirmation arm)",
+   "hum3_parts": [
+    "P2"
+   ],
+   "query": "requirements OR design review AI-generated documents reviewers workload experiment human reviewers detected defects LLM-generated requirements inspection",
+   "channel": "WebSearch standard",
+   "date": "2026-12-21",
+   "results_note": "Leads 2608.21298 (= P-2026-17, registered), Fraunhofer PROFES 2024 replication (not opened), 2509.09975 (design-document review by LLM, tool evaluation, not opened). Nothing found on volume of AI-generated requirements or design content per human reviewer.",
+   "arm": "disconfirmation"
+  },
+  {
+   "id": "D25",
+   "family": "Family 6 (disconfirmation arm)",
+   "hum3_parts": [
+    "P2"
+   ],
+   "query": "\"usefulness of code review comments\" change size Microsoft Bosu Greiler Bird characteristics of useful code reviews",
+   "channel": "WebSearch standard",
+   "date": "2026-12-21",
+   "results_note": "Leads Bosu, Greiler and Bird MSR study (opened Microsoft Research page: more files, lower share of useful comments; abstract level only; not entered, cap), Czerwonka et al. PID3556473 (F16).",
+   "arm": "disconfirmation"
+  },
+  {
+   "id": "D26",
+   "family": "Family 6 (disconfirmation arm)",
+   "hum3_parts": [
+    "P2"
+   ],
+   "query": "code review defect detection \"inspection rate\" controlled experiment reading speed effect defects found Kemerer Paulk OR \"Baum\" OR \"Gilb\" empirical",
+   "channel": "WebSearch standard",
+   "date": "2026-12-21",
+   "results_note": "Leads Porter et al. TSE, Kemerer and Paulk (CS-TR-3410), UMD slides. None opened (no attempt made to read the originals); gap for the Tier B review-rate question is recorded in the report.",
+   "arm": "disconfirmation"
+  },
+  {
+   "id": "D27",
+   "family": "Family 6 (disconfirmation arm)",
+   "hum3_parts": [
+    "P2"
+   ],
+   "query": "Does reviewer cognitive load code review change size experiment \"cognitive load\" reviewers lines changed detection performance",
+   "channel": "WebSearch standard",
+   "date": "2026-12-21",
+   "results_note": "Leads 10.1007/s10664-022-10123-8 (F17), 1805.10978 (F14), 2103.08777 (SLR of modern code review, not opened).",
+   "arm": "disconfirmation"
+  },
+  {
+   "id": "D28",
+   "family": "Family 6 (disconfirmation arm)",
+   "hum3_parts": [
+    "P1",
+    "P3"
+   ],
+   "query": "AI code assistant pull request review \"review time\" decreased Copilot reviewers faster approval quality not worse field study enterprise",
+   "channel": "WebSearch standard",
+   "date": "2026-12-21",
+   "results_note": "Leads 2509.19708, 2508.11034 (opened abstract: GPT-assisted PRs, median resolution time more than 60% lower, review time -33%; observational; not entered, cap), 2402.08967 (F08), Microsoft engineering blog (not opened).",
+   "arm": "disconfirmation"
+  },
+  {
+   "id": "D29",
+   "family": "Family 7 (disconfirmation arm)",
+   "hum3_parts": [
+    "P3"
+   ],
+   "query": "user study reviewers AI-generated code change summary OR description comprehension review accuracy \"code change summarization\" controlled experiment developers",
+   "channel": "WebSearch standard",
+   "date": "2026-12-21",
+   "results_note": "Leads 2505.16339, 2411.11401, 2411.07091 (F10). No controlled experiment of AI change summaries on reviewer detection found.",
+   "arm": "disconfirmation"
+  },
+  {
+   "id": "D30",
+   "family": "Family 7 (disconfirmation arm)",
+   "hum3_parts": [
+    "P3"
+   ],
+   "query": "Atlassian RovoDev code reviewer industrial study pull request cycle time comments resolved arXiv",
+   "channel": "WebSearch standard",
+   "date": "2026-12-21",
+   "results_note": "Lead 2601.01129 (F09); Atlassian blog (not opened).",
+   "arm": "disconfirmation"
+  },
+  {
+   "id": "D31",
+   "family": "Family 7 (disconfirmation arm)",
+   "hum3_parts": [
+    "P3"
+   ],
+   "query": "LLM-generated explanations overreliance wrong explanation developers code review accept incorrect summary experiment",
+   "channel": "WebSearch standard",
+   "date": "2026-12-21",
+   "results_note": "Leads 2603.00539 (opened: LLM reviewer overcorrection benchmark, no human outcome; Context only, not entered), 2611.39209 (opened: replication on benchmarks, no human outcome; not entered), 2607.08885 (registered P-2026-13).",
+   "arm": "disconfirmation"
+  },
+  {
+   "id": "D32",
+   "family": "Family 7 (disconfirmation arm)",
+   "hum3_parts": [
+    "P3"
+   ],
+   "query": "automated code review AI tool randomized OR quasi-experiment pull request merge time reviewer time decreased bugs caught industry deployment 2026",
+   "channel": "WebSearch standard",
+   "date": "2026-12-21",
+   "results_note": "Leads 2508.09676 and 2509.19708 (DeputyDev, vendor-internal), Atlassian blog, 2412.18531 (registered). No randomised field comparison found.",
+   "arm": "disconfirmation"
+  },
+  {
+   "id": "D33",
+   "family": "Family 6 (disconfirmation arm)",
+   "hum3_parts": [
+    "P1"
+   ],
+   "query": "median pull request size decreased OR smaller after AI coding assistant adoption lines per pull request telemetry study",
+   "channel": "WebSearch standard",
+   "date": "2026-12-21",
+   "results_note": "Leads 2608.13884 (F03), Jellyfish blog 'AI-assisted pull requests are 18% larger' (opened: vendor, association, +18.2% additions per PR, 0% to 100% adoption; counterpart of a null, not entered, cap), DX newsletter (not opened), 2607.01904 (registered).",
+   "arm": "disconfirmation"
+  },
+  {
+   "id": "D34",
+   "family": "Family 7 (disconfirmation arm)",
+   "hum3_parts": [
+    "P3"
+   ],
+   "query": "automated checks CI static analysis before code review reduce reviewer effort pre-merge empirical study review comments fewer",
+   "channel": "WebSearch standard",
+   "date": "2026-12-21",
+   "results_note": "Leads Johnson et al. VLHCC 2017 (not opened), 2405.18216 (roadmap of modern code review, not opened), 2305.16365 (CI and delivery time of PRs, not opened). No opened study compared reviewer effort with and without pre-merge checks; remedy 2 gap.",
+   "arm": "disconfirmation"
+  },
+  {
+   "id": "D35",
+   "family": "Family 7 (disconfirmation arm)",
+   "hum3_parts": [
+    "P1",
+    "P3"
+   ],
+   "query": "\"AI-generated\" test cases volume testers review burden OR \"test review\" empirical study human testers verify generated tests accuracy",
+   "channel": "WebSearch standard",
+   "date": "2026-12-21",
+   "results_note": "Leads ASTQB and devops.com practitioner pages, 2412.03693, 2607.12068. None opened; no empirical study of tester intake of generated test volume found at result-title level.",
+   "arm": "disconfirmation"
+  },
+  {
+   "id": "D36",
+   "family": "Family 7 (disconfirmation arm)",
+   "hum3_parts": [
+    "P3"
+   ],
+   "query": "LLM generated code comments OR documentation improved program comprehension experiment developers faster correct answers significant",
+   "channel": "WebSearch standard",
+   "date": "2026-12-21",
+   "results_note": "Leads ComCat 2407.13648 (F12), 2408.15411 (opened: LLM comment quality ratings by authors and 14-person survey, no comprehension outcome; not entered), 2408.00686.",
+   "arm": "disconfirmation"
+  },
+  {
+   "id": "D37",
+   "family": "Family 6 (disconfirmation arm)",
+   "hum3_parts": [
+    "P2"
+   ],
+   "query": "reviewers adapted strategies reviewing AI-generated pull requests interview study teams adjusted review process without quality loss",
+   "channel": "WebSearch standard",
+   "date": "2026-12-21",
+   "results_note": "Leads 2611.18939 (F11), 2610.11179 and 2610.21144 (opened abstract pages, survey of 239, self-reported higher evidence requirements for AI-authored PRs; not entered, cap), practitioner pages. No study of teams adapting with measured preserved detection found.",
+   "arm": "disconfirmation"
+  },
+  {
+   "id": "D38",
+   "family": "Family 7 (disconfirmation arm)",
+   "hum3_parts": [
+    "P3"
+   ],
+   "query": "PR description generated by AI reviewers trust verify summary discrepancy code \"pull request description\" LLM reviewers misled OR helped",
+   "channel": "WebSearch standard",
+   "date": "2026-12-21",
+   "results_note": "Leads 2601.04886 (F13), 2602.17084 (not opened), 2601.17627.",
+   "arm": "disconfirmation"
+  },
+  {
+   "id": "D39",
+   "family": "Family 7 (disconfirmation arm)",
+   "hum3_parts": [
+    "P3"
+   ],
+   "query": "self-verification developers AI-generated code authors review own AI output detect bugs experiment \"verification\" time cost shifted",
+   "channel": "WebSearch standard",
+   "date": "2026-12-21",
+   "results_note": "Leads news items (The Register, CIO, ITPro, not opened), 2510.24265, 2607.29178 (hackathons), 2405.12641. None opened as empirical originals; remedy 5 (verification returned to author) gap.",
+   "arm": "disconfirmation"
+  },
+  {
+   "id": "D40",
+   "family": "Family 7 (disconfirmation arm)",
+   "hum3_parts": [
+    "P3"
+   ],
+   "query": "Copilot for pull requests OR \"AI-generated pull request summaries\" review time reduced study quality unchanged reviewers Microsoft Meta Google internal",
+   "channel": "WebSearch standard",
+   "date": "2026-12-21",
+   "results_note": "Leads 2402.08967 (F08), Microsoft engineering blog and GitHub docs (not opened), 2507.13499 (Meta, not opened).",
+   "arm": "disconfirmation"
+  },
+  {
+   "id": "D41",
+   "family": "Family 6 (disconfirmation arm)",
+   "hum3_parts": [
+    "P1"
+   ],
+   "query": "AI incident triage on-call engineers workload reduced alert volume field study LLM root cause analysis operators time to resolve",
+   "channel": "WebSearch standard",
+   "date": "2026-12-21",
+   "results_note": "Leads Google Research on-call framework page, 2602.02585, Grafana and vendor blogs. None opened. Operation handoff: nothing assessed.",
+   "arm": "disconfirmation"
+  },
+  {
+   "id": "D42",
+   "family": "Family 7 (disconfirmation arm)",
+   "hum3_parts": [
+    "P3"
+   ],
+   "query": "developers verifying LLM-generated unit tests effort time user study testers accepted tests without checking null result",
+   "channel": "WebSearch standard",
+   "date": "2026-12-21",
+   "results_note": "Leads TU Delft theses, 2510.10551, 2412.18843, ESEM 2026 paper 11. None opened. Review-to-test handoff: nothing assessed.",
+   "arm": "disconfirmation"
+  }
+ ]
+}

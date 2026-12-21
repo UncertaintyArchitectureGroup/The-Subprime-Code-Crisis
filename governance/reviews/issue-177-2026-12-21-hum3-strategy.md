@@ -190,3 +190,20 @@ run). No pilot or data collection (maintainer decision of 2026-11-30, #173).
 Flow E assigns no verdict and changes no report claim, source status, matrix
 or map. Any change to this strategy after the first query is recorded with its
 reason and date.
+
+## Change after the search, 2026-12-21 (recorded as the strategy requires)
+
+- **Independent Search Review.** The header says the review runs on "a model
+  that ran neither search arm and did not write this strategy". With the
+  primary arm on claude-opus-5-5, the disconfirmation arm on claude-sonnet-5-5
+  and the strategy by claude-fable-5-2, no model that `research/models.yaml`
+  names for the reviewing role meets that sentence. Reason for the change: the
+  sentence was written without checking it against the roles file. The review
+  is instead split so that each arm is checked by a model that did not run it:
+  a claude-sonnet-5-5 session reviews the primary arm, the merged Candidate
+  Register and the discovery report; a claude-opus-5-5 session reviews the
+  disconfirmation arm and the merging of the two arms. Both run in separate
+  sessions that took no part in the search. This is a limit for the maintainer
+  to weigh; it does not change any query, criterion or stop rule.
+- No query family, inclusion or exclusion criterion, tier rule or stop rule was
+  changed.
