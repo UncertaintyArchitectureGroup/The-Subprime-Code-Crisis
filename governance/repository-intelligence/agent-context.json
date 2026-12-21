@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "ff59e749a2313a3f92ca54dfe8ccfd2e0c18a6f34c699047190469ded4c3c848",
+    "digest": "bd43501d585d157c63b0fd6874081b27775923a7c9a22d30acf40c1aad44c699",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -1737,7 +1737,7 @@
       {
         "path": "governance/reviews/issue-177-2026-12-21-hum3-discovery-report.md",
         "identity_mode": "content",
-        "sha256": "e2d820f1836414ab078c34a9fef7115e67dceb954d0a81daf33e41eff66f290f"
+        "sha256": "cbe8932659650cacf6928fb3e0955d6734ba6dd081027c3482f98510ba70203b"
       },
       {
         "path": "governance/reviews/issue-177-2026-12-21-hum3-queries.json",

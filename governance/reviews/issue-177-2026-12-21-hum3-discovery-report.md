@@ -385,7 +385,7 @@ of this report records them here and cannot attach the cards.
 | When (UTC) | What was asked | Decision | What was done before the decision |
 | --- | --- | --- | --- |
 | 15:27 | What to do with the five findings of review 2, part B | "Fix, then one short check" | The author had already applied the corrections of section 8 and started the short check and the two part A sessions on its own recommendation; review 3, part B, notes this. |
-| asked about 16:10 | How to close the review after the findings of review 2, parts A1 and A2, and review 3, part B | Not yet given when section 9 was committed | The author applied the corrections of section 9 on its own recommendation; no further review was started. |
+| asked about 15:30 | How to close the review after the findings of review 2, parts A1 and A2, and review 3, part B | Not yet given when section 9 was committed | The author applied the corrections of section 9 on its own recommendation; no further review was started. |
 
 Left for the maintainer: how part A's scope counts as reviewed after its
 first session returned `Review unavailable` and its second ran as two
