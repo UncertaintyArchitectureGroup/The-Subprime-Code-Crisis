@@ -325,6 +325,26 @@ A source appearing here is not automatically peer reviewed, independently valida
 - Hoffmann, Boysel, Nagle, Peng and Xu. [*Generative AI and the Nature of Work*](https://doi.org/10.2139/ssrn.5007084). Harvard Business School Working Paper 25-021, version of 18 April 2025; SSRN 5007084. File supplied by the maintainer on 2026-12-16 (sha256 prefix `d303f0132f13bb24`). Other versions were not read.
 - [Evidence brief](evidence/primary/2024-hoffmann-generative-ai-nature-of-work.md) records that maintainers eligible for free access had a higher share of coding events and a lower share of project-management events on public GitHub; that the estimates are for eligibility and not use, and vary more than twofold across the paper's own checks; that two authors are listed with Microsoft Corporation and GitHub Inc. and the data are GitHub's; and that time, effort, private work, value and selection quality are not measured.
 
+### P-2026-31 — Pull requests reviewed per maintainer after adopting GitHub Copilot Reviewer
+
+- Xu, Medappa and Tunc. [*Does the AI Reviewer Alleviate or Aggravate the Maintenance Burden? Evidence from GitHub Copilot Reviewer*](https://arxiv.org/abs/2611.22793v1). arXiv v1, 17 November 2026.
+- [Evidence brief](evidence/primary/2026-ai-reviewer-maintenance-burden.md) records that maintainers who adopt the tool review about 10% more pull requests per month and see about 14% more review comments per pull request, while human pull requests get smaller; that adoption is self-selected and contributors' AI use is not observed; and that content per reviewer, effort, review quality and later understanding are not measured.
+
+### P-2026-32 — Developers' coding, testing and review before and after the first agent pull request
+
+- Hamza, Siemon and Awan. [*Does Working with AI Agents Change How Developers Code, Test, and Review?*](https://doi.org/10.4230/LIPIcs.ESEM.2026.67). ESEM 2026, LIPIcs vol. 394, article 67, published 5 October 2026.
+- [Evidence brief](evidence/primary/2026-working-with-ai-agents-code-test-review.md) records that reviewers comment less and approve more after the first agent pull request but that no review measure differs detectably from control repositories; that no difference in developers' own pull-request size is detected; and that volume per reviewer, active checking time, detection and understanding are not measured.
+
+### P-2026-33 — Automated review and landing of low-risk diffs at Meta
+
+- Adams, Banga, Bansal et al. (Meta). [*Automating Low-Risk Code Review at Meta: RADAR, Risk Calibration, and Review Efficiency*](https://arxiv.org/abs/2605.30208v2). arXiv v2, 12 June 2026.
+- [Evidence brief](evidence/primary/2026-meta-radar-low-risk-code-review.md) records the firm's own figures on code volume per developer and review timeliness, given without method or uncertainty; that automatically reviewed diffs show lower revert and incident rates than other diffs, where eligibility selects low-risk diffs; and that reviewer counts, active review effort and later understanding are not measured, the data are not released and all 31 authors list only Meta as their affiliation.
+
+### P-2026-34 — Repository activity before and after the first logged AI chat
+
+- Fang, Zhang, Tang, McMillan, Li and Huang. [*From Conversation to Contribution: Characterizing Coding Agent in Open-Source Software*](https://arxiv.org/abs/2607.05677v1). arXiv v1, submitted 6 July 2026.
+- [Evidence brief](evidence/primary/2026-fang-conversation-to-contribution.md) records that, in mostly solo-maintained repositories and with no comparison group, more pull requests were opened and fewer commits made after the first logged chat, the pull-request change not being reliable in the time-series models; that no difference in review comments per pull request was detected; and that volume per reviewer, checking time, understanding and causality are not measured.
+
 ## Primary documentary sources
 
 ### D-2022-01 — GitHub: the scope of its Copilot productivity claim

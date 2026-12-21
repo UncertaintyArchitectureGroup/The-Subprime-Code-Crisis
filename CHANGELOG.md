@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-21 — #177: HUM-3 source intake, batch 1 (premise)
+
+- Register four works accepted by the HUM-3 search as P-2026-31 (Xu, Medappa and Tunc), P-2026-32 (Hamza, Siemon and Awan), P-2026-33 (Adams et al., Meta) and P-2026-34 (Fang et al.) with evidence briefs, index entries and bibliography entries; each finding carries a locator and, where the text allows, a verbatim quote.
+- All four bear on whether more content reaches each reviewer after AI adoption. None measures content per reviewer against checking time; the full reads changed several screening readings (each brief lists the differences).
+- `Reviewed brief` with integration audit `In progress`; `Verified` is not proposed here. No verdict, matrix row, report text or protocol changed.
+- Independent review: two rounds of corrections (rival-explanation directions softened to `Cannot distinguish`, two strength marks changed), then a short check chosen by the maintainer returned `Confirmed`.
+
 ## 2026-12-21 — #177: Flow E discovery search for HUM-3 (comprehension asymmetry)
 
 - Flow E search for HUM-3 under a strategy frozen before the first query (`governance/reviews/issue-177-2026-12-21-hum3-strategy.md`): 121 logged queries in a primary arm, a separate disconfirmation arm and a correction round, a Candidate Register of 60 works and a discovery report. Provisional routing: 44 Accept for Flow A, 12 Context only, 3 Hold, 1 Reject. No source is registered and no matrix, strength or verdict changes.
