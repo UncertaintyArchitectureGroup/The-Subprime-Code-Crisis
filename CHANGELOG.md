@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-21 — #177: HUM-3 source intake, batch 2 (mechanism)
+
+- Register four works accepted by the HUM-3 search as P-2026-35 (Yu et al.), P-2026-36 (Khojah et al.), P-2026-37 (Collante et al.) and P-2026-38 (Martin-Lopez et al.) with evidence briefs, index entries and bibliography entries; each finding carries a locator and, where the text allows, a verbatim quote.
+- All four bear on how checking responds to AI-produced code: review depth over reviewer experience, gaze time on labelled code, elapsed review times, and understanding of one's own code. None relates a response to volume per receiver; the full reads changed several screening readings (each brief lists the differences).
+- `Reviewed brief` with integration audit `In progress`; `Verified` is not proposed here. No verdict, matrix row, report text or protocol changed.
+
 ## 2026-12-21 — #177: HUM-3 source intake, batch 1 (premise)
 
 - Register four works accepted by the HUM-3 search as P-2026-31 (Xu, Medappa and Tunc), P-2026-32 (Hamza, Siemon and Awan), P-2026-33 (Adams et al., Meta) and P-2026-34 (Fang et al.) with evidence briefs, index entries and bibliography entries; each finding carries a locator and, where the text allows, a verbatim quote.

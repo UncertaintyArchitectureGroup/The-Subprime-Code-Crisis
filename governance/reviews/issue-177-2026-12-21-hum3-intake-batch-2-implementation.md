@@ -1,0 +1,182 @@
+# Issue #177, HUM-3 intake batch 2 (mechanism) — Flow A implementation record
+
+Date: 2026-12-21. Owning issue: [#177](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/177)
+(AC-6). Owner plan: [#143](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/143).
+Branch `issue-177-hum3-intake-batch-2`, from `origin/main` `c0d361b`. Input: the
+[HUM-3 Candidate Register](issue-177-2026-12-21-hum3-candidates.json) and its
+[discovery report](issue-177-2026-12-21-hum3-discovery-report.md). Model: the
+[batch 1 implementation record](issue-177-2026-12-21-hum3-intake-batch-1-implementation.md).
+
+This is the author's record, written before independent review. It does not
+state that anything is reviewed, verified, merged or ready for merge.
+
+## Start-of-work declaration
+
+- Active issue and live master plan: #177 (HUM-3), AC-6; #143.
+- Roles: `source-reviewer` (four sessions on the role's model, opus, one per
+  source; three did not report a model ID and the P-2026-38 session reported
+  `claude-opus-5-6`) wrote the briefs from the originals; the calling session
+  (`claude-fable-5-2`, working as `hypothesis-steward` for #177) registered
+  the sources, wrote the shared files and this record, repeated the
+  quotes-and-numbers check and checked by script that each number in the
+  registry sentences occurs in the brief. The independent review is by a model
+  that authored neither part.
+- Maintainer approval: on 2026-12-21 the maintainer left the order of intake
+  to the calling session (batch 1 record) and the same day merged batch 1
+  (PR #222, "Змержив"). The maintainer also approved, on an environment card,
+  opening the host `sscalabrino.github.io`, which serves the author's copy of
+  P-2026-38.
+- Selected primary flow: **Flow A — Add source**, for four objects.
+- Files in scope: four new briefs under `evidence/primary/`;
+  `evidence/SOURCES.md`; `evidence/primary/README.md`; `REFERENCES.md`;
+  `CHANGELOG.md`; `governance/memory.md`; this record; the review records; the
+  work record; RI output.
+- Source IDs in scope: P-2026-35, P-2026-36, P-2026-37, P-2026-38.
+- Evidence review required: Yes. Integration audit required: Yes; started
+  here, not completed to `Verified`.
+- Content synchronization assessment required: Yes.
+- Independent reviewer available: Yes, a different model in clean sessions.
+- Substantive-change discussion potentially required: not in this change.
+
+Out of scope: report text, hypothesis cards, verdicts, evidence matrices,
+strength ratings for matrix rows, protocols and maps. No matrix row is written.
+
+## Order of the intake
+
+Batch 2 is the mechanism batch announced in the batch 1 record: H03, H17, H08
+and H16. Two of them were screened as likely to support part 2 (H03, H16) and
+two as likely to weaken it (H17, H08).
+
+## Duplicate and version check against the registry
+
+Each source-reviewer session searched `evidence/SOURCES.md` for the title
+words, authors and identifiers of its work; none is registered, in this or
+another version. P-2026-35 uses the AIDev dataset, as do the registered
+P-2026-02, P-2026-24, P-2026-25, P-2026-27 and P-2026-32; overlap of
+repositories or reviewers with those sources was not checked.
+
+## Per-source record
+
+| Candidate | Source ID | Version read | PDF sha256 | Brief |
+| --- | --- | --- | --- | --- |
+| H03 | P-2026-35 | arXiv 2606.22721 v1, 21 June 2026, 5 pages | `2c6176f628a7ec047f320a4600d49dcc56eafd452318346fca93c4c17ef13471` | `evidence/primary/2026-yu-habituation-at-the-gate.md` |
+| H17 | P-2026-36 | arXiv 2606.26505 v2, 30 August 2026, 13 pages | `120a66874e511f7949726b0c9e933944614e2566bb87a9352b23330b3a540ace` | `evidence/primary/2026-khojah-same-scrutiny-more-time.md` |
+| H08 | P-2026-37 | arXiv 2508.11034 v2, 13 November 2025, 29 pages | `530fa8cda9e2b07ed0e7c8f0d57fa1c3035123d959c123adc8721a4844b2a556` | `evidence/primary/2025-collante-llms-code-review-process.md` |
+| H16 | P-2026-38 | accepted author's version of the IEEE TSE article (DOI 10.1109/TSE.2026.3679627), from the author's site, 14 pages | `2e228e9af3b2c04e78b1aea325c3e7efb24bd28424bb0cee8d7198f58207c85f` | `evidence/primary/2026-martin-lopez-more-code-less-understanding.md` |
+
+All four were fetched with `curl` on 2026-12-21 (arxiv.org; for P-2026-38
+`https://sscalabrino.github.io/files/2026/TSE2026MoreCodeLess.pdf`). The
+calling session recomputed the four PDF hashes from the files the sessions
+left. Not opened (refused by the proxy, one try each, not worked around): the
+publisher's version of P-2026-38 (ieeexplore.ieee.org) and its replication
+package; the replication packages or scripts of P-2026-35
+(anonymous.4open.science), P-2026-36 (zenodo.org) and P-2026-37 (a GitHub
+repository outside this session's scope); the ASE proceedings version and the
+Chalmers record of P-2026-36. For P-2026-37 the session also opened v1 (sha256
+`994d2d7f8ca85c9467095deb3001589ccaa3351cb18a5ab01fd3dcc20af2b5a9`) to compare
+the abstract and the phase results.
+
+## Quotes and numbers check (E7)
+
+`python3 tools/claim_check.py <brief> --source <pdftotext copy>`, final runs by
+the source-reviewer sessions and repeated by the calling session with the same
+result.
+
+| Source | Text copy (mode) SHA-256 | Quotes found / not found | Numbers found / not found |
+| --- | --- | --- | --- |
+| P-2026-35 | (`-raw`) `2c4e8490f55c525c989fdadd8dfb7f8e4a6d2c449a5539c4a56690106e4cde75` | 36 / 0 | 192 / 24 |
+| P-2026-36 | (raw copy as left by the session) `1d1d1fd0c4a0441447716143f00146b8631ce1d34a1df687f2eb500045a32f89` | 39 / 0 | 124 / 23 |
+| P-2026-37 | (`-layout`) `20e9e6ed7c6375978912b4442e147fe1f92e6663d680781beb0fc33543146b91` | 41 / 0 | 141 / 0 |
+| P-2026-38 | (default) `5bbba024f17c1ac41d2b5e520839d093c343cbdeb4c43712ed57e419df06b4e4` | 48 / 0 | 255 / 7 |
+
+Numbers not found, as checked by hand by the brief authors (the calling
+session did not repeat the hand-check of figure readings; the independent
+reviewer is asked to sample them):
+
+- P-2026-35: 21 readings off Figure 2 (monthly approval rates and review
+  volumes), marked approximate; 2,094 is derived (2,494 − 400); 181 is an issue
+  number; one token (12) was not traced by the session.
+- P-2026-36: 22 readings off Figures 5 and 6, marked approximate; 181 is an
+  issue number.
+- P-2026-38: four approximate readings off Figures 1 and 3 (7.5 years, 94%,
+  86%, 97%); 68% and 23.3% are derived; 181 is an issue number.
+
+## What the full reads changed against the screening records
+
+- **P-2026-35 (H03).** Screened as likely support for part 2 and as contrary
+  to ALT-2. The brief marks parts 1 and 2 and ALT-1, ALT-2, ALT-3 and ALT-5
+  `Cannot distinguish` (indirect): the changes are related to reviewer
+  experience, not to volume per receiver, and no quality outcome is measured.
+  It adds results the record left out (28% of reviewers became less approving;
+  only Copilot's interval excludes zero) and eight inconsistencies inside the
+  paper.
+- **P-2026-36 (H17).** Screened by both arms as weakening "checks less
+  deeply". The brief marks part 2 `Cannot distinguish`: volume per reviewer
+  was fixed by design and "no change" in thoroughness is an interval that
+  includes zero. The record's "20 participants shifted criteria" is wrong (12
+  shifted, 20 did not). The paper's "up to 60%" more gaze time does not match
+  its own Figure 5 (about 39%).
+- **P-2026-37 (H08).** Screened as possibly contrary to "waits longer". The
+  brief marks every applicable part and rival `Cannot distinguish` (indirect).
+  The record's "review time −33%" is the v1 figure; v2 says 66.7%. The
+  comparison pull requests also mention GPT, and use by authors and reviewers
+  is pooled.
+- **P-2026-38 (H16).** The record's main numbers hold; it kept only the loss.
+  The brief adds the results on both sides (almost no loss for BSc students;
+  closed questions and the professionals-and-researchers subgroup without a
+  detected difference; a larger loss in session 1 and on one test-writing
+  task) and marks prediction 3 `Cannot distinguish`, because the clause that
+  separates HUM-3 from HUM-1 is not tested.
+
+No brief marks any part of HUM-3 or any rival `Supports` or `Weakens`.
+
+## Decisions and judgment calls
+
+1. **States.** As in batch 1: `Reviewed brief`, integration audit `In
+   progress`, and `independent_review = "Corrections required"` as a schema
+   placeholder until the review of this batch reports; each brief says so.
+2. **P-2026-38, conflict of interest `Major concern`.** One of nine authors is
+   listed with Schneider Electric. The mark rests on a company blog page about
+   a copilot that generates PLC code, which the session read only as extracts
+   from a web-fetch tool; a direct request was refused by the proxy. Batch 1's
+   lesson was that such a mark should rest on what the paper shows or on a
+   page that was opened. Under the other reading the mark is `No concern` and
+   every count of major concerns falls by one. The reviewer is asked to judge.
+3. **P-2026-36, design class quasi-experimental** (counterbalanced orders;
+   random assignment is not stated) and **measurement validity `Major
+   concern`**; **conflict of interest `No concern`** (funding stated, no
+   vendor link visible).
+4. **P-2026-37, conflict of interest `No concern`** on the same rule;
+   precision `Major concern` for the phase medians ("significant at 0.05"
+   only).
+5. **P-2026-35, conflict of interest `Minor concern`** (nothing stated; four
+   authors are independent researchers); early-against-late comparison classed
+   as descriptive.
+6. **Directions.** Parts and predictions marked `Not applicable` rather than
+   `Cannot distinguish` (and the reverse) are the brief authors' judgments,
+   listed in each session's report and repeated in the review prompts.
+7. **Readings off figures** are the brief authors' and marked approximate.
+8. **Registry and index wording.** The registry and bibliography sentences are
+   the brief authors' proposals; the index sentences were written by the
+   calling session from the same proposals. The calling session checked by
+   script that each number in the registry sentences occurs in the brief, not
+   that every sentence is supported.
+9. **Not changed:** the merged P-2026-32 brief and the discovery report still
+   call P-2026-35 "candidate H03" and still give the screening readings; they
+   are merged records.
+
+## Integration audit (started)
+
+Repository search on 2026-12-21 for the four identifiers and titles: the only
+hits outside this change are the #177 search records under
+`governance/reviews/` and the mention of candidate H03 in the P-2026-32 brief,
+which are not uses of the new sources. Uses after this change: the registry
+row, the primary index entry and `REFERENCES.md`. No report, README, protocol,
+card or matrix text uses these sources.
+
+## Checks
+
+- `python3 -m tools.repository_validator`: Repository contract passed.
+- `python3 -m tools.evidence_state_check`: Evidence-state integrity passed.
+- Repository Intelligence, the Repository Gate and the unit tests: results are
+  in the pull request (the gate needs the work record, added after review).

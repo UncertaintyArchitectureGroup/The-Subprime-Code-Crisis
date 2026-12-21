@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "206eac9ebe656e9d9d5d656d59f022c921e0dd90431623978c5a4a89428e99de",
+    "digest": "cbb0ab57e6469da0f7ad26385815b779a65edfc845d0897ae1a1bed54c9af9da",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "799ddab28866bce44b3a77f43dc95c94eadfc5473b93042f86a3e7d9972049c0"
+        "sha256": "14af628b1ca8f368b341c8e4df69d553f8e1a9aa4429eaf3c74a481f2342ee54"
       },
       {
         "path": "CITATION.cff",
@@ -202,7 +202,7 @@
       {
         "path": "REFERENCES.md",
         "identity_mode": "content",
-        "sha256": "e3e9a3c8c711d444069cb252f62a9d1be10c33ebd1b5737753ce1334a0ca7e4f"
+        "sha256": "835d90380123fe7374a493a263e249de9b5b6ba986aa12bc7d7e86993af8b212"
       },
       {
         "path": "SCOPE.md",
@@ -232,7 +232,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "7afaa0335a6547a40f2832af8a4b5f4d1e2860f81aeff8825066a3975764efc7"
+        "sha256": "6c2f924a8673c29ba450fd2027ff38022a7fa088fcdebfc98f41617d8ff8974f"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -440,6 +440,11 @@
         "sha256": "46334d1878563cc5bc6c45ec3707031ec407d2bb7b40ed740330a512e8128644"
       },
       {
+        "path": "evidence/primary/2025-collante-llms-code-review-process.md",
+        "identity_mode": "content",
+        "sha256": "000ca1104880719b3cc67b03a39dee9d499c8c1b6b697f4f1dc5b428c3b1896b"
+      },
+      {
         "path": "evidence/primary/2025-deloitte-genai-q4.md",
         "identity_mode": "content",
         "sha256": "c1bd166131225335c238ef637c00abad42caede7d6296b1b22ba23c165c9ddd5"
@@ -620,6 +625,11 @@
         "sha256": "740857a8ecc3fae69194197f54b4a79eb8ad24cd1a4a62c7113c9d69214a8574"
       },
       {
+        "path": "evidence/primary/2026-khojah-same-scrutiny-more-time.md",
+        "identity_mode": "content",
+        "sha256": "9c866a0d7774e9f81b070caff1f6b80dcc5037aeb45bc698796b2087c44a523d"
+      },
+      {
         "path": "evidence/primary/2026-kim-generative-ai-solo-entrepreneurship.md",
         "identity_mode": "content",
         "sha256": "03f3f2c3f220db79bb597103171072e6834192229730562df3b35ff6d744b94f"
@@ -633,6 +643,11 @@
         "path": "evidence/primary/2026-linux-foundation-oss-genai-survey.md",
         "identity_mode": "content",
         "sha256": "1ae78f01118baa91829a96f6468f2abca9f95cf8dbe5a9d232d885c07f7e92e2"
+      },
+      {
+        "path": "evidence/primary/2026-martin-lopez-more-code-less-understanding.md",
+        "identity_mode": "content",
+        "sha256": "283eda9989ba3b836e90c7221af61293f6cd0a872679d57c7bf8cbe51ad734e1"
       },
       {
         "path": "evidence/primary/2026-meta-radar-low-risk-code-review.md",
@@ -695,9 +710,14 @@
         "sha256": "b82a21bbe04a6ac348be7c9f422224ad5f7fb7519118a5ed312c2fff09eb4500"
       },
       {
+        "path": "evidence/primary/2026-yu-habituation-at-the-gate.md",
+        "identity_mode": "content",
+        "sha256": "d50fccea05c228957be9c10f16ff65fe3ab8fb6697ba34451bdec2f02d83c0b1"
+      },
+      {
         "path": "evidence/primary/README.md",
         "identity_mode": "content",
-        "sha256": "c5b40f1dd64cab1a876f56de76c731241f2b14ede4d9673a97383c23fcc7073b"
+        "sha256": "2e0f5f834c94b9b434f419b88268eeb6db67278bb58073807c721a17c8550b6e"
       },
       {
         "path": "evidence/secondary/2023-boeckeler-genai-delivery.md",
@@ -1788,6 +1808,11 @@
         "path": "governance/reviews/issue-177-2026-12-21-hum3-intake-batch-1-review-3.md",
         "identity_mode": "content",
         "sha256": "268d32b5e8a6a8322521e7eaa03fd0da29104db7eda5c0c6741dd57f576e8e72"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-21-hum3-intake-batch-2-implementation.md",
+        "identity_mode": "content",
+        "sha256": "e73ae9b85a86e5c0f8ea9f65d0e239a820a01f00c4193f088ab80df08ef9dcad"
       },
       {
         "path": "governance/reviews/issue-177-2026-12-21-hum3-queries.json",
@@ -4909,6 +4934,50 @@
       "brief_path": "evidence/primary/2026-fang-conversation-to-contribution.md"
     },
     {
+      "id": "P-2026-35",
+      "path": "evidence/SOURCES.md",
+      "source": "Yu, Liu, Jiang, Jia, Wang, Qian & Chen, [*Habituation at the Gate: Rising Approval and Declining Scrutiny in Human Review of AI Agent Code*](https://arxiv.org/abs/2606.22721v1), arXiv v1, 21 June 2026; preprint, accepted at the KDD 2026 Workshop on Agentic Software Engineering according to the authors' arXiv comment (workshop version and review process not checked)",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "In progress",
+      "last_verified": "—",
+      "can_support": "Among 400 repeat reviewers of agent pull requests in the AIDev dataset (11,429 reviews), later reviews approve more than earlier ones (30.1% to 36.8%, paired p < 10⁻⁶) and carry fewer inline comments (1.01 to 0.79 per review from first to tenth experience decile; paired early-late p = 0.0014), and the median time from opening to review is longer (3.9 to 13.5 hours, no test printed). 28% of the reviewers became less approving, and by agent the interval excludes zero for Copilot only. Human pull-request approval did not rise in parallel, in a population-level monthly comparison with an uneven path. Volume per reviewer, active review time, code quality, defects found later and understanding are not measured, and the authors state that they cannot establish causality",
+      "current_use": "`REFERENCES.md`",
+      "brief_path": "evidence/primary/2026-yu-habituation-at-the-gate.md"
+    },
+    {
+      "id": "P-2026-36",
+      "path": "evidence/SOURCES.md",
+      "source": "Khojah, Gomes de Oliveira Neto, Mohamad, Frattini & Leitner, [*Same Scrutiny, More Time: Eye Tracking Insights into Reviewing LLM-Labelled Code*](https://arxiv.org/abs/2606.26505v2), arXiv v2, 30 August 2026; accepted at ASE 2026 according to the arXiv comment (proceedings version not opened)",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "In progress",
+      "last_verified": "—",
+      "can_support": "Laboratory eye-tracking crossover: 32 practitioners reviewed four short Python files (77 ± 10 lines on average), all human-written, with selected segments shown with or without an \"LLM-generated\" label that also carried a prompt and highlighting. Fixation time on labelled segments was higher (µ = 0.33 on the model's scale, 95% credibility interval 0.09 to 0.56), visibly in three of seven segments; no difference was detected in saccade length, the authors' measure of thoroughness (µ = 0.01, −0.07 to 0.10), which is not equivalence. The printed \"up to 60%\" more time does not match the paper's Figure 5 (about 39%). Volume per reviewer was fixed, faults found were not evaluated, and actual LLM-generated code, later understanding and any remedy were not studied",
+      "current_use": "`REFERENCES.md`",
+      "brief_path": "evidence/primary/2026-khojah-same-scrutiny-more-time.md"
+    },
+    {
+      "id": "P-2026-37",
+      "path": "evidence/SOURCES.md",
+      "source": "Collante, Abedu, Khatoonabadi, Abdellatif, Alor & Shihab, [*The Impact of Large Language Models (LLMs) on Code Review Process*](https://arxiv.org/abs/2508.11034v2), arXiv v2, 13 November 2025 (v1: 14 August 2025); preprint, no venue stated",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "In progress",
+      "last_verified": "—",
+      "can_support": "Observational comparison of public GitHub pull requests whose conversation records GPT assistance (1,600, of which 1,367 merged) with similar pull requests that mention GPT but were not labelled as assisted. Assisted pull requests merged sooner (adjusted coefficient −0.4921, standard error 0.0745, on log1p hours; medians about 9 against 23 hours), with shorter time to first response (1 against 3 hours) and shorter back-and-forth (3 against 24 hours); no difference was detected from last review to acceptance. Assistance is self-selected and self-disclosed, and use by authors and reviewers is pooled. Elapsed times are not reviewing effort, and volume per reviewer, review quality, detection and understanding are not measured",
+      "current_use": "`REFERENCES.md`",
+      "brief_path": "evidence/primary/2025-collante-llms-code-review-process.md"
+    },
+    {
+      "id": "P-2026-38",
+      "path": "evidence/SOURCES.md",
+      "source": "Martin-Lopez, Tufano, Guglielmi, Sánchez, Sanz, Scalabrino, Oliveto, Segura & Bavota, [*More Code, Less Understanding? On the Impact of AI Assistants on Developers' Productivity and Code Ownership*](https://doi.org/10.1109/TSE.2026.3679627), IEEE Transactions on Software Engineering, 2026; accepted [author's version](https://sscalabrino.github.io/files/2026/TSE2026MoreCodeLess.pdf) read, publisher's version not opened",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "In progress",
+      "last_verified": "—",
+      "can_support": "Randomised within-subject crossover with 69 analysed participants (47 students, 8 researchers, 14 professionals; 21 of 90 excluded). With AI allowed, median task completeness was 84 against 35, and correct answers to immediate, open-code questions about one's own code were less likely (OR 0.58, 95% CI [0.38, 0.91]; −5.95 percentage points, 95% CI [−10.8, −1.1]). The loss is uneven: almost none for BSc students, large on one test-writing task, and no difference detected but imprecise for professionals and researchers alone (OR 0.55, 95% CI [0.17, 1.79]); the time differences are not robust. It does not measure AI-generated content accepted, checking time, later understanding, a handoff or any remedy, so it cannot separate HUM-3 from HUM-1",
+      "current_use": "`REFERENCES.md`",
+      "brief_path": "evidence/primary/2026-martin-lopez-more-code-less-understanding.md"
+    },
+    {
       "id": "D-2022-01",
       "path": "evidence/SOURCES.md",
       "source": "Eirini Kalliamvakou / GitHub, Research: quantifying GitHub Copilot’s impact on developer productivity and happiness; publication/version qualifications in brief",
@@ -5912,6 +5981,13 @@
       ]
     },
     {
+      "path": "evidence/primary/2025-collante-llms-code-review-process.md",
+      "title": "Collante et al.: elapsed merge and review-phase times of GitHub pull requests with and without GPT assistance in the review conversation (collected May 2024)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "evidence/primary/2025-deloitte-genai-q4.md",
       "title": "Deloitte: advanced initiatives and scaling expectations",
       "instructions": [
@@ -6164,6 +6240,13 @@
       ]
     },
     {
+      "path": "evidence/primary/2026-khojah-same-scrutiny-more-time.md",
+      "title": "Khojah et al.: gaze time and scan length of 32 practitioners reviewing the same human-written code with and without an \"LLM-generated\" label",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "evidence/primary/2026-kim-generative-ai-solo-entrepreneurship.md",
       "title": "Kim, Kang and Song: product launches on Product Hunt before and after ChatGPT, solo founders against teams",
       "instructions": [
@@ -6180,6 +6263,13 @@
     {
       "path": "evidence/primary/2026-linux-foundation-oss-genai-survey.md",
       "title": "Linux Foundation Research: open source maintainers and contributors in the generative AI era",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "evidence/primary/2026-martin-lopez-more-code-less-understanding.md",
+      "title": "Martin-Lopez et al.: task completeness and answers to questions about one's own code, with and without AI assistants (69 students, researchers and professional developers)",
       "instructions": [
         "AGENTS.md"
       ]
@@ -6264,6 +6354,13 @@
     {
       "path": "evidence/primary/2026-xia-post-merge-fate-of-agentic-code.md",
       "title": "Xia and Miller: what happens to agentic and human code after merge in 182 repositories",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "evidence/primary/2026-yu-habituation-at-the-gate.md",
+      "title": "Yu et al.: approval rate, inline comments and time to review of 400 repeat reviewers of AI-agent pull requests on GitHub (January to July 2025)",
       "instructions": [
         "AGENTS.md"
       ]
@@ -7797,6 +7894,13 @@
     {
       "path": "governance/reviews/issue-177-2026-12-21-hum3-intake-batch-1-review-3.md",
       "title": "Issue #177 AC-6, HUM-3 intake batch 1: independent review 3 (short check after review 2)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-21-hum3-intake-batch-2-implementation.md",
+      "title": "Issue #177, HUM-3 intake batch 2 (mechanism) — Flow A implementation record",
       "instructions": [
         "AGENTS.md"
       ]
