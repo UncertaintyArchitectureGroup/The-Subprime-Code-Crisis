@@ -325,9 +325,9 @@ A source appearing here is not automatically peer reviewed, independently valida
 - Hoffmann, Boysel, Nagle, Peng and Xu. [*Generative AI and the Nature of Work*](https://doi.org/10.2139/ssrn.5007084). Harvard Business School Working Paper 25-021, version of 18 April 2025; SSRN 5007084. File supplied by the maintainer on 2026-12-16 (sha256 prefix `d303f0132f13bb24`). Other versions were not read.
 - [Evidence brief](evidence/primary/2024-hoffmann-generative-ai-nature-of-work.md) records that maintainers eligible for free access had a higher share of coding events and a lower share of project-management events on public GitHub; that the estimates are for eligibility and not use, and vary more than twofold across the paper's own checks; that two authors are listed with Microsoft Corporation and GitHub Inc. and the data are GitHub's; and that time, effort, private work, value and selection quality are not measured.
 
-### P-2026-31 — Maintainers' review load after adopting GitHub Copilot Reviewer
+### P-2026-31 — Pull requests reviewed per maintainer after adopting GitHub Copilot Reviewer
 
-- Xu, Medappa and Tunç. [*Does the AI Reviewer Alleviate or Aggravate the Maintenance Burden? Evidence from GitHub Copilot Reviewer*](https://arxiv.org/abs/2611.22793v1). arXiv v1, 17 November 2026.
+- Xu, Medappa and Tunc. [*Does the AI Reviewer Alleviate or Aggravate the Maintenance Burden? Evidence from GitHub Copilot Reviewer*](https://arxiv.org/abs/2611.22793v1). arXiv v1, 17 November 2026.
 - [Evidence brief](evidence/primary/2026-ai-reviewer-maintenance-burden.md) records that maintainers who adopt the tool review about 10% more pull requests per month and see about 14% more review comments per pull request, while human pull requests get smaller; that adoption is self-selected and contributors' AI use is not observed; and that content per reviewer, effort, review quality and later understanding are not measured.
 
 ### P-2026-32 — Developers' coding, testing and review before and after the first agent pull request
@@ -338,7 +338,7 @@ A source appearing here is not automatically peer reviewed, independently valida
 ### P-2026-33 — Automated review and landing of low-risk diffs at Meta
 
 - Adams, Banga, Bansal et al. (Meta). [*Automating Low-Risk Code Review at Meta: RADAR, Risk Calibration, and Review Efficiency*](https://arxiv.org/abs/2605.30208v2). arXiv v2, 12 June 2026.
-- [Evidence brief](evidence/primary/2026-meta-radar-low-risk-code-review.md) records the firm's own figures on code volume per developer and review timeliness, given without method or uncertainty; that automatically reviewed diffs show lower revert and incident rates than other diffs, where eligibility selects low-risk diffs; and that reviewer counts, active review effort and later understanding are not measured, the data are not released and all authors are Meta employees.
+- [Evidence brief](evidence/primary/2026-meta-radar-low-risk-code-review.md) records the firm's own figures on code volume per developer and review timeliness, given without method or uncertainty; that automatically reviewed diffs show lower revert and incident rates than other diffs, where eligibility selects low-risk diffs; and that reviewer counts, active review effort and later understanding are not measured, the data are not released and all 31 authors list only Meta as their affiliation.
 
 ### P-2026-34 — Repository activity before and after the first logged AI chat
 

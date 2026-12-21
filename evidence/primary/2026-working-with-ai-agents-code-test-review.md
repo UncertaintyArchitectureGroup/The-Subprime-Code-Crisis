@@ -17,10 +17,10 @@ F01, routed "Accept for Flow A" in the
 [HUM-3 Candidate Register](../../governance/reviews/issue-177-2026-12-21-hum3-candidates.json)).
 Evidence review is **Reviewed brief**. Integration audit is **In progress**:
 this PR does not propose `Verified`. The front-matter value
-`independent_review = "Corrections required"` is the pre-review placeholder
-used in these intakes, because the front matter accepts only review outcomes;
-no independent review of this brief has taken place yet, and the value is
-replaced by the outcome of that review.
+`independent_review = "Corrections required"` was the pre-review placeholder
+used in these intakes, because the front matter accepts only review outcomes.
+Independent review 1 (2026-12-21) returned `Corrections required`; its
+findings are applied in this text (see *Independent review*).
 
 Each finding below carries a locator and a short verbatim quote (E7,
 [#181](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/181)).
@@ -244,7 +244,7 @@ under reliable automation" (§1).
   off the figure, approximate: treatment description length rises from about
   0.8 at month −4 to about 1.3 at month −2, before the adoption month; the
   control pull request size falls from about 1.2 at month −3 to about 0.7 at
-  month 0 while treatment stays between about 0.85 and 1.1; the control
+  month 0 while treatment stays between about 0.85 and 1.2; the control
   bands are wide.
 - **Exposure split.** Locator: §3, p. 67:4; §4.1, p. 67:6. Repositories are
   divided at the median of 14 agent pull requests ("low exposure: ≤14 agent
@@ -332,8 +332,8 @@ authors' caution against reading the before/after change as an effect of
 agent adoption. It does not show that agent adoption has no effect on review:
 the tests print no interval, so the size of an agent-specific effect that the
 data exclude is unknown; the turnaround difference (−1.54 hours, adjusted p
-0.090) is near the threshold; the control group's review sample is about a
-seventh of the treatment's and its reviewer count is not given; and the
+0.090) is near the threshold; the control group's review sample is about
+15% of the treatment's and its reviewer count is not given; and the
 table's control medians are zero for three of four review metrics, so the
 "same directional patterns" claim rests on the text, not on a printed control
 estimate.
@@ -393,24 +393,25 @@ outcome.
 | ALT-1 (adequate capability or substitution; full reading never the baseline) | Cannot distinguish (indirect) | Faster turnaround with fewer comments and more approvals (§4.3) fits shallower checking and also more efficient review with adequate capability; the authors themselves offer both readings. No demand, capacity, quality or detection measure separates them. |
 | ALT-2 (transitional adaptation) | Cannot distinguish (indirect) | Seven months after adoption only; no time course of review metrics is shown (Figure 1 has coding metrics only). No initial mismatch is measured whose recovery could be followed. The authors' "behavioral adaptation" concerns documentation and testing, a different sense. |
 | ALT-3 (task mix, scope or counting) | Cannot distinguish (indirect) | No higher volume is observed for ALT-3 to explain. The within-developer changes in files changed and commits per pull request with identical medians, which disappear against controls (Table 2), and the subsampling to 20 pull requests show that counting choices shape these metrics, without bearing on volume per receiver. |
-| ALT-5 (selection or concurrent change explains the association) | Supports (indirect; for the attribution of review changes to agent adoption) | All four review metrics change significantly within reviewers (r 0.192 to 0.411) and none differs detectably from controls (adjusted p 0.090 to 0.877; Tables 4 and 5). That is what ALT-5 predicts: an apparent effect that shrinks under a more credible comparison. Indirect, because the exposure is a repository's first agent pull request, not volume per receiver. Against this reading: the control split is not calendar-aligned, the control reviewer count is not given, no intervals are printed, the control medians in Table 4 are zero for three metrics, and turnaround is near the threshold (adjusted p 0.090). In the other direction, description length and the three testing metrics do differ from controls (Tables 2 and 3), so the source does not support ALT-5 for those outcomes, which are not HUM-3 outcomes. |
+| ALT-5 (selection or concurrent change explains the association) | Cannot distinguish (indirect; compatible with ALT-5 for the attribution of these review changes to agent adoption, which is not the card's exposure) | Both results are carried: all four review metrics change within reviewers (r 0.192 to 0.411), and none differs detectably from controls (adjusted p 0.090 to 0.877; Tables 4 and 5). The second is non-significance without intervals, under a control split that is not calendar-aligned, so it does not show that no agent-specific effect exists. The study does not test ALT-5 as the card defines it, the association between volume per receiver and the response. Against this reading: the control split is not calendar-aligned, the control reviewer count is not given, no intervals are printed, the control medians in Table 4 are zero for three metrics, and turnaround is near the threshold (adjusted p 0.090). In the other direction, description length and the three testing metrics do differ from controls (Tables 2 and 3), so the source does not support ALT-5 for those outcomes, which are not HUM-3 outcomes. |
 | ALT-6b (insufficient incremental value of a specified remedy) | Not applicable | No remedy is specified or compared. |
 
-**Source hypothesis comparison.** HUM-3 part 2 predicts that, where content
-per receiver outgrows checking capacity, reviewers wait longer, check less
-deeply, hand checking to automation or spend displaced time. ALT-5 predicts
-that an apparent change in review after AI adoption reflects who adopted or a
+**Source hypothesis comparison.** HUM-3 part 2 predicts that, where content per
+receiver outgrows checking capacity, reviewers wait longer, check less deeply,
+hand checking to automation or spend displaced time. ALT-5 predicts that an
+apparent change in review after AI adoption reflects who adopted or a
 concurrent change. The source observes shallower and faster review within
 reviewers after a repository's first agent pull request, and no detected
-difference from repositories without agent pull requests. That favours ALT-5
-over an agent-adoption reading of these review changes, within the limits
-above. It cannot separate HUM-3 from ALT-5 or ALT-1, because it measures
-neither the card's exposure (content per receiver against available checking
-time) nor its consequences (detection, later understanding), and the control
-repositories may have rising AI-assisted volume of their own. A shared
-before/after decline in review depth across both groups is compatible with
-HUM-3 operating in both, and equally with a change in review norms unrelated
-to volume.
+difference from repositories without agent pull requests. That is compatible
+with ALT-5 for the attribution of these review changes to agent adoption, but
+it does not favour ALT-5 over HUM-3, because no interval excludes an
+agent-specific effect and the exposure is not volume per receiver. It cannot
+separate HUM-3 from ALT-5 or ALT-1, because it measures neither the card's
+exposure (content per receiver against available checking time) nor its
+consequences (detection, later understanding), and the control repositories may
+have rising AI-assisted volume of their own. A shared before/after decline in
+review depth across both groups is compatible with HUM-3 operating in both, and
+equally with a change in review norms unrelated to volume.
 
 ## Source strength
 
@@ -617,5 +618,8 @@ field by field:
   `claude-opus-5-5`).
 - Proposed independent reviewer: a different model in a clean session
   without the author's notes, opening the original.
-- Outcome: not yet reviewed. The front-matter value is a placeholder (see
-  *Current state*).
+- Review 1 (Claude Sonnet 5.5, `claude-sonnet-5-5`, head `0a29fb6`):
+  **Corrections required**; [record](../../governance/reviews/issue-177-2026-12-21-hum3-intake-batch-1-review-1-part-b.md).
+  Its findings are applied in this text; where a fix was applied with a
+  difference, the batch 1 implementation record says so. The repeat review
+  is recorded in the work record of this change.

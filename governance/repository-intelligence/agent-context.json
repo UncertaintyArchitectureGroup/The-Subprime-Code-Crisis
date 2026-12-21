@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "c37146c60e2dc4906ccf1cbfb30527fd67289df4cb95b298247ea3b7668bdbca",
+    "digest": "6ed0a4962ae5f6f7c4bdd671d490ca74aee1ae4d369decb3cd10ed7ca4df4236",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "ec3c1c04bcbd14ba72d0000f2ca55be7377a84502f6be0be07488e73936d69b4"
+        "sha256": "a3da9daad0d80c1c7b5bfd84a15e3b1eb8d76608d83d08136d6a8d5597937767"
       },
       {
         "path": "CITATION.cff",
@@ -202,7 +202,7 @@
       {
         "path": "REFERENCES.md",
         "identity_mode": "content",
-        "sha256": "b0b5ac002441ee46e57850282319c16fae466869a019448cd4f729c9f4edec8d"
+        "sha256": "e3e9a3c8c711d444069cb252f62a9d1be10c33ebd1b5737753ce1334a0ca7e4f"
       },
       {
         "path": "SCOPE.md",
@@ -232,7 +232,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "f589a2a43fbc08a74cbb6878772151fb3f6cd494ec81bd2a28cb459674996c1b"
+        "sha256": "cdf18715bce5f2bdf58f83bcddd6e27d9f3517d088a0f0ed5abcb959c90fbbe4"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -542,7 +542,7 @@
       {
         "path": "evidence/primary/2026-ai-reviewer-maintenance-burden.md",
         "identity_mode": "content",
-        "sha256": "6c8bf5b9fe164bbf29ea4efc39818d7cd2c328acc7b96b4ced7ef92728d74814"
+        "sha256": "d5c83094de11e3aaca8de09675fb0962c81c198ac1b4d2aeae354b82507922b2"
       },
       {
         "path": "evidence/primary/2026-anthropic-employment-and-organization.md",
@@ -592,7 +592,7 @@
       {
         "path": "evidence/primary/2026-fang-conversation-to-contribution.md",
         "identity_mode": "content",
-        "sha256": "6f98386701ae77776464b6d29939f53b082a3cdea7be762faca5883bb5a66bad"
+        "sha256": "ff48fc5e2d5cb78a8da6c5e630086b0e4e36ff941180d27dead76aa4945f4c86"
       },
       {
         "path": "evidence/primary/2026-gardella-pair-programming-retention.md",
@@ -637,7 +637,7 @@
       {
         "path": "evidence/primary/2026-meta-radar-low-risk-code-review.md",
         "identity_mode": "content",
-        "sha256": "bfbc64953a256abe49270d4a5d37ad8d74dc8e67ce891c5a4714cbd57c24cf74"
+        "sha256": "1314735d5c3da189352f31fc38bf84c23686d7c04ac43e542b7e806b18d9accd"
       },
       {
         "path": "evidence/primary/2026-metr-productivity-design-update.md",
@@ -682,7 +682,7 @@
       {
         "path": "evidence/primary/2026-working-with-ai-agents-code-test-review.md",
         "identity_mode": "content",
-        "sha256": "116e894d8177a4d7711544236ab38da3ee19442cb38ab339af05e25c0e4a97ec"
+        "sha256": "f84aa5d560fe8c3d2115b544bf7a46ca34e903438d43869368dbcfd6fa63ca29"
       },
       {
         "path": "evidence/primary/2026-writing-code-vs-shipping-code.md",
@@ -697,7 +697,7 @@
       {
         "path": "evidence/primary/README.md",
         "identity_mode": "content",
-        "sha256": "55a73f0bc31d4064b3e81a44487fdb146701c3fe1413741623a0a529e873c590"
+        "sha256": "c5b40f1dd64cab1a876f56de76c731241f2b14ede4d9673a97383c23fcc7073b"
       },
       {
         "path": "evidence/secondary/2023-boeckeler-genai-delivery.md",
@@ -1762,7 +1762,17 @@
       {
         "path": "governance/reviews/issue-177-2026-12-21-hum3-intake-batch-1-implementation.md",
         "identity_mode": "content",
-        "sha256": "aecb6b2f8d19ab0c37cef2126fdc3086b76aac95637128306d9dc6ff4ee9f40e"
+        "sha256": "4e8fd9780fbf23dbf5c74e6b0f0abc84cd0ef8ad7fd8e78c17241f8f83539b6f"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-21-hum3-intake-batch-1-review-1-part-a.md",
+        "identity_mode": "content",
+        "sha256": "8e22445479943e799eeef34b4da256a94b7681744acc57dfd6d3820d1ae42f90"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-21-hum3-intake-batch-1-review-1-part-b.md",
+        "identity_mode": "content",
+        "sha256": "77c07e50c453f8d3e2ef425d5e12f14bf5cc854f1787646e575fae51c973dcd2"
       },
       {
         "path": "governance/reviews/issue-177-2026-12-21-hum3-queries.json",
@@ -4837,18 +4847,18 @@
     {
       "id": "P-2026-31",
       "path": "evidence/SOURCES.md",
-      "source": "Xu, Medappa & Tunç, [*Does the AI Reviewer Alleviate or Aggravate the Maintenance Burden? Evidence from GitHub Copilot Reviewer*](https://arxiv.org/abs/2611.22793v1), arXiv v1, 17 November 2026; preprint (peer review not established)",
+      "source": "Xu, Medappa & Tunc, [*Does the AI Reviewer Alleviate or Aggravate the Maintenance Burden? Evidence from GitHub Copilot Reviewer*](https://arxiv.org/abs/2611.22793v1), arXiv v1, 17 November 2026; preprint (peer review not established)",
       "evidence_review": "Reviewed brief",
       "integration_audit": "In progress",
       "last_verified": "—",
-      "can_support": "Staggered difference-in-differences over 2,591 maintainers of 3,937 Python repositories (March 2024 to February 2026): maintainers who adopt Copilot Reviewer review about 10% more pull requests per month and see about 14% more review comments per pull request, while human pull requests get smaller (additions −14.1%); human pull requests reviewed spike in the adoption month and later fall below the comparison group; Copilot-reviewed human pull requests merge sooner (hazard ratio 1.042) and bot pull requests later (0.785). Adoption is self-selected, contributors' AI use is not observed, the exposure is an AI tool on the reviewing side, and the measures are counts and elapsed time, not content per reviewer, effort, review quality or later understanding",
+      "can_support": "Staggered difference-in-differences over 2,591 maintainers of 3,937 Python repositories (March 2024 to February 2026): maintainers who adopt Copilot Reviewer review about 10% more pull requests per month and see about 14% more review comments per pull request, while human pull requests get smaller (additions −14.1%); human pull requests reviewed spike in the adoption month and later fall to or below the comparison group (only the last one or two lags, from the earliest cohorts, are clearly below zero); Copilot-reviewed human pull requests merge sooner (hazard ratio 1.042) and bot pull requests later (0.785). Adoption is self-selected, contributors' AI use is not observed, the exposure is an AI tool on the reviewing side, and the measures are counts and elapsed time, not content per reviewer, effort, review quality or later understanding",
       "current_use": "`REFERENCES.md`",
       "brief_path": "evidence/primary/2026-ai-reviewer-maintenance-burden.md"
     },
     {
       "id": "P-2026-32",
       "path": "evidence/SOURCES.md",
-      "source": "Hamza, Siemon & Awan, [*Does Working with AI Agents Change How Developers Code, Test, and Review?*](https://doi.org/10.4230/LIPIcs.ESEM.2026.67), ESEM 2026 (LIPIcs vol. 394), article 67, published 5 October 2026",
+      "source": "Hamza, Siemon & Awan, [*Does Working with AI Agents Change How Developers Code, Test, and Review?*](https://doi.org/10.4230/LIPIcs.ESEM.2026.67), ESEM 2026 (LIPIcs vol. 394), article 67, published 5 October 2026; the review process of this track is not stated",
       "evidence_review": "Reviewed brief",
       "integration_audit": "In progress",
       "last_verified": "—",
@@ -4863,7 +4873,7 @@
       "evidence_review": "Reviewed brief",
       "integration_audit": "In progress",
       "last_verified": "—",
-      "can_support": "Meta's own telemetry, with no method, dates or uncertainty: significant lines of code per human-landed diff +105.9% and diffs per developer per month +51% year over year, 80%+ of the increase attributed to agentic AI, and a falling share of diffs reviewed within 24 hours (figure only); all of these are author-side or elapsed-time measures with no reviewer count. Meta's automated review-and-landing funnel reviewed 535,290 diffs and landed 331,720; reviewed diffs have revert rates one third and production-incident rates one fiftieth of non-RADAR diffs, but eligibility selects low-risk diffs, so the comparison is of selected against unselected diffs, with no counts or denominators. Medians of time to close are \"over 330%\" lower (not interpretable as printed) and of review wall time 35% lower than for human-reviewed diffs, by an unspecified model. Active review effort, content per reviewer, later understanding, ownership and cost are not measured; the data are not released and all authors are Meta employees",
+      "can_support": "Meta's own telemetry, with no method, dates or uncertainty: significant lines of code per human-landed diff +105.9% and diffs per developer per month +51% year over year, 80%+ of the increase attributed to agentic AI, and a falling share of diffs reviewed within 24 hours (figure only); all of these are author-side or elapsed-time measures with no reviewer count. Meta's automated review-and-landing funnel reviewed 535,290 diffs and landed 331,720; reviewed diffs have revert rates one third and production-incident rates one fiftieth of non-RADAR diffs, but eligibility selects low-risk diffs, so the comparison is of selected against unselected diffs, with no counts or denominators. Medians of time to close are \"over 330%\" lower (not interpretable as printed) and of review wall time 35% lower than for human-reviewed diffs, by an unspecified model. Active review effort, content per reviewer, later understanding, ownership and cost are not measured; the data are not released and all 31 authors list only Meta as their affiliation",
       "current_use": "`REFERENCES.md`",
       "brief_path": "evidence/primary/2026-meta-radar-low-risk-code-review.md"
     },
@@ -4874,7 +4884,7 @@
       "evidence_review": "Reviewed brief",
       "integration_audit": "In progress",
       "last_verified": "—",
-      "can_support": "13,360 AI chat sessions logged in 1,356 public GitHub repositories, linked to histories. In 608 mostly young, solo-maintained repositories, before against after the first logged chat and with no comparison group: mean pull requests opened rose from 5.1 to 6.3 and merged ones went from 4.1 to 3.9 (both p < .001, medians 0), but neither change is reliable in the time-series models; commits per repository-month fell from 19.2 to 7.7 (p < .001); and mean issue resolution time rose from 10.5 to 29.4 days (p = .002). No difference was detected in review comments per pull request (1.7 to 2.1), unique reviewers are described only as \"low and stable\", and source-code churn of AI-related commits fell 13.2% per month. A 25-response survey rates others' AI-generated code as more likely to need extra maintenance than one's own (p = .029). Volume or content per reviewer, checking time, understanding, causality and any remedy are not measured",
+      "can_support": "13,360 AI chat sessions logged in 1,356 public GitHub repositories, linked to histories. In 608 mostly young, solo-maintained repositories, before against after the first logged chat and with no comparison group: mean pull requests opened rose from 5.1 to 6.3 and merged ones went from 4.1 to 3.9 (both p < .001, medians 0), but neither change is reliable in the time-series models; commits per repository-month fell from 19.2 to 7.7 (p < .001); and mean issue resolution time rose from 10.5 to 29.4 days (p = .002). No difference was detected in review comments per pull request (1.7 to 2.1), unique reviewers are described only as \"low and stable\", and source-code churn of AI-related commits fell 13.2% per month within the period after adoption. A 25-response survey rates others' AI-generated code as more likely to need extra maintenance than one's own (p = .029). Volume or content per reviewer, checking time, understanding, causality and any remedy are not measured",
       "current_use": "`REFERENCES.md`",
       "brief_path": "evidence/primary/2026-fang-conversation-to-contribution.md"
     },
@@ -6023,7 +6033,7 @@
     },
     {
       "path": "evidence/primary/2026-ai-reviewer-maintenance-burden.md",
-      "title": "Xu, Medappa and Tunç: pull requests reviewed per maintainer, pull-request size and time to merge after maintainers adopt GitHub Copilot Reviewer in 3,937 Python repositories (March 2024 to February 2026)",
+      "title": "Xu, Medappa and Tunc: pull requests reviewed per maintainer, pull-request size and time to merge after maintainers adopt GitHub Copilot Reviewer in 3,937 Python repositories (March 2024 to February 2026)",
       "instructions": [
         "AGENTS.md"
       ]
@@ -7732,6 +7742,20 @@
     {
       "path": "governance/reviews/issue-177-2026-12-21-hum3-intake-batch-1-implementation.md",
       "title": "Issue #177, HUM-3 intake batch 1 (premise) — Flow A implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-21-hum3-intake-batch-1-review-1-part-a.md",
+      "title": "Issue #177 AC-6, HUM-3 intake batch 1: independent review 1, part A (P-2026-31, P-2026-34)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-21-hum3-intake-batch-1-review-1-part-b.md",
+      "title": "Issue #177 AC-6, HUM-3 intake batch 1: independent review 1, part B (P-2026-32, P-2026-33)",
       "instructions": [
         "AGENTS.md"
       ]

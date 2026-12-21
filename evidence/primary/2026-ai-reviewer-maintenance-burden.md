@@ -7,7 +7,7 @@ independent_review = "Corrections required"
 current_use = ["REFERENCES.md"]
 +++
 
-# Xu, Medappa and Tunç: pull requests reviewed per maintainer, pull-request size and time to merge after maintainers adopt GitHub Copilot Reviewer in 3,937 Python repositories (March 2024 to February 2026)
+# Xu, Medappa and Tunc: pull requests reviewed per maintainer, pull-request size and time to merge after maintainers adopt GitHub Copilot Reviewer in 3,937 Python repositories (March 2024 to February 2026)
 
 ## Current state — 2026-12-21, #177 AC-6, intake batch 1
 
@@ -16,9 +16,10 @@ Registered and briefed under Flow A in [#177](https://github.com/UncertaintyArch
 [HUM-3 Candidate Register](../../governance/reviews/issue-177-2026-12-21-hum3-candidates.json)).
 Evidence review is **Reviewed brief**. Integration audit is **In progress**:
 this PR does not propose `Verified`. The front-matter value
-`independent_review = "Corrections required"` is the pre-review placeholder
-used in these intakes; no independent review of this brief has taken place yet,
-and the value is replaced by the outcome of that review. The calling session's
+`independent_review = "Corrections required"` was the pre-review placeholder
+used in these intakes. Independent review 1 (2026-12-21) returned
+`Corrections required`; its findings are applied in this text (see
+*Independent review*). The calling session's
 implementation record for intake batch 1 describes the registration and the
 shared files.
 
@@ -225,9 +226,9 @@ values).
   Tables 2 to 4.
 - Approximate 95% intervals from the printed standard errors (b ± 1.96 SE,
   then e^x − 1): pull requests reviewed per maintainer 2.9% to 18.5%; review
-  comments per pull request 5.6% to 23.0%; human-authored pull requests
-  reviewed 0.7% to 16.4%; bot-authored 2.2% to 8.7%; human additions per pull
-  request −24.0% to −3.2%.
+  comments per pull request 5.6% to 23.1%; human-authored pull requests
+  reviewed 0.7% to 16.4%; bot-authored 2.4% to 8.6%; human additions per pull
+  request −23.8% to −3.2%.
 - Panel size: 689 + 1,902 = 2,591 maintainers; 2,591 × 24 months (March 2024
   to February 2026) = 62,184, the printed number of observations, so the panel
   is balanced at the maintainer level. The Table 1 mean of the treatment dummy,
@@ -371,7 +372,9 @@ the definition does not say whether Copilot's comments are counted.
   Copilot-reviewed bot pull requests merge later (0.785), the advantage
   shrinks with size (0.971), and maintainers review more pull requests (+10%)
   and see more comments per pull request (+14%) after adoption, which is more
-  receiving-side work by these counts, not less. The card's named risk for this remedy
+  receiving-side work by these counts, not less (pull requests reviewed is a
+  throughput count, not arrivals; a rise can also reflect more review capacity,
+  as ALT-1 allows). The card's named risk for this remedy
   (automation replacing human coverage) is not observed either way: the human
   maintainer still decides merges, and the share of content covered by human
   review is not measured.
@@ -566,5 +569,8 @@ rule-based bots.
   `claude-opus-5-5`).
 - Proposed independent reviewer: a different model in a clean session without
   the author's notes, opening the original.
-- Outcome: not yet reviewed; the front-matter value is the pre-review
-  placeholder described in the state section.
+- Review 1 (Claude Sonnet 5.5, `claude-sonnet-5-5`, head `0a29fb6`):
+  **Corrections required**; [record](../../governance/reviews/issue-177-2026-12-21-hum3-intake-batch-1-review-1-part-a.md).
+  Its findings are applied in this text; where a fix was applied with a
+  difference, the batch 1 implementation record says so. The repeat review
+  is recorded in the work record of this change.

@@ -19,10 +19,10 @@ Evidence review is **Reviewed brief**: the original was read in full, the brief
 is written and the calling session indexed it (as for the other briefs of this
 batch and the #147 intake briefs). Integration audit is **In progress**: the repository search for uses
 was run (see *Repository integration audit*); this change does not propose
-`Verified`. **No independent review has taken place.** The front-matter value
-`independent_review = "Corrections required"` is a schema placeholder, as in
-the P-2024-02 brief; it records no review outcome. The value is replaced when
-the review of this batch reports.
+`Verified`. The front-matter value
+`independent_review = "Corrections required"` was a schema placeholder before
+review. Independent review 1 (2026-12-21) returned `Corrections required`;
+its findings are applied in this text (see *Independent review*).
 
 Each finding below carries a locator and a verbatim quote (E7,
 [#181](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/181)).
@@ -330,7 +330,7 @@ is set here.
 | Part 2, mechanism: response "waits longer" | Cannot distinguish (indirect) | Share of diffs reviewed within 24 hours falls (Figure 1d, about 85% to about 68%, read off a figure with no printed number); thousands of pending reviews in some groups (§1, anecdotal). These are elapsed waiting measures, not scaled to content per receiver, with no active checking time. They do not fit the card's "fifth outcome" (volume absorbed without longer waiting) at firm level, but the timeliness series is not tied to any measure of volume per receiver, so it cannot show that comprehension is the limit. |
 | Part 2, mechanism: response "hands checking to automation" | Cannot distinguish (indirect) | RADAR is such a hand-off: bot diffs land with no human review, human diffs land with deferred or no human review (§2.8, §2.9). The paper presents it as a response to the review gap (§1, §2.5). The card warns that classing an observed practice as one of the four responses after the fact is not a test, and the hand-off is not related to volume per receiver. |
 | Part 2, responses "checks less deeply" and "displaced work" | Not applicable (not measured) | No depth of checking, active review time or hours are reported. Diff review wall time includes waiting. |
-| Part 2, distinguishing prediction 1 (content, not count) | Cannot distinguish (not measured) | Size and count both rise (Figure 1a, 1b); no response is related to either at equal levels of the other. |
+| Part 2, distinguishing prediction 1 (content, not count) | Not applicable (not measured) | Size and count both rise (Figure 1a, 1b); no response is related to either at equal levels of the other. |
 | Part 2, distinguishing prediction 2 (active checking time per unit of content against size) | Not applicable (not measured) | No active checking time. |
 | Part 2, distinguishing prediction 3 (self-check without a handoff) | Not applicable | The paper concerns review by others and by automation. |
 | Part 2, distinguishing prediction 4 (stronger where machine checking is thinner) | Cannot distinguish | One setting with "high automation coverage for testing and rollout" (§6.1); no contrast across levels of machine checking. A decline in timely review there is compatible with the card but does not test the gradient. |
@@ -392,27 +392,22 @@ loses something at firm level (the firm reports a capacity shortfall).
   exact test p-values only, printed with exponents lacking a minus sign; no
   interval or counts); Table 5, Major concern ("do not report statistical
   tests"); Table 6, Major concern (no interval, standard error or test).
-- Conflict of interest: Major concern. Funding and conflict of interest are not
+- Conflict of interest: Minor concern. Funding and conflict of interest are not
   stated: no funding, acknowledgement or conflict statement was found on the
   title page, in the author's-address note, in sections 1 to 7 or after the
-  references of the v2 PDF (read 2026-12-21). A vendor link is visible: all
-  31 authors give Meta as their only affiliation, the system, its models and
-  the telemetry are Meta's own, and the data are not released (§6.1). Product
-  and judgment: the paper names no product sold to customers; RADAR, ACR, DRS
-  and RACER are described as internal. A press report found by web search on
-  2026-12-21 (Channel Insider, dated 6 August 2026,
-  https://www.channelinsider.com/ai/news-meta-muse-code/) states that Meta
-  released "Muse Code", described there as a terminal-based coding agent, in beta, priced from
-  $1.25 per million input tokens; it mentions no code review feature (press
-  report figures, not from the paper). Meta's own
-  product page was not opened. The study evaluates an LLM-based review and
-  landing system built to absorb diffs from coding agents, including Meta's own
-  agent RACER, and concludes that such growth can be handled "without
-  compromising production safety". The author judges a paid coding agent to be
-  a tool of the kind the study evaluates, so the mark is `Major concern`. Two
-  facts weigh the other way and are left to review: the product is reported
-  after v2 (12 June 2026), and the rubric does not say how product timing
-  counts; and the product is a coding agent, not a review tool.
+  references of the v2 PDF (read 2026-12-21). A vendor or sponsor link of the
+  rubric's kind is not established from the paper: all 31 authors give Meta as
+  their only affiliation, and the system, its models and the telemetry are
+  Meta's own (§6.1), but the paper names no product sold to customers and
+  describes RADAR, ACR, DRS and RACER as internal. A press report found by web
+  search on 2026-12-21 (Channel Insider, dated 6 August 2026) states that Meta
+  released a terminal-based coding agent in beta; it dates from after v2,
+  concerns a different kind of tool from a review and landing system, mentions
+  no review feature, and was not opened by the independent reviewer (host
+  refused), so it is not relied on for this mark. Meta's own product page was
+  not opened. The builders and operators of the system evaluate it on their own
+  telemetry; this is recorded under *Facts for the E3 cap*, not as a conflict
+  mark.
 - Transparency of data, method or code: Major concern. "we cannot provide exact
   dates and do not release underlying diff level data due to privacy and
   confidentiality constraints" (§6.1); the RQ3 model is not specified; the
@@ -421,20 +416,20 @@ loses something at firm level (the firm reports a capacity shortfall).
 - Grey literature only: Not applicable.
 - Design class and number of major concerns (strength itself is derived per
   hypothesis, with fit, beside each matrix row):
-  - motivation figures: descriptive; six major concerns (selection,
-    confounding, measurement, precision, conflict of interest, transparency);
-  - Table 4 rate ratios: observational comparison without controls; five major
-    concerns (selection, confounding, measurement, conflict of interest,
-    transparency), precision a minor concern;
-  - Table 5: descriptive; six major concerns;
-  - Table 6: observational comparison of unspecified design; six major
+  - motivation figures: descriptive; five major concerns (selection,
+    confounding, measurement, precision, transparency);
+  - Table 4 rate ratios: observational comparison without controls; four major
+    concerns (selection, confounding, measurement, transparency), precision a
+    minor concern;
+  - Table 5: descriptive; five major concerns;
+  - Table 6: observational comparison of unspecified design; five major
     concerns.
 
 **Facts for the E3 cap (decision for the maintainer).** The rubric
 (`governance/hypothesis-evaluation.md`, "Caps (#181, E3)") says that a study a
 vendor runs on its own customers' or users' data is at most `Weak` for any
 hypothesis that the result could promote. The facts here: the study is run and
-written by 31 Meta employees (sole printed affiliation) on Meta's internal
+written by 31 authors whose only printed affiliation is Meta, on Meta's internal
 telemetry of Meta engineers' diffs and of Meta's own AI agents' diffs; it
 evaluates a system Meta built and operates; the data are not released. The
 users whose data are analysed are the firm's own engineers, not external
@@ -562,4 +557,8 @@ match the original.
   `claude-opus-5-5`).
 - Proposed independent reviewer: a different model in a clean session without
   the author's notes, opening the original.
-- Outcome: none yet. The front-matter value is a placeholder.
+- Review 1 (Claude Sonnet 5.5, `claude-sonnet-5-5`, head `0a29fb6`):
+  **Corrections required**; [record](../../governance/reviews/issue-177-2026-12-21-hum3-intake-batch-1-review-1-part-b.md).
+  Its findings are applied in this text; where a fix was applied with a
+  difference, the batch 1 implementation record says so. The repeat review
+  is recorded in the work record of this change.

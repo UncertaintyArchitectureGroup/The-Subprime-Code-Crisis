@@ -11,16 +11,17 @@ current_use = ["REFERENCES.md"]
 
 ## Current state — 2026-12-21, #177 AC-6, intake batch 1
 
-Registered and briefed under Flow A in [#177](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/177)
-(HUM-3 candidate H55, routed "Accept for Flow A" in the
-[HUM-3 Candidate Register](../../governance/reviews/issue-177-2026-12-21-hum3-candidates.json)).
+Registered and briefed under Flow A in
+[#177](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/177)
+(HUM-3 candidate H55, routed "Accept for Flow A" in the [HUM-3 Candidate
+Register](../../governance/reviews/issue-177-2026-12-21-hum3-candidates.json)).
 Evidence review is **Reviewed brief**. Integration audit is **In progress**:
-this PR does not propose `Verified`. The front-matter value
-`independent_review = "Corrections required"` is the pre-review placeholder
-used in these intakes (the validator accepts only the four review outcomes);
-it is replaced by the outcome of the independent review. No independent
-review of this brief has taken place yet. The calling session's batch 1
-implementation record holds the registration, synchronisation and trace.
+this PR does not propose `Verified`. The front-matter value `independent_review
+= "Corrections required"` was the pre-review placeholder used in these intakes
+(the validator accepts only the four review outcomes). Independent review 1
+(2026-12-21) returned `Corrections required`; its findings are applied in this
+text (see *Independent review*). The calling session's batch 1 implementation
+record holds the registration, synchronisation and trace.
 
 Each finding below carries a locator and a verbatim quote (E7,
 [#181](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/181)).
@@ -245,7 +246,9 @@ finding of no effect or of equivalence.
   average" (p = .002, q = .004). Quote: "the main-cohort pattern
   may reflect cohort composition rather than a generalizable effect." Table II
   marks contributor concentration as an FDR-significant fall (↘*) in the main
-  cohort; no number for it is printed in the text.
+  cohort; no number for it is printed in the text. The validation cohort does
+  not show the same pattern for contributor concentration either (Table II,
+  ✗).
 - **Quality signals: bug/fix share up with fewer commits; tests and CI
   without detected change.** Locator: §IV-B2, pages 7 to 8. Quote: "The mean
   bug/fix commit share per repository increased from 9.6% (pre-adoption) to
@@ -324,7 +327,7 @@ changes or unusually large commits". On commits (§IV-B1, page 7): a
 "burst-then-decline interpretation", supported by P-2025-12. RQ2 summary box
 (page 8): AI adoption was associated with short-term shifts "but not with
 sustained productivity gains, code-quality decline, or broader OSS
-collaboration". The conclusion (page 11) says "projects generally gained
+collaboration". The conclusion (pages 10 and 11) says "projects generally gained
 contributors" and "code quality/merge rates held steady"; the first is
 qualified in §IV-B4 by the unchanged median and the opposite validation
 result.
@@ -350,16 +353,18 @@ falls at a burst of commits (Figure 3) close to the start of each project's
 public history, so after adoption also means later in the project's life.
 
 The results relevant to volume at review point in both directions. Pull
-requests opened per repository rose from 5.1 to 6.3 before against after,
-which is the direction of more change arriving for review; the same rise is
-not reliable in the time-series models, and the unit (count over unequal
-periods or rate) is not stated unambiguously. Commits per repository-month
-fell by about 60% and source-code churn of AI-related commits fell over
-months, which is the opposite direction for content. Merged pull requests
-did not rise. Reviewers are described as "low and stable" without a number,
-so no ratio of pull requests or content per reviewer can be formed. With a
-median of one committing contributor, the person who receives most changes
-is often their author.
+requests opened per repository rose from 5.1 to 6.3 before against after, which
+is the direction of more change arriving for review; the same rise is not
+reliable in the time-series models, and the unit (count over unequal periods or
+rate) is not stated unambiguously. Commits per repository-month fell by about
+60%, a count of commits and not of content, and the adoption month, where
+Figure 3 peaks, is excluded from that comparison (§IV-B1). Churn of AI-related
+commits moved both ways within the post-adoption period (total +7.1% per month,
+source code −13.2% per month), with no comparison with the period before.
+Merged pull requests did not rise. Reviewers are described as "low and stable"
+without a number, so no ratio of pull requests or content per reviewer can be
+formed. With a median of one committing contributor, the person who receives
+most changes is often their author.
 
 On the receiving side, no change was detected in review comments per pull
 request (point estimates rose) or in concentration. Issue resolution became
@@ -379,7 +384,7 @@ ratings.
 
 | Card part, prediction or rival | Direction | Why (finding and locator) |
 | --- | --- | --- |
-| HUM-3 part 1 — premise (volume per receiver) | Cannot distinguish (indirect) | Points both ways at repository level. Toward the premise: PR openings per repository 5.1 to 6.3 before against after (p < .001; medians 0; §IV-B3, page 8), with reviewers described as "low and stable" (§IV-B4). Against: commits per repository-month 19.2 to 7.7 (p < .001; §IV-B1, page 7), source-code churn of AI-related commits −13.2% per month (§IV-A1, page 6), merged PRs 4.1 to 3.9. The PR rise is not reliable in the ITS models; no reviewer count, PR count per reviewer or content per reviewer is reported; exposure is the first logged chat, not AI-produced content; most repositories have one committing contributor; no comparison group. A count of pull requests per author is not content per receiver. |
+| HUM-3 part 1 — premise (volume per receiver) | Cannot distinguish (indirect) | Points both ways at repository level. Toward the premise: PR openings per repository 5.1 to 6.3 before against after (p < .001; medians 0; §IV-B3, page 8), with reviewers described as "low and stable" (§IV-B4). Against: commits per repository-month 19.2 to 7.7 (p < .001; §IV-B1, page 7; a count of commits, not content, and the adoption month, where Figure 3 peaks, is excluded from this comparison) and merged PRs 4.1 to 3.9. Within the post-adoption period, among AI-related commits only, total churn rose 7.1% per relative month (p = .007) and source-code churn fell 13.2% per month (p = .002; §IV-A1, page 6); neither is compared with the period before, so neither points either way for part 1. The PR rise is not reliable in the ITS models; no reviewer count, PR count per reviewer or content per reviewer is reported; exposure is the first logged chat, not AI-produced content; most repositories have one committing contributor; no comparison group. A count of pull requests per author is not content per receiver. |
 | HUM-3 part 2 — mechanism (four responses) | Cannot distinguish (indirect) | Waits longer: issue resolution mean 10.5 to 29.4 days (p = .002), PR merge time no significant increase (§IV-B3, page 8); both elapsed time, not active checking time, and neither scaled to volume per receiver. Checks less deeply: review comments per PR 1.7 to 2.1, not significant (§IV-B4); no difference detected, which is not equivalence and not a depth measure. Hands checking to automation: test-touching share 5.2% to 6.0% and CI outcomes without detected change (§IV-B2); no automated-review measure. Displaced work: not measured. Later understanding or detection: not measured. |
 | Prediction 1 (responses scale with content, not count) | Not applicable | No response is related to content or to count per receiver. |
 | Prediction 2 (checking time per unit of content falls with change size) | Not applicable | No checking time is measured. |
@@ -388,23 +393,25 @@ ratings.
 | HUM-3 part 3 — remedy (five remedies) | Not applicable | No remedy is tested. Smaller batches, verification returned to the author and AI tools for the receiver are not studied. Automated checks appear only as test-touching share and CI rates, not as a compared intervention. AI-written summaries, "AI-assisted" tags and targeted review steps with tests or human-written documentation are the authors' untested proposals (§VI, page 10). |
 | ALT-1 (capability or substitute absorbs the volume) | Cannot distinguish (indirect) | No difference detected in review comments per PR, CI outcomes, test share or PR merge time, and bug/fix counts did not rise (§IV-B2 to B4): compatible with ALT-1. But higher demand per receiver is not independently measured, issue resolution slowed, and absent detection of a difference is not equivalence. |
 | ALT-2 (transitional adaptation) | Cannot distinguish (indirect) | Commits show a burst then a decline (Figure 3, §IV-B1) and the AI-related commit share falls from 32.8% to 4.4% by month 12 (§IV-A1). That is a change in activity and AI-log use over the project's life, not an observed adaptation to a mismatch. |
-| ALT-3 (task mix, scope or counting) | Supports (indirect; weak) | The rise in PR openings comes with a fall in issues (share 29.6% to 19.2%) and commits, which the authors read as "a reallocation of effort toward PR-based contribution rather than a net expansion" (§IV-B3, page 8); the bug/fix share rises because total commits fall (§IV-B2); total churn rises through non-source changes (§IV-A1). The pattern is a change in mix and denominators, as ALT-3 predicts for a count rise. It does not show that AI-assisted production did not raise volume, since there is no comparison group. |
-| ALT-5 (selection, setting or concurrent change) | Supports (indirect) | Repositories select themselves by publishing chat logs; the first logged chat falls at a commit burst after rising pre-adoption activity, early in young projects (Figure 3; 90% created in 2025 or later, §V-1, page 9); AI use is heavier in smaller repositories with fewer contributors (§IV-A1); the contributor result reverses in the validation cohort (§IV-B4); and the authors name concurrent changes in contributors, project phase or maintenance practice as possible causes (§V-1). This shows that the before-after contrasts here cannot be attributed to AI; it does not show which HUM-3 result selection explains. |
+| ALT-3 (task mix, scope or counting) | Cannot distinguish (indirect) | The rise in PR openings (5.1 to 6.3) comes with a fall in the issue share (29.6% to 19.2%) and in commits, which the authors read as "a reallocation of effort toward PR-based contribution rather than a net expansion" (§IV-B3, page 8). That fits a change in mix, as ALT-3 predicts for a count rise, but the PR rise is not reliable in the time-series models, the medians are 0, the unit (counts over unequal periods or rates) is not stated, there is no comparison group and no reviewer count. It does not separate ALT-3 from the premise, and it does not show that AI-assisted production did not raise volume. |
+| ALT-5 (selection, setting or concurrent change) | Cannot distinguish (indirect) | Repositories select themselves by publishing chat logs; the first logged chat falls at a commit burst after rising pre-adoption activity, early in young projects (Figure 3; 90% created in 2025 or later, §V-1, page 9); AI use is heavier in smaller repositories with fewer contributors (§IV-A1); the contributor result reverses in the validation cohort (§IV-B4); and the authors name concurrent changes in contributors, project phase or maintenance practice as possible causes (§V-1). This is a limit on attributing the before-after contrasts to AI, recorded under Source strength. No result is predicted specifically by selection rather than by the premise or ALT-3, so the source cannot distinguish selection from them. |
 | ALT-6b (remedy adds too little) | Not applicable | No remedy is compared with unchanged practice. |
 
-**Source hypothesis comparison.** HUM-3's premise predicts more new content
-per receiving person after AI use rises; ALT-3 predicts that apparent volume
+**Source hypothesis comparison.** HUM-3's premise predicts more new content per
+receiving person after AI use rises; ALT-3 predicts that apparent volume
 changes reflect a changed mix or counting; ALT-5 predicts that adoption timing
-and setting explain before-after differences. This source finds, at
-repository level and without a comparison group, more pull requests opened
-and fewer commits and issues after the first logged chat, falling source-code
-churn in AI-related commits, no detected change in review comments per pull
-request and reviewers described as stable. The pattern fits ALT-3 and ALT-5
-more specifically than the premise, because the count rise is confined to
-pull requests while total activity falls and adoption coincides with a
-project-phase burst. It cannot test the premise or the mechanism, because
-volume per receiver, checking time, understanding and detection are not
-measured and most repositories have a single maintainer. It tests no remedy.
+and setting explain before-after differences. This source finds, at repository
+level and without a comparison group, more pull requests opened and fewer
+commits and issues after the first logged chat, falling source-code churn in
+AI-related commits, no detected change in review comments per pull request and
+reviewers described as stable. The pattern is compatible with ALT-3 and ALT-5
+as well as with the premise and does not separate them: the count rise is
+confined to pull requests while total activity falls and adoption coincides
+with a project-phase burst, but the pull-request rise is not reliable in the
+time-series models and there is no comparison group. It cannot test the premise
+or the mechanism, because volume per receiver, checking time, understanding and
+detection are not measured and most repositories have a single maintainer. It
+tests no remedy.
 
 ## Source strength
 
@@ -422,15 +429,15 @@ measured and most repositories have a single maintainer. It tests no remedy.
   - churn trends among AI-related commits: descriptive trend model within the
     post-adoption period;
   - survey: descriptive survey.
-- Selection: Minor concern for the repository analyses: the funnel from 1,356
-  to 1,240 and 608 is reported, but repositories select themselves by
-  committing SpecStory logs, 632 of 1,240 are left out of RQ2 because their
-  first chat predates their GitHub history, and the rule that filters the
-  114-repository validation cohort is not stated. Major concern for the
-  survey results: 25 responses from 589 delivered invitations (4.2%), from
-  developers with public email addresses. (A mark per named result, as for
-  design; the template asks for one mark here, so this split is open to the
-  independent review.)
+- Selection: Major concern. Repositories enter the data only by committing
+  SpecStory chat logs, so exposure is self-selected and the sample is a narrow
+  group (the ground on which self-selected adoption is marked Major in
+  P-2026-31); 632 of 1,240 repositories are left out of RQ2 because their first
+  chat predates their GitHub history; the rule that filters the 114-repository
+  validation cohort is not stated. The funnel from 1,356 to 1,240 and 608 is
+  reported. For the survey the concern is the same mark and larger: 25
+  responses from 589 delivered invitations (4.2%), from developers with public
+  email addresses.
 - Confounding: Major concern for every repository result. No repository
   without AI chat logs is compared; adoption is dated by the first logged
   chat, which coincides with a commit burst early in young projects;
@@ -479,13 +486,14 @@ measured and most repositories have a single maintainer. It tests no remedy.
 - Grey literature only: Not applicable.
 - Design class and number of major concerns, per named result (strength
   itself is derived per hypothesis, with fit, beside each matrix row):
-  - before-against-after repository comparisons: descriptive; two major
-    concerns (confounding, measurement validity);
-  - ITS estimates: observational with controls; three (confounding,
-    measurement validity, precision);
-  - unique reviewers and commenters: descriptive; three (confounding,
-    measurement validity, precision);
-  - churn trends: descriptive; two (confounding, measurement validity);
+  - before-against-after repository comparisons: descriptive; three major
+    concerns (selection, confounding, measurement validity);
+  - ITS estimates: observational with controls; four (selection,
+    confounding, measurement validity, precision);
+  - unique reviewers and commenters: descriptive; four (selection,
+    confounding, measurement validity, precision);
+  - churn trends: descriptive; three (selection, confounding, measurement
+    validity);
   - survey: descriptive survey; two (selection, measurement validity).
 
 **Facts for the E3 cap.** The rubric caps at `Weak` a study that a vendor
@@ -564,7 +572,8 @@ Differences found against the v1 PDF:
 9. *Replication package.* The record does not mention that a package is
    stated without a location.
 10. *Routing and relevance.* Accept for Flow A and Tier A are consistent with
-    the original; ALT-3 and ALT-5 support is kept here, with ALT-3 marked weak.
+    the original; ALT-3 and ALT-5 are recorded here as Cannot distinguish (indirect); the
+    screening record's support is not kept.
 
 ## Repository locations using the source
 
@@ -593,5 +602,8 @@ Differences found against the v1 PDF:
   `claude-opus-5-5`).
 - Proposed independent reviewer: a model that did not write this brief, in a
   clean session without the author's notes, opening the original.
-- Outcome: pending. The front matter carries the intake's pre-review
-  placeholder until the review is recorded.
+- Review 1 (Claude Sonnet 5.5, `claude-sonnet-5-5`, head `0a29fb6`):
+  **Corrections required**; [record](../../governance/reviews/issue-177-2026-12-21-hum3-intake-batch-1-review-1-part-a.md).
+  Its findings are applied in this text; where a fix was applied with a
+  difference, the batch 1 implementation record says so. The repeat review
+  is recorded in the work record of this change.

@@ -57,6 +57,8 @@ words, authors and identifiers of its work; none is registered, in this or
 another version. P-2026-31 shares three authors with the registered P-2025-03
 (different data). P-2026-32 uses the AIDev dataset, as do other candidates of
 the register (H03, H06, H07, H45, H51, F13), none of them registered yet.
+Registered sources using AIDev: P-2026-02, P-2026-24, P-2026-25 and P-2026-27
+(see the P-2026-32 brief).
 P-2026-34 shares four authors with candidate H19.
 
 ## Per-source record
@@ -133,25 +135,96 @@ No brief finds content per receiver measured against checking time.
    the review of this batch reports; each brief says so. The P-2026-33 session
    wrote `Brief in progress`; the calling session set `Reviewed brief` and
    changed that brief's state sentence to match the other three.
-2. **P-2026-33, conflict of interest `Major concern`.** The mark rests on one
-   press report that Meta sells a coding agent; Meta's own page was not opened,
-   the product appeared after v2 and it is not a review tool. Under the other
-   reading the mark is `Minor concern`. The reviewer is asked to judge; the E3
-   cap question (a firm reporting on its own engineers and internal tool) is
-   left to the maintainer, with the facts in the brief.
+2. **P-2026-33, conflict of interest.** As first written the mark was `Major
+   concern`, resting on one press report that Meta sells a coding agent; Meta's
+   own page was not opened, the product appeared after v2 and it is not a
+   review tool. Review 1 (part B, F2) judged `Minor concern` the correct
+   reading and the mark is now `Minor concern`; the reviewer named keeping
+   `Major concern` with a note as an alternative the maintainer may choose.
+   The E3 cap question (a firm reporting on its own engineers and internal
+   tool) is left to the maintainer, with the facts in the brief.
 3. **P-2026-31, conflict of interest `Minor concern`** although GitHub sells
    the tool studied: no vendor link is visible in affiliations, data or
    support.
 4. **P-2026-32, conflict of interest `Minor concern`**: the funding project
    has company partners; whether any sells tools of the kind studied was not
    checked.
-5. **ALT-5 `Supports` (indirect)** in P-2026-32 and P-2026-34 and ALT-3
-   `Supports (indirect; weak)` in P-2026-34 are the brief authors' judgments;
-   `Cannot distinguish` is the more cautious alternative.
+5. **ALT-5 and ALT-3 directions.** As first written, ALT-5 was `Supports`
+   (indirect) in P-2026-32 and P-2026-34 and ALT-3 was `Supports (indirect;
+   weak)` in P-2026-34, by the brief authors' judgment. Review 1 (part A, M1;
+   part B, F1) found these stronger than the originals support. All three are
+   now `Cannot distinguish` (indirect).
 6. **Readings off figures** are the brief authors' and marked approximate.
 7. **Registry and index wording** was taken from the brief authors' proposed
    sentences; the calling session checked by script that each number in those
    sentences occurs in the brief, not that every sentence is supported.
+
+## Corrections after independent review 1
+
+Review 1 ran in two clean sessions on Claude Sonnet 5.5 at head `0a29fb6`:
+[part A](issue-177-2026-12-21-hum3-intake-batch-1-review-1-part-a.md)
+(P-2026-31, P-2026-34) and
+[part B](issue-177-2026-12-21-hum3-intake-batch-1-review-1-part-b.md)
+(P-2026-32, P-2026-33). Both returned `Corrections required`. Both reproduced
+the quote and number checks and the PDF hashes; no quote, number or locator
+was found unsupported except as listed. The calling session applied the
+findings as follows.
+
+Applied with the reviewer's text:
+
+- Part A: M1 (P-2026-34, ALT-3 and ALT-5 to `Cannot distinguish (indirect)`,
+  in the table, the comparison paragraph and item 10 of the screening
+  differences; decision 5 above), M3 (P-2026-34 selection `Major concern` and
+  the counts of major concerns), M4 (three derived intervals in P-2026-31;
+  the calling session recomputed them from the printed coefficients and
+  standard errors), M5 (conclusion locator, pages 10 and 11), N1 (registry
+  row), N2 (bibliography heading), N3 ("Tunc" in the brief title, registry,
+  index, bibliography and changelog), N4 (Table II mark for contributor
+  concentration in the validation cohort; the calling session rendered page 9
+  and confirmed the mark), N5.
+- Part B: F1 (P-2026-32, ALT-5 to `Cannot distinguish`, table row and
+  comparison paragraph), F2 (P-2026-33 conflict of interest to `Minor
+  concern` with the reviewer's paragraph, and the counts of major concerns),
+  N1, N3, N4, N5 (registry, index and bibliography), N6, N7, N8.
+
+Applied with a difference:
+
+- Part A, M2 (P-2026-34, part 1 cell and *Repository interpretation*). The
+  reviewer's text says that "the adoption-month peak of Figure 3 lies in the
+  period before". The paper says the adoption month is "excluded from pre/post
+  comparisons" (method section, RQ1-1) and that the commit comparison was made "excluding
+  the adoption month" (§IV-B1). Both passages therefore say that the adoption
+  month, where Figure 3 peaks, is excluded from the comparison. The rest of
+  the reviewer's text is used as given.
+- Part B, F1, table row. The reviewer's replacement opens by restating both
+  results, so the row's former first sentence, which said the same, was
+  replaced as well and is not repeated.
+- Part B, N5. The same wording was also brought into the brief's *Facts for
+  the E3 cap* paragraph ("31 authors whose only printed affiliation is Meta").
+
+Not changed:
+
+- Part B, N2 (P-2026-32 conflict of interest). The reviewer allows either
+  mark; `Minor concern` is kept. The Tampere University page it rests on was
+  opened by the brief's author and not by the reviewer.
+- Part A, N7 (P-2026-34 transparency). The brief already says the package
+  "could not be inspected".
+- Part A, N6. The placeholder is replaced by the outcome of the repeat
+  review.
+
+Added by the calling session without a reviewer's request: the P-2026-34
+registry row now says that the fall in source-code churn of AI-related
+commits is "within the period after adoption", as the brief does; each
+brief's state paragraph and *Independent review* section now record review 1.
+
+Checks after the corrections (calling session, 2026-12-21): validator and
+evidence-state check passed; `tools/claim_check.py` against the same text
+copies gives P-2026-31 quotes 50 found, 0 not found, numbers 225 found, 20 not
+found; P-2026-32 quotes 49 and 0, numbers 234 and 10; P-2026-33 quotes 71 and
+0, numbers 127 and 6 (the press report's quoted product name and price left
+the brief with the old conflict paragraph); P-2026-34 quotes 65 and 0, numbers
+222 and 14. The numbers not found are the same figure readings and derived
+values as before.
 
 ## Integration audit (started)
 

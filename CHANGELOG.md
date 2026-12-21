@@ -2,7 +2,7 @@
 
 ## 2026-12-21 — #177: HUM-3 source intake, batch 1 (premise)
 
-- Register four works accepted by the HUM-3 search as P-2026-31 (Xu, Medappa and Tunç), P-2026-32 (Hamza, Siemon and Awan), P-2026-33 (Adams et al., Meta) and P-2026-34 (Fang et al.) with evidence briefs, index entries and bibliography entries; each finding carries a locator and a verbatim quote.
+- Register four works accepted by the HUM-3 search as P-2026-31 (Xu, Medappa and Tunc), P-2026-32 (Hamza, Siemon and Awan), P-2026-33 (Adams et al., Meta) and P-2026-34 (Fang et al.) with evidence briefs, index entries and bibliography entries; each finding carries a locator and, where the text allows, a verbatim quote.
 - All four bear on whether more content reaches each reviewer after AI adoption. None measures content per reviewer against checking time; the full reads changed several screening readings (each brief lists the differences).
 - `Reviewed brief` with integration audit `In progress`; `Verified` is not proposed here. No verdict, matrix row, report text or protocol changed.
 
