@@ -29,57 +29,59 @@ GitHub/Microsoft supply the tool and produced the communication; the research co
 
 ## Source strength
 
-- Source kind: grey or vendor literature. A first-party research
-  communication on the GitHub Blog that names "a developer survey and a
-  distinct controlled JavaScript HTTP-server task"; the brief records no
-  sample, assignment or analysis for either, and documents "the vendor
-  message", not "an independent experiment alongside P-2023-01 (Peng)"
-  (Method and reported observations).
-- Design (studies): Not applicable. The communication names a survey and a
-  controlled task, but the brief records no design for them; see the
-  grey-literature items.
-- Selection: Not applicable (grey literature; see "method stated" below).
-- Confounding: Not applicable (grey literature; see "method stated" below).
-- Measurement validity: Not applicable (grey literature; see "method stated"
-  below).
-- Precision and reported uncertainty: Not applicable (grey literature; see
-  "method stated" below).
-- Conflict of interest: Not applicable (grey literature; see "objectivity"
-  below).
-- Transparency of data, method or code: Not applicable (grey literature; see
-  "cites own sources" below).
-- Grey literature only:
-  - Producer authority and track record: Minor concern. Eirini Kalliamvakou
-    / GitHub, on the GitHub Blog (heading; Identity and access); a vendor
-    research communication, not a peer-reviewed publication. Track record is
-    not stated in the brief.
-  - Method stated: Major concern. A developer survey and a controlled task
-    are named, and "Completion and task time are different endpoints"
-    (Method and reported observations); their sample, selection, assignment,
-    period and analysis are not stated in the brief; original not opened on
-    2026-12-20.
-  - Objectivity and conflict of interest: Major concern. "GitHub/Microsoft
-    supply the tool and produced the communication"; "Independent funding,
-    publication-approval arrangements and independent replication are not
-    established here" (Limits, interests and dependence). A funding or
-    conflict statement: not stated in the brief; original not opened on
-    2026-12-20. Product: GitHub Copilot, the subject of the communication as
-    its title says; judgment: a vendor's own report about its own product,
-    and the claims it reports (faster task completion, favorable developer
-    experience) are of the kind the interest bears on. The repository uses
-    it as a record of the vendor message, not as independent evidence of an
-    effect (Method and reported observations).
-  - Date and currency: Minor concern. Published 7 September 2022, with an
-    update displayed on 21 May 2024; live HTML inspected 24 October 2026,
-    not an immutable archive (Identity and access).
-  - Cites own sources: Major concern. The brief records that "the research
-    collaboration overlaps with the Peng family" (Limits, interests and
-    dependence), but whether the post cites that study or its data is not
-    stated in the brief; original not opened on 2026-12-20.
+- Source kind: study. A first-party research communication on the GitHub
+  Blog that reports "a developer survey and a distinct controlled JavaScript
+  HTTP-server task" (Method and reported observations). Under the rubric's
+  rule that source kind follows design, not publisher, it is assessed with
+  the study items. Named results: (a) the developer survey, reported as
+  "favorable developer experience"; (b) the controlled task, reported as
+  "faster task completion" (Method and reported observations). The brief
+  documents "the vendor message" and is "not an independent experiment
+  alongside P-2023-01 (Peng)".
+- Design (studies): (a) descriptive, survey or case study. (b)
+  quasi-experimental comparison, as the nearest class the brief supports:
+  the brief calls the task "controlled" and records no assignment procedure
+  (Method and reported observations). How participants were assigned is not
+  stated in the brief; original not opened on 2026-12-21 (github.blog
+  refused by the proxy).
+- Selection: (a) and (b) Major concern. Who was invited, who responded, who
+  took part in the task and who dropped out are not stated in the brief;
+  original not opened on 2026-12-21.
+- Confounding: (a) and (b) Major concern. What else differed between the
+  compared developers, and how it was handled, is not stated in the brief;
+  original not opened on 2026-12-21.
+- Measurement validity: (a) Minor concern. Developer experience is
+  self-reported perception. (b) Minor concern. Time on one JavaScript
+  HTTP-server task; "Completion and task time are different endpoints", and
+  these are "bounded task and perception claims, not observed staffing,
+  maintenance or whole-delivery effects" (Method and reported observations).
+- Precision and reported uncertainty: (a) and (b) Major concern. The brief
+  records no number, interval, standard error or test for either result;
+  not stated in the brief; original not opened on 2026-12-21.
+- Conflict of interest: Major concern. "GitHub/Microsoft supply the tool and
+  produced the communication"; "Independent funding, publication-approval
+  arrangements and independent replication are not established here"
+  (Limits, interests and dependence). A funding or conflict statement: not
+  stated in the brief; original not opened on 2026-12-21. Product: GitHub
+  Copilot, the subject of the communication as its title says; judgment: a
+  vendor's own report about its own product, and the results it reports
+  (faster task completion, favorable developer experience) are of the kind
+  the interest bears on.
+- Transparency of data, method or code: Major concern. Whether data, method
+  or code can be inspected is not stated in the brief; the brief records
+  that "the research collaboration overlaps with the Peng family" (Limits,
+  interests and dependence), but whether the post cites that study or its
+  data is not stated in the brief; original not opened on 2026-12-21.
+- Grey literature only: Not applicable (a study; the five grey-literature
+  items are not used). For the record: published 7 September 2022, with an
+  update displayed on 21 May 2024; live HTML inspected 24 October 2026, not
+  an immutable archive (Identity and access).
 - Design class and number of major concerns (strength itself is derived per
-  hypothesis, with fit, beside each matrix row): grey or vendor literature
-  without a stated method; three major concerns (method stated,
-  objectivity, cites own sources).
+  hypothesis, with fit, beside each matrix row): (a) descriptive, survey or
+  case study; five major concerns (selection, confounding, precision,
+  conflict of interest, transparency). (b) quasi-experimental comparison as
+  the nearest class; five major concerns (selection, confounding, precision,
+  conflict of interest, transparency).
 
 ## Repository interpretation
 

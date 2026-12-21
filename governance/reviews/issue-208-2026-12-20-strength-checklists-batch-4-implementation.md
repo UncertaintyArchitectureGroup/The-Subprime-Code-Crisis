@@ -9,7 +9,7 @@ After batch 3, 24 briefs had no `## Source strength` section. This batch takes t
 
 Each brief gains one `## Source strength` section in the template's form and nothing else changes (checked by script against the base). Under `governance/status-model.md` ("Source strength checklist") this does not trigger Flow D; every source keeps its state and date. No matrix, strength or verdict changes in this PR.
 
-All 20 are treated as grey or vendor literature: the six study items are `Not applicable` and the five grey-literature items carry the marks.
+Nineteen are treated as grey or vendor literature: the six study items are `Not applicable` and the five grey-literature items carry the marks. D-2022-01 was first treated the same way and was re-marked as a study on 2026-12-21 (last section).
 
 Not covered by #208's rule, because they are not `Verified`: D-2025-05 (`terminology-provenance.md`, `Needs re-review`), S-2025-01 (`Needs re-review`), M-1984-01 (`Needs re-review`) and P-2024-02 (`Brief in progress`). After this batch they are the only briefs without a checklist.
 
@@ -22,7 +22,7 @@ N = `No concern`, m = `Minor concern`, M = `Major concern`, n/a = `Not applicabl
 | Source ID | Kind | Producer authority | Method stated | Objectivity and conflict of interest | Date and currency | Cites own sources | Major concerns | Original opened by the drafter |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | D-2019-01 | first-party engineering book | N | M | m | m | M | 2 | No (abseil.io refused by the proxy) |
-| D-2022-01 | vendor post, no stated method | m | M | M | m | M | 3 | No (github.blog refused) |
+| D-2022-01 | study (survey; controlled task), re-marked on 2026-12-21 with the study items, see the last section | n/a | n/a | n/a | n/a | n/a | 5 for each result (study items) | No (github.blog refused) |
 | D-2024-01 | issuer 10-K | N | N | m | N | n/a | 0 | Not tried |
 | D-2024-04 | CEO statement | N | M | M | m | M | 3 | No (blog.google refused) |
 | D-2024-02 | issuer 10-K | N | N | m | N | n/a | 0 | Not tried |
@@ -52,7 +52,7 @@ N = `No concern`, m = `Minor concern`, M = `Major concern`, n/a = `Not applicabl
 1. **Originals.** Only the D-2025-07 release page was opened. The three financial filings were not tried (the drafter needed no fact from them). Every other original's host was refused by the proxy on one try. Items that needed the original say so.
 2. **Company links where no registered source that the brief relies on says what the company sells** (objectivity stays at `Minor concern`): D-2019-01 (Google), D-2025-10 (Amazon), S-2025-02 (Banandre), S-2026-01 and S-2026-02 (an employer association with IBM, mentioned only to deny endorsement), S-2025-03 (the author's consulting). After the first review, D-2024-04 (Google) and D-2025-09 (Amazon) are `Major concern` because each brief says the company is an AI supplier and the statement is about AI of that kind; the product is not named in either brief, which is noted for the maintainer. The registered D-2026-16 page names Google's products; it is not cited, because citing would add a use to that source, and whether to cite it is the maintainer's decision.
 3. **Judgment calls on objectivity, for the maintainer.** S-2023-01 is `Major concern` because the brief says Thoughtworks sells "software-delivery and AI services"; `Minor concern` is the alternative. S-2025-04 is `Minor concern` after the first review: the brief says the article promotes the publisher's "development-team capacity" service, which the reviewer does not count as a service of the kind the article evaluates; if the maintainer rules that it is of that kind, the mark is `Major concern` and the count 2. D-2025-07 is `Major concern` as a vendor's report about its own "AI business" revenue. The three financial filings are `Minor concern` (the issuer's interest is visible); `No concern` is arguable.
-4. **D-2022-01 source kind.** The post names a survey and a "controlled" task; it is treated as grey literature because the brief records no design and the study itself is registered separately as P-2023-01. With study items instead, selection, confounding and precision would each be `Major concern` as not stated.
+4. **D-2022-01 source kind.** The post names a survey and a "controlled" task. It was first treated as grey literature because the brief records no design and the study itself is registered separately as P-2023-01. On 2026-12-21 it was re-marked with the study items (last section). Open for the maintainer: the class of the controlled task (quasi-experimental as the nearest class the brief supports, or randomised if the original says so) and whether its marks should be re-taken from the original once github.blog can be opened.
 5. **"Method stated: Not applicable for the fact used"** is used for D-2025-08, D-2025-09, D-2025-10 and the provenance records, as the product-page briefs do. That keeps their counts low.
 6. **Producer authority** is `Major concern` where the brief records the author's identity as unverified or absent (S-2025-02, S-2025-05) and `Minor concern` for a named author or organisation whose track record the brief does not state.
 7. **S-2025-03, cites own sources `Major concern`:** the drafter took the misretold figures, an unsourced claim and anonymous cases together; some of these are accuracy problems, so `Minor concern` is arguable. **S-2023-01, cites own sources `Minor concern`:** its one number is cited to a linked post that is not reviewed here; `No concern` is arguable.
@@ -80,6 +80,15 @@ Four claude-sonnet-5-5 sessions in the independent-reviewer role reviewed head `
 | D-1, D-2, D-3 | S-2025-05, S-2026-01, S-2025-03, this record | Three optional wording fixes applied (reviewer's texts); open point 6 reworded. |
 
 Each brief still differs from the base only by its one inserted section (checked by script).
+
+## Bot review and the maintainer's decision (2026-12-21)
+
+After the second review, the Codex review bot left two comments on PR #220 (head `408b002`). The author checked both against the rules and judged both to have substance, and put the choice to the maintainer on a decision card on 2026-12-20 ("Decide how to answer the two Codex objections on PR 220."). On 2026-12-21 the maintainer chose "Fix Copilot, accept the limit" (the author's report of the card; the reviewer cannot see it).
+
+1. **D-2022-01 is a study.** The rubric says "Source kind follows design, not publisher". The section is rewritten with the study items, from the brief alone: two named results, (a) the survey, descriptive, and (b) the controlled task, quasi-experimental as the nearest class the brief supports. Selection, confounding, precision, conflict of interest and transparency are `Major concern` for each (five each); measurement validity is `Minor concern`. The bot's comment says that the original describes 95 developers randomly assigned to two groups and a confidence interval. That is not used: the brief does not record it and github.blog is refused by the proxy, so it is unverified here. If the original confirms it, the class of (b) and its selection, confounding and precision marks change.
+2. **Originals not opened.** `governance/status-model.md` says the review checks each item against the brief "and, where the brief is silent, the original". For most of these 20 sources the original could not be opened from this environment. The maintainer's choice on the card accepts this as a recorded limit for this batch, as in the three merged batches. Every item that needed the original says "original not opened" with the date.
+
+This change follows the confirmed head, so the second review's `Confirmed` no longer covers D-2022-01's section or this record; a further short check is recorded in the work record.
 
 ## Checks run on this head
 
