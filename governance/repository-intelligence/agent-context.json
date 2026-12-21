@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "ffcab435539e3bf53b42e35b4300f9e9bf3130ac78440576f52fdd92e6c3b340",
+    "digest": "ff59e749a2313a3f92ca54dfe8ccfd2e0c18a6f34c699047190469ded4c3c848",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -1732,17 +1732,17 @@
       {
         "path": "governance/reviews/issue-177-2026-12-21-hum3-candidates.json",
         "identity_mode": "content",
-        "sha256": "731f10724354cb2d6b5bbee08e6d9e623c910a15eeb28b7eb1b46691a68e9ea0"
+        "sha256": "a6baa14341895d24fd113a8a3e9b9db06bd6b701669387799a412f9afdc674ba"
       },
       {
         "path": "governance/reviews/issue-177-2026-12-21-hum3-discovery-report.md",
         "identity_mode": "content",
-        "sha256": "5d345c6532184de87c51d0e0ac4f6ae17e63337c28a4ae00935e56f6c5af7ef3"
+        "sha256": "e2d820f1836414ab078c34a9fef7115e67dceb954d0a81daf33e41eff66f290f"
       },
       {
         "path": "governance/reviews/issue-177-2026-12-21-hum3-queries.json",
         "identity_mode": "content",
-        "sha256": "0f775b1a237da342975f0016217677eefa10d440504d3a06cda3b49f1de68b13"
+        "sha256": "87e5521e08ac00a8f0d273491a351df57d08c3604a44eac2f3404f3a7de94108"
       },
       {
         "path": "governance/reviews/issue-177-2026-12-21-hum3-search-arm-disconfirmation.md",
@@ -1797,7 +1797,7 @@
       {
         "path": "governance/reviews/issue-177-2026-12-21-hum3-strategy.md",
         "identity_mode": "content",
-        "sha256": "3c7724ab7fb58b9b4425d944520b3dd29fa7d2c271a9c09d5d987c5df8445b9c"
+        "sha256": "967afcf77c2fd29f04afd4aa4b21bc90f89f116b22305ec7135ec5daeb959101"
       },
       {
         "path": "governance/reviews/issue-181-2026-12-14-derived-verdicts-review-1.md",

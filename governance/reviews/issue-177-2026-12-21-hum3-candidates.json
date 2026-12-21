@@ -353,7 +353,11 @@
   "replication": "Unavailable; AIDev data shared with other candidates.",
   "underlying_study": "Asdaque et al. (arXiv 2602.23905).",
   "proposed_routing": "Context only",
-  "arm": "primary (evidence-scout, claude-opus-5-5)"
+  "arm": "primary (evidence-scout, claude-opus-5-5)",
+  "routing_note": "Tier A rule: kept as Context only because the contrast is author experience among agent users, with no non-AI comparator, although review comments and open time are receiving-side outcomes.",
+  "corrections": [
+   "Independent Search Review 2, part A2, R-3: routing reason recorded in routing_note."
+  ]
  },
  {
   "id": "H07",
@@ -1388,9 +1392,9 @@
   "screening_depth": "Abstract plus findings section on developer–PO interaction",
   "opened_url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol394-esem2026/LIPIcs.ESEM.2026.91/LIPIcs.ESEM.2026.91.pdf",
   "relevance": "Direct",
-  "relationship": "Only candidate found at the requirements handoff that describes the receiver: developers receiving AI-generated stories sometimes react negatively, often do not notice differences, and lose the conversational context; POs reviewed all AI-generated stories and revised them; developers gave no specific feedback; the author cites prior work for additional review effort from plausible but incorrect requirements; the receiving developers were not interviewed. Qualitative support for a requirements-handoff comprehension problem; no volume measure.",
+  "relationship": "Only candidate found at the requirements handoff that describes the receiver: product owners report that developers sometimes react negatively to AI-generated stories and often do not notice differences, and the author argues that the team receives the artefact without the conversational context; POs reviewed all AI-generated stories and revised them; developers gave no specific feedback; the author cites prior work for additional review effort from plausible but incorrect requirements; the receiving developers were not interviewed. Qualitative support for a requirements-handoff comprehension problem; no volume measure.",
   "hypothesis_comparison": "HUM-3 part 1 and part 2 at the requirements handoff (handoff line C2 #147). Rivals: ALT-1 (refinement discussion as working substitute), ALT-3. Discriminating question: requirement items per receiving developer and later understanding.",
-  "diagnostic_assessment": "Observed (Section on developer–PO interaction, pp. 91:12–91:13): eight POs interviewed in two rounds (late 2025, spring 2026) plus a 2024 use-case survey at one firm; a PO uploaded an AI story 'without checking, and the developer reacted negatively'; POs reviewed all AI stories while developers gave no specific feedback ('perception asymmetry'); the team 'receives the resulting artefact but not the conversational context'; plausible but incorrect requirements 'requiring additional review effort'; one backlog bootstrap reduced from eight to two hours. Qualitative, one firm, receiver not interviewed directly. Provisional.",
+  "diagnostic_assessment": "Observed (Section on developer–PO interaction, pp. 91:12–91:13): eight POs interviewed in two rounds (late 2025, spring 2026) plus a 2024 use-case survey at one firm; a PO uploaded an AI story 'without checking, and the developer reacted negatively'; POs reviewed all AI stories while developers gave no specific feedback ('perception asymmetry'); the team 'receives the resulting artefact but not the conversational context'; plausible but incorrect requirements 'requiring additional review effort' (the author's citation of prior work [7, 15]); one backlog bootstrap reduced from eight to two hours. Qualitative, one firm, receiver not interviewed directly. Provisional.",
   "inclusion_result": "Included",
   "decision_reason": "Fills the requirements-handoff gap with a dated, attributable qualitative industrial study.",
   "research_entity": "XITASO GmbH (single author, employed by the studied firm).",
@@ -1403,8 +1407,11 @@
   "proposed_routing": "Accept for Flow A",
   "arm": "primary (evidence-scout, claude-opus-5-5)",
   "corrections": [
-   "Independent Search Review 1, part A, finding 8: relationship corrected."
-  ]
+   "Independent Search Review 1, part A, finding 8: relationship corrected.",
+   "Independent Search Review 2, part A1, N-2: developer-side statements attributed to the product owners and the author; prior-work citation marked.",
+   "Independent Search Review 2, part A2, R-3: routing exception recorded in routing_note."
+  ],
+  "routing_note": "Tier A rule (discovery report section 2): interviews and self-report without a checking measure go to Context only. H27 is kept as Accept for Flow A as the only study found at the requirements handoff, a documented exception that the steward may reverse to Context only; the receiving developers were not interviewed."
  },
  {
   "id": "H28",
@@ -1427,11 +1434,11 @@
   "screening_depth": "WebFetch summary of the PDF (Section 5.2, Figure A3)",
   "opened_url": "https://conference.nber.org/conf_papers/f207681.pdf",
   "relevance": "Adjacent",
-  "relationship": "Already registered (P-2024-07). This earlier version states that treated maintainers 'have to review fewer pull requests' (Figure A3), a receiving-side observation that may weaken part 1 for eligible maintainers; whether the registered version and brief carry it is for the steward.",
+  "relationship": "Already registered (P-2024-07). This earlier version states that treated maintainers 'have to review fewer pull requests' (Figure A3); the registered brief (about −0.028, Figure 5) carries the observation as a smaller share of eligible maintainers' events spent on reviewing pull requests, a share and not a count. Not re-assessed here.",
   "hypothesis_comparison": "HUM-3 part 1 (receiving side, maintainers). Rivals: ALT-3, ALT-5. Discriminating question: PRs reviewed per maintainer under Copilot eligibility.",
   "diagnostic_assessment": "Observed (WebFetch summary; Section 5.2, Figure A3 Panel B): review-related activities mostly negative; no exact coefficient for PR review given in the text; eligibility, not use, is the treatment. Not re-assessed here. Provisional.",
   "inclusion_result": "Excluded",
-  "decision_reason": "Already registered as P-2024-07 (earlier version of the same work); not taken in again. Pointer for the HUM-3 matrix update: the review-count observation may bear on part 1.",
+  "decision_reason": "Already registered as P-2024-07 (earlier version of the same work); not taken in again. Pointer for the HUM-3 matrix update: the review-share observation, already carried in the registered brief, may bear on part 1.",
   "research_entity": "See the P-2024-07 brief.",
   "funding": "See P-2024-07 brief.",
   "conflicts": "See P-2024-07 brief (GitHub support and data).",
@@ -1440,7 +1447,10 @@
   "replication": "As P-2024-07.",
   "underlying_study": "P-2024-07 (Hoffmann et al.).",
   "proposed_routing": "Reject",
-  "arm": "primary (evidence-scout, claude-opus-5-5)"
+  "arm": "primary (evidence-scout, claude-opus-5-5)",
+  "corrections": [
+   "Independent Search Review 2, part A2, N-7 and Independent Search Review 2, part A1, N-5: relationship and decision reason aligned with the registered brief of P-2024-07."
+  ]
  },
  {
   "id": "H29",
@@ -1574,7 +1584,7 @@
   "screening_depth": "WebFetch summary of full text (Sections 4.1–5.3); numbers to be checked in Flow A",
   "opened_url": "https://link.springer.com/10.1007/s10664-022-10123-8",
   "relevance": "Direct",
-  "relationship": "Contextualizes the baseline of part 2 (detection falls with larger, more defect-dense changes) and part 3 (a checklist lowers load on a large change at extra time). Tier B: bears only on the pre-AI baseline of part 2 and on ALT-1; it is never evidence that AI use raised volume or caused a loss.",
+  "relationship": "Contextualizes the baseline of part 2 (detection falls with larger, more defect-dense changes) and, for part 3, the effect of a checklist in non-AI review (a checklist lowers load on a large change at extra time). Tier B (pre-AI): bears on the baseline of part 2, on ALT-1 and, for part 3, on the effect of the remedy in non-AI review; it is never evidence about the remedy under AI-assisted volume, and never evidence that AI use raised volume or caused a loss.",
   "hypothesis_comparison": "HUM-3 part 2 baseline (size vs detection) and part 3 (non-AI structuring aid). ALT-1. Discriminating question: share of defects found by change size in a randomised setting.",
   "diagnostic_assessment": "Observed (WebFetch summary; Section 5.1): 67 developers from one outsourcing firm, randomised to ad hoc, checklist or guided checklist; mean effectiveness 12.5% (small change, three defects), 7.53% (Large Change A, nine defects), 2.41% (Large Change B, ten defects); checklist lowered cognitive load on Large Change B (p < 0.01); guided checklist took about half an hour longer. Changes differ in more than size; 71.6% novice reviewers. Provisional.",
   "inclusion_result": "Included",
@@ -1635,7 +1645,8 @@
   },
   "routing_note": "The arms differ (primary: Accept for Flow A; disconfirmation: Context only). Kept as Accept for Flow A under the rule stated in the discovery report: a Tier B work is accepted when it reports detection, understanding or checking depth against change size, review rate, reviewer load or position; both arms record detection by change size for this experiment. Tier B routing rule (strategy, change of 2026-12-21, applied to every Tier B record): reports detection, understanding or checking depth against change size, review rate, reviewer load or position, or tests a remedy on such an outcome; Accept for Flow A (unchanged).",
   "corrections": [
-   "Independent Search Review 1, part B, M1, and Independent Search Review 1, part A, finding 5: the disconfirmation arm's remaining fields were copied into second_arm from its raw file (issue-177-2026-12-21-hum3-candidates-arm-disconfirmation.json)."
+   "Independent Search Review 1, part B, M1, and Independent Search Review 1, part A, finding 5: the disconfirmation arm's remaining fields were copied into second_arm from its raw file (issue-177-2026-12-21-hum3-candidates-arm-disconfirmation.json).",
+   "Independent Search Review 2, part A2, N-1 and Independent Search Review 2, part A1, N-3: Tier B sentence in relationship replaced."
   ]
  },
  {
@@ -1697,7 +1708,7 @@
   "screening_depth": "Abstract plus reference list (snowballing)",
   "opened_url": "https://arxiv.org/abs/2609.22610; https://arxiv.org/pdf/2609.22610",
   "relevance": "Direct",
-  "relationship": "May support the baseline of part 2 and prediction 1: attention per file is diluted as PR size grows; latent bug rates rise with file position; size has a non-linear relation to latent bugs. Human review without AI as subject. Tier B: bears only on the pre-AI baseline of part 2 and on ALT-1; it is never evidence that AI use raised volume or caused a loss.",
+  "relationship": "May support the baseline of part 2 and prediction 1: attention per file is diluted as PR size grows; latent bug rates rise with file position; size has a non-linear relation to latent bugs. Non-AI subject; AI use not measured; collection period not read. Tier B: bears only on the pre-AI baseline of part 2 and on ALT-1; it is never evidence that AI use raised volume or caused a loss.",
   "hypothesis_comparison": "HUM-3 part 2 baseline, prediction 1 (content, here files per PR). ALT-1. Discriminating question: does the chance that a file receives any review comment fall with PR size, and with what later defect outcome?",
   "diagnostic_assessment": "Observed (abstract): 330,343 multi-file PRs, 756,814 file instances, 182 projects, five languages; latent bug rate 56.7% at position 1 vs 61.5% at position 30; PRs of about ten files lowest risk, very small and very large higher; each additional modified file reduces the odds of any review comment by about 8.7% (hurdle model). Associations; period of the PRs and AI-era share not read at abstract depth (to check whether any are AI-assisted). Provisional.",
   "inclusion_result": "Included",
@@ -1760,7 +1771,8 @@
   "corrections": [
    "Independent Search Review 1, part B, M1, and Independent Search Review 1, part A, finding 5: the disconfirmation arm's remaining fields were copied into second_arm from its raw file (issue-177-2026-12-21-hum3-candidates-arm-disconfirmation.json).",
    "Independent Search Review 1, part B, N1: second_arm diagnostic corrected.",
-   "Independent Search Review 2, part B, R2-N1: second_arm external validity corrected as under N1."
+   "Independent Search Review 2, part B, R2-N1: second_arm external validity corrected as under N1.",
+   "Independent Search Review 2, part A2, N-1: 'without AI' wording replaced, because AI use was not measured and the collection period was not read."
   ]
  },
  {
@@ -1773,7 +1785,7 @@
   },
   "canonical_url": "https://doi.org/10.7717/peerj-cs.193 (publisher DOI, as the disconfirmation arm recorded; arXiv copy https://arxiv.org/abs/1805.10978)",
   "canonical_version": "PeerJ Computer Science 5:e193, published 2019-05-13 (the arXiv v2 PDF, 18 January 2020, is the PeerJ article; v1 28 May 2018). Read by the disconfirmation arm from the PDF front matter and confirmed by Independent Search Review 1, part B; the publisher host itself was refused by the proxy.",
-  "publication_date": "2020-01-18 (arXiv v2)",
+  "publication_date": "2019-05-13 (PeerJ CS; arXiv v2 2020-01-18)",
   "search_provenance": {
    "queries": [
     "Q09",
@@ -1848,7 +1860,8 @@
    "Independent Search Review 1, part B, M1, and Independent Search Review 1, part A, finding 5: the disconfirmation arm's remaining fields were copied into second_arm from its raw file (issue-177-2026-12-21-hum3-candidates-arm-disconfirmation.json).",
    "Independent Search Review 1, part A, finding 9: Tier B sentence in relationship replaced.",
    "Independent Search Review 1, part B, item 4: canonical version, funding and conflicts corrected (the primary arm had recorded the year as not verified and no conflicts declared).",
-   "Independent Search Review 2, part B, R2-N4: canonical_url set to the publisher DOI."
+   "Independent Search Review 2, part B, R2-N4: canonical_url set to the publisher DOI.",
+   "Independent Search Review 2, part A1, N-4: publication date set to the journal date."
   ],
   "routing_note": "Tier B routing rule (strategy, change of 2026-12-21, applied to every Tier B record): reports detection, understanding or checking depth against change size, review rate, reviewer load or position, or tests a remedy on such an outcome; Accept for Flow A (unchanged)."
  },
@@ -1961,7 +1974,7 @@
   "screening_depth": "Abstract (PDF first page)",
   "opened_url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol394-esem2026/LIPIcs.ESEM.2026.26/LIPIcs.ESEM.2026.26.pdf",
   "relevance": "Adjacent",
-  "relationship": "Contextualizes part 3 remedy 1 (stacked smaller changes): chained changes take longer to merge than size-matched solo changes and review effort propagates along chains — a displaced coordination cost. Tier B (pre-AI): bears on the baseline of part 2, on ALT-1 and, for part 3, on the effect of the remedy in non-AI review; it is never evidence about the remedy under AI-assisted volume, and never evidence that AI use raised volume or caused a loss.",
+  "relationship": "Contextualizes part 3 remedy 1 (stacked smaller changes): chained changes take longer to merge than size-matched solo changes and review effort propagates along chains — a displaced coordination cost. Tier B (non-AI subject; AI use not measured; collection period not read): bears on the baseline of part 2, on ALT-1 and, for part 3, on the effect of the remedy in non-AI review; it is never evidence about the remedy under AI-assisted volume, and never evidence that AI use raised volume or caused a loss.",
   "hypothesis_comparison": "HUM-3 part 3 remedy 1 (known risk: more handoffs and coordination). ALT-6b. Discriminating question: total intake effort for a split vs unsplit change.",
   "diagnostic_assessment": "Observed (abstract): 29,580 relation chains, 401,256 changes, 15 repositories (OpenStack, Wikimedia, ONAP); chain prevalence 5% to 49%, rising in 14 of 15; chain changes median 2.6× longer to merge than size-matched solo changes; base–descendant review activity ρ = 0.43–0.61 in 14–15 of 15 projects; 33.5% of chain members evolve during review. No detection outcome. Provisional.",
   "inclusion_result": "Included",
@@ -1976,7 +1989,8 @@
   "proposed_routing": "Context only",
   "arm": "primary (evidence-scout, claude-opus-5-5)",
   "corrections": [
-   "Independent Search Review 1, part A, finding 9: Tier B sentence in relationship replaced."
+   "Independent Search Review 1, part A, finding 9: Tier B sentence in relationship replaced.",
+   "Independent Search Review 2, part A2, N-1: 'pre-AI' replaced, because the collection period was not read."
   ],
   "arm_proposed_routing": {
    "primary": "Accept for Flow A"
@@ -2004,7 +2018,7 @@
   "screening_depth": "Abstract",
   "opened_url": "https://arxiv.org/abs/2603.15935",
   "relevance": "Adjacent",
-  "relationship": "Contextualizes part 2 ('hand checking to automation') and prediction 4 without AI: after CI automation (GitHub Actions), human review of test code fell to a median of zero. Tier B (pre-AI): bears on the baseline of part 2, on ALT-1 and, for part 3, on the effect of the remedy in non-AI review; it is never evidence about the remedy under AI-assisted volume, and never evidence that AI use raised volume or caused a loss.",
+  "relationship": "Contextualizes part 2 ('hand checking to automation') and prediction 4 without AI: after CI automation (GitHub Actions), human review of test code fell to a median of zero. Tier B (non-AI subject; AI use not measured; collection period not read): bears on the baseline of part 2, on ALT-1 and, for part 3, on the effect of the remedy in non-AI review; it is never evidence about the remedy under AI-assisted volume, and never evidence that AI use raised volume or caused a loss.",
   "hypothesis_comparison": "HUM-3 part 2 response 3 and prediction 4 (machine checking); part 3 remedy 2. ALT-1 (a working substitute). Discriminating question: when automated checks arrive, does human coverage fall, and is detection kept?",
   "diagnostic_assessment": "Observed (abstract): replication of Spadini et al. on GitHub PRs in six projects; PR model gives more balanced test/production discussion than Gerrit, lower comment density; after GHA adoption 'for PRs involving tests, both review probability and comment density reached a median of zero'. Six projects; no detection outcome. Provisional.",
   "inclusion_result": "Included",
@@ -2019,7 +2033,8 @@
   "proposed_routing": "Accept for Flow A",
   "arm": "primary (evidence-scout, claude-opus-5-5)",
   "corrections": [
-   "Independent Search Review 1, part A, finding 9: Tier B sentence in relationship replaced."
+   "Independent Search Review 1, part A, finding 9: Tier B sentence in relationship replaced.",
+   "Independent Search Review 2, part A2, N-1: 'pre-AI' replaced, because the collection period was not read."
   ],
   "routing_note": "Tier B routing rule (strategy, change of 2026-12-21, applied to every Tier B record): review probability and comment density for test code are taken as measures of checking depth, reported against the introduction of automation; kept as Accept for Flow A."
  },
@@ -2267,8 +2282,10 @@
   "arm": "disconfirmation (falsifier, claude-sonnet-5-5)",
   "corrections": [
    "Independent Search Review 1, part B, M12 (which opened the PDF): diagnostic completed, version date and conflicts corrected.",
-   "Independent Search Review 2, part B, R2-5: publication date corrected to the arXiv submission date (the abstract page reads 'Submitted on 13 Nov 2026', as that review opened it)."
-  ]
+   "Independent Search Review 2, part B, R2-5: publication date corrected to the arXiv submission date (the abstract page reads 'Submitted on 13 Nov 2026', as that review opened it).",
+   "Independent Search Review 2, part A2, R-3: routing exception recorded in routing_note."
+  ],
+  "routing_note": "Tier A rule (discovery report section 2): a survey with self-reported outcomes and no checking measure goes to Context only (as H12, H13, H26). F11 is kept as Accept for Flow A because it tests AI review use (remedy 4) against reported difficulty keeping up with pull-request volume and reports the burden premise at a large firm; the steward may reverse it to Context only."
  },
  {
   "id": "F12",
@@ -2611,7 +2628,7 @@
   "hypothesis_comparison": "HUM-3 part 2 baseline and prediction 2 (depth against change size), ALT-1; part 3 remedy 1 (smaller batches) in non-AI review only. Discriminating question for the baseline: did review quality per unit of content fall with change size before AI? Here a usefulness proxy falls with files changed.",
   "diagnostic_assessment": "Observed (Abstract; Sections IV–VI; Table II; Figures 6 and 8): seven interviews (145 rated comments), an 844-comment oracle, a decision-tree classifier (mean precision 89.1%, recall 85.1%, classification error 16.6%), applied to 1,496,340 comments from 190,050 review requests in five Microsoft projects (Azure, Bing, Visual Studio, Exchange, Office); overall usefulness density 65.5% (63.3% to 68.6% by project). 'The trendline shows that as number of files in the change increases, the proportion of comments that are useful drops' (Section VI-B1, Figure 8); no coefficient, test or number is printed for this trend. Reviewers who had reviewed a file before: 65%–71% useful against 32%–37% for first-time reviewers (Figure 6, Section VI-A1). Source files 70% useful, build files 65%, make files 53% (VI-B2). Period of the comment data not stated in the text read. Direction: lower comment usefulness with larger changes, before AI. Missing: defect detection, active time, a statistical test for the size trend; usefulness is author-judged (classifier-labelled), not defects found. Whether a usefulness share counts as 'checking depth' is a judgement the steward should confirm (H38 was accepted on a similar proxy). Provisional.",
   "inclusion_result": "Included",
-  "decision_reason": "The original MSR study whose usefulness and file-count findings the two-page talk abstract F16 restates; opened in full. Tier B routing rule applied: it reports a checking-quality proxy (share of useful comments) against change size (files) and against reviewer familiarity, so Accept, with the proxy and the absence of a test for the size trend flagged.",
+  "decision_reason": "A full MSR study of the same Microsoft research programme as the talk abstract F16 (shared author Greiler; F16 reports similar figures without citing it); opened in full. Tier B routing rule applied: it reports a checking-quality proxy (share of useful comments) against change size (files) and against reviewer familiarity, so Accept, with the proxy and the absence of a test for the size trend flagged.",
   "research_entity": "University of Alabama (Bosu); Microsoft Research (Greiler, Bird).",
   "funding": "No funding statement in the text read; two authors are Microsoft employees and the data are Microsoft's.",
   "conflicts": "Microsoft authors studying Microsoft's internal review tool (CodeFlow) and teams; no product evaluation. None declared.",
@@ -2625,7 +2642,10 @@
   "cross_references": [
    "F16 (a talk abstract by the same group, kept as context and pointer)"
   ],
-  "routing_note": "Tier B routing rule (strategy, change of 2026-12-21, applied to every Tier B record): reports detection, understanding or checking depth against change size, review rate, reviewer load or position, or tests a remedy on such an outcome; Accept for Flow A (unchanged)."
+  "routing_note": "Tier B routing rule (strategy, change of 2026-12-21, applied to every Tier B record): reports detection, understanding or checking depth against change size, review rate, reviewer load or position, or tests a remedy on such an outcome; Accept for Flow A (unchanged).",
+  "corrections": [
+   "Independent Search Review 3, part B, R3-N2: opening clause of the decision reason corrected (F16 does not cite H48)."
+  ]
  },
  {
   "id": "H49",
@@ -2649,7 +2669,7 @@
   "screening_depth": "Full text: arXiv v1 PDF read with pdftotext (sha256 prefix bdab0a6561429b61), plus the abstract page.",
   "opened_url": "https://arxiv.org/abs/2507.13499; https://arxiv.org/pdf/2507.13499",
   "relevance": "Direct",
-  "relationship": "Bears on part 3 remedies 3 and 4 and on the card's prediction that a receiver verifies an AI artifact rather than being relieved of reading: in a randomised trial, showing AI-generated patches to reviewers raised reviewers' active review time; collapsing them for reviewers (shown to authors only) removed the regression. It also bears on remedy 5 in reverse: moving the AI output to the author kept reviewer time unchanged.",
+  "relationship": "Bears on part 3 remedies 3 and 4 and on the card's prediction that a receiver verifies an AI artifact rather than being relieved of reading: in a randomised trial, showing AI-generated patches to reviewers raised reviewers' active review time; collapsing them in the reviewer's view (authors saw them; reviewers could still expand them) removed the regression. It also bears on remedy 5 in reverse: with the AI output collapsed in the reviewer's view and shown to the author, no significant change in reviewer time was detected.",
   "hypothesis_comparison": "HUM-3 part 3 (a non-checked AI representation added to the receiver's view), remedy 4 (AI tool in the review role), remedy 5 (who checks); part 2 response 'displaced work'. Rivals: ALT-6b, ALT-1. Discriminating question: does adding AI output to the receiver's view change active checking time? Yes in experiment 1 (up), not detectably in experiment 2 (shown only to authors).",
   "diagnostic_assessment": "Observed (Section 1.4; Section 4.2; Table 4; Section 7.1): two randomised controlled 'safety trials' at Meta comparing no AI patches with GPT-4o patch suggestions for reviewer comments. Experiment 1 (17 Oct to 21 Nov 2024, patches visible to reviewers): Table 4 gives TimeInReview +5.5% (p = .029), TimeSpent (reviewers' 'eyeball time' on the review page) +6.7% (p << .001), WallClock +3.0% (p = .095); the text of Section 7.1 gives the TimeSpent change as 5.5%, p = .029, which conflicts with Table 4. 'Qualitative feedback from engineers suggests the current experience compels reviewers to read and vet any AI patches prior to accepting a diff, thus increasing review times.' Experiment 2 (22 Nov to 18 Dec 2024, patches collapsed for reviewers, shown to authors): TimeInReview 0.42% (p = .86), TimeSpent 1.24% (p = .66), WallClock 0.26% (p = .67), not significant (not equivalence). Author acceptance did not differ between experiments (ActionableToApplied 10.71% vs 10.53%, Fisher p = .75). Sample sizes, units of randomisation and confidence intervals are not reported. Direction: adding an AI artifact to the receiver's view raised the receiver's active checking time; this is what the card predicts for a representation the receiver must verify. Missing: detection, quality of landed code, later understanding; the AI artifact is a fix to a review comment, not the primary change. Vendor evaluates its own tool. Provisional.",
   "inclusion_result": "Included",
@@ -2663,7 +2683,10 @@
   "underlying_study": "Maddila et al., MetaMateCR (arXiv 2507.13499).",
   "proposed_routing": "Accept for Flow A",
   "expected_direction": "Supports the part 3 prediction that a receiver verifies an added AI artifact (active time rose when shown); Cannot distinguish for detection.",
-  "arm": "correction round after Independent Search Review 1 (evidence-scout, claude-opus-5-5)"
+  "arm": "correction round after Independent Search Review 1 (evidence-scout, claude-opus-5-5)",
+  "corrections": [
+   "Independent Search Review 2, part A1, N-6 (which opened the paper): the second trial collapsed the patches for reviewers, who could still expand them; 'kept reviewer time unchanged' replaced, because the result is a non-significant difference and not an equivalence result."
+  ]
  },
  {
   "id": "H50",
@@ -2802,7 +2825,7 @@
   "diagnostic_assessment": "Observed (abstract; Section 3; Sections 4.2–4.3; Table 3): PSP course at Copenhagen Business School, fall 2001; 22 enrolled, 17 finished; 47 module-level programs at the PSP2/PSP3 level. Overall defect density median 67 to 48 defects/KLOC (PSP0 to PSP2/3); test-phase defects 10 to 5 defects/KLOC. 'Based on data on 47 module level programs the effort used for the reviews altogether is 10%. The defect data shows that with this 10% effort 27% of all defects injected were caught' (Section 4.3); the abstract says 'almost one third'. Table 3 as extracted gives design review 33 defects (6%) and code review 12 or 121 (the extracted layout is garbled; the 27% total implies about 21%). A student quote says solo design review found few errors and a pair review found more. Direction: author self-review found about a quarter of defects at a tenth of effort. Missing: a comparison group, review rate, change size, later understanding; data are students' manual logs, which the authors say are error-prone in PSP courses. Provisional.",
   "inclusion_result": "Included",
   "decision_reason": "Pre-AI report of author self-review with a detection outcome and its effort share. Tier B routing rule applied: it tests a remedy (personal review, remedy 5) on a detection outcome, so Accept, with the weak design flagged; the steward may prefer Context only given the student setting.",
-  "research_entity": "Authors as listed (affiliations in the arXiv copy point to Denmark; not recorded further at screening depth).",
+  "research_entity": "Pekka Abrahamsson (VTT Electronics, Finland) and Karlheinz Kautz (Copenhagen Business School, Denmark); the course ran at Copenhagen Business School",
   "funding": "No funding statement in the text read.",
   "conflicts": "None declared; none identified.",
   "scope": "One PSP course, 17 students (mostly fourth- and fifth-year), ten assignments over 13 weeks, manual time and defect logs.",
@@ -2812,7 +2835,10 @@
   "proposed_routing": "Accept for Flow A",
   "expected_direction": "Supports remedy 5 in non-AI work at a displaced cost (weak design).",
   "arm": "correction round after Independent Search Review 1 (evidence-scout, claude-opus-5-5)",
-  "routing_note": "Tier B routing rule (strategy, change of 2026-12-21, applied to every Tier B record): reports detection, understanding or checking depth against change size, review rate, reviewer load or position, or tests a remedy on such an outcome; Accept for Flow A (unchanged)."
+  "routing_note": "Tier B routing rule (strategy, change of 2026-12-21, applied to every Tier B record): reports detection, understanding or checking depth against change size, review rate, reviewer load or position, or tests a remedy on such an outcome; Accept for Flow A (unchanged).",
+  "corrections": [
+   "Independent Search Review 2, part A1, N-7 (which opened the arXiv copy): research entity corrected."
+  ]
  },
  {
   "id": "H54",
@@ -2823,7 +2849,7 @@
    "year": 2024
   },
   "canonical_url": "https://doi.org/10.1145/3613904.3642239 (publisher DOI as given on the arXiv abstract page; not opened); arXiv copy https://arxiv.org/abs/2403.02491",
-  "canonical_version": "arXiv v1, 4 March 2024 (the only arXiv version); the arXiv comment says '15 pages, 10 figures, to be published in the CHI Conference on Human Factors in Computing Systems (CHI 24)'; the publisher version was not opened.",
+  "canonical_version": "arXiv v1, 4 March 2024 (the only arXiv version); the arXiv comment says '15 pages, 10 figures, to be published in the CHI Conference on Human Factors in Computing Systems (CHI 24)'; the publisher version was not opened. The PDF's front matter states that the definitive Version of Record was published in Proceedings of CHI '24 (ACM, doi 10.1145/3613904.3642239): a peer-reviewed conference paper per the author's version.",
   "publication_date": "2024-03-04 (arXiv v1)",
   "search_provenance": {
    "queries": [
@@ -2839,7 +2865,7 @@
   "hypothesis_comparison": "HUM-3 part 3, remedy 3; part 2 prediction 3 (self-check); ALT-6b. Discriminating question: does an AI-written explanation of just-generated code raise the author's understanding of it without loss? Here immediate comprehension was higher with anchored explanations than with chat explanations; volume was not varied and no later detection or understanding was measured.",
   "diagnostic_assessment": "Observed (Sections 5.1 to 5.3, 6.1 to 6.3, 7.1): within-subjects laboratory study, 32 programmers recruited from academic mailing lists of one computer science department (31% doctoral, 63% master's, 3% bachelor's students; 31% had used Copilot before); two programming tasks of 5 minutes each with Copilot-generated OpenCV code, one with Ivie (explanations placed beside the generated code) and one with the baseline (VS Code with a GPT-based chat explainer), order of tasks and interfaces counterbalanced; both tools used GPT-3.5. Timed comprehension questions after both tasks: 90.2% correct for code seen with Ivie against 65.0% with the baseline (F = 23.6, p < 0.001); answers faster, 2.8 s against 3.6 s on average (F = 9.82, p = 0.011). Time looking at generated code (eye tracking): 3.36 against 4.13 minutes, 'the test did not identify this difference as statistically significant' (F = 4.25, p = 0.14, as printed; not an equivalence test). Task load lower with Ivie on all five NASA-TLX dimensions used (each p < 0.001). Four programmers ended a task in an error state with the baseline and none with Ivie. Direction: higher immediate understanding of AI-produced code with one form of AI-written explanation than with another. Missing: a condition without explanations, professional developers, volume varied, later detection or understanding, defects. The authors name the student sample, the coarse attention measure and the narrow tasks as limits (Section 7.1). Provisional.",
   "inclusion_result": "Included",
-  "decision_reason": "Controlled human experiment on understanding of AI-generated code with and without one form of AI-written explanation, an outcome on the checking side at the self-check handoff. Tier A routing rule applied: it tests a remedy against a measured understanding outcome, so Accept. Named as an omitted work by Independent Search Review 2, part B (R2-3).",
+  "decision_reason": "Controlled human experiment on understanding of AI-generated code with one form of AI-written explanation (anchored, Ivie) against another (a GPT-3.5 chat explainer); there is no condition without explanations. An outcome on the checking side at the self-check handoff. Tier A routing rule applied: it tests a remedy against a measured understanding outcome, so Accept. Named as an omitted work by Independent Search Review 2, part B (R2-3).",
   "research_entity": "University of Pennsylvania.",
   "funding": "No funding statement found in the text read (the acknowledgments thank colleagues only).",
   "conflicts": "None declared in the text read; the authors evaluate a tool they built.",
@@ -2850,6 +2876,47 @@
   "proposed_routing": "Accept for Flow A",
   "expected_direction": "Weakens the remedy 3 prediction at the level of immediate understanding; cannot distinguish for later loss.",
   "arm": "added after Independent Search Review 2, part B (named by the reviewer, claude-opus-5-5; opened and recorded by claude-fable-5-2)",
-  "routing_note": "Independent Search Review 2, part B, proposed Accept for Flow A, Tier A; kept. The reviewer's report gives the PDF as 3 pages; the PDF opened here has 15 pages and the same sha256 prefix."
+  "routing_note": "Independent Search Review 2, part B, proposed Accept for Flow A, Tier A; kept. The reviewer's report gives the PDF as 3 pages; the PDF opened here has 15 pages and the same sha256 prefix.",
+  "corrections": [
+   "Independent Search Review 3, part B, R3-N1 and R3-N3: decision reason and canonical version corrected."
+  ]
+ },
+ {
+  "id": "H55",
+  "tier": "A",
+  "citation": {
+   "title": "From Conversation to Contribution: Characterizing Coding Agent in Open-Source Software (arXiv listing title; the PDF's title reads 'Characterizing Vibe Coding in Open-Source Software')",
+   "authors_or_entity": "Zihan Fang, Yueke Zhang, Yu Huang (Vanderbilt University); Ningzhi Tang, Collin McMillan, Toby Jia-Jun Li (University of Notre Dame)",
+   "year": 2026
+  },
+  "canonical_url": "https://arxiv.org/abs/2607.05677",
+  "canonical_version": "arXiv v1 preprint, 6 July 2026 (the only version; '10 pages, 3 figures' per the arXiv comment, the PDF has 12 pages); no venue stated on the abstract page.",
+  "publication_date": "2026-07-06 (arXiv v1)",
+  "search_provenance": {
+   "queries": [
+    "review-2 part A1 own queries 5, 10 and 15"
+   ],
+   "channel": "named by Independent Search Review 2, part A1 (WebSearch, standard mode; general index and site:arxiv.org); original opened by the author of the merged register (claude-fable-5-2) with curl",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "Abstract page and arXiv v1 PDF (12 pages) read with pdftotext (sha256 prefix fc6aaa86c4db34e8): abstract, data and method (Section III), the results on churn, activity, quality and collaboration, and the discussion; the survey results and the tables were read in part.",
+  "opened_url": "https://arxiv.org/abs/2607.05677; https://arxiv.org/pdf/2607.05677",
+  "relevance": "Direct",
+  "relationship": "May weaken part 1 at repository level (unique reviewers and review comments per PR flat, source-code churn down after AI adoption) and supports ALT-3 and ALT-5; total churn rose 7.1% per month, which the authors attribute to non-source changes or very large commits. The repositories are small and mostly solo-maintained, so few of them have a receiver other than the author.",
+  "hypothesis_comparison": "HUM-3 part 1 (content per receiver after AI adoption); ALT-3, ALT-5. Discriminating question: after a dated AI adoption, do the changes that reach reviewers grow, and does review activity per pull request or the number of reviewers change? Here review comments per PR and unique reviewers did not change detectably and source-code churn per AI-related commit fell; content per receiver against checking time is not computed.",
+  "diagnostic_assessment": "Observed (abstract; Section III; results): 13,360 AI chat sessions (79,172 user messages, September 2024 to March 2026) preserved by one logging tool in 1,356 public GitHub repositories; 1,287 with complete histories, 47 excluded as trivial; main cohort n = 608 and a more mature validation cohort n = 114; repository-month interrupted time series with repository fixed effects around the first chat session. Across AI-related commits, total churn rose 7.1% per relative month after adoption (p = .007) while source-code churn fell 13.2% per month (p = .002); 'the increase in total churn appears to be driven by non-source changes or unusually large commits'. Total and source-code commits: post-adoption trend negative and not significant in the main cohort (−2.00%, −1.36%). Comments per issue or PR 1.4 to 2.0 and PR review comments per PR 1.7 to 2.1, 'neither change was statistically significant'; 'unique commenters and reviewers per repository remained low and stable'; concentration measures unchanged. Active contributors per repository 1.4 to 1.7 on average, median 1.0 in both periods; the validation cohort did not show the same pattern. 'No broad deterioration in code-quality signals or pull request merging rates' (abstract). Survey: 25 responses from 589 delivered invitations (4.2%); respondents were more concerned about others' AI-generated code than their own (p = .029). Direction: null for review activity per PR and for the number of reviewers, and a fall in source-code churn, at repository level (not significant is not an equivalence result). Missing: content per receiver, checking time, detection or understanding, PR-level AI exposure (exposure is the presence of logged chat sessions), a control group without adoption. Provisional.",
+  "inclusion_result": "Included",
+  "decision_reason": "Observational before-after study of AI adoption with receiving-side measures (review comments per PR, unique reviewers) and change size (churn). Tier A routing rule applied: it measures something on the receiving side, so Accept; Context only would be defensible, as for H05, because most repositories have a single active contributor. Named as an omitted work by Independent Search Review 2, part A1 (M-1).",
+  "research_entity": "Vanderbilt University; University of Notre Dame.",
+  "funding": "No funding statement found in the text read.",
+  "conflicts": "None declared in the text read.",
+  "scope": "Public GitHub repositories that keep AI chat logs of one logging tool, mostly young and small; repository-month activity, churn, quality signals, issue and PR measures, contributor and reviewer counts and concentration; a 25-response survey.",
+  "external_validity": "Self-selected repositories that publish their chat logs; median of one active contributor, so review by another person is rare; no control group; exposure dated by the first logged session; the survey is very small.",
+  "replication": "Unavailable; the authors report a validation cohort of 114 more mature repositories from the same sample.",
+  "underlying_study": "Fang et al., arXiv 2607.05677",
+  "proposed_routing": "Accept for Flow A",
+  "expected_direction": "Weakens part 1 at repository level (null on reviewers and review comments, lower source-code churn); cannot distinguish at the level of content per receiver.",
+  "arm": "added after Independent Search Review 2, part A1 (named by the reviewer, claude-sonnet-5-5; opened and recorded by claude-fable-5-2)",
+  "routing_note": "Independent Search Review 2, part A1, proposed Accept for Flow A, Tier A, and called Context only defensible; kept as Accept under the Tier A rule, with the solo-repository limit stated."
  }
 ]

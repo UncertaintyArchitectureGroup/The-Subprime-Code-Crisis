@@ -1296,6 +1296,12 @@
     "2510.17894 (systematic review)",
     "2606.28882 (introductory programming)"
    ]
+  },
+  "part_a1_review_2": {
+   "note": "Independent Search Review 2, part A1, ran 11 general-index queries and 4 site:arxiv.org queries for families 1 to 5; the query texts are in its report. It named one omitted work, now candidate H55 (2607.05677). The lead below it judged Context only; it is not recorded as a candidate.",
+   "leads": [
+    "2612.04234 (one system, 95 defects, tests caught 6; Context only)"
+   ]
   }
  }
 }

@@ -207,12 +207,15 @@ reason and date.
   to weigh; it does not change any query, criterion or stop rule.
 - **Routing rules set after screening.** The strategy defines no rule for
   `Accept for Flow A` against `Context only`. The primary arm applied the rule
-  stated in its report; the discovery report adds a Tier B rule for four
-  conflicting records. Both were set after the first query. The arm caps
+  stated in its report; the discovery report adds a Tier B rule, written
+  for the three Tier B works on which the arms differed (H32, H34, H36) and
+  later applied to all 17 Tier B records (next bullet); the fourth conflict,
+  H21 (Tier A), is held because it is candidate D10 of #111. Both were set after the first query. The arm caps
   (primary 42 screened, 14 Tier B; disconfirmation 18 screened, 6 Tier B)
-  appear in the arm reports, not in this strategy, and the extended search
-  mode named under Channels was not used (reason: every family returned
-  arXiv-indexed results, per the query log).
+  appear in the arm reports, not in this strategy, and the two arms did not
+  use the extended search mode named under Channels (reason: every family
+  returned arXiv-indexed results, per the query log); the correction round
+  used it for four queries (Q66–Q69).
 - **Tier B routing rule (added after the search, 2026-12-21).** A Tier B work
   is accepted for Flow A when it reports detection, understanding or checking
   depth against change size, review rate, reviewer load or position, or tests
@@ -230,8 +233,13 @@ reason and date.
   have kept out works that the review found to be material.
 - **After Independent Search Review 2 (2026-12-21).** Part B of the repeat
   review named one more omitted Tier A work (H54), which the author of the
-  merged register opened and recorded: 72 screenings, 59 works, 17 Tier B. No
-  further query was run by the search arms.
+  merged register opened and recorded: 72 screenings, 59 works, 17 Tier B.
+  Part A of that review, after a first session returned `Review unavailable`,
+  was run again in two claude-sonnet-5-5 sessions (A1: records, originals and
+  reruns of families 1 to 5; A2: merged register, strategy changes and
+  report); A1 named one more omitted Tier A work (H55), recorded the same
+  way: 73 screenings, 60 works, 17 Tier B. No further query was run by the
+  search arms.
 - **Tier definition against family 5.** The tier definition limits Tier B to
   the part 2 baseline and ALT-1, while family 5 lists "Tiers A and B, part 3".
   The inconsistency was in the frozen text and is left as written; Tier B
