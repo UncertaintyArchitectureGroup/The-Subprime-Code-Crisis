@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "1ebd5ac3e7debaac04252357eb6220661633607ff42f2dd7c491b2d76732ca7f",
+    "digest": "d1b514cfed5638c09d0231aee54a7d6baea4379d1f95dde7b3ed0931d142b4a8",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -1823,6 +1823,16 @@
         "path": "governance/reviews/issue-177-2026-12-21-hum3-intake-batch-2-review-1-part-b.md",
         "identity_mode": "content",
         "sha256": "418ef2a16890e6af810ed2b6d43c7adfde7a8d2fea74c979a993c6129618c4a4"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-21-hum3-intake-batch-2-review-2-part-a.md",
+        "identity_mode": "content",
+        "sha256": "ea4d3483d685335d403b6064271b95cd3baaa5625e38a0e85ff275eb36b5bae1"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-21-hum3-intake-batch-2-review-2-part-b.md",
+        "identity_mode": "content",
+        "sha256": "e157c07ea1e2c662bc0150d27e2eea7e435a9dd38bb61e7fe05d45b8dbc70f7e"
       },
       {
         "path": "governance/reviews/issue-177-2026-12-21-hum3-queries.json",
@@ -7925,6 +7935,20 @@
     {
       "path": "governance/reviews/issue-177-2026-12-21-hum3-intake-batch-2-review-1-part-b.md",
       "title": "Issue #177 AC-6, HUM-3 intake batch 2: independent review 1, part B (P-2026-37, P-2026-38)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-21-hum3-intake-batch-2-review-2-part-a.md",
+      "title": "Issue #177 AC-6, HUM-3 intake batch 2: independent review 2, part A (P-2026-35, P-2026-36)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-21-hum3-intake-batch-2-review-2-part-b.md",
+      "title": "Issue #177 AC-6, HUM-3 intake batch 2: independent review 2, part B (P-2026-37, P-2026-38)",
       "instructions": [
         "AGENTS.md"
       ]
