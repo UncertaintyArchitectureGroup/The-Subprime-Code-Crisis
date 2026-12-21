@@ -32,6 +32,53 @@ hypothesis. Neither this post nor its employer association proves prevalence,
 inevitable decay, total-overhaul cost or vendor intent. The author promotes a
 newsletter; employer-role history/funding beyond that is not established here.
 
+## Source strength
+
+- Source kind: grey or vendor literature. A personal public LinkedIn post of
+  engineering opinion: "no defined sample, measured review-time comparison,
+  incident cohort or causal estimate" (opening paragraph; Content and
+  evidentiary boundary). It reports no study of its own.
+- Design (studies): Not applicable. Engineering opinion; see the
+  grey-literature items.
+- Selection: Not applicable (grey literature; see "method stated" below).
+- Confounding: Not applicable (grey literature; see "method stated" below).
+- Measurement validity: Not applicable (grey literature; see "method stated"
+  below).
+- Precision and reported uncertainty: Not applicable (grey literature; see
+  "method stated" below).
+- Conflict of interest: Not applicable (grey literature; see "objectivity"
+  below).
+- Transparency of data, method or code: Not applicable (grey literature; see
+  "cites own sources" below).
+- Grey literature only:
+  - Producer authority and track record: Minor concern. Andreas Horn, a
+    personal post; it is not an institutional view of his employer, and
+    employer-role history is not established in the brief (Content and
+    evidentiary boundary). Track record is not stated in the brief.
+  - Method stated: Major concern. Engineering opinion without a defined
+    sample, measured comparison, incident cohort or causal estimate (Content
+    and evidentiary boundary).
+  - Objectivity and conflict of interest: Minor concern. The author promotes
+    a newsletter; "employer-role history/funding beyond that is not
+    established here" (Content and evidentiary boundary). Product and
+    judgment: the author's newsletter, which the brief does not describe and
+    which is not a tool of the kind the post discusses (AI-generated code);
+    an employer association is mentioned, but neither the brief nor a
+    registered source records what that employer sells, so the product
+    question is open and the mark is the one for an unstated statement; a
+    funding or conflict-of-interest statement is not stated in the brief;
+    original not opened on 2026-12-20 (the host was refused by the proxy).
+  - Date and currency: Minor concern. Dated 28 January 2026 (JSON-LD
+    `datePublished` 2026-01-28T07:28:02.670Z); no immutable revision or
+    independent historical edit record is claimed (opening paragraph).
+  - Cites own sources: Major concern. Whether the post cites sources for its
+    coupling, security and maintenance claims is not stated in the brief;
+    original not opened on 2026-12-20 (Content and evidentiary boundary).
+- Design class and number of major concerns (strength itself is derived per
+  hypothesis, with fit, beside each matrix row): grey or vendor literature
+  without a stated method; two major concerns (method stated, cites own
+  sources).
+
 ## Repository integration audit
 
 Primary /root (Sol), 2026-10-21, Europe/Warsaw. Primary Flow B for legacy

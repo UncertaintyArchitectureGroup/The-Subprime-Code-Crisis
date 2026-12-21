@@ -65,6 +65,63 @@ Practitioner explanation of a Jevons-style demand rebound and budget planning. I
 - Opening CloudZero retelling converts planned2025 $85,521/45% into realized spending. Original mean comparison is retrospective2024 versus intended2025; original body/chart45%>$100k conflicts with later43%≥$100k. Neither is an audited current market share.
 - “1,000× cheaper” lacks a matched model/capability/token-type/price/date series for the same year comparison. The article also cites a different 280-fold capability-level figure. Neither is independently validated by this review; remove the 1000× same-period cost assertion rather than assume a comparison.
 
+## Source strength
+
+- Source kind: grey or vendor literature. Practitioner commentary that
+  combines external market estimates and surveys, anonymous case archetypes
+  and scenario multipliers, with "no reproducible original cost dataset or
+  causal design"; the brief names the underlying Menlo (P-2025-06) and
+  CloudZero (P-2025-07) originals, registered separately (Purpose, approach
+  and underlying originals). It has no design of its own, and the underlying
+  surveys are not rated here.
+- Design (studies): Not applicable. A retelling and interpretation of other
+  sources; see the grey-literature items.
+- Selection: Not applicable (grey literature; see "method stated" below).
+- Confounding: Not applicable (grey literature; see "method stated" below).
+- Measurement validity: Not applicable (grey literature; see "method stated"
+  below).
+- Precision and reported uncertainty: Not applicable (grey literature; see
+  "method stated" below).
+- Conflict of interest: Not applicable (grey literature; see "objectivity"
+  below).
+- Transparency of data, method or code: Not applicable (grey literature; see
+  "cites own sources" below).
+- Grey literature only:
+  - Producer authority and track record: Minor concern. Artur Markus, a post
+    on the author's site with an author-generated PDF; no established peer
+    review (Citation, publication and access). Track record is not stated in
+    the brief.
+  - Method stated: Major concern. No reproducible original cost dataset or
+    causal design; anonymous case archetypes and scenario multipliers
+    (Purpose, approach and underlying originals); scenario ranges and timing
+    forecasts are not adopted as benchmarks (Author interpretation,
+    repository interpretation and boundaries).
+  - Objectivity and conflict of interest: Minor concern. "The author
+    promotes practitioner/consulting expertise; funding, case-data
+    provenance and independent verification are not established" (Author
+    interpretation, repository interpretation and boundaries). Product and
+    judgment: the author's practitioner or consulting services, which the
+    brief does not describe, so whether they are of the kind the post
+    evaluates (AI spending and budget planning) is open, and the mark is the
+    one for an unstated statement. A funding or conflict-of-interest
+    statement is not stated in the post or PDF the brief inspected on
+    2026-10-20.
+  - Date and currency: Minor concern. The post displays 2 January 2026; the
+    PDF inspected on 2026-10-20 is generated on access, not an immutable
+    January artifact (Citation, publication and access).
+  - Cites own sources: Major concern. It cites the Menlo and CloudZero
+    reports, but its retellings depart from them: $11.5B→$37B is +221.7%,
+    not the title's +320%; it places $18B under foundation-model APIs where
+    Menlo gives it as total infrastructure; and it converts CloudZero's
+    planned 2025 figures into realized spending. The "1,000× cheaper" claim
+    lacks a matched series, and the anonymous cases have no established
+    provenance (Retelling checked against originals; Author interpretation,
+    repository interpretation and boundaries).
+- Design class and number of major concerns (strength itself is derived per
+  hypothesis, with fit, beside each matrix row): grey or vendor literature
+  without a stated method; two major concerns (method stated, cites own
+  sources).
+
 ## Author interpretation, repository interpretation and boundaries
 
 **Author:** cheaper capability can expand useful demand; proposes cost visibility, multiple scenarios and governance, acknowledges alternative future trajectories, and presents the spending rise as value creation rather than waste. **Repository:** a possible price/volume/mix interaction worth testing. It is not proof that AI-generated code caused technical debt, budgets rose for verification, all adopters lose ROI, or every organization needs one platform/ratio.

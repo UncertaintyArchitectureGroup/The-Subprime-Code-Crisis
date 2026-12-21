@@ -32,6 +32,67 @@ The amounts belong to FY2024 ending June 30, not the other companies’ CY2024. 
 
 **Source-author position:** issuer-reported results and management’s discussion. **Repository interpretation:** contextual scale and an accounting caution; none of these totals enters the scenario model. The statements do not establish enterprise AI ROI, minimum transformation spend, causation, senior review needs or marginal customer costs. Different companies, fiscal periods, classifications, depreciation/leases and shared assets limit comparability. Public issuer reporting and management incentives remain distinct from independent AI-effects research; no misconduct is inferred.
 
+## Source strength
+
+- Source kind: grey or vendor literature. The issuer's 2024 Annual Report and
+  FY2024 financial statements, a primary documentary financial record; it
+  reports no research design, and "The comparator is the specified issuer
+  period, not an AI/no-AI counterfactual" (Citation, version and documentary
+  purpose; Scope, units and documented figures).
+- Design (studies): Not applicable. No research design; see the
+  grey-literature items.
+- Selection: Not applicable (grey literature; see "method stated" below).
+- Confounding: Not applicable (grey literature; see "method stated" below).
+- Measurement validity: Not applicable (grey literature; see "method stated"
+  below).
+- Precision and reported uncertainty: Not applicable (grey literature; see
+  "method stated" below).
+- Conflict of interest: Not applicable (grey literature; see "objectivity"
+  below).
+- Transparency of data, method or code: Not applicable (grey literature; see
+  "cites own sources" below).
+- Grey literature only:
+  - Producer authority and track record: No concern for the figures used.
+    Microsoft's own 2024 Annual Report / FY2024 financial statements,
+    publisher HTML and financial tables inspected through public retrieval;
+    direct local download returned 403 and no local-byte hash is claimed.
+    The issuer is the first-hand record of its own consolidated accounts
+    (Citation, version and documentary purpose).
+  - Method stated: No concern for the figures used. Period FY2024 (1 July
+    2023–30 June 2024), unit USD millions, sign convention and the statement
+    and line of each figure are given (Operating Expenses and Income
+    Statements; Cash Flows Statements), and the brief states that the
+    cash-flow additions line is not a complete measure of all capital
+    investment (Scope, units and documented figures; Reconciliation and
+    removed uses). Cash PPE investment "does not identify an AI-coding
+    verification budget"; that limits fit, which is judged beside each
+    matrix row.
+  - Objectivity and conflict of interest: Minor concern. The source is
+    "issuer-reported results and management’s discussion", and "Public
+    issuer reporting and management incentives remain distinct from
+    independent AI-effects research; no misconduct is inferred"
+    (Interpretation, limitations and incentives). A funding or conflict
+    statement: not stated in the brief; a reviewer's search of the annual
+    report page on 2026-12-20 for 'conflict of interest' found none. Product: the figures used are company-wide expense and cash
+    lines that evaluate no tool, and the brief does not record what
+    Microsoft sells; judgment: the issuer's interest in its own reporting is
+    visible, but the condition for `Major concern` (a product of the kind a
+    study evaluates) does not arise for these lines.
+  - Date and currency: No concern. A published record for the closed fiscal
+    year FY2024, accessed 2026-10-20; the figures are used only as FY2024
+    actuals, and the former ~$64B run-rate extrapolation and ~$80B 2025 plan
+    are withdrawn (Scope, units and documented figures; Reconciliation and
+    removed uses).
+  - Cites own sources: Not applicable. The figures are the issuer's own
+    financial statements, the primary record; the brief refers to "The
+    financial statements’ audit", which "does not independently validate
+    this repository’s AI interpretation" (Citation, version and documentary
+    purpose).
+- Design class and number of major concerns (strength itself is derived per
+  hypothesis, with fit, beside each matrix row): grey or vendor literature,
+  an issuer's annual report with stated period, units and lines; no major
+  concerns.
+
 ## Repository use and placement
 
 The exact table belongs in the **cost-context appendix**, not as a budget needed to reproduce an AI productivity result. Ch2 links that boundary. README/REFERENCES provide navigation. The hypothetical sensitivity model uses no corporate totals or allocation inferred from these statements.

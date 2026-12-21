@@ -96,6 +96,58 @@ that H0-R and ALT-6b test, not as evidence for either.
 **Source hypothesis comparison.** No rival can be discriminated: no inspectable
 data. Strength if used in a matrix: weak context.
 
+## Source strength
+
+- Source kind: grey or vendor literature. A chapter of a consultancy's
+  industry report with no methodology section; its only stated basis is
+  "industry experience" from developer-team surveys whose number of teams or
+  companies is not stated (Purpose, scope and method). It reports no study
+  design of its own.
+- Design (studies): Not applicable. Consultancy advice without a stated
+  research design; see the grey-literature items.
+- Selection: Not applicable (grey literature; see "method stated" below).
+- Confounding: Not applicable (grey literature; see "method stated" below).
+- Measurement validity: Not applicable (grey literature; see "method stated"
+  below).
+- Precision and reported uncertainty: Not applicable (grey literature; see
+  "method stated" below).
+- Conflict of interest: Not applicable (grey literature; see "objectivity"
+  below).
+- Transparency of data, method or code: Not applicable (grey literature; see
+  "cites own sources" below).
+- Grey literature only:
+  - Producer authority and track record: Minor concern. Five named authors,
+    Bain & Company, in Bain's *Technology Report 2025*; not peer reviewed
+    (Citation, version and access). Track record is not stated in the brief.
+  - Method stated: Major concern. There is no methodology section; the
+    Figure 1 note gives "industry experience" from software-as-a-service
+    developer-team surveys with teams of about 2,000 to 20,000 full-time
+    equivalents, but the number of teams or companies is not stated; Figure 2
+    is marked illustrative; the figures have no stated denominators (Purpose,
+    scope and method; Derived findings). The sample is undisclosed and claims
+    mix client experience and forecasts (Limitations, conflicts and external
+    validity).
+  - Objectivity and conflict of interest: Major concern. Bain sells
+    AI-transformation consulting, and the report advises buying that kind of
+    change; a funding statement is not stated ("No funding or method
+    statement"; Limitations, conflicts and external validity). Product: Bain's AI-transformation consulting;
+    judgment: a service of the kind the report evaluates (lifecycle-wide
+    generative-AI adoption and operating-model change in software
+    development), promoted by the report itself, as the brief records, so
+    `Major concern`.
+  - Date and currency: Minor concern. Published 23 September 2025, with the
+    same modified date in the page metadata; the canonical English page was
+    read on 2026-11-29, figure images not readable (Citation, version and
+    access).
+  - Cites own sources: Major concern. "No basis is given for the 10–15%
+    figure"; the shares of firms that rolled out tools or find changing work
+    hardest, and the 25–30% gains, are further unsourced claims (Documented
+    statements).
+- Design class and number of major concerns (strength itself is derived per
+  hypothesis, with fit, beside each matrix row): grey or vendor literature
+  without a stated method; three major concerns (method stated, objectivity,
+  cites own sources).
+
 ## What the source does not establish
 
 Any measured productivity or return; that review or integration is the

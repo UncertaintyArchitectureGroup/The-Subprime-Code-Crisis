@@ -1,0 +1,45 @@
+record_version = 1
+title = "Issue #208 AC-5, batch 4: source strength checklists added to 20 Verified documentary and secondary briefs"
+primary_flow = "Adding the source strength checklist to Verified briefs written before it existed, under governance/status-model.md (Source strength checklist); no finding, quote, number, locator, interpretation or state changes; no matrix, strength or verdict changes"
+human_decision = "Issue #208 with AC-5 was approved by the maintainer on 2026-12-17 (\"Так роби\", \"Роби далі\"). On 2026-12-20 the maintainer merged PR #219 (\"Злив\"), after the remaining batches had been announced as the next step. On 2026-12-21 the maintainer chose \"Fix Copilot, accept the limit\" on a decision card about two bot review comments on PR #220: D-2022-01 is re-marked as a study from the brief, and originals that could not be opened stay a recorded limit."
+# First review at head 556848b, four parts (claude-sonnet-5-5): A, B and C Corrections required, D Confirmed.
+# Three objectivity marks changed (D-2024-04 and D-2025-09 to Major concern, S-2025-04 to Minor concern)
+# and wording fixes were applied. Second review (short check, claude-sonnet-5-5) at head 9550371: Confirmed.
+# It leaves five optional wording points (N1 to N5) unapplied as recorded limits; applying one would need
+# another check. Limits: originals not opened except those the first reviewers opened; one model family;
+# part C did not read two skill files from disk; the questions left to the maintainer (whether to cite
+# D-2026-16 for Google, whether an unnamed product suffices for Major concern, and the others in the
+# implementation record). Only this record, the review report and the regenerated index follow the confirmed head.
+# Record: governance/reviews/issue-208-2026-12-20-strength-checklists-batch-4-second-review.md
+# 2026-12-21: after the Confirmed head 408b002 the D-2022-01 section was re-marked as a study and the
+# implementation record and memory line were updated (maintainer's decision card of 2026-12-21,
+# "Fix Copilot, accept the limit"). The second review does not cover that change; a third, short
+# check followed. Third review (short check, claude-sonnet-5-5) at head fa3ae3a: Confirmed.
+# It leaves four non-material points in records unapplied (N1 to N4), recorded here as known
+# inaccuracies: the memory line still says "all as grey literature" (19 are; D-2022-01 is a study);
+# the implementation record says the limit on originals was accepted "as in the three merged batches",
+# which is true of batches 2 and 3 only (batch 1's drafters opened originals where a brief was silent);
+# its three pointers to "the last section" mean the section "Bot review and the maintainer's decision";
+# and its header sentence does not list the 2026-12-21 changes. Limits: no original opened for D-2022-01;
+# one model family. Only this record, the review report and the regenerated index follow head fa3ae3a.
+# Record: governance/reviews/issue-208-2026-12-21-strength-checklists-batch-4-third-review.md
+independent_review = "Confirmed"
+
+[changelog]
+decision = "Updated"
+reason = "Readers of 20 evidence briefs see a new source strength section."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "doctrine", "repository-architecture", "reader-navigation", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
+
+[synchronization.non_applicable]
+governance = "No playbook, rule or template changes."
+contributor-guidance = "No contributor instruction changes."
+doctrine = "No term, claim class, claim boundary or attribution text changes."
+repository-architecture = "Uses the existing checklist template."
+reader-navigation = "The new section headings are additions; no existing anchor changes."
+source-registry = "No registry row, state or date changes."
+evidence-indexes = "No classification or index entry changes."
+references = "REFERENCES.md is unchanged."
+report = "No report text, matrix row, strength or verdict changes; the register is not rebuilt."
+protocols = "No protocol relies on the checklists."

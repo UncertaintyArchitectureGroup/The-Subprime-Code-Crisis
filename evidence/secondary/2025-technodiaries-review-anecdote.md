@@ -37,6 +37,52 @@ a universal doubling, unsustainable cognitive load, hidden-bug prevalence or
 inevitable burnout. The inaccessible remainder remains an explicit gap rather
 than an inferred confirming study.
 
+## Source strength
+
+- Source kind: grey or vendor literature. Practitioner commentary on Medium;
+  only the accessible introduction of a member-only story was read, and it
+  contains one first-person anecdote, "not empirical survey evidence"
+  (opening paragraph; Documented content and limits). It reports no study of
+  its own.
+- Design (studies): Not applicable. The author's own first-person account;
+  see the grey-literature items.
+- Selection: Not applicable (grey literature; see "method stated" below).
+- Confounding: Not applicable (grey literature; see "method stated" below).
+- Measurement validity: Not applicable (grey literature; see "method stated"
+  below).
+- Precision and reported uncertainty: Not applicable (grey literature; see
+  "method stated" below).
+- Conflict of interest: Not applicable (grey literature; see "objectivity"
+  below).
+- Transparency of data, method or code: Not applicable (grey literature; see
+  "cites own sources" below).
+- Grey literature only:
+  - Producer authority and track record: Major concern. Published as Techno
+    Diaries; the author identity is unverified (Documented content and
+    limits). Track record is not stated in the brief.
+  - Method stated: Major concern. The account says logged review time in the
+    previous week doubled compared with the same period a year earlier and
+    attributes this to assistants; logs, absolute hours, change mix,
+    exposure, comparator selection and verification are unavailable
+    (Documented content and limits).
+  - Objectivity and conflict of interest: Minor concern. "Other funding or
+    commercial affiliations are unknown, not assumed absent"; the brief
+    records no vendor or sponsor link (Documented content and limits). A
+    funding or conflict-of-interest statement is not stated in the brief;
+    the member-only remainder was not obtained, and the original was not
+    opened on 2026-12-20 (the publisher host was refused by the proxy); the
+    accessible introduction read on 20 Oct 2026 UTC records none.
+  - Date and currency: Minor concern. Dated 29 October 2025; the public
+    title, date and accessible introduction were read on 20 Oct 2026 UTC /
+    21 Oct Europe/Warsaw (opening paragraph).
+  - Cites own sources: Major concern. The doubling rests on the author's own
+    logs, which are not available; no source is recorded for it (Documented
+    content and limits).
+- Design class and number of major concerns (strength itself is derived per
+  hypothesis, with fit, beside each matrix row): grey or vendor literature
+  without a stated method; three major concerns (producer authority, method
+  stated, cites own sources).
+
 ## Repository integration audit
 
 Primary /root (Sol), 2026-10-21, Europe/Warsaw. Primary Flow B for legacy

@@ -32,6 +32,62 @@ The 2023 R&D comparator is 45,427M, not CY2024 R&D. The previous report’s $45.
 
 **Source-author position:** issuer-reported results and management’s discussion. **Repository interpretation:** contextual scale and an accounting caution; none of these totals enters the scenario model. The statements do not establish enterprise AI ROI, minimum transformation spend, causation, senior review needs or marginal customer costs. Different companies, fiscal periods, classifications, depreciation/leases and shared assets limit comparability. Public issuer reporting and management incentives remain distinct from independent AI-effects research; no misconduct is inferred.
 
+## Source strength
+
+- Source kind: grey or vendor literature. The issuer's annual report on Form
+  10-K, a primary documentary financial record; it reports no research
+  design, and "The comparator is the specified issuer period, not an
+  AI/no-AI counterfactual" (Citation, version and documentary purpose;
+  Scope, units and documented figures).
+- Design (studies): Not applicable. No research design; see the
+  grey-literature items.
+- Selection: Not applicable (grey literature; see "method stated" below).
+- Confounding: Not applicable (grey literature; see "method stated" below).
+- Measurement validity: Not applicable (grey literature; see "method stated"
+  below).
+- Precision and reported uncertainty: Not applicable (grey literature; see
+  "method stated" below).
+- Conflict of interest: Not applicable (grey literature; see "objectivity"
+  below).
+- Transparency of data, method or code: Not applicable (grey literature; see
+  "cites own sources" below).
+- Grey literature only:
+  - Producer authority and track record: No concern for the figures used.
+    Alphabet's own Form 10-K for the year ended 31 December 2024, accession
+    0001652044-25-000014, full original HTML retrieved with its SHA-256
+    recorded; the issuer is the first-hand record of its own consolidated
+    accounts (Citation, version and documentary purpose).
+  - Method stated: No concern for the figures used. Period CY2024, unit USD
+    millions, sign convention and the statement and line of each figure
+    (Item 7; Item 8 income and cash-flow statements) are given, and what R&D
+    includes is stated (Scope, units and documented figures; Reconciliation
+    and removed uses). The lines "do not isolate coding tools, review
+    infrastructure or AI-specific use"; that limits fit, which is judged
+    beside each matrix row.
+  - Objectivity and conflict of interest: Minor concern. The source is
+    "issuer-reported results and management’s discussion", and "Public
+    issuer reporting and management incentives remain distinct from
+    independent AI-effects research; no misconduct is inferred"
+    (Interpretation, limitations and incentives). A funding or conflict
+    statement: not stated in the brief; original not opened on 2026-12-20. Product: the figures used are company-wide expense and cash
+    lines that evaluate no tool, and the brief does not record what Alphabet
+    sells; judgment: the issuer's interest in its own reporting is visible,
+    but the condition for `Major concern` (a product of the kind a study
+    evaluates) does not arise for these lines.
+  - Date and currency: No concern. A filed record for the closed period
+    CY2024, accessed 2026-10-20; the figures are used only as CY2024
+    actuals, and the 2025 guidance is not adopted (Scope, units and
+    documented figures; Reconciliation and removed uses).
+  - Cites own sources: Not applicable. The figures are the issuer's own
+    consolidated statements, the primary record; the brief refers to "The
+    financial statements’ audit", which "does not independently validate
+    this repository’s AI interpretation" (Citation, version and documentary
+    purpose).
+- Design class and number of major concerns (strength itself is derived per
+  hypothesis, with fit, beside each matrix row): grey or vendor literature,
+  an issuer's financial filing with stated period, units and lines; no major
+  concerns.
+
 ## Repository use and placement
 
 The exact table belongs in the **cost-context appendix**, not as a budget needed to reproduce an AI productivity result. Ch2 links that boundary. README/REFERENCES provide navigation. The hypothetical sensitivity model uses no corporate totals or allocation inferred from these statements.
