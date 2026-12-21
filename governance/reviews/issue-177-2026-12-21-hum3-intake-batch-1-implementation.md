@@ -89,7 +89,8 @@ result.
 | P-2026-33 | `9f335d21690360384bff90435dd2e6bafb64adef34b3e4bc11f6e3f58844e244` | 72 / 0 | 128 / 7 |
 | P-2026-34 | `ebcd0de2da83aeeedca16ebdd1240b5eec0ce72c16249c037b5b506ec39db743` | 65 / 0 | 221 / 14 |
 
-Counts before the review 1 corrections; the counts after them are in
+The counts above and the list of numbers not found below are from before the
+review 1 corrections; the counts after them are in
 *Corrections after independent review 1*. The P-2026-34 text copy is the
 default `pdftotext` mode (review 2, part A, O9).
 
@@ -257,14 +258,41 @@ Applied with the reviewer's text:
   the table note), O9 (text-copy mode named).
 
 Part B, O3 and O4 ask for no change. These edits follow part A's `Confirmed`
-outcome and are not record-only, so they are covered by the check that the
-maintainer chooses, not by review 2.
+outcome and are not record-only, so review 2 does not cover them. Under the
+round limit the maintainer chose "Fix, then one short check" (decision card,
+2026-12-21); review 3 is that check.
 
 Checks after these corrections (calling session): validator and evidence-state
 check passed; `tools/claim_check.py` gives P-2026-31 quotes 50 found, 0 not
 found, numbers 225 and 20; P-2026-32 quotes 49 and 0, numbers 234 and 10;
 P-2026-33 quotes 71 and 0, numbers 127 and 6; P-2026-34 quotes 65 and 0,
 numbers 221 and 14.
+
+## Independent review 3 and what followed
+
+[Review 3](issue-177-2026-12-21-hum3-intake-batch-1-review-3.md), a short
+check in a new clean session at head `b707a3e`, returned `Confirmed` for the
+corrections made after review 2. The session reported its model as
+`claude-sonnet-5-6`; the calling session asked for the role's default model
+(sonnet) and did not choose the version.
+
+After it, only state and record text changed: the front matter of the four
+briefs now reads `independent_review = "Confirmed"`; each brief's *Independent
+review* section lists reviews 2 and 3 (N5); the P-2026-33 brief says the press
+report was "not opened by any independent reviewer" (N5); this record states
+the maintainer's round-limit choice (N1) and the scope of the table note (N6).
+These edits were not reviewed again.
+
+Not applied, so that the brief, registry and index text stays the text review 3
+confirmed: N2 (registry row P-2026-34: the churn trends are measured across
+all 1,240 repositories, not only the 608), N3 (P-2026-34: "a falling modelled
+trend" instead of "falling month by month"), N4 (P-2026-31: only pull requests
+reviewed is a throughput count) and N7 (index entry wording). They are
+non-material wording points and are open for the step that proposes `Verified`
+for these sources.
+
+No review of this batch provides the model-diversity check outside the Claude
+family.
 
 ## Integration audit (started)
 

@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "961cd9d83d42fcce86fedcbd0c0a4885afc7159d1157949f83d7156c084a26a0",
+    "digest": "206eac9ebe656e9d9d5d656d59f022c921e0dd90431623978c5a4a89428e99de",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "a3da9daad0d80c1c7b5bfd84a15e3b1eb8d76608d83d08136d6a8d5597937767"
+        "sha256": "799ddab28866bce44b3a77f43dc95c94eadfc5473b93042f86a3e7d9972049c0"
       },
       {
         "path": "CITATION.cff",
@@ -542,7 +542,7 @@
       {
         "path": "evidence/primary/2026-ai-reviewer-maintenance-burden.md",
         "identity_mode": "content",
-        "sha256": "6d55570b84c3745aee2ce80400dfa575057de268fb94a097f220ef2add086cc1"
+        "sha256": "456ef853e298dbbd19b50144a3317d52c816a52bda71949d0acf0a94d4d04605"
       },
       {
         "path": "evidence/primary/2026-anthropic-employment-and-organization.md",
@@ -592,7 +592,7 @@
       {
         "path": "evidence/primary/2026-fang-conversation-to-contribution.md",
         "identity_mode": "content",
-        "sha256": "7fecffa8a96c53dd0a096c6820575ebfb8480ca116dbc42651568e5d93db6301"
+        "sha256": "2656920aa4dcab40ca458f1c11ecefe77bd128fc2581fe467ec693a54b991d02"
       },
       {
         "path": "evidence/primary/2026-gardella-pair-programming-retention.md",
@@ -637,7 +637,7 @@
       {
         "path": "evidence/primary/2026-meta-radar-low-risk-code-review.md",
         "identity_mode": "content",
-        "sha256": "bd9d302f3fdd7130e2119510e81e52c0381ebc782cd6d76d2b27ddd65afeb5e0"
+        "sha256": "cc1db207c60f4bfb501b8e44bd0a28da82c791aed03e51ce3e07d41f5ca2d3ce"
       },
       {
         "path": "evidence/primary/2026-metr-productivity-design-update.md",
@@ -682,7 +682,7 @@
       {
         "path": "evidence/primary/2026-working-with-ai-agents-code-test-review.md",
         "identity_mode": "content",
-        "sha256": "62bfdcdcad517012d83f6ba3d4bb097134759ee3fb499884419c2ae3ebea5047"
+        "sha256": "16e66d719cfcd35aafe594327b655ae54e41cbcd2ea546243cc3cb1cdaecdca4"
       },
       {
         "path": "evidence/primary/2026-writing-code-vs-shipping-code.md",
@@ -802,7 +802,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "006e7bf06eb61cc7d6c4c58d6b2a143cef0189c9fef45c0b679f17ed6378e004"
+        "sha256": "90ce7eb1926466720da01b607295f84fbbd9c9e86f80ecd2015b64a2af8606ee"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -1762,7 +1762,7 @@
       {
         "path": "governance/reviews/issue-177-2026-12-21-hum3-intake-batch-1-implementation.md",
         "identity_mode": "content",
-        "sha256": "1025838cdaced669212ce8b876463e148fa6c36a2ba59d4678391f1c275a3a70"
+        "sha256": "62d3cfa59fa013fa3dd716d8b13887c9ec9864f7ee688e2fda980c57fe3500be"
       },
       {
         "path": "governance/reviews/issue-177-2026-12-21-hum3-intake-batch-1-review-1-part-a.md",
@@ -1783,6 +1783,11 @@
         "path": "governance/reviews/issue-177-2026-12-21-hum3-intake-batch-1-review-2-part-b.md",
         "identity_mode": "content",
         "sha256": "3edbf1e1fd5bd7381fbc51c2595b8395afe2908195cd5939270a6bbde3462686"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-21-hum3-intake-batch-1-review-3.md",
+        "identity_mode": "content",
+        "sha256": "268d32b5e8a6a8322521e7eaa03fd0da29104db7eda5c0c6741dd57f576e8e72"
       },
       {
         "path": "governance/reviews/issue-177-2026-12-21-hum3-queries.json",
@@ -2883,6 +2888,11 @@
         "path": "governance/work-records/2026-12-21-issue-177-hum3-flow-e-search.toml",
         "identity_mode": "content",
         "sha256": "271c4d7ad7554dd13a6af4462e9ea7ccb59327c611bb08b974666f385aa8e7ac"
+      },
+      {
+        "path": "governance/work-records/2026-12-21-issue-177-hum3-intake-batch-1.toml",
+        "identity_mode": "content",
+        "sha256": "f53f28d42fa5b5351aec2bb8353cc4f6253f8ee56e58bde0e2c8c3581a86d67b"
       },
       {
         "path": "governance/work-records/README.md",
@@ -7785,6 +7795,13 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-177-2026-12-21-hum3-intake-batch-1-review-3.md",
+      "title": "Issue #177 AC-6, HUM-3 intake batch 1: independent review 3 (short check after review 2)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-177-2026-12-21-hum3-queries.json",
       "title": "governance/reviews/issue-177-2026-12-21-hum3-queries.json",
       "instructions": [
@@ -9320,6 +9337,13 @@
     {
       "path": "governance/work-records/2026-12-21-issue-177-hum3-flow-e-search.toml",
       "title": "governance/work-records/2026-12-21-issue-177-hum3-flow-e-search.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-21-issue-177-hum3-intake-batch-1.toml",
+      "title": "governance/work-records/2026-12-21-issue-177-hum3-intake-batch-1.toml",
       "instructions": [
         "AGENTS.md"
       ]

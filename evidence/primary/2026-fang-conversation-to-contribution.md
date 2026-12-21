@@ -3,7 +3,7 @@ source_ids = ["P-2026-34"]
 evidence_review = "Reviewed brief"
 integration_audit = "In progress"
 last_verified = "—"
-independent_review = "Corrections required"
+independent_review = "Confirmed"
 current_use = ["REFERENCES.md"]
 +++
 
@@ -605,5 +605,11 @@ Differences found against the v1 PDF:
   **Corrections required**; [record](../../governance/reviews/issue-177-2026-12-21-hum3-intake-batch-1-review-1-part-a.md).
   Its findings are applied in this text, except those that the batch 1
   implementation record lists as not changed; where a fix was applied with a
-  difference, the batch 1 implementation record says so. The repeat review
-  is recorded in the work record of this change.
+  difference, the batch 1 implementation record says so.
+- Review 2 (Claude Sonnet 5.5, head `101505d`): **Confirmed** for this source;
+  [record](../../governance/reviews/issue-177-2026-12-21-hum3-intake-batch-1-review-2-part-a.md).
+- Review 3 (short check, Claude Sonnet 5.6, `claude-sonnet-5-6`, head
+  `b707a3e`): **Confirmed**;
+  [record](../../governance/reviews/issue-177-2026-12-21-hum3-intake-batch-1-review-3.md).
+  Its wording observations on the brief text are not applied, so the text is
+  the one it confirmed; the implementation record lists them.

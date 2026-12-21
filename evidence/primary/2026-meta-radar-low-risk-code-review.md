@@ -3,7 +3,7 @@ source_ids = ["P-2026-33"]
 evidence_review = "Reviewed brief"
 integration_audit = "In progress"
 last_verified = "—"
-independent_review = "Corrections required"
+independent_review = "Confirmed"
 current_use = ["REFERENCES.md"]
 +++
 
@@ -436,7 +436,7 @@ written by 31 authors whose only printed affiliation is Meta, on Meta's
 internal telemetry of Meta engineers' diffs and of Meta's own AI agents' diffs;
 it evaluates a system Meta built and operates; the data are not released. The
 users whose data are analysed are the firm's own engineers, not external
-customers. A press report (above; not opened by either independent reviewer)
+customers. A press report (above; not opened by any independent reviewer)
 says that Meta released a terminal-based coding agent in beta in August 2026;
 whether it is sold, and on what terms, is not established here. The results
 could promote readings favourable to automated review and to agentic code
@@ -566,5 +566,12 @@ match the original.
   **Corrections required**; [record](../../governance/reviews/issue-177-2026-12-21-hum3-intake-batch-1-review-1-part-b.md).
   Its findings are applied in this text, except those that the batch 1
   implementation record lists as not changed; where a fix was applied with a
-  difference, the batch 1 implementation record says so. The repeat review
-  is recorded in the work record of this change.
+  difference, the batch 1 implementation record says so.
+- Review 2 (Claude Sonnet 5.5, head `101505d`): **Corrections required**; its
+  findings are applied;
+  [record](../../governance/reviews/issue-177-2026-12-21-hum3-intake-batch-1-review-2-part-b.md).
+- Review 3 (short check, Claude Sonnet 5.6, `claude-sonnet-5-6`, head
+  `b707a3e`): **Confirmed**;
+  [record](../../governance/reviews/issue-177-2026-12-21-hum3-intake-batch-1-review-3.md).
+  Its wording observations on the brief text are not applied, so the text is
+  the one it confirmed; the implementation record lists them.
