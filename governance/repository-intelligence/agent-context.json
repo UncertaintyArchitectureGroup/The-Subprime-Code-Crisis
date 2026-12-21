@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "d1b514cfed5638c09d0231aee54a7d6baea4379d1f95dde7b3ed0931d142b4a8",
+    "digest": "96264377f17b36bb7b271cf2bdf45710b61489b13d59d1de80ba4b94183a5972",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -442,7 +442,7 @@
       {
         "path": "evidence/primary/2025-collante-llms-code-review-process.md",
         "identity_mode": "content",
-        "sha256": "788e88846cbf0270ae569381d392cd5284f1cb3bb3d8f71ff245d00baeec7122"
+        "sha256": "18041dcc9b6af3fe10c0d24b0ad074290ddf3a5f513623e2d93d8520d0f205e4"
       },
       {
         "path": "evidence/primary/2025-deloitte-genai-q4.md",
@@ -627,7 +627,7 @@
       {
         "path": "evidence/primary/2026-khojah-same-scrutiny-more-time.md",
         "identity_mode": "content",
-        "sha256": "843c1c093a9647f365dd63fc54af1dc6061418ca3b57369b05efa38bbc16d6c5"
+        "sha256": "222a27ccba417bc90a312f1f60d6142c2f8b56eda66b9bec81ae157740e63dac"
       },
       {
         "path": "evidence/primary/2026-kim-generative-ai-solo-entrepreneurship.md",
@@ -647,7 +647,7 @@
       {
         "path": "evidence/primary/2026-martin-lopez-more-code-less-understanding.md",
         "identity_mode": "content",
-        "sha256": "89994b7e0bc3a36e4358993b208f281b5842a3e4ce7c05d9f542a28498c55c03"
+        "sha256": "66fa8d83653fa0cb8b21817a6af7b09ace62c66b44e40d7d6ebeee76cdc0c1a1"
       },
       {
         "path": "evidence/primary/2026-meta-radar-low-risk-code-review.md",
@@ -712,12 +712,12 @@
       {
         "path": "evidence/primary/2026-yu-habituation-at-the-gate.md",
         "identity_mode": "content",
-        "sha256": "2dc04bdca1b75205e10127d4b36fb093e67fc4de04df910ed8e8e85fddef196b"
+        "sha256": "68e731cf475d39627bf1f10189594d63f7e1b7917422471cc942ed8767ed0012"
       },
       {
         "path": "evidence/primary/README.md",
         "identity_mode": "content",
-        "sha256": "2e0f5f834c94b9b434f419b88268eeb6db67278bb58073807c721a17c8550b6e"
+        "sha256": "53b7d87866fbf0f9210c20f85abb53353c36b20619242804322e66b0a73ff5e7"
       },
       {
         "path": "evidence/secondary/2023-boeckeler-genai-delivery.md",
@@ -1812,7 +1812,7 @@
       {
         "path": "governance/reviews/issue-177-2026-12-21-hum3-intake-batch-2-implementation.md",
         "identity_mode": "content",
-        "sha256": "52fcf44cd7a91a1c8ef919e50e40fd47d4951ed16b85b7bdac1d78ccc7345791"
+        "sha256": "f71592fbca2acaae7c432b7d3afda2a99841792b5ff18bfad1470228f910d316"
       },
       {
         "path": "governance/reviews/issue-177-2026-12-21-hum3-intake-batch-2-review-1-part-a.md",

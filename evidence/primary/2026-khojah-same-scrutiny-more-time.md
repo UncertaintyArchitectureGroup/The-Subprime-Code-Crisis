@@ -17,10 +17,7 @@ Registered and briefed under Flow A in
 Flow A" in the [HUM-3 Candidate
 Register](../../governance/reviews/issue-177-2026-12-21-hum3-candidates.json)).
 Evidence review is **Reviewed brief**. Integration audit is **In progress**:
-this PR does not propose `Verified`. The front-matter value
-`independent_review = "Corrections required"` is a placeholder, because the
-validator accepts only the four review outcomes. No independent review of this
-brief has taken place yet, and none is claimed.
+this PR does not propose `Verified`. Independent review 1 (2026-12-21, head `fe6133f`) returned `Corrections required`; its corrections are applied in commit `76812b6`. Independent review 2, part A (2026-12-21, head `76812b6`) also returned `Corrections required`. The front-matter value `independent_review = "Corrections required"` records that outcome.
 
 Each finding below carries a locator and a verbatim quote (E7,
 [#181](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/181)).
@@ -162,7 +159,7 @@ reviewing code perceived as LLM-generated?" (RQ2).
   for the higher- and lower-trust groups.
 - **Statements of closer review and of lighter review both occur.** Locator:
   §V, page 7: "Many also mentioned that they reviewed LLM-labelled code more
-  thoroughly" (no count). Locator: §VI-A, page 8: the authors say that participants who reported no change still tended to pay brief attention to the prompt or the labelled segments, as "a quick, instinctive check for obvious issues", and quote one engineer: "I would take a glance to see if it is doing something absolutely stupid, or else, I would depend on the test cases". One test manager who trusted AI more said they did
+  thoroughly" (no count). Locator: §VI-A, page 8: the authors say that participants who reported no change still tended to pay brief attention to the prompt or the labelled segments, as "a quick, instinctive check for obvious issues", and quote one engineer: "I would take a glance to see if it is doing something absolutely stupid, or else, I would depend on the test cases". That quote is the authors' example of extra attention; the statement of lighter review is the next one. One test manager who trusted AI more said they did
   not pay much attention to labelled code "unless they had extra time" (page 8),
   yet spent less time on the two unlabelled files than on the two labelled ones
   (§VII, page 10; no values, and the files differ).
@@ -385,7 +382,7 @@ and introduction (second arm, F05). Differences found against the v2 PDF:
    distinguish` for part 2.
 3. *"Did not change".* The first arm states unchanged thoroughness. The result
    is an interval that includes zero ([-0.07, 0.10]) with no equivalence margin,
-   and two segments differ in opposite directions; both facts are missing.
+   and the plotted centres of two segments differ in opposite directions inside overlapping intervals; both facts are missing.
 4. *"Up to 60%".* The second arm repeats it from the introduction. Figure 5
    shows about 39% for that segment, and little or no increase in four of seven.
 5. *Magnitudes.* "Posterior magnitudes not yet read" is now filled: 0.33 [0.09,
@@ -428,6 +425,5 @@ versions and dates agree with the original.
 
 - Primary agent: #177 AC-6 intake batch 2 source-reviewer (Claude Opus 5.6,
   `claude-opus-5-6`).
-- Proposed independent reviewer: a model that did not write this brief, in a
-  clean session without the author's notes, opening the original.
-- Outcome: none yet. The front-matter value is a placeholder.
+- Independent reviewer: `claude-sonnet-5-6`, clean sessions without the author's notes; review 1, part A, at head `fe6133f`; review 2, part A, at head `76812b6`.
+- Outcome: `Corrections required` (both rounds). Reports: [review 1, part A](../../governance/reviews/issue-177-2026-12-21-hum3-intake-batch-2-review-1-part-a.md) and [review 2, part A](../../governance/reviews/issue-177-2026-12-21-hum3-intake-batch-2-review-2-part-a.md). The corrections of both rounds are applied in this text. No `Verified` state is proposed.

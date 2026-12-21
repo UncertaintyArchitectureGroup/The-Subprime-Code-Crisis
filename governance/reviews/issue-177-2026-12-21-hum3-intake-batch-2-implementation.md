@@ -76,9 +76,7 @@ the abstract and the phase results.
 
 ## Quotes and numbers check (E7)
 
-`python3 tools/claim_check.py <brief> --source <pdftotext copy>`, final runs by
-the source-reviewer sessions and repeated by the calling session with the same
-result.
+`python3 tools/claim_check.py <brief> --source <pdftotext copy>`, runs before review 1 by the source-reviewer sessions, repeated by the calling session with the same result; the counts after the corrections are given under *Corrections after independent review 1*.
 
 | Source | Text copy (mode) SHA-256 | Quotes found / not found | Numbers found / not found |
 | --- | --- | --- | --- |
@@ -131,9 +129,8 @@ No brief marks any part of HUM-3 or any rival `Supports` or `Weakens`.
 ## Decisions and judgment calls
 
 1. **States.** As in batch 1: `Reviewed brief`, integration audit `In
-   progress`, and `independent_review = "Corrections required"` as a schema
-   placeholder until the review of this batch reports; each brief says so.
-2. **P-2026-38, conflict of interest `Major concern`.** One of nine authors is
+   progress`, and `independent_review = "Corrections required"`, which was a schema placeholder before review 1. Review 1 returned `Corrections required`, so the value now records an outcome; each brief's state paragraph and *Independent review* section say so.
+2. **P-2026-38, conflict of interest: `Major concern` before review 1, now `No concern`.** One of nine authors is
    listed with Schneider Electric. The mark rests on a company blog page about
    a copilot that generates PLC code, which the session read only as extracts
    from a web-fetch tool; a direct request was refused by the proxy. Batch 1's
@@ -214,6 +211,42 @@ Checks after the corrections (calling session, 2026-12-21): validator and
 evidence-state check passed; `tools/claim_check.py` against the same text
 copies gives P-2026-35 quotes 36 found, 0 not found, numbers 192 and 24; P-2026-36 quotes 41 and 0, numbers 125 and 23; P-2026-37 quotes 41 and 0, numbers 141 and 0;
 P-2026-38 quotes 50 and 0, numbers 252 and 7.
+
+## Corrections after independent review 2
+
+Reports: [part A](issue-177-2026-12-21-hum3-intake-batch-2-review-2-part-a.md)
+and [part B](issue-177-2026-12-21-hum3-intake-batch-2-review-2-part-b.md), both
+by `claude-sonnet-5-6` at head `76812b6`, both `Corrections required`. Both
+found every finding of review 1 applied and no error in a number, mark, count
+or direction. No direction for HUM-3 or a rival changed.
+
+- **Material (M1 of both parts): the briefs denied that a review had taken
+  place.** After review 1 the calling session did not update the state
+  paragraph and the *Independent review* section of the four briefs, nor
+  decision 1 of this record. Corrected with each part's texts: part A's in the
+  P-2026-35 and P-2026-36 briefs, part B's in the P-2026-37 and P-2026-38
+  briefs.
+- **Applied with a difference.**
+  - Part A, fix (c): the link to the review 2 report is added, as the reviewer
+    asked, and one sentence is added: "The corrections of both rounds are
+    applied in this text."
+  - Part B, fix (c): "Applied in this text." is added to the review 2 line, as
+    the reviewer provided for.
+  - Decision 1 of this record: the two parts gave different texts for the same
+    sentence. Part B's replacement is used because it replaces the stale
+    wording; part A's text only adds a sentence after it. For the sentence
+    about the E7 runs (part A O5, part B O4) part B's text is used because it
+    names the section that holds the later counts.
+- **Non-material observations, all applied as written:** part A O1 (ALT-5 cell
+  label), O2 (which statement shows lighter review), O3 (saccade wording in
+  the screening comparison), O4 (index entry, "on average"); part B O1
+  (conditional premise of the residual-spread estimate), O2 (locator of the
+  company blog page restored; the page was not requested again), O3 (heading
+  of decision 2).
+
+This was the second `Corrections required` for both parts. Under the round
+limit of `governance/independent-review.md` the next step is the maintainer's
+decision; it is recorded below when taken.
 
 ## Integration audit (started)
 

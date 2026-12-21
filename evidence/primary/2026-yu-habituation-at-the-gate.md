@@ -17,11 +17,7 @@ Registered and briefed under Flow A in
 "Accept for Flow A" in the [HUM-3 Candidate
 Register](../../governance/reviews/issue-177-2026-12-21-hum3-candidates.json)).
 Evidence review is **Reviewed brief**. Integration audit is **In progress**:
-this PR does not propose `Verified`. No independent review of this brief has
-taken place yet. The front-matter value `independent_review = "Corrections
-required"` is a placeholder used in these intakes, because the validator
-accepts only the four review outcomes; it is not the outcome of a review. The
-calling session's batch 2 implementation record holds the registration,
+this PR does not propose `Verified`. Independent review 1 (2026-12-21, head `fe6133f`) returned `Corrections required`; its corrections are applied in commit `76812b6`. Independent review 2, part A (2026-12-21, head `76812b6`) also returned `Corrections required`. The front-matter value `independent_review = "Corrections required"` records that outcome. The calling session's batch 2 implementation record holds the registration,
 synchronisation and trace.
 
 Each finding below carries a locator and a verbatim quote (E7,
@@ -308,7 +304,7 @@ ratings.
 | ALT-1 (capability or substitute absorbs the volume) | Cannot distinguish (indirect) | Fewer comments and more approvals would also follow if reviewers learned which agent changes are sound, or if full reading was never the baseline (approval began near 30% with about one inline comment per review; Table 1, page 2, and §3.2, page 3). Longer latency is not what spare capacity alone would suggest, but it is elapsed time without a test. Quality is not measured: "we lack a direct measure of agent code quality over time" (§4.5, page 4). |
 | ALT-2 (transitional adaptation) | Cannot distinguish (indirect) | Within a window of at most 207 days, latency was longer and comments fewer late than early, so no recovery on these proxies is seen. But no early mismatch is measured, no adaptation period was set, and calibrated trust, one of the authors' three accounts (§4.2, page 4), would itself be an adaptation. Without a quality or detection outcome the source shows neither successful nor failed adaptation. |
 | ALT-3 (task mix, scope or counting) | Cannot distinguish (indirect) | Flat monthly median size (§4.1, page 4) speaks against smaller pull requests as the reason for more approvals. Task type, risk, repository and review round are not controlled, and size is not reported by reviewer experience. Fewer comments per review may partly be a change in the mix of review outcomes. |
-| ALT-5 (selection, setting or concurrent change) | Cannot distinguish (indirect) | The authors report that the shift goes with experience rather than date in per-reviewer models (mean coefficients +0.11 and −0.007, without uncertainty; §4.1, page 4). The paper does not say that either predictor is standardised; as one counts reviews and the other days, the two sizes may not be comparable. Human approval did not rise in parallel (Figure 2, page 3), which speaks against a general rise in leniency, not against improving agents. For ALT-5: agents were updated during the window (§1, page 1); the interval excludes zero for Copilot only (Table 2, page 3); the human comparison is population-level and the agent rate fell to the human level again in May; and, of the within-reviewer test against human pull requests, the authors say that "the per-reviewer calendar split yields only 26 agent-side reviewers with sufficient data in both periods" (page 4). The cohort is those who went on to review at least ten agent pull requests. No comparison tests the association between volume per receiver and the responses, which is what ALT-5 addresses in part 2. The design limits are recorded under *Source strength*. |
+| ALT-5 (selection, setting or concurrent change) | Cannot distinguish (indirect) | The authors report that the shift goes with experience rather than date in per-reviewer models (mean coefficients +0.11 and −0.007, without uncertainty; §4.1, page 4). The paper does not say that either predictor is standardised; as one counts reviews and the other days, the two sizes may not be comparable. Human approval did not rise in parallel (Figure 2, page 3), which speaks against a general rise in leniency, not against improving agents. Leaving ALT-5 open: agents were updated during the window (§1, page 1); the interval excludes zero for Copilot only (Table 2, page 3); the human comparison is population-level and the agent rate fell to the human level again in May; and, of the within-reviewer test against human pull requests, the authors say that "the per-reviewer calendar split yields only 26 agent-side reviewers with sufficient data in both periods" (page 4). The cohort is those who went on to review at least ten agent pull requests. No comparison tests the association between volume per receiver and the responses, which is what ALT-5 addresses in part 2. The design limits are recorded under *Source strength*. |
 | ALT-6b (remedy adds too little) | Not applicable | No remedy is compared with unchanged practice. |
 
 **Source hypothesis comparison.** HUM-3 part 2 predicts longer waiting or
@@ -529,7 +525,5 @@ Differences found against the v1 PDF:
 
 - Primary agent: #177 AC-6 intake batch 2 source-reviewer (Claude Opus 5.6,
   `claude-opus-5-6`).
-- Proposed independent reviewer: a model that did not write this brief, in a
-  clean session without the author's notes, opening the original.
-- Outcome: none yet; the front-matter value is a placeholder (see *Current
-  state*).
+- Independent reviewer: `claude-sonnet-5-6`, clean sessions without the author's notes; review 1, part A, at head `fe6133f`; review 2, part A, at head `76812b6`.
+- Outcome: `Corrections required` (both rounds). Reports: [review 1, part A](../../governance/reviews/issue-177-2026-12-21-hum3-intake-batch-2-review-1-part-a.md) and [review 2, part A](../../governance/reviews/issue-177-2026-12-21-hum3-intake-batch-2-review-2-part-a.md). The corrections of both rounds are applied in this text. No `Verified` state is proposed.

@@ -16,10 +16,7 @@ Registered and briefed under Flow A in
 (HUM-3 candidate H08, routed "Accept for Flow A" in the [HUM-3 Candidate
 Register](../../governance/reviews/issue-177-2026-12-21-hum3-candidates.json)).
 Evidence review is **Reviewed brief**. Integration audit is **In progress**:
-`Verified` is not proposed. No independent review of this brief has taken
-place. The front-matter value `independent_review = "Corrections required"` is
-the placeholder used in these intakes before review, because the validator
-accepts only the four review outcomes; it reports no outcome.
+`Verified` is not proposed. The front-matter value `independent_review = "Corrections required"` was the pre-review placeholder used in these intakes. Independent review 1 (2026-12-21) returned `Corrections required`; its findings are applied in this text (see *Independent review*). Independent review 2 (2026-12-21) returned `Corrections required` for this state wording; that is the recorded outcome.
 
 Each finding below carries a locator and a verbatim quote (E7,
 [#181](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/181)).
@@ -204,7 +201,7 @@ Recomputed by script from the paper's numbers.
   up to 319 that fit are multiples of 78. They do not fit 310, the stated sample
   size, or 300. The base of the percentages is not stated.
 - Figure 3 against Table 2: the boxes run from about 8 to 10 hours and about 20
-  to 25 hours (read off the figure, approximate). With 1,367 observations in each of two groups, a standard error of 0.0745 implies a residual standard deviation of about 1.95 in log1p hours, which
+  to 25 hours (read off the figure, approximate). If there were 1,367 observations in each of two groups, a standard error of 0.0745 would imply a residual standard deviation of about 1.95 in log1p hours, which
   would put the middle half of assisted PRs at roughly 2 to 36 hours. Fewer merged controls would imply a smaller value, but still far wider than the boxes unless there were only a handful. The boxes
   are far too narrow for that, so the figure probably does not show the raw
   spread its caption, "The distribution of merge times", suggests. The paper does
@@ -453,4 +450,5 @@ Title, authors, version, dates and the 9 and 23 hour medians agree.
   `claude-opus-5-6`).
 - Proposed independent reviewer: a model that did not write this brief, in a clean
   session without the author's notes, opening the original.
-- Outcome: none yet. The front-matter value is a placeholder.
+- Review 1 (Claude Sonnet 5.6, `claude-sonnet-5-6`, head `fe6133f`): **Corrections required**; [record](../../governance/reviews/issue-177-2026-12-21-hum3-intake-batch-2-review-1-part-b.md). Its findings are applied in this text; where one was applied with a difference, the batch 2 implementation record says so.
+- Review 2 (Claude Sonnet 5.6, `claude-sonnet-5-6`, head `76812b6`): **Corrections required** (state wording); [record](../../governance/reviews/issue-177-2026-12-21-hum3-intake-batch-2-review-2-part-b.md). Applied in this text.

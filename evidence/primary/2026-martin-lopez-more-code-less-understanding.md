@@ -16,10 +16,7 @@ Registered and briefed under Flow A in
 (HUM-3 candidate H16, routed "Accept for Flow A" in the [HUM-3 Candidate
 Register](../../governance/reviews/issue-177-2026-12-21-hum3-candidates.json)).
 Evidence review is **Reviewed brief**. Integration audit is **In progress**:
-this change does not propose `Verified`. The front-matter value
-`independent_review = "Corrections required"` is a schema placeholder used
-before review (the validator accepts only the four review outcomes). No
-independent review of this brief has taken place, and none is claimed.
+this change does not propose `Verified`. The front-matter value `independent_review = "Corrections required"` was the pre-review placeholder used in these intakes. Independent review 1 (2026-12-21) returned `Corrections required`; its findings are applied in this text (see *Independent review*). Independent review 2 (2026-12-21) returned `Corrections required` for this state wording; that is the recorded outcome.
 
 Each finding below carries a locator and a verbatim quote (E7,
 [#181](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/181)).
@@ -353,7 +350,7 @@ answering time; (e) contrasts by category and for D4, and editor switches.
   holds a large loss and a gain. Minor concern for (d): intervals are given for
   the main and interaction models, only p-values for session 1. Major concern
   for (e): no measure of uncertainty.
-- Conflict of interest: No concern. Funding is stated (acknowledgements, page 14): project PID2024-156482NB-I00, "funded by MICIU/AEI/10.13039/501100011033 and by the ESF+", and the Swiss National Science Foundation (project 219294). A conflict-of-interest statement is not stated: none was found on the title page, in the footnotes, in sections I to VI or in the end matter. An industry affiliation is visible: page 1 says "Ana Lourdes Sanz is with Schneider Electric"; her role, and whether the company's staff took part, are not stated. The other eight authors are listed at universities. Product and judgment: the study evaluates AI coding assistants. Neither the paper nor any opened and registered page read for this brief shows that Schneider Electric sells a tool of that kind (a company blog page about a PLC code copilot was seen only as web-fetch extracts, and a direct request was refused), so no qualifying vendor link is established. Re-judge this item if such a page is opened and registered.
+- Conflict of interest: No concern. Funding is stated (acknowledgements, page 14): project PID2024-156482NB-I00, "funded by MICIU/AEI/10.13039/501100011033 and by the ESF+", and the Swiss National Science Foundation (project 219294). A conflict-of-interest statement is not stated: none was found on the title page, in the footnotes, in sections I to VI or in the end matter. An industry affiliation is visible: page 1 says "Ana Lourdes Sanz is with Schneider Electric"; her role, and whether the company's staff took part, are not stated. The other eight authors are listed at universities. Product and judgment: the study evaluates AI coding assistants. Neither the paper nor any opened and registered page read for this brief shows that Schneider Electric sells a tool of that kind (a company blog page about a PLC code copilot, https://blog.se.com/digital-transformation/artificial-intelligence/2025/11/14/engineering-at-scale-how-ai-is-transforming-plc-coding/, was seen only as web-fetch extracts, and a direct request was refused), so no qualifying vendor link is established. Re-judge this item if such a page is opened and registered.
 - Transparency of data, method or code: Minor concern. Method, tasks and models
   are described, and the paper says "Study material and data are publicly
   available" with an address (reference [11]); the package could not be opened
@@ -476,5 +473,5 @@ Its main numbers match the original. Differences found:
   `claude-opus-5-6`).
 - Proposed independent reviewer: a model that did not write this brief, in a
   clean session without the author's notes, opening the original.
-- Outcome: none yet. The front-matter value is a placeholder (see *Current
-  state*).
+- Review 1 (Claude Sonnet 5.6, `claude-sonnet-5-6`, head `fe6133f`): **Corrections required**; [record](../../governance/reviews/issue-177-2026-12-21-hum3-intake-batch-2-review-1-part-b.md). Its findings are applied in this text; where one was applied with a difference, the batch 2 implementation record says so.
+- Review 2 (Claude Sonnet 5.6, `claude-sonnet-5-6`, head `76812b6`): **Corrections required** (state wording); [record](../../governance/reviews/issue-177-2026-12-21-hum3-intake-batch-2-review-2-part-b.md). Applied in this text.
