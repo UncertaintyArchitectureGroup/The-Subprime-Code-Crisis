@@ -14,8 +14,16 @@ human_decision = "Issue #208 with AC-5 was approved by the maintainer on 2026-12
 # 2026-12-21: after the Confirmed head 408b002 the D-2022-01 section was re-marked as a study and the
 # implementation record and memory line were updated (maintainer's decision card of 2026-12-21,
 # "Fix Copilot, accept the limit"). The second review does not cover that change; a third, short
-# check is pending, so the value below is the non-confirming placeholder.
-independent_review = "Review unavailable"
+# check followed. Third review (short check, claude-sonnet-5-5) at head fa3ae3a: Confirmed.
+# It leaves four non-material points in records unapplied (N1 to N4), recorded here as known
+# inaccuracies: the memory line still says "all as grey literature" (19 are; D-2022-01 is a study);
+# the implementation record says the limit on originals was accepted "as in the three merged batches",
+# which is true of batches 2 and 3 only (batch 1's drafters opened originals where a brief was silent);
+# its three pointers to "the last section" mean the section "Bot review and the maintainer's decision";
+# and its header sentence does not list the 2026-12-21 changes. Limits: no original opened for D-2022-01;
+# one model family. Only this record, the review report and the regenerated index follow head fa3ae3a.
+# Record: governance/reviews/issue-208-2026-12-21-strength-checklists-batch-4-third-review.md
+independent_review = "Confirmed"
 
 [changelog]
 decision = "Updated"
