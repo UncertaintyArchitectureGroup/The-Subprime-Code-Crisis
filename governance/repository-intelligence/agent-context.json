@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "57e53ea940c2cdd0a8d8ed5c2b784290bb7ff5b549b5c051dae3924c1aa4583a",
+    "digest": "1b7b54ad0510c2690204deed5b2639080a95a3676835b35f9af6ba00c9bfe250",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -1768,6 +1768,16 @@
         "path": "governance/reviews/issue-177-2026-12-21-hum3-search-review-1-part-b.md",
         "identity_mode": "content",
         "sha256": "ce026d590c06976a902647da25094ab3057eacd04ee1e65e56daaf6eba28bc04"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-21-hum3-search-review-2-part-a-unavailable.md",
+        "identity_mode": "content",
+        "sha256": "116ed8d2f56b6be6672342cc9ee53570c8c4a56ad1f7410d4886c6ebf1c6414f"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-21-hum3-search-review-2-part-b.md",
+        "identity_mode": "content",
+        "sha256": "bcc35bd86dc349a78316912a47181458ad2931eba9ca87e5cc2e33e8aaebf404"
       },
       {
         "path": "governance/reviews/issue-177-2026-12-21-hum3-strategy.md",
@@ -7635,6 +7645,20 @@
     {
       "path": "governance/reviews/issue-177-2026-12-21-hum3-search-review-1-part-b.md",
       "title": "Issue #177 AC-4 (HUM-3 Flow E search): Independent Search Review, part B (disconfirmation arm and merging)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-21-hum3-search-review-2-part-a-unavailable.md",
+      "title": "Issue #177 AC-4 (HUM-3 Flow E search): Independent Search Review 2, part A (primary arm, correction round, merged register, discovery report)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-21-hum3-search-review-2-part-b.md",
+      "title": "Issue #177 AC-4 (HUM-3 Flow E search): Independent Search Review 2, part B (disconfirmation arm and merging)",
       "instructions": [
         "AGENTS.md"
       ]
