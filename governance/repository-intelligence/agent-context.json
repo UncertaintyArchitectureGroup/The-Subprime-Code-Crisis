@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "6ed0a4962ae5f6f7c4bdd671d490ca74aee1ae4d369decb3cd10ed7ca4df4236",
+    "digest": "961cd9d83d42fcce86fedcbd0c0a4885afc7159d1157949f83d7156c084a26a0",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -232,7 +232,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "cdf18715bce5f2bdf58f83bcddd6e27d9f3517d088a0f0ed5abcb959c90fbbe4"
+        "sha256": "7afaa0335a6547a40f2832af8a4b5f4d1e2860f81aeff8825066a3975764efc7"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -542,7 +542,7 @@
       {
         "path": "evidence/primary/2026-ai-reviewer-maintenance-burden.md",
         "identity_mode": "content",
-        "sha256": "d5c83094de11e3aaca8de09675fb0962c81c198ac1b4d2aeae354b82507922b2"
+        "sha256": "6d55570b84c3745aee2ce80400dfa575057de268fb94a097f220ef2add086cc1"
       },
       {
         "path": "evidence/primary/2026-anthropic-employment-and-organization.md",
@@ -592,7 +592,7 @@
       {
         "path": "evidence/primary/2026-fang-conversation-to-contribution.md",
         "identity_mode": "content",
-        "sha256": "ff48fc5e2d5cb78a8da6c5e630086b0e4e36ff941180d27dead76aa4945f4c86"
+        "sha256": "7fecffa8a96c53dd0a096c6820575ebfb8480ca116dbc42651568e5d93db6301"
       },
       {
         "path": "evidence/primary/2026-gardella-pair-programming-retention.md",
@@ -637,7 +637,7 @@
       {
         "path": "evidence/primary/2026-meta-radar-low-risk-code-review.md",
         "identity_mode": "content",
-        "sha256": "1314735d5c3da189352f31fc38bf84c23686d7c04ac43e542b7e806b18d9accd"
+        "sha256": "bd9d302f3fdd7130e2119510e81e52c0381ebc782cd6d76d2b27ddd65afeb5e0"
       },
       {
         "path": "evidence/primary/2026-metr-productivity-design-update.md",
@@ -682,7 +682,7 @@
       {
         "path": "evidence/primary/2026-working-with-ai-agents-code-test-review.md",
         "identity_mode": "content",
-        "sha256": "f84aa5d560fe8c3d2115b544bf7a46ca34e903438d43869368dbcfd6fa63ca29"
+        "sha256": "62bfdcdcad517012d83f6ba3d4bb097134759ee3fb499884419c2ae3ebea5047"
       },
       {
         "path": "evidence/primary/2026-writing-code-vs-shipping-code.md",
@@ -1762,7 +1762,7 @@
       {
         "path": "governance/reviews/issue-177-2026-12-21-hum3-intake-batch-1-implementation.md",
         "identity_mode": "content",
-        "sha256": "4e8fd9780fbf23dbf5c74e6b0f0abc84cd0ef8ad7fd8e78c17241f8f83539b6f"
+        "sha256": "1025838cdaced669212ce8b876463e148fa6c36a2ba59d4678391f1c275a3a70"
       },
       {
         "path": "governance/reviews/issue-177-2026-12-21-hum3-intake-batch-1-review-1-part-a.md",
@@ -1773,6 +1773,16 @@
         "path": "governance/reviews/issue-177-2026-12-21-hum3-intake-batch-1-review-1-part-b.md",
         "identity_mode": "content",
         "sha256": "77c07e50c453f8d3e2ef425d5e12f14bf5cc854f1787646e575fae51c973dcd2"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-21-hum3-intake-batch-1-review-2-part-a.md",
+        "identity_mode": "content",
+        "sha256": "8b6a034de9131440dc0e76488b22ca37054b9ff3a2a8366391c20a0525740f8c"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-21-hum3-intake-batch-1-review-2-part-b.md",
+        "identity_mode": "content",
+        "sha256": "3edbf1e1fd5bd7381fbc51c2595b8395afe2908195cd5939270a6bbde3462686"
       },
       {
         "path": "governance/reviews/issue-177-2026-12-21-hum3-queries.json",
@@ -4884,7 +4894,7 @@
       "evidence_review": "Reviewed brief",
       "integration_audit": "In progress",
       "last_verified": "—",
-      "can_support": "13,360 AI chat sessions logged in 1,356 public GitHub repositories, linked to histories. In 608 mostly young, solo-maintained repositories, before against after the first logged chat and with no comparison group: mean pull requests opened rose from 5.1 to 6.3 and merged ones went from 4.1 to 3.9 (both p < .001, medians 0), but neither change is reliable in the time-series models; commits per repository-month fell from 19.2 to 7.7 (p < .001); and mean issue resolution time rose from 10.5 to 29.4 days (p = .002). No difference was detected in review comments per pull request (1.7 to 2.1), unique reviewers are described only as \"low and stable\", and source-code churn of AI-related commits fell 13.2% per month within the period after adoption. A 25-response survey rates others' AI-generated code as more likely to need extra maintenance than one's own (p = .029). Volume or content per reviewer, checking time, understanding, causality and any remedy are not measured",
+      "can_support": "13,360 AI chat sessions logged in 1,356 public GitHub repositories, linked to histories. In 608 mostly young, solo-maintained repositories, before against after the first logged chat and with no comparison group: mean pull requests opened rose from 5.1 to 6.3 and merged ones went from 4.1 to 3.9 (both p < .001, medians 0), but neither change is reliable in the time-series models; commits per repository-month fell from 19.2 to 7.7 (p < .001); and mean issue resolution time rose from 10.5 to 29.4 days (p = .002). No difference was detected in review comments per pull request (1.7 to 2.1), unique reviewers are described only as \"low and stable\", and source-code churn of AI-related commits fell 13.2% per month and their total churn rose 7.1% per month, both within the period after adoption. A 25-response survey rates others' AI-generated code as more likely to need extra maintenance than one's own (p = .029). Volume or content per reviewer, checking time, understanding, causality and any remedy are not measured",
       "current_use": "`REFERENCES.md`",
       "brief_path": "evidence/primary/2026-fang-conversation-to-contribution.md"
     },
@@ -7756,6 +7766,20 @@
     {
       "path": "governance/reviews/issue-177-2026-12-21-hum3-intake-batch-1-review-1-part-b.md",
       "title": "Issue #177 AC-6, HUM-3 intake batch 1: independent review 1, part B (P-2026-32, P-2026-33)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-21-hum3-intake-batch-1-review-2-part-a.md",
+      "title": "Issue #177 AC-6, HUM-3 intake batch 1: independent review 2, part A (P-2026-31, P-2026-34)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-21-hum3-intake-batch-1-review-2-part-b.md",
+      "title": "Issue #177 AC-6, HUM-3 intake batch 1: independent review 2, part B (P-2026-32, P-2026-33)",
       "instructions": [
         "AGENTS.md"
       ]

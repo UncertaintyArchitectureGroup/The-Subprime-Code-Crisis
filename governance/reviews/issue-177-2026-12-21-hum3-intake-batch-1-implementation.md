@@ -89,6 +89,10 @@ result.
 | P-2026-33 | `9f335d21690360384bff90435dd2e6bafb64adef34b3e4bc11f6e3f58844e244` | 72 / 0 | 128 / 7 |
 | P-2026-34 | `ebcd0de2da83aeeedca16ebdd1240b5eec0ce72c16249c037b5b506ec39db743` | 65 / 0 | 221 / 14 |
 
+Counts before the review 1 corrections; the counts after them are in
+*Corrections after independent review 1*. The P-2026-34 text copy is the
+default `pdftotext` mode (review 2, part A, O9).
+
 Numbers not found, as checked by hand by the brief authors (the calling session
 did not repeat the hand-check of figure readings; the independent reviewer is
 asked to sample them):
@@ -132,7 +136,7 @@ No brief finds content per receiver measured against checking time.
 1. **States.** All four briefs are `Reviewed brief` with integration audit
    `In progress`, as in the #147 intake. The front-matter value
    `independent_review = "Corrections required"` is a schema placeholder until
-   the review of this batch reports; each brief says so. The P-2026-33 session
+   the review of this batch reports; each brief said so before review 1. The P-2026-33 session
    wrote `Brief in progress`; the calling session set `Reviewed brief` and
    changed that brief's state sentence to match the other three.
 2. **P-2026-33, conflict of interest.** As first written the mark was `Major
@@ -225,6 +229,42 @@ found; P-2026-32 quotes 49 and 0, numbers 234 and 10; P-2026-33 quotes 71 and
 the brief with the old conflict paragraph); P-2026-34 quotes 65 and 0, numbers
 222 and 14. The numbers not found are the same figure readings and derived
 values as before.
+
+## Corrections after independent review 2
+
+Review 2 ran in two new clean sessions on Claude Sonnet 5.5 at head `101505d`.
+[Part A](issue-177-2026-12-21-hum3-intake-batch-1-review-2-part-a.md)
+(P-2026-31, P-2026-34): `Confirmed`, with nine non-material observations.
+[Part B](issue-177-2026-12-21-hum3-intake-batch-1-review-2-part-b.md)
+(P-2026-32, P-2026-33): `Corrections required`, with one material finding and
+four non-material ones. This was the second `Corrections required` for part B,
+so the next step was put to the maintainer.
+
+Applied with the reviewer's text:
+
+- Part B, M1 (P-2026-33): the press report's address is back in the conflict
+  paragraph, and the *Facts for the E3 cap* paragraph no longer says that Meta
+  sells a coding agent; it says what the press report states and that whether
+  the product is sold is not established.
+- Part B, O1 (P-2026-32, ALT-5 row, "Further limits of the control
+  comparison") and O2 (note under the quotes-and-numbers table of this record).
+- Part A, O1 (P-2026-34 ALT-1 row, bug/fix counts with mean and median), O2
+  (comparison paragraph, churn within the post-adoption period), O3 (registry
+  row, both churn trends), O4 (P-2026-31 *Repository interpretation*,
+  throughput counts), O5 (ALT-3 row, what the authors' "reallocation" sentence
+  is about), O6 (selection mark without the cross-reference to P-2026-31), O7
+  (state wording, applied to all four briefs), O8 (this record, decision 1 and
+  the table note), O9 (text-copy mode named).
+
+Part B, O3 and O4 ask for no change. These edits follow part A's `Confirmed`
+outcome and are not record-only, so they are covered by the check that the
+maintainer chooses, not by review 2.
+
+Checks after these corrections (calling session): validator and evidence-state
+check passed; `tools/claim_check.py` gives P-2026-31 quotes 50 found, 0 not
+found, numbers 225 and 20; P-2026-32 quotes 49 and 0, numbers 234 and 10;
+P-2026-33 quotes 71 and 0, numbers 127 and 6; P-2026-34 quotes 65 and 0,
+numbers 221 and 14.
 
 ## Integration audit (started)
 

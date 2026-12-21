@@ -11,18 +11,20 @@ current_use = ["REFERENCES.md"]
 
 ## Current state — 2026-12-21, #177 AC-6, intake batch 1
 
-Registered and briefed under Flow A in [#177](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/177)
-(HUM-3, acceptance criterion AC-6), from candidate H43, routed "Accept for
-Flow A" in the
-[HUM-3 Candidate Register](../../governance/reviews/issue-177-2026-12-21-hum3-candidates.json).
+Registered and briefed under Flow A in
+[#177](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/177)
+(HUM-3, acceptance criterion AC-6), from candidate H43, routed "Accept for Flow
+A" in the [HUM-3 Candidate
+Register](../../governance/reviews/issue-177-2026-12-21-hum3-candidates.json).
 Evidence review is **Reviewed brief**: the original was read in full, the brief
 is written and the calling session indexed it (as for the other briefs of this
-batch and the #147 intake briefs). Integration audit is **In progress**: the repository search for uses
-was run (see *Repository integration audit*); this change does not propose
-`Verified`. The front-matter value
-`independent_review = "Corrections required"` was a schema placeholder before
-review. Independent review 1 (2026-12-21) returned `Corrections required`;
-its findings are applied in this text (see *Independent review*).
+batch and the #147 intake briefs). Integration audit is **In progress**: the
+repository search for uses was run (see *Repository integration audit*); this
+change does not propose `Verified`. The front-matter value `independent_review
+= "Corrections required"` was a schema placeholder before review. Independent
+review 1 (2026-12-21) returned `Corrections required`; its findings are applied
+in this text, except those that the batch 1 implementation record lists as not
+changed (see *Independent review*).
 
 Each finding below carries a locator and a verbatim quote (E7,
 [#181](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/181)).
@@ -400,7 +402,8 @@ loses something at firm level (the firm reports a capacity shortfall).
   their only affiliation, and the system, its models and the telemetry are
   Meta's own (§6.1), but the paper names no product sold to customers and
   describes RADAR, ACR, DRS and RACER as internal. A press report found by web
-  search on 2026-12-21 (Channel Insider, dated 6 August 2026) states that Meta
+  search on 2026-12-21 (Channel Insider, dated 6 August 2026,
+  https://www.channelinsider.com/ai/news-meta-muse-code/) states that Meta
   released a terminal-based coding agent in beta; it dates from after v2,
   concerns a different kind of tool from a review and landing system, mentions
   no review feature, and was not opened by the independent reviewer (host
@@ -429,16 +432,18 @@ loses something at firm level (the firm reports a capacity shortfall).
 (`governance/hypothesis-evaluation.md`, "Caps (#181, E3)") says that a study a
 vendor runs on its own customers' or users' data is at most `Weak` for any
 hypothesis that the result could promote. The facts here: the study is run and
-written by 31 authors whose only printed affiliation is Meta, on Meta's internal
-telemetry of Meta engineers' diffs and of Meta's own AI agents' diffs; it
-evaluates a system Meta built and operates; the data are not released. The
+written by 31 authors whose only printed affiliation is Meta, on Meta's
+internal telemetry of Meta engineers' diffs and of Meta's own AI agents' diffs;
+it evaluates a system Meta built and operates; the data are not released. The
 users whose data are analysed are the firm's own engineers, not external
-customers. Meta is reported (press report above) to sell a coding agent from
-August 2026. The results could promote readings favourable to automated review
-and to agentic code production: ALT-1 (a working substitute), against the need
-for a remedy under ALT-6b, and against part 2 of HUM-3. Whether the cap's wording (a vendor running a study on its own customers' or
-users' data) covers a firm studying its own internal
-tool on its own employees is not decided here.
+customers. A press report (above; not opened by either independent reviewer)
+says that Meta released a terminal-based coding agent in beta in August 2026;
+whether it is sold, and on what terms, is not established here. The results
+could promote readings favourable to automated review and to agentic code
+production: ALT-1 (a working substitute), against the need for a remedy under
+ALT-6b, and against part 2 of HUM-3. Whether the cap's wording (a vendor
+running a study on its own customers' or users' data) covers a firm studying
+its own internal tool on its own employees is not decided here.
 
 ## What the source does not establish
 
@@ -559,6 +564,7 @@ match the original.
   the author's notes, opening the original.
 - Review 1 (Claude Sonnet 5.5, `claude-sonnet-5-5`, head `0a29fb6`):
   **Corrections required**; [record](../../governance/reviews/issue-177-2026-12-21-hum3-intake-batch-1-review-1-part-b.md).
-  Its findings are applied in this text; where a fix was applied with a
+  Its findings are applied in this text, except those that the batch 1
+  implementation record lists as not changed; where a fix was applied with a
   difference, the batch 1 implementation record says so. The repeat review
   is recorded in the work record of this change.

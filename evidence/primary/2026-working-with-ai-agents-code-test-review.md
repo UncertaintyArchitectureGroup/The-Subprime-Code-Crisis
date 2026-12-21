@@ -11,16 +11,18 @@ current_use = ["REFERENCES.md"]
 
 ## Current state — 2026-12-21, #177 AC-6 intake batch 1
 
-Registered and briefed under Flow A in [#177](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/177)
-(HUM-3 candidate H02, screened independently by the disconfirmation arm as
-F01, routed "Accept for Flow A" in the
-[HUM-3 Candidate Register](../../governance/reviews/issue-177-2026-12-21-hum3-candidates.json)).
+Registered and briefed under Flow A in
+[#177](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/177)
+(HUM-3 candidate H02, screened independently by the disconfirmation arm as F01,
+routed "Accept for Flow A" in the [HUM-3 Candidate
+Register](../../governance/reviews/issue-177-2026-12-21-hum3-candidates.json)).
 Evidence review is **Reviewed brief**. Integration audit is **In progress**:
-this PR does not propose `Verified`. The front-matter value
-`independent_review = "Corrections required"` was the pre-review placeholder
-used in these intakes, because the front matter accepts only review outcomes.
-Independent review 1 (2026-12-21) returned `Corrections required`; its
-findings are applied in this text (see *Independent review*).
+this PR does not propose `Verified`. The front-matter value `independent_review
+= "Corrections required"` was the pre-review placeholder used in these intakes,
+because the front matter accepts only review outcomes. Independent review 1
+(2026-12-21) returned `Corrections required`; its findings are applied in this
+text, except those that the batch 1 implementation record lists as not changed
+(see *Independent review*).
 
 Each finding below carries a locator and a short verbatim quote (E7,
 [#181](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/181)).
@@ -393,7 +395,7 @@ outcome.
 | ALT-1 (adequate capability or substitution; full reading never the baseline) | Cannot distinguish (indirect) | Faster turnaround with fewer comments and more approvals (§4.3) fits shallower checking and also more efficient review with adequate capability; the authors themselves offer both readings. No demand, capacity, quality or detection measure separates them. |
 | ALT-2 (transitional adaptation) | Cannot distinguish (indirect) | Seven months after adoption only; no time course of review metrics is shown (Figure 1 has coding metrics only). No initial mismatch is measured whose recovery could be followed. The authors' "behavioral adaptation" concerns documentation and testing, a different sense. |
 | ALT-3 (task mix, scope or counting) | Cannot distinguish (indirect) | No higher volume is observed for ALT-3 to explain. The within-developer changes in files changed and commits per pull request with identical medians, which disappear against controls (Table 2), and the subsampling to 20 pull requests show that counting choices shape these metrics, without bearing on volume per receiver. |
-| ALT-5 (selection or concurrent change explains the association) | Cannot distinguish (indirect; compatible with ALT-5 for the attribution of these review changes to agent adoption, which is not the card's exposure) | Both results are carried: all four review metrics change within reviewers (r 0.192 to 0.411), and none differs detectably from controls (adjusted p 0.090 to 0.877; Tables 4 and 5). The second is non-significance without intervals, under a control split that is not calendar-aligned, so it does not show that no agent-specific effect exists. The study does not test ALT-5 as the card defines it, the association between volume per receiver and the response. Against this reading: the control split is not calendar-aligned, the control reviewer count is not given, no intervals are printed, the control medians in Table 4 are zero for three metrics, and turnaround is near the threshold (adjusted p 0.090). In the other direction, description length and the three testing metrics do differ from controls (Tables 2 and 3), so the source does not support ALT-5 for those outcomes, which are not HUM-3 outcomes. |
+| ALT-5 (selection or concurrent change explains the association) | Cannot distinguish (indirect; compatible with ALT-5 for the attribution of these review changes to agent adoption, which is not the card's exposure) | Both results are carried: all four review metrics change within reviewers (r 0.192 to 0.411), and none differs detectably from controls (adjusted p 0.090 to 0.877; Tables 4 and 5). The second is non-significance without intervals, under a control split that is not calendar-aligned, so it does not show that no agent-specific effect exists. The study does not test ALT-5 as the card defines it, the association between volume per receiver and the response. Further limits of the control comparison: the control reviewer count is not given, the control medians in Table 4 are zero for three metrics, and turnaround is near the threshold (adjusted p 0.090). In the other direction, description length and the three testing metrics do differ from controls (Tables 2 and 3), so the source does not support ALT-5 for those outcomes, which are not HUM-3 outcomes. |
 | ALT-6b (insufficient incremental value of a specified remedy) | Not applicable | No remedy is specified or compared. |
 
 **Source hypothesis comparison.** HUM-3 part 2 predicts that, where content per
@@ -620,6 +622,7 @@ field by field:
   without the author's notes, opening the original.
 - Review 1 (Claude Sonnet 5.5, `claude-sonnet-5-5`, head `0a29fb6`):
   **Corrections required**; [record](../../governance/reviews/issue-177-2026-12-21-hum3-intake-batch-1-review-1-part-b.md).
-  Its findings are applied in this text; where a fix was applied with a
+  Its findings are applied in this text, except those that the batch 1
+  implementation record lists as not changed; where a fix was applied with a
   difference, the batch 1 implementation record says so. The repeat review
   is recorded in the work record of this change.

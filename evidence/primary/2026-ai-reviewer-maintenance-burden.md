@@ -11,15 +11,16 @@ current_use = ["REFERENCES.md"]
 
 ## Current state — 2026-12-21, #177 AC-6, intake batch 1
 
-Registered and briefed under Flow A in [#177](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/177)
-(HUM-3 candidate H01, routed "Accept for Flow A" in the
-[HUM-3 Candidate Register](../../governance/reviews/issue-177-2026-12-21-hum3-candidates.json)).
+Registered and briefed under Flow A in
+[#177](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/177)
+(HUM-3 candidate H01, routed "Accept for Flow A" in the [HUM-3 Candidate
+Register](../../governance/reviews/issue-177-2026-12-21-hum3-candidates.json)).
 Evidence review is **Reviewed brief**. Integration audit is **In progress**:
-this PR does not propose `Verified`. The front-matter value
-`independent_review = "Corrections required"` was the pre-review placeholder
-used in these intakes. Independent review 1 (2026-12-21) returned
-`Corrections required`; its findings are applied in this text (see
-*Independent review*). The calling session's
+this PR does not propose `Verified`. The front-matter value `independent_review
+= "Corrections required"` was the pre-review placeholder used in these intakes.
+Independent review 1 (2026-12-21) returned `Corrections required`; its findings
+are applied in this text, except those that the batch 1 implementation record
+lists as not changed (see *Independent review*). The calling session's
 implementation record for intake batch 1 describes the registration and the
 shared files.
 
@@ -287,13 +288,14 @@ Repository inference, not a finding of the source.
 
 The study's exposure is an AI tool on the receiving side of the code-review
 handoff, chosen by maintainers, not AI assistance upstream. After adoption,
-maintainers review about 10% more pull requests per month (interval about 3%
-to 19%) and see about 14% more review comments per pull request, while human
-pull requests are smaller on every size measure and bot pull requests carry
-slightly more additions. Counts per receiver therefore rise, but content per
-receiver is not computed, and for human pull requests the size fall is larger
-than the count rise. The comment measure may include the AI reviewer's own
-comments; if it does, part of its rise is mechanical.
+maintainers review about 10% more pull requests per month (interval about 3% to
+19%) and see about 14% more review comments per pull request, while human pull
+requests are smaller on every size measure and bot pull requests carry slightly
+more additions. Counts of pull requests reviewed and of comments per pull
+request per maintainer therefore rise (throughput counts, not arrivals), but
+content per receiver is not computed, and for human pull requests the size fall
+is larger than the count rise. The comment measure may include the AI
+reviewer's own comments; if it does, part of its rise is mechanical.
 
 Two things move in opposite directions and both are kept here. On elapsed time
 to merge, human pull requests reviewed by Copilot merge sooner (hazard ratio
@@ -571,6 +573,7 @@ rule-based bots.
   the author's notes, opening the original.
 - Review 1 (Claude Sonnet 5.5, `claude-sonnet-5-5`, head `0a29fb6`):
   **Corrections required**; [record](../../governance/reviews/issue-177-2026-12-21-hum3-intake-batch-1-review-1-part-a.md).
-  Its findings are applied in this text; where a fix was applied with a
+  Its findings are applied in this text, except those that the batch 1
+  implementation record lists as not changed; where a fix was applied with a
   difference, the batch 1 implementation record says so. The repeat review
   is recorded in the work record of this change.
