@@ -13,9 +13,7 @@ state that anything is reviewed, verified, merged or ready for merge.
 ## Start-of-work declaration
 
 - Active issue and live master plan: #177 (HUM-3), AC-6; #143.
-- Roles: `source-reviewer` (four sessions on the role's model, opus, one per
-  source; three did not report a model ID and the P-2026-38 session reported
-  `claude-opus-5-6`) wrote the briefs from the originals; the calling session
+- Roles: `source-reviewer` (four sessions on the role's model, opus, one per source; each brief names `claude-opus-5-6` as its primary agent, and the P-2026-38 session also reported that ID in its final message) wrote the briefs from the originals; the calling session
   (`claude-fable-5-2`, working as `hypothesis-steward` for #177) registered
   the sources, wrote the shared files and this record, repeated the
   quotes-and-numbers check and checked by script that each number in the
@@ -85,7 +83,7 @@ result.
 | Source | Text copy (mode) SHA-256 | Quotes found / not found | Numbers found / not found |
 | --- | --- | --- | --- |
 | P-2026-35 | (`-raw`) `2c4e8490f55c525c989fdadd8dfb7f8e4a6d2c449a5539c4a56690106e4cde75` | 36 / 0 | 192 / 24 |
-| P-2026-36 | (raw copy as left by the session) `1d1d1fd0c4a0441447716143f00146b8631ce1d34a1df687f2eb500045a32f89` | 39 / 0 | 124 / 23 |
+| P-2026-36 | (default) `1d1d1fd0c4a0441447716143f00146b8631ce1d34a1df687f2eb500045a32f89` | 39 / 0 | 124 / 23 |
 | P-2026-37 | (`-layout`) `20e9e6ed7c6375978912b4442e147fe1f92e6663d680781beb0fc33543146b91` | 41 / 0 | 141 / 0 |
 | P-2026-38 | (default) `5bbba024f17c1ac41d2b5e520839d093c343cbdeb4c43712ed57e419df06b4e4` | 48 / 0 | 255 / 7 |
 
@@ -108,7 +106,7 @@ reviewer is asked to sample them):
   `Cannot distinguish` (indirect): the changes are related to reviewer
   experience, not to volume per receiver, and no quality outcome is measured.
   It adds results the record left out (28% of reviewers became less approving;
-  only Copilot's interval excludes zero) and eight inconsistencies inside the
+  only Copilot's interval excludes zero) and seven inconsistencies inside the
   paper.
 - **P-2026-36 (H17).** Screened by both arms as weakening "checks less
   deeply". The brief marks part 2 `Cannot distinguish`: volume per reviewer
@@ -121,11 +119,11 @@ reviewer is asked to sample them):
   The record's "review time −33%" is the v1 figure; v2 says 66.7%. The
   comparison pull requests also mention GPT, and use by authors and reviewers
   is pooled.
-- **P-2026-38 (H16).** The record's main numbers hold; it kept only the loss.
-  The brief adds the results on both sides (almost no loss for BSc students;
-  closed questions and the professionals-and-researchers subgroup without a
-  detected difference; a larger loss in session 1 and on one test-writing
-  task) and marks prediction 3 `Cannot distinguish`, because the clause that
+- **P-2026-38 (H16).** The record's main numbers hold, including the
+  professionals-and-researchers subgroup without a detected difference. The
+  brief adds results on both sides that the record left out (almost no loss
+  for BSc students; closed questions without a detected difference; a larger
+  loss in session 1 and on one test-writing task) and marks prediction 3 `Cannot distinguish`, because the clause that
   separates HUM-3 from HUM-1 is not tested.
 
 No brief marks any part of HUM-3 or any rival `Supports` or `Weakens`.
@@ -142,6 +140,8 @@ No brief marks any part of HUM-3 or any rival `Supports` or `Weakens`.
    lesson was that such a mark should rest on what the paper shows or on a
    page that was opened. Under the other reading the mark is `No concern` and
    every count of major concerns falls by one. The reviewer is asked to judge.
+   Review 1, part B, did not accept the mark: the page is neither opened nor
+   registered. The brief now marks `No concern`.
 3. **P-2026-36, design class quasi-experimental** (counterbalanced orders;
    random assignment is not stated) and **measurement validity `Major
    concern`**; **conflict of interest `No concern`** (funding stated, no
@@ -164,6 +164,56 @@ No brief marks any part of HUM-3 or any rival `Supports` or `Weakens`.
 9. **Not changed:** the merged P-2026-32 brief and the discovery report still
    call P-2026-35 "candidate H03" and still give the screening readings; they
    are merged records.
+
+## Corrections after independent review 1
+
+Review 1 ran in two clean sessions at head `fe6133f`; both sessions reported
+the model `claude-sonnet-5-6`.
+[Part A](issue-177-2026-12-21-hum3-intake-batch-2-review-1-part-a.md)
+(P-2026-35, P-2026-36) and
+[part B](issue-177-2026-12-21-hum3-intake-batch-2-review-1-part-b.md)
+(P-2026-37, P-2026-38) both returned `Corrections required`. Both reproduced
+the quote and number checks and the PDF hashes and confirmed every direction
+for HUM-3 and its rivals. No direction changed. One strength mark changed
+(P-2026-38, conflict of interest, `Major concern` to `No concern`), which
+lowers every count of major concerns for that source by one.
+
+Applied with the reviewer's text:
+
+- Part A: findings 1 (P-2026-35, ALT-5 cell and the heading of the finding),
+  2 (figure reading in the part 1 row), 4 and 5 (P-2026-36: context of the
+  "glance" quote; the saccade gaps with their qualification, in the heading,
+  the bullet and the part 2 row), 6 (the screening record quoted whole), 7
+  (count of inconsistencies in this record), and observations 9 (text mode of
+  the P-2026-36 copy, in the brief and in this record), 10, 11, 12, 13 and 14.
+  The calling session checked the three quotations that these texts add
+  against the text copies of the originals.
+- Part B: M1 (P-2026-38 conflict of interest and the five counts; decision 2
+  above), M3 (the lines-of-code coefficient, in the finding, the *Repository
+  interpretation* paragraph and the prediction row), M4 (this record and item 1
+  of the brief's screening differences), N1, N2, N3, N4 and N5. The calling
+  session checked the two quotations that N1 adds against the text copy.
+
+Applied with a difference:
+
+- Part A, finding 3, and part B, M2, both replace the same changelog
+  sentence, with different texts. Part B's text is used, because it names all
+  four sources; it also says what part A asked for (P-2026-36 is about
+  human-written code with a label; P-2026-35 is described as reviewer
+  behaviour, not review depth).
+- Part B, N1, second point: the authors' argument about ceiling effects is
+  placed in brackets after the ceiling limit inside the same sentence, not
+  after it, because the limit is the first item of a list in one sentence.
+- Part A, observation 8, and part B, N6 (who wrote the briefs): all four
+  briefs name `claude-opus-5-6` as primary agent. The briefs are kept and the
+  start-of-work declaration of this record is corrected; it had said that
+  three sessions reported no model ID, which was true of their final messages
+  only.
+
+Checks after the corrections (calling session, 2026-12-21): validator and
+evidence-state check passed; `tools/claim_check.py` against the same text
+copies gives P-2026-35 quotes 36 found, 0 not found, numbers 192 and 24; P-2026-36 quotes 41 and 0, numbers 125 and 23; P-2026-37 quotes 41 and 0, numbers 141 and 0;
+P-2026-38 quotes 50 and 0, numbers 252 and 7.
 
 ## Integration audit (started)
 

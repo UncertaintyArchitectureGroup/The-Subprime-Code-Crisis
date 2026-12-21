@@ -45,8 +45,7 @@ experiment with eye tracking, and exit interviews.** Read on 2026-12-21: the
 abstract page (https://arxiv.org/abs/2606.26505) and the v2 PDF
 (https://arxiv.org/pdf/2606.26505v2; 13 pages; SHA-256
 `120a66874e511f7949726b0c9e933944614e2566bb87a9352b23330b3a540ace`), fetched
-with `curl -sL` and converted with `pdftotext` in layout and raw modes (raw copy
-SHA-256 prefix `1d1d1fd0c4a04414`). Read in full: every page,
+with `curl -sL` and converted with `pdftotext` (default-mode copy SHA-256 prefix `1d1d1fd0c4a04414`; layout and raw modes also used). Read in full: every page,
 Tables I to IV and the reference list. Figures 2 to 10 were rendered and read;
 Figure 1 (a process diagram) was read as text only. The replication package
 (reference [7], Zenodo) was refused by the proxy and was not opened.
@@ -145,14 +144,13 @@ reviewing code perceived as LLM-generated?" (RQ2).
   effect 95% CI [-0.07, 0.10], µ = 0.01, on the model's scale. Quote: "The CI
   overlaps with zero", which the authors call a non-significant effect.
   The authors set no margin for equivalence.
-- **Two segments differ, in opposite directions.** Locator: §V and Figure 6,
+- **The plotted centres of two segments differ, in opposite directions.** Locator: §V and Figure 6,
   page 7. Quote: "we notice gaps in the opposite directions for the two
   shortest codes". Figure 6, digitised, approximate pixels without and with the
   label: AOI 5 105 and 124 (longer scans, read as less close inspection, when
   labelled); AOI 6 96 and 86 (closer when labelled). The other five differ by
   about 3 or less. The text gives a "20–25 pixel difference" for the two, while
-  the figure shows about 19 and 9; it gives "85-110 pixel length scans" for all
-  code, while labelled AOI 5 is at about 124.
+  the figure shows about 19 and 9; it gives "85-110 pixel length scans" for all code, while labelled AOI 5 is at about 124. The plotted intervals of the two conditions overlap for both segments and no interval for a difference is printed; the authors say there is "no clear rationale" for the gap and argue that it "is not significant in practice" (page 7).
 
 ### RQ2: what participants said and did
 
@@ -164,9 +162,7 @@ reviewing code perceived as LLM-generated?" (RQ2).
   for the higher- and lower-trust groups.
 - **Statements of closer review and of lighter review both occur.** Locator:
   §V, page 7: "Many also mentioned that they reviewed LLM-labelled code more
-  thoroughly" (no count). Locator: §VI-A, page 8, one engineer: "I would take a
-  glance to see if it is doing something absolutely stupid, or else, I would
-  depend on the test cases". One test manager who trusted AI more said they did
+  thoroughly" (no count). Locator: §VI-A, page 8: the authors say that participants who reported no change still tended to pay brief attention to the prompt or the labelled segments, as "a quick, instinctive check for obvious issues", and quote one engineer: "I would take a glance to see if it is doing something absolutely stupid, or else, I would depend on the test cases". One test manager who trusted AI more said they did
   not pay much attention to labelled code "unless they had extra time" (page 8),
   yet spent less time on the two unlabelled files than on the two labelled ones
   (§VII, page 10; no values, and the files differ).
@@ -257,9 +253,9 @@ matrix update of AC-6; they are not matrix rows, verdicts or strength ratings.
 | Card part, prediction or rival | Direction | Why (finding and locator) |
 | --- | --- | --- |
 | HUM-3 part 1 — premise (volume per receiver) | Not applicable | Every participant reviewed the same four files (77 ± 10 lines on average; §IV-B, page 3). Volume is fixed by design and no AI was used upstream. |
-| HUM-3 part 2 — mechanism (four responses) | Cannot distinguish (indirect) | The card predicts responses to higher volume per receiver; volume did not vary. Checks less deeply: not observed for the label. Fixation time per segment was higher (µ = 0.33, 95% CI [0.09, 0.56]; §V, page 6) and no difference was detected in saccade length (µ = 0.01, [-0.07, 0.10]; page 7), with two segments moving in opposite directions (Figure 6). This would count against an idea that an AI label alone shortens checking, which the card does not claim. More active checking time: observed in fixation time, but as a response to a label, and whether it displaces other work is not measured. Waiting and hand-off to automation: not measured. Later understanding or detection: not measured, although faults were injected (page 4). |
+| HUM-3 part 2 — mechanism (four responses) | Cannot distinguish (indirect) | The card predicts responses to higher volume per receiver; volume did not vary. Checks less deeply: not observed for the label. Fixation time per segment was higher (µ = 0.33, 95% CI [0.09, 0.56]; §V, page 6) and no difference was detected in saccade length (µ = 0.01, [-0.07, 0.10]; page 7), with the plotted centres of two segments moving in opposite directions inside overlapping intervals (Figure 6). This would count against an idea that an AI label alone shortens checking, which the card does not claim. More active checking time: observed in fixation time, but as a response to a label, and whether it displaces other work is not measured. Waiting and hand-off to automation: not measured. Later understanding or detection: not measured, although faults were injected (page 4). |
 | Prediction 1 (responses scale with content, not count) | Not applicable | Neither content nor count per reviewer varies. |
-| Prediction 2 (checking time per unit of content falls with change size) | Not applicable | Change size is constant. The seven segments differ in size but are different code inside equal files, and no volume contrast exists. |
+| Prediction 2 (checking time per unit of content falls with change size) | Not applicable | No contrast in change size was designed (files of 77 ± 10 lines). The seven segments differ in size but are different code inside files of similar size, and no volume contrast exists. |
 | Prediction 3 (effect also without a handoff) | Not applicable | Participants reviewed other people's code only. |
 | Prediction 4 (stronger where machine checking is thinner) | Not applicable | Tests were withheld from everyone (page 3); there is no comparison across levels of machine checking. |
 | Remedy 1: smaller batches | Not applicable | Not tested. Size limits are an untested proposal (§VII, page 10). |
@@ -411,8 +407,7 @@ versions and dates agree with the original.
 
 ## Repository locations using the source
 
-- `REFERENCES.md`: bibliography entry to be added in this PR by the calling
-  session. No report, README, map, protocol or hypothesis-register use.
+- `REFERENCES.md`: bibliography entry added in this PR by the calling session. No report, README, map, protocol or hypothesis-register use.
 - The #177 Flow E records under `governance/reviews/` and the handoff
   `governance/memory.md` mention the candidate; they are records, not uses.
 

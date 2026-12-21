@@ -348,7 +348,7 @@ A source appearing here is not automatically peer reviewed, independently valida
 ### P-2026-35 — Approval, comments and time to review of repeat reviewers of agent pull requests
 
 - Yu, Liu, Jiang, Jia, Wang, Qian and Chen. [*Habituation at the Gate: Rising Approval and Declining Scrutiny in Human Review of AI Agent Code*](https://arxiv.org/abs/2606.22721v1). arXiv v1, 21 June 2026.
-- [Evidence brief](evidence/primary/2026-yu-habituation-at-the-gate.md) records that repeat reviewers of agent pull requests approve more and comment less in their later reviews, that 28% of them became less approving, and that volume per reviewer, active review time, defects found later and understanding are not measured.
+- [Evidence brief](evidence/primary/2026-yu-habituation-at-the-gate.md) records that repeat reviewers of agent pull requests on average approve more and comment less in their later reviews, that 28% of them became less approving, and that volume per reviewer, active review time, defects found later and understanding are not measured.
 
 ### P-2026-36 — Gaze time and scan length when reviewing code labelled as LLM-generated
 

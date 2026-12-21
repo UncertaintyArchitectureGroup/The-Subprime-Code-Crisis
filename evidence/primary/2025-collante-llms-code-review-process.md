@@ -33,7 +33,7 @@ Shihab (Concordia University), in the PDF's author order. *The Impact of Large
 Language Models (LLMs) on Code Review Process*.
 [arXiv:2508.11034v2](https://arxiv.org/abs/2508.11034v2), 13 November 2025; v1
 is dated 14 August 2025. Subjects cs.SE, cs.AI and cs.LG. The abstract page
-shows no comment, journal reference or DOI, and the PDF names no venue.
+shows no comment, journal reference or publisher DOI (only arXiv's own DOI), and the PDF names no venue.
 Preprint; not peer reviewed as far as the PDF and the abstract page show. One
 web search on 2026-12-21 for the title and authors returned only arXiv copies.
 
@@ -204,10 +204,8 @@ Recomputed by script from the paper's numbers.
   up to 319 that fit are multiples of 78. They do not fit 310, the stated sample
   size, or 300. The base of the percentages is not stated.
 - Figure 3 against Table 2: the boxes run from about 8 to 10 hours and about 20
-  to 25 hours (read off the figure, approximate). If the regression had at most
-  2 × 1,367 = 2,734 observations in two equal groups, a standard error of 0.0745
-  implies a residual standard deviation of about 1.95 in log1p hours, which
-  would put the middle half of assisted PRs at roughly 2 to 36 hours. The boxes
+  to 25 hours (read off the figure, approximate). With 1,367 observations in each of two groups, a standard error of 0.0745 implies a residual standard deviation of about 1.95 in log1p hours, which
+  would put the middle half of assisted PRs at roughly 2 to 36 hours. Fewer merged controls would imply a smaller value, but still far wider than the boxes unless there were only a handful. The boxes
   are far too narrow for that, so the figure probably does not show the raw
   spread its caption, "The distribution of merge times", suggests. The paper does
   not explain it.
@@ -432,8 +430,7 @@ Title, authors, version, dates and the 9 and 23 hour medians agree.
 
 ## Repository locations using the source
 
-- `REFERENCES.md`: bibliography entry to be added in this PR by the calling
-  session. No report, README, map, protocol or hypothesis-register use.
+- `REFERENCES.md`: bibliography entry added in this PR. No report, README, map, protocol or hypothesis-register use.
 - The #177 Flow E records under `governance/reviews/` mention the candidate; they
   are records, not uses.
 

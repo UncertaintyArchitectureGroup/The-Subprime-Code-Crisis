@@ -183,7 +183,7 @@ equivalence.
   0.4, 0.4, 0.6, 0.85, 2.8, 5.9 and 5.9 thousand from January to July; human
   reviews about 1.3, 1.8, 1.9, 1.9, 2.0, 2.1 and 0.2 thousand. The number of
   reviewers per month is not given.
-- **The shift goes with experience more than with date.** Locator: §4.1, page
+- **In the authors' per-reviewer models the shift goes with experience more than with date; the two coefficients are not shown to be on a common scale.** Locator: §4.1, page
   4. For 343 reviewers whose model converged, a logistic regression each on
   experience index and calendar date. Quote: "experience carries the signal
   (mean coefficient +0.11, 65% of reviewers positive) while calendar time
@@ -298,8 +298,8 @@ ratings.
 
 | Card part, prediction or rival | Direction | Why (finding and locator) |
 | --- | --- | --- |
-| HUM-3 part 1 — premise (volume per receiver) | Cannot distinguish (indirect) | Toward the premise: agent reviews per month grew from about 0.4 to about 5.9 thousand while human reviews stayed near 2 thousand until June (Figure 2, page 3, read off the figure). Not toward it: monthly median pull-request size was flat (ρ = +0.02; §4.1, page 4). Neither is volume per receiver: reviewers per month are not given, reviews done are throughput, not arrivals, and growth may come from more reviewers and repositories. The authors' "larger review backlog" (§3.1, page 2) is offered as a possibility, not measured. |
-| HUM-3 part 2 — mechanism (four responses) | Cannot distinguish (indirect) | Waits longer: median time from opening to review 3.9 to 13.5 hours (§3.1, page 2; no test or interval; elapsed time, not checking time). Checks less deeply: inline comments per review 1.01 to 0.79 and words 18.6 to 13.5 across deciles, paired p = 0.0014 and 0.0029, and approval 30.1% to 36.8% (§3.1 and §3.2, pages 2 to 3); a proxy that also moves with the mix of outcomes. Pointing the other way or not detected: 28% of reviewers became less approving and 20% did not change; comments were "unchanged (+0.10)" among stable reviewers; latency and approval were not detectably correlated (+0.08, p ≈ 0.21; §4.2, page 4). Hands checking to automation, displaced work: not measured. The responses are related to accumulated experience, not to volume per receiver or available time, and later understanding and detection are not measured. The two observed changes are in the direction part 2 predicts; habituation without a volume limit and calibrated trust predict lower commenting as well. |
+| HUM-3 part 1 — premise (volume per receiver) | Cannot distinguish (indirect) | Toward the premise: agent reviews per month grew from about 0.4 to about 5.9 thousand while human reviews went from about 1.3 to about 2.1 thousand between January and June (Figure 2, page 3, read off the figure). Not toward it: monthly median pull-request size was flat (ρ = +0.02; §4.1, page 4). Neither is volume per receiver: reviewers per month are not given, reviews done are throughput, not arrivals, and growth may come from more reviewers and repositories. The authors' "larger review backlog" (§3.1, page 2) is offered as a possibility, not measured. |
+| HUM-3 part 2 — mechanism (four responses) | Cannot distinguish (indirect) | Waits longer: median time from opening to review 3.9 to 13.5 hours (§3.1, page 2; no test or interval; elapsed time, not checking time). Checks less deeply: inline comments per review 1.01 to 0.79 and words 18.6 to 13.5 across deciles (the paired early-late tests, a different contrast, give p = 0.0014 and 0.0029), and approval 30.1% to 36.8% (§3.1 and §3.2, pages 2 to 3); a proxy that also moves with the mix of outcomes. Pointing the other way or not detected: 28% of reviewers became less approving and 20% did not change; comments were "unchanged (+0.10)" among stable reviewers; latency and approval were not detectably correlated (+0.08, p ≈ 0.21; §4.2, page 4). Hands checking to automation, displaced work: not measured. The responses are related to accumulated experience, not to volume per receiver or available time, and later understanding and detection are not measured. The two observed changes are in the direction part 2 predicts; habituation without a volume limit and calibrated trust predict lower commenting as well. |
 | Prediction 1 (responses scale with content, not count) | Not applicable (not measured) | No response is related to content or to the count of changes per receiver and period. The experience index is a cumulative count of reviews, not a load. |
 | Prediction 2 (checking time per unit of content falls with change size) | Not applicable (not measured) | No active checking time; size is reported only as a monthly trend; no detection or understanding outcome. |
 | Prediction 3 (effect also without a handoff) | Not applicable (not measured) | Whether a reviewer had requested the agent's change, and so checked their own AI-assisted work, is not reported. |
@@ -308,7 +308,7 @@ ratings.
 | ALT-1 (capability or substitute absorbs the volume) | Cannot distinguish (indirect) | Fewer comments and more approvals would also follow if reviewers learned which agent changes are sound, or if full reading was never the baseline (approval began near 30% with about one inline comment per review; Table 1, page 2, and §3.2, page 3). Longer latency is not what spare capacity alone would suggest, but it is elapsed time without a test. Quality is not measured: "we lack a direct measure of agent code quality over time" (§4.5, page 4). |
 | ALT-2 (transitional adaptation) | Cannot distinguish (indirect) | Within a window of at most 207 days, latency was longer and comments fewer late than early, so no recovery on these proxies is seen. But no early mismatch is measured, no adaptation period was set, and calibrated trust, one of the authors' three accounts (§4.2, page 4), would itself be an adaptation. Without a quality or detection outcome the source shows neither successful nor failed adaptation. |
 | ALT-3 (task mix, scope or counting) | Cannot distinguish (indirect) | Flat monthly median size (§4.1, page 4) speaks against smaller pull requests as the reason for more approvals. Task type, risk, repository and review round are not controlled, and size is not reported by reviewer experience. Fewer comments per review may partly be a change in the mix of review outcomes. |
-| ALT-5 (selection, setting or concurrent change) | Cannot distinguish (indirect) | Against it: the shift goes with experience rather than date in per-reviewer models (mean coefficients +0.11 and −0.007, without uncertainty; §4.1, page 4), and human approval did not rise in parallel (Figure 2, page 3). For it: agents were updated during the window (§1, page 1); the interval excludes zero for Copilot only (Table 2, page 3); the human comparison is population-level and the agent rate fell to the human level again in May. The cohort is those who went on to review at least ten agent pull requests. No comparison tests the association between volume per receiver and the responses, which is what ALT-5 addresses in part 2. The design limits are recorded under *Source strength*. |
+| ALT-5 (selection, setting or concurrent change) | Cannot distinguish (indirect) | The authors report that the shift goes with experience rather than date in per-reviewer models (mean coefficients +0.11 and −0.007, without uncertainty; §4.1, page 4). The paper does not say that either predictor is standardised; as one counts reviews and the other days, the two sizes may not be comparable. Human approval did not rise in parallel (Figure 2, page 3), which speaks against a general rise in leniency, not against improving agents. For ALT-5: agents were updated during the window (§1, page 1); the interval excludes zero for Copilot only (Table 2, page 3); the human comparison is population-level and the agent rate fell to the human level again in May; and, of the within-reviewer test against human pull requests, the authors say that "the per-reviewer calendar split yields only 26 agent-side reviewers with sufficient data in both periods" (page 4). The cohort is those who went on to review at least ten agent pull requests. No comparison tests the association between volume per receiver and the responses, which is what ALT-5 addresses in part 2. The design limits are recorded under *Source strength*. |
 | ALT-6b (remedy adds too little) | Not applicable | No remedy is compared with unchanged practice. |
 
 **Source hypothesis comparison.** HUM-3 part 2 predicts longer waiting or
@@ -464,8 +464,7 @@ least 100 stars, January to July 2025, mostly Copilot by number of reviewers
 The record joins the primary arm (H03) and the disconfirmation arm (F02).
 Differences found against the v1 PDF:
 
-1. *Relationship to ALT-2.* The primary arm says the paper "contradicts ALT-2
-   as adaptation that preserves scrutiny", and F02 calls it "the opposite of
+1. *Relationship to ALT-2.* The primary arm says the paper "contradicts ALT-2 as adaptation that preserves scrutiny, but fits ALT-2 read as learning to trust", and F02 calls it "the opposite of
    successful adaptation". The paper measures neither an initial mismatch nor
    quality, and keeps rational calibration open; this brief records
    `Cannot distinguish`.
@@ -488,7 +487,7 @@ Differences found against the v1 PDF:
    agent improvement are named as alternatives". The authors name agent
    improvement. They argue that composition does not explain the main trend
    (§3.1, page 2) and mention the pool of reviewers only for the difference
-   between agents (§3.2 to §3.3, page 3).
+   between agents (§3.3, page 3).
 8. *Page count and cohort.* F02 says 8 pages and reviewers "with at least 5
    reviews". The PDF has 5 pages; the cohort has at least 10 agent pull
    requests, and five reviews is the threshold for the per-agent results.
@@ -504,8 +503,7 @@ Differences found against the v1 PDF:
 
 ## Repository locations using the source
 
-- `REFERENCES.md`: bibliography entry to be added in this PR by the calling
-  session. No report, README, map, protocol or hypothesis-register use.
+- `REFERENCES.md`: bibliography entry added in this PR by the calling session. No report, README, map, protocol or hypothesis-register use.
 - The #177 Flow E records under `governance/reviews/` mention the candidate;
   they are records, not uses.
 - `evidence/primary/2026-working-with-ai-agents-code-test-review.md`

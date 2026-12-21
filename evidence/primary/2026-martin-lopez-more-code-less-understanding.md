@@ -88,8 +88,7 @@ search records note. The paper cites, without stated data sharing, P-2023-01
   (34 BSc, 13 MSc, 8 researchers, 14 professionals from four companies), in
   Italy, Spain and Switzerland. Time analyses use 53, because 16 students
   stopped the logging plugin.
-- **Experience (Figure 1, page 3, rendered; approximate).** Median about 3
-  years of programming overall, 3 for MSc students, 7.5 for researchers and 6
+- **Experience (Figure 1, page 3, rendered; approximate).** Median about 3 years of programming overall, 2 for BSc students, 3 for MSc students, 7.5 for researchers and 6
   for professionals. All participants had used AI tools before (§II-C, page 6).
 - **Design (§II-B, page 4; Table III).** Each participant did one development
   and one evolution task, one with and one without AI, in two sessions;
@@ -197,11 +196,7 @@ search records note. The paper cites, without stated data sharing, P-2023-01
   median of 100% in both; the lower quartile is about 86% with AI and 97%
   without. The text says the trend "is visible for all categories of
   participants, not only in terms of median" (page 9).
-- **Amount of code: no association detected.** Locator: Table VII, page 10.
-  In the model of correct answers the coefficient for lines of code, which is
-  all the code of the submission and not the part accepted from AI, is OR 1.00,
-  95% CI [1.00, 1.01], p = 0.529. No interaction of lines of code with
-  treatment is reported.
+- **Lines of code: no association detected.** Locator: Table VII, page 10. In the model of correct answers the coefficient for lines of code is OR 1.00, 95% CI [1.00, 1.01], p = 0.529. The paper does not say whether the count covers the whole submission or only the code written in the task, and it is not a count of content accepted from AI. It is a main effect; no interaction of lines of code with treatment is reported.
 - **Answering time: longer in the main model, not robust.** Locator: §III-B,
   pages 10 and 11; Table VIII; 53 participants. "(median=14 minutes in WAI vs.
   11 minutes in NAI)"; log-scale estimate 0.18, 95% CI [0.04, 0.31],
@@ -266,8 +261,7 @@ On consequences (page 13), as argument and not measurement: a contributor "may
 be unable to argue for their implementation choices" in review, and time saved
 "may be offset by increased effort in later stages of the software lifecycle".
 They add the other possibility: if agents take over debugging and maintenance,
-"reduced low-level code comprehension may not translate directly into reduced
-effectiveness". Proposed and untested (page 14): "mechanisms for encouraging
+"reduced low-level code comprehension may not translate directly into reduced effectiveness". They add that even then they expect "human oversight, accountability, and collaboration" to remain central. Proposed and untested (page 14): "mechanisms for encouraging
 active review of AI-generated output".
 
 ## Repository interpretation
@@ -284,14 +278,7 @@ close to nothing for BSc students, who are about half of the sample, and
 undetermined for professionals and researchers. Category, task and language go
 together, so the study cannot say which of these matters.
 
-For HUM-3 the main gap is volume. The study does not record how much generated
-content people accepted, how large the programs were or how long people spent
-checking them. Two results bear on the idea that understanding falls as the
-amount of content rises, and they point different ways. The task with the
-largest completeness gain had the largest loss (descriptive, up to 12 people).
-The number of lines of code shows no association with correct answers in the
-model (all code, not generated code, and not a test of the idea). Completeness
-is functional output per author; it is not content per receiver.
+For HUM-3 the main gap is volume. The study does not record how much generated content people accepted, does not report how large the programs were, and does not measure how long people spent checking them. One descriptive result bears on the idea that understanding falls as the amount of content rises: the task with the largest completeness gain had the largest loss (up to 12 people, confounded with task and student group). The lines-of-code coefficient is a main effect on correct answers, not an interaction with treatment, so it neither supports nor counts against the idea. Completeness is functional output per author; it is not content per receiver.
 
 The answering-time and editor-switch results describe work done to answer the
 questions after the task. They are not the time spent checking code before
@@ -308,7 +295,7 @@ matrix update of AC-6; they are not matrix rows, verdicts or strength ratings.
 | HUM-3 part 2 — mechanism (four responses, later understanding and detection) | Cannot distinguish (indirect) | Waiting, hand-off of checking to automation and displaced work are not measured. Checking depth is not measured: answering time (14 against 11 minutes; not robust) and editor switches (§III-B, page 11) concern the questions, not the checking of code before finishing. Understanding is measured, immediately and with the code in view: OR 0.58, 95% CI [0.38, 0.91] (Table VII, page 10). It is not related to volume or to depth of checking, and it is not later understanding. Detection is not measured. |
 | Prediction 1 (responses scale with content, not count) | Not applicable | None of the four responses is measured, and content and number of changes are not contrasted. |
 | Prediction 2 (checking time per unit of content falls with change size) | Not applicable | Active checking time is not measured. |
-| Prediction 3 (effect also without a handoff; loss rises with volume accepted, at equal delegation) | Cannot distinguish (direct for the setting, indirect for volume) | First clause: a loss of understanding appears with no handoff (OR 0.58; −5.95 points, 95% CI [−10.8, −1.1]; page 10), with almost no difference for BSc students (page 9) and none detected for professionals and researchers alone (OR 0.55, 95% CI [0.17, 1.79]; page 12). Second clause, which separates the card from HUM-1: not tested. Toward it, D4 has the highest completeness with AI and the largest loss (55% against 93%; descriptive; pages 9 and 10). Against it, lines of code show no association with correct answers (OR 1.00, 95% CI [1.00, 1.01], p = 0.529; Table VII). Neither isolates accepted content, and delegation was not logged. HUM-1 predicts the same average loss without a volume mechanism. |
+| Prediction 3 (effect also without a handoff; loss rises with volume accepted, at equal delegation) | Cannot distinguish (direct for the setting, indirect for volume) | First clause: a loss of understanding appears with no handoff (OR 0.58; −5.95 points, 95% CI [−10.8, −1.1]; page 10), with almost no difference for BSc students (page 9) and none detected for professionals and researchers alone (OR 0.55, 95% CI [0.17, 1.79]; page 12). Second clause, which separates the card from HUM-1: not tested. Toward it, D4 has the highest completeness with AI and the largest loss (55% against 93%; descriptive; pages 9 and 10). The lines-of-code coefficient (OR 1.00, 95% CI [1.00, 1.01], p = 0.529; Table VII) is a main effect, not an interaction with treatment, and does not test this clause either way. Nothing isolates accepted content, and delegation was not logged. HUM-1 predicts the same average loss without a volume mechanism. |
 | Prediction 4 (stronger where machine checking is thinner) | Not applicable | No outcome is compared across levels of machine checking. |
 | HUM-3 part 3 — remedy (five remedies) | Not applicable | None of the five (smaller batches, automated checks before handoff, AI-written summary, AI tools for the receiver, verification returned to the author) is compared with an unchanged AI-assisted workflow. Active review of AI output and better explanations are untested proposals (§VI, page 14). |
 | ALT-1 (capability or substitute absorbs the volume) | Cannot distinguish (indirect) | Compatible with it: much more working output, almost no difference in correct answers for BSc students, none detected for professionals and researchers. Not predicted by it: the average loss over all participants. No adequate level of understanding is defined, higher demand on the receiver is not measured, and a difference that is not detected is not equivalence. |
@@ -366,28 +353,7 @@ answering time; (e) contrasts by category and for D4, and editor switches.
   holds a large loss and a gain. Minor concern for (d): intervals are given for
   the main and interaction models, only p-values for session 1. Major concern
   for (e): no measure of uncertainty.
-- Conflict of interest: Major concern. Funding is stated (acknowledgements,
-  page 14): project PID2024-156482NB-I00, "funded by
-  MICIU/AEI/10.13039/501100011033 and by the ESF+", and the Swiss National
-  Science Foundation (project 219294). A conflict-of-interest statement is not
-  stated: none was found on the title page, in the footnotes, in sections I to
-  VI or in the end matter. Link visible in the paper: page 1 says "Ana Lourdes
-  Sanz is with Schneider Electric"; her role, and whether the company's staff
-  took part, are not stated. The other eight authors are listed at universities.
-  Product and judgment: Schneider Electric's own blog describes a PLC Code
-  Generation Copilot that generates, explains and tests code for industrial
-  controllers inside its EcoStruxure Automation Expert Platform
-  (https://blog.se.com/digital-transformation/artificial-intelligence/2025/11/14/engineering-at-scale-how-ai-is-transforming-plc-coding/,
-  14 November 2025). This was read on 2026-12-21 only as extracts returned by a
-  web-fetch tool from a stored copy; a direct request to the host was refused
-  by the proxy, and the extracts show no price or sales terms. The author reads
-  an assistant that writes code as a tool of the kind studied, and its place
-  inside a product platform as selling, so the rubric gives a major concern
-  whatever the direction of the results. The product is for controller code,
-  not Java or Python, and the main RQ2 result does not promote such tools. If
-  the reviewer does not accept either reading, the mark is `No concern`
-  (funding statement present, no qualifying link) and each count below falls by
-  one.
+- Conflict of interest: No concern. Funding is stated (acknowledgements, page 14): project PID2024-156482NB-I00, "funded by MICIU/AEI/10.13039/501100011033 and by the ESF+", and the Swiss National Science Foundation (project 219294). A conflict-of-interest statement is not stated: none was found on the title page, in the footnotes, in sections I to VI or in the end matter. An industry affiliation is visible: page 1 says "Ana Lourdes Sanz is with Schneider Electric"; her role, and whether the company's staff took part, are not stated. The other eight authors are listed at universities. Product and judgment: the study evaluates AI coding assistants. Neither the paper nor any opened and registered page read for this brief shows that Schneider Electric sells a tool of that kind (a company blog page about a PLC code copilot was seen only as web-fetch extracts, and a direct request was refused), so no qualifying vendor link is established. Re-judge this item if such a page is opened and registered.
 - Transparency of data, method or code: Minor concern. Method, tasks and models
   are described, and the paper says "Study material and data are publicly
   available" with an address (reference [11]); the package could not be opened
@@ -395,11 +361,11 @@ answering time; (e) contrasts by category and for D4, and editor switches.
 - Grey literature only: Not applicable.
 - Design class and number of major concerns, per named result (strength itself
   is derived per hypothesis, with fit, beside each matrix row):
-  - (a) randomised; one (conflict of interest);
-  - (b) randomised; one (conflict of interest);
-  - (c) randomised, subgroup; two (precision, conflict of interest);
-  - (d) randomised; one (conflict of interest);
-  - (e) descriptive; three (confounding, precision, conflict of interest).
+  - (a) randomised; none;
+  - (b) randomised; none;
+  - (c) randomised, subgroup; one (precision);
+  - (d) randomised; none;
+  - (e) descriptive; two (confounding, precision).
 
 **Facts for the E3 cap.** The rubric caps at `Weak` a study that a vendor runs
 on its own customers' or users' data (`governance/hypothesis-evaluation.md`,
@@ -424,7 +390,7 @@ or answering slower; effects of coding agents; effects of any remedy.
 ## Limitations, conflicts and external validity
 
 Authors (§IV, pages 11 and 12): possible ceiling effects, since scores without
-AI "frequently approached 100%"; no logs of AI use, which "limits our ability to
+AI "frequently approached 100%" (the authors argue that a ceiling would bias the effect toward zero, so the −5.95 points are "conservative rather than inflated", page 11); no logs of AI use, which "limits our ability to
 attribute observed effects to specific tools or usage patterns"; position
 "partially entangled with task characteristics and programming language";
 extent of prior AI use not collected; findings "may not generalize to newer
@@ -457,8 +423,7 @@ the study.
 The H16 record in the Candidate Register was written from a web-fetch summary.
 Its main numbers match the original. Differences found:
 
-1. *Direction.* The record says "May support part 2 prediction 3" and keeps the
-   loss only. It omits the almost equal scores of BSc students (87% and 88%),
+1. *Direction.* The record says "May support part 2 prediction 3". It carries the professionals-and-researchers subgroup (OR 0.55, not significant) and says the answering time is not robust, but omits the almost equal scores of BSc students (87% and 88%),
    the closed questions (OR 0.61, 95% CI [0.34, 1.08]), the interaction model
    (OR 0.46, 95% CI [0.22, 1.00], p = 0.05) and the lines-of-code coefficient
    (OR 1.00, p = 0.529). On the other side it omits session 1 alone (OR 0.39,
@@ -486,8 +451,7 @@ Its main numbers match the original. Differences found:
 
 ## Repository locations using the source
 
-- `REFERENCES.md`: bibliography entry to be added in this change by the calling
-  session. No report, README, map, protocol or hypothesis-register use.
+- `REFERENCES.md`: bibliography entry added in this change. No report, README, map, protocol or hypothesis-register use.
 - The #177 Flow E records (Candidate Register, search arms, discovery report,
   search reviews and the batch 1 implementation record under
   `governance/reviews/`) mention the candidate; they are records, not uses.

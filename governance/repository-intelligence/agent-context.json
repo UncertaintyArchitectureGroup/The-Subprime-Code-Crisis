@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "cbb0ab57e6469da0f7ad26385815b779a65edfc845d0897ae1a1bed54c9af9da",
+    "digest": "1ebd5ac3e7debaac04252357eb6220661633607ff42f2dd7c491b2d76732ca7f",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "14af628b1ca8f368b341c8e4df69d553f8e1a9aa4429eaf3c74a481f2342ee54"
+        "sha256": "1d730e597f103634e88ece766a82bef9f55dd90c641c86e26343ad20dce9bbe7"
       },
       {
         "path": "CITATION.cff",
@@ -202,7 +202,7 @@
       {
         "path": "REFERENCES.md",
         "identity_mode": "content",
-        "sha256": "835d90380123fe7374a493a263e249de9b5b6ba986aa12bc7d7e86993af8b212"
+        "sha256": "85722dd2c84a7cfd2eb5e0935560cb2e5e153dc7b53b6abe3dfa32517229d628"
       },
       {
         "path": "SCOPE.md",
@@ -442,7 +442,7 @@
       {
         "path": "evidence/primary/2025-collante-llms-code-review-process.md",
         "identity_mode": "content",
-        "sha256": "000ca1104880719b3cc67b03a39dee9d499c8c1b6b697f4f1dc5b428c3b1896b"
+        "sha256": "788e88846cbf0270ae569381d392cd5284f1cb3bb3d8f71ff245d00baeec7122"
       },
       {
         "path": "evidence/primary/2025-deloitte-genai-q4.md",
@@ -627,7 +627,7 @@
       {
         "path": "evidence/primary/2026-khojah-same-scrutiny-more-time.md",
         "identity_mode": "content",
-        "sha256": "9c866a0d7774e9f81b070caff1f6b80dcc5037aeb45bc698796b2087c44a523d"
+        "sha256": "843c1c093a9647f365dd63fc54af1dc6061418ca3b57369b05efa38bbc16d6c5"
       },
       {
         "path": "evidence/primary/2026-kim-generative-ai-solo-entrepreneurship.md",
@@ -647,7 +647,7 @@
       {
         "path": "evidence/primary/2026-martin-lopez-more-code-less-understanding.md",
         "identity_mode": "content",
-        "sha256": "283eda9989ba3b836e90c7221af61293f6cd0a872679d57c7bf8cbe51ad734e1"
+        "sha256": "89994b7e0bc3a36e4358993b208f281b5842a3e4ce7c05d9f542a28498c55c03"
       },
       {
         "path": "evidence/primary/2026-meta-radar-low-risk-code-review.md",
@@ -712,7 +712,7 @@
       {
         "path": "evidence/primary/2026-yu-habituation-at-the-gate.md",
         "identity_mode": "content",
-        "sha256": "d50fccea05c228957be9c10f16ff65fe3ab8fb6697ba34451bdec2f02d83c0b1"
+        "sha256": "2dc04bdca1b75205e10127d4b36fb093e67fc4de04df910ed8e8e85fddef196b"
       },
       {
         "path": "evidence/primary/README.md",
@@ -1812,7 +1812,17 @@
       {
         "path": "governance/reviews/issue-177-2026-12-21-hum3-intake-batch-2-implementation.md",
         "identity_mode": "content",
-        "sha256": "e73ae9b85a86e5c0f8ea9f65d0e239a820a01f00c4193f088ab80df08ef9dcad"
+        "sha256": "52fcf44cd7a91a1c8ef919e50e40fd47d4951ed16b85b7bdac1d78ccc7345791"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-21-hum3-intake-batch-2-review-1-part-a.md",
+        "identity_mode": "content",
+        "sha256": "032a10cae53ddf6e4800b78021fc866db0ab29729954ed7fd2a41850d269890b"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-21-hum3-intake-batch-2-review-1-part-b.md",
+        "identity_mode": "content",
+        "sha256": "418ef2a16890e6af810ed2b6d43c7adfde7a8d2fea74c979a993c6129618c4a4"
       },
       {
         "path": "governance/reviews/issue-177-2026-12-21-hum3-queries.json",
@@ -7901,6 +7911,20 @@
     {
       "path": "governance/reviews/issue-177-2026-12-21-hum3-intake-batch-2-implementation.md",
       "title": "Issue #177, HUM-3 intake batch 2 (mechanism) — Flow A implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-21-hum3-intake-batch-2-review-1-part-a.md",
+      "title": "Issue #177 AC-6, HUM-3 intake batch 2: independent review 1, part A (P-2026-35, P-2026-36)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-21-hum3-intake-batch-2-review-1-part-b.md",
+      "title": "Issue #177 AC-6, HUM-3 intake batch 2: independent review 1, part B (P-2026-37, P-2026-38)",
       "instructions": [
         "AGENTS.md"
       ]
