@@ -45,9 +45,12 @@ sessions, [A1](issue-177-2026-12-21-hum3-search-review-2-part-a1.md) and
 [A2](issue-177-2026-12-21-hum3-search-review-2-part-a2.md), and a short check
 of the section 8 corrections as
 [review 3, part B](issue-177-2026-12-21-hum3-search-review-3-part-b.md); all
-three returned `Corrections required`, and their corrections are in section 9,
-which goes to one last check; the maintainer decided that what that check
-finds is listed as a known limit and not corrected in a further round. Review 2, part B, was the second
+three returned `Corrections required`, and their corrections are in section 9.
+The last check, [review 4](issue-177-2026-12-21-hum3-search-review-4.md),
+confirmed those corrections and returned `Corrections required` with two
+material and seven non-material findings; under the maintainer's decision they
+are not corrected and are listed in section 11 as known limits. The search
+therefore has no `Confirmed` review. Review 2, part B, was the second
 `Corrections required` on this change. Under the round limit of
 `governance/independent-review.md` the maintainer decides whether to correct,
 accept with a recorded limit or stop; section 10 records what the maintainer
@@ -387,6 +390,25 @@ of this report records them here and cannot attach the cards.
 | --- | --- | --- | --- |
 | 15:27 | What to do with the five findings of review 2, part B | "Fix, then one short check" | The author had already applied the corrections of section 8 and started the short check and the two part A sessions on its own recommendation; review 3, part B, notes this. |
 | 16:05 (asked about 15:30) | How to close the review after the findings of review 2, parts A1 and A2, and review 3, part B | "Fix, one last check, PR": everything is fixed and checked once, and anything the last check finds is listed in the pull request as a known limit | The author had applied the corrections of section 9 on its own recommendation before the answer; the last check was started after it. |
+
+## 11. Known limits from the last check (not corrected)
+
+[Review 4](issue-177-2026-12-21-hum3-search-review-4.md) gives the exact
+texts. Under the decision recorded in section 10 nothing below was changed in
+this report or in the register; Flow A or the steward reads these beside the
+records.
+
+| Finding | Known limit |
+| --- | --- |
+| M-1 (material) | The H55 record and its sentence in section 4, part 1, are one-sided. The original also reports, before against after per repository, more pull requests opened (mean 5.1 to 6.3, p < .001, not reliable in its time-series models), fewer commits per repository-month (19.2 to 7.7) and longer issue resolution. H55 is mixed for part 1, not only weakening; its `relationship` and `expected_direction` should be read so. |
+| M-2 (material) | Section 9, row "A2 R-4", says two clauses "are not in the records". They are in the `relationship` fields of H20 and H19 and absent only from their `diagnostic_assessment`. The sentences in section 4 are supported; the stated reason is wrong. |
+| N-1 | H49 `hypothesis_comparison` still says "shown only to authors"; the patches were collapsed for reviewers, who could expand them. |
+| N-2 | H34 `relationship` still says "pre-AI baseline" although its collection period was not read. |
+| N-3 | Section 9 does not list two accurate changes: the Channels bullet in section 6 and the H49 clause in section 4. |
+| N-4 | H55 `citation`: the PDF title is quoted in part and the authors are regrouped by affiliation (order on the paper: Fang, Zhang, Tang, McMillan, Li, Huang). |
+| N-5 | H55: p = .029 belongs to a paired comparison on extra maintenance need, not to general concern. |
+| N-6 | H55 and H19 share four authors (Tang, Huang, McMillan, Li); section 6 and the record do not say so. |
+| N-7 | Section 4 says "no significant change" in unique reviewers for H55; the paper gives no test, only "low and stable". |
 
 Left for the maintainer: how part A's scope counts as reviewed after its
 first session returned `Review unavailable` and its second ran as two
