@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "9a08707775b9aa3e8ae0fc93c4f7dd48a8f0eeae1f1c29c32748ba7da2cf3bdc",
+    "digest": "ffcab435539e3bf53b42e35b4300f9e9bf3130ac78440576f52fdd92e6c3b340",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -1775,9 +1775,24 @@
         "sha256": "116ed8d2f56b6be6672342cc9ee53570c8c4a56ad1f7410d4886c6ebf1c6414f"
       },
       {
+        "path": "governance/reviews/issue-177-2026-12-21-hum3-search-review-2-part-a1.md",
+        "identity_mode": "content",
+        "sha256": "06e5e400a70b0c2790a581f3fde56aea3f4d53ad4e695702dd165ea50c548cd7"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-21-hum3-search-review-2-part-a2.md",
+        "identity_mode": "content",
+        "sha256": "decda78f23dff38ea358da611c0027f293194d8debb3e1fb0b1812e7d017c71d"
+      },
+      {
         "path": "governance/reviews/issue-177-2026-12-21-hum3-search-review-2-part-b.md",
         "identity_mode": "content",
         "sha256": "bcc35bd86dc349a78316912a47181458ad2931eba9ca87e5cc2e33e8aaebf404"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-21-hum3-search-review-3-part-b.md",
+        "identity_mode": "content",
+        "sha256": "53b0323dd10eb8889b11343f74db156de47b4a743592b1a635262929f4de61b0"
       },
       {
         "path": "governance/reviews/issue-177-2026-12-21-hum3-strategy.md",
@@ -7657,8 +7672,29 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-177-2026-12-21-hum3-search-review-2-part-a1.md",
+      "title": "Issue #177 AC-4 (HUM-3 Flow E search): Independent Search Review 2, part A1 (primary arm records, correction round, H54, reruns of families 1 to 5)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-21-hum3-search-review-2-part-a2.md",
+      "title": "Issue #177 AC-4 (HUM-3 Flow E search): Independent Search Review 2, part A2 (merged register, strategy changes, discovery report)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-177-2026-12-21-hum3-search-review-2-part-b.md",
       "title": "Issue #177 AC-4 (HUM-3 Flow E search): Independent Search Review 2, part B (disconfirmation arm and merging)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-21-hum3-search-review-3-part-b.md",
+      "title": "Issue #177 AC-4 (HUM-3 Flow E search): Independent Search Review 3, part B (short check of the fixes after review 2)",
       "instructions": [
         "AGENTS.md"
       ]
