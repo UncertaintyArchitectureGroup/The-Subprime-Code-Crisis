@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-21 — #177: Flow E discovery search for HUM-3 (comprehension asymmetry)
+
+- Flow E search for HUM-3 under a strategy frozen before the first query (`governance/reviews/issue-177-2026-12-21-hum3-strategy.md`): 121 logged queries in a primary arm, a separate disconfirmation arm and a correction round, a Candidate Register of 60 works and a discovery report. Provisional routing: 44 Accept for Flow A, 12 Context only, 3 Hold, 1 Reject. No source is registered and no matrix, strength or verdict changes.
+- The Independent Search Review did not reach `Confirmed`: four rounds returned `Corrections required`, the maintainer decided to stop after a last check, and its nine open findings are listed as known limits in the discovery report (section 11).
+
 ## 2026-12-20 — #208: source strength checklists for 20 documentary and secondary briefs
 
 - The 20 `Verified` briefs under `evidence/documentary/` and `evidence/secondary/` that had no `## Source strength` section gain one. Nothing else in the briefs changes, and no matrix, strength or verdict changes. Every `Verified` brief now carries a checklist; the four briefs still without one are not `Verified` (D-2025-05, S-2025-01, M-1984-01, P-2024-02).

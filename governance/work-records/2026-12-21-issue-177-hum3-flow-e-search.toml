@@ -1,0 +1,38 @@
+record_version = 1
+title = "Issue #177 AC-4: Flow E discovery search for HUM-3 (comprehension asymmetry)"
+primary_flow = "Flow E (evidence discovery) for hypothesis HUM-3: frozen strategy, query log, Candidate Register of 60 works and discovery report; no source registered; no matrix, strength or verdict changes"
+human_decision = "On 2026-12-21 the maintainer approved the next steps for #177 (\"Давай\") and the search plan (\"Роби\"). On decision cards the same day the maintainer chose \"Fix, then one short check\" for the findings of Independent Search Review 2, part B, and \"Fix, one last check, PR\" for closing the review: anything the last check finds is listed as a known limit."
+# Independent Search Review, all Claude models, each arm checked by a model that did not run it:
+# review 1 parts A (claude-sonnet-5-5) and B (claude-opus-5-5): Corrections required; correction round and fixes.
+# Review 2 part B (opus): Corrections required; part A first Review unavailable (the session read none of
+# the mandatory files), then parts A1 and A2 (sonnet): Corrections required. Review 3 part B (opus, short
+# check): Corrections required (one finding on recording the round limit). Review 4 (opus, last check, head
+# 73e5eef): all earlier fixes confirmed; Corrections required with two material and seven non-material
+# findings. Under the maintainer's decision these nine are not corrected; they are listed in the discovery
+# report, section 11. The search has no Confirmed review.
+# Other limits: the falsifier session did not read all mandatory files; the stop rule of 60 screenings was
+# exceeded on the reviews' findings (73 screenings, 60 works); H54 and H55 were opened and recorded by the
+# author of the merge, not by a search arm; one search channel and no citation index; no reviewer outside
+# the Claude family. After review 4 only its report, section 11 and the status paragraph of the discovery
+# report, the changelog, the memory line, this record and the regenerated index were added.
+# Records: governance/reviews/issue-177-2026-12-21-hum3-search-review-*.md
+independent_review = "Corrections required"
+
+[changelog]
+decision = "Updated"
+reason = "Records the HUM-3 discovery search and its provisional routing of candidates to Flow A."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "reader-navigation", "doctrine", "repository-architecture", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
+
+[synchronization.non_applicable]
+contributor-guidance = "No contributor rule changes."
+reader-navigation = "Only review-record files are added under governance/reviews."
+doctrine = "No principle, claim class or canonical term changed."
+repository-architecture = "No artifact role changed."
+source-registry = "No source registered; accepted candidates enter the registry through Flow A."
+evidence = "No evidence brief changed."
+evidence-indexes = "No evidence classification or index changed."
+references = "No bibliography change; accepted candidates enter REFERENCES.md through Flow A."
+report = "No report text, matrix row or verdict changed; the HUM-3 matrices are updated under AC-6 after Flow A."
+protocols = "No protocol text changed."

@@ -1,0 +1,410 @@
+[
+ {
+  "id": "H43",
+  "tier": "A",
+  "citation": {
+   "title": "Automating Low-Risk Code Review at Meta: RADAR, Risk Calibration, and Review Efficiency",
+   "authors_or_entity": "Chris Adams, Arjun Singh Banga, Parveen Bansal, Souvik Bhattacharya, Payal Bhuptani, Rujin Cao, Pedro Canahuati, Nate Cook, Brian Ellis, Prabhakar Goyal, Gurinder Grewal, Tianyu He, Matt Labunka, Alex Manners, David Molnar, Ging Cee Ng, Vishal Parekh, Jiefu Pei, Frederic Sagnes, James Saindon, Will Shackleton, Sid Sidhu, Gursharan Singh, Karthik Chengayan Sridhar, Matt Steiner, Pratibha Udmalpet, Sean Xia, Stacey Yan, Audris Mockus, Peter Rigby, Nachiappan Nagappan (Meta)",
+   "year": 2026
+  },
+  "canonical_url": "https://arxiv.org/abs/2605.30208",
+  "canonical_version": "arXiv v2, 12 June 2026 (v1: 28 May 2026); preprint; no venue stated on the abstract page or in the PDF read.",
+  "publication_date": "2026-05-28 (v1); 2026-06-12 (v2, read)",
+  "search_provenance": {
+   "queries": [
+    "review-1 part A own query (arXiv listing); rerun here as Q52"
+   ],
+   "channel": "named by Independent Search Review 1 (part A); original opened by the correction round",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "Full text: arXiv v2 PDF (9 pages) read with pdftotext (sha256 prefix d7f6d4efe25fbf53), plus the abstract page.",
+  "opened_url": "https://arxiv.org/abs/2605.30208; https://arxiv.org/pdf/2605.30208",
+  "relevance": "Direct",
+  "relationship": "May support part 1 at one firm (author-side size and count per developer rise, with a stated decline in the share of diffs reviewed within 24 hours), and bears on part 3 remedies 2 and 4 (risk-stratified automated review and landing for eligible low- and medium-complexity diffs, with revert and production-incident rates as safety outcomes). Contextualises ALT-1 (a working substitute) for the eligible subset only.",
+  "hypothesis_comparison": "HUM-3 part 1 (volume per receiver), part 2 response 'hand checking to automation', part 3 remedies 2 (automated checks before landing) and 4 (AI tool replacing the human receiver for eligible diffs). Rivals: ALT-1 (a working substitute absorbs volume), ALT-3 (counting: 'significant lines of code per human landed diff' and diffs per developer are per author, not per receiver), ALT-5 (eligibility selects low-risk diffs, so RADAR versus non-RADAR rates compare different populations). Discriminating question: for comparable diffs, does automated review keep later detection (reverts, incidents) and the team's understanding at the level of human review, and does content per reviewer rise once automated volume is removed? The paper answers neither for comparable diffs.",
+  "diagnostic_assessment": "Observed (Section 1, Section 2.5, Figure 1): 'significant lines of code per human landed diff increased by +105.9% year over year, and diffs per developer per month increased by 51% year over year, with 80%+ of that increase attributed to agentic AI assistance'; 'the percentage of diffs reviewed within 24 hours is dropping' (Figure 1d shows a normalised decline; no number is printed). Observed (Table 4, Section 4.1): 535,290 RADAR-reviewed and 331,720 RADAR-landed diffs; daily throughput reached 25K diffs; revert rate 1/3 and production-incident (PI) rate 1/50 of non-RADAR diffs (Fisher's exact test, p < 1e-16 and p < 1e-6 as printed in Table 4). Table 5 (RQ2, no statistical tests): after relaxing the Diff Risk Score threshold from p25 to p50, approve rate 60.31% and verification pass rate 26.31% (L7). Table 6 (RQ3): median time to close 'over 330% reduction' and median diff review wall time '35% reduction', RADAR versus human-reviewed diffs; Section 3 calls this a 'difference in differences style comparison' and says the full model specification is not given. Footnote 2: 'All PIs were manually reviewed by domain experts and none were deemed to have been detected by a human reviewer'. Section 5.5 mentions a network analysis of knowledge transfer and calls the trade-off 'currently favorable', but no method or result of that analysis is shown. Direction: author-side volume and size up and review timeliness down at one firm (premise, per author, not per receiver); automated review of an eligible low-risk subset associated with lower elapsed time and lower revert and PI rates than non-RADAR diffs. Missing: content per reviewer, active checking time, any comparison of like diffs (eligibility selects lower-risk diffs), later understanding or ownership outcome. Design: first-party deployment telemetry, descriptive and observational before-after; the authors state diffs were not randomly assigned and the outcomes are proxies (Section 6). A 'reduction of over 330%' is not interpretable as a fraction of the original time; Flow A must ask what quantity it is. Provisional.",
+  "inclusion_result": "Included",
+  "decision_reason": "Dated, attributable first-party empirical report with stated methods that measures receiving-side timeliness and tests an automated review remedy against revert and incident outcomes; meets the inclusion criteria. Routing rule applied: it measures something on the receiving or checking side (review timeliness, elapsed review time) and tests a remedy against an outcome (reverts, PIs), so Accept.",
+  "research_entity": "Meta (all listed authors give Meta, USA, UK, Canada as affiliation); Audris Mockus, Peter Rigby and Nachiappan Nagappan also publish as academic researchers (affiliations not stated in this paper).",
+  "funding": "No funding statement; internal company research by the firm that built and operates RADAR.",
+  "conflicts": "Vendor evaluating its own tool: the authors' employer built, deployed and evaluates RADAR and owns the data, which are not released (Section 6.1). No conflict statement printed.",
+  "scope": "Meta monorepo, diffs reviewed in Phabricator; eligible low- to medium-complexity diffs (bot diffs via the ACE pipeline; human diffs via RADAR Verification and Approval, author and scope constraints); time windows given 'at the level of weeks and months', exact dates not given; outcomes: counts, approve and pass rates, median time to close, median review wall time, revert and PI rates.",
+  "external_validity": "One firm with a large monorepo, standardised tooling and high automation coverage for testing and rollout (Section 6.1); eligible diffs only; agentic-era volume; proxies for safety; no released data, so no independent replication is possible.",
+  "replication": "Unavailable. Shares authors (Mockus, Rigby, Nagappan, Saindon) and setting with H44 and H46, so the three are not independent observations of Meta.",
+  "underlying_study": "Adams et al., RADAR at Meta (arXiv 2605.30208).",
+  "proposed_routing": "Accept for Flow A",
+  "expected_direction": "Supports part 1 at one firm per author (not per receiver); Cannot distinguish for part 3 remedies 2 and 4 because the comparison is between selected and unselected diffs.",
+  "arm": "correction round (evidence-scout, claude-opus-5-5)"
+ },
+ {
+  "id": "H44",
+  "tier": "A",
+  "citation": {
+   "title": "A Preliminary Analysis of the Impact of AI Assisted/Generated Code on Quality, Centrality and Review Time at Scale",
+   "authors_or_entity": "Audris Mockus, Peter C. Rigby, Don Stewart, Chandra Maddila, Nachiappan Nagappan (Meta Platforms; Mockus also University of Tennessee, Knoxville; Rigby also Concordia University)",
+   "year": 2026
+  },
+  "canonical_url": "https://doi.org/10.4230/LIPIcs.ESEM.2026.93",
+  "canonical_version": "Peer-reviewed conference paper, ESEM 2026 (LIPIcs volume 394), article 93, pp. 93:1–93:23, Software Engineering in Practice Track; publication date 2026-10-05 per the DOI landing page; CC BY 4.0.",
+  "publication_date": "2026-10-05",
+  "search_provenance": {
+   "queries": [
+    "review-1 part A, ESEM 2026 volume listing (publisher channel); rerun here as Q52 and Q61"
+   ],
+   "channel": "named by Independent Search Review 1 (part A); original opened by the correction round",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "Full text: publisher PDF (23 pages) read with pdftotext (sha256 prefix 5e05052e9f01121f), plus the DOI landing page for the publication date.",
+  "opened_url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol394-esem2026/LIPIcs.ESEM.2026.93/LIPIcs.ESEM.2026.93.pdf; https://doi.org/10.4230/LIPIcs.ESEM.2026.93",
+  "relevance": "Direct",
+  "relationship": "May weaken part 2's 'wait longer' response within its scope (completion-based AI code goes with shorter elapsed review time at equal size and centrality) and supports ALT-3 for part 1 (AI code lands more in larger, less central diffs, which the authors say may be reverse causation: larger diffs offer more opportunities for suggestions).",
+  "hypothesis_comparison": "HUM-3 part 1 (content per change), part 2 (wait longer; content against count, prediction 1), ALT-1, ALT-3 (task mix and counting), ALT-5 (selection: engineers choose where to accept AI). Discriminating question: at equal size and context, does more AI-written content raise the receiver's waiting or lower detection? The paper reports a small negative association with elapsed review time and SEVs after adjustment, with context confounding stated by the authors.",
+  "diagnostic_assessment": "Observed (abstract; Table 2; Sections 4.1–4.3, 7): over 10K developers and 400K diffs, about two months in spring 2025, CodeCompose (pre-agentic, completion-based) with character-level provenance (Chattributes) for roughly half of diffs; 'AI-generated code is present in 52% of diffs at Meta and nearly 8% of all modified and landed bytes originate from AI suggestions'. Landing model (logistic, McFadden pseudo-R2 0.12 to about 0.17): AI code more likely in diffs with more files (1.10), more churn (0.29), test files (0.16), less central files (−0.01, which the authors call small and measure-sensitive). Review-time model (linear on log review time, adjusted R2 = 14%): AIspans −0.08 (p = .00 as printed), read by the authors as about 8% shorter review time per unit of log AI-span fraction, with churn (0.53), files and complexity separately positive. SEV model: AIspans −0.06 (p = 0.03), about 6% lower odds. Review time is defined as 'the interval while the author was waiting for review(s)' (Table 1), i.e. elapsed time. The authors state both associations are confounded by AI code appearing in less central contexts and phrase them as associations. Direction: no longer waiting with more AI content at equal size; AI content concentrated in larger changes. Missing: active checking time, content per reviewer, reviewer load, detection by reviewers, later understanding; agentic tools (the authors say the review-time association may weaken under agentic workflows, Section 6). The introduction says review time 'appropriately' rises 'when the centrality of AI code is high', but Section 3 reports no significant interaction of AI fraction with centrality; the centrality coefficient in Table 2 is for file centrality overall. Provisional.",
+  "inclusion_result": "Included",
+  "decision_reason": "Peer-reviewed industrial study of one firm with provenance-based AI exposure, receiving-side elapsed review time and a later quality outcome (SEVs), with stated confound control. Routing rule applied: it measures something on the receiving side (review time, as elapsed waiting) against AI content with size held fixed, so Accept; elapsed time is not active effort, which Flow A must keep visible.",
+  "research_entity": "Meta Platforms (all five authors); University of Tennessee, Knoxville (Mockus); Concordia University (Rigby).",
+  "funding": "No funding statement found in the text read; internal company data analysed by Meta employees on internal systems (Ethics paragraph, Section 5).",
+  "conflicts": "Authors are employees of the firm that built CodeCompose and Chattributes; the firm owns the data (not released). No conflict statement printed. The study concludes AI use has not led to an increase in SEVs at Meta, about the employer's own tool.",
+  "scope": "Meta monorepo; over 10K engineers; roughly half of several hundred thousand non-bot diffs from about two months in spring 2025 with provenance coverage; CodeCompose inline completion; outcomes: AI landing, elapsed review time, SEV occurrence; prior-year same-period replication of controls reported (Section 5).",
+  "external_validity": "One firm; completion-based assistance only, before agentic tools; coverage over-represents early-instrumented ecosystems (Hack, Python, JavaScript); self-selected AI use; elapsed time, not effort.",
+  "replication": "Partial and same-entity: the authors report a prior-year refit with similar control coefficients. Shares authors and setting with H43 and H46; not independent of them.",
+  "underlying_study": "Mockus et al., ESEM 2026 article 93.",
+  "proposed_routing": "Accept for Flow A",
+  "expected_direction": "Weakens part 2 'wait longer' within its scope (completion era, elapsed time); supports ALT-3 for part 1.",
+  "arm": "correction round (evidence-scout, claude-opus-5-5)"
+ },
+ {
+  "id": "H45",
+  "tier": "A",
+  "citation": {
+   "title": "Beyond Lexical Metrics: Sentence-Embedding Detection of Reviewer Habituation in AI Code Review",
+   "authors_or_entity": "Haoran Yu (Independent Researcher, United States), Lifei Liu (Independent Researcher, United States), Danping Zhang (Nanchang Hangkong University, China)",
+   "year": 2026
+  },
+  "canonical_url": "https://arxiv.org/abs/2609.06213",
+  "canonical_version": "arXiv v1, 5 September 2026; preprint; no venue stated.",
+  "publication_date": "2026-09-05",
+  "search_provenance": {
+   "queries": [
+    "review-1 part A and part B own queries (arXiv listing)"
+   ],
+   "channel": "named by Independent Search Review 1 (parts A and B); original opened by the correction round",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "Full text: arXiv v1 PDF (14 pages) read with pdftotext (sha256 prefix 344e61782c729e30), plus the abstract page.",
+  "opened_url": "https://arxiv.org/abs/2609.06213; https://arxiv.org/pdf/2609.06213",
+  "relevance": "Direct",
+  "relationship": "Qualifies H03 within the same data: confirms rising approval of agent PRs with reviewer exposure but finds no monotonic decline in four lexical measures of comment informativeness; may weaken the 'checks less deeply' reading of H03 when depth is read from comment language. Not independent of H03.",
+  "hypothesis_comparison": "HUM-3 part 2, response 'checks less deeply', and ALT-2 (adaptation). Discriminating question: does checking depth per agent PR fall with reviewer exposure, measured by something other than approval? This paper finds approval rising, lexical comment features flat and a per-reviewer embedding drift whose meaning for depth is not established.",
+  "diagnostic_assessment": "Observed (abstract; Section 3.1; Section 4.1, Table 1; Section 4.2, Table 2; Section 4.6): AIDev, 400 repeat reviewers with at least 10 agent PRs each, 11,429 reviews over 207 days, 10,104 human inline comments. Approval rate early versus late half 30.5% to 36.6% (Wilcoxon p = 8.6e-8, Cohen's d = 0.25); per-decile approval 27.9% to 42.8% (+14.9 pp, 173 reviewers, 8,481 reviews). MTLD, Shannon entropy, technical specificity and constructive actionability: no monotonic decline across exposure deciles (Spearman rho +0.13, −0.53, +0.12, −0.04; p 0.73, 0.12, 0.75, 0.91; Bonferroni-corrected Mann-Whitney p >= 0.36); mean comment length 17.6 to 17.5 words, decile 1 to 10. Per-reviewer embedding centroid drift exceeds a within-reviewer permutation null (paired Wilcoxon p < 1e-3, n = 342). Granger: approval changes predict later technical-specificity changes at lags 1–4 (p < 1e-3), the reverse at one lag only (p = 0.036, not significant after Bonferroni). Calendar date and PR size as covariates do not remove the experience effect on approval; human-PR approval shows no directional change over the same months (Figure 6). Direction: approval rises; lexical depth of comments does not fall (a null, not equivalence; the authors report short comments, median 11 words, which saturate the indicators). Missing: detection, defects let through, volume per reviewer, active time. Provisional.",
+  "inclusion_result": "Included",
+  "decision_reason": "Same-data companion that qualifies an accepted candidate's depth reading with a receiving-side measure (comment language against exposure). Routing rule applied: it measures checking-side behaviour (approval, comment depth) against reviewer exposure, so Accept, linked to H03 as one family.",
+  "research_entity": "Two independent researchers in the United States and one author at Nanchang Hangkong University, China; Haoran Yu and Lifei Liu are also authors of H03.",
+  "funding": "No funding statement in the text read.",
+  "conflicts": "None declared; none identified. Authors re-analyse their own earlier claim's data.",
+  "scope": "Open-source GitHub repositories with at least 100 stars in AIDev; agent PRs by Copilot Autofix, Devin, Codex CLI, Cursor and Claude Code, January to July 2025; repeat reviewers only; approval, inline comment language and embeddings.",
+  "external_validity": "Open source, agent PRs, repeat reviewers (selection), seven months; comment language is a proxy for checking depth; no outcome on defects.",
+  "replication": "Same data and two of the same authors as H03 (2606.22721): a re-analysis, not an independent replication. The paper does not cite H03 by title; it refers to 'earlier preprints' and 'the popular framing'. The approval figures differ slightly from H03's (30.5% to 36.6% here; 30.1% to 36.8% in H03).",
+  "underlying_study": "AIDev repeat-reviewer cohort analysed in H03 (Yu et al., Habituation at the Gate, arXiv 2606.22721); this record and H03 are one study family on one dataset.",
+  "proposed_routing": "Accept for Flow A",
+  "expected_direction": "Weakens the 'checks less deeply' reading of H03 when depth is read from comment language; Cannot distinguish for detection.",
+  "arm": "correction round (evidence-scout, claude-opus-5-5)"
+ },
+ {
+  "id": "H46",
+  "tier": "A",
+  "citation": {
+   "title": "From Code Review to Code Critique: Intent, Drift, and Spotlight for AI-Generated Diffs at Scale",
+   "authors_or_entity": "Chandra Maddila, Mashrur Rashik, Euna Mehnaz Khan, Smriti Jha, James Saindon, Nachiappan Nagappan (Meta, USA), Peter C. Rigby (Concordia University, Montreal; correspondence address at meta.com)",
+   "year": 2026
+  },
+  "canonical_url": "https://arxiv.org/abs/2607.29516",
+  "canonical_version": "arXiv v2, 14 August 2026 (v1: 31 July 2026); preprint; no venue stated.",
+  "publication_date": "2026-07-31 (v1); 2026-08-14 (v2, read)",
+  "search_provenance": {
+   "queries": [
+    "review-1 part B own queries 16 and 20 (arXiv listing)"
+   ],
+   "channel": "named by Independent Search Review 1 (part B); original opened by the correction round",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "Full text: arXiv v2 PDF read with pdftotext (sha256 prefix 1ce19ea450ce2a67), plus the abstract page.",
+  "opened_url": "https://arxiv.org/abs/2607.29516; https://arxiv.org/pdf/2607.29516",
+  "relevance": "Direct",
+  "relationship": "Bears on part 3 remedy 5 (verification returned to the author: AI-assisted author self-review lets eligible diffs land without upfront peer review) and remedy 3 (AI-written intent, drift and spotlight representations). The guardrail outcomes are weak (zero attributed defects without a denominator; revert rate higher than baseline, untested).",
+  "hypothesis_comparison": "HUM-3 part 3 remedies 5 and 3; ALT-6b (remedy value); ALT-5 (self-selected opt-in authors). Discriminating question: does author self-review with AI signals keep later detection and understanding at the level of peer review for comparable diffs, counting the author's added work? Not answered: non-randomised opt-in rollout, no comparison of detection or understanding, and the author's checking time is not measured.",
+  "diagnostic_assessment": "Observed (Section 2.6; Section 4.2; Tables 7 and 8; Section 5.3): progressive opt-in rollout in Spring 2026; self-ship path lets diffs that pass ARCTIC signals land without upfront peer review after author attestation. Adoption (weekly, late Spring 2026): 124 authors viewing the self-review page, 78 completing attestation; 76% of attested diffs land via the streamlined path; 37% eligibility-to-attestation conversion. Guardrails (cumulative): 0 defects attributed to self-reviewed diffs; revert rate 0.33% for self-reviewed against 0.17% for standard diffs (the authors call it 'slightly elevated'; no test or count of self-reviewed diffs given). Drift trend study: 247 consecutive version pairs sampled, 193 after filters; drift fell 11.82 points between versions (t = −8.057, p < 0.0001, d = −0.58); authors who saw drift scores (n = 94) reduced drift by an additional 5.76 points against those who did not (n = 99) (Welch t = −1.963, one-sided p = 0.026, d = −0.28; Mann-Whitney p = 0.063); the authors state self-selection into the interface (Section 5.3). Intent approval 90.2% (101 of 112 thumbs). Offline: drift QWK 0.907 on 118 diffs; Spotlight QE 0.582 versus 0.239 for the baseline AI reviewer on 208 problematic diffs. Direction: an AI-assisted self-review path is in use with no attributed defects and a doubled (untested) revert rate. Missing: number of self-reviewed diffs, defect-detection comparison with peer review, later understanding or ownership, author time. Vendor evaluates its own tool. Provisional.",
+  "inclusion_result": "Included",
+  "decision_reason": "Only work found that deploys remedy 5 (verification returned to the author) with AI-produced changes and reports outcomes; non-randomised. Routing rule applied: it tests a remedy against an outcome (reverts, attributed defects, drift), so Accept.",
+  "research_entity": "Meta (six authors); Concordia University (Rigby).",
+  "funding": "No funding statement; internal company research.",
+  "conflicts": "Vendor evaluating its own tool: Meta built ARCTIC and runs the rollout; data not released. No conflict statement printed.",
+  "scope": "Meta; AI-generated diffs; offline benchmarks (CR2 18,000 human reviews; 2,000 and 712 AI reviews; 121, 118 and 298-entry benchmarks) and a Spring 2026 opt-in rollout; outcomes: drift score change, intent approval, adoption, attributed defects, revert rate.",
+  "external_validity": "One firm; opt-in early-access engineers; eligibility for self-review gated by ARCTIC signals; short horizon; LLM-as-judge for several measures (Section 5.2).",
+  "replication": "Unavailable. Shares authors and setting with H43 and H44 (Maddila, Saindon, Nagappan, Rigby).",
+  "underlying_study": "Maddila et al., ARCTIC (arXiv 2607.29516).",
+  "proposed_routing": "Accept for Flow A",
+  "expected_direction": "Cannot distinguish for remedy 5 (no comparison of detection or understanding; revert rate higher than baseline).",
+  "arm": "correction round (evidence-scout, claude-opus-5-5)"
+ },
+ {
+  "id": "H47",
+  "tier": "A",
+  "citation": {
+   "title": "Evaluating the Impact of Explainable AI on Trust in AI-Assisted Code Review",
+   "authors_or_entity": "Zhenhan Gao, Marvin Muñoz Barón, Umm-e Habiba, Stefan Wagner (Technical University of Munich, Heilbronn), Daniel Graziotin (University of Hohenheim)",
+   "year": 2026
+  },
+  "canonical_url": "https://arxiv.org/abs/2607.24601",
+  "canonical_version": "arXiv v1, 27 July 2026; the arXiv comment and the PDF footer say it appears in Proceedings of the ACM on Software Engineering, Vol. 3, No. ISSTA, Article ISSTA093 (ISSTA 2026), publication date October 2026; the publisher version was not opened.",
+  "publication_date": "2026-07-27 (arXiv v1)",
+  "search_provenance": {
+   "queries": [
+    "review-1 part A own query; review-1 part B own query 7 (arXiv listing)"
+   ],
+   "channel": "named by Independent Search Review 1 (parts A and B); original opened by the correction round",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "Full text: arXiv v1 PDF (23 pages) read with pdftotext (sha256 prefix 5d36824273d0defb), plus the abstract page.",
+  "opened_url": "https://arxiv.org/abs/2607.24601; https://arxiv.org/pdf/2607.24601",
+  "relevance": "Direct",
+  "relationship": "Bears on part 3 remedies 3 (AI-written explanation) and 4 (AI tool for the receiver): explanation level did not significantly change review time, while agreement with the AI (which here equals matching the real PR decision) was highest with review feedback only. The reviewed code is human-written, so this is the remedy outside the AI-produced-change context.",
+  "hypothesis_comparison": "HUM-3 part 3, prediction that a prose representation moves verification onto the representation; remedies 3 and 4; ALT-6b. Discriminating question: does an AI explanation shorten intake without lowering decision accuracy? Here time did not differ detectably and decision accuracy differed by explanation format; no later outcome.",
+  "diagnostic_assessment": "Observed (Sections 3.2, 4.2, 4.3, 4.7): within-subjects study, 34 Prolific participants (May 2025; 8 professional software engineers, 8 students and others), nine PRs under 55 changed lines from TheAlgorithms/Python, three conditions (A: recommendation, review feedback and detailed explanation; B: recommendation and feedback; C: recommendation only), GPT-4o reviews. Time per task: A 166.42 s, B 147.75 s, C 164.18 s; repeated-measures ANOVA F(2, 66) = 0.5704, p = 0.5681 (not significant; not an equivalence test). Agreement with the AI: B 89.22% (91/102), A 77.45% (79/102), C 66.67% (68/102); ANOVA F(2, 66) = 9.1042, p = 0.0003; only B–C significant after Bonferroni. 'The AI recommendation always matches the original outcome of the pull request', so lower agreement is also lower accuracy in replicating the real decision (Section 4.2). Trust highest in A (M = 3.99/5). A flawed shuffle unbalanced task-condition pairings (Section 4.7). Direction: prose explanation did not detectably change intake time; the feedback-only format gave the most correct decisions in the session. Missing: AI-produced code, flawed AI recommendations (the authors name this as future work), later detection or understanding, real ownership. Provisional.",
+  "inclusion_result": "Included",
+  "decision_reason": "Controlled human experiment of an AI review aid with review time and decision accuracy as receiving-side outcomes. Routing rule applied: it measures review time and the correctness of the receiver's decision with and without explanations, so Accept. Part A of the search review proposed Context only; see the report.",
+  "research_entity": "Technical University of Munich (Heilbronn campus); University of Hohenheim.",
+  "funding": "No funding statement found in the text read; participants paid $7 per hour via Prolific.",
+  "conflicts": "None declared in the text read; academic authors evaluating a prompt-based system they built on GPT-4o.",
+  "scope": "34 online participants familiar with Python; nine small algorithmic PRs from one repository; one session; outcomes: TXAI trust scale, agreement, completion time, coded reasons.",
+  "external_validity": "Online sample, small human-written PRs from one teaching repository, no ownership or consequences (Section 4.7), correct AI recommendations only; does not cover AI-produced changes or real team review.",
+  "replication": "Unavailable.",
+  "underlying_study": "Gao et al., ISSTA 2026 (arXiv 2607.24601).",
+  "proposed_routing": "Accept for Flow A",
+  "expected_direction": "Cannot distinguish for remedy 3's intake time (null, not equivalence); bears on decision accuracy by format.",
+  "arm": "correction round (evidence-scout, claude-opus-5-5)"
+ },
+ {
+  "id": "H48",
+  "tier": "B",
+  "citation": {
+   "title": "Characteristics of Useful Code Reviews: An Empirical Study at Microsoft",
+   "authors_or_entity": "Amiangshu Bosu (University of Alabama), Michaela Greiler and Christian Bird (Microsoft Research)",
+   "year": 2015
+  },
+  "canonical_url": "https://www.microsoft.com/en-us/research/publication/characteristics-of-useful-code-reviews-an-empirical-study-at-microsoft/ (opened as https://www.microsoft.com/en-us/research/?p=168510); proceedings DOI not established from an opened page",
+  "canonical_version": "Peer-reviewed conference paper, Proceedings of the International Conference on Mining Software Repositories (MSR), May 2015, IEEE, per the Microsoft Research page; pp. 146–156 per the reference lists of H43 and H45. The copy read is the 8-page PDF hosted by Microsoft Research; the IEEE version was not opened.",
+  "publication_date": "2015-05",
+  "search_provenance": {
+   "queries": [
+    "D25 (disconfirmation arm, abstract only); Q79 (title search)"
+   ],
+   "channel": "named by Independent Search Review 1 (part B); original opened by the correction round",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "Full text: Microsoft-hosted PDF (8 pages) read with pdftotext (sha256 prefix f8e2cb4e6ecdc4a2), plus the Microsoft Research publication page. A CORE copy (core.ac.uk) was refused by the proxy and not retried.",
+  "opened_url": "https://www.microsoft.com/en-us/research/?p=168510; https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/bosu2015useful.pdf",
+  "relevance": "Adjacent",
+  "relationship": "Tier B (pre-AI): bears on the pre-AI baseline of part 2, on ALT-1 and, for part 3, on the remedy in non-AI review only; it is never evidence about the remedy under AI-assisted volume, and never evidence that AI use raised volume or caused a loss. Within that bound: in one company before AI assistance, the share of review comments judged useful falls as the number of files in a change rises (a checking-quality proxy against change size), and first-time reviewers of a file give about half the useful-comment share of reviewers who reviewed it before. It may support the pre-AI baseline that larger changes get shallower checking and fits ALT-1 (thin checking was the baseline).",
+  "hypothesis_comparison": "HUM-3 part 2 baseline and prediction 2 (depth against change size), ALT-1; part 3 remedy 1 (smaller batches) in non-AI review only. Discriminating question for the baseline: did review quality per unit of content fall with change size before AI? Here a usefulness proxy falls with files changed.",
+  "diagnostic_assessment": "Observed (Abstract; Sections IV–VI; Table II; Figures 6 and 8): seven interviews (145 rated comments), an 844-comment oracle, a decision-tree classifier (mean precision 89.1%, recall 85.1%, classification error 16.6%), applied to 1,496,340 comments from 190,050 review requests in five Microsoft projects (Azure, Bing, Visual Studio, Exchange, Office); overall usefulness density 65.5% (63.3% to 68.6% by project). 'The trendline shows that as number of files in the change increases, the proportion of comments that are useful drops' (Section VI-B1, Figure 8); no coefficient, test or number is printed for this trend. Reviewers who had reviewed a file before: 65%–71% useful against 32%–37% for first-time reviewers (Figure 6, Section VI-A1). Source files 70% useful, build files 65%, make files 53% (VI-B2). Period of the comment data not stated in the text read. Direction: lower comment usefulness with larger changes, before AI. Missing: defect detection, active time, a statistical test for the size trend; usefulness is author-judged (classifier-labelled), not defects found. Whether a usefulness share counts as 'checking depth' is a judgement the steward should confirm (H38 was accepted on a similar proxy). Provisional.",
+  "inclusion_result": "Included",
+  "decision_reason": "The original MSR study whose usefulness and file-count findings the two-page talk abstract F16 restates; opened in full. Tier B routing rule applied: it reports a checking-quality proxy (share of useful comments) against change size (files) and against reviewer familiarity, so Accept, with the proxy and the absence of a test for the size trend flagged.",
+  "research_entity": "University of Alabama (Bosu); Microsoft Research (Greiler, Bird).",
+  "funding": "No funding statement in the text read; two authors are Microsoft employees and the data are Microsoft's.",
+  "conflicts": "Microsoft authors studying Microsoft's internal review tool (CodeFlow) and teams; no product evaluation. None declared.",
+  "scope": "Five large Microsoft projects using CodeFlow; comments classified by a model trained on author judgements; size measured as files in the change; period not stated.",
+  "external_validity": "One company, mature large projects, one tool (Section VII); pre-AI; usefulness as perceived by authors; about 15% classification error, which the authors say could bias results only if related to the factors studied.",
+  "replication": "Unavailable as an independent replication. F16 (Czerwonka, Greiler and Tilford, Microsoft) reports similar figures (33% to about 67% usefulness with exposure; size effect noticeable from 20 or more files) without citing this paper; shared author Greiler. Treat F16 as dependent on the same Microsoft research program.",
+  "underlying_study": "Bosu, Greiler and Bird, MSR 2015.",
+  "proposed_routing": "Accept for Flow A",
+  "expected_direction": "Supports the pre-AI baseline of part 2 (shallower checking with larger changes) and ALT-1.",
+  "arm": "correction round (evidence-scout, claude-opus-5-5)"
+ },
+ {
+  "id": "H49",
+  "tier": "A",
+  "citation": {
+   "title": "AI-Assisted Fixes to Code Review Comments at Scale",
+   "authors_or_entity": "Chandra Maddila, Negar Ghorbani, James Saindon, Parth Thakkar, Vijayaraghavan Murali, Rui Abreu, Jingyue Shen, Brian Zhou, Nachiappan Nagappan, Peter C. Rigby (all with Meta Platforms Inc. per the paper)",
+   "year": 2025
+  },
+  "canonical_url": "https://arxiv.org/abs/2507.13499",
+  "canonical_version": "arXiv v1, 17 July 2025; preprint in a journal template ('Transactions on Software Engineering, Vol. X, No. Y, July 2025'); a search result lists it in the FSE 2026 industry papers, but that page (conf.researchr.org) was refused by the proxy, so the venue is not verified.",
+  "publication_date": "2025-07-17",
+  "search_provenance": {
+   "queries": [
+    "Q52",
+    "Q60"
+   ],
+   "channel": "WebSearch (standard), general web index; original opened by curl",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "Full text: arXiv v1 PDF read with pdftotext (sha256 prefix bdab0a6561429b61), plus the abstract page.",
+  "opened_url": "https://arxiv.org/abs/2507.13499; https://arxiv.org/pdf/2507.13499",
+  "relevance": "Direct",
+  "relationship": "Bears on part 3 remedies 3 and 4 and on the card's prediction that a receiver verifies an AI artifact rather than being relieved of reading: in a randomised trial, showing AI-generated patches to reviewers raised reviewers' active review time; collapsing them for reviewers (shown to authors only) removed the regression. It also bears on remedy 5 in reverse: moving the AI output to the author kept reviewer time unchanged.",
+  "hypothesis_comparison": "HUM-3 part 3 (a non-checked AI representation added to the receiver's view), remedy 4 (AI tool in the review role), remedy 5 (who checks); part 2 response 'displaced work'. Rivals: ALT-6b, ALT-1. Discriminating question: does adding AI output to the receiver's view change active checking time? Yes in experiment 1 (up), not detectably in experiment 2 (shown only to authors).",
+  "diagnostic_assessment": "Observed (Section 1.4; Section 4.2; Table 4; Section 7.1): two randomised controlled 'safety trials' at Meta comparing no AI patches with GPT-4o patch suggestions for reviewer comments. Experiment 1 (17 Oct to 21 Nov 2024, patches visible to reviewers): Table 4 gives TimeInReview +5.5% (p = .029), TimeSpent (reviewers' 'eyeball time' on the review page) +6.7% (p << .001), WallClock +3.0% (p = .095); the text of Section 7.1 gives the TimeSpent change as 5.5%, p = .029, which conflicts with Table 4. 'Qualitative feedback from engineers suggests the current experience compels reviewers to read and vet any AI patches prior to accepting a diff, thus increasing review times.' Experiment 2 (22 Nov to 18 Dec 2024, patches collapsed for reviewers, shown to authors): TimeInReview 0.42% (p = .86), TimeSpent 1.24% (p = .66), WallClock 0.26% (p = .67), not significant (not equivalence). Author acceptance did not differ between experiments (ActionableToApplied 10.71% vs 10.53%, Fisher p = .75). Sample sizes, units of randomisation and confidence intervals are not reported. Direction: adding an AI artifact to the receiver's view raised the receiver's active checking time; this is what the card predicts for a representation the receiver must verify. Missing: detection, quality of landed code, later understanding; the AI artifact is a fix to a review comment, not the primary change. Vendor evaluates its own tool. Provisional.",
+  "inclusion_result": "Included",
+  "decision_reason": "Randomised field trial with an active checking-time measure on the receiving side, the variable HUM-3 most lacks. Routing rule applied: it measures review time (active and elapsed) and tests a change in what the receiver sees against that outcome, so Accept.",
+  "research_entity": "Meta Platforms Inc. (all authors per the paper).",
+  "funding": "No funding statement; internal company research.",
+  "conflicts": "Vendor evaluating its own tool (MetaMateCR) on its own engineers; data not released.",
+  "scope": "Meta engineers writing and reviewing diffs in Phabricator; reviewer comments classified as actionable; GPT-4o, then fine-tuned Llama models; trials October to December 2024, production rollouts to March 2025; outcomes: TimeInReview, TimeSpent, WallClock, acceptance rates.",
+  "external_validity": "One firm; review-comment fixes, not AI-authored changes; time outcomes only; numbers of diffs and engineers not reported.",
+  "replication": "Unavailable. Same firm and overlapping authors as H43, H44 and H46.",
+  "underlying_study": "Maddila et al., MetaMateCR (arXiv 2507.13499).",
+  "proposed_routing": "Accept for Flow A",
+  "expected_direction": "Supports the part 3 prediction that a receiver verifies an added AI artifact (active time rose when shown); Cannot distinguish for detection.",
+  "arm": "correction round (evidence-scout, claude-opus-5-5)"
+ },
+ {
+  "id": "H50",
+  "tier": "A",
+  "citation": {
+   "title": "Just-in-Time Catching Test Generation at Meta",
+   "authors_or_entity": "Matthew Becker, Yifei Chen, Nicholas Cochran, Pouyan Ghasemi, Abhishek Gulati, Mark Harman, Zachary Haluza, Mehrdad Honarkhah, Herve Robert, Jiacheng Liu, Weini Liu, Sreeja Thummala, Xiaoning Yang, Rui Xin, Sophie Zeng (Meta Platforms)",
+   "year": 2026
+  },
+  "canonical_url": "https://arxiv.org/abs/2601.22832",
+  "canonical_version": "arXiv v1, 30 January 2026; comment 'Submitted to FSE 2026 industry track'; the PDF uses an 'FSE Companion '26' template; acceptance not verified.",
+  "publication_date": "2026-01-30",
+  "search_provenance": {
+   "queries": [
+    "Q63"
+   ],
+   "channel": "arXiv listing search (arxiv.org/search), second channel; original opened by curl",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "Full text: arXiv v1 PDF read with pdftotext (sha256 prefix 679342d6ef1b7fa2), plus the abstract page.",
+  "opened_url": "https://arxiv.org/abs/2601.22832; https://arxiv.org/pdf/2601.22832",
+  "relevance": "Adjacent",
+  "relationship": "Bears on part 3 remedy 2 (automated checks before landing) with a detection outcome: LLM-generated 'catching' tests run at diff submission surfaced regressions that engineers confirmed; it also reports a triage-effort saving for the team that screens the tests. It does not compare with what code reviewers would have caught.",
+  "hypothesis_comparison": "HUM-3 part 3 remedy 2 and its known risk (generated tests share assumptions; TST-1); the review-to-test handoff. Rivals: ALT-6b (the remedy's value and its displaced triage cost), ALT-1. Discriminating question: does an automated check before handoff find defects the receiver would miss, at less receiver effort? Defects found are reported; receiver effort and the counterfactual are not.",
+  "diagnostic_assessment": "Observed (abstract; Section 1; Section 4.3, Table 1; Section 6.1–6.2): 22,126 generated tests; diff-aware workflows produced weak catches for 4.0% and 7.9% of diffs with tests, against 3.6% and 1.6% for hardening baselines; an LLM-as-judge ensemble achieved over 98% precision in identifying false-positive catches on 600 weak catches, allowing a reduction of 'human review workload by approximately 70%' (this is the team's triage of test failures, not code review). From mid-September to end of October 2025, 41 reach-outs to engineers gave 8 confirmed strong catches (19.5%), 4 judged as would-be serious failures; engineers reported that dismissing an intended change took 'only a few minutes' (self-report). Direction: an automated pre-land check found real regressions at a small scale; the effort saving is the triage team's. Missing: whether reviewers would have caught the same bugs, reviewer time, later understanding. Vendor evaluates its own tool. Provisional.",
+  "inclusion_result": "Included",
+  "decision_reason": "Industrial report that tests remedy 2 (automated checks before landing) against a detection outcome at diff submission. Routing rule applied: it tests a remedy against an outcome (confirmed catches), so Accept; the 70% figure is triage effort and must not be read as reviewer effort.",
+  "research_entity": "Meta Platforms (London, Seattle, California).",
+  "funding": "No funding statement; internal company research.",
+  "conflicts": "Vendor evaluating its own test-generation system on its own codebase; data not released.",
+  "scope": "Meta backend systems; diffs at submission; catching tests generated by several workflows; 10-day assessment window in November 2025 and a reach-out period September to October 2025; outcomes: weak and strong catches, triage workload.",
+  "external_validity": "One firm, backend code; 41 reach-outs; strong catches judged by the authors with engineers; LLM judges evaluated on an unbalanced sample (the authors note high precision is expected).",
+  "replication": "Unavailable; same firm as H43, H44, H46, H49 but a different author group.",
+  "underlying_study": "Becker et al., JiT catching tests at Meta (arXiv 2601.22832).",
+  "proposed_routing": "Accept for Flow A",
+  "expected_direction": "Cannot distinguish for the remedy's value against unchanged review (no counterfactual); supports that the check detects some defects.",
+  "arm": "correction round (evidence-scout, claude-opus-5-5)"
+ },
+ {
+  "id": "H51",
+  "tier": "A",
+  "citation": {
+   "title": "All Smoke, No Alarm: Oracle Signals in Agent-Authored Test Code",
+   "authors_or_entity": "Dipayan Banik (Danovo Energy Solutions), Kowshik Chowdhury and Shazibul Islam Shamim (Kennesaw State University)",
+   "year": 2026
+  },
+  "canonical_url": "https://arxiv.org/abs/2606.18168",
+  "canonical_version": "arXiv v1, 16 June 2026; comment 'Accepted at the 8th IEEE International Conference on Artificial Intelligence Testing, 2026'; proceedings version not opened.",
+  "publication_date": "2026-06-16",
+  "search_provenance": {
+   "queries": [
+    "Q72"
+   ],
+   "channel": "WebSearch (standard), general web index; original opened by curl",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "Full text: arXiv v1 PDF (short paper) read with pdftotext (sha256 prefix efffd2111e11e6e3), plus the abstract page.",
+  "opened_url": "https://arxiv.org/abs/2606.18168; https://arxiv.org/pdf/2606.18168",
+  "relevance": "Direct",
+  "relationship": "Bears on part 3 remedy 2 (tests accompanying the change as checkable evidence): most agent-written test patches carry weak or no oracles, and PRs with strong oracles go with more review activity, not less, within size buckets. It weakens a reading in which accompanying tests replace reading, within its observational scope, and supports the remedy's stated risk that test presence overstates verification.",
+  "hypothesis_comparison": "HUM-3 part 3 remedy 2 and its known risk (TST-1); prediction 4 (thinner machine checking). Rivals: ALT-5 (strong-oracle PRs are larger and in more popular repositories), ALT-1. Discriminating question: do checkable tests lower the receiver's checking effort at equal size? Observed: review effort higher with strong oracles in every size bucket.",
+  "diagnostic_assessment": "Observed (abstract; Section II; Section III.B; Figure 2): AIDev-pop, 33,596 agent PRs in 2,807 repositories with at least 100 stars, five agents active December 2024 to July 2025 (Codex 65% of PRs); 86,156 test-file patches; 80.2% of test patches contain weak or no explicit oracle signals. PRs whose best test patch has two or more strong oracle types (S3) merge at 59.7% against 72.6% for weak-oracle PRs, contain 4.2 times more additions (Mann-Whitney p < 0.001, r = 0.38) and attract 2.4 times more review effort, defined as formal reviews plus inline and discussion comments (Mann-Whitney p < 0.001, r = 0.36); the review-effort ratio persists within PR size buckets, 1.7 times for small to 2.5 times for large PRs. Adjusted logistic regression: S3 oracles OR = 1.28 for merge (p < 0.001). Direction: stronger checkable tests go with more review activity, not less. Missing: review time, detection, causality (the authors name unobserved confounders: developer experience, merge bots, CI requirements); review effort is a count of events. Provisional.",
+  "inclusion_result": "Included",
+  "decision_reason": "Observational study relating the presence of checkable test evidence to receiving-side review activity at equal size. Routing rule applied: it measures something on the checking side (review effort counts) against a remedy-2 feature, so Accept.",
+  "research_entity": "Kennesaw State University; Danovo Energy Solutions (industry affiliation of the first author).",
+  "funding": "No funding statement in the text read.",
+  "conflicts": "None declared; none identified.",
+  "scope": "Open-source agent PRs (AIDev-pop), five agents, December 2024 to July 2025; syntactic oracle taxonomy (eight categories, from 384 stratified patches); outcomes: merge, review event counts, size, stars, time to close.",
+  "external_validity": "Popular open-source repositories; Codex-heavy sample; syntactic oracle classification (an S1 equality check is not a check of the right property, the authors say); counts of review events, not effort or depth.",
+  "replication": "Unavailable; uses the AIDev dataset, as do H02, H03, H06, H07, H45 and F13, so it is not an independent dataset.",
+  "underlying_study": "Banik et al., AITest 2026 (arXiv 2606.18168).",
+  "proposed_routing": "Accept for Flow A",
+  "expected_direction": "Weakens remedy 2 read as 'tests replace reading' (observational); supports the remedy's TST-1 risk.",
+  "arm": "correction round (evidence-scout, claude-opus-5-5)"
+ },
+ {
+  "id": "H52",
+  "tier": "A",
+  "citation": {
+   "title": "AI-Assisted Assessment of Coding Practices in Modern Code Review",
+   "authors_or_entity": "Manushree Vijayvergiya, Małgorzata Salawa, Ivan Budiselić, Dan Zheng, Pascal Lamblin, Marko Ivanković, Juanjo Carin, Mateusz Lewko, Jovan Andonov, Goran Petrović, Daniel Tarlow, Petros Maniatis, René Just (Google; Just also University of Washington per his publication page)",
+   "year": 2024
+  },
+  "canonical_url": "https://arxiv.org/abs/2405.13565",
+  "canonical_version": "arXiv v1, 22 May 2024; the arXiv comment and the PDF header say AIware '24 (1st ACM International Conference on AI-Powered Software, July 2024, Porto de Galinhas); the ACM version was not opened.",
+  "publication_date": "2024-05-22 (arXiv v1)",
+  "search_provenance": {
+   "queries": [
+    "Q53"
+   ],
+   "channel": "WebSearch (standard), general web index; original opened by curl",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "Full text: arXiv v1 PDF read with pdftotext (sha256 prefix e1c71b8058d1521f), plus the abstract page.",
+  "opened_url": "https://arxiv.org/abs/2405.13565; https://arxiv.org/pdf/2405.13565",
+  "relevance": "Adjacent",
+  "relationship": "Bears on part 3 remedies 2 and 4 (an LLM posts best-practice comments during review so that reviewers can focus on functionality): in a randomised A/B experiment over about half of Google's developers, no statistically significant change was detected in total review duration, reviewers' active review time or review iterations. A null on intake time for an automated check in review; human-written code, not AI-produced.",
+  "hypothesis_comparison": "HUM-3 part 3 remedies 2 and 4; ALT-6b. Discriminating question: does an automated pre-review or in-review check change the receiver's active time? Not detectably here; detection and understanding are not measured.",
+  "diagnostic_assessment": "Observed (Section 4.3–4.4; Section 5): AutoCommenter for C++, Java, Python and Go; deployment from teamfooding to an A/B experiment in July 2023 with developers randomised by a hash of their email address (groups checked for balance before the experiment), then to all developers in October 2023. 'We did not detect any statistically significant change in any of the following: total duration of code reviews, time developers actively spent on the code review, the number of comment-response iterations between the author and the reviewer'; a 'slight improvement in coding speed' was detected. No effect sizes, intervals or sample sizes for the A/B are printed. Useful ratio of comments 54% (developer feedback) and 60% (15 raters), raised to 66% and 74% by suppressing 17 non-actionable URLs; target 80%. In 40 sampled snapshot pairs, 80% of disappearing comments were resolved by the author's change. Direction: no detected change in reviewer time (a null, not equivalence). Missing: magnitudes, detection, later understanding, AI-produced changes. Vendor evaluates its own tool. Provisional.",
+  "inclusion_result": "Included",
+  "decision_reason": "Randomised field experiment of an LLM check in review with reviewers' active time as an outcome. Routing rule applied: it measures review time on the receiving side and tests a remedy against it, so Accept; the null carries no magnitude.",
+  "research_entity": "Google (all authors per the paper).",
+  "funding": "No funding statement; internal company research.",
+  "conflicts": "Vendor evaluating its own tool on its own developers; data not released.",
+  "scope": "Google monorepo code review; four languages; 2022–2023; outcomes: posting frequency, useful ratio, review duration, active review time, iterations, coding speed, resolution of posted comments.",
+  "external_validity": "One firm with readability mentors and strong style guides; best-practice comments only; human-written changes.",
+  "replication": "Unavailable.",
+  "underlying_study": "Vijayvergiya et al., AutoCommenter, AIware 2024 (arXiv 2405.13565).",
+  "proposed_routing": "Accept for Flow A",
+  "expected_direction": "Cannot distinguish (null on reviewer time without magnitude).",
+  "arm": "correction round (evidence-scout, claude-opus-5-5)"
+ },
+ {
+  "id": "H53",
+  "tier": "B",
+  "citation": {
+   "title": "The Personal Software Process: Experiences from Denmark",
+   "authors_or_entity": "Pekka Abrahamsson, Karlheinz Kautz",
+   "year": 2002
+  },
+  "canonical_url": "https://doi.org/10.1109/EURMIC.2002.1046223",
+  "canonical_version": "Author's version on arXiv (1903.10893 v1, 26 March 2019) of a 2002 IEEE paper (DOI 10.1109/EURMIC.2002.1046223, per the arXiv copy; the IEEE page was not opened).",
+  "publication_date": "2002 (published version, per the arXiv copy); arXiv copy 2019-03-26",
+  "search_provenance": {
+   "queries": [
+    "Q76"
+   ],
+   "channel": "WebSearch (standard), general web index; original opened by curl",
+   "date": "2026-12-21"
+  },
+  "screening_depth": "Full text: arXiv author's version PDF read with pdftotext (sha256 prefix d423e685eb8d87ee), plus the abstract page.",
+  "opened_url": "https://arxiv.org/abs/1903.10893; https://arxiv.org/pdf/1903.10893",
+  "relevance": "Adjacent",
+  "relationship": "Tier B (pre-AI): bears on the pre-AI baseline of part 2, on ALT-1 and, for part 3, on the remedy in non-AI review only; it is never evidence about the remedy under AI-assisted volume, and never evidence that AI use raised volume or caused a loss. Within that bound: personal design and code reviews by the author (verification by the author, remedy 5, without AI) caught 27% of injected defects at 10% of effort in one student course, with fewer defects found in test.",
+  "hypothesis_comparison": "HUM-3 part 3 remedy 5 (verification returned to the author) in non-AI work; ALT-6b (the remedy's cost is displaced effort). Discriminating question: does author self-review detect defects at an acceptable cost before handoff? Detection share and effort share are reported, without a comparator group.",
+  "diagnostic_assessment": "Observed (abstract; Section 3; Sections 4.2–4.3; Table 3): PSP course at Copenhagen Business School, fall 2001; 22 enrolled, 17 finished; 47 module-level programs at the PSP2/PSP3 level. Overall defect density median 67 to 48 defects/KLOC (PSP0 to PSP2/3); test-phase defects 10 to 5 defects/KLOC. 'Based on data on 47 module level programs the effort used for the reviews altogether is 10%. The defect data shows that with this 10% effort 27% of all defects injected were caught' (Section 4.3); the abstract says 'almost one third'. Table 3 as extracted gives design review 33 defects (6%) and code review 12 or 121 (the extracted layout is garbled; the 27% total implies about 21%). A student quote says solo design review found few errors and a pair review found more. Direction: author self-review found about a quarter of defects at a tenth of effort. Missing: a comparison group, review rate, change size, later understanding; data are students' manual logs, which the authors say are error-prone in PSP courses. Provisional.",
+  "inclusion_result": "Included",
+  "decision_reason": "Pre-AI report of author self-review with a detection outcome and its effort share. Tier B routing rule applied: it tests a remedy (personal review, remedy 5) on a detection outcome, so Accept, with the weak design flagged; the steward may prefer Context only given the student setting.",
+  "research_entity": "Authors as listed (affiliations in the arXiv copy point to Denmark; not recorded further at screening depth).",
+  "funding": "No funding statement in the text read.",
+  "conflicts": "None declared; none identified.",
+  "scope": "One PSP course, 17 students (mostly fourth- and fifth-year), ten assignments over 13 weeks, manual time and defect logs.",
+  "external_validity": "Students in a training course; small programs; uncontrolled pre-post across PSP levels; pre-AI.",
+  "replication": "Partial: the authors cite Hayes and Over for a similar reduction in defect density; H41 (Kemerer and Paulk, PSP data, held) is a related PSP study, not opened.",
+  "underlying_study": "Abrahamsson and Kautz, PSP experiences from Denmark (2002).",
+  "proposed_routing": "Accept for Flow A",
+  "expected_direction": "Supports remedy 5 in non-AI work at a displaced cost (weak design).",
+  "arm": "correction round (evidence-scout, claude-opus-5-5)"
+ }
+]
