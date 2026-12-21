@@ -205,5 +205,33 @@ reason and date.
   disconfirmation arm and the merging of the two arms. Both run in separate
   sessions that took no part in the search. This is a limit for the maintainer
   to weigh; it does not change any query, criterion or stop rule.
-- No query family, inclusion or exclusion criterion, tier rule or stop rule was
-  changed.
+- **Routing rules set after screening.** The strategy defines no rule for
+  `Accept for Flow A` against `Context only`. The primary arm applied the rule
+  stated in its report; the discovery report adds a Tier B rule for four
+  conflicting records. Both were set after the first query. The arm caps
+  (primary 42 screened, 14 Tier B; disconfirmation 18 screened, 6 Tier B)
+  appear in the arm reports, not in this strategy, and the extended search
+  mode named under Channels was not used (reason: every family returned
+  arXiv-indexed results, per the query log).
+- **Tier B routing rule (added after the search, 2026-12-21).** A Tier B work
+  is accepted for Flow A when it reports detection, understanding or checking
+  depth against change size, review rate, reviewer load or position, or tests
+  a remedy on such an outcome; a Tier B work that reports elapsed time only is
+  context. Reason: the arms routed three Tier B works differently. Applied to
+  all 17 Tier B records after Independent Search Review 1; changes: H36 (set
+  at merging), H37 and H39 from `Accept for Flow A` to `Context only`.
+- **Correction round (2026-12-21).** Independent Search Review 1 named omitted
+  works and asked for more searching. An `evidence-scout` session
+  (claude-opus-5-5) opened the six named works, ran 28 further queries
+  (Q52–Q79: industrial wording, a second channel, extended mode for the
+  non-review handoffs, remedies 2 and 5) and recorded 11 works (H43–H53).
+  This takes the search past the cap of 60 screened candidates (71 screenings,
+  58 works; 17 Tier B, within its cap of 20). Reason: the cap would otherwise
+  have kept out works that the review found to be material.
+- **Tier definition against family 5.** The tier definition limits Tier B to
+  the part 2 baseline and ALT-1, while family 5 lists "Tiers A and B, part 3".
+  The inconsistency was in the frozen text and is left as written; Tier B
+  remedy works are recorded as pre-AI context for the remedies, and the
+  maintainer decides which reading governs.
+- No query family, inclusion or exclusion criterion, or stop rule was changed,
+  other than the cap as stated above.

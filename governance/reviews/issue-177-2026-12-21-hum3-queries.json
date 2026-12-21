@@ -29,6 +29,20 @@
     "No query used extended mode. Snowballing (references and citing works of the three best candidates of families 1, 2 and 5) belongs to the scout arm and was not done here.",
     "Downloaded PDFs were saved each in its own new directory, read with pdftotext (no code run from them), and the directories were deleted afterwards. They sat under /tmp/s177 outside the output directory because the output directory is reserved for the three deliverables."
    ]
+  },
+  "correction": {
+   "role": "evidence-scout",
+   "model": "claude-opus-5-5",
+   "channel": "WebSearch (standard and, for Q66–Q69, extended); venue listing at drops.dagstuhl.de; arXiv listing search",
+   "families": "correction round after Independent Search Review 1: industrial wording for families 1 and 5, a second channel, extended mode for the non-review handoffs, remedies 2 and 5",
+   "notes": [
+    "Context only, not recorded as candidates (opened): 2507.19115 Ericsson; 2601.19287; 2601.19072 HalluJudge; 2512.05314 WhatsCode; 2610.23632; ESEM 2026 articles 75, 51, 11, 82 (11 Leu et al.: of 247 faulty implementations, 99 flagged only by manual tests, bears on remedy-2 risk); 2610.13668 CRBugBench; 2610.01023 and 2611.32668 (reviewers are models); 2611.40622 position paper; 2608.28403.",
+    "Already judged by Independent Search Review 1 and not re-recorded: 2609.29172, ESEM 90, ESEM 9, 2610.37888, 2611.23286, 2606.06752, 2606.00438, 2609.15877, 2606.01969, 2610.29143, 2603.13870, 2607.02333, 2607.08990.",
+    "Proxy refusals (HTTP 403), each tried once, not worked around: core.ac.uk, www.uber.com, devblogs.microsoft.com, conf.researchr.org (FSE 2026 industry listing for MetaMateCR), idm.fing.edu.uy, www.mdpi.com.",
+    "Held for access (not a candidate record): 'Quality is free: personal reviews improve quality at no cost' (PSP). Request: maintainer to obtain a copy via library or author and check whether it reports personal-review yield against effort.",
+    "Not opened, title/snippet only: 2611.18939, 2611.23275, 2505.13985, s10664-024-10442-y, 2504.08865, 2609.37216, 2512.05239, 2504.16485, 2311.02489, s10664-023-10401-z, 2405.18216. These are not listed as candidates.",
+    "Search date 2026-12-21; all downloads under /tmp/s177/corr/dl/, each in its own directory, read with pdftotext or python3 -I."
+   ]
   }
  },
  "queries": [
@@ -996,6 +1010,281 @@
    "date": "2026-12-21",
    "results_note": "Leads TU Delft theses, 2510.10551, 2412.18843, ESEM 2026 paper 11. None opened. Review-to-test handoff: nothing assessed.",
    "arm": "disconfirmation"
+  },
+  {
+   "id": "Q52",
+   "family": "(a) industrial wording, families 1 and 5",
+   "channel": "WebSearch (standard)",
+   "date": "2026-12-21",
+   "query": "Meta code review AI diffs reviewer time production study 2026",
+   "results_note": "Found 2605.30208 (H43), ESEM 2026.93 (H44), 2507.13499 (H49 opened); 2611.18939 listed only, not opened.",
+   "arm": "correction"
+  },
+  {
+   "id": "Q53",
+   "family": "(a) industrial wording, families 1 and 5",
+   "channel": "WebSearch (standard)",
+   "date": "2026-12-21",
+   "query": "Google code review ML-suggested edits AutoCommenter reviewer study",
+   "results_note": "2405.13565 opened -> H52. research.google blog not opened; 2611.23275 not opened; 2412.18531 already registered (P-2024-03); 2505.16339 opened in an earlier round, not entered.",
+   "arm": "correction"
+  },
+  {
+   "id": "Q54",
+   "family": "(a) industrial wording, families 1 and 5",
+   "channel": "WebSearch (standard)",
+   "date": "2026-12-21",
+   "query": "Microsoft AI-assisted code review deployment pull requests reviewer completion time",
+   "results_note": "devblogs.microsoft.com refused by proxy (403), not retried; techrepublic news item not opened; 2509.19708 already D32 of #111; 2603.15911 already H24.",
+   "arm": "correction"
+  },
+  {
+   "id": "Q55",
+   "family": "(a) industrial wording, families 1 and 5",
+   "channel": "WebSearch (standard)",
+   "date": "2026-12-21",
+   "query": "Uber uReview AI code review comments addressed rate",
+   "results_note": "Only vendor blog on www.uber.com; proxy refused (403). No other copy found. Not listed as candidate.",
+   "arm": "correction"
+  },
+  {
+   "id": "Q56",
+   "family": "(a) industrial wording, families 1 and 5",
+   "channel": "WebSearch (standard)",
+   "date": "2026-12-21",
+   "query": "Bloomberg OR Ericsson LLM code review industrial experience reviewers",
+   "results_note": "2507.19115 (Ericsson) opened, experience report plus survey of 8-9 experts: Context only, not recorded.",
+   "arm": "correction"
+  },
+  {
+   "id": "Q57",
+   "family": "(a) industrial wording, families 1 and 5",
+   "channel": "WebSearch (standard)",
+   "date": "2026-12-21",
+   "query": "code review knowledge diffusion AI generated changes industrial reviewers understanding",
+   "results_note": "Returned H24, H01, F07 (known). 2505.13985 and Springer s10664-024-10442-y not opened (screened at title/snippet as off-scope).",
+   "arm": "correction"
+  },
+  {
+   "id": "Q58",
+   "family": "(a) industrial wording, families 1 and 5",
+   "channel": "WebSearch (standard)",
+   "date": "2026-12-21",
+   "query": "\"software engineering in practice\" AI coding assistant review workload",
+   "results_note": "News and vendor pointers only; none opened; nothing qualifying.",
+   "arm": "correction"
+  },
+  {
+   "id": "Q59",
+   "family": "(a) industrial wording, families 1 and 5",
+   "channel": "WebSearch (standard)",
+   "date": "2026-12-21",
+   "query": "Google ICSE-SEIP agent code changes review",
+   "results_note": "2601.19287 opened (themes of review comments): Context only. Others already known.",
+   "arm": "correction"
+  },
+  {
+   "id": "Q60",
+   "family": "(a) industrial wording, families 1 and 5",
+   "channel": "WebSearch (standard)",
+   "date": "2026-12-21",
+   "query": "industrial controlled rollout AI code review randomized trial reviewers",
+   "results_note": "2507.13499 (H49) and known items.",
+   "arm": "correction"
+  },
+  {
+   "id": "Q61",
+   "family": "(b) second channel",
+   "channel": "publisher listing scan (drops.dagstuhl.de, ESEM 2026 volume)",
+   "date": "2026-12-21",
+   "query": "Scan of all 96 ESEM 2026 article titles (LIPIcs/OASIcs volume listing)",
+   "results_note": "Abstracts of articles 75, 51, 11, 82 opened: all Context only. Article 93 is H44; 90 and 9 already judged by reviews.",
+   "arm": "correction"
+  },
+  {
+   "id": "Q62",
+   "family": "(b) second channel",
+   "channel": "arXiv listing search (arxiv.org/a search)",
+   "date": "2026-12-21",
+   "query": "SEIP code review",
+   "results_note": "2 results: 2606.01969 (already judged by reviews), 2601.01129 (already H22).",
+   "arm": "correction"
+  },
+  {
+   "id": "Q63",
+   "family": "(b) second channel",
+   "channel": "arXiv listing search (arxiv.org/a search)",
+   "date": "2026-12-21",
+   "query": "\"industry track\" code review",
+   "results_note": "5 results incl. 2601.22832 opened -> H50; 2601.19072 (HalluJudge) opened: Context only.",
+   "arm": "correction"
+  },
+  {
+   "id": "Q64",
+   "family": "(b) second channel",
+   "channel": "arXiv listing search (arxiv.org/a search)",
+   "date": "2026-12-21",
+   "query": "FSE industry code review LLM",
+   "results_note": "0 results.",
+   "arm": "correction"
+  },
+  {
+   "id": "Q65",
+   "family": "(b) second channel",
+   "channel": "arXiv listing search (arxiv.org/a search)",
+   "date": "2026-12-21",
+   "query": "\"software engineering in practice\" AI",
+   "results_note": "16 results; 2512.05314 (WhatsCode) and 2610.23632 opened: Context only; 2606.01772 is the arXiv version of H27.",
+   "arm": "correction"
+  },
+  {
+   "id": "Q66",
+   "family": "(c) handoff: requirements",
+   "channel": "WebSearch (extended)",
+   "date": "2026-12-21",
+   "query": "AI generated requirements specifications review downstream developers comprehension empirical",
+   "results_note": "ESEM 82 (context, see Q61); TSE paper on computer.org not opened; www.mdpi.com (10.3390/computers15090608) refused by proxy (403); 2507.19113 already P-2025-16.",
+   "arm": "correction"
+  },
+  {
+   "id": "Q67",
+   "family": "(c) handoff: design",
+   "channel": "WebSearch (extended)",
+   "date": "2026-12-21",
+   "query": "AI generated design documents architecture review reviewers effort empirical study",
+   "results_note": "2611.32668 and 2608.28403 opened: Context only (model reviewers / no receiving-side measure); 2608.26316 is ESEM 90 (already judged).",
+   "arm": "correction"
+  },
+  {
+   "id": "Q68",
+   "family": "(c) handoff: review-to-test",
+   "channel": "WebSearch (extended)",
+   "date": "2026-12-21",
+   "query": "AI generated code handoff to QA testers test effort defects escaped empirical",
+   "results_note": "Vendor reports only; nothing qualifying; none listed.",
+   "arm": "correction"
+  },
+  {
+   "id": "Q69",
+   "family": "(c) handoff: operation",
+   "channel": "WebSearch (extended)",
+   "date": "2026-12-21",
+   "query": "AI generated code operations on-call incidents SRE handoff empirical study",
+   "results_note": "2504.08865 not opened (snippet off-scope); vendor and press items only; nothing qualifying.",
+   "arm": "correction"
+  },
+  {
+   "id": "Q70",
+   "family": "(d) remedy 2: automated tests or checks before handoff",
+   "channel": "WebSearch (standard)",
+   "date": "2026-12-21",
+   "query": "tests required before code review AI generated pull requests reviewer effort",
+   "results_note": "Known items only (TST-1 neighbours); nothing new.",
+   "arm": "correction"
+  },
+  {
+   "id": "Q71",
+   "family": "(d) remedy 2: automated tests or checks before handoff",
+   "channel": "WebSearch (standard)",
+   "date": "2026-12-21",
+   "query": "CI checks before review agent pull requests review outcome benchmark",
+   "results_note": "2610.13668 (CRBugBench) opened: benchmark, Context only.",
+   "arm": "correction"
+  },
+  {
+   "id": "Q72",
+   "family": "(d) remedy 2: automated tests or checks before handoff",
+   "channel": "WebSearch (standard)",
+   "date": "2026-12-21",
+   "query": "agent authored tests quality oracle reviewer effort pull requests",
+   "results_note": "2606.18168 opened -> H51; 2610.01023 and 2611.40622 opened: Context only; 2609.37216 not opened.",
+   "arm": "correction"
+  },
+  {
+   "id": "Q73",
+   "family": "(d) remedy 5: verification returned to author",
+   "channel": "WebSearch (standard)",
+   "date": "2026-12-21",
+   "query": "self-review before code review AI generated code author verification defects",
+   "results_note": "CodeRabbit vendor page (not opened, vendor); 2512.05239 not opened.",
+   "arm": "correction"
+  },
+  {
+   "id": "Q74",
+   "family": "(d) remedy 5: verification returned to author",
+   "channel": "WebSearch (standard)",
+   "date": "2026-12-21",
+   "query": "author self-check checklist pull request defects reviewer effort empirical",
+   "results_note": "2504.16485 and a CEUR paper: not opened (snippet off-scope).",
+   "arm": "correction"
+  },
+  {
+   "id": "Q75",
+   "family": "(d) remedy 5: verification returned to author",
+   "channel": "WebSearch (standard)",
+   "date": "2026-12-21",
+   "query": "personal code review checklist author defects found experiment",
+   "results_note": "Checklist items; not opened.",
+   "arm": "correction"
+  },
+  {
+   "id": "Q76",
+   "family": "(d) remedy 5: verification returned to author",
+   "channel": "WebSearch (standard)",
+   "date": "2026-12-21",
+   "query": "Personal Software Process personal review defect yield empirical",
+   "results_note": "idm.fing.edu.uy ('Quality is free: personal reviews improve quality at no cost') refused by proxy (403); 1903.10893 opened -> H53 (Tier B).",
+   "arm": "correction"
+  },
+  {
+   "id": "Q77",
+   "family": "(d) remedy 5: verification returned to author",
+   "channel": "WebSearch (standard)",
+   "date": "2026-12-21",
+   "query": "\"Quality is free\" personal reviews improve quality at no cost",
+   "results_note": "Only the refused idm.fing.edu.uy copy found; no other legitimate copy. Held for access (see notes).",
+   "arm": "correction"
+  },
+  {
+   "id": "Q78",
+   "family": "(d) remedy 5: verification returned to author",
+   "channel": "WebSearch (standard)",
+   "date": "2026-12-21",
+   "query": "deferred review author responsibility verification empirical",
+   "results_note": "2311.02489 and s10664-023-10401-z surfaced; not opened (snippet off-scope).",
+   "arm": "correction"
+  },
+  {
+   "id": "Q79",
+   "family": "Task 1 support (H48 copy)",
+   "channel": "WebSearch (standard)",
+   "date": "2026-12-21",
+   "query": "\"Characteristics of Useful Code Reviews\" Bosu Greiler Bird",
+   "results_note": "Microsoft Research publication page and PDF opened (H48); core.ac.uk refused by proxy (403), not retried.",
+   "arm": "correction"
   }
- ]
+ ],
+ "review_found": {
+  "note": "Works that Independent Search Review 1 found with its own queries and judged Context only or lower; not recorded as candidates. The reviews' query lists are in their reports.",
+  "part_a": [
+   "2609.29172 (single case; batching relieved CI and reviewer saturation)",
+   "ESEM 2026 article 90 (five interviews on layered supervision)",
+   "ESEM 2026 article 9",
+   "2610.37888 (grey-literature review)",
+   "2611.23286 (survey of 44 practitioners)",
+   "2606.06752 (small agent PRs at Bloomberg; merge rate only)",
+   "2606.00438 (per-author output only)",
+   "2609.04207",
+   "2601.00753 and 2602.19441 (opened by the primary arm, not entered; the review calls the omission defensible but inconsistent with H06)"
+  ],
+  "part_b": [
+   "2609.15877 (Ericsson tool accuracy)",
+   "2606.01969 (participatory design, self-report)",
+   "2610.29143 (instrument failed its pre-registered calibration)",
+   "2606.06752 (experience report)",
+   "2603.13870 (queueing model, no data)",
+   "2607.02333 (tool evaluation)",
+   "2607.08990 (preference study, no outcome)"
+  ]
+ }
 }

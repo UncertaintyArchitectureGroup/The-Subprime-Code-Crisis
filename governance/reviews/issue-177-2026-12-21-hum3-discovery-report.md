@@ -5,163 +5,288 @@ Owner: [#177](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-
 [#143](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/143).
 Search date: 2026-12-21. Strategy:
 [`issue-177-2026-12-21-hum3-strategy.md`](issue-177-2026-12-21-hum3-strategy.md),
-written and committed (`faf33e2`) before the first query. This report and the
-merging of the two arms are by a Claude Fable 5.2 session that ran no query.
+written and committed (`faf33e2`) before the first query; its last section
+records the changes made after the search. This report and the merging of the
+arms are by a Claude Fable 5.2 session that ran no query.
 
 Data:
 
 - [`issue-177-2026-12-21-hum3-queries.json`](issue-177-2026-12-21-hum3-queries.json):
-  93 logged queries, Q01–Q51 (primary arm) and D01–D42 (disconfirmation arm).
+  121 logged queries: Q01–Q51 (primary arm), D01–D42 (disconfirmation arm) and
+  Q52–Q79 (correction round). The log carries dates, not times.
 - [`issue-177-2026-12-21-hum3-candidates.json`](issue-177-2026-12-21-hum3-candidates.json):
-  47 works, H01–H42 and F07, F11, F12, F13, F16. Every record carries every
-  Candidate Register field, its tier, its screening depth and the URL opened.
-- The two arms' own reports, filed as returned:
-  [primary arm](issue-177-2026-12-21-hum3-search-arm-primary.md)
-  (`evidence-scout`, claude-opus-5-5) and
+  58 works: H01–H53 and F07, F11, F12, F13, F16. Every record carries every
+  Candidate Register field, its tier, its screening depth and the URL opened;
+  a record changed after review lists the change under `corrections`.
+- The arms' own outputs, filed as returned and not edited afterwards:
+  reports of the [primary arm](issue-177-2026-12-21-hum3-search-arm-primary.md)
+  (`evidence-scout`, claude-opus-5-5), the
   [disconfirmation arm](issue-177-2026-12-21-hum3-search-arm-disconfirmation.md)
-  (`falsifier`, claude-sonnet-5-5). They hold the per-family query tables, the
-  per-handoff findings, the access attempts and each arm's limits, and are not
-  repeated here.
+  (`falsifier`, claude-sonnet-5-5) and the
+  [correction round](issue-177-2026-12-21-hum3-search-correction-round.md)
+  (`evidence-scout`, claude-opus-5-5); and their raw candidate files
+  (`…-candidates-arm-primary.json`, `…-candidates-arm-disconfirmation.json`,
+  `…-candidates-correction-round.json`). Where the register and a raw file
+  differ, the register is the corrected record and its `corrections` field
+  says why.
 
-**Status.** Primary screening is complete. The Independent Search Review has
-not yet run. Flow E assigns no verdict; every routing below is provisional and
-changes no source state, matrix, card or report text.
+**Status.** Independent Search Review 1 returned `Corrections required` in
+both parts ([part A](issue-177-2026-12-21-hum3-search-review-1-part-a.md),
+[part B](issue-177-2026-12-21-hum3-search-review-1-part-b.md)). This version
+carries the corrections (section 7); it has not been reviewed again. Flow E
+assigns no verdict; every routing below is provisional and changes no source
+state, matrix, card or report text.
 
 ## 1. Coverage against the stop rule
 
 | Requirement of the strategy | Result |
 | --- | --- |
-| All seven query families run in at least one channel | Yes: families 1–5 by the primary arm (Q01–Q51), families 6–7 by the disconfirmation arm (D01–D42). One channel only (general web index, standard mode). |
-| At least six logged disconfirmation queries for each part | Part 1: 11; part 2: 14; part 3: 19 (a query may serve two parts; tags in the query log). |
-| Snowballing for the three most relevant candidates of families 1, 2 and 5 | Backward: done from reference lists. Forward: by targeted searches only, because no citation index could be reached. This is weaker than the strategy intended. |
-| At most 60 screened candidates | 60 screenings (42 + 18). Thirteen works were screened by both arms, so the register holds 47 works. |
-| At most 20 Tier B | 19 screenings (14 + 5); 15 works after merging. |
-| Handoffs other than code review: at least two targeted queries each (primary arm) | Requirements, design, test and operation: two each (Q39–Q46). |
+| All seven query families run in at least one channel | Yes: families 1–5 by the primary arm (Q01–Q51), families 6–7 by the disconfirmation arm (D01–D42). The two arms used one channel (general web index, standard mode); the extended mode named in the strategy was not used by them. The correction round added a second channel (the ESEM 2026 listing and arXiv listing search, Q61–Q65) and four extended-mode queries (Q66–Q69). |
+| At least six logged disconfirmation queries for each part | Part 1: 11; part 2: 14; part 3: 19 (a query may serve two parts; tags in the query log). Coverage per remedy is thin in that arm: remedy 1 one query, remedy 2 one, remedy 5 two with no result opened. The correction round added three queries for remedy 2 and six for remedy 5 (Q70–Q78). |
+| Contrary candidates per part (E4) | Part 1: 0 (null or unstable: F01 = H02, F03 = H05, F04 = H10). Part 2: 0 (no work shows volume absorbed with preserved detection). Part 3: 0 at the card's level (no prose summary or AI aid shown to improve intake with no later loss; no checkable remedy shown to give no gain); against a remedy: 4 (F07; F10 = H23; F11; F14 = H35, Tier B); nearest to contrary: F12 (immediate comprehension with AI-written comments above human-written comments). This count is the disconfirmation arm's, as Independent Search Review 1, part B, stated it; the works added in the correction round are not in it. |
+| Snowballing for the three most relevant candidates of families 1, 2 and 5 | Backward: from the reference lists of H01, H04, H02 (family 1), of H22, H35, H11 (family 5) and, for family 2, of H34 only (it contains H29's and H30's references); H29 and H30 were not extracted separately. Forward: by targeted searches only, because no citation index could be reached. This is weaker than the strategy intended. |
+| At most 60 screened candidates | The two arms made 60 screenings (42 + 18; 13 works were screened by both, giving 47 works). The correction round added 11 records after the review named omitted works, so the register holds 58 works from 71 screenings. The cap was exceeded on the review's findings; this is recorded as a change in the strategy. |
+| At most 20 Tier B | 17 Tier B works (15 from the arms, H48 and H53 from the correction round). |
+| Handoffs other than code review: at least two targeted queries each | Requirements, design, test and operation: two each in the primary arm (Q39–Q46), and one extended-mode query each in the correction round (Q66–Q69). |
 
 The caps were binding in both arms. The primary arm opened about 55 further
 abstracts and the disconfirmation arm about 25 that were not entered; their
-identifiers are in the query log's notes and in the disconfirmation arm's
-report so that the review can sample that choice.
+identifiers are in the query log's notes and in the arm reports. The review
+sampled 16 of them and judged the choice sound or defensible, with two
+borderline cases (2601.00753, 2602.19441).
 
-## 2. Merging the two arms
+## 2. Merging the arms
 
-The arms ran independently and each screened the work it met. Thirteen works
-appear in both: F01 = H02, F02 = H03, F03 = H05, F04 = H10, F05 = H17,
-F06 = H21, F08 = H11, F09 = H22, F10 = H23, F14 = H35, F15 = H36, F17 = H32,
-F18 = H34. The register keeps one record for each such work, under its H
-identifier, with the disconfirmation arm's whole assessment in the field
-`second_arm`. Nothing from either arm's record is dropped.
+The two arms ran independently. Thirteen works appear in both: F01 = H02,
+F02 = H03, F03 = H05, F04 = H10, F05 = H17, F06 = H21, F08 = H11, F09 = H22,
+F10 = H23, F14 = H35, F15 = H36, F17 = H32, F18 = H34. The register keeps one
+record for each such work, under its H identifier, with the disconfirmation
+arm's assessment, and since the correction its remaining fields (citation,
+version, research entity, funding, conflicts, scope, external validity,
+replication, expected direction and category), in the field `second_arm`. The
+arms' raw candidate files are committed beside the register.
 
 For nine of the thirteen the arms propose the same routing. For four they
-differ, and the merged routing is set by one rule, stated here so that the
-review can test it: **a Tier B work is accepted for Flow A when it reports
-detection, understanding or checking depth against change size, review rate,
-reviewer load or position, or tests a remedy on such an outcome; a Tier B work
-that reports elapsed time only is context.** Each of the four records keeps
-both arms' proposals (`arm_proposed_routing`) and the reason (`routing_note`).
+differ. H21 = F06 (Tier A) is kept as Hold because it is candidate D10 of the
+#111 register, held there for version reconciliation, and a third version with
+a changed title and sample now exists. For the three Tier B conflicts the
+merged routing is set by one rule, written after both arms had reported and
+recorded as a change in the strategy: **a Tier B work is accepted for Flow A
+when it reports detection, understanding or checking depth against change
+size, review rate, reviewer load or position, or tests a remedy on such an
+outcome; a Tier B work that reports elapsed time only is context.**
 
-| Work | Primary arm | Disconfirmation arm | Merged | Reason |
-| --- | --- | --- | --- | --- |
-| H21 = F06 (Qiao et al., arXiv 2511.02922) | Hold | Context only | Hold | It is candidate D10 of the #111 register, held there for version reconciliation; a third version with a changed title and sample now exists. |
-| H32 = F17 (explicit review strategies) | Accept | Context only | Accept | Both arms record detection by change size. |
-| H34 = F18 (file position, 2026) | Accept | Context only | Accept | Both arms record a relation between size or position and review attention or risk. |
-| H36 = F15 (do small changes merge faster) | Accept | Context only | Context only | Elapsed time to merge only. |
+After the review the rule was applied to all 17 Tier B records; each carries
+the result in `routing_note`.
 
-The rule was applied only to these four conflicts. Where the arms agree, or
-only one arm screened a work, the arm's routing stands.
+| Tier B record | Result under the rule | Change |
+| --- | --- | --- |
+| H29, H30, H31, H32 (= F17), H33, H34 (= F18), H35 (= F14), H48, H53 | Accept for Flow A | H32 and H34: the arms differed (primary Accept, disconfirmation Context only) |
+| H38 | Accept for Flow A: review probability and comment density for test code are taken as checking depth | none; the judgment is stated for the review |
+| H36 (= F15) | Context only: elapsed time to merge only | the arms differed (primary Accept) |
+| H37 | Context only: elapsed time and review-activity correlations for chained changes | changed from Accept |
+| H39 | Context only: merged and non-merged counts and communication after review bots | changed from Accept |
+| H40 | Context only | none |
+| F16 | Context only: a talk abstract without a method; its original is H48 | none |
+| H41, H42 | Hold: original not opened; the request is in each record | none |
+
+For Tier A the primary arm's rule stands, as its report states it: accept when
+the work measures something on the receiving or checking side or tests a
+remedy against an outcome; context when it reports output per author only,
+opinion or self-report without a checking measure, or a descriptive series
+with no AI exposure. That rule too was written during screening, not in the
+strategy. H47: review part A judged it context; review part B and the
+correction round, which read the full text, propose Accept; it is kept as
+Accept and the difference is in its `routing_note`.
 
 ## 3. Routing summary (provisional)
 
 | Routing | Tier A | Tier B | IDs |
 | --- | --- | --- | --- |
-| Accept for Flow A | 23 | 10 | A: H01, H02, H03, H07, H08, H09, H11, H14, H15, H16, H17, H18, H19, H20, H22, H23, H24, H25, H27, F07, F11, F12, F13. B: H29, H30, H31, H32, H33, H34, H35, H37, H38, H39 |
-| Context only | 6 | 3 | A: H04, H05, H06, H10, H12, H26. B: H36, H40, F16 |
-| Hold | 1 | 2 | H21 (version; D10 of #111); H41, H42 (original not opened; requests in the primary arm's report) |
-| Reject | 2 | 0 | H13 (the same survey as H12); H28 (an earlier version of the registered P-2024-07, kept as a pointer) |
+| Accept for Flow A | 32 | 10 | A: H01, H02, H03, H07, H08, H09, H11, H14, H15, H16, H17, H18, H19, H20, H22, H23, H24, H25, H27, H43, H44, H45, H46, H47, H49, H50, H51, H52, F07, F11, F12, F13. B: H29, H30, H31, H32, H33, H34, H35, H38, H48, H53 |
+| Context only | 7 | 5 | A: H04, H05, H06, H10, H12, H13, H26. B: H36, H37, H39, H40, F16 |
+| Hold | 1 | 2 | H21 (version; D10 of #111); H41, H42 (original not opened) |
+| Reject | 1 | 0 | H28 (an earlier version of the registered P-2024-07, kept as a pointer) |
 | Route to Flow C | 0 | 0 | — |
 
-Thirty-three accepted works are more than one matrix update needs, and each
+Forty-two accepted works are far more than one matrix update needs, and each
 Flow A intake is a reviewed brief. Which of them are taken in, and in what
 order, is a decision for #177 AC-6 and the maintainer; this report proposes no
 intake batch.
 
 ## 4. What was found, by part of the card (provisional, screening depth)
 
-Numbers are the arms' readings at screening depth and are owned by the
-candidate records, with their locators; Flow A reads the originals.
+Numbers are the searchers' readings and are owned by the candidate records,
+with their locators; Flow A reads the originals. Nothing here is a verdict.
 
-- **Part 1, premise.** No work measures new content per receiving person
-  against the checking time available, which is the card's exposure. The
-  nearest is H01 (a natural experiment on an AI reviewer), which counts work
-  per maintainer. Several works report that the size of a change did not rise
-  where counts did (H02 = F01, H03 = F02, H05 = F03), which is the card's own
-  stated weakener for a count-based reading; receivers are not counted in
-  them. H10 = F04 reports that signs flip under defensible analysis choices.
-  The disconfirmation arm found no work contrary at the card's level and three
-  null or unstable results.
+- **Part 1, premise.** Three works report no rise in the size of a change:
+  H02 = F01 (per-developer PR size, no significant within-subject change,
+  adjusted p = 0.805; difference-in-differences +10.5, adjusted p = 0.053),
+  H03 = F02 (median PR size flat) and H05 = F03 (median size stable while
+  merged PRs per month rose 21 and 17.9 times in two projects). Only H05 = F03
+  reports a rise in counts; the other two report no counts of changes. H01
+  reports smaller human PRs (additions −14.1%) with about 10% more PRs per
+  maintainer. H43 and H44 report larger changes with AI use at one firm (H43:
+  lines per human-landed diff +105.9% year over year and diffs per developer
+  per month +51%; H44: AI code is more likely in diffs with more files and
+  more churn, which its authors say may be reverse causation). H28, an earlier
+  version of the registered P-2024-07, concerns maintainers' review activity;
+  the registered brief carries it as a smaller share of their events spent on
+  reviewing pull requests (about −0.028). H10 = F04 reports that signs flip
+  under defensible analysis choices. Only H01 measures work per receiving
+  person, and no work computes content per receiver against the checking time
+  available, which is the card's exposure. The disconfirmation arm found no
+  work contrary at the card's level and three null or unstable results.
 - **Part 2, mechanism.** Two works on the same public dataset point in
   different directions: H02 = F01 finds that the changes in review behaviour
   after agent adoption also appear in control repositories (which favours
   ALT-5), and H03 = F02 finds, within the same reviewers over time, rising
   approval and falling comments for agent pull requests. They measure
-  different contrasts. For self-checking, H15, H16 and H14 report lower
+  different contrasts. A companion analysis of the same reviewers (H45, not
+  independent of H03) finds no monotonic decline in four lexical measures of
+  comment informativeness. H44 reports shorter elapsed review time with more
+  AI content at equal size, as an association its authors call confounded;
+  H43 reports a falling share of diffs reviewed within 24 hours, in a figure
+  without a number. For self-checking, H15, H16 and H14 report lower
   understanding or higher load with AI assistance, and H21 = F06 a
   non-significant difference in a small sample; none varies the volume of
   accepted content, so none separates HUM-3 from HUM-1. The Tier B works give
   a pre-AI baseline in which reviewer load, size and position go with missed
-  defects or thinner attention (H29, H30, H33, H34), a replication in which
-  such measures are unstable (H31), and low baseline detection (F16, H32),
-  which fits ALT-1. No work compares the slope under AI-era volume with the
-  same teams' baseline (prediction 2), and no work tests prediction 4 (machine
-  checking). The disconfirmation arm found no study of volume absorbed with
-  measured preserved detection.
-- **Part 3, remedy.** Smaller batches: one experiment with no gain in defects
-  found or understanding (H35 = F14, small sample, not an equivalence result)
-  and a coordination cost for stacked changes (H37). AI summaries and AI tools
-  for the receiver: shorter review or cycle time in H11 = F08, H22 = F09 and
-  F12, none with a later detection or understanding outcome, so none shows the
-  absence of a loss; against, F07 (no time saved and no more high-severity
-  issues found with an AI review aid), H23 = F10 (low acceptance of generated
-  comments), H24 and F13 (wrong agent descriptions). Automated checks before
-  handoff: Tier B only (H38, H39). Verification returned to the author:
-  nothing found by either arm.
+  defects, less useful comments or thinner attention (H29, H30, H33, H34,
+  H48), a replication in which such measures are unstable (H31), low baseline
+  detection of seeded defects in one experiment (H32) and, in one company, a
+  low share of review comments about possible defects (F16, a two-page talk
+  abstract without a method), which fit ALT-1. No work compares the slope
+  under AI-era volume with the same teams' baseline (prediction 2), and no
+  work tests prediction 4 (machine checking). The disconfirmation arm found no
+  study of volume absorbed with measured preserved detection.
+- **Part 3, remedy.**
+  - Smaller batches, Tier B only (pre-AI; under the strategy's tier rule these
+    bear on the part 2 baseline and ALT-1 and do not test the remedy against
+    the unchanged AI-assisted workflow): one experiment with no gain in
+    defects found or understanding (H35 = F14, small sample, not an
+    equivalence result).
+  - AI summaries and AI tools for the receiver: shorter review or cycle time
+    in H11 = F08 (self-selected adopters) and H22 = F09 (vendor-run), and in
+    F12 higher immediate comprehension with AI-written comments than with the
+    original human-written comments on C/C++ snippets (short-answer questions
+    only; no difference on the debugging task); none has a later detection or
+    understanding outcome, so none shows the absence of a later loss. Without
+    a detected change in time: H47 (explanation level, 34 participants,
+    human-written code) and H52 (an automated best-practice commenter in an
+    A/B experiment, no magnitudes printed); neither is an equivalence result.
+    Against: F07 (no time saved and no more high-severity issues found with an
+    AI review aid), H23 = F10 (low acceptance of generated comments), F11 (AI
+    review use not correlated with less difficulty keeping up with
+    pull-request volume; self-report), H24 (agent suggestions adopted at a
+    lower rate; over half of unadopted ones incorrect or addressed otherwise),
+    F13 (descriptions that misstate the change in 1.7% of agent PRs, with a
+    longer time to merge, which is elapsed time) and H49 (in a randomised
+    trial, AI-generated patches shown to reviewers raised reviewers' time on
+    the review page; shown to authors only, no significant change).
+  - Automated checks before handoff: H43 (risk-stratified automated review
+    and landing of eligible diffs, with lower revert and incident rates than
+    other diffs; selected diffs, the vendor's own system), H50 (generated
+    tests at submission found confirmed regressions at small scale; no
+    comparison with reviewers) and H51 (agent PRs with stronger test oracles
+    attract more review activity, not less; observational); Tier B: H38.
+  - Verification returned to the author: nothing found by either arm; the
+    review and the correction round found H46 (a vendor-internal,
+    non-randomised rollout of AI-assisted author self-review, with zero
+    attributed defects without a denominator and a revert rate of 0.33%
+    against 0.17%, untested) and, Tier B, H53 (author's personal reviews in
+    one student course).
 
 ## 5. Gaps, with the queries that looked
 
 | Gap | Queries | Owner |
 | --- | --- | --- |
-| Content per receiver against available checking time, with a later detection or understanding outcome, before and after a dated AI exposure | Families 1, 2, 6 | #177 (already routed to primary data or a new published study under AC-5) |
-| Design handoff: no human-receiver measure | Q41, Q42, D24 | C2 #147 |
-| Requirements handoff: one qualitative single-firm study (H27) | Q06, Q39, Q40, D24 | C2 #147 |
-| Review-to-test handoff | Q05, Q43, Q44, D35, D42 | C1 #146 |
-| Operation handoff: vendor surveys and press only | Q45, Q46, D41 | C3 #148 |
-| Remedy 2 (automated checks before handoff) with a reviewer-effort or detection outcome under AI | D34, D35, D42, Q35 | #177 |
-| Remedy 5 (verification returned to the author) | D16, D39 | #177 |
+| Content per receiver against available checking time, with a later detection or understanding outcome, before and after a dated AI exposure | Families 1, 2, 6; Q52–Q60 | #177 (already routed to primary data or a new published study under AC-5) |
+| Design handoff: no human-receiver measure | Q41, Q42, D24, Q67 | C2 #147 |
+| Requirements handoff: one qualitative single-firm study (H27) | Q06, Q39, Q40, D24, Q66 | C2 #147 |
+| Review-to-test handoff | Q05, Q43, Q44, D35, D42, Q68 | C1 #146 |
+| Operation handoff: vendor surveys and press only | Q45, Q46, D41, Q69 | C3 #148 |
+| Remedy 2 (automated checks before handoff): no comparison of reviewer effort or later detection with and without the checks under AI-assisted volume (H43, H50, H51 are the nearest) | D34, D35, D42, Q35, Q70–Q72 | #177 |
+| Remedy 5 (verification returned to the author): one vendor-internal, non-randomised rollout of AI-assisted author self-review (H46); no comparison of later detection or understanding | D16, D39; Q73–Q78; review query "reviewers AI-generated code detection" | #177 |
 | Self-check with the volume of accepted content varied (prediction 3 against HUM-1) | Family 4 | #177, HUM-1 |
-| Review-rate and inspection-rate originals (Tier B): located, not opened (H41 held; Porter et al. and the SmartBear case study not entered) | Q09–Q18, D11, D26 | #177 |
+| Review-rate and inspection-rate originals (Tier B): located, not opened (H41 held; Porter et al., the SmartBear case study and "Quality is free: personal reviews improve quality at no cost" not entered) | Q09–Q18, D11, D26, Q73–Q78 | #177 |
 
-An empty result for a handoff is a gap of this search in one channel and
-standard mode; it is not evidence that no such study exists.
+An empty result for a handoff is a gap of this search; it is not evidence that
+no such study exists.
 
 ## 6. Limits and deviations
 
-- **Mandatory reading in the disconfirmation arm.** The falsifier session
-  reports that it read `AGENTS.md` only in part and did not read `DOCTRINE.md`,
-  `GLOSSARY.md`, `governance/independent-review.md` or `evidence/README.md`,
-  although its assignment listed them. Its searches followed the frozen
-  strategy and the card, which it read in full. This is recorded as a
-  deviation for the review and the maintainer.
-- **One channel.** Both arms used one search channel in standard mode; no
-  citation index was reachable. Results lean towards arXiv.
+- **Mandatory reading in the disconfirmation arm.** The falsifier session read
+  AGENTS.md only to about line 400, did not read DOCTRINE.md, GLOSSARY.md,
+  governance/independent-review.md or evidence/README.md, read
+  evidence/SOURCES.md by ID and source columns only, the earlier registers by
+  title, routing and one grep, and the skill files not from disk (their text
+  was supplied). The role-scoped reading minimum in AGENTS.md was therefore
+  not met. It also reports reading no evidence brief. A check by review part B
+  of every F identifier against the committed registers and the registry found
+  no missed duplicate. Part B found claim-boundary slips in the arm's records
+  (F11, F12, F13, F16, F18), now corrected, and judged that a full rerun of
+  the arm is not needed; part A says the maintainer should accept the
+  deviation explicitly, or have the arm repeated, before any F-only candidate
+  goes to Flow A.
+- **Channels.** Both arms used one search channel in standard mode; no
+  citation index was reachable. Results lean towards arXiv. The two reviewers
+  had no general web search tool, so their reruns used the arXiv listing
+  search and one venue listing; the omissions they found are a lower bound.
 - **Access.** Many hosts were refused by the environment's proxy and were not
   worked around. Several records rest on a summary of the full text or on an
   abstract page (flagged in `screening_depth`, `opened_url` and
   `diagnostic_assessment`); their numbers are to be checked in Flow A.
 - **Independence.** Several Tier A works use the same public dataset of agent
-  pull requests (H02, H03, H06, H07); H09 and H24 share authors; H10 shares
-  authors with the registered P-2026-12. They are not independent families.
+  pull requests (H02, H03, H06, H07, F13; H45 reuses H03's data); H09 and H24
+  share authors; H10 shares authors with the registered P-2026-12; H12 and H13
+  report one survey; H16 and F07 share authors (Martin-Lopez, Tufano, Bavota),
+  as does the registered P-2026-08 (Crupi, Tufano and Bavota); H04 and F11
+  share authors (Murphy-Hill, Butler). Tier B works H32, H33, H35 and H42
+  share authors (Bacchelli's group); H34 and H12/H13 share authors (Rahman,
+  Roy). H43, H44, H46, H49 and H50 are first-party reports from one firm
+  (Meta), several by overlapping authors, each a vendor evaluating its own
+  system. They are not independent families.
+- **Tier rule inconsistency.** The strategy's tier definition limits Tier B to
+  the part 2 baseline and ALT-1, while family 5 searches Tier B for part 3.
+  The Tier B remedy works (H35 = F14, H36 = F15, H37, H38, H39, H34 = F18,
+  H53) are recorded as pre-AI context for the remedies; the maintainer decides
+  whether family 5 or the tier definition governs.
+- **Rules written after the first query.** The Tier A and Tier B routing
+  rules, the per-arm caps (primary 42 screened, 14 Tier B; disconfirmation 18
+  and 6) and the correction round are not in the frozen strategy; its last
+  section records them.
 - **Recency.** Most Tier A works are 2026 preprints or short papers; their
   publication state is recorded per candidate.
-- **Reviewing model.** See the dated change at the end of the strategy: the
-  review is split so that each arm is checked by a model that did not run it.
+- **Reviewing model.** The review is split so that each arm is checked by a
+  model that did not run it. This is a limit, not a cure: the merged register
+  holds text from both arms, the part B reviewer judged the merge against
+  records written by its own model, and the model-diversity check of
+  `governance/independent-review.md` (a human or a model outside the Claude
+  family, once per cluster) is not addressed by this review.
+- **Timing.** The strategy was committed at 13:45:57 UTC on the search date;
+  the query log has dates only, so "before the first query" is recorded by the
+  author and cannot be confirmed from the files beyond the date.
 - No pilot or data collection was done (maintainer decision of 2026-11-30).
+
+## 7. Corrections after Independent Search Review 1
+
+| Finding | What changed |
+| --- | --- |
+| A-1, B-M8, B-M13 (omitted works) | Correction round: six named works opened and recorded (H43–H48), 28 further queries (Q52–Q79), five more works recorded (H49–H53). Works the reviews judged context or lower are listed in the query log (`review_found`). |
+| A-2, B-M4 (part 1 statement) | Section 4, part 1, rewritten with part A's text; the clause on H28 follows the registered brief of P-2024-07 (a share of events, not a count of pull requests). |
+| A-3, B-M3, B-M5, B-M7 (parts 2 and 3) | Section 4 rewritten: F12 described by its outcome; H24 and F13 separated; F11 added; F16 and H32 described as part B gives them; smaller batches labelled Tier B. |
+| A-4, B-M6 (routing rules) | Section 2 rewritten; the Tier B rule applied to all Tier B records (H37 and H39 to Context only; H38 kept with its reason); the strategy's change section extended. |
+| A-5, B-M1 (folding) | The falsifier's remaining fields copied into `second_arm`; the three raw candidate files committed; the sentence "Nothing … is dropped" removed. |
+| B-M2 (contrary count) | Row added to the section 1 table with part B's text. |
+| B-M9 to B-M12, B-N1 to B-N5 | Records F16, F13, F12, F11, F07, H34, H23, H11 and H03 corrected with the reviewer's texts; each lists the change under `corrections`. Facts that come from the reviewer's reading of a PDF are marked as such in the record. |
+| A-6, A-7, A-12, B-N7 | Snowballing row, independence bullet and deviation bullet replaced. |
+| A-8 to A-11 | H27, the Tier B sentence in H35–H39, H41, H42, H11, H22, H35, H05 and H13 corrected (H13 from Reject to Context only). |
+| A-13 | Timing limit added to section 6. |
+| B-N6, B-M13 (wording in the disconfirmation arm's report) | Not applied in that file, which is filed as returned. The corrections are: its part 3 query range includes D13 and its part 2 range D07, both tagged part 1 only; and for remedy 5 (D16, D39) no lead was opened. |
+| A-1(c) | Done in the correction round (industrial wording, a second channel, extended mode). |
+
+Left for the maintainer: whether the falsifier's reading deviation is
+accepted; whether family 5 or the tier definition governs Tier B remedy
+works; the split review and the absence of a reviewer outside the Claude
+family; and the size and order of the Flow A intake.

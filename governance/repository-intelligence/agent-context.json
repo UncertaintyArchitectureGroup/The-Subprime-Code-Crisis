@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "823a2850dca593716729ef3219f1191ee77a57237a890ef5d269ba13d71bd9ce",
+    "digest": "57e53ea940c2cdd0a8d8ed5c2b784290bb7ff5b549b5c051dae3924c1aa4583a",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -1715,19 +1715,34 @@
         "sha256": "afa0a936a921f5902c7960717c797891935e6d1e57736ee02600a918f8e20971"
       },
       {
+        "path": "governance/reviews/issue-177-2026-12-21-hum3-candidates-arm-disconfirmation.json",
+        "identity_mode": "content",
+        "sha256": "3b73078c6a36372a9acb2ad602d21318743698acba48182c92270d81f08076d7"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-21-hum3-candidates-arm-primary.json",
+        "identity_mode": "content",
+        "sha256": "4f90bdf24b13ffd8b3d23dc26d98461005ef6fe78322cfb139f733995123ed32"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-21-hum3-candidates-correction-round.json",
+        "identity_mode": "content",
+        "sha256": "80c0fd40790a6fc87a97f8cf68352ffcb28c095f9d65bde28d2f7dab5d28f828"
+      },
+      {
         "path": "governance/reviews/issue-177-2026-12-21-hum3-candidates.json",
         "identity_mode": "content",
-        "sha256": "1b9a9898c1cdea14d76a4a668accbaf6970231f26b0fd037cb099d837070d523"
+        "sha256": "f891dd89cbde6f059670f55b56d9cfb00e206a15ad6c81674aa406e43062c4e1"
       },
       {
         "path": "governance/reviews/issue-177-2026-12-21-hum3-discovery-report.md",
         "identity_mode": "content",
-        "sha256": "9699646f607f3249f418f05baec6eb461e4235b90d2e9181559a2a03cc89360d"
+        "sha256": "d691b120614de32f461b9350638fc70ea020eb292a27dffaea379e5d05051417"
       },
       {
         "path": "governance/reviews/issue-177-2026-12-21-hum3-queries.json",
         "identity_mode": "content",
-        "sha256": "5945f537db82282d8e3a58f23df4e2cebed1920fc63eba6cf419941d7a72c5f6"
+        "sha256": "659877adb3bb717dbc353e57acc809e395a4f3366819ee0378520cab797ebb76"
       },
       {
         "path": "governance/reviews/issue-177-2026-12-21-hum3-search-arm-disconfirmation.md",
@@ -1740,9 +1755,24 @@
         "sha256": "9e6f9dde21c052a9d0d612b3babbc2aa0fb0569c3caf749fc08bb00c7f599b8b"
       },
       {
+        "path": "governance/reviews/issue-177-2026-12-21-hum3-search-correction-round.md",
+        "identity_mode": "content",
+        "sha256": "70235d942616da20a563083c5895dcfbde4d9d376f564a20087850f558501592"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-21-hum3-search-review-1-part-a.md",
+        "identity_mode": "content",
+        "sha256": "ad1952f47785bf43ec1a3773ef3b2bc8a72ae6d82914911de0eaa5ffac4a16b5"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-21-hum3-search-review-1-part-b.md",
+        "identity_mode": "content",
+        "sha256": "ce026d590c06976a902647da25094ab3057eacd04ee1e65e56daaf6eba28bc04"
+      },
+      {
         "path": "governance/reviews/issue-177-2026-12-21-hum3-strategy.md",
         "identity_mode": "content",
-        "sha256": "7ff023e4e542c3965f6a0016c3a6190a2f435e0860744f131fa9161ffdc11df3"
+        "sha256": "4367f8e0f948eb49fc66e5be0e4c752904a8992113ce5f3d661fb22458390051"
       },
       {
         "path": "governance/reviews/issue-181-2026-12-14-derived-verdicts-review-1.md",
@@ -7533,6 +7563,27 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-177-2026-12-21-hum3-candidates-arm-disconfirmation.json",
+      "title": "governance/reviews/issue-177-2026-12-21-hum3-candidates-arm-disconfirmation.json",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-21-hum3-candidates-arm-primary.json",
+      "title": "governance/reviews/issue-177-2026-12-21-hum3-candidates-arm-primary.json",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-21-hum3-candidates-correction-round.json",
+      "title": "governance/reviews/issue-177-2026-12-21-hum3-candidates-correction-round.json",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-177-2026-12-21-hum3-candidates.json",
       "title": "governance/reviews/issue-177-2026-12-21-hum3-candidates.json",
       "instructions": [
@@ -7563,6 +7614,27 @@
     {
       "path": "governance/reviews/issue-177-2026-12-21-hum3-search-arm-primary.md",
       "title": "Issue #177 HUM-3 — Flow E primary arm (families 1–5): scout report",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-21-hum3-search-correction-round.md",
+      "title": "Issue #177 (HUM-3, AC-4): Flow E correction round, scout report",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-21-hum3-search-review-1-part-a.md",
+      "title": "Issue #177 AC-4 (HUM-3 Flow E search): Independent Search Review, part A (primary arm, merged register, discovery report)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-21-hum3-search-review-1-part-b.md",
+      "title": "Issue #177 AC-4 (HUM-3 Flow E search): Independent Search Review, part B (disconfirmation arm and merging)",
       "instructions": [
         "AGENTS.md"
       ]
