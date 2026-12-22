@@ -3,7 +3,7 @@ source_ids = ["P-2026-35"]
 evidence_review = "Reviewed brief"
 integration_audit = "In progress"
 last_verified = "—"
-independent_review = "Corrections required"
+independent_review = "Confirmed"
 current_use = ["REFERENCES.md"]
 +++
 
@@ -17,7 +17,7 @@ Registered and briefed under Flow A in
 "Accept for Flow A" in the [HUM-3 Candidate
 Register](../../governance/reviews/issue-177-2026-12-21-hum3-candidates.json)).
 Evidence review is **Reviewed brief**. Integration audit is **In progress**:
-this PR does not propose `Verified`. Independent review 1 (2026-12-21, head `fe6133f`) returned `Corrections required`; its corrections are applied in commit `76812b6`. Independent review 2, part A (2026-12-21, head `76812b6`) also returned `Corrections required`. The front-matter value `independent_review = "Corrections required"` records that outcome. The calling session's batch 2 implementation record holds the registration,
+this PR does not propose `Verified`. Independent review 1 (2026-12-21, head `fe6133f`) returned `Corrections required`; its corrections are applied in commit `76812b6`. Independent review 2, part A (2026-12-21, head `76812b6`) also returned `Corrections required`. Independent review 3 (2026-12-22, head `ba3efd1`), a check of the corrections after review 2, returned `Confirmed`; the front-matter value records that outcome. It does not set `Verified`. The calling session's batch 2 implementation record holds the registration,
 synchronisation and trace.
 
 Each finding below carries a locator and a verbatim quote (E7,
@@ -526,4 +526,4 @@ Differences found against the v1 PDF:
 - Primary agent: #177 AC-6 intake batch 2 source-reviewer (Claude Opus 5.6,
   `claude-opus-5-6`).
 - Independent reviewer: `claude-sonnet-5-6`, clean sessions without the author's notes; review 1, part A, at head `fe6133f`; review 2, part A, at head `76812b6`.
-- Outcome: `Corrections required` (both rounds). Reports: [review 1, part A](../../governance/reviews/issue-177-2026-12-21-hum3-intake-batch-2-review-1-part-a.md) and [review 2, part A](../../governance/reviews/issue-177-2026-12-21-hum3-intake-batch-2-review-2-part-a.md). The corrections of both rounds are applied in this text. No `Verified` state is proposed.
+- Outcome: `Corrections required` in reviews 1 and 2; `Confirmed` in review 3 (`claude-sonnet-5-6`, head `ba3efd1`, a check of the corrections after review 2). Reports: [review 1, part A](../../governance/reviews/issue-177-2026-12-21-hum3-intake-batch-2-review-1-part-a.md), [review 2, part A](../../governance/reviews/issue-177-2026-12-21-hum3-intake-batch-2-review-2-part-a.md) and [review 3](../../governance/reviews/issue-177-2026-12-21-hum3-intake-batch-2-review-3.md). No `Verified` state is proposed.

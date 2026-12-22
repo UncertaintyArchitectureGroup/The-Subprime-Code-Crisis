@@ -7,8 +7,8 @@ Branch `issue-177-hum3-intake-batch-2`, from `origin/main` `c0d361b`. Input: the
 [discovery report](issue-177-2026-12-21-hum3-discovery-report.md). Model: the
 [batch 1 implementation record](issue-177-2026-12-21-hum3-intake-batch-1-implementation.md).
 
-This is the author's record, written before independent review. It does not
-state that anything is reviewed, verified, merged or ready for merge.
+This is the author's record. It was first written before independent review; the sections on corrections were added after each review. It does not
+state that anything is verified, merged or ready for merge.
 
 ## Start-of-work declaration
 
@@ -131,12 +131,11 @@ No brief marks any part of HUM-3 or any rival `Supports` or `Weakens`.
 1. **States.** As in batch 1: `Reviewed brief`, integration audit `In
    progress`, and `independent_review = "Corrections required"`, which was a schema placeholder before review 1. Review 1 returned `Corrections required`, so the value now records an outcome; each brief's state paragraph and *Independent review* section say so.
 2. **P-2026-38, conflict of interest: `Major concern` before review 1, now `No concern`.** One of nine authors is
-   listed with Schneider Electric. The mark rests on a company blog page about
+   listed with Schneider Electric. The earlier mark rested on a company blog page about
    a copilot that generates PLC code, which the session read only as extracts
    from a web-fetch tool; a direct request was refused by the proxy. Batch 1's
    lesson was that such a mark should rest on what the paper shows or on a
-   page that was opened. Under the other reading the mark is `No concern` and
-   every count of major concerns falls by one. The reviewer is asked to judge.
+   page that was opened. Under the other reading the mark was `No concern` and every count of major concerns was lower by one. Review 1 was asked to judge.
    Review 1, part B, did not accept the mark: the page is neither opened nor
    registered. The brief now marks `No concern`.
 3. **P-2026-36, design class quasi-experimental** (counterbalanced orders;
@@ -217,8 +216,8 @@ P-2026-38 quotes 50 and 0, numbers 252 and 7.
 Reports: [part A](issue-177-2026-12-21-hum3-intake-batch-2-review-2-part-a.md)
 and [part B](issue-177-2026-12-21-hum3-intake-batch-2-review-2-part-b.md), both
 by `claude-sonnet-5-6` at head `76812b6`, both `Corrections required`. Both
-found every finding of review 1 applied and no error in a number, mark, count
-or direction. No direction for HUM-3 or a rival changed.
+found every finding of review 1 applied and no error in a corrected number, mark, count
+or direction. No direction for HUM-3 or a rival changed. With the restored URL, `tools/claim_check.py` at head `ba3efd1` gives P-2026-38 quotes 50 and 0, numbers 254 and 7; the counts for the other three sources are unchanged.
 
 - **Material (M1 of both parts): the briefs denied that a review had taken
   place.** After review 1 the calling session did not update the state
@@ -252,6 +251,22 @@ decision; it is recorded below when taken.
 to close the review of the four mechanism studies"):** "Fix, then one short
 check". The corrections above are in commit `197b186`; one short third check by
 a model that did not write the work follows.
+
+## Independent review 3 and state after it
+
+Review 3 (`claude-sonnet-5-6`, head `ba3efd1`) returned `Confirmed`: [report](issue-177-2026-12-21-hum3-intake-batch-2-review-3.md).
+It found every material finding of review 2 resolved and no new material
+defect, and gave five non-material observations (N1 to N5) and the texts for
+recording its outcome. All five and those texts are applied as written. After
+review 3 only state and record text changed: the front matter of the four
+briefs (`independent_review = "Confirmed"`), their state paragraphs and
+*Independent review* sections, this record, the work record, the memory line,
+the changelog and the regenerated index.
+
+Limits that remain: `Confirmed` here sets no `Verified` state; no reviewer
+outside the Claude family took part; reviews 2 and 3 checked corrections, not
+the whole text again; the publisher's version of P-2026-38, the replication
+packages and the company blog page were not opened by anyone.
 
 ## Integration audit (started)
 

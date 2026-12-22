@@ -3,7 +3,7 @@ source_ids = ["P-2026-38"]
 evidence_review = "Reviewed brief"
 integration_audit = "In progress"
 last_verified = "—"
-independent_review = "Corrections required"
+independent_review = "Confirmed"
 current_use = ["REFERENCES.md"]
 +++
 
@@ -16,7 +16,7 @@ Registered and briefed under Flow A in
 (HUM-3 candidate H16, routed "Accept for Flow A" in the [HUM-3 Candidate
 Register](../../governance/reviews/issue-177-2026-12-21-hum3-candidates.json)).
 Evidence review is **Reviewed brief**. Integration audit is **In progress**:
-this change does not propose `Verified`. The front-matter value `independent_review = "Corrections required"` was the pre-review placeholder used in these intakes. Independent review 1 (2026-12-21) returned `Corrections required`; its findings are applied in this text (see *Independent review*). Independent review 2 (2026-12-21) returned `Corrections required` for this state wording; that is the recorded outcome.
+this change does not propose `Verified`. The front-matter value `independent_review = "Corrections required"` was the pre-review placeholder used in these intakes. Independent review 1 (2026-12-21) returned `Corrections required`; its findings are applied in this text (see *Independent review*). Independent review 2 (2026-12-21) returned `Corrections required` for this state wording. Independent review 3 (2026-12-22, head `ba3efd1`), a check of those corrections, returned `Confirmed`; that is the recorded outcome. It does not set `Verified`.
 
 Each finding below carries a locator and a verbatim quote (E7,
 [#181](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/181)).
@@ -471,7 +471,7 @@ Its main numbers match the original. Differences found:
 
 - Primary agent: #177 AC-6 intake batch 2 source-reviewer (Claude Opus 5.6,
   `claude-opus-5-6`).
-- Proposed independent reviewer: a model that did not write this brief, in a
-  clean session without the author's notes, opening the original.
+- Independent reviewer: `claude-sonnet-5-6`, clean sessions without the author's notes.
 - Review 1 (Claude Sonnet 5.6, `claude-sonnet-5-6`, head `fe6133f`): **Corrections required**; [record](../../governance/reviews/issue-177-2026-12-21-hum3-intake-batch-2-review-1-part-b.md). Its findings are applied in this text; where one was applied with a difference, the batch 2 implementation record says so.
 - Review 2 (Claude Sonnet 5.6, `claude-sonnet-5-6`, head `76812b6`): **Corrections required** (state wording); [record](../../governance/reviews/issue-177-2026-12-21-hum3-intake-batch-2-review-2-part-b.md). Applied in this text.
+- Review 3 (Claude Sonnet 5.6, `claude-sonnet-5-6`, head `ba3efd1`): **Confirmed** (check of the corrections after review 2); [record](../../governance/reviews/issue-177-2026-12-21-hum3-intake-batch-2-review-3.md).

@@ -1,0 +1,34 @@
+record_version = 1
+title = "Issue #177 AC-6: HUM-3 source intake, batch 2 (mechanism): P-2026-35 to P-2026-38"
+primary_flow = "Flow A (add source) for four works accepted by the HUM-3 search: registration, evidence briefs with locators, quotes and the source strength checklist, registry rows, index and bibliography entries; Reviewed brief with integration audit In progress; no matrix, strength, verdict, report or protocol change"
+human_decision = "On 2026-12-21 the maintainer merged the HUM-3 search (PR #221) and left the order of intake to the agent (\"Змержив. Сам відсорту\t кращу послідовність\"), then merged batch 1 (PR #222, \"Змержив\"). On a decision card on 2026-12-22, after two Corrections required outcomes for both parts of this batch, the maintainer chose \"Fix, then one short check\"."
+# Independent review, all Claude models, none the author of what it checked (briefs: claude-opus-5-6;
+# registration, shared files, records and corrections: claude-fable-5-2).
+# Review 1, parts A and B (claude-sonnet-5-6, head fe6133f): Corrections required; findings applied.
+# Review 2, parts A and B (claude-sonnet-5-6, head 76812b6): Corrections required (one material finding,
+# the same in both parts: the briefs still said that no review had taken place); finding and wording
+# observations applied.
+# Review 3, short check chosen by the maintainer under the round limit (claude-sonnet-5-6, head ba3efd1):
+# Confirmed; its five non-material observations and its texts for recording the outcome are applied.
+# After review 3 only state and record text changed: front matter of the four briefs set to Confirmed,
+# their state paragraphs and Independent review sections, the implementation record, this record, the
+# memory line, the changelog and the regenerated index.
+# Limits: no reviewer outside the Claude family; reviews 2 and 3 checked corrections only; the publisher's
+# version of P-2026-38, the replication packages and a company blog page were not opened by anyone.
+# Records: governance/reviews/issue-177-2026-12-21-hum3-intake-batch-2-*.md
+independent_review = "Confirmed"
+
+[changelog]
+decision = "Updated"
+reason = "Records the registration of P-2026-35 to P-2026-38 with their briefs."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "reader-navigation", "doctrine", "repository-architecture", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
+
+[synchronization.non_applicable]
+contributor-guidance = "No contributor rule changes."
+reader-navigation = "No navigation surface changes beyond the evidence index entries."
+doctrine = "No principle, claim class or canonical term changed."
+repository-architecture = "No artifact role changed."
+report = "No report text, matrix row or verdict changed; the HUM-3 matrices are updated later under AC-6, after these sources are Verified."
+protocols = "No protocol text changed."
