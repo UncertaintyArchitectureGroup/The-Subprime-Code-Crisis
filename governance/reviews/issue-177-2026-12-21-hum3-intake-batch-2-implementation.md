@@ -248,6 +248,11 @@ This was the second `Corrections required` for both parts. Under the round
 limit of `governance/independent-review.md` the next step is the maintainer's
 decision; it is recorded below when taken.
 
+**Maintainer's decision (2026-12-22, project thread, decision card "Decide how
+to close the review of the four mechanism studies"):** "Fix, then one short
+check". The corrections above are in commit `197b186`; one short third check by
+a model that did not write the work follows.
+
 ## Integration audit (started)
 
 Repository search on 2026-12-21 for the four identifiers and titles: the only

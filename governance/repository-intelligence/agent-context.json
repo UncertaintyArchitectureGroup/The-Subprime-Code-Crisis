@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "96264377f17b36bb7b271cf2bdf45710b61489b13d59d1de80ba4b94183a5972",
+    "digest": "640c56c2c049d722d6938c6b4c683d2fe426c85525a107d9b1b97c28d9a6f3de",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -1812,7 +1812,7 @@
       {
         "path": "governance/reviews/issue-177-2026-12-21-hum3-intake-batch-2-implementation.md",
         "identity_mode": "content",
-        "sha256": "f71592fbca2acaae7c432b7d3afda2a99841792b5ff18bfad1470228f910d316"
+        "sha256": "0449842013f607a603d2102b5ef698f98edea8e10faf664adce33d3c3391d6e9"
       },
       {
         "path": "governance/reviews/issue-177-2026-12-21-hum3-intake-batch-2-review-1-part-a.md",
