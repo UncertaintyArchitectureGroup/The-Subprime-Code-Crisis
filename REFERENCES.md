@@ -345,6 +345,26 @@ A source appearing here is not automatically peer reviewed, independently valida
 - Fang, Zhang, Tang, McMillan, Li and Huang. [*From Conversation to Contribution: Characterizing Coding Agent in Open-Source Software*](https://arxiv.org/abs/2607.05677v1). arXiv v1, submitted 6 July 2026.
 - [Evidence brief](evidence/primary/2026-fang-conversation-to-contribution.md) records that, in mostly solo-maintained repositories and with no comparison group, more pull requests were opened and fewer commits made after the first logged chat, the pull-request change not being reliable in the time-series models; that no difference in review comments per pull request was detected; and that volume per reviewer, checking time, understanding and causality are not measured.
 
+### P-2026-35 — Approval, comments and time to review of repeat reviewers of agent pull requests
+
+- Yu, Liu, Jiang, Jia, Wang, Qian and Chen. [*Habituation at the Gate: Rising Approval and Declining Scrutiny in Human Review of AI Agent Code*](https://arxiv.org/abs/2606.22721v1). arXiv v1, 21 June 2026.
+- [Evidence brief](evidence/primary/2026-yu-habituation-at-the-gate.md) records that repeat reviewers of agent pull requests on average approve more and comment less in their later reviews, that 28% of them became less approving, and that volume per reviewer, active review time, defects found later and understanding are not measured.
+
+### P-2026-36 — Gaze time and scan length when reviewing code labelled as LLM-generated
+
+- Khojah, Gomes de Oliveira Neto, Mohamad, Frattini and Leitner. [*Same Scrutiny, More Time: Eye Tracking Insights into Reviewing LLM-Labelled Code*](https://arxiv.org/abs/2606.26505v2). arXiv v2, 30 August 2026.
+- [Evidence brief](evidence/primary/2026-khojah-same-scrutiny-more-time.md) records that 32 practitioners looked longer at identical human-written code when it was labelled as LLM-generated, with no difference detected in scan length, and that volume per reviewer, faults found, later understanding and actual LLM-generated code were not studied.
+
+### P-2026-37 — Elapsed merge and review-phase times of pull requests with and without recorded GPT assistance
+
+- Collante, Abedu, Khatoonabadi, Abdellatif, Alor and Shihab. [*The Impact of Large Language Models (LLMs) on Code Review Process*](https://arxiv.org/abs/2508.11034v2). arXiv v2, 13 November 2025.
+- [Evidence brief](evidence/primary/2025-collante-llms-code-review-process.md) records that pull requests whose conversation records GPT assistance merged sooner and got a first response sooner than similar ones, with no difference detected from last review to acceptance; that assistance is self-selected and self-disclosed; and that reviewing effort, volume per reviewer, detection and understanding are not measured.
+
+### P-2026-38 — Correct answers about one's own code with and without AI assistants
+
+- Martin-Lopez, Tufano, Guglielmi, Sánchez, Sanz, Scalabrino, Oliveto, Segura and Bavota. [*More Code, Less Understanding? On the Impact of AI Assistants on Developers' Productivity and Code Ownership*](https://doi.org/10.1109/TSE.2026.3679627). IEEE Transactions on Software Engineering, 2026; the accepted [author's version](https://sscalabrino.github.io/files/2026/TSE2026MoreCodeLess.pdf) was read.
+- [Evidence brief](evidence/primary/2026-martin-lopez-more-code-less-understanding.md) records that, with AI allowed, participants completed more of the task and answered questions about their own code correctly less often on average, unevenly across groups and tasks; and that AI-generated content accepted, checking time, later understanding and any handoff are not measured.
+
 ## Primary documentary sources
 
 ### D-2022-01 — GitHub: the scope of its Copilot productivity claim

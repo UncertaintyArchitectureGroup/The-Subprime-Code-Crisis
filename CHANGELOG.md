@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-21 — #177: HUM-3 source intake, batch 2 (mechanism)
+
+- Register four works accepted by the HUM-3 search as P-2026-35 (Yu et al.), P-2026-36 (Khojah et al.), P-2026-37 (Collante et al.) and P-2026-38 (Martin-Lopez et al.) with evidence briefs, index entries and bibliography entries; each finding carries a locator and, where the text allows, a verbatim quote.
+- All four bear on how checking or understanding behaves where AI is in use or thought to be: reviewer behaviour on agent pull requests over experience (P-2026-35), gaze time on human-written code labelled as LLM-generated (P-2026-36), elapsed times of pull requests that record GPT assistance (P-2026-37), and understanding of one's own code written with and without AI assistants allowed (P-2026-38). None relates a response to volume per receiver; the full reads changed several screening readings (each brief lists the differences).
+- `Reviewed brief` with integration audit `In progress`; `Verified` is not proposed here. No verdict, matrix row, report text or protocol changed.
+- Independent review: two rounds of corrections (one conflict-of-interest mark changed from `Major concern` to `No concern`, wording of several findings, and the briefs' statements of their own review state), then a short check chosen by the maintainer returned `Confirmed`. No direction for HUM-3 or a rival changed in review.
+
 ## 2026-12-21 — #177: HUM-3 source intake, batch 1 (premise)
 
 - Register four works accepted by the HUM-3 search as P-2026-31 (Xu, Medappa and Tunc), P-2026-32 (Hamza, Siemon and Awan), P-2026-33 (Adams et al., Meta) and P-2026-34 (Fang et al.) with evidence briefs, index entries and bibliography entries; each finding carries a locator and, where the text allows, a verbatim quote.
