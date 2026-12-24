@@ -16,10 +16,7 @@ Registered and briefed under Flow A in
 (HUM-3 candidate F07, routed "Accept for Flow A" in the [HUM-3 Candidate
 Register](../../governance/reviews/issue-177-2026-12-21-hum3-candidates.json)).
 Evidence review is **Reviewed brief**. Integration audit is **In progress**:
-this change does not propose `Verified`. No independent review has taken place
-yet. The front-matter value `independent_review = "Corrections required"` is
-only the pre-review placeholder used in these intakes, because the validator
-accepts only the four review outcomes.
+this change does not propose `Verified`. Independent review 1, part B (2026-12-24, `claude-sonnet-5-6`, head `d5d9268`) returned `Corrections required`; its findings are applied in this text (see *Independent review*). The front-matter value `independent_review = "Corrections required"`, a schema placeholder before that review, now records its outcome.
 
 Findings carry a locator and, where the text allows, a verbatim quote (E7,
 [#181](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/181)).
@@ -297,11 +294,7 @@ matrix update of AC-6; they are not matrix rows, verdicts or strength ratings.
 
 **Source hypothesis comparison.** HUM-3 part 3 predicts that a specified remedy
 shortens intake without lowering later understanding or detection; ALT-6b
-predicts too little added benefit for its cost. The source finds, for one tool
-given to the receiver, no detected change in time or in injected issues found
-and more reported issues of lower average rated severity. This leans towards
-ALT-6b for this tool in this setting, but the intervals and missing estimates
-leave room for a useful gain or a loss. A discriminating test would review
+predicts too little added benefit for its cost. The source finds, for one tool given to the receiver, no detected change in time or in injected issues found, and more reported issues; the additional issues ChatGPT recommended were rated less severe on average than the injected ones. This is compatible with ALT-6b for this tool in this setting and does not decide it: the differences in time and injected issues are non-significant, and the interval for detection and the missing time estimates leave room for a useful gain or a loss. A discriminating test would review
 AI-assisted changes with and without the tool, at realistic volume, with a time
 estimate and its uncertainty, and a later test of understanding and escaped
 defects.
@@ -329,9 +322,7 @@ defects.
     and the models for (a) to (d) adjust for experience, language and program;
   - (f): Not applicable (no treatment effect is claimed).
 - Measurement validity: Major concern. Time comes from editor logs with possible
-  interruptions, 13 of 72 points were removed by judgment, and "time reviewing"
-  is defined differently in Table II (page 5, without writing) and in §III-C
-  (page 8, without running the program or tests). "High-severity" means injected
+  interruptions, and 13 of 72 points were removed by judgment. "High-severity" means injected
   by the authors, and rater agreement on severity is 0.315. "Valid" means kept.
   Focus on provided locations is not measured per reviewer. Identification of a
   known injected issue, inspected by two authors, is the soundest measure.
@@ -468,7 +459,5 @@ outcome and routing agree with the original.
 
 - Primary agent: #177 AC-6 intake batch 3 source-reviewer (Claude Opus 5.6,
   `claude-opus-5-6`).
-- Independent reviewer: none yet. Proposed: a model that did not write this
-  brief, in a clean session without the author's notes, opening the original.
-- Outcome: none; no independent review has taken place. The front-matter value is
-  a placeholder.
+- Independent reviewer: `claude-sonnet-5-6`, clean sessions without the author's notes.
+- Review 1, part B (head `d5d9268`): **Corrections required**; [record](../../governance/reviews/issue-177-2026-12-24-hum3-intake-batch-3-review-1-part-b.md). Its findings are applied in this text; where one was applied with a difference, the batch 3 implementation record says so. No `Verified` state is proposed.

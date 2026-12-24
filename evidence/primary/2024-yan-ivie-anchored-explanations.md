@@ -16,14 +16,11 @@ Registered and briefed under Flow A in
 (HUM-3 candidate H54, routed "Accept for Flow A" in the [HUM-3 Candidate
 Register](../../governance/reviews/issue-177-2026-12-21-hum3-candidates.json)).
 Evidence review is **Reviewed brief**. Integration audit is **In progress**:
-this PR does not propose `Verified`. **No independent review has taken place
-yet.** The front-matter value `independent_review = "Corrections required"` is
-the placeholder used in these intakes before review, because the validator
-accepts only the four review outcomes; it reports no outcome. The calling
+this PR does not propose `Verified`. Independent review 1, part A (2026-12-24, `claude-sonnet-5-6`, head `d5d9268`) returned `Corrections required`; its findings are applied in this text (see *Independent review*). The front-matter value `independent_review = "Corrections required"`, a schema placeholder before that review, now records its outcome. The calling
 session's batch 3 implementation record holds the registration,
 synchronisation and trace.
 
-Each finding below carries a locator and a verbatim quote (E7,
+Each finding below carries a locator and, where the text allows, a verbatim quote (E7,
 [#181](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/181)).
 Page numbers are PDF pages of the v1 file (the paper prints none). The Source
 ID carries the year of registration; the paper is from 2024.
@@ -67,8 +64,7 @@ code; how distracting it is; and how it compares with chat-based aids.
 
 - **Tool under test (§3, pages 3 to 6).** When GitHub Copilot suggests code,
   Ivie shows short language-model explanations next to it: labels under
-  expressions, and notes in the right margin for blocks. They appear by
-  themselves and are typically one or two sentences long (page 4).
+  expressions, and notes in the right margin for blocks. Block notes, and labels for single-line suggestions, appear by themselves; for longer suggestions the expression labels appear on hover. They are typically one or two sentences long (page 4).
 - **Comparison (§5.2, page 8).** The baseline was VS Code with "its built in
   documentation tooltips, access to a web browser, and an editor plugin
   providing an AI-based chatbot" (EasyCode). Copilot generated code in both
@@ -131,8 +127,7 @@ code; how distracting it is; and how it compares with chat-based aids.
   §5.3.3, page 8. In 12 randomly sampled participants' videos, quote: "of the
   correct answers, 83.3% exactly matched the description of the expression from
   Ivie, and 88.9% exactly matched the description of the expression shown by the
-  baseline". The authors name the likeness of answers and explanations as a
-  potential threat to validity. In the chat condition the same descriptions
+  baseline". The authors name as a potential threat to validity that the answers resembled Ivie's descriptions in length, and reply that answers "resembled descriptions of expressions similarly well for the the baseline and Ivie" (the doubled "the" is the paper's). In the chat condition the same descriptions
   "appeared as part of much longer texts".
 - **Participants also said they understood more.** Locator: §6.1, page 9; 7-point
   agreement. Understood the code: median 7 with Ivie and 6 with the baseline
@@ -205,10 +200,11 @@ Computed by script from the printed values and from points read off Figure 10.
   (Appendix A). The baseline mean of 65.0% is below that. If "unsure" counted as
   not correct, frequent "unsure" answers would explain it; the paper does not say.
 - Uncorrected p for gaze time: if the test had about 30 denominator degrees of
-  freedom (not printed), F = 4.25 gives p of about 0.048, and three times that is
-  the printed 0.14. The same factor of three turns F = 9.82 into the printed
-  0.011. The correction therefore decides whether the gaze result crosses the
-  0.05 threshold. This is an inference from two printed values.
+  freedom (not printed) and Holm's multiplier for it was 3 (the corrected family
+  is not stated, and the multiplier depends on rank in it), F = 4.25 gives p of
+  about 0.048 and the printed 0.14; the same multiplier turns F = 9.82 into the
+  printed 0.011. On that reading the correction decides whether the gaze result
+  crosses the 0.05 threshold. This is an inference from two printed values.
 - Appendix C distances. If 16 people did each task with each tool (counterbalancing
   of 32 implies it), a mean distance of 1.41 cannot have a standard deviation of
   11.8, because distances are not negative and the largest possible value is 5.64;
@@ -273,7 +269,7 @@ matrix update of AC-6; they are not matrix rows, verdicts or strength ratings.
 | Prediction 4 (stronger where machine checking is thinner) | Not applicable | No comparison across levels of machine checking. |
 | Remedy 1: smaller batches | Not applicable | Not tested. |
 | Remedy 2: automated tests or checks before handoff | Not applicable | Not tested. |
-| Remedy 3: AI-written summary or explanation | Cannot distinguish (indirect) | The card predicts that with a prose representation verification moves onto it, and that a demonstrated benefit would weaken that prediction. Pointing against the prediction: 90.2% against 65.0% correct (p < 0.001), and four error states against none (§6.1, page 9). Not enough to call it weakened: the comparison is with another AI explainer, not with work without one; the quiz asks for what the labels say (§5.3.3, page 8); intake time, later understanding and detection are not measured; and whether verification moved onto the labels was not observed, since gaze on them is not reported (§5.4, page 9). The labels are tied to code expressions, but they are prose and cannot be executed as a check. |
+| Remedy 3: AI-written summary or explanation | Cannot distinguish (indirect) | The card predicts that with a prose representation verification moves onto it, and that a demonstrated benefit would weaken that prediction. Pointing against the prediction: 90.2% against 65.0% correct (p < 0.001; §6.1, page 9). With weaker support: four programmers ended a task in an error state with the chat explainer and none with Ivie (no test reported; page 9), and final settings were closer to the target on two of four parameters (p = 0.004 and 0.003) with no difference detected on the other two (Appendix C, page 14; some printed values cannot be right). Not enough to call it weakened: the comparison is with another AI explainer, not with work without one; the quiz asks for what the labels say (§5.3.3, page 8); intake time, later understanding and detection are not measured; and whether verification moved onto the labels was not observed, since gaze on them is not reported (§5.4, page 9). The labels are tied to code expressions but are prose, not one of the card's examples of a representation checkable against the artifact (tests, invariants, a stated behaviour change), and nobody was observed checking a label against the code. |
 | Remedy 4: AI tools for the receiving role | Not applicable | Ivie does explain code to the person receiving it, but it does no checking for them. It is counted once, under remedy 3. |
 | Remedy 5: verification returned to the author | Not applicable | Not tested. |
 | ALT-1 (capability or substitute absorbs the volume) | Not applicable | No higher demand is imposed or measured. |
@@ -302,7 +298,7 @@ explanations, and a later task of finding faults.
   - closing comparison ratings and interview statements: descriptive.
 - Selection: Minor concern. Source of recruitment, background and experience are
   given and exposure was assigned, not self-selected. Volunteers from one
-  department's mailing lists; how many declined or were excluded is not stated.
+  department's mailing lists; how many declined or were excluded is not stated. All 32 appear in the closing comparison ratings (Figure 9, page 12); how many are in the quiz and gaze analyses is not stated.
 - Confounding, a mark per named result:
   - comparisons between tools: Minor concern. Order of tasks and tools is
     counterbalanced and in the models for the comprehension measures. Random
@@ -315,7 +311,7 @@ explanations, and a later task of finding faults.
   word for word; scoring of "unsure" is not stated; the time of testing is described
   in two ways. Fixation time is, in the authors' words, "a coarse-grained
   measure" (page 10). The tools differ in several ways at once (anchoring,
-  length, automatic display). Use of the chat is not reported.
+  length, automatic display). Use of the chat is not reported. For the first five participants the eye tracker was calibrated only once (footnote 4, page 9).
 - Precision and reported uncertainty, a mark per named result:
   - comprehension score, answer time, gaze time, Likert items after each task:
     Minor concern (test statistic and p-value, no interval or standard error);
@@ -394,8 +390,7 @@ The record's numbers agree with the original. Differences and gaps:
 2. *Timing of the test.* The record says "after both tasks". The paper says that in
    one place and "After each programming task" in another (page 8).
 3. *Validity of the test.* The record omits that most correct answers matched the
-   explanations' wording (83.3% and 88.9% in 12 sampled sessions; page 8) and that
-   the authors call the likeness a potential threat to validity.
+   explanations' wording (83.3% and 88.9% in 12 sampled sessions; page 8) and that the authors raise the likeness as a potential threat to validity while noting that it held similarly for both conditions.
 4. *Results left out.* No difference detected on two of four task settings
    (Appendix C); the 97% correctness check on the tasks' own functions (page 5);
    participants' statements of closer checking (page 9); the usefulness of chat
@@ -432,7 +427,5 @@ The record's numbers agree with the original. Differences and gaps:
 
 - Primary agent: #177 AC-6 intake batch 3 source-reviewer (Claude Opus 5.6,
   `claude-opus-5-6`).
-- Proposed independent reviewer: a model that did not write this brief, in a clean
-  session without the author's notes, opening the original.
-- Outcome: none yet; no independent review has taken place. The front-matter value
-  is a placeholder.
+- Independent reviewer: `claude-sonnet-5-6`, clean sessions without the author's notes.
+- Review 1, part A (head `d5d9268`): **Corrections required**; [record](../../governance/reviews/issue-177-2026-12-24-hum3-intake-batch-3-review-1-part-a.md). Its findings are applied in this text; where one was applied with a difference, the batch 3 implementation record says so. No `Verified` state is proposed.

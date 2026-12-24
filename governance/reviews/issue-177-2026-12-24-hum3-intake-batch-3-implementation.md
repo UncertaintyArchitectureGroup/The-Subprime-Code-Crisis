@@ -51,8 +51,7 @@ part 3 of the card (remedies 3 and 4) and H49 to support its prediction.
 Each source-reviewer session searched `evidence/SOURCES.md` for the title
 words, authors and identifiers of its work; none is registered, in this or
 another version. P-2026-41 shares three authors (Tufano, Martin-Lopez, Bavota)
-and one grant (Swiss National Science Foundation 219294) with the registered
-P-2026-38; they are different studies. P-2026-42 and the registered P-2026-33
+and one grant (Swiss National Science Foundation 219294) with the registered P-2026-38, and two authors (Tufano, Bavota) and the same grant with the registered P-2026-08; they are different studies. P-2026-42 and the registered P-2026-33
 are both by Meta staff about Meta's internal review tooling; they are
 different studies, and whether their populations overlap is not stated.
 
@@ -89,9 +88,7 @@ to supply a copy or allow a host that serves it.
 
 ## Quotes and numbers check (E7)
 
-`python3 tools/claim_check.py <brief> --source <pdftotext copy>`, runs by the
-source-reviewer sessions before independent review, repeated by the calling
-session with the same result. All four text copies are default-mode
+`python3 tools/claim_check.py <brief> --source <pdftotext copy>`, runs by the source-reviewer sessions before independent review, repeated by the calling session with the same result; the counts after the corrections are given under *Corrections after independent review 1*. All four text copies are default-mode
 `pdftotext`.
 
 | Source | Text copy sha256 | Quotes found / not found | Numbers found / not found | Numbers not found, checked by hand |
@@ -109,12 +106,10 @@ Each brief lists the differences in full. The ones that change a direction:
   remedy 3 at the level of immediate understanding. The brief records `Cannot
   distinguish`: the comparator is another AI explainer, not work without
   explanations; in 12 sampled sessions most correct answers repeated the
-  explanations' wording in both conditions, which the authors name as a threat
-  to validity; and no intake or later outcome is measured.
+  explanations' wording in both conditions, which the authors raise as a threat to validity while noting that it held similarly for both; and no intake or later outcome is measured.
 - **P-2026-40 (F12).** Screened as weakening remedy 3. The brief records
   `Cannot distinguish`: the comparator is other prose (the original human
-  comments), readers kept the code, a line-by-line checkable comment is a kind
-  of representation for which the card itself predicts a benefit, and whether
+  comments), readers kept the code, it is not clear whether a short inline comment is a checkable representation, for which the card predicts a benefit, or prose, and whether
   readers checked the comments was not observed. The screening record omitted
   the time result (no difference detected, p=0.17) and repeated the abstract's
   87% where the results section prints 83.33%.
@@ -138,8 +133,10 @@ briefs.
 ## Decisions and judgment calls
 
 1. **States.** As in batches 1 and 2: `Reviewed brief`, integration audit `In
-   progress`, and `independent_review = "Corrections required"` as a schema
-   placeholder until the review of this batch reports; each brief says so.
+   progress`, and `independent_review = "Corrections required"`, which was a schema
+   placeholder before review 1. Review 1 returned `Corrections required`, so the
+   value now records an outcome; each brief's state paragraph and *Independent
+   review* section say so.
    After each review the briefs' state paragraphs and *Independent review*
    sections are updated in the same commit as the corrections (batch 2's
    lesson).
@@ -168,6 +165,61 @@ briefs.
    P-2026-42: intervals back-calculated from printed statistics) are labelled
    as derived and conditional in the briefs. The reviewer is asked to recompute
    them.
+
+## Corrections after independent review 1
+
+Reports: [part A](issue-177-2026-12-24-hum3-intake-batch-3-review-1-part-a.md)
+(P-2026-39, P-2026-40) and [part B](issue-177-2026-12-24-hum3-intake-batch-3-review-1-part-b.md)
+(P-2026-41, P-2026-42), both by `claude-sonnet-5-6` at head `d5d9268`, both
+`Corrections required`. Both reproduced the PDF hashes, the quotes-and-numbers
+counts and the derived values, found no wrong number or quote, and found no
+direction that should become `Supports` or `Weakens`. Both agreed with the
+judgment calls listed above (design class, selection marks, conflict-of-interest
+marks, P-2026-42 part 2 and prediction 1).
+
+Material findings, all applied with the reviewers' texts in every place named:
+
+- **Part A M1 and M2 (P-2026-40).** The ALT-6b row and the remedy 3 row counted
+  non-significant or equal results for the rival or against a benefit. Both
+  rows now say what was and was not detected.
+- **Part A M3 (P-2026-40 and this record).** The brief and this record said in
+  one place that inline comments are a checkable representation and in another
+  that this is unclear. Both now say that it is not clear.
+- **Part A M4 (P-2026-39 and this record).** The authors' reply to the validity
+  threat (answers resembled the descriptions similarly well in both conditions)
+  was left out; it is added in the three places.
+- **Part A M5 (P-2026-39).** The remedy 3 row now says that the error-state
+  count has no test and carries the parameter results; its closing clause uses
+  the card's own test of a checkable representation.
+- **Part B M1 (P-2026-41).** The *Source strength* item said that "time
+  reviewing" is defined differently in two places of the paper; it is not. The
+  statement is removed; the mark and the counts are unchanged.
+- **Part B M2 (P-2026-41).** The comparison paragraph said the source "leans
+  towards ALT-6b"; it now says "compatible with … and does not decide it".
+
+Non-material findings, all applied as written: part A N1 (quote "where the
+text allows"), N2 (assumption behind the derived p-value), N3 (two facts added
+under source strength), N4 (time wording), N5 (labels on hover), N6 (optional;
+P-2026-40 part 2 aligned to `Cannot distinguish (indirect)`); part B N1
+(P-2026-42 prediction 4 to `Not applicable (not measured)`), N2 (p-values on
+page 10), N3 (changelog sentence), N4 (P-2026-08 added to the duplicate check
+above). Part B's two optional observations (an omitted authors' statement in
+P-2026-41; further small inconsistencies inside P-2026-42) came without
+replacement text and are not applied; they are open for the step that proposes
+`Verified`.
+
+Two direction cells changed, neither to `Supports` or `Weakens`: P-2026-40
+part 2 (`Not applicable` to `Cannot distinguish (indirect)`) and P-2026-42
+prediction 4 (`Cannot distinguish` to `Not applicable (not measured)`).
+
+In the same commit the state paragraph and the *Independent review* section of
+each brief were changed to record review 1, and decision 1 above was updated.
+
+Checks after the corrections (calling session, 2026-12-24): validator and
+evidence-state check passed; `tools/claim_check.py` against the same text
+copies gives P-2026-39 quotes 33 found, 0 not found, numbers 159 and 4;
+P-2026-40 quotes 48 and 0, numbers 131 and 1; P-2026-41 quotes 35 and 0,
+numbers 179 and 6; P-2026-42 quotes 35 and 0, numbers 151 and 1.
 
 ## Integration audit (started)
 

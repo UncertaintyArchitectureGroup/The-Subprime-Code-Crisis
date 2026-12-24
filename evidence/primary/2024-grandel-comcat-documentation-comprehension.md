@@ -16,12 +16,9 @@ Registered and briefed under Flow A in
 (HUM-3 candidate F12, routed "Accept for Flow A" in the [HUM-3 Candidate
 Register](../../governance/reviews/issue-177-2026-12-21-hum3-candidates.json)).
 Evidence review is **Reviewed brief**. Integration audit is **In progress**:
-this PR does not propose `Verified`. No independent review of this brief has
-taken place yet. The front-matter value `independent_review = "Corrections
-required"` is a placeholder, because the validator accepts only the four review
-outcomes; it reports no review.
+this PR does not propose `Verified`. Independent review 1, part A (2026-12-24, `claude-sonnet-5-6`, head `d5d9268`) returned `Corrections required`; its findings are applied in this text (see *Independent review*). The front-matter value `independent_review = "Corrections required"`, a schema placeholder before that review, now records its outcome.
 
-Each finding below carries a locator and a short verbatim quote (E7,
+Each finding below carries a locator and, where the text allows, a short verbatim quote (E7,
 [#181](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/181)).
 Page numbers are the ones printed in the v1 PDF, which are also its PDF pages.
 
@@ -228,8 +225,7 @@ checked separately; it is one word in the preference question.
 The study shows a bounded gain. On short, self-contained C/C++ code that people
 had not written, readers answered more questions correctly, straight away, with
 one AI pipeline's comments than with the comments the original developers left.
-The gain is clearest in short answers. On debugging the averages are equal. Time was not shorter to any degree the study could
-detect.
+The gain is clearest in short answers. On debugging the averages are equal. No difference in time was detected, and the paper prints no direction.
 
 The comparison is between two sets of comments, not between comments and none,
 and not between reading a summary and reading the code. Readers had the code in
@@ -250,21 +246,21 @@ matrix update of AC-6; they are not matrix rows, verdicts or strength ratings.
 | Card part, prediction or rival | Direction | Why (finding and locator) |
 | --- | --- | --- |
 | HUM-3 part 1 — premise (volume per receiver) | Not applicable | Every participant took a survey of the same size, 16 questions (§V-A, page 7). No AI was used to produce the code, and volume per person was fixed. The comment density (21.76 against 3.43 per 100 lines; Figure 3, page 9) describes a tool's output, not what a receiver had to take in. |
-| HUM-3 part 2 — mechanism (four responses) | Not applicable | Volume per receiver did not vary, so no response to it can be seen. Waiting, checking depth, hand-off to automation and displaced work are not measured. The test of time (p=0.17; §VI, page 10) compares kinds of comments, not volumes. No later understanding or detection is measured. |
+| HUM-3 part 2 — mechanism (four responses) | Cannot distinguish (indirect) | Volume per receiver did not vary, so no response to it can be seen. Waiting, checking depth, hand-off to automation and displaced work are not measured. The test of time (p=0.17; §VI, page 10) compares kinds of comments, not volumes. No later understanding or detection is measured. |
 | Prediction 1 (responses scale with content, not count) | Not applicable | Neither content nor count of changes varies. |
 | Prediction 2 (checking time per unit of content falls with change size) | Not applicable | No changes are checked and no result by code length is reported. |
 | Prediction 3 (effect also without a handoff) | Not applicable | Participants read code written by others. |
 | Prediction 4 (stronger where machine checking is thinner) | Not applicable | No comparison across levels of machine checking; whether participants could compile or test is not stated. |
 | Remedy 1: smaller batches | Not applicable | Not tested. |
 | Remedy 2: automated tests or checks before handoff | Not applicable | Not tested. |
-| Remedy 3: AI-written summary or explanation | Cannot distinguish (indirect) | Results point both ways. Toward a benefit, and so against the card's expectation for prose: more correct short answers (86.46% against 72.38%, p<0.001; §V-B1, page 8) and overall (83.88% against 71.90%, p<0.001; page 7). Not toward one: the same debugging average (75.6% for both; §V-B3, page 8), no difference detected in time (p=0.17; page 10) and in code writing (82.22% against 66.67%, p=0.097; page 8). The card's prediction is that checking moves onto the prose. The study does not test it: both versions carry prose, readers kept the code, and use of the comments or errors in them were not recorded. The unchanged AI-assisted workflow is not the comparator, and nothing later is measured. |
+| Remedy 3: AI-written summary or explanation | Cannot distinguish (indirect) | Toward a benefit, and so against the card's expectation for prose: more correct short answers (86.46% against 72.38%, p<0.001; §V-B1, page 8) and overall (83.88% against 71.90%, p<0.001; page 7). Code writing was also higher (82.22% against 66.67%), with no difference detected (p=0.097; page 8). No gain is shown for debugging (75.6% for both, no measure of uncertainty; §V-B3, page 8) or time (no difference detected, p=0.17, no times or direction printed; page 10). No reported correctness average favours the human comments. The card's prediction is that checking moves onto the prose. The study does not test it: both versions carry prose, readers kept the code, and use of the comments or errors in them were not recorded. The unchanged AI-assisted workflow is not the comparator, and nothing later is measured. |
 | Remedy 4: AI tools for the receiving role | Not applicable | Participants used no tool; the comments were made beforehand. They are assessed under remedy 3. |
 | Remedy 5: verification returned to the author | Not applicable | Not tested. |
 | ALT-1 (capability or substitute absorbs the volume) | Not applicable | No higher demand was imposed and no spare capacity measured. |
 | ALT-2 (transitional adaptation) | Not applicable | One survey per person; nothing is followed over time. |
 | ALT-3 (task mix, scope or counting) | Not applicable | Tasks were set by the study; no activity count is explained. |
 | ALT-5 (selection, setting or concurrent change) | Not applicable | The comment version was assigned at random, and there is no association with volume to explain. Limits of recruitment are under *Source strength*. |
-| ALT-6b (remedy adds too little) | Cannot distinguish (indirect) | The gain in short answers counts against "too little"; equal debugging averages and no detected time saving count for it. The cost of making, reading and correcting the comments is not measured, and unchanged AI-assisted practice is not the comparator. |
+| ALT-6b (remedy adds too little) | Cannot distinguish (indirect) | The gain in correct answers, overall and on short-answer questions, counts against "too little" at the immediate level. Code writing was higher with no difference detected (p=0.097), no difference in time was detected (p=0.17), and the debugging averages are equal with no measure of uncertainty; none of these three shows too little gain or equivalence. The cost of making, reading and correcting the comments is not measured, and unchanged AI-assisted practice is not the comparator. |
 
 **Source hypothesis comparison.** The card predicts a benefit from a
 representation that can be checked against the artifact. For prose that cannot
@@ -389,9 +385,12 @@ representation is checkable against the code line by line". Differences found
 against the v1 PDF:
 
 1. *Direction.* The record expects "Weakens (prediction on prose explanation)".
-   Its own field calls the representation checkable, which is the kind for which
-   the card predicts a benefit, so the gain would not weaken it. This brief
-   records `Cannot distinguish`.
+   Its own field calls the representation checkable against the code line by
+   line. The card's examples of a checkable representation are tests, invariants
+   and a stated behaviour change, and it is not clear on which side short inline
+   comments fall. If they are checkable, the gain does not bear on the prose
+   prediction; if they are prose, it is a gain over other prose, not over the
+   unchanged AI-assisted workflow. This brief records `Cannot distinguish`.
 2. *Time.* The record omits the time result: no significant change (p=0.17;
    page 10). It is the nearest result to intake time.
 3. *Shares of participants.* The record repeats 87% from the abstract. The results
@@ -440,7 +439,5 @@ original.
 
 - Primary agent: #177 AC-6 intake batch 3 source-reviewer (Claude Opus 5.6,
   `claude-opus-5-6`).
-- Proposed independent reviewer: a model that did not write this brief, in a
-  clean session without the author's notes, opening the original.
-- Outcome: none yet. No independent review has taken place; the front-matter
-  value is a placeholder (see *Current state*).
+- Independent reviewer: `claude-sonnet-5-6`, clean sessions without the author's notes.
+- Review 1, part A (head `d5d9268`): **Corrections required**; [record](../../governance/reviews/issue-177-2026-12-24-hum3-intake-batch-3-review-1-part-a.md). Its findings are applied in this text; where one was applied with a difference, the batch 3 implementation record says so. No `Verified` state is proposed.

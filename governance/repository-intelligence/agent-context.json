@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "6e25c2676b744eb780ee9bd6f19f0513e3e63259d711f8adea756bef932f1cc9",
+    "digest": "0ebab9a6962299dead7790f42a9b060b8dfeae076dfdd5ea69037d9ceb928996",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "94b667984b0983337f341611897e227c17ea01b62f1ca67ed051dddab8ca7931"
+        "sha256": "ed3b44b418fbe77fa6f976542f6b408b790fcbdb34ad3b7f7f39d20d65ced69a"
       },
       {
         "path": "CITATION.cff",
@@ -402,7 +402,7 @@
       {
         "path": "evidence/primary/2024-grandel-comcat-documentation-comprehension.md",
         "identity_mode": "content",
-        "sha256": "cb977c9bb848f17ae274232513cc2d4ed660c0edd65ee12e801ae625b7dfe562"
+        "sha256": "1d51240e78c672dde6fdf08c7c5f822b09249ca867e7f976716aedc5709e76c4"
       },
       {
         "path": "evidence/primary/2024-hoffmann-generative-ai-nature-of-work.md",
@@ -422,12 +422,12 @@
       {
         "path": "evidence/primary/2024-tufano-deep-learning-code-reviews.md",
         "identity_mode": "content",
-        "sha256": "b3504ec88ffd3408e8105744f6a41339b135d2a777ba2a18bc04b3f97e0d4e26"
+        "sha256": "5f4918006574117f9b9308679af59d84bbddd18cdde4e085eb4762e01cf7e01e"
       },
       {
         "path": "evidence/primary/2024-yan-ivie-anchored-explanations.md",
         "identity_mode": "content",
-        "sha256": "362c739caa73c46ab52472c0aec20c621e41c427d577ba973ff23b750bfe61db"
+        "sha256": "cc8a544bed31399a1d00e676c1cf8d3529ffc744ec682367d9379be65c25edd6"
       },
       {
         "path": "evidence/primary/2024-yeverechyahu-copilot-open-source-innovation.md",
@@ -502,7 +502,7 @@
       {
         "path": "evidence/primary/2025-maddila-ai-assisted-fixes-review-comments.md",
         "identity_mode": "content",
-        "sha256": "031d8c8b4af258248201d0f3740a80b3d869922ec89d1a7d43c9b63726052fd1"
+        "sha256": "c23c09bcac931e895a72c8f015452a4065114f0bdfa3e29bd11f5fe45f4432be"
       },
       {
         "path": "evidence/primary/2025-mckinsey-ai-adoption-value.md",
@@ -1927,7 +1927,7 @@
       {
         "path": "governance/reviews/issue-177-2026-12-24-hum3-intake-batch-3-implementation.md",
         "identity_mode": "content",
-        "sha256": "a1bd4094c0de546815c78544a606469c7f8fc4a6907785a67135a9ac1af92169"
+        "sha256": "dc4cb3e67de1f42b61e9ed0eb84ce3c5168021b47a9da33d09c3e9d50723f489"
       },
       {
         "path": "governance/reviews/issue-177-2026-12-24-hum3-intake-batch-3-review-1-part-a.md",

@@ -17,11 +17,7 @@ Registered and briefed under Flow A in
 Register](../../governance/reviews/issue-177-2026-12-21-hum3-candidates.json)).
 Evidence review is **Reviewed brief**: the original was read in full and this
 brief is written; the calling session registers and indexes it. Integration
-audit is **In progress**: this change does not propose `Verified`. No
-independent review has taken place yet. The front-matter value
-`independent_review = "Corrections required"` is a schema placeholder (the
-validator accepts only the four review outcomes); it is not the outcome of a
-review.
+audit is **In progress**: this change does not propose `Verified`. Independent review 1, part B (2026-12-24, `claude-sonnet-5-6`, head `d5d9268`) returned `Corrections required`; its findings are applied in this text (see *Independent review*). The front-matter value `independent_review = "Corrections required"`, a schema placeholder before that review, now records its outcome.
 
 Each finding below carries a locator and a verbatim quote (E7,
 [#181](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/181)).
@@ -193,7 +189,7 @@ reviews".
    page 10), the day Experiment 3 begins.
 3. ShownToApplied in Experiment 1: 18.90% (page 10) and 19.90% (Table 5, page
    11).
-4. TimeSpent in Experiment 2: p = .66 (Table 4) and p = 0.67 (page 10).
+4. TimeSpent in Experiment 2: p = .66 in Table 4; page 10 lists three p-values without naming their measures, and the second is p = 0.67.
 5. The conclusion (page 13) claims "statistically significant regressions on how
    long reviewers looked at a diff and how long it took to close a diff". Time
    to close is WallClock, which was not significant (p = .095).
@@ -299,7 +295,7 @@ update of AC-6, and are not matrix rows, verdicts or strength ratings.
 | Prediction 1 (responses scale with content, not count) | Cannot distinguish (indirect) | Toward it: reviewers' time per diff rose when content was added to the view of a diff, and the authors state that review times were longer "when more AI code suggestions are displayed" (page 9). Limits: the added content is a second artifact, so a model with a fixed cost per item checked predicts the same; amounts of content are not given; the second statement has no numbers and concerns a count of suggestions that was not assigned. |
 | Prediction 2 (checking time per unit of content falls with change size) | Not applicable (not measured) | Neither change size nor time per unit of content is reported. |
 | Prediction 3 (effect also without a handoff) | Not applicable (not measured) | Authors handled the patches too, but their time and understanding are not reported. |
-| Prediction 4 (stronger where machine checking is thinner) | Cannot distinguish | Reviewer time rose although displayed patches had normally passed build, lint and test checks (§6.2, page 9). There is no contrast between levels of machine checking, so the gradient is not tested. |
+| Prediction 4 (stronger where machine checking is thinner) | Not applicable (not measured) | Reviewer time rose although displayed patches had normally passed build, lint and test checks (§6.2, page 9). There is no contrast between levels of machine checking, so the gradient is not tested. |
 | Part 2, later understanding and detection | Not applicable (not measured) | No defects, reverts or understanding are reported. |
 | Remedy 1: smaller batches | Not applicable | Not tested. |
 | Remedy 2: automated tests or checks before handoff | Not applicable | Validation is part of the tool in both trials and is never compared with its absence. |
@@ -504,7 +500,5 @@ unit and intervals agree with the original.
 
 - Primary agent: #177 AC-6 intake batch 3 source-reviewer (Claude Opus 5.6,
   `claude-opus-5-6`).
-- Proposed independent reviewer: a model that did not write this brief, in a
-  clean session without the author's notes, opening the original.
-- Outcome: none yet. No independent review has taken place; the front-matter value
-  is a placeholder.
+- Independent reviewer: `claude-sonnet-5-6`, clean sessions without the author's notes.
+- Review 1, part B (head `d5d9268`): **Corrections required**; [record](../../governance/reviews/issue-177-2026-12-24-hum3-intake-batch-3-review-1-part-b.md). Its findings are applied in this text; where one was applied with a difference, the batch 3 implementation record says so. No `Verified` state is proposed.
