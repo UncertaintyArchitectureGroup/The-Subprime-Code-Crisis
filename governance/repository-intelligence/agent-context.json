@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "f719c4a20ed20f3a0b6223d29228dc914fc1cfc9f90df086f51c3cde667a1b4d",
+    "digest": "6e25c2676b744eb780ee9bd6f19f0513e3e63259d711f8adea756bef932f1cc9",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -1928,6 +1928,16 @@
         "path": "governance/reviews/issue-177-2026-12-24-hum3-intake-batch-3-implementation.md",
         "identity_mode": "content",
         "sha256": "a1bd4094c0de546815c78544a606469c7f8fc4a6907785a67135a9ac1af92169"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-24-hum3-intake-batch-3-review-1-part-a.md",
+        "identity_mode": "content",
+        "sha256": "835e055aa7c32013c820aa9e2959c9452226c5e09760cd2a3b43f4613c04bcba"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-24-hum3-intake-batch-3-review-1-part-b.md",
+        "identity_mode": "content",
+        "sha256": "3a1b643316dcc95fae6f83bde9b8743357407d1dbbfb590fceec35d984670891"
       },
       {
         "path": "governance/reviews/issue-181-2026-12-14-derived-verdicts-review-1.md",
@@ -8161,6 +8171,20 @@
     {
       "path": "governance/reviews/issue-177-2026-12-24-hum3-intake-batch-3-implementation.md",
       "title": "Issue #177, HUM-3 intake batch 3 (remedy) — Flow A implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-24-hum3-intake-batch-3-review-1-part-a.md",
+      "title": "Issue #177 AC-6, HUM-3 intake batch 3: independent review 1, part A (P-2026-39, P-2026-40)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-24-hum3-intake-batch-3-review-1-part-b.md",
+      "title": "Issue #177 AC-6, HUM-3 intake batch 3: independent review 1, part B (P-2026-41, P-2026-42)",
       "instructions": [
         "AGENTS.md"
       ]
