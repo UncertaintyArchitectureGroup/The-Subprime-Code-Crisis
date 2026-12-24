@@ -16,7 +16,7 @@ Registered and briefed under Flow A in
 (HUM-3 candidate H54, routed "Accept for Flow A" in the [HUM-3 Candidate
 Register](../../governance/reviews/issue-177-2026-12-21-hum3-candidates.json)).
 Evidence review is **Reviewed brief**. Integration audit is **In progress**:
-this PR does not propose `Verified`. Independent review 1, part A (2026-12-24, `claude-sonnet-5-6`, head `d5d9268`) returned `Corrections required`; its findings are applied in this text (see *Independent review*). The front-matter value `independent_review = "Corrections required"`, a schema placeholder before that review, now records its outcome. The calling
+this PR does not propose `Verified`. Independent review 1, part A (2026-12-24, `claude-sonnet-5-6`, head `d5d9268`) returned `Corrections required`; its findings are applied in this text (see *Independent review*). Independent review 2 (2026-12-24, `claude-sonnet-5-6`, head `0d8357a`), a check of those corrections, found them all applied and returned `Corrections required` for one sentence of the batch 3 implementation record, since corrected. The front-matter value `independent_review = "Corrections required"`, a schema placeholder before review 1, records these outcomes. The calling
 session's batch 3 implementation record holds the registration,
 synchronisation and trace.
 
@@ -64,7 +64,7 @@ code; how distracting it is; and how it compares with chat-based aids.
 
 - **Tool under test (§3, pages 3 to 6).** When GitHub Copilot suggests code,
   Ivie shows short language-model explanations next to it: labels under
-  expressions, and notes in the right margin for blocks. Block notes, and labels for single-line suggestions, appear by themselves; for longer suggestions the expression labels appear on hover. They are typically one or two sentences long (page 4).
+  expressions, and notes in the right margin for blocks. Block notes, and labels for single-line suggestions, appear by themselves; for longer suggestions the expression labels appear on hover (pages 4 and 5). They are typically one or two sentences long (page 4).
 - **Comparison (§5.2, page 8).** The baseline was VS Code with "its built in
   documentation tooltips, access to a web browser, and an editor plugin
   providing an AI-based chatbot" (EasyCode). Copilot generated code in both
@@ -269,7 +269,7 @@ matrix update of AC-6; they are not matrix rows, verdicts or strength ratings.
 | Prediction 4 (stronger where machine checking is thinner) | Not applicable | No comparison across levels of machine checking. |
 | Remedy 1: smaller batches | Not applicable | Not tested. |
 | Remedy 2: automated tests or checks before handoff | Not applicable | Not tested. |
-| Remedy 3: AI-written summary or explanation | Cannot distinguish (indirect) | The card predicts that with a prose representation verification moves onto it, and that a demonstrated benefit would weaken that prediction. Pointing against the prediction: 90.2% against 65.0% correct (p < 0.001; §6.1, page 9). With weaker support: four programmers ended a task in an error state with the chat explainer and none with Ivie (no test reported; page 9), and final settings were closer to the target on two of four parameters (p = 0.004 and 0.003) with no difference detected on the other two (Appendix C, page 14; some printed values cannot be right). Not enough to call it weakened: the comparison is with another AI explainer, not with work without one; the quiz asks for what the labels say (§5.3.3, page 8); intake time, later understanding and detection are not measured; and whether verification moved onto the labels was not observed, since gaze on them is not reported (§5.4, page 9). The labels are tied to code expressions but are prose, not one of the card's examples of a representation checkable against the artifact (tests, invariants, a stated behaviour change), and nobody was observed checking a label against the code. |
+| Remedy 3: AI-written summary or explanation | Cannot distinguish (indirect) | The card predicts that with a prose representation verification moves onto it, and that a demonstrated benefit would weaken that prediction. Pointing against the prediction: 90.2% against 65.0% correct (p < 0.001; §6.1, page 9). With weaker support: four programmers ended a task in an error state with the chat explainer and none with Ivie (no test reported; page 9), and final settings were closer to the target on two of four parameters (p = 0.004 and 0.003) with no difference detected on the other two (Appendix C, page 14; some printed values cannot be right). Not enough to call it weakened: the comparison is with another AI explainer, not with work without one; the quiz asks for what the labels say (§5.3.3, page 8); intake time, later understanding and detection are not measured; and whether verification moved onto the labels was not observed, since gaze on them is not reported (§5.4, page 9). The labels are tied to code expressions but are prose, not one of the card's examples of a representation checkable against the artifact (tests, invariants, a stated behaviour change), and no observation of anyone checking a label against the code is reported. |
 | Remedy 4: AI tools for the receiving role | Not applicable | Ivie does explain code to the person receiving it, but it does no checking for them. It is counted once, under remedy 3. |
 | Remedy 5: verification returned to the author | Not applicable | Not tested. |
 | ALT-1 (capability or substitute absorbs the volume) | Not applicable | No higher demand is imposed or measured. |
@@ -361,8 +361,7 @@ Authors (§7.1, page 10): participants "were primarily master’s and doctoral
 students", and about two-thirds had not used Copilot; fixation time "does not
 necessarily capture the aspects of attention that are important"; and "the study
 only examined a very limited subset of tasks", which "were narrow, focusing on the
-understanding of individual APIs in short generated programs". On page 8 they name
-the likeness between quiz answers and explanations.
+understanding of individual APIs in short generated programs". On page 8 they name the likeness in length between quiz answers and explanations as a potential threat and note that it held similarly for both conditions.
 
 Repository additions: one university, two five-minute tasks each built around one
 unfamiliar function, tools of 2023 (GPT-3.5), and tasks piloted so that the
@@ -429,3 +428,4 @@ The record's numbers agree with the original. Differences and gaps:
   `claude-opus-5-6`).
 - Independent reviewer: `claude-sonnet-5-6`, clean sessions without the author's notes.
 - Review 1, part A (head `d5d9268`): **Corrections required**; [record](../../governance/reviews/issue-177-2026-12-24-hum3-intake-batch-3-review-1-part-a.md). Its findings are applied in this text; where one was applied with a difference, the batch 3 implementation record says so. No `Verified` state is proposed.
+- Review 2 (head `0d8357a`, a check of the corrections after review 1): **Corrections required**, for one sentence of the batch 3 implementation record; [record](../../governance/reviews/issue-177-2026-12-24-hum3-intake-batch-3-review-2.md). The sentence is corrected, and the wording observations that concern this brief are applied in this text.

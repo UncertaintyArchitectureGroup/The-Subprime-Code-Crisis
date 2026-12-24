@@ -17,7 +17,7 @@ Registered and briefed under Flow A in
 Register](../../governance/reviews/issue-177-2026-12-21-hum3-candidates.json)).
 Evidence review is **Reviewed brief**: the original was read in full and this
 brief is written; the calling session registers and indexes it. Integration
-audit is **In progress**: this change does not propose `Verified`. Independent review 1, part B (2026-12-24, `claude-sonnet-5-6`, head `d5d9268`) returned `Corrections required`; its findings are applied in this text (see *Independent review*). The front-matter value `independent_review = "Corrections required"`, a schema placeholder before that review, now records its outcome.
+audit is **In progress**: this change does not propose `Verified`. Independent review 1, part B (2026-12-24, `claude-sonnet-5-6`, head `d5d9268`) returned `Corrections required`; its findings are applied in this text (see *Independent review*). Independent review 2 (2026-12-24, `claude-sonnet-5-6`, head `0d8357a`), a check of those corrections, found them all applied and returned `Corrections required` for one sentence of the batch 3 implementation record, since corrected. The front-matter value `independent_review = "Corrections required"`, a schema placeholder before review 1, records these outcomes.
 
 Each finding below carries a locator and a verbatim quote (E7,
 [#181](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/181)).
@@ -502,3 +502,4 @@ unit and intervals agree with the original.
   `claude-opus-5-6`).
 - Independent reviewer: `claude-sonnet-5-6`, clean sessions without the author's notes.
 - Review 1, part B (head `d5d9268`): **Corrections required**; [record](../../governance/reviews/issue-177-2026-12-24-hum3-intake-batch-3-review-1-part-b.md). Its findings are applied in this text; where one was applied with a difference, the batch 3 implementation record says so. No `Verified` state is proposed.
+- Review 2 (head `0d8357a`, a check of the corrections after review 1): **Corrections required**, for one sentence of the batch 3 implementation record; [record](../../governance/reviews/issue-177-2026-12-24-hum3-intake-batch-3-review-2.md). The sentence is corrected; this brief was not changed after review 2 apart from this section and the state paragraph.

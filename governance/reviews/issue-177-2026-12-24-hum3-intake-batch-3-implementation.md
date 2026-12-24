@@ -173,9 +173,7 @@ Reports: [part A](issue-177-2026-12-24-hum3-intake-batch-3-review-1-part-a.md)
 (P-2026-41, P-2026-42), both by `claude-sonnet-5-6` at head `d5d9268`, both
 `Corrections required`. Both reproduced the PDF hashes, the quotes-and-numbers
 counts and the derived values, found no wrong number or quote, and found no
-direction that should become `Supports` or `Weakens`. Both agreed with the
-judgment calls listed above (design class, selection marks, conflict-of-interest
-marks, P-2026-42 part 2 and prediction 1).
+direction that should become `Supports` or `Weakens`. Each agreed with the judgment calls listed above that concern its own two sources: part A with the design class of P-2026-39, the selection mark of P-2026-40 and the conflict-of-interest marks of P-2026-39 and P-2026-40; part B with the design class of P-2026-41, the selection marks of P-2026-41 and P-2026-42, the conflict-of-interest mark of P-2026-42, and P-2026-42 part 2 and prediction 1.
 
 Material findings, all applied with the reviewers' texts in every place named:
 
@@ -220,6 +218,32 @@ evidence-state check passed; `tools/claim_check.py` against the same text
 copies gives P-2026-39 quotes 33 found, 0 not found, numbers 159 and 4;
 P-2026-40 quotes 48 and 0, numbers 131 and 1; P-2026-41 quotes 35 and 0,
 numbers 179 and 6; P-2026-42 quotes 35 and 0, numbers 151 and 1.
+
+## Corrections after independent review 2
+
+Report: [review 2](issue-177-2026-12-24-hum3-intake-batch-3-review-2.md), by
+`claude-sonnet-5-6` at head `0d8357a`: `Corrections required`. It found every
+finding of review 1 applied and resolved, the two changed direction cells as
+stated, and the counts as stated.
+
+- **Material (F1), this record.** The first paragraph of the section above said
+  that both parts of review 1 agreed with all the listed judgment calls; each
+  part judged only its own two sources. The sentence is replaced with the
+  reviewer's text. No brief, direction, mark, number or state depends on it.
+- **Non-material observations, all applied as written:** O1 (P-2026-40
+  remedy 3 row, "if the comments count as prose"), O2 and O3 (P-2026-39,
+  wording of what was not observed and of the authors' stated limit), O4
+  (P-2026-39, pages 4 and 5).
+
+In the same commit the state paragraph and the *Independent review* section of
+each brief were changed to record review 2. `tools/claim_check.py` after these
+edits: P-2026-39 quotes 33 found, 0 not found, numbers 161 and 4 (the page
+numbers added by O4); the counts of the other three sources are unchanged from
+the section above.
+
+This was the second `Corrections required` on this change. Under the round
+limit of `governance/independent-review.md` the next step is the maintainer's
+decision; it is recorded below when taken.
 
 ## Integration audit (started)
 
