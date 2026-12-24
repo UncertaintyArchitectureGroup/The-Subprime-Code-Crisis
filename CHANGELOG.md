@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-24 — #177: HUM-3 source intake, batch 3 (remedy)
+
+- Register four works accepted by the HUM-3 search as P-2026-39 (Yan et al.), P-2026-40 (Grandel et al.), P-2026-41 (Tufano et al.) and P-2026-42 (Maddila et al., Meta) with evidence briefs, index entries and bibliography entries; each finding carries a locator and, where the text allows, a verbatim quote.
+- All four test an AI aid at a point where code is read or reviewed: AI explanations beside just-generated code against a chat explainer (P-2026-39), comments written by an AI pipeline against the original human comments (P-2026-40), a ready-made ChatGPT review against unaided review (P-2026-41), and AI-generated fixes for review comments shown or collapsed for reviewers (P-2026-42). None varies volume per receiver or measures later understanding; the full reads changed several screening readings (each brief lists the differences).
+- `Reviewed brief` with integration audit `In progress`; `Verified` is not proposed here. No verdict, matrix row, report text or protocol changed.
+
 ## 2026-12-21 — #177: HUM-3 source intake, batch 2 (mechanism)
 
 - Register four works accepted by the HUM-3 search as P-2026-35 (Yu et al.), P-2026-36 (Khojah et al.), P-2026-37 (Collante et al.) and P-2026-38 (Martin-Lopez et al.) with evidence briefs, index entries and bibliography entries; each finding carries a locator and, where the text allows, a verbatim quote.

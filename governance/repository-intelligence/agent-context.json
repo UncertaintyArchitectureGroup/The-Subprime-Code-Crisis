@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "edbd82d96ee55a4044f20d46a8457671d6dd0f22807b11d24dc0128148f7ae15",
+    "digest": "f719c4a20ed20f3a0b6223d29228dc914fc1cfc9f90df086f51c3cde667a1b4d",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "b543dbde995f8de2cea3f32a77f4de45910485c5a11d6980c68582d118592350"
+        "sha256": "94b667984b0983337f341611897e227c17ea01b62f1ca67ed051dddab8ca7931"
       },
       {
         "path": "CITATION.cff",
@@ -202,7 +202,7 @@
       {
         "path": "REFERENCES.md",
         "identity_mode": "content",
-        "sha256": "85722dd2c84a7cfd2eb5e0935560cb2e5e153dc7b53b6abe3dfa32517229d628"
+        "sha256": "25428b6816c2b342815a44457e47eb5cabd53a4edc326a49d35b9ca378892812"
       },
       {
         "path": "SCOPE.md",
@@ -232,7 +232,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "6c2f924a8673c29ba450fd2027ff38022a7fa088fcdebfc98f41617d8ff8974f"
+        "sha256": "59b7bcac13d09a7ed1d0c81cc019c5ce8a6bd4451311b4c19206957eaf34a43f"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -400,6 +400,11 @@
         "sha256": "1616f9fd344a02db5900531a85ee71be80ba8472fcb087f0d78caabddbff24c3"
       },
       {
+        "path": "evidence/primary/2024-grandel-comcat-documentation-comprehension.md",
+        "identity_mode": "content",
+        "sha256": "cb977c9bb848f17ae274232513cc2d4ed660c0edd65ee12e801ae625b7dfe562"
+      },
+      {
         "path": "evidence/primary/2024-hoffmann-generative-ai-nature-of-work.md",
         "identity_mode": "content",
         "sha256": "dacf3a8995f07b35ae3fff7b562439eae60618cd7ce52218cfc493cfeb66c345"
@@ -413,6 +418,16 @@
         "path": "evidence/primary/2024-stackoverflow-ai-attitudes.md",
         "identity_mode": "content",
         "sha256": "265a9e1bbf888192d035c72e246ccd641e34f89ec2045e735f0e42bb35131516"
+      },
+      {
+        "path": "evidence/primary/2024-tufano-deep-learning-code-reviews.md",
+        "identity_mode": "content",
+        "sha256": "b3504ec88ffd3408e8105744f6a41339b135d2a777ba2a18bc04b3f97e0d4e26"
+      },
+      {
+        "path": "evidence/primary/2024-yan-ivie-anchored-explanations.md",
+        "identity_mode": "content",
+        "sha256": "362c739caa73c46ab52472c0aec20c621e41c427d577ba973ff23b750bfe61db"
       },
       {
         "path": "evidence/primary/2024-yeverechyahu-copilot-open-source-innovation.md",
@@ -483,6 +498,11 @@
         "path": "evidence/primary/2025-li-vibe-coding-product-teams.md",
         "identity_mode": "content",
         "sha256": "46ffe4d6de32001833d2ea6eea92fa4a3d9d28aa8c654f51389e63604eaa7f25"
+      },
+      {
+        "path": "evidence/primary/2025-maddila-ai-assisted-fixes-review-comments.md",
+        "identity_mode": "content",
+        "sha256": "031d8c8b4af258248201d0f3740a80b3d869922ec89d1a7d43c9b63726052fd1"
       },
       {
         "path": "evidence/primary/2025-mckinsey-ai-adoption-value.md",
@@ -717,7 +737,7 @@
       {
         "path": "evidence/primary/README.md",
         "identity_mode": "content",
-        "sha256": "53b7d87866fbf0f9210c20f85abb53353c36b20619242804322e66b0a73ff5e7"
+        "sha256": "87f16e8a84feeb796d696b4239ff815dc5f1ef81f1222cfa10ab83d323f24f66"
       },
       {
         "path": "evidence/secondary/2023-boeckeler-genai-delivery.md",
@@ -1903,6 +1923,11 @@
         "path": "governance/reviews/issue-177-2026-12-21-hum3-strategy.md",
         "identity_mode": "content",
         "sha256": "967afcf77c2fd29f04afd4aa4b21bc90f89f116b22305ec7135ec5daeb959101"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-24-hum3-intake-batch-3-implementation.md",
+        "identity_mode": "content",
+        "sha256": "a1bd4094c0de546815c78544a606469c7f8fc4a6907785a67135a9ac1af92169"
       },
       {
         "path": "governance/reviews/issue-181-2026-12-14-derived-verdicts-review-1.md",
@@ -5008,6 +5033,50 @@
       "brief_path": "evidence/primary/2026-martin-lopez-more-code-less-understanding.md"
     },
     {
+      "id": "P-2026-39",
+      "path": "evidence/SOURCES.md",
+      "source": "Yan, Hwang, Wu & Head, [*Ivie: Lightweight Anchored Explanations of Just-Generated Code*](https://arxiv.org/abs/2403.02491v1), arXiv v1, 4 March 2024; authors' version of a CHI '24 paper ([doi.org/10.1145/3613904.3642239](https://doi.org/10.1145/3613904.3642239)), publisher's version not opened",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "In progress",
+      "last_verified": "—",
+      "can_support": "Counterbalanced within-subjects laboratory study of the authors' own tool with 32 programmers, mostly graduate students, from one university. After five-minute tasks with Copilot-generated code, short AI explanations placed beside the code were followed by more correct quiz answers than a chat explainer (90.2% against 65.0%, p < 0.001). No difference was detected in time looking at the code (3.36 against 4.13 minutes, p = 0.14), which is not equivalence. Most correct answers repeated the explanations' wording in both conditions (12 sampled sessions). There is no condition without an AI explainer, and volume per person, intake time, fault finding and later understanding are not measured, so it cannot decide HUM-3's remedy part",
+      "current_use": "`REFERENCES.md`",
+      "brief_path": "evidence/primary/2024-yan-ivie-anchored-explanations.md"
+    },
+    {
+      "id": "P-2026-40",
+      "path": "evidence/SOURCES.md",
+      "source": "Grandel, Andersen, Huang & Leach, [*COMCAT: Leveraging Human Judgment to Improve Automatic Documentation and Summarization*](https://arxiv.org/abs/2407.13648v1), arXiv v1, 18 July 2024; preprint; a later version listed in the ASE 2025 Journal-First track was not opened",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "In progress",
+      "last_verified": "—",
+      "can_support": "Online experiment by the tool's authors: 30 developers (15 students, 15 professionals) answered questions about short C/C++ code whose comments were, at random per question, the original human ones or written by an AI pipeline. Correct answers were 83.88% with the AI-written comments against 71.90% (p<0.001). The gain was clear on short-answer questions (86.46% against 72.38%, p<0.001); no difference was detected in code writing (82.22% against 66.67%, p=0.097) or in time taken (p=0.17, no times printed), and the debugging averages were the same (75.6%). There was no version without comments, and the source does not measure volume per receiver, AI-produced code, whether readers checked the comments, or later understanding",
+      "current_use": "`REFERENCES.md`",
+      "brief_path": "evidence/primary/2024-grandel-comcat-documentation-comprehension.md"
+    },
+    {
+      "id": "P-2026-41",
+      "path": "evidence/SOURCES.md",
+      "source": "Tufano, Martin-Lopez, Tayeb, Dabić, Haiduc & Bavota, [*Deep Learning-based Code Reviews: A Paradigm Shift or a Double-Edged Sword?*](https://arxiv.org/abs/2411.11401v3), arXiv v3, 29 November 2024 (v1: 18 November 2024); publication venue and peer review not confirmed",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "In progress",
+      "last_verified": "—",
+      "can_support": "Controlled experiment, random assignment not stated: 72 reviews of small Java and Python programs by 29 developers, unaided, with a ChatGPT review, or with an author-written review naming every injected issue. With the ChatGPT review more issues were reported (means 11.8 against 7.7), but no difference was detected in identifying injected issues (coefficient −0.004, standard error 0.351), in time (means 56 against 42 minutes, not significant, no estimates printed) or in confidence. With the complete review almost all injected issues were in the final review, largely by design, and no time saving was detected. It does not show equivalence, and does not measure volume per reviewer, AI-produced code, understanding or later defects",
+      "current_use": "`REFERENCES.md`",
+      "brief_path": "evidence/primary/2024-tufano-deep-learning-code-reviews.md"
+    },
+    {
+      "id": "P-2026-42",
+      "path": "evidence/SOURCES.md",
+      "source": "Maddila et al. (Meta), [*AI-Assisted Fixes to Code Review Comments at Scale*](https://arxiv.org/abs/2507.13499v1), arXiv v1, 17 July 2025; preprint; a venue listing (FSE 2026 industry papers) could not be opened, so peer review is not confirmed",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "In progress",
+      "last_verified": "—",
+      "can_support": "Two randomised trials at Meta compared reviews with and without AI-generated patches that answer reviewers' own comments. With patches visible to reviewers, time on the review page was higher (6.7%, p ≪ .001 in Table 4; 5.5%, p = .029 in the text) and so was time in review (5.5%, p = .029); with patches collapsed for reviewers no difference was detected (1.24%, p = .66; 0.42%, p = .86), which is not equivalence, and the two trials are not tested against each other. Neither trial detected a shorter time to close a diff. The unit of randomisation, sample sizes and intervals are not reported; content per reviewer, review depth, defects, later understanding and authors' time are not measured or not reported; all ten authors are listed with Meta, which built the tool",
+      "current_use": "`REFERENCES.md`",
+      "brief_path": "evidence/primary/2025-maddila-ai-assisted-fixes-review-comments.md"
+    },
+    {
       "id": "D-2022-01",
       "path": "evidence/SOURCES.md",
       "source": "Eirini Kalliamvakou / GitHub, Research: quantifying GitHub Copilot’s impact on developer productivity and happiness; publication/version qualifications in brief",
@@ -5955,6 +6024,13 @@
       ]
     },
     {
+      "path": "evidence/primary/2024-grandel-comcat-documentation-comprehension.md",
+      "title": "Grandel et al.: correct answers about short C/C++ code with comments written by an AI pipeline or by the original developers (30 participants), and developers' preferences between comments (32 participants)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "evidence/primary/2024-hoffmann-generative-ai-nature-of-work.md",
       "title": "Hoffmann, Boysel, Nagle, Peng and Xu: shares of coding and project-management activity among top open-source maintainers at GitHub's eligibility threshold for free Copilot access (2022 to 2024)",
       "instructions": [
@@ -5971,6 +6047,20 @@
     {
       "path": "evidence/primary/2024-stackoverflow-ai-attitudes.md",
       "title": "Stack Overflow: reported AI attitudes in 2024",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "evidence/primary/2024-tufano-deep-learning-code-reviews.md",
+      "title": "Tufano et al.: issues found, time spent and confidence of 29 developers reviewing small programs with and without a ready-made automated review",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "evidence/primary/2024-yan-ivie-anchored-explanations.md",
+      "title": "Yan et al.: immediate understanding of just-generated code with explanations placed beside the code, compared with a chat explainer (32 programmers, laboratory study)",
       "instructions": [
         "AGENTS.md"
       ]
@@ -6069,6 +6159,13 @@
     {
       "path": "evidence/primary/2025-li-vibe-coding-product-teams.md",
       "title": "Li et al.: interviews with 22 product team members about vibe coding",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "evidence/primary/2025-maddila-ai-assisted-fixes-review-comments.md",
+      "title": "Maddila et al. (Meta): reviewers' time on diffs with and without AI-generated fixes for their review comments, in two randomised trials at Meta (October to December 2024)",
       "instructions": [
         "AGENTS.md"
       ]
@@ -8057,6 +8154,13 @@
     {
       "path": "governance/reviews/issue-177-2026-12-21-hum3-strategy.md",
       "title": "Issue #177 HUM-3 — Flow E search strategy (frozen before screening)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-24-hum3-intake-batch-3-implementation.md",
+      "title": "Issue #177, HUM-3 intake batch 3 (remedy) — Flow A implementation record",
       "instructions": [
         "AGENTS.md"
       ]

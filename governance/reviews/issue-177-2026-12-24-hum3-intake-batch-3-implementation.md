@@ -1,0 +1,185 @@
+# Issue #177, HUM-3 intake batch 3 (remedy) — Flow A implementation record
+
+Date: 2026-12-24. Owning issue: [#177](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/177)
+(AC-6). Owner plan: [#143](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/143).
+Branch `issue-177-hum3-intake-batch-3`, from `origin/main` `8b861aa`. Input: the
+[HUM-3 Candidate Register](issue-177-2026-12-21-hum3-candidates.json) and its
+[discovery report](issue-177-2026-12-21-hum3-discovery-report.md). Model: the
+[batch 2 implementation record](issue-177-2026-12-21-hum3-intake-batch-2-implementation.md).
+
+This is the author's record. It was first written before independent review;
+sections on corrections are added after each review. It does not state that
+anything is verified, merged or ready for merge.
+
+## Start-of-work declaration
+
+- Active issue and live master plan: #177 (HUM-3), AC-6; #143.
+- Roles: `source-reviewer` (four sessions on the role's model, opus, one per
+  source; each reported `claude-opus-5-6` in its final message and names it in
+  its brief) wrote the briefs from the originals; the calling session
+  (`claude-fable-5-2`, working as `hypothesis-steward` for #177) registered
+  the sources, wrote the shared files and this record, repeated the
+  quotes-and-numbers check, recomputed the PDF hashes and checked by script
+  that each number in the registry and index sentences occurs in the brief.
+  The independent review is by a model that authored neither part.
+- Maintainer approval: on 2026-12-21 the maintainer left the order of intake
+  to the calling session (batch 1 record); on 2026-12-24 the maintainer merged
+  batch 2 (PR #223, "Готово").
+- Selected primary flow: **Flow A — Add source**, for four objects.
+- Files in scope: four new briefs under `evidence/primary/`;
+  `evidence/SOURCES.md`; `evidence/primary/README.md`; `REFERENCES.md`;
+  `CHANGELOG.md`; `governance/memory.md`; this record; the review records; the
+  work record; RI output.
+- Source IDs in scope: P-2026-39, P-2026-40, P-2026-41, P-2026-42.
+- Evidence review required: Yes. Integration audit required: Yes; started
+  here, not completed to `Verified`.
+- Content synchronization assessment required: Yes.
+- Independent reviewer available: Yes, a different model in clean sessions.
+- Substantive-change discussion potentially required: not in this change.
+
+Out of scope: report text, hypothesis cards, verdicts, evidence matrices,
+strength ratings for matrix rows, protocols and maps. No matrix row is written.
+
+## Order of the intake
+
+Batch 3 is the remedy batch announced in the batch 1 and batch 2 records: H54,
+F12, F07 and H49. The screening records expected H54, F12 and F07 to weaken
+part 3 of the card (remedies 3 and 4) and H49 to support its prediction.
+
+## Duplicate and version check against the registry
+
+Each source-reviewer session searched `evidence/SOURCES.md` for the title
+words, authors and identifiers of its work; none is registered, in this or
+another version. P-2026-41 shares three authors (Tufano, Martin-Lopez, Bavota)
+and one grant (Swiss National Science Foundation 219294) with the registered
+P-2026-38; they are different studies. P-2026-42 and the registered P-2026-33
+are both by Meta staff about Meta's internal review tooling; they are
+different studies, and whether their populations overlap is not stated.
+
+## Per-source record
+
+| Candidate | Source ID | Version read | PDF sha256 | Brief |
+| --- | --- | --- | --- | --- |
+| H54 | P-2026-39 | arXiv 2403.02491 v1, 4 March 2024, 15 pages | `1e1da9d4c8e03c159e8985834a79c366668bd1be5eb77630875a2c28c83ac21b` | `evidence/primary/2024-yan-ivie-anchored-explanations.md` |
+| F12 | P-2026-40 | arXiv 2407.13648 v1, 18 July 2024, 12 pages | `4bc01c89bfe77d3771e906359779ce32a05789ee2b5cc0f6805d66058f830718` | `evidence/primary/2024-grandel-comcat-documentation-comprehension.md` |
+| F07 | P-2026-41 | arXiv 2411.11401 v3, 29 November 2024, 13 pages | `893d91254e035f791cf48b16b249a84aac8e8caddd178bb2202ace0b0733e8e4` | `evidence/primary/2024-tufano-deep-learning-code-reviews.md` |
+| H49 | P-2026-42 | arXiv 2507.13499 v1, 17 July 2025, 14 pages | `bdab0a6561429b615886c25d2ff9af50ac521210d5a979bb8432f0c2868c71d7` | `evidence/primary/2025-maddila-ai-assisted-fixes-review-comments.md` |
+
+All four were fetched with `curl` from arxiv.org on 2026-12-24. The calling
+session recomputed the four PDF hashes from the files the sessions left. Not
+opened (refused by the proxy, one try each, not worked around):
+
+- the publisher's version of P-2026-39 (dl.acm.org) and its supplemental
+  material;
+- the conference listings on conf.researchr.org for P-2026-40 (ASE 2025
+  Journal-First track, under a different title), P-2026-41 (ICSE 2025 research
+  track) and P-2026-42 (FSE 2026 industry papers); the sessions saw them only
+  as search results or web-fetch extracts, so venue and peer review are not
+  confirmed for these three;
+- the replication packages of P-2026-40 (osf.io) and P-2026-41 (a GitHub
+  repository outside this session's scope).
+
+**Open version question, P-2026-40.** The listing seen as an extract names a
+later journal version, *ComCat: Expertise-Guided Context Generation to Enhance
+Code Comprehension*, and gives an overall gain of 13.3% where arXiv v1 gives
+12%, so results may differ. The journal and DOI are not known here. The brief
+and the registry row say that the later version was not opened. It should be
+read before `Verified` is proposed for this source; that needs the maintainer
+to supply a copy or allow a host that serves it.
+
+## Quotes and numbers check (E7)
+
+`python3 tools/claim_check.py <brief> --source <pdftotext copy>`, runs by the
+source-reviewer sessions before independent review, repeated by the calling
+session with the same result. All four text copies are default-mode
+`pdftotext`.
+
+| Source | Text copy sha256 | Quotes found / not found | Numbers found / not found | Numbers not found, checked by hand |
+| --- | --- | --- | --- | --- |
+| P-2026-39 | `5f4b7fc64d4909ba1300141f94512fff38e5d633d49aa78f78d504133bbd4bc5` | 32 / 0 | 155 / 4 | 77%, 95%, 89% (read off Figure 6, labelled so); 181 (issue number) |
+| P-2026-40 | `fbebc4b919ae83a195c15be89f7a53b12dcd41c520c9861656e5da7b9d5b5eb1` | 48 / 0 | 131 / 1 | 181 (issue number) |
+| P-2026-41 | `bbaad405dd95ad5c7e20c211af961b7f56c4e0581be30a112b3a7fe05931aeb2` | 35 / 0 | 181 / 6 | 86% (Figure 5); 640, 680, 2,110, 2,030, 2,600 seconds (Figure 6 medians), all labelled as figure readings |
+| P-2026-42 | `f6c6f3c64613f66e2efdf46be041e6804d6c6fdc2a69225dcee77d1ffd1254f9` | 35 / 0 | 151 / 1 | 181 (issue number) |
+
+## What the full reads changed against the screening records
+
+Each brief lists the differences in full. The ones that change a direction:
+
+- **P-2026-39 (H54).** Screened as weakening the card's prediction for
+  remedy 3 at the level of immediate understanding. The brief records `Cannot
+  distinguish`: the comparator is another AI explainer, not work without
+  explanations; in 12 sampled sessions most correct answers repeated the
+  explanations' wording in both conditions, which the authors name as a threat
+  to validity; and no intake or later outcome is measured.
+- **P-2026-40 (F12).** Screened as weakening remedy 3. The brief records
+  `Cannot distinguish`: the comparator is other prose (the original human
+  comments), readers kept the code, a line-by-line checkable comment is a kind
+  of representation for which the card itself predicts a benefit, and whether
+  readers checked the comments was not observed. The screening record omitted
+  the time result (no difference detected, p=0.17) and repeated the abstract's
+  87% where the results section prints 83.33%.
+- **P-2026-41 (F07).** Screened as weakening the value of remedy 4. The brief
+  records `Cannot distinguish`: the differences in injected issues found and in
+  time are non-significant, not null results, and the session's derived
+  interval for detection is wide (odds ratio about 0.50 to 1.98). The screening
+  record omitted the near-complete identification with the author-written
+  review and said funding was not located; it is stated on page 11.
+- **P-2026-42 (H49).** Screened as supporting the part 3 prediction. The brief
+  records `Cannot distinguish` or `Not applicable` throughout: the artifact is
+  a code fix answering the reviewer's own comment, not a representation that
+  replaces reading; "removed the regression" is the authors' claim, the two
+  trials are not tested against each other and the second is only
+  non-significant; and the paper prints two different figures for the rise in
+  time on the review page (6.7% in Table 4, 5.5% in the text).
+
+No direction for HUM-3 or a rival is `Supports` or `Weakens` in any of the four
+briefs.
+
+## Decisions and judgment calls
+
+1. **States.** As in batches 1 and 2: `Reviewed brief`, integration audit `In
+   progress`, and `independent_review = "Corrections required"` as a schema
+   placeholder until the review of this batch reports; each brief says so.
+   After each review the briefs' state paragraphs and *Independent review*
+   sections are updated in the same commit as the corrections (batch 2's
+   lesson).
+2. **Registry and bibliography text.** The registry rows and the bibliography
+   entries are the sessions' proposed texts. One difference: the P-2026-40
+   bibliography entry is put in the two-bullet form of the other entries.
+3. **Design class where random assignment is not stated.** P-2026-39 and
+   P-2026-41 are classed quasi-experimental by their sessions for that reason,
+   following the P-2026-36 brief. The reviewer is asked to judge.
+4. **Selection `Major concern` in two randomised studies** (P-2026-40: drop-outs
+   and failed prescreening not stated; P-2026-42: who was assigned, excluded or
+   lost not stated). The reviewer is asked to judge.
+5. **P-2026-42, conflict of interest `Minor concern`**, following P-2026-33:
+   all ten authors are listed with Meta, which built the tool; the paper names
+   no product sold and no page on Meta's products was opened. The E3 cap
+   question (a firm reporting on its own engineers and its own internal tool)
+   is the maintainer's, as for P-2026-33.
+6. **P-2026-42, part 2 and prediction 1 `Cannot distinguish`.** Time on the
+   review page rose under random assignment, in the direction the card
+   predicts; the session held back because the amount of content, reviewers'
+   available time and displaced work are not recorded. The reviewer is asked
+   to judge.
+7. **Derived values of the sessions' own** (P-2026-39: score of answering "no"
+   throughout, an uncorrected p value, impossible Appendix C values;
+   P-2026-40: number of debugging questions and task weights; P-2026-41 and
+   P-2026-42: intervals back-calculated from printed statistics) are labelled
+   as derived and conditional in the briefs. The reviewer is asked to recompute
+   them.
+
+## Integration audit (started)
+
+Repository search on 2026-12-24 for the four identifiers, arXiv numbers and
+title words: the only hits outside this change are the #177 search records
+under `governance/reviews/`, which are not uses of the new sources. Uses after
+this change: the registry row, the primary index entry and `REFERENCES.md`. No
+report, README, protocol, card or matrix text uses these sources.
+
+## Checks
+
+- `python3 -m tools.repository_validator`: Repository contract passed.
+- `python3 -m tools.evidence_state_check`: Evidence-state integrity passed.
+- Repository Intelligence, the Repository Gate and the unit tests: results are
+  in the pull request (the gate needs the work record, added after review).
