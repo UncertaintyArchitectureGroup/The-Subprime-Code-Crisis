@@ -162,7 +162,7 @@ per reviewer is not computed as one measure; adoption was not randomised; it
 is one AI-forward firm; and in June 2025 that firm set a goal of doubling
 merged pull requests per engineer, a concurrent change (ALT-5) aimed at the
 very count in this ratio (ALT-3), which the per-reviewer series does not
-separate from AI use. These figures are the same in arXiv v3 and v4 of He et al.; the brief was rewritten from v4 (1 December 2026) on 2026-12-25, and the source is `Needs re-verification` until its final verification. In v4 the authors add that part of the firm's growth in pull requests arrived for all developers at once in early 2026, and that their data cannot say how much of it is due to AI. On 2026-12-17 three rows could not distinguish. Faros's vendor
+separate from AI use. These figures are the same in arXiv v3 and v4 of He et al.; the brief was rewritten from v4 (1 December 2026) on 2026-12-25, and the source is `Needs re-verification` until its final verification. In v4 the authors add that part of the firm's growth in pull requests per developer arrived for all developers at once in early 2026, and that their data cannot say how much of it is due to AI. On 2026-12-17 three rows could not distinguish. Faros's vendor
 telemetry (P-2025-11) reports average pull-request size up 154% and 98% more
 merged pull requests per developer with adoption, which are measures per
 author with no count of receivers. Chen and Stratton (P-2026-04) find more

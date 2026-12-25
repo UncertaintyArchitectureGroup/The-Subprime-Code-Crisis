@@ -249,8 +249,9 @@ calculations*.
   never-adopters +0.369\*\*\*; Borusyak et al. imputation +0.132 (p < 0.10);
   Callaway–Sant'Anna +0.162, no difference detected. A Poisson model that keeps
   zero-output months gives +0.24 (p < 0.001; p. 7). §V-C (p. 10) gives the range as "+0.13
-  to +0.35 across estimators"; +0.369 lies outside it. Adoption dated by label
-  instead of logs gives +0.410 (p < 0.001; Suppl. D-B, p. 15–16).
+  to +0.35 across estimators"; +0.369 lies outside it. Counting a month as AI use when
+  either the logs or a `created-by-ai` PR show it gives +0.410 (p < 0.001; Suppl. D-B,
+  p. 15–16).
 - **Time since adoption (§IV-A, p. 7; Suppl. D-C, Table VII, p. 16).** "On average,
   the gain levels off after the first month of use. In the event study with
   calendar-month fixed effects, it is 1.32× at three months, 1.27× at six, and 1.41×
@@ -311,7 +312,8 @@ calculations*.
 - **The series (§IV-C, p. 8).** "PR volume grew 3.1× over the early-2025 baseline
   (Figure 4), while the pool of developers acting as reviewers grew only 1.5×, so the
   load per reviewer roughly doubled (2.0×)."
-- **What is divided by what.** All non-bot PRs per month, divided by the pool of
+- **What is divided by what.** The non-bot PRs per month of the estimation sample
+  (Figure 4; footnote 5), divided by the pool of
   reviewers. The numerator includes PRs that got no human review, a share that
   grew over the window (next heading), and PRs written without AI. It is PRs *per
   available reviewer*, not PRs reviewed, and not lines.
@@ -388,8 +390,9 @@ no uncertainty.
   becomes lenient or automated, the gate itself has changed." (p. 9).
 - **Reverts.** By developer: −0.004 (p < 0.10) with adoption and +0.003 after the
   mandate (Table I), so no increase is detected. AI-labelled PRs are less often
-  reverts (Table IV). The outcome is whether a PR *is* a revert, not whether it
-  was later reverted.
+  reverts (Table IV). Revert PRs per developer do increase, more slowly than all
+  PRs (1.4× against 1.8× at April 2026 usage; p. 9, Table XI). The outcome is
+  whether a PR *is* a revert, not whether it was later reverted.
 - **Follow-up fixes (Suppl. E-D, p. 19).** AI-labelled PRs are followed within 7
   days by a fix 5.3 percentage points more often (base 45.5%) and by a feature PR 4.8
   points more often (base 58.0%). "The fix-minus-placebo difference is 0.3 percentage
@@ -465,6 +468,10 @@ in v4. All three hold.
 
 ## Source-author interpretation
 
+- **Headline conclusion.** The authors read the results as "strong evidence that the
+  adoption and sustained usage of AI raises PR throughput in an enterprise setting",
+  with the caveats that throughput is a proxy and the size is uncertain without
+  randomized assignment (abstract, p. 1).
 - **Attribution.** Company-wide throughput "did nearly double (2.09×), but the rest of
   that increase arrived in early 2026 for all developers at once" (§V, p. 10). "We
   do not estimate any effect of AI that reached all developers in the same month"
@@ -608,10 +615,16 @@ Appraises v4. Marks that differ by named result are given per result.
   stated rule (p. 4). One AI-forward firm. The label "may select toward safer
   changes" (p. 9).
 - Confounding, a mark per named result:
-  - developer-level results: Minor concern. Month effects absorb the mandate and
-    every other shared change, and no pre-adoption coefficient is significant (joint
+  - developer-level throughput with month effects (main estimate; Table IX): Minor
+    concern. Month effects absorb the mandate and every other shared change, and no
+    pre-adoption coefficient of the throughput event study is significant (joint
     p = 0.28; p. 16); two estimators shrink the estimate, one to no difference detected
     (Table IX). A change of behaviour that starts at adoption is not excluded (p. 10);
+  - developer-level results from the baseline model (Table I: average PR size,
+    revert and merge rates; merged PRs, footnote 6; Table X, adoption column): Minor
+    concern. Shared change is handled only by one post-mandate term, not by month
+    effects; no pre-adoption test is printed for size, merge or revert; and with month
+    effects no difference is detected at 5% in lines per PR (+0.11, p < 0.10; Table X);
   - AI-labelled PRs: Minor concern. Author, month and size are controlled;
     "unmeasured complexity" is not (p. 9);
   - the descriptive series: Major concern. Mandate, tools, review bots and

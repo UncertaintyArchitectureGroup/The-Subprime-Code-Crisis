@@ -91,6 +91,32 @@ The brief lists all differences in *Differences between v3 and v4*.
   change that replaces the cited version; a separate final verification
   change proposes them.
 
+## Independent review 1 and the corrections
+
+[Review 1](issue-177-2026-12-25-p-2026-12-flow-c-review-1.md)
+(`claude-sonnet-5-6`, head `e629c32`) returned `Corrections required`. It
+opened v4 and v3, confirmed that the basis of each of the ten rows is the
+same in both versions, that the premise row can stay `Supports` / `Weak`,
+that no re-rating is required, and found two material errors in the brief:
+
+1. The strength checklist said month effects cover all developer-level
+   results; they do not cover the baseline model of Table I. Replaced with
+   the reviewer's text (two sub-bullets). The base brief carried the same
+   error. No mark changes: both sub-bullets are `Minor concern`.
+2. The alternative adoption definition (Suppl. D-B) is a union of logs and
+   label, not the label in place of the logs. Replaced with the reviewer's
+   text.
+
+Non-material points 1 to 7 are applied with the reviewer's wording: the
+numerator of the load (estimation sample); "per developer" in the HUM-3 card
+sentence; the authors' headline conclusion; revert PRs per developer (1.4×
+against 1.8×); the baseline of 2.09× in the registry row; "in their main
+analysis" in the changelog; the `REFERENCES.md` wording on quality proxies.
+Each added fact was checked against the v4 text before it was applied.
+Point 8 (the state name during re-review) is noted by the reviewer only and
+is not applied: the validator requires `Needs re-review` in a change that
+alters the cited version.
+
 ## Not applied, with reasons
 
 - Two optional clarifications the source-reviewer offered (the wording on

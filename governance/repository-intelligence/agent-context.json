@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "54b134a358ef9d2ce275aacebfdcc2e8b5a6de482f09aef705a73e1446a01b56",
+    "digest": "4f27c25c5270ab2babe2e5726e101f7ff13bde64cf70ffbdbba2aa2b649d02d2",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "dd5bd0d176f9db0b6031a7958ac9e2c748ad45828366537f3529b8443366c5a0"
+        "sha256": "b92b6cbf7b364ad571f69d64ab84c6e74a518cbe0a3c9341c47c1e802bb216a9"
       },
       {
         "path": "CITATION.cff",
@@ -202,7 +202,7 @@
       {
         "path": "REFERENCES.md",
         "identity_mode": "content",
-        "sha256": "57b5bc72517833cb0c183899b0ec5308968532c921a5bfc84e7f5d654abc0806"
+        "sha256": "950878e825aaa6a84b2c9b8d32f2ef7688963b81c354d411a8f85d8e5addb792"
       },
       {
         "path": "SCOPE.md",
@@ -232,7 +232,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "633ebb94a24acbe638d112c744837574ac1c67887e911a775c22608f54746c6a"
+        "sha256": "823b04625f2bc7feee1fec26eed4f8d427259a31321d13ae7b04099523999f23"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -632,7 +632,7 @@
       {
         "path": "evidence/primary/2026-he-enterprise-2x-mandate.md",
         "identity_mode": "content",
-        "sha256": "b6cfdacc7d21b569d2b8a9a9ea6a37caec47474cc87ec09c5a3f52c78a0b3e77"
+        "sha256": "d2662ba841c82483afd1c56d2a3af18ea5045b4b25ba79708a5b6914264d8b46"
       },
       {
         "path": "evidence/primary/2026-hill-specification-artifacts-defects.md",
@@ -2092,7 +2092,12 @@
       {
         "path": "governance/reviews/issue-177-2026-12-25-p-2026-12-flow-c-implementation.md",
         "identity_mode": "content",
-        "sha256": "4490362bc9671e4b1c0d57cf1e451b63cf1d03c7961b581b00f4a296bd9b8790"
+        "sha256": "06a492b2ca3c8550e79f3c712743e474e6aa0c95950041d18b211fc258680410"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-25-p-2026-12-flow-c-review-1.md",
+        "identity_mode": "content",
+        "sha256": "51458ecf21b30d7117e28f75c919029981c28f8c3ff5825d5b56b0763974fed2"
       },
       {
         "path": "governance/reviews/issue-177-2026-12-25-p-2026-40-flow-c-implementation.md",
@@ -3267,7 +3272,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "05862bf3725402f27ed0b74c12fa2341325d5ca983513014ec573363c9494109"
+        "sha256": "8fb28cb025c432a2e1a043fc21a940f5822e1884ba6cb82fb94e979fae38495d"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -3542,7 +3547,7 @@
       {
         "path": "research/hypotheses/HUM-3/card.md",
         "identity_mode": "content",
-        "sha256": "cd596cb602263a7483f81bdb3698bcb1a60beaa859d5011d0e012f4032d65661"
+        "sha256": "3e05cacddd0d7998efbb1457562a199bbc26c45a11a6a7c9078e1277bba3e05d"
       },
       {
         "path": "research/hypotheses/HUM-3/matrix-mechanism.md",
@@ -4850,7 +4855,7 @@
       "evidence_review": "Needs re-review",
       "integration_audit": "Needs re-verification",
       "last_verified": "—",
-      "can_support": "One AI-forward firm's observational panel (564 developers, January 2024 to April 2026): authored pull requests per developer rose 2.09×, of which adoption and use of AI account for 1.46× in the authors' main estimate; the authors say AI's effect on the company lies between about 1.5× and 2.09× and cannot be placed within that range. Pull requests grew 3.1× against 1.5× for the reviewer pool (about 2.0× per reviewer, a descriptive series that includes pull requests without human review), any human review fell from 89% to 68% and automated review rose from about 19% to about 84%. AI-labelled pull requests take about 20% longer from first human review to merge; no difference is detected in follow-up fixes (p = 0.78), and defects, checking time and understanding are not measured. Same author family as P-2025-12/P-2026-02",
+      "can_support": "One AI-forward firm's observational panel (564 developers, January 2024 to April 2026): authored pull requests per developer rose 2.09× (April 2026 against January-April 2025), of which adoption and use of AI account for 1.46× in the authors' main estimate; the authors say AI's effect on the company lies between about 1.5× and 2.09× and cannot be placed within that range. Pull requests grew 3.1× against 1.5× for the reviewer pool (about 2.0× per reviewer, a descriptive series that includes pull requests without human review), any human review fell from 89% to 68% and automated review rose from about 19% to about 84%. AI-labelled pull requests take about 20% longer from first human review to merge; no difference is detected in follow-up fixes (p = 0.78), and defects, checking time and understanding are not measured. Same author family as P-2025-12/P-2026-02",
       "current_use": "`REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2026-he-enterprise-2x-mandate.md"
     },
@@ -8632,6 +8637,13 @@
     {
       "path": "governance/reviews/issue-177-2026-12-25-p-2026-12-flow-c-implementation.md",
       "title": "Issue #177 (HUM-3): Flow C re-read of P-2026-12 from arXiv v4 — implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-25-p-2026-12-flow-c-review-1.md",
+      "title": "Issue #177 (HUM-3): Flow C re-read of P-2026-12 from arXiv v4 - independent review 1",
       "instructions": [
         "AGENTS.md"
       ]
