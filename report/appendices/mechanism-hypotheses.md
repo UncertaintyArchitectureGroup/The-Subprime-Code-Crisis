@@ -3719,7 +3719,7 @@ the six measures later understanding or total effort.
 decision of 2026-12-25); their rows are `Weak` by derivation as well.
 P-2026-32 and P-2026-35 use the same public dataset and share one
 independence family; the two Meta studies share another. P-2026-40 is not a row: it
-is not `Verified`. Two readings of originals named on 2026-12-17 (P-2025-01
+was not `Verified` when the rows were added. Two readings of originals named on 2026-12-17 (P-2025-01
 and P-2026-14, §5.3) are still to do.
 
 **Method fields, #177, 2026-12-17.**
@@ -3765,7 +3765,7 @@ and P-2026-14, §5.3) are still to do.
 **Next.** [#177](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/177)
 has completed the bounded Flow E search, the Flow A intake of the accepted
 sources, the matrix update of 2026-12-25 and the per-node lines in the
-cluster issues (#147, #148, #149; 2026-12-25); the final review and the #143 update remain, and P-2026-40 stays `In progress`. Parts with no public test are routed
+cluster issues (#147, #148, #149; 2026-12-25); the final review and the #143 update remain, as does the decision on a row for P-2026-40, `Verified` since 2026-12-25. Parts with no public test are routed
 to primary data or a new published study in the gap map; no pilot or data
 collection is planned.
 

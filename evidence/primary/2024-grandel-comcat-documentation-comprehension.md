@@ -1,17 +1,44 @@
 +++
 source_ids = ["P-2026-40"]
-evidence_review = "Needs re-review"
-integration_audit = "Needs re-verification"
-last_verified = "—"
-independent_review = "Corrections required"
+evidence_review = "Reviewed brief"
+integration_audit = "Verified"
+last_verified = "2026-12-25"
+verification_id = "issue-177-2026-12-25-p-2026-40-verification-review"
+independent_review = "Confirmed"
 current_use = ["REFERENCES.md"]
 +++
 
 # Grandel et al.: correct answers about short C/C++ code with comments written by an AI pipeline, by the original developers or by plain ChatGPT (54 participants in two trials), and developers' preferences between comments (32 participants)
 
-## Current state — 2026-12-25, #177 AC-6, Flow C: journal version read
+## Final verification proposal — 2026-12-25, #177 (HUM-3)
 
-This section is the current state and supersedes the dated section below it.
+This section supersedes the state sentences of the dated sections below.
+Evidence review is **Reviewed brief** and integration audit is proposed as
+**Verified** with `Last verified` 2026-12-25 in the final verification PR for
+this source
+([implementation record](../../governance/reviews/issue-177-2026-12-25-p-2026-40-verification-implementation.md)).
+The proposal stands only if the independent review of the head that carries
+it is `Confirmed` (record `governance/reviews/issue-177-2026-12-25-p-2026-40-verification-review.md`,
+which is also the `verification_id`) and the PR merges as a merge commit. The
+front-matter value `independent_review = "Confirmed"` is part of that proposal
+(the evidence-state check requires it with `Verified`); the outcomes filed
+before it, for the Flow C change and for review 1 of this change, were
+`Corrections required`.
+
+- Version check on 2026-12-25: the arXiv abstract page lists v1 only and no
+  journal reference. The journal version read is the article as the maintainer
+  printed it from the publisher's page on 2026-12-25; that page could not be
+  requested from this session, so a later correction notice there, if any,
+  would not have been seen.
+- Uses found on 2026-12-25: `REFERENCES.md`, the registry row and the primary
+  index entry. The HUM-3 card, the register built from it and `state.toml` name the
+  source only to say that it has no matrix row yet and that this decision is
+  open. No report, README, protocol or matrix uses it as evidence.
+
+## State at the Flow C change — 2026-12-25, #177 AC-6: journal version read
+
+This section describes the rewrite and supersedes the dated section below it;
+its *States* paragraph is history since the final verification proposal above.
 
 - **Trigger.** The brief of 2026-12-24 was written from the arXiv preprint v1.
   On 2026-12-25 the maintainer supplied a copy of the journal version. A
@@ -27,8 +54,8 @@ This section is the current state and supersedes the dated section below it.
   repository interpretation, hypothesis judgment and strength mark below rests
   on the journal version. The preprint is used only in the differences section,
   for the affiliations, and where a sentence names v1.
-- **States.** Evidence review **Needs re-review**; integration audit **Needs
-  re-verification**; `Last verified` —. These are the reset states that Flow C
+- **States (in the Flow C change, PR #229).** Evidence review **Needs re-review**; integration audit **Needs
+  re-verification**; `Last verified` —. These were the reset states that Flow C
   and the evidence-state gate require in the change that replaces the cited
   version in the registry. The rewritten text below is complete, but
   `Reviewed brief` and any later integration state are for a following change,
@@ -429,10 +456,10 @@ compared on preference only does not hold either.
   short-answer results.
 - They attribute the students' non-significant code-writing result "to sample
   size" (§5.2.3), and the short-answer gain to inline comments (§5.2.1). For
-  debugging they credit comments on "code logic and potential failure points", and
-  in the same paragraph say that such comments describe "what the code is actually
-  doing, not what it is intended to do", so a mistake may look intentional
-  (§5.2.3). None of this was tested.
+  debugging they credit comments on "code logic and potential failure points",
+  and, as a possible reason for the smaller effects, say that COMCAT's and
+  ChatGPT's comments describe "what the code is actually doing, not what it is
+  intended to do", so a mistake may look intentional (§5.2.3). None of this was tested.
 - On time they conclude that the tool "has no significant effect on the time taken
   to comprehend code when compared to code that is commented by humans" (§6.1).
   This rests on a difference that was not significant.
@@ -636,8 +663,8 @@ model (ChatGPT-3.5). "Professional" in study 2 means a Prolific recruit who pass
 the screening. Human comments came from what developers had left in public
 repositories, which study 3's participants describe as often "written only for the
 author's understanding" (§6), although the authors treat them as high quality; a
-weak comparator makes a gain easier. Study 3 used snippets held out from training
-(§5.3.1); study 2's came from the same 952-sample dataset, and whether they were
+weak comparator makes a gain easier. Study 3's single-comment task used snippets held out from training (§5.3.1);
+whether its whole files were held out is less clear. Study 2's came from the same 952-sample dataset, and whether they were
 held out is not stated (§5.1). Discarding wordy or list-like answers as
 machine-written could act differently on the comment sources, because such wording
 is also a feature of generated comments that a reader may echo; the paper gives no
@@ -663,9 +690,9 @@ the journal version changes:
 - `REFERENCES.md`: bibliography entry, added in the batch 3 intake PR (#225) and
   updated for the journal version on 2026-12-25 together with the registry row
   and the index line.
-- `research/hypotheses/HUM-3/card.md` and the register built from it name
-  P-2026-40 only to say that it is not a matrix row. No report, README, map or
-  protocol use.
+- `research/hypotheses/HUM-3/card.md`, the register built from it and
+  `state.toml` name P-2026-40 only to say that it has no matrix row yet and that
+  this decision is open. No report, README, map or protocol uses it as evidence.
 - Records under `governance/` and `CHANGELOG.md` mention the source; they are
   records, not uses.
 
@@ -683,7 +710,8 @@ the journal version changes:
   the `REFERENCES.md` entry and the `evidence/primary/README.md` line. All three
   were replaced on 2026-12-25 in the same change.
 - Protocol outcome: **No protocol change**.
-- Integration status: **Needs re-verification**; `Last verified` —.
+- Integration status: **Verified** proposed, `Last verified` 2026-12-25 (see the
+  first section). It was **Needs re-verification** in the Flow C change (PR #229).
 
 ## Independent review
 
@@ -711,6 +739,29 @@ the journal version changes:
   material defect: the reason first recorded here for not applying N1 was not
   accurate. The sentence above is the reviewer's replacement; its three wording
   points (a to c) are applied.
+- After review 2 the maintainer chose, under the round limit, to have the
+  correction applied and the Flow C PR (#229) opened without a further check;
+  that PR recorded `Corrections required` as its outcome and proposed no
+  `Reviewed brief` or `Verified` state.
+- Final verification (2026-12-25): independent review of the head that carries
+  `Reviewed brief` and `Verified`, by a model that wrote neither this brief nor
+  the change, covering also the text changed after review 2.
+  - Review 1 (`claude-sonnet-5-6`, clean session, head `52ac346`; both
+    originals opened): **Corrections required**;
+    [record](../../governance/reviews/issue-177-2026-12-25-p-2026-40-verification-review-1.md).
+    It found the findings, numbers, tables, bibliographic facts, hypothesis
+    judgments and strength marks to hold against the originals and the text
+    changed after review 2 applied exactly, and three defects of state: two
+    outdated status statements about this source in the HUM-3 card, the built
+    register and `state.toml`; two sentences of this brief that misdescribed
+    what those files say; and one count in the implementation record. All are
+    corrected with the reviewer's text. Its wording points N1 (the authors'
+    possible reason for the smaller debugging effects) and N2 (held-out
+    snippets in study 3) are applied with the reviewer's text after a check
+    against §5.2.3 and §5.3 of the journal text; N3 is not applied, because
+    the condition it would drop holds until a review is `Confirmed`.
+  - The confirming review is to be filed as
+    `governance/reviews/issue-177-2026-12-25-p-2026-40-verification-review.md`.
 - *History: reviews of the text written from the preprint v1, by
   `claude-sonnet-5-6` in clean sessions without the author's notes. They do not
   cover this text.*
