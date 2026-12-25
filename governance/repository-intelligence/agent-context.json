@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "7d5987673d763dda02519998a1d84c583bd1e5cb5c58073bd0bc3e69fcdf26da",
+    "digest": "27d1665b45da0fd68e47f4f2d6957a8d8e88f802ad8d1a08d8ad66e47fb0ae2d",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "1c6253a7df8b943c4be60b6416dfeb9f668792eed9d21a5641be9de056b69249"
+        "sha256": "e5bfa780d75e30b7702a1963c48d6fe6428fc5e28ab2a5b7367fe44c67cd43e2"
       },
       {
         "path": "CITATION.cff",
