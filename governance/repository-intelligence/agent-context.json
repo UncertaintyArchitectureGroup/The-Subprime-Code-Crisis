@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "51ad43dbbef693570d75546023052cd13c44c8612d508248dd86f1333f6da10c",
+    "digest": "e82203277a723bffe8c7bab43e5dadbe73d78d95f08de6600f259d33197b6ff3",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -2028,6 +2028,11 @@
         "path": "governance/reviews/issue-177-2026-12-25-p-2026-40-flow-c-review-1.md",
         "identity_mode": "content",
         "sha256": "50eb76944fd2e9976b5e8a38cd6a581a0576cd092ef014e5da99ea511d2196f8"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-25-p-2026-40-flow-c-review-2.md",
+        "identity_mode": "content",
+        "sha256": "b2d7536b3c728c4dbeb515d8fd0ecabdceea39defb1ae81b979d3c702b6a7fc6"
       },
       {
         "path": "governance/reviews/issue-181-2026-12-14-derived-verdicts-review-1.md",
@@ -8421,6 +8426,13 @@
     {
       "path": "governance/reviews/issue-177-2026-12-25-p-2026-40-flow-c-review-1.md",
       "title": "Issue #177 (HUM-3): P-2026-40 Flow C, independent review 1",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-25-p-2026-40-flow-c-review-2.md",
+      "title": "Issue #177 (HUM-3): P-2026-40 Flow C, independent review 2 (check of the corrections)",
       "instructions": [
         "AGENTS.md"
       ]
