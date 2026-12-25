@@ -24,5 +24,6 @@
 | P-2026-39 | Cannot distinguish | Weak | ivie-explanation-experiment |
 | P-2026-41 | Cannot distinguish | Weak | tufano-automated-review-experiment |
 | P-2026-42 | Cannot distinguish | Weak | meta-internal-telemetry |
+| P-2026-40 | Cannot distinguish | Weak | grandel-comcat-experiment |
 
 **Assessment —** direction: Open · certainty: Not assessed · derived: yes

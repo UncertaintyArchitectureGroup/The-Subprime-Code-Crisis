@@ -156,7 +156,8 @@ three parts, each starting `Open`; this adds a card and assesses no evidence.
 On 2026-12-17 #177 assessed the three parts: the premise has `Provisional
 support` at `Very low` certainty, and the mechanism and remedy stay `Open`.
 On 2026-12-25 #177 added 29 `Cannot distinguish` rows to the HUM-3 matrices
-from the sources of its search and from four earlier sources; no verdict
+from the sources of its search and from four earlier sources, and later that
+day two more for P-2026-40 after its final verification; no verdict
 changed.
 No full-chain **Plausible — triangulated** verdict
 is assigned. Under the derived verdicts, that verdict needs `Supports` rows of at
@@ -3085,8 +3086,8 @@ source can appear in several matrices.
 | Hypothesis | Outcome the hypothesis needs | Rows: Supports / Weakens / Cannot distinguish | Strongest test from public evidence | What the public evidence cannot tell apart | Route |
 | --- | --- | --- | --- | --- | --- |
 | HUM-3 (premise: volume per receiver) | New content per receiving person and period | 1 / 0 / 12 | Straw in the wind | More content per receiver caused by AI use against changed task mix or counting (ALT-3) and against adopter selection or staffing change (ALT-5); any handoff other than code to review | Primary data or a new study: content per receiver before and after measured AI use, at several handoffs |
-| HUM-3 (mechanism: comprehension as the binding limit, and its consequences) | The four responses scaled to volume, then later understanding and detection | 0 / 0 / 22 | None available | Comprehension as the limit against queueing or policy; a volume mechanism against delegated practice (HUM-1); content against count of changes (REV-1); overload against spare capacity or a working substitute (ALT-1) | Primary data or a new study: generation time against active comprehension time per unit of content, with a delayed understanding check |
-| HUM-3 (remedy: verifiable compression) | Intake time with later understanding or detection, and total effort | 0 / 0 / 12 | None available | Whether any of the five remedies helps against the unchanged workflow; benefit against displaced cost (ALT-6b) | A new study per remedy: the remedy against the unchanged AI-assisted workflow, with a delayed understanding or detection measure |
+| HUM-3 (mechanism: comprehension as the binding limit, and its consequences) | The four responses scaled to volume, then later understanding and detection | 0 / 0 / 23 | None available | Comprehension as the limit against queueing or policy; a volume mechanism against delegated practice (HUM-1); content against count of changes (REV-1); overload against spare capacity or a working substitute (ALT-1) | Primary data or a new study: generation time against active comprehension time per unit of content, with a delayed understanding check |
+| HUM-3 (remedy: verifiable compression) | Intake time with later understanding or detection, and total effort | 0 / 0 / 13 | None available | Whether any of the five remedies helps against the unchanged workflow; benefit against displaced cost (ALT-6b) | A new study per remedy: the remedy against the unchanged AI-assisted workflow, with a delayed understanding or detection measure |
 
 ## Cross-cutting mechanisms
 
@@ -3223,7 +3224,9 @@ at `Very low` certainty, for the code-to-review handoff in one firm; the
 mechanism and the remedy remain **Open**. On 2026-12-25 the matrices gained
 29 rows from the sources found by the #177 search and from four earlier
 sources (see *Matrix update*, below); every new row is `Cannot distinguish`,
-and no verdict changed.
+and no verdict changed. Later on 2026-12-25 two more `Cannot distinguish` rows
+were added for P-2026-40 after its final verification (see *Rows for
+P-2026-40*, below).
 
 **Part 1 — premise (volume per receiver).** *Prediction:* at a node or handoff
 where AI assistance is used upstream, the volume of new content that one
@@ -3511,6 +3514,7 @@ would be `Strong`" in the rubric's second derivation rule. The independent revie
 | P-2026-39 | Cannot distinguish | Weak | ivie-explanation-experiment |
 | P-2026-41 | Cannot distinguish | Weak | tufano-automated-review-experiment |
 | P-2026-42 | Cannot distinguish | Weak | meta-internal-telemetry |
+| P-2026-40 | Cannot distinguish | Weak | grandel-comcat-experiment |
 
 **Assessment —** direction: Open · certainty: Not assessed · derived: yes
 
@@ -3582,6 +3586,7 @@ from briefs without checklists, had `Weak` and `Moderate` for this row. A
 | P-2026-39 | Cannot distinguish | Weak | ivie-explanation-experiment |
 | P-2026-41 | Cannot distinguish | Weak | tufano-automated-review-experiment |
 | P-2026-42 | Cannot distinguish | Weak | meta-internal-telemetry |
+| P-2026-40 | Cannot distinguish | Weak | grandel-comcat-experiment |
 
 **Assessment —** direction: Open · certainty: Not assessed · derived: yes
 
@@ -3719,8 +3724,28 @@ the six measures later understanding or total effort.
 decision of 2026-12-25); their rows are `Weak` by derivation as well.
 P-2026-32 and P-2026-35 use the same public dataset and share one
 independence family; the two Meta studies share another. P-2026-40 is not a row: it
-was not `Verified` when the rows were added. Two readings of originals named on 2026-12-17 (P-2025-01
+was not `Verified` when the rows were added; its two rows were added later the same day (next paragraph). Two readings of originals named on 2026-12-17 (P-2025-01
 and P-2026-14, §5.3) are still to do.
+
+**Rows for P-2026-40 (#177 AC-6), 2026-12-25.** After its final verification
+on this date, Grandel et al. (P-2026-40) enters the mechanism and the remedy
+matrices by the rule used for the other sources of the search: one row for
+every part where the brief's direction is `Cannot distinguish`. Both rows are
+`Cannot distinguish` and `Weak`; the strengths come from a
+[blind double rating](../../governance/reviews/issue-177-2026-12-25-hum3-p-2026-40-rows-strength-rating.md)
+in which the two raters agreed. No verdict, direction or certainty changes.
+The matrices now have 13, 23 and 13 rows. The brief owns the figures.
+
+- *Mechanism.* The amount of code per participant was fixed, so no response
+  to volume can be seen. Between kinds of comments no difference in time was
+  detected (p = 0.15 against human-written comments, p = 0.83 against plain
+  ChatGPT comments), which is not evidence of equal time; no later
+  understanding or detection is measured.
+- *Remedy.* Immediate correct answers were higher with the comments of the
+  authors' AI pipeline than with human-written ones (84.7% against 71.4%,
+  p < 0.001). The comparators are other comments: there is no arm without
+  comments and no unchanged AI-assisted workflow, nothing later is measured,
+  and the paper does not say that AI was used to produce the code.
 
 **Method fields, #177, 2026-12-17.**
 
@@ -3765,7 +3790,7 @@ and P-2026-14, §5.3) are still to do.
 **Next.** [#177](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/177)
 has completed the bounded Flow E search, the Flow A intake of the accepted
 sources, the matrix update of 2026-12-25 and the per-node lines in the
-cluster issues (#147, #148, #149; 2026-12-25); the final review and the #143 update remain, as does the decision on a row for P-2026-40, `Verified` since 2026-12-25. Parts with no public test are routed
+cluster issues (#147, #148, #149; 2026-12-25); the final review and the #143 update remain. Parts with no public test are routed
 to primary data or a new published study in the gap map; no pilot or data
 collection is planned.
 

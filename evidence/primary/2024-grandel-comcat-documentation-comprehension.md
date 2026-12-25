@@ -5,7 +5,7 @@ integration_audit = "Verified"
 last_verified = "2026-12-25"
 verification_id = "issue-177-2026-12-25-p-2026-40-verification-review"
 independent_review = "Confirmed"
-current_use = ["REFERENCES.md"]
+current_use = ["REFERENCES.md", "report/appendices/mechanism-hypotheses.md"]
 +++
 
 # Grandel et al.: correct answers about short C/C++ code with comments written by an AI pipeline, by the original developers or by plain ChatGPT (54 participants in two trials), and developers' preferences between comments (32 participants)
@@ -33,7 +33,9 @@ before it, for the Flow C change and for review 1 of this change, were
 - Uses found on 2026-12-25: `REFERENCES.md`, the registry row and the primary
   index entry. The HUM-3 card, the register built from it and `state.toml` name the
   source only to say that it has no matrix row yet and that this decision is
-  open. No report, README, protocol or matrix uses it as evidence.
+  open. No report, README, protocol or matrix uses it as evidence. (Two HUM-3
+  matrix rows were added later that day; see *Repository locations using the
+  source*.)
 
 ## State at the Flow C change — 2026-12-25, #177 AC-6: journal version read
 
@@ -690,9 +692,12 @@ the journal version changes:
 - `REFERENCES.md`: bibliography entry, added in the batch 3 intake PR (#225) and
   updated for the journal version on 2026-12-25 together with the registry row
   and the index line.
-- `research/hypotheses/HUM-3/card.md`, the register built from it and
-  `state.toml` name P-2026-40 only to say that it has no matrix row yet and that
-  this decision is open. No report, README, map or protocol uses it as evidence.
+- `report/appendices/mechanism-hypotheses.md` (new in #177, 2026-12-25, after
+  the final verification): rows in the HUM-3 matrices (mechanism and remedy),
+  each `Cannot distinguish`, and a paragraph in the card's matrix update. The
+  register is a non-resetting `Current use` path. This replaces the earlier
+  statement here that the card named the source only as having no row yet.
+  No other report, README, map or protocol use.
 - Records under `governance/` and `CHANGELOG.md` mention the source; they are
   records, not uses.
 
