@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "43df4024121ef6eaf4171b7ff26809baed3d631f82b3a4cfbbc74334f431d2dd",
+    "digest": "62856c23108c927efe691e8e7d35d2436d6916f3dbd73a2afd31c9cef7bfc986",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -1953,6 +1953,21 @@
         "path": "governance/reviews/issue-177-2026-12-25-hum3-final-verification-implementation.md",
         "identity_mode": "content",
         "sha256": "b57cd8a384f695203bda879c21bd991a7402420150e27b082ea99e5733a161b9"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-25-hum3-final-verification-review-1-part-a.md",
+        "identity_mode": "content",
+        "sha256": "3e01feeb9a27a0e842e22ff80da7d939d571bfbf4fa156dd10eabd2ee1dd2d96"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-25-hum3-final-verification-review-1-part-b.md",
+        "identity_mode": "content",
+        "sha256": "4661f54b43d4577a28211c6b5c746bc141e078e17a4e68bc75cd752d3381dda4"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-25-hum3-final-verification-review-1-part-c.md",
+        "identity_mode": "content",
+        "sha256": "7e818a49961d6ccc620af4396cacea41358e3ddaa887d7a2ac85a0668dfdc75b"
       },
       {
         "path": "governance/reviews/issue-181-2026-12-14-derived-verdicts-review-1.md",
@@ -8231,6 +8246,27 @@
     {
       "path": "governance/reviews/issue-177-2026-12-25-hum3-final-verification-implementation.md",
       "title": "Issue #177 (HUM-3) final verification of the intake sources — implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-25-hum3-final-verification-review-1-part-a.md",
+      "title": "Issue #177 (HUM-3): final verification of the intake sources, independent review, part A (P-2026-31, P-2026-32, P-2026-33, P-2026-34)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-25-hum3-final-verification-review-1-part-b.md",
+      "title": "Issue #177 (HUM-3): final verification of the intake sources, independent review, part B (P-2026-35, P-2026-36, P-2026-37, P-2026-38)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-25-hum3-final-verification-review-1-part-c.md",
+      "title": "Issue #177 (HUM-3): final verification of the intake sources, independent review, part C (P-2026-39, P-2026-41, P-2026-42)",
       "instructions": [
         "AGENTS.md"
       ]
