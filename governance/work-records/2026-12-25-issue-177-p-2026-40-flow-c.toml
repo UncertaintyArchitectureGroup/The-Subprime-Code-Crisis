@@ -2,7 +2,7 @@ record_version = 1
 title = "Issue #177 AC-6: P-2026-40, Flow C for the journal version (brief rewritten; states reset; no matrix or verdict change)"
 primary_flow = "Flow C (changed source) for P-2026-40: the brief rewritten from the journal version with the preprint kept as history, registry row, index line and bibliography entry replaced, states reset to Needs re-review / Needs re-verification; no matrix, strength, verdict, report or protocol change"
 human_decision = "The maintainer approved issue #177 with its plan; on 2026-12-25, on a decision card about closing the intake step with P-2026-40 unverified, the maintainer asked for the link to the journal version and uploaded a copy of the article in the project thread."
-# Pre-review placeholder: the independent review of this change is not yet recorded.
+# Outcome of the latest filed independent review; it is updated when a later review is filed.
 independent_review = "Corrections required"
 
 [changelog]
@@ -17,5 +17,5 @@ contributor-guidance = "No contributor rule changes."
 reader-navigation = "No navigation surface changes beyond the evidence index line."
 doctrine = "No term, claim class, claim boundary or attribution text changes."
 repository-architecture = "Uses the existing brief, registry and review-record layers."
-report = "No report chapter or appendix cites the source; the HUM-3 card's sentence that P-2026-40 is not a matrix row stays true."
+report = "No report chapter or appendix uses the source as evidence; the HUM-3 card's sentence that P-2026-40 is not a matrix row stays true."
 protocols = "No protocol relies on the source; no data collection is planned."

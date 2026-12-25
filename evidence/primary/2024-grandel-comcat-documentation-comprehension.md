@@ -18,7 +18,8 @@ This section is the current state and supersedes the dated section below it.
   changed version of a registered source is Flow C, under the same Source ID.
 - **What changed.** The journal version adds a second trial (24 more
   participants and a plain ChatGPT arm), names its statistical test, prints
-  effect sizes and changes every result of the comprehension experiment. For
+  effect sizes and changes every correctness result of the comprehension
+  experiment. For
   code writing and debugging the change is one of substance: v1 detected no
   difference, the journal version does. See *Differences between the preprint
   and the journal version*.
@@ -33,10 +34,11 @@ This section is the current state and supersedes the dated section below it.
   `Reviewed brief` and any later integration state are for a following change,
   after the independent review of this rewrite. This text does not propose
   `Verified`.
-- **Review.** No independent review of this rewrite had taken place when it was
-  written. The front-matter value `independent_review = "Corrections required"`
-  is a schema placeholder, not an outcome. Reviews 1 to 3 (2026-12-24 and
-  2026-12-25) covered the text written from v1 and do not cover this one.
+- **Review.** Independent review 1 of this rewrite (2026-12-25,
+  `claude-sonnet-5-6`, head `167ff1e`) returned `Corrections required`; its
+  findings are applied in this text (see *Independent review*). Reviews 1 to 3
+  of the intake (2026-12-24 and 2026-12-25) covered the text written from v1
+  and do not cover this one.
 
 Locators are section, table, figure and footnote numbers of the journal version,
 because the copy read has no page numbers. Locators marked "v1" are printed
@@ -107,7 +109,7 @@ is identified by its content and was not compared with the server's page.
   (Tables 1, 5 and 6 also as rendered images), Figure 1, the captions of all
   figures, and Appendices A and B.
 - **Not rendered:** the images of Figures 2, 3, A1 and A2. Only their captions
-  appear. Figure 2 (results by question type) repeats values that §5.2 prints;
+  appear. Figure 2 (results by question type) summarises the results by question type that §5.2 reports;
   what else it shows, for example error bars, is **not readable**. The values of
   Figure 3 (comment density) are **not readable** and are not guessed.
 - **Not expanded:** the reference list (entries 1 to 4 of at least 83 are shown),
@@ -128,8 +130,8 @@ again for the comparison. It gives the affiliations: Grandel, Huang and Leach,
 Department of Computer Science, Vanderbilt University; Andersen, Department of
 Computer Science, Universidad Nacional Autònoma de Mèxico (as printed).
 
-**Link between the versions.** Title, authors, tool, sections, sample sizes of
-the first and third studies and the OSF link match. The journal copy does not
+**Link between the versions.** Authors, tool, section order, sample sizes of
+the first and third studies and the OSF link match; the titles differ. The journal copy does not
 mention the preprint. The brief of 2026-12-24 noted an ASE 2025 Journal-First
 listing under the journal title with an overall gain of 13.3%; the journal
 version prints that value (§5.1).
@@ -196,8 +198,9 @@ human-written and standard" ChatGPT comments (RQ3).
   who took less than half the average time. **How many responses or people were
   removed, and from which comment source, is not stated**; nor is how many failed
   the prescreening, or whether the 54 are counted before or after removal.
-- **Analysis (§5, §5.1).** All p-values and effect sizes are "derived from one
-  way Student's t-tests, with Cohen's d". "One way" is not explained. The unit
+- **Analysis (§5, §5.1).** In §5, p-values and effect sizes are "derived from one
+  way Student's t-tests, with Cohen's d"; no test is named for the time and
+  experience p-values of §6.1. "One way" is not explained. The unit
   described is the response: the authors divide the data "into three groups" of
   responses and "compare the three populations of responses". Each participant
   gave many answers; no adjustment for that, or for several tests, is described.
@@ -225,10 +228,11 @@ human-written and standard" ChatGPT comments (RQ3).
   professionals of study 2 are thus the 39 people recruited on Prolific. All 32
   people of study 3 were students, and the authors "do not draw conclusions
   regarding professional populations from that study" (Table 3 note).
-- **Not measured.** The amount of new content per person; the time values;
+- **Not measured.** The amount of new content per person;
   whether readers checked a comment against the code; errors in the comments
   shown; any later test; finding a fault that the participant was not told about;
-  review of a change; any work on code written by AI.
+  review of a change; any work on code written by AI. Time was
+  measured, but no time values are printed (§6.1).
 
 ## Directly observed findings
 
@@ -402,7 +406,8 @@ study 2 as a whole; 12% and 87%; 83.88% and 71.90%; 86.46%, 72.38% and 14.08%;
 changed, does not print trial 1 separately and does not mention the preprint.
 Trial 1 has the size and composition of v1's experiment, so it is probably the
 same trial (repository inference); if so, the new code-writing and debugging
-results come from adding trial 2, from the new exclusions, or from the new test.
+results come from adding trial 2, from the new exclusions, from changed grading, or
+from the new test.
 The text does not say which.
 
 **Consequence.** Two statements of the brief of 2026-12-24 do not hold for the
@@ -461,11 +466,11 @@ and on other kinds of code, so the gain over human comments may come from more o
 better placed comments, and not from AI authorship. The plain ChatGPT arm speaks
 to this: with ChatGPT comments made without the pipeline the average was slightly
 below that with human ones (68.4% and 71.4%; no test of this pair is printed, and
-the two averages cover different people). In this
-study "AI-written" by itself did not predict a gain.
+the two averages cover different people). The study therefore does not show whether AI authorship alone brings a gain or a
+loss against the original comments.
 
-For HUM-3 three things are missing. The code was not produced with AI, and nobody
-received more of it than before. The study does not look at whether readers
+For HUM-3 three things are missing. The paper does not say that any of the code was
+produced with AI, and nobody received more of it than before. The study does not look at whether readers
 trusted a comment without checking it, or at what happens when a comment is wrong.
 And intake time was only tested between kinds of comments, with no later
 understanding or detection beside it.
@@ -478,7 +483,7 @@ ratings.
 
 | Card part, prediction or rival | Direction | Why (finding and locator) |
 | --- | --- | --- |
-| HUM-3 part 1 — premise (volume per receiver) | Not applicable | Everyone took a survey of the same size, 16 questions (§5.1). No AI was used to produce the code, and volume per person was fixed. The denser comments (§5.3) describe a tool's output, not what a receiver had to take in at a handoff. |
+| HUM-3 part 1 — premise (volume per receiver) | Not applicable | Everyone took a survey of the same size, 16 questions (§5.1). The paper does not say that AI was used to produce the code, and the amount of code per person was fixed. The denser comments (§5.3) describe a tool's output, not what a receiver had to take in at a handoff. |
 | HUM-3 part 2 — mechanism (four responses) | Cannot distinguish (indirect) | Volume per receiver did not vary, so no response to it can be seen. Waiting, checking depth, hand-off to automation and displaced work are not measured. The time tests (p = 0.15 and p = 0.83; §6.1) compare kinds of comments, not volumes. No later understanding or detection is measured. |
 | Prediction 1 (responses scale with content, not count) | Not applicable | Neither content nor count of changes varies. |
 | Prediction 2 (checking time per unit of content falls with change size) | Not applicable | No changes are checked and no result by code length is reported. |
@@ -532,8 +537,9 @@ Appraises the journal version.
   prescreening test and the exclusion rules are given (§3.2, §5, §5.1). How many
   people failed the test, dropped out or were removed, and how many answers were
   discarded as machine-written, is not stated, in total or by comment source. The
-  answers were discarded after assignment and by their wording. The shares by
-  task fit smaller groups than 54 and 24 (*Derived calculations*).
+  answers were discarded after assignment and by their wording. Three shares by
+  task (82.8%, 73.3% and 90.9%) are not counts out of the full groups of 54 or 24
+  (*Derived calculations*).
 - Confounding, a mark per named result:
   - study 2 against human comments: Minor concern. Same code, random and balanced
     source, and both trials contain both sources. The versions differ in author,
@@ -680,10 +686,18 @@ the journal version changes:
 ## Independent review
 
 - Primary agent: #177 AC-6 source-reviewer, Flow C rewrite of 2026-12-25 (Claude
-  Opus 5.6, `claude-opus-5-6`). The text of 2026-12-24 was also written by
-  `claude-opus-5-6`.
-- **Review of this rewrite: none when this text was written.** The front-matter
-  value is a placeholder.
+  Opus 5.6, `claude-opus-5-6`); state fields, the States paragraph and three
+  sentences of the location and audit sections by `claude-fable-5-2`. The text
+  of 2026-12-24 was also written by `claude-opus-5-6`.
+- **Review 1 of this rewrite** (2026-12-25, `claude-sonnet-5-6`, clean session,
+  head `167ff1e`; both originals opened): **Corrections required**;
+  [record](../../governance/reviews/issue-177-2026-12-25-p-2026-40-flow-c-review-1.md).
+  It found the numbers, tables, bibliographic facts, hypothesis judgments,
+  strength marks and states to match the originals and the rules, and seven
+  false or unsupported sentences in this brief (findings 1 to 7). All seven are
+  applied with the reviewer's text, as are its wording points N2 to N4. N1 (a
+  further derived p-value for the plain ChatGPT debugging comparison) is not
+  applied: the count of answers it assumes could not be traced to the paper.
 - *History: reviews of the text written from the preprint v1, by
   `claude-sonnet-5-6` in clean sessions without the author's notes. They do not
   cover this text.*

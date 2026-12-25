@@ -69,8 +69,9 @@ no more.
   difference is detected in either. No difference is detected in time (p =
   0.15). The journal version does not mention the preprint or explain the
   changes.
-- **Registry row, index line and bibliography entry** name the journal version
-  and carry its numbers; the preprint is kept as the earlier version.
+- **Registry row, index line and bibliography entry** name the journal version;
+  the row carries its numbers, and the index line and the entry summarise its
+  results. The row and the entry keep the preprint as the earlier version.
 - **States.** Because the cited version in the registry changes, the row and
   the brief's front matter are `Needs re-review` / `Needs re-verification` /
   `—` (`AGENTS.md`, *Canonical source state model*; the evidence-state gate
@@ -102,6 +103,24 @@ Search for `P-2026-40` and `Grandel` over the tracked text files:
 
 No report chapter, README, map or protocol uses the source. Protocol outcome:
 no protocol change.
+
+## Corrections after independent review 1
+
+[Review 1](issue-177-2026-12-25-p-2026-40-flow-c-review-1.md) (2026-12-25,
+`claude-sonnet-5-6`, head `167ff1e`, both originals opened) returned
+`Corrections required`. It found the headline numbers, the tables, the
+bibliographic facts, the hypothesis judgments, the strength marks, the reset
+states and the integration trace to hold, and eight material defects: seven
+sentences of the brief (findings 1 to 7: the titles said to match; "every
+result" said to change; time listed as not measured; a statement about shares
+by task that was too broad; a conclusion drawn from an untested comparison; the
+named test extended to results it does not cover; "no AI produced the code"
+stated as fact, in two places) and one sentence of this record (finding 8).
+All eight are applied with the reviewer's replacement text, each checked
+against the journal text first. Of its five non-material points, N2, N3 and N4
+(brief) and N5 (work record) are applied; N1 is not, because the number of
+answers it assumes (69 with the pipeline's comments) could not be traced to the
+paper. No number, hypothesis judgment, strength mark or state changed.
 
 ## Checks
 
