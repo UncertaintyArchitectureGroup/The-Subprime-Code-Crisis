@@ -1,0 +1,24 @@
+record_version = 1
+title = "Issue #177 (HUM-3): the card no longer lists remaining steps (status wording only)"
+primary_flow = "Wording of a hypothesis card's status text and workflow state; no hypothesis assessment, no row, verdict or source state change"
+human_decision = "The maintainer approved issue #177 with its plan and merged its last change (PR #231) on 2026-12-25. How to close the issue was put to the maintainer on a decision card on 2026-12-25; this change is the recommended option and is merged only if the maintainer chooses it."
+# Pre-review placeholder: the independent review of this change is not yet recorded.
+independent_review = "Corrections required"
+
+[changelog]
+decision = "Updated"
+reason = "Readers of the register see a changed status sentence in the HUM-3 card; no row or verdict changes."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "doctrine", "repository-architecture", "reader-navigation", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
+
+[synchronization.non_applicable]
+contributor-guidance = "No contributor mechanics, template, obligation or rule changes."
+doctrine = "No term, claim class, claim boundary or attribution text changes."
+repository-architecture = "Uses the existing per-hypothesis card layout and register build."
+reader-navigation = "No navigation surface or anchor changes."
+source-registry = "No registry row changes."
+evidence = "No brief changes."
+evidence-indexes = "No classification or index entry changes."
+references = "REFERENCES.md is unchanged."
+protocols = "No protocol relies on this text; no data collection is planned."

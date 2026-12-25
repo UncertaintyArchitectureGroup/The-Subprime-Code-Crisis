@@ -517,7 +517,8 @@ The matrices now have 13, 23 and 13 rows. The brief owns the figures.
 
 **Next.** [#177](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/177)
 has completed the bounded Flow E search, the Flow A intake of the accepted
-sources, the matrix update of 2026-12-25 and the per-node lines in the
-cluster issues (#147, #148, #149; 2026-12-25); the final review and the #143 update remain. Parts with no public test are routed
+sources, the matrix update of 2026-12-25, the per-node lines in the
+cluster issues (#147, #148, #149; 2026-12-25) and the #143 update
+(2026-12-25); no step of its plan remains. Parts with no public test are routed
 to primary data or a new published study in the gap map; no pilot or data
 collection is planned.

@@ -6,5 +6,5 @@ owning_issue = 177
 # Workflow fields: set by the hypothesis-steward when it next works on this hypothesis.
 # review_rounds is added once a review round is recorded.
 stage = "review"
-next_action = "Final review of #177 (AC-8) and the #143 update"
+next_action = "None under #177; reassess when a new source or study bears on a part (see the gap map)"
 blocked_on = ""

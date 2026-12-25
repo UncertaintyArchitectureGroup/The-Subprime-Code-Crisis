@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-25 — #177: HUM-3 card no longer lists remaining steps
+
+- The HUM-3 card's *Next* paragraph and its workflow state say that the plan of #177 is complete (search, intake, matrix update, per-node lines, #143 update). No row, verdict or source state changes.
+
 ## 2026-12-25 — #177: two HUM-3 matrix rows for P-2026-40
 
 - After its final verification, P-2026-40 (Grandel et al.) enters the HUM-3 mechanism and remedy matrices, each row `Cannot distinguish` and `Weak` (blind double rating, both raters agreed). The matrices now have 13, 23 and 13 rows.
