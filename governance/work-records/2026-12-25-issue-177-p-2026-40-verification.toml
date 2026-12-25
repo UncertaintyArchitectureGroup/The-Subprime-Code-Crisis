@@ -2,8 +2,8 @@ record_version = 1
 title = "Issue #177 (HUM-3): final verification of P-2026-40 after its Flow C re-review"
 primary_flow = "Flow C, final steps (Reviewed brief; integration audit to Verified) by the separate final verification PR path, for P-2026-40; no finding, matrix, strength, verdict or protocol change; two status statements about P-2026-40 in the HUM-3 card and the built register are updated"
 human_decision = "The maintainer approved issue #177 with its plan, supplied the journal version of P-2026-40 on 2026-12-25 so that the source could be verified, and merged the Flow C change (PR #229) on 2026-12-25 after it had named this step as the next one."
-# Pre-review placeholder: the independent review of this change is not yet recorded.
-independent_review = "Corrections required"
+# Records: governance/reviews/issue-177-2026-12-25-p-2026-40-verification-review-1.md (Corrections required) and issue-177-2026-12-25-p-2026-40-verification-review.md (head 85cc43a: Confirmed).
+independent_review = "Confirmed"
 
 [changelog]
 decision = "Updated"
