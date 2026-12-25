@@ -137,8 +137,14 @@ reviewer's text, and its three wording points for the brief (a to c) are
 applied. No number, hypothesis judgment, strength mark or state changed.
 
 This was the second `Corrections required` on this change, so under the round
-limit of `governance/independent-review.md` the next step is the maintainer's;
-a decision card was posted in the project thread on 2026-12-25.
+limit of `governance/independent-review.md` the maintainer decided how to
+proceed: on a decision card posted in the project thread, the maintainer chose
+"Fix and open the PR" on 2026-12-25. The correction above is therefore applied
+without a further independent check, and the recorded review outcome of this
+change stays `Corrections required`. That is a recorded limit of this change:
+the two replaced sentences and the three wording points applied after review 2
+have not been independently checked. The change that later sets
+`Reviewed brief` and proposes `Verified` needs its own confirming review.
 
 ## Checks
 

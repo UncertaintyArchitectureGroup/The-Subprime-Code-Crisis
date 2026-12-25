@@ -1,8 +1,13 @@
 record_version = 1
 title = "Issue #177 AC-6: P-2026-40, Flow C for the journal version (brief rewritten; states reset; no matrix or verdict change)"
 primary_flow = "Flow C (changed source) for P-2026-40: the brief rewritten from the journal version with the preprint kept as history, registry row, index line and bibliography entry replaced, states reset to Needs re-review / Needs re-verification; no matrix, strength, verdict, report or protocol change"
-human_decision = "The maintainer approved issue #177 with its plan; on 2026-12-25, on a decision card about closing the intake step with P-2026-40 unverified, the maintainer asked for the link to the journal version and uploaded a copy of the article in the project thread."
-# Outcome of the latest filed independent review; it is updated when a later review is filed.
+human_decision = "The maintainer approved issue #177 with its plan; on 2026-12-25, on a decision card about closing the intake step with P-2026-40 unverified, the maintainer asked for the link to the journal version and uploaded a copy of the article in the project thread. After the second Corrections required on this change the maintainer chose \"Fix and open the PR\" on a decision card on 2026-12-25."
+# Review 1 (2026-12-25, claude-sonnet-5-6, head 167ff1e, both originals opened): Corrections required (eight
+# findings in sentences; numbers, judgments, strength marks and states held); all applied. Review 2 (head
+# 2f34502): Corrections required (one reason recorded by the author, in two places); applied. Round limit: the
+# maintainer chose "Fix and open the PR", so the last correction is not independently checked and the
+# outcome stays as filed. No Reviewed brief or Verified state is proposed here.
+# Records: governance/reviews/issue-177-2026-12-25-p-2026-40-flow-c-review-{1,2}.md.
 independent_review = "Corrections required"
 
 [changelog]

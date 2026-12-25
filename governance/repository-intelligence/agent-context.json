@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "2efdb652bd160ac71d46993ea97aad10b1c89685d3e1adb5f843596fee6ac64e",
+    "digest": "bcef4fd8cf8a3adc5b199375fc52f08811eb3c0d909f4dcecf9cbaca4ecd6a7a",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -2022,7 +2022,7 @@
       {
         "path": "governance/reviews/issue-177-2026-12-25-p-2026-40-flow-c-implementation.md",
         "identity_mode": "content",
-        "sha256": "db5f575a96d7aaaad969f5dea27e7e7119a5cbd14b34fd05aa4ad89f81aa9845"
+        "sha256": "92b20204ebe201e7f493d8b1f395ce34bac1663632eded982d3b02504ed6a161"
       },
       {
         "path": "governance/reviews/issue-177-2026-12-25-p-2026-40-flow-c-review-1.md",
@@ -3097,7 +3097,7 @@
       {
         "path": "governance/work-records/2026-12-25-issue-177-p-2026-40-flow-c.toml",
         "identity_mode": "content",
-        "sha256": "1f5b82ab1882d7f9ce1d4f1e35cf3d364fdc9a8582006435ef2bcf36b1af89b1"
+        "sha256": "1945015cef14a65d14a642f31f479da9f65f095c2a32267e5e276099255d4db9"
       },
       {
         "path": "governance/work-records/README.md",
