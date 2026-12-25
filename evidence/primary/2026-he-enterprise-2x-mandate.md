@@ -1,18 +1,44 @@
 +++
 source_ids = ["P-2026-12"]
-evidence_review = "Needs re-review"
-integration_audit = "Needs re-verification"
-last_verified = "—"
-independent_review = "Corrections required"
+evidence_review = "Reviewed brief"
+integration_audit = "Verified"
+last_verified = "2026-12-25"
+verification_id = "issue-177-2026-12-25-p-2026-12-verification-review"
+independent_review = "Confirmed"
 current_use = ["REFERENCES.md", "report/appendices/mechanism-hypotheses.md"]
 +++
 
 # He et al.: an enterprise "2×" mandate, AI adoption and review load
 
-## Current state — 2026-12-25, #177 AC-8: re-read from arXiv v4 (Flow C)
+## Final verification proposal — 2026-12-25, #177 (HUM-3)
 
-This section supersedes every state and current-version statement in the dated
-sections below, which are history.
+This section supersedes the state sentences of the dated sections below.
+Evidence review is **Reviewed brief** and integration audit is proposed as
+**Verified** with `Last verified` 2026-12-25 in the final verification PR for
+this source
+([implementation record](../../governance/reviews/issue-177-2026-12-25-p-2026-12-verification-implementation.md)).
+The proposal stands only if the independent review of the head that carries
+it is `Confirmed` (record `governance/reviews/issue-177-2026-12-25-p-2026-12-verification-review.md`,
+which is also the `verification_id`) and the PR merges as a merge commit. The
+front-matter value `independent_review = "Confirmed"` is part of that proposal
+(the evidence-state check requires it with `Verified`). The reviews of the
+Flow C rewrite were `Corrections required` (review 1) and `Confirmed`
+(review 2); see *Independent review*.
+
+- Version check on 2026-12-25: the arXiv listing gives v4 (1 December 2026) as
+  the latest version and no journal reference.
+- Uses found on 2026-12-25: the registry row, the primary index line,
+  `REFERENCES.md`, and the hypothesis register built from
+  `research/hypotheses/` (ten matrix rows in HUM-3, COD-1, COD-2, REV-1 and
+  REV-2, and prose in the HUM-3, COD and REV cards and the system model); see
+  *Repository locations using the source*. Each was compared with v4.
+
+## State at the Flow C change — 2026-12-25, #177 AC-8: re-read from arXiv v4
+
+This section describes the rewrite and supersedes every state and
+current-version statement in the dated sections below it, which are history.
+Its *States* and *Review* paragraphs are history since the final verification
+proposal above.
 
 - **Trigger.** This brief was written from arXiv v3. arXiv v4 (1 December 2026)
   supersedes v3. Part B of the final independent review of
@@ -250,7 +276,7 @@ calculations*.
   Callaway–Sant'Anna +0.162, no difference detected. A Poisson model that keeps
   zero-output months gives +0.24 (p < 0.001; p. 7). §V-C (p. 10) gives the range as "+0.13
   to +0.35 across estimators"; +0.369 lies outside it. Counting a month as AI use when
-  either the logs or a `created-by-ai` PR show it gives +0.410 (p < 0.001; Suppl. D-B,
+  either the logs or a `created-by-ai` PR show it gives +0.410 in the baseline model, against +0.354 (p < 0.001; Suppl. D-B,
   p. 15–16).
 - **Time since adoption (§IV-A, p. 7; Suppl. D-C, Table VII, p. 16).** "On average,
   the gain levels off after the first month of use. In the event study with
@@ -389,7 +415,7 @@ no uncertainty.
   (Table I). "The merge rate says little about quality, however, since once review
   becomes lenient or automated, the gate itself has changed." (p. 9).
 - **Reverts.** By developer: −0.004 (p < 0.10) with adoption and +0.003 after the
-  mandate (Table I), so no increase is detected. AI-labelled PRs are less often
+  mandate (Table I), so no increase in the revert share is detected. AI-labelled PRs are less often
   reverts (Table IV). Revert PRs per developer do increase, more slowly than all
   PRs (1.4× against 1.8× at April 2026 usage; p. 9, Table XI). The outcome is
   whether a PR *is* a revert, not whether it was later reverted.
@@ -730,13 +756,19 @@ they are records, not uses.
   HUM-3 card and its `next_action` were changed in the same change as this rewrite.
   No matrix row, direction, strength or verdict was changed.
 - Protocol outcome: **No protocol change**.
-- Integration status: **Needs re-verification**, `Last verified` —.
+- Integration status: proposed **Verified**, `Last verified` 2026-12-25, in the final
+  verification PR (see *Final verification proposal*). Until then it was
+  **Needs re-verification**, `Last verified` —, from the reset of 2026-12-25.
 
 ## Independent review
 
 - **This rewrite (v4).** Primary agent: #177 AC-8 source-reviewer, `claude-opus-5-6`
-  (Claude Opus 5.6), 2026-12-25. No independent review has been made; see *Current
-  state*.
+  (Claude Opus 5.6), 2026-12-25. Review 1 (head `e629c32`, `claude-sonnet-5-6`)
+  returned **Corrections required**, since applied;
+  [record](../../governance/reviews/issue-177-2026-12-25-p-2026-12-flow-c-review-1.md).
+  Review 2 (head `7fbe9db`, `claude-sonnet-5-6`) returned **Confirmed**;
+  [record](../../governance/reviews/issue-177-2026-12-25-p-2026-12-flow-c-review-2.md).
+  Later outcomes are recorded under `governance/reviews/`.
 - *History: reviews of the text written from v3, all by Claude Fable 5.2
   (`claude-fable-5-2`) in clean sessions. They do not cover this text.*
   - #153, first review, part 2 (2026-11-29, head `37153f9`): **Corrections required**,
