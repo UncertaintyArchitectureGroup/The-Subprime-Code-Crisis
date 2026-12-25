@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "3efdfb95829c36be42dbba36fec81eec172cc8cfb6553b30aa57c901d600cf52",
+    "digest": "30552dbe58f87edfeb4508304e2b0a66feeea90b8605d924737ff9d083bb05f2",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "fc13ff555e524a759ea8194a2a671fa29e852cdf53b75c4ededa784063527b10"
+        "sha256": "69f2b9bcb579f3d626703d137be3275f2077fcc7e6a55c9bb1c293cba74c8f67"
       },
       {
         "path": "CITATION.cff",
@@ -402,7 +402,7 @@
       {
         "path": "evidence/primary/2024-grandel-comcat-documentation-comprehension.md",
         "identity_mode": "content",
-        "sha256": "3f00188632ca03a0010f15942a6a957c572be2107b2dfe93961386e08ff471ba"
+        "sha256": "5f37451f41e77a0048e5544aa89e71dc1d4be2be71895926c81fe1b21e06c95b"
       },
       {
         "path": "evidence/primary/2024-hoffmann-generative-ai-nature-of-work.md",
@@ -842,7 +842,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "3f6c400b432bd8d78afea2b7684d6bc41e5cbd0d3c0b9ff435c83d4fa6d60ec9"
+        "sha256": "30161f7a8df46e8d82c5b0d27c4a21470db88da9347ddc007dea7b8307a7a770"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -2057,7 +2057,7 @@
       {
         "path": "governance/reviews/issue-177-2026-12-25-p-2026-40-verification-implementation.md",
         "identity_mode": "content",
-        "sha256": "13644caad9fc23caa4b15c25f6ba6d3951bc0bceb76178297a15682cf27d0e9c"
+        "sha256": "bcdd67ca9a872edfdeda1f13e392a0e2d8f99169bd3d6fbcc1f1d9803330748c"
       },
       {
         "path": "governance/reviews/issue-177-2026-12-25-p-2026-40-verification-review-1.md",
@@ -3137,7 +3137,7 @@
       {
         "path": "governance/work-records/2026-12-25-issue-177-p-2026-40-verification.toml",
         "identity_mode": "content",
-        "sha256": "8357eee271e34ef953968fa995456eccc6843bab54c9835eb6bf112cca640a11"
+        "sha256": "a5418f71ef6287b975a39d831b0626f01b1434214c28e9abe0e6f1ef72f7a8a3"
       },
       {
         "path": "governance/work-records/README.md",
@@ -3192,7 +3192,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "a82b96aab61495a2e3cb2e1cd32931836b6b4a7bab349ecb185779693d228a46"
+        "sha256": "86741ec4c6efebd2e6bb9a6dcd69b527f015e8d4b322652c31f8b424cbc28383"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -3467,7 +3467,7 @@
       {
         "path": "research/hypotheses/HUM-3/card.md",
         "identity_mode": "content",
-        "sha256": "dd80cec5585833e32e927f3462a52c57aca47d27c83c47ea0a94ad4c02d4a6cb"
+        "sha256": "b4a73c49fe566f7dec0d70a3361bcde3cafdb351eb17d80d06d1bbbfc172fd2d"
       },
       {
         "path": "research/hypotheses/HUM-3/matrix-mechanism.md",
@@ -3487,7 +3487,7 @@
       {
         "path": "research/hypotheses/HUM-3/state.toml",
         "identity_mode": "content",
-        "sha256": "9e1997c5f52c796e025728dd830cbc46e0d152a92786dbb3d8fedb793e09048e"
+        "sha256": "bec2aae8fdc3da1cdd191631e407744f405300b5c46a9832c4348f3839b7924e"
       },
       {
         "path": "research/hypotheses/INT-1/matrix-main.md",

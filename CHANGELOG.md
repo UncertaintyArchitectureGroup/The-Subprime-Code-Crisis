@@ -2,7 +2,7 @@
 
 ## 2026-12-25 — #177: final verification of P-2026-40
 
-- P-2026-40 (Grandel et al., journal version) moves from `Needs re-review` / `Needs re-verification` to `Reviewed brief` and `Verified`, dated 2026-12-25, after its re-review against the journal version. With this, all twelve sources registered by the HUM-3 intake are `Verified`.
+- P-2026-40 (Grandel et al., journal version) moves from `Needs re-review` / `Needs re-verification` to `Reviewed brief` and `Verified`, dated 2026-12-25, after its re-review against the journal version. With this, all twelve sources registered by the HUM-3 intake are `Verified`. The HUM-3 card's two status statements about P-2026-40 are updated.
 - No finding, matrix row or verdict changes. Whether the source becomes a row of the HUM-3 remedy matrix is a later step.
 
 ## 2026-12-25 — #177: P-2026-40 re-read from its journal version (Flow C)

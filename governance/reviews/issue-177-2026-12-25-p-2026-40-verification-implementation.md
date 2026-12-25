@@ -24,7 +24,10 @@ an independent review.
   step as the next one.
 - Files in scope: the brief of P-2026-40 (front matter, state sections, the
   integration status line, the *Independent review* section); its row in
-  `evidence/SOURCES.md` (state cells only); `CHANGELOG.md`;
+  `evidence/SOURCES.md` (state cells only); the HUM-3 card
+  (`research/hypotheses/HUM-3/card.md`, two status statements), its `state.toml`
+  (`next_action`) and the built register
+  (`report/appendices/mechanism-hypotheses.md`); `CHANGELOG.md`;
   `governance/memory.md`; this record; the review record; the work record; RI
   output.
 - Evidence review required: the complete re-review was done in the Flow C
@@ -39,7 +42,12 @@ an independent review.
   `verification_id = "issue-177-2026-12-25-p-2026-40-verification-review"`.
 - The brief gains a *Final verification proposal* section; its Flow C state
   section is retitled and marked as history where it names the reset states.
-  No finding, number, hypothesis judgment or strength mark changes.
+  No finding, number, hypothesis judgment or strength mark changes. After
+  review 1 of this change, one sentence on the authors' interpretation and one
+  on a limit are reworded with the reviewer's text (N1, N2).
+- After review 1 of this change, two status statements about P-2026-40 in the
+  HUM-3 card are updated, with `next_action` in its `state.toml` and the
+  register built from the card. No verdict, row or strength changes there.
 - The registry row's two state cells and date change; its citation and summary
   do not.
 - No matrix row is added. Whether P-2026-40 becomes a row of the HUM-3 remedy
@@ -54,8 +62,8 @@ an independent review.
   sentences, all applied. Review 2 found those corrections applied and true,
   and one inaccurate reason in a record note, which was replaced. Under the
   round limit the maintainer chose to open that PR without a further check, so
-  the text changed after review 2 (one note and three wording points in the
-  brief) has not been independently checked. The confirming review of this
+  the text changed after review 2 (in the brief, one replaced note, three
+  wording points and the added sentences that report review 2) has not been independently checked. The confirming review of this
   change covers that text.
 - **Version check (2026-12-25).** The arXiv abstract page lists v1 only and no
   journal reference (seen by independent review 1 of the Flow C change). The
@@ -68,6 +76,32 @@ an independent review.
   are not expanded; no funding, conflict or peer-review statement is in the
   copy. No finding rests on a part that is not legible.
 
+## Independent review 1 of this change and the corrections
+
+Review 1 (2026-12-25, `claude-sonnet-5-6`, clean session, head `52ac346`, both
+originals opened): **Corrections required**;
+[record](issue-177-2026-12-25-p-2026-40-verification-review-1.md). It found
+the brief's findings, numbers, tables, bibliographic facts, hypothesis
+judgments and strength marks to hold against the originals, and the text
+changed after Flow C review 2 applied exactly. Its three findings are applied
+with the reviewer's text:
+
+1. The HUM-3 card (two statements), `state.toml` (`next_action`) and the built
+   register no longer say that P-2026-40 is not `Verified` or stays
+   `In progress`. With this, the work record's `report` line under
+   non-applicable surfaces is removed and its flow line, the changelog entry,
+   the handoff line, the files in scope, the audit trace row and open item 2
+   are updated as the review states.
+2. The two sentences of the brief on what those files say are replaced, and
+   `state.toml` is named there.
+3. The count of the text left unchecked after Flow C review 2 is corrected.
+
+Of its optional points, N1 and N2 are applied with the reviewer's text after a
+check against the journal text (§5.2.3: "This could be because"; §5.3: the
+single-comment task names the held-out test data, the whole-file task says
+snippets were selected "in the same way"). N3 is not applied: the condition it
+would drop holds until a review is `Confirmed`.
+
 ## Integration audit trace (2026-12-25, final tree)
 
 Search for `P-2026-40` and `Grandel` over the tracked text files:
@@ -77,7 +111,7 @@ Search for `P-2026-40` and `Grandel` over the tracked text files:
 | `evidence/SOURCES.md` | registry row | journal version, numbers agree with the brief; state cells changed here |
 | `evidence/primary/README.md` | index line | agrees with the brief |
 | `REFERENCES.md` | bibliography entry | agrees with the brief |
-| `research/hypotheses/HUM-3/card.md` and the generated register | "P-2026-40 is not a row: it is not `Verified`" | the first half stays true; the reason, and the card's *Next* paragraph and `state.toml`, which say that P-2026-40 stays `In progress`, become outdated with this change and are corrected when the row decision is made (the card is not in this PR's scope) |
+| `research/hypotheses/HUM-3/card.md` and the generated register | "P-2026-40 is not a row: it is not `Verified`" | updated in this change: the card's reason is now dated, and its *Next* paragraph and `state.toml` no longer say that P-2026-40 stays `In progress` (those two statements were already out of date after PR #229) |
 | `CHANGELOG.md`, `governance/memory.md` | dated history | new entries added |
 | Records under `governance/`, Candidate Register files | merged records | unchanged |
 
@@ -94,6 +128,5 @@ Results are in the PR.
 ## Open items for the maintainer (none blocks this PR)
 
 1. The publisher's PDF would settle what the HTML print does not show.
-2. The HUM-3 card sentence on why P-2026-40 is not a row, and the decision on
-   a remedy-matrix row.
+2. The decision on a remedy-matrix row for P-2026-40.
 3. No reviewer is outside the Claude family.

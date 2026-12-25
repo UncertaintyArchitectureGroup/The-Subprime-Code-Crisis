@@ -21,8 +21,9 @@ The proposal stands only if the independent review of the head that carries
 it is `Confirmed` (record `governance/reviews/issue-177-2026-12-25-p-2026-40-verification-review.md`,
 which is also the `verification_id`) and the PR merges as a merge commit. The
 front-matter value `independent_review = "Confirmed"` is part of that proposal
-(the evidence-state check requires it with `Verified`); the last outcome filed
-before it, for the Flow C change, was `Corrections required`.
+(the evidence-state check requires it with `Verified`); the outcomes filed
+before it, for the Flow C change and for review 1 of this change, were
+`Corrections required`.
 
 - Version check on 2026-12-25: the arXiv abstract page lists v1 only and no
   journal reference. The journal version read is the article as the maintainer
@@ -30,8 +31,9 @@ before it, for the Flow C change, was `Corrections required`.
   requested from this session, so a later correction notice there, if any,
   would not have been seen.
 - Uses found on 2026-12-25: `REFERENCES.md`, the registry row and the primary
-  index entry. The HUM-3 card names the source only to say that it is not a
-  matrix row. No report, README, protocol or matrix uses it.
+  index entry. The HUM-3 card, the register built from it and `state.toml` name the
+  source only to say that it has no matrix row yet and that this decision is
+  open. No report, README, protocol or matrix uses it as evidence.
 
 ## State at the Flow C change — 2026-12-25, #177 AC-6: journal version read
 
@@ -454,10 +456,10 @@ compared on preference only does not hold either.
   short-answer results.
 - They attribute the students' non-significant code-writing result "to sample
   size" (§5.2.3), and the short-answer gain to inline comments (§5.2.1). For
-  debugging they credit comments on "code logic and potential failure points", and
-  in the same paragraph say that such comments describe "what the code is actually
-  doing, not what it is intended to do", so a mistake may look intentional
-  (§5.2.3). None of this was tested.
+  debugging they credit comments on "code logic and potential failure points",
+  and, as a possible reason for the smaller effects, say that COMCAT's and
+  ChatGPT's comments describe "what the code is actually doing, not what it is
+  intended to do", so a mistake may look intentional (§5.2.3). None of this was tested.
 - On time they conclude that the tool "has no significant effect on the time taken
   to comprehend code when compared to code that is commented by humans" (§6.1).
   This rests on a difference that was not significant.
@@ -661,8 +663,8 @@ model (ChatGPT-3.5). "Professional" in study 2 means a Prolific recruit who pass
 the screening. Human comments came from what developers had left in public
 repositories, which study 3's participants describe as often "written only for the
 author's understanding" (§6), although the authors treat them as high quality; a
-weak comparator makes a gain easier. Study 3 used snippets held out from training
-(§5.3.1); study 2's came from the same 952-sample dataset, and whether they were
+weak comparator makes a gain easier. Study 3's single-comment task used snippets held out from training (§5.3.1);
+whether its whole files were held out is less clear. Study 2's came from the same 952-sample dataset, and whether they were
 held out is not stated (§5.1). Discarding wordy or list-like answers as
 machine-written could act differently on the comment sources, because such wording
 is also a feature of generated comments that a reader may echo; the paper gives no
@@ -688,9 +690,9 @@ the journal version changes:
 - `REFERENCES.md`: bibliography entry, added in the batch 3 intake PR (#225) and
   updated for the journal version on 2026-12-25 together with the registry row
   and the index line.
-- `research/hypotheses/HUM-3/card.md` and the register built from it name
-  P-2026-40 only to say that it is not a matrix row. No report, README, map or
-  protocol use.
+- `research/hypotheses/HUM-3/card.md`, the register built from it and
+  `state.toml` name P-2026-40 only to say that it has no matrix row yet and that
+  this decision is open. No report, README, map or protocol uses it as evidence.
 - Records under `governance/` and `CHANGELOG.md` mention the source; they are
   records, not uses.
 
@@ -743,8 +745,23 @@ the journal version changes:
   `Reviewed brief` or `Verified` state.
 - Final verification (2026-12-25): independent review of the head that carries
   `Reviewed brief` and `Verified`, by a model that wrote neither this brief nor
-  the change, covering also the text changed after review 2;
-  record `governance/reviews/issue-177-2026-12-25-p-2026-40-verification-review.md`.
+  the change, covering also the text changed after review 2.
+  - Review 1 (`claude-sonnet-5-6`, clean session, head `52ac346`; both
+    originals opened): **Corrections required**;
+    [record](../../governance/reviews/issue-177-2026-12-25-p-2026-40-verification-review-1.md).
+    It found the findings, numbers, tables, bibliographic facts, hypothesis
+    judgments and strength marks to hold against the originals and the text
+    changed after review 2 applied exactly, and three defects of state: two
+    outdated status statements about this source in the HUM-3 card, the built
+    register and `state.toml`; two sentences of this brief that misdescribed
+    what those files say; and one count in the implementation record. All are
+    corrected with the reviewer's text. Its wording points N1 (the authors'
+    possible reason for the smaller debugging effects) and N2 (held-out
+    snippets in study 3) are applied with the reviewer's text after a check
+    against §5.2.3 and §5.3 of the journal text; N3 is not applied, because
+    the condition it would drop holds until a review is `Confirmed`.
+  - The confirming review is to be filed as
+    `governance/reviews/issue-177-2026-12-25-p-2026-40-verification-review.md`.
 - *History: reviews of the text written from the preprint v1, by
   `claude-sonnet-5-6` in clean sessions without the author's notes. They do not
   cover this text.*
