@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-25 — #177: P-2026-40 re-read from its journal version (Flow C)
+
+- P-2026-40 (Grandel et al.) is now cited by its journal version (ACM Transactions on Software Engineering and Methodology 35(3), Article 82, 13 February 2026), read from a copy the maintainer supplied; the arXiv preprint of 2024 is kept as the earlier version.
+- The results differ from the preprint: 54 participants in two trials where the preprint had 30, a plain ChatGPT arm in the second trial, and differences now reported for code writing (85.9% against 67.2%, p < 0.001) and debugging (82.8% against 75.8%, p = 0.041) where the preprint detected none. For students alone no difference is detected in either, and none is detected in time.
+- Because the cited version changed, the source's states are reset to `Needs re-review` and `Needs re-verification`. It is cited in no matrix and no verdict changes.
+
 ## 2026-12-25 — #177: HUM-3 matrices updated after the search and intake
 
 - The three HUM-3 evidence matrices gain 29 rows from 15 `Verified` sources (the eleven sources of the #177 search and four earlier ones); every new row is `Cannot distinguish`, so no verdict changes: the premise stays `Provisional support` at `Very low` certainty and the mechanism and remedy stay `Open`.
