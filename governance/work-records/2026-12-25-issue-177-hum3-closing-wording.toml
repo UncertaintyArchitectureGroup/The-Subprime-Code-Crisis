@@ -2,7 +2,7 @@ record_version = 1
 title = "Issue #177 (HUM-3): closing wording of the card after review 4 and the per-node lines (no row, strength or verdict change)"
 primary_flow = "Hypothesis card wording under governance/hypothesis-evaluation.md for HUM-3: nine non-material points of review 4 of the matrix update, the handoff table's requirements cell and the next step; no matrix row, strength, verdict or source state changes"
 human_decision = "The maintainer approved issue #177 with this plan and merged the matrix update (PR #227) on 2026-12-25 after its implementation record had carried the twelve non-material points of review 4 to the closing step (AC-8)."
-# Pre-review placeholder: the independent review of this change is not yet recorded.
+# Outcome of the latest filed independent review; it is updated when a later review is filed.
 independent_review = "Corrections required"
 
 [changelog]

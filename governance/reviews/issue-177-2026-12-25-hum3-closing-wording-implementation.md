@@ -33,8 +33,8 @@ Review 4 of the matrix update (parts
 [B](issue-177-2026-12-25-hum3-matrix-update-review-4-part-b.md) and
 [C](issue-177-2026-12-25-hum3-matrix-update-review-4-part-c.md)) listed twelve
 non-material points. Nine are applied to the card with the reviewers'
-replacement text, each checked against the source's brief before it was
-applied:
+replacement text (A-N3 was reworded after independent review 1, see below),
+each checked against the source's brief before it was applied:
 
 | Point | Source | Change in the card |
 | --- | --- | --- |
@@ -70,8 +70,9 @@ Two further changes follow from AC-7 (per-node lines posted in #147, #148 and
   C2 sources have not been screened systematically for such a measure
   (P-2026-24 and P-2026-25 were considered for the premise on 2026-12-17 and
   have none).
-- The card's *Next* paragraph and `state.toml` name the final review as the
-  remaining step.
+- The card's *Next* paragraph and `state.toml` name the final review and the
+  #143 update as the remaining steps, and say that P-2026-40 stays
+  `In progress`.
 
 The generated appendix is rebuilt.
 
@@ -92,6 +93,21 @@ the changelog; M2 in this record), and so are its three non-material points
 longer has review 4's exact wording: it says that no change is detected in
 core contributors' formal reviews. The paragraphs above describe the change
 as corrected. No row, strength or verdict changed.
+
+## Corrections after independent review 2
+
+[Review 2](issue-177-2026-12-25-hum3-closing-wording-review-2.md) (2026-12-25,
+`claude-opus-5-6`, head `ac1c3e3`, a check of the corrections after review 1)
+returned `Corrections required`. It found review 1's five points applied
+exactly and the replaced statements true, and one material defect left (M1):
+the bullet of this record about the card's *Next* paragraph had not been
+updated with review 1's N2. M1 and the two non-material points (N1 in this
+record, N2 in the work record) are applied with the reviewer's replacement
+text. No card text, row, strength or verdict changed.
+
+This was the second `Corrections required` on this change, so under the round
+limit of `governance/independent-review.md` the next step is the maintainer's;
+a decision card was posted in the project thread on 2026-12-25.
 
 ## Checks
 

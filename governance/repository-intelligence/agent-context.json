@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "bb0060636a3297cd799fa3f0d102a42756c7b6af7606b07a025a6e47e984d9c1",
+    "digest": "0d6414ba28c0ed76944768c9d380df54afbd82542312298dd50d52cf1d6f36f5",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -1952,7 +1952,7 @@
       {
         "path": "governance/reviews/issue-177-2026-12-25-hum3-closing-wording-implementation.md",
         "identity_mode": "content",
-        "sha256": "43cac4d4f8faa65cd94f665291ef25a082466f2f12fbabd5e64f99bc94dfd18d"
+        "sha256": "2282a403e3af56c100d393091bb1973b6c1b250721f3dc12c1185ac55de6f0c6"
       },
       {
         "path": "governance/reviews/issue-177-2026-12-25-hum3-closing-wording-review-1.md",
@@ -3082,7 +3082,7 @@
       {
         "path": "governance/work-records/2026-12-25-issue-177-hum3-closing-wording.toml",
         "identity_mode": "content",
-        "sha256": "aad08386e03fdefa7a2fe003f3856d80e4502554d275d7026e790840792db7f0"
+        "sha256": "30c22b420a48cb10f49a1839224d48ac569d16db94ac83aeb09b45b3a7731d60"
       },
       {
         "path": "governance/work-records/2026-12-25-issue-177-hum3-final-verification.toml",
