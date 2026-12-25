@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "bcef4fd8cf8a3adc5b199375fc52f08811eb3c0d909f4dcecf9cbaca4ecd6a7a",
+    "digest": "b6cebed721f89052947d615c864b39ef5bb5265cb146a52e09920b66a1a61e5a",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "c5d5dd25f60714aeeb252f6d6a3195d431ec9e1dcdd6ebf03e43a42dfb411f69"
+        "sha256": "2b01d27d4a8f01c94bdcaa6a0ea425287fd85c34e3c9d07bc06ba55fedd25e9b"
       },
       {
         "path": "CITATION.cff",
@@ -232,7 +232,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "eae09c1ee9dfde907b9acfa91e8aceeea45612f5a14c51c311babf4f54185f0b"
+        "sha256": "5e9bc257db7612a69b1257ea70016bddd41f292f978b2162c43613c3ea741240"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -402,7 +402,7 @@
       {
         "path": "evidence/primary/2024-grandel-comcat-documentation-comprehension.md",
         "identity_mode": "content",
-        "sha256": "76e79ae5f401577a8d1ad01ff35c1a73e7dc3c5b8c248f66db893aed5c331e46"
+        "sha256": "3f00188632ca03a0010f15942a6a957c572be2107b2dfe93961386e08ff471ba"
       },
       {
         "path": "evidence/primary/2024-hoffmann-generative-ai-nature-of-work.md",
@@ -842,7 +842,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "3db9ae7bf0c59c77fc85b587f6965d9f15595ff91265cf0588779d2a1570b0ca"
+        "sha256": "6be11809cd10896409e8f43548b07fc0533ae8d12c8f92c29dfe014a81a61807"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -2035,6 +2035,11 @@
         "sha256": "b2d7536b3c728c4dbeb515d8fd0ecabdceea39defb1ae81b979d3c702b6a7fc6"
       },
       {
+        "path": "governance/reviews/issue-177-2026-12-25-p-2026-40-verification-implementation.md",
+        "identity_mode": "content",
+        "sha256": "0d3d7a9a1a91c428556b2580465d8c052cc4fc008cd89ac4ed3fa0fd6970c7c8"
+      },
+      {
         "path": "governance/reviews/issue-181-2026-12-14-derived-verdicts-review-1.md",
         "identity_mode": "content",
         "sha256": "a55fbe99cf263a440b0c933478f833980d195126d229d1c2a4c834f5a8ec7459"
@@ -3098,6 +3103,11 @@
         "path": "governance/work-records/2026-12-25-issue-177-p-2026-40-flow-c.toml",
         "identity_mode": "content",
         "sha256": "1945015cef14a65d14a642f31f479da9f65f095c2a32267e5e276099255d4db9"
+      },
+      {
+        "path": "governance/work-records/2026-12-25-issue-177-p-2026-40-verification.toml",
+        "identity_mode": "content",
+        "sha256": "8357eee271e34ef953968fa995456eccc6843bab54c9835eb6bf112cca640a11"
       },
       {
         "path": "governance/work-records/README.md",
@@ -5172,9 +5182,9 @@
       "id": "P-2026-40",
       "path": "evidence/SOURCES.md",
       "source": "Grandel, Andersen, Huang & Leach, [*ComCat: Expertise-Guided Context Generation to Enhance Code Comprehension*](https://doi.org/10.1145/3742475), ACM Transactions on Software Engineering and Methodology 35(3), Article 82, 13 February 2026 (read as a maintainer-supplied print of the HTML full text); earlier version [arXiv v1](https://arxiv.org/abs/2407.13648v1), 18 July 2024, under another title, retained as history",
-      "evidence_review": "Needs re-review",
-      "integration_audit": "Needs re-verification",
-      "last_verified": "—",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "Verified",
+      "last_verified": "2026-12-25",
       "can_support": "Online experiment by the tool's authors, two trials, 54 developers (15 students, 39 professionals): questions about short C/C++ code whose comments were, at random per question, the original human ones, written by an AI pipeline or, in the second trial only (24 professionals), by plain ChatGPT. Correct answers were 84.7% with the pipeline's comments against 71.4% with human ones (p < 0.001, d = 0.40), and higher on short answers, code writing and, with the smallest effect, debugging (82.8% against 75.8%, p = 0.041); for the students alone no difference was detected in code writing or debugging, and none was detected in time (p = 0.15, no times printed). The plain ChatGPT average was 68.4%, but which participants the pipeline's side of that comparison covers is not stated. There was no version without comments, and the source does not measure volume per receiver, AI-produced code, whether readers checked the comments, or later understanding",
       "current_use": "`REFERENCES.md`",
       "brief_path": "evidence/primary/2024-grandel-comcat-documentation-comprehension.md"
@@ -8438,6 +8448,13 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-177-2026-12-25-p-2026-40-verification-implementation.md",
+      "title": "Issue #177 (HUM-3): final verification of P-2026-40 — implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-181-2026-12-14-derived-verdicts-review-1.md",
       "title": "Issue #181 — phase 2 derived verdicts PR, independent review 1",
       "instructions": [
@@ -9924,6 +9941,13 @@
     {
       "path": "governance/work-records/2026-12-25-issue-177-p-2026-40-flow-c.toml",
       "title": "governance/work-records/2026-12-25-issue-177-p-2026-40-flow-c.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-25-issue-177-p-2026-40-verification.toml",
+      "title": "governance/work-records/2026-12-25-issue-177-p-2026-40-verification.toml",
       "instructions": [
         "AGENTS.md"
       ]

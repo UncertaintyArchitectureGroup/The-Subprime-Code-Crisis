@@ -1,17 +1,42 @@
 +++
 source_ids = ["P-2026-40"]
-evidence_review = "Needs re-review"
-integration_audit = "Needs re-verification"
-last_verified = "—"
-independent_review = "Corrections required"
+evidence_review = "Reviewed brief"
+integration_audit = "Verified"
+last_verified = "2026-12-25"
+verification_id = "issue-177-2026-12-25-p-2026-40-verification-review"
+independent_review = "Confirmed"
 current_use = ["REFERENCES.md"]
 +++
 
 # Grandel et al.: correct answers about short C/C++ code with comments written by an AI pipeline, by the original developers or by plain ChatGPT (54 participants in two trials), and developers' preferences between comments (32 participants)
 
-## Current state — 2026-12-25, #177 AC-6, Flow C: journal version read
+## Final verification proposal — 2026-12-25, #177 (HUM-3)
 
-This section is the current state and supersedes the dated section below it.
+This section supersedes the state sentences of the dated sections below.
+Evidence review is **Reviewed brief** and integration audit is proposed as
+**Verified** with `Last verified` 2026-12-25 in the final verification PR for
+this source
+([implementation record](../../governance/reviews/issue-177-2026-12-25-p-2026-40-verification-implementation.md)).
+The proposal stands only if the independent review of the head that carries
+it is `Confirmed` (record `governance/reviews/issue-177-2026-12-25-p-2026-40-verification-review.md`,
+which is also the `verification_id`) and the PR merges as a merge commit. The
+front-matter value `independent_review = "Confirmed"` is part of that proposal
+(the evidence-state check requires it with `Verified`); the last outcome filed
+before it, for the Flow C change, was `Corrections required`.
+
+- Version check on 2026-12-25: the arXiv abstract page lists v1 only and no
+  journal reference. The journal version read is the article as the maintainer
+  printed it from the publisher's page on 2026-12-25; that page could not be
+  requested from this session, so a later correction notice there, if any,
+  would not have been seen.
+- Uses found on 2026-12-25: `REFERENCES.md`, the registry row and the primary
+  index entry. The HUM-3 card names the source only to say that it is not a
+  matrix row. No report, README, protocol or matrix uses it.
+
+## State at the Flow C change — 2026-12-25, #177 AC-6: journal version read
+
+This section describes the rewrite and supersedes the dated section below it;
+its *States* paragraph is history since the final verification proposal above.
 
 - **Trigger.** The brief of 2026-12-24 was written from the arXiv preprint v1.
   On 2026-12-25 the maintainer supplied a copy of the journal version. A
@@ -27,8 +52,8 @@ This section is the current state and supersedes the dated section below it.
   repository interpretation, hypothesis judgment and strength mark below rests
   on the journal version. The preprint is used only in the differences section,
   for the affiliations, and where a sentence names v1.
-- **States.** Evidence review **Needs re-review**; integration audit **Needs
-  re-verification**; `Last verified` —. These are the reset states that Flow C
+- **States (in the Flow C change, PR #229).** Evidence review **Needs re-review**; integration audit **Needs
+  re-verification**; `Last verified` —. These were the reset states that Flow C
   and the evidence-state gate require in the change that replaces the cited
   version in the registry. The rewritten text below is complete, but
   `Reviewed brief` and any later integration state are for a following change,
@@ -683,7 +708,8 @@ the journal version changes:
   the `REFERENCES.md` entry and the `evidence/primary/README.md` line. All three
   were replaced on 2026-12-25 in the same change.
 - Protocol outcome: **No protocol change**.
-- Integration status: **Needs re-verification**; `Last verified` —.
+- Integration status: **Verified** proposed, `Last verified` 2026-12-25 (see the
+  first section). It was **Needs re-verification** in the Flow C change (PR #229).
 
 ## Independent review
 
@@ -711,6 +737,14 @@ the journal version changes:
   material defect: the reason first recorded here for not applying N1 was not
   accurate. The sentence above is the reviewer's replacement; its three wording
   points (a to c) are applied.
+- After review 2 the maintainer chose, under the round limit, to have the
+  correction applied and the Flow C PR (#229) opened without a further check;
+  that PR recorded `Corrections required` as its outcome and proposed no
+  `Reviewed brief` or `Verified` state.
+- Final verification (2026-12-25): independent review of the head that carries
+  `Reviewed brief` and `Verified`, by a model that wrote neither this brief nor
+  the change, covering also the text changed after review 2;
+  record `governance/reviews/issue-177-2026-12-25-p-2026-40-verification-review.md`.
 - *History: reviews of the text written from the preprint v1, by
   `claude-sonnet-5-6` in clean sessions without the author's notes. They do not
   cover this text.*
