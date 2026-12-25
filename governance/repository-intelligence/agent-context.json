@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "b441c4653ef106e267e285aedf7af2ebe3574b178ce6d8c928658a4b19e877d0",
+    "digest": "4bfb76957bf109e9a70251570af20bcf41e880c6deae7a2ad9ec54d9e14a9f97",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -1983,6 +1983,11 @@
         "path": "governance/reviews/issue-177-2026-12-25-hum3-matrix-update-implementation.md",
         "identity_mode": "content",
         "sha256": "0456804ebe7a26fa213a7ccf64f46722f504105743630d926203865e96897da5"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-25-hum3-matrix-update-review-1.md",
+        "identity_mode": "content",
+        "sha256": "56f1997f3d74136f67ff66293b5d70e264bcfafcfa3f90fdd30f26b731b9e789"
       },
       {
         "path": "governance/reviews/issue-177-2026-12-25-hum3-matrix-update-strength-rating.md",
@@ -8313,6 +8318,13 @@
     {
       "path": "governance/reviews/issue-177-2026-12-25-hum3-matrix-update-implementation.md",
       "title": "Issue #177 (HUM-3): matrix update after the search and intake — implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-25-hum3-matrix-update-review-1.md",
+      "title": "Issue #177 (HUM-3): matrix update after the search and intake, independent review 1",
       "instructions": [
         "AGENTS.md"
       ]
