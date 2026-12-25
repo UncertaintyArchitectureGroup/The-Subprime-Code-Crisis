@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "dd6f85a175a08c878dfd375df32a6197d696d180411c6ee9f59c64724fcfcaaf",
+    "digest": "f90bda5838d1521c4ca6d4b6c0dd4ad2c0bbc0db79152f86a6eaf9c5c0de33c3",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "da6ab419a60b09579f584c79c1698687afd1c9c90da2cf71f30d826699358edd"
+        "sha256": "e5bfa780d75e30b7702a1963c48d6fe6428fc5e28ab2a5b7367fe44c67cd43e2"
       },
       {
         "path": "CITATION.cff",
@@ -232,7 +232,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "5fff271f26aa26b39b00aa9c207219fad127488e70aadbb97c1a687f38642ddc"
+        "sha256": "c381cf6b8c400c6f4a1a7383fe0f06ea22753b1a403bb61976a970a450c2601a"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -632,7 +632,7 @@
       {
         "path": "evidence/primary/2026-he-enterprise-2x-mandate.md",
         "identity_mode": "content",
-        "sha256": "b5dc8b9b7f795454acce7abee48e422b1703e473e3fef8e6228588f903691830"
+        "sha256": "7df001ebf044c868d47f3540448fac4b1afabfc55f709800cfb35f9e833929b6"
       },
       {
         "path": "evidence/primary/2026-hill-specification-artifacts-defects.md",
@@ -842,7 +842,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "d51373d220abde0decc15aae58dca1fe06167c6663fdd209364ea6d8a2f19fdc"
+        "sha256": "19b7aa93136a014ea37e1ff86750d7758ed799b1833b158ca003d1cebe2ffc6d"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -1950,6 +1950,11 @@
         "sha256": "b286b57e91c81880dac8830aa539534cb9d4114a0599b058e914950a455f7cd1"
       },
       {
+        "path": "governance/reviews/issue-177-2026-12-25-hum3-closing-state-implementation.md",
+        "identity_mode": "content",
+        "sha256": "932fe097e3c8fe1f1efa3fa201500d22b8b0aa6cb56c5a9fc9a0c14ee206fb1d"
+      },
+      {
         "path": "governance/reviews/issue-177-2026-12-25-hum3-closing-wording-implementation.md",
         "identity_mode": "content",
         "sha256": "c87bfee60d522f55794cd0aa889cb37dc55348a6fdefce4eda97c23fa51c235c"
@@ -1968,6 +1973,31 @@
         "path": "governance/reviews/issue-177-2026-12-25-hum3-closing-wording-review-3.md",
         "identity_mode": "content",
         "sha256": "855de663c822196676ccc8f20a5e44b5418cd76da7f405f534bd13bb4947db88"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-25-hum3-final-review-check-1.md",
+        "identity_mode": "content",
+        "sha256": "e4ee926cbfe74d62ab7f77446b4a31dcefb15e338fddb4bba866e41cc44915bc"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-25-hum3-final-review-part-a.md",
+        "identity_mode": "content",
+        "sha256": "033418b0f5d0ea9ed2316b84763c454f6b7fff0cd01ba7e08ae5b3529a11b0f3"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-25-hum3-final-review-part-b.md",
+        "identity_mode": "content",
+        "sha256": "ed8736fe7f164e4eb6a595a4139f718f9ba291ce120fc71e955a01164e9c3af0"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-25-hum3-final-review-part-c.md",
+        "identity_mode": "content",
+        "sha256": "0314a6636cf2f25fda33ea06ae4e681d6112499c8dca99265cb784f761f346a5"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-25-hum3-final-review-part-d.md",
+        "identity_mode": "content",
+        "sha256": "54c04c574183890ff5dd33a29d02239535e66c9be96c307ba5e33eb57bfb1459"
       },
       {
         "path": "governance/reviews/issue-177-2026-12-25-hum3-final-verification-implementation.md",
@@ -3135,6 +3165,11 @@
         "sha256": "8b02ec41c0b81bd351466fbf88fa2573841a8f7ebc1888395782f89c855bc0ae"
       },
       {
+        "path": "governance/work-records/2026-12-25-issue-177-hum3-closing-state.toml",
+        "identity_mode": "content",
+        "sha256": "7f0de9d7e651144b345117d37f63b7e20671fbb2f6e8e458ee0b568dd1b9f1e6"
+      },
+      {
         "path": "governance/work-records/2026-12-25-issue-177-hum3-closing-wording.toml",
         "identity_mode": "content",
         "sha256": "d5c97b5a1aebdbdfed8b105f2519c0de5dab7a5aebc362440f0023affb037ff5"
@@ -3222,7 +3257,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "6457fb5dfa3eeb9fa6b7e5d6edac99671db9ebf3c5fd5b5ba3f2b30376eefb32"
+        "sha256": "7ca339a40a5bbab1b09bf9a68aca4969a8d5c33ce27e33474bb89c1185a14b3e"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -3497,7 +3532,7 @@
       {
         "path": "research/hypotheses/HUM-3/card.md",
         "identity_mode": "content",
-        "sha256": "6ddb49606b0729871e58bb5902227b39049be0306411eeefc51b729a0cb8d936"
+        "sha256": "6f68ddd495c4e8df63409e40de0cc1fef7deaa2261b11237479952e1df99382c"
       },
       {
         "path": "research/hypotheses/HUM-3/matrix-mechanism.md",
@@ -3517,7 +3552,7 @@
       {
         "path": "research/hypotheses/HUM-3/state.toml",
         "identity_mode": "content",
-        "sha256": "b9241b20ac689cf6a7ec2ab1fa327a407ef1bf1d40914f518ba4214d0a09a1e3"
+        "sha256": "b0a8fcaa9cd2d5f06b46906f78d65f960d055e3be5463686f0ea73c53c7fe030"
       },
       {
         "path": "research/hypotheses/INT-1/matrix-main.md",
@@ -4801,10 +4836,10 @@
     {
       "id": "P-2026-12",
       "path": "evidence/SOURCES.md",
-      "source": "He, Agarwal, Denisov-Blanch, Azaletskiy, Koyejo & Vasilescu, [*AI Writes Faster Than Humans Can Review*](https://arxiv.org/abs/2607.01904v3), arXiv v3, 11 November 2026 (submitted 3 July); preprint",
-      "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-11-30",
+      "source": "He, Agarwal, Denisov-Blanch, Azaletskiy, Koyejo & Vasilescu, [*AI Writes Faster Than Humans Can Review*](https://arxiv.org/abs/2607.01904v3), arXiv v3, 11 November 2026 (submitted 3 July) (reviewed version, still served at its own URL); arXiv v4, 1 December 2026, is not yet reviewed (Flow C); preprint",
+      "evidence_review": "Needs re-review",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "One firm's observational panel: 1.46× authored PRs with AI adoption (main estimate), review load per reviewer 2×, automated review replacing human coverage; short-horizon quality proxies not worse; same author family as P-2025-12/P-2026-02",
       "current_use": "`REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2026-he-enterprise-2x-mandate.md"
@@ -8389,6 +8424,13 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-177-2026-12-25-hum3-closing-state-implementation.md",
+      "title": "Issue #177 (HUM-3): corrections after the final review, and the reset of P-2026-12 — implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-177-2026-12-25-hum3-closing-wording-implementation.md",
       "title": "Issue #177 (HUM-3): closing wording of the card — implementation record",
       "instructions": [
@@ -8412,6 +8454,41 @@
     {
       "path": "governance/reviews/issue-177-2026-12-25-hum3-closing-wording-review-3.md",
       "title": "Issue #177 (HUM-3): closing wording, independent review 3 (short check)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-25-hum3-final-review-check-1.md",
+      "title": "Issue #177 (HUM-3): final review, check of the corrections",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-25-hum3-final-review-part-a.md",
+      "title": "Issue #177 (HUM-3): final review, part A",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-25-hum3-final-review-part-b.md",
+      "title": "Issue #177 (HUM-3): final review, part B",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-25-hum3-final-review-part-c.md",
+      "title": "Issue #177 (HUM-3): final review, part C",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-25-hum3-final-review-part-d.md",
+      "title": "Issue #177 (HUM-3): final review, part D",
       "instructions": [
         "AGENTS.md"
       ]
@@ -10043,6 +10120,13 @@
     {
       "path": "governance/work-records/2026-12-22-issue-177-hum3-intake-batch-2.toml",
       "title": "governance/work-records/2026-12-22-issue-177-hum3-intake-batch-2.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-25-issue-177-hum3-closing-state.toml",
+      "title": "governance/work-records/2026-12-25-issue-177-hum3-closing-state.toml",
       "instructions": [
         "AGENTS.md"
       ]

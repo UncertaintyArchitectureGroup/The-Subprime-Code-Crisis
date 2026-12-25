@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-25 — #177: corrections after the final review; P-2026-12 reset
+
+- P-2026-12 (He et al.) is reset to `Needs re-review` / `Needs re-verification` / —: arXiv v4 of 1 December 2026 supersedes the v3 that the brief and every use describe. The Flow C re-review is still to do. The HUM-3 premise's only `Supports` row rests on this source.
+- The HUM-3 card is corrected in eight places after the final review of #177 (three cells of the handoff table, the premise paragraph, the self-check sentence, two remedy sentences, *Next*). No row, strength or verdict changes.
+
 ## 2026-12-25 — #177: two HUM-3 matrix rows for P-2026-40
 
 - After its final verification, P-2026-40 (Grandel et al.) enters the HUM-3 mechanism and remedy matrices, each row `Cannot distinguish` and `Weak` (blind double rating, both raters agreed). The matrices now have 13, 23 and 13 rows.

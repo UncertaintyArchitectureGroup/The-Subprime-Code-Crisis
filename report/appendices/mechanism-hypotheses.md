@@ -3339,10 +3339,10 @@ lines. `U` means unmeasured in registered sources.
 
 | Handoff (receiver) | Volume measure | Intake measure | Machine checking available | Registered observations | Owner |
 | --- | --- | --- | --- | --- | --- |
-| Self-check of AI-assisted work (author) | Generated content accepted per session | Delayed unassisted explanation or quiz | Varies | P-2026-05: lower immediate unassisted quiz performance with AI assistance than without; P-2026-15: lower cued recall of one's own code with AI assistance than without, immediately and at 48 hours (learning tasks); P-2026-14: lower comprehension of one's own code with an editing agent than with a restricted chatbot. HUM-1 predicts these results without a volume mechanism, so they cannot separate the two cards | C1 [#146](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/146), HUM-1 |
-| Intent and requirements (product owner, analyst) | Requirement items or pages per reviewer | U | Little | For volume per receiver, none identified. One registered experiment tests an AI tool for the receiver at this handoff: P-2026-17 (with ChatGPT, lower detection of seeded requirements smells with overlapping intervals and no credible time difference; the volume was fixed by the task), a `Cannot distinguish` row of the remedy matrix. The other C2 sources taken in under #147 have not been screened systematically for a measure of volume per receiver; two of them (P-2026-24 and P-2026-25) were considered for the premise on 2026-12-17 and have none | C2 [#147](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/147) |
+| Self-check of AI-assisted work (author) | Generated content accepted per session | Delayed unassisted explanation or quiz | Varies | P-2026-05: lower immediate unassisted quiz performance with AI assistance than without; P-2026-15: lower cued recall of one's own code with AI assistance than without, immediately and at 48 hours (learning tasks); P-2026-14: lower comprehension of one's own code with an editing agent than with a restricted chatbot, with no detected difference on questions about changing the code; P-2026-38: fewer correct answers about one's own program with AI over all participants, with none detected for professionals and researchers alone; P-2023-03, P-2026-10 and P-2026-11: no clear difference on a later or post-test measure, or an imprecise one. HUM-1 predicts the losses without a volume mechanism, so they cannot separate the two cards | C1 [#146](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/146), HUM-1 |
+| Intent and requirements (product owner, analyst) | Requirement items or pages per reviewer | Self-recorded inspection time for a fixed document (P-2026-17, students); not measured against volume per receiver | Little | For volume per receiver, none identified. One registered experiment tests an AI tool for the receiver at this handoff: P-2026-17 (with ChatGPT, lower detection of seeded requirements smells with overlapping intervals and no credible time difference; the volume was fixed by the task), a `Cannot distinguish` row of the remedy matrix. The other C2 sources taken in under #147 have not been screened systematically for a measure of volume per receiver; two of them (P-2026-24 and P-2026-25) were considered for the premise on 2026-12-17 and have none | C2 [#147](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/147) |
 | Design (architect, lead) | Design decisions or documents per reviewer | U | Little | None registered | C2 #147 |
-| Code to review (reviewer) | Changed lines and PRs per reviewer | Active review time per line; elapsed time is a proxy only | Compiler, types, tests | P-2026-12: PRs per reviewer about 2× (3.1× PR volume against a 1.5× reviewer pool; a descriptive organisation-level series of total PR volume, not volume attributed to AI, and a count of changes, not content) and median PR size 35 → 61 lines; P-2025-11: average PR size +154% with adoption (vendor telemetry); P-2026-04: longer elapsed merge time relative to not-yet-adopters, with upward pre-adoption drift (waiting, not volume); P-2026-16: self-reported higher contribution volume and longer review time, with solo maintainers reporting reduced review time approaching or exceeding an increase | C1 #146 |
+| Code to review (reviewer) | Changed lines and PRs per reviewer | Active review time per line; elapsed time is a proxy only | Compiler, types, tests | P-2026-12: PRs per reviewer about 2× (3.1× PR volume against a 1.5× reviewer pool; a descriptive organisation-level series of total PR volume, not volume attributed to AI, and a count of changes, not content) and median PR size 35 → 61 lines; P-2025-11: average PR size +154% with adoption (vendor telemetry); P-2026-04: longer elapsed merge time relative to not-yet-adopters, with upward pre-adoption drift (waiting, not volume); P-2026-16: self-reported higher contribution volume and longer review time, with solo maintainers reporting reduced review time approaching or exceeding an increase. Other results show no rise in size, on measures that are not content per receiver: P-2026-31, smaller human pull requests (additions −14.1%) after maintainers adopt an AI reviewer, which is not upstream AI use; P-2026-32, no difference detected in the median size of developers' own pull requests within developers after agent adoption (adjusted p 0.805); P-2026-35, a flat monthly median size of agent pull requests (ρ = +0.02), with no comparison | C1 #146 |
 | Review to test (tester) | Changes and test cases to assess per tester | U | Test suite | None registered | C1 #146 |
 | Integration, deployment, operation (operator) | Changes per release; alerts and diagnoses per operator | U | Pipelines, monitoring | None registered | C3 [#148](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/148) |
 | User outcomes and economics (owner) | Shipped changes to evaluate per decision | U | Product telemetry | None registered | C4 [#149](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/149) |
@@ -3366,8 +3366,11 @@ to 61 lines; the developer-level model has average pull-request size higher
 with adoption. This is consistent with more new content per reviewer where AI
 use rose. The support is narrow: the per-reviewer ratio is a descriptive
 firm-level series of pull-request counts, not attributed to AI use; content
-per reviewer is not computed as one measure; adoption was not randomised; and
-it is one AI-forward firm. On 2026-12-17 three rows could not distinguish. Faros's vendor
+per reviewer is not computed as one measure; adoption was not randomised; it
+is one AI-forward firm; and in June 2025 that firm set a goal of doubling
+merged pull requests per engineer, a concurrent change (ALT-5) aimed at the
+very count in this ratio (ALT-3), which the per-reviewer series does not
+separate from AI use. These figures are from arXiv v3 of He et al.; a v4 of 1 December 2026 is awaiting re-review (Flow C). On 2026-12-17 three rows could not distinguish. Faros's vendor
 telemetry (P-2025-11) reports average pull-request size up 154% and 98% more
 merged pull requests per developer with adoption, which are measures per
 author with no count of receivers. Chen and Stratton (P-2026-04) find more
@@ -3440,9 +3443,9 @@ distinguish.
   results were known. He et al.'s short-horizon quality proxies that are not
   worse fit ALT-1 as well.
 - Self-check. Two randomised studies and one pseudo-randomised classroom
-  experiment find lower understanding of one's own AI-assisted work, in short
+  experiment find lower understanding after AI-assisted work, in short
   sessions with students, novices or online participants: lower immediate
-  unassisted quiz performance (P-2026-05), lower comprehension of one's own
+  unassisted quiz performance on the newly used library (P-2026-05), lower comprehension of one's own
   code with an editing agent than with a restricted chatbot (P-2026-14), on three of four question types, with no detected
   difference on questions about changing the code (0.741 against 0.750) and no
   detected total difference in a later extension task (0.038, p = .712;
@@ -3522,8 +3525,7 @@ would be `Strong`" in the rubric's second derivation rule. The independent revie
 unchanged AI-assisted workflow on intake time together with later
 understanding or detection. On 2026-12-17 six rows came near with a different outcome.
 
-- AI-written explanation. In Kaufman et al. (P-2026-13) generated comments gave
-  no overall accuracy benefit, and estimated mean responses were longer with
+- AI-written explanation. In Kaufman et al. (P-2026-13) no overall accuracy benefit of generated comments was detected (not significant; no equivalence margin), and estimated mean responses were longer with
   a comment (94.3 s with no comment against 105.3–114.5 s with one; p = 0.022
   for the comment condition overall, with no pairwise tests or intervals
   printed) in one laboratory task. This is what the
@@ -3551,7 +3553,7 @@ understanding or detection. On 2026-12-17 six rows came near with a different ou
   Broccia et al. compares the receiver with and without the tool against the
   unchanged AI-assisted workflow on intake time with later detection: the
   first measures the tool's agreement with human comments, with no receiver
-  and no time, and the second is inspection of documents not produced by AI,
+  and no time, and the second is inspection of documents that the paper does not describe as produced with AI,
   with overlapping intervals. Crupi et al., Broccia et al., Cihan et al. and Du et al. do not review
   output known to be produced with AI assistance by a receiver using the
   tool, which is the remedy's own context; He et al. observe AI-labelled
@@ -3790,8 +3792,10 @@ The matrices now have 13, 23 and 13 rows. The brief owns the figures.
 
 **Next.** [#177](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/177)
 has completed the bounded Flow E search, the Flow A intake of the accepted
-sources, the matrix update of 2026-12-25 and the per-node lines in the
-cluster issues (#147, #148, #149; 2026-12-25); the final review and the #143 update remain. Parts with no public test are routed
+sources, the matrix update of 2026-12-25, the per-node lines in the
+cluster issues (#147, #148, #149) and the #143 update (all by 2026-12-25).
+What remains: the re-review of P-2026-12 against its arXiv v4 (Flow C), on
+which the premise's only `Supports` row rests, the maintainer's decision on the unavailable model-diversity check, and the maintainer's acceptance (AC-8). Parts with no public test are routed
 to primary data or a new published study in the gap map; no pilot or data
 collection is planned.
 
