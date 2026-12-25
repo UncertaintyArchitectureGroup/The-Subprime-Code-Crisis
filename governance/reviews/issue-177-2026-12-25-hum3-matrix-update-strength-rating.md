@@ -39,6 +39,7 @@ The rows' author is claude-fable-5-2. Fable is the `strength-rater` role's alter
 - Both raters read `governance/hypothesis-evaluation.md` only in the sections named, and `evidence/SOURCES.md` only for the in-scope rows; some row cuts let part of the `Can support` or `Current use` text show (stated by the sessions below).
 - The named results for P-2023-03, P-2026-10 and P-2026-11 are stated generally ("the later unaided test results").
 - Both raters are Claude-family models.
+- Note added after review: the brief says GPT, not ChatGPT (named results for P-2026-37).
 
 ## Rater A (`strength-rater`, claude-sonnet-5-6)
 

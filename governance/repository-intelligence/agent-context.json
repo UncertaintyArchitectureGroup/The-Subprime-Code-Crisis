@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "4bfb76957bf109e9a70251570af20bcf41e880c6deae7a2ad9ec54d9e14a9f97",
+    "digest": "cca87a281b73067d75fa35e4dfada2d1fdf07ccdc448b2db25ef4f8c48f442fc",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -422,12 +422,12 @@
       {
         "path": "evidence/primary/2024-tufano-deep-learning-code-reviews.md",
         "identity_mode": "content",
-        "sha256": "7412cc969000b9d787adc37d925fb1bb8f747226d1509fc0be25c670fda06fd7"
+        "sha256": "5f4450aa3792c6515742edf469de4b3179bd94e6580d2ea98a280576ca91733f"
       },
       {
         "path": "evidence/primary/2024-yan-ivie-anchored-explanations.md",
         "identity_mode": "content",
-        "sha256": "fb4ba5f11472759fafb8179dcff46fe70d06be122a754537d8088f03aec531b7"
+        "sha256": "20c7afa216c44cc186c93c907d89966d419f785a30445b48ca75b3f4c3ed2f16"
       },
       {
         "path": "evidence/primary/2024-yeverechyahu-copilot-open-source-innovation.md",
@@ -457,7 +457,7 @@
       {
         "path": "evidence/primary/2025-collante-llms-code-review-process.md",
         "identity_mode": "content",
-        "sha256": "4bd6f3fc2aa8a9e328716129baccfe27974bae795547ac428f630cae635ce382"
+        "sha256": "68d03f6d9ebaaf9a36a3aca51af90cdab2ca13ede9e6fcc049c2bbb1c37a2fdf"
       },
       {
         "path": "evidence/primary/2025-deloitte-genai-q4.md",
@@ -502,7 +502,7 @@
       {
         "path": "evidence/primary/2025-maddila-ai-assisted-fixes-review-comments.md",
         "identity_mode": "content",
-        "sha256": "be3968055dba7265a954f7561fc3478116e9d13b97ffbe974aa1a933f8710397"
+        "sha256": "0efc19e5438dde02d1e1d4e569bf38a469470394afc129ce9414bc6b5e70904f"
       },
       {
         "path": "evidence/primary/2025-mckinsey-ai-adoption-value.md",
@@ -567,7 +567,7 @@
       {
         "path": "evidence/primary/2026-ai-reviewer-maintenance-burden.md",
         "identity_mode": "content",
-        "sha256": "9b4edfda9480c8d9bf67577f430b3a1ee15b45c0a77aa0624720731c6cd57262"
+        "sha256": "59b4d90cc985ff7ad34656f40d118314f568c6a39e32071343604d135817001f"
       },
       {
         "path": "evidence/primary/2026-anthropic-employment-and-organization.md",
@@ -617,7 +617,7 @@
       {
         "path": "evidence/primary/2026-fang-conversation-to-contribution.md",
         "identity_mode": "content",
-        "sha256": "b2ca6e0f8dc0fbeb3c0c0d6cde784b3265bcb7343051638a574c34cba0ea2591"
+        "sha256": "2f6fa26cfdf83622bbae14045e6f0f07264c0453012a5cb9ce41a737c7015e43"
       },
       {
         "path": "evidence/primary/2026-gardella-pair-programming-retention.md",
@@ -647,7 +647,7 @@
       {
         "path": "evidence/primary/2026-khojah-same-scrutiny-more-time.md",
         "identity_mode": "content",
-        "sha256": "fc2eb03c612c36c5a1cf6bbaa26b9a6f5ff0e011271df4cb989868428246c5b2"
+        "sha256": "fe81f169919b39f151663787f53a6cf87a19e75124dab7671d295fb570964040"
       },
       {
         "path": "evidence/primary/2026-kim-generative-ai-solo-entrepreneurship.md",
@@ -667,12 +667,12 @@
       {
         "path": "evidence/primary/2026-martin-lopez-more-code-less-understanding.md",
         "identity_mode": "content",
-        "sha256": "222a8c8d65ac14e35c1b0e5e170ba328f01cfe0d5e96f891b213545e03403185"
+        "sha256": "5997b09bead5e49ce360b65b15963d8c4e1b154df862e04f69b31eff98eaffe0"
       },
       {
         "path": "evidence/primary/2026-meta-radar-low-risk-code-review.md",
         "identity_mode": "content",
-        "sha256": "b382f53bd64b9f53a17b7e2a4f0b609b262277187d6e5d5c1ad9814f27b2544b"
+        "sha256": "49699b8912ea243bf540b3dac8b091637ee31fe3494896fbceb6f4d08ff0ffb4"
       },
       {
         "path": "evidence/primary/2026-metr-productivity-design-update.md",
@@ -717,7 +717,7 @@
       {
         "path": "evidence/primary/2026-working-with-ai-agents-code-test-review.md",
         "identity_mode": "content",
-        "sha256": "8fc18c85190b128c56357aaa229fed461a41faa3136e2a8e8eb645833116155e"
+        "sha256": "a2c2d840ce7e0f11551ed4156fa53f7f0bd317eb02f54e65afda62f364636e85"
       },
       {
         "path": "evidence/primary/2026-writing-code-vs-shipping-code.md",
@@ -732,7 +732,7 @@
       {
         "path": "evidence/primary/2026-yu-habituation-at-the-gate.md",
         "identity_mode": "content",
-        "sha256": "02a386abcdcb929a035011b371aedcac3a23e7fa2003d198e34bc88f4751953a"
+        "sha256": "2d25f3411016b43faa6b3135a6e8070f5b0645757bc8459ddc9df9b35509c2a2"
       },
       {
         "path": "evidence/primary/README.md",
@@ -1982,7 +1982,7 @@
       {
         "path": "governance/reviews/issue-177-2026-12-25-hum3-matrix-update-implementation.md",
         "identity_mode": "content",
-        "sha256": "0456804ebe7a26fa213a7ccf64f46722f504105743630d926203865e96897da5"
+        "sha256": "2818b241aba4d0e7f13fcb7809af07655a036098cb98262f287ecac27c0aa2e5"
       },
       {
         "path": "governance/reviews/issue-177-2026-12-25-hum3-matrix-update-review-1.md",
@@ -1992,7 +1992,7 @@
       {
         "path": "governance/reviews/issue-177-2026-12-25-hum3-matrix-update-strength-rating.md",
         "identity_mode": "content",
-        "sha256": "7d07f225c87633b7bcc2b8555cbb460bfd5a251f47bcb88196ee3b651af5349e"
+        "sha256": "eab30a9156dd94755139776819eed094148c6e89a88cc53c90ee6cf534029ec3"
       },
       {
         "path": "governance/reviews/issue-181-2026-12-14-derived-verdicts-review-1.md",
@@ -3107,7 +3107,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "646523d424067970b47d332dd9ca420423c188734c9b8cdab663d8172a6f242e"
+        "sha256": "d3720900706e007f898aaa84844b9bd19b124a7b0f004757c1f8126a1d2cda7b"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -3382,17 +3382,17 @@
       {
         "path": "research/hypotheses/HUM-3/card.md",
         "identity_mode": "content",
-        "sha256": "fd6c59f2099e507fc3425fc8ada54002062a4f71f650b1403a0291900735e0a1"
+        "sha256": "8d19c59a90f6b5b8c287577e4a9a47d43aa9aadde84078147dda13ffb1e6880e"
       },
       {
         "path": "research/hypotheses/HUM-3/matrix-mechanism.md",
         "identity_mode": "content",
-        "sha256": "e7c666934a72409d6adbc2b1892a779031ae57bed81141ac236cafdd888b69a6"
+        "sha256": "0187c3c3220bbc4241c6fb6192b9f2ffd8d45c7128b24aee66ec6293de5592bb"
       },
       {
         "path": "research/hypotheses/HUM-3/matrix-premise.md",
         "identity_mode": "content",
-        "sha256": "c6af3add7c5545768ed23c47f230a77d83059eff8e14c640535345e798d9b25a"
+        "sha256": "a8c9afef03d6d9f59b244234579b2c3268e3324ca8a12b816992d82c116fca87"
       },
       {
         "path": "research/hypotheses/HUM-3/matrix-remedy.md",
@@ -3667,7 +3667,7 @@
       {
         "path": "research/hypotheses/register.md",
         "identity_mode": "content",
-        "sha256": "68be2fd08c4217f2ca1e1efeb5dd4f9894f3c59ef5974557e74eb0bc4adb6562"
+        "sha256": "ba0f905354381407ddc1ba5e2cefaa4642ca9a88fa4cb2082fe89398e9a82764"
       },
       {
         "path": "research/models.yaml",

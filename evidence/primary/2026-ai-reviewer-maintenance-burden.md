@@ -568,8 +568,7 @@ rule-based bots.
   and a sentence in the card's matrix update. The register is a non-resetting
   `Current use` path.
 - `REFERENCES.md`: bibliography entry added in #177 intake batch 1 (by the
-  calling session). No report, README, map, protocol, hypothesis-register or
-  attribution use.
+  calling session). No report, README, map, protocol or attribution use.
 
 ## Repository integration audit
 

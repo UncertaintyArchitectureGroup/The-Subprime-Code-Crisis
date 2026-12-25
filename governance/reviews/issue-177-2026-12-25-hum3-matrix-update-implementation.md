@@ -104,24 +104,27 @@ reason per group of rows. Two judgment calls:
 - **Favourable or unfavourable remedy results.** P-2026-33 and P-2026-39
   report results favourable to a remedy, P-2026-41 and P-2026-42 results that
   are not. None compares a remedy with the unchanged AI-assisted workflow on
-  intake time with later understanding or detection, the non-favourable
-  results are non-significant differences, and the favourable RADAR result is
-  predicted by selection as well. None is entered as `Supports` or `Weakens`.
+  intake time with later understanding or detection; the non-favourable
+  results are non-significant differences except the rise in reviewers' time
+  in Maddila et al.'s first trial, where the comparator is review without AI
+  patches; and the favourable RADAR result is predicted by selection as well. None is entered as `Supports` or `Weakens`.
 
 ## Independence families
 
 Existing labels are kept: `xu-oss-did` (P-2025-03), `kazemitabaar-novice-rct`
-(P-2023-03) and `gardella-pairing-study` (P-2026-10). Ten labels are new:
-`copilot-review-maintainer-panel` (P-2026-31), `aidev-dataset` (P-2026-32 and
-P-2026-35, which analyse the same public dataset), `meta-internal-telemetry`
+(P-2023-03), `gardella-pairing-study` (P-2026-10) and `aidev-agent-prs`
+(P-2026-32 and P-2026-35, which analyse the public AIDev dataset that the
+DES-1 rows with this label use). Nine labels are new:
+`copilot-review-maintainer-panel` (P-2026-31), `meta-internal-telemetry`
 (P-2026-33 and P-2026-42, one firm's internal telemetry),
 `fang-chat-log-repositories` (P-2026-34), `khojah-label-eye-tracking`
 (P-2026-36), `collante-chatgpt-pr-comparison` (P-2026-37),
 `martin-lopez-comprehension-crossover` (P-2026-38), `ivie-explanation-experiment`
 (P-2026-39), `tufano-automated-review-experiment` (P-2026-41) and
 `singh-hint-writing-study` (P-2026-11). P-2026-38 and P-2026-41 share authors
-and a grant and are separate experiments with separate participants; they
-keep separate labels. No new row is `Supports` or `Weakens`, so no family
+and a grant and are separate experiments with different tasks and samples;
+neither brief states whether any participant took part in both; they keep
+separate labels. No new row is `Supports` or `Weakens`, so no family
 count changes.
 
 ## Strength (E6) and caps (E3)
@@ -157,8 +160,41 @@ remedy matrices are `Open` with certainty `Not assessed` and need no line.
 verify; the unit tests. Every number in the card's new section was checked by
 script to occur in the brief of the source it is attributed to.
 
+## Corrections after independent review 1
+
+[Review 1](issue-177-2026-12-25-hum3-matrix-update-review-1.md) (2026-12-25,
+`claude-sonnet-5-6`, head `96ecb4a`) returned `Corrections required`. It agreed
+with the direction and strength of all 29 rows, the counts and the three
+verdicts, and found nine material defects in prose: six in the card's new
+section and the register sentence (M1 to M6), one in eleven briefs (M7) and
+two in this record (M8, M9). All nine are applied with the reviewer's
+replacement text, in every place named. The rating record gains the note the
+reviewer asked for under M4 and is otherwise unchanged.
+
+Of the seven non-material points, four are applied as written (1, the three
+dated sentences; 3, the family sentence; 5, one label for the AIDev dataset:
+`aidev-dataset` becomes the existing `aidev-agent-prs`, so nine labels are
+new, not ten). Two are applied with the author's wording, because the reviewer
+gave no full replacement: point 2 (the Fang bullet now says there is no
+comparison group and that the pull-request rise is not reliable in the
+time-series models, both from the brief) and point 4 (the brief says "on the
+model's log scale", so the card says that and not "on the model's scale").
+Point 6 (dated sentences in the briefs' first sections, and the Maddila
+brief's sentence that precedes the recorded decision) is not applied: those
+sentences are dated or are followed by the decision. Point 7 is the work
+record's value, set when the outcome is recorded.
+
+No row, direction, strength, count of rows or verdict changed.
+
+**Left open by the review.** The reviewer checked each row against the brief,
+not against the original, and says that `governance/integration-audit.md` asks
+the cluster's independent review for both. The check against the originals is
+left to the final review of #177 (AC-8).
+
 ## Open items for the maintainer (none blocks this PR)
 
 1. P-2026-40: a copy of the later journal version, or an allowed host.
 2. The two readings of originals named above (P-2025-01; P-2026-14, §5.3).
 3. No rater or reviewer is outside the Claude family.
+4. The check of the new rows against the originals (see above) is part of
+   AC-8.

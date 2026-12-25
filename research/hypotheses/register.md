@@ -156,7 +156,8 @@ three parts, each starting `Open`; this adds a card and assesses no evidence.
 On 2026-12-17 #177 assessed the three parts: the premise has `Provisional
 support` at `Very low` certainty, and the mechanism and remedy stay `Open`.
 On 2026-12-25 #177 added 29 `Cannot distinguish` rows to the HUM-3 matrices
-from the sources of its search; no verdict changed.
+from the sources of its search and from four earlier sources; no verdict
+changed.
 No full-chain **Plausible — triangulated** verdict
 is assigned. Under the derived verdicts, that verdict needs `Supports` rows of at
 least `Moderate` strength from two independence families with different study

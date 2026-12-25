@@ -595,7 +595,7 @@ Differences found against the v1 PDF:
   and a sentence in the card's matrix update. The register is a non-resetting
   `Current use` path.
 - `REFERENCES.md`: bibliography entry added in #177 intake batch 1 by the
-  calling session. No report, README, map, protocol or hypothesis-register use.
+  calling session. No report, README, map or protocol use.
 - The #177 Flow E records (strategy, Candidate Register, discovery report and
   search reviews under `governance/reviews/`) mention the candidate; they are
   records, not uses.

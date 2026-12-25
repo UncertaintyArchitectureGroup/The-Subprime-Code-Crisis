@@ -14,10 +14,10 @@
 | P-2026-10 | Cannot distinguish | Moderate | gardella-pairing-study |
 | P-2026-11 | Cannot distinguish | Weak | singh-hint-writing-study |
 | P-2026-31 | Cannot distinguish | Weak | copilot-review-maintainer-panel |
-| P-2026-32 | Cannot distinguish | Weak | aidev-dataset |
+| P-2026-32 | Cannot distinguish | Weak | aidev-agent-prs |
 | P-2026-33 | Cannot distinguish | Weak | meta-internal-telemetry |
 | P-2026-34 | Cannot distinguish | Weak | fang-chat-log-repositories |
-| P-2026-35 | Cannot distinguish | Weak | aidev-dataset |
+| P-2026-35 | Cannot distinguish | Weak | aidev-agent-prs |
 | P-2026-36 | Cannot distinguish | Weak | khojah-label-eye-tracking |
 | P-2026-37 | Cannot distinguish | Weak | collante-chatgpt-pr-comparison |
 | P-2026-38 | Cannot distinguish | Moderate | martin-lopez-comprehension-crossover |

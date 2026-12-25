@@ -424,7 +424,7 @@ versions and dates agree with the original.
   in the HUM-3 matrices (mechanism), each `Cannot distinguish`,
   and a sentence in the card's matrix update. The register is a non-resetting
   `Current use` path.
-- `REFERENCES.md`: bibliography entry added in the batch 2 intake PR (#223) by the calling session. No report, README, map, protocol or hypothesis-register use.
+- `REFERENCES.md`: bibliography entry added in the batch 2 intake PR (#223) by the calling session. No report, README, map or protocol use.
 - The #177 Flow E records under `governance/reviews/` and the handoff
   `governance/memory.md` mention the candidate; they are records, not uses.
 

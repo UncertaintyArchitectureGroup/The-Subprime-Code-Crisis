@@ -158,7 +158,7 @@ with adoption. This is consistent with more new content per reviewer where AI
 use rose. The support is narrow: the per-reviewer ratio is a descriptive
 firm-level series of pull-request counts, not attributed to AI use; content
 per reviewer is not computed as one measure; adoption was not randomised; and
-it is one AI-forward firm. Three rows cannot distinguish. Faros's vendor
+it is one AI-forward firm. On 2026-12-17 three rows could not distinguish. Faros's vendor
 telemetry (P-2025-11) reports average pull-request size up 154% and 98% more
 merged pull requests per developer with adoption, which are measures per
 author with no count of receivers. Chen and Stratton (P-2026-04) find more
@@ -263,7 +263,7 @@ would be `Strong`" in the rubric's second derivation rule. The independent revie
 
 *Remedy.* No registered source compares any of the five remedies with the
 unchanged AI-assisted workflow on intake time together with later
-understanding or detection. Six rows come near with a different outcome.
+understanding or detection. On 2026-12-17 six rows came near with a different outcome.
 
 - AI-written explanation. In Kaufman et al. (P-2026-13) generated comments gave
   no overall accuracy benefit, and estimated mean responses were longer with
@@ -305,7 +305,7 @@ understanding or detection. Six rows come near with a different outcome.
   after these results were known. A `Weakens` entry at `Weak` would not
   change the verdict.
 - Smaller batches, automated tests before handoff and verification returned to
-  the author have no registered test in this framing.
+  the author had no registered test in this framing on 2026-12-17.
 
 In the rating of record both blind raters gave the Kaufman et al. row `Weak`,
 because the paper reports the comment contrast and the response times without
@@ -343,14 +343,16 @@ comparator under measured upstream AI use.
   and diffs per developer per month up 51%, with no count of receivers. Fang
   et al. (P-2026-34) find pull-request openings per repository rising from 5.1
   to 6.3 and commits per repository-month falling from 19.2 to 7.7 after the
-  first logged AI chat. In the study of agent adoption on the AIDev dataset
+  first logged AI chat; there is no comparison group, and the pull-request
+  rise is not reliable in the time-series models. In the study of agent adoption on the AIDev dataset
   (P-2026-32) no difference is detected in the median size of developers' own
   pull requests within developers (adjusted p 0.805).
 - Yu et al. (P-2026-35), on the same dataset, show agent reviews per month
   growing from about 0.4 to about 5.9 thousand (read off a figure) while the
   monthly median pull-request size is flat (ρ = +0.02); reviewers are not
   counted.
-- Three are experiments where the handoff volume is set by design.
+- Three are experiments that do not measure new content per receiver at a
+  handoff.
   Martin-Lopez et al. (P-2026-38) measure a completeness score 42.99 points
   higher with AI in the same time limit (95% CI 36.26 to 49.72), which is
   output per author at a self-check and not content. Tufano et al.
@@ -375,24 +377,26 @@ follows shallower checking to later understanding or detection.
   and approval from 30.1% to 36.8% with experience. In P-2026-32 the four
   review metrics change within reviewers, and against controls no difference
   is detected for any of them (adjusted p 0.090 to 0.877). In Collante et
-  al. (P-2026-37) pull requests with a disclosed ChatGPT conversation merged
+  al. (P-2026-37) pull requests with disclosed GPT use in the conversation merged
   sooner than matched ones (medians about 9 against 23 hours), the opposite of
   "waits longer". Elapsed time is not active checking time, and ALT-1 and
   ALT-5 predict the same observations.
-- Four experiments hold the volume fixed (P-2026-36, P-2026-39, P-2026-41 and
-  P-2026-42), so they cannot show a response to volume. Khojah et al.
+- Three experiments hold the volume fixed (P-2026-36, P-2026-39 and
+  P-2026-41), so they cannot show a response to volume. Khojah et al.
   (P-2026-36) find more fixation time per segment for code labelled as
-  AI-generated (0.33, 95% interval 0.09 to 0.56) and no difference detected
-  in saccade length. In Maddila et al.'s first trial reviewers' page time
-  rose by 6.7% with AI-written patches shown (Table 4; the paper's text says
-  5.5%), in the direction of "more active checking time"; whether it was
-  taken from other work is not recorded.
+  AI-generated (0.33 on the model's log scale, 95% interval 0.09 to 0.56) and no difference detected
+  in saccade length. In a fourth experiment, Maddila et al.'s first trial
+  (P-2026-42), AI-written patches added content to what the reviewer saw,
+  with no measure of its amount, and reviewers' page time rose by 6.7%
+  (Table 4; the paper's text says 5.5%), in the direction of "more active
+  checking time"; whether it was taken from other work is not recorded.
 - Four studies measure understanding after AI-assisted work without a volume
   measure (P-2026-38 and the three described above, P-2023-03, P-2026-10 and
   P-2026-11). In Martin-Lopez et al. correct answers about one's own program
   were lower with AI on average over all participants, with almost no
   difference for BSc students and none detected for professionals and
-  researchers. HUM-1 predicts these results without a volume mechanism.
+  researchers. HUM-1 predicts the same average loss without a volume
+  mechanism.
 
 Both raters gave `Moderate` to the P-2026-38 and P-2026-10 rows (a randomised
 or counterbalanced design without a major concern, with a neighbouring
@@ -410,24 +414,29 @@ intake time together with later understanding or detection.
 - Meta's RADAR (P-2026-33) lands selected low-risk diffs with lower revert and
   production-incident rates than other diffs; eligibility selects lower-risk
   diffs by construction, so selection predicts the same result.
-- In Collante et al. (P-2026-37) elapsed times are shorter with ChatGPT in the
-  conversation, without separating use by reviewers from use by contributors.
+- In Collante et al. (P-2026-37) elapsed times are shorter with GPT in the conversation, without separating use by reviewers from use by contributors.
 - Yan et al. (P-2026-39) find a higher quiz score and lower reported task load
   with explanations anchored to the code than with a chat explainer, with no
   comparison without an explainer and no later outcome.
 - Tufano et al. (P-2026-41) detect no time saving and no gain on injected
-  issues when reviewers start from a ChatGPT review.
-- Maddila et al. (P-2026-42) detect no shorter time to close in either trial
-  (3.0%, p = .095; 0.26%, p = .67).
+  issues when reviewers start from a ChatGPT review; more issues are reported
+  with it (means 11.8 against 7.7).
+- Maddila et al. (P-2026-42) find reviewers' page time higher with patches
+  shown in the first trial (6.7%, Table 4; the paper's text says 5.5%) and
+  detect no shorter time to close in either trial (3.0%, p = .095; 0.26%,
+  p = .67).
 
-A non-significant difference is not evidence of no effect, and none of the
-six measures later understanding, detection or total effort, so no row is
-entered as `Supports` or `Weakens`.
+A non-significant difference is not evidence of no effect. No row is entered
+as `Supports` or `Weakens`: none compares a remedy with the unchanged
+AI-assisted workflow on intake time together with later understanding or
+detection. Tufano et al. measure same-session detection of injected issues
+and RADAR reports reverts and production incidents on selected diffs; none of
+the six measures later understanding or total effort.
 
 *Caps and limits.* The E3 cap applies to P-2026-33 and P-2026-42 (maintainer
 decision of 2026-12-25); their rows are `Weak` by derivation as well.
 P-2026-32 and P-2026-35 use the same public dataset and share one
-independence family, as do the two Meta studies. P-2026-40 is not a row: it
+independence family; the two Meta studies share another. P-2026-40 is not a row: it
 is not `Verified`. Two readings of originals named on 2026-12-17 (P-2025-01
 and P-2026-14, §5.3) are still to do.
 
