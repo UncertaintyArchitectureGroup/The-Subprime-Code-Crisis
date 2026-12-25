@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "1e405520a00cee7d9efa28671a092fba1640ef1dfa4eb32bc37cae15a2a88721",
+    "digest": "f90bda5838d1521c4ca6d4b6c0dd4ad2c0bbc0db79152f86a6eaf9c5c0de33c3",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -232,7 +232,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "c84ab861dbb75269d6a685858087040fd435baa8235b53d83da6d207ce25b80c"
+        "sha256": "c381cf6b8c400c6f4a1a7383fe0f06ea22753b1a403bb61976a970a450c2601a"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -632,7 +632,7 @@
       {
         "path": "evidence/primary/2026-he-enterprise-2x-mandate.md",
         "identity_mode": "content",
-        "sha256": "08dd49bdccca0c56c02b98b495f4a80545ca64ccd8035a0b10861ffaaae61911"
+        "sha256": "7df001ebf044c868d47f3540448fac4b1afabfc55f709800cfb35f9e833929b6"
       },
       {
         "path": "evidence/primary/2026-hill-specification-artifacts-defects.md",
@@ -1952,7 +1952,7 @@
       {
         "path": "governance/reviews/issue-177-2026-12-25-hum3-closing-state-implementation.md",
         "identity_mode": "content",
-        "sha256": "76189c596df03baa5a8f4b59960477a621c63c78abcf91aca36b0a50c571f142"
+        "sha256": "932fe097e3c8fe1f1efa3fa201500d22b8b0aa6cb56c5a9fc9a0c14ee206fb1d"
       },
       {
         "path": "governance/reviews/issue-177-2026-12-25-hum3-closing-wording-implementation.md",
@@ -3167,7 +3167,7 @@
       {
         "path": "governance/work-records/2026-12-25-issue-177-hum3-closing-state.toml",
         "identity_mode": "content",
-        "sha256": "f43b8ee80bc52df00768453232da506332a979981f1aeb0aad2527c9e0156e24"
+        "sha256": "7f0de9d7e651144b345117d37f63b7e20671fbb2f6e8e458ee0b568dd1b9f1e6"
       },
       {
         "path": "governance/work-records/2026-12-25-issue-177-hum3-closing-wording.toml",
@@ -3257,7 +3257,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "353ead2475bce10ccc91e71b34801cdb28544d56dc2e97c618bc4773d91f8dd1"
+        "sha256": "7ca339a40a5bbab1b09bf9a68aca4969a8d5c33ce27e33474bb89c1185a14b3e"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -3532,7 +3532,7 @@
       {
         "path": "research/hypotheses/HUM-3/card.md",
         "identity_mode": "content",
-        "sha256": "c50dd99b46b7342a329672e6cf588934cd52437f84a395d6bdd61af01a74c2eb"
+        "sha256": "6f68ddd495c4e8df63409e40de0cc1fef7deaa2261b11237479952e1df99382c"
       },
       {
         "path": "research/hypotheses/HUM-3/matrix-mechanism.md",
@@ -4836,7 +4836,7 @@
     {
       "id": "P-2026-12",
       "path": "evidence/SOURCES.md",
-      "source": "He, Agarwal, Denisov-Blanch, Azaletskiy, Koyejo & Vasilescu, [*AI Writes Faster Than Humans Can Review*](https://arxiv.org/abs/2607.01904v3), arXiv v3, 11 November 2026 (submitted 3 July); preprint",
+      "source": "He, Agarwal, Denisov-Blanch, Azaletskiy, Koyejo & Vasilescu, [*AI Writes Faster Than Humans Can Review*](https://arxiv.org/abs/2607.01904v3), arXiv v3, 11 November 2026 (submitted 3 July) (reviewed version, still served at its own URL); arXiv v4, 1 December 2026, is not yet reviewed (Flow C); preprint",
       "evidence_review": "Needs re-review",
       "integration_audit": "Needs re-verification",
       "last_verified": "—",

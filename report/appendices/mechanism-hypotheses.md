@@ -3795,8 +3795,7 @@ has completed the bounded Flow E search, the Flow A intake of the accepted
 sources, the matrix update of 2026-12-25, the per-node lines in the
 cluster issues (#147, #148, #149) and the #143 update (all by 2026-12-25).
 What remains: the re-review of P-2026-12 against its arXiv v4 (Flow C), on
-which the premise's only `Supports` row rests, and the maintainer's
-acceptance (AC-8). Parts with no public test are routed
+which the premise's only `Supports` row rests, the maintainer's decision on the unavailable model-diversity check, and the maintainer's acceptance (AC-8). Parts with no public test are routed
 to primary data or a new published study in the gap map; no pilot or data
 collection is planned.
 

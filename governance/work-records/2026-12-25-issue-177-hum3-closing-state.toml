@@ -1,8 +1,11 @@
 record_version = 1
 title = "Issue #177 (HUM-3): corrections after the final review; P-2026-12 reset for its arXiv v4"
 primary_flow = "Corrections after the final independent review of the HUM-3 card (wording; no row or verdict change), with the first step of Flow C for P-2026-12 (state reset to Needs re-review / Needs re-verification because arXiv v4 supersedes v3)"
-human_decision = "The maintainer approved issue #177 with its plan and on 2026-12-25 chose \"Full final review first\" on a decision card about how to close the issue. Where the Flow C re-review of P-2026-12 is done was put to the maintainer on a second decision card on 2026-12-25; this change does not depend on the answer."
-# Pre-review placeholder: the independent review of this change is not yet recorded.
+human_decision = "The maintainer approved issue #177 with its plan and on 2026-12-25 chose \"Full final review first\" on a decision card about how to close the issue. Where the Flow C re-review of P-2026-12 is done was put to the maintainer on a second decision card on 2026-12-25; this change does not depend on the answer (the maintainer then chose the re-review inside #177). After the second Corrections required the maintainer chose \"Fix and open the PR\" on a decision card on 2026-12-25."
+# Final review in four parts (2026-12-25, claude-sonnet-5-6, main 9c68019): Corrections required in each part; no row,
+# strength or verdict wrong. Check of the corrections (head 3f62c87): Corrections required for one registry sentence.
+# Round limit: the maintainer chose "Fix and open the PR"; the last fixes are not independently checked.
+# Records: governance/reviews/issue-177-2026-12-25-hum3-final-review-part-{a,b,c,d}.md and -check-1.md.
 independent_review = "Corrections required"
 
 [changelog]

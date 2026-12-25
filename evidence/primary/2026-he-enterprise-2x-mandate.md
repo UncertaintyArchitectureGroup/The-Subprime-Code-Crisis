@@ -18,8 +18,7 @@ every use describe v3 until the Flow C re-review. Evidence review is
 found by part B of the final independent review of #177
 ([record](../../governance/reviews/issue-177-2026-12-25-hum3-final-review-part-b.md)),
 which compared the two versions only where the HUM-3 card relies on the
-source; that comparison is not a re-review. The state sentences of the dated
-sections below are history.
+source; that comparison is not a re-review. This section supersedes every state and current-version statement below, including those in *Citation, version and access*, *Repository integration audit* and *Independent review*.
 
 ## Final verification proposal — 2026-11-30, #146 (C1)
 
