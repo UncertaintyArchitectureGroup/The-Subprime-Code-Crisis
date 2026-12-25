@@ -1,13 +1,29 @@
 +++
 source_ids = ["P-2026-34"]
 evidence_review = "Reviewed brief"
-integration_audit = "In progress"
-last_verified = "—"
+integration_audit = "Verified"
+last_verified = "2026-12-25"
+verification_id = "issue-177-2026-12-25-hum3-final-verification-review"
 independent_review = "Confirmed"
 current_use = ["REFERENCES.md"]
 +++
 
 # Fang et al.: AI chat logs and repository activity before and after the first logged chat in young open-source repositories (2024 to 2026)
+
+## Final verification proposal — 2026-12-25, #177 (HUM-3)
+
+This section supersedes the state sentences of the dated section below.
+Integration audit is proposed as **Verified** with `Last verified` 2026-12-25 in
+the final verification PR of the HUM-3 intake
+([implementation record](../../governance/reviews/issue-177-2026-12-25-hum3-final-verification-implementation.md)).
+The proposal stands only if the independent review of the head that carries
+it is `Confirmed` (record `governance/reviews/issue-177-2026-12-25-hum3-final-verification-review.md`,
+which is also the `verification_id`) and the PR merges as a merge commit.
+
+- Version check on 2026-12-25: arXiv 2607.05677 lists v1 (the only version) as current, which is the version read.
+- Uses found on 2026-12-25: `REFERENCES.md`, the registry row and the primary
+  index entry. No report, README, protocol or hypothesis-register text uses
+  this source yet.
 
 ## Current state — 2026-12-21, #177 AC-6, intake batch 1
 
@@ -403,9 +419,7 @@ receiving person after AI use rises; ALT-3 predicts that apparent volume
 changes reflect a changed mix or counting; ALT-5 predicts that adoption timing
 and setting explain before-after differences. This source finds, at repository
 level and without a comparison group, more pull requests opened and fewer
-commits and issues after the first logged chat, source-code churn of AI-related
-commits falling month by month within the post-adoption period (total churn
-rising), no detected change in review comments per pull request and reviewers
+commits and issues after the first logged chat, a falling modelled trend in the source-code churn of AI-related commits within the post-adoption period (total churn rising), no detected change in review comments per pull request and reviewers
 described as stable. The pattern is compatible with ALT-3 and ALT-5 as well as
 with the premise and does not separate them: the count rise is confined to pull
 requests while total activity falls and adoption coincides with a project-phase
@@ -576,8 +590,8 @@ Differences found against the v1 PDF:
 
 ## Repository locations using the source
 
-- `REFERENCES.md`: bibliography entry to be added in this PR by the calling
-  session. No report, README, map, protocol or hypothesis-register use.
+- `REFERENCES.md`: bibliography entry added in #177 intake batch 1 by the
+  calling session. No report, README, map, protocol or hypothesis-register use.
 - The #177 Flow E records (strategy, Candidate Register, discovery report and
   search reviews under `governance/reviews/`) mention the candidate; they are
   records, not uses.
@@ -592,14 +606,14 @@ Differences found against the v1 PDF:
   repeats the search on the final tree and records the trace in the batch 1
   implementation record.
 - Protocol outcome: **No protocol change**.
-- Integration status: **In progress**; `Last verified` —. Not proposed as
-  `Verified` in this PR.
+- Integration status: **Verified** proposed, `Last verified` 2026-12-25 (see the
+  first section). It was **In progress** from registration until then.
 
 ## Independent review
 
 - Primary agent: #177 AC-6 intake batch 1 source-reviewer (Claude Opus 5.5,
   `claude-opus-5-5`).
-- Proposed independent reviewer: a model that did not write this brief, in a
+- Independent reviewer: a model that did not write this brief, in a
   clean session without the author's notes, opening the original.
 - Review 1 (Claude Sonnet 5.5, `claude-sonnet-5-5`, head `0a29fb6`):
   **Corrections required**; [record](../../governance/reviews/issue-177-2026-12-21-hum3-intake-batch-1-review-1-part-a.md).
@@ -611,5 +625,9 @@ Differences found against the v1 PDF:
 - Review 3 (short check, Claude Sonnet 5.6, `claude-sonnet-5-6`, head
   `b707a3e`): **Confirmed**;
   [record](../../governance/reviews/issue-177-2026-12-21-hum3-intake-batch-1-review-3.md).
-  Its wording observations on the brief text are not applied, so the text is
-  the one it confirmed; the implementation record lists them.
+  Its wording observation on this brief (N3) was not applied at intake; it is
+  applied in the #177 final verification change, so that sentence differs from
+  the text review 3 confirmed.
+- Final verification (2026-12-25): independent review of the head that carries
+  `Verified`, by a model that wrote neither this brief nor the change;
+  record `governance/reviews/issue-177-2026-12-25-hum3-final-verification-review.md`.

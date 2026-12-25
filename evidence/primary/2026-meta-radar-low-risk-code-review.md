@@ -1,13 +1,29 @@
 +++
 source_ids = ["P-2026-33"]
 evidence_review = "Reviewed brief"
-integration_audit = "In progress"
-last_verified = "—"
+integration_audit = "Verified"
+last_verified = "2026-12-25"
+verification_id = "issue-177-2026-12-25-hum3-final-verification-review"
 independent_review = "Confirmed"
 current_use = ["REFERENCES.md"]
 +++
 
 # Adams et al. (Meta): RADAR, automated review and landing of low-risk diffs at Meta, with the firm's own figures on code volume and review timeliness
+
+## Final verification proposal — 2026-12-25, #177 (HUM-3)
+
+This section supersedes the state sentences of the dated section below.
+Integration audit is proposed as **Verified** with `Last verified` 2026-12-25 in
+the final verification PR of the HUM-3 intake
+([implementation record](../../governance/reviews/issue-177-2026-12-25-hum3-final-verification-implementation.md)).
+The proposal stands only if the independent review of the head that carries
+it is `Confirmed` (record `governance/reviews/issue-177-2026-12-25-hum3-final-verification-review.md`,
+which is also the `verification_id`) and the PR merges as a merge commit.
+
+- Version check on 2026-12-25: arXiv 2605.30208 lists v1 and v2; v2 is current and is the version read.
+- Uses found on 2026-12-25: `REFERENCES.md`, the registry row and the primary
+  index entry. No report, README, protocol or hypothesis-register text uses
+  this source yet.
 
 ## Current state — 2026-12-21, #177 AC-6, intake batch 1
 
@@ -537,9 +553,9 @@ match the original.
 
 ## Repository locations using the source
 
-- `REFERENCES.md`: bibliography entry to be added in this PR by the calling
-  session. No report, README, map, protocol, hypothesis-register or attribution
-  use.
+- `REFERENCES.md`: bibliography entry added in #177 intake batch 1 by the
+  calling session. No report, README, map, protocol, hypothesis-register or
+  attribution use.
 
 ## Repository integration audit
 
@@ -551,16 +567,18 @@ match the original.
   `REFERENCES.md`, `evidence/`, `research/`, `TERMINOLOGY_AND_ATTRIBUTION.md`,
   `GLOSSARY.md` and `DOCTRINE.md`: no hits. The #177 search records under
   `governance/reviews/` mention candidate H43.
-- Claim-to-source trace: no repository claim uses the source yet; the only
-  planned use is the `REFERENCES.md` entry.
+- Claim-to-source trace: no report, README, protocol or register claim uses the
+  source; the material uses are the registry row, the primary index entry and
+  the `REFERENCES.md` entry.
 - Protocol outcome: **No protocol change**.
-- Integration status: **In progress**. `Last verified`: —.
+- Integration status: **Verified** proposed, `Last verified` 2026-12-25 (see the
+  first section). It was **In progress** from registration until then.
 
 ## Independent review
 
 - Primary agent: #177 AC-6 intake batch 1 source-reviewer (Claude Opus 5.5,
   `claude-opus-5-5`).
-- Proposed independent reviewer: a different model in a clean session without
+- Independent reviewer: a different model in a clean session without
   the author's notes, opening the original.
 - Review 1 (Claude Sonnet 5.5, `claude-sonnet-5-5`, head `0a29fb6`):
   **Corrections required**; [record](../../governance/reviews/issue-177-2026-12-21-hum3-intake-batch-1-review-1-part-b.md).
@@ -573,5 +591,7 @@ match the original.
 - Review 3 (short check, Claude Sonnet 5.6, `claude-sonnet-5-6`, head
   `b707a3e`): **Confirmed**;
   [record](../../governance/reviews/issue-177-2026-12-21-hum3-intake-batch-1-review-3.md).
-  Its wording observations on the brief text are not applied, so the text is
-  the one it confirmed; the implementation record lists them.
+  Review 3 listed no wording observation on this brief that was left unapplied.
+- Final verification (2026-12-25): independent review of the head that carries
+  `Verified`, by a model that wrote neither this brief nor the change;
+  record `governance/reviews/issue-177-2026-12-25-hum3-final-verification-review.md`.

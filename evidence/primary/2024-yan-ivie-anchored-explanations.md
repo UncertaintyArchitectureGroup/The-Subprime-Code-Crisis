@@ -1,13 +1,29 @@
 +++
 source_ids = ["P-2026-39"]
 evidence_review = "Reviewed brief"
-integration_audit = "In progress"
-last_verified = "—"
+integration_audit = "Verified"
+last_verified = "2026-12-25"
+verification_id = "issue-177-2026-12-25-hum3-final-verification-review"
 independent_review = "Confirmed"
 current_use = ["REFERENCES.md"]
 +++
 
 # Yan et al.: immediate understanding of just-generated code with explanations placed beside the code, compared with a chat explainer (32 programmers, laboratory study)
+
+## Final verification proposal — 2026-12-25, #177 (HUM-3)
+
+This section supersedes the state sentences of the dated section below.
+Integration audit is proposed as **Verified** with `Last verified` 2026-12-25 in
+the final verification PR of the HUM-3 intake
+([implementation record](../../governance/reviews/issue-177-2026-12-25-hum3-final-verification-implementation.md)).
+The proposal stands only if the independent review of the head that carries
+it is `Confirmed` (record `governance/reviews/issue-177-2026-12-25-hum3-final-verification-review.md`,
+which is also the `verification_id`) and the PR merges as a merge commit.
+
+- Version check on 2026-12-25: arXiv 2403.02491 lists v1 (the only version) as current, which is the version read; the publisher's version was not opened (dl.acm.org is refused), which is a stated limit.
+- Uses found on 2026-12-25: `REFERENCES.md`, the registry row and the primary
+  index entry. No report, README, protocol or hypothesis-register text uses
+  this source yet.
 
 ## Current state — 2026-12-24, #177 AC-6, intake batch 3
 
@@ -405,7 +421,7 @@ The record's numbers agree with the original. Differences and gaps:
 
 ## Repository locations using the source
 
-- `REFERENCES.md`: bibliography entry added in this PR by the calling session. No
+- `REFERENCES.md`: bibliography entry added in the batch 3 intake PR (#225) by the calling session. No
   report, README, map, protocol or hypothesis-register use.
 - The #177 Flow E records under `governance/reviews/` mention the candidate; they
   are records, not uses.
@@ -419,14 +435,17 @@ The record's numbers agree with the original. Differences and gaps:
   No duplicate in `evidence/SOURCES.md`, also by author names. The calling session
   repeats the search on the final tree and records the trace.
 - Protocol outcome: **No protocol change**.
-- Integration status: **In progress**; `Last verified` —. Not proposed as
-  `Verified` in this PR.
+- Integration status: **Verified** proposed, `Last verified` 2026-12-25 (see the
+  first section). It was **In progress** from registration until then.
 
 ## Independent review
 
 - Primary agent: #177 AC-6 intake batch 3 source-reviewer (Claude Opus 5.6,
   `claude-opus-5-6`).
 - Independent reviewer: `claude-sonnet-5-6`, clean sessions without the author's notes.
-- Review 1, part A (head `d5d9268`): **Corrections required**; [record](../../governance/reviews/issue-177-2026-12-24-hum3-intake-batch-3-review-1-part-a.md). Its findings are applied in this text; where one was applied with a difference, the batch 3 implementation record says so. No `Verified` state is proposed.
+- Review 1, part A (head `d5d9268`): **Corrections required**; [record](../../governance/reviews/issue-177-2026-12-24-hum3-intake-batch-3-review-1-part-a.md). Its findings are applied in this text; where one was applied with a difference, the batch 3 implementation record says so. No `Verified` state was proposed at that head.
 - Review 2 (head `0d8357a`, a check of the corrections after review 1): **Corrections required**, for one sentence of the batch 3 implementation record; [record](../../governance/reviews/issue-177-2026-12-24-hum3-intake-batch-3-review-2.md). The sentence is corrected, and the wording observations that concern this brief are applied in this text.
-- Review 3 (head `b9e2fbd`, a short check of the corrections after review 2): **Confirmed**; [record](../../governance/reviews/issue-177-2026-12-24-hum3-intake-batch-3-review-3.md). No `Verified` state is proposed.
+- Review 3 (head `b9e2fbd`, a short check of the corrections after review 2): **Confirmed**; [record](../../governance/reviews/issue-177-2026-12-24-hum3-intake-batch-3-review-3.md). No `Verified` state was proposed at that head.
+- Final verification (2026-12-25): independent review of the head that carries
+  `Verified`, by a model that wrote neither this brief nor the change;
+  record `governance/reviews/issue-177-2026-12-25-hum3-final-verification-review.md`.

@@ -1,13 +1,29 @@
 +++
 source_ids = ["P-2026-38"]
 evidence_review = "Reviewed brief"
-integration_audit = "In progress"
-last_verified = "—"
+integration_audit = "Verified"
+last_verified = "2026-12-25"
+verification_id = "issue-177-2026-12-25-hum3-final-verification-review"
 independent_review = "Confirmed"
 current_use = ["REFERENCES.md"]
 +++
 
 # Martin-Lopez et al.: task completeness and answers to questions about one's own code, with and without AI assistants (69 students, researchers and professional developers)
+
+## Final verification proposal — 2026-12-25, #177 (HUM-3)
+
+This section supersedes the state sentences of the dated section below.
+Integration audit is proposed as **Verified** with `Last verified` 2026-12-25 in
+the final verification PR of the HUM-3 intake
+([implementation record](../../governance/reviews/issue-177-2026-12-25-hum3-final-verification-implementation.md)).
+The proposal stands only if the independent review of the head that carries
+it is `Confirmed` (record `governance/reviews/issue-177-2026-12-25-hum3-final-verification-review.md`,
+which is also the `verification_id`) and the PR merges as a merge commit.
+
+- Version check on 2026-12-25: the file served at the author's address has the same SHA-256 (`2e228e9a…58207c85f`) as the copy read; the publisher's version was not opened (ieeexplore.ieee.org is refused), which is a stated limit.
+- Uses found on 2026-12-25: `REFERENCES.md`, the registry row and the primary
+  index entry. No report, README, protocol or hypothesis-register text uses
+  this source yet.
 
 ## Current state — 2026-12-21, #177 AC-6, intake batch 2
 
@@ -448,7 +464,7 @@ Its main numbers match the original. Differences found:
 
 ## Repository locations using the source
 
-- `REFERENCES.md`: bibliography entry added in this change. No report, README, map, protocol or hypothesis-register use.
+- `REFERENCES.md`: bibliography entry added in the batch 2 intake PR (#223). No report, README, map, protocol or hypothesis-register use.
 - The #177 Flow E records (Candidate Register, search arms, discovery report,
   search reviews and the batch 1 implementation record under
   `governance/reviews/`) mention the candidate; they are records, not uses.
@@ -464,8 +480,8 @@ Its main numbers match the original. Differences found:
   repeats the search on the final tree and records the trace in the batch 2
   implementation record.
 - Protocol outcome: **No protocol change**.
-- Integration status: **In progress**; `Last verified` —. Not proposed as
-  `Verified` in this change.
+- Integration status: **Verified** proposed, `Last verified` 2026-12-25 (see the
+  first section). It was **In progress** from registration until then.
 
 ## Independent review
 
@@ -475,3 +491,4 @@ Its main numbers match the original. Differences found:
 - Review 1 (Claude Sonnet 5.6, `claude-sonnet-5-6`, head `fe6133f`): **Corrections required**; [record](../../governance/reviews/issue-177-2026-12-21-hum3-intake-batch-2-review-1-part-b.md). Its findings are applied in this text; where one was applied with a difference, the batch 2 implementation record says so.
 - Review 2 (Claude Sonnet 5.6, `claude-sonnet-5-6`, head `76812b6`): **Corrections required** (state wording); [record](../../governance/reviews/issue-177-2026-12-21-hum3-intake-batch-2-review-2-part-b.md). Applied in this text.
 - Review 3 (Claude Sonnet 5.6, `claude-sonnet-5-6`, head `ba3efd1`): **Confirmed** (check of the corrections after review 2); [record](../../governance/reviews/issue-177-2026-12-21-hum3-intake-batch-2-review-3.md).
+- Final verification (2026-12-25): independent review of the head that carries `Verified`, by a model that wrote neither this brief nor the change; record `governance/reviews/issue-177-2026-12-25-hum3-final-verification-review.md`.

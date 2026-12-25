@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-25 — #177: final verification of the HUM-3 intake sources
+
+- Eleven of the twelve sources registered by the HUM-3 intake (P-2026-31 to P-2026-39, P-2026-41 and P-2026-42) move from integration audit `In progress` to `Verified`, dated 2026-12-25, after a version check of each original and a search of every repository use; the proposal stands only with a `Confirmed` independent review of the head that carries it.
+- P-2026-40 stays `In progress`: a later journal version of that work could not be opened.
+- Four wording observations left open by the batch 1 review are applied (registry row and brief of P-2026-34, brief of P-2026-31, one index sentence). No finding, direction, strength mark, verdict, matrix row, report text or protocol changed.
+
 ## 2026-12-24 — #177: HUM-3 source intake, batch 3 (remedy)
 
 - Register four works accepted by the HUM-3 search as P-2026-39 (Yan et al.), P-2026-40 (Grandel et al.), P-2026-41 (Tufano et al.) and P-2026-42 (Maddila et al., Meta) with evidence briefs, index entries and bibliography entries; each finding carries a locator and, where the text allows, a verbatim quote.
