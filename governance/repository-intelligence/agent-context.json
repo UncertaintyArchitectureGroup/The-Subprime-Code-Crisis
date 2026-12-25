@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "32b71b2b921e7f9d8f9820f362e7683e968903c86e75c2acc5a4ee641989b2e8",
+    "digest": "3efdfb95829c36be42dbba36fec81eec172cc8cfb6553b30aa57c901d600cf52",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -2058,6 +2058,11 @@
         "path": "governance/reviews/issue-177-2026-12-25-p-2026-40-verification-implementation.md",
         "identity_mode": "content",
         "sha256": "13644caad9fc23caa4b15c25f6ba6d3951bc0bceb76178297a15682cf27d0e9c"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-25-p-2026-40-verification-review-1.md",
+        "identity_mode": "content",
+        "sha256": "0af97183930650ca62389ec9c11d7f83dc9992d74ecf7d83e45a1d08da3f8fcf"
       },
       {
         "path": "governance/reviews/issue-181-2026-12-14-derived-verdicts-review-1.md",
@@ -8503,6 +8508,13 @@
     {
       "path": "governance/reviews/issue-177-2026-12-25-p-2026-40-verification-implementation.md",
       "title": "Issue #177 (HUM-3): final verification of P-2026-40 — implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-25-p-2026-40-verification-review-1.md",
+      "title": "Issue #177 (HUM-3): P-2026-40, final verification review",
       "instructions": [
         "AGENTS.md"
       ]
