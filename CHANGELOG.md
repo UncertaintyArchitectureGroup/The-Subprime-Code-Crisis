@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-25 — #177: P-2026-12 re-read from arXiv v4
+
+- The brief of P-2026-12 (He et al.) is rewritten from arXiv v4 (1 December 2026), with v3 kept as history; the registry row, the index line and the `REFERENCES.md` entry now cite v4. The data, the review-load findings and the quality proxies are the same in both versions. In v4 the authors no longer report a gain growing to 2× at nine months and say the effect of AI on the company lies between about 1.5× and 2.09× and cannot be placed within that range.
+- Three HUM-3 card sentences are updated. No row, strength or verdict changes in any hypothesis. The source stays `Needs re-review` / `Needs re-verification` / — until its separate final verification.
+
 ## 2026-12-25 — #177: corrections after the final review; P-2026-12 reset
 
 - P-2026-12 (He et al.) is reset to `Needs re-review` / `Needs re-verification` / —: arXiv v4 of 1 December 2026 supersedes the v3 that the brief and every use describe. The Flow C re-review is still to do. The HUM-3 premise's only `Supports` row rests on this source.

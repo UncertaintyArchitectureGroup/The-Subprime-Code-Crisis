@@ -192,8 +192,8 @@ A source appearing here is not automatically peer reviewed, independently valida
 
 ### P-2026-12 — An enterprise "2×" mandate and review load
 
-- He, Agarwal, Denisov-Blanch, Azaletskiy, Koyejo & Vasilescu. [*AI Writes Faster Than Humans Can Review: A Longitudinal Study of an Enterprise "2×" Mandate*](https://arxiv.org/abs/2607.01904v3). arXiv v3, 11 November 2026 (first submitted 3 July 2026).
-- Preprint. [Evidence brief](evidence/primary/2026-he-enterprise-2x-mandate.md) records the adoption estimates, review-load and coverage changes, null short-horizon quality proxies and shared authorship with P-2025-12 and P-2026-02.
+- He, Agarwal, Denisov-Blanch, Azaletskiy, Koyejo & Vasilescu. [*AI Writes Faster Than Humans Can Review: A Longitudinal Study of an Enterprise "2×" Mandate*](https://arxiv.org/abs/2607.01904v4). arXiv v4, 1 December 2026 (v1: 2 July 2026; [v3](https://arxiv.org/abs/2607.01904v3): 10 November 2026, retained as history).
+- Preprint. [Evidence brief](evidence/primary/2026-he-enterprise-2x-mandate.md) records the adoption estimates, review-load and coverage changes, short-horizon quality proxies with no harm detected, the differences between v3 and v4, and shared authorship with P-2025-12 and P-2026-02.
 
 ### P-2026-13 — Judging LLM-generated assertions
 

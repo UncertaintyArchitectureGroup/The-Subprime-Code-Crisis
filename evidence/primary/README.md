@@ -41,7 +41,7 @@ This directory contains evidence briefs for original empirical studies.
 - **P-2026-09** — [Armesto and Kolb: orchestrated agentic delivery](2026-armesto-orchestrated-delivery.md). Retrospective, vendor-authored, descriptive; modelled effort.
 - **P-2026-10** — [Gardella et al.: Copilot versus a human pair](2026-gardella-pair-programming-retention.md). Higher performance, lower workload; imprecise one-week retest.
 - **P-2026-11** — [Singh et al.: deferred AI hints](2026-singh-deferred-ai-hints.md). Better hints at more time; no significant learning difference.
-- **P-2026-12** — [He et al.: an enterprise "2×" mandate and review load](2026-he-enterprise-2x-mandate.md). arXiv v3; observational panel; same author family as P-2025-12 and P-2026-02.
+- **P-2026-12** — [He et al.: an enterprise "2×" mandate and review load](2026-he-enterprise-2x-mandate.md). arXiv v4 (v3 as history); observational panel with descriptive review series; same author family as P-2025-12 and P-2026-02.
 - **P-2026-13** — [Kaufman et al.: judging LLM-generated assertions](2026-kaufman-llm-assertion-judgment.md). Poor accuracy on incorrect assertions; comments no overall help.
 - **P-2026-14** — [Balepur et al.: coding agents and comprehension](2026-balepur-agent-comprehension.md). Randomized; higher initial success, lower comprehension.
 - **P-2026-15** — [Bergh et al.: ChatGPT, recall and ownership](2026-bergh-chatgpt-retention-ownership.md). Higher scores, lower recall, no detected difference in decay.
