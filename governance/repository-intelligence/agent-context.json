@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "72b6f4259f6637c17cde2acbb0b4e016769e1605badf460c65a1b2f34cf07bba",
+    "digest": "cbba04aaedfa2ad1c86e0e91407674e9ad83882d15d1cff0c9e25cfc3fbe14eb",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -1973,6 +1973,26 @@
         "path": "governance/reviews/issue-177-2026-12-25-hum3-closing-wording-review-3.md",
         "identity_mode": "content",
         "sha256": "855de663c822196676ccc8f20a5e44b5418cd76da7f405f534bd13bb4947db88"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-25-hum3-final-review-part-a.md",
+        "identity_mode": "content",
+        "sha256": "033418b0f5d0ea9ed2316b84763c454f6b7fff0cd01ba7e08ae5b3529a11b0f3"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-25-hum3-final-review-part-b.md",
+        "identity_mode": "content",
+        "sha256": "ed8736fe7f164e4eb6a595a4139f718f9ba291ce120fc71e955a01164e9c3af0"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-25-hum3-final-review-part-c.md",
+        "identity_mode": "content",
+        "sha256": "0314a6636cf2f25fda33ea06ae4e681d6112499c8dca99265cb784f761f346a5"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-25-hum3-final-review-part-d.md",
+        "identity_mode": "content",
+        "sha256": "54c04c574183890ff5dd33a29d02239535e66c9be96c307ba5e33eb57bfb1459"
       },
       {
         "path": "governance/reviews/issue-177-2026-12-25-hum3-final-verification-implementation.md",
@@ -8429,6 +8449,34 @@
     {
       "path": "governance/reviews/issue-177-2026-12-25-hum3-closing-wording-review-3.md",
       "title": "Issue #177 (HUM-3): closing wording, independent review 3 (short check)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-25-hum3-final-review-part-a.md",
+      "title": "Issue #177 (HUM-3): final review, part A",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-25-hum3-final-review-part-b.md",
+      "title": "Issue #177 (HUM-3): final review, part B",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-25-hum3-final-review-part-c.md",
+      "title": "Issue #177 (HUM-3): final review, part C",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-25-hum3-final-review-part-d.md",
+      "title": "Issue #177 (HUM-3): final review, part D",
       "instructions": [
         "AGENTS.md"
       ]
