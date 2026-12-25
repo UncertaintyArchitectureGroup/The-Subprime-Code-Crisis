@@ -6,6 +6,15 @@
 | P-2025-11 | Cannot distinguish | Weak | faros-vendor-telemetry |
 | P-2026-04 | Cannot distinguish | Weak | jellyfish-firm-telemetry |
 | P-2026-16 | Cannot distinguish | Weak | linux-foundation-survey |
+| P-2025-03 | Cannot distinguish | Weak | xu-oss-did |
+| P-2026-31 | Cannot distinguish | Weak | copilot-review-maintainer-panel |
+| P-2026-32 | Cannot distinguish | Weak | aidev-dataset |
+| P-2026-33 | Cannot distinguish | Weak | meta-internal-telemetry |
+| P-2026-34 | Cannot distinguish | Weak | fang-chat-log-repositories |
+| P-2026-35 | Cannot distinguish | Weak | aidev-dataset |
+| P-2026-38 | Cannot distinguish | Moderate | martin-lopez-comprehension-crossover |
+| P-2026-41 | Cannot distinguish | Weak | tufano-automated-review-experiment |
+| P-2026-42 | Cannot distinguish | Weak | meta-internal-telemetry |
 
 **Assessment —** direction: Supports · certainty: Very low · start: Moderate · downgrades: indirectness, risk of bias · triangulated: no · derived: yes
 

@@ -5,7 +5,7 @@ integration_audit = "Verified"
 last_verified = "2026-12-25"
 verification_id = "issue-177-2026-12-25-hum3-final-verification-review"
 independent_review = "Confirmed"
-current_use = ["REFERENCES.md"]
+current_use = ["REFERENCES.md", "report/appendices/mechanism-hypotheses.md"]
 +++
 
 # Yu et al.: approval rate, inline comments and time to review of 400 repeat reviewers of AI-agent pull requests on GitHub (January to July 2025)
@@ -515,6 +515,10 @@ Differences found against the v1 PDF:
 
 ## Repository locations using the source
 
+- `report/appendices/mechanism-hypotheses.md` (new in #177, 2026-12-25): rows
+  in the HUM-3 matrices (premise and mechanism), each `Cannot distinguish`,
+  and a sentence in the card's matrix update. The register is a non-resetting
+  `Current use` path.
 - `REFERENCES.md`: bibliography entry added in the batch 2 intake PR (#223) by the calling session. No report, README, map, protocol or hypothesis-register use.
 - The #177 Flow E records under `governance/reviews/` mention the candidate;
   they are records, not uses.

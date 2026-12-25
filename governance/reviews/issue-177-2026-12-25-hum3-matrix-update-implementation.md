@@ -1,0 +1,164 @@
+# Issue #177 (HUM-3): matrix update after the search and intake — implementation record
+
+Date: 2026-12-25. Owning issue: [#177](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/177)
+(AC-6, second half). Live plan: [#143](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/143).
+Branch: `issue-177-hum3-matrix-update`, from `main` at `5253ad9`.
+Primary flow: hypothesis assessment under `governance/hypothesis-evaluation.md`
+(*Evidence matrix*, *Derived verdicts* E1 to E8), in the pipeline order of
+`research/workflow.yaml` (rate, assess, review). No source changes state. Model:
+the [record of 2026-12-17](issue-177-2026-12-17-hum3-matrices-implementation.md).
+
+This is the author's record (Claude Fable 5.2, `claude-fable-5-2`, in the
+hypothesis-steward role). It is not an independent review.
+
+## Start-of-work declaration
+
+- Active issue and live master plan: #177 (HUM-3), AC-6; #143.
+- Role: the calling session (`claude-fable-5-2`) as `hypothesis-steward`. The
+  raters ran on claude-sonnet-5-6 and claude-opus-5-6; the reviewer runs on a
+  model that wrote neither the rows nor this change.
+- Maintainer approval: the maintainer approved #177 with this plan; merged the
+  final verification (PR #226) on 2026-12-25 after the matrix update had been
+  named as the next step; and decided the E3 question on 2026-12-25 ("Cap both
+  at Weak", decision card in the project thread).
+- Files in scope: `research/hypotheses/HUM-3/` (card, three matrices,
+  `state.toml`); `research/hypotheses/register.md`; the generated
+  `report/appendices/mechanism-hypotheses.md`; `governance/hypothesis-evaluation.md`
+  (one sentence, *Caps*); eleven briefs and their registry rows (`Current use`;
+  two briefs also one sentence on the cap decision); `CHANGELOG.md`;
+  `governance/memory.md`; this record; the rating record; the review records;
+  the work record; RI output.
+- Evidence review required: no new source. Integration audit: the register is
+  a non-resetting `Current use` path (`governance/status-model.md`), so no
+  state, date or `verification_id` changes.
+- Substantive-change discussion: one rule sentence changes, with the
+  maintainer's prior decision (see *Caps*).
+
+## What changed
+
+1. **Rows.** 29 rows from 15 `Verified` sources, every one `Cannot
+   distinguish`: 9 in the premise matrix, 14 in the mechanism matrix, 6 in the
+   remedy matrix. The matrices now have 13, 22 and 12 rows.
+2. **Verdicts.** None changes. The premise stays `Provisional support` at
+   `Very low` certainty from the one `Supports` row (P-2026-12); the mechanism
+   and the remedy stay `Open`. The assessment lines and the premise's
+   pre-registration line are unchanged.
+3. **Card.** A dated section *Matrix update after the search and intake (#177
+   AC-6), 2026-12-25*; one sentence in the status paragraph; two sentences of
+   the 2026-12-17 assessment that said a source was not yet a row; the *Next*
+   paragraph. The statement, predictions, falsifiers, rivals and method fields
+   are unchanged.
+4. **Register skeleton.** The row counts of the HUM-3 gap map (1 / 0 / 12,
+   0 / 0 / 22, 0 / 0 / 12) and three dated half-sentences. The summary of
+   findings is unchanged.
+5. **Rule text.** *Caps (#181, E3)* names P-2026-33 and P-2026-42 as decided
+   cases (maintainer decision of 2026-12-25). The two briefs' *Facts for the E3
+   cap* paragraphs gain one sentence recording the decision.
+6. **Uses.** The eleven sources of the HUM-3 intake gain
+   `report/appendices/mechanism-hypotheses.md` in `current_use`, in the registry
+   row and in the brief's list of repository locations. The four earlier
+   sources already list it.
+7. **Records.** The [rating record](issue-177-2026-12-25-hum3-matrix-update-strength-rating.md),
+   this record, the work record, `CHANGELOG.md`, a dated line in
+   `governance/memory.md`, `state.toml`, regenerated register and RI.
+
+## How rows were chosen
+
+- **Sources considered.** The eleven sources that the #177 search found and
+  that are `Verified` since 2026-12-25 (P-2026-31 to P-2026-39, P-2026-41,
+  P-2026-42), and the four registered sources that the record of 2026-12-17
+  named as fitting and left for this update because a new row needs a blind
+  double rating: P-2025-03 (premise) and P-2023-03, P-2026-10 and P-2026-11
+  (mechanism).
+- **Rule for the eleven.** Each brief has a section on HUM-3 with a direction
+  per part, written at intake and confirmed by the intake reviews. A row is
+  entered for every part where that direction is `Cannot distinguish`, and
+  none where it is `Not applicable`. No brief has `Supports` or `Weakens` for
+  a part of HUM-3. A brief that gives directions per response or per remedy
+  within a part gets one row for the part.
+- **Not entered.** P-2026-40 (it is `In progress`; a later journal version is
+  unread). P-2026-32, P-2026-34, P-2026-35, P-2026-36 and P-2026-38 for the
+  remedy, and P-2026-36, P-2026-37 and P-2026-39 for the premise: the brief
+  says `Not applicable` for the part or for every remedy.
+- **Still to do, unchanged from 2026-12-17.** P-2025-01 (a possible time
+  breakdown in the original) and P-2026-14, §5.3 and Figure 8 (an exploratory
+  regression the brief does not record): both need a reading of the original
+  and are not entered.
+
+## Directions
+
+All 29 rows are `Cannot distinguish`. The card's dated section gives the
+reason per group of rows. Two judgment calls:
+
+- **P-2025-03 and P-2026-31 for the premise.** Both have a count of reviews
+  per receiving person. The record of 2026-12-17 entered P-2026-12 as
+  `Supports` because it reports both components of volume per receiver at one
+  handoff. Neither of these two does: P-2025-03 counts reviews, not content,
+  and its estimate for reviews per core contributor has an interval that
+  includes zero; in P-2026-31 the exposure is a tool given to the receiver,
+  not measured AI use upstream, and human pull requests became smaller. They
+  are entered as `Cannot distinguish`. A reviewer may read P-2025-03
+  differently; a second `Supports` row at `Weak` from a second family would
+  not change the verdict level by itself, but it would change the count of
+  supporting families.
+- **Favourable or unfavourable remedy results.** P-2026-33 and P-2026-39
+  report results favourable to a remedy, P-2026-41 and P-2026-42 results that
+  are not. None compares a remedy with the unchanged AI-assisted workflow on
+  intake time with later understanding or detection, the non-favourable
+  results are non-significant differences, and the favourable RADAR result is
+  predicted by selection as well. None is entered as `Supports` or `Weakens`.
+
+## Independence families
+
+Existing labels are kept: `xu-oss-did` (P-2025-03), `kazemitabaar-novice-rct`
+(P-2023-03) and `gardella-pairing-study` (P-2026-10). Ten labels are new:
+`copilot-review-maintainer-panel` (P-2026-31), `aidev-dataset` (P-2026-32 and
+P-2026-35, which analyse the same public dataset), `meta-internal-telemetry`
+(P-2026-33 and P-2026-42, one firm's internal telemetry),
+`fang-chat-log-repositories` (P-2026-34), `khojah-label-eye-tracking`
+(P-2026-36), `collante-chatgpt-pr-comparison` (P-2026-37),
+`martin-lopez-comprehension-crossover` (P-2026-38), `ivie-explanation-experiment`
+(P-2026-39), `tufano-automated-review-experiment` (P-2026-41) and
+`singh-hint-writing-study` (P-2026-11). P-2026-38 and P-2026-41 share authors
+and a grant and are separate experiments with separate participants; they
+keep separate labels. No new row is `Supports` or `Weakens`, so no family
+count changes.
+
+## Strength (E6) and caps (E3)
+
+Every new row was rated twice, blind
+([record](issue-177-2026-12-25-hum3-matrix-update-strength-rating.md)): 29 of 29
+pairs agree. 26 rows are `Weak`; three are `Moderate` (P-2026-38 for the
+premise and for the mechanism, P-2026-10 for the mechanism). There is no
+disagreement to resolve. The record states its limits; the main one is that
+the raters read whole briefs, which carry the intake's direction judgments.
+
+**Caps.** When the two Meta studies were registered, their briefs left open
+whether the E3 cap covers a firm studying its own internal tool on its own
+employees. On 2026-12-25 the maintainer chose "Cap both at Weak" on a decision
+card that set out the rule, the two earlier extensions and the facts of the
+two studies. The rule text now names both as decided cases. Their six rows
+are `Weak` by derivation too, so the cap changes no value here.
+
+## Pre-registration (E5)
+
+The criteria are those of the
+[retrospective record of 2026-12-17](issue-177-2026-12-17-hum3-preregistration.md),
+unchanged. The eleven sources of the HUM-3 intake were found by the search of
+2026-12-21, after that record; the four earlier sources were known. The
+premise matrix keeps its line (`record: retrospective`), because its one
+`Supports` row was known when the record was written. The mechanism and
+remedy matrices are `Open` with certainty `Not assessed` and need no line.
+
+## Checks
+
+`python3 tools/hypothesis_register.py build`; `python3 -m tools.repository_validator`;
+`python3 -m tools.evidence_state_check`; Repository Intelligence build and
+verify; the unit tests. Every number in the card's new section was checked by
+script to occur in the brief of the source it is attributed to.
+
+## Open items for the maintainer (none blocks this PR)
+
+1. P-2026-40: a copy of the later journal version, or an allowed host.
+2. The two readings of originals named above (P-2025-01; P-2026-14, §5.3).
+3. No rater or reviewer is outside the Claude family.

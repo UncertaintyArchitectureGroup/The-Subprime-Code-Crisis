@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "ceb32841bbe827f2362e043a53782ad0fcddeeb6b0fefd45e80e63d2002c488f",
+    "digest": "b441c4653ef106e267e285aedf7af2ebe3574b178ce6d8c928658a4b19e877d0",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "cff6218a2cda361f064aeadc9e8a19be59acde1a7e393c284d96a39050d37ec3"
+        "sha256": "da4f31fc458979417ef7722209462b8d1fec9ac7f1402240ebd16529d0f950e6"
       },
       {
         "path": "CITATION.cff",
@@ -232,7 +232,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "74731aad007ca0e5e5bce0f98a638a6e56e951dc3aa7e2ccb60389c05ebaa21b"
+        "sha256": "4e5ce761fcc67a4ece8c39d867daf483cc25f46574461dac9690e5e8169c14af"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -422,12 +422,12 @@
       {
         "path": "evidence/primary/2024-tufano-deep-learning-code-reviews.md",
         "identity_mode": "content",
-        "sha256": "d7c1b4da461a23d395e39a25580fb107dccffca070926deda1977fc486e9054b"
+        "sha256": "7412cc969000b9d787adc37d925fb1bb8f747226d1509fc0be25c670fda06fd7"
       },
       {
         "path": "evidence/primary/2024-yan-ivie-anchored-explanations.md",
         "identity_mode": "content",
-        "sha256": "dd238cddf8543093934c7d7294944f58158542cd752219b9aa84ce2e4adf3d6c"
+        "sha256": "fb4ba5f11472759fafb8179dcff46fe70d06be122a754537d8088f03aec531b7"
       },
       {
         "path": "evidence/primary/2024-yeverechyahu-copilot-open-source-innovation.md",
@@ -457,7 +457,7 @@
       {
         "path": "evidence/primary/2025-collante-llms-code-review-process.md",
         "identity_mode": "content",
-        "sha256": "1de5e41a9627ea5628ccafb1c0c35a257b525c17a9596250e7718912c5af2a70"
+        "sha256": "4bd6f3fc2aa8a9e328716129baccfe27974bae795547ac428f630cae635ce382"
       },
       {
         "path": "evidence/primary/2025-deloitte-genai-q4.md",
@@ -502,7 +502,7 @@
       {
         "path": "evidence/primary/2025-maddila-ai-assisted-fixes-review-comments.md",
         "identity_mode": "content",
-        "sha256": "3dab44c96463075eb51eb90bb8dfaa6e708d9c2309ba5325dcb704bf298769bb"
+        "sha256": "be3968055dba7265a954f7561fc3478116e9d13b97ffbe974aa1a933f8710397"
       },
       {
         "path": "evidence/primary/2025-mckinsey-ai-adoption-value.md",
@@ -567,7 +567,7 @@
       {
         "path": "evidence/primary/2026-ai-reviewer-maintenance-burden.md",
         "identity_mode": "content",
-        "sha256": "384255a58e6c7feb08a92a63fa5fc6bfa22a15e1764046a07d875814c773b081"
+        "sha256": "9b4edfda9480c8d9bf67577f430b3a1ee15b45c0a77aa0624720731c6cd57262"
       },
       {
         "path": "evidence/primary/2026-anthropic-employment-and-organization.md",
@@ -617,7 +617,7 @@
       {
         "path": "evidence/primary/2026-fang-conversation-to-contribution.md",
         "identity_mode": "content",
-        "sha256": "ebfb4b46470e77f16fe332387fb76e90098094c7f2d04c9524955a4ebad6304d"
+        "sha256": "b2ca6e0f8dc0fbeb3c0c0d6cde784b3265bcb7343051638a574c34cba0ea2591"
       },
       {
         "path": "evidence/primary/2026-gardella-pair-programming-retention.md",
@@ -647,7 +647,7 @@
       {
         "path": "evidence/primary/2026-khojah-same-scrutiny-more-time.md",
         "identity_mode": "content",
-        "sha256": "561bd8db851f2e3c271d1c635067a98e6033f733c9c2359aefda67ebe13dbb74"
+        "sha256": "fc2eb03c612c36c5a1cf6bbaa26b9a6f5ff0e011271df4cb989868428246c5b2"
       },
       {
         "path": "evidence/primary/2026-kim-generative-ai-solo-entrepreneurship.md",
@@ -667,12 +667,12 @@
       {
         "path": "evidence/primary/2026-martin-lopez-more-code-less-understanding.md",
         "identity_mode": "content",
-        "sha256": "924b91c9895f2a0672072c6653ee4e3faec2c692d06819850a73ec885d43819a"
+        "sha256": "222a8c8d65ac14e35c1b0e5e170ba328f01cfe0d5e96f891b213545e03403185"
       },
       {
         "path": "evidence/primary/2026-meta-radar-low-risk-code-review.md",
         "identity_mode": "content",
-        "sha256": "2db3014b662ef40bbdcaa36003834e8105c488455e186bb452b8e79a354812de"
+        "sha256": "b382f53bd64b9f53a17b7e2a4f0b609b262277187d6e5d5c1ad9814f27b2544b"
       },
       {
         "path": "evidence/primary/2026-metr-productivity-design-update.md",
@@ -717,7 +717,7 @@
       {
         "path": "evidence/primary/2026-working-with-ai-agents-code-test-review.md",
         "identity_mode": "content",
-        "sha256": "2944882cdbe7dc36957135f3efc87cfe47cbaccd95eb6d3c00bcbeab5040b98c"
+        "sha256": "8fc18c85190b128c56357aaa229fed461a41faa3136e2a8e8eb645833116155e"
       },
       {
         "path": "evidence/primary/2026-writing-code-vs-shipping-code.md",
@@ -732,7 +732,7 @@
       {
         "path": "evidence/primary/2026-yu-habituation-at-the-gate.md",
         "identity_mode": "content",
-        "sha256": "b6d141d2143c6778871754c8e93da4ec7ecdf2692ff5e282751e802b884855ff"
+        "sha256": "02a386abcdcb929a035011b371aedcac3a23e7fa2003d198e34bc88f4751953a"
       },
       {
         "path": "evidence/primary/README.md",
@@ -817,7 +817,7 @@
       {
         "path": "governance/hypothesis-evaluation.md",
         "identity_mode": "content",
-        "sha256": "fd079f81f265c618c2da961eaaebae25faef1565a456fd7b78043a8b92c8cfd9"
+        "sha256": "45f921416b1f966b411a662368b083f1abf3b4f0ab68a44f4e44471374081264"
       },
       {
         "path": "governance/independent-review.md",
@@ -842,7 +842,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "2f6e08f92ca7eb81b0f1b6c8ab969320c32b5439c5d5b207e9668f2864858617"
+        "sha256": "d1b47dceb4050b49d3ac935dec2564694a360a5541a1342d4d34e87d5acb558c"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -1980,6 +1980,16 @@
         "sha256": "3ace847006ab7e4b6cd0535d4bdb9ea4d9ccbd1b4cd341246130cf58747a6144"
       },
       {
+        "path": "governance/reviews/issue-177-2026-12-25-hum3-matrix-update-implementation.md",
+        "identity_mode": "content",
+        "sha256": "0456804ebe7a26fa213a7ccf64f46722f504105743630d926203865e96897da5"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-25-hum3-matrix-update-strength-rating.md",
+        "identity_mode": "content",
+        "sha256": "7d07f225c87633b7bcc2b8555cbb460bfd5a251f47bcb88196ee3b651af5349e"
+      },
+      {
         "path": "governance/reviews/issue-181-2026-12-14-derived-verdicts-review-1.md",
         "identity_mode": "content",
         "sha256": "a55fbe99cf263a440b0c933478f833980d195126d229d1c2a4c834f5a8ec7459"
@@ -3035,6 +3045,11 @@
         "sha256": "b6ce5e2adde59adb46e9b3ff76611cf375616bd3edf1bffad4d6ff82b96038eb"
       },
       {
+        "path": "governance/work-records/2026-12-25-issue-177-hum3-matrix-update.toml",
+        "identity_mode": "content",
+        "sha256": "b555991df9985c70019d664ae2d7f798d85645b1b42a942becfe120db8f8b644"
+      },
+      {
         "path": "governance/work-records/README.md",
         "identity_mode": "content",
         "sha256": "23b6a23e11c7ef8791537c19f6d4b1161bf68208a0fdce39ace0e4168d1e3540"
@@ -3087,7 +3102,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "933a01e654d7a20c3573bdd89389e70f7d0b9b5b4e24e9b7b13285c346bc37e5"
+        "sha256": "646523d424067970b47d332dd9ca420423c188734c9b8cdab663d8172a6f242e"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -3362,27 +3377,27 @@
       {
         "path": "research/hypotheses/HUM-3/card.md",
         "identity_mode": "content",
-        "sha256": "7b4fd5cf3d34fb701462df65c2dd8bb404197f7879bc6bd31f2a489a0ae14eed"
+        "sha256": "fd6c59f2099e507fc3425fc8ada54002062a4f71f650b1403a0291900735e0a1"
       },
       {
         "path": "research/hypotheses/HUM-3/matrix-mechanism.md",
         "identity_mode": "content",
-        "sha256": "d511a410a827b7e84551b92e6f8ab6ddcd178a1731d4c0cb1389e60e8015d9db"
+        "sha256": "e7c666934a72409d6adbc2b1892a779031ae57bed81141ac236cafdd888b69a6"
       },
       {
         "path": "research/hypotheses/HUM-3/matrix-premise.md",
         "identity_mode": "content",
-        "sha256": "c0cb15f1c3d6ae604ed350e632b29de57203769241be76070cf3f79a349c4c75"
+        "sha256": "c6af3add7c5545768ed23c47f230a77d83059eff8e14c640535345e798d9b25a"
       },
       {
         "path": "research/hypotheses/HUM-3/matrix-remedy.md",
         "identity_mode": "content",
-        "sha256": "58d98d7ce592a37ac116bdc5e2299b93f4f1dc4475529675e29f886cb42108f4"
+        "sha256": "953cb66da71c9210a88f5a7223c5372d271207d745d5bdc126bb808544334274"
       },
       {
         "path": "research/hypotheses/HUM-3/state.toml",
         "identity_mode": "content",
-        "sha256": "35c29ca936919d6022fd01dbd29d98cb656b484be99e40632154aa5b18c648bc"
+        "sha256": "6e22dec9ae9b64a6d82928c898d44b26623761cd2551591dcb63f6d94b09dc44"
       },
       {
         "path": "research/hypotheses/INT-1/matrix-main.md",
@@ -3647,7 +3662,7 @@
       {
         "path": "research/hypotheses/register.md",
         "identity_mode": "content",
-        "sha256": "cbd4628818d4e9d8a2a05e7706d762e8cea395307968ebac91a9e8a367023fa6"
+        "sha256": "68be2fd08c4217f2ca1e1efeb5dd4f9894f3c59ef5974557e74eb0bc4adb6562"
       },
       {
         "path": "research/models.yaml",
@@ -5012,7 +5027,7 @@
       "integration_audit": "Verified",
       "last_verified": "2026-12-25",
       "can_support": "Staggered difference-in-differences over 2,591 maintainers of 3,937 Python repositories (March 2024 to February 2026): maintainers who adopt Copilot Reviewer review about 10% more pull requests per month and see about 14% more review comments per pull request, while human pull requests get smaller (additions −14.1%); human pull requests reviewed spike in the adoption month and later fall to or below the comparison group (only the last one or two lags, from the earliest cohorts, are clearly below zero); Copilot-reviewed human pull requests merge sooner (hazard ratio 1.042) and bot pull requests later (0.785). Adoption is self-selected, contributors' AI use is not observed, the exposure is an AI tool on the reviewing side, and the measures are counts and elapsed time, not content per reviewer, effort, review quality or later understanding",
-      "current_use": "`REFERENCES.md`",
+      "current_use": "`REFERENCES.md`, `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2026-ai-reviewer-maintenance-burden.md"
     },
     {
@@ -5023,7 +5038,7 @@
       "integration_audit": "Verified",
       "last_verified": "2026-12-25",
       "can_support": "Within-developer before/after comparison in 103 AIDev repositories (669 developer–repository pairs, 532 reviewers), with a difference-in-differences against 228 pairs in 148 repositories without agents. After the first agent pull request, reviewers comment less (median 5.0 to 4.0), request changes less (3.5% to 2.6%), approve more (0.333 to 0.441) and turn reviews round faster (20.43 to 16.75 hours), but none of these differs detectably from controls (adjusted p 0.090 to 0.877; no intervals; control split at each repository's median pull-request date, not calendar-aligned). Pull-request descriptions lengthen (+76.8%) and test co-change rises, also against controls. No difference in developers' own pull-request size is detected (difference-in-differences +10.5 lines, adjusted p 0.053). Volume per reviewer, active checking time, detection and understanding are not measured, and non-significance is not equivalence; same public dataset as other AIDev studies",
-      "current_use": "`REFERENCES.md`",
+      "current_use": "`REFERENCES.md`, `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2026-working-with-ai-agents-code-test-review.md"
     },
     {
@@ -5034,7 +5049,7 @@
       "integration_audit": "Verified",
       "last_verified": "2026-12-25",
       "can_support": "Meta's own telemetry, with no method, dates or uncertainty: significant lines of code per human-landed diff +105.9% and diffs per developer per month +51% year over year, 80%+ of the increase attributed to agentic AI, and a falling share of diffs reviewed within 24 hours (figure only); all of these are author-side or elapsed-time measures with no reviewer count. Meta's automated review-and-landing funnel reviewed 535,290 diffs and landed 331,720; reviewed diffs have revert rates one third and production-incident rates one fiftieth of non-RADAR diffs, but eligibility selects low-risk diffs, so the comparison is of selected against unselected diffs, with no counts or denominators. Medians of time to close are \"over 330%\" lower (not interpretable as printed) and of review wall time 35% lower than for human-reviewed diffs, by an unspecified model. Active review effort, content per reviewer, later understanding, ownership and cost are not measured; the data are not released and all 31 authors list only Meta as their affiliation",
-      "current_use": "`REFERENCES.md`",
+      "current_use": "`REFERENCES.md`, `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2026-meta-radar-low-risk-code-review.md"
     },
     {
@@ -5045,7 +5060,7 @@
       "integration_audit": "Verified",
       "last_verified": "2026-12-25",
       "can_support": "13,360 AI chat sessions logged in 1,356 public GitHub repositories, linked to histories. In 608 mostly young, solo-maintained repositories, before against after the first logged chat and with no comparison group: mean pull requests opened rose from 5.1 to 6.3 and merged ones went from 4.1 to 3.9 (both p < .001, medians 0), but neither change is reliable in the time-series models; commits per repository-month fell from 19.2 to 7.7 (p < .001); and mean issue resolution time rose from 10.5 to 29.4 days (p = .002). No difference was detected in review comments per pull request (1.7 to 2.1), unique reviewers are described only as \"low and stable\", and source-code churn of AI-related commits fell 13.2% per month and their total churn rose 7.1% per month, both within the period after adoption and measured across all 1,240 repositories, not only the 608. A 25-response survey rates others' AI-generated code as more likely to need extra maintenance than one's own (p = .029). Volume or content per reviewer, checking time, understanding, causality and any remedy are not measured",
-      "current_use": "`REFERENCES.md`",
+      "current_use": "`REFERENCES.md`, `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2026-fang-conversation-to-contribution.md"
     },
     {
@@ -5056,7 +5071,7 @@
       "integration_audit": "Verified",
       "last_verified": "2026-12-25",
       "can_support": "Among 400 repeat reviewers of agent pull requests in the AIDev dataset (11,429 reviews), later reviews approve more than earlier ones (30.1% to 36.8%, paired p < 10⁻⁶) and carry fewer inline comments (1.01 to 0.79 per review from first to tenth experience decile; paired early-late p = 0.0014), and the median time from opening to review is longer (3.9 to 13.5 hours, no test printed). 28% of the reviewers became less approving, and by agent the interval excludes zero for Copilot only. Human pull-request approval did not rise in parallel, in a population-level monthly comparison with an uneven path. Volume per reviewer, active review time, code quality, defects found later and understanding are not measured, and the authors state that they cannot establish causality",
-      "current_use": "`REFERENCES.md`",
+      "current_use": "`REFERENCES.md`, `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2026-yu-habituation-at-the-gate.md"
     },
     {
@@ -5067,7 +5082,7 @@
       "integration_audit": "Verified",
       "last_verified": "2026-12-25",
       "can_support": "Laboratory eye-tracking crossover: 32 practitioners reviewed four short Python files (77 ± 10 lines on average), all human-written, with selected segments shown with or without an \"LLM-generated\" label that also carried a prompt and highlighting. Fixation time on labelled segments was higher (µ = 0.33 on the model's scale, 95% credibility interval 0.09 to 0.56), visibly in three of seven segments; no difference was detected in saccade length, the authors' measure of thoroughness (µ = 0.01, −0.07 to 0.10), which is not equivalence. The printed \"up to 60%\" more time does not match the paper's Figure 5 (about 39%). Volume per reviewer was fixed, faults found were not evaluated, and actual LLM-generated code, later understanding and any remedy were not studied",
-      "current_use": "`REFERENCES.md`",
+      "current_use": "`REFERENCES.md`, `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2026-khojah-same-scrutiny-more-time.md"
     },
     {
@@ -5078,7 +5093,7 @@
       "integration_audit": "Verified",
       "last_verified": "2026-12-25",
       "can_support": "Observational comparison of public GitHub pull requests whose conversation records GPT assistance (1,600, of which 1,367 merged) with similar pull requests that mention GPT but were not labelled as assisted. Assisted pull requests merged sooner (adjusted coefficient −0.4921, standard error 0.0745, on log1p hours; medians about 9 against 23 hours), with shorter time to first response (1 against 3 hours) and shorter back-and-forth (3 against 24 hours); no difference was detected from last review to acceptance. Assistance is self-selected and self-disclosed, and use by authors and reviewers is pooled. Elapsed times are not reviewing effort, and volume per reviewer, review quality, detection and understanding are not measured",
-      "current_use": "`REFERENCES.md`",
+      "current_use": "`REFERENCES.md`, `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2025-collante-llms-code-review-process.md"
     },
     {
@@ -5089,7 +5104,7 @@
       "integration_audit": "Verified",
       "last_verified": "2026-12-25",
       "can_support": "Randomised within-subject crossover with 69 analysed participants (47 students, 8 researchers, 14 professionals; 21 of 90 excluded). With AI allowed, median task completeness was 84 against 35, and correct answers to immediate, open-code questions about one's own code were less likely (OR 0.58, 95% CI [0.38, 0.91]; −5.95 percentage points, 95% CI [−10.8, −1.1]). The loss is uneven: almost none for BSc students, large on one test-writing task, and no difference detected but imprecise for professionals and researchers alone (OR 0.55, 95% CI [0.17, 1.79]); the time differences are not robust. It does not measure AI-generated content accepted, checking time, later understanding, a handoff or any remedy, so it cannot separate HUM-3 from HUM-1",
-      "current_use": "`REFERENCES.md`",
+      "current_use": "`REFERENCES.md`, `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2026-martin-lopez-more-code-less-understanding.md"
     },
     {
@@ -5100,7 +5115,7 @@
       "integration_audit": "Verified",
       "last_verified": "2026-12-25",
       "can_support": "Counterbalanced within-subjects laboratory study of the authors' own tool with 32 programmers, mostly graduate students, from one university. After five-minute tasks with Copilot-generated code, short AI explanations placed beside the code were followed by more correct quiz answers than a chat explainer (90.2% against 65.0%, p < 0.001). No difference was detected in time looking at the code (3.36 against 4.13 minutes, p = 0.14), which is not equivalence. Most correct answers repeated the explanations' wording in both conditions (12 sampled sessions). There is no condition without an AI explainer, and volume per person, intake time, fault finding and later understanding are not measured, so it cannot decide HUM-3's remedy part",
-      "current_use": "`REFERENCES.md`",
+      "current_use": "`REFERENCES.md`, `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2024-yan-ivie-anchored-explanations.md"
     },
     {
@@ -5122,7 +5137,7 @@
       "integration_audit": "Verified",
       "last_verified": "2026-12-25",
       "can_support": "Controlled experiment, random assignment not stated: 72 reviews of small Java and Python programs by 29 developers, unaided, with a ChatGPT review, or with an author-written review naming every injected issue. With the ChatGPT review more issues were reported (means 11.8 against 7.7), but no difference was detected in identifying injected issues (coefficient −0.004, standard error 0.351), in time (means 56 against 42 minutes, not significant, no estimates printed) or in confidence. With the complete review almost all injected issues were in the final review, largely by design, and no time saving was detected. It does not show equivalence, and does not measure volume per reviewer, AI-produced code, understanding or later defects",
-      "current_use": "`REFERENCES.md`",
+      "current_use": "`REFERENCES.md`, `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2024-tufano-deep-learning-code-reviews.md"
     },
     {
@@ -5133,7 +5148,7 @@
       "integration_audit": "Verified",
       "last_verified": "2026-12-25",
       "can_support": "Two randomised trials at Meta compared reviews with and without AI-generated patches that answer reviewers' own comments. With patches visible to reviewers, time on the review page was higher (6.7%, p ≪ .001 in Table 4; 5.5%, p = .029 in the text) and so was time in review (5.5%, p = .029); with patches collapsed for reviewers no difference was detected (1.24%, p = .66; 0.42%, p = .86), which is not equivalence, and the two trials are not tested against each other. Neither trial detected a shorter time to close a diff. The unit of randomisation, sample sizes and intervals are not reported; content per reviewer, review depth, defects, later understanding and authors' time are not measured or not reported; all ten authors are listed with Meta, which built the tool",
-      "current_use": "`REFERENCES.md`",
+      "current_use": "`REFERENCES.md`, `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2025-maddila-ai-assisted-fixes-review-comments.md"
     },
     {
@@ -8296,6 +8311,20 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-177-2026-12-25-hum3-matrix-update-implementation.md",
+      "title": "Issue #177 (HUM-3): matrix update after the search and intake — implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-25-hum3-matrix-update-strength-rating.md",
+      "title": "Issue #177 (HUM-3): blind double rating of the rows added by the matrix update (2026-12-25)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-181-2026-12-14-derived-verdicts-review-1.md",
       "title": "Issue #181 — phase 2 derived verdicts PR, independent review 1",
       "instructions": [
@@ -9768,6 +9797,13 @@
     {
       "path": "governance/work-records/2026-12-25-issue-177-hum3-intake-batch-3.toml",
       "title": "governance/work-records/2026-12-25-issue-177-hum3-intake-batch-3.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-25-issue-177-hum3-matrix-update.toml",
+      "title": "governance/work-records/2026-12-25-issue-177-hum3-matrix-update.toml",
       "instructions": [
         "AGENTS.md"
       ]
