@@ -17,7 +17,9 @@ at `Very low` certainty, for the code-to-review handoff in one firm; the
 mechanism and the remedy remain **Open**. On 2026-12-25 the matrices gained
 29 rows from the sources found by the #177 search and from four earlier
 sources (see *Matrix update*, below); every new row is `Cannot distinguish`,
-and no verdict changed.
+and no verdict changed. Later on 2026-12-25 two more `Cannot distinguish` rows
+were added for P-2026-40 after its final verification (see *Rows for
+P-2026-40*, below).
 
 **Part 1 — premise (volume per receiver).** *Prediction:* at a node or handoff
 where AI assistance is used upstream, the volume of new content that one
@@ -448,9 +450,30 @@ the six measures later understanding or total effort.
 *Caps and limits.* The E3 cap applies to P-2026-33 and P-2026-42 (maintainer
 decision of 2026-12-25); their rows are `Weak` by derivation as well.
 P-2026-32 and P-2026-35 use the same public dataset and share one
-independence family; the two Meta studies share another. P-2026-40 is not a row: it
-was not `Verified` when the rows were added. Two readings of originals named on 2026-12-17 (P-2025-01
+independence family; the two Meta studies share another. P-2026-40 was not a row of that update: it
+was not `Verified` when those rows were added; its two rows were added later the same day (next paragraph). Two readings of originals named on 2026-12-17 (P-2025-01
 and P-2026-14, §5.3) are still to do.
+
+**Rows for P-2026-40 (#177 AC-6), 2026-12-25.** After its final verification
+on this date, Grandel et al. (P-2026-40) enters the mechanism and the remedy
+matrices by the rule used for the other sources of the search: one row for
+every part where the brief's direction is `Cannot distinguish`. Both rows are
+`Cannot distinguish` and `Weak`; the strengths come from a
+[blind double rating](../../governance/reviews/issue-177-2026-12-25-hum3-p-2026-40-rows-strength-rating.md)
+in which the two raters agreed. No verdict, direction or certainty changes.
+The matrices now have 13, 23 and 13 rows. The brief owns the figures.
+
+- *Mechanism.* The amount of code per participant was fixed, so no response
+  to volume can be seen. Between kinds of comments no difference in time was
+  detected (p = 0.15 against human-written comments, p = 0.83 against plain
+  ChatGPT comments), which is not evidence of equal time; no later
+  understanding or detection is measured.
+- *Remedy.* Immediate correct answers were higher with the comments of the
+  authors' AI pipeline than with human-written ones (84.7% against 71.4%,
+  p < 0.001). For time no difference was detected (p = 0.15), which is not
+  evidence of equal time. The comparators are other comments: there is no arm without
+  comments and no unchanged AI-assisted workflow, nothing later is measured,
+  and the paper does not say that AI was used to produce the code.
 
 **Method fields, #177, 2026-12-17.**
 
@@ -495,6 +518,6 @@ and P-2026-14, §5.3) are still to do.
 **Next.** [#177](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/177)
 has completed the bounded Flow E search, the Flow A intake of the accepted
 sources, the matrix update of 2026-12-25 and the per-node lines in the
-cluster issues (#147, #148, #149; 2026-12-25); the final review and the #143 update remain, as does the decision on a row for P-2026-40, `Verified` since 2026-12-25. Parts with no public test are routed
+cluster issues (#147, #148, #149; 2026-12-25); the final review and the #143 update remain. Parts with no public test are routed
 to primary data or a new published study in the gap map; no pilot or data
 collection is planned.

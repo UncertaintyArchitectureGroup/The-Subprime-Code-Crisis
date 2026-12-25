@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "926b1a6abc3abda8f10a4d933bfe60613398ec7a3edb81ad83106722334ae4b7",
+    "digest": "dd6f85a175a08c878dfd375df32a6197d696d180411c6ee9f59c64724fcfcaaf",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "69f2b9bcb579f3d626703d137be3275f2077fcc7e6a55c9bb1c293cba74c8f67"
+        "sha256": "da6ab419a60b09579f584c79c1698687afd1c9c90da2cf71f30d826699358edd"
       },
       {
         "path": "CITATION.cff",
@@ -232,7 +232,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "5e9bc257db7612a69b1257ea70016bddd41f292f978b2162c43613c3ea741240"
+        "sha256": "5fff271f26aa26b39b00aa9c207219fad127488e70aadbb97c1a687f38642ddc"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -402,7 +402,7 @@
       {
         "path": "evidence/primary/2024-grandel-comcat-documentation-comprehension.md",
         "identity_mode": "content",
-        "sha256": "5f37451f41e77a0048e5544aa89e71dc1d4be2be71895926c81fe1b21e06c95b"
+        "sha256": "e2d882c9ab220165dd0fa08bb50b78fac60568e1e989594bb543d45275a92419"
       },
       {
         "path": "evidence/primary/2024-hoffmann-generative-ai-nature-of-work.md",
@@ -842,7 +842,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "30161f7a8df46e8d82c5b0d27c4a21470db88da9347ddc007dea7b8307a7a770"
+        "sha256": "d51373d220abde0decc15aae58dca1fe06167c6663fdd209364ea6d8a2f19fdc"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -2040,6 +2040,26 @@
         "sha256": "eab30a9156dd94755139776819eed094148c6e89a88cc53c90ee6cf534029ec3"
       },
       {
+        "path": "governance/reviews/issue-177-2026-12-25-hum3-p-2026-40-rows-implementation.md",
+        "identity_mode": "content",
+        "sha256": "0513c58e8be0e53400fccea4e31e6d46a27bce725fcf012a6671fd25d7fb7b35"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-25-hum3-p-2026-40-rows-review-1.md",
+        "identity_mode": "content",
+        "sha256": "4fbebeb733bfcb603de9735b5d05413b91fffcc7aeed537d145fa6bce69fdb2c"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-25-hum3-p-2026-40-rows-review-2.md",
+        "identity_mode": "content",
+        "sha256": "c99b51fc307b7d461ef3c53d390ccc6d37ed72be1195ae75b033ff95bfb07098"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-25-hum3-p-2026-40-rows-strength-rating.md",
+        "identity_mode": "content",
+        "sha256": "38bb4bc61d4bf6ac1799ac05e62f939c2a14d33cb5cabedde13464eae178d1f5"
+      },
+      {
         "path": "governance/reviews/issue-177-2026-12-25-p-2026-40-flow-c-implementation.md",
         "identity_mode": "content",
         "sha256": "92b20204ebe201e7f493d8b1f395ce34bac1663632eded982d3b02504ed6a161"
@@ -3135,6 +3155,11 @@
         "sha256": "ffc08f4ccfcbfaf7478c90341c560c946dfb34830f6f80df2eb2b6690b806bd5"
       },
       {
+        "path": "governance/work-records/2026-12-25-issue-177-hum3-p-2026-40-rows.toml",
+        "identity_mode": "content",
+        "sha256": "e796179f47e7c94dc466f78382ab3f446fdc2bca49a20b2e79033937a0e41315"
+      },
+      {
         "path": "governance/work-records/2026-12-25-issue-177-p-2026-40-flow-c.toml",
         "identity_mode": "content",
         "sha256": "1945015cef14a65d14a642f31f479da9f65f095c2a32267e5e276099255d4db9"
@@ -3197,7 +3222,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "86741ec4c6efebd2e6bb9a6dcd69b527f015e8d4b322652c31f8b424cbc28383"
+        "sha256": "6457fb5dfa3eeb9fa6b7e5d6edac99671db9ebf3c5fd5b5ba3f2b30376eefb32"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -3472,12 +3497,12 @@
       {
         "path": "research/hypotheses/HUM-3/card.md",
         "identity_mode": "content",
-        "sha256": "b4a73c49fe566f7dec0d70a3361bcde3cafdb351eb17d80d06d1bbbfc172fd2d"
+        "sha256": "6ddb49606b0729871e58bb5902227b39049be0306411eeefc51b729a0cb8d936"
       },
       {
         "path": "research/hypotheses/HUM-3/matrix-mechanism.md",
         "identity_mode": "content",
-        "sha256": "0187c3c3220bbc4241c6fb6192b9f2ffd8d45c7128b24aee66ec6293de5592bb"
+        "sha256": "b57c78e42cbda41269deccbf36e694d6b1c9775efad635f60e71797ebddc0123"
       },
       {
         "path": "research/hypotheses/HUM-3/matrix-premise.md",
@@ -3487,12 +3512,12 @@
       {
         "path": "research/hypotheses/HUM-3/matrix-remedy.md",
         "identity_mode": "content",
-        "sha256": "953cb66da71c9210a88f5a7223c5372d271207d745d5bdc126bb808544334274"
+        "sha256": "548b9515a2fd6736ebf02735dbd7480b9dfa44e399ec78fa1ecda44a8ef5e7c3"
       },
       {
         "path": "research/hypotheses/HUM-3/state.toml",
         "identity_mode": "content",
-        "sha256": "bec2aae8fdc3da1cdd191631e407744f405300b5c46a9832c4348f3839b7924e"
+        "sha256": "b9241b20ac689cf6a7ec2ab1fa327a407ef1bf1d40914f518ba4214d0a09a1e3"
       },
       {
         "path": "research/hypotheses/INT-1/matrix-main.md",
@@ -3757,7 +3782,7 @@
       {
         "path": "research/hypotheses/register.md",
         "identity_mode": "content",
-        "sha256": "ba0f905354381407ddc1ba5e2cefaa4642ca9a88fa4cb2082fe89398e9a82764"
+        "sha256": "461f0368bc4d8c4bc750c7114665ac2d357772982bfa8ec115ae4820690e8328"
       },
       {
         "path": "research/models.yaml",
@@ -5221,7 +5246,7 @@
       "integration_audit": "Verified",
       "last_verified": "2026-12-25",
       "can_support": "Online experiment by the tool's authors, two trials, 54 developers (15 students, 39 professionals): questions about short C/C++ code whose comments were, at random per question, the original human ones, written by an AI pipeline or, in the second trial only (24 professionals), by plain ChatGPT. Correct answers were 84.7% with the pipeline's comments against 71.4% with human ones (p < 0.001, d = 0.40), and higher on short answers, code writing and, with the smallest effect, debugging (82.8% against 75.8%, p = 0.041); for the students alone no difference was detected in code writing or debugging, and none was detected in time (p = 0.15, no times printed). The plain ChatGPT average was 68.4%, but which participants the pipeline's side of that comparison covers is not stated. There was no version without comments, and the source does not measure volume per receiver, AI-produced code, whether readers checked the comments, or later understanding",
-      "current_use": "`REFERENCES.md`",
+      "current_use": "`REFERENCES.md`, `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2024-grandel-comcat-documentation-comprehension.md"
     },
     {
@@ -8490,6 +8515,34 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-177-2026-12-25-hum3-p-2026-40-rows-implementation.md",
+      "title": "Issue #177 (HUM-3): two matrix rows for P-2026-40 — implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-25-hum3-p-2026-40-rows-review-1.md",
+      "title": "Issue #177 (HUM-3): two matrix rows for P-2026-40, independent review 1",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-25-hum3-p-2026-40-rows-review-2.md",
+      "title": "Issue #177 (HUM-3): two matrix rows for P-2026-40, independent review 2",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-25-hum3-p-2026-40-rows-strength-rating.md",
+      "title": "Issue #177 (HUM-3): blind double rating of the two rows for P-2026-40 (2026-12-25)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-177-2026-12-25-p-2026-40-flow-c-implementation.md",
       "title": "Issue #177 (HUM-3): P-2026-40, Flow C for the journal version — implementation record",
       "instructions": [
@@ -10018,6 +10071,13 @@
     {
       "path": "governance/work-records/2026-12-25-issue-177-hum3-matrix-update.toml",
       "title": "governance/work-records/2026-12-25-issue-177-hum3-matrix-update.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-25-issue-177-hum3-p-2026-40-rows.toml",
+      "title": "governance/work-records/2026-12-25-issue-177-hum3-p-2026-40-rows.toml",
       "instructions": [
         "AGENTS.md"
       ]
