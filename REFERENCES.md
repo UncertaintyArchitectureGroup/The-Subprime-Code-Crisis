@@ -372,8 +372,8 @@ A source appearing here is not automatically peer reviewed, independently valida
 
 ### P-2026-40 — Correct answers about code with AI-written or original human comments
 
-- Grandel, Andersen, Huang and Leach. [*COMCAT: Leveraging Human Judgment to Improve Automatic Documentation and Summarization*](https://arxiv.org/abs/2407.13648v1). arXiv v1, 18 July 2024; preprint.
-- [Evidence brief](evidence/primary/2024-grandel-comcat-documentation-comprehension.md) records more correct short answers with the pipeline's comments than with the original human comments, no difference detected in code writing or time, and equal debugging averages; and that a version without comments, volume per receiver, AI-produced code and later understanding are not measured.
+- Grandel, Andersen, Huang and Leach. [*ComCat: Expertise-Guided Context Generation to Enhance Code Comprehension*](https://doi.org/10.1145/3742475). ACM Transactions on Software Engineering and Methodology 35(3), Article 82, 13 February 2026. Earlier version: [arXiv:2407.13648v1](https://arxiv.org/abs/2407.13648v1), 18 July 2024, *COMCAT: Leveraging Human Judgment to Improve Automatic Documentation and Summarization*.
+- [Evidence brief](evidence/primary/2024-grandel-comcat-documentation-comprehension.md) records more correct answers with the pipeline's comments than with the original human comments, least clearly in debugging, and no difference detected in time; and that a version without comments, volume per receiver, AI-produced code and later understanding are not measured.
 
 ### P-2026-41 — Reviewing small programs with and without a ready-made automated review
 
