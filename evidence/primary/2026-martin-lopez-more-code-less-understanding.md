@@ -464,7 +464,7 @@ Its main numbers match the original. Differences found:
 
 ## Repository locations using the source
 
-- `REFERENCES.md`: bibliography entry added in this change. No report, README, map, protocol or hypothesis-register use.
+- `REFERENCES.md`: bibliography entry added in the batch 2 intake PR (#223). No report, README, map, protocol or hypothesis-register use.
 - The #177 Flow E records (Candidate Register, search arms, discovery report,
   search reviews and the batch 1 implementation record under
   `governance/reviews/`) mention the candidate; they are records, not uses.
@@ -491,3 +491,4 @@ Its main numbers match the original. Differences found:
 - Review 1 (Claude Sonnet 5.6, `claude-sonnet-5-6`, head `fe6133f`): **Corrections required**; [record](../../governance/reviews/issue-177-2026-12-21-hum3-intake-batch-2-review-1-part-b.md). Its findings are applied in this text; where one was applied with a difference, the batch 2 implementation record says so.
 - Review 2 (Claude Sonnet 5.6, `claude-sonnet-5-6`, head `76812b6`): **Corrections required** (state wording); [record](../../governance/reviews/issue-177-2026-12-21-hum3-intake-batch-2-review-2-part-b.md). Applied in this text.
 - Review 3 (Claude Sonnet 5.6, `claude-sonnet-5-6`, head `ba3efd1`): **Confirmed** (check of the corrections after review 2); [record](../../governance/reviews/issue-177-2026-12-21-hum3-intake-batch-2-review-3.md).
+- Final verification (2026-12-25): independent review of the head that carries `Verified`, by a model that wrote neither this brief nor the change; record `governance/reviews/issue-177-2026-12-25-hum3-final-verification-review.md`.

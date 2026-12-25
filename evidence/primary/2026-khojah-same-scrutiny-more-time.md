@@ -420,7 +420,7 @@ versions and dates agree with the original.
 
 ## Repository locations using the source
 
-- `REFERENCES.md`: bibliography entry added in this PR by the calling session. No report, README, map, protocol or hypothesis-register use.
+- `REFERENCES.md`: bibliography entry added in the batch 2 intake PR (#223) by the calling session. No report, README, map, protocol or hypothesis-register use.
 - The #177 Flow E records under `governance/reviews/` and the handoff
   `governance/memory.md` mention the candidate; they are records, not uses.
 
@@ -442,4 +442,5 @@ versions and dates agree with the original.
 - Primary agent: #177 AC-6 intake batch 2 source-reviewer (Claude Opus 5.6,
   `claude-opus-5-6`).
 - Independent reviewer: `claude-sonnet-5-6`, clean sessions without the author's notes; review 1, part A, at head `fe6133f`; review 2, part A, at head `76812b6`.
-- Outcome: `Corrections required` in reviews 1 and 2; `Confirmed` in review 3 (`claude-sonnet-5-6`, head `ba3efd1`, a check of the corrections after review 2). Reports: [review 1, part A](../../governance/reviews/issue-177-2026-12-21-hum3-intake-batch-2-review-1-part-a.md), [review 2, part A](../../governance/reviews/issue-177-2026-12-21-hum3-intake-batch-2-review-2-part-a.md) and [review 3](../../governance/reviews/issue-177-2026-12-21-hum3-intake-batch-2-review-3.md). No `Verified` state is proposed.
+- Outcome: `Corrections required` in reviews 1 and 2; `Confirmed` in review 3 (`claude-sonnet-5-6`, head `ba3efd1`, a check of the corrections after review 2). Reports: [review 1, part A](../../governance/reviews/issue-177-2026-12-21-hum3-intake-batch-2-review-1-part-a.md), [review 2, part A](../../governance/reviews/issue-177-2026-12-21-hum3-intake-batch-2-review-2-part-a.md) and [review 3](../../governance/reviews/issue-177-2026-12-21-hum3-intake-batch-2-review-3.md). No `Verified` state was proposed at intake.
+- Final verification (2026-12-25): independent review of the head that carries `Verified`, by a model that wrote neither this brief nor the change; record `governance/reviews/issue-177-2026-12-25-hum3-final-verification-review.md`.

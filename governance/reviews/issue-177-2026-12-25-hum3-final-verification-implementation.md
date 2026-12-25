@@ -124,8 +124,8 @@ and reviewer was a Claude-family model.
 
 ## Corrections made in this PR
 
-Review 3 of batch 1 was `Confirmed` and listed four non-material observations
-with replacement text that were left for this step. All four are applied as
+Review 3 of batch 1 was `Confirmed`; four of its non-material observations,
+each with replacement text, were left for this step. All four are applied as
 written:
 
 | Observation | Change | Where |
@@ -141,6 +141,40 @@ P-2026-42). They came without replacement text and were called "not
 findings"; they stay open.
 
 No direction label, strength mark or number of a finding changes.
+
+## Corrections after independent review 1
+
+Review 1 (2026-12-25, `claude-sonnet-5-6`, head `b6c99ef`, three parts) returned
+`Corrections required` in every part:
+[part A](issue-177-2026-12-25-hum3-final-verification-review-1-part-a.md),
+[part B](issue-177-2026-12-25-hum3-final-verification-review-1-part-b.md),
+[part C](issue-177-2026-12-25-hum3-final-verification-review-1-part-c.md).
+Each part reported, for its own sources, no defect in versions, numbers, quotes,
+repository uses or the registry, index and bibliography text. Every material
+finding is a sentence in a brief, outside the dated section that the new first
+section supersedes, that the proposed state or this change had made untrue. All
+findings and observations with replacement text are applied as written:
+
+| Finding | Applied in |
+| --- | --- |
+| A M1: "wording observations ... are not applied" is no longer true where N3 and N4 are applied | briefs of P-2026-31 and P-2026-34 |
+| A M2: bibliography entry "to be added"; "the only planned use" | briefs of P-2026-32, P-2026-33 (two places) and P-2026-34 |
+| A N1 (optional): the same sentence where review 3 left nothing unapplied | briefs of P-2026-32 and P-2026-33 |
+| B M1: "No `Verified` state is proposed." becomes "was proposed at intake."; final verification bullet added | briefs of P-2026-35 and P-2026-36 |
+| B O1 (optional): final verification bullet | briefs of P-2026-37 and P-2026-38 |
+| C M1: "No `Verified` state is proposed." becomes "was proposed at that head." (two places per brief); final verification bullet added | briefs of P-2026-39, P-2026-41 and P-2026-42 |
+| C N1: "added in this PR" becomes "added in the batch 3 intake PR (#225)" | the same three briefs |
+| C N2: the sentence that opens *Corrections made in this PR* | this record |
+
+Three additions go beyond the reviewers' text, each the same fix applied where
+the same defect stood. The final verification bullet is also added to the four
+batch 1 briefs, so that all eleven carry it. The C N1 fix is applied to the
+four batch 2 briefs with their own PR ("added in the batch 2 intake PR
+(#223)"; in the P-2026-38 brief the old words were "in this change"). Part B O2
+(the audit is recorded as a list of uses, not as a claim-to-source table) came
+without replacement text and is not applied.
+
+No finding, number, quote, direction, strength mark, state or date changed.
 
 ## Changes in this PR
 

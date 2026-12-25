@@ -553,9 +553,9 @@ match the original.
 
 ## Repository locations using the source
 
-- `REFERENCES.md`: bibliography entry to be added in this PR by the calling
-  session. No report, README, map, protocol, hypothesis-register or attribution
-  use.
+- `REFERENCES.md`: bibliography entry added in #177 intake batch 1 by the
+  calling session. No report, README, map, protocol, hypothesis-register or
+  attribution use.
 
 ## Repository integration audit
 
@@ -567,8 +567,9 @@ match the original.
   `REFERENCES.md`, `evidence/`, `research/`, `TERMINOLOGY_AND_ATTRIBUTION.md`,
   `GLOSSARY.md` and `DOCTRINE.md`: no hits. The #177 search records under
   `governance/reviews/` mention candidate H43.
-- Claim-to-source trace: no repository claim uses the source yet; the only
-  planned use is the `REFERENCES.md` entry.
+- Claim-to-source trace: no report, README, protocol or register claim uses the
+  source; the material uses are the registry row, the primary index entry and
+  the `REFERENCES.md` entry.
 - Protocol outcome: **No protocol change**.
 - Integration status: **Verified** proposed, `Last verified` 2026-12-25 (see the
   first section). It was **In progress** from registration until then.
@@ -590,5 +591,7 @@ match the original.
 - Review 3 (short check, Claude Sonnet 5.6, `claude-sonnet-5-6`, head
   `b707a3e`): **Confirmed**;
   [record](../../governance/reviews/issue-177-2026-12-21-hum3-intake-batch-1-review-3.md).
-  Its wording observations on the brief text are not applied, so the text is
-  the one it confirmed; the implementation record lists them.
+  Review 3 listed no wording observation on this brief that was left unapplied.
+- Final verification (2026-12-25): independent review of the head that carries
+  `Verified`, by a model that wrote neither this brief nor the change;
+  record `governance/reviews/issue-177-2026-12-25-hum3-final-verification-review.md`.

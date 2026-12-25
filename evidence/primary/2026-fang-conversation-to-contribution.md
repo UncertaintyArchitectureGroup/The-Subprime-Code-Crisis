@@ -590,8 +590,8 @@ Differences found against the v1 PDF:
 
 ## Repository locations using the source
 
-- `REFERENCES.md`: bibliography entry to be added in this PR by the calling
-  session. No report, README, map, protocol or hypothesis-register use.
+- `REFERENCES.md`: bibliography entry added in #177 intake batch 1 by the
+  calling session. No report, README, map, protocol or hypothesis-register use.
 - The #177 Flow E records (strategy, Candidate Register, discovery report and
   search reviews under `governance/reviews/`) mention the candidate; they are
   records, not uses.
@@ -625,5 +625,9 @@ Differences found against the v1 PDF:
 - Review 3 (short check, Claude Sonnet 5.6, `claude-sonnet-5-6`, head
   `b707a3e`): **Confirmed**;
   [record](../../governance/reviews/issue-177-2026-12-21-hum3-intake-batch-1-review-3.md).
-  Its wording observations on the brief text are not applied, so the text is
-  the one it confirmed; the implementation record lists them.
+  Its wording observation on this brief (N3) was not applied at intake; it is
+  applied in the #177 final verification change, so that sentence differs from
+  the text review 3 confirmed.
+- Final verification (2026-12-25): independent review of the head that carries
+  `Verified`, by a model that wrote neither this brief nor the change;
+  record `governance/reviews/issue-177-2026-12-25-hum3-final-verification-review.md`.

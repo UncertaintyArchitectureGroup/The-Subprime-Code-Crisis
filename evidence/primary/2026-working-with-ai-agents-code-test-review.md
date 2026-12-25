@@ -612,7 +612,7 @@ field by field:
 
 ## Repository locations using the source
 
-- `REFERENCES.md`: bibliography entry to be added in #177 intake batch 1 (by
+- `REFERENCES.md`: bibliography entry added in #177 intake batch 1 (by
   the calling session). No report, README, map, protocol, hypothesis-register
   or attribution use.
 
@@ -648,5 +648,7 @@ field by field:
 - Review 3 (short check, Claude Sonnet 5.6, `claude-sonnet-5-6`, head
   `b707a3e`): **Confirmed**;
   [record](../../governance/reviews/issue-177-2026-12-21-hum3-intake-batch-1-review-3.md).
-  Its wording observations on the brief text are not applied, so the text is
-  the one it confirmed; the implementation record lists them.
+  Review 3 listed no wording observation on this brief that was left unapplied.
+- Final verification (2026-12-25): independent review of the head that carries
+  `Verified`, by a model that wrote neither this brief nor the change;
+  record `governance/reviews/issue-177-2026-12-25-hum3-final-verification-review.md`.
