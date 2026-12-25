@@ -2,8 +2,10 @@ record_version = 1
 title = "Issue #177 (HUM-3): two matrix rows for P-2026-40 (Cannot distinguish; no verdict change)"
 primary_flow = "Hypothesis assessment under governance/hypothesis-evaluation.md (evidence matrix rows with blind double rating) for the mechanism and remedy of HUM-3; no source state changes and no new search"
 human_decision = "The maintainer approved issue #177 with its plan and merged the final verification of P-2026-40 (PR #230) on 2026-12-25 after it had named the decision on a row as the next step. The rows follow the row rule of the matrix update the maintainer merged in PR #227; the maintainer made no separate decision on them before this PR."
-# Pre-review placeholder: the independent review of this change is not yet recorded.
-independent_review = "Corrections required"
+# Review 1 (2026-12-25, claude-sonnet-5-6, head 18ec6d9, journal text opened): Corrections required (one record
+# paragraph on independence; rows, strength, counts and verdicts agreed). Review 2 (head ca22a75): Confirmed.
+# Records: governance/reviews/issue-177-2026-12-25-hum3-p-2026-40-rows-review-{1,2}.md.
+independent_review = "Confirmed"
 
 [changelog]
 decision = "Updated"

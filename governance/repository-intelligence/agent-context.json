@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "d151a30d5c7ca197894dab5a5e0edc5651deef107a083044389c6d6115624e6e",
+    "digest": "dd6f85a175a08c878dfd375df32a6197d696d180411c6ee9f59c64724fcfcaaf",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -2050,6 +2050,11 @@
         "sha256": "4fbebeb733bfcb603de9735b5d05413b91fffcc7aeed537d145fa6bce69fdb2c"
       },
       {
+        "path": "governance/reviews/issue-177-2026-12-25-hum3-p-2026-40-rows-review-2.md",
+        "identity_mode": "content",
+        "sha256": "c99b51fc307b7d461ef3c53d390ccc6d37ed72be1195ae75b033ff95bfb07098"
+      },
+      {
         "path": "governance/reviews/issue-177-2026-12-25-hum3-p-2026-40-rows-strength-rating.md",
         "identity_mode": "content",
         "sha256": "38bb4bc61d4bf6ac1799ac05e62f939c2a14d33cb5cabedde13464eae178d1f5"
@@ -3152,7 +3157,7 @@
       {
         "path": "governance/work-records/2026-12-25-issue-177-hum3-p-2026-40-rows.toml",
         "identity_mode": "content",
-        "sha256": "5e1a300c481f2613662d8e8d384320030585e81c8c0dd19313f16f3041b9ed81"
+        "sha256": "e796179f47e7c94dc466f78382ab3f446fdc2bca49a20b2e79033937a0e41315"
       },
       {
         "path": "governance/work-records/2026-12-25-issue-177-p-2026-40-flow-c.toml",
@@ -8519,6 +8524,13 @@
     {
       "path": "governance/reviews/issue-177-2026-12-25-hum3-p-2026-40-rows-review-1.md",
       "title": "Issue #177 (HUM-3): two matrix rows for P-2026-40, independent review 1",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-25-hum3-p-2026-40-rows-review-2.md",
+      "title": "Issue #177 (HUM-3): two matrix rows for P-2026-40, independent review 2",
       "instructions": [
         "AGENTS.md"
       ]
