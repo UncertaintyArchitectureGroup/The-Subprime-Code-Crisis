@@ -171,7 +171,7 @@ two in this record (M8, M9). All nine are applied with the reviewer's
 replacement text, in every place named. The rating record gains the note the
 reviewer asked for under M4 and is otherwise unchanged.
 
-Of the seven non-material points, four are applied as written (1, the three
+Of the seven non-material points, three are applied as written (1, the three
 dated sentences; 3, the family sentence; 5, one label for the AIDev dataset:
 `aidev-dataset` becomes the existing `aidev-agent-prs`, so nine labels are
 new, not ten). Two are applied with the author's wording, because the reviewer

@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "cca87a281b73067d75fa35e4dfada2d1fdf07ccdc448b2db25ef4f8c48f442fc",
+    "digest": "ef6ba7fa56f2c2ad9bb5c78f83b255828b04b0a4ba8bb51551a0cd1b5c228fa5",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -1982,7 +1982,7 @@
       {
         "path": "governance/reviews/issue-177-2026-12-25-hum3-matrix-update-implementation.md",
         "identity_mode": "content",
-        "sha256": "2818b241aba4d0e7f13fcb7809af07655a036098cb98262f287ecac27c0aa2e5"
+        "sha256": "f64141f5d3bba2aa9fa0030a770474bc0d7db67fa454f2aaeb393844064458c9"
       },
       {
         "path": "governance/reviews/issue-177-2026-12-25-hum3-matrix-update-review-1.md",
