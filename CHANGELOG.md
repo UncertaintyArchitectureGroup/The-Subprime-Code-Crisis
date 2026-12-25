@@ -3,7 +3,7 @@
 ## 2026-12-25 — #177: HUM-3 card wording after the check against the originals
 
 - Nine statements in the HUM-3 card (one each about P-2025-03, P-2026-11, P-2026-31, P-2026-33, P-2026-34, P-2026-35, P-2026-37 and P-2026-42, and one sentence about three experiments) are worded more exactly, following the non-material points of the review that checked the new rows against the originals. No row, strength or verdict changes.
-- The card's handoff table no longer says the C2 candidates are not yet taken in: no registered source measures volume per receiver at the requirements handoff, and P-2026-17 is named as the one registered experiment there.
+- The card's handoff table no longer says the C2 candidates are not yet taken in: no measure of volume per receiver has been identified at the requirements handoff, P-2026-17 is named as a registered experiment with an AI tool for the receiver there, and the other C2 sources have not been screened systematically for such a measure.
 - The per-node lines of HUM-3 were posted in the cluster issues #147, #148 and #149.
 
 ## 2026-12-25 — #177: HUM-3 matrices updated after the search and intake

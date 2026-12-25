@@ -40,7 +40,7 @@ applied:
 | --- | --- | --- |
 | A-N1 | P-2026-33 | The lower revert and incident rates are those of the diffs RADAR reviewed |
 | A-N2 | P-2026-34 | The commit figures are means; the negative commit trend in the time-series models is not significant in the main cohort and is in the validation cohort |
-| A-N3 | P-2025-03 | The mechanism text names the fall in core contributors' commits beside the rise in their reviews as a neighbour of displaced work; no row is added |
+| A-N3 | P-2025-03 | The mechanism text names the fall in core contributors' commits beside their reviews (no change detected; point estimate +6.5%) as a neighbour of displaced work; no row is added |
 | A-N4 | P-2026-31 | The merge-time hazard ratios compare pull requests the AI reviewer reviewed with those it did not |
 | B-N1 | P-2026-35 | Inline comments per review fall from 1.01 to 0.79 across experience deciles |
 | B-N2 | P-2026-37 | Names the three shorter times and the phase where no difference was detected |
@@ -55,7 +55,8 @@ Three are not applied:
   so the sentence could not be checked against the brief; the record of
   2026-12-17 already lists it as open.
 - B-N3 (P-2023-03: an exclusion rule for the post-tests, to be added to the
-  brief). The brief is `Verified`; changing it is a Flow C step, not wording.
+  brief). The brief is `Verified` and the source is unchanged; adding a finding
+  to it is a correction under Flow D, not card wording.
 - C-N4 gives observations without replacement text.
 
 Two further changes follow from AC-7 (per-node lines posted in #147, #148 and
@@ -63,14 +64,34 @@ Two further changes follow from AC-7 (per-node lines posted in #147, #148 and
 
 - In the card's table *Handoffs to assess*, the cell of the requirements
   handoff said the C2 candidates were not yet taken in. It now says that no
-  registered source measures volume per receiver there, names P-2026-17 as the
-  one registered experiment at that handoff (already a `Cannot distinguish`
-  row of the remedy matrix), and says the other C2 sources have not been
-  screened for such a measure.
+  measure of volume per receiver has been identified there, names P-2026-17 as
+  a registered experiment with an AI tool for the receiver at that handoff
+  (already a `Cannot distinguish` row of the remedy matrix), and says the other
+  C2 sources have not been screened systematically for such a measure
+  (P-2026-24 and P-2026-25 were considered for the premise on 2026-12-17 and
+  have none).
 - The card's *Next* paragraph and `state.toml` name the final review as the
   remaining step.
 
 The generated appendix is rebuilt.
+
+## Corrections after independent review 1
+
+[Review 1](issue-177-2026-12-25-hum3-closing-wording-review-1.md) (2026-12-25,
+`claude-opus-5-6`, head `4176bef`) returned `Corrections required`. It
+confirmed the nine applied sentences against the briefs and, for all but the
+sentence about three experiments, against the originals; that sentence it
+checked against the briefs only. It found two material defects, both in text
+the author had written and not in review 4's text: M1, the statement that the
+other C2 sources had not been screened contradicted the record of 2026-12-17,
+which had considered P-2026-24 and P-2026-25 for the premise; M2, the reason
+for not applying B-N3 named Flow C where the status model has Flow D. Both are
+applied with the reviewer's replacement text (M1 in the card, this record and
+the changelog; M2 in this record), and so are its three non-material points
+(N1 and N2 in the card, N3 in the work record). With N1, the A-N3 sentence no
+longer has review 4's exact wording: it says that no change is detected in
+core contributors' formal reviews. The paragraphs above describe the change
+as corrected. No row, strength or verdict changed.
 
 ## Checks
 

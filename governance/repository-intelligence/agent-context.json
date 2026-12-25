@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "de0ddf734ef06c44aec18a617f348107189520aa4647219514a78351ba884c76",
+    "digest": "8e11f4e41123978a9ad0cc43354247dba61fa2c2c559a5fe68478d02ddbd1dba",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "318815eaed8cd2d4994eb0fb494d59ec947465f3027af4d2526e6a3bd3074f65"
+        "sha256": "5975e85e6d009a31d4cbe0e6606f236267d414289934a3948dd1c06ac483c73f"
       },
       {
         "path": "CITATION.cff",
@@ -1952,7 +1952,12 @@
       {
         "path": "governance/reviews/issue-177-2026-12-25-hum3-closing-wording-implementation.md",
         "identity_mode": "content",
-        "sha256": "3b4658163e68b5ce741030aa9e2a0cfce116b839f7bc67435961d7a3e8b201c7"
+        "sha256": "43cac4d4f8faa65cd94f665291ef25a082466f2f12fbabd5e64f99bc94dfd18d"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-25-hum3-closing-wording-review-1.md",
+        "identity_mode": "content",
+        "sha256": "456d668ee8ee51398db374c7e0b40db159603f6ba9ac9ba0f0f75cd20259c87e"
       },
       {
         "path": "governance/reviews/issue-177-2026-12-25-hum3-final-verification-implementation.md",
@@ -3072,7 +3077,7 @@
       {
         "path": "governance/work-records/2026-12-25-issue-177-hum3-closing-wording.toml",
         "identity_mode": "content",
-        "sha256": "15bd82b360ec4a1a8853addabe50b170a8fe05260a691a9743c605745eed45ba"
+        "sha256": "aad08386e03fdefa7a2fe003f3856d80e4502554d275d7026e790840792db7f0"
       },
       {
         "path": "governance/work-records/2026-12-25-issue-177-hum3-final-verification.toml",
@@ -3142,7 +3147,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "075217a55017ca28f3c1bdf8f4a9cc3a892f53d07cde5a304d410c031035b3a8"
+        "sha256": "a82b96aab61495a2e3cb2e1cd32931836b6b4a7bab349ecb185779693d228a46"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -3417,7 +3422,7 @@
       {
         "path": "research/hypotheses/HUM-3/card.md",
         "identity_mode": "content",
-        "sha256": "15a56d82b3a3f80760e4e7bf68a43b5a4fefbac224e25fc848672d1e99667d39"
+        "sha256": "dd80cec5585833e32e927f3462a52c57aca47d27c83c47ea0a94ad4c02d4a6cb"
       },
       {
         "path": "research/hypotheses/HUM-3/matrix-mechanism.md",
@@ -8311,6 +8316,13 @@
     {
       "path": "governance/reviews/issue-177-2026-12-25-hum3-closing-wording-implementation.md",
       "title": "Issue #177 (HUM-3): closing wording of the card — implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-25-hum3-closing-wording-review-1.md",
+      "title": "Issue #177 (HUM-3): closing wording, independent review 1",
       "instructions": [
         "AGENTS.md"
       ]

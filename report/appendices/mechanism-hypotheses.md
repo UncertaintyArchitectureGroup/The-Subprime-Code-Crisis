@@ -3337,7 +3337,7 @@ lines. `U` means unmeasured in registered sources.
 | Handoff (receiver) | Volume measure | Intake measure | Machine checking available | Registered observations | Owner |
 | --- | --- | --- | --- | --- | --- |
 | Self-check of AI-assisted work (author) | Generated content accepted per session | Delayed unassisted explanation or quiz | Varies | P-2026-05: lower immediate unassisted quiz performance with AI assistance than without; P-2026-15: lower cued recall of one's own code with AI assistance than without, immediately and at 48 hours (learning tasks); P-2026-14: lower comprehension of one's own code with an editing agent than with a restricted chatbot. HUM-1 predicts these results without a volume mechanism, so they cannot separate the two cards | C1 [#146](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/146), HUM-1 |
-| Intent and requirements (product owner, analyst) | Requirement items or pages per reviewer | U | Little | For volume per receiver, none. One registered experiment sits at this handoff: P-2026-17 (with ChatGPT, lower detection of seeded requirements smells with overlapping intervals and no credible time difference; the volume was fixed by the task), a `Cannot distinguish` row of the remedy matrix. The other C2 sources taken in under #147 have not been screened for a measure of volume per receiver | C2 [#147](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/147) |
+| Intent and requirements (product owner, analyst) | Requirement items or pages per reviewer | U | Little | For volume per receiver, none identified. One registered experiment tests an AI tool for the receiver at this handoff: P-2026-17 (with ChatGPT, lower detection of seeded requirements smells with overlapping intervals and no credible time difference; the volume was fixed by the task), a `Cannot distinguish` row of the remedy matrix. The other C2 sources taken in under #147 have not been screened systematically for a measure of volume per receiver; two of them (P-2026-24 and P-2026-25) were considered for the premise on 2026-12-17 and have none | C2 [#147](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/147) |
 | Design (architect, lead) | Design decisions or documents per reviewer | U | Little | None registered | C2 #147 |
 | Code to review (reviewer) | Changed lines and PRs per reviewer | Active review time per line; elapsed time is a proxy only | Compiler, types, tests | P-2026-12: PRs per reviewer about 2× (3.1× PR volume against a 1.5× reviewer pool; a descriptive organisation-level series of total PR volume, not volume attributed to AI, and a count of changes, not content) and median PR size 35 → 61 lines; P-2025-11: average PR size +154% with adoption (vendor telemetry); P-2026-04: longer elapsed merge time relative to not-yet-adopters, with upward pre-adoption drift (waiting, not volume); P-2026-16: self-reported higher contribution volume and longer review time, with solo maintainers reporting reduced review time approaching or exceeding an increase | C1 #146 |
 | Review to test (tester) | Changes and test cases to assess per tester | U | Test suite | None registered | C1 #146 |
@@ -3655,7 +3655,7 @@ follows shallower checking to later understanding or detection.
   "waits longer". Elapsed time is not active checking time, and ALT-1 and
   ALT-5 predict the same observations. Xu et al. (P-2025-03), not a row of this
   matrix, have core contributors making fewer commits (−19.3%, derived) while
-  their formal reviews rise by 6.5% (interval includes zero): counts that
+  no change is detected in their formal reviews (point estimate +6.5%, interval includes zero): counts that
   neighbour the displaced-work response, without active time or content.
 - Three experiments do not vary the amount of code under study (P-2026-36,
   P-2026-39 and P-2026-41), so they cannot show a response to volume. Khojah et al.
@@ -3765,7 +3765,7 @@ and P-2026-14, §5.3) are still to do.
 **Next.** [#177](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/177)
 has completed the bounded Flow E search, the Flow A intake of the accepted
 sources, the matrix update of 2026-12-25 and the per-node lines in the
-cluster issues (#147, #148, #149; 2026-12-25); the final review remains. Parts with no public test are routed
+cluster issues (#147, #148, #149; 2026-12-25); the final review and the #143 update remain, and P-2026-40 stays `In progress`. Parts with no public test are routed
 to primary data or a new published study in the gap map; no pilot or data
 collection is planned.
 
