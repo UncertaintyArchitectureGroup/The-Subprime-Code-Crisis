@@ -1,0 +1,28 @@
+record_version = 1
+title = "Issue #177 (HUM-3): closing wording of the card after review 4 and the per-node lines (no row, strength or verdict change)"
+primary_flow = "Hypothesis card wording under governance/hypothesis-evaluation.md for HUM-3: nine non-material points of review 4 of the matrix update, the handoff table's requirements cell and the next step; no matrix row, strength, verdict or source state changes"
+human_decision = "The maintainer approved issue #177 with this plan and merged the matrix update (PR #227) on 2026-12-25 after its implementation record had carried the twelve non-material points of review 4 to the closing step (AC-8)."
+# Review 1 (2026-12-25, claude-opus-5-6, head 4176bef): Corrections required (two statements of the author's
+# text; the nine card sentences confirmed against briefs and originals). Review 2 (head ac1c3e3): Corrections
+# required (one record sentence). Round limit: the maintainer chose "Fix, then one short check". Review 3
+# (head 7a23868): Confirmed; its one non-material point is applied word for word in the record-only commit.
+# Records: governance/reviews/issue-177-2026-12-25-hum3-closing-wording-review-{1,2,3}.md.
+independent_review = "Confirmed"
+
+[changelog]
+decision = "Updated"
+reason = "Readers see more exact wording in the HUM-3 card for nine statements about eleven sources, and a corrected requirements cell in its handoff table; no row, strength or verdict changes."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "doctrine", "repository-architecture", "reader-navigation", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
+
+[synchronization.non_applicable]
+contributor-guidance = "No contributor mechanics, template, rule or obligation changes."
+doctrine = "No term, claim class, claim boundary or attribution text changes; DOCTRINE.md, GLOSSARY.md and TERMINOLOGY_AND_ATTRIBUTION.md are unchanged."
+repository-architecture = "Uses the existing per-hypothesis card layout, register build and review-record layers."
+reader-navigation = "README.md, report navigation and every anchor other files link to are unchanged."
+source-registry = "No registry row, state, date or Current use changes; every source named in the changed sentences already lists the register path."
+evidence = "No brief changes; one reviewer point about the brief of P-2023-03 is left open because that brief is Verified."
+evidence-indexes = "No classification or index entry changes."
+references = "REFERENCES.md is unchanged; every cited source already has its entry."
+protocols = "No protocol relies on these sentences; no data collection is planned."

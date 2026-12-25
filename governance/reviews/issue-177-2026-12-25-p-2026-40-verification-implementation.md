@@ -77,7 +77,7 @@ Search for `P-2026-40` and `Grandel` over the tracked text files:
 | `evidence/SOURCES.md` | registry row | journal version, numbers agree with the brief; state cells changed here |
 | `evidence/primary/README.md` | index line | agrees with the brief |
 | `REFERENCES.md` | bibliography entry | agrees with the brief |
-| `research/hypotheses/HUM-3/card.md` and the generated register | "P-2026-40 is not a row: it is not `Verified`" | the first half stays true; the reason becomes outdated with this change and is corrected when the row decision is made (the card is not in this PR's scope, and the pending card PR #228 touches the same file) |
+| `research/hypotheses/HUM-3/card.md` and the generated register | "P-2026-40 is not a row: it is not `Verified`" | the first half stays true; the reason, and the card's *Next* paragraph and `state.toml`, which say that P-2026-40 stays `In progress`, become outdated with this change and are corrected when the row decision is made (the card is not in this PR's scope) |
 | `CHANGELOG.md`, `governance/memory.md` | dated history | new entries added |
 | Records under `governance/`, Candidate Register files | merged records | unchanged |
 

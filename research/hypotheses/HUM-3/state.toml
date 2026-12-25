@@ -6,5 +6,5 @@ owning_issue = 177
 # Workflow fields: set by the hypothesis-steward when it next works on this hypothesis.
 # review_rounds is added once a review round is recorded.
 stage = "review"
-next_action = "Independent review of the HUM-3 matrix update (#177 AC-6); then the per-node lines (AC-7) and the final review (AC-8)"
+next_action = "Final review of #177 (AC-8) and the #143 update; P-2026-40 stays In progress until its later version is read"
 blocked_on = ""
