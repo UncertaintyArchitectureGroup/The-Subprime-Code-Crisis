@@ -420,10 +420,12 @@ intake time together with later understanding or detection.
   comparison without an explainer and no later outcome.
 - Tufano et al. (P-2026-41) detect no time saving and no gain on injected
   issues when reviewers start from a ChatGPT review; more issues are reported
-  with it (means 11.8 against 7.7).
+  with it (means 11.8 against 7.7; the count includes the comments the tool
+  supplied).
 - Maddila et al. (P-2026-42) find reviewers' page time higher with patches
-  shown in the first trial (6.7%, Table 4; the paper's text says 5.5%) and
-  detect no shorter time to close in either trial (3.0%, p = .095; 0.26%,
+  shown in the first trial (6.7%, Table 4; the paper's text says 5.5%),
+  and time in review higher (5.5%, p = .029), and detect no shorter time to
+  close in either trial (3.0%, p = .095; 0.26%,
   p = .67).
 
 A non-significant difference is not evidence of no effect. No row is entered

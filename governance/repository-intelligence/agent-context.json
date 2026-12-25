@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "01c4fd4ea2ce1f7513fd4353db9aea53c90097e3ca256e2096be9c53a3c3cede",
+    "digest": "c69f3d7e10d6b73ebfa9ffc02ef7846e5c471a0a3c2d151b32e559dddb2d44da",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -1982,7 +1982,7 @@
       {
         "path": "governance/reviews/issue-177-2026-12-25-hum3-matrix-update-implementation.md",
         "identity_mode": "content",
-        "sha256": "f64141f5d3bba2aa9fa0030a770474bc0d7db67fa454f2aaeb393844064458c9"
+        "sha256": "aa7f009ef6d781594ffa5a55a82511002814a050b136ef73aca34f2a2cc11dd8"
       },
       {
         "path": "governance/reviews/issue-177-2026-12-25-hum3-matrix-update-review-1.md",
@@ -3112,7 +3112,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "d3720900706e007f898aaa84844b9bd19b124a7b0f004757c1f8126a1d2cda7b"
+        "sha256": "db9bc329714d8d3ece96bef9172b8a13d093ed73844d207a6466227c07dfc6ba"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -3387,7 +3387,7 @@
       {
         "path": "research/hypotheses/HUM-3/card.md",
         "identity_mode": "content",
-        "sha256": "8d19c59a90f6b5b8c287577e4a9a47d43aa9aadde84078147dda13ffb1e6880e"
+        "sha256": "bab12d9ab4f5d153c5dfe73f67b66fb112f1e419a566ce0f41082c891568f4ca"
       },
       {
         "path": "research/hypotheses/HUM-3/matrix-mechanism.md",

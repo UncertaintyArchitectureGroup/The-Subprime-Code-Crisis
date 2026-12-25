@@ -102,12 +102,12 @@ reason per group of rows. Two judgment calls:
   not change the verdict level by itself, but it would change the count of
   supporting families.
 - **Favourable or unfavourable remedy results.** P-2026-33 and P-2026-39
-  report results favourable to a remedy, P-2026-41 and P-2026-42 results that
-  are not. None compares a remedy with the unchanged AI-assisted workflow on
+  report results favourable to a remedy, P-2026-41 and P-2026-42 mainly results
+  that are not. None compares a remedy with the unchanged AI-assisted workflow on
   intake time with later understanding or detection; the non-favourable
-  results are non-significant differences except the rise in reviewers' time
-  in Maddila et al.'s first trial, where the comparator is review without AI
-  patches; and the favourable RADAR result is predicted by selection as well. None is entered as `Supports` or `Weakens`.
+  results are non-significant differences except the rises in reviewers' page
+  time (6.7%) and in time in review (5.5%, p = .029) in Maddila et al.'s first
+  trial, where the comparator is review without AI patches; and the favourable RADAR result is predicted by selection as well. None is entered as `Supports` or `Weakens`.
 
 ## Independence families
 
@@ -174,8 +174,7 @@ reviewer asked for under M4 and is otherwise unchanged.
 Of the seven non-material points, three are applied as written (1, the three
 dated sentences; 3, the family sentence; 5, one label for the AIDev dataset:
 `aidev-dataset` becomes the existing `aidev-agent-prs`, so nine labels are
-new, not ten). Two are applied with the author's wording, because the reviewer
-gave no full replacement: point 2 (the Fang bullet now says there is no
+new, not ten). Two are applied with the author's wording: point 2 (the Fang bullet now says there is no
 comparison group and that the pull-request rise is not reliable in the
 time-series models, both from the brief) and point 4 (the brief says "on the
 model's log scale", so the card says that and not "on the model's scale").
@@ -186,10 +185,27 @@ record's value, set when the outcome is recorded.
 
 No row, direction, strength, count of rows or verdict changed.
 
-**Left open by the review.** The reviewer checked each row against the brief,
+**Left open by review 1.** The reviewer checked each row against the brief,
 not against the original, and says that `governance/integration-audit.md` asks
 the cluster's independent review for both. The check against the originals is
 left to the final review of #177 (AC-8).
+
+## Corrections after independent review 2
+
+[Review 2](issue-177-2026-12-25-hum3-matrix-update-review-2.md) (2026-12-25,
+`claude-sonnet-5-6`, head `3bc94ec`, a check of the corrections after review 1)
+returned `Corrections required`. It found review 1's nine material findings
+applied and one material defect left (F1): the sentence of this record that
+review 1 had supplied under M8 counted one significant unfavourable result in
+Maddila et al.'s first trial where the brief has two. F1 and the four
+non-material points (N1 and N2 in this record, N3 and N4 in the card) are
+applied with the reviewer's replacement text. No row, direction, strength,
+count of rows or verdict changed.
+
+This was the second `Corrections required` on this change, so under the round
+limit of `governance/independent-review.md` the next step was the
+maintainer's. On 2026-12-25 the maintainer chose "Fix, then one short check"
+on a decision card in the project thread.
 
 ## Open items for the maintainer (none blocks this PR)
 
