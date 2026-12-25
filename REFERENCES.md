@@ -365,6 +365,26 @@ A source appearing here is not automatically peer reviewed, independently valida
 - Martin-Lopez, Tufano, Guglielmi, Sánchez, Sanz, Scalabrino, Oliveto, Segura and Bavota. [*More Code, Less Understanding? On the Impact of AI Assistants on Developers' Productivity and Code Ownership*](https://doi.org/10.1109/TSE.2026.3679627). IEEE Transactions on Software Engineering, 2026; the accepted [author's version](https://sscalabrino.github.io/files/2026/TSE2026MoreCodeLess.pdf) was read.
 - [Evidence brief](evidence/primary/2026-martin-lopez-more-code-less-understanding.md) records that, with AI allowed, participants completed more of the task and answered questions about their own code correctly less often on average, unevenly across groups and tasks; and that AI-generated content accepted, checking time, later understanding and any handoff are not measured.
 
+### P-2026-39 — Immediate understanding of generated code with explanations beside the code or in a chat
+
+- Yan, Hwang, Wu and Head. [*Ivie: Lightweight Anchored Explanations of Just-Generated Code*](https://arxiv.org/abs/2403.02491v1). arXiv v1, 4 March 2024; authors' version of a CHI '24 paper ([doi.org/10.1145/3613904.3642239](https://doi.org/10.1145/3613904.3642239)); the publisher's version was not opened.
+- [Evidence brief](evidence/primary/2024-yan-ivie-anchored-explanations.md) records that programmers answered more quiz questions about just-generated code correctly with short AI explanations beside the code than with a chat explainer; and that a condition without explanations, volume per person, intake time, fault finding and later understanding are not measured.
+
+### P-2026-40 — Correct answers about code with AI-written or original human comments
+
+- Grandel, Andersen, Huang and Leach. [*COMCAT: Leveraging Human Judgment to Improve Automatic Documentation and Summarization*](https://arxiv.org/abs/2407.13648v1). arXiv v1, 18 July 2024; preprint.
+- [Evidence brief](evidence/primary/2024-grandel-comcat-documentation-comprehension.md) records more correct short answers with the pipeline's comments than with the original human comments, no difference detected in code writing or time, and equal debugging averages; and that a version without comments, volume per receiver, AI-produced code and later understanding are not measured.
+
+### P-2026-41 — Reviewing small programs with and without a ready-made automated review
+
+- Tufano, Martin-Lopez, Tayeb, Dabić, Haiduc and Bavota. [*Deep Learning-based Code Reviews: A Paradigm Shift or a Double-Edged Sword?*](https://arxiv.org/abs/2411.11401v3). arXiv v3, 29 November 2024 (v1: 18 November 2024); venue not confirmed.
+- [Evidence brief](evidence/primary/2024-tufano-deep-learning-code-reviews.md) records more reported issues with a ChatGPT review, no detected difference in injected issues found, time or confidence, and that volume, AI-produced code and later understanding were not studied.
+
+### P-2026-42 — Reviewers' time with AI-generated fixes for review comments at Meta
+
+- Maddila, Ghorbani, Saindon et al. (Meta). [*AI-Assisted Fixes to Code Review Comments at Scale*](https://arxiv.org/abs/2507.13499v1). arXiv v1, 17 July 2025.
+- [Evidence brief](evidence/primary/2025-maddila-ai-assisted-fixes-review-comments.md) records two randomised trials: more time on the review page when AI patches were visible to reviewers, and no difference detected, which is not equivalence, when they were collapsed. It also records that sample sizes and intervals are not reported, and that content per reviewer, review depth, defects and later understanding are not measured or not reported.
+
 ## Primary documentary sources
 
 ### D-2022-01 — GitHub: the scope of its Copilot productivity claim
