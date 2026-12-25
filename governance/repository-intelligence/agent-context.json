@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "3b98e1537783c15a8f10bf594843a81c0d4e7d1be923b2adc46f27d38ef64060",
+    "digest": "e66c34751b484c193854629c2d17877f9f7387c5389b85f16071fc2be87d6121",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "5975e85e6d009a31d4cbe0e6606f236267d414289934a3948dd1c06ac483c73f"
+        "sha256": "1dfc2ccaf0b30119eddbb6b57f7d8a97e579ff658cd51a9cae9c049bb23b00d6"
       },
       {
         "path": "CITATION.cff",
@@ -202,7 +202,7 @@
       {
         "path": "REFERENCES.md",
         "identity_mode": "content",
-        "sha256": "25428b6816c2b342815a44457e47eb5cabd53a4edc326a49d35b9ca378892812"
+        "sha256": "94131005142a3d3c95ba47767a887f0a9932263a05760069f7f2ce97b3078a0c"
       },
       {
         "path": "SCOPE.md",
@@ -232,7 +232,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "4e5ce761fcc67a4ece8c39d867daf483cc25f46574461dac9690e5e8169c14af"
+        "sha256": "eae09c1ee9dfde907b9acfa91e8aceeea45612f5a14c51c311babf4f54185f0b"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -402,7 +402,7 @@
       {
         "path": "evidence/primary/2024-grandel-comcat-documentation-comprehension.md",
         "identity_mode": "content",
-        "sha256": "e3b3384e228213a14f59d7633e2c833264345d86a69f7cbfce365b958215bb36"
+        "sha256": "76e79ae5f401577a8d1ad01ff35c1a73e7dc3c5b8c248f66db893aed5c331e46"
       },
       {
         "path": "evidence/primary/2024-hoffmann-generative-ai-nature-of-work.md",
@@ -737,7 +737,7 @@
       {
         "path": "evidence/primary/README.md",
         "identity_mode": "content",
-        "sha256": "020f233d781c7abb0392257a63d4215efe61a0798d722af336e2b5a6ae26dd1f"
+        "sha256": "3f3fc58d2c7ba97bb0ed762e92108eb8e950d91fe75ff4dd1e82cf1371b7a3cc"
       },
       {
         "path": "evidence/secondary/2023-boeckeler-genai-delivery.md",
@@ -842,7 +842,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "e6b0c09383f202025c78c6181ff8489130868dd2acb5b173f87798f44071fb85"
+        "sha256": "c341c2f254187906b8681022cb85197e70fa8e407e6e157282fb7472d7e5a5c7"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -2040,6 +2040,21 @@
         "sha256": "eab30a9156dd94755139776819eed094148c6e89a88cc53c90ee6cf534029ec3"
       },
       {
+        "path": "governance/reviews/issue-177-2026-12-25-p-2026-40-flow-c-implementation.md",
+        "identity_mode": "content",
+        "sha256": "92b20204ebe201e7f493d8b1f395ce34bac1663632eded982d3b02504ed6a161"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-25-p-2026-40-flow-c-review-1.md",
+        "identity_mode": "content",
+        "sha256": "50eb76944fd2e9976b5e8a38cd6a581a0576cd092ef014e5da99ea511d2196f8"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-25-p-2026-40-flow-c-review-2.md",
+        "identity_mode": "content",
+        "sha256": "b2d7536b3c728c4dbeb515d8fd0ecabdceea39defb1ae81b979d3c702b6a7fc6"
+      },
+      {
         "path": "governance/reviews/issue-181-2026-12-14-derived-verdicts-review-1.md",
         "identity_mode": "content",
         "sha256": "a55fbe99cf263a440b0c933478f833980d195126d229d1c2a4c834f5a8ec7459"
@@ -3103,6 +3118,11 @@
         "path": "governance/work-records/2026-12-25-issue-177-hum3-matrix-update.toml",
         "identity_mode": "content",
         "sha256": "ffc08f4ccfcbfaf7478c90341c560c946dfb34830f6f80df2eb2b6690b806bd5"
+      },
+      {
+        "path": "governance/work-records/2026-12-25-issue-177-p-2026-40-flow-c.toml",
+        "identity_mode": "content",
+        "sha256": "1945015cef14a65d14a642f31f479da9f65f095c2a32267e5e276099255d4db9"
       },
       {
         "path": "governance/work-records/README.md",
@@ -5176,11 +5196,11 @@
     {
       "id": "P-2026-40",
       "path": "evidence/SOURCES.md",
-      "source": "Grandel, Andersen, Huang & Leach, [*COMCAT: Leveraging Human Judgment to Improve Automatic Documentation and Summarization*](https://arxiv.org/abs/2407.13648v1), arXiv v1, 18 July 2024; preprint; a later version listed in the ASE 2025 Journal-First track was not opened",
-      "evidence_review": "Reviewed brief",
-      "integration_audit": "In progress",
+      "source": "Grandel, Andersen, Huang & Leach, [*ComCat: Expertise-Guided Context Generation to Enhance Code Comprehension*](https://doi.org/10.1145/3742475), ACM Transactions on Software Engineering and Methodology 35(3), Article 82, 13 February 2026 (read as a maintainer-supplied print of the HTML full text); earlier version [arXiv v1](https://arxiv.org/abs/2407.13648v1), 18 July 2024, under another title, retained as history",
+      "evidence_review": "Needs re-review",
+      "integration_audit": "Needs re-verification",
       "last_verified": "—",
-      "can_support": "Online experiment by the tool's authors: 30 developers (15 students, 15 professionals) answered questions about short C/C++ code whose comments were, at random per question, the original human ones or written by an AI pipeline. Correct answers were 83.88% with the AI-written comments against 71.90% (p<0.001). The gain was clear on short-answer questions (86.46% against 72.38%, p<0.001); no difference was detected in code writing (82.22% against 66.67%, p=0.097) or in time taken (p=0.17, no times printed), and the debugging averages were the same (75.6%). There was no version without comments, and the source does not measure volume per receiver, AI-produced code, whether readers checked the comments, or later understanding",
+      "can_support": "Online experiment by the tool's authors, two trials, 54 developers (15 students, 39 professionals): questions about short C/C++ code whose comments were, at random per question, the original human ones, written by an AI pipeline or, in the second trial only (24 professionals), by plain ChatGPT. Correct answers were 84.7% with the pipeline's comments against 71.4% with human ones (p < 0.001, d = 0.40), and higher on short answers, code writing and, with the smallest effect, debugging (82.8% against 75.8%, p = 0.041); for the students alone no difference was detected in code writing or debugging, and none was detected in time (p = 0.15, no times printed). The plain ChatGPT average was 68.4%, but which participants the pipeline's side of that comparison covers is not stated. There was no version without comments, and the source does not measure volume per receiver, AI-produced code, whether readers checked the comments, or later understanding",
       "current_use": "`REFERENCES.md`",
       "brief_path": "evidence/primary/2024-grandel-comcat-documentation-comprehension.md"
     },
@@ -6155,7 +6175,7 @@
     },
     {
       "path": "evidence/primary/2024-grandel-comcat-documentation-comprehension.md",
-      "title": "Grandel et al.: correct answers about short C/C++ code with comments written by an AI pipeline or by the original developers (30 participants), and developers' preferences between comments (32 participants)",
+      "title": "Grandel et al.: correct answers about short C/C++ code with comments written by an AI pipeline, by the original developers or by plain ChatGPT (54 participants in two trials), and developers' preferences between comments (32 participants)",
       "instructions": [
         "AGENTS.md"
       ]
@@ -8450,6 +8470,27 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-177-2026-12-25-p-2026-40-flow-c-implementation.md",
+      "title": "Issue #177 (HUM-3): P-2026-40, Flow C for the journal version — implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-25-p-2026-40-flow-c-review-1.md",
+      "title": "Issue #177 (HUM-3): P-2026-40 Flow C, independent review 1",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-25-p-2026-40-flow-c-review-2.md",
+      "title": "Issue #177 (HUM-3): P-2026-40 Flow C, independent review 2 (check of the corrections)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-181-2026-12-14-derived-verdicts-review-1.md",
       "title": "Issue #181 — phase 2 derived verdicts PR, independent review 1",
       "instructions": [
@@ -9936,6 +9977,13 @@
     {
       "path": "governance/work-records/2026-12-25-issue-177-hum3-matrix-update.toml",
       "title": "governance/work-records/2026-12-25-issue-177-hum3-matrix-update.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-25-issue-177-p-2026-40-flow-c.toml",
+      "title": "governance/work-records/2026-12-25-issue-177-p-2026-40-flow-c.toml",
       "instructions": [
         "AGENTS.md"
       ]
