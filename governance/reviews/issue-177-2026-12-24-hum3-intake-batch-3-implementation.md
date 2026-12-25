@@ -245,6 +245,11 @@ This was the second `Corrections required` on this change. Under the round
 limit of `governance/independent-review.md` the next step is the maintainer's
 decision; it is recorded below when taken.
 
+**Maintainer's decision (2026-12-25, project thread, decision card "Decide how
+to close the review of the four remedy studies"):** "One short check, then
+PR". The corrections above are in commit `a95155f`; one short third check by a
+model that did not write the work follows.
+
 ## Integration audit (started)
 
 Repository search on 2026-12-24 for the four identifiers, arXiv numbers and
