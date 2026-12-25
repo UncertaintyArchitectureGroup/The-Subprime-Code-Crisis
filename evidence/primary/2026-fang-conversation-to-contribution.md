@@ -613,7 +613,7 @@ Differences found against the v1 PDF:
 
 - Primary agent: #177 AC-6 intake batch 1 source-reviewer (Claude Opus 5.5,
   `claude-opus-5-5`).
-- Proposed independent reviewer: a model that did not write this brief, in a
+- Independent reviewer: a model that did not write this brief, in a
   clean session without the author's notes, opening the original.
 - Review 1 (Claude Sonnet 5.5, `claude-sonnet-5-5`, head `0a29fb6`):
   **Corrections required**; [record](../../governance/reviews/issue-177-2026-12-21-hum3-intake-batch-1-review-1-part-a.md).

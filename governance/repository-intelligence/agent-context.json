@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "70cbd7659773cd274b401eaad5264ecf288b7df2e38f008dd6ad569dc9b49954",
+    "digest": "2a7241c75785b3f19a796f44167109cf077708ffad554d506e2781829b03241a",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -567,7 +567,7 @@
       {
         "path": "evidence/primary/2026-ai-reviewer-maintenance-burden.md",
         "identity_mode": "content",
-        "sha256": "3e7e8a1c4d70b4a248006d2623c3561aeb7172a683f408da470f678e35faf495"
+        "sha256": "384255a58e6c7feb08a92a63fa5fc6bfa22a15e1764046a07d875814c773b081"
       },
       {
         "path": "evidence/primary/2026-anthropic-employment-and-organization.md",
@@ -617,7 +617,7 @@
       {
         "path": "evidence/primary/2026-fang-conversation-to-contribution.md",
         "identity_mode": "content",
-        "sha256": "dcaca641c6e34e65281fd7545daee1603748ffeb39fca70b86fb4cff79db3405"
+        "sha256": "ebfb4b46470e77f16fe332387fb76e90098094c7f2d04c9524955a4ebad6304d"
       },
       {
         "path": "evidence/primary/2026-gardella-pair-programming-retention.md",
@@ -672,7 +672,7 @@
       {
         "path": "evidence/primary/2026-meta-radar-low-risk-code-review.md",
         "identity_mode": "content",
-        "sha256": "653478e157b384aba700f12d9341faaf2543617c096a77a13133227e0eeffdf0"
+        "sha256": "2db3014b662ef40bbdcaa36003834e8105c488455e186bb452b8e79a354812de"
       },
       {
         "path": "evidence/primary/2026-metr-productivity-design-update.md",
@@ -717,7 +717,7 @@
       {
         "path": "evidence/primary/2026-working-with-ai-agents-code-test-review.md",
         "identity_mode": "content",
-        "sha256": "dc62d50ab185fc37f6dd38ced4a57bcd1ca7c0c5be6945870689919b628a77ef"
+        "sha256": "2944882cdbe7dc36957135f3efc87cfe47cbaccd95eb6d3c00bcbeab5040b98c"
       },
       {
         "path": "evidence/primary/2026-writing-code-vs-shipping-code.md",
@@ -1952,7 +1952,7 @@
       {
         "path": "governance/reviews/issue-177-2026-12-25-hum3-final-verification-implementation.md",
         "identity_mode": "content",
-        "sha256": "d19d8b6718f88fc4056f39db3ca7d5565dac9d7ed5d26117c51e88851bcdcd05"
+        "sha256": "9a7a225bdb2399b49e00527121881e99eefe07bc228509a9e975fc477f1fb449"
       },
       {
         "path": "governance/reviews/issue-177-2026-12-25-hum3-final-verification-review-1-part-a.md",

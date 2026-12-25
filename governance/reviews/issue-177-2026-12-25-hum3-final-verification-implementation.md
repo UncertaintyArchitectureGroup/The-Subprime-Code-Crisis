@@ -152,7 +152,9 @@ Review 1 (2026-12-25, `claude-sonnet-5-6`, head `b6c99ef`, three parts) returned
 Each part reported, for its own sources, no defect in versions, numbers, quotes,
 repository uses or the registry, index and bibliography text. Every material
 finding is a sentence in a brief, outside the dated section that the new first
-section supersedes, that the proposed state or this change had made untrue. All
+section supersedes, that was untrue at the reviewed head. The proposed state or
+this change had made those of A M1, B M1 and C M1 untrue; the bibliography
+sentences (A M2) had been out of date since the intake PR added the entries. All
 findings and observations with replacement text are applied as written:
 
 | Finding | Applied in |
@@ -166,7 +168,7 @@ findings and observations with replacement text are applied as written:
 | C N1: "added in this PR" becomes "added in the batch 3 intake PR (#225)" | the same three briefs |
 | C N2: the sentence that opens *Corrections made in this PR* | this record |
 
-Three additions go beyond the reviewers' text, each the same fix applied where
+Two additions go beyond the reviewers' text, each the same fix applied where
 the same defect stood. The final verification bullet is also added to the four
 batch 1 briefs, so that all eleven carry it. The C N1 fix is applied to the
 four batch 2 briefs with their own PR ("added in the batch 2 intake PR
@@ -175,6 +177,27 @@ four batch 2 briefs with their own PR ("added in the batch 2 intake PR
 without replacement text and is not applied.
 
 No finding, number, quote, direction, strength mark, state or date changed.
+
+## Corrections after independent review 2
+
+[Review 2](issue-177-2026-12-25-hum3-final-verification-review-2.md)
+(2026-12-25, `claude-sonnet-5-6`, head `319bca5`, a check of the corrections
+after review 1) returned `Corrections required`. It found every review 1
+finding applied and the changed brief sentences and state fields in order. Its
+two material findings are sentences of this record, in the section above; both
+are corrected with the reviewer's text:
+
+- F1: the sentence on the cause of the material findings of review 1.
+- F2: "Three additions" becomes "Two additions".
+
+Its optional observation O1 is applied as written in the four batch 1 briefs
+("Proposed independent reviewer:" becomes "Independent reviewer:").
+
+This was the second `Corrections required` on this change, so under the round
+limit of `governance/independent-review.md` the next step was the maintainer's.
+On 2026-12-25 the maintainer chose "Fix, then one short check" on a decision
+card in the project thread: apply the reviewer's text, then one more short
+review.
 
 ## Changes in this PR
 
