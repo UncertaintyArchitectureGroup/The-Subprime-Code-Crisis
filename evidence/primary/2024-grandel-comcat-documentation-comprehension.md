@@ -36,7 +36,10 @@ This section is the current state and supersedes the dated section below it.
   `Verified`.
 - **Review.** Independent review 1 of this rewrite (2026-12-25,
   `claude-sonnet-5-6`, head `167ff1e`) returned `Corrections required`; its
-  findings are applied in this text (see *Independent review*). Reviews 1 to 3
+  findings on this text are applied (see *Independent review*). Independent
+  review 2 (head `2f34502`), a check of those corrections, returned
+  `Corrections required` for one sentence of the review record below; it is
+  corrected. Reviews 1 to 3
   of the intake (2026-12-24 and 2026-12-25) covered the text written from v1
   and do not cover this one.
 
@@ -463,8 +466,7 @@ Every condition had comments. The study compares one set of comments with
 another. It does not compare reading with a summary and reading without one, and
 it does not compare comments with code alone. COMCAT also comments more densely
 and on other kinds of code, so the gain over human comments may come from more or
-better placed comments, and not from AI authorship. The plain ChatGPT arm speaks
-to this: with ChatGPT comments made without the pipeline the average was slightly
+better placed comments, and not from AI authorship. The plain ChatGPT arm bears on this, but does not settle it: with ChatGPT comments made without the pipeline the average was slightly
 below that with human ones (68.4% and 71.4%; no test of this pair is printed, and
 the two averages cover different people). The study therefore does not show whether AI authorship alone brings a gain or a
 loss against the original comments.
@@ -686,8 +688,9 @@ the journal version changes:
 ## Independent review
 
 - Primary agent: #177 AC-6 source-reviewer, Flow C rewrite of 2026-12-25 (Claude
-  Opus 5.6, `claude-opus-5-6`); state fields, the States paragraph and three
-  sentences of the location and audit sections by `claude-fable-5-2`. The text
+  Opus 5.6, `claude-opus-5-6`); state fields, the States paragraph, three
+  sentences of the location and audit sections and the text added or changed
+  after review 1 by `claude-fable-5-2`. The text
   of 2026-12-24 was also written by `claude-opus-5-6`.
 - **Review 1 of this rewrite** (2026-12-25, `claude-sonnet-5-6`, clean session,
   head `167ff1e`; both originals opened): **Corrections required**;
@@ -697,7 +700,17 @@ the journal version changes:
   false or unsupported sentences in this brief (findings 1 to 7; finding 7
   names two sentences). All are corrected with the reviewer's text, as are its wording points N2 to N4. N1 (a
   further derived p-value for the plain ChatGPT debugging comparison) is not
-  applied: the count of answers it assumes could not be traced to the paper.
+  applied; it is not material. The answer counts it assumes do follow from the
+  paper's balanced assignment (§5.1) and three debugging questions per person, a
+  number the paper does not print: at most 24 answers with plain ChatGPT comments
+  and 45 + 24 = 69 with the pipeline's.
+- **Review 2 of this rewrite** (2026-12-25, `claude-sonnet-5-6`, clean session,
+  head `2f34502`; a check of the corrections): **Corrections required**;
+  [record](../../governance/reviews/issue-177-2026-12-25-p-2026-40-flow-c-review-2.md).
+  It found the corrections after review 1 applied exactly and true, and one
+  material defect: the reason first recorded here for not applying N1 was not
+  accurate. The sentence above is the reviewer's replacement; its three wording
+  points (a to c) are applied.
 - *History: reviews of the text written from the preprint v1, by
   `claude-sonnet-5-6` in clean sessions without the author's notes. They do not
   cover this text.*

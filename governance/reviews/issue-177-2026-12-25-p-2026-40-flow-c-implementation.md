@@ -118,9 +118,27 @@ named test extended to results it does not cover; "no AI produced the code"
 stated as fact, in two places) and one sentence of this record (finding 8).
 All eight are applied with the reviewer's replacement text, each checked
 against the journal text first. Of its five non-material points, N2, N3 and N4
-(brief) and N5 (work record) are applied; N1 is not, because the number of
-answers it assumes (69 with the pipeline's comments) could not be traced to the
-paper. No number, hypothesis judgment, strength mark or state changed.
+(brief) and N5 (work record) are applied; N1, a non-material addition, is not applied. Its counts
+do follow from balanced assignment (§5.1) and three debugging questions per
+person (a number the paper does not print): at most 24 answers with plain
+ChatGPT comments (trial 2) and at most 69 with the pipeline's (45 in trial 1, 24
+in trial 2). No number, hypothesis judgment, strength mark or state changed.
+
+## Corrections after independent review 2
+
+[Review 2](issue-177-2026-12-25-p-2026-40-flow-c-review-2.md) (2026-12-25,
+`claude-sonnet-5-6`, head `2f34502`, a check of the corrections after review 1)
+returned `Corrections required`. It found findings 1 to 8 and N2 to N5 of
+review 1 applied exactly and true against the journal text, and one material
+defect: the reason the author had recorded for not applying N1, in the brief
+and in this record, was not accurate, because the answer counts can be derived
+from the paper's balanced assignment. Both sentences are replaced with the
+reviewer's text, and its three wording points for the brief (a to c) are
+applied. No number, hypothesis judgment, strength mark or state changed.
+
+This was the second `Corrections required` on this change, so under the round
+limit of `governance/independent-review.md` the next step is the maintainer's;
+a decision card was posted in the project thread on 2026-12-25.
 
 ## Checks
 
