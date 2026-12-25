@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "27d1665b45da0fd68e47f4f2d6957a8d8e88f802ad8d1a08d8ad66e47fb0ae2d",
+    "digest": "1e405520a00cee7d9efa28671a092fba1640ef1dfa4eb32bc37cae15a2a88721",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -1973,6 +1973,11 @@
         "path": "governance/reviews/issue-177-2026-12-25-hum3-closing-wording-review-3.md",
         "identity_mode": "content",
         "sha256": "855de663c822196676ccc8f20a5e44b5418cd76da7f405f534bd13bb4947db88"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-25-hum3-final-review-check-1.md",
+        "identity_mode": "content",
+        "sha256": "e4ee926cbfe74d62ab7f77446b4a31dcefb15e338fddb4bba866e41cc44915bc"
       },
       {
         "path": "governance/reviews/issue-177-2026-12-25-hum3-final-review-part-a.md",
@@ -8449,6 +8454,13 @@
     {
       "path": "governance/reviews/issue-177-2026-12-25-hum3-closing-wording-review-3.md",
       "title": "Issue #177 (HUM-3): closing wording, independent review 3 (short check)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-25-hum3-final-review-check-1.md",
+      "title": "Issue #177 (HUM-3): final review, check of the corrections",
       "instructions": [
         "AGENTS.md"
       ]
