@@ -117,6 +117,16 @@ Point 8 (the state name during re-review) is noted by the reviewer only and
 is not applied: the validator requires `Needs re-review` in a change that
 alters the cited version.
 
+[Review 2](issue-177-2026-12-25-p-2026-12-flow-c-review-2.md)
+(`claude-sonnet-5-6`, head `7fbe9db`) returned `Confirmed`, with four
+non-material points (N1 to N4: "revert rates" in `REFERENCES.md`; "the
+revert share" in the brief; the brief's out-of-date review note; the
+comparison value for +0.410). They are not applied here, because after
+`Confirmed` only records may change; the final verification change carries
+them. The brief's front-matter `independent_review` value is set there too.
+Both reviews are by a Claude-family model; neither provides the
+model-diversity check.
+
 ## Not applied, with reasons
 
 - Two optional clarifications the source-reviewer offered (the wording on

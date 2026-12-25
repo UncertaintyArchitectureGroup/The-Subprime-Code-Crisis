@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "4f27c25c5270ab2babe2e5726e101f7ff13bde64cf70ffbdbba2aa2b649d02d2",
+    "digest": "ffbbc587453e398d7697c9aa5828b0820bf05c0c41de03d7458f46b6e4d5070d",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -2092,12 +2092,17 @@
       {
         "path": "governance/reviews/issue-177-2026-12-25-p-2026-12-flow-c-implementation.md",
         "identity_mode": "content",
-        "sha256": "06a492b2ca3c8550e79f3c712743e474e6aa0c95950041d18b211fc258680410"
+        "sha256": "d972ef85cb764b43e8954cf536cb9a3136d4f6a57568f6e66005342301d34df6"
       },
       {
         "path": "governance/reviews/issue-177-2026-12-25-p-2026-12-flow-c-review-1.md",
         "identity_mode": "content",
         "sha256": "51458ecf21b30d7117e28f75c919029981c28f8c3ff5825d5b56b0763974fed2"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-25-p-2026-12-flow-c-review-2.md",
+        "identity_mode": "content",
+        "sha256": "2c41400a79afc746af651b7ad275d8bd36cd05fe1efc0c99dd9322d0e9e7b706"
       },
       {
         "path": "governance/reviews/issue-177-2026-12-25-p-2026-40-flow-c-implementation.md",
@@ -3207,7 +3212,7 @@
       {
         "path": "governance/work-records/2026-12-25-issue-177-p-2026-12-flow-c.toml",
         "identity_mode": "content",
-        "sha256": "07692b1ce5bcc39d21f00765049f302e2b365e295a9fccc516758f8e665bf825"
+        "sha256": "80f521dcc17153ab7285d492f89e506020e436225a7b9b82725b8890df6e7346"
       },
       {
         "path": "governance/work-records/2026-12-25-issue-177-p-2026-40-flow-c.toml",
@@ -8644,6 +8649,13 @@
     {
       "path": "governance/reviews/issue-177-2026-12-25-p-2026-12-flow-c-review-1.md",
       "title": "Issue #177 (HUM-3): Flow C re-read of P-2026-12 from arXiv v4 - independent review 1",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-25-p-2026-12-flow-c-review-2.md",
+      "title": "Issue #177 (HUM-3): Flow C re-read of P-2026-12 from arXiv v4 - independent review 2",
       "instructions": [
         "AGENTS.md"
       ]
