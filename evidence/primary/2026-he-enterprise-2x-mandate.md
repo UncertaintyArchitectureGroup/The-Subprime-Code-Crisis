@@ -1,13 +1,25 @@
 +++
 source_ids = ["P-2026-12"]
-evidence_review = "Reviewed brief"
-integration_audit = "Verified"
-last_verified = "2026-11-30"
+evidence_review = "Needs re-review"
+integration_audit = "Needs re-verification"
+last_verified = "—"
 independent_review = "Confirmed"
 current_use = ["REFERENCES.md", "report/appendices/mechanism-hypotheses.md"]
 +++
 
 # He et al.: an enterprise "2×" mandate, AI adoption and review load
+
+## Changed source — 2026-12-25, #177 (final review): arXiv v4 supersedes v3
+
+2026-12-25: arXiv v4 (submitted 1 December 2026) supersedes v3. This brief and
+every use describe v3 until the Flow C re-review. Evidence review is
+**Needs re-review**, integration audit is **Needs re-verification** and
+`Last verified` is —, reset on this date under Flow C. The newer version was
+found by part B of the final independent review of #177
+([record](../../governance/reviews/issue-177-2026-12-25-hum3-final-review-part-b.md)),
+which compared the two versions only where the HUM-3 card relies on the
+source; that comparison is not a re-review. The state sentences of the dated
+sections below are history.
 
 ## Final verification proposal — 2026-11-30, #146 (C1)
 

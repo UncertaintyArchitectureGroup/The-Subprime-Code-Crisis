@@ -1,13 +1,13 @@
 record_version = 1
-title = "Issue #177 (HUM-3): the card no longer lists remaining steps (status wording only)"
-primary_flow = "Wording of a hypothesis card's status text and workflow state; no hypothesis assessment, no row, verdict or source state change"
-human_decision = "The maintainer approved issue #177 with its plan and merged its last change (PR #231) on 2026-12-25. How to close the issue was put to the maintainer on a decision card on 2026-12-25; this change is the recommended option and is merged only if the maintainer chooses it."
+title = "Issue #177 (HUM-3): corrections after the final review; P-2026-12 reset for its arXiv v4"
+primary_flow = "Corrections after the final independent review of the HUM-3 card (wording; no row or verdict change), with the first step of Flow C for P-2026-12 (state reset to Needs re-review / Needs re-verification because arXiv v4 supersedes v3)"
+human_decision = "The maintainer approved issue #177 with its plan and on 2026-12-25 chose \"Full final review first\" on a decision card about how to close the issue. Where the Flow C re-review of P-2026-12 is done was put to the maintainer on a second decision card on 2026-12-25; this change does not depend on the answer."
 # Pre-review placeholder: the independent review of this change is not yet recorded.
 independent_review = "Corrections required"
 
 [changelog]
 decision = "Updated"
-reason = "Readers of the register see a changed status sentence in the HUM-3 card; no row or verdict changes."
+reason = "Readers see corrected statements in the HUM-3 card and P-2026-12 reset to Needs re-review / Needs re-verification in the Source Registry; no row or verdict changes."
 
 [synchronization]
 assessed_surfaces = ["governance", "contributor-guidance", "history", "doctrine", "repository-architecture", "reader-navigation", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
@@ -17,8 +17,6 @@ contributor-guidance = "No contributor mechanics, template, obligation or rule c
 doctrine = "No term, claim class, claim boundary or attribution text changes."
 repository-architecture = "Uses the existing per-hypothesis card layout and register build."
 reader-navigation = "No navigation surface or anchor changes."
-source-registry = "No registry row changes."
-evidence = "No brief changes."
 evidence-indexes = "No classification or index entry changes."
 references = "REFERENCES.md is unchanged."
 protocols = "No protocol relies on this text; no data collection is planned."

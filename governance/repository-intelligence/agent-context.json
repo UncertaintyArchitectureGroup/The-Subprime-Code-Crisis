@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "cbba04aaedfa2ad1c86e0e91407674e9ad83882d15d1cff0c9e25cfc3fbe14eb",
+    "digest": "7d5987673d763dda02519998a1d84c583bd1e5cb5c58073bd0bc3e69fcdf26da",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "b38c24d32cd6c7894e5aaf06b4a1bbd7c0c0fcd77603d1d551ee0180026722a5"
+        "sha256": "1c6253a7df8b943c4be60b6416dfeb9f668792eed9d21a5641be9de056b69249"
       },
       {
         "path": "CITATION.cff",
@@ -232,7 +232,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "5fff271f26aa26b39b00aa9c207219fad127488e70aadbb97c1a687f38642ddc"
+        "sha256": "c84ab861dbb75269d6a685858087040fd435baa8235b53d83da6d207ce25b80c"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -632,7 +632,7 @@
       {
         "path": "evidence/primary/2026-he-enterprise-2x-mandate.md",
         "identity_mode": "content",
-        "sha256": "b5dc8b9b7f795454acce7abee48e422b1703e473e3fef8e6228588f903691830"
+        "sha256": "08dd49bdccca0c56c02b98b495f4a80545ca64ccd8035a0b10861ffaaae61911"
       },
       {
         "path": "evidence/primary/2026-hill-specification-artifacts-defects.md",
@@ -842,7 +842,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "4237abe87dbd09993a76d1fd74ae11d7f517fc7b5d04715c93e8b515bc6417da"
+        "sha256": "19b7aa93136a014ea37e1ff86750d7758ed799b1833b158ca003d1cebe2ffc6d"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -1952,7 +1952,7 @@
       {
         "path": "governance/reviews/issue-177-2026-12-25-hum3-closing-state-implementation.md",
         "identity_mode": "content",
-        "sha256": "357f6134cceae2aa1caf5da5deda987f05c31b5fbf8121495e2e4fa082fb4f05"
+        "sha256": "76189c596df03baa5a8f4b59960477a621c63c78abcf91aca36b0a50c571f142"
       },
       {
         "path": "governance/reviews/issue-177-2026-12-25-hum3-closing-wording-implementation.md",
@@ -3162,7 +3162,7 @@
       {
         "path": "governance/work-records/2026-12-25-issue-177-hum3-closing-state.toml",
         "identity_mode": "content",
-        "sha256": "a6ffb067a725cf1b1a299c24f375d64a3704a45ae4eecf7e34f08f7d9ec2ca3a"
+        "sha256": "f43b8ee80bc52df00768453232da506332a979981f1aeb0aad2527c9e0156e24"
       },
       {
         "path": "governance/work-records/2026-12-25-issue-177-hum3-closing-wording.toml",
@@ -3252,7 +3252,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "d63a072e0527ffaac7eb3fe10f5b1c8c5b2718a0b6e56d6dc44f6e60280e518a"
+        "sha256": "353ead2475bce10ccc91e71b34801cdb28544d56dc2e97c618bc4773d91f8dd1"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -3527,7 +3527,7 @@
       {
         "path": "research/hypotheses/HUM-3/card.md",
         "identity_mode": "content",
-        "sha256": "913234c2e42d46a1976edbd57c5fc90026c4ef70c2036a0bf1d8d432d51c9740"
+        "sha256": "c50dd99b46b7342a329672e6cf588934cd52437f84a395d6bdd61af01a74c2eb"
       },
       {
         "path": "research/hypotheses/HUM-3/matrix-mechanism.md",
@@ -3547,7 +3547,7 @@
       {
         "path": "research/hypotheses/HUM-3/state.toml",
         "identity_mode": "content",
-        "sha256": "6a211ee19b3451da6452f6aa4c375a58307e756971f722215932d61ee4f0c811"
+        "sha256": "b0a8fcaa9cd2d5f06b46906f78d65f960d055e3be5463686f0ea73c53c7fe030"
       },
       {
         "path": "research/hypotheses/INT-1/matrix-main.md",
@@ -4832,9 +4832,9 @@
       "id": "P-2026-12",
       "path": "evidence/SOURCES.md",
       "source": "He, Agarwal, Denisov-Blanch, Azaletskiy, Koyejo & Vasilescu, [*AI Writes Faster Than Humans Can Review*](https://arxiv.org/abs/2607.01904v3), arXiv v3, 11 November 2026 (submitted 3 July); preprint",
-      "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-11-30",
+      "evidence_review": "Needs re-review",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "One firm's observational panel: 1.46× authored PRs with AI adoption (main estimate), review load per reviewer 2×, automated review replacing human coverage; short-horizon quality proxies not worse; same author family as P-2025-12/P-2026-02",
       "current_use": "`REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2026-he-enterprise-2x-mandate.md"
@@ -8420,7 +8420,7 @@
     },
     {
       "path": "governance/reviews/issue-177-2026-12-25-hum3-closing-state-implementation.md",
-      "title": "Issue #177 (HUM-3): closing state of the card — implementation record",
+      "title": "Issue #177 (HUM-3): corrections after the final review, and the reset of P-2026-12 — implementation record",
       "instructions": [
         "AGENTS.md"
       ]

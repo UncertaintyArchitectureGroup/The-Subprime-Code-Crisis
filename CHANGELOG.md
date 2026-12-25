@@ -1,8 +1,9 @@
 # Changelog
 
-## 2026-12-25 — #177: HUM-3 card no longer lists remaining steps
+## 2026-12-25 — #177: corrections after the final review; P-2026-12 reset
 
-- The HUM-3 card's *Next* paragraph and its workflow state say that the plan of #177 is complete (search, intake, matrix update, per-node lines, #143 update). No row, verdict or source state changes.
+- P-2026-12 (He et al.) is reset to `Needs re-review` / `Needs re-verification` / —: arXiv v4 of 1 December 2026 supersedes the v3 that the brief and every use describe. The Flow C re-review is still to do. The HUM-3 premise's only `Supports` row rests on this source.
+- The HUM-3 card is corrected in seven places after the final review of #177 (handoff table, premise paragraph, self-check sentence, two remedy sentences, *Next*). No row, strength or verdict changes.
 
 ## 2026-12-25 — #177: two HUM-3 matrix rows for P-2026-40
 
