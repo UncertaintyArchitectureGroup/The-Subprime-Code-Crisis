@@ -7,6 +7,10 @@ human_decision = "The maintainer approved issue #177 with this plan; merged the 
 # Round limit: the maintainer chose "Fix, then one short check". Review 3 (head d10e93d): Confirmed; its two
 # optional wording points are not applied, because after Confirmed only a record-only commit may follow.
 # Records: governance/reviews/issue-177-2026-12-25-hum3-matrix-update-review-{1,2,3}.md.
+# Reviews 1 to 3 opened no original. Review 4 (2026-12-25, claude-sonnet-5-6, head aadf050, three parts) checked
+# the rows and card sentences of all 15 sources against the originals: Confirmed in each part, no material
+# finding; twelve non-material points are not applied (record-only commit).
+# Records: governance/reviews/issue-177-2026-12-25-hum3-matrix-update-review-4-part-{a,b,c}.md.
 independent_review = "Confirmed"
 
 [changelog]

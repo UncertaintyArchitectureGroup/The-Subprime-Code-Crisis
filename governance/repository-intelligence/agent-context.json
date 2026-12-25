@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "c03361ee735b7cfaa81d5c361795cdb5637f0a10f924b30d1b5acb06328558c8",
+    "digest": "be78d3c1d625b556a3c5399311fca125a39e95a9370432d21a962fbbd42b9a4c",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -1982,7 +1982,7 @@
       {
         "path": "governance/reviews/issue-177-2026-12-25-hum3-matrix-update-implementation.md",
         "identity_mode": "content",
-        "sha256": "aa7f009ef6d781594ffa5a55a82511002814a050b136ef73aca34f2a2cc11dd8"
+        "sha256": "0563f0f765e5a918dcc89da316a515a1b0464e9f74770121d4291daad70b720a"
       },
       {
         "path": "governance/reviews/issue-177-2026-12-25-hum3-matrix-update-review-1.md",
@@ -1998,6 +1998,21 @@
         "path": "governance/reviews/issue-177-2026-12-25-hum3-matrix-update-review-3.md",
         "identity_mode": "content",
         "sha256": "773a9b81ba6b20ce2b2f39372b0358d685dab43f9c8837f9331a298c5962507c"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-25-hum3-matrix-update-review-4-part-a.md",
+        "identity_mode": "content",
+        "sha256": "5ac4e54516846f09285288b5cf09ba994933d96ac3ccd7abfbad1dc2777a4bed"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-25-hum3-matrix-update-review-4-part-b.md",
+        "identity_mode": "content",
+        "sha256": "294c07f342e7b9a1fcb7542711740e60b810d2340990e0f37db2e6d40a65b22f"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-25-hum3-matrix-update-review-4-part-c.md",
+        "identity_mode": "content",
+        "sha256": "f99ebba46d343b5b3dccf2e5daf141925123611b387cbacbb21c9f39db7346d5"
       },
       {
         "path": "governance/reviews/issue-177-2026-12-25-hum3-matrix-update-strength-rating.md",
@@ -3062,7 +3077,7 @@
       {
         "path": "governance/work-records/2026-12-25-issue-177-hum3-matrix-update.toml",
         "identity_mode": "content",
-        "sha256": "fc1c9df7fedc70f787c36e3610d31367dda6393113afe21c9bdc01c2244e4ef4"
+        "sha256": "ffc08f4ccfcbfaf7478c90341c560c946dfb34830f6f80df2eb2b6690b806bd5"
       },
       {
         "path": "governance/work-records/README.md",
@@ -8349,6 +8364,27 @@
     {
       "path": "governance/reviews/issue-177-2026-12-25-hum3-matrix-update-review-3.md",
       "title": "Issue #177 (HUM-3): matrix update after the search and intake, independent review 3 (check of the corrections after review 2)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-25-hum3-matrix-update-review-4-part-a.md",
+      "title": "Issue #177 (HUM-3): matrix update, independent review against the originals, part A",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-25-hum3-matrix-update-review-4-part-b.md",
+      "title": "Issue #177 (HUM-3): matrix update, independent review against the originals, part B",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-25-hum3-matrix-update-review-4-part-c.md",
+      "title": "Issue #177 (HUM-3): matrix update, independent review against the originals, part C",
       "instructions": [
         "AGENTS.md"
       ]

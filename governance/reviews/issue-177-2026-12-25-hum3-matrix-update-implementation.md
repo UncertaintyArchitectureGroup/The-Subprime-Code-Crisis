@@ -207,10 +207,37 @@ limit of `governance/independent-review.md` the next step was the
 maintainer's. On 2026-12-25 the maintainer chose "Fix, then one short check"
 on a decision card in the project thread.
 
+## Independent review against the originals (review 4)
+
+After the PR was opened, an automated review comment on the PR pointed out
+that reviews 1 to 3 had opened no original, while
+`governance/independent-review.md` has the reviewer open the originals itself
+and `governance/integration-audit.md` (*Hypothesis register rows*) has the
+cluster's independent review check each row against the brief and the
+original. The check that had been left to AC-8 was therefore done before
+merge, on head `aadf050`, in three parts by `claude-sonnet-5-6` (2026-12-25):
+
+- [part A](issue-177-2026-12-25-hum3-matrix-update-review-4-part-a.md):
+  P-2026-31, P-2026-32, P-2026-33, P-2026-34 and P-2025-03;
+- [part B](issue-177-2026-12-25-hum3-matrix-update-review-4-part-b.md):
+  P-2026-35, P-2026-36, P-2026-37, P-2026-38 and P-2023-03;
+- [part C](issue-177-2026-12-25-hum3-matrix-update-review-4-part-c.md):
+  P-2026-39, P-2026-41, P-2026-42, P-2026-10 and P-2026-11.
+
+Each part opened all five of its originals and returned `Confirmed` with no
+material finding. The parts list twelve non-material points (five in part A,
+three in part B, four in part C). None is applied here: after `Confirmed`
+only a record-only commit may follow, and this commit changes only records.
+They are carried to the next change of the card (AC-8); part B's N3 concerns
+the brief of P-2023-03, which is `Verified`, and part A's N3 raises a possible
+further row, which is the maintainer's choice. The reviewer model is the same
+as in reviews 1 to 3 and blind rater A; values that appear only in figures
+were checked only in part.
+
 ## Open items for the maintainer (none blocks this PR)
 
 1. P-2026-40: a copy of the later journal version, or an allowed host.
 2. The two readings of originals named above (P-2025-01; P-2026-14, §5.3).
 3. No rater or reviewer is outside the Claude family.
-4. The check of the new rows against the originals (see above) is part of
-   AC-8.
+4. The check of the new rows against the originals was done in review 4
+   (above). Its twelve non-material points are open for AC-8.
