@@ -1,13 +1,29 @@
 +++
 source_ids = ["P-2026-31"]
 evidence_review = "Reviewed brief"
-integration_audit = "In progress"
-last_verified = "—"
+integration_audit = "Verified"
+last_verified = "2026-12-25"
+verification_id = "issue-177-2026-12-25-hum3-final-verification-review"
 independent_review = "Confirmed"
 current_use = ["REFERENCES.md"]
 +++
 
 # Xu, Medappa and Tunc: pull requests reviewed per maintainer, pull-request size and time to merge after maintainers adopt GitHub Copilot Reviewer in 3,937 Python repositories (March 2024 to February 2026)
+
+## Final verification proposal — 2026-12-25, #177 (HUM-3)
+
+This section supersedes the state sentences of the dated section below.
+Integration audit is proposed as **Verified** with `Last verified` 2026-12-25 in
+the final verification PR of the HUM-3 intake
+([implementation record](../../governance/reviews/issue-177-2026-12-25-hum3-final-verification-implementation.md)).
+The proposal stands only if the independent review of the head that carries
+it is `Confirmed` (record `governance/reviews/issue-177-2026-12-25-hum3-final-verification-review.md`,
+which is also the `verification_id`) and the PR merges as a merge commit.
+
+- Version check on 2026-12-25: arXiv 2611.22793 lists v1 (the only version) as current, which is the version read.
+- Uses found on 2026-12-25: `REFERENCES.md`, the registry row and the primary
+  index entry. No report, README, protocol or hypothesis-register text uses
+  this source yet.
 
 ## Current state — 2026-12-21, #177 AC-6, intake batch 1
 
@@ -291,8 +307,7 @@ handoff, chosen by maintainers, not AI assistance upstream. After adoption,
 maintainers review about 10% more pull requests per month (interval about 3% to
 19%) and see about 14% more review comments per pull request, while human pull
 requests are smaller on every size measure and bot pull requests carry slightly
-more additions. Counts of pull requests reviewed and of comments per pull
-request per maintainer therefore rise (throughput counts, not arrivals), but
+more additions. Counts of pull requests reviewed (a throughput count, not arrivals) and of comments per pull request per maintainer therefore rise, but
 content per receiver is not computed, and for human pull requests the size fall
 is larger than the count rise. The comment measure may include the AI
 reviewer's own comments; if it does, part of its rise is mechanical.
@@ -563,7 +578,8 @@ rule-based bots.
   the candidate. The same authors' P-2025-03 is registered and cited
   separately.
 - Protocol outcome: **No protocol change**.
-- Integration status: **In progress**; `Last verified` —.
+- Integration status: **Verified** proposed, `Last verified` 2026-12-25 (see the
+  first section). It was **In progress** from registration until then.
 
 ## Independent review
 

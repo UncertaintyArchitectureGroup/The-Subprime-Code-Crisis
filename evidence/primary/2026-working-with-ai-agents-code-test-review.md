@@ -1,13 +1,29 @@
 +++
 source_ids = ["P-2026-32"]
 evidence_review = "Reviewed brief"
-integration_audit = "In progress"
-last_verified = "—"
+integration_audit = "Verified"
+last_verified = "2026-12-25"
+verification_id = "issue-177-2026-12-25-hum3-final-verification-review"
 independent_review = "Confirmed"
 current_use = ["REFERENCES.md"]
 +++
 
 # Hamza, Siemon and Awan: developers' own pull requests, tests and reviews before and after the first agent-authored pull request in 103 open-source repositories, against 148 repositories without agents
+
+## Final verification proposal — 2026-12-25, #177 (HUM-3)
+
+This section supersedes the state sentences of the dated section below.
+Integration audit is proposed as **Verified** with `Last verified` 2026-12-25 in
+the final verification PR of the HUM-3 intake
+([implementation record](../../governance/reviews/issue-177-2026-12-25-hum3-final-verification-implementation.md)).
+The proposal stands only if the independent review of the head that carries
+it is `Confirmed` (record `governance/reviews/issue-177-2026-12-25-hum3-final-verification-review.md`,
+which is also the `verification_id`) and the PR merges as a merge commit.
+
+- Version check on 2026-12-25: the file served at the Dagstuhl address of DOI 10.4230/LIPIcs.ESEM.2026.67 has the same SHA-256 (`342b776c…5cb545ab0f`) as the copy read.
+- Uses found on 2026-12-25: `REFERENCES.md`, the registry row and the primary
+  index entry. No report, README, protocol or hypothesis-register text uses
+  this source yet.
 
 ## Current state — 2026-12-21, #177 AC-6 intake batch 1
 
@@ -612,7 +628,8 @@ field by field:
   and `governance/reviews/issue-177-2026-12-21-hum3-queries.json`). No
   report, README, protocol, register or brief use.
 - Protocol outcome: **No protocol change**.
-- Integration status: **In progress**. `Last verified` is `—`.
+- Integration status: **Verified** proposed, `Last verified` 2026-12-25 (see the
+  first section). It was **In progress** from registration until then.
 
 ## Independent review
 
