@@ -3337,7 +3337,7 @@ lines. `U` means unmeasured in registered sources.
 | Handoff (receiver) | Volume measure | Intake measure | Machine checking available | Registered observations | Owner |
 | --- | --- | --- | --- | --- | --- |
 | Self-check of AI-assisted work (author) | Generated content accepted per session | Delayed unassisted explanation or quiz | Varies | P-2026-05: lower immediate unassisted quiz performance with AI assistance than without; P-2026-15: lower cued recall of one's own code with AI assistance than without, immediately and at 48 hours (learning tasks); P-2026-14: lower comprehension of one's own code with an editing agent than with a restricted chatbot. HUM-1 predicts these results without a volume mechanism, so they cannot separate the two cards | C1 [#146](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/146), HUM-1 |
-| Intent and requirements (product owner, analyst) | Requirement items or pages per reviewer | U | Little | None registered; C2 candidates are not yet taken in | C2 [#147](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/147) |
+| Intent and requirements (product owner, analyst) | Requirement items or pages per reviewer | U | Little | For volume per receiver, none. One registered experiment sits at this handoff: P-2026-17 (with ChatGPT, lower detection of seeded requirements smells with overlapping intervals and no credible time difference; the volume was fixed by the task), a `Cannot distinguish` row of the remedy matrix. The other C2 sources taken in under #147 have not been screened for a measure of volume per receiver | C2 [#147](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/147) |
 | Design (architect, lead) | Design decisions or documents per reviewer | U | Little | None registered | C2 #147 |
 | Code to review (reviewer) | Changed lines and PRs per reviewer | Active review time per line; elapsed time is a proxy only | Compiler, types, tests | P-2026-12: PRs per reviewer about 2× (3.1× PR volume against a 1.5× reviewer pool; a descriptive organisation-level series of total PR volume, not volume attributed to AI, and a count of changes, not content) and median PR size 35 → 61 lines; P-2025-11: average PR size +154% with adoption (vendor telemetry); P-2026-04: longer elapsed merge time relative to not-yet-adopters, with upward pre-adoption drift (waiting, not volume); P-2026-16: self-reported higher contribution volume and longer review time, with solo maintainers reporting reduced review time approaching or exceeding an increase | C1 #146 |
 | Review to test (tester) | Changes and test cases to assess per tester | U | Test suite | None registered | C1 #146 |
@@ -3467,7 +3467,7 @@ distinguish.
   p = .529). In Singh et al. (P-2026-11; one graduate course, hints written
   with deferred or on-demand AI) the post-test difference was not significant
   (p = .18; the on-demand AI group's mean was lowest, 4.75 against 5.70
-  without AI), with 35 of 97 post-tests missing. None of the three was a
+  without AI), with 35 of 97 post-tests missing and 55 students analysed after matching. None of the three was a
   matrix row on 2026-12-17; they are rows since the matrix update of
   2026-12-25 (below).
 - Against a simple reading: in METR's internal exercise (P-2025-02), five
@@ -3612,9 +3612,11 @@ comparator under measured upstream AI use.
   (P-2026-33) has significant lines of code per human landed diff up 105.9%
   and diffs per developer per month up 51%, with no count of receivers. Fang
   et al. (P-2026-34) find pull-request openings per repository rising from 5.1
-  to 6.3 and commits per repository-month falling from 19.2 to 7.7 after the
-  first logged AI chat; there is no comparison group, and the pull-request
-  rise is not reliable in the time-series models. In the study of agent adoption on the AIDev dataset
+  to 6.3 and commits per repository-month falling from 19.2 to 7.7 (both
+  means) after the first logged AI chat; there is no comparison group, the
+  pull-request rise is not reliable in the time-series models, and the negative
+  commit trend in those models is not significant in the main cohort (it is in
+  the validation cohort). In the study of agent adoption on the AIDev dataset
   (P-2026-32) no difference is detected in the median size of developers' own
   pull requests within developers (adjusted p 0.805).
 - Yu et al. (P-2026-35), on the same dataset, show agent reviews per month
@@ -3643,16 +3645,20 @@ follows shallower checking to later understanding or detection.
 - Six field studies report elapsed time or review proxies (P-2026-31,
   P-2026-32, P-2026-33, P-2026-34, P-2026-35 and P-2026-37). They point in
   different directions. Among repeat reviewers of agent pull requests, Yu et
-  al. report median time from opening to review rising from 3.9 to 13.5 hours
-  and approval from 30.1% to 36.8% with experience. In P-2026-32 the four
+  al. report median time from opening to review rising from 3.9 to 13.5 hours,
+  approval from 30.1% to 36.8% with experience, and inline comments per review
+  falling from 1.01 to 0.79 across experience deciles. In P-2026-32 the four
   review metrics change within reviewers, and against controls no difference
   is detected for any of them (adjusted p 0.090 to 0.877). In Collante et
   al. (P-2026-37) pull requests with disclosed GPT use in the conversation merged
   sooner than matched ones (medians about 9 against 23 hours), the opposite of
   "waits longer". Elapsed time is not active checking time, and ALT-1 and
-  ALT-5 predict the same observations.
-- Three experiments hold the volume fixed (P-2026-36, P-2026-39 and
-  P-2026-41), so they cannot show a response to volume. Khojah et al.
+  ALT-5 predict the same observations. Xu et al. (P-2025-03), not a row of this
+  matrix, have core contributors making fewer commits (−19.3%, derived) while
+  their formal reviews rise by 6.5% (interval includes zero): counts that
+  neighbour the displaced-work response, without active time or content.
+- Three experiments do not vary the amount of code under study (P-2026-36,
+  P-2026-39 and P-2026-41), so they cannot show a response to volume. Khojah et al.
   (P-2026-36) find more fixation time per segment for code labelled as
   AI-generated (0.33 on the model's log scale, 95% interval 0.09 to 0.56) and no difference detected
   in saccade length. In a fourth experiment, Maddila et al.'s first trial
@@ -3678,13 +3684,15 @@ AI-written explanation and one a combination of automated checks and an AI
 reviewer; none compares a remedy with the unchanged AI-assisted workflow on
 intake time together with later understanding or detection.
 
-- With an AI reviewer (P-2026-31), human pull requests merge sooner (hazard
-  ratio 1.042) and bot pull requests later (0.785), and maintainers review
-  more pull requests after adoption.
-- Meta's RADAR (P-2026-33) lands selected low-risk diffs with lower revert and
-  production-incident rates than other diffs; eligibility selects lower-risk
-  diffs by construction, so selection predicts the same result.
-- In Collante et al. (P-2026-37) elapsed times are shorter with GPT in the conversation, without separating use by reviewers from use by contributors.
+- With an AI reviewer (P-2026-31), human pull requests it reviewed merge sooner
+  (hazard ratio 1.042) and bot pull requests it reviewed later (0.785) than
+  pull requests it did not review, and maintainers review more pull requests
+  after adoption.
+- Meta's RADAR (P-2026-33) reviews and lands diffs selected as low-risk; the
+  diffs it reviewed have lower revert and production-incident rates than other
+  diffs; eligibility selects lower-risk diffs by construction, so selection
+  predicts the same result.
+- In Collante et al. (P-2026-37) time to merge, time to first response and back-and-forth time are shorter with GPT in the conversation (no difference detected from last review to acceptance), without separating use by reviewers from use by contributors.
 - Yan et al. (P-2026-39) find a higher quiz score and lower reported task load
   with explanations anchored to the code than with a chat explainer, with no
   comparison without an explainer and no later outcome.
@@ -3696,7 +3704,9 @@ intake time together with later understanding or detection.
   shown in the first trial (6.7%, Table 4; the paper's text says 5.5%),
   and time in review higher (5.5%, p = .029), and detect no shorter time to
   close in either trial (3.0%, p = .095; 0.26%,
-  p = .67).
+  p = .67). With the patches collapsed for reviewers (second trial) no
+  difference was detected in page time (1.24%, p = .66) or time in review
+  (0.42%, p = .86).
 
 A non-significant difference is not evidence of no effect. No row is entered
 as `Supports` or `Weakens`: none compares a remedy with the unchanged
@@ -3754,8 +3764,8 @@ and P-2026-14, §5.3) are still to do.
 
 **Next.** [#177](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/177)
 has completed the bounded Flow E search, the Flow A intake of the accepted
-sources and the matrix update of 2026-12-25; the per-node lines in the
-cluster issues and the final review remain. Parts with no public test are routed
+sources, the matrix update of 2026-12-25 and the per-node lines in the
+cluster issues (#147, #148, #149; 2026-12-25); the final review remains. Parts with no public test are routed
 to primary data or a new published study in the gap map; no pilot or data
 collection is planned.
 

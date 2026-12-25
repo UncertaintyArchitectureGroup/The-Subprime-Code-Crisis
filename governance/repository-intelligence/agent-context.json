@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "be78d3c1d625b556a3c5399311fca125a39e95a9370432d21a962fbbd42b9a4c",
+    "digest": "de0ddf734ef06c44aec18a617f348107189520aa4647219514a78351ba884c76",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "da4f31fc458979417ef7722209462b8d1fec9ac7f1402240ebd16529d0f950e6"
+        "sha256": "318815eaed8cd2d4994eb0fb494d59ec947465f3027af4d2526e6a3bd3074f65"
       },
       {
         "path": "CITATION.cff",
@@ -842,7 +842,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "d1b47dceb4050b49d3ac935dec2564694a360a5541a1342d4d34e87d5acb558c"
+        "sha256": "e6b0c09383f202025c78c6181ff8489130868dd2acb5b173f87798f44071fb85"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -1948,6 +1948,11 @@
         "path": "governance/reviews/issue-177-2026-12-24-hum3-intake-batch-3-review-3.md",
         "identity_mode": "content",
         "sha256": "b286b57e91c81880dac8830aa539534cb9d4114a0599b058e914950a455f7cd1"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-25-hum3-closing-wording-implementation.md",
+        "identity_mode": "content",
+        "sha256": "3b4658163e68b5ce741030aa9e2a0cfce116b839f7bc67435961d7a3e8b201c7"
       },
       {
         "path": "governance/reviews/issue-177-2026-12-25-hum3-final-verification-implementation.md",
@@ -3065,6 +3070,11 @@
         "sha256": "8b02ec41c0b81bd351466fbf88fa2573841a8f7ebc1888395782f89c855bc0ae"
       },
       {
+        "path": "governance/work-records/2026-12-25-issue-177-hum3-closing-wording.toml",
+        "identity_mode": "content",
+        "sha256": "15bd82b360ec4a1a8853addabe50b170a8fe05260a691a9743c605745eed45ba"
+      },
+      {
         "path": "governance/work-records/2026-12-25-issue-177-hum3-final-verification.toml",
         "identity_mode": "content",
         "sha256": "433660c4bbf14a7c4efe95f6ae7b97c5c6fe325ab2c6ee43b273e29be51dfa9f"
@@ -3132,7 +3142,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "db9bc329714d8d3ece96bef9172b8a13d093ed73844d207a6466227c07dfc6ba"
+        "sha256": "075217a55017ca28f3c1bdf8f4a9cc3a892f53d07cde5a304d410c031035b3a8"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -3407,7 +3417,7 @@
       {
         "path": "research/hypotheses/HUM-3/card.md",
         "identity_mode": "content",
-        "sha256": "bab12d9ab4f5d153c5dfe73f67b66fb112f1e419a566ce0f41082c891568f4ca"
+        "sha256": "15a56d82b3a3f80760e4e7bf68a43b5a4fefbac224e25fc848672d1e99667d39"
       },
       {
         "path": "research/hypotheses/HUM-3/matrix-mechanism.md",
@@ -3427,7 +3437,7 @@
       {
         "path": "research/hypotheses/HUM-3/state.toml",
         "identity_mode": "content",
-        "sha256": "6e22dec9ae9b64a6d82928c898d44b26623761cd2551591dcb63f6d94b09dc44"
+        "sha256": "9e1997c5f52c796e025728dd830cbc46e0d152a92786dbb3d8fedb793e09048e"
       },
       {
         "path": "research/hypotheses/INT-1/matrix-main.md",
@@ -8299,6 +8309,13 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-177-2026-12-25-hum3-closing-wording-implementation.md",
+      "title": "Issue #177 (HUM-3): closing wording of the card — implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-177-2026-12-25-hum3-final-verification-implementation.md",
       "title": "Issue #177 (HUM-3) final verification of the intake sources — implementation record",
       "instructions": [
@@ -9855,6 +9872,13 @@
     {
       "path": "governance/work-records/2026-12-22-issue-177-hum3-intake-batch-2.toml",
       "title": "governance/work-records/2026-12-22-issue-177-hum3-intake-batch-2.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-25-issue-177-hum3-closing-wording.toml",
+      "title": "governance/work-records/2026-12-25-issue-177-hum3-closing-wording.toml",
       "instructions": [
         "AGENTS.md"
       ]

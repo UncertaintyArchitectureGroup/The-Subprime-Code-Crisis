@@ -1,0 +1,24 @@
+record_version = 1
+title = "Issue #177 (HUM-3): closing wording of the card after review 4 and the per-node lines (no row, strength or verdict change)"
+primary_flow = "Hypothesis card wording under governance/hypothesis-evaluation.md for HUM-3: nine non-material points of review 4 of the matrix update, the handoff table's requirements cell and the next step; no matrix row, strength, verdict or source state changes"
+human_decision = "The maintainer approved issue #177 with this plan and merged the matrix update (PR #227) on 2026-12-25 after its review 4 had carried twelve non-material points to the closing step (AC-8)."
+# Pre-review placeholder: the independent review of this change is not yet recorded.
+independent_review = "Corrections required"
+
+[changelog]
+decision = "Updated"
+reason = "Readers see more exact wording in the HUM-3 card for nine statements about eleven sources, and a corrected requirements cell in its handoff table; no row, strength or verdict changes."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "doctrine", "repository-architecture", "reader-navigation", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
+
+[synchronization.non_applicable]
+contributor-guidance = "No contributor mechanics, template, rule or obligation changes."
+doctrine = "No term, claim class, claim boundary or attribution text changes; DOCTRINE.md, GLOSSARY.md and TERMINOLOGY_AND_ATTRIBUTION.md are unchanged."
+repository-architecture = "Uses the existing per-hypothesis card layout, register build and review-record layers."
+reader-navigation = "README.md, report navigation and every anchor other files link to are unchanged."
+source-registry = "No registry row, state, date or Current use changes; every source named in the changed sentences already lists the register path."
+evidence = "No brief changes; one reviewer point about the brief of P-2023-03 is left open because that brief is Verified."
+evidence-indexes = "No classification or index entry changes."
+references = "REFERENCES.md is unchanged; every cited source already has its entry."
+protocols = "No protocol relies on these sentences; no data collection is planned."
