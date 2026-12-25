@@ -3,7 +3,7 @@ source_ids = ["P-2026-41"]
 evidence_review = "Reviewed brief"
 integration_audit = "In progress"
 last_verified = "—"
-independent_review = "Corrections required"
+independent_review = "Confirmed"
 current_use = ["REFERENCES.md"]
 +++
 
@@ -16,7 +16,7 @@ Registered and briefed under Flow A in
 (HUM-3 candidate F07, routed "Accept for Flow A" in the [HUM-3 Candidate
 Register](../../governance/reviews/issue-177-2026-12-21-hum3-candidates.json)).
 Evidence review is **Reviewed brief**. Integration audit is **In progress**:
-this change does not propose `Verified`. Independent review 1, part B (2026-12-24, `claude-sonnet-5-6`, head `d5d9268`) returned `Corrections required`; its findings are applied in this text (see *Independent review*). Independent review 2 (2026-12-24, `claude-sonnet-5-6`, head `0d8357a`), a check of those corrections, found them all applied and returned `Corrections required` for one sentence of the batch 3 implementation record, since corrected. The front-matter value `independent_review = "Corrections required"`, a schema placeholder before review 1, records these outcomes.
+this change does not propose `Verified`. Independent review 1, part B (2026-12-24, `claude-sonnet-5-6`, head `d5d9268`) returned `Corrections required`; its findings are applied in this text (see *Independent review*). Independent review 2 (2026-12-24, `claude-sonnet-5-6`, head `0d8357a`), a check of those corrections, found them all applied and returned `Corrections required` for one sentence of the batch 3 implementation record, since corrected. Independent review 3 (2026-12-25, `claude-sonnet-5-6`, head `b9e2fbd`), a short check of the corrections after review 2, returned `Confirmed`. The front-matter value `independent_review = "Confirmed"`, a schema placeholder before review 1 and `Corrections required` after reviews 1 and 2, records this latest outcome; it does not set `Verified`.
 
 Findings carry a locator and, where the text allows, a verbatim quote (E7,
 [#181](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/181)).
@@ -462,3 +462,4 @@ outcome and routing agree with the original.
 - Independent reviewer: `claude-sonnet-5-6`, clean sessions without the author's notes.
 - Review 1, part B (head `d5d9268`): **Corrections required**; [record](../../governance/reviews/issue-177-2026-12-24-hum3-intake-batch-3-review-1-part-b.md). Its findings are applied in this text; where one was applied with a difference, the batch 3 implementation record says so. No `Verified` state is proposed.
 - Review 2 (head `0d8357a`, a check of the corrections after review 1): **Corrections required**, for one sentence of the batch 3 implementation record; [record](../../governance/reviews/issue-177-2026-12-24-hum3-intake-batch-3-review-2.md). The sentence is corrected; this brief was not changed after review 2 apart from this section and the state paragraph.
+- Review 3 (head `b9e2fbd`, a short check of the corrections after review 2): **Confirmed**; [record](../../governance/reviews/issue-177-2026-12-24-hum3-intake-batch-3-review-3.md). No `Verified` state is proposed.

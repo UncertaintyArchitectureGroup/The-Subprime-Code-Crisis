@@ -3,7 +3,7 @@ source_ids = ["P-2026-39"]
 evidence_review = "Reviewed brief"
 integration_audit = "In progress"
 last_verified = "—"
-independent_review = "Corrections required"
+independent_review = "Confirmed"
 current_use = ["REFERENCES.md"]
 +++
 
@@ -16,7 +16,7 @@ Registered and briefed under Flow A in
 (HUM-3 candidate H54, routed "Accept for Flow A" in the [HUM-3 Candidate
 Register](../../governance/reviews/issue-177-2026-12-21-hum3-candidates.json)).
 Evidence review is **Reviewed brief**. Integration audit is **In progress**:
-this PR does not propose `Verified`. Independent review 1, part A (2026-12-24, `claude-sonnet-5-6`, head `d5d9268`) returned `Corrections required`; its findings are applied in this text (see *Independent review*). Independent review 2 (2026-12-24, `claude-sonnet-5-6`, head `0d8357a`), a check of those corrections, found them all applied and returned `Corrections required` for one sentence of the batch 3 implementation record, since corrected. The front-matter value `independent_review = "Corrections required"`, a schema placeholder before review 1, records these outcomes. The calling
+this PR does not propose `Verified`. Independent review 1, part A (2026-12-24, `claude-sonnet-5-6`, head `d5d9268`) returned `Corrections required`; its findings are applied in this text (see *Independent review*). Independent review 2 (2026-12-24, `claude-sonnet-5-6`, head `0d8357a`), a check of those corrections, found them all applied and returned `Corrections required` for one sentence of the batch 3 implementation record, since corrected. Independent review 3 (2026-12-25, `claude-sonnet-5-6`, head `b9e2fbd`), a short check of the corrections after review 2, returned `Confirmed`. The front-matter value `independent_review = "Confirmed"`, a schema placeholder before review 1 and `Corrections required` after reviews 1 and 2, records this latest outcome; it does not set `Verified`. The calling
 session's batch 3 implementation record holds the registration,
 synchronisation and trace.
 
@@ -429,3 +429,4 @@ The record's numbers agree with the original. Differences and gaps:
 - Independent reviewer: `claude-sonnet-5-6`, clean sessions without the author's notes.
 - Review 1, part A (head `d5d9268`): **Corrections required**; [record](../../governance/reviews/issue-177-2026-12-24-hum3-intake-batch-3-review-1-part-a.md). Its findings are applied in this text; where one was applied with a difference, the batch 3 implementation record says so. No `Verified` state is proposed.
 - Review 2 (head `0d8357a`, a check of the corrections after review 1): **Corrections required**, for one sentence of the batch 3 implementation record; [record](../../governance/reviews/issue-177-2026-12-24-hum3-intake-batch-3-review-2.md). The sentence is corrected, and the wording observations that concern this brief are applied in this text.
+- Review 3 (head `b9e2fbd`, a short check of the corrections after review 2): **Confirmed**; [record](../../governance/reviews/issue-177-2026-12-24-hum3-intake-batch-3-review-3.md). No `Verified` state is proposed.

@@ -88,7 +88,7 @@ to supply a copy or allow a host that serves it.
 
 ## Quotes and numbers check (E7)
 
-`python3 tools/claim_check.py <brief> --source <pdftotext copy>`, runs by the source-reviewer sessions before independent review, repeated by the calling session with the same result; the counts after the corrections are given under *Corrections after independent review 1*. All four text copies are default-mode
+`python3 tools/claim_check.py <brief> --source <pdftotext copy>`, runs by the source-reviewer sessions before independent review, repeated by the calling session with the same result; the counts after the corrections are given under *Corrections after independent review 1* and, for P-2026-39 after review 2, under *Corrections after independent review 2*. All four text copies are default-mode
 `pdftotext`.
 
 | Source | Text copy sha256 | Quotes found / not found | Numbers found / not found | Numbers not found, checked by hand |
@@ -132,11 +132,7 @@ briefs.
 
 ## Decisions and judgment calls
 
-1. **States.** As in batches 1 and 2: `Reviewed brief`, integration audit `In
-   progress`, and `independent_review = "Corrections required"`, which was a schema
-   placeholder before review 1. Review 1 returned `Corrections required`, so the
-   value now records an outcome; each brief's state paragraph and *Independent
-   review* section say so.
+1. **States.** As in batches 1 and 2: `Reviewed brief` and integration audit `In progress`. `independent_review` was a schema placeholder (`Corrections required`) before review 1, recorded that outcome after reviews 1 and 2, and is `Confirmed` after review 3; each brief's state paragraph and *Independent review* section say so.
    After each review the briefs' state paragraphs and *Independent review*
    sections are updated in the same commit as the corrections (batch 2's
    lesson).
@@ -173,7 +169,7 @@ Reports: [part A](issue-177-2026-12-24-hum3-intake-batch-3-review-1-part-a.md)
 (P-2026-41, P-2026-42), both by `claude-sonnet-5-6` at head `d5d9268`, both
 `Corrections required`. Both reproduced the PDF hashes, the quotes-and-numbers
 counts and the derived values, found no wrong number or quote, and found no
-direction that should become `Supports` or `Weakens`. Each agreed with the judgment calls listed above that concern its own two sources: part A with the design class of P-2026-39, the selection mark of P-2026-40 and the conflict-of-interest marks of P-2026-39 and P-2026-40; part B with the design class of P-2026-41, the selection marks of P-2026-41 and P-2026-42, the conflict-of-interest mark of P-2026-42, and P-2026-42 part 2 and prediction 1.
+direction that should become `Supports` or `Weakens`. Each agreed with the judgment calls on its own two sources, both those listed above and further marks: part A with the design class of P-2026-39, the selection mark of P-2026-40 and the conflict-of-interest marks of P-2026-39 and P-2026-40; part B with the design class of P-2026-41, the selection marks of P-2026-41 and P-2026-42, the conflict-of-interest mark of P-2026-42, and P-2026-42 part 2 and prediction 1.
 
 Material findings, all applied with the reviewers' texts in every place named:
 
@@ -249,6 +245,23 @@ decision; it is recorded below when taken.
 to close the review of the four remedy studies"):** "One short check, then
 PR". The corrections above are in commit `a95155f`; one short third check by a
 model that did not write the work follows.
+
+## Independent review 3
+
+Report: [review 3](issue-177-2026-12-24-hum3-intake-batch-3-review-3.md), by `claude-sonnet-5-6` at head `b9e2fbd`: `Confirmed`. It found F1 and O1 to O4 of review 2 applied and resolved and no new material defect, and listed two optional wording observations on this record. The outcome does not set `Verified`; integration audit stays `In progress` for P-2026-39 to P-2026-42. Both observations are applied as written.
+
+After review 3 only state and record text changed, with the reviewer's texts:
+the front matter of the four briefs, one sentence of each state paragraph, one
+line of each *Independent review* section, this record, the work record, the
+memory line, the changelog and the regenerated index. These edits were not
+reviewed again.
+
+Limits that remain: no reviewer outside the Claude family took part; reviews 2
+and 3 checked corrections, not the whole text again; the later journal version
+of P-2026-40, the publisher's version of P-2026-39, the venue listings of
+P-2026-40, P-2026-41 and P-2026-42 and the replication packages were not
+opened by anyone; part B's two optional observations of review 1 are open for
+the step that proposes `Verified`.
 
 ## Integration audit (started)
 

@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "259bc971e18df8e00f24145022fb53d605c5aff6ca1a9ac29831c871e99d8fab",
+    "digest": "2e504310255dfa94bd5a3114e561af8b0c09fce8b0c5950a6a26ee7444ef834a",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "ed3b44b418fbe77fa6f976542f6b408b790fcbdb34ad3b7f7f39d20d65ced69a"
+        "sha256": "34461e49b57b7359a96dd4b2200308279464a6c32ab73ca8eebf14eff299c50f"
       },
       {
         "path": "CITATION.cff",
@@ -402,7 +402,7 @@
       {
         "path": "evidence/primary/2024-grandel-comcat-documentation-comprehension.md",
         "identity_mode": "content",
-        "sha256": "260425210d3dc4a36f3fb52fdea3815e74bc4f95e105d565f0d176de8b6d3615"
+        "sha256": "e3b3384e228213a14f59d7633e2c833264345d86a69f7cbfce365b958215bb36"
       },
       {
         "path": "evidence/primary/2024-hoffmann-generative-ai-nature-of-work.md",
@@ -422,12 +422,12 @@
       {
         "path": "evidence/primary/2024-tufano-deep-learning-code-reviews.md",
         "identity_mode": "content",
-        "sha256": "3327fcd713d4b0788babdba4159057328f59a4091da1f674ce73819aa625c6a3"
+        "sha256": "45a9c724aff000e3c5ba682d78618d2d471bd5924392d1d110be09419dde3b0e"
       },
       {
         "path": "evidence/primary/2024-yan-ivie-anchored-explanations.md",
         "identity_mode": "content",
-        "sha256": "af8162a764d9cbfe99a8b00d4d922c202a2422e0afb4bece9dd3cd9d9d1cfd69"
+        "sha256": "a83da72bba1650a1ae18ca42f19b71eb648a300494057d211e89f1f0f809ace2"
       },
       {
         "path": "evidence/primary/2024-yeverechyahu-copilot-open-source-innovation.md",
@@ -502,7 +502,7 @@
       {
         "path": "evidence/primary/2025-maddila-ai-assisted-fixes-review-comments.md",
         "identity_mode": "content",
-        "sha256": "8ff393f23ce37959d49276a3de21fe561791b0984c469aa964c0162e3bf67b9e"
+        "sha256": "bd552ed1c2ba5ab2617fa8090615cd28bc98e349ad543801d710e7d70e1f3570"
       },
       {
         "path": "evidence/primary/2025-mckinsey-ai-adoption-value.md",
@@ -842,7 +842,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "c6f224da5e9c51c69c1ac8f55a0739091ac6514ecae1e436a4c54e6842c630fc"
+        "sha256": "47e363f4587529540afd9e8db1bae3db9d49be503b1a9df61250a2f407eb9d06"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -1927,7 +1927,7 @@
       {
         "path": "governance/reviews/issue-177-2026-12-24-hum3-intake-batch-3-implementation.md",
         "identity_mode": "content",
-        "sha256": "045346ed1cccf931564e84029cf4df9fa122e87f413bf65837f08eeb35349757"
+        "sha256": "0579e3aa344998fadf1910d3837c01600449159d7314e19da14ffb25ad31a278"
       },
       {
         "path": "governance/reviews/issue-177-2026-12-24-hum3-intake-batch-3-review-1-part-a.md",
@@ -1943,6 +1943,11 @@
         "path": "governance/reviews/issue-177-2026-12-24-hum3-intake-batch-3-review-2.md",
         "identity_mode": "content",
         "sha256": "4627aa2f87c54f7cb592a83694252ebcef74634b56c6c6eb098f8956fa593607"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-24-hum3-intake-batch-3-review-3.md",
+        "identity_mode": "content",
+        "sha256": "b286b57e91c81880dac8830aa539534cb9d4114a0599b058e914950a455f7cd1"
       },
       {
         "path": "governance/reviews/issue-181-2026-12-14-derived-verdicts-review-1.md",
@@ -2988,6 +2993,11 @@
         "path": "governance/work-records/2026-12-22-issue-177-hum3-intake-batch-2.toml",
         "identity_mode": "content",
         "sha256": "8b02ec41c0b81bd351466fbf88fa2573841a8f7ebc1888395782f89c855bc0ae"
+      },
+      {
+        "path": "governance/work-records/2026-12-25-issue-177-hum3-intake-batch-3.toml",
+        "identity_mode": "content",
+        "sha256": "b6ce5e2adde59adb46e9b3ff76611cf375616bd3edf1bffad4d6ff82b96038eb"
       },
       {
         "path": "governance/work-records/README.md",
@@ -8202,6 +8212,13 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-177-2026-12-24-hum3-intake-batch-3-review-3.md",
+      "title": "Issue #177 AC-6, HUM-3 intake batch 3: independent review 3 (short check after review 2)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-181-2026-12-14-derived-verdicts-review-1.md",
       "title": "Issue #181 — phase 2 derived verdicts PR, independent review 1",
       "instructions": [
@@ -9660,6 +9677,13 @@
     {
       "path": "governance/work-records/2026-12-22-issue-177-hum3-intake-batch-2.toml",
       "title": "governance/work-records/2026-12-22-issue-177-hum3-intake-batch-2.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-25-issue-177-hum3-intake-batch-3.toml",
+      "title": "governance/work-records/2026-12-25-issue-177-hum3-intake-batch-3.toml",
       "instructions": [
         "AGENTS.md"
       ]
