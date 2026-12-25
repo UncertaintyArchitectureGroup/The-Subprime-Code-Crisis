@@ -2,8 +2,12 @@ record_version = 1
 title = "Issue #177 (HUM-3): closing wording of the card after review 4 and the per-node lines (no row, strength or verdict change)"
 primary_flow = "Hypothesis card wording under governance/hypothesis-evaluation.md for HUM-3: nine non-material points of review 4 of the matrix update, the handoff table's requirements cell and the next step; no matrix row, strength, verdict or source state changes"
 human_decision = "The maintainer approved issue #177 with this plan and merged the matrix update (PR #227) on 2026-12-25 after its implementation record had carried the twelve non-material points of review 4 to the closing step (AC-8)."
-# Outcome of the latest filed independent review; it is updated when a later review is filed.
-independent_review = "Corrections required"
+# Review 1 (2026-12-25, claude-opus-5-6, head 4176bef): Corrections required (two statements of the author's
+# text; the nine card sentences confirmed against briefs and originals). Review 2 (head ac1c3e3): Corrections
+# required (one record sentence). Round limit: the maintainer chose "Fix, then one short check". Review 3
+# (head 7a23868): Confirmed; its one non-material point is applied word for word in the record-only commit.
+# Records: governance/reviews/issue-177-2026-12-25-hum3-closing-wording-review-{1,2,3}.md.
+independent_review = "Confirmed"
 
 [changelog]
 decision = "Updated"

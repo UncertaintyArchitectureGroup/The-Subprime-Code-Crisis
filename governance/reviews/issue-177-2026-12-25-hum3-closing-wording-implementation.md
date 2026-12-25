@@ -106,8 +106,9 @@ record, N2 in the work record) are applied with the reviewer's replacement
 text. No card text, row, strength or verdict changed.
 
 This was the second `Corrections required` on this change, so under the round
-limit of `governance/independent-review.md` the next step is the maintainer's;
-a decision card was posted in the project thread on 2026-12-25.
+limit of `governance/independent-review.md` the maintainer decided how to
+proceed: on a decision card posted in the project thread, the maintainer chose
+"Fix, then one short check" on 2026-12-25. Independent review 3 is that check.
 
 ## Checks
 
