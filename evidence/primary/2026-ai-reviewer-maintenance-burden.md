@@ -5,7 +5,7 @@ integration_audit = "Verified"
 last_verified = "2026-12-25"
 verification_id = "issue-177-2026-12-25-hum3-final-verification-review"
 independent_review = "Confirmed"
-current_use = ["REFERENCES.md"]
+current_use = ["REFERENCES.md", "report/appendices/mechanism-hypotheses.md"]
 +++
 
 # Xu, Medappa and Tunc: pull requests reviewed per maintainer, pull-request size and time to merge after maintainers adopt GitHub Copilot Reviewer in 3,937 Python repositories (March 2024 to February 2026)
@@ -563,9 +563,12 @@ rule-based bots.
 
 ## Repository locations using the source
 
+- `report/appendices/mechanism-hypotheses.md` (new in #177, 2026-12-25): rows
+  in the HUM-3 matrices (premise, mechanism and remedy), each `Cannot distinguish`,
+  and a sentence in the card's matrix update. The register is a non-resetting
+  `Current use` path.
 - `REFERENCES.md`: bibliography entry added in #177 intake batch 1 (by the
-  calling session). No report, README, map, protocol, hypothesis-register or
-  attribution use.
+  calling session). No report, README, map, protocol or attribution use.
 
 ## Repository integration audit
 

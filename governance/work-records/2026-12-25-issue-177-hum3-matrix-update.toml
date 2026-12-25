@@ -1,0 +1,30 @@
+record_version = 1
+title = "Issue #177 (HUM-3): matrix update after the search and intake (29 Cannot distinguish rows; no verdict change)"
+primary_flow = "Hypothesis assessment under governance/hypothesis-evaluation.md (evidence matrix rows with blind double rating, E3 cap decision recorded) for the premise, mechanism and remedy of HUM-3; no source state changes and no new search"
+human_decision = "The maintainer approved issue #177 with this plan; merged the final verification (PR #226) on 2026-12-25 after the matrix update had been named as the next step; and on 2026-12-25 chose \"Cap both at Weak\" on a decision card about the E3 cap for P-2026-33 and P-2026-42."
+# Review 1 (2026-12-25, claude-sonnet-5-6, head 96ecb4a): Corrections required (nine prose defects; rows,
+# strengths, counts and verdicts agreed). Review 2 (head 3bc94ec): Corrections required (one record sentence).
+# Round limit: the maintainer chose "Fix, then one short check". Review 3 (head d10e93d): Confirmed; its two
+# optional wording points are not applied, because after Confirmed only a record-only commit may follow.
+# Records: governance/reviews/issue-177-2026-12-25-hum3-matrix-update-review-{1,2,3}.md.
+# Reviews 1 to 3 opened no original. Review 4 (2026-12-25, claude-sonnet-5-6, head aadf050, three parts) checked
+# the rows and card sentences of all 15 sources against the originals: Confirmed in each part, no material
+# finding; twelve non-material points are not applied (record-only commit).
+# Records: governance/reviews/issue-177-2026-12-25-hum3-matrix-update-review-4-part-{a,b,c}.md.
+independent_review = "Confirmed"
+
+[changelog]
+decision = "Updated"
+reason = "Readers see 29 new rows in the three HUM-3 evidence matrices, a dated section in the HUM-3 card, changed row counts in the HUM-3 gap map and two more decided cases in the E3 cap rule; no verdict changes."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "doctrine", "repository-architecture", "reader-navigation", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
+
+[synchronization.non_applicable]
+contributor-guidance = "No contributor mechanics, template or obligation changes; the one rule sentence (E3 cap, two decided cases) is in governance/hypothesis-evaluation.md and is recorded under governance."
+doctrine = "No term, claim class, claim boundary or attribution text changes; DOCTRINE.md, GLOSSARY.md and TERMINOLOGY_AND_ATTRIBUTION.md are unchanged."
+repository-architecture = "Uses the existing per-hypothesis card layout, register build and review-record layers."
+reader-navigation = "README.md, report navigation and every anchor other files link to are unchanged."
+evidence-indexes = "No classification or index entry changes."
+references = "REFERENCES.md is unchanged; every cited source already has its entry."
+protocols = "No protocol relies on these rows; no data collection is planned."

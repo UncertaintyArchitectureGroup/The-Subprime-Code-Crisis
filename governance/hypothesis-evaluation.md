@@ -586,7 +586,10 @@ vendor that sells engineering analytics (maintainer decision of 2026-12-16). It
 also applies to Hoffmann et al. (P-2024-07): two of the authors are listed with
 Microsoft Corporation and GitHub Inc., the study uses GitHub's proprietary Copilot
 usage and eligibility data and acknowledges financial and administrative support
-from GitHub (maintainer decision of 2026-12-16, #147). A news item, blog post or summary that reports
+from GitHub (maintainer decision of 2026-12-16, #147). It also applies to
+Maddila et al. (P-2026-42) and to the RADAR study (P-2026-33): both are written
+by Meta staff about tools Meta built, on Meta's own engineers and internal
+telemetry, with no data released (maintainer decision of 2026-12-25, #177). A news item, blog post or summary that reports
 someone else's study is not a matrix row: find and register the study itself.
 The author's own essays and versions of the same dataset share one family and one
 row, as above.

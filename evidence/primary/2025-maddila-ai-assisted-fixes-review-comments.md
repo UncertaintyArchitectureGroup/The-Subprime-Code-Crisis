@@ -5,7 +5,7 @@ integration_audit = "Verified"
 last_verified = "2026-12-25"
 verification_id = "issue-177-2026-12-25-hum3-final-verification-review"
 independent_review = "Confirmed"
-current_use = ["REFERENCES.md"]
+current_use = ["REFERENCES.md", "report/appendices/mechanism-hypotheses.md"]
 +++
 
 # Maddila et al. (Meta): reviewers' time on diffs with and without AI-generated fixes for their review comments, in two randomised trials at Meta (October to December 2024)
@@ -417,7 +417,8 @@ fine-tuned by Meta. The first trial's result is unfavourable to the tool as firs
 designed. The second trial and the rollouts are favourable to the redesign and to
 Meta's own models. Whether the cap covers a firm studying its internal tool on
 its own employees is not decided here; the same question is open in the
-P-2026-33 brief.
+P-2026-33 brief. Decided by the maintainer on 2026-12-25 (#177): the cap applies
+to both sources (rubric, *Caps*).
 
 ## What the source does not establish
 
@@ -495,8 +496,12 @@ unit and intervals agree with the original.
 
 ## Repository locations using the source
 
+- `report/appendices/mechanism-hypotheses.md` (new in #177, 2026-12-25): rows
+  in the HUM-3 matrices (premise, mechanism and remedy), each `Cannot distinguish`,
+  and a sentence in the card's matrix update. The register is a non-resetting
+  `Current use` path.
 - `REFERENCES.md`: bibliography entry added in the batch 3 intake PR (#225) by the calling session. No
-  report, README, map, protocol or hypothesis-register use.
+  report, README, map or protocol use.
 - The #177 Flow E records under `governance/reviews/` mention the candidate; they
   are records, not uses.
 

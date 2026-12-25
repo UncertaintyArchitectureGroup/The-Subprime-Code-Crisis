@@ -5,7 +5,7 @@ integration_audit = "Verified"
 last_verified = "2026-12-25"
 verification_id = "issue-177-2026-12-25-hum3-final-verification-review"
 independent_review = "Confirmed"
-current_use = ["REFERENCES.md"]
+current_use = ["REFERENCES.md", "report/appendices/mechanism-hypotheses.md"]
 +++
 
 # Fang et al.: AI chat logs and repository activity before and after the first logged chat in young open-source repositories (2024 to 2026)
@@ -590,8 +590,12 @@ Differences found against the v1 PDF:
 
 ## Repository locations using the source
 
+- `report/appendices/mechanism-hypotheses.md` (new in #177, 2026-12-25): rows
+  in the HUM-3 matrices (premise and mechanism), each `Cannot distinguish`,
+  and a sentence in the card's matrix update. The register is a non-resetting
+  `Current use` path.
 - `REFERENCES.md`: bibliography entry added in #177 intake batch 1 by the
-  calling session. No report, README, map, protocol or hypothesis-register use.
+  calling session. No report, README, map or protocol use.
 - The #177 Flow E records (strategy, Candidate Register, discovery report and
   search reviews under `governance/reviews/`) mention the candidate; they are
   records, not uses.

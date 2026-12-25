@@ -5,7 +5,7 @@ integration_audit = "Verified"
 last_verified = "2026-12-25"
 verification_id = "issue-177-2026-12-25-hum3-final-verification-review"
 independent_review = "Confirmed"
-current_use = ["REFERENCES.md"]
+current_use = ["REFERENCES.md", "report/appendices/mechanism-hypotheses.md"]
 +++
 
 # Tufano et al.: issues found, time spent and confidence of 29 developers reviewing small programs with and without a ready-made automated review
@@ -453,8 +453,12 @@ outcome and routing agree with the original.
 
 ## Repository locations using the source
 
+- `report/appendices/mechanism-hypotheses.md` (new in #177, 2026-12-25): rows
+  in the HUM-3 matrices (premise, mechanism and remedy), each `Cannot distinguish`,
+  and a sentence in the card's matrix update. The register is a non-resetting
+  `Current use` path.
 - `REFERENCES.md`: bibliography entry added in the batch 3 intake PR (#225) by the calling session.
-  No report, README, map, protocol or hypothesis-register use.
+  No report, README, map or protocol use.
 - The #177 Flow E records under `governance/reviews/` mention the candidate; they
   are records, not uses.
 

@@ -5,7 +5,7 @@ integration_audit = "Verified"
 last_verified = "2026-12-25"
 verification_id = "issue-177-2026-12-25-hum3-final-verification-review"
 independent_review = "Confirmed"
-current_use = ["REFERENCES.md"]
+current_use = ["REFERENCES.md", "report/appendices/mechanism-hypotheses.md"]
 +++
 
 # Martin-Lopez et al.: task completeness and answers to questions about one's own code, with and without AI assistants (69 students, researchers and professional developers)
@@ -464,7 +464,11 @@ Its main numbers match the original. Differences found:
 
 ## Repository locations using the source
 
-- `REFERENCES.md`: bibliography entry added in the batch 2 intake PR (#223). No report, README, map, protocol or hypothesis-register use.
+- `report/appendices/mechanism-hypotheses.md` (new in #177, 2026-12-25): rows
+  in the HUM-3 matrices (premise and mechanism), each `Cannot distinguish`,
+  and a sentence in the card's matrix update. The register is a non-resetting
+  `Current use` path.
+- `REFERENCES.md`: bibliography entry added in the batch 2 intake PR (#223). No report, README, map or protocol use.
 - The #177 Flow E records (Candidate Register, search arms, discovery report,
   search reviews and the batch 1 implementation record under
   `governance/reviews/`) mention the candidate; they are records, not uses.

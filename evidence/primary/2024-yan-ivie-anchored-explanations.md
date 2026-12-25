@@ -5,7 +5,7 @@ integration_audit = "Verified"
 last_verified = "2026-12-25"
 verification_id = "issue-177-2026-12-25-hum3-final-verification-review"
 independent_review = "Confirmed"
-current_use = ["REFERENCES.md"]
+current_use = ["REFERENCES.md", "report/appendices/mechanism-hypotheses.md"]
 +++
 
 # Yan et al.: immediate understanding of just-generated code with explanations placed beside the code, compared with a chat explainer (32 programmers, laboratory study)
@@ -421,8 +421,12 @@ The record's numbers agree with the original. Differences and gaps:
 
 ## Repository locations using the source
 
+- `report/appendices/mechanism-hypotheses.md` (new in #177, 2026-12-25): rows
+  in the HUM-3 matrices (mechanism and remedy), each `Cannot distinguish`,
+  and a sentence in the card's matrix update. The register is a non-resetting
+  `Current use` path.
 - `REFERENCES.md`: bibliography entry added in the batch 3 intake PR (#225) by the calling session. No
-  report, README, map, protocol or hypothesis-register use.
+  report, README, map or protocol use.
 - The #177 Flow E records under `governance/reviews/` mention the candidate; they
   are records, not uses.
 

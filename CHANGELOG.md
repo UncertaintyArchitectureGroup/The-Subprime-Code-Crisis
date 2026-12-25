@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-25 — #177: HUM-3 matrices updated after the search and intake
+
+- The three HUM-3 evidence matrices gain 29 rows from 15 `Verified` sources (the eleven sources of the #177 search and four earlier ones); every new row is `Cannot distinguish`, so no verdict changes: the premise stays `Provisional support` at `Very low` certainty and the mechanism and remedy stay `Open`.
+- Strength was rated blind by two models, which agreed on all 29 rows (26 `Weak`, three `Moderate`).
+- The E3 cap now names two more decided cases, P-2026-33 and P-2026-42 (studies by Meta staff of Meta's internal tools; maintainer decision of 2026-12-25).
+- P-2026-40 is not a row; it is not `Verified`.
+
 ## 2026-12-25 — #177: final verification of the HUM-3 intake sources
 
 - Eleven of the twelve sources registered by the HUM-3 intake (P-2026-31 to P-2026-39, P-2026-41 and P-2026-42) move from integration audit `In progress` to `Verified`, dated 2026-12-25, after a version check of each original and a search of every repository use; the proposal stands only with a `Confirmed` independent review of the head that carries it.

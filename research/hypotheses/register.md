@@ -155,6 +155,9 @@ cross-cutting card HUM-3 (comprehension asymmetry at nodes and handoffs) with
 three parts, each starting `Open`; this adds a card and assesses no evidence.
 On 2026-12-17 #177 assessed the three parts: the premise has `Provisional
 support` at `Very low` certainty, and the mechanism and remedy stay `Open`.
+On 2026-12-25 #177 added 29 `Cannot distinguish` rows to the HUM-3 matrices
+from the sources of its search and from four earlier sources; no verdict
+changed.
 No full-chain **Plausible — triangulated** verdict
 is assigned. Under the derived verdicts, that verdict needs `Supports` rows of at
 least `Moderate` strength from two independence families with different study
@@ -970,22 +973,23 @@ or data collection is planned.
 
 ### Evidence gap map — comprehension asymmetry (cross-cutting card)
 
-Written for #177 on 2026-12-17 from the HUM-3 matrices and method fields. It
+Written for #177 on 2026-12-17 from the HUM-3 matrices and method fields; the
+row counts were updated on 2026-12-25 after the matrix update of AC-6. It
 assigns no verdict and changes no matrix row. Row counts are per matrix; a
 source can appear in several matrices.
 
 | Hypothesis | Outcome the hypothesis needs | Rows: Supports / Weakens / Cannot distinguish | Strongest test from public evidence | What the public evidence cannot tell apart | Route |
 | --- | --- | --- | --- | --- | --- |
-| HUM-3 (premise: volume per receiver) | New content per receiving person and period | 1 / 0 / 3 | Straw in the wind | More content per receiver caused by AI use against changed task mix or counting (ALT-3) and against adopter selection or staffing change (ALT-5); any handoff other than code to review | Primary data or a new study: content per receiver before and after measured AI use, at several handoffs |
-| HUM-3 (mechanism: comprehension as the binding limit, and its consequences) | The four responses scaled to volume, then later understanding and detection | 0 / 0 / 8 | None available | Comprehension as the limit against queueing or policy; a volume mechanism against delegated practice (HUM-1); content against count of changes (REV-1); overload against spare capacity or a working substitute (ALT-1) | Primary data or a new study: generation time against active comprehension time per unit of content, with a delayed understanding check |
-| HUM-3 (remedy: verifiable compression) | Intake time with later understanding or detection, and total effort | 0 / 0 / 6 | None available | Whether any of the five remedies helps against the unchanged workflow; benefit against displaced cost (ALT-6b) | A new study per remedy: the remedy against the unchanged AI-assisted workflow, with a delayed understanding or detection measure |
+| HUM-3 (premise: volume per receiver) | New content per receiving person and period | 1 / 0 / 12 | Straw in the wind | More content per receiver caused by AI use against changed task mix or counting (ALT-3) and against adopter selection or staffing change (ALT-5); any handoff other than code to review | Primary data or a new study: content per receiver before and after measured AI use, at several handoffs |
+| HUM-3 (mechanism: comprehension as the binding limit, and its consequences) | The four responses scaled to volume, then later understanding and detection | 0 / 0 / 22 | None available | Comprehension as the limit against queueing or policy; a volume mechanism against delegated practice (HUM-1); content against count of changes (REV-1); overload against spare capacity or a working substitute (ALT-1) | Primary data or a new study: generation time against active comprehension time per unit of content, with a delayed understanding check |
+| HUM-3 (remedy: verifiable compression) | Intake time with later understanding or detection, and total effort | 0 / 0 / 12 | None available | Whether any of the five remedies helps against the unchanged workflow; benefit against displaced cost (ALT-6b) | A new study per remedy: the remedy against the unchanged AI-assisted workflow, with a delayed understanding or detection measure |
 
 ## Cross-cutting mechanisms
 
 These cards inherit the common baseline, measurement and decision rules above.
 They connect node outcomes without turning one proxy into several findings.
 Their **2026-10-22 starting verdicts are Open** for both mechanism and proposed
-remedy (HUM-3 was added on 2026-12-12 and starts `Open` on that date; its parts were assessed on 2026-12-17); the existing evidence map supplies adjacent observations where named,
+remedy (HUM-3 was added on 2026-12-12 and starts `Open` on that date; its parts were assessed on 2026-12-17 and rows were added on 2026-12-25); the existing evidence map supplies adjacent observations where named,
 not a completed assessment of these causal links.
 
 <!-- include: MKT-1/card.md -->
