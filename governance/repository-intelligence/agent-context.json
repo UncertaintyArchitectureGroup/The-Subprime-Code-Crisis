@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "2a7241c75785b3f19a796f44167109cf077708ffad554d506e2781829b03241a",
+    "digest": "ceb32841bbe827f2362e043a53782ad0fcddeeb6b0fefd45e80e63d2002c488f",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -1975,6 +1975,11 @@
         "sha256": "9d50149f348be9444d42de4496d47d3fb457c7ed3ebef9e4edfe4c937331d832"
       },
       {
+        "path": "governance/reviews/issue-177-2026-12-25-hum3-final-verification-review.md",
+        "identity_mode": "content",
+        "sha256": "3ace847006ab7e4b6cd0535d4bdb9ea4d9ccbd1b4cd341246130cf58747a6144"
+      },
+      {
         "path": "governance/reviews/issue-181-2026-12-14-derived-verdicts-review-1.md",
         "identity_mode": "content",
         "sha256": "a55fbe99cf263a440b0c933478f833980d195126d229d1c2a4c834f5a8ec7459"
@@ -3022,7 +3027,7 @@
       {
         "path": "governance/work-records/2026-12-25-issue-177-hum3-final-verification.toml",
         "identity_mode": "content",
-        "sha256": "6bc8713796de84b7e2d214ac2b6cf5701d602339483641a6ed42d67de080bbba"
+        "sha256": "433660c4bbf14a7c4efe95f6ae7b97c5c6fe325ab2c6ee43b273e29be51dfa9f"
       },
       {
         "path": "governance/work-records/2026-12-25-issue-177-hum3-intake-batch-3.toml",
@@ -8279,6 +8284,13 @@
     {
       "path": "governance/reviews/issue-177-2026-12-25-hum3-final-verification-review-2.md",
       "title": "Issue #177 (HUM-3): final verification of the intake sources, independent review 2 (check of the corrections after review 1)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-25-hum3-final-verification-review.md",
+      "title": "Issue #177 (HUM-3): final verification of the intake sources, independent review 3 (check of the corrections after review 2)",
       "instructions": [
         "AGENTS.md"
       ]

@@ -2,12 +2,7 @@ record_version = 1
 title = "Issue #177 (HUM-3): final verification of eleven sources registered by the HUM-3 intake"
 primary_flow = "Flow A — Add source, final step (integration audit to Verified) by the separate final verification PR path, for P-2026-31, P-2026-32, P-2026-33, P-2026-34, P-2026-35, P-2026-36, P-2026-37, P-2026-38, P-2026-39, P-2026-41 and P-2026-42; P-2026-40 stays In progress until its later journal version is read"
 human_decision = "On 2026-12-21 the maintainer left the order of the HUM-3 intake to the agent; each intake PR (#222, #223, #225) stated that Verified follows in a later step; the maintainer merged batch 3 on 2026-12-25 (\"злив\") after the agent had named this step as the next one."
-independent_review = "Corrections required"
-# Pre-review placeholder. This head introduces Verified transitions (eleven sources
-# -> Verified / 2026-12-25) while the independent review of this head is still to
-# be recorded at governance/reviews/issue-177-2026-12-25-hum3-final-verification-review.md. Only a record-only commit may set
-# the value to "Confirmed". The Repository Gate is expected to fail on this
-# head by design (status-model.md, same-PR final verification).
+independent_review = "Confirmed"
 
 [changelog]
 decision = "Updated"
