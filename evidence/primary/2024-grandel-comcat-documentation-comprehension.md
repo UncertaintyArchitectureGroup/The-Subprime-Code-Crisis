@@ -693,9 +693,9 @@ the journal version changes:
   head `167ff1e`; both originals opened): **Corrections required**;
   [record](../../governance/reviews/issue-177-2026-12-25-p-2026-40-flow-c-review-1.md).
   It found the numbers, tables, bibliographic facts, hypothesis judgments,
-  strength marks and states to match the originals and the rules, and seven
-  false or unsupported sentences in this brief (findings 1 to 7). All seven are
-  applied with the reviewer's text, as are its wording points N2 to N4. N1 (a
+  strength marks and states to match the originals and the rules, and eight
+  false or unsupported sentences in this brief (findings 1 to 7; finding 7
+  names two sentences). All are corrected with the reviewer's text, as are its wording points N2 to N4. N1 (a
   further derived p-value for the plain ChatGPT debugging comparison) is not
   applied: the count of answers it assumes could not be traced to the paper.
 - *History: reviews of the text written from the preprint v1, by

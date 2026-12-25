@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "67131cdac159ba405e1de323871acc397b36662ab2eedf4d5692cd77ba13acb7",
+    "digest": "51ad43dbbef693570d75546023052cd13c44c8612d508248dd86f1333f6da10c",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -402,7 +402,7 @@
       {
         "path": "evidence/primary/2024-grandel-comcat-documentation-comprehension.md",
         "identity_mode": "content",
-        "sha256": "4a53a08be252b218cee2b1b6cffd2b90500aff52c41ce0cb6ce4e7f4d665c258"
+        "sha256": "2237198aed86c5ad7e907eb3685c93eb45de50873c111c03e94f30d97d656671"
       },
       {
         "path": "evidence/primary/2024-hoffmann-generative-ai-nature-of-work.md",
@@ -2022,7 +2022,7 @@
       {
         "path": "governance/reviews/issue-177-2026-12-25-p-2026-40-flow-c-implementation.md",
         "identity_mode": "content",
-        "sha256": "eef9a5b60ed6bddb096284730000787949de3bc96aa63b42622afe73c8fe7782"
+        "sha256": "3ebfbada5175af78515515548aaadb4e59e92fe29952acf2de579affecd4abed"
       },
       {
         "path": "governance/reviews/issue-177-2026-12-25-p-2026-40-flow-c-review-1.md",

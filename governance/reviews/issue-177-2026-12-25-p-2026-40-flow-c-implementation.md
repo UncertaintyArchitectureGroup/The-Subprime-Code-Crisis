@@ -110,8 +110,8 @@ no protocol change.
 `claude-sonnet-5-6`, head `167ff1e`, both originals opened) returned
 `Corrections required`. It found the headline numbers, the tables, the
 bibliographic facts, the hypothesis judgments, the strength marks, the reset
-states and the integration trace to hold, and eight material defects: seven
-sentences of the brief (findings 1 to 7: the titles said to match; "every
+states and the integration trace to hold, and eight material findings: seven
+in the brief, covering eight sentences (findings 1 to 7: the titles said to match; "every
 result" said to change; time listed as not measured; a statement about shares
 by task that was too broad; a conclusion drawn from an untested comparison; the
 named test extended to results it does not cover; "no AI produced the code"
