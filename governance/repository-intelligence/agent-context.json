@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "8afc0a26b19c63f674177061d207c30a9cdea401e2600e7757fcd94bd13cc23e",
+    "digest": "ac351adaee330a77e7acb602c95af5be451ada6b913e187b4dba4c9d5af9834a",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -632,7 +632,7 @@
       {
         "path": "evidence/primary/2026-he-enterprise-2x-mandate.md",
         "identity_mode": "content",
-        "sha256": "a44ff1809e3a4aacb5074715494320b48d66b958f807798d05099ff1ea084d4e"
+        "sha256": "69bea82c0317488da412c0ce0de90a0a090f3f5cfe06436b623ef1f8ebb82286"
       },
       {
         "path": "evidence/primary/2026-hill-specification-artifacts-defects.md",
@@ -2107,7 +2107,12 @@
       {
         "path": "governance/reviews/issue-177-2026-12-25-p-2026-12-verification-implementation.md",
         "identity_mode": "content",
-        "sha256": "4ae5bee3f12ffd5ddc2997ec4aa93203ce6a2a5fd1813dd762eb4f051242111d"
+        "sha256": "13c6e89a132c5904813810b930f0d55440504eab509d947a5fe4ecd6869102c4"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-25-p-2026-12-verification-review-1.md",
+        "identity_mode": "content",
+        "sha256": "4096e49a06bd5985becbc7464ba03e4dda95ee8eca2aeb13799ab7f5ded46323"
       },
       {
         "path": "governance/reviews/issue-177-2026-12-25-p-2026-40-flow-c-implementation.md",
@@ -3222,7 +3227,7 @@
       {
         "path": "governance/work-records/2026-12-25-issue-177-p-2026-12-verification.toml",
         "identity_mode": "content",
-        "sha256": "aea829cc64536e19d51198276ba7fbc031844acfd3e7de91a6403c2842dc2b42"
+        "sha256": "bcca87d2c28fe63b4cce5b606b48e1dda5e37e88a7281b2efba46e0c113edec3"
       },
       {
         "path": "governance/work-records/2026-12-25-issue-177-p-2026-40-flow-c.toml",
@@ -8673,6 +8678,13 @@
     {
       "path": "governance/reviews/issue-177-2026-12-25-p-2026-12-verification-implementation.md",
       "title": "Issue #177 (HUM-3): final verification of P-2026-12 — implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-25-p-2026-12-verification-review-1.md",
+      "title": "Issue #177 (HUM-3): final verification of P-2026-12 - independent review",
       "instructions": [
         "AGENTS.md"
       ]

@@ -23,12 +23,14 @@ which is also the `verification_id`) and the PR merges as a merge commit. The
 front-matter value `independent_review = "Confirmed"` is part of that proposal
 (the evidence-state check requires it with `Verified`). The reviews of the
 Flow C rewrite were `Corrections required` (review 1) and `Confirmed`
-(review 2); see *Independent review*.
+(review 2); review 1 of this change was `Corrections required`
+([record](../../governance/reviews/issue-177-2026-12-25-p-2026-12-verification-review-1.md));
+see *Independent review*.
 
 - Version check on 2026-12-25: the arXiv listing gives v4 (1 December 2026) as
   the latest version and no journal reference.
 - Uses found on 2026-12-25: the registry row, the primary index line,
-  `REFERENCES.md`, and the hypothesis register built from
+  `REFERENCES.md`, the independence note in the P-2026-20 brief, and the hypothesis register built from
   `research/hypotheses/` (ten matrix rows in HUM-3, COD-1, COD-2, REV-1 and
   REV-2, and prose in the HUM-3, COD and REV cards and the system model); see
   *Repository locations using the source*. Each was compared with v4.

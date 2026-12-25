@@ -7,7 +7,7 @@ independent_review = "Corrections required"
 
 [changelog]
 decision = "Updated"
-reason = "Changes a source state readers see in the Source Registry: P-2026-12 moves to Reviewed brief and the proposed Verified / 2026-12-25, pending independent review."
+reason = "Changes a source state readers see in the Source Registry: P-2026-12 moves to Reviewed brief and Verified / 2026-12-25."
 
 [synchronization]
 assessed_surfaces = ["governance", "contributor-guidance", "history", "doctrine", "repository-architecture", "reader-navigation", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
