@@ -1,0 +1,23 @@
+record_version = 1
+title = "Issue #177 (HUM-3): Flow C re-read of P-2026-12 from arXiv v4"
+primary_flow = "Flow C for a changed version of a registered source: the brief of P-2026-12 rewritten from arXiv v4 with v3 as history, registry row, index line and bibliography entry updated, three HUM-3 card sentences updated; states stay reset; no row or verdict change"
+human_decision = "The maintainer approved issue #177 with its plan and on 2026-12-25 chose \"Re-read inside issue 177\" on a decision card about where the updated He et al. study is re-read."
+# Review 1 (claude-sonnet-5-6, head e629c32): Corrections required, two material findings in the brief, applied.
+# Review 2 (claude-sonnet-5-6, head 7fbe9db): Confirmed; four non-material points left for the final verification change.
+# Records: governance/reviews/issue-177-2026-12-25-p-2026-12-flow-c-review-1.md and -review-2.md.
+# No review provides the model-diversity check (all models are in the Claude family).
+independent_review = "Confirmed"
+
+[changelog]
+decision = "Updated"
+reason = "Readers see P-2026-12 cited at arXiv v4 with a rewritten brief and three corrected HUM-3 card sentences; states stay reset and no row or verdict changes."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "doctrine", "repository-architecture", "reader-navigation", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
+
+[synchronization.non_applicable]
+contributor-guidance = "No contributor mechanics, template, obligation or rule changes."
+doctrine = "No term, claim class, claim boundary or attribution text changes."
+repository-architecture = "Uses the existing brief layout, per-hypothesis card layout and register build."
+reader-navigation = "No navigation surface or anchor changes."
+protocols = "No protocol relies on this source; no data collection is planned."

@@ -3362,15 +3362,14 @@ matrices; the bounded search is a later step of #177.
 handoff. In He et al.'s one-firm panel (P-2026-12), pull-request volume grew
 3.1 times while the reviewer pool grew 1.5 times, which the authors give as a
 load per reviewer of about 2.0 times, and median pull-request size rose from 35
-to 61 lines; the developer-level model has average pull-request size higher
-with adoption. This is consistent with more new content per reviewer where AI
+to 61 lines; the baseline developer-level model has average pull-request size higher with adoption (+0.317 log points, p < 0.001), but with calendar-month fixed effects no difference is detected at the 5% level in lines per pull request (+0.11, p < 0.10) or in lines per developer (+0.06). This is consistent with more new content per reviewer where AI
 use rose. The support is narrow: the per-reviewer ratio is a descriptive
 firm-level series of pull-request counts, not attributed to AI use; content
 per reviewer is not computed as one measure; adoption was not randomised; it
 is one AI-forward firm; and in June 2025 that firm set a goal of doubling
 merged pull requests per engineer, a concurrent change (ALT-5) aimed at the
 very count in this ratio (ALT-3), which the per-reviewer series does not
-separate from AI use. These figures are from arXiv v3 of He et al.; a v4 of 1 December 2026 is awaiting re-review (Flow C). On 2026-12-17 three rows could not distinguish. Faros's vendor
+separate from AI use. These figures are the same in arXiv v3 and v4 of He et al.; the brief was rewritten from v4 (1 December 2026) on 2026-12-25, and the source is `Needs re-verification` until its final verification. In v4 the authors add that part of the firm's growth in pull requests per developer arrived for all developers at once in early 2026, and that their data cannot say how much of it is due to AI. On 2026-12-17 three rows could not distinguish. Faros's vendor
 telemetry (P-2025-11) reports average pull-request size up 154% and 98% more
 merged pull requests per developer with adoption, which are measures per
 author with no count of receivers. Chen and Stratton (P-2026-04) find more
@@ -3794,7 +3793,7 @@ The matrices now have 13, 23 and 13 rows. The brief owns the figures.
 has completed the bounded Flow E search, the Flow A intake of the accepted
 sources, the matrix update of 2026-12-25, the per-node lines in the
 cluster issues (#147, #148, #149) and the #143 update (all by 2026-12-25).
-What remains: the re-review of P-2026-12 against its arXiv v4 (Flow C), on
+What remains: the final verification of P-2026-12, re-read from arXiv v4 on 2026-12-25, on
 which the premise's only `Supports` row rests, the maintainer's decision on the unavailable model-diversity check, and the maintainer's acceptance (AC-8). Parts with no public test are routed
 to primary data or a new published study in the gap map; no pilot or data
 collection is planned.

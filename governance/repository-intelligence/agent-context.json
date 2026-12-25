@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "f90bda5838d1521c4ca6d4b6c0dd4ad2c0bbc0db79152f86a6eaf9c5c0de33c3",
+    "digest": "ffbbc587453e398d7697c9aa5828b0820bf05c0c41de03d7458f46b6e4d5070d",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "e5bfa780d75e30b7702a1963c48d6fe6428fc5e28ab2a5b7367fe44c67cd43e2"
+        "sha256": "b92b6cbf7b364ad571f69d64ab84c6e74a518cbe0a3c9341c47c1e802bb216a9"
       },
       {
         "path": "CITATION.cff",
@@ -202,7 +202,7 @@
       {
         "path": "REFERENCES.md",
         "identity_mode": "content",
-        "sha256": "94131005142a3d3c95ba47767a887f0a9932263a05760069f7f2ce97b3078a0c"
+        "sha256": "950878e825aaa6a84b2c9b8d32f2ef7688963b81c354d411a8f85d8e5addb792"
       },
       {
         "path": "SCOPE.md",
@@ -232,7 +232,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "c381cf6b8c400c6f4a1a7383fe0f06ea22753b1a403bb61976a970a450c2601a"
+        "sha256": "823b04625f2bc7feee1fec26eed4f8d427259a31321d13ae7b04099523999f23"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -632,7 +632,7 @@
       {
         "path": "evidence/primary/2026-he-enterprise-2x-mandate.md",
         "identity_mode": "content",
-        "sha256": "7df001ebf044c868d47f3540448fac4b1afabfc55f709800cfb35f9e833929b6"
+        "sha256": "d2662ba841c82483afd1c56d2a3af18ea5045b4b25ba79708a5b6914264d8b46"
       },
       {
         "path": "evidence/primary/2026-hill-specification-artifacts-defects.md",
@@ -737,7 +737,7 @@
       {
         "path": "evidence/primary/README.md",
         "identity_mode": "content",
-        "sha256": "3f3fc58d2c7ba97bb0ed762e92108eb8e950d91fe75ff4dd1e82cf1371b7a3cc"
+        "sha256": "f02af9172fe17f33404579efc8765db8ae5df1d67b1a92a0b554cfbf2fb03032"
       },
       {
         "path": "evidence/secondary/2023-boeckeler-genai-delivery.md",
@@ -842,7 +842,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "19b7aa93136a014ea37e1ff86750d7758ed799b1833b158ca003d1cebe2ffc6d"
+        "sha256": "24d366d40ae8e51f7e5eca6193d75bb906e68a842b0f9343019d84fa6b4dac46"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -2090,6 +2090,21 @@
         "sha256": "38bb4bc61d4bf6ac1799ac05e62f939c2a14d33cb5cabedde13464eae178d1f5"
       },
       {
+        "path": "governance/reviews/issue-177-2026-12-25-p-2026-12-flow-c-implementation.md",
+        "identity_mode": "content",
+        "sha256": "d972ef85cb764b43e8954cf536cb9a3136d4f6a57568f6e66005342301d34df6"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-25-p-2026-12-flow-c-review-1.md",
+        "identity_mode": "content",
+        "sha256": "51458ecf21b30d7117e28f75c919029981c28f8c3ff5825d5b56b0763974fed2"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-25-p-2026-12-flow-c-review-2.md",
+        "identity_mode": "content",
+        "sha256": "2c41400a79afc746af651b7ad275d8bd36cd05fe1efc0c99dd9322d0e9e7b706"
+      },
+      {
         "path": "governance/reviews/issue-177-2026-12-25-p-2026-40-flow-c-implementation.md",
         "identity_mode": "content",
         "sha256": "92b20204ebe201e7f493d8b1f395ce34bac1663632eded982d3b02504ed6a161"
@@ -3195,6 +3210,11 @@
         "sha256": "e796179f47e7c94dc466f78382ab3f446fdc2bca49a20b2e79033937a0e41315"
       },
       {
+        "path": "governance/work-records/2026-12-25-issue-177-p-2026-12-flow-c.toml",
+        "identity_mode": "content",
+        "sha256": "80f521dcc17153ab7285d492f89e506020e436225a7b9b82725b8890df6e7346"
+      },
+      {
         "path": "governance/work-records/2026-12-25-issue-177-p-2026-40-flow-c.toml",
         "identity_mode": "content",
         "sha256": "1945015cef14a65d14a642f31f479da9f65f095c2a32267e5e276099255d4db9"
@@ -3257,7 +3277,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "7ca339a40a5bbab1b09bf9a68aca4969a8d5c33ce27e33474bb89c1185a14b3e"
+        "sha256": "8fb28cb025c432a2e1a043fc21a940f5822e1884ba6cb82fb94e979fae38495d"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -3532,7 +3552,7 @@
       {
         "path": "research/hypotheses/HUM-3/card.md",
         "identity_mode": "content",
-        "sha256": "6f68ddd495c4e8df63409e40de0cc1fef7deaa2261b11237479952e1df99382c"
+        "sha256": "3e05cacddd0d7998efbb1457562a199bbc26c45a11a6a7c9078e1277bba3e05d"
       },
       {
         "path": "research/hypotheses/HUM-3/matrix-mechanism.md",
@@ -3552,7 +3572,7 @@
       {
         "path": "research/hypotheses/HUM-3/state.toml",
         "identity_mode": "content",
-        "sha256": "b0a8fcaa9cd2d5f06b46906f78d65f960d055e3be5463686f0ea73c53c7fe030"
+        "sha256": "c0695e46da02e9988c68e4233d73a2b187a63e77459fa6d50f5a07c4b30cc0cb"
       },
       {
         "path": "research/hypotheses/INT-1/matrix-main.md",
@@ -4836,11 +4856,11 @@
     {
       "id": "P-2026-12",
       "path": "evidence/SOURCES.md",
-      "source": "He, Agarwal, Denisov-Blanch, Azaletskiy, Koyejo & Vasilescu, [*AI Writes Faster Than Humans Can Review*](https://arxiv.org/abs/2607.01904v3), arXiv v3, 11 November 2026 (submitted 3 July) (reviewed version, still served at its own URL); arXiv v4, 1 December 2026, is not yet reviewed (Flow C); preprint",
+      "source": "He, Agarwal, Denisov-Blanch, Azaletskiy, Koyejo & Vasilescu, [*AI Writes Faster Than Humans Can Review*](https://arxiv.org/abs/2607.01904v4), arXiv v4, 1 December 2026 (v1: 2 July 2026; v2: 27 October 2026; [v3](https://arxiv.org/abs/2607.01904v3): 10 November 2026, retained as history); preprint",
       "evidence_review": "Needs re-review",
       "integration_audit": "Needs re-verification",
       "last_verified": "—",
-      "can_support": "One firm's observational panel: 1.46× authored PRs with AI adoption (main estimate), review load per reviewer 2×, automated review replacing human coverage; short-horizon quality proxies not worse; same author family as P-2025-12/P-2026-02",
+      "can_support": "One AI-forward firm's observational panel (564 developers, January 2024 to April 2026): authored pull requests per developer rose 2.09× (April 2026 against January-April 2025), of which adoption and use of AI account for 1.46× in the authors' main estimate; the authors say AI's effect on the company lies between about 1.5× and 2.09× and cannot be placed within that range. Pull requests grew 3.1× against 1.5× for the reviewer pool (about 2.0× per reviewer, a descriptive series that includes pull requests without human review), any human review fell from 89% to 68% and automated review rose from about 19% to about 84%. AI-labelled pull requests take about 20% longer from first human review to merge; no difference is detected in follow-up fixes (p = 0.78), and defects, checking time and understanding are not measured. Same author family as P-2025-12/P-2026-02",
       "current_use": "`REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2026-he-enterprise-2x-mandate.md"
     },
@@ -8620,6 +8640,27 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-177-2026-12-25-p-2026-12-flow-c-implementation.md",
+      "title": "Issue #177 (HUM-3): Flow C re-read of P-2026-12 from arXiv v4 — implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-25-p-2026-12-flow-c-review-1.md",
+      "title": "Issue #177 (HUM-3): Flow C re-read of P-2026-12 from arXiv v4 - independent review 1",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-25-p-2026-12-flow-c-review-2.md",
+      "title": "Issue #177 (HUM-3): Flow C re-read of P-2026-12 from arXiv v4 - independent review 2",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-177-2026-12-25-p-2026-40-flow-c-implementation.md",
       "title": "Issue #177 (HUM-3): P-2026-40, Flow C for the journal version — implementation record",
       "instructions": [
@@ -10162,6 +10203,13 @@
     {
       "path": "governance/work-records/2026-12-25-issue-177-hum3-p-2026-40-rows.toml",
       "title": "governance/work-records/2026-12-25-issue-177-hum3-p-2026-40-rows.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-25-issue-177-p-2026-12-flow-c.toml",
+      "title": "governance/work-records/2026-12-25-issue-177-p-2026-12-flow-c.toml",
       "instructions": [
         "AGENTS.md"
       ]
