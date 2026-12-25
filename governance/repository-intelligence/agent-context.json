@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "ed6778d248fcdd76a5955f5437c391eff2a1b474dd0a3ec843e6b254b7ed86c8",
+    "digest": "d151a30d5c7ca197894dab5a5e0edc5651deef107a083044389c6d6115624e6e",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -2042,12 +2042,17 @@
       {
         "path": "governance/reviews/issue-177-2026-12-25-hum3-p-2026-40-rows-implementation.md",
         "identity_mode": "content",
-        "sha256": "c0791714ee7fe40a56c1d698fc75d7543551724041a16085eb47d04d9f914adb"
+        "sha256": "0513c58e8be0e53400fccea4e31e6d46a27bce725fcf012a6671fd25d7fb7b35"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-25-hum3-p-2026-40-rows-review-1.md",
+        "identity_mode": "content",
+        "sha256": "4fbebeb733bfcb603de9735b5d05413b91fffcc7aeed537d145fa6bce69fdb2c"
       },
       {
         "path": "governance/reviews/issue-177-2026-12-25-hum3-p-2026-40-rows-strength-rating.md",
         "identity_mode": "content",
-        "sha256": "6fdeddecbdd59f0293a1f2af8a5acc220c66a87f30ae7d237690d9a7dc58e072"
+        "sha256": "38bb4bc61d4bf6ac1799ac05e62f939c2a14d33cb5cabedde13464eae178d1f5"
       },
       {
         "path": "governance/reviews/issue-177-2026-12-25-p-2026-40-flow-c-implementation.md",
@@ -3212,7 +3217,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "f4972893905511da7d7ed63c1ed5f4a4443d3eb622ddecd70a6fe39f25d6100f"
+        "sha256": "6457fb5dfa3eeb9fa6b7e5d6edac99671db9ebf3c5fd5b5ba3f2b30376eefb32"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -3487,7 +3492,7 @@
       {
         "path": "research/hypotheses/HUM-3/card.md",
         "identity_mode": "content",
-        "sha256": "8de15ceab174929fe4332da4ed8f817e838fab8be29cb3eeb90efd84830b1e29"
+        "sha256": "6ddb49606b0729871e58bb5902227b39049be0306411eeefc51b729a0cb8d936"
       },
       {
         "path": "research/hypotheses/HUM-3/matrix-mechanism.md",
@@ -8507,6 +8512,13 @@
     {
       "path": "governance/reviews/issue-177-2026-12-25-hum3-p-2026-40-rows-implementation.md",
       "title": "Issue #177 (HUM-3): two matrix rows for P-2026-40 — implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-25-hum3-p-2026-40-rows-review-1.md",
+      "title": "Issue #177 (HUM-3): two matrix rows for P-2026-40, independent review 1",
       "instructions": [
         "AGENTS.md"
       ]

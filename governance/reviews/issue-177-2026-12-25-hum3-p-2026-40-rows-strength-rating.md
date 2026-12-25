@@ -88,7 +88,7 @@ Statement of rater B's session, verbatim.
 
 ## Agreement
 
-`python3 tools/rating_compare.py` on the two tables: rated by both 2; agreed 2 (100.0%); Cohen's kappa undefined (both raters gave one value to every pair). There is no disagreement to resolve. Both pairs are `Weak` from both raters, by rule 3: the fit is indirect, and rule 2's indirect-fit clause is not met because of the major concern (selection) and because uncertainty is reported as p-values and Cohen's d without an interval or standard error.
+`python3 tools/rating_compare.py` on the two tables: rated by both 2; agreed 2 (100.0%); Cohen's kappa undefined (both raters gave one value to every pair). There is no disagreement to resolve. Both pairs are `Weak` from both raters, by rule 3: the fit is indirect, and rule 2's indirect-fit clause is not met because of the major concern (selection) and because uncertainty is reported without an interval or standard error (p-values and Cohen's d for correct answers, p-values only for time).
 
 ## Caps (E3)
 

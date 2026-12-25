@@ -450,8 +450,8 @@ the six measures later understanding or total effort.
 *Caps and limits.* The E3 cap applies to P-2026-33 and P-2026-42 (maintainer
 decision of 2026-12-25); their rows are `Weak` by derivation as well.
 P-2026-32 and P-2026-35 use the same public dataset and share one
-independence family; the two Meta studies share another. P-2026-40 is not a row: it
-was not `Verified` when the rows were added; its two rows were added later the same day (next paragraph). Two readings of originals named on 2026-12-17 (P-2025-01
+independence family; the two Meta studies share another. P-2026-40 was not a row of that update: it
+was not `Verified` when those rows were added; its two rows were added later the same day (next paragraph). Two readings of originals named on 2026-12-17 (P-2025-01
 and P-2026-14, §5.3) are still to do.
 
 **Rows for P-2026-40 (#177 AC-6), 2026-12-25.** After its final verification
@@ -470,7 +470,8 @@ The matrices now have 13, 23 and 13 rows. The brief owns the figures.
   understanding or detection is measured.
 - *Remedy.* Immediate correct answers were higher with the comments of the
   authors' AI pipeline than with human-written ones (84.7% against 71.4%,
-  p < 0.001). The comparators are other comments: there is no arm without
+  p < 0.001). For time no difference was detected (p = 0.15), which is not
+  evidence of equal time. The comparators are other comments: there is no arm without
   comments and no unchanged AI-assisted workflow, nothing later is measured,
   and the paper does not say that AI was used to produce the code.
 

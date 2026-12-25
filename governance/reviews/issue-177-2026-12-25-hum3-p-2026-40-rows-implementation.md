@@ -88,9 +88,13 @@ Both rows are `Cannot distinguish`.
 
 ## Independence family
 
-`grandel-comcat-experiment` is new. The brief names no shared data, authors or
-grant with a source already in a HUM-3 matrix. No row is `Supports` or
-`Weakens`, so no family count changes.
+`grandel-comcat-experiment` is new. The brief names one shared author with a
+source already in a HUM-3 matrix: a Yu Huang of Vanderbilt University is also
+an author of P-2026-34 (premise and mechanism matrices, family
+`fang-chat-log-repositories`). The data are different, no shared data with a
+registered source is stated, and neither brief records a funding statement, so
+the two keep separate families. Neither new row is `Supports` or `Weakens`, so
+no family count changes.
 
 ## Strength (E6) and caps (E3)
 
@@ -115,6 +119,27 @@ unchanged. The mechanism and remedy matrices are `Open` with certainty
 verify; the Repository Gate against `origin/main`; the unit tests. Every
 number in the card's new paragraph was checked to occur in the brief.
 Results are in the PR.
+
+## Corrections after independent review 1
+
+[Review 1](issue-177-2026-12-25-hum3-p-2026-40-rows-review-1.md) (2026-12-25,
+`claude-sonnet-5-6`, head `18ec6d9`, journal text opened) returned
+`Corrections required`. It agreed with the direction, strength and family of
+both rows, with leaving out a premise row, with the counts and with the three
+verdicts, and found one material defect (M1): the *Independence family*
+paragraph of this record said that no author is shared, while the brief names
+one shared author with P-2026-34. The paragraph is replaced with the
+reviewer's text; both briefs were checked for the facts it states. The three
+non-material points are applied with the reviewer's text: N1 (a present tense
+in the card's sentence about the earlier update), N2 (the rating record's
+*Agreement* paragraph named Cohen's d for the time results, which have
+p-values only; only that author's sentence changes, the raters' tables and
+statements do not) and N3 (the card's remedy bullet now states the time
+result). No row, direction, strength, count of rows or verdict changed.
+
+The reviewer notes that `claude-sonnet-5-6` was also blind rater A, and that
+the earlier `next_action` named only a remedy-matrix row while this change
+also adds a mechanism row under the stated rule.
 
 ## Open items for the maintainer (none blocks this PR)
 
