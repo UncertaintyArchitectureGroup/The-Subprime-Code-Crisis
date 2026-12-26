@@ -2,8 +2,7 @@ record_version = 1
 title = "Issue #236: Consistent / Not informative, the coherence line and occurrence parts (rules, validator, tests)"
 primary_flow = "Method change of governance/hypothesis-evaluation.md approved by the maintainer after a substantive-change discussion and a red-team: two values in place of Cannot distinguish with a Reason column, a coherence line of counts, and a separately graded occurrence part that passes no causal gate; one sentence in the AGENTS.md edition criterion; templates, validator, register status, rating comparison and tests; no matrix, row, verdict or source state changes"
 human_decision = "On 2026-12-26 the maintainer chose 'First three, pilot on HUM-3' (options A, B and C of #236 adopted, D rejected) and then 'Approve the revised draft' for version 2 of the rule text, including the sentence added to AGENTS.md."
-# Placeholder until the independent review of this change is filed.
-independent_review = "Review unavailable"
+independent_review = "Confirmed"
 
 [changelog]
 decision = "Updated"
