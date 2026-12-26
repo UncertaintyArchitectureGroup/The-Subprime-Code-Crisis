@@ -519,11 +519,11 @@ def _triangulated_without_matrix(active_lines, headings, matrices, label_lines):
 def _blocks_own_row(item: str, hypothesis_id, part) -> bool:
     """Whether a blocking reason names the matrix's own hypothesis.
 
-    A matrix labelled with a suffixed part, such as ``ALT-6 (ALT-6a)``, is the
-    matrix of ``ALT-6a``: the part and its base ID are its own hypothesis, and
-    a sibling such as ``ALT-6b`` is a rival like any other. Every other matrix
-    is the matrix of its ID, and a suffixed sub-hypothesis of that ID belongs
-    to it.
+    A matrix labelled with a suffixed part, such as ``ALT-6 (ALT-6a)``, or
+    directly with a suffixed ID, such as ``ALT-6a``, is the matrix of
+    ``ALT-6a``: that ID and its base ID are its own hypothesis, and a sibling
+    such as ``ALT-6b`` is a rival like any other. Every other matrix is the
+    matrix of its ID, and a suffixed sub-hypothesis of that ID belongs to it.
     """
     part = part.strip() if part else None
     if (
@@ -533,7 +533,9 @@ def _blocks_own_row(item: str, hypothesis_id, part) -> bool:
         and _base_id(part) == hypothesis_id
     ):
         return item in (hypothesis_id, part)
-    return item == hypothesis_id or _base_id(item) == hypothesis_id
+    if item == hypothesis_id or _base_id(item) == hypothesis_id:
+        return True
+    return bool(hypothesis_id) and item == _base_id(hypothesis_id)
 
 
 def _reason_issue(

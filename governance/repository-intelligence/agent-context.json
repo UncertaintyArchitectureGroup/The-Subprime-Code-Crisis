@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "2c05a12593b9e2eecf2445bfce33aa3213221f01d849492064ab492e30012195",
+    "digest": "09446a6943a792fc5121b65ffe19488915f637e08d1452dfaf35c7d67d8884a7",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "284c28b2e095accf1e6dac07638bd7661b3e4ee7ff55cfefe6625441635c6600"
+        "sha256": "2ecbc27ba8698ce6ea4a0ff3faf2ffc7daf59f6fe18b7a8f38d6f81286051e6e"
       },
       {
         "path": "CITATION.cff",
@@ -842,7 +842,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "07c0b350c04d0131edfa4bd0fb1fc05b596d6f0b3ac14d1a8fff081460e9cb21"
+        "sha256": "a0d3264ad6350d53e4cf3ce869b019e764a81e34b4eab935b9291c0eee72b3cc"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -2485,6 +2485,11 @@
         "sha256": "0ef71433de30188895e904d08f5558c20e941dca2d719d3e002acd2a2d5f8ede"
       },
       {
+        "path": "governance/reviews/issue-236-2026-12-26-hum3-relabelling-review-2.md",
+        "identity_mode": "content",
+        "sha256": "80f9193c7ac1c2cacc814d251159f5c811bdc4b2aae8fef24b49359b433789bd"
+      },
+      {
         "path": "governance/reviews/issue-236-2026-12-26-hum3-relabelling-strength-rating.md",
         "identity_mode": "content",
         "sha256": "13493c5082f9f457f781ed034916ddb6b3ca2b1b4b0ae8f03ef259dd57810131"
@@ -2492,7 +2497,7 @@
       {
         "path": "governance/reviews/issue-236-2026-12-26-hum3-relabelling.md",
         "identity_mode": "content",
-        "sha256": "caaa889b4b0d5ca1c7a0527cf70885959a119e159c61567488e5b8e3891551bd"
+        "sha256": "a8ae0f4f8d0881d841c68e40bfa33256911d499dd5b4b52659e5670e189a9fe1"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-26-method-rules-implementation.md",
@@ -3327,7 +3332,7 @@
       {
         "path": "governance/work-records/2026-12-26-issue-236-hum3-relabelling.toml",
         "identity_mode": "content",
-        "sha256": "628125d9ee7c5568c3071881d8fdd91a93a1176d7d78b8e188d8284de3d1982d"
+        "sha256": "b1d7597f04fbb12c8f11d0fc459f18422e728719e6b56aa82e1d6be8f266daf0"
       },
       {
         "path": "governance/work-records/2026-12-26-issue-236-method-rules.toml",
@@ -3387,7 +3392,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "22bee1c863a194929436f405e89d6be51679eadaea22be2d5cd6d3407d1f46f1"
+        "sha256": "c92eff1ad2d7e6e9a4bee9fa7004bcc2ae4b84150f0222c21a0877907d393fdc"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -3662,7 +3667,7 @@
       {
         "path": "research/hypotheses/HUM-3/card.md",
         "identity_mode": "content",
-        "sha256": "36873e99a7edf691aebde9bf03bfca09eb391396abe6a0e306bbbf68086566dc"
+        "sha256": "7b10cb57cd90bdfa989c32446252a813495347a1fe4e5e8ef7305f6a69ad5631"
       },
       {
         "path": "research/hypotheses/HUM-3/matrix-mechanism.md",
@@ -3997,7 +4002,7 @@
       {
         "path": "tests/repository_validator/test_relabelled_matrix.py",
         "identity_mode": "content",
-        "sha256": "f12da738881b64f2d8e9095d1c2fbba5d4434ef1d458550e8b097778542dbcab"
+        "sha256": "a1cace2d09b0047a0e31b974fb6b91d4015f6b6ab2b572be90add16ef214890d"
       },
       {
         "path": "tests/repository_validator/test_validator.py",
@@ -4147,7 +4152,7 @@
       {
         "path": "tools/repository_validator/evidence_matrix.py",
         "identity_mode": "content",
-        "sha256": "61499fd3e2bbb506e9be32d73e445dd8a2f45a3d9fa987ed58ea1c92942e7a98"
+        "sha256": "472f6ed604f4564aff3b6bac2f388494135031b7d99aeddba38301cbf1d14f14"
       },
       {
         "path": "tools/repository_validator/evidence_state.py",
@@ -9303,6 +9308,13 @@
     {
       "path": "governance/reviews/issue-236-2026-12-26-hum3-relabelling-review-1.md",
       "title": "Issue #236 (AC-5): re-labelling of the HUM-3 matrices - independent review 1",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-26-hum3-relabelling-review-2.md",
+      "title": "Issue #236 (AC-5): re-labelling of the HUM-3 matrices - independent review 2",
       "instructions": [
         "AGENTS.md"
       ]

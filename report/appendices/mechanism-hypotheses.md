@@ -3407,7 +3407,7 @@ measure per receiver. In the Linux Foundation survey
 a self-report. No registered source measures volume per receiver at any
 handoff other than code to review, so "at every node" stays an extrapolation.
 
-The He et al. row was entered as `Supports` on 2026-12-17 (it was `Cannot distinguish` from 2026-12-26 and is `Consistent` since the re-labelling, below) because it is the one of these four sources
+The He et al. row was entered as `Supports` on 2026-12-17 (it was `Cannot distinguish` from 2026-12-26; since the re-labelling, below, it is consistent with the premise but on a neighbour and also predicted by ALT-3 and ALT-5) because it is the one of these four sources
 that gives a count on the receiving side (pull requests per reviewer); the
 other three report output per author or a self-report. One further registered
 source, Xu et al. (P-2025-03), has receiving-side counts from a
@@ -3896,9 +3896,11 @@ The lines of earlier dates in this card that say every row is
   falsifier for the remedy tested, and the maintainer is asked. In P-2026-08
   ChatGPT's review matched 10% of the human recommendations on the same pull
   requests (23% with partial matches); the comparison was made afterwards, and
-  no receiver was given the tool. In P-2026-42, with AI-written patches shown
+  no receiver was given the tool. About 43% of sampled additional comments
+  were meaningful, which is not a named neighbour. In P-2026-42, with AI-written patches shown
   to reviewers, their time on the review page rose by 6.7% (Table 4; the
-  paper's text says 5.5%) and time in review by 5.5%.
+  paper's text says 5.5%) and time in review by 5.5%. With the patches
+  collapsed for reviewers, no difference was detected.
 - *Remedy, the five rows one labeller read as against.* The contrary label
   stands for each until it is resolved. In P-2024-03 average pull-request
   closure time rose from 5 hours 52 minutes to 8 hours 20 minutes after an LLM
@@ -3907,8 +3909,7 @@ The lines of earlier dates in this card that say every row is
   three projects and 73.8% of the tool's comments were resolved. In P-2026-17
   detection of seeded requirement smells was about 8% lower in F1 with
   ChatGPT, with overlapping intervals; the other labeller read this as no
-  difference detected (`null-imprecise`). In P-2026-07 LLM filtering removed
-  94–98% of false alarms with recall of 0.75 to 0.88, below the firm's 90%
+  difference detected (`null-imprecise`). In P-2026-07 the authors' own hybrid technique removed 94–98% of false alarms with recall of 0.75 to 0.88 (the other hybrid removed 84–96%, recall 0.65 to 0.86), below the firm's 90%
   threshold; the other labeller read the two as results in different
   directions (`mixed-results`). P-2026-39 and P-2026-40 report more correct
   answers with AI-written explanations: 90.2% against 65.0% with explanations
@@ -3937,7 +3938,7 @@ The lines of earlier dates in this card that say every row is
   which the brief sets under ALT-5; ALT-5 is not a rival the record lists for
   this part, so the `Reason` cell does not name it.
 - *Remedy, what the count covers.* The eight rows are not against one claim.
-  Six report a result against the remedy tested, on a neighbouring measure: an
+  Six are read as reporting a result against the remedy tested, on a neighbouring measure (three of them, P-2024-03, P-2026-17 and P-2026-07, by one labeller only): an
   AI-written explanation in P-2026-13 and an AI tool for the receiving role in
   the other five. Two report a benefit that, on one labeller's reading, the
   record does not predict. The method requires a setting inside the
