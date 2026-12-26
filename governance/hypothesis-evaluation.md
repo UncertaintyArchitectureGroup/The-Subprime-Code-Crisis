@@ -334,7 +334,9 @@ Write one row per source: a Source ID appears at most once in a matrix.
 
 - **Source:** one registered Source ID from `evidence/SOURCES.md`.
 - **Direction:** `Supports`, `Weakens`, `Contradicts` or `Cannot distinguish`,
-  as in the [comparison method](#compare-explanations).
+  as in the [comparison method](#compare-explanations). A re-labelled matrix
+  uses `Consistent` and `Not informative` in place of `Cannot distinguish`
+  ([below](#consistent-and-not-informative)).
 - **Strength:** `Strong`, `Moderate` or `Weak`, judged from design, fit and
   uncertainty for this hypothesis, and derived from the
   [source strength rubric](#source-strength-rubric) for every row added or
@@ -357,7 +359,9 @@ label's ID, with the part in parentheses for a split verdict. Its `Verdict`,
 `Direction`, `Certainty`, `Downgrades` and `Triangulated` cells repeat the
 matrix label and assessment line (`—` for downgrades and the flag of an `Open`
 row), and `Supporting families` is the number of distinct independence families
-among its `Supports` rows. A change that adds a matrix adds its row.
+among its `Supports` rows. A change that adds a matrix adds its row. An
+[occurrence part](#occurrence-parts) has its row in a separate table headed
+"Occurrence, not cause".
 
 The verdict in the label must be the card's current verdict, from the table
 above. A `Plausible — triangulated` verdict needs `Supports` rows from at least
@@ -450,6 +454,218 @@ independent review checks those. Three further limits: it does not check that a
 summary of findings table sits under a heading without a hypothesis ID; it
 accepts any text in the `Test type` cell; and it accepts direction `Supports`
 on a matrix with no `Supports` row. Independent review checks these too.
+
+### Consistent and Not informative
+
+A matrix may be **re-labelled** (#236): `Cannot distinguish` is then replaced,
+row by row, by one of two values, and a `Reason` column says why. The columns of
+a re-labelled matrix are exactly `Source`, `Direction`, `Reason`, `Strength`,
+`Independence family` ([template](templates.md#re-labelled-evidence-matrix)).
+
+- `Consistent`: the source reports a result in the direction the hypothesis
+  predicts, on the pre-registered outcome or on a neighbour named in the
+  pre-registration record, in a setting inside the hypothesis's population, and
+  the source measures the exposure named in the pre-registration record; and
+  the row is not `Supports` because at least one named reason blocks it. The
+  `Reason` cell names every blocking reason, separated by commas: the ID of
+  each rival that predicts the same result (for example `ALT-3, ALT-5`), and
+  `neighbour` when the measure is a neighbour of the outcome.
+- `Not informative`: the source bears on the topic but gives no result on which
+  the hypothesis and its rivals can be compared. The `Reason` cell gives
+  exactly one code: `no-measure` (no measure of the outcome or of a named
+  neighbour); `no-exposure` (the pre-registered exposure is absent or not
+  measured); `null-imprecise` (no difference detected, and the result is not
+  precise enough to exclude the pre-registered meaningful size, or no size was
+  registered); `mixed-results` (results on the outcome or its named neighbours
+  point in different directions; the card names each); `other-part` (the result
+  concerns another part of the card).
+- **Nulls and results against the prediction.** A null result precise enough to
+  exclude the pre-registered meaningful size is `Weakens`. A result in the
+  direction against the prediction, on the outcome or a named neighbour, is
+  `Weakens` or `Contradicts` at its rubric strength; it is not `Not
+  informative` merely because a rival could explain it. A favourable result
+  that a rival also predicts counts for nothing, and an unfavourable one counts
+  as contrary evidence: the treatment is deliberately stricter on favourable
+  results.
+- **One reading for every row.** The test "does the source measure the
+  pre-registered exposure" is applied the same way to every row of a matrix,
+  whatever its result.
+- `Consistent` is not a weaker `Supports`. For every rule that derives a
+  verdict, a certainty, the triangulated flag or the number of supporting
+  families, `Consistent` and `Not informative` rows count for nothing.
+- `Reason` is `—` on `Supports`, `Weakens` and `Contradicts` rows.
+- `Cannot distinguish` stays valid in a matrix that has not been re-labelled. A
+  matrix does not mix it with the new values.
+- A re-labelled matrix carries `derived: yes` and a `Pre-registration` line
+  (E5) even when it is `Open`, and the line discloses under `post hoc` any
+  neighbour that was listed after the results were known.
+
+**How a row leaves `Consistent`.** Only when each blocking reason is removed by
+evidence the brief records: for a rival, a result that the rival does not
+predict; for `neighbour`, a measure of the outcome itself. The gap map names
+that observation for each reason.
+
+**Re-labelling an existing matrix.** Two raters on two models, neither of which
+authored the rows, each assign direction and reason from the brief and the
+pre-registration record, without seeing each other's table or the author's (the
+`strength-rater` role, with the labelling task the calling session gives). A
+change from `Cannot distinguish` to `Consistent` or `Not informative` alone
+does not trigger a strength rating under E6. Where the raters differ, `Not
+informative` prevails over `Consistent`, and any contrary label (`Weakens`,
+`Contradicts`) prevails over both, until the independent reviewer or the
+maintainer resolves it; `python3 tools/rating_compare.py <A> <B> --direction`
+reports the disagreements and the prevailing label. If re-labelling yields
+`Supports`, `Weakens` or `Contradicts` for a row, that row is a reassessment
+under E1 to E6, not a re-labelling, and the verdict may move in either
+direction. The record under `governance/reviews/` holds both tables, each
+resolution and the agreement rate, overall and separately for rows whose
+results favour and do not favour the hypothesis.
+
+**Wording.** A sentence about a `Consistent` row says "consistent with" and
+names the blocking reason in the same sentence. It does not say "supports",
+"evidence for" or "in favour of". Independent review checks this.
+
+Adopting these values reassesses nothing. A matrix keeps `Cannot distinguish`
+until its owning cluster re-labels it; HUM-3 is the pilot (#236).
+
+### Coherence line
+
+A re-labelled matrix carries, after its record lines, one line in exactly this
+form:
+`**Coherence —** supports: <rows>/<families> · consistent: <rows>/<families> · against: <rows>/<families> · null: <rows> · not informative: <rows> · blocked by: <reason> ×<rows>; <reason> ×<rows>`.
+`against` counts `Weakens` and `Contradicts` rows of any strength. `null`
+counts `Not informative` rows with the code `null-imprecise`; `not informative`
+counts the other `Not informative` rows. `blocked by` lists each blocking
+reason of the `Consistent` rows with the number of rows that name it, most
+frequent first and then in alphabetical order, or `—` when there is none.
+
+The line is a count of the table. It is not a verdict, a certainty or a flag,
+and no rule reads it. Neither the line nor text that cites it uses "pattern",
+"convergent", "converge", "triangulated" or "independent support" for
+`Consistent` rows: rows that share a blocking rival share a weakness, however
+many families they come from.
+
+Text that cites the `consistent` count gives, in the same sentence or the
+next, the part's verdict, the `against`, `null` and `not informative` counts,
+and the blocking reasons. For example: "The mechanism is `Open`. Of 23
+sources, N report results consistent with it, all of them also predicted by
+ALT-5; N are against it, N are null and N are not informative."
+
+### Occurrence parts
+
+A card may carry one or more **occurrence parts** beside its causal parts
+(#236). An occurrence part grades a descriptive proposition and nothing more:
+
+> In `<the settings named>`, `<measure>` `<rose / fell / stayed>` between
+> `<period 1>` and `<period 2>`; `<indicator of AI use>` rose there over the
+> same period.
+
+1. **No attribution, and no gate.** The proposition does not say that AI use
+   caused the change. An occurrence verdict is not a `Supports` row, a family
+   or a reason in any causal matrix. It satisfies no gate that asks for a
+   hypothesis verdict: it does not pass a claim under the
+   [edition criterion](../AGENTS.md#completion-and-verification-gates) unless
+   the claim is itself the occurrence proposition, with its measure and
+   settings; it does not make an intervention `Evidence-backed`
+   ([node output](#node-output-for-the-playbook)); and it does not support a
+   link of the [system model](#mechanism-test-type-and-system-links).
+2. **The proposition is stated in the measured quantity.** It names the measure
+   as the sources define it (for example "pull requests per available
+   reviewer"), not the construct the card cares about ("content a reviewer must
+   take in"). A measure that stands for a construct is a neighbour and is named
+   as one.
+3. **Scope equals the settings observed.** The label names them, and the part
+   begins with `occurrence:`, for example
+   `**Evidence matrix — HUM-3 (occurrence: pull requests per available reviewer; one firm) — verdict: Provisional support**`.
+   A wider statement is not an occurrence verdict. A setting is not left out of
+   the label because of its result.
+4. **Pre-registration (E5)** applies: the symptom, its measure and neighbours,
+   the settings, the comparison period, the indicator of AI use, what would
+   count against it (the measure stable or moving the other way) and the
+   measurement rivals. **Sibling measures:** the record lists every measure of
+   the same symptom at that handoff in each source, and every registered source
+   that measures it, including those that show no change or the opposite; the
+   card reports them beside the verdict. A `retrospective` occurrence part
+   always names `risk of bias` among its downgrades.
+5. **Format and directions.** An occurrence matrix is a re-labelled matrix.
+   `Supports`: the source measures the symptom in such a setting and finds the
+   stated change. `Weakens` / `Contradicts`: it measures it and finds no change
+   or the opposite. `Consistent`: it finds the change on a named neighbour, or
+   a measurement rival blocks it. `Not informative`: as in the causal matrices.
+   Only `neighbour` and the **measurement rivals** block an occurrence row,
+   each with its code in `Reason`: `definition-change`, `sample-change`,
+   `denominator-undefined`, `selective-reporting`. ALT-3 blocks an occurrence
+   row only through one of these codes. Causal rivals (who adopted, what else
+   changed) do not block it, because the proposition claims no cause; the card
+   names them as what the occurrence part leaves open.
+6. **Strength of an occurrence row** (first match wins; marks come from the
+   brief's checklist; the confounding item is `Not applicable`; a change in
+   definition or counting during the period is a measurement concern):
+   - `Strong`: taken from records, not self-report; the measure and its
+     denominator are defined by the source; a comparison between periods or
+     settings that the source fixes; uncertainty reported, or a complete count
+     of the setting; no major concern in selection, measurement, precision,
+     conflict of interest or transparency; the measure is the pre-registered
+     symptom.
+   - `Moderate`: taken from records, with the measure and its denominator
+     defined by the source, at most one major concern, and the measure is the
+     symptom; or a row that would be `Strong` but measures a named neighbour.
+   - `Weak`: everything else, including self-report, a measure or denominator
+     that the source does not define, grey literature without a stated method,
+     and any neighbour with a major concern.
+
+   The [E3 caps](#source-strength-rubric) apply unchanged, and E6 rates the
+   strength twice, blind.
+7. **Certainty** starts from how the best `Supports` row was measured: records
+   with a defined measure, a defined denominator and a stated comparison,
+   `Moderate`; self-report, `Low`; an undefined measure or denominator, or grey
+   literature without a stated method, `Very low`. It never starts at `High`.
+   The five downgrade reasons apply, read for description: `risk of bias` (how
+   the setting, sample or symptom was chosen; a definition that changed),
+   `indirectness` (a neighbour of the symptom), `imprecision`, `inconsistency`,
+   `publication bias`. A precision mark of `Major concern` on the row always
+   names `imprecision`.
+8. **Verdict.** E1 and E3 to E5 apply. An occurrence part reaches `Supported
+   within scope` only with a `Supports` row of strength `Moderate` or `Strong`.
+   It never carries `Plausible — triangulated`, `triangulated: yes` or a
+   `Triangulation` line. `Supported within scope` for an occurrence part means:
+   the change was observed in the settings the label names.
+9. **Wording.** The text that follows the coherence line of an occurrence
+   matrix begins with the sentence "This does not say that AI use caused the
+   change." A sentence that names an occurrence part (the hypothesis ID and the
+   word "occurrence") gives its scope and does not join the change to AI use
+   with "because", "caused", "due to", "led to", "leads to", "driven by",
+   "drives", "result of", "raises", "effect of", "thanks to" or "with AI"; it
+   says "over the same period". A paragraph that cites an occurrence verdict
+   also gives the verdicts of the card's causal parts.
+10. **Summary of findings.** Occurrence parts are listed in a separate summary
+    table under a heading that contains the words "Occurrence, not cause" and
+    names no hypothesis ID, never in a table of hypothesis verdicts.
+    `tools/hypothesis_register.py status` lists them after the words
+    "occurrence, not cause".
+
+Adopting this section adds no occurrence part and changes no verdict.
+
+**What the validator checks for re-labelled matrices and occurrence parts
+(#236):** the five columns and the allowed values, with no mixing of
+`Cannot distinguish` and the new values; the `Reason` cell (`—`, one
+`Not informative` code, or a list of `neighbour` and hypothesis IDs that have a
+card in the register; in an occurrence matrix `neighbour` and the measurement
+codes only); `derived: yes` and the `Pre-registration` line; the coherence
+line, recomputed from the table, and its banned words; that `Consistent` and
+`Not informative` rows count for nothing in the derived verdict, the flag and
+the supporting families. For an occurrence part it also checks: the re-labelled
+format; a start no higher than `Moderate`; `Supported within scope` only with a
+`Supports` row of strength `Moderate` or `Strong`; no triangulated verdict, flag
+or line; `risk of bias` named when the pre-registration is `retrospective`; the
+opening sentence after the coherence line; the wording list in sentences that
+name the part; the separate summary table; and that a system-model link does
+not cite an occurrence part. It cannot check the label a row was given, the
+blocking reasons, that the proposition is stated in the measured quantity, that
+the scope equals the settings, that sibling measures are all listed, that
+`imprecision` is named where the precision mark is `Major concern`, or wording
+in sentences that do not name the part or that a colon splits (a colon ends a
+sentence for the check); independent review checks those.
 
 ## Source strength rubric
 
@@ -669,7 +885,7 @@ the assessment then names `risk of bias` among its downgrades.
 
 **E6. Blind double rating of strength.** From the merge of this rule (#181, phase
 3), the `Strength` of every row that is added to a derived matrix, or whose source,
-fit, direction or strength changes, is rated twice against this playbook's [rubric](#source-strength-rubric), by two
+fit, direction or strength changes (a change from `Cannot distinguish` to `Consistent` or `Not informative` alone excepted, see [re-labelling](#consistent-and-not-informative)), is rated twice against this playbook's [rubric](#source-strength-rubric), by two
 raters who see neither each other's value nor the matrix value. The `strength-rater`
 role does this, once on its default model and once on its alternate
 (`research/models.yaml`), so the two ratings come from two different models,
@@ -750,7 +966,8 @@ it affects and what happens to the constraint if only this node changes. The
 register keeps one [system model](templates.md#system-model) under a heading
 without a hypothesis ID: nodes, the flows and queues between them, where the
 constraint sits, how it moves, and the reinforcing and balancing loops. Every
-link names its supporting hypothesis ID and verdict, or is marked `inferred`.
+link names its supporting hypothesis ID and verdict, or is marked `inferred`;
+an [occurrence part](#occurrence-parts) does not support a link.
 The validator checks the model's graph (#181): every diagram link has one table
 row and every row a diagram link (a bidirectional link such as `<-->` needs a row
 for each direction, and a table without a readable Mermaid diagram fails), no diagram node is left without a link and no
@@ -778,6 +995,8 @@ M11). This extends the node template's observable and cost columns:
   preconditions, the owning protocol layer, and a small experiment to try it
   (baseline, comparison, duration, stop rule).
 
+An [occurrence part](#occurrence-parts) is not a verdict for this purpose: it
+does not make a metric or an intervention `Evidence-backed`.
 A metric or intervention is never stronger than the verdict it rests on:
 `Evidence-backed` needs a verdict of `Provisional support`, `Plausible —
 triangulated` or `Supported within scope` for the

@@ -123,8 +123,16 @@ def at_least(certainty: str, floor: str) -> bool:
     )
 
 
-def derive_verdict(rows: list[Row], certainty: str, triangulated: bool) -> str:
-    """The E1 table. ``triangulated`` is whether E2 is met."""
+def derive_verdict(
+    rows: list[Row], certainty: str, triangulated: bool, occurrence: bool = False
+) -> str:
+    """The E1 table. ``triangulated`` is whether E2 is met.
+
+    Rows whose direction is ``Consistent``, ``Not informative`` or ``Cannot
+    distinguish`` count for nothing (#236). For an occurrence part,
+    ``Supported within scope`` also needs a ``Supports`` row of strength
+    ``Moderate`` or ``Strong``, and the part is never triangulated.
+    """
     supports = [row for row in rows if row.direction == "Supports"]
     against = material_against(rows)
     if supports and against:
@@ -133,6 +141,10 @@ def derive_verdict(rows: list[Row], certainty: str, triangulated: bool) -> str:
         return WEAKENED if at_least(certainty, "Low") else OPEN
     if not supports:
         return OPEN
+    if occurrence:
+        if at_least(certainty, "Moderate") and material_support_families(rows):
+            return SUPPORTED
+        return PROVISIONAL
     if triangulated and at_least(certainty, "Moderate"):
         return TRIANGULATED
     if at_least(certainty, "Moderate"):
@@ -152,6 +164,8 @@ def validate_derived(
     record_lines: list[tuple[int, str]],
     card_lines: list[tuple[int, str]],
     path_exists: Callable[[str], bool] | None,
+    occurrence: bool = False,
+    relabelled: bool = False,
 ) -> list[DerivedIssue]:
     issues: list[DerivedIssue] = []
 
@@ -181,14 +195,19 @@ def validate_derived(
         elif path_exists is not None and not path_exists(value):
             issue("derived-verdict-record-missing", f"{what} {value} does not exist", line)
 
-    # E5: pre-registration for every assessed (non-Open) derived matrix.
+    # E5: pre-registration for every assessed (non-Open) derived matrix, and
+    # for every matrix that uses Consistent / Not informative (#236), even
+    # when it is Open.
     pre = records.get(PREREGISTRATION_PREFIX)
-    if certainty in CERTAINTIES:
+    graded = certainty in CERTAINTIES
+    if graded or relabelled:
         if pre is None:
             issue(
                 "derived-verdict-preregistration",
                 f"a derived assessment needs a '{PREREGISTRATION_PREFIX} record: … · "
-                "date: YYYY-MM-DD · post hoc: none' line",
+                "date: YYYY-MM-DD · post hoc: none' line"
+                + ("" if graded else " (a matrix that uses Consistent or Not "
+                   "informative carries it even when Open)"),
             )
         else:
             line, fields = pre
@@ -203,11 +222,23 @@ def validate_derived(
                     check_path(fields["record"], line, "pre-registration record")
                 if not _valid_date(fields["date"]):
                     issue("derived-verdict-record-invalid", "date must be YYYY-MM-DD", line)
-                if fields["post hoc"] != "none" and "risk of bias" not in downgrades:
+                if graded and fields["post hoc"] != "none" and "risk of bias" not in downgrades:
                     issue(
                         "derived-verdict-preregistration",
                         "a post hoc change to the pre-registered criteria adds the "
                         "downgrade 'risk of bias'",
+                        line,
+                    )
+                if (
+                    graded
+                    and occurrence
+                    and fields["record"] == "retrospective"
+                    and "risk of bias" not in downgrades
+                ):
+                    issue(
+                        "derived-verdict-preregistration",
+                        "a retrospective occurrence part names the downgrade "
+                        "'risk of bias'",
                         line,
                     )
 
@@ -274,13 +305,20 @@ def validate_derived(
             tri[0] if tri else label_line,
         )
     triangulation_met = (
-        at_least(certainty, "Moderate")
+        not occurrence
+        and at_least(certainty, "Moderate")
         and len(listed) >= 2
         and len(set(listed.values())) >= 2
         and not material_against(rows)
         and disconfirmation_done
     )
-    if flag is not None and flag != triangulation_met:
+    if occurrence and (flag or tri is not None):
+        issue(
+            "occurrence-triangulated",
+            "an occurrence part never carries triangulated: yes or a "
+            f"'{TRIANGULATION_PREFIX}' line",
+        )
+    elif flag is not None and flag != triangulation_met:
         reasons = []
         if len(families) < 2:
             reasons.append("Supports rows of strength Moderate or Strong from two families")
@@ -299,7 +337,7 @@ def validate_derived(
             f"triangulated must be {expected} under E2{detail}",
         )
 
-    computed = derive_verdict(rows, certainty, triangulation_met)
+    computed = derive_verdict(rows, certainty, triangulation_met, occurrence)
     if computed == OPEN and certainty not in (None, "Not assessed") and not material_against(rows):
         issue(
             "derived-verdict-mismatch",

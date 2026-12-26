@@ -119,9 +119,16 @@ def status_rows(root: Path) -> list[str]:
     for folder in hypothesis_dirs(root):
         state = read_state(folder)
         matrices = []
+        occurrence = []
         for path in sorted(folder.glob("matrix-*.md")):
             for match in _MATRIX.finditer(path.read_text(encoding="utf-8")):
-                matrices.append(f"{match.group(1)}: {match.group(2)}")
+                entry = f"{match.group(1)}: {match.group(2)}"
+                # #236: an occurrence part grades what is observed, not a cause,
+                # and is listed apart from the hypothesis verdicts.
+                if "(occurrence:" in match.group(1):
+                    occurrence.append(entry)
+                else:
+                    matrices.append(entry)
         rounds = state.get("review_rounds")
         rows.append(
             " | ".join(
@@ -129,7 +136,12 @@ def status_rows(root: Path) -> list[str]:
                     state["id"],
                     state.get("cluster", "") or "-",
                     state["stage"],
-                    "; ".join(matrices) or "no matrix",
+                    ("; ".join(matrices) or "no matrix")
+                    + (
+                        " || occurrence, not cause: " + "; ".join(occurrence)
+                        if occurrence
+                        else ""
+                    ),
                     state["next_action"] or "-",
                     state["blocked_on"] or "-",
                     "-" if rounds is None else str(rounds),

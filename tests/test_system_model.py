@@ -40,6 +40,22 @@ class SystemModelTest(unittest.TestCase):
     def test_consistent_model_passes(self) -> None:
         self.assertEqual(codes(MODEL), [])
 
+    def test_occurrence_part_supports_no_link(self) -> None:
+        part = "occurrence: pull requests per available reviewer; one firm"
+        text = MODEL.replace(
+            "COD-1 (activity), Provisional support", f"COD-1 ({part}), Provisional support"
+        ) + f"\n**Evidence matrix — COD-1 ({part}) — verdict: Provisional support**\n"
+        self.assertIn("system-model-occurrence", codes(text))
+
+    def test_occurrence_verdict_is_not_the_hypothesis_verdict(self) -> None:
+        part = "occurrence: pull requests per available reviewer; one firm"
+        text = (
+            MODEL.replace("COD-1 (activity), Provisional support", "COD-1, Provisional support")
+            .replace("verdict: Provisional support**", "verdict: Open**")
+            + f"\n**Evidence matrix — COD-1 ({part}) — verdict: Provisional support**\n"
+        )
+        self.assertIn("system-model-verdict-mismatch", codes(text))
+
     def test_no_model_no_check(self) -> None:
         self.assertEqual(codes("# Register\n"), [])
 

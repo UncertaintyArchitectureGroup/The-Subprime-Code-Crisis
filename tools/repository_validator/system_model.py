@@ -174,6 +174,10 @@ def validate_system_model(text: str) -> tuple[ModelIssue, ...]:
     verdicts = matrix_verdicts(text)
     by_id: dict[str, set[str]] = {}
     for label, verdict in verdicts.items():
+        # #236: an occurrence part grades what is observed, not a cause; it is
+        # not a verdict of the hypothesis and supports no link.
+        if "(occurrence:" in label:
+            continue
         by_id.setdefault(label.split(" ", 1)[0], set()).add(verdict)
     rows: dict[tuple[str, str], int] = {}
     header_seen = False
@@ -198,6 +202,8 @@ def validate_system_model(text: str) -> tuple[ModelIssue, ...]:
         support = cells[-1]
         if "inferred" not in support.lower() and not _ID_RE.search(support):
             issues.append(ModelIssue("system-model-support-missing", f"{cells[0]}: name a hypothesis ID and verdict, or mark it inferred", number))
+        if "(occurrence:" in support:
+            issues.append(ModelIssue("system-model-occurrence", f"{cells[0]}: an occurrence part does not support a link of the system model; cite a causal part or mark the link inferred", number))
         for cite in _CITE_RE.finditer(support):
             hyp, part = cite.group(1), cite.group(2)
             verdict = next(v for v in VERDICTS if v.replace("—", "-") == re.sub("[–—]", "-", cite.group(3)))
