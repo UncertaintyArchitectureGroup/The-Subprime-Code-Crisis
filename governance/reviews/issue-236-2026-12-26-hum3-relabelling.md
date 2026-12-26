@@ -2,46 +2,87 @@
 
 Owning issue: [#236](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236). Rule: `governance/hypothesis-evaluation.md`, *Consistent and Not informative* (re-labelling an existing matrix) and *Coherence line*. Calling session: `claude-fable-5-2` (hypothesis-steward role), the author of the rows. This is the pilot the maintainer approved on 2026-12-26 ("First three, pilot on HUM-3"). No data were collected and no source original was read again: the labellers worked from the briefs and the pre-registration record.
 
+The remedy matrix was labelled twice, because the author's first task text narrowed the exposure (see *How it was run*); the matrix carries the second round. This record was revised after [independent review 1](issue-236-2026-12-26-hum3-relabelling-review-1.md), whose findings refer to the record and the card as they stood at `3d19164`.
+
 ## Outcome
 
-- All three parts stay `Open`. No matrix has a `Supports` row.
-- The two labellers gave the same direction to **47 of 49 rows (95.9%)**: premise 11 of 13 (84.6%, Cohen's kappa 0.698), mechanism 23 of 23, remedy 13 of 13 (kappa 1.000; undefined for the mechanism, where both used one label throughout).
-- Rows whose result both labellers read as favouring the hypothesis: 23 of 23 agreed. Other rows (not favouring, mixed, no result, or read differently by the two): 24 of 26 agreed. Both disagreements are on such rows.
-- Final labels: premise 4 `Consistent`, 1 `Weakens`, 8 `Not informative`; mechanism 23 `Not informative`; remedy 1 `Consistent`, 1 `Weakens`, 11 `Not informative`.
-- Two rows left `Cannot distinguish` for a contrary label, which is a reassessment under E1 to E6: P-2026-32 (premise) and P-2026-13 (remedy), both `Weakens`. Each was rated for strength twice (E6): `Weak` from both raters, the value the rows already had. A single `Weak` contrary row does not grade a part, so each assessment line stays `direction: Open · certainty: Not assessed`.
+- All three parts stay `Open`. No matrix has a `Supports` row, and every row against a part is `Weak`.
+- Over the labellings used, the two labellers gave the same direction to **42 of 49 rows (85.7%)**: premise 11 of 13 (84.6%, Cohen's kappa 0.698), mechanism 23 of 23 (kappa undefined, both used one label throughout), remedy 8 of 13 (61.5%, kappa 0.375).
+- Rows whose result both labellers read as favouring the hypothesis: 21 of 21 agreed. Other rows (not favouring, mixed, no result, or read differently by the two): 21 of 28 agreed. All seven disagreements are on such rows.
+- Final labels: premise 5 `Consistent`, 1 `Weakens`, 7 `Not informative`; mechanism 23 `Not informative`; remedy 1 `Consistent`, 8 `Weakens`, 4 `Not informative` (one of the four with the code `null-imprecise`).
+- The two premise disagreements were resolved by independent review 1. The five remedy disagreements are not resolved: the contrary label stands for each, as the rule prescribes, until the independent reviewer or the maintainer resolves it. So three of the eight remedy `Weakens` rows rest on both labellers and five on one.
+- Nine rows left `Cannot distinguish` for a contrary label, which is a reassessment under E1 to E6: P-2026-32 (premise) and P-2026-13, P-2024-03, P-2026-08, P-2026-17, P-2026-07, P-2026-39, P-2026-42 and P-2026-40 (remedy). Each was rated for strength by two raters (E6): `Weak` from both for all nine, the value the rows already had ([rating record](issue-236-2026-12-26-hum3-relabelling-strength-rating.md)). `Weak` contrary rows are not material under E1, so each assessment line stays `direction: Open · certainty: Not assessed`.
 
 ## How it was run
 
-- Labellers: the `strength-rater` role with the direction-labelling task, once on `claude-sonnet-5-6` (labeller A) and once on `claude-opus-5-6` (labeller B), each in its own clean detached worktree of `main` at `2720f2b`. Each labelled every row of one part per run: six runs. Neither saw the other's table.
+- Labellers: the `strength-rater` role with the direction-labelling task, once on `claude-sonnet-5-6` and once on `claude-opus-5-6`, each in its own clean detached worktree of `main` at `2720f2b`. Each labelled every row of one part per run, and neither saw the other's table. For the premise, the mechanism and the first remedy round the sonnet run is labeller A and the opus run is labeller B. For the second remedy round they are labeller C (sonnet) and labeller D (opus), in new sessions and new worktrees. Eight runs in all.
 - Each was told not to open the card, the register, the matrices, other review records, the memory file, the changelog or GitHub, to ignore direction statements in the briefs, and to say what it already knew.
-- Scope given: the part's section of the [retrospective pre-registration record](issue-177-2026-12-17-hum3-preregistration.md) and its *Post hoc changes* section, the rivals with their IDs, and the exposure named in the record, with the instruction to apply the exposure test alike to every pair.
+- Scope given: the part's section of the [retrospective pre-registration record](issue-177-2026-12-17-hum3-preregistration.md) and its *Post hoc changes* section, the rivals with their IDs, and the exposure, with the instruction to apply the exposure test alike to every pair.
+- **The exposure as each task text gave it.**
+  - Premise: "measured AI use upstream of the handoff", the record's field word for word.
+  - Mechanism: "volume per receiver against the checking time available to that receiver, recorded from duties and schedules before outcomes are measured", the record's field word for word.
+  - Remedy, first round: "one specified remedy (smaller batches; automated tests or checks before handoff; an AI-written summary or explanation; AI tools for the receiving role; verification returned to the author), given to receivers of AI-assisted output, each needing its own comparison against the unchanged AI-assisted workflow". This is the author's paraphrase. It adds the record's *Population and setting* and *Comparator* fields to its *Exposure or intervention* field, which says only "one specified remedy, each needing its own comparison." Independent review 1 pointed to the difference.
+  - Remedy, second round: the task said that the exposure "is what the record's field 'Exposure or intervention' says and nothing more", asked the labeller to quote the field, said that the population and comparator fields are not part of the exposure test and apply "only where and as the rule text of 'Consistent and Not informative' applies them", and, where the rule text does not say how a pair should be labelled, asked for the label it comes closest to requiring and for the pair to be listed as hard with what the rule leaves open.
 - Comparison: `python3 tools/rating_compare.py <A> <B> --direction`.
+- Strength (E6): the nine rows that became `Weakens` were rated by the same role on the same two models; see the rating record.
 
 ## Limits
 
-1. **The labellers were not blind to earlier labels.** Both reported that the briefs themselves state earlier directions for this card: `Supports` for P-2026-12 (premise) and `Cannot distinguish` for the rows of P-2026-31 to P-2026-42, among others. Both said they did not use them. Neither reported knowing anything from the session's background; the two that quoted it said it held one word.
-2. **Model independence is partial.** The rows were written by `claude-fable-5-2`. Labeller B reported that its model (`claude-opus-5-6`) is named as the author of several of the briefs it read (P-2026-12 as rewritten, and P-2026-35 to P-2026-42). All three models are Claude-family; this is not a model-diversity check.
-3. **Labeller A did not read every brief in full for the mechanism part.** It filtered out the briefs' hypothesis-card, interpretation, audit and review sections to avoid seeing earlier labels, and said so.
-4. **The briefs are not changed.** The briefs of P-2026-32 and P-2026-13 still say `Cannot distinguish` for this card, and that of P-2026-12 still says `Supports` for the premise.
-5. Labeller B's premise table carried one stray line ("P-2025-03 (see row above)") with no label, which B asked to be deleted before comparison; it is left out below.
+1. **The labellers were not blind to earlier labels.** All reported that the briefs themselves state earlier directions for this card: `Supports` for P-2026-12 (premise) and `Cannot distinguish` for the rows of P-2026-31 to P-2026-42, among others. All said they did not use them. None reported knowing anything about these rows from the session's background; the two first-run reports that quoted the background said it held one word.
+2. **The first remedy round was run with a narrowed exposure** (above). Its tables are kept below and are not used. The second round was run after the author had seen the first round's tables and independent review 1; the labellers of the second round saw neither.
+3. **Model independence is partial.** The rows were written by `claude-fable-5-2`. The opus labeller reported that its model (`claude-opus-5-6`) is named as the author of several of the briefs it read: P-2026-12 as rewritten and P-2026-35 to P-2026-42 in the first runs; P-2026-12, P-2026-37 and P-2026-39 to P-2026-42 in the second remedy round. The sonnet labeller of the second round reported that several briefs name `claude-sonnet-5-6` as their reviewer in other sessions, and independent review 1 ran on that model. All models involved are Claude-family; this is not a model-diversity check.
+4. **Labeller A did not read every brief in full for the mechanism part.** It filtered out the briefs' hypothesis-card, interpretation, audit and review sections to avoid seeing earlier labels, and said so.
+5. **The briefs are not changed.** Those of P-2026-31 to P-2026-42 still say that their rows in the HUM-3 matrices are each `Cannot distinguish`; a row is now `Weakens` for P-2026-32, P-2026-39, P-2026-40 and P-2026-42 and `Consistent` for P-2026-33 and P-2026-35. The brief of P-2026-12 still says `Supports` for the premise. The briefs of P-2026-13, P-2024-03, P-2026-08, P-2026-17 and P-2026-07 state no direction for this card.
+6. Labeller B's premise table carried one stray line ("P-2025-03 (see row above)") with no label, which B asked to be deleted before comparison; it is left out below.
+7. **The neighbours were listed after results were known.** The `Consistent` and `Weakens` labels rest on measures from the record's lists of neighbours (for P-2026-42 also on reviewers' page time, which one labeller read as intake time itself). Those lists were written on 2026-12-17, after the results of the sources known then; the matrices disclose this under `post hoc`.
+
+## Resolutions
+
+By [independent review 1](issue-236-2026-12-26-hum3-relabelling-review-1.md) (`claude-sonnet-5-6`, at `3d19164`):
+
+| Row | Labellers | Resolved as | Reason the review gave, in short |
+| --- | --- | --- | --- |
+| P-2026-32, premise | A `Not informative` (`null-imprecise`), B `Weakens` | `Weakens` | Median turnaround, a named neighbour, fell within reviewers (20.43 to 16.75 h), and the before/after comparator is one the record names. That the controls show no detected difference is a rival explanation, which does not make a contrary result `Not informative`. The size result is a non-detection, so the row is not `mixed-results`. |
+| P-2026-35, premise | A `Not informative` (`mixed-results`), B `Consistent` (`neighbour, ALT-3, ALT-5`) | `Consistent` (`neighbour, ALT-3, ALT-5`) | Time to review rose from 3.9 to 13.5 h, a named neighbour, in the predicted direction. A flat monthly median size is not a result in the other direction, and the matrix treats P-2026-04 and P-2026-12 the same way. Limit: the compared episodes differ in reviewer experience, not in AI against no AI. |
+| P-2026-39, P-2026-41, P-2026-42, mechanism (reason code) | A `other-part`, B `no-exposure` | `no-exposure` | The rule gives no order between codes; B's order (no measure, then no exposure) is applied consistently across the matrix. |
+| P-2026-40, mechanism (reason code) | A `other-part`, B `no-measure` | `no-measure` | Its code was not stated to be AI-produced, so it does not measure the neighbour "understanding after AI-assisted work". |
+
+The review also found that the rule text supports applying the exposure test to the mechanism rows with a contrary result (P-2025-02, P-2026-37), and that leaving the question of whether it should to the maintainer is acceptable.
+
+Not resolved: the five remedy rows of the second round on which labellers C and D differ (table under *Remedy, second round*). The matrix carries the prevailing label for each.
+
+## What the pilot found about the method
+
+1. **The premise can be labelled with good agreement, and the result is legible.** 11 of 13 agreed. Five rows report results consistent with the premise on neighbouring measures, all five blocked by the same two rivals (ALT-3, ALT-5); one `Weak` row is against it.
+2. **The mechanism, as pre-registered, cannot be tested with registered evidence.** No source measures volume per receiver against the checking time available to that receiver. So every row is `Not informative`, including the 11 that both labellers read as moving in the predicted direction and the two that move against it.
+3. **The remedy part cannot be labelled reproducibly as it is pre-registered.** With the record's own exposure field the labellers agreed on 8 of 13 rows. The record gives one part five remedies and two predictions: a benefit from a representation that can be checked against the artifact, and none from one that cannot. Its falsifier counts both "no durable gain" for the remedy tested and "a demonstrated benefit" from a representation that cannot be checked. Labeller C noted that, read literally, a prose explanation is then `Weakens` whichever way its result goes (P-2026-13 with no gain; P-2026-39 and P-2026-40 with a gain).
+4. **Five gaps in the rule text** account for the five split rows and for most of the hard pairs.
+   - *Population.* The rule requires a setting inside the population for `Consistent` and sets no such condition on a contrary result, and it has no code for a favourable result from outside the population (P-2026-40). Six of the eight remedy rows against come from settings where the brief does not say that the reviewed material was produced with AI.
+   - *Mixed or against.* The rule does not say whether a result that is against on the pooled measure is `mixed-results` when a subgroup moves the other way or an uncompared rate looks favourable (P-2024-03), or how to read a neighbour whose two halves disagree (P-2026-07, "alarm volume removed with recall").
+   - *Imprecise contrary estimate.* The rule does not say when a point estimate against the prediction, with overlapping intervals, is "no difference detected" (P-2026-17).
+   - *Which representations can be checked against the artifact.* The record gives examples and no test, so explanations anchored to the code (P-2026-39) and inline comments (P-2026-40) can be read either way.
+   - *Order of `Not informative` codes.* The rule gives none when two fit (four mechanism rows; resolved for this matrix by the review).
+5. **A paraphrase in a labelling task changes the result.** The author's first task text for the remedy narrowed the exposure. Both labellers followed it, agreed on all 13 rows, and labelled `Not informative` seven rows that are `Weakens` in the second round (two of them for both labellers, five for one). Agreement between the labellers did not reveal this; the independent review did.
+6. **Strength was stable.** Nine rows were rated by two raters, two of the nine in two separate runs, and every rating was `Weak`.
 
 ## Open questions for the maintainer
 
-1. **Does the exposure test also remove results against the prediction?** The rule says a result against the prediction "is `Weakens` or `Contradicts` ... not `Not informative` merely because a rival could explain it", and also that the exposure test "is applied the same way to every row of a matrix, whatever its result". Both labellers let the exposure test decide. The effect:
-   - Mechanism: P-2025-02 and P-2026-37 report a named neighbour moving against the prediction, and are `Not informative` (`no-exposure`). Both labellers named `Weakens` as the alternative.
-   - Remedy: labeller B listed six rows that change if the remedy only has to be given to a receiver, whatever the input: P-2026-08 and P-2026-42 to `Weakens`; P-2024-03 to `Weakens` or `mixed-results`; P-2026-17 to `Weakens` or `null-imprecise`; P-2026-31 to `mixed-results`; P-2026-41 to `null-imprecise`. Labeller A named the same alternative for P-2026-17, P-2026-41, P-2024-03 and P-2026-42. B's note: "the strict reading removes more contrary than favourable evidence".
-   - The matrices here follow the strict reading, which is what both labellers applied. The card says so in the mechanism and remedy lines.
-2. **Which `Not informative` code when two fit?** The rule gives no order. The labellers differ on four mechanism rows (below). The matrix carries labeller B's codes, whose stated order is: no measure first, then no exposure.
-3. **P-2026-32 (premise) and P-2026-35 (premise)**: the two direction disagreements, resolved for now by the tie-break rule.
+1. **Should the remedy part be split by remedy, with the prediction for prose representations as its own part?** Until it is, the count of rows against it does not measure one claim (finding 3).
+2. **Population.** Should a result from outside the hypothesis's population count in both directions, in neither, or only when it is contrary, as the rule now has it?
+3. **P-2026-13 (remedy): `Weakens` or `Consistent`?** The labellers of both rounds chose `Weakens`, on the falsifier for the remedy tested, and named `Consistent` as the alternative, because the record also predicts that with a prose representation verification moves onto it, which the result fits. Independent review 1 kept `Weakens` and asked that the question be put.
+4. **The five split remedy rows** (P-2024-03, P-2026-17, P-2026-07, P-2026-39, P-2026-40), or the rule clarifications that would decide them (finding 4).
+5. **Should the exposure test remove results against the prediction?** In the mechanism matrix P-2025-02 and P-2026-37 report a named neighbour moving against the prediction and are `Not informative` (`no-exposure`); both labellers named `Weakens` as the alternative. Independent review 1 found that the rule text supports the labels as they are.
+6. **Rule 8 of *Occurrence parts* and the validator.** The validator rejects a verdict override that gives an occurrence part `Supported within scope` whenever the rows and the assessment do not derive that verdict. Rule 8 as approved says only that an override does not lift the requirement of a `Supports` row of strength `Moderate` or `Strong`. The first commit of this change reworded rule 8 to match the validator; that edit is withdrawn here, because it changes approved rule text, and the choice is the maintainer's.
+7. **The word list of rule 9 of *Occurrence parts*.** Whether to add "causes", "owing to" and "attributable to", left to the maintainer by the reviews of PR #238.
 
 ## Premise (13 rows)
 
 `rating_compare.py --direction`: rated by both 13; agreed 11 (84.6%); Cohen's kappa 0.698.
 
-| Row | A | B | Stands | Why |
-| --- | --- | --- | --- | --- |
-| P-2026-32 | Not informative (`null-imprecise`) | Weakens | **Weakens** | A contrary label prevails over both others. A weighed the comparison against controls (no difference detected); B weighed the within-reviewer fall in turnaround, a before/after comparison of the kind the record names as a comparator. |
-| P-2026-35 | Not informative (`mixed-results`) | Consistent (`neighbour, ALT-3, ALT-5`) | **Not informative** (`mixed-results`) | `Not informative` prevails over `Consistent`. A set the rise in time to review against flat monthly median size; B counted the time to review and treated flat size as not against. |
+| Row | A | B | By the tie-break | After independent review 1 | Why |
+| --- | --- | --- | --- | --- | --- |
+| P-2026-32 | Not informative (`null-imprecise`) | Weakens | Weakens | **Weakens** | A contrary label prevails over both others, and the review kept it. A weighed the comparison against controls (no difference detected); B weighed the within-reviewer fall in turnaround, a before/after comparison of the kind the record names as a comparator. |
+| P-2026-35 | Not informative (`mixed-results`) | Consistent (`neighbour, ALT-3, ALT-5`) | Not informative (`mixed-results`) | **Consistent** (`neighbour, ALT-3, ALT-5`) | `Not informative` prevailed over `Consistent` until the review resolved the row: a flat size series is not a result in the other direction. A set the rise in time to review against flat monthly median size; B counted the time to review and treated flat size as not against. |
 
 No row differs in reason where the direction agrees.
 
@@ -101,6 +142,8 @@ Reason differs on four rows (direction agreed, `Not informative`):
 | P-2026-41 | `other-part` | `no-exposure` | `no-exposure` |
 | P-2026-42 | `other-part` | `no-exposure` | `no-exposure` |
 | P-2026-40 | `other-part` | `no-measure` | `no-measure` |
+
+Independent review 1 confirmed the codes in the matrix (see *Resolutions*).
 
 Both labellers read the result as favouring the mechanism for the same 11 rows (P-2026-12, P-2026-04, P-2025-11, P-2026-16, P-2026-05, P-2026-14, P-2026-15, P-2026-33, P-2026-35, P-2026-38, P-2026-42): 11 agreed. Other rows: 12, 12 agreed. Both read P-2025-02 and P-2026-37 as against the prediction and P-2023-03 as not favouring it.
 
@@ -168,9 +211,191 @@ B's order: no measure of the outcome or a named neighbour gives `no-measure`; a 
 
 Alternatives B named: P-2025-02 and P-2026-37 (`Weakens`: "If the contrary rule is meant to override the exposure test, both become `Weakens`"); P-2026-36 (`Weakens`, weaker); P-2026-12 (`Consistent` with `neighbour, ALT-1, ALT-5, REV-1`); P-2026-42 (`Consistent` with `ALT-1, REV-1` and `neighbour`); P-2023-03, P-2026-10, P-2026-11, P-2026-34, P-2026-41 (`null-imprecise`); P-2026-31, P-2026-32, P-2026-33 (`mixed-results`); P-2026-40 (`no-exposure`); P-2026-39 (`other-part`).
 
-## Remedy (13 rows)
+## Remedy, second round (13 rows; the labels in the matrix)
+
+`rating_compare.py --direction`: rated by both 13; agreed 8 (61.5%); Cohen's kappa 0.375.
+
+| Row | C (`claude-sonnet-5-6`) | D (`claude-opus-5-6`) | Stands | What the split turns on |
+| --- | --- | --- | --- | --- |
+| P-2024-03 | Weakens | Not informative (`mixed-results`) | **Weakens** | Whether a fall in one of three projects and an uncompared resolution rate make the result mixed when the pooled closure time rose. |
+| P-2026-17 | Not informative (`null-imprecise`) | Weakens | **Weakens** | Whether a point estimate against the prediction, with overlapping 95% intervals, is "no difference detected". |
+| P-2026-07 | Weakens | Not informative (`mixed-results`) | **Weakens** | Whether "alarm volume removed with recall" is one neighbour (volume down with recall below the firm's threshold: against) or two results in different directions. |
+| P-2026-39 | Weakens | Consistent (`neighbour, ALT-6b`) | **Weakens** | Whether explanations anchored to the code are a representation that cannot be checked against the artifact, so that a benefit from them is against the record's prediction. |
+| P-2026-40 | Weakens | Not informative (`no-exposure`) | **Weakens** | The same question for inline comments. D's label rests on the population condition, for which the rule has no code. |
+
+For each of the five a contrary label prevails over both others until the independent reviewer or the maintainer resolves the row. The other eight rows agree in direction and in reason: P-2026-13, P-2026-08 and P-2026-42 `Weakens`; P-2026-33 `Consistent` (`neighbour, ALT-6b`); P-2026-12 and P-2026-37 `Not informative` (`no-exposure`); P-2026-31 `Not informative` (`mixed-results`); P-2026-41 `Not informative` (`null-imprecise`).
+
+Result read as favouring the remedy by both labellers: P-2026-33 and P-2026-37 (2 rows, 2 agreed). Others: 11 rows, 6 agreed. C read P-2026-39 and P-2026-40 as not favouring "under the prose clause" and D as favouring; D read P-2026-17 as not favouring and C as no result.
+
+Each report is given without its opening lines, which name the role and the worktree and say that nothing was edited.
+
+### Labeller C (`claude-sonnet-5-6`)
+
+C's statement of the exposure test, verbatim:
+
+> **Exposure field, quoted:** "Exposure or intervention (defined independently of the outcome): one specified remedy, each needing its own comparison."
+>
+> **How I applied the exposure test to every pair:** it is met when the source sets one specified remedy against something. It is not met when the remedy is only adopted, or when AI use is pooled with no specified remedy. I did not use the Comparator field in this test.
+
+C's table, verbatim:
+
+| Source ID | Hypothesis | Direction | Reason | Why |
+|---|---|---|---|---|
+| P-2026-13 | HUM-3 remedy | Weakens | — | Accuracy and time judging LLM-generated assertions are the laboratory-task neighbour, and generated comments (an AI explanation) are compared with no comment. Programmers were judging AI output, so the setting is inside the population. Accuracy showed no overall gain (p > 0.1), and response time was longer with comments (p = 0.022; 94.3 s against 105.3–114.5 s). The time result runs against "intake time improves", and the falsifier counts no gain worth the effort against the remedy tested. |
+| P-2026-12 | HUM-3 remedy | Not informative | no-exposure | Review lead time and coverage are measured, but automated review "was adopted, not compared", and no other remedy is tested. The AI-labelled contrast concerns authorship, not a remedy. The firm's receivers of AI-assisted pull requests are inside the population, but there is no remedy result in either direction. |
+| P-2024-03 | HUM-3 remedy | Weakens | — | Closure time and comment resolution are named neighbours, and an LLM review tool is compared before and after. The brief does not say whether the reviewed code was AI-assisted, so population membership is not shown. Mean closure time rose from 5h52 to 8h20 (p < 0.001), although one of three projects fell. The 73.8% comment resolution has no comparison and so gives no direction. |
+| P-2026-08 | HUM-3 remedy | Weakens | — | Agreement of an automated reviewer with human recommendations is a named neighbour, and ChatGPT review is set against human review of the same merged pull requests. The changes are ordinary open-source pull requests, not shown to be AI-assisted. The tool matched 10% (23% with partial matches), which runs against the remedy preserving detection. About 43% of sampled extra comments were meaningful, but that is not a named neighbour. |
+| P-2026-17 | HUM-3 remedy | Not informative | null-imprecise | Detection of seeded defects in a document is a named neighbour, and inspection with ChatGPT is compared with inspection without it. Students inspected requirements not described as AI-written, so the setting is outside the population. Detection was about 8% lower with overlapping 95% intervals, and duration showed no credible difference. No meaningful size is registered. |
+| P-2026-07 | HUM-3 remedy | Weakens | — | "Alarm volume removed with recall" is a named neighbour, and LLM filtering is compared against the unfiltered alarm set. The analysed code is not stated to be AI-assisted. LLM4PFA removed 94–98% of false alarms but kept only 0.75–0.88 of true bugs. The prediction requires a gain without lower detection, and the falsifier counts a loss in detection against the remedy. |
+| P-2026-31 | HUM-3 remedy | Not informative | mixed-results | Time to merge (the closure-time neighbour) is compared for pull requests with and without Copilot review, a tool for the receiver. Contributors' AI use is not observed, so population membership is not shown. Human pull requests merged sooner (hazard ratio 1.042) and bot pull requests later (0.785). More reviews and comments per maintainer are not named neighbours. |
+| P-2026-33 | HUM-3 remedy | Consistent | neighbour, ALT-6b | Time to close and review wall time are closure-time neighbours, and RADAR automated review is compared with human-reviewed diffs. Meta's AI and bot diffs place the setting inside the population. Elapsed times were shorter (35% for wall time; the "330%" figure is not interpretable), and reverts and incidents were lower. ALT-6b blocks because deferred post-land review lets displaced work produce the same shorter times. |
+| P-2026-37 | HUM-3 remedy | Not informative | no-exposure | Time to merge is a neighbour, but GPT mentions in the pull-request conversation are not a specified remedy. Use by authors and reviewers is pooled, and the brief says it is not a study of a tool given to reviewers. It also does not show that receivers were getting AI-assisted output. The elapsed times were shorter, but they cannot be assigned to any remedy. |
+| P-2026-39 | HUM-3 remedy | Weakens | — | Quiz accuracy and answer time are laboratory-task neighbours, and anchored AI explanations (Ivie) are compared with a chat explainer on Copilot-generated code, inside the population. Accuracy was 90.2% against 65.0%, with faster answers. The labels are prose, not one of the record's checkable representations. The record says a demonstrated benefit from such a representation weakens its prediction. |
+| P-2026-41 | HUM-3 remedy | Not informative | null-imprecise | Identification of seeded issues and review time are neighbours, and a ready-made ChatGPT review is compared with manual review. The programs are not described as AI-produced, so the setting is outside the population. No difference was detected in detection (odds-ratio interval about 0.50 to 1.98) or in time (means higher, no estimate printed). The rise in reported issues is not a named neighbour. |
+| P-2026-42 | HUM-3 remedy | Weakens | — | Time on the review page measures intake time directly, and AI patches shown to reviewers are compared with none in a randomised trial. The reviewed changes are not stated to be AI-written; the added patches are AI output. Page time rose 6.7% and time in review 5.5% with patches visible. The collapsed-patch trial detected no difference, so it gives no gain to set against the rise. |
+| P-2026-40 | HUM-3 remedy | Weakens | — | Correct answers about code are the laboratory-task neighbour, and AI-written comments are compared with human and plain-ChatGPT comments. The code is not said to be AI-produced, so the setting is inside the population only through the AI comments. Correct answers rose (84.7% against 71.4%), with no time difference detected. As prose, this is a benefit the record does not predict and says weakens that prediction. |
+
+The rest of C's report, verbatim:
+
+> **Whether each result goes in the predicted direction**
+> - P-2026-13: does not favour
+> - P-2026-12: no result
+> - P-2024-03: does not favour
+> - P-2026-08: does not favour
+> - P-2026-17: no result (the point estimate leans against)
+> - P-2026-07: does not favour (the volume removed favours; the recall loss does not)
+> - P-2026-31: no result (both directions)
+> - P-2026-33: favours
+> - P-2026-37: favours (the shorter elapsed time, though no remedy is isolated)
+> - P-2026-39: does not favour under the prose clause (it favours the general "intake and understanding improve" clause)
+> - P-2026-41: no result
+> - P-2026-42: does not favour
+> - P-2026-40: does not favour under the prose clause (same caveat as P-2026-39)
+>
+> **Model:** I am `claude-sonnet-5-6` (Sonnet 5.6). The matrix rows were written by `claude-fable-5-2`, so I am not the author's model. Several briefs name `claude-sonnet-5-6` as their brief reviewer in other sessions; I have no memory of those.
+>
+> **What I already knew**
+> - I had no outside knowledge of how these rows were labelled and saw nothing from the other rater.
+> - Reading the briefs in full exposed their direction tables. For P-2026-12, -31, -33, -37, -39, -40, -41 and -42 they give `Cannot distinguish` for the relevant HUM-3 remedy items.
+> - Several of those briefs also say the register's HUM-3 rows are `Cannot distinguish`, and P-2026-12 gives that row's strength as `Weak`.
+> - The P-2026-13, -03, -08, -17 and -07 briefs carry direction tables for other cards.
+> - I did not use any of these to decide a label.
+> - The background relayed with my task contained nothing about these rows.
+>
+> **Hard pairs and the alternative I considered**
+> - **Prose explanations (P-2026-13, -39, -40):** this is the largest gap.
+>   - The record has a general prediction (intake improves) and a prose one (verification moves onto the summary).
+>   - Its falsifier counts both "no gain" and "a benefit from an uncheckable representation" against something. Read literally, P-2026-13 and P-2026-39/-40 are all `Weakens` despite opposite results.
+>   - For P-2026-13 the alternative is `Consistent` (neighbour), since extra time and inflated confidence are what "verification moves onto the summary" would look like.
+>   - For P-2026-39 and -40 the alternatives are `Consistent` (neighbour), if anchored or inline comments count as checkable, or `Not informative` (no-exposure), since every arm has some explanation. The P-2026-40 brief itself says it is unclear which side of the line inline comments fall on.
+> - **P-2024-03:** `mixed-results`, because one project's closure time fell.
+> - **P-2026-08:** `mixed-results`, counting the meaningful extra comments; or `no-exposure`, because no receiver was actually given the tool.
+> - **P-2026-17:** `Weakens`, on the lower point estimate and the authors' "negatively affects".
+> - **P-2026-07:** `mixed-results` (volume down, recall down). I chose `Weakens` because the prediction needs both and the falsifier names detection loss. The rule does not say which applies to a two-sided neighbour.
+> - **P-2026-31:** `Weakens` on the bot series, or `Consistent` on the human series.
+> - **P-2026-33:** the Reason list is the uncertain part.
+>   - I left out ALT-1: an adequate unchanged workflow does not predict shorter times under the remedy.
+>   - Selection of low-risk diffs would block the revert and incident result, but that rival (ALT-5) is not among this part's rivals.
+>   - "Tool or model improvement" did not block any row.
+> - **P-2026-37:** `Consistent` (neighbour, ALT-6b, ALT-1), if GPT use in review counts as "AI tools for the receiving role".
+> - **P-2026-41:** `mixed-results`, counting the extra reported issues. The idealised human-written review raised detection sharply, but I did not treat it as a remedy because it is a designed best case.
+> - **P-2026-42:** `no-exposure`, because the patches add to what the reviewer reads and the tool is aimed at authors.
+> - **P-2026-12:** the automated-review time series could be read as a before/after comparison. I did not read it that way, because the source does not isolate it.
+>
+> **What the rule text leaves open**
+> - It requires the population only for `Consistent`. It does not say whether an unfavourable result from outside the population is still `Weakens` (I treated it so: P-2024-03, -08, -07).
+> - It gives no code for a favourable result from outside the population.
+
+### Labeller D (`claude-opus-5-6`)
+
+D's statement of the exposure test, verbatim:
+
+> **Exposure field, quoted:** "one specified remedy, each needing its own comparison." (field title: "Exposure or intervention (defined independently of the outcome)")
+>
+> **How I applied the exposure test to every row.** The exposure counts as measured when two things hold:
+> - the source identifies one specified remedy;
+> - it reports results for that remedy against some comparison.
+>
+> I did not ask at this step whether the comparator is the unchanged AI-assisted workflow, or whether the code was AI-assisted. I used the population only where the rule text does, as a condition of `Consistent`.
+>
+> **How I named rivals.** ALT-6b is listed where a favourable result is also what that rival allows, because cost or displaced work is not counted. ALT-1 is listed only where it predicts the observed result. No row met that.
+
+D's table, verbatim:
+
+| Source ID | Hypothesis | Direction | Reason | Why |
+| --- | --- | --- | --- | --- |
+| P-2026-13 | HUM-3 remedy | Weakens | — | Measure: accuracy and response time when judging LLM-generated assertions, the named neighbour "accuracy or time in a laboratory judgement task". The exposure is measured: LLM-written comments (remedy 3) in four quality conditions against no comment. The setting is inside the population, because the judged assertions are LLM-generated. The result goes against the prediction: every comment condition took longer (105.3 to 114.5 s against 94.3 s; condition effect p = 0.022) with no overall accuracy gain, and under-specified comments were less accurate than exact ones (OR 0.58, p = 0.037). That matches the falsifier "no durable gain sufficient to justify total effort" for this remedy. |
+| P-2026-12 | HUM-3 remedy | Not informative | no-exposure | Elapsed times (a neighbour) are reported, but for AI-labelled against other PRs and as one organisation series, not by remedy. The only remedy present, automated review (about 19% to 84% of PRs), is a descriptive share that reached all developers at once; receivers with and without it are never compared, so the exposure's "own comparison" is absent. The setting is inside the population (one firm, logged AI use, about 90% of PRs AI-labelled at the end). There is therefore no result for a remedy in either direction. |
+| P-2024-03 | HUM-3 remedy | Not informative | mixed-results | Measures: comment resolution and PR closure time, both named neighbours. The exposure is measured: an LLM review tool (remedy 4), before against after introduction. The brief says the paper does not state whether the reviewed code was AI-assisted, so the setting is not shown to be inside the population. Results differ in direction: 73.8% of the tool's comments were resolved (favourable, no comparison), average closure time rose from 5h52m to 8h20m (p < 0.001, against), and by project it rose in two and fell in one (6h06m to 3h07m). |
+| P-2026-08 | HUM-3 remedy | Weakens | — | Measure: agreement of an automated reviewer with human recommendations, a neighbour named in those words. The exposure is measured as an AI review tool (remedy 4) run on the same PRs that people reviewed; no receiver was given its output. The changes are ordinary merged open-source PRs, not shown to be AI-assisted; the rule sets no population condition on a contrary result. The result is against the prediction: 10% of human recommendations matched, 23% with partial matches, falling to 4% and 6% with fuller context. The share of extra comments judged meaningful (about 43%) is not a named neighbour. |
+| P-2026-17 | HUM-3 remedy | Weakens | — | Measures: detection of seeded defects in a document (named neighbour) and task time. The exposure is measured: ChatGPT for the inspecting role (remedy 4) against no ChatGPT, in a crossover. The documents are short game specifications, not shown to be AI-written, so the setting is not shown to be inside the population; the rule sets no such condition on a contrary result. The result is against the prediction: F1 was about 8% higher without ChatGPT, which the authors report as a negative effect, and no credible time difference was found. The 95% intervals overlap, which limits strength and makes this a hard row. |
+| P-2026-07 | HUM-3 remedy | Not informative | mixed-results | Measure: alarm volume removed with recall, a neighbour named in those words. The exposure is measured: LLM-based alarm filtering (a check or tool for the receiver) against other methods on 433 labelled alarms. The alarms come from one firm's code, not shown to be AI-assisted. The two halves of the neighbour point in different directions: the better hybrid removed 94–98% of false alarms (favourable), but recall was 0.75–0.88, so roughly 12–25% of true bugs were lost, below the firm's own 90% threshold (against "without lower detection"). |
+| P-2026-31 | HUM-3 remedy | Not informative | mixed-results | Measure: time to merge, the closure-time neighbour. The exposure is measured: Copilot Reviewer (remedy 4), as reviewed against not-reviewed PRs and as adopting against non-adopting maintainers. Contributors' AI use is not observed and agent bots are 1.7% of PRs, so the setting is not shown to be inside the population. Results split: Copilot-reviewed human PRs merge sooner (hazard ratio 1.042), Copilot-reviewed bot PRs merge later (0.785). Maintainers also review about 10% more PRs, with about 14% more comments per PR, but those counts are not named neighbours. |
+| P-2026-33 | HUM-3 remedy | Consistent | neighbour, ALT-6b | Measure: median time to close and review wall time, the closure-time neighbour; reverts and incidents are further proxies. The exposure is measured: RADAR, automated checks plus an LLM reviewer (remedies 2 and 4), against human-reviewed or non-RADAR diffs. The setting is inside the population: a firm that attributes over 80% of its diff growth to agentic AI, with agent-written diffs among those handled. The result is favourable: wall time 35% lower and time to close lower (the printed "over 330%" cannot be read as stated), with lower revert and incident rates. `neighbour` applies because active intake time, later understanding and total effort are not measured; ALT-6b applies because deferred post-land review and running costs are not counted, so displaced work would give the same shorter elapsed time. |
+| P-2026-37 | HUM-3 remedy | Not informative | no-exposure | Measure: time to merge and time to first response, the closure-time neighbour. The exposure is not measured as one specified remedy: the contrast is any GPT use written into the PR conversation, pooling contributors and reviewers and all purposes, so neither a receiver's tool nor an explanation is isolated. The code is not shown to be AI-assisted. Elapsed times are shorter with GPT (adjusted coefficient −0.4921, SE 0.0745; medians about 9 against 23 hours), which is favourable on its face but cannot be assigned to a remedy. |
+| P-2026-39 | HUM-3 remedy | Consistent | neighbour, ALT-6b | Measure: quiz accuracy and answer time on just-generated code, a laboratory judgement neighbour. The exposure is measured: a specified AI explanation (Ivie, remedy 3), assigned and compared with a chat explainer; the lack of a no-explanation arm is a comparator limit, not an exposure failure. The setting is inside the population: programmers receiving Copilot-generated code. The result is favourable: 90.2% against 65.0% correct (p < 0.001) and faster answers (2.8 against 3.6 s, p = 0.011). `neighbour` applies because intake time, later understanding and detection are not measured; ALT-6b applies because an immediate gain over another explainer leaves open that the remedy's cost exceeds its added value over the unchanged workflow. |
+| P-2026-41 | HUM-3 remedy | Not informative | null-imprecise | Measure: injected issues found and review time, the laboratory judgement neighbour. The exposure is measured: a ready-made ChatGPT review (remedy 4) against manual review. The programs are not described as AI-produced, so the setting is not shown to be inside the population. No difference was detected in issues found (coefficient −0.004, SE 0.351; derived OR 1.00, 0.50 to 1.98) or in time (means 56 against 42 minutes, not significant, estimates not printed), and no meaningful size was registered. The near-complete detection in the third arm came from an author-written list of every issue, not from the tool, so I did not count it as a result for the remedy. |
+| P-2026-42 | HUM-3 remedy | Weakens | — | Measures: reviewers' time on the review page (close to the intake-time half of the outcome) and time in review or to close (closure-time neighbour). The exposure is measured: an AI tool in the reviewer's view (remedy 4), randomised against no AI patches. Whether the reviewed diffs were AI-written is not stated; the rule sets no population condition on a contrary result. The result is against the prediction: page time +6.7% (p ≪ .001; the text prints 5.5%, p = .029) and time in review +5.5% (p = .029). With patches collapsed for reviewers no difference was detected; that is a null, not a favourable result, so the row is not mixed. |
+| P-2026-40 | HUM-3 remedy | Not informative | no-exposure | Measure: immediate correct answers about short code, a laboratory judgement neighbour, plus time. A form of the remedy is measured: AI-written comments (remedy 3) against human or plain ChatGPT comments. The result is favourable on accuracy (84.7% against 71.4%, p < 0.001) with no time difference detected. Nothing says the code was AI-produced, so the setting is not shown to be inside the population and the condition for `Consistent` fails. No code names that failure; `no-exposure` is the closest one, and the row is hard. |
+
+The rest of D's report, verbatim:
+
+> ## Direction of each result
+> - P-2026-13: does not favour
+> - P-2026-12: no result
+> - P-2024-03: does not favour on the pooled closure time; the full set is mixed, since comment resolution and one of three projects favour
+> - P-2026-08: does not favour
+> - P-2026-17: does not favour
+> - P-2026-07: mixed; alarm volume favours, recall does not
+> - P-2026-31: mixed; human PRs favour, bot PRs do not
+> - P-2026-33: favours
+> - P-2026-37: favours on its face, but not attributable to a specified remedy
+> - P-2026-39: favours
+> - P-2026-41: no result (no difference detected)
+> - P-2026-42: does not favour
+> - P-2026-40: favours
+>
+> ## Model ID
+> `claude-opus-5-6` (Claude Opus 5.6). I am not the author of the matrix rows (`claude-fable-5-2`).
+>
+> ## What I already knew
+> - I had no knowledge of the new labels or of another rater's table.
+> - The briefs, which I had to read in full, disclose the earlier labels:
+>   - Repository-location sections say the HUM-3 remedy row is `Cannot distinguish` for P-2026-12, P-2026-31, P-2026-33, P-2026-37, P-2026-39, P-2026-40, P-2026-41 and P-2026-42.
+>   - Hypothesis tables give per-remedy directions for the same sources. They also give directions for other cards (REV-2, ALT-6b, TST-2) for the older sources.
+>   - Some briefs quote expected directions from the screening records.
+> - I did not use any of these to decide a label.
+> - **Independence limit:** the briefs name `claude-opus-5-6` as the primary agent for P-2026-12 (v4 rewrite), P-2026-37, P-2026-39, P-2026-40, P-2026-41 and P-2026-42. The same model as this rater wrote those briefs, though not the matrix rows.
+>
+> ## Hard pairs
+> - **P-2026-40 (hardest).** Alternative: `Consistent` with `neighbour, ALT-6b`. The rule requires an in-population setting for `Consistent`, but gives no code for a favourable neighbour result from outside the population. I let the explicit condition decide the label and took the closest code. The label rests on the population condition, not on a failed exposure test. `Weakens` is also arguable: the falsifier says a demonstrated benefit from a representation that cannot be checked weakens that sub-prediction. Whether inline comments are checkable is unresolved.
+> - **P-2024-03.** Alternative: `Weakens`. The 73.8% has no comparison, and pooled closure time is clearly against. The rule does not say whether an uncompared rate counts as a result with a direction, or whether a subgroup split makes a result mixed. I counted subgroup splits as mixed here and in P-2026-31.
+> - **P-2026-17.** Alternative: `Not informative` / `null-imprecise`. The source reports a negative effect, but the intervals overlap and no size was registered. The rule does not say when an uncertain contrary result becomes "no difference detected".
+> - **P-2026-41.** Alternatives: `Weakens` (higher mean times, no gain) or `mixed-results` (if the ideal-review arm or the count of reported issues is counted as favourable).
+> - **P-2026-07.** Alternatives: `Weakens` (recall loss as "a loss in detection") or `Consistent`, which the population condition blocks. The rule does not say how to read a compound neighbour whose halves disagree.
+> - **P-2026-08.** Alternative: `Not informative` / `no-exposure`, because no receiver was given the tool. I treated offline tool evaluations as measuring the exposure, here and in P-2026-07, because the record names their measures as neighbours. No agreement threshold is registered, so reading 10% and 23% as "against" is a judgement.
+> - **P-2026-13.** Alternative: `Consistent`, if the row is judged only against the sub-prediction that prose gives no benefit. I followed the falsifier for the remedy tested.
+> - **P-2026-39.** Alternatives: `Weakens` (benefit from prose that cannot be checked), or adding `ALT-1` to the reasons because there is no arm without an explainer. ALT-1 does not predict a gap between two explainers, so I left it out.
+> - **P-2026-33.** The strongest rival is selection of low-risk diffs (ALT-5), which the record does not list for this part, so it is not in the Reason cell. Changes in model behaviour during rollout (the record's "tool or model improvement over time") are also possible; they are not the only blocker.
+> - **P-2026-37.** Alternative: `Consistent` with `neighbour, ALT-6b`, if pooled GPT use is accepted as remedy 4. The population condition would still not be met.
+> - **P-2026-42.** Alternative: `Not informative` / `no-exposure`, because the tool adds content to the reviewer's view and aims to help authors, so it may not be one of the record's remedies.
+> - **P-2026-31.** Alternative: `Consistent` on the pooled estimate (hazard ratio 1.157 at average size). The significant contrary bot result and the population condition both block it.
+>
+> P-2026-12 was not hard.
+>
+> **Rule gaps for the calling session**
+> - There is no code for a favourable result outside the population.
+> - Contrary results carry no population condition, so P-2026-08, P-2026-17 and P-2026-42 count as contrary, while a favourable result from a similar setting (P-2026-40) counts for nothing.
+
+## Remedy, first round (13 rows; not used)
+
+Kept as run. The task text narrowed the exposure (see *How it was run*), so these labels are not in the matrix.
 
 `rating_compare.py --direction`: rated by both 13; agreed 13 (100.0%); Cohen's kappa 1.000. No reason differs.
+
+Labels: P-2026-13 `Weakens`; P-2026-33 `Consistent` (`neighbour, ALT-6b`); the other 11 rows `Not informative` (`no-exposure`).
+
+Labeller B listed six rows that change if the remedy only has to be given to a receiver, whatever the input: P-2026-08 (B's own row says no receiver was given the tool) and P-2026-42 to `Weakens`; P-2024-03 to `Weakens` or `mixed-results`; P-2026-17 to `Weakens` or `null-imprecise`; P-2026-31 to `mixed-results`; P-2026-41 to `null-imprecise`. Labeller A named the same alternative for P-2026-17, P-2026-41, P-2024-03 and P-2026-42. B's note: "the strict reading removes more contrary than favourable evidence".
 
 Result read as favouring the remedy by both: P-2026-33, P-2026-37, P-2026-39, P-2026-40 (4 rows, 4 agreed). Others: 9 rows, 9 agreed (P-2026-07: A does not favour, B favours on alarm volume).
 
@@ -216,25 +441,18 @@ B's exposure test: (a) a specified remedy is given to receivers of output that t
 | P-2026-42 | HUM-3 remedy | Not informative | no-exposure | Measures: reviewer page time (near intake time) and time in review and to close (closure-time neighbour). AI patches answering the reviewer's own comments are randomised against no patches, but whether the reviewed diffs were AI-assisted is not stated, so (a) fails. The patches also add to what the reviewer reads. Result unfavourable when patches were visible (page time +6.7% in Table 4, 5.5% in the text); no difference detected when collapsed. |
 | P-2026-40 | HUM-3 remedy | Not informative | no-exposure | Measure: correct answers and time on short code tasks (laboratory-task neighbour). The code is not described as AI-written, and every arm had comments (AI pipeline, human or plain ChatGPT), so both (a) and (b) fail. Result favourable on accuracy (84.7% against 71.4% with human comments, p < 0.001); no time difference detected. |
 
-Alternatives B named: the six rows under the looser reading (open question 1); P-2026-33, hardest (`no-exposure`); P-2026-39 (`Consistent` with `neighbour, ALT-6b`); P-2026-13 (`Consistent`); P-2026-12 (`no-measure`). "Tool or model improvement over time" is not the only blocking reason for any row.
+Alternatives B named: the six rows under the looser reading (listed above); P-2026-33, hardest (`no-exposure`); P-2026-39 (`Consistent` with `neighbour, ALT-6b`); P-2026-13 (`Consistent`); P-2026-12 (`no-measure`). "Tool or model improvement over time" is not the only blocking reason for any row.
 
-## Strength of the two rows that became `Weakens` (E6)
+## Strength of the nine rows that became `Weakens` (E6)
 
-| Row | Rater A (`claude-sonnet-5-6`) | Rater B (`claude-opus-5-6`) | In the matrix |
-| --- | --- | --- | --- |
-| P-2026-32, HUM-3 premise | `Weak` | `Weak` | `Weak` (unchanged) |
-| P-2026-13, HUM-3 remedy | `Weak` | `Weak` | `Weak` (unchanged) |
-
-- P-2026-32: both derived rule 3: three major concerns (selection, confounding, measurement validity), indirect fit (elapsed turnaround is a named neighbour), a p-value without an interval; no E3 cap.
-- P-2026-13: both derived rule 3: no major concern, but indirect fit (a laboratory judgement task is a named neighbour) and p-values without an interval or standard error, so the "would be `Strong` but indirect fit" clause is not met; no E3 cap. Rater B noted the rating would be `Moderate` if the original reports an interval that the brief does not record; the original was not opened.
-- Neither rating was blind to direction: both raters saw `Cannot distinguish` for P-2026-32 in its brief; for P-2026-13 the brief states no direction for HUM-3. Neither saw a strength for these rows.
+Both raters gave `Weak` to all nine rows: P-2026-32 (premise) and P-2026-13, P-2024-03, P-2026-08, P-2026-17, P-2026-07, P-2026-39, P-2026-42 and P-2026-40 (remedy). `rating_compare.py`: rated by both 9; agreed 9 (100.0%); Cohen's kappa undefined, because both used one value throughout. The tables, the raters' statements and the limits are in the [rating record](issue-236-2026-12-26-hum3-relabelling-strength-rating.md). Every row keeps the strength it had.
 
 ## What changed in the repository
 
 - `research/hypotheses/HUM-3/matrix-premise.md`, `matrix-mechanism.md`, `matrix-remedy.md`: five columns, the labels above, a coherence line each; the mechanism and remedy matrices gain the retrospective `Pre-registration` line that the rule requires of a re-labelled matrix. Strengths and families are unchanged.
-- `research/hypotheses/HUM-3/card.md`: opening summary, a new dated paragraph *Re-labelling under #236*, the three test-type lines, *Next*. `state.toml`: next action.
-- `research/hypotheses/register.md`: a dated sentence and the HUM-3 gap-map counts; the rebuilt appendix.
-- Carried over from the reviews of PR #238 (non-material points of review 2 and the Codex comment): the system-model check now reads every hypothesis ID in a support cell; a `Consistent` row cannot name a sub-hypothesis of its own ID; the wording check strips a blockquote mark; the override message and rule 8 say the same thing; the cannot-check list names semicolons, abbreviations and a misspelled part name. Tests added.
+- `research/hypotheses/HUM-3/card.md`: the opening summary; a new dated paragraph *Re-labelling under #236*; two sentences of earlier paragraphs that gave a label in the present tense; the sentence on P-2026-13 in the assessment of 2026-12-17; the premise, mechanism and remedy test-type lines; *Next*. `state.toml`: next action.
+- `research/hypotheses/register.md`: a dated sentence, and the HUM-3 gap map (the counts, the blocking reasons and what would remove each); the rebuilt appendix.
+- Validator, carried over from the reviews of PR #238 (non-material points of review 2 and the Codex comment) and from independent review 1 of this change: the system-model check reads every hypothesis ID in a support cell; a `Consistent` row cannot name its own hypothesis or a sub-hypothesis of it as the blocking reason, while in the matrix of a suffixed part such as `ALT-6 (ALT-6a)` a sibling such as `ALT-6b` is a rival like any other; the wording check strips a blockquote mark; the override message says what the validator enforces; the cannot-check list names semicolons, abbreviations and a misspelled part name. Tests added. The text of rule 8 of *Occurrence parts* is as approved.
 - Not done here: the occurrence part at code to review (the next step of AC-5), and the other 92 `Cannot distinguish` rows of the register, which wait for the maintainer's decision after this pilot.
 
 Checks: recorded in the pull request.

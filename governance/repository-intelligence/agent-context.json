@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "a47b0935a3df5f9854eb3ba949dc659c8ab9b279a8c1aa836d1f3edf83ee73bc",
+    "digest": "95bdcba949ecab9ba621fe8b90ea00473a2729ccd1c0c70f748f024ea9ad557c",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "ae70dc33b929c4b6f2b1882c0da3a1cd50c686e6f0d1128f3c76fb1c8ddd4d1f"
+        "sha256": "284c28b2e095accf1e6dac07638bd7661b3e4ee7ff55cfefe6625441635c6600"
       },
       {
         "path": "CITATION.cff",
@@ -817,7 +817,7 @@
       {
         "path": "governance/hypothesis-evaluation.md",
         "identity_mode": "content",
-        "sha256": "4bfbe2d78df2d4152535fa16e1661372557a3fcb281f4f317dff01c6233db121"
+        "sha256": "6be011a16e286f1b3cd494d03f38bc742945cc6921643cc57fa2f8e5fd3a33d8"
       },
       {
         "path": "governance/independent-review.md",
@@ -842,7 +842,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "4b937c487fea8d7fcabf39322ee8d1b147ca741018eae3c66364d0c29a1ba0c3"
+        "sha256": "07c0b350c04d0131edfa4bd0fb1fc05b596d6f0b3ac14d1a8fff081460e9cb21"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -2485,9 +2485,14 @@
         "sha256": "0ef71433de30188895e904d08f5558c20e941dca2d719d3e002acd2a2d5f8ede"
       },
       {
+        "path": "governance/reviews/issue-236-2026-12-26-hum3-relabelling-strength-rating.md",
+        "identity_mode": "content",
+        "sha256": "c4cde0116700677d94895782d9ab314329d9e15183ee0e9e67b7b5a861eb9633"
+      },
+      {
         "path": "governance/reviews/issue-236-2026-12-26-hum3-relabelling.md",
         "identity_mode": "content",
-        "sha256": "253738178dcf7c099e8a1bb2837d69ad921155e913dfef8947b26f1d2b7904a0"
+        "sha256": "ac7b358666fa14035e1fd1afda5ef35b9e74fa7541f72fb3001354ce1cabcae1"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-26-method-rules-implementation.md",
@@ -3322,7 +3327,7 @@
       {
         "path": "governance/work-records/2026-12-26-issue-236-hum3-relabelling.toml",
         "identity_mode": "content",
-        "sha256": "1eae9b82a18999787effc0f27d21bf0155baf90e30021dd565c21813d7497bfb"
+        "sha256": "628125d9ee7c5568c3071881d8fdd91a93a1176d7d78b8e188d8284de3d1982d"
       },
       {
         "path": "governance/work-records/2026-12-26-issue-236-method-rules.toml",
@@ -3382,7 +3387,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "60c0a1f0ffd1a236eef85478bfc9fd4af3e4d0ea4a0481249e35c950246bda37"
+        "sha256": "22bee1c863a194929436f405e89d6be51679eadaea22be2d5cd6d3407d1f46f1"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -3657,7 +3662,7 @@
       {
         "path": "research/hypotheses/HUM-3/card.md",
         "identity_mode": "content",
-        "sha256": "b743165fdabf31407ee70386ad1cdf402fc8df4e650fe34e9cc3ce58f08e0ea5"
+        "sha256": "36873e99a7edf691aebde9bf03bfca09eb391396abe6a0e306bbbf68086566dc"
       },
       {
         "path": "research/hypotheses/HUM-3/matrix-mechanism.md",
@@ -3667,17 +3672,17 @@
       {
         "path": "research/hypotheses/HUM-3/matrix-premise.md",
         "identity_mode": "content",
-        "sha256": "9d1c2c04a410769e3b8ebfa6caa747263d2fe7b86c16f142dff4b5316f8260af"
+        "sha256": "d45156a53905f383d6306f100bee8efdfadf840422fb619c4af839af493aa87b"
       },
       {
         "path": "research/hypotheses/HUM-3/matrix-remedy.md",
         "identity_mode": "content",
-        "sha256": "0376f091501b285425aed5135b72c77722254d467c450c47a5172144ac7c8ffa"
+        "sha256": "f493c075bc7c1283ccae61ea43f1d9a6b1e4d448d71d634090454470dab21f4c"
       },
       {
         "path": "research/hypotheses/HUM-3/state.toml",
         "identity_mode": "content",
-        "sha256": "d9d37bf3f96477e7d3a4a7f47d6943db03c54136819dcdde6133c41a94bdbf49"
+        "sha256": "f7ce16a178e90d3e768a7038b56e4575705c3e99f23961b8f737a1cdb28774f3"
       },
       {
         "path": "research/hypotheses/INT-1/matrix-main.md",
@@ -3942,7 +3947,7 @@
       {
         "path": "research/hypotheses/register.md",
         "identity_mode": "content",
-        "sha256": "1787b5c79fb81d24f6f53c2a3d35a2e4b74b6895be03356ba0d3f39e05f016a6"
+        "sha256": "b243026ddf13fd36ce8653746d8d75108eafb12b6423ebfa797d4cf5001da3ad"
       },
       {
         "path": "research/models.yaml",
@@ -3992,7 +3997,7 @@
       {
         "path": "tests/repository_validator/test_relabelled_matrix.py",
         "identity_mode": "content",
-        "sha256": "519adacc29bd80c5b1681718af31add298efd4ebf74d74fa32cf043958ced9be"
+        "sha256": "f12da738881b64f2d8e9095d1c2fbba5d4434ef1d458550e8b097778542dbcab"
       },
       {
         "path": "tests/repository_validator/test_validator.py",
@@ -4142,7 +4147,7 @@
       {
         "path": "tools/repository_validator/evidence_matrix.py",
         "identity_mode": "content",
-        "sha256": "f57d4e863ed81a18a83a405b481235f82db0c57ce5ec357758ddf2bb54fa7993"
+        "sha256": "61499fd3e2bbb506e9be32d73e445dd8a2f45a3d9fa987ed58ea1c92942e7a98"
       },
       {
         "path": "tools/repository_validator/evidence_state.py",
@@ -9298,6 +9303,13 @@
     {
       "path": "governance/reviews/issue-236-2026-12-26-hum3-relabelling-review-1.md",
       "title": "Issue #236 (AC-5): re-labelling of the HUM-3 matrices - independent review 1",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-26-hum3-relabelling-strength-rating.md",
+      "title": "Issue #236 (AC-5): blind double rating of the nine HUM-3 rows that became `Weakens` in the re-labelling (2026-12-26)",
       "instructions": [
         "AGENTS.md"
       ]

@@ -161,8 +161,9 @@ day two more for P-2026-40 after its final verification; no verdict
 changed. On 2026-12-26, after a check by a model outside the Claude family,
 the HUM-3 premise was lowered to `Open`; all three parts are `Open`. Later
 that day the three HUM-3 matrices were re-labelled under #236 (`Consistent`
-and `Not informative` in place of `Cannot distinguish`; two rows became
-`Weakens`); no verdict changed.
+and `Not informative` in place of `Cannot distinguish`; nine rows became
+`Weakens`, all `Weak`, five of them on one labeller's reading); no verdict
+changed.
 No full-chain **Plausible — triangulated** verdict
 is assigned. Under the derived verdicts, that verdict needs `Supports` rows of at
 least `Moderate` strength from two independence families with different study
@@ -983,11 +984,24 @@ row counts were updated on 2026-12-25 after the matrix update of AC-6 and on 202
 assigns no verdict and changes no matrix row. Row counts are per matrix; a
 source can appear in several matrices.
 
+All three parts are `Open`. The `Consistent` rows are blocked by neighbour,
+ALT-3 and ALT-5 (premise) and by neighbour and ALT-6b (remedy). One remedy row
+is null (`null-imprecise`) and is counted under `Not informative` in the
+table; no other row is null. Five of the eight `Weakens` rows of the remedy
+stand on one labeller's reading until they are resolved. A `Consistent` row
+leaves that label only when each of its blocking reasons is removed by
+evidence the brief records: for neighbour, a measure of the outcome itself
+(second column); for ALT-3, a rise in content per receiver with task mix,
+scope and counting unchanged; for ALT-5, a comparison in which adopters do not
+select themselves and no change in staffing or review policy coincides; for
+ALT-6b, a comparison with the unchanged AI-assisted workflow that counts the
+remedy's cost and the work it displaces.
+
 | Hypothesis | Outcome the hypothesis needs | Rows: Supports / Weakens / Consistent / Not informative | Strongest test from public evidence | What the public evidence cannot tell apart | Route |
 | --- | --- | --- | --- | --- | --- |
-| HUM-3 (premise: volume per receiver) | New content per receiving person and period | 0 / 1 / 4 / 8 | None available | More content per receiver caused by AI use against changed task mix or counting (ALT-3) and against adopter selection or staffing change (ALT-5); any handoff other than code to review | Primary data or a new study: content per receiver before and after measured AI use, at several handoffs |
+| HUM-3 (premise: volume per receiver) | New content per receiving person and period | 0 / 1 / 5 / 7 | None available | More content per receiver caused by AI use against changed task mix or counting (ALT-3) and against adopter selection or staffing change (ALT-5); any handoff other than code to review | Primary data or a new study: content per receiver before and after measured AI use, at several handoffs |
 | HUM-3 (mechanism: comprehension as the binding limit, and its consequences) | The four responses scaled to volume, then later understanding and detection | 0 / 0 / 0 / 23 | None available | Comprehension as the limit against queueing or policy; a volume mechanism against delegated practice (HUM-1); content against count of changes (REV-1); overload against spare capacity or a working substitute (ALT-1) | Primary data or a new study: generation time against active comprehension time per unit of content, with a delayed understanding check |
-| HUM-3 (remedy: verifiable compression) | Intake time with later understanding or detection, and total effort | 0 / 1 / 1 / 11 | None available | Whether any of the five remedies helps against the unchanged workflow; benefit against displaced cost (ALT-6b) | A new study per remedy: the remedy against the unchanged AI-assisted workflow, with a delayed understanding or detection measure |
+| HUM-3 (remedy: verifiable compression) | Intake time with later understanding or detection, and total effort | 0 / 8 / 1 / 4 | None available | Whether any of the five remedies helps against the unchanged workflow; benefit against displaced cost (ALT-6b) | A new study per remedy: the remedy against the unchanged AI-assisted workflow, with a delayed understanding or detection measure |
 
 ## Cross-cutting mechanisms
 

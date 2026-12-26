@@ -1,13 +1,13 @@
 record_version = 1
-title = "Issue #236 (AC-5): the three HUM-3 matrices re-labelled under the new method, with two labellings and the agreement rate"
-primary_flow = "Pilot of the #236 method on HUM-3: every Cannot distinguish row of the premise, mechanism and remedy matrices labelled twice, by two models that did not write the rows, as Consistent or Not informative with a reason; two rows became Weakens (a reassessment under E1 to E6, strength rated twice, both Weak); coherence lines added; all three parts stay Open; small validator fixes carried over from the reviews of PR #238; no source original read, no brief, strength or source state changed"
-human_decision = "On 2026-12-26 the maintainer chose 'First three, pilot on HUM-3' in #236 and approved the rule text; after merging PR #238 the maintainer wrote 'Готово'. Three questions the pilot raised are put to the maintainer with this change and are not decided by it."
+title = "Issue #236 (AC-5): the three HUM-3 matrices re-labelled under the new method, with two labellings, the agreement rate and what the pilot found"
+primary_flow = "Pilot of the #236 method on HUM-3: every Cannot distinguish row of the premise, mechanism and remedy matrices labelled twice, by two models that did not write the rows, as Consistent, Not informative, Weakens or Contradicts with a reason; the remedy rows labelled in a second round with the record's own exposure field after the first task text narrowed it; nine rows became Weakens (a reassessment under E1 to E6, strength rated twice, all Weak), five of them on one labeller's reading under the tie-break; coherence lines added; all three parts stay Open; small validator fixes carried over from the reviews of PR #238 and from independent review 1; no source original read, no brief, strength or source state changed"
+human_decision = "On 2026-12-26 the maintainer chose 'First three, pilot on HUM-3' in #236 and approved the rule text; after merging PR #238 the maintainer wrote 'Готово'. Seven questions the pilot raised are put to the maintainer with this change and are not decided by it."
 # Placeholder until the independent review of this change is filed.
 independent_review = "Review unavailable"
 
 [changelog]
 decision = "Updated"
-reason = "Readers see the three HUM-3 matrices in the new five-column form, two rows that now count against a part, a coherence line under each matrix and a dated paragraph in the card."
+reason = "Readers see the three HUM-3 matrices in the new five-column form, nine rows that now count against a part (all Weak), a coherence line under each matrix, a dated paragraph in the card and a gap map with blocking reasons."
 
 [synchronization]
 assessed_surfaces = ["governance", "contributor-guidance", "history", "doctrine", "repository-architecture", "reader-navigation", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
@@ -17,7 +17,7 @@ doctrine = "No term, claim class, claim boundary or attribution text changes."
 repository-architecture = "Uses the existing per-hypothesis card layout, register build, validator and review-record layers."
 reader-navigation = "README.md, report navigation and every anchor other files link to are unchanged."
 source-registry = "No registry row or state changes."
-evidence = "No brief changes; the briefs of P-2026-32 and P-2026-13 still say Cannot distinguish for HUM-3 and that of P-2026-12 still says Supports for the premise, which the card, the record and governance/memory.md name; each is aligned at its next change."
+evidence = "No brief changes. The briefs of P-2026-31 to P-2026-42 still say Cannot distinguish for their HUM-3 rows (a row is now Weakens for P-2026-32, P-2026-39, P-2026-40 and P-2026-42 and Consistent for P-2026-33 and P-2026-35), and that of P-2026-12 still says Supports for the premise; those of P-2026-13, P-2024-03, P-2026-08, P-2026-17 and P-2026-07 state no direction for HUM-3. The card, the record and governance/memory.md name this; each brief is aligned at its next change."
 evidence-indexes = "No classification or index entry changes."
 references = "REFERENCES.md is unchanged."
 protocols = "No protocol relies on these rows; no data collection is planned."

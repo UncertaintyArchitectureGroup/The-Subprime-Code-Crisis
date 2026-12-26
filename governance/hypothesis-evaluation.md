@@ -634,9 +634,8 @@ A card may carry one or more **occurrence parts** beside its causal parts
    `publication bias`. A precision mark of `Major concern` on the row always
    names `imprecision`.
 8. **Verdict.** E1 and E3 to E5 apply. An occurrence part reaches `Supported
-   within scope` only with a `Supports` row of strength `Moderate` or `Strong`,
-   and only when the rows and the assessment derive it; a verdict override
-   does not give it. It never carries `Plausible — triangulated`, `triangulated: yes` or a
+   within scope` only with a `Supports` row of strength `Moderate` or `Strong`;
+   a verdict override does not lift this. It never carries `Plausible — triangulated`, `triangulated: yes` or a
    `Triangulation` line. `Supported within scope` for an occurrence part means:
    the change was observed in the settings the label names.
 9. **Wording.** The text that follows the coherence line of an occurrence
