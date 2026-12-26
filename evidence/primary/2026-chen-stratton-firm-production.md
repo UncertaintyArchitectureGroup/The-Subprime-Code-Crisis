@@ -644,6 +644,16 @@ that the increase is relative to not-yet-adopting firms (App. Fig. A6), the
 register's assistant sentences say "no significant increase" (App. Fig. A14D),
 and the REV-2 sentence names both AI-review shares (Figure 8B); the old → new
 trace is in that record's *Inventory addition (2026-11-30)*.
+
+**Hypothesis register, HUM-3 matrices** (entry added on 2026-12-26 under #236;
+the source has had rows there since 2026-12-17, under #177). State on
+2026-12-26, after the re-labelling under #236 and the addition of an occurrence
+part: premise `Consistent` (`neighbour, ALT-3, ALT-5`) / `Weak`; mechanism
+`Not informative` (`no-exposure`) / `Weak`; occurrence part (pull requests per
+available reviewer; one firm) `Not informative` (`no-measure`) / `Weak`. The
+matrices hold the current labels. The register is a non-resetting `Current use`
+path, so no state or date changes.
+
 **Protocol outcome: No protocol change.**
 
 ## Source strength
@@ -1173,14 +1183,6 @@ identified broad employment loss remain part of the finding.
   `report/02_broken_mechanics.md`; `report/appendices/mechanism-hypotheses.md`;
   `REFERENCES.md`. The primary index is a navigation route. Actual-main acceptance
   of these uses is recorded in the final checkpoint above.
-- **Hypothesis register, HUM-3 matrices** (entry added on 2026-12-26 under #236;
-  the source has had rows there since 2026-12-17, under #177). State on
-  2026-12-26, after the re-labelling under #236 and the addition of an
-  occurrence part: premise `Consistent` (`neighbour, ALT-3, ALT-5`) / `Weak`;
-  mechanism `Not informative` (`no-exposure`) / `Weak`; occurrence part (pull
-  requests per available reviewer; one firm) `Not informative` (`no-measure`) /
-  `Weak`. The matrices hold the current labels. The register is a non-resetting
-  `Current use` path, so no state or date changes.
 - **Audit owner:** primary agent `/root`; supporting analyst
   `/root/issue87_existing_evidence` inspected existing uses and all report/protocol
   layers; `/root/issue87_source_identity` assisted source acquisition and arithmetic.

@@ -3101,7 +3101,7 @@ row counts were updated on 2026-12-25 after the matrix update of AC-6 and on 202
 assigns no verdict and changes no matrix row. Row counts are per matrix; a
 source can appear in several matrices.
 
-All three parts are `Open`. The `Consistent` rows are blocked by neighbour,
+All three causal parts are `Open`. The `Consistent` rows are blocked by neighbour,
 ALT-3 and ALT-5 (premise) and by neighbour and ALT-6b (remedy). One remedy row
 is null (`null-imprecise`) and is counted under `Not informative` in the
 table; no other row is null. Five of the eight `Weakens` rows of the remedy
@@ -3124,9 +3124,10 @@ row leaves that label only when the brief records evidence that removes each
 rival that blocks it: for `denominator-undefined`, the source's rule for
 counting available reviewers and its window; for `definition-change` and
 `sample-change`, the counting rules and the counts in both periods; for
-`selective-reporting`, the measure for the other baselines and months. Whether
-the last three block the row is not settled between the two labellers. Route:
-the authors' public statistical code for that source, which has not been
+`selective-reporting`, the measure for the other baselines and months. Both
+labellers named `denominator-undefined` and one named all four; independent
+review 1 resolved the row as blocked by all four. Route:
+the statistical code that the authors of that source link, which has not been
 opened, or a second setting that reports the measure.
 
 | Hypothesis | Outcome the hypothesis needs | Rows: Supports / Weakens / Consistent / Not informative | Strongest test from public evidence | What the public evidence cannot tell apart | Route |
@@ -3262,7 +3263,7 @@ first observation: that coding gains leave the constraint elsewhere in
 delivery is public since at least 2023, and the review-specific form ("AI that
 codes faster than humans can review") is located from 2025
 ([R0](../../governance/reviews/issue-145-2026-11-28-discovery-report.md));
-P-2026-12 states the review case directly. The card has three parts that can
+P-2026-12 states the review case directly. The card has three causal parts that can
 receive different answers. **Starting verdicts, 2026-12-12: Open** for each
 part. The parts were assessed on 2026-12-17 from sources registered by then
 (see *Assessment after #177*, below): the premise was given **Provisional support**
@@ -3999,7 +4000,7 @@ a dated note under it. The briefs of the other five sources whose remedy rows
 are now `Weakens` (P-2026-13, P-2024-03, P-2026-08, P-2026-17 and P-2026-07)
 stated no direction for this card and now give the row's label. No finding,
 quotation, number, locator, interpretation or state of a brief was changed,
-and no original was read again.
+and no original was read for it.
 
 **Occurrence part for load per reviewer (#236), 2026-12-26.** Beside its three
 causal parts the card now carries one occurrence part
@@ -4008,7 +4009,7 @@ grades a description and claims no cause. The proposition is that, in one
 mid-sized business-to-business software company (the firm of P-2026-12), pull
 requests per available reviewer rose between January–April 2025 and April
 2026, and that the share of pull requests carrying the company's
-`created-by-ai` label rose there over the same period. The
+`created-by-ai` label rose there over the same period. The brief records the share at the end (about 90%) and over the whole window (30.2%); the climb from near zero is in the original (caption of Figure 2, p. 4), quoted in the pre-registration record. The
 [pre-registration record](../../governance/reviews/issue-236-2026-12-26-hum3-occurrence-preregistration.md)
 is retrospective. It was written after the results of all thirteen sources were
 known and after the three causal matrices had been re-labelled, and before any
@@ -4024,7 +4025,8 @@ The labellers gave the same direction to all 13 rows, and the raters gave
 directions for the causal parts, the record lists the figures, and the rule
 text gives this very part as its example of a label, with the verdict
 `Provisional support`. The verdict derived here is `Open`, as it is for the
-three causal parts. No original was read again.
+three causal parts. No original was read for the labelling or the rating; the
+pre-registration record takes two quotations on the label share from a text copy of the original of P-2026-12, and says so.
 
 **Evidence matrix — HUM-3 (occurrence: pull requests per available reviewer; one firm) — verdict: Open**
 
@@ -4046,16 +4048,14 @@ three causal parts. No original was read again.
 
 **Assessment —** direction: Open · certainty: Not assessed · derived: yes
 
-**Pre-registration —** record: retrospective · date: 2026-12-26 · post hoc: the whole record was written after the results were known, with its measure, named neighbours, rule for the label, indicator of AI use and reading of no-exposure, and three entries were added after the labelling
+**Pre-registration —** record: retrospective · date: 2026-12-26 · post hoc: the whole record was written after the results were known, with its measure, named neighbours, rule for the label, indicator of AI use and reading of no-exposure, and three points were added after the labelling
 
 **Coherence —** supports: 0/0 · consistent: 1/1 · against: 0/0 · null: 0 · not informative: 12 · blocked by: definition-change ×1; denominator-undefined ×1; sample-change ×1; selective-reporting ×1
 
 This does not say that AI use caused the change. The part is `Open`, and the
 card's three causal parts (premise, mechanism and remedy) are `Open` as well.
 Of 13 sources, 1 reports a result consistent with the proposition, and that row
-is blocked by `denominator-undefined` on both labellers' reading and by
-`definition-change`, `sample-change` and `selective-reporting` on one
-labeller's; none is against it, none is null and 12 are not informative.
+is blocked by `denominator-undefined`, `definition-change`, `sample-change` and `selective-reporting` (both labellers named the first, one named all four, and independent review 1 resolved the row as blocked by all four); none is against it, none is null and 12 are not informative.
 
 - *The one row with the measure.* P-2026-12 states: "PR volume grew 3.1× over
   the early-2025 baseline (Figure 4), while the pool of developers acting as
@@ -4068,8 +4068,8 @@ labeller's; none is against it, none is null and 12 are not informative.
   `definition-change`, `sample-change` and `selective-reporting`, reading the
   record to say that a measurement rival blocks until the brief records
   evidence that removes it; the other read it to say that a rival blocks only
-  when the brief gives a ground for it. The matrix carries all four until the
-  independent reviewer or the maintainer resolves the row. The comparison is
+  when the brief gives a ground for it. Independent review 1 resolved the row as blocked by all four
+  ([review](../../governance/reviews/issue-236-2026-12-26-hum3-occurrence-review-1.md)): the rule text says that a blocking reason is removed only by evidence the brief records, and the brief records none that removes any of the four. The comparison is
   April 2026 against January–April 2025, with no interval and no model. The
   numerator includes pull requests that got no human review and pull requests
   written without AI. Read off Figure 4 by the brief, most of the growth in
@@ -4098,7 +4098,7 @@ labeller's; none is against it, none is null and 12 are not informative.
   commit activity, is +6.5% with an interval that includes zero (−0.9% to
   +14.4%); the comparison is by Copilot's language support, and individual use
   is not observed. In P-2026-16, a survey, 59% of maintainers report increased
-  contribution volume and 4% decreased (n = 111); its one item on incoming
+  contribution volume and 4% decreased (n = 111); its one item on AI use in incoming
   work is an estimate that 25% of incoming pull requests are low-quality
   and/or AI-generated, which joins two things and gives no change over time.
 - *Other settings, no count per reviewer.* Nine sources are not informative
@@ -4109,15 +4109,15 @@ labeller's; none is against it, none is null and 12 are not informative.
   worker-month up 1.73 (standard error 0.58) on 4.83, at month 12 after agent
   adoption; its earlier edition of 4 August 2026 also gave the share of
   workers reviewing at least one pull request a month, up 4.14 percentage
-  points on 29.42%, which the current edition does not report. P-2026-33 has
+  points on 29.42% (a pooled coefficient, not a month-12 one), which the current edition does not report. P-2026-33 has
   diffs per developer up 51% year over year. P-2026-34 has pull-request
   openings per repository from 5.1 to 6.3 after the first logged AI chat, with
   reviewers described as "low and stable" and no number. P-2026-35 has agent reviews per month from about
   0.4 to about 5.9 thousand, with reviewers per month not given. P-2026-32 has
   89.2 reviews per reviewer over both periods together, by the brief's own
-  division, with no split by period. P-2026-38, P-2026-41 and P-2026-42 are
+  division, if all analysed reviews are by those reviewers, which the paper does not state, with no split by period. P-2026-38, P-2026-41 and P-2026-42 are
   experiments with no count of changes per reviewer.
-- *What does not rise.* No listed measure moves the other way. Two give little
+- *What does not rise.* No listed measure of the symptom or of a named neighbour moves the other way. Two give little
   or no change: the median reviewer's reviews with comments in P-2026-12, and
   reviews per top-quartile contributor in P-2025-03, where the interval
   includes zero.
@@ -4151,10 +4151,7 @@ labeller's; none is against it, none is null and 12 are not informative.
   count for nothing.
 - *What this half of the pilot found.* The labelling record lists it. Two
   findings decide this part, and both go to the maintainer. The rules treat an
-  undefined denominator in two ways: one lets it block a row, and two others
-  grade a `Supports` row that has one. And the rule does not say whether a
-  measurement rival blocks until the brief removes it, or only when the brief
-  gives a ground for it. Nothing in the rule text is changed here.
+  undefined denominator in three places: one lets it block a row, one lowers the strength of any row that has it, and one sets where certainty starts for a `Supports` row that has it. And the rule text, which says that a blocking reason is removed only by evidence the brief records, does not spell out whether a measurement rival blocks when the brief gives no specific ground for it. Nothing in the rule text is changed here.
 
 **Method fields, #177, 2026-12-17.**
 

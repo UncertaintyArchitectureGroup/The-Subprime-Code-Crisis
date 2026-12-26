@@ -997,7 +997,7 @@ row counts were updated on 2026-12-25 after the matrix update of AC-6 and on 202
 assigns no verdict and changes no matrix row. Row counts are per matrix; a
 source can appear in several matrices.
 
-All three parts are `Open`. The `Consistent` rows are blocked by neighbour,
+All three causal parts are `Open`. The `Consistent` rows are blocked by neighbour,
 ALT-3 and ALT-5 (premise) and by neighbour and ALT-6b (remedy). One remedy row
 is null (`null-imprecise`) and is counted under `Not informative` in the
 table; no other row is null. Five of the eight `Weakens` rows of the remedy
@@ -1020,9 +1020,10 @@ row leaves that label only when the brief records evidence that removes each
 rival that blocks it: for `denominator-undefined`, the source's rule for
 counting available reviewers and its window; for `definition-change` and
 `sample-change`, the counting rules and the counts in both periods; for
-`selective-reporting`, the measure for the other baselines and months. Whether
-the last three block the row is not settled between the two labellers. Route:
-the authors' public statistical code for that source, which has not been
+`selective-reporting`, the measure for the other baselines and months. Both
+labellers named `denominator-undefined` and one named all four; independent
+review 1 resolved the row as blocked by all four. Route:
+the statistical code that the authors of that source link, which has not been
 opened, or a second setting that reports the measure.
 
 | Hypothesis | Outcome the hypothesis needs | Rows: Supports / Weakens / Consistent / Not informative | Strongest test from public evidence | What the public evidence cannot tell apart | Route |

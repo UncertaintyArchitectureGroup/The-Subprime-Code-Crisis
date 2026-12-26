@@ -144,7 +144,7 @@ Both raters find that a cap applies to P-2025-11 (a vendor analysing its own cus
 
 ## Effect on the matrix
 
-The matrix carries `Weak` for all 13 rows. The one `Consistent` row and the twelve `Not informative` rows count for nothing in the verdict, so no strength enters the derivation, and the part is `Open` with `direction: Open · certainty: Not assessed`.
+The matrix carries `Weak` for all 13 rows. The one `Consistent` row and the twelve `Not informative` rows count for nothing in the verdict, so no strength enters the derivation, and the part is `Open` with `direction: Open · certainty: Not assessed` (the three causal parts are `Open` too).
 
 ## What the raters found unclear in rule 6
 

@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "e89251fbfb732618b077920f7a1ab327595268c75e98b1d13ae90acbafe4acf4",
+    "digest": "df29d8d90da9da864aaf9c271049c80398350bbddee50d3f2ee5ff7c7e9e34de",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "b38286eff832b4c4162cf9c011e37dc7de6dfd2a0cc2328609b89739df95c85a"
+        "sha256": "42207a8167a1455b33cacfa829f0a28f19c60d47ca050bd0cdc22aaf4b70a3e0"
       },
       {
         "path": "CITATION.cff",
@@ -522,7 +522,7 @@
       {
         "path": "evidence/primary/2025-metr-task-horizon.md",
         "identity_mode": "content",
-        "sha256": "572a882a46ab8f7e69c2279c5e31e578b706d1b720d5a2b25ea46242c44515c7"
+        "sha256": "65b1e2a7d349905156e4a96d8e347f0295920bf654a98799756648be246d7710"
       },
       {
         "path": "evidence/primary/2025-pasquale-llm-requirements-specification-consulting.md",
@@ -597,7 +597,7 @@
       {
         "path": "evidence/primary/2026-chen-stratton-firm-production.md",
         "identity_mode": "content",
-        "sha256": "dbd6ad3f78c1420749a794fc63bf82ab7a960f42db7849bdf0969c90b2e46015"
+        "sha256": "3a3f2f0f1c6e55e6a83c0007dc17377df7dd2000aad3bd29972dd3dbd7687911"
       },
       {
         "path": "evidence/primary/2026-crupi-manual-vs-automated-review.md",
@@ -632,7 +632,7 @@
       {
         "path": "evidence/primary/2026-he-enterprise-2x-mandate.md",
         "identity_mode": "content",
-        "sha256": "c46b16c244c314efb1e51e81ff1c8e40973f6d88e4593b29ea48305a64b369dd"
+        "sha256": "68f822b64e89f0bdf3426cc0a5abe54e2f9ce3ee1dd2a77c2fbbc50efa2d9b87"
       },
       {
         "path": "evidence/primary/2026-hill-specification-artifacts-defects.md",
@@ -842,7 +842,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "7ebb7b8ee54364862e1904f11539b24ac8e24caa04c3e3e75db1f1eec1e7aafb"
+        "sha256": "ebc09960cb2c40b139ff05fd6f0c401ec86909a4c217cfbefc0bc9d2d54ca8e2"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -2482,7 +2482,7 @@
       {
         "path": "governance/reviews/issue-236-2026-12-26-hum3-occurrence-labelling.md",
         "identity_mode": "content",
-        "sha256": "30c43e8bb102d6bada1f02283e5ee19dad18ef27f09ef4b1754cbee7ee4432c0"
+        "sha256": "24cc5f4c4903e6eded3e5030040d70c7b918804b175537b116e532b2f5aa7836"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-26-hum3-occurrence-preregistration.md",
@@ -2490,9 +2490,14 @@
         "sha256": "f7f009529608471f87bcfb102b787fb005efeea6de94e3b00d4351d97004bd0b"
       },
       {
+        "path": "governance/reviews/issue-236-2026-12-26-hum3-occurrence-review-1.md",
+        "identity_mode": "content",
+        "sha256": "338a83f9c84e3e503883f2927703e0bf60c55e3c4c02de5f4aed86adf361691f"
+      },
+      {
         "path": "governance/reviews/issue-236-2026-12-26-hum3-occurrence-strength-rating.md",
         "identity_mode": "content",
-        "sha256": "5b0ca7bc506b7ca5d02645ba31fbfeca9459a853fc1a4ddc6f5403c2d77179a5"
+        "sha256": "7e435455c758ec201e38f8918025e121916f983e548629fcfba03f4c3fc63b8e"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-26-hum3-relabelling-review-1.md",
@@ -3352,7 +3357,7 @@
       {
         "path": "governance/work-records/2026-12-26-issue-236-hum3-occurrence.toml",
         "identity_mode": "content",
-        "sha256": "7080e271f38aa4a75d7e065e21de1d7aafbd844ffe79651eeee6fc48f67424f9"
+        "sha256": "2112050782bb2ecafc735ff7e0d66f8c05f4ea7492e0cd90cd7a277f94e94542"
       },
       {
         "path": "governance/work-records/2026-12-26-issue-236-hum3-relabelling.toml",
@@ -3417,7 +3422,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "5f86d60d617cdfb74413927b42c7018b5f1c00e924045bc89d651ce692403eca"
+        "sha256": "64a5ee2c0ac09281d2d7034640ccb63c4fcc53fdb126001807a4bf4f422f122e"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -3692,7 +3697,7 @@
       {
         "path": "research/hypotheses/HUM-3/card.md",
         "identity_mode": "content",
-        "sha256": "0b5d4d6c81554dcbab95fb886e5c32501ddf988686174de37eef08fa80d37c43"
+        "sha256": "22a1f579fc42b6adacb51161c75c14426b76b71adb1f65feb6418ab8b4b5e7e0"
       },
       {
         "path": "research/hypotheses/HUM-3/matrix-mechanism.md",
@@ -3702,7 +3707,7 @@
       {
         "path": "research/hypotheses/HUM-3/matrix-occurrence.md",
         "identity_mode": "content",
-        "sha256": "2c6459dabc8f486652c0a4c5ba1c98323bb1659b1320711611643357b7a1047c"
+        "sha256": "981e73910e3bdbca39171014f47140150aec04afd128bc3f2499384f4c9cd63d"
       },
       {
         "path": "research/hypotheses/HUM-3/matrix-premise.md",
@@ -3982,7 +3987,7 @@
       {
         "path": "research/hypotheses/register.md",
         "identity_mode": "content",
-        "sha256": "7bcd9680cf35f901bac262925d7e7d60aab1d5e6a64f713c7bdad039eb5fc19b"
+        "sha256": "8a2bd674c7db554952d829a0265dbb55ff2191ec12eed87706a638cae619ffe3"
       },
       {
         "path": "research/models.yaml",
@@ -9345,6 +9350,13 @@
     {
       "path": "governance/reviews/issue-236-2026-12-26-hum3-occurrence-preregistration.md",
       "title": "Pre-registration — HUM-3 (occurrence: pull requests per available reviewer; one firm) — 2026-12-26",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-26-hum3-occurrence-review-1.md",
+      "title": "Issue #236 (AC-5): the HUM-3 occurrence part and the alignment of the briefs - independent review 1",
       "instructions": [
         "AGENTS.md"
       ]

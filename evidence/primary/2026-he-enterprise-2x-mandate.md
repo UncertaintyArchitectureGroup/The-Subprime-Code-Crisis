@@ -555,15 +555,15 @@ Judgments for the calling issue; no matrix row, strength or verdict is set here.
 | Mechanism and consequences | `Cannot distinguish`, indirect | Longer waits (Table IV), thinner and automated review (p. 9); no checking time, understanding or later detection |
 | Remedy | `Cannot distinguish`, indirect | Automated review was adopted, not compared (p. 5, 9) |
 
-*Note, 2026-12-26.* The judgments in this table are those of the rewrite of
-2026-12-25 and are kept as written. The HUM-3 matrices no longer carry these
-labels. After a check by a model outside the Claude family, the maintainer
-decided on 2026-12-26 to follow it, and the premise row became
-`Cannot distinguish`. Since the re-labelling of the same day (#236) it is
-`Consistent` (`neighbour, ALT-3, ALT-5`): consistent with the premise, but on a
-neighbour of the outcome and also predicted by ALT-3 and ALT-5. The mechanism
-and remedy rows are `Not informative` (`no-exposure`). The matrices hold the
-current labels; see *Repository locations using the source*.
+*Note, 2026-12-26.* The judgments in this table, and in the paragraphs under it,
+are those of the rewrite of 2026-12-25 and are kept as written. The HUM-3
+matrices no longer carry these labels. After a check by a model outside the
+Claude family, the maintainer decided on 2026-12-26 to follow it, and the
+premise row became `Cannot distinguish`. Since the re-labelling of the same day
+(#236) it is `Consistent` (`neighbour, ALT-3, ALT-5`): consistent with the
+premise, but on a neighbour of the outcome and also predicted by ALT-3 and
+ALT-5. The mechanism and remedy rows are `Not informative` (`no-exposure`). The
+matrices hold the current labels; see *Repository locations using the source*.
 
 **Premise, element by element.**
 
@@ -761,9 +761,10 @@ part: premise `Consistent` (`neighbour, ALT-3, ALT-5`) / `Weak`; mechanism
 `Not informative` (`no-exposure`) / `Weak`; remedy `Not informative`
 (`no-exposure`) / `Weak`; occurrence part (pull requests per available reviewer;
 one firm) `Consistent` (`definition-change, sample-change,
-denominator-undefined, selective-reporting`) / `Weak`, with the reasons not yet
-resolved between the two labellers. The matrices hold the current labels. The
-seven rows for the other cards in the table are unchanged.
+denominator-undefined, selective-reporting`) / `Weak`, the four reasons as
+resolved by independent review 1 of the occurrence part (both labellers named
+`denominator-undefined`, and one named all four). The matrices hold the current
+labels. The seven rows for the other cards in the table are unchanged.
 
 No use was found that rests on a finding v4 dropped (the 2× at nine months, the v3
 release analysis, or a near-doubling as attainable). No README, protocol or report
