@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "95bdcba949ecab9ba621fe8b90ea00473a2729ccd1c0c70f748f024ea9ad557c",
+    "digest": "2c05a12593b9e2eecf2445bfce33aa3213221f01d849492064ab492e30012195",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -2487,12 +2487,12 @@
       {
         "path": "governance/reviews/issue-236-2026-12-26-hum3-relabelling-strength-rating.md",
         "identity_mode": "content",
-        "sha256": "c4cde0116700677d94895782d9ab314329d9e15183ee0e9e67b7b5a861eb9633"
+        "sha256": "13493c5082f9f457f781ed034916ddb6b3ca2b1b4b0ae8f03ef259dd57810131"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-26-hum3-relabelling.md",
         "identity_mode": "content",
-        "sha256": "ac7b358666fa14035e1fd1afda5ef35b9e74fa7541f72fb3001354ce1cabcae1"
+        "sha256": "caaa889b4b0d5ca1c7a0527cf70885959a119e159c61567488e5b8e3891551bd"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-26-method-rules-implementation.md",
