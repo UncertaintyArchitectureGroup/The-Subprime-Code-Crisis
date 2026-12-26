@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-25 — #177: final verification of P-2026-12
+
+- P-2026-12 (He et al.), re-read from arXiv v4, moves to `Reviewed brief` and the proposed `Verified` / 2026-12-25. No finding, row, strength or verdict changes.
+
 ## 2026-12-25 — #177: P-2026-12 re-read from arXiv v4
 
 - The brief of P-2026-12 (He et al.) is rewritten from arXiv v4 (1 December 2026), with v3 kept as history; the registry row, the index line and the `REFERENCES.md` entry now cite v4. The data, the review-load findings and the quality proxies are the same in both versions. In v4 the authors no longer report, in their main analysis, a gain growing to 2× at nine months and say the effect of AI on the company lies between about 1.5× and 2.09× and cannot be placed within that range.

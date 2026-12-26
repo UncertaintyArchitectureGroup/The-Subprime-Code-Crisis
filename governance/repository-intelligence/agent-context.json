@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "ffbbc587453e398d7697c9aa5828b0820bf05c0c41de03d7458f46b6e4d5070d",
+    "digest": "a69504e6ede9b33443350446482701a63d33b36aa4aa8f0d3a6f2cfc85967bd9",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "b92b6cbf7b364ad571f69d64ab84c6e74a518cbe0a3c9341c47c1e802bb216a9"
+        "sha256": "2d0126c08e85233162ea150201329e0386ffc05b6499d95ed5a6ab571a421f8d"
       },
       {
         "path": "CITATION.cff",
@@ -202,7 +202,7 @@
       {
         "path": "REFERENCES.md",
         "identity_mode": "content",
-        "sha256": "950878e825aaa6a84b2c9b8d32f2ef7688963b81c354d411a8f85d8e5addb792"
+        "sha256": "3ba493648ada04985a1fc0574b62421707cad91a175a5e941132c80eb85e1b0b"
       },
       {
         "path": "SCOPE.md",
@@ -232,7 +232,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "823b04625f2bc7feee1fec26eed4f8d427259a31321d13ae7b04099523999f23"
+        "sha256": "9a608392ee231dca8341933c1f057f418990150c3141ebba876c6732161b4730"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -632,7 +632,7 @@
       {
         "path": "evidence/primary/2026-he-enterprise-2x-mandate.md",
         "identity_mode": "content",
-        "sha256": "d2662ba841c82483afd1c56d2a3af18ea5045b4b25ba79708a5b6914264d8b46"
+        "sha256": "69bea82c0317488da412c0ce0de90a0a090f3f5cfe06436b623ef1f8ebb82286"
       },
       {
         "path": "evidence/primary/2026-hill-specification-artifacts-defects.md",
@@ -842,7 +842,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "24d366d40ae8e51f7e5eca6193d75bb906e68a842b0f9343019d84fa6b4dac46"
+        "sha256": "867cfc80ed7a6ec6810f19d105e410d762724d12be9f523c37780ff9d4c785df"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -2105,6 +2105,21 @@
         "sha256": "2c41400a79afc746af651b7ad275d8bd36cd05fe1efc0c99dd9322d0e9e7b706"
       },
       {
+        "path": "governance/reviews/issue-177-2026-12-25-p-2026-12-verification-implementation.md",
+        "identity_mode": "content",
+        "sha256": "13c6e89a132c5904813810b930f0d55440504eab509d947a5fe4ecd6869102c4"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-25-p-2026-12-verification-review-1.md",
+        "identity_mode": "content",
+        "sha256": "4096e49a06bd5985becbc7464ba03e4dda95ee8eca2aeb13799ab7f5ded46323"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-25-p-2026-12-verification-review.md",
+        "identity_mode": "content",
+        "sha256": "67e2278a62b96fdbcc2ebd6497bafa43369a15c221a13ef8126f7822f2e548b6"
+      },
+      {
         "path": "governance/reviews/issue-177-2026-12-25-p-2026-40-flow-c-implementation.md",
         "identity_mode": "content",
         "sha256": "92b20204ebe201e7f493d8b1f395ce34bac1663632eded982d3b02504ed6a161"
@@ -3215,6 +3230,11 @@
         "sha256": "80f521dcc17153ab7285d492f89e506020e436225a7b9b82725b8890df6e7346"
       },
       {
+        "path": "governance/work-records/2026-12-25-issue-177-p-2026-12-verification.toml",
+        "identity_mode": "content",
+        "sha256": "2c5085ae015ba2e8576998dd6833567526f53998297909df9626f5d0d104c47e"
+      },
+      {
         "path": "governance/work-records/2026-12-25-issue-177-p-2026-40-flow-c.toml",
         "identity_mode": "content",
         "sha256": "1945015cef14a65d14a642f31f479da9f65f095c2a32267e5e276099255d4db9"
@@ -3277,7 +3297,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "8fb28cb025c432a2e1a043fc21a940f5822e1884ba6cb82fb94e979fae38495d"
+        "sha256": "62bb16585910673d73184dfc0c315a1b6473887b9e3265496f473661d9bd2f9e"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -3552,7 +3572,7 @@
       {
         "path": "research/hypotheses/HUM-3/card.md",
         "identity_mode": "content",
-        "sha256": "3e05cacddd0d7998efbb1457562a199bbc26c45a11a6a7c9078e1277bba3e05d"
+        "sha256": "3f44a97949f5c54d399df079119703208e03a7e6f3d082b9c0aa509b352d45e9"
       },
       {
         "path": "research/hypotheses/HUM-3/matrix-mechanism.md",
@@ -3572,7 +3592,7 @@
       {
         "path": "research/hypotheses/HUM-3/state.toml",
         "identity_mode": "content",
-        "sha256": "c0695e46da02e9988c68e4233d73a2b187a63e77459fa6d50f5a07c4b30cc0cb"
+        "sha256": "e3865c802416c7e1fcd554eda9dc3c19f0366ad6686523aaa3f50c5686b482e1"
       },
       {
         "path": "research/hypotheses/INT-1/matrix-main.md",
@@ -4857,9 +4877,9 @@
       "id": "P-2026-12",
       "path": "evidence/SOURCES.md",
       "source": "He, Agarwal, Denisov-Blanch, Azaletskiy, Koyejo & Vasilescu, [*AI Writes Faster Than Humans Can Review*](https://arxiv.org/abs/2607.01904v4), arXiv v4, 1 December 2026 (v1: 2 July 2026; v2: 27 October 2026; [v3](https://arxiv.org/abs/2607.01904v3): 10 November 2026, retained as history); preprint",
-      "evidence_review": "Needs re-review",
-      "integration_audit": "Needs re-verification",
-      "last_verified": "—",
+      "evidence_review": "Reviewed brief",
+      "integration_audit": "Verified",
+      "last_verified": "2026-12-25",
       "can_support": "One AI-forward firm's observational panel (564 developers, January 2024 to April 2026): authored pull requests per developer rose 2.09× (April 2026 against January-April 2025), of which adoption and use of AI account for 1.46× in the authors' main estimate; the authors say AI's effect on the company lies between about 1.5× and 2.09× and cannot be placed within that range. Pull requests grew 3.1× against 1.5× for the reviewer pool (about 2.0× per reviewer, a descriptive series that includes pull requests without human review), any human review fell from 89% to 68% and automated review rose from about 19% to about 84%. AI-labelled pull requests take about 20% longer from first human review to merge; no difference is detected in follow-up fixes (p = 0.78), and defects, checking time and understanding are not measured. Same author family as P-2025-12/P-2026-02",
       "current_use": "`REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2026-he-enterprise-2x-mandate.md"
@@ -8661,6 +8681,27 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-177-2026-12-25-p-2026-12-verification-implementation.md",
+      "title": "Issue #177 (HUM-3): final verification of P-2026-12 — implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-25-p-2026-12-verification-review-1.md",
+      "title": "Issue #177 (HUM-3): final verification of P-2026-12 - independent review",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-25-p-2026-12-verification-review.md",
+      "title": "Issue #177 (HUM-3): final verification of P-2026-12 - independent review 2 (confirming review)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-177-2026-12-25-p-2026-40-flow-c-implementation.md",
       "title": "Issue #177 (HUM-3): P-2026-40, Flow C for the journal version — implementation record",
       "instructions": [
@@ -10210,6 +10251,13 @@
     {
       "path": "governance/work-records/2026-12-25-issue-177-p-2026-12-flow-c.toml",
       "title": "governance/work-records/2026-12-25-issue-177-p-2026-12-flow-c.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-25-issue-177-p-2026-12-verification.toml",
+      "title": "governance/work-records/2026-12-25-issue-177-p-2026-12-verification.toml",
       "instructions": [
         "AGENTS.md"
       ]
