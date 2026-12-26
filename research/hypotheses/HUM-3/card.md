@@ -765,8 +765,7 @@ is blocked by `denominator-undefined`, `definition-change`, `sample-change` and 
   89.2 reviews per reviewer over both periods together, by the brief's own
   division, if all analysed reviews are by those reviewers, which the paper does not state, with no split by period. P-2026-38, P-2026-41 and P-2026-42 are
   experiments with no count of changes per reviewer.
-- *What does not rise.* No listed measure of the symptom or of a named neighbour moves the other way. Two give little
-  or no change: the median reviewer's reviews with comments in P-2026-12, and
+- *What does not rise.* No listed measure of the symptom or of a named neighbour moves the other way. Two listed measures give little or no change, the first of them not a neighbour by the record: the median reviewer's reviews with comments in P-2026-12, and
   reviews per top-quartile contributor in P-2025-03, where the interval
   includes zero.
 - *What the part leaves open.* A rise in pull requests per available reviewer

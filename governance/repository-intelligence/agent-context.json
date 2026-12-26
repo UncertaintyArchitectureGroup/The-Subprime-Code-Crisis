@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "df29d8d90da9da864aaf9c271049c80398350bbddee50d3f2ee5ff7c7e9e34de",
+    "digest": "26ea84ebbf698f7f1e2a4b02b998a6e077253d81147808d12901b718dcdbfae0",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "42207a8167a1455b33cacfa829f0a28f19c60d47ca050bd0cdc22aaf4b70a3e0"
+        "sha256": "a8503c283c52d0a7a61e58154c50bf27bd47cd64213b4626bfd4c9d687ee52c0"
       },
       {
         "path": "CITATION.cff",
@@ -562,7 +562,7 @@
       {
         "path": "evidence/primary/2026-ai-impacts-skill-formation.md",
         "identity_mode": "content",
-        "sha256": "7eeed4ad65287772a4630afc53b35bdfbf05fceeede6b0676ad2fa41d4e87afd"
+        "sha256": "7f272c78e0a801e7b39cf0295209eab051a276c2da3007b9431a33f03e0c78a3"
       },
       {
         "path": "evidence/primary/2026-ai-reviewer-maintenance-burden.md",
@@ -842,7 +842,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "ebc09960cb2c40b139ff05fd6f0c401ec86909a4c217cfbefc0bc9d2d54ca8e2"
+        "sha256": "71d95099d40bda6d2b002a85919b6faf85e4ffc983500f482023d19645729494"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -2482,7 +2482,7 @@
       {
         "path": "governance/reviews/issue-236-2026-12-26-hum3-occurrence-labelling.md",
         "identity_mode": "content",
-        "sha256": "24cc5f4c4903e6eded3e5030040d70c7b918804b175537b116e532b2f5aa7836"
+        "sha256": "bf140cec6487488ad15b88a3299f661e4d17519d4bf0e89d5637ac17775c1355"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-26-hum3-occurrence-preregistration.md",
@@ -2493,6 +2493,11 @@
         "path": "governance/reviews/issue-236-2026-12-26-hum3-occurrence-review-1.md",
         "identity_mode": "content",
         "sha256": "338a83f9c84e3e503883f2927703e0bf60c55e3c4c02de5f4aed86adf361691f"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-26-hum3-occurrence-review-2.md",
+        "identity_mode": "content",
+        "sha256": "479ac26cc7ee3f6140c9a2700f663bccadee57aed7cf246341df74ae85d3b32a"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-26-hum3-occurrence-strength-rating.md",
@@ -3357,7 +3362,7 @@
       {
         "path": "governance/work-records/2026-12-26-issue-236-hum3-occurrence.toml",
         "identity_mode": "content",
-        "sha256": "2112050782bb2ecafc735ff7e0d66f8c05f4ea7492e0cd90cd7a277f94e94542"
+        "sha256": "63442e1db403078a69c3230d6e3945db1dc2ea450768d3b7e63ab209ba6009ed"
       },
       {
         "path": "governance/work-records/2026-12-26-issue-236-hum3-relabelling.toml",
@@ -3422,7 +3427,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "64a5ee2c0ac09281d2d7034640ccb63c4fcc53fdb126001807a4bf4f422f122e"
+        "sha256": "fa624b995451d8274471f5c60473ca92361312acf1312e1a64c93946f77611b4"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -3697,7 +3702,7 @@
       {
         "path": "research/hypotheses/HUM-3/card.md",
         "identity_mode": "content",
-        "sha256": "22a1f579fc42b6adacb51161c75c14426b76b71adb1f65feb6418ab8b4b5e7e0"
+        "sha256": "d8d64e7dd652d7c048075d3062c351fb40b6de974554f3c1878710e778be1783"
       },
       {
         "path": "research/hypotheses/HUM-3/matrix-mechanism.md",
@@ -9357,6 +9362,13 @@
     {
       "path": "governance/reviews/issue-236-2026-12-26-hum3-occurrence-review-1.md",
       "title": "Issue #236 (AC-5): the HUM-3 occurrence part and the alignment of the briefs - independent review 1",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-26-hum3-occurrence-review-2.md",
+      "title": "Issue #236 (AC-5): the HUM-3 occurrence part and the alignment of the briefs - independent review 2",
       "instructions": [
         "AGENTS.md"
       ]
