@@ -5,8 +5,8 @@ Date: 2026-12-26. Owning issue: [#177](https://github.com/UncertaintyArchitectur
 Branch: `issue-177-hum3-model-diversity`, from `main` at `617ac44`.
 
 This is the author's record (Claude Fable 5.2, `claude-fable-5-2`). It is not
-an independent review and it does not report a result. The result is added
-in a later commit of this change, from the reviewer's own words.
+an independent review. The *Result* section was added in a later commit of
+this change, from the reviewer's own words.
 
 ## Why
 
@@ -56,8 +56,32 @@ at `Very low` certainty. The sample is that verdict whole:
 5. Is any rival explanation that the card names (ALT-3, ALT-5) or does not
    name handled wrongly for this verdict?
 
-## Result
+## Result — 2026-12-26
 
-Not yet recorded. If no reviewer outside the Claude family answers, this
-section will say `Model-diversity check unavailable` and the maintainer
-decides whether the verdict stands without the check.
+- **Who checked:** the repository's Codex review (GitHub account
+  `chatgpt-codex-connector[bot]`), a model outside the Claude family. Its
+  model name and version are not shown on GitHub and are not known here.
+- **Where:** pull request
+  [#235](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/pull/235),
+  which carries this record, at commit `8fd8d62`.
+- **What it was asked:** first the automatic review on opening the pull
+  request, whose description lists the five questions; then a manual request
+  in a comment (07:40 UTC) to answer the five questions in words after
+  reading the card paragraph, the premise matrix, the brief and the verdict
+  rules, and to say explicitly whether it agrees with the verdict.
+- **What it answered:** the first run ended with a thumbs-up reaction and no
+  text (the review's own notice says this means no findings). The second run
+  took about two minutes forty seconds and answered, in full: "Codex Review:
+  Didn't find any major issues. Another round soon, please!" for reviewed
+  commit `8fd8d62081`. It left no inline comment.
+- **Limits.** The reviewer gave no reasons and did not answer the five
+  questions one by one, so the record cannot show which files it read or how
+  it weighed `Supports` against `Cannot distinguish`. Its answer is that of a
+  pull-request review; the diff of the reviewed commit holds this record and
+  not the card, the matrix or the brief, which it had to open in the
+  repository. The result is therefore: a reviewer outside the Claude family
+  was asked about the sample and raised no objection. It is not a reasoned
+  confirmation of the verdict.
+- **Effect.** No verdict, row, direction or strength changes. Whether this
+  result is enough for the rule is the maintainer's decision at the
+  acceptance of #177.
