@@ -977,6 +977,19 @@ or data collection is planned.
 | HUM-3 (mechanism: comprehension as the binding limit, and its consequences) | Waiting, checking depth, coverage and displaced work scaled to volume per receiver, then later understanding and detection | Open | Open | Not assessed | — | — | 0 | None available | Active checking time and later understanding measured against volume per receiver; preserved understanding and detection at higher volume without more waiting or checking time would weaken it |
 | HUM-3 (remedy: verifiable compression) | Intake time with later understanding or detection and total effort under one specified remedy | Open | Open | Not assessed | — | — | 0 | None available | One remedy compared with the unchanged AI-assisted workflow, with displaced costs counted |
 
+### Occurrence, not cause — comprehension asymmetry (cross-cutting card)
+
+This table lists what is graded as observed, under the
+[rules for occurrence parts](../../governance/hypothesis-evaluation.md#occurrence-parts).
+A row here is not a hypothesis verdict: it claims no cause, it passes no gate
+that asks for a verdict, and it supports no link of the system model. The
+three causal parts of the same card are in the table above, and all three are
+`Open`.
+
+| Hypothesis | Outcome | Verdict | Direction | Certainty | Downgrades | Triangulated | Supporting families | Test type | What would change it |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| HUM-3 (occurrence: pull requests per available reviewer; one firm) | Pull requests per available reviewer in one firm, April 2026 against January–April 2025, with the share of pull requests carrying the firm's AI label rising there over the same period | Open | Open | Not assessed | — | — | 0 | — | The source's rule for counting available reviewers, its counts in both periods and the measure for other baselines, or the same measure in a second setting; the measure stable or lower in a setting where the indicator rose would count against it |
+
 ### Evidence gap map — comprehension asymmetry (cross-cutting card)
 
 Written for #177 on 2026-12-17 from the HUM-3 matrices and method fields; the
@@ -996,6 +1009,21 @@ scope and counting unchanged; for ALT-5, a comparison in which adopters do not
 select themselves and no change in staffing or review policy coincides; for
 ALT-6b, a comparison with the unchanged AI-assisted workflow that counts the
 remedy's cost and the work it displaces.
+
+The card's occurrence part (pull requests per available reviewer; one firm) is
+`Open`, like its three causal parts. It is listed under *Occurrence, not
+cause* above, not in the table below. Of 13 sources, 1 reports a result
+consistent with the proposition and is blocked by measurement rivals; none is
+against it, none is null and 12 are not informative, nine for lack of the
+measure and three for lack of a measured indicator of AI use. The `Consistent`
+row leaves that label only when the brief records evidence that removes each
+rival that blocks it: for `denominator-undefined`, the source's rule for
+counting available reviewers and its window; for `definition-change` and
+`sample-change`, the counting rules and the counts in both periods; for
+`selective-reporting`, the measure for the other baselines and months. Whether
+the last three block the row is not settled between the two labellers. Route:
+the authors' public statistical code for that source, which has not been
+opened, or a second setting that reports the measure.
 
 | Hypothesis | Outcome the hypothesis needs | Rows: Supports / Weakens / Consistent / Not informative | Strongest test from public evidence | What the public evidence cannot tell apart | Route |
 | --- | --- | --- | --- | --- | --- |

@@ -240,6 +240,12 @@ arXiv text. No conflict is evident.
   Code, Review and Test evidence matrices (COD-1 `Cannot distinguish` / `Weak` (`kazemitabaar-novice-rct`)) and the
   assessment sentences that name this source; see the
   [C1 implementation record](../../governance/reviews/issue-146-2026-11-29-c1-implementation.md).
+- `report/appendices/mechanism-hypotheses.md`, HUM-3 matrices (entry added on
+  2026-12-26 under #236; the source has had a row there since 2026-12-25, under
+  #177). State on 2026-12-26, after the re-labelling under #236: mechanism
+  `Not informative` (`no-exposure`) / `Weak`. The matrices hold the current
+  labels. The register is a non-resetting `Current use` path, so no state or
+  date changes.
 
 ## Repository integration audit
 
