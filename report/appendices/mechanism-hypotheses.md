@@ -159,7 +159,10 @@ On 2026-12-25 #177 added 29 `Cannot distinguish` rows to the HUM-3 matrices
 from the sources of its search and from four earlier sources, and later that
 day two more for P-2026-40 after its final verification; no verdict
 changed. On 2026-12-26, after a check by a model outside the Claude family,
-the HUM-3 premise was lowered to `Open`; all three parts are `Open`.
+the HUM-3 premise was lowered to `Open`; all three parts are `Open`. Later
+that day the three HUM-3 matrices were re-labelled under #236 (`Consistent`
+and `Not informative` in place of `Cannot distinguish`; two rows became
+`Weakens`); no verdict changed.
 No full-chain **Plausible — triangulated** verdict
 is assigned. Under the derived verdicts, that verdict needs `Supports` rows of at
 least `Moderate` strength from two independence families with different study
@@ -3080,15 +3083,15 @@ or data collection is planned.
 ### Evidence gap map — comprehension asymmetry (cross-cutting card)
 
 Written for #177 on 2026-12-17 from the HUM-3 matrices and method fields; the
-row counts were updated on 2026-12-25 after the matrix update of AC-6 and on 2026-12-26 when the premise's one `Supports` row became `Cannot distinguish`. It
+row counts were updated on 2026-12-25 after the matrix update of AC-6 and on 2026-12-26 when the premise's one `Supports` row became `Cannot distinguish`, and again that day when the matrices were re-labelled under #236. It
 assigns no verdict and changes no matrix row. Row counts are per matrix; a
 source can appear in several matrices.
 
-| Hypothesis | Outcome the hypothesis needs | Rows: Supports / Weakens / Cannot distinguish | Strongest test from public evidence | What the public evidence cannot tell apart | Route |
+| Hypothesis | Outcome the hypothesis needs | Rows: Supports / Weakens / Consistent / Not informative | Strongest test from public evidence | What the public evidence cannot tell apart | Route |
 | --- | --- | --- | --- | --- | --- |
-| HUM-3 (premise: volume per receiver) | New content per receiving person and period | 0 / 0 / 13 | None available | More content per receiver caused by AI use against changed task mix or counting (ALT-3) and against adopter selection or staffing change (ALT-5); any handoff other than code to review | Primary data or a new study: content per receiver before and after measured AI use, at several handoffs |
-| HUM-3 (mechanism: comprehension as the binding limit, and its consequences) | The four responses scaled to volume, then later understanding and detection | 0 / 0 / 23 | None available | Comprehension as the limit against queueing or policy; a volume mechanism against delegated practice (HUM-1); content against count of changes (REV-1); overload against spare capacity or a working substitute (ALT-1) | Primary data or a new study: generation time against active comprehension time per unit of content, with a delayed understanding check |
-| HUM-3 (remedy: verifiable compression) | Intake time with later understanding or detection, and total effort | 0 / 0 / 13 | None available | Whether any of the five remedies helps against the unchanged workflow; benefit against displaced cost (ALT-6b) | A new study per remedy: the remedy against the unchanged AI-assisted workflow, with a delayed understanding or detection measure |
+| HUM-3 (premise: volume per receiver) | New content per receiving person and period | 0 / 1 / 4 / 8 | None available | More content per receiver caused by AI use against changed task mix or counting (ALT-3) and against adopter selection or staffing change (ALT-5); any handoff other than code to review | Primary data or a new study: content per receiver before and after measured AI use, at several handoffs |
+| HUM-3 (mechanism: comprehension as the binding limit, and its consequences) | The four responses scaled to volume, then later understanding and detection | 0 / 0 / 0 / 23 | None available | Comprehension as the limit against queueing or policy; a volume mechanism against delegated practice (HUM-1); content against count of changes (REV-1); overload against spare capacity or a working substitute (ALT-1) | Primary data or a new study: generation time against active comprehension time per unit of content, with a delayed understanding check |
+| HUM-3 (remedy: verifiable compression) | Intake time with later understanding or detection, and total effort | 0 / 1 / 1 / 11 | None available | Whether any of the five remedies helps against the unchanged workflow; benefit against displaced cost (ALT-6b) | A new study per remedy: the remedy against the unchanged AI-assisted workflow, with a delayed understanding or detection measure |
 
 ## Cross-cutting mechanisms
 
@@ -3230,7 +3233,10 @@ are now **Open**. On 2026-12-25 the matrices gained
 sources (see *Matrix update*, below); every new row is `Cannot distinguish`,
 and no verdict changed. Later on 2026-12-25 two more `Cannot distinguish` rows
 were added for P-2026-40 after its final verification (see *Rows for
-P-2026-40*, below).
+P-2026-40*, below). Later on 2026-12-26 the three matrices were re-labelled
+under the method of #236 (see *Re-labelling*, below): `Cannot distinguish` is
+replaced by `Consistent` or `Not informative`, two rows are now `Weakens`, and
+all three parts stay **Open**.
 
 **Part 1 — premise (volume per receiver).** *Prediction:* at a node or handoff
 where AI assistance is used upstream, the volume of new content that one
@@ -3406,25 +3412,27 @@ with either value.
 
 **Evidence matrix — HUM-3 (premise: volume per receiver) — verdict: Open**
 
-| Source | Direction | Strength | Independence family |
-| --- | --- | --- | --- |
-| P-2026-12 | Cannot distinguish | Weak | cmu-vasilescu-group |
-| P-2025-11 | Cannot distinguish | Weak | faros-vendor-telemetry |
-| P-2026-04 | Cannot distinguish | Weak | jellyfish-firm-telemetry |
-| P-2026-16 | Cannot distinguish | Weak | linux-foundation-survey |
-| P-2025-03 | Cannot distinguish | Weak | xu-oss-did |
-| P-2026-31 | Cannot distinguish | Weak | copilot-review-maintainer-panel |
-| P-2026-32 | Cannot distinguish | Weak | aidev-agent-prs |
-| P-2026-33 | Cannot distinguish | Weak | meta-internal-telemetry |
-| P-2026-34 | Cannot distinguish | Weak | fang-chat-log-repositories |
-| P-2026-35 | Cannot distinguish | Weak | aidev-agent-prs |
-| P-2026-38 | Cannot distinguish | Moderate | martin-lopez-comprehension-crossover |
-| P-2026-41 | Cannot distinguish | Weak | tufano-automated-review-experiment |
-| P-2026-42 | Cannot distinguish | Weak | meta-internal-telemetry |
+| Source | Direction | Reason | Strength | Independence family |
+| --- | --- | --- | --- | --- |
+| P-2026-12 | Consistent | neighbour, ALT-3, ALT-5 | Weak | cmu-vasilescu-group |
+| P-2025-11 | Consistent | neighbour, ALT-3, ALT-5 | Weak | faros-vendor-telemetry |
+| P-2026-04 | Consistent | neighbour, ALT-3, ALT-5 | Weak | jellyfish-firm-telemetry |
+| P-2026-16 | Not informative | no-exposure | Weak | linux-foundation-survey |
+| P-2025-03 | Not informative | no-exposure | Weak | xu-oss-did |
+| P-2026-31 | Not informative | no-exposure | Weak | copilot-review-maintainer-panel |
+| P-2026-32 | Weakens | — | Weak | aidev-agent-prs |
+| P-2026-33 | Consistent | neighbour, ALT-3, ALT-5 | Weak | meta-internal-telemetry |
+| P-2026-34 | Not informative | mixed-results | Weak | fang-chat-log-repositories |
+| P-2026-35 | Not informative | mixed-results | Weak | aidev-agent-prs |
+| P-2026-38 | Not informative | no-exposure | Moderate | martin-lopez-comprehension-crossover |
+| P-2026-41 | Not informative | no-exposure | Weak | tufano-automated-review-experiment |
+| P-2026-42 | Not informative | no-exposure | Weak | meta-internal-telemetry |
 
 **Assessment —** direction: Open · certainty: Not assessed · derived: yes
 
 **Pre-registration —** record: retrospective · date: 2026-12-17 · post hoc: lists of neighbouring measures and the expected test type written after the results were known
+
+**Coherence —** supports: 0/0 · consistent: 4/4 · against: 1/1 · null: 0 · not informative: 8 · blocked by: ALT-3 ×4; ALT-5 ×4; neighbour ×4
 
 *Mechanism and consequences.* No registered brief records a measure of comprehension rate
 or active checking time against volume per receiver, so every row cannot
@@ -3497,33 +3505,37 @@ would be `Strong`" in the rubric's second derivation rule. The independent revie
 
 **Evidence matrix — HUM-3 (mechanism: comprehension as the binding limit, and its consequences) — verdict: Open**
 
-| Source | Direction | Strength | Independence family |
-| --- | --- | --- | --- |
-| P-2026-12 | Cannot distinguish | Weak | cmu-vasilescu-group |
-| P-2026-04 | Cannot distinguish | Weak | jellyfish-firm-telemetry |
-| P-2025-11 | Cannot distinguish | Weak | faros-vendor-telemetry |
-| P-2026-16 | Cannot distinguish | Weak | linux-foundation-survey |
-| P-2025-02 | Cannot distinguish | Weak | metr-horizon |
-| P-2026-05 | Cannot distinguish | Weak | shen-tamkin-rct |
-| P-2026-14 | Cannot distinguish | Weak | balepur-comprehension-rct |
-| P-2026-15 | Cannot distinguish | Weak | bergh-novice-rct |
-| P-2023-03 | Cannot distinguish | Weak | kazemitabaar-novice-rct |
-| P-2026-10 | Cannot distinguish | Moderate | gardella-pairing-study |
-| P-2026-11 | Cannot distinguish | Weak | singh-hint-writing-study |
-| P-2026-31 | Cannot distinguish | Weak | copilot-review-maintainer-panel |
-| P-2026-32 | Cannot distinguish | Weak | aidev-agent-prs |
-| P-2026-33 | Cannot distinguish | Weak | meta-internal-telemetry |
-| P-2026-34 | Cannot distinguish | Weak | fang-chat-log-repositories |
-| P-2026-35 | Cannot distinguish | Weak | aidev-agent-prs |
-| P-2026-36 | Cannot distinguish | Weak | khojah-label-eye-tracking |
-| P-2026-37 | Cannot distinguish | Weak | collante-chatgpt-pr-comparison |
-| P-2026-38 | Cannot distinguish | Moderate | martin-lopez-comprehension-crossover |
-| P-2026-39 | Cannot distinguish | Weak | ivie-explanation-experiment |
-| P-2026-41 | Cannot distinguish | Weak | tufano-automated-review-experiment |
-| P-2026-42 | Cannot distinguish | Weak | meta-internal-telemetry |
-| P-2026-40 | Cannot distinguish | Weak | grandel-comcat-experiment |
+| Source | Direction | Reason | Strength | Independence family |
+| --- | --- | --- | --- | --- |
+| P-2026-12 | Not informative | no-exposure | Weak | cmu-vasilescu-group |
+| P-2026-04 | Not informative | no-exposure | Weak | jellyfish-firm-telemetry |
+| P-2025-11 | Not informative | no-exposure | Weak | faros-vendor-telemetry |
+| P-2026-16 | Not informative | no-exposure | Weak | linux-foundation-survey |
+| P-2025-02 | Not informative | no-exposure | Weak | metr-horizon |
+| P-2026-05 | Not informative | no-exposure | Weak | shen-tamkin-rct |
+| P-2026-14 | Not informative | no-exposure | Weak | balepur-comprehension-rct |
+| P-2026-15 | Not informative | no-exposure | Weak | bergh-novice-rct |
+| P-2023-03 | Not informative | no-exposure | Weak | kazemitabaar-novice-rct |
+| P-2026-10 | Not informative | no-exposure | Moderate | gardella-pairing-study |
+| P-2026-11 | Not informative | no-exposure | Weak | singh-hint-writing-study |
+| P-2026-31 | Not informative | no-exposure | Weak | copilot-review-maintainer-panel |
+| P-2026-32 | Not informative | no-exposure | Weak | aidev-agent-prs |
+| P-2026-33 | Not informative | no-exposure | Weak | meta-internal-telemetry |
+| P-2026-34 | Not informative | no-exposure | Weak | fang-chat-log-repositories |
+| P-2026-35 | Not informative | no-exposure | Weak | aidev-agent-prs |
+| P-2026-36 | Not informative | no-exposure | Weak | khojah-label-eye-tracking |
+| P-2026-37 | Not informative | no-exposure | Weak | collante-chatgpt-pr-comparison |
+| P-2026-38 | Not informative | no-exposure | Moderate | martin-lopez-comprehension-crossover |
+| P-2026-39 | Not informative | no-exposure | Weak | ivie-explanation-experiment |
+| P-2026-41 | Not informative | no-exposure | Weak | tufano-automated-review-experiment |
+| P-2026-42 | Not informative | no-exposure | Weak | meta-internal-telemetry |
+| P-2026-40 | Not informative | no-measure | Weak | grandel-comcat-experiment |
 
 **Assessment —** direction: Open · certainty: Not assessed · derived: yes
+
+**Pre-registration —** record: retrospective · date: 2026-12-17 · post hoc: lists of neighbouring measures and the expected test type written after the results were known
+
+**Coherence —** supports: 0/0 · consistent: 0/0 · against: 0/0 · null: 0 · not informative: 23 · blocked by: —
 
 *Remedy.* No registered source compares any of the five remedies with the
 unchanged AI-assisted workflow on intake time together with later
@@ -3578,23 +3590,27 @@ from briefs without checklists, had `Weak` and `Moderate` for this row. A
 
 **Evidence matrix — HUM-3 (remedy: verifiable compression) — verdict: Open**
 
-| Source | Direction | Strength | Independence family |
-| --- | --- | --- | --- |
-| P-2026-13 | Cannot distinguish | Weak | kaufman-assertion-study |
-| P-2026-12 | Cannot distinguish | Weak | cmu-vasilescu-group |
-| P-2024-03 | Cannot distinguish | Weak | beko-case-study |
-| P-2026-08 | Cannot distinguish | Weak | usi-review-comparison |
-| P-2026-17 | Cannot distinguish | Weak | broccia-inspection-experiment |
-| P-2026-07 | Cannot distinguish | Weak | tencent-alarm-triage |
-| P-2026-31 | Cannot distinguish | Weak | copilot-review-maintainer-panel |
-| P-2026-33 | Cannot distinguish | Weak | meta-internal-telemetry |
-| P-2026-37 | Cannot distinguish | Weak | collante-chatgpt-pr-comparison |
-| P-2026-39 | Cannot distinguish | Weak | ivie-explanation-experiment |
-| P-2026-41 | Cannot distinguish | Weak | tufano-automated-review-experiment |
-| P-2026-42 | Cannot distinguish | Weak | meta-internal-telemetry |
-| P-2026-40 | Cannot distinguish | Weak | grandel-comcat-experiment |
+| Source | Direction | Reason | Strength | Independence family |
+| --- | --- | --- | --- | --- |
+| P-2026-13 | Weakens | — | Weak | kaufman-assertion-study |
+| P-2026-12 | Not informative | no-exposure | Weak | cmu-vasilescu-group |
+| P-2024-03 | Not informative | no-exposure | Weak | beko-case-study |
+| P-2026-08 | Not informative | no-exposure | Weak | usi-review-comparison |
+| P-2026-17 | Not informative | no-exposure | Weak | broccia-inspection-experiment |
+| P-2026-07 | Not informative | no-exposure | Weak | tencent-alarm-triage |
+| P-2026-31 | Not informative | no-exposure | Weak | copilot-review-maintainer-panel |
+| P-2026-33 | Consistent | neighbour, ALT-6b | Weak | meta-internal-telemetry |
+| P-2026-37 | Not informative | no-exposure | Weak | collante-chatgpt-pr-comparison |
+| P-2026-39 | Not informative | no-exposure | Weak | ivie-explanation-experiment |
+| P-2026-41 | Not informative | no-exposure | Weak | tufano-automated-review-experiment |
+| P-2026-42 | Not informative | no-exposure | Weak | meta-internal-telemetry |
+| P-2026-40 | Not informative | no-exposure | Weak | grandel-comcat-experiment |
 
 **Assessment —** direction: Open · certainty: Not assessed · derived: yes
+
+**Pre-registration —** record: retrospective · date: 2026-12-17 · post hoc: lists of neighbouring measures and the expected test type written after the results were known
+
+**Coherence —** supports: 0/0 · consistent: 1/1 · against: 1/1 · null: 0 · not informative: 11 · blocked by: ALT-6b ×1; neighbour ×1
 
 **Matrix update after the search and intake (#177 AC-6), 2026-12-25.** The
 three matrices gain 29 rows from 15 sources: the eleven sources of the #177
@@ -3783,6 +3799,67 @@ not edited here, and its next change aligns it. Whether an observed
 rise can be graded separately from its cause is the question of
 [#236](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236).
 
+**Re-labelling under #236, 2026-12-26.** The three matrices now use the
+directions `Consistent` and `Not informative` in place of `Cannot distinguish`
+([method](../../governance/hypothesis-evaluation.md#consistent-and-not-informative)),
+with a `Reason` column and a coherence line of counts. Two labellers on
+different models (`claude-sonnet-5-6` and `claude-opus-5-6`) each labelled all
+49 rows from the briefs and the pre-registration record
+([record](../../governance/reviews/issue-236-2026-12-26-hum3-relabelling.md)).
+They gave the same direction to 47 of the 49 rows (premise 11 of 13, mechanism
+23 of 23, remedy 13 of 13). On the two rows where they differed the more
+cautious label stands until the maintainer resolves it. The labellers were
+not blind to earlier labels: several of the briefs they read state the earlier
+`Cannot distinguish` or `Supports` for this card. No source was read again and
+no strength changed. The lines of earlier dates in this card that say every
+row is `Cannot distinguish` describe the matrices as they stood then.
+
+- *Premise.* The premise is `Open`. Of 13 sources, 4 report results consistent
+  with it, each on a neighbour of the outcome and each also predicted by ALT-3
+  and ALT-5 (P-2026-12, P-2025-11, P-2026-04, P-2026-33); 1 is against it, none
+  is null and 8 are not informative. The row against it is P-2026-32
+  (`Weakens`, `Weak`, rated twice): after a repository's first agent-authored
+  pull request, median review turnaround, a named neighbour, fell within
+  reviewers from 20.43 to 16.75 hours, and against control repositories the
+  difference (−1.54 hours) did not survive correction for multiple testing.
+  One labeller read this row as `Not informative` (`null-imprecise`); the
+  contrary label prevails. Six rows are not informative because the source does
+  not measure AI use upstream of the handoff (P-2026-16, P-2025-03, P-2026-31,
+  P-2026-38, P-2026-41, P-2026-42). Two are not informative because their
+  results point in different directions: in P-2026-34 pull requests opened per
+  repository rose while commits and merged pull requests fell, and in P-2026-35
+  time to review rose while monthly median pull-request size stayed flat (one
+  labeller read P-2026-35 as `Consistent`). A single `Weak` row against does
+  not grade the part, so the assessment line is unchanged.
+- *Mechanism.* The mechanism is `Open`. No source measures the pre-registered
+  exposure, volume per receiver against the checking time available to that
+  receiver, so all 23 rows are not informative; none is consistent, against or
+  null. By both labellers' notes, 11 of the 23 report a named neighbour moving
+  in the predicted direction and three report one that does not (P-2025-02 and
+  P-2026-37 against it, P-2023-03 with no difference detected); none of these
+  counts either way, because the exposure test is applied alike to every row.
+  The labellers gave different reason codes to four rows (P-2026-39,
+  P-2026-40, P-2026-41, P-2026-42: `other-part` against `no-exposure` or
+  `no-measure`); the matrix carries the second labeller's codes until this is
+  resolved.
+- *Remedy.* The remedy is `Open`. Of 13 sources, 1 reports a result consistent
+  with it, on a neighbour and also predicted by ALT-6b (P-2026-33); 1 is
+  against it, none is null and 11 are not informative. The row against it is
+  P-2026-13 (`Weakens`, `Weak`, rated twice): generated comments on
+  LLM-generated assertions brought no detected gain in accuracy and longer
+  response times (94.3 s with no comment, 105.3 to 114.5 s with one). The 11
+  rows are not informative because the source does not give a specified remedy
+  to receivers of AI-assisted output and compare it with the same workflow
+  without it. Both labellers noted that this strict reading leaves out more
+  unfavourable than favourable results: if the remedy only had to be given to
+  a receiver, whatever the input, one labeller would label P-2026-08 and
+  P-2026-42 `Weakens` and P-2024-03 and P-2026-17 `Weakens` or
+  `Not informative`. Which reading holds is put to the maintainer.
+
+The briefs of P-2026-32 and P-2026-13 still say `Cannot distinguish` for this
+card, and the brief of P-2026-12 still says `Supports` for the premise; the
+briefs are not edited here, and each is aligned at its next change.
+
 **Method fields, #177, 2026-12-17.**
 
 *Premise.*
@@ -3795,8 +3872,8 @@ rise can be graded separately from its cause is the question of
 - Outcome: new content per receiving person and period.
 - Test type: none available since 2026-12-26 (straw in the wind on 2026-12-17). One firm's series has pull requests per
   available reviewer and pull-request size both rising; content per reviewer is not
-  measured as such, the count includes pull requests that no human reviewed, and the series is not attributed to AI use. Every row is
-  `Cannot distinguish`.
+  measured as such, the count includes pull requests that no human reviewed, and the series is not attributed to AI use. Since the
+  re-labelling of 2026-12-26 no row is `Supports`: four are `Consistent`, one is `Weakens` and eight are `Not informative`.
 - System links: Code to Review, the one handoff with registered observations
   (inferred for every other handoff).
 
@@ -3809,8 +3886,8 @@ rise can be graded separately from its cause is the question of
 - Outcome: the four responses scaled to volume per receiver, then later
   understanding and detection.
 - Test type: none available. Waiting, coverage and understanding are observed
-  separately; none is measured against volume per receiver. Every row is
-  `Cannot distinguish`.
+  separately; none is measured against volume per receiver. Since the
+  re-labelling of 2026-12-26 every row is `Not informative`.
 - System links: shallower checking would lower later understanding (HUM-1) and
   detection (REV-1, TST-1), and displaced work links to HUM-2 (inferred).
 
@@ -3820,7 +3897,8 @@ rise can be graded separately from its cause is the question of
 - Mechanism: a representation that can be checked against the artifact replaces
   reading without moving the verification elsewhere.
 - Outcome: intake time with later understanding or detection, and total effort.
-- Test type: none available. Every row is `Cannot distinguish`.
+- Test type: none available. Since the re-labelling of 2026-12-26 one row is
+  `Consistent`, one is `Weakens` and eleven are `Not informative`.
 - System links: each remedy displaces work to another role or node (ALT-6b)
   (inferred).
 
@@ -3831,7 +3909,7 @@ cluster issues (#147, #148, #149) and the #143 update (all by 2026-12-25).
 P-2026-12, on which the premise's only `Supports` row rested until 2026-12-26, was re-read from arXiv v4 and verified again on 2026-12-25.
 On 2026-12-26 the repository's Codex review, a model outside the Claude family, was asked about the premise verdict and its matrix and answered that it found no "major issues"; it gave no reasons ([record](../../governance/reviews/issue-177-2026-12-26-hum3-model-diversity-check.md)).
 Later that day a second reviewer outside the Claude family answered five claims with reasons and disagreed with the verdict, and the premise was lowered to `Open` (see *Outside check and change of the premise verdict*, above).
-What remains: the maintainer's acceptance (AC-8). Parts with no public test are routed
+The maintainer accepted #177 on 2026-12-26 and it is closed. The matrices were re-labelled the same day under [#236](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236), which also plans a separate occurrence part for the review-load observations. Parts with no public test are routed
 to primary data or a new published study in the gap map; no pilot or data
 collection is planned.
 

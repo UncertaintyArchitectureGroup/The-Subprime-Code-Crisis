@@ -1,0 +1,23 @@
+record_version = 1
+title = "Issue #236 (AC-5): the three HUM-3 matrices re-labelled under the new method, with two labellings and the agreement rate"
+primary_flow = "Pilot of the #236 method on HUM-3: every Cannot distinguish row of the premise, mechanism and remedy matrices labelled twice, by two models that did not write the rows, as Consistent or Not informative with a reason; two rows became Weakens (a reassessment under E1 to E6, strength rated twice, both Weak); coherence lines added; all three parts stay Open; small validator fixes carried over from the reviews of PR #238; no source original read, no brief, strength or source state changed"
+human_decision = "On 2026-12-26 the maintainer chose 'First three, pilot on HUM-3' in #236 and approved the rule text; after merging PR #238 the maintainer wrote 'Готово'. Three questions the pilot raised are put to the maintainer with this change and are not decided by it."
+# Placeholder until the independent review of this change is filed.
+independent_review = "Review unavailable"
+
+[changelog]
+decision = "Updated"
+reason = "Readers see the three HUM-3 matrices in the new five-column form, two rows that now count against a part, a coherence line under each matrix and a dated paragraph in the card."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "doctrine", "repository-architecture", "reader-navigation", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
+
+[synchronization.non_applicable]
+doctrine = "No term, claim class, claim boundary or attribution text changes."
+repository-architecture = "Uses the existing per-hypothesis card layout, register build, validator and review-record layers."
+reader-navigation = "README.md, report navigation and every anchor other files link to are unchanged."
+source-registry = "No registry row or state changes."
+evidence = "No brief changes; the briefs of P-2026-32 and P-2026-13 still say Cannot distinguish for HUM-3 and that of P-2026-12 still says Supports for the premise, which the card, the record and governance/memory.md name; each is aligned at its next change."
+evidence-indexes = "No classification or index entry changes."
+references = "REFERENCES.md is unchanged."
+protocols = "No protocol relies on these rows; no data collection is planned."

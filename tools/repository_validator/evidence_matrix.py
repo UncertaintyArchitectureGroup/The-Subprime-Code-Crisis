@@ -548,7 +548,7 @@ def _reason_issue(direction, reason, occurrence, known_ids, own_id=None) -> str 
                     + ", ".join(MEASUREMENT_CODES)
                     + f"); not {item!r}"
                 )
-        elif item == own_id:
+        elif item == own_id or _base_id(item) == own_id:
             return f"a hypothesis does not block its own row: {item!r}"
         elif not (
             _HYPOTHESIS_ID_RE.fullmatch(item)
@@ -1126,7 +1126,7 @@ def _prose_sentences(active_lines, label_lines) -> list[tuple[int, str]]:
             flush()
         if not current:
             start_line = source_line.line
-        current.append(stripped)
+        current.append(stripped.lstrip("> ").strip() if stripped.startswith(">") else stripped)
     flush()
     return sentences
 

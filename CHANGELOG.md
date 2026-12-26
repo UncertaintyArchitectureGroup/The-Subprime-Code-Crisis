@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-26 — #236: HUM-3 matrices re-labelled under the new method (pilot)
+
+- The three HUM-3 matrices now have a `Reason` column and use `Consistent` and `Not informative` in place of `Cannot distinguish`, with a coherence line of counts under each. Two models that did not write the rows labelled all 49 rows separately and gave the same direction to 47; both tables and the comparison are in `governance/reviews/issue-236-2026-12-26-hum3-relabelling.md`.
+- All three parts stay `Open`. Premise: 4 rows consistent with it (each on a neighbouring measure and also predicted by ALT-3 and ALT-5), 1 against, 8 not informative. Mechanism: all 23 not informative, because no source measures volume per receiver against the checking time available. Remedy: 1 consistent, 1 against, 11 not informative.
+- Two rows now count against a part, both `Weak` after a double strength rating: P-2026-32 for the premise (review turnaround fell after agent-authored pull requests arrived) and P-2026-13 for the remedy (generated comments brought no detected accuracy gain and longer response times).
+- Three questions are put to the maintainer and not decided here: whether a result against the prediction counts when the source does not measure the pre-registered exposure; which reason code applies when two fit; and the two rows on which the labellers differed.
+- Validator: a system-model link that names a hypothesis whose only matrices are occurrence parts is rejected in any citation form; a row cannot be blocked by a sub-hypothesis of its own ID; the wording check reads blockquotes.
+
 ## 2026-12-26 — #236: method — consistent evidence made visible, occurrence graded apart from cause
 
 - An evidence matrix can be re-labelled: `Cannot distinguish` is replaced by `Consistent` (the result is what the hypothesis predicts, but a named rival predicts it too, or the measure is a neighbour) or `Not informative` (with a reason code), in a new `Reason` column. Both count for nothing in a verdict. A coherence line under the matrix counts supporting, consistent, contrary, null and uninformative rows and the reasons that block the consistent ones.

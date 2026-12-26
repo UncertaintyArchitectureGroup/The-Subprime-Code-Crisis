@@ -43,7 +43,7 @@ from __future__ import annotations
 import re
 from dataclasses import dataclass
 
-from .evidence_matrix import names_occurrence
+from .evidence_matrix import hypothesis_ids, names_occurrence
 
 VERDICTS = (
     "Plausible — triangulated",
@@ -206,9 +206,11 @@ def validate_system_model(text: str) -> tuple[ModelIssue, ...]:
         support = cells[-1]
         if "inferred" not in support.lower() and not _ID_RE.search(support):
             issues.append(ModelIssue("system-model-support-missing", f"{cells[0]}: name a hypothesis ID and verdict, or mark it inferred", number))
+        # Every hypothesis ID in the cell counts, with or without a verdict
+        # beside it: a bare ID would otherwise pass as support.
         cites_occurrence = names_occurrence(support) or any(
-            cite.group(1) in occurrence_ids and cite.group(1) not in by_id
-            for cite in _CITE_RE.finditer(support)
+            cited in occurrence_ids and cited not in by_id
+            for cited in hypothesis_ids(support)
         )
         if cites_occurrence:
             issues.append(ModelIssue("system-model-occurrence", f"{cells[0]}: an occurrence part does not support a link of the system model; cite a causal part or mark the link inferred", number))

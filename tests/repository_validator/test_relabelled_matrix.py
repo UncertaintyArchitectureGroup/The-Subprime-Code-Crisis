@@ -398,6 +398,15 @@ class OccurrencePartTests(unittest.TestCase):
         )
         text = card(rows, OPEN_LINE, [PRE, coherence])
         self.assertIn("evidence-matrix-reason-invalid", codes(text))
+        suffixed = card(rows.replace("COD-1", "COD-1a"), OPEN_LINE,
+                        [PRE, coherence.replace("COD-1", "COD-1a")])
+        self.assertIn("evidence-matrix-reason-invalid", codes(suffixed))
+
+    def test_attribution_in_a_blockquote_is_rejected(self) -> None:
+        text = self.occurrence(
+            prose="> The COD-1 occurrence part rose due\n> to AI use."
+        ) + occurrence_summary("Provisional support", "Low", "imprecision")
+        self.assertIn("occurrence-attribution", codes(text))
 
     def test_retrospective_occurrence_names_risk_of_bias(self) -> None:
         text = self.occurrence(lines=[RETRO, OCC_COHERENCE]) + occurrence_summary(

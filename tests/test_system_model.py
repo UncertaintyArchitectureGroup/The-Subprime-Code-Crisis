@@ -68,9 +68,15 @@ class SystemModelTest(unittest.TestCase):
             self.assertIn("system-model-occurrence", codes(text), cell)
 
     def test_id_with_only_occurrence_matrices_supports_no_link(self) -> None:
-        for part in ("occurrence: pull requests per reviewer; one firm", "Occurrence: x; y"):
+        for part, cell in (
+            ("occurrence: pull requests per reviewer; one firm", "COD-1, Provisional support"),
+            ("Occurrence: x; y", "COD-1, Provisional support"),
+            # A bare ID, or an ID with a verdict in another form (PR #238 review).
+            ("occurrence: pull requests per reviewer; one firm", "COD-1"),
+            ("occurrence: pull requests per reviewer; one firm", "COD-1 is at Provisional support"),
+        ):
             text = MODEL.replace(
-                "COD-1 (activity), Provisional support", "COD-1, Provisional support"
+                "COD-1 (activity), Provisional support", cell
             ).replace(
                 "**Evidence matrix — COD-1 (activity) — verdict: Provisional support**",
                 f"**Evidence matrix — COD-1 ({part}) — verdict: Provisional support**",
