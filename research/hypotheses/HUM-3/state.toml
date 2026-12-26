@@ -6,5 +6,5 @@ owning_issue = 177
 # Workflow fields: set by the hypothesis-steward when it next works on this hypothesis.
 # review_rounds is added once a review round is recorded.
 stage = "review"
-next_action = "The maintainer's acceptance of #177 (AC-8)"
+next_action = "The maintainer's acceptance of #177 (AC-8), including whether the Codex answer is enough for the model-diversity rule"
 blocked_on = ""

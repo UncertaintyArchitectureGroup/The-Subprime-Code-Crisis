@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "12bf4f01f447327e29b51859b703afa184c029434e0ec92863da73dbecdb9152",
+    "digest": "707d16c96a03d4b53226d56c7d49633f6ad75fa147cb0811f121472f0fe91eda",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "972d27879ef4fff78302e4b8bc2f9651b06dc07acb6389315f328229cf735dc7"
+        "sha256": "0acf74a0dc4e42220bd3813ec76c7e52db78145984cbf29ba0f269234290a52d"
       },
       {
         "path": "CITATION.cff",
@@ -842,7 +842,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "97e5ca03442e2a28f98fa84757a381f23f8fdc1c6dfa0ca02954bc92da9ba982"
+        "sha256": "73ad45ca6c64f78e0117ceeb7e26f47579a39b2e01bb247033e66358f821a0dd"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -2152,7 +2152,12 @@
       {
         "path": "governance/reviews/issue-177-2026-12-26-hum3-model-diversity-check.md",
         "identity_mode": "content",
-        "sha256": "74ae29604b24bdb5c22b54bbca60f01509a640e03e07fbb991800cd46b61321a"
+        "sha256": "1c5dcbaab1e2326585a85d3ecf2a3e85929ec98b450db5dcb58872022f2317b5"
+      },
+      {
+        "path": "governance/reviews/issue-177-2026-12-26-hum3-model-diversity-review-1.md",
+        "identity_mode": "content",
+        "sha256": "20eb1b300a652ded89ab92281868330b4381e7bea8cd905a7b3d4dafe18fdee3"
       },
       {
         "path": "governance/reviews/issue-181-2026-12-14-derived-verdicts-review-1.md",
@@ -3307,7 +3312,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "bbf662e3f23e2f929540faa79e53a4266bfea00fa718c3a7a38b286247388261"
+        "sha256": "40fb6c50d5fd1853b4dfe11f13c12833c84afb3e676b400791453d9acd1f8371"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -3582,7 +3587,7 @@
       {
         "path": "research/hypotheses/HUM-3/card.md",
         "identity_mode": "content",
-        "sha256": "819e37041cea80534aac16f98d22390c7f72686ff2dbcb72c2a18609230c792b"
+        "sha256": "95fac42a8e2db6bd398eb438ddfd4f8ecd5df0ed47f0e3a734b73d0541b156fc"
       },
       {
         "path": "research/hypotheses/HUM-3/matrix-mechanism.md",
@@ -3602,7 +3607,7 @@
       {
         "path": "research/hypotheses/HUM-3/state.toml",
         "identity_mode": "content",
-        "sha256": "78b305de38a484273afb5d7317fb7862cf833c9864bf0edbfe7e732dca6a97d1"
+        "sha256": "a02ca3f27aa53644df26098a572c55b9cc22179457464ee9c3e3498db142aaf1"
       },
       {
         "path": "research/hypotheses/INT-1/matrix-main.md",
@@ -8756,6 +8761,13 @@
     {
       "path": "governance/reviews/issue-177-2026-12-26-hum3-model-diversity-check.md",
       "title": "Issue #177 (HUM-3): model-diversity check — sample and questions for a reviewer outside the Claude family",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-26-hum3-model-diversity-review-1.md",
+      "title": "Issue #177 (HUM-3): record of the model-diversity check - independent review 1",
       "instructions": [
         "AGENTS.md"
       ]

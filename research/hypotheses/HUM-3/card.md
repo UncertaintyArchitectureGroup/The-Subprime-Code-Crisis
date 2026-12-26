@@ -521,7 +521,7 @@ has completed the bounded Flow E search, the Flow A intake of the accepted
 sources, the matrix update of 2026-12-25, the per-node lines in the
 cluster issues (#147, #148, #149) and the #143 update (all by 2026-12-25).
 P-2026-12, on which the premise's only `Supports` row rests, was re-read from arXiv v4 and verified again on 2026-12-25.
-On 2026-12-26 the repository's Codex review, a model outside the Claude family, was asked about the premise verdict and its matrix and raised no objection; it gave no reasons ([record](../../governance/reviews/issue-177-2026-12-26-hum3-model-diversity-check.md)).
-What remains: the maintainer's acceptance (AC-8). Parts with no public test are routed
+On 2026-12-26 the repository's Codex review, a model outside the Claude family, was asked about the premise verdict and its matrix and answered that it found no "major issues"; it gave no reasons ([record](../../governance/reviews/issue-177-2026-12-26-hum3-model-diversity-check.md)).
+What remains: the maintainer's acceptance (AC-8), including whether that answer is enough for the model-diversity rule. Parts with no public test are routed
 to primary data or a new published study in the gap map; no pilot or data
 collection is planned.

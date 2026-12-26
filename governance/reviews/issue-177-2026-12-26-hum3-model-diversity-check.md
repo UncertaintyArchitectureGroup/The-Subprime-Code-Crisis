@@ -13,8 +13,11 @@ this change, from the reviewer's own words.
 `governance/independent-review.md` (*Model diversity*, #163 M9) asks that,
 once per research cluster, a human or a model outside the Claude family
 checks a sample of the verdicts of at least `Provisional support` and their
-matrices. Every author, rater and reviewer of HUM-3 so far is a Claude-family
-model. On 2026-12-26 the maintainer chose "Wait for Codex" on a decision card
+matrices. Every author, strength rater and independent reviewer of HUM-3 recorded so
+far is a Claude-family model. The automatic Codex review also ran on earlier
+HUM-3 pull requests (it raised one finding each on #207 and #227, both about
+review procedure), but it was not asked to check the verdict as this rule
+asks. On 2026-12-26 the maintainer chose "Wait for Codex" on a decision card
 about the missing check, so the check is asked of the repository's Codex
 review (a model outside the Claude family) on the pull request that carries
 this record.
@@ -68,20 +71,33 @@ at `Very low` certainty. The sample is that verdict whole:
   request, whose description lists the five questions; then a manual request
   in a comment (07:40 UTC) to answer the five questions in words after
   reading the card paragraph, the premise matrix, the brief and the verdict
-  rules, and to say explicitly whether it agrees with the verdict.
-- **What it answered:** the first run ended with a thumbs-up reaction and no
-  text (the review's own notice says this means no findings). The second run
-  took about two minutes forty seconds and answered, in full: "Codex Review:
-  Didn't find any major issues. Another round soon, please!" for reviewed
-  commit `8fd8d62081`. It left no inline comment.
-- **Limits.** The reviewer gave no reasons and did not answer the five
-  questions one by one, so the record cannot show which files it read or how
+  rules, and, if it agrees with the verdict, to say so explicitly and give
+  reasons.
+- **What it answered:** one text answer, at 07:42:58 UTC, about two minutes
+  fifty seconds after the manual request: "Codex Review: Didn't find any major
+  issues. Another round soon, please!" for reviewed commit `8fd8d62081`. It
+  left no inline comment. At 07:43:02 UTC the bot added a thumbs-up reaction
+  to the pull request; its notice says it does so once all reviews finish with
+  no findings. No separate result of the automatic run is shown: the bot's
+  summary comment lists the latest run only. During the author's session, at
+  about 07:40 UTC and before the manual request, the summary comment showed
+  the automatic run as completed with no findings and the pull request
+  carried a thumbs-up reaction dated 07:39:56 UTC; this was observed in the
+  session and is no longer visible on GitHub.
+- **Limits.** The reviewer gave no reasons, did not say that it agrees with
+  the verdict and did not answer the five questions one by one, so the record cannot show which files it read or how
   it weighed `Supports` against `Cannot distinguish`. Its answer is that of a
-  pull-request review; the diff of the reviewed commit holds this record and
-  not the card, the matrix or the brief, which it had to open in the
-  repository. The result is therefore: a reviewer outside the Claude family
-  was asked about the sample and raised no objection. It is not a reasoned
+  pull-request review; the diff of the reviewed commit holds this record, the
+  work record and Repository Intelligence output, and not the card, the
+  matrix or the brief, which it would have had to open in the repository. The
+  result is therefore: a reviewer outside the Claude family was asked about
+  the sample and answered that it found no "major issues". It is not a reasoned
   confirmation of the verdict.
+- **Timing.** The rule asks for this check before the cluster's verdicts are
+  merged. The premise verdict reached `main` on 2026-12-17 (PR #207) without
+  it, so this check comes after merge. HUM-3 is a cross-cutting card whose
+  `cluster` field is empty; this record takes the hypothesis as the unit of
+  the check.
 - **Effect.** No verdict, row, direction or strength changes. Whether this
   result is enough for the rule is the maintainer's decision at the
   acceptance of #177.
