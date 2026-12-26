@@ -101,3 +101,35 @@ at `Very low` certainty. The sample is that verdict whole:
 - **Effect.** No verdict, row, direction or strength changes. Whether this
   result is enough for the rule is the maintainer's decision at the
   acceptance of #177.
+
+## Addendum — 2026-12-26, third request
+
+Added after independent review 2 of this record; this section has not been
+independently reviewed.
+
+On 2026-12-26 the maintainer chose "Ask Codex once more" on a decision card
+about whether the answer above is enough. Two further comments were posted on
+pull request #235:
+
+- 08:08:19 UTC: a request for written answers to the five questions as a
+  task without file changes. The bot replied at 08:08:25 UTC: "Starting
+  coding tasks from PR comments is currently unavailable. To request a code
+  review, comment `@codex review`."
+- 08:08:38 UTC: a review request that named the files to read, restated the
+  five questions as five statements (the premise paragraph claims something
+  the brief does not support; the P-2026-12 row should be `Cannot
+  distinguish`; `Weak` is the wrong strength; the verdict should be `Open`; a
+  rival explanation is handled wrongly or is missing), asked for a finding
+  with reasons for each statement the reviewer judges to be the case, and
+  said that no finding would be recorded as: the reviewer read these files
+  and judges that none of the five statements is the case.
+
+The bot answered at 08:10:20 UTC, in full: "Codex Review: Didn't find any
+major issues. Swish!" for reviewed commit `4ac40005c6`, with no inline
+comment, and added a thumbs-up reaction at 08:10:24 UTC.
+
+What this adds: asked in a form where disagreement had to be reported as a
+finding, the reviewer outside the Claude family reported none. What it does
+not add: reasons, or evidence of which files were read. The limits and the
+timing stated under *Result* stand, and whether this is enough for the rule
+remains the maintainer's decision at the acceptance of #177.

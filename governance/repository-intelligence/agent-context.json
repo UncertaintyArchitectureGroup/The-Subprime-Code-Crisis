@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "cc2e64b59b6835bafbc3e03885a642c6d68f62da77b03274c695999c15c43f8a",
+    "digest": "f24c6468782699370c55220d2779b6a253019f1e78ce64d7c1992bdcf02b699d",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -2152,7 +2152,7 @@
       {
         "path": "governance/reviews/issue-177-2026-12-26-hum3-model-diversity-check.md",
         "identity_mode": "content",
-        "sha256": "1c5dcbaab1e2326585a85d3ecf2a3e85929ec98b450db5dcb58872022f2317b5"
+        "sha256": "0c954540dfb25599c74fb8ca4dc9445622e59c48c9c7810fe4a10bf1fdefeff0"
       },
       {
         "path": "governance/reviews/issue-177-2026-12-26-hum3-model-diversity-review-1.md",
