@@ -158,7 +158,8 @@ support` at `Very low` certainty, and the mechanism and remedy stay `Open`.
 On 2026-12-25 #177 added 29 `Cannot distinguish` rows to the HUM-3 matrices
 from the sources of its search and from four earlier sources, and later that
 day two more for P-2026-40 after its final verification; no verdict
-changed.
+changed. On 2026-12-26, after a check by a model outside the Claude family,
+the HUM-3 premise was lowered to `Open`; all three parts are `Open`.
 No full-chain **Plausible — triangulated** verdict
 is assigned. Under the derived verdicts, that verdict needs `Supports` rows of at
 least `Moderate` strength from two independence families with different study
@@ -3072,20 +3073,20 @@ or data collection is planned.
 
 | Hypothesis | Outcome | Verdict | Direction | Certainty | Downgrades | Triangulated | Supporting families | Test type | What would change it |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| HUM-3 (premise: volume per receiver) | New content per receiving person and period at a handoff (measured only as pull requests per reviewer and pull-request size in one firm) | Provisional support | Supports | Very low | indirectness, risk of bias | no | 1 | Straw in the wind | Content per receiver measured against a comparator at more than one handoff; stable or lower volume per receiver under measured AI use would weaken it |
+| HUM-3 (premise: volume per receiver) | New content per receiving person and period at a handoff (measured only as pull requests per reviewer and pull-request size in one firm) | Open | Open | Not assessed | — | — | 0 | None available | Content per receiver measured against a comparator at more than one handoff; stable or lower volume per receiver under measured AI use would weaken it |
 | HUM-3 (mechanism: comprehension as the binding limit, and its consequences) | Waiting, checking depth, coverage and displaced work scaled to volume per receiver, then later understanding and detection | Open | Open | Not assessed | — | — | 0 | None available | Active checking time and later understanding measured against volume per receiver; preserved understanding and detection at higher volume without more waiting or checking time would weaken it |
 | HUM-3 (remedy: verifiable compression) | Intake time with later understanding or detection and total effort under one specified remedy | Open | Open | Not assessed | — | — | 0 | None available | One remedy compared with the unchanged AI-assisted workflow, with displaced costs counted |
 
 ### Evidence gap map — comprehension asymmetry (cross-cutting card)
 
 Written for #177 on 2026-12-17 from the HUM-3 matrices and method fields; the
-row counts were updated on 2026-12-25 after the matrix update of AC-6. It
+row counts were updated on 2026-12-25 after the matrix update of AC-6 and on 2026-12-26 when the premise's one `Supports` row became `Cannot distinguish`. It
 assigns no verdict and changes no matrix row. Row counts are per matrix; a
 source can appear in several matrices.
 
 | Hypothesis | Outcome the hypothesis needs | Rows: Supports / Weakens / Cannot distinguish | Strongest test from public evidence | What the public evidence cannot tell apart | Route |
 | --- | --- | --- | --- | --- | --- |
-| HUM-3 (premise: volume per receiver) | New content per receiving person and period | 1 / 0 / 12 | Straw in the wind | More content per receiver caused by AI use against changed task mix or counting (ALT-3) and against adopter selection or staffing change (ALT-5); any handoff other than code to review | Primary data or a new study: content per receiver before and after measured AI use, at several handoffs |
+| HUM-3 (premise: volume per receiver) | New content per receiving person and period | 0 / 0 / 13 | None available | More content per receiver caused by AI use against changed task mix or counting (ALT-3) and against adopter selection or staffing change (ALT-5); any handoff other than code to review | Primary data or a new study: content per receiver before and after measured AI use, at several handoffs |
 | HUM-3 (mechanism: comprehension as the binding limit, and its consequences) | The four responses scaled to volume, then later understanding and detection | 0 / 0 / 23 | None available | Comprehension as the limit against queueing or policy; a volume mechanism against delegated practice (HUM-1); content against count of changes (REV-1); overload against spare capacity or a working substitute (ALT-1) | Primary data or a new study: generation time against active comprehension time per unit of content, with a delayed understanding check |
 | HUM-3 (remedy: verifiable compression) | Intake time with later understanding or detection, and total effort | 0 / 0 / 13 | None available | Whether any of the five remedies helps against the unchanged workflow; benefit against displaced cost (ALT-6b) | A new study per remedy: the remedy against the unchanged AI-assisted workflow, with a delayed understanding or detection measure |
 
@@ -3094,7 +3095,7 @@ source can appear in several matrices.
 These cards inherit the common baseline, measurement and decision rules above.
 They connect node outcomes without turning one proxy into several findings.
 Their **2026-10-22 starting verdicts are Open** for both mechanism and proposed
-remedy (HUM-3 was added on 2026-12-12 and starts `Open` on that date; its parts were assessed on 2026-12-17 and rows were added on 2026-12-25); the existing evidence map supplies adjacent observations where named,
+remedy (HUM-3 was added on 2026-12-12 and starts `Open` on that date; its parts were assessed on 2026-12-17, rows were added on 2026-12-25 and its premise returned to `Open` on 2026-12-26); the existing evidence map supplies adjacent observations where named,
 not a completed assessment of these causal links.
 
 ### MKT-1 — Extrapolation from task speed to delivery commitments
@@ -3219,9 +3220,12 @@ codes faster than humans can review") is located from 2025
 P-2026-12 states the review case directly. The card has three parts that can
 receive different answers. **Starting verdicts, 2026-12-12: Open** for each
 part. The parts were assessed on 2026-12-17 from sources registered by then
-(see *Assessment after #177*, below): the premise has **Provisional support**
+(see *Assessment after #177*, below): the premise was given **Provisional support**
 at `Very low` certainty, for the code-to-review handoff in one firm; the
-mechanism and the remedy remain **Open**. On 2026-12-25 the matrices gained
+mechanism and the remedy remained **Open**. On 2026-12-26, after a check by a
+model outside the Claude family, the premise was lowered to **Open** (see
+*Outside check and change of the premise verdict*, below), so all three parts
+are now **Open**. On 2026-12-25 the matrices gained
 29 rows from the sources found by the #177 search and from four earlier
 sources (see *Matrix update*, below); every new row is `Cannot distinguish`,
 and no verdict changed. Later on 2026-12-25 two more `Cannot distinguish` rows
@@ -3358,12 +3362,13 @@ and the
 says how rows were chosen. No search for new sources was made for these
 matrices; the bounded search is a later step of #177.
 
-*Premise.* One source observes both components of volume per receiver at one
-handoff. In He et al.'s one-firm panel (P-2026-12), pull-request volume grew
+*Premise.* One source reports two quantities near volume per receiver at one
+handoff: a count of pull requests per available reviewer, and the size of pull
+requests in general. In He et al.'s one-firm panel (P-2026-12), pull-request volume grew
 3.1 times while the reviewer pool grew 1.5 times, which the authors give as a
 load per reviewer of about 2.0 times, and median pull-request size rose from 35
 to 61 lines; the baseline developer-level model has average pull-request size higher with adoption (+0.317 log points, p < 0.001), but with calendar-month fixed effects no difference is detected at the 5% level in lines per pull request (+0.11, p < 0.10) or in lines per developer (+0.06). This is consistent with more new content per reviewer where AI
-use rose. The support is narrow: the per-reviewer ratio is a descriptive
+use rose, but it does not show it (see *Outside check and change of the premise verdict*, below). The observation is narrow: the per-reviewer ratio is a descriptive
 firm-level series of pull-request counts, not attributed to AI use; content
 per reviewer is not computed as one measure; adoption was not randomised; it
 is one AI-forward firm; and in June 2025 that firm set a goal of doubling
@@ -3381,7 +3386,7 @@ measure per receiver. In the Linux Foundation survey
 a self-report. No registered source measures volume per receiver at any
 handoff other than code to review, so "at every node" stays an extrapolation.
 
-The He et al. row is `Supports` because it is the one of these four sources
+The He et al. row was entered as `Supports` on 2026-12-17 (it is `Cannot distinguish` since 2026-12-26, below) because it is the one of these four sources
 that gives a count on the receiving side (pull requests per reviewer); the
 other three report output per author or a self-report. One further registered
 source, Xu et al. (P-2025-03), has receiving-side counts from a
@@ -3399,11 +3404,11 @@ fits the outcome only indirectly. An earlier run, made from briefs without
 checklists, had `Moderate` and `Weak` for this row. The verdict is the same
 with either value.
 
-**Evidence matrix — HUM-3 (premise: volume per receiver) — verdict: Provisional support**
+**Evidence matrix — HUM-3 (premise: volume per receiver) — verdict: Open**
 
 | Source | Direction | Strength | Independence family |
 | --- | --- | --- | --- |
-| P-2026-12 | Supports | Weak | cmu-vasilescu-group |
+| P-2026-12 | Cannot distinguish | Weak | cmu-vasilescu-group |
 | P-2025-11 | Cannot distinguish | Weak | faros-vendor-telemetry |
 | P-2026-04 | Cannot distinguish | Weak | jellyfish-firm-telemetry |
 | P-2026-16 | Cannot distinguish | Weak | linux-foundation-survey |
@@ -3417,7 +3422,7 @@ with either value.
 | P-2026-41 | Cannot distinguish | Weak | tufano-automated-review-experiment |
 | P-2026-42 | Cannot distinguish | Weak | meta-internal-telemetry |
 
-**Assessment —** direction: Supports · certainty: Very low · start: Moderate · downgrades: indirectness, risk of bias · triangulated: no · derived: yes
+**Assessment —** direction: Open · certainty: Not assessed · derived: yes
 
 **Pre-registration —** record: retrospective · date: 2026-12-17 · post hoc: lists of neighbouring measures and the expected test type written after the results were known
 
@@ -3639,8 +3644,8 @@ comparator under measured upstream AI use.
   handoff. In Maddila et al. (P-2026-42) AI-written patches shown to the
   reviewer are the treatment, and no count per reviewer is reported.
 
-The verdict stays `Provisional support` at `Very low` certainty from the one
-He et al. row. P-2026-31 and P-2025-03 are not entered as `Supports`: each
+On this date the verdict stayed `Provisional support` at `Very low` certainty from the one
+He et al. row (it is `Open` since 2026-12-26, below). P-2026-31 and P-2025-03 are not entered as `Supports`: each
 has a count of reviews per receiver, neither has content, the P-2025-03
 estimate for reviews has an interval that includes zero, and in P-2026-31 the
 exposure is not upstream AI use.
@@ -3749,6 +3754,35 @@ The matrices now have 13, 23 and 13 rows. The brief owns the figures.
   comments and no unchanged AI-assisted workflow, nothing later is measured,
   and the paper does not say that AI was used to produce the code.
 
+**Outside check and change of the premise verdict, 2026-12-26.** A reviewer
+outside the Claude family answered five claims about the premise verdict; the
+answer names its model as GPT-6, and the maintainer ran it
+([record](../../governance/reviews/issue-177-2026-12-26-hum3-model-diversity-form.md)).
+It agreed that `Weak` is the right strength for the He et al. row and that
+`Provisional support` followed from the rows as they stood. It disagreed on
+three points: the premise paragraph's opening sentence claimed more than the
+brief supports; the He et al. row should be `Cannot distinguish`; and one
+explanation was not carried into the direction, namely that production rose
+while part of the review went to automated review, which gives the same series
+without requiring people to take in more. Under the comparison method the series does not favour the premise over the rivals the card names: the brief says ALT-3 and ALT-5 predict it too, and a shared compatible result alone does not establish relative support. The brief records the facts behind this: the
+ratio is pull requests per available reviewer, its numerator includes pull
+requests that got no human review, and the share of pull requests with any
+human review fell from 89% to 68% while automated review rose from about 19%
+to about 84%. The same brief also records that the median reviewer's commented
+reviews stayed flat at about 3 a month while silent approvals rose (read off
+Figure 7: about 10 to 12 a month in January to May 2025 and 16 in April 2026),
+so the median reviewer's reviews rose, mostly as approvals without comment; no
+measure in the source says how much content those approvals involved taking
+in. On 2026-12-26 the maintainer decided to follow the check. The P-2026-12
+row is now `Cannot distinguish`, its strength `Weak` is unchanged, and with
+thirteen `Cannot distinguish` rows the derived verdict is `Open`. The figures
+in the premise paragraph above stay as observations and no longer carry a
+verdict. The brief's own table for this card still reads `Supports`, indirect
+and narrow, for the premise (dated 2026-12-25); the brief is `Verified` and is
+not edited here, and its next change aligns it. Whether an observed
+rise can be graded separately from its cause is the question of
+[#236](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236).
+
 **Method fields, #177, 2026-12-17.**
 
 *Premise.*
@@ -3759,9 +3793,10 @@ The matrices now have 13, 23 and 13 rows. The brief owns the figures.
 - Mechanism: AI assistance raises the amount produced per author, and the
   number of receivers grows more slowly.
 - Outcome: new content per receiving person and period.
-- Test type: straw in the wind. One firm's series has pull requests per
-  reviewer and pull-request size both rising; content per reviewer is not
-  measured as such and the series is not attributed to AI use.
+- Test type: none available since 2026-12-26 (straw in the wind on 2026-12-17). One firm's series has pull requests per
+  available reviewer and pull-request size both rising; content per reviewer is not
+  measured as such, the count includes pull requests that no human reviewed, and the series is not attributed to AI use. Every row is
+  `Cannot distinguish`.
 - System links: Code to Review, the one handoff with registered observations
   (inferred for every other handoff).
 
@@ -3793,9 +3828,10 @@ The matrices now have 13, 23 and 13 rows. The brief owns the figures.
 has completed the bounded Flow E search, the Flow A intake of the accepted
 sources, the matrix update of 2026-12-25, the per-node lines in the
 cluster issues (#147, #148, #149) and the #143 update (all by 2026-12-25).
-P-2026-12, on which the premise's only `Supports` row rests, was re-read from arXiv v4 and verified again on 2026-12-25.
+P-2026-12, on which the premise's only `Supports` row rested until 2026-12-26, was re-read from arXiv v4 and verified again on 2026-12-25.
 On 2026-12-26 the repository's Codex review, a model outside the Claude family, was asked about the premise verdict and its matrix and answered that it found no "major issues"; it gave no reasons ([record](../../governance/reviews/issue-177-2026-12-26-hum3-model-diversity-check.md)).
-What remains: the maintainer's acceptance (AC-8), including whether that answer is enough for the model-diversity rule. Parts with no public test are routed
+Later that day a second reviewer outside the Claude family answered five claims with reasons and disagreed with the verdict, and the premise was lowered to `Open` (see *Outside check and change of the premise verdict*, above).
+What remains: the maintainer's acceptance (AC-8). Parts with no public test are routed
 to primary data or a new published study in the gap map; no pilot or data
 collection is planned.
 

@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-26 — #177: HUM-3 premise lowered to `Open` after an outside check
+
+- A reviewer outside the Claude family (the answer names GPT-6; run by the maintainer) answered five claims about the HUM-3 premise verdict with reasons and disagreed with three: the count behind the verdict is pull requests per available reviewer, includes pull requests that no human reviewed, and so does not show that people took in more content. The maintainer decided to follow the check.
+- The He et al. row (P-2026-12) of the premise matrix goes from `Supports` to `Cannot distinguish` (strength `Weak` unchanged), and the premise goes from `Provisional support` at `Very low` certainty to `Open`. All three parts of HUM-3 are now `Open`. The observed figures stay in the card. No other hypothesis changes.
+
 ## 2026-12-26 — #177: model-diversity check of the HUM-3 premise
 
 - The repository's Codex review, a model outside the Claude family, was asked about the HUM-3 premise verdict (`Provisional support`, `Very low` certainty) and its matrix. It answered that it found no "major issues" and gave no reasons. No row or verdict changes.
