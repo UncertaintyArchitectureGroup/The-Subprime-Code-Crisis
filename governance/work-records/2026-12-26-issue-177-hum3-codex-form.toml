@@ -1,0 +1,26 @@
+record_version = 1
+title = "Issue #177 (HUM-3): model-diversity check, answer form for a reviewer outside the Claude family"
+primary_flow = "Model-diversity check of governance/independent-review.md (#163, M9) for the HUM-3 premise verdict: a form with five claims and the material under review, to be answered claim by claim by a reviewer outside the Claude family; no finding, row, verdict or rule change"
+human_decision = "On 2026-12-26 the maintainer asked that Codex be given a clear request to return the results of its analysis in a required form, before deciding on the acceptance of issue #177."
+# This change is a request for a review; no independent review of the form itself was made at the time of this commit.
+independent_review = "Review unavailable"
+
+[changelog]
+decision = "Not required"
+reason = "A governance review record only; nothing a reader of the research sees changes."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "doctrine", "repository-architecture", "reader-navigation", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
+
+[synchronization.non_applicable]
+contributor-guidance = "No contributor rule changes."
+history = "No reader-visible change; the changelog is not updated."
+doctrine = "No term, claim class or claim boundary changes."
+repository-architecture = "Uses the existing review-record layer."
+reader-navigation = "No navigation surface changes."
+source-registry = "No source or state changes."
+evidence = "No brief changes."
+evidence-indexes = "No index changes."
+references = "No bibliography changes."
+report = "No card, matrix or register changes."
+protocols = "No protocol changes."
