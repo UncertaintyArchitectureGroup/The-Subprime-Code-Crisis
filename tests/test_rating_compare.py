@@ -106,6 +106,30 @@ class DirectionCompareTest(unittest.TestCase):
         self.assertEqual(prevailing["P-2026-03"], "Weakens")  # a contrary label over both
         self.assertEqual(prevailing["P-2026-04"], "Consistent")  # over Supports
 
+    def test_reason_differences_are_reported(self) -> None:
+        levels = rating_compare.DIRECTION_LEVELS
+        a = rating_compare.read_ratings(DIRECTION_A, "Direction", levels)
+        b = rating_compare.read_ratings(DIRECTION_B, "Direction", levels)
+        differences = rating_compare.reason_differences(
+            a, b,
+            rating_compare.read_ratings(DIRECTION_A, "Reason", None),
+            rating_compare.read_ratings(DIRECTION_B, "Reason", None),
+        )
+        # Same direction (Consistent), different blocking reasons.
+        self.assertEqual([item["source"] for item in differences], ["P-2026-01"])
+        self.assertEqual(differences[0]["rater_a"], "ALT-3, neighbour")
+        self.assertEqual(differences[0]["rater_b"], "neighbour")
+
+    def test_reason_difference_alone_is_unresolved(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            a, b = Path(directory) / "a.md", Path(directory) / "b.md"
+            a.write_text(DIRECTION_A, encoding="utf-8")
+            b.write_text(DIRECTION_A.replace("neighbour, ALT-3", "ALT-3"), encoding="utf-8")
+            self.assertEqual(rating_compare.main([str(a), str(b), "--direction"]), 1)
+            # Order and spacing of the items do not count as a difference.
+            b.write_text(DIRECTION_A.replace("neighbour, ALT-3", "ALT-3,neighbour"), encoding="utf-8")
+            self.assertEqual(rating_compare.main([str(a), str(b), "--direction"]), 0)
+
     def test_old_value_is_rejected(self) -> None:
         with self.assertRaises(rating_compare.TableError):
             rating_compare.read_ratings(

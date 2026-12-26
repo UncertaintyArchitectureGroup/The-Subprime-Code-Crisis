@@ -354,10 +354,18 @@ def _duplicate_matrix_issues(
     return issues
 
 
+def names_occurrence(text: str | None) -> bool:
+    """Whether ``text`` carries the word "occurrence", in any case (#236).
+
+    The occurrence guards key on the word, not on one spelling of the part
+    name, so that 'Occurrence:' or 'occurrence —' cannot switch them off.
+    """
+    return bool(text) and "occurrence" in text.lower()
+
+
 def is_occurrence(label) -> bool:
     """Whether a matrix label names an occurrence part (#236)."""
-    part = label.group("part")
-    return bool(part) and part.strip().startswith(OCCURRENCE_PART_PREFIX)
+    return names_occurrence(label.group("part"))
 
 
 def hypothesis_ids(text: str) -> list[str]:
@@ -508,7 +516,7 @@ def _triangulated_without_matrix(active_lines, headings, matrices, label_lines):
     return issues
 
 
-def _reason_issue(direction, reason, occurrence, known_ids) -> str | None:
+def _reason_issue(direction, reason, occurrence, known_ids, own_id=None) -> str | None:
     """The fault in a ``Reason`` cell of a re-labelled matrix, or ``None``."""
     if direction in ("Supports", "Weakens", "Contradicts"):
         if reason != NO_REASON:
@@ -540,6 +548,8 @@ def _reason_issue(direction, reason, occurrence, known_ids) -> str | None:
                     + ", ".join(MEASUREMENT_CODES)
                     + f"); not {item!r}"
                 )
+        elif item == own_id:
+            return f"a hypothesis does not block its own row: {item!r}"
         elif not (
             _HYPOTHESIS_ID_RE.fullmatch(item)
             and (item in known_ids or _base_id(item) in known_ids)
@@ -557,6 +567,15 @@ def _validate_matrix(table, label, label_line, headings, source_ids, known_ids=f
     verdict = label.group("verdict").strip()
     relabelled = table.headers == MATRIX_HEADERS_V2
     occurrence = is_occurrence(label)
+    if occurrence and not label.group("part").startswith(OCCURRENCE_PART_PREFIX + " "):
+        issues.append(
+            MatrixIssue(
+                "occurrence-label",
+                f"{hypothesis_id}: a part whose name carries the word 'occurrence' "
+                f"is an occurrence part and begins exactly '{OCCURRENCE_PART_PREFIX} '",
+                label_line,
+            )
+        )
     if occurrence and not relabelled:
         issues.append(
             MatrixIssue(
@@ -662,7 +681,7 @@ def _validate_matrix(table, label, label_line, headings, source_ids, known_ids=f
                 )
             )
         elif relabelled:
-            fault = _reason_issue(direction, reason, occurrence, known_ids)
+            fault = _reason_issue(direction, reason, occurrence, known_ids, hypothesis_id)
             if fault:
                 issues.append(MatrixIssue("evidence-matrix-reason-invalid", fault, line))
         if strength not in STRENGTHS:
@@ -1071,6 +1090,47 @@ def _card_sentences(active_lines, headings, label_line, label_lines) -> list[tup
     return sentences
 
 
+def _prose_sentences(active_lines, label_lines) -> list[tuple[int, str]]:
+    """Prose sentences of the whole document, with the line each unit starts on.
+
+    Lines are joined into paragraphs and list items before they are split, so a
+    sentence that wraps over source lines stays one sentence. Headings, tables,
+    matrix labels, assessment lines, record lines and coherence lines are left
+    out and end a unit.
+    """
+    sentences: list[tuple[int, str]] = []
+    current: list[str] = []
+    start_line = 0
+    previous_line = None
+
+    def flush() -> None:
+        if current:
+            for sentence in _SENTENCE_SPLIT_RE.split(" ".join(current)):
+                sentences.append((start_line, sentence))
+        current.clear()
+
+    for source_line in active_lines:
+        stripped = source_line.text.strip()
+        contiguous = previous_line is not None and source_line.line == previous_line + 1
+        previous_line = source_line.line
+        if (
+            not stripped
+            or _HEADING_RE.match(stripped)
+            or source_line.line in label_lines
+            or stripped.startswith(("|", ASSESSMENT_PREFIX, COHERENCE_PREFIX))
+            or stripped.startswith(RECORD_PREFIXES)
+        ):
+            flush()
+            continue
+        if not contiguous or _LIST_ITEM_RE.match(stripped):
+            flush()
+        if not current:
+            start_line = source_line.line
+        current.append(stripped)
+    flush()
+    return sentences
+
+
 def coherence_counts(rows: list[tuple[str, str, str]]) -> dict[str, str]:
     """The values of a coherence line for rows of (direction, reason, family)."""
 
@@ -1184,7 +1244,7 @@ def _relabelled_issues(
     id_re = re.compile(
         r"(?<![A-Za-z0-9-])" + re.escape(hypothesis_id) + r"(?![A-Za-z0-9-])"
     )
-    for line, sentence in _card_sentences(active_lines, headings, label_line, label_lines):
+    for line, sentence in _prose_sentences(active_lines, label_lines):
         if sentence.strip() == OCCURRENCE_DISCLAIMER:
             continue
         if not (id_re.search(sentence) and re.search(r"occurrence", sentence, re.IGNORECASE)):

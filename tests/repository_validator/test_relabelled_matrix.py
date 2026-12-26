@@ -308,6 +308,97 @@ class OccurrencePartTests(unittest.TestCase):
         labelled = self.occurrence(verdict="Plausible — triangulated")
         self.assertIn("occurrence-triangulated", codes(labelled))
 
+    def test_triangulation_line_on_an_occurrence_part_is_rejected(self) -> None:
+        line = "**Triangulation —** designs: nber = quasi-experiment; lab = randomised-experiment"
+        text = self.occurrence(lines=[PRE, line, OCC_COHERENCE]) + occurrence_summary(
+            "Provisional support", "Low", "imprecision"
+        )
+        self.assertIn("occurrence-triangulated", codes(text))
+
+    def test_flag_with_only_consistent_rows_is_rejected(self) -> None:
+        rows = "| P-2026-01 | Consistent | neighbour | Weak | nber |\n"
+        coherence = (
+            "**Coherence —** supports: 0/0 · consistent: 1/1 · against: 0/0 · null: 0 "
+            "· not informative: 0 · blocked by: neighbour ×1"
+        )
+        text = self.occurrence(
+            rows=rows, assessment=graded("Low", "Moderate", "imprecision", "yes"),
+            lines=[PRE, coherence],
+        )
+        self.assertIn("occurrence-triangulated", codes(text))
+
+    def test_override_does_not_lift_the_material_row_rule(self) -> None:
+        weak = "| P-2026-01 | Supports | — | Weak | nber |\n"
+        override = (
+            "**Verdict override —** derived: Provisional support · reason: maintainer view "
+            "· decision: #236"
+        )
+        text = self.occurrence(
+            rows=weak, assessment=graded("Moderate", "Moderate", "none"),
+            lines=[PRE, DIS, override, OCC_COHERENCE], verdict="Supported within scope",
+        ) + occurrence_summary("Supported within scope", "Moderate", "none")
+        self.assertIn("derived-verdict-override", codes(text))
+
+    def test_any_spelling_of_the_part_name_keeps_the_guards(self) -> None:
+        # Review 1, F1: the guards key on the word, not on one spelling.
+        for part in (
+            "Occurrence: PRs per reviewer; one firm",
+            "OCCURRENCE: PRs per reviewer; one firm",
+            "occurrence : PRs per reviewer; one firm",
+            "occurrence — PRs per reviewer; one firm",
+            "the occurrence: PRs per reviewer; one firm",
+            "occurrence:PRs per reviewer; one firm",
+        ):
+            text = self.occurrence(part=part) + summary(
+                f"COD-1 ({part})", "Provisional support", "Supports", "Low", "imprecision",
+                "no", 1,
+            )
+            found = codes(text)
+            self.assertIn("occurrence-label", found, part)
+            self.assertIn("occurrence-summary", found, part)
+            high = self.occurrence(
+                part=part, assessment=graded("Moderate", "High", "imprecision"),
+            )
+            self.assertIn("occurrence-certainty", codes(high), part)
+        self.assertNotIn("occurrence-label", codes(self.occurrence()))
+
+    def test_status_lists_any_spelling_apart(self) -> None:
+        from tools.repository_validator.evidence_matrix import names_occurrence
+
+        self.assertTrue(names_occurrence("COD-1 (Occurrence: x; y)"))
+        self.assertFalse(names_occurrence("COD-1 (mechanism)"))
+
+    def test_wrapped_attribution_sentence_is_rejected(self) -> None:
+        # Review 1, F2: cards are hard-wrapped.
+        for phrase in (
+            "The COD-1 occurrence part records a rise\ndriven by AI adoption.",
+            "COD-1 review load, in the\noccurrence part, rose because of AI use.",
+        ):
+            text = self.occurrence(prose=phrase) + occurrence_summary(
+                "Provisional support", "Low", "imprecision"
+            )
+            self.assertIn("occurrence-attribution", codes(text), phrase)
+
+    def test_attribution_sentence_in_another_section_is_rejected(self) -> None:
+        other = "### ALT-5 — Another card\n\nThe COD-1 occurrence part rose because of AI use.\n\n"
+        text = other + self.occurrence() + occurrence_summary(
+            "Provisional support", "Low", "imprecision"
+        )
+        self.assertIn("occurrence-attribution", codes(text))
+        below = self.occurrence() + (
+            "\n#### Notes\n\nThe COD-1 occurrence part rose\nbecause of AI use.\n"
+        ) + occurrence_summary("Provisional support", "Low", "imprecision")
+        self.assertIn("occurrence-attribution", codes(below))
+
+    def test_a_hypothesis_does_not_block_its_own_row(self) -> None:
+        rows = "| P-2026-01 | Consistent | COD-1 | Weak | nber |\n"
+        coherence = (
+            "**Coherence —** supports: 0/0 · consistent: 1/1 · against: 0/0 · null: 0 "
+            "· not informative: 0 · blocked by: COD-1 ×1"
+        )
+        text = card(rows, OPEN_LINE, [PRE, coherence])
+        self.assertIn("evidence-matrix-reason-invalid", codes(text))
+
     def test_retrospective_occurrence_names_risk_of_bias(self) -> None:
         text = self.occurrence(lines=[RETRO, OCC_COHERENCE]) + occurrence_summary(
             "Provisional support", "Low", "imprecision"

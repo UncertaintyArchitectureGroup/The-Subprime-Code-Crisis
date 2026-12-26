@@ -43,6 +43,8 @@ from __future__ import annotations
 import re
 from dataclasses import dataclass
 
+from .evidence_matrix import names_occurrence
+
 VERDICTS = (
     "Plausible — triangulated",
     "Supported within scope",
@@ -173,10 +175,12 @@ def validate_system_model(text: str) -> tuple[ModelIssue, ...]:
     # Link table.
     verdicts = matrix_verdicts(text)
     by_id: dict[str, set[str]] = {}
+    occurrence_ids: set[str] = set()
     for label, verdict in verdicts.items():
         # #236: an occurrence part grades what is observed, not a cause; it is
         # not a verdict of the hypothesis and supports no link.
-        if "(occurrence:" in label:
+        if names_occurrence(label):
+            occurrence_ids.add(label.split(" ", 1)[0])
             continue
         by_id.setdefault(label.split(" ", 1)[0], set()).add(verdict)
     rows: dict[tuple[str, str], int] = {}
@@ -202,7 +206,11 @@ def validate_system_model(text: str) -> tuple[ModelIssue, ...]:
         support = cells[-1]
         if "inferred" not in support.lower() and not _ID_RE.search(support):
             issues.append(ModelIssue("system-model-support-missing", f"{cells[0]}: name a hypothesis ID and verdict, or mark it inferred", number))
-        if "(occurrence:" in support:
+        cites_occurrence = names_occurrence(support) or any(
+            cite.group(1) in occurrence_ids and cite.group(1) not in by_id
+            for cite in _CITE_RE.finditer(support)
+        )
+        if cites_occurrence:
             issues.append(ModelIssue("system-model-occurrence", f"{cells[0]}: an occurrence part does not support a link of the system model; cite a causal part or mark the link inferred", number))
         for cite in _CITE_RE.finditer(support):
             hyp, part = cite.group(1), cite.group(2)

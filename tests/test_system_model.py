@@ -56,6 +56,27 @@ class SystemModelTest(unittest.TestCase):
         )
         self.assertIn("system-model-verdict-mismatch", codes(text))
 
+    def test_occurrence_citation_in_any_spelling_supports_no_link(self) -> None:
+        part = "occurrence: pull requests per available reviewer; one firm"
+        matrix = f"\n**Evidence matrix — COD-1 ({part}) — verdict: Provisional support**\n"
+        for cell in (
+            "COD-1 occurrence part, Provisional support",
+            "COD-1 (Occurrence: pull requests per reviewer), Provisional support",
+            "COD-1 (occurrence), Provisional support",
+        ):
+            text = MODEL.replace("COD-1 (activity), Provisional support", cell) + matrix
+            self.assertIn("system-model-occurrence", codes(text), cell)
+
+    def test_id_with_only_occurrence_matrices_supports_no_link(self) -> None:
+        for part in ("occurrence: pull requests per reviewer; one firm", "Occurrence: x; y"):
+            text = MODEL.replace(
+                "COD-1 (activity), Provisional support", "COD-1, Provisional support"
+            ).replace(
+                "**Evidence matrix — COD-1 (activity) — verdict: Provisional support**",
+                f"**Evidence matrix — COD-1 ({part}) — verdict: Provisional support**",
+            )
+            self.assertIn("system-model-occurrence", codes(text), part)
+
     def test_no_model_no_check(self) -> None:
         self.assertEqual(codes("# Register\n"), [])
 

@@ -286,7 +286,7 @@ awaits a maintainer decision.
   observational with controls `Low`; descriptive, survey, case study or grey
   literature without a stated design `Very low`. Few organisation-level
   randomised studies exist here, so most assessments start at `Moderate` or
-  below.
+  below. An [occurrence part](#occurrence-parts) starts as its rule 7 sets.
 - **Downgrades.** Certainty is lowered from the start for one or more of five
   named reasons: `risk of bias` (selection, confounding, pre-trends),
   `inconsistency` (results that disagree without explanation), `indirectness`
@@ -340,7 +340,8 @@ Write one row per source: a Source ID appears at most once in a matrix.
 - **Strength:** `Strong`, `Moderate` or `Weak`, judged from design, fit and
   uncertainty for this hypothesis, and derived from the
   [source strength rubric](#source-strength-rubric) for every row added or
-  changed after 2026-11-30.
+  changed after 2026-11-30 (for an occurrence row, rule 6 of
+  [Occurrence parts](#occurrence-parts)).
 - **Independence family:** a short lowercase hyphenated label. Rows that share
   data, analysis, a version line or the author's own essays share one label.
 
@@ -551,6 +552,9 @@ and the blocking reasons. For example: "The mechanism is `Open`. Of 23
 sources, N report results consistent with it, all of them also predicted by
 ALT-5; N are against it, N are null and N are not informative."
 
+The validator checks the line itself. Independent review checks text that cites
+it, for the banned words and this citing rule.
+
 ### Occurrence parts
 
 A card may carry one or more **occurrence parts** beside its causal parts
@@ -575,7 +579,9 @@ A card may carry one or more **occurrence parts** beside its causal parts
    take in"). A measure that stands for a construct is a neighbour and is named
    as one.
 3. **Scope equals the settings observed.** The label names them, and the part
-   begins with `occurrence:`, for example
+   begins exactly `occurrence: ` (a part whose name carries the word in any
+   other spelling is still an occurrence part, and the validator rejects its
+   name), for example
    `**Evidence matrix — HUM-3 (occurrence: pull requests per available reviewer; one firm) — verdict: Provisional support**`.
    A wider statement is not an occurrence verdict. A setting is not left out of
    the label because of its result.
@@ -590,7 +596,9 @@ A card may carry one or more **occurrence parts** beside its causal parts
 5. **Format and directions.** An occurrence matrix is a re-labelled matrix.
    `Supports`: the source measures the symptom in such a setting and finds the
    stated change. `Weakens` / `Contradicts`: it measures it and finds no change
-   or the opposite. `Consistent`: it finds the change on a named neighbour, or
+   or the opposite; a result of no change that is too imprecise to exclude the
+   stated change is `Not informative` with the code `null-imprecise`, as in
+   the causal matrices. `Consistent`: it finds the change on a named neighbour, or
    a measurement rival blocks it. `Not informative`: as in the causal matrices.
    Only `neighbour` and the **measurement rivals** block an occurrence row,
    each with its code in `Reason`: `definition-change`, `sample-change`,
@@ -626,8 +634,8 @@ A card may carry one or more **occurrence parts** beside its causal parts
    `publication bias`. A precision mark of `Major concern` on the row always
    names `imprecision`.
 8. **Verdict.** E1 and E3 to E5 apply. An occurrence part reaches `Supported
-   within scope` only with a `Supports` row of strength `Moderate` or `Strong`.
-   It never carries `Plausible — triangulated`, `triangulated: yes` or a
+   within scope` only with a `Supports` row of strength `Moderate` or `Strong`;
+   a verdict override does not lift this. It never carries `Plausible — triangulated`, `triangulated: yes` or a
    `Triangulation` line. `Supported within scope` for an occurrence part means:
    the change was observed in the settings the label names.
 9. **Wording.** The text that follows the coherence line of an occurrence
@@ -654,18 +662,26 @@ card in the register; in an occurrence matrix `neighbour` and the measurement
 codes only); `derived: yes` and the `Pre-registration` line; the coherence
 line, recomputed from the table, and its banned words; that `Consistent` and
 `Not informative` rows count for nothing in the derived verdict, the flag and
-the supporting families. For an occurrence part it also checks: the re-labelled
-format; a start no higher than `Moderate`; `Supported within scope` only with a
-`Supports` row of strength `Moderate` or `Strong`; no triangulated verdict, flag
-or line; `risk of bias` named when the pre-registration is `retrospective`; the
-opening sentence after the coherence line; the wording list in sentences that
-name the part; the separate summary table; and that a system-model link does
-not cite an occurrence part. It cannot check the label a row was given, the
+the supporting families; that a `Consistent` row does not name its own
+hypothesis as the blocking reason. A part whose name carries the word
+"occurrence" in any spelling is an occurrence part for every check below, and
+its name must begin exactly `occurrence: `. For an occurrence part it also
+checks: the re-labelled format; a start no higher than `Moderate`; `Supported within scope` only with a
+`Supports` row of strength `Moderate` or `Strong`, which a verdict override
+does not lift; no triangulated verdict, flag or line; `risk of bias` named when the pre-registration is `retrospective`; the
+opening sentence after the coherence line; the wording list in every sentence
+of the register that names the part, read across line breaks within a
+paragraph or list item; the separate summary table; and that a system-model
+link does not carry the word "occurrence" or cite a hypothesis whose only
+matrices are occurrence parts. It cannot check the label a row was given, the
 blocking reasons, that the proposition is stated in the measured quantity, that
 the scope equals the settings, that sibling measures are all listed, that
 `imprecision` is named where the precision mark is `Major concern`, or wording
 in sentences that do not name the part or that a colon splits (a colon ends a
-sentence for the check); independent review checks those.
+sentence for the check). It also cannot check: the banned words and the citing
+rule in prose that cites a coherence line; the "consistent with" wording; that
+a paragraph citing an occurrence verdict gives the causal parts' verdicts; that
+the start follows rule 7. Independent review checks those.
 
 ## Source strength rubric
 
@@ -673,6 +689,10 @@ Matrix `Strength` follows a short checklist instead of an impression (#163, M6).
 It has two parts. The source part is recorded once in the source brief, using
 the [source strength checklist](templates.md#source-strength-checklist). The
 fit part is judged per hypothesis, next to the matrix row.
+
+An occurrence row ([Occurrence parts](#occurrence-parts)) takes its strength
+from rule 6 there, which is its form of this rubric, in place of the derivation
+below; the *Concerns* rules and the E3 caps apply to it.
 
 **Studies** (experiments, quasi-experiments, observational and survey research):
 

@@ -244,7 +244,7 @@ line begins "This does not say that AI use caused the change.", and its summary
 row goes in a separate table:
 
 ```markdown
-### Occurrence, not cause — <cluster or card>
+### Occurrence, not cause — <cluster> (<nodes>)
 
 | Hypothesis | Outcome | Verdict | Direction | Certainty | Downgrades | Triangulated | Supporting families | Test type | What would change it |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -270,6 +270,13 @@ matrix's `**Pre-registration —**` line links it.
 - Competing explanations and what each predicts:
 - Expected strongest test type:
 - Registered sources already known (IDs):
+
+<!-- For an occurrence part (hypothesis-evaluation.md, Occurrence parts, rules 2 to 4) also: -->
+- Occurrence proposition, in the measured quantity:
+- Settings and comparison period:
+- AI-use indicator in those settings (how the source shows AI was in use):
+- Sibling measures of the same symptom at this handoff, all listed:
+- Measurement rivals considered (definition-change, sample-change, denominator-undefined, selective-reporting):
 
 ## Post hoc changes
 - <YYYY-MM-DD>: <what changed, why, after which results>

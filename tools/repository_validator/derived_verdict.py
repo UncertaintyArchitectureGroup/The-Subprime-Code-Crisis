@@ -368,6 +368,13 @@ def validate_derived(
                 f"derive {computed!r}",
                 line,
             )
+        elif occurrence and verdict == SUPPORTED and computed != SUPPORTED:
+            issue(
+                "derived-verdict-override",
+                "a verdict override does not give an occurrence part "
+                f"{SUPPORTED!r}; it needs a Supports row of strength Moderate or Strong",
+                line,
+            )
     elif verdict != computed:
         issue(
             "derived-verdict-mismatch",

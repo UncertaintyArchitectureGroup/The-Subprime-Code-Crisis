@@ -29,7 +29,7 @@ The decision cards and the maintainer's messages are in the maintainer's project
 - `tools/repository_validator/hypothesis_cards.py`: `status` lists occurrence parts after "occurrence, not cause".
 - `tools/rating_compare.py`: `--direction` compares two blind labellings and reports the prevailing label.
 
-**Tests.** `tests/repository_validator/test_relabelled_matrix.py` (34 tests), five tests added to `tests/test_rating_compare.py` and `tests/test_system_model.py`. The suite has 337 tests (298 before).
+**Tests.** `tests/repository_validator/test_relabelled_matrix.py` (42 tests after review 1; 34 before it), nine tests added to `tests/test_rating_compare.py` (5) and `tests/test_system_model.py` (4). The suite has 349 tests (298 on `main`; 337 at the commit review 1 read).
 
 **Not changed.** No matrix, row, verdict, card or source state. No matrix on `main` uses the new values yet; the pilot (AC-5) is a later change.
 
@@ -47,9 +47,35 @@ Each difference makes a rule checkable or closes a gap found while writing the c
 8. **A.8.** "or a `Triangulation` line" added to what an occurrence part never carries.
 9. **B, re-labelling.** The text names the `strength-rater` role and `tools/rating_compare.py --direction`; version 2 said "two raters on two models".
 
+10. **C, the review duty for prose.** Version 2 said "Independent review checks the citing rule in prose." The first commit of this change dropped the sentence while this record said it was in the rule text (review 1, F4). It is restored after the citing example, and now also names the banned words.
+11. **A.6, E6.** Rule 6 adds "and E6 rates the strength twice, blind", which E6 already required.
+12. **A.5, `neighbour`.** Rule 5 says "Only `neighbour` and the measurement rivals" block an occurrence row; version 2 named only the measurement rivals there and `neighbour` in the directions.
+13. **A.10, heading.** The heading of the separate table "names no hypothesis ID". The validator does not check this; the template placeholder is `<cluster> (<nodes>)`.
+14. **Tie-break order in `tools/rating_compare.py --direction`.** Besides the two approved rules it ranks `Consistent` over `Supports` and `Contradicts` over `Weakens`, the more cautious of each pair.
+
+## Changes after review 1
+
+Review 1 (`issue-236-2026-12-26-method-rules-review-1.md`) returned `Corrections required` with four material findings. All four were applied as the review wrote them:
+
+- **F1.** A part whose name carries the word "occurrence" in any spelling is an occurrence part for every check; a new issue `occurrence-label` rejects a name that does not begin exactly `occurrence: `. The system-model check rejects a support cell that carries the word, and a citation of a hypothesis whose only matrices are occurrence parts. The status output uses the same test. Tests cover each input the review named.
+- **F2.** The wording check joins lines into paragraphs and list items before it splits sentences, and reads every such unit of the register, not only the section that holds the matrix. Tests cover a wrapped sentence and a sentence in another section. The colon limit stays and is stated.
+- **F3.** The three sentences the review wrote were added to the *Source strength rubric*, the *Strength* bullet and the **Start** bullet, and the `strength-rater` role now reads rule 6 and *Consistent and Not informative*.
+- **F4.** The dropped sentence is restored, and the cannot-check list gained the four items the review named.
+
+Non-material points:
+
+- **N1** applied (differences 11 to 14 above). **N2** applied (template placeholder).
+- **N3** applied in the stricter form: a verdict override does not give an occurrence part `Supported within scope` (rule 8, code and a test).
+- **N4** applied in part: `tools/rating_compare.py --direction` now reports rows where the direction agrees and the reasons differ, and counts them as unresolved. No rule picks one reason list; a rule needs the maintainer.
+- **N5** applied: the pre-registration template has the fields of an occurrence part. The HUM-3 pilot will say `retrospective`.
+- **N6** applied as a clarification that needs the maintainer's eye: for an occurrence row a result of no change that is too imprecise to exclude the stated change is `Not informative` (`null-imprecise`); a result of no change that is precise is `Weakens`. Version 2 left this open. It follows the causal rule already approved.
+- **N7** not applied: adding "causes", "owing to" and "attributable to" to the approved word list is the maintainer's decision. It is put to the maintainer with the pull request.
+- **N8** applied in part: a `Consistent` row cannot name its own hypothesis as the blocking reason. An ID with a lower-case suffix whose base has a card (`ALT-3z`) is still accepted, because sub-hypotheses use such suffixes and the register does not list them.
+- Missing tests the review named (the `Triangulation` line and the flag on an occurrence part) were added.
+
 ## What the rules say the validator cannot check
 
-Stated in the rule text and left to independent review: the label a row was given and its blocking reasons; that an occurrence proposition is stated in the measured quantity; that its scope equals the settings observed; that all sibling measures are listed; that `imprecision` is named where the precision mark is `Major concern`; wording in sentences that do not name the part; the citing rule for the coherence line in prose; the "consistent with" wording for `Consistent` rows. The edition release check is a manual procedure; its step 3 is text, not code.
+Stated in the rule text and left to independent review: the label a row was given and its blocking reasons; that an occurrence proposition is stated in the measured quantity; that its scope equals the settings observed; that all sibling measures are listed; that `imprecision` is named where the precision mark is `Major concern`; wording in sentences that do not name the part or that a colon splits; the banned words and the citing rule in prose that cites a coherence line; the "consistent with" wording for `Consistent` rows; that a paragraph citing an occurrence verdict gives the causal parts' verdicts; that the start follows rule 7. The edition release check is a manual procedure; its step 3 is text, not code.
 
 ## Red-team objections and where they are
 

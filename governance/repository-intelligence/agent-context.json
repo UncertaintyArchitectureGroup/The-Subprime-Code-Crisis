@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "91853495b13e3588db3431d251cd75c9cf914f0ec55d5c7c3c5bf62e55a1e864",
+    "digest": "75bc9f88b2db68ab1f93b484f05a31644f73291cbc8d1840086e027e57dd0f57",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -62,7 +62,7 @@
       {
         "path": ".claude/agents/strength-rater.md",
         "identity_mode": "content",
-        "sha256": "57a41973c28b9474ce6425e8163a27452b81d8dc12c6ddd59bfe3a397a4548bb"
+        "sha256": "3c82eeb980a2bc8f0ea3209d5feca29f16906770bf7cf96370e95add45f29c4a"
       },
       {
         "path": ".claude/skills/SOURCES.md",
@@ -817,7 +817,7 @@
       {
         "path": "governance/hypothesis-evaluation.md",
         "identity_mode": "content",
-        "sha256": "cad6121fc8c3116eff51e15592c2e54aa39a312c5a78a3603cbc81853d1e9020"
+        "sha256": "67f2cc49d55af971f02a7826bf0941e964144d54320c915c643ee6e83e8a2737"
       },
       {
         "path": "governance/independent-review.md",
@@ -2482,7 +2482,12 @@
       {
         "path": "governance/reviews/issue-236-2026-12-26-method-rules-implementation.md",
         "identity_mode": "content",
-        "sha256": "ed4c577edbee87ef24cdf06c5a019128a1363f579ad287b3323d3433f2355c44"
+        "sha256": "7d0548449be8407f31310fcec3a511f7de2a75cdcb54f533bac81266141bcddc"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-26-method-rules-review-1.md",
+        "identity_mode": "content",
+        "sha256": "30818b4d5085b7d07d6e39d14c8940297e4aab4f01f27799daada607bde8c4b8"
       },
       {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
@@ -2707,7 +2712,7 @@
       {
         "path": "governance/templates.md",
         "identity_mode": "content",
-        "sha256": "8a085168f7cb9bf52b6e2cb87dde833bced84446b46cc801bb47d158f9726792"
+        "sha256": "ba6e4267fd1e32c30c2e5d54efb1e81da1d10a4c7b6f6dbf323d67bfdcfab732"
       },
       {
         "path": "governance/work-records/2026-08-04-evidence-state-integrity.toml",
@@ -3967,7 +3972,7 @@
       {
         "path": "tests/repository_validator/test_relabelled_matrix.py",
         "identity_mode": "content",
-        "sha256": "800633c9a8fa3f5a8318a6f212108cbc6ccfcb8259a391d257df2f146fcd3339"
+        "sha256": "4dd55310106dfb90126aaa5062246af0ac875261ffba2b0ae932968466bb609c"
       },
       {
         "path": "tests/repository_validator/test_validator.py",
@@ -4007,7 +4012,7 @@
       {
         "path": "tests/test_rating_compare.py",
         "identity_mode": "content",
-        "sha256": "11c12d757283567c22d97757122a21965a0e6c054690122d6a15e96a3d299ea9"
+        "sha256": "34faf1a2aa0e75e883c3245f1b75f532572e9ffeef1dc31ae08d6404e12b1cda"
       },
       {
         "path": "tests/test_repository_gate.py",
@@ -4022,7 +4027,7 @@
       {
         "path": "tests/test_system_model.py",
         "identity_mode": "content",
-        "sha256": "34e345e2ea67d09499eafc01b7828be5e200bd94f7e3b6239830dc0686b5b082"
+        "sha256": "b6d5f2971f053078f0ee43790468f47beadfe69f98408355d1a3f7151bac550f"
       },
       {
         "path": "tests/test_tco_sensitivity.py",
@@ -4082,7 +4087,7 @@
       {
         "path": "tools/rating_compare.py",
         "identity_mode": "content",
-        "sha256": "d164cca6b263e645e70918e715f5310697a9d3d575bb2ffbafd35579c44c536c"
+        "sha256": "1588824d430e8ffb61452e3ad7ba1eacb2eec3130c311eaa53d6758ee09f6057"
       },
       {
         "path": "tools/repository_gate.py",
@@ -4112,12 +4117,12 @@
       {
         "path": "tools/repository_validator/derived_verdict.py",
         "identity_mode": "content",
-        "sha256": "287dfe402eb269a1221da6f39adca8007c7de4f86782b160414e4280b7cc3d44"
+        "sha256": "34203554905a0ddc9c32f918f713f28e05480eb68639f2c0c3eca06ed0c26e95"
       },
       {
         "path": "tools/repository_validator/evidence_matrix.py",
         "identity_mode": "content",
-        "sha256": "1422bf7f773eb3187c99f70e8eb6c92986751ece38650a4f1608bd58366797a0"
+        "sha256": "049303fb45a4f38801db0de1f124b908f254be6f71879af9d558956e6646437a"
       },
       {
         "path": "tools/repository_validator/evidence_state.py",
@@ -4127,7 +4132,7 @@
       {
         "path": "tools/repository_validator/hypothesis_cards.py",
         "identity_mode": "content",
-        "sha256": "4581769f4c99380a16d958ed25ae549d3812f917454e710472ad39b5b93933e0"
+        "sha256": "f7359e09ad9256cf4faf51091bedba76207ec9d965a3cf183dfc214cbb429899"
       },
       {
         "path": "tools/repository_validator/markdown.py",
@@ -4142,7 +4147,7 @@
       {
         "path": "tools/repository_validator/system_model.py",
         "identity_mode": "content",
-        "sha256": "9af166d3cb69dd743dd004fd153dda9916263d5fbad59f5611bcfa4cd723de70"
+        "sha256": "bedb2fbb5400ccf5ba4e52d9d3b8fc4bfe12d5a38d98845fac65935878440a6c"
       },
       {
         "path": "tools/repository_validator/validator.py",
@@ -9273,6 +9278,13 @@
     {
       "path": "governance/reviews/issue-236-2026-12-26-method-rules-implementation.md",
       "title": "Issue #236: `Consistent` / `Not informative`, the coherence line and occurrence parts — implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-26-method-rules-review-1.md",
+      "title": "Issue #236: Consistent / Not informative, coherence line and occurrence parts - independent review 1",
       "instructions": [
         "AGENTS.md"
       ]

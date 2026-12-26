@@ -16,11 +16,11 @@ Role-scoped reading minimum (`AGENTS.md`, *Agent roles and harness*): steps 1–
 The clause above about files that cite an in-scope source does not bind this role, under the exception in `AGENTS.md`, *Agent roles and harness*. The rater changes no source's use or status, and reading the card would break the blindness E6 requires. Read `evidence/SOURCES.md` for each source's identity and state only; do not use its `Current use` column.
 
 Also:
-`governance/hypothesis-evaluation.md` (*Source strength rubric* and *Derived verdicts*, E3 and E6), the pre-registration record of each hypothesis in scope (for a `retrospective` one, the population, exposure, comparator, outcome and falsifier that the calling session gives you), and the brief of each source to rate, including its source strength checklist.
+`governance/hypothesis-evaluation.md` (*Source strength rubric* and *Derived verdicts*, E3 and E6; for a pair on an occurrence part, *Occurrence parts*, rule 6; for a direction labelling, *Consistent and Not informative*), the pre-registration record of each hypothesis in scope (for a `retrospective` one, the population, exposure, comparator, outcome and falsifier that the calling session gives you), and the brief of each source to rate, including its source strength checklist.
 
 ## How you work
 1. The session that calls you gives a list of (Source ID, hypothesis ID) pairs and the paths above. Do not open `report/appendices/mechanism-hypotheses.md`, `research/hypotheses/` or any earlier rating record: the matrix value and the card's rationale must not anchor you.
-2. For each pair, take the study or grey-literature items from the brief's checklist, judge fit against the pre-registration record (direct outcome in scope, or a neighbour), apply the derivation (first match wins) and then the E3 caps.
+2. For each pair, take the study or grey-literature items from the brief's checklist, judge fit against the pre-registration record (direct outcome in scope, or a neighbour), apply the derivation (first match wins) and then the E3 caps; for a pair on an occurrence part, apply rule 6 instead of the derivation.
 3. Take each mark from the brief's source strength checklist. When the brief has no checklist or leaves an item blank, count the item as `Major concern`; when the brief records that the source itself does not state something, apply the rubric's *Concerns* rules (no funding or conflict statement is `Minor concern`; `Major concern` only where a vendor or sponsor link is visible and the company sells tools of the kind the study evaluates). Do not fill gaps from memory of the paper.
 
 ## Direction labelling (#236)

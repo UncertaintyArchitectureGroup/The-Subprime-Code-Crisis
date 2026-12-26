@@ -8,6 +8,8 @@ import re
 import tomllib
 from pathlib import Path
 
+from .evidence_matrix import names_occurrence
+
 SOURCE_DIR = Path("research/hypotheses")
 REGISTER = Path("report/appendices/mechanism-hypotheses.md")
 SKELETON = "register.md"
@@ -125,7 +127,7 @@ def status_rows(root: Path) -> list[str]:
                 entry = f"{match.group(1)}: {match.group(2)}"
                 # #236: an occurrence part grades what is observed, not a cause,
                 # and is listed apart from the hypothesis verdicts.
-                if "(occurrence:" in match.group(1):
+                if names_occurrence(match.group(1)):
                     occurrence.append(entry)
                 else:
                     matrices.append(entry)

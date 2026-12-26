@@ -12,15 +12,18 @@ instead (#236): the column is ``Direction`` and the values are ``Supports``,
 ``Consistent``, ``Not informative``, ``Weakens`` and ``Contradicts``. Until a
 disagreement is resolved the label that prevails is the later one in that
 order: ``Consistent`` over ``Supports``, ``Not informative`` over
-``Consistent``, and a contrary label over all of them.
+``Consistent``, and a contrary label over all of them. The tables then also
+need a ``Reason`` column: where both labellers gave the same direction and
+different reasons, the row is reported as "reason differs" and stays
+unresolved. No rule picks one of the two reason lists.
 
 Usage:
     python3 tools/rating_compare.py rater-a.md rater-b.md
     python3 tools/rating_compare.py rater-a.md rater-b.md --json
     python3 tools/rating_compare.py rater-a.md rater-b.md --direction
 
-Exit status: 0 when every row agrees, 1 when any row disagrees or was rated by
-only one rater, 2 when a table cannot be read.
+Exit status: 0 when every row agrees, 1 when any row disagrees, was rated by
+only one rater or (with ``--direction``) differs in its reason, 2 when a table cannot be read.
 """
 
 from __future__ import annotations
@@ -46,10 +49,10 @@ def _cells(line: str) -> list[str]:
 
 
 def read_ratings(
-    text: str, column: str = "Strength", levels: tuple[str, ...] = LEVELS
+    text: str, column: str = "Strength", levels: tuple[str, ...] | None = LEVELS
 ) -> dict[tuple[str, str], str]:
     """Ratings keyed by (Source ID, Hypothesis) from the first table with the
-    required columns."""
+    required columns. With ``levels`` of ``None`` the cell is read as it is."""
     required = ("Source ID", "Hypothesis", column)
     lines = text.splitlines()
     for index, line in enumerate(lines):
@@ -68,7 +71,7 @@ def read_ratings(
                 raise TableError(f"short row: {row.strip()}")
             key = (cells[cols["Source ID"]].strip("`"), cells[cols["Hypothesis"]].strip("`"))
             value = cells[cols[column]].strip("`")
-            if value not in levels:
+            if levels is not None and value not in levels:
                 raise TableError(
                     f"{column.lower()} must be one of {', '.join(levels)}: {row.strip()}"
                 )
@@ -127,6 +130,32 @@ def compare(
     }
 
 
+def reason_differences(
+    a: dict[tuple[str, str], str],
+    b: dict[tuple[str, str], str],
+    reasons_a: dict[tuple[str, str], str],
+    reasons_b: dict[tuple[str, str], str],
+) -> list[dict]:
+    """Rows on which both labellers gave the same direction and different
+    ``Reason`` cells (#236). A cell is compared as a set of comma-separated
+    items. No rule picks one of them: the difference is reported as open."""
+
+    def items(cell: str) -> list[str]:
+        return sorted({item.strip() for item in cell.split(",") if item.strip()})
+
+    out = []
+    for key in sorted(set(a) & set(b)):
+        if a[key] != b[key] or key not in reasons_a or key not in reasons_b:
+            continue
+        left, right = items(reasons_a[key]), items(reasons_b[key])
+        if left != right:
+            out.append(
+                {"source": key[0], "hypothesis": key[1], "direction": a[key],
+                 "rater_a": ", ".join(left), "rater_b": ", ".join(right)}
+            )
+    return out
+
+
 def render(result: dict) -> str:
     rate = result["agreement_rate"]
     out = [
@@ -138,6 +167,11 @@ def render(result: dict) -> str:
         out.append(
             f"  disagree: {item['source']} / {item['hypothesis']}: A {item['rater_a']}, "
             f"B {item['rater_b']} (more cautious: {item['cautious']}, applies until resolved)"
+        )
+    for item in result.get("reason_differences", []):
+        out.append(
+            f"  reason differs: {item['source']} / {item['hypothesis']} ({item['direction']}): "
+            f"A {item['rater_a']}, B {item['rater_b']} (unresolved)"
         )
     for side in ("a", "b"):
         for source, hypothesis in result[f"only_rater_{side}"]:
@@ -163,8 +197,19 @@ def main(argv: list[str] | None = None) -> int:
         print(f"error: {error}", file=sys.stderr)
         return 2
     result = compare(a, b, levels)
+    if args.direction:
+        try:
+            reasons_a = read_ratings(args.rater_a.read_text(encoding="utf-8"), "Reason", None)
+            reasons_b = read_ratings(args.rater_b.read_text(encoding="utf-8"), "Reason", None)
+        except TableError as error:
+            print(f"error: {error}", file=sys.stderr)
+            return 2
+        result["reason_differences"] = reason_differences(a, b, reasons_a, reasons_b)
     print(json.dumps(result, indent=2) if args.json else render(result))
-    if result["disagreements"] or result["only_rater_a"] or result["only_rater_b"]:
+    if (
+        result["disagreements"] or result["only_rater_a"] or result["only_rater_b"]
+        or result.get("reason_differences")
+    ):
         return 1
     return 0
 
