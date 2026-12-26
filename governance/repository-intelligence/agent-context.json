@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "26ea84ebbf698f7f1e2a4b02b998a6e077253d81147808d12901b718dcdbfae0",
+    "digest": "dde8c1b792714bda9212cbe427c5cf1907b1da381961f95c935dd89514253a14",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -2482,7 +2482,7 @@
       {
         "path": "governance/reviews/issue-236-2026-12-26-hum3-occurrence-labelling.md",
         "identity_mode": "content",
-        "sha256": "bf140cec6487488ad15b88a3299f661e4d17519d4bf0e89d5637ac17775c1355"
+        "sha256": "6f3950fb1cdc521452d86ff7968d119ef44b76494f8adf9d5c14883df82309df"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-26-hum3-occurrence-preregistration.md",
