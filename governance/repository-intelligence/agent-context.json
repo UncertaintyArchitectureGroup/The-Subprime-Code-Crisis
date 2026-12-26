@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "a69504e6ede9b33443350446482701a63d33b36aa4aa8f0d3a6f2cfc85967bd9",
+    "digest": "c284856fe3cae6f33eee7eb61042dbcdab4323fb9d1cd028f2310def66a19f90",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -2150,6 +2150,11 @@
         "sha256": "43e4972ebec9abac98a65e9af59714cc5ef1d318f3341506e0791cd462666785"
       },
       {
+        "path": "governance/reviews/issue-177-2026-12-26-hum3-model-diversity-check.md",
+        "identity_mode": "content",
+        "sha256": "4730310a9aa41a3bdd88b2e8ffbdeac86b8ffe3e6b30da0927ab2d6660351f6a"
+      },
+      {
         "path": "governance/reviews/issue-181-2026-12-14-derived-verdicts-review-1.md",
         "identity_mode": "content",
         "sha256": "a55fbe99cf263a440b0c933478f833980d195126d229d1c2a4c834f5a8ec7459"
@@ -3243,6 +3248,11 @@
         "path": "governance/work-records/2026-12-25-issue-177-p-2026-40-verification.toml",
         "identity_mode": "content",
         "sha256": "d45f807ab98d8095c56b0adc34c81f5a33f6f3ca285ccdae95aac7f59bc670c7"
+      },
+      {
+        "path": "governance/work-records/2026-12-26-issue-177-hum3-model-diversity.toml",
+        "identity_mode": "content",
+        "sha256": "f03dd67a3c87c7c4303fce6de1918ff878983ea71597d40a2f0bca1a2d0c9f34"
       },
       {
         "path": "governance/work-records/README.md",
@@ -8744,6 +8754,13 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-177-2026-12-26-hum3-model-diversity-check.md",
+      "title": "Issue #177 (HUM-3): model-diversity check — sample and questions for a reviewer outside the Claude family",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-181-2026-12-14-derived-verdicts-review-1.md",
       "title": "Issue #181 — phase 2 derived verdicts PR, independent review 1",
       "instructions": [
@@ -10272,6 +10289,13 @@
     {
       "path": "governance/work-records/2026-12-25-issue-177-p-2026-40-verification.toml",
       "title": "governance/work-records/2026-12-25-issue-177-p-2026-40-verification.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-26-issue-177-hum3-model-diversity.toml",
+      "title": "governance/work-records/2026-12-26-issue-177-hum3-model-diversity.toml",
       "instructions": [
         "AGENTS.md"
       ]
