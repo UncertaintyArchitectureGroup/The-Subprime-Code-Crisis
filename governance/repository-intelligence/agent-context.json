@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "f200a64ff1880a4e9b57e115ce8ab5558f5547346e71d649ac41d4d634f70fa1",
+    "digest": "a47b0935a3df5f9854eb3ba949dc659c8ab9b279a8c1aa836d1f3edf83ee73bc",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -2478,6 +2478,11 @@
         "path": "governance/reviews/issue-208-2026-12-21-strength-checklists-batch-4-third-review.md",
         "identity_mode": "content",
         "sha256": "9cdf3c633c94f88019ed5b3f62a9253e523713c844a5b680869e284d9345fe1b"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-26-hum3-relabelling-review-1.md",
+        "identity_mode": "content",
+        "sha256": "0ef71433de30188895e904d08f5558c20e941dca2d719d3e002acd2a2d5f8ede"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-26-hum3-relabelling.md",
@@ -9286,6 +9291,13 @@
     {
       "path": "governance/reviews/issue-208-2026-12-21-strength-checklists-batch-4-third-review.md",
       "title": "Issue #208 AC-5 (strength checklists, batch 4): third independent review (short check of the D-2022-01 re-marking)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-26-hum3-relabelling-review-1.md",
+      "title": "Issue #236 (AC-5): re-labelling of the HUM-3 matrices - independent review 1",
       "instructions": [
         "AGENTS.md"
       ]
