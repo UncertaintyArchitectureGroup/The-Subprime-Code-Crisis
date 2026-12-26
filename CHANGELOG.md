@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-26 — #236: method — consistent evidence made visible, occurrence graded apart from cause
+
+- An evidence matrix can be re-labelled: `Cannot distinguish` is replaced by `Consistent` (the result is what the hypothesis predicts, but a named rival predicts it too, or the measure is a neighbour) or `Not informative` (with a reason code), in a new `Reason` column. Both count for nothing in a verdict. A coherence line under the matrix counts supporting, consistent, contrary, null and uninformative rows and the reasons that block the consistent ones.
+- A card can carry an occurrence part: a graded statement that a measure changed in named settings over a period in which AI use rose there, with no claim about cause. It passes no gate that asks for a hypothesis verdict (edition criterion in `AGENTS.md`, evidence-backed interventions, system-model links) and is listed in a separate table headed "Occurrence, not cause".
+- Adopting the rules changes no matrix, row or verdict. HUM-3 is the pilot.
+
 ## 2026-12-26 — #177: HUM-3 premise lowered to `Open` after an outside check
 
 - A reviewer outside the Claude family (the answer names GPT-6; run by the maintainer) answered five claims about the HUM-3 premise verdict with reasons and disagreed with three: the count behind the verdict is pull requests per available reviewer, includes pull requests that no human reviewed, and so does not show that people took in more content. The maintainer decided to follow the check.

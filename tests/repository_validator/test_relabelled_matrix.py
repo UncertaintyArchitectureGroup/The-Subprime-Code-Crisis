@@ -1,0 +1,491 @@
+"""Re-labelled matrices, coherence lines and occurrence parts (#236)."""
+
+from __future__ import annotations
+
+import tempfile
+import unittest
+from pathlib import Path
+
+from tools.repository_validator.derived_verdict import (
+    OPEN,
+    PROVISIONAL,
+    SUPPORTED,
+    Row,
+    derive_verdict,
+)
+from tools.repository_validator.evidence_matrix import (
+    OCCURRENCE_DISCLAIMER,
+    coherence_line,
+    validate_evidence_matrices,
+)
+from tools.repository_validator.hypothesis_cards import status_rows
+
+SOURCES = {"P-2026-01", "P-2026-04", "P-2025-03", "P-2025-04"}
+HEADER = (
+    "| Source | Direction | Reason | Strength | Independence family |\n"
+    "| --- | --- | --- | --- | --- |\n"
+)
+OLD_HEADER = (
+    "| Source | Direction | Strength | Independence family |\n"
+    "| --- | --- | --- | --- |\n"
+)
+PRE = "**Pre-registration —** record: governance/reviews/pre.md · date: 2026-12-26 · post hoc: none"
+RETRO = "**Pre-registration —** record: retrospective · date: 2026-12-26 · post hoc: none"
+DIS = "**Disconfirmation —** record: governance/reviews/dis.md · queries: 8 · contrary found: 0"
+EXISTING = {"governance/reviews/pre.md", "governance/reviews/dis.md"}
+OPEN_LINE = "**Assessment —** direction: Open · certainty: Not assessed · derived: yes"
+PART = "occurrence: pull requests per available reviewer; one firm"
+
+ROWS = (
+    "| P-2026-01 | Consistent | neighbour, ALT-3 | Weak | nber |\n"
+    "| P-2026-04 | Consistent | ALT-3 | Weak | chen |\n"
+    "| P-2025-03 | Not informative | null-imprecise | Weak | lab |\n"
+    "| P-2025-04 | Not informative | no-measure | Weak | lab |\n"
+)
+ROWS_COHERENCE = (
+    "**Coherence —** supports: 0/0 · consistent: 2/2 · against: 0/0 · null: 1 "
+    "· not informative: 1 · blocked by: ALT-3 ×2; neighbour ×1"
+)
+
+
+def summary(name: str, verdict: str, direction: str, certainty: str, downgrades: str,
+            flag: str, families: int, heading: str = "Summary of findings") -> str:
+    return (
+        f"\n### {heading}\n\n"
+        "| Hypothesis | Outcome | Verdict | Direction | Certainty | Downgrades | Triangulated "
+        "| Supporting families | Test type | What would change it |\n"
+        "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n"
+        f"| {name} | Outcome | {verdict} | {direction} | {certainty} | {downgrades} | {flag} "
+        f"| {families} | Hoop | A null replication |\n"
+    )
+
+
+OPEN_SUMMARY = summary("COD-1", "Open", "Open", "Not assessed", "—", "—", 0)
+
+
+def card(rows: str, assessment: str, lines: list[str], *, verdict: str = "Open",
+         part: str | None = None, header: str = HEADER, prose: str = "Prose.",
+         after: str = "") -> str:
+    name = "COD-1" + (f" ({part})" if part else "")
+    return (
+        "### ALT-3 — A rival\n\nA rival.\n\n"
+        "### COD-1 — Example card\n\n"
+        f"{prose}\n\n"
+        f"**Evidence matrix — {name} — verdict: {verdict}**\n\n"
+        + header
+        + rows
+        + "\n"
+        + assessment
+        + "\n\n"
+        + "\n\n".join(lines)
+        + "\n"
+        + (f"\n{after}\n" if after else "")
+    )
+
+
+def codes(text: str) -> list[str]:
+    return [
+        issue.code
+        for issue in validate_evidence_matrices(text, SOURCES, lambda p: p in EXISTING)
+    ]
+
+
+def graded(certainty: str, start: str, downgrades: str, flag: str = "no") -> str:
+    return (
+        f"**Assessment —** direction: Supports · certainty: {certainty} · start: {start} "
+        f"· downgrades: {downgrades} · triangulated: {flag} · derived: yes"
+    )
+
+
+class DerivationTests(unittest.TestCase):
+    def test_consistent_and_not_informative_rows_count_for_nothing(self) -> None:
+        rows = [
+            Row("S1", "Consistent", "Strong", "a"),
+            Row("S2", "Consistent", "Strong", "b"),
+            Row("S3", "Not informative", "Strong", "c"),
+        ]
+        for certainty in ("High", "Moderate", "Low", "Very low"):
+            for triangulated in (True, False):
+                self.assertEqual(derive_verdict(rows, certainty, triangulated), OPEN)
+
+    def test_occurrence_supported_needs_a_material_supports_row(self) -> None:
+        weak = [Row("S1", "Supports", "Weak", "a")]
+        moderate = [Row("S1", "Supports", "Moderate", "a")]
+        self.assertEqual(derive_verdict(weak, "Moderate", False, occurrence=True), PROVISIONAL)
+        self.assertEqual(derive_verdict(moderate, "Moderate", False, occurrence=True), SUPPORTED)
+        # Without the occurrence rule a Weak row at Moderate certainty derives Supported.
+        self.assertEqual(derive_verdict(weak, "Moderate", False), SUPPORTED)
+
+    def test_occurrence_is_never_triangulated(self) -> None:
+        rows = [Row("S1", "Supports", "Moderate", "a"), Row("S2", "Supports", "Moderate", "b")]
+        self.assertEqual(derive_verdict(rows, "Moderate", True, occurrence=True), SUPPORTED)
+
+
+class RelabelledMatrixTests(unittest.TestCase):
+    def test_relabelled_open_matrix_passes(self) -> None:
+        text = card(ROWS, OPEN_LINE, [PRE, ROWS_COHERENCE]) + OPEN_SUMMARY
+        self.assertEqual(codes(text), [])
+
+    def test_only_consistent_rows_derive_open_not_support(self) -> None:
+        text = card(
+            ROWS, graded("Low", "Low", "none"), [PRE, ROWS_COHERENCE],
+            verdict="Provisional support",
+        ) + summary("COD-1", "Provisional support", "Supports", "Low", "none", "no", 0)
+        self.assertIn("derived-verdict-mismatch", codes(text))
+
+    def test_old_value_in_relabelled_matrix_is_rejected(self) -> None:
+        rows = ROWS + "| P-2026-04 | Cannot distinguish | — | Weak | chen |\n"
+        self.assertIn(
+            "evidence-matrix-direction-mixed",
+            codes(card(rows, OPEN_LINE, [PRE, ROWS_COHERENCE]) + OPEN_SUMMARY),
+        )
+
+    def test_new_value_in_old_matrix_is_rejected(self) -> None:
+        rows = "| P-2026-01 | Consistent | Weak | nber |\n"
+        text = card(rows, OPEN_LINE, [], header=OLD_HEADER) + OPEN_SUMMARY
+        self.assertIn("evidence-matrix-direction-mixed", codes(text))
+
+    def test_old_matrix_is_unchanged(self) -> None:
+        rows = "| P-2026-01 | Cannot distinguish | Weak | nber |\n"
+        text = card(rows, OPEN_LINE, [], header=OLD_HEADER) + OPEN_SUMMARY
+        self.assertEqual(codes(text), [])
+
+    def reason_codes(self, row: str) -> list[str]:
+        return [
+            code
+            for code in codes(card(row, OPEN_LINE, [PRE, "x"]) + OPEN_SUMMARY)
+            if code == "evidence-matrix-reason-invalid"
+        ]
+
+    def test_consistent_needs_a_reason(self) -> None:
+        self.assertTrue(self.reason_codes("| P-2026-01 | Consistent | — | Weak | nber |\n"))
+
+    def test_consistent_reason_must_be_neighbour_or_known_id(self) -> None:
+        self.assertTrue(self.reason_codes("| P-2026-01 | Consistent | ALT-9 | Weak | nber |\n"))
+        self.assertTrue(self.reason_codes("| P-2026-01 | Consistent | plausible | Weak | nber |\n"))
+        self.assertTrue(
+            self.reason_codes("| P-2026-01 | Consistent | ALT-3, ALT-3 | Weak | nber |\n")
+        )
+        self.assertFalse(
+            self.reason_codes("| P-2026-01 | Consistent | neighbour, ALT-3 | Weak | nber |\n")
+        )
+
+    def test_measurement_code_is_not_a_reason_in_a_causal_matrix(self) -> None:
+        self.assertTrue(
+            self.reason_codes("| P-2026-01 | Consistent | definition-change | Weak | nber |\n")
+        )
+
+    def test_not_informative_needs_one_code(self) -> None:
+        self.assertTrue(self.reason_codes("| P-2026-01 | Not informative | — | Weak | nber |\n"))
+        self.assertTrue(
+            self.reason_codes(
+                "| P-2026-01 | Not informative | no-measure, no-exposure | Weak | nber |\n"
+            )
+        )
+        self.assertTrue(self.reason_codes("| P-2026-01 | Not informative | ALT-3 | Weak | nber |\n"))
+
+    def test_supports_and_weakens_rows_carry_no_reason(self) -> None:
+        self.assertTrue(self.reason_codes("| P-2026-01 | Weakens | ALT-3 | Weak | nber |\n"))
+        self.assertFalse(self.reason_codes("| P-2026-01 | Weakens | — | Weak | nber |\n"))
+
+    def test_relabelled_open_matrix_needs_preregistration(self) -> None:
+        text = card(ROWS, OPEN_LINE, [ROWS_COHERENCE]) + OPEN_SUMMARY
+        self.assertIn("derived-verdict-preregistration", codes(text))
+
+    def test_relabelled_matrix_must_be_derived(self) -> None:
+        line = "**Assessment —** direction: Open · certainty: Not assessed"
+        text = card(ROWS, line, [PRE, ROWS_COHERENCE]) + OPEN_SUMMARY
+        self.assertIn("evidence-matrix-relabelled-derived", codes(text))
+
+    def test_coherence_line_is_required(self) -> None:
+        text = card(ROWS, OPEN_LINE, [PRE]) + OPEN_SUMMARY
+        self.assertIn("evidence-matrix-coherence-missing", codes(text))
+
+    def test_coherence_line_must_match_the_table(self) -> None:
+        wrong = ROWS_COHERENCE.replace("consistent: 2/2", "consistent: 3/3")
+        text = card(ROWS, OPEN_LINE, [PRE, wrong]) + OPEN_SUMMARY
+        self.assertIn("evidence-matrix-coherence-mismatch", codes(text))
+
+    def test_coherence_line_carries_no_verdict_word(self) -> None:
+        text = card(ROWS, OPEN_LINE, [PRE, ROWS_COHERENCE + " · pattern: yes"]) + OPEN_SUMMARY
+        self.assertIn("evidence-matrix-coherence-mismatch", codes(text))
+
+    def test_coherence_counts(self) -> None:
+        rows = [
+            ("Supports", "—", "a"),
+            ("Consistent", "ALT-5, neighbour", "a"),
+            ("Consistent", "ALT-5", "b"),
+            ("Consistent", "ALT-1", "b"),
+            ("Weakens", "—", "c"),
+            ("Contradicts", "—", "c"),
+            ("Not informative", "null-imprecise", "d"),
+            ("Not informative", "no-exposure", "e"),
+            ("Not informative", "mixed-results", "e"),
+        ]
+        self.assertEqual(
+            coherence_line(rows),
+            "**Coherence —** supports: 1/1 · consistent: 3/2 · against: 2/1 · null: 1 "
+            "· not informative: 2 · blocked by: ALT-5 ×2; ALT-1 ×1; neighbour ×1",
+        )
+        self.assertTrue(coherence_line([("Supports", "—", "a")]).endswith("blocked by: —"))
+
+    def test_consistent_rows_are_not_supporting_families(self) -> None:
+        text = card(ROWS, OPEN_LINE, [PRE, ROWS_COHERENCE]) + summary(
+            "COD-1", "Open", "Open", "Not assessed", "—", "—", 2
+        )
+        self.assertIn("evidence-matrix-summary-mismatch", codes(text))
+
+
+OCC_ROWS = "| P-2026-01 | Supports | — | Moderate | nber |\n"
+OCC_COHERENCE = (
+    "**Coherence —** supports: 1/1 · consistent: 0/0 · against: 0/0 · null: 0 "
+    "· not informative: 0 · blocked by: —"
+)
+OCC_NAME = f"COD-1 ({PART})"
+
+
+def occurrence_summary(verdict: str, certainty: str, downgrades: str,
+                       heading: str = "Occurrence, not cause") -> str:
+    return summary(OCC_NAME, verdict, "Supports", certainty, downgrades, "no", 1, heading)
+
+
+class OccurrencePartTests(unittest.TestCase):
+    def occurrence(self, **changes) -> str:
+        options = dict(
+            rows=OCC_ROWS,
+            assessment=graded("Low", "Moderate", "imprecision"),
+            lines=[PRE, OCC_COHERENCE],
+            verdict="Provisional support",
+            part=PART,
+            after=OCCURRENCE_DISCLAIMER + " The count rose in one firm.",
+        )
+        options.update(changes)
+        rows, assessment, lines = options.pop("rows"), options.pop("assessment"), options.pop("lines")
+        return card(rows, assessment, lines, **options)
+
+    def test_occurrence_part_passes(self) -> None:
+        text = self.occurrence() + occurrence_summary("Provisional support", "Low", "imprecision")
+        self.assertEqual(codes(text), [])
+
+    def test_occurrence_part_listed_among_hypothesis_verdicts_is_rejected(self) -> None:
+        text = self.occurrence() + occurrence_summary(
+            "Provisional support", "Low", "imprecision", heading="Summary of findings"
+        )
+        self.assertIn("occurrence-summary", codes(text))
+
+    def test_causal_part_listed_under_occurrence_is_rejected(self) -> None:
+        text = card(ROWS, OPEN_LINE, [PRE, ROWS_COHERENCE]) + summary(
+            "COD-1", "Open", "Open", "Not assessed", "—", "—", 0, "Occurrence, not cause"
+        )
+        self.assertIn("occurrence-summary", codes(text))
+
+    def test_occurrence_never_starts_at_high(self) -> None:
+        text = self.occurrence(
+            assessment=graded("Moderate", "High", "imprecision"), lines=[PRE, DIS, OCC_COHERENCE],
+            verdict="Supported within scope",
+        ) + occurrence_summary("Supported within scope", "Moderate", "imprecision")
+        self.assertIn("occurrence-certainty", codes(text))
+
+    def test_supported_within_scope_needs_a_material_row(self) -> None:
+        weak = "| P-2026-01 | Supports | — | Weak | nber |\n"
+        text = self.occurrence(
+            rows=weak, assessment=graded("Moderate", "Moderate", "none"),
+            lines=[PRE, DIS, OCC_COHERENCE], verdict="Supported within scope",
+        ) + occurrence_summary("Supported within scope", "Moderate", "none")
+        self.assertIn("derived-verdict-mismatch", codes(text))
+        material = self.occurrence(
+            assessment=graded("Moderate", "Moderate", "none"),
+            lines=[PRE, DIS, OCC_COHERENCE], verdict="Supported within scope",
+        ) + occurrence_summary("Supported within scope", "Moderate", "none")
+        self.assertEqual(codes(material), [])
+
+    def test_occurrence_is_never_triangulated(self) -> None:
+        text = self.occurrence(
+            assessment=graded("Moderate", "Moderate", "none", "yes"),
+            lines=[PRE, DIS, OCC_COHERENCE], verdict="Supported within scope",
+        ) + occurrence_summary("Supported within scope", "Moderate", "none")
+        self.assertIn("occurrence-triangulated", codes(text))
+        labelled = self.occurrence(verdict="Plausible — triangulated")
+        self.assertIn("occurrence-triangulated", codes(labelled))
+
+    def test_triangulation_line_on_an_occurrence_part_is_rejected(self) -> None:
+        line = "**Triangulation —** designs: nber = quasi-experiment; lab = randomised-experiment"
+        text = self.occurrence(lines=[PRE, line, OCC_COHERENCE]) + occurrence_summary(
+            "Provisional support", "Low", "imprecision"
+        )
+        self.assertIn("occurrence-triangulated", codes(text))
+
+    def test_flag_with_only_consistent_rows_is_rejected(self) -> None:
+        rows = "| P-2026-01 | Consistent | neighbour | Weak | nber |\n"
+        coherence = (
+            "**Coherence —** supports: 0/0 · consistent: 1/1 · against: 0/0 · null: 0 "
+            "· not informative: 0 · blocked by: neighbour ×1"
+        )
+        text = self.occurrence(
+            rows=rows, assessment=graded("Low", "Moderate", "imprecision", "yes"),
+            lines=[PRE, coherence],
+        )
+        self.assertIn("occurrence-triangulated", codes(text))
+
+    def test_override_does_not_lift_the_material_row_rule(self) -> None:
+        weak = "| P-2026-01 | Supports | — | Weak | nber |\n"
+        override = (
+            "**Verdict override —** derived: Provisional support · reason: maintainer view "
+            "· decision: #236"
+        )
+        text = self.occurrence(
+            rows=weak, assessment=graded("Moderate", "Moderate", "none"),
+            lines=[PRE, DIS, override, OCC_COHERENCE], verdict="Supported within scope",
+        ) + occurrence_summary("Supported within scope", "Moderate", "none")
+        self.assertIn("derived-verdict-override", codes(text))
+
+    def test_any_spelling_of_the_part_name_keeps_the_guards(self) -> None:
+        # Review 1, F1: the guards key on the word, not on one spelling.
+        for part in (
+            "Occurrence: PRs per reviewer; one firm",
+            "OCCURRENCE: PRs per reviewer; one firm",
+            "occurrence : PRs per reviewer; one firm",
+            "occurrence — PRs per reviewer; one firm",
+            "the occurrence: PRs per reviewer; one firm",
+            "occurrence:PRs per reviewer; one firm",
+        ):
+            text = self.occurrence(part=part) + summary(
+                f"COD-1 ({part})", "Provisional support", "Supports", "Low", "imprecision",
+                "no", 1,
+            )
+            found = codes(text)
+            self.assertIn("occurrence-label", found, part)
+            self.assertIn("occurrence-summary", found, part)
+            high = self.occurrence(
+                part=part, assessment=graded("Moderate", "High", "imprecision"),
+            )
+            self.assertIn("occurrence-certainty", codes(high), part)
+        self.assertNotIn("occurrence-label", codes(self.occurrence()))
+
+    def test_status_lists_any_spelling_apart(self) -> None:
+        from tools.repository_validator.evidence_matrix import names_occurrence
+
+        self.assertTrue(names_occurrence("COD-1 (Occurrence: x; y)"))
+        self.assertFalse(names_occurrence("COD-1 (mechanism)"))
+
+    def test_wrapped_attribution_sentence_is_rejected(self) -> None:
+        # Review 1, F2: cards are hard-wrapped.
+        for phrase in (
+            "The COD-1 occurrence part records a rise\ndriven by AI adoption.",
+            "COD-1 review load, in the\noccurrence part, rose because of AI use.",
+        ):
+            text = self.occurrence(prose=phrase) + occurrence_summary(
+                "Provisional support", "Low", "imprecision"
+            )
+            self.assertIn("occurrence-attribution", codes(text), phrase)
+
+    def test_attribution_sentence_in_another_section_is_rejected(self) -> None:
+        other = "### ALT-5 — Another card\n\nThe COD-1 occurrence part rose because of AI use.\n\n"
+        text = other + self.occurrence() + occurrence_summary(
+            "Provisional support", "Low", "imprecision"
+        )
+        self.assertIn("occurrence-attribution", codes(text))
+        below = self.occurrence() + (
+            "\n#### Notes\n\nThe COD-1 occurrence part rose\nbecause of AI use.\n"
+        ) + occurrence_summary("Provisional support", "Low", "imprecision")
+        self.assertIn("occurrence-attribution", codes(below))
+
+    def test_a_hypothesis_does_not_block_its_own_row(self) -> None:
+        rows = "| P-2026-01 | Consistent | COD-1 | Weak | nber |\n"
+        coherence = (
+            "**Coherence —** supports: 0/0 · consistent: 1/1 · against: 0/0 · null: 0 "
+            "· not informative: 0 · blocked by: COD-1 ×1"
+        )
+        text = card(rows, OPEN_LINE, [PRE, coherence])
+        self.assertIn("evidence-matrix-reason-invalid", codes(text))
+
+    def test_retrospective_occurrence_names_risk_of_bias(self) -> None:
+        text = self.occurrence(lines=[RETRO, OCC_COHERENCE]) + occurrence_summary(
+            "Provisional support", "Low", "imprecision"
+        )
+        self.assertIn("derived-verdict-preregistration", codes(text))
+        named = self.occurrence(
+            assessment=graded("Very low", "Moderate", "imprecision, risk of bias"),
+            lines=[RETRO, OCC_COHERENCE],
+        ) + occurrence_summary("Provisional support", "Very low", "imprecision, risk of bias")
+        self.assertEqual(codes(named), [])
+
+    def test_disclaimer_must_follow_the_coherence_line(self) -> None:
+        text = self.occurrence(after="The count rose in one firm.") + occurrence_summary(
+            "Provisional support", "Low", "imprecision"
+        )
+        self.assertIn("occurrence-disclaimer", codes(text))
+
+    def test_attribution_wording_is_rejected(self) -> None:
+        for phrase in (
+            "In the COD-1 occurrence part the count rose because of AI use.",
+            "In the COD-1 occurrence part review load rose, driven by adoption.",
+            "For the COD-1 occurrence part the count rose with AI use.",
+            "The occurrence part of COD-1 is the effect of adoption.",
+        ):
+            text = self.occurrence(prose=phrase) + occurrence_summary(
+                "Provisional support", "Low", "imprecision"
+            )
+            self.assertIn("occurrence-attribution", codes(text), phrase)
+
+    def test_attribution_check_is_per_sentence(self) -> None:
+        # Pinned limit: a colon ends a sentence, so the ID and the causal word
+        # fall in different sentences and the check does not see them together.
+        # Independent review checks such sentences.
+        text = self.occurrence(
+            prose="The COD-1 occurrence part: review load rose, driven by adoption."
+        ) + occurrence_summary("Provisional support", "Low", "imprecision")
+        self.assertNotIn("occurrence-attribution", codes(text))
+
+    def test_neutral_wording_passes(self) -> None:
+        text = self.occurrence(
+            prose="In the COD-1 occurrence part the count rose in one firm over the same period."
+        ) + occurrence_summary("Provisional support", "Low", "imprecision")
+        self.assertEqual(codes(text), [])
+
+    def test_occurrence_uses_the_relabelled_format(self) -> None:
+        rows = "| P-2026-01 | Supports | Moderate | nber |\n"
+        text = self.occurrence(rows=rows, header=OLD_HEADER, lines=[PRE])
+        self.assertIn("occurrence-format", codes(text))
+
+    def test_only_measurement_rivals_block_an_occurrence_row(self) -> None:
+        def reason(cell: str) -> list[str]:
+            rows = f"| P-2026-01 | Consistent | {cell} | Weak | nber |\n"
+            return [
+                code
+                for code in codes(self.occurrence(rows=rows, assessment=OPEN_LINE, verdict="Open"))
+                if code == "evidence-matrix-reason-invalid"
+            ]
+
+        self.assertTrue(reason("ALT-3"))
+        self.assertFalse(reason("denominator-undefined"))
+        self.assertFalse(reason("neighbour, definition-change"))
+
+
+class StatusTests(unittest.TestCase):
+    def test_status_lists_occurrence_parts_apart(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            folder = root / "research" / "hypotheses" / "COD-1"
+            folder.mkdir(parents=True)
+            (root / "research" / "hypotheses" / "register.md").write_text("x\n", encoding="utf-8")
+            (folder / "state.toml").write_text(
+                'id = "COD-1"\nkind = "cross-cutting"\ntitle = "t"\ncluster = "C1"\nowning_issue = 1\n'
+                'stage = "review"\nnext_action = "n"\nblocked_on = ""\n',
+                encoding="utf-8",
+            )
+            (folder / "card.md").write_text("Card.\n", encoding="utf-8")
+            (folder / "matrix-a.md").write_text(
+                "**Evidence matrix — COD-1 (mechanism) — verdict: Open**\n", encoding="utf-8"
+            )
+            (folder / "matrix-b.md").write_text(
+                f"**Evidence matrix — COD-1 ({PART}) — verdict: Provisional support**\n",
+                encoding="utf-8",
+            )
+            row = status_rows(root)[0]
+        self.assertIn("COD-1 (mechanism): Open || occurrence, not cause: ", row)
+        self.assertIn(f"COD-1 ({PART}): Provisional support", row)
+
+
+if __name__ == "__main__":
+    unittest.main()

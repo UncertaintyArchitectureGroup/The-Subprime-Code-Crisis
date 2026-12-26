@@ -127,7 +127,7 @@ This check implements the canonical [edition criterion](../AGENTS.md#completion-
 
 1. List every load-bearing claim in the edition: Key Takeaways, chapter conclusions, Claim confidence map entries, and claims carried by maps or diagrams.
 2. Map each claim to its hypothesis ID and current verdict in the [hypothesis register](../report/appendices/mechanism-hypotheses.md).
-3. A claim passes when its verdict is `Provisional support`, `Plausible — triangulated` or `Supported within scope`.
+3. A claim passes when its verdict is `Provisional support`, `Plausible — triangulated` or `Supported within scope`. The verdict of an [occurrence part](hypothesis-evaluation.md#occurrence-parts) passes only a claim that is itself the occurrence proposition, with its measure and settings; it passes no claim about a cause or a mechanism.
 4. Every other claim must be explicitly labelled open in the edition text, with its current verdict.
 5. Record the mapping in the edition's dated `governance/reviews/` artifact.
 

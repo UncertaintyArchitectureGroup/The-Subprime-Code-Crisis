@@ -17,6 +17,7 @@
 
 ## Decisions
 
+- 2026-12-26: method change #236 ([record](reviews/issue-236-2026-12-26-method-rules-implementation.md)): the maintainer adopted `Consistent` / `Not informative` with a `Reason` column, the coherence line and occurrence parts, and rejected letting several weak sources raise a causal verdict. Rules, validator and tests are in one change; no matrix uses the new values yet. An occurrence verdict passes no causal gate (`AGENTS.md` edition criterion). Next: the HUM-3 pilot, premise matrix first (13 rows, two blind labellings, agreement rate published before the other 36 rows).
 - 2026-11-28: research-first replan; #143 replaces #84; another Claude model in a clean session without author notes counts as independent reviewer (made canonical in V3, #152).
 - 2026-11-29: V1–V6 merged (#152); claim wording W2 (contribution as decomposition) chosen and applied (#154).
 - 2026-11-30: M1–M12 approved on #163. Edition 1 waits for the complete analysis of every SDLC node; order is method, C1–C4, system view, playbook (#165), then E1. M5 applied additively; retiring the six verdict labels awaits a decision.

@@ -70,5 +70,83 @@ class RatingCompareTest(unittest.TestCase):
             self.assertEqual(rating_compare.main([str(a), str(Path(tmp) / "missing.md")]), 2)
 
 
+DIRECTION_A = """| Source ID | Hypothesis | Direction | Reason |
+| --- | --- | --- | --- |
+| P-2026-01 | HUM-3 premise | Consistent | neighbour, ALT-3 |
+| P-2026-02 | HUM-3 premise | Consistent | ALT-5 |
+| P-2026-03 | HUM-3 premise | Not informative | no-measure |
+| P-2026-04 | HUM-3 premise | Supports | — |
+"""
+
+DIRECTION_B = """| Source ID | Hypothesis | Direction | Reason |
+| --- | --- | --- | --- |
+| P-2026-01 | HUM-3 premise | Consistent | neighbour |
+| P-2026-02 | HUM-3 premise | Not informative | no-exposure |
+| P-2026-03 | HUM-3 premise | Weakens | — |
+| P-2026-04 | HUM-3 premise | Consistent | ALT-3 |
+"""
+
+
+class DirectionCompareTest(unittest.TestCase):
+    """#236: two blind labellings of row direction."""
+
+    def result(self) -> dict:
+        levels = rating_compare.DIRECTION_LEVELS
+        return rating_compare.compare(
+            rating_compare.read_ratings(DIRECTION_A, "Direction", levels),
+            rating_compare.read_ratings(DIRECTION_B, "Direction", levels),
+            levels,
+        )
+
+    def test_the_more_cautious_label_prevails(self) -> None:
+        result = self.result()
+        self.assertEqual(result["agreed"], 1)
+        prevailing = {item["source"]: item["cautious"] for item in result["disagreements"]}
+        self.assertEqual(prevailing["P-2026-02"], "Not informative")  # over Consistent
+        self.assertEqual(prevailing["P-2026-03"], "Weakens")  # a contrary label over both
+        self.assertEqual(prevailing["P-2026-04"], "Consistent")  # over Supports
+
+    def test_reason_differences_are_reported(self) -> None:
+        levels = rating_compare.DIRECTION_LEVELS
+        a = rating_compare.read_ratings(DIRECTION_A, "Direction", levels)
+        b = rating_compare.read_ratings(DIRECTION_B, "Direction", levels)
+        differences = rating_compare.reason_differences(
+            a, b,
+            rating_compare.read_ratings(DIRECTION_A, "Reason", None),
+            rating_compare.read_ratings(DIRECTION_B, "Reason", None),
+        )
+        # Same direction (Consistent), different blocking reasons.
+        self.assertEqual([item["source"] for item in differences], ["P-2026-01"])
+        self.assertEqual(differences[0]["rater_a"], "ALT-3, neighbour")
+        self.assertEqual(differences[0]["rater_b"], "neighbour")
+
+    def test_reason_difference_alone_is_unresolved(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            a, b = Path(directory) / "a.md", Path(directory) / "b.md"
+            a.write_text(DIRECTION_A, encoding="utf-8")
+            b.write_text(DIRECTION_A.replace("neighbour, ALT-3", "ALT-3"), encoding="utf-8")
+            self.assertEqual(rating_compare.main([str(a), str(b), "--direction"]), 1)
+            # Order and spacing of the items do not count as a difference.
+            b.write_text(DIRECTION_A.replace("neighbour, ALT-3", "ALT-3,neighbour"), encoding="utf-8")
+            self.assertEqual(rating_compare.main([str(a), str(b), "--direction"]), 0)
+
+    def test_old_value_is_rejected(self) -> None:
+        with self.assertRaises(rating_compare.TableError):
+            rating_compare.read_ratings(
+                DIRECTION_A.replace("Supports", "Cannot distinguish"),
+                "Direction",
+                rating_compare.DIRECTION_LEVELS,
+            )
+
+    def test_cli_flag(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            a, b = Path(directory) / "a.md", Path(directory) / "b.md"
+            a.write_text(DIRECTION_A, encoding="utf-8")
+            b.write_text(DIRECTION_A, encoding="utf-8")
+            self.assertEqual(rating_compare.main([str(a), str(b), "--direction"]), 0)
+            b.write_text(DIRECTION_B, encoding="utf-8")
+            self.assertEqual(rating_compare.main([str(a), str(b), "--direction"]), 1)
+
+
 if __name__ == "__main__":
     unittest.main()
