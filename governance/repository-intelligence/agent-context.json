@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "fbcaf9a842b64a0f86a7c0c4dd972ab7dc86491fa533c7383c8e2fe453d0fde6",
+    "digest": "8e516a7ad8d47a2d363cd111692f758d6ca42ed2d4748cb1e2c9ccedb0d38150",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -2180,6 +2180,11 @@
         "sha256": "4faa8da5746b72e4956cc5a2cfad6004b3f951f83f6d45b8555c6bde69027675"
       },
       {
+        "path": "governance/reviews/issue-177-2026-12-26-hum3-premise-open-review-2.md",
+        "identity_mode": "content",
+        "sha256": "694f5c87fdd9b52a66aea72ddeff39a8c2fddc207bd278511d3e1005f51c4733"
+      },
+      {
         "path": "governance/reviews/issue-177-2026-12-26-hum3-premise-strength-rating.md",
         "identity_mode": "content",
         "sha256": "4de0af98535074f3c544d04ab04c4ae54f665a3ba6a98681006af8d4fcd4e3f8"
@@ -3282,7 +3287,7 @@
       {
         "path": "governance/work-records/2026-12-26-issue-177-hum3-codex-form.toml",
         "identity_mode": "content",
-        "sha256": "f8223618542ae755232b982bab554d11a7ca96b2a04c6bdb1b333c1f3f1a79da"
+        "sha256": "5ede9b6196c7555889656c84cbd0db274c69870401906d95748a61ea10eb19a8"
       },
       {
         "path": "governance/work-records/2026-12-26-issue-177-hum3-model-diversity.toml",
@@ -8826,6 +8831,13 @@
     {
       "path": "governance/reviews/issue-177-2026-12-26-hum3-premise-open-review-1.md",
       "title": "Issue #177 (HUM-3): outside check and premise lowered to Open - independent review 1",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-26-hum3-premise-open-review-2.md",
+      "title": "Issue #177 (HUM-3): outside check and premise lowered to Open - independent review 2",
       "instructions": [
         "AGENTS.md"
       ]
