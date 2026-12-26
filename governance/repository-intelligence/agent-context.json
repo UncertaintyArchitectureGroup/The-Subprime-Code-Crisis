@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "77e4c2572acab3dc3b43820cb0bca91651a720bc3d2cdd7c7f1b6d1743f48cc4",
+    "digest": "9747997f8038676e06cfb87f58df23b9bb17f54df60f643265a9ffc31eb0a798",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -2157,7 +2157,7 @@
       {
         "path": "governance/reviews/issue-177-2026-12-26-hum3-model-diversity-form.md",
         "identity_mode": "content",
-        "sha256": "147eb01d9575e4f4fb85b49e8fb569be98232d796db3cb3cd4c9e1334ba6e951"
+        "sha256": "c9ac4827113da1acb77c373bf91b903032131a71a31184d107e807c5dad3397e"
       },
       {
         "path": "governance/reviews/issue-177-2026-12-26-hum3-model-diversity-review-1.md",
@@ -3267,7 +3267,7 @@
       {
         "path": "governance/work-records/2026-12-26-issue-177-hum3-codex-form.toml",
         "identity_mode": "content",
-        "sha256": "d00f44886458b8a62958332181f3c8eec16cc0def1f61b6cb46615634b4314a1"
+        "sha256": "fa8fcd6c3bd70f228be9a2790b11c5678ddea6c103972d3bee5252f18adde74f"
       },
       {
         "path": "governance/work-records/2026-12-26-issue-177-hum3-model-diversity.toml",

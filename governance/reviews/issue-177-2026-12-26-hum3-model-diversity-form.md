@@ -121,5 +121,102 @@ row derives `Open`).
 
 ## Result
 
-Not yet recorded. The reviewer's comments are copied here verbatim in a later
-commit of this change. If the form is not answered, this section will say so.
+Recorded 2026-12-26. The form was answered outside GitHub.
+
+**Who checked.** The maintainer ran the same five claims as a prompt outside
+GitHub and pasted the answer into the project thread on 2026-12-26 at 08:36
+UTC. The answer names its model as "GPT-6", a model outside the Claude family.
+The model's name, date and commit are the answer's own statements; the author
+of this record did not see the session and cannot confirm them. The prompt
+asked for the same files on `main` that this form copies, and named the same
+five claims.
+
+**On GitHub.** The Codex review on pull request #237 did not fill in the form.
+Its automatic run and its run on a manual `@codex review` request (completed
+08:28:35 UTC) both ended with "Didn't find any major issues" and no inline
+comment. Two requests that carried instructions in the comment were answered
+with "Starting coding tasks from PR comments is currently unavailable."
+
+**The answer, verbatim.**
+
+> Model: GPT-6
+> Date: 2026-12-26
+> Commit read: 9ad43ce5fd36cb0ece506bf68229582d97875906
+>
+> Claim 1
+> Verdict: DISAGREE
+> Reasons: The opening sentence says “One source observes both components of volume per receiver at one handoff.” The brief explicitly says “It is PRs per available reviewer, not PRs reviewed, and not lines.” The numerator includes PRs receiving no human review, whose share increased, and the median size is for PRs generally. The paragraph acknowledges that content per reviewer was never computed but overstates how closely the two observed quantities correspond to content a person must take in.
+> Files read: research/hypotheses/HUM-3/card.md, evidence/primary/2026-he-enterprise-2x-mandate.md
+>
+> Claim 2
+> Verdict: DISAGREE
+> Reasons: The comparison rule says “Fitting the same result is not enough” and permits favoring an explanation when it predicts the pattern more specifically. The brief acknowledges “ALT-3 predicts the same series” and “ALT-5 predicts it too.” Those rivals alone would not defeat a purely descriptive premise, but increased production alongside diversion to automated review also predicts the observed series without requiring increased human content intake. The evidence does not distinguish those possibilities, so I would assign Cannot distinguish.
+> Files read: research/hypotheses/HUM-3/card.md, research/hypotheses/HUM-3/matrix-premise.md, evidence/primary/2026-he-enterprise-2x-mandate.md, governance/hypothesis-evaluation.md
+>
+> Claim 3
+> Verdict: AGREE
+> Reasons: The brief classifies the relevant results as “descriptive; two (confounding, precision).” Rubric rule 3 explicitly assigns Weak to “descriptive, survey or case-study designs with indirect fit or two or more major concerns.” Both conditions apply, and the separate quasi-experimental developer-level estimates do not establish reviewer-level exposure.
+> Files read: research/hypotheses/HUM-3/matrix-premise.md, evidence/primary/2026-he-enterprise-2x-mandate.md, governance/hypothesis-evaluation.md
+>
+> Claim 4
+> Verdict: AGREE
+> Reasons: Conditional on the recorded directions, E1 explicitly says “Supports rows count at any strength” and assigns “Supports otherwise” to Provisional support. The matrix’s Moderate start and two downgrades yield Very low, although the descriptive reviewer-level series independently warrants a Very low start and the unreported uncertainty warrants listing imprecision. Open does not follow from the recorded rows, but it follows if the sole supporting row is reclassified as in Claim 2.
+> Files read: research/hypotheses/HUM-3/matrix-premise.md, evidence/primary/2026-he-enterprise-2x-mandate.md, governance/hypothesis-evaluation.md
+>
+> Claim 5
+> Verdict: DISAGREE
+> Reasons: The brief recognizes that automated review “replaced human coverage,” but the premise assessment does not adequately carry that alternative into its direction judgment. Human review coverage fell from 89% to 68%, while “the median reviewer’s commented reviews stayed flat.” The additional PRs could disproportionately bypass humans or receive silent approvals, and the size distribution of the PRs requiring human attention could differ from the overall distribution. These possibilities directly challenge the inference about human intake, independently of what caused production to rise.
+> Files read: research/hypotheses/HUM-3/card.md, evidence/primary/2026-he-enterprise-2x-mandate.md, governance/hypothesis-evaluation.md
+>
+> Overall: the verdict should be Open
+> Why: Reclassifying P-2026-12 leaves thirteen Cannot distinguish rows, which E1 maps to Open with certainty Not assessed. The decisive gap is whether the increased production translated into more content requiring human attention.
+> What I did not check: The original arXiv papers, underlying proprietary data, the other twelve source briefs, independent rating records, or validator execution.
+
+**Outcome of the check.** The reviewer agrees with claims 3 and 4 and disagrees
+with claims 1, 2 and 5. Its overall answer is that the premise verdict should
+be `Open`, not `Provisional support`.
+
+**The quotes, checked by the author of this record (Claude, the model that
+wrote the material under review; not an independent check).** Each passage the
+answer puts in quotation marks was looked up in the files on `main` at
+`9ad43ce`:
+
+- "One source observes both components of volume per receiver at one handoff":
+  `research/hypotheses/HUM-3/card.md`, the premise paragraph. Found.
+- "It is PRs per available reviewer, not PRs reviewed, and not lines": the
+  brief, *Review load per reviewer*. Found (the brief sets "per available
+  reviewer" in italics). The same bullet says the numerator includes pull
+  requests that got no human review, a share that grew.
+- "Fitting the same result is not enough": `governance/hypothesis-evaluation.md`,
+  *Compare explanations*, step 3. Found, next to "A result that fits several
+  explanations may favor one if that explanation predicts its pattern more
+  specifically."
+- "ALT-3 predicts the same series" and "ALT-5 predicts it too": the brief,
+  under *HUM-3*. Found.
+- "descriptive; two (confounding, precision)": the brief, *Source strength*.
+  Found, for review load, coverage, reviews per reviewer, median PR size and
+  cycle time.
+- "descriptive, survey or case-study designs with indirect fit or two or more
+  major concerns": the rubric. The words "with indirect fit or two or more major
+  concerns" were found in rule 3; the whole sentence was not compared word for
+  word.
+- "Supports rows count at any strength" and "Supports otherwise": E1. Found.
+- "replaced human coverage": the brief, the ALT-1 row of the rivals table.
+  Found. The brief's own quotation from the paper is that automated review
+  "replaced part of human review rather than only adding to it" (p. 9).
+- "the median reviewer's commented reviews stayed flat": the brief, quoting
+  §IV-C, p. 9. Found. Human review "fell from 89% to 68%": found.
+- "Moderate start and two downgrades": the assessment line of
+  `matrix-premise.md` reads "start: Moderate · downgrades: indirectness, risk
+  of bias". Found.
+
+No quoted passage was found to be wrong. Whether the reviewer's judgments are
+right is not decided here.
+
+**What this record does not do.** It changes no card, matrix, row, verdict or
+rule. The premise verdict on `main` is still `Provisional support` at `Very
+low` certainty. A reviewer outside the Claude family has disagreed with it, so
+the model-diversity rule's check has been made and its result is a
+disagreement; what to do with the verdict is the maintainer's decision, and a
+change of the row or the verdict would be a separate change with its own
+independent review.

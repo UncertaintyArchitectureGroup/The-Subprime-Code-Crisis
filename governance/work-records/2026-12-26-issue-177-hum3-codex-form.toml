@@ -1,8 +1,8 @@
 record_version = 1
 title = "Issue #177 (HUM-3): model-diversity check, answer form for a reviewer outside the Claude family"
-primary_flow = "Model-diversity check of governance/independent-review.md (#163, M9) for the HUM-3 premise verdict: a form with five claims and the material under review, to be answered claim by claim by a reviewer outside the Claude family; no finding, row, verdict or rule change"
+primary_flow = "Model-diversity check of governance/independent-review.md (#163, M9) for the HUM-3 premise verdict: a form with five claims and the material under review, answered claim by claim by a reviewer outside the Claude family (the answer names GPT-6; run by the maintainer outside GitHub), with the answer recorded verbatim: disagreement with three of five claims and an overall answer that the verdict should be Open; no finding, row, verdict or rule change in this record"
 human_decision = "On 2026-12-26 the maintainer asked that Codex be given a clear request to return the results of its analysis in a required form, before deciding on the acceptance of issue #177."
-# This change is a request for a review; no independent review of the form itself was made at the time of this commit.
+# The record holds a request and its verbatim answer; no independent review of the record itself was made at the time of this commit.
 independent_review = "Review unavailable"
 
 [changelog]
