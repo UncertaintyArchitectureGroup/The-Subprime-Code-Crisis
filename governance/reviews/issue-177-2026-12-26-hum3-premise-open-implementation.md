@@ -79,23 +79,41 @@ verified against arXiv v4 on 2026-12-25 (PR #234).
 
 ## What was not done, and why
 
-- **No blind strength rating (E6).** The row's strength does not change, and
-  no row is added. Only its direction changes, by the maintainer's decision
-  after the outside check.
+- **Strength rating (E6).** The row's direction changes, so E6 applies. Two raters (`claude-sonnet-5-6`, `claude-opus-5-6`), neither of which authored the row, rated it `Weak` and `Weak` ([record](issue-177-2026-12-26-hum3-premise-strength-rating.md)). The matrix carries `Weak`. The rating was **not blind**: both raters report that the context copied into their sessions at spawn held the outside reviewer's answer, which names a strength and a direction for this row. The record says so; whether a rating from a session without that context is needed is for the maintainer. (The first version of this record said no rating was needed because the strength did not change; independent review 1, M1, found that wrong.)
 - **The brief is not edited.** Its table *Hypothesis cards this source bears
   on* still reads `Supports`, indirect and narrow, for the HUM-3 premise, and
   its table *Repository locations using the source* still reads "HUM-3
   premise, `Supports` / `Weak`". The brief is `Verified`; a change to it goes
   through Flow C. The card says so, and `governance/memory.md` carries the
-  item for the source's next Flow C. This follows the precedent recorded in
+  item for the source's next change. This follows the precedent recorded in
   `governance/memory.md` on 2026-12-16 for P-2026-04.
 - **No other row was re-assessed.** The reviewer read only the P-2026-12
   brief; the twelve other rows were already `Cannot distinguish`.
 - **No rule changes.** Whether an observed rise can be graded separately from
   its cause is the open question of #236.
 - **The other nine rows that cite P-2026-12** (COD-1 ×2, COD-2, REV-1 ×2,
-  REV-2 ×2 and the two other HUM-3 rows) rest on other results of the paper
-  and are not touched.
+  REV-2 ×2 and the two other HUM-3 rows) are not touched. Some use the same
+  figures as the premise row (COD-2 the median pull-request size; the REV-1
+  demand/capacity and HUM-3 mechanism rows the load or coverage series), but
+  none of those is `Supports`. The one `Supports` row among the nine (REV-1,
+  review-process component) rests on Table IV, and the one `Weakens` row
+  (COD-1) on merged pull requests.
+
+## After independent review 1
+
+[Review 1](issue-177-2026-12-26-hum3-premise-open-review-1.md) (claude-sonnet-5-6, head `3479dc7`) returned `Corrections required`: it judged the row change permitted and defensible and found four material defects around it.
+
+- M1 (E6 rating not run): the rating was run and filed; see above. Its blindness limit is new and is stated.
+- M2 (the other nine rows): the reviewer's replacement text is applied above.
+- M3 (account of the Codex runs in the form record): applied in the form the reviewer allowed for a session observation, because the author did see the automatic run's result in the session.
+- M4 (PR title and body): rewritten for the current head.
+- N1 (the rule that makes the row `Cannot distinguish`; "without requiring people to take in more"): applied in the card.
+- N2 ("The support is narrow" becomes "The observation is narrow"): applied in the card.
+- N3 (the rubric quotation is verbatim) and N4 (the change was made on this branch): added to the form record as dated updates.
+- N7 ("its next change" for "its next Flow C"): applied in the card, memory and this record.
+- N5 (the premise matrix keeps its `Pre-registration` line) and N6 (test type `None available`): left as they are; the reviewer calls both allowed or defensible.
+- N8 (issues #177, #143 and the cluster comments): after merge.
+- N9: no change; the reviewer says it no longer matters.
 
 ## Checks
 

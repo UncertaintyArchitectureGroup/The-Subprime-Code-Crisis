@@ -160,7 +160,7 @@ requests in general. In He et al.'s one-firm panel (P-2026-12), pull-request vol
 3.1 times while the reviewer pool grew 1.5 times, which the authors give as a
 load per reviewer of about 2.0 times, and median pull-request size rose from 35
 to 61 lines; the baseline developer-level model has average pull-request size higher with adoption (+0.317 log points, p < 0.001), but with calendar-month fixed effects no difference is detected at the 5% level in lines per pull request (+0.11, p < 0.10) or in lines per developer (+0.06). This is consistent with more new content per reviewer where AI
-use rose, but it does not show it (see *Outside check and change of the premise verdict*, below). The support is narrow: the per-reviewer ratio is a descriptive
+use rose, but it does not show it (see *Outside check and change of the premise verdict*, below). The observation is narrow: the per-reviewer ratio is a descriptive
 firm-level series of pull-request counts, not attributed to AI use; content
 per reviewer is not computed as one measure; adoption was not randomised; it
 is one AI-forward firm; and in June 2025 that firm set a goal of doubling
@@ -490,7 +490,7 @@ three points: the premise paragraph's opening sentence claimed more than the
 brief supports; the He et al. row should be `Cannot distinguish`; and one
 explanation was not carried into the direction, namely that production rose
 while part of the review went to automated review, which gives the same series
-without people taking in more. The brief records the facts behind this: the
+without requiring people to take in more. Under the comparison method the series does not favour the premise over the rivals the card names: the brief says ALT-3 and ALT-5 predict it too, and a shared compatible result alone does not establish relative support. The brief records the facts behind this: the
 ratio is pull requests per available reviewer, its numerator includes pull
 requests that got no human review, and the share of pull requests with any
 human review fell from 89% to 68% while automated review rose from about 19%
@@ -505,7 +505,7 @@ thirteen `Cannot distinguish` rows the derived verdict is `Open`. The figures
 in the premise paragraph above stay as observations and no longer carry a
 verdict. The brief's own table for this card still reads `Supports`, indirect
 and narrow, for the premise (dated 2026-12-25); the brief is `Verified` and is
-not edited here, and its next Flow C re-review aligns it. Whether an observed
+not edited here, and its next change aligns it. Whether an observed
 rise can be graded separately from its cause is the question of
 [#236](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236).
 

@@ -132,9 +132,12 @@ asked for the same files on `main` that this form copies, and named the same
 five claims.
 
 **On GitHub.** The Codex review on pull request #237 did not fill in the form.
-Its automatic run and its run on a manual `@codex review` request (completed
-08:28:35 UTC) both ended with "Didn't find any major issues" and no inline
-comment. Two requests that carried instructions in the comment were answered
+Its one text answer, to a manual `@codex review` request (08:28:34 UTC,
+commit `ab1b263`), was "Didn't find any major issues", with no inline
+comment. No separate result of the automatic run on opening is shown. In the
+author's session, at about 08:26 UTC, the Codex summary comment showed the
+automatic run as completed with no findings; the later run replaced that
+state, so it is no longer visible on GitHub. Two requests that carried instructions in the comment were answered
 with "Starting coding tasks from PR comments is currently unavailable."
 
 **The answer, verbatim.**
@@ -220,3 +223,10 @@ the model-diversity rule's check has been made and its result is a
 disagreement; what to do with the verdict is the maintainer's decision, and a
 change of the row or the verdict would be a separate change with its own
 independent review.
+
+**Updates after independent review 1 (2026-12-26).** The rubric quotation
+under claim 3 is found word for word in rule 3, according to
+[independent review 1](issue-177-2026-12-26-hum3-premise-open-review-1.md)
+(N3). The maintainer decided the same day, and the change was made on this
+branch (see the
+[implementation record](issue-177-2026-12-26-hum3-premise-open-implementation.md)).
