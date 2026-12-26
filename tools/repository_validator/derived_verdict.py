@@ -372,7 +372,7 @@ def validate_derived(
             issue(
                 "derived-verdict-override",
                 "a verdict override does not give an occurrence part "
-                f"{SUPPORTED!r}; it needs a Supports row of strength Moderate or Strong",
+                f"{SUPPORTED!r}; it is given only when the rows and the assessment derive it",
                 line,
             )
     elif verdict != computed:

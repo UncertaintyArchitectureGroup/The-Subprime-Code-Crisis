@@ -516,7 +516,31 @@ def _triangulated_without_matrix(active_lines, headings, matrices, label_lines):
     return issues
 
 
-def _reason_issue(direction, reason, occurrence, known_ids, own_id=None) -> str | None:
+def _blocks_own_row(item: str, hypothesis_id, part) -> bool:
+    """Whether a blocking reason names the matrix's own hypothesis.
+
+    A matrix labelled with a suffixed part, such as ``ALT-6 (ALT-6a)``, or
+    directly with a suffixed ID, such as ``ALT-6a``, is the matrix of
+    ``ALT-6a``: that ID and its base ID are its own hypothesis, and a sibling
+    such as ``ALT-6b`` is a rival like any other. Every other matrix is the
+    matrix of its ID, and a suffixed sub-hypothesis of that ID belongs to it.
+    """
+    part = part.strip() if part else None
+    if (
+        part
+        and part != hypothesis_id
+        and _HYPOTHESIS_ID_RE.fullmatch(part)
+        and _base_id(part) == hypothesis_id
+    ):
+        return item in (hypothesis_id, part)
+    if item == hypothesis_id or _base_id(item) == hypothesis_id:
+        return True
+    return bool(hypothesis_id) and item == _base_id(hypothesis_id)
+
+
+def _reason_issue(
+    direction, reason, occurrence, known_ids, own_id=None, own_part=None
+) -> str | None:
     """The fault in a ``Reason`` cell of a re-labelled matrix, or ``None``."""
     if direction in ("Supports", "Weakens", "Contradicts"):
         if reason != NO_REASON:
@@ -548,7 +572,7 @@ def _reason_issue(direction, reason, occurrence, known_ids, own_id=None) -> str 
                     + ", ".join(MEASUREMENT_CODES)
                     + f"); not {item!r}"
                 )
-        elif item == own_id:
+        elif _blocks_own_row(item, own_id, own_part):
             return f"a hypothesis does not block its own row: {item!r}"
         elif not (
             _HYPOTHESIS_ID_RE.fullmatch(item)
@@ -681,7 +705,10 @@ def _validate_matrix(table, label, label_line, headings, source_ids, known_ids=f
                 )
             )
         elif relabelled:
-            fault = _reason_issue(direction, reason, occurrence, known_ids, hypothesis_id)
+            fault = _reason_issue(
+                direction, reason, occurrence, known_ids, hypothesis_id,
+                label.group("part"),
+            )
             if fault:
                 issues.append(MatrixIssue("evidence-matrix-reason-invalid", fault, line))
         if strength not in STRENGTHS:
@@ -1126,7 +1153,7 @@ def _prose_sentences(active_lines, label_lines) -> list[tuple[int, str]]:
             flush()
         if not current:
             start_line = source_line.line
-        current.append(stripped)
+        current.append(stripped.lstrip("> ").strip() if stripped.startswith(">") else stripped)
     flush()
     return sentences
 

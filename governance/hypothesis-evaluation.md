@@ -672,13 +672,14 @@ does not lift; no triangulated verdict, flag or line; `risk of bias` named when 
 opening sentence after the coherence line; the wording list in every sentence
 of the register that names the part, read across line breaks within a
 paragraph or list item; the separate summary table; and that a system-model
-link does not carry the word "occurrence" or cite a hypothesis whose only
+link does not carry the word "occurrence" or name a hypothesis whose only
 matrices are occurrence parts. It cannot check the label a row was given, the
 blocking reasons, that the proposition is stated in the measured quantity, that
 the scope equals the settings, that sibling measures are all listed, that
 `imprecision` is named where the precision mark is `Major concern`, or wording
-in sentences that do not name the part or that a colon splits (a colon ends a
-sentence for the check). It also cannot check: the banned words and the citing
+in sentences that do not name the part or that a colon, a semicolon or an
+abbreviation's full stop splits (each ends a sentence for the check), or a
+part name that misspells "occurrence". It also cannot check: the banned words and the citing
 rule in prose that cites a coherence line; the "consistent with" wording; that
 a paragraph citing an occurrence verdict gives the causal parts' verdicts; that
 the start follows rule 7. Independent review checks those.

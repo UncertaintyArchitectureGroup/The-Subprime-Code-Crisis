@@ -398,6 +398,48 @@ class OccurrencePartTests(unittest.TestCase):
         )
         text = card(rows, OPEN_LINE, [PRE, coherence])
         self.assertIn("evidence-matrix-reason-invalid", codes(text))
+        suffixed = card(rows.replace("COD-1", "COD-1a"), OPEN_LINE,
+                        [PRE, coherence.replace("COD-1", "COD-1a")])
+        self.assertIn("evidence-matrix-reason-invalid", codes(suffixed))
+
+    def test_a_sibling_sub_hypothesis_blocks_a_row_of_a_suffixed_part(self) -> None:
+        # In the matrix of ``COD-1 (COD-1a)`` the sibling ``COD-1b`` is a rival
+        # like any other; the part and its base ID are the matrix's own hypothesis.
+        def part_matrix(blocker: str) -> str:
+            rows = f"| P-2026-01 | Consistent | {blocker} | Weak | nber |\n"
+            coherence = (
+                "**Coherence —** supports: 0/0 · consistent: 1/1 · against: 0/0 · null: 0 "
+                f"· not informative: 0 · blocked by: {blocker} ×1"
+            )
+            return card(rows, OPEN_LINE, [PRE, coherence], part="COD-1a")
+
+        self.assertNotIn("evidence-matrix-reason-invalid", codes(part_matrix("COD-1b")))
+        for own in ("COD-1a", "COD-1"):
+            self.assertIn("evidence-matrix-reason-invalid", codes(part_matrix(own)), own)
+
+    def test_a_matrix_labelled_with_a_suffixed_id_is_not_blocked_by_its_base_id(self) -> None:
+        # A matrix labelled directly ``COD-1a`` is the matrix of that
+        # sub-hypothesis: its base ID is its own hypothesis, a sibling is a rival.
+        def direct_matrix(blocker: str) -> str:
+            rows = f"| P-2026-01 | Consistent | {blocker} | Weak | nber |\n"
+            coherence = (
+                "**Coherence —** supports: 0/0 · consistent: 1/1 · against: 0/0 · null: 0 "
+                f"· not informative: 0 · blocked by: {blocker} ×1"
+            )
+            text = card(rows, OPEN_LINE, [PRE, coherence])
+            label = "**Evidence matrix — COD-1 — verdict"
+            self.assertEqual(text.count(label), 1)
+            return text.replace(label, "**Evidence matrix — COD-1a — verdict")
+
+        self.assertNotIn("evidence-matrix-reason-invalid", codes(direct_matrix("COD-1b")))
+        for own in ("COD-1a", "COD-1"):
+            self.assertIn("evidence-matrix-reason-invalid", codes(direct_matrix(own)), own)
+
+    def test_attribution_in_a_blockquote_is_rejected(self) -> None:
+        text = self.occurrence(
+            prose="> The COD-1 occurrence part rose due\n> to AI use."
+        ) + occurrence_summary("Provisional support", "Low", "imprecision")
+        self.assertIn("occurrence-attribution", codes(text))
 
     def test_retrospective_occurrence_names_risk_of_bias(self) -> None:
         text = self.occurrence(lines=[RETRO, OCC_COHERENCE]) + occurrence_summary(
