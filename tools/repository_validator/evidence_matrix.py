@@ -41,6 +41,9 @@ from .markdown import parse_markdown_tables, scan_markdown_lines, visible_text
 
 HYPOTHESIS_REGISTER = "report/appendices/mechanism-hypotheses.md"
 MATRIX_HEADERS = ("Source", "Direction", "Strength", "Independence family")
+# #236: a re-labelled matrix splits ``Cannot distinguish`` into ``Consistent``
+# and ``Not informative`` and names the reason in a fifth column.
+MATRIX_HEADERS_V2 = ("Source", "Direction", "Reason", "Strength", "Independence family")
 VERDICTS = (
     "Open",
     "Provisional support",
@@ -50,6 +53,47 @@ VERDICTS = (
     "Weakened / rejected within scope",
 )
 DIRECTIONS = ("Supports", "Weakens", "Contradicts", "Cannot distinguish")
+DIRECTIONS_V2 = ("Supports", "Weakens", "Contradicts", "Consistent", "Not informative")
+NO_REASON = "—"
+NEIGHBOUR = "neighbour"
+NOT_INFORMATIVE_CODES = (
+    "no-measure",
+    "no-exposure",
+    "null-imprecise",
+    "mixed-results",
+    "other-part",
+)
+# Measurement rivals: the only reasons, with ``neighbour``, that block a row
+# of an occurrence part.
+MEASUREMENT_CODES = (
+    "definition-change",
+    "sample-change",
+    "denominator-undefined",
+    "selective-reporting",
+)
+COHERENCE_PREFIX = "**Coherence —**"
+COHERENCE_KEYS = (
+    "supports",
+    "consistent",
+    "against",
+    "null",
+    "not informative",
+    "blocked by",
+)
+_COHERENCE_BANNED_RE = re.compile(
+    r"pattern|converg|triangulat|independent support", re.IGNORECASE
+)
+OCCURRENCE_PART_PREFIX = "occurrence:"
+OCCURRENCE_TABLE_TITLE = "Occurrence, not cause"
+OCCURRENCE_DISCLAIMER = "This does not say that AI use caused the change."
+# Words that join an observed change to AI use as its cause. A sentence that
+# names an occurrence part (the hypothesis ID and the word "occurrence") must
+# not use them; the check fails closed on "with AI-assisted" and the like.
+_ATTRIBUTION_RE = re.compile(
+    r"(?<![A-Za-z])(because|caused|due to|led to|leads to|driven by|drives"
+    r"|result of|raises|effect of|thanks to|with AI)(?![A-Za-z])",
+    re.IGNORECASE,
+)
 STRENGTHS = ("Strong", "Moderate", "Weak")
 TRIANGULATED = "Plausible — triangulated"
 # M5: the direction each canonical verdict carries.
@@ -170,17 +214,24 @@ def validate_evidence_matrices(
     seen_matrices: dict[str, list[tuple[str | None, int]]] = {}
     # (label line, IDs it counts for) of every matrix labelled triangulated
     triangulated_matrices: list[tuple[int, set[str]]] = []
-    # (ID, part) -> (verdict, assessment or None, supporting families, label line)
+    # (ID, part) -> (verdict, assessment or None, supporting families, label
+    # line, whether it is an occurrence part)
     matrix_summaries: dict[
-        tuple[str, str | None], tuple[str, Assessment | None, int, int]
+        tuple[str, str | None], tuple[str, Assessment | None, int, int, bool]
     ] = {}
     summary_tables = []
+    known_ids: set[str] = set()
+    for _, title in headings:
+        known_ids.update(hypothesis_ids(title))
 
     for table in parse_markdown_tables(text):
         if table.headers == SUMMARY_HEADERS:
-            summary_tables.append(table)
+            enclosing = [title for line, title in headings if line < table.start_line]
+            summary_tables.append(
+                (table, bool(enclosing) and OCCURRENCE_TABLE_TITLE in enclosing[-1])
+            )
             continue
-        if table.headers != MATRIX_HEADERS:
+        if table.headers not in (MATRIX_HEADERS, MATRIX_HEADERS_V2):
             continue
         previous = [line for line in active_lines if line.line < table.start_line]
         label_line = previous[-1].line if previous else None
@@ -207,7 +258,7 @@ def validate_evidence_matrices(
             )
             continue
         matrix_issues, families = _validate_matrix(
-            table, label, label_line, headings, source_ids
+            table, label, label_line, headings, source_ids, known_ids
         )
         issues.extend(matrix_issues)
         assessment, assessment_issues = _validate_assessment(
@@ -221,10 +272,20 @@ def validate_evidence_matrices(
                     set(labels), path_exists,
                 )
             )
+        if assessment is not None:
+            issues.extend(
+                _relabelled_issues(
+                    table, label, label_line, assessment, active_lines, headings,
+                    set(labels),
+                )
+            )
         part = label.group("part")
         matrix_summaries.setdefault(
             (label.group("id"), part.strip() if part else None),
-            (label.group("verdict").strip(), assessment, families, label_line),
+            (
+                label.group("verdict").strip(), assessment, families, label_line,
+                is_occurrence(label),
+            ),
         )
         seen_matrices.setdefault(label.group("id"), []).append(
             (part.strip() if part else None, label_line)
@@ -243,7 +304,10 @@ def validate_evidence_matrices(
                 MatrixIssue(
                     "evidence-matrix-table-missing",
                     "evidence matrix label is not followed by a table with columns "
-                    + " | ".join(MATRIX_HEADERS),
+                    + " | ".join(MATRIX_HEADERS)
+                    + " (or, re-labelled, "
+                    + " | ".join(MATRIX_HEADERS_V2)
+                    + ")",
                     line,
                 )
             )
@@ -288,6 +352,20 @@ def _duplicate_matrix_issues(
                 )
             seen_parts.add(part)
     return issues
+
+
+def names_occurrence(text: str | None) -> bool:
+    """Whether ``text`` carries the word "occurrence", in any case (#236).
+
+    The occurrence guards key on the word, not on one spelling of the part
+    name, so that 'Occurrence:' or 'occurrence —' cannot switch them off.
+    """
+    return bool(text) and "occurrence" in text.lower()
+
+
+def is_occurrence(label) -> bool:
+    """Whether a matrix label names an occurrence part (#236)."""
+    return names_occurrence(label.group("part"))
 
 
 def hypothesis_ids(text: str) -> list[str]:
@@ -438,10 +516,83 @@ def _triangulated_without_matrix(active_lines, headings, matrices, label_lines):
     return issues
 
 
-def _validate_matrix(table, label, label_line, headings, source_ids):
+def _reason_issue(direction, reason, occurrence, known_ids, own_id=None) -> str | None:
+    """The fault in a ``Reason`` cell of a re-labelled matrix, or ``None``."""
+    if direction in ("Supports", "Weakens", "Contradicts"):
+        if reason != NO_REASON:
+            return f"a {direction} row has reason {NO_REASON!r}, not {reason!r}"
+        return None
+    if direction == "Not informative":
+        if reason not in NOT_INFORMATIVE_CODES:
+            return (
+                f"a Not informative row gives exactly one code from: "
+                + ", ".join(NOT_INFORMATIVE_CODES)
+                + f"; not {reason!r}"
+            )
+        return None
+    if direction != "Consistent":
+        return None
+    items = [item.strip() for item in reason.split(",")]
+    if not reason or reason == NO_REASON or not all(items):
+        return "a Consistent row names at least one blocking reason"
+    if len(set(items)) != len(items):
+        return "a Consistent row names each blocking reason once"
+    for item in items:
+        if item == NEIGHBOUR:
+            continue
+        if occurrence:
+            if item not in MEASUREMENT_CODES:
+                return (
+                    f"only {NEIGHBOUR!r} and a measurement rival block a row of "
+                    "an occurrence part ("
+                    + ", ".join(MEASUREMENT_CODES)
+                    + f"); not {item!r}"
+                )
+        elif item == own_id:
+            return f"a hypothesis does not block its own row: {item!r}"
+        elif not (
+            _HYPOTHESIS_ID_RE.fullmatch(item)
+            and (item in known_ids or _base_id(item) in known_ids)
+        ):
+            return (
+                f"blocking reason {item!r} is neither {NEIGHBOUR!r} nor a "
+                "hypothesis ID with a card in the register"
+            )
+    return None
+
+
+def _validate_matrix(table, label, label_line, headings, source_ids, known_ids=frozenset()):
     issues: list[MatrixIssue] = []
     hypothesis_id = label.group("id")
     verdict = label.group("verdict").strip()
+    relabelled = table.headers == MATRIX_HEADERS_V2
+    occurrence = is_occurrence(label)
+    if occurrence and not label.group("part").startswith(OCCURRENCE_PART_PREFIX + " "):
+        issues.append(
+            MatrixIssue(
+                "occurrence-label",
+                f"{hypothesis_id}: a part whose name carries the word 'occurrence' "
+                f"is an occurrence part and begins exactly '{OCCURRENCE_PART_PREFIX} '",
+                label_line,
+            )
+        )
+    if occurrence and not relabelled:
+        issues.append(
+            MatrixIssue(
+                "occurrence-format",
+                f"{hypothesis_id}: an occurrence part uses the columns "
+                + " | ".join(MATRIX_HEADERS_V2),
+                label_line,
+            )
+        )
+    if occurrence and verdict == TRIANGULATED:
+        issues.append(
+            MatrixIssue(
+                "occurrence-triangulated",
+                f"{hypothesis_id}: an occurrence part never carries {TRIANGULATED}",
+                label_line,
+            )
+        )
 
     card = [title for line, title in headings if line < label_line]
     if not _HYPOTHESIS_ID_RE.fullmatch(hypothesis_id):
@@ -483,7 +634,13 @@ def _validate_matrix(table, label, label_line, headings, source_ids):
     seen_sources: set[str] = set()
     for offset, row in enumerate(table.rows, start=2):
         line = table.start_line + offset
-        source, direction, strength, family = (visible_text(cell) for cell in row)
+        if relabelled:
+            source, direction, reason, strength, family = (
+                visible_text(cell) for cell in row
+            )
+        else:
+            source, direction, strength, family = (visible_text(cell) for cell in row)
+            reason = None
         repeated = source in seen_sources
         if repeated:
             issues.append(
@@ -503,15 +660,30 @@ def _validate_matrix(table, label, label_line, headings, source_ids):
                     line,
                 )
             )
-        if direction not in DIRECTIONS:
+        allowed_directions = DIRECTIONS_V2 if relabelled else DIRECTIONS
+        if direction not in allowed_directions:
+            mixed = direction in DIRECTIONS + DIRECTIONS_V2
             issues.append(
                 MatrixIssue(
-                    "evidence-matrix-direction-invalid",
-                    f"unsupported direction {direction!r}; allowed: "
-                    + ", ".join(DIRECTIONS),
+                    "evidence-matrix-direction-mixed"
+                    if mixed
+                    else "evidence-matrix-direction-invalid",
+                    (
+                        f"direction {direction!r} does not belong in this matrix: "
+                        "'Cannot distinguish' is for a matrix with four columns, "
+                        "'Consistent' and 'Not informative' for a re-labelled "
+                        "matrix with a Reason column; a matrix does not mix them"
+                    )
+                    if mixed
+                    else f"unsupported direction {direction!r}; allowed: "
+                    + ", ".join(allowed_directions),
                     line,
                 )
             )
+        elif relabelled:
+            fault = _reason_issue(direction, reason, occurrence, known_ids, hypothesis_id)
+            if fault:
+                issues.append(MatrixIssue("evidence-matrix-reason-invalid", fault, line))
         if strength not in STRENGTHS:
             issues.append(
                 MatrixIssue(
@@ -708,6 +880,11 @@ def _validate_assessment(table, active_lines, label, label_line, families):
             f"{min(len(downgrades), available)} to {2 * len(downgrades)} levels "
             f"(certainty stops at Very low); {start} to {certainty} is {lowered}",
         )
+    if is_occurrence(label) and start == "High":
+        issue(
+            "occurrence-certainty",
+            "the certainty of an occurrence part never starts at High",
+        )
     if verdict == "Supported within scope" and certainty not in ("High", "Moderate"):
         issue(
             "evidence-matrix-assessment-certainty",
@@ -757,7 +934,7 @@ def _summary_issues(tables, matrices) -> list[MatrixIssue]:
     """
     issues: list[MatrixIssue] = []
     seen: dict[tuple[str, str | None], int] = {}
-    for table in tables:
+    for table, occurrence_table in tables:
         for offset, row in enumerate(table.rows, start=2):
             line = table.start_line + offset
             cells = dict(zip(SUMMARY_HEADERS, (visible_text(cell) for cell in row)))
@@ -787,7 +964,17 @@ def _summary_issues(tables, matrices) -> list[MatrixIssue]:
                 )
                 continue
             seen[key] = line
-            verdict, assessment, families, _ = matrices[key]
+            verdict, assessment, families, _, occurrence = matrices[key]
+            if occurrence != occurrence_table:
+                issues.append(
+                    MatrixIssue(
+                        "occurrence-summary",
+                        f"summary row {cells['Hypothesis']!r}: occurrence parts are "
+                        f"listed only in a table under a heading that says "
+                        f"'{OCCURRENCE_TABLE_TITLE}', and no other part is listed there",
+                        line,
+                    )
+                )
             if assessment is None:
                 continue
             if assessment.start is None:
@@ -817,7 +1004,7 @@ def _summary_issues(tables, matrices) -> list[MatrixIssue]:
                             line,
                         )
                     )
-    for key, (_, _, _, label_line) in sorted(matrices.items(), key=lambda kv: kv[1][3]):
+    for key, (_, _, _, label_line, _) in sorted(matrices.items(), key=lambda kv: kv[1][3]):
         if key not in seen:
             name = key[0] + (f" ({key[1]})" if key[1] else "")
             issues.append(
@@ -835,11 +1022,7 @@ def _derived_issues(
     table, label, label_line, assessment, active_lines, headings, label_lines, path_exists
 ) -> list[MatrixIssue]:
     """Run the derived-verdict checks (#181) for a matrix marked ``derived: yes``."""
-    rows = [
-        Row(*(visible_text(cell) for cell in row))
-        for row in table.rows
-        if len(row) == len(MATRIX_HEADERS)
-    ]
+    rows = _rows(table)
     after = [line for line in active_lines if line.line > assessment.line]
     record_lines: list[tuple[int, str]] = []
     for source_line in after:
@@ -850,20 +1033,7 @@ def _derived_issues(
             break
         record_lines.append((source_line.line, stripped))
 
-    card_start = max((line for line, _ in headings if line < label_line), default=0)
-    card_end = min((line for line, _ in headings if line > label_line), default=10**9)
-    skipped = set(label_lines) | {assessment.line} | {line for line, _ in record_lines}
-    card_lines: list[tuple[int, str]] = []
-    for source_line in active_lines:
-        stripped = source_line.text.strip()
-        if not (card_start < source_line.line < card_end) or not stripped:
-            continue
-        if source_line.line in skipped or stripped.startswith(("|", ASSESSMENT_PREFIX)):
-            continue
-        if stripped.startswith(RECORD_PREFIXES):
-            continue
-        for sentence in _SENTENCE_SPLIT_RE.split(stripped):
-            card_lines.append((source_line.line, sentence))
+    card_lines = _card_sentences(active_lines, headings, label_line, label_lines)
 
     return [
         MatrixIssue(item.code, item.message, item.line)
@@ -878,5 +1048,214 @@ def _derived_issues(
             record_lines=record_lines,
             card_lines=card_lines,
             path_exists=path_exists,
+            occurrence=is_occurrence(label),
+            relabelled=table.headers == MATRIX_HEADERS_V2,
         )
     ]
+
+
+def _rows(table) -> list[Row]:
+    """The matrix rows without the Reason column of a re-labelled matrix."""
+    rows: list[Row] = []
+    for row in table.rows:
+        cells = [visible_text(cell) for cell in row]
+        if table.headers == MATRIX_HEADERS_V2 and len(cells) == 5:
+            rows.append(Row(cells[0], cells[1], cells[3], cells[4]))
+        elif table.headers == MATRIX_HEADERS and len(cells) == 4:
+            rows.append(Row(*cells))
+    return rows
+
+
+def _card_sentences(active_lines, headings, label_line, label_lines) -> list[tuple[int, str]]:
+    """Prose sentences of the card that holds the matrix at ``label_line``.
+
+    Tables, matrix labels, assessment lines, record lines and coherence lines
+    are left out. A sentence is split within one source line.
+    """
+    card_start = max((line for line, _ in headings if line < label_line), default=0)
+    card_end = min((line for line, _ in headings if line > label_line), default=10**9)
+    sentences: list[tuple[int, str]] = []
+    for source_line in active_lines:
+        stripped = source_line.text.strip()
+        if not (card_start < source_line.line < card_end) or not stripped:
+            continue
+        if source_line.line in label_lines:
+            continue
+        if stripped.startswith(("|", ASSESSMENT_PREFIX, COHERENCE_PREFIX)):
+            continue
+        if stripped.startswith(RECORD_PREFIXES):
+            continue
+        for sentence in _SENTENCE_SPLIT_RE.split(stripped):
+            sentences.append((source_line.line, sentence))
+    return sentences
+
+
+def _prose_sentences(active_lines, label_lines) -> list[tuple[int, str]]:
+    """Prose sentences of the whole document, with the line each unit starts on.
+
+    Lines are joined into paragraphs and list items before they are split, so a
+    sentence that wraps over source lines stays one sentence. Headings, tables,
+    matrix labels, assessment lines, record lines and coherence lines are left
+    out and end a unit.
+    """
+    sentences: list[tuple[int, str]] = []
+    current: list[str] = []
+    start_line = 0
+    previous_line = None
+
+    def flush() -> None:
+        if current:
+            for sentence in _SENTENCE_SPLIT_RE.split(" ".join(current)):
+                sentences.append((start_line, sentence))
+        current.clear()
+
+    for source_line in active_lines:
+        stripped = source_line.text.strip()
+        contiguous = previous_line is not None and source_line.line == previous_line + 1
+        previous_line = source_line.line
+        if (
+            not stripped
+            or _HEADING_RE.match(stripped)
+            or source_line.line in label_lines
+            or stripped.startswith(("|", ASSESSMENT_PREFIX, COHERENCE_PREFIX))
+            or stripped.startswith(RECORD_PREFIXES)
+        ):
+            flush()
+            continue
+        if not contiguous or _LIST_ITEM_RE.match(stripped):
+            flush()
+        if not current:
+            start_line = source_line.line
+        current.append(stripped)
+    flush()
+    return sentences
+
+
+def coherence_counts(rows: list[tuple[str, str, str]]) -> dict[str, str]:
+    """The values of a coherence line for rows of (direction, reason, family)."""
+
+    def rows_families(directions: tuple[str, ...]) -> str:
+        chosen = [row for row in rows if row[0] in directions]
+        return f"{len(chosen)}/{len({row[2] for row in chosen})}"
+
+    nulls = sum(
+        1 for row in rows if row[0] == "Not informative" and row[1] == "null-imprecise"
+    )
+    others = sum(
+        1 for row in rows if row[0] == "Not informative" and row[1] != "null-imprecise"
+    )
+    reasons: dict[str, int] = {}
+    for direction, reason, _ in rows:
+        if direction != "Consistent":
+            continue
+        for item in {part.strip() for part in reason.split(",")}:
+            if item:
+                reasons[item] = reasons.get(item, 0) + 1
+    blocked = "; ".join(
+        f"{name} ×{count}"
+        for name, count in sorted(reasons.items(), key=lambda kv: (-kv[1], kv[0]))
+    )
+    return {
+        "supports": rows_families(("Supports",)),
+        "consistent": rows_families(("Consistent",)),
+        "against": rows_families(("Weakens", "Contradicts")),
+        "null": str(nulls),
+        "not informative": str(others),
+        "blocked by": blocked or NO_REASON,
+    }
+
+
+def coherence_line(rows: list[tuple[str, str, str]]) -> str:
+    counts = coherence_counts(rows)
+    return COHERENCE_PREFIX + " " + " · ".join(
+        f"{key}: {counts[key]}" for key in COHERENCE_KEYS
+    )
+
+
+def _relabelled_issues(
+    table, label, label_line, assessment, active_lines, headings, label_lines
+) -> list[MatrixIssue]:
+    """Checks for a matrix that uses Consistent / Not informative (#236): it is
+    derived, it carries a coherence line that repeats the counts of its table,
+    and an occurrence part keeps its wording rules."""
+    issues: list[MatrixIssue] = []
+    hypothesis_id = label.group("id")
+    relabelled = table.headers == MATRIX_HEADERS_V2
+    occurrence = is_occurrence(label)
+    if not relabelled:
+        return issues
+
+    def issue(code: str, message: str, line: int) -> None:
+        issues.append(MatrixIssue(code, f"{hypothesis_id}: {message}", line))
+
+    if not assessment.derived:
+        issue(
+            "evidence-matrix-relabelled-derived",
+            "a matrix that uses Consistent or Not informative carries 'derived: yes'",
+            assessment.line,
+        )
+    following = [
+        line
+        for line in active_lines
+        if line.line > assessment.line
+        and line.text.strip()
+        and not line.text.strip().startswith(RECORD_PREFIXES)
+    ]
+    first = following[0] if following else None
+    if first is None or not first.text.strip().startswith(COHERENCE_PREFIX):
+        issue(
+            "evidence-matrix-coherence-missing",
+            "a matrix that uses Consistent or Not informative carries, after its "
+            f"record lines, a '{COHERENCE_PREFIX} …' line",
+            first.line if first else assessment.line,
+        )
+        return issues
+    text = first.text.strip()
+    rows = [
+        (visible_text(row[1]), visible_text(row[2]), visible_text(row[4]))
+        for row in table.rows
+        if len(row) == 5
+    ]
+    expected = coherence_line(rows)
+    if text != expected:
+        issue(
+            "evidence-matrix-coherence-mismatch",
+            f"the coherence line must repeat the counts of the table: {expected}",
+            first.line,
+        )
+    if _COHERENCE_BANNED_RE.search(text):
+        issue(
+            "evidence-matrix-coherence-mismatch",
+            "the coherence line is a count and carries no word such as "
+            "'pattern', 'convergent' or 'triangulated'",
+            first.line,
+        )
+    if not occurrence:
+        return issues
+
+    after = [line for line in following[1:]]
+    if not after or not after[0].text.strip().startswith(OCCURRENCE_DISCLAIMER):
+        issue(
+            "occurrence-disclaimer",
+            "the text that follows the coherence line of an occurrence part "
+            f"begins with: {OCCURRENCE_DISCLAIMER}",
+            after[0].line if after else first.line,
+        )
+    id_re = re.compile(
+        r"(?<![A-Za-z0-9-])" + re.escape(hypothesis_id) + r"(?![A-Za-z0-9-])"
+    )
+    for line, sentence in _prose_sentences(active_lines, label_lines):
+        if sentence.strip() == OCCURRENCE_DISCLAIMER:
+            continue
+        if not (id_re.search(sentence) and re.search(r"occurrence", sentence, re.IGNORECASE)):
+            continue
+        match = _ATTRIBUTION_RE.search(sentence)
+        if match:
+            issue(
+                "occurrence-attribution",
+                f"'{match.group(1)}' joins the observed change to a cause; a "
+                "sentence that names an occurrence part says 'over the same "
+                "period' and claims no cause",
+                line,
+            )
+    return issues

@@ -1,0 +1,23 @@
+record_version = 1
+title = "Issue #236: Consistent / Not informative, the coherence line and occurrence parts (rules, validator, tests)"
+primary_flow = "Method change of governance/hypothesis-evaluation.md approved by the maintainer after a substantive-change discussion and a red-team: two values in place of Cannot distinguish with a Reason column, a coherence line of counts, and a separately graded occurrence part that passes no causal gate; one sentence in the AGENTS.md edition criterion; templates, validator, register status, rating comparison and tests; no matrix, row, verdict or source state changes"
+human_decision = "On 2026-12-26 the maintainer chose 'First three, pilot on HUM-3' (options A, B and C of #236 adopted, D rejected) and then 'Approve the revised draft' for version 2 of the rule text, including the sentence added to AGENTS.md."
+independent_review = "Confirmed"
+
+[changelog]
+decision = "Updated"
+reason = "The method for grading hypotheses gains two matrix values, a coherence line and occurrence parts, and the edition criterion gains a limit; contributors and readers of the method see new rules."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "doctrine", "repository-architecture", "reader-navigation", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
+
+[synchronization.non_applicable]
+doctrine = "No term, claim class, claim boundary or attribution text of DOCTRINE.md or GLOSSARY.md changes; the new matrix values are method vocabulary defined in the playbook."
+repository-architecture = "Uses the existing playbook, template, validator and review-record layers."
+reader-navigation = "README.md and report navigation are unchanged; the new playbook sections are reached from the existing Evidence matrix section."
+source-registry = "No registry row or state changes."
+evidence = "No brief changes."
+evidence-indexes = "No classification or index entry changes."
+references = "REFERENCES.md is unchanged."
+report = "No card, matrix or register text changes; no matrix uses the new values yet."
+protocols = "No protocol changes."

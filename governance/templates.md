@@ -213,6 +213,44 @@ row per source. For a split verdict, write one matrix per part and name the part
 after the ID: `**Evidence matrix — <hypothesis ID> (<part>) — verdict: <verdict for that part>**`.
 The matrix does not change source status or a verdict.
 
+## Re-labelled evidence matrix
+
+For a matrix that its owning cluster has re-labelled, and for every occurrence
+part ([rules](hypothesis-evaluation.md#consistent-and-not-informative), #236).
+It is always `derived: yes` and always carries a `Pre-registration` line and a
+coherence line.
+
+```markdown
+**Evidence matrix — <hypothesis ID> (<part>) — verdict: <derived verdict>**
+
+| Source | Direction | Reason | Strength | Independence family |
+| --- | --- | --- | --- | --- |
+| <Source ID> | Supports / Weakens / Contradicts | — | Strong / Moderate / Weak | <label> |
+| <Source ID> | Consistent | neighbour, <rival ID>, <rival ID> | Strong / Moderate / Weak | <label> |
+| <Source ID> | Not informative | no-measure / no-exposure / null-imprecise / mixed-results / other-part | Strong / Moderate / Weak | <label> |
+
+**Assessment —** direction: Open · certainty: Not assessed · derived: yes
+
+**Pre-registration —** record: <governance/reviews/ path, or retrospective> · date: <YYYY-MM-DD> · post hoc: <none, or what changed>
+
+**Coherence —** supports: <rows>/<families> · consistent: <rows>/<families> · against: <rows>/<families> · null: <rows> · not informative: <rows> · blocked by: <reason> ×<rows>; <reason> ×<rows>
+```
+
+An [occurrence part](hypothesis-evaluation.md#occurrence-parts) names its part
+`occurrence: <measure>; <settings>`. In its `Reason` column a `Consistent` row
+names only `neighbour`, `definition-change`, `sample-change`,
+`denominator-undefined` or `selective-reporting`. The text after its coherence
+line begins "This does not say that AI use caused the change.", and its summary
+row goes in a separate table:
+
+```markdown
+### Occurrence, not cause — <cluster> (<nodes>)
+
+| Hypothesis | Outcome | Verdict | Direction | Certainty | Downgrades | Triangulated | Supporting families | Test type | What would change it |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| <ID> (occurrence: <measure>; <settings>) | The measure, its settings and periods | Canonical verdict | Supports / Mixed / Against / Open | Moderate / Low / Very low / Not assessed | none / reasons / — | no / — | Number | — | The observation that would change it |
+```
+
 ## Pre-registration
 
 For a hypothesis assessed under [derived verdicts](hypothesis-evaluation.md#derived-verdicts)
@@ -232,6 +270,13 @@ matrix's `**Pre-registration —**` line links it.
 - Competing explanations and what each predicts:
 - Expected strongest test type:
 - Registered sources already known (IDs):
+
+<!-- For an occurrence part (hypothesis-evaluation.md, Occurrence parts, rules 2 to 4) also: -->
+- Occurrence proposition, in the measured quantity:
+- Settings and comparison period:
+- AI-use indicator in those settings (how the source shows AI was in use):
+- Sibling measures of the same symptom at this handoff, all listed:
+- Measurement rivals considered (definition-change, sample-change, denominator-undefined, selective-reporting):
 
 ## Post hoc changes
 - <YYYY-MM-DD>: <what changed, why, after which results>
