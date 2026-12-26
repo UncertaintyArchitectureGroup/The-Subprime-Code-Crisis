@@ -1,26 +1,24 @@
 record_version = 1
-title = "Issue #177 (HUM-3): model-diversity check, answer form for a reviewer outside the Claude family"
-primary_flow = "Model-diversity check of governance/independent-review.md (#163, M9) for the HUM-3 premise verdict: a form with five claims and the material under review, answered claim by claim by a reviewer outside the Claude family (the answer names GPT-6; run by the maintainer outside GitHub), with the answer recorded verbatim: disagreement with three of five claims and an overall answer that the verdict should be Open; no finding, row, verdict or rule change in this record"
-human_decision = "On 2026-12-26 the maintainer asked that Codex be given a clear request to return the results of its analysis in a required form, before deciding on the acceptance of issue #177."
-# The record holds a request and its verbatim answer; no independent review of the record itself was made at the time of this commit.
+title = "Issue #177 (HUM-3): outside-model check answered with reasons, and the premise lowered to Open by maintainer decision"
+primary_flow = "Model-diversity check of governance/independent-review.md (#163, M9) for the HUM-3 premise verdict: a form with five claims, answered claim by claim by a reviewer outside the Claude family (the answer names GPT-6; run by the maintainer outside GitHub) and recorded verbatim; then, by maintainer decision, the P-2026-12 row of the premise matrix goes from Supports to Cannot distinguish and the derived premise verdict from Provisional support to Open; no strength, other row or rule change"
+human_decision = "On 2026-12-26 the maintainer asked that Codex be given a clear request to return the results of its analysis in a required form, ran the request outside GitHub and pasted the answer; shown the options, the maintainer asked for advice and then answered 'Ок роби' to lowering the premise to Open."
+# Placeholder until the independent review of this change is filed.
 independent_review = "Review unavailable"
 
 [changelog]
-decision = "Not required"
-reason = "A governance review record only; nothing a reader of the research sees changes."
+decision = "Updated"
+reason = "Readers see the HUM-3 premise verdict change from Provisional support to Open, one matrix row change direction, a dated paragraph in the card and changed summary and gap-map rows."
 
 [synchronization]
 assessed_surfaces = ["governance", "contributor-guidance", "history", "doctrine", "repository-architecture", "reader-navigation", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
 
 [synchronization.non_applicable]
-contributor-guidance = "No contributor rule changes."
-history = "No reader-visible change; the changelog is not updated."
-doctrine = "No term, claim class or claim boundary changes."
-repository-architecture = "Uses the existing review-record layer."
-reader-navigation = "No navigation surface changes."
-source-registry = "No source or state changes."
-evidence = "No brief changes."
-evidence-indexes = "No index changes."
-references = "No bibliography changes."
-report = "No card, matrix or register changes."
-protocols = "No protocol changes."
+contributor-guidance = "No contributor mechanics, template, obligation or rule changes."
+doctrine = "No term, claim class, claim boundary or attribution text changes."
+repository-architecture = "Uses the existing per-hypothesis card layout, register build and review-record layers."
+reader-navigation = "README.md, report navigation and every anchor other files link to are unchanged."
+source-registry = "No registry row or state changes; the registry row of P-2026-12 states no direction."
+evidence = "No brief changes; the P-2026-12 brief's two tables that still say Supports for the HUM-3 premise are left for its next Flow C and named in the card and in governance/memory.md."
+evidence-indexes = "No classification or index entry changes."
+references = "REFERENCES.md is unchanged."
+protocols = "No protocol relies on this row; no data collection is planned."

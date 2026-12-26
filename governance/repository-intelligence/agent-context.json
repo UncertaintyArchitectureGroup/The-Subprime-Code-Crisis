@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "9747997f8038676e06cfb87f58df23b9bb17f54df60f643265a9ffc31eb0a798",
+    "digest": "cc0e37d81813d54d4c58912fd26011998424f0ac5267c225807f66d5f3481b89",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "0acf74a0dc4e42220bd3813ec76c7e52db78145984cbf29ba0f269234290a52d"
+        "sha256": "6ccbfbfb976f771bae640e494e6712db1e0d634cc185d8c5353ee68389bd6b4a"
       },
       {
         "path": "CITATION.cff",
@@ -842,7 +842,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "73ad45ca6c64f78e0117ceeb7e26f47579a39b2e01bb247033e66358f821a0dd"
+        "sha256": "4435d3c265d382a95b5490d1b130cba2bd50c02900e461fe9cb77613c28ac913"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -2170,6 +2170,11 @@
         "sha256": "65bb67705885b1fb9df7f8959940a1b3aea5174f11fa3a86f0fbbaa4f5abb478"
       },
       {
+        "path": "governance/reviews/issue-177-2026-12-26-hum3-premise-open-implementation.md",
+        "identity_mode": "content",
+        "sha256": "f13dd8c22edca35372abc3b07ee75fc8111cbf9df526643fcd7be476501752da"
+      },
+      {
         "path": "governance/reviews/issue-181-2026-12-14-derived-verdicts-review-1.md",
         "identity_mode": "content",
         "sha256": "a55fbe99cf263a440b0c933478f833980d195126d229d1c2a4c834f5a8ec7459"
@@ -3267,7 +3272,7 @@
       {
         "path": "governance/work-records/2026-12-26-issue-177-hum3-codex-form.toml",
         "identity_mode": "content",
-        "sha256": "fa8fcd6c3bd70f228be9a2790b11c5678ddea6c103972d3bee5252f18adde74f"
+        "sha256": "f8223618542ae755232b982bab554d11a7ca96b2a04c6bdb1b333c1f3f1a79da"
       },
       {
         "path": "governance/work-records/2026-12-26-issue-177-hum3-model-diversity.toml",
@@ -3327,7 +3332,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "40fb6c50d5fd1853b4dfe11f13c12833c84afb3e676b400791453d9acd1f8371"
+        "sha256": "3346520e9819c8bd49ddc5c820dfae5566ed4ac47f2fbb11b4d56c6cad91e570"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -3602,7 +3607,7 @@
       {
         "path": "research/hypotheses/HUM-3/card.md",
         "identity_mode": "content",
-        "sha256": "95fac42a8e2db6bd398eb438ddfd4f8ecd5df0ed47f0e3a734b73d0541b156fc"
+        "sha256": "c5563705337244ac4618f8c47d2650903b9e72a5701715161e7f0e2807ec0881"
       },
       {
         "path": "research/hypotheses/HUM-3/matrix-mechanism.md",
@@ -3612,7 +3617,7 @@
       {
         "path": "research/hypotheses/HUM-3/matrix-premise.md",
         "identity_mode": "content",
-        "sha256": "a8c9afef03d6d9f59b244234579b2c3268e3324ca8a12b816992d82c116fca87"
+        "sha256": "013e2f0b7b65fbf81b9738da322f3044dcc1d9a02637ed316123a1bceec77108"
       },
       {
         "path": "research/hypotheses/HUM-3/matrix-remedy.md",
@@ -3622,7 +3627,7 @@
       {
         "path": "research/hypotheses/HUM-3/state.toml",
         "identity_mode": "content",
-        "sha256": "a02ca3f27aa53644df26098a572c55b9cc22179457464ee9c3e3498db142aaf1"
+        "sha256": "78b305de38a484273afb5d7317fb7862cf833c9864bf0edbfe7e732dca6a97d1"
       },
       {
         "path": "research/hypotheses/INT-1/matrix-main.md",
@@ -3887,7 +3892,7 @@
       {
         "path": "research/hypotheses/register.md",
         "identity_mode": "content",
-        "sha256": "461f0368bc4d8c4bc750c7114665ac2d357772982bfa8ec115ae4820690e8328"
+        "sha256": "05f848cb1d8d08635a310bb05c606d908dcbd0af4e376d7984a8544d464a5699"
       },
       {
         "path": "research/models.yaml",
@@ -8797,6 +8802,13 @@
     {
       "path": "governance/reviews/issue-177-2026-12-26-hum3-model-diversity-review-2.md",
       "title": "Issue #177 (HUM-3): record of the model-diversity check - independent review 2",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-26-hum3-premise-open-implementation.md",
+      "title": "Issue #177: HUM-3 premise lowered to `Open` after the outside check — implementation record",
       "instructions": [
         "AGENTS.md"
       ]

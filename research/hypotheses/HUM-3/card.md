@@ -12,9 +12,12 @@ codes faster than humans can review") is located from 2025
 P-2026-12 states the review case directly. The card has three parts that can
 receive different answers. **Starting verdicts, 2026-12-12: Open** for each
 part. The parts were assessed on 2026-12-17 from sources registered by then
-(see *Assessment after #177*, below): the premise has **Provisional support**
+(see *Assessment after #177*, below): the premise was given **Provisional support**
 at `Very low` certainty, for the code-to-review handoff in one firm; the
-mechanism and the remedy remain **Open**. On 2026-12-25 the matrices gained
+mechanism and the remedy remained **Open**. On 2026-12-26, after a check by a
+model outside the Claude family, the premise was lowered to **Open** (see
+*Outside check and change of the premise verdict*, below), so all three parts
+are now **Open**. On 2026-12-25 the matrices gained
 29 rows from the sources found by the #177 search and from four earlier
 sources (see *Matrix update*, below); every new row is `Cannot distinguish`,
 and no verdict changed. Later on 2026-12-25 two more `Cannot distinguish` rows
@@ -151,12 +154,13 @@ and the
 says how rows were chosen. No search for new sources was made for these
 matrices; the bounded search is a later step of #177.
 
-*Premise.* One source observes both components of volume per receiver at one
-handoff. In He et al.'s one-firm panel (P-2026-12), pull-request volume grew
+*Premise.* One source reports two quantities near volume per receiver at one
+handoff: a count of pull requests per available reviewer, and the size of pull
+requests in general. In He et al.'s one-firm panel (P-2026-12), pull-request volume grew
 3.1 times while the reviewer pool grew 1.5 times, which the authors give as a
 load per reviewer of about 2.0 times, and median pull-request size rose from 35
 to 61 lines; the baseline developer-level model has average pull-request size higher with adoption (+0.317 log points, p < 0.001), but with calendar-month fixed effects no difference is detected at the 5% level in lines per pull request (+0.11, p < 0.10) or in lines per developer (+0.06). This is consistent with more new content per reviewer where AI
-use rose. The support is narrow: the per-reviewer ratio is a descriptive
+use rose, but it does not show it (see *Outside check and change of the premise verdict*, below). The support is narrow: the per-reviewer ratio is a descriptive
 firm-level series of pull-request counts, not attributed to AI use; content
 per reviewer is not computed as one measure; adoption was not randomised; it
 is one AI-forward firm; and in June 2025 that firm set a goal of doubling
@@ -174,7 +178,7 @@ measure per receiver. In the Linux Foundation survey
 a self-report. No registered source measures volume per receiver at any
 handoff other than code to review, so "at every node" stays an extrapolation.
 
-The He et al. row is `Supports` because it is the one of these four sources
+The He et al. row was entered as `Supports` on 2026-12-17 (it is `Cannot distinguish` since 2026-12-26, below) because it is the one of these four sources
 that gives a count on the receiving side (pull requests per reviewer); the
 other three report output per author or a self-report. One further registered
 source, Xu et al. (P-2025-03), has receiving-side counts from a
@@ -366,8 +370,8 @@ comparator under measured upstream AI use.
   handoff. In Maddila et al. (P-2026-42) AI-written patches shown to the
   reviewer are the treatment, and no count per reviewer is reported.
 
-The verdict stays `Provisional support` at `Very low` certainty from the one
-He et al. row. P-2026-31 and P-2025-03 are not entered as `Supports`: each
+On this date the verdict stayed `Provisional support` at `Very low` certainty from the one
+He et al. row (it is `Open` since 2026-12-26, below). P-2026-31 and P-2025-03 are not entered as `Supports`: each
 has a count of reviews per receiver, neither has content, the P-2025-03
 estimate for reviews has an interval that includes zero, and in P-2026-31 the
 exposure is not upstream AI use.
@@ -476,6 +480,35 @@ The matrices now have 13, 23 and 13 rows. The brief owns the figures.
   comments and no unchanged AI-assisted workflow, nothing later is measured,
   and the paper does not say that AI was used to produce the code.
 
+**Outside check and change of the premise verdict, 2026-12-26.** A reviewer
+outside the Claude family answered five claims about the premise verdict; the
+answer names its model as GPT-6, and the maintainer ran it
+([record](../../governance/reviews/issue-177-2026-12-26-hum3-model-diversity-form.md)).
+It agreed that `Weak` is the right strength for the He et al. row and that
+`Provisional support` followed from the rows as they stood. It disagreed on
+three points: the premise paragraph's opening sentence claimed more than the
+brief supports; the He et al. row should be `Cannot distinguish`; and one
+explanation was not carried into the direction, namely that production rose
+while part of the review went to automated review, which gives the same series
+without people taking in more. The brief records the facts behind this: the
+ratio is pull requests per available reviewer, its numerator includes pull
+requests that got no human review, and the share of pull requests with any
+human review fell from 89% to 68% while automated review rose from about 19%
+to about 84%. The same brief also records that the median reviewer's commented
+reviews stayed flat at about 3 a month while silent approvals rose (read off
+Figure 7: about 10 to 12 a month in January to May 2025 and 16 in April 2026),
+so the median reviewer's reviews rose, mostly as approvals without comment; no
+measure in the source says how much content those approvals involved taking
+in. On 2026-12-26 the maintainer decided to follow the check. The P-2026-12
+row is now `Cannot distinguish`, its strength `Weak` is unchanged, and with
+thirteen `Cannot distinguish` rows the derived verdict is `Open`. The figures
+in the premise paragraph above stay as observations and no longer carry a
+verdict. The brief's own table for this card still reads `Supports`, indirect
+and narrow, for the premise (dated 2026-12-25); the brief is `Verified` and is
+not edited here, and its next Flow C re-review aligns it. Whether an observed
+rise can be graded separately from its cause is the question of
+[#236](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236).
+
 **Method fields, #177, 2026-12-17.**
 
 *Premise.*
@@ -486,9 +519,10 @@ The matrices now have 13, 23 and 13 rows. The brief owns the figures.
 - Mechanism: AI assistance raises the amount produced per author, and the
   number of receivers grows more slowly.
 - Outcome: new content per receiving person and period.
-- Test type: straw in the wind. One firm's series has pull requests per
-  reviewer and pull-request size both rising; content per reviewer is not
-  measured as such and the series is not attributed to AI use.
+- Test type: none available since 2026-12-26 (straw in the wind on 2026-12-17). One firm's series has pull requests per
+  available reviewer and pull-request size both rising; content per reviewer is not
+  measured as such, the count includes pull requests that no human reviewed, and the series is not attributed to AI use. Every row is
+  `Cannot distinguish`.
 - System links: Code to Review, the one handoff with registered observations
   (inferred for every other handoff).
 
@@ -520,8 +554,9 @@ The matrices now have 13, 23 and 13 rows. The brief owns the figures.
 has completed the bounded Flow E search, the Flow A intake of the accepted
 sources, the matrix update of 2026-12-25, the per-node lines in the
 cluster issues (#147, #148, #149) and the #143 update (all by 2026-12-25).
-P-2026-12, on which the premise's only `Supports` row rests, was re-read from arXiv v4 and verified again on 2026-12-25.
+P-2026-12, on which the premise's only `Supports` row rested until 2026-12-26, was re-read from arXiv v4 and verified again on 2026-12-25.
 On 2026-12-26 the repository's Codex review, a model outside the Claude family, was asked about the premise verdict and its matrix and answered that it found no "major issues"; it gave no reasons ([record](../../governance/reviews/issue-177-2026-12-26-hum3-model-diversity-check.md)).
-What remains: the maintainer's acceptance (AC-8), including whether that answer is enough for the model-diversity rule. Parts with no public test are routed
+Later that day a second reviewer outside the Claude family answered five claims with reasons and disagreed with the verdict, and the premise was lowered to `Open` (see *Outside check and change of the premise verdict*, above).
+What remains: the maintainer's acceptance (AC-8). Parts with no public test are routed
 to primary data or a new published study in the gap map; no pilot or data
 collection is planned.
