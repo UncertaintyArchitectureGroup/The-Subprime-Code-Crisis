@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-26 — #177: model-diversity check of the HUM-3 premise
+
+- The repository's Codex review, a model outside the Claude family, was asked about the HUM-3 premise verdict (`Provisional support`, `Very low` certainty) and its matrix. It answered that it found no "major issues" and gave no reasons. No row or verdict changes.
+
 ## 2026-12-25 — #177: final verification of P-2026-12
 
 - P-2026-12 (He et al.), re-read from arXiv v4, moves to `Reviewed brief` and the proposed `Verified` / 2026-12-25. No finding, row, strength or verdict changes.

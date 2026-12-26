@@ -1,0 +1,25 @@
+record_version = 1
+title = "Issue #177 (HUM-3): model-diversity check of the premise verdict (sample, questions and result)"
+primary_flow = "Model-diversity check of governance/independent-review.md (#163, M9) for the HUM-3 verdict of Provisional support: a record that names the sample, the questions for a reviewer outside the Claude family and its answer; one status statement in the HUM-3 card and its next_action updated; no finding, row, verdict or rule change"
+human_decision = "On 2026-12-26 the maintainer chose \"Wait for Codex\" on a decision card about the missing outside-model check before closing issue #177."
+# Reviews of this record (claude-sonnet-5-6): governance/reviews/issue-177-2026-12-26-hum3-model-diversity-review-1.md (Corrections required) and -review-2.md (head 6e980cd: Confirmed).
+# These are reviews of the record, not the model-diversity check itself, whose result is in issue-177-2026-12-26-hum3-model-diversity-check.md.
+independent_review = "Confirmed"
+
+[changelog]
+decision = "Updated"
+reason = "Readers of the HUM-3 card see that a reviewer outside the Claude family was asked about the premise verdict and answered that it found no \"major issues\"."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "doctrine", "repository-architecture", "reader-navigation", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
+
+[synchronization.non_applicable]
+contributor-guidance = "No contributor rule changes."
+doctrine = "No term, claim class or claim boundary changes."
+repository-architecture = "Uses the existing review-record layer."
+reader-navigation = "No navigation surface changes."
+source-registry = "No source or state changes."
+evidence = "No brief changes."
+evidence-indexes = "No index changes."
+references = "No bibliography changes."
+protocols = "No protocol changes."
