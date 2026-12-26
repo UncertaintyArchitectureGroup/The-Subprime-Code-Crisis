@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "707d16c96a03d4b53226d56c7d49633f6ad75fa147cb0811f121472f0fe91eda",
+    "digest": "cc2e64b59b6835bafbc3e03885a642c6d68f62da77b03274c695999c15c43f8a",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -2160,6 +2160,11 @@
         "sha256": "20eb1b300a652ded89ab92281868330b4381e7bea8cd905a7b3d4dafe18fdee3"
       },
       {
+        "path": "governance/reviews/issue-177-2026-12-26-hum3-model-diversity-review-2.md",
+        "identity_mode": "content",
+        "sha256": "65bb67705885b1fb9df7f8959940a1b3aea5174f11fa3a86f0fbbaa4f5abb478"
+      },
+      {
         "path": "governance/reviews/issue-181-2026-12-14-derived-verdicts-review-1.md",
         "identity_mode": "content",
         "sha256": "a55fbe99cf263a440b0c933478f833980d195126d229d1c2a4c834f5a8ec7459"
@@ -3257,7 +3262,7 @@
       {
         "path": "governance/work-records/2026-12-26-issue-177-hum3-model-diversity.toml",
         "identity_mode": "content",
-        "sha256": "c2091233cd51c14ba6f255cf1ba2d2324720d090074577eb9368389e34544b1b"
+        "sha256": "af1e65650c905b1f7b612bf98b78679fe96243e52e22286a9014311fe1f5f7d3"
       },
       {
         "path": "governance/work-records/README.md",
@@ -8768,6 +8773,13 @@
     {
       "path": "governance/reviews/issue-177-2026-12-26-hum3-model-diversity-review-1.md",
       "title": "Issue #177 (HUM-3): record of the model-diversity check - independent review 1",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-177-2026-12-26-hum3-model-diversity-review-2.md",
+      "title": "Issue #177 (HUM-3): record of the model-diversity check - independent review 2",
       "instructions": [
         "AGENTS.md"
       ]
