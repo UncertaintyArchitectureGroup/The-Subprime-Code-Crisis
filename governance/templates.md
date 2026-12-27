@@ -101,7 +101,7 @@ paragraph says.
 - Design (studies): randomised / quasi-experimental / observational with controls / descriptive, survey or case study (a class per named result where designs differ)
 - Selection:
 - Confounding:
-- Measurement validity:
+- Measurement validity: (a mark per named result where the results are measured differently)
 - Precision and reported uncertainty: (a mark per named result where the source reports uncertainty differently)
 - Conflict of interest:
 - Transparency of data, method or code:
@@ -237,7 +237,8 @@ coherence line.
 ```
 
 A `Not informative` row gives one code. When more than one fits, the first in
-the order shown applies
+the order shown applies, with one exception for an occurrence matrix (rule 5 of
+*Occurrence parts*)
 ([rules](hypothesis-evaluation.md#consistent-and-not-informative)).
 
 An [occurrence part](hypothesis-evaluation.md#occurrence-parts) names its part

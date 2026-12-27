@@ -215,6 +215,8 @@ Two further rules (phase 3 of #181) check the inputs to that derivation rather t
 - **E6, blind double rating.** Each added or changed row's strength is rated twice, by `strength-rater` on two different models, without the matrix value. `tools/rating_compare.py` reports the agreement rate, Cohen's kappa and each disagreement; the independent reviewer or the maintainer resolves disagreements, and the more cautious value applies until then.
 - **E7, quotes and numbers checked by code.** `tools/claim_check.py` checks a brief's quotes and attributed numbers against a plain-text copy of the original kept outside the repository. A quote not found is a finding, a number not found is checked by hand, and no copy means `not checked`, never a pass.
 
+A matrix that is labelled again after a change to the labelling rules (#236) is labelled from copies of the briefs and of the pre-registration record (`governance/hypothesis-evaluation.md`, *After a rule change*). `tools/labelling_copies.py` makes the copies from a list of passages filed with the labelling record. It replaces each listed passage with a marker, refuses a passage that reaches into a field of the record, and writes nothing while a direction value, a reason code or a strength level is left that the list does not account for. It cannot find a sentence that states a direction in other words; the author of the list and the independent reviewer read for that.
+
 The validator also checks the system-model graph: the diagram and the link table must describe the same links, no node may be left without a link, and every verdict the table cites must match its matrix.
 
 ## 5a. Hypothesis cards

@@ -1,0 +1,23 @@
+record_version = 1
+title = "Issue #236: five small rule fixes approved by the maintainer, and the script for the labellers' copies"
+primary_flow = "Method change of governance/hypothesis-evaluation.md approved by the maintainer after a substantive-change discussion and two red-team checks: five points (the code of an occurrence row whose only results are on a neighbour from settings the label does not name; the start of certainty for an occurrence part without a Supports row; the state of a re-labelled matrix between a rule change and its next labelling; measurement marks by result; which marks an occurrence row takes), with one line and one pointer in the templates and one pointer in the strength-rater role file; a new tool with tests, tools/labelling_copies.py, which makes the labellers' copies that the paragraph After a rule change asks for, and pointers to it in .claude/README.md and research/workflow.yaml; no matrix, row, label, strength, checklist mark, verdict, brief or source state changes"
+human_decision = "On 2026-12-27 at 17:00 UTC the maintainer chose 'Approve all five' on the decision card 'Approve the five small rule fixes?': points 1 to 4 and the rule 6 sentence of point 5 of draft 3 of the rule proposal (issue #236, comment 8125325804). The script is named in step 4 of the work after the pilot in issue #236. Recorded in governance/reviews/issue-236-2026-12-27-rule-fixes-implementation.md."
+independent_review = "Review unavailable"
+
+[changelog]
+decision = "Updated"
+reason = "The rules for labelling and rating matrix rows change for contributors and reviewers in five places, and a tool that contributors run before a labelling is added."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "doctrine", "repository-architecture", "reader-navigation", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
+
+[synchronization.non_applicable]
+doctrine = "No term, claim class, claim boundary or attribution text of DOCTRINE.md or GLOSSARY.md changes; the reason codes and marks are method vocabulary defined in the playbook."
+repository-architecture = "Uses the existing playbook, template, role-file, tool, test and review-record layers; one tool and one test file are added in the existing tools and tests directories, and no layer is added."
+reader-navigation = "README.md and report navigation are unchanged; the changed passages sit in three existing sections of the playbook."
+source-registry = "No registry row or state changes."
+evidence = "No brief changes; the duty that point 4 gives the brief of P-2026-12 is met in a later change with its own review."
+evidence-indexes = "No classification or index entry changes."
+references = "REFERENCES.md is unchanged."
+report = "No card, matrix or register text changes; HUM-3, the only re-labelled card, keeps its merged labels until it is labelled again in a later change."
+protocols = "No protocol changes."

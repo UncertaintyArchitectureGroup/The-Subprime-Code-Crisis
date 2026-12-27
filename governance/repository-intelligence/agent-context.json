@@ -17,12 +17,12 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "2f88258d48dbb7066aecf2afc4df35495628d3a9ab5536ed95da76f888026f36",
+    "digest": "afec27741ede934a2412d557a4750422b6916e07f662c5f493e9f00e0f766a01",
     "inputs": [
       {
         "path": ".claude/README.md",
         "identity_mode": "content",
-        "sha256": "f8bc95de2d422c714485792863123391e4fea5bdddd499c7447ede4feb40de27"
+        "sha256": "9deaeccdf85680cc895ea9335e4ffbdc93487f6c4b58c443d367961f2d7775f5"
       },
       {
         "path": ".claude/agents/decision-digest.md",
@@ -62,7 +62,7 @@
       {
         "path": ".claude/agents/strength-rater.md",
         "identity_mode": "content",
-        "sha256": "3b21b7211fc19dbe5998efaffc5b5961ac8f62a4475227615850933eb6a57fd0"
+        "sha256": "add69eb26ef48f1e8c0088542b37f39e1cc170d003e0d1a1f3f7417e3cb262a9"
       },
       {
         "path": ".claude/skills/SOURCES.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "6512ea9593b54f746c409102efe2db6900765b3ca4d1cfbb6524489dac891940"
+        "sha256": "64955ce9a57ca31273438cac9b938a990b6890a2578f88d3fdbd5e32e51022b5"
       },
       {
         "path": "CITATION.cff",
@@ -817,7 +817,7 @@
       {
         "path": "governance/hypothesis-evaluation.md",
         "identity_mode": "content",
-        "sha256": "9f683816ab4a75b0318d966f868b26b612879e9a588b480dc37d7a7ad926d60c"
+        "sha256": "e75ee55b110f1c21fcd926e81cf7701b9a08a751e951fefff077e2fdda536171"
       },
       {
         "path": "governance/independent-review.md",
@@ -842,7 +842,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "7d3840eb1868aab4ce405c5eca8f3385759511ba791e1c117c963317e6af55b3"
+        "sha256": "c78cf735affc2413db123b0433fe920317335aa314f7662e4f707e7b58c6fb17"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -2590,6 +2590,11 @@
         "sha256": "807dc9f6c34f987dcace1756aa50c5b3a16e7b7bdb4ab664a852506949a82868"
       },
       {
+        "path": "governance/reviews/issue-236-2026-12-27-rule-fixes-implementation.md",
+        "identity_mode": "content",
+        "sha256": "b6e8bea111e9820e77d6a4860393c300e229a90a2560b91989bb3722137a7b59"
+      },
+      {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
         "identity_mode": "content",
         "sha256": "9887da42ea614c861d594eb26a8aec57a9bd0458fd8a4ff2365e61c3fa422a33"
@@ -2812,7 +2817,7 @@
       {
         "path": "governance/templates.md",
         "identity_mode": "content",
-        "sha256": "8b092affb3c9256833ed4f87b944e43f1aacdc0fed768a65ce451df81f42a2c6"
+        "sha256": "d178a9be0479cd5d2bf6b7db8c999cadba371199962d3475e1a9ef92b98173c7"
       },
       {
         "path": "governance/work-records/2026-08-04-evidence-state-integrity.toml",
@@ -3428,6 +3433,11 @@
         "path": "governance/work-records/2026-12-27-issue-236-p-2026-12-code-reading.toml",
         "identity_mode": "content",
         "sha256": "5ef7c7bd53188556a036c210caa87231d090d6255b181e182669891e539f55db"
+      },
+      {
+        "path": "governance/work-records/2026-12-27-issue-236-rule-fixes-labelling-copies.toml",
+        "identity_mode": "content",
+        "sha256": "abbe6397862b6c04383c854b8bd04c20609a47798166681e3bac970b16e2b757"
       },
       {
         "path": "governance/work-records/README.md",
@@ -4057,7 +4067,7 @@
       {
         "path": "research/workflow.yaml",
         "identity_mode": "content",
-        "sha256": "f08ca9db99ffe118053c7a9d690497c4a32a06fd70316ebf8e476d2150309a66"
+        "sha256": "1e04e4deeb4bbe0055197f8940f5ccf33c07c53edccccaf65732107c46fd808f"
       },
       {
         "path": "tests/.gitignore",
@@ -4123,6 +4133,11 @@
         "path": "tests/test_hypothesis_cards.py",
         "identity_mode": "content",
         "sha256": "5e2e083ddd6efe1bc4fae910c58006560137c7df0abfd2eb7ba2c9dac1779b72"
+      },
+      {
+        "path": "tests/test_labelling_copies.py",
+        "identity_mode": "content",
+        "sha256": "7a84c07fcd0559a6af04aaccdf602f30d0a8034fb5550d641c92f67b3129782d"
       },
       {
         "path": "tests/test_merge_tree_check.py",
@@ -4203,6 +4218,11 @@
         "path": "tools/hypothesis_register.py",
         "identity_mode": "content",
         "sha256": "7a1f7215dc2521ceee81d75fbe307ffbe8055c27802226384f484def8b87f4a0"
+      },
+      {
+        "path": "tools/labelling_copies.py",
+        "identity_mode": "content",
+        "sha256": "38157fcbab0698b1ba8420c033047bfe64c231bdef849e50d7f8d3bd6c0b9ff6"
       },
       {
         "path": "tools/merge_tree_check.py",
@@ -9555,6 +9575,13 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-236-2026-12-27-rule-fixes-implementation.md",
+      "title": "Issue #236: five small rule fixes, and the script for the labellers' copies — implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
       "title": "#4 — final source verification after accepted main",
       "instructions": [
@@ -10731,6 +10758,13 @@
       ]
     },
     {
+      "path": "governance/work-records/2026-12-27-issue-236-rule-fixes-labelling-copies.toml",
+      "title": "governance/work-records/2026-12-27-issue-236-rule-fixes-labelling-copies.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/work-records/README.md",
       "title": "Machine-readable work records",
       "instructions": [
@@ -11704,6 +11738,13 @@
       ]
     },
     {
+      "path": "tests/test_labelling_copies.py",
+      "title": "tests/test_labelling_copies.py",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "tests/test_merge_tree_check.py",
       "title": "tests/test_merge_tree_check.py",
       "instructions": [
@@ -11811,6 +11852,13 @@
     {
       "path": "tools/hypothesis_register.py",
       "title": "tools/hypothesis_register.py",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "tools/labelling_copies.py",
+      "title": "tools/labelling_copies.py",
       "instructions": [
         "AGENTS.md"
       ]
