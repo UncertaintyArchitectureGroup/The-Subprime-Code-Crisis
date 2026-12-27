@@ -555,6 +555,16 @@ Judgments for the calling issue; no matrix row, strength or verdict is set here.
 | Mechanism and consequences | `Cannot distinguish`, indirect | Longer waits (Table IV), thinner and automated review (p. 9); no checking time, understanding or later detection |
 | Remedy | `Cannot distinguish`, indirect | Automated review was adopted, not compared (p. 5, 9) |
 
+*Note, 2026-12-26.* The judgments in this table, and in the paragraphs under it,
+are those of the rewrite of 2026-12-25 and are kept as written. The HUM-3
+matrices no longer carry these labels. After a check by a model outside the
+Claude family, the maintainer decided on 2026-12-26 to follow it, and the
+premise row became `Cannot distinguish`. Since the re-labelling of the same day
+(#236) it is `Consistent` (`neighbour, ALT-3, ALT-5`): consistent with the
+premise, but on a neighbour of the outcome and also predicted by ALT-3 and
+ALT-5. The mechanism and remedy rows are `Not informative` (`no-exposure`). The
+matrices hold the current labels; see *Repository locations using the source*.
+
 **Premise, element by element.**
 
 - *New content:* PR counts and PR size, separately. Content per reviewer is not
@@ -741,6 +751,20 @@ apply; the decision is not this brief's.
 | REV card, prose | Lead and cycle time, load, coverage, quality proxies, receding 90th-percentile cycle time | Unchanged. The receding time comes from PRs routed around human review, in both versions |
 | System model (register) | Larger PRs; coverage; "peaking and receding" cycle time | Unchanged, with the same caution |
 | HUM-3 card, prose | The version sentence, the pull-request-size sentence and *Next* | Rewritten in the same change as this rewrite: the version sentence now says the figures are the same in v3 and v4; the size sentence names the baseline model and the result with month effects; *Next* names the final verification |
+
+**State of the HUM-3 rows on 2026-12-26.** The table gives the labels of
+2026-12-25. The three HUM-3 rows have changed since, without a new reading of
+the source: the premise row went from `Supports` to `Cannot distinguish` on
+2026-12-26 (see the note under the table of judgments above). State on
+2026-12-26, after the re-labelling under #236 and the addition of an occurrence
+part: premise `Consistent` (`neighbour, ALT-3, ALT-5`) / `Weak`; mechanism
+`Not informative` (`no-exposure`) / `Weak`; remedy `Not informative`
+(`no-exposure`) / `Weak`; occurrence part (pull requests per available reviewer;
+one firm) `Consistent` (`definition-change, sample-change,
+denominator-undefined, selective-reporting`) / `Weak`, the four reasons as
+resolved by independent review 1 of the occurrence part (both labellers named
+`denominator-undefined`, and one named all four). The matrices hold the current
+labels. The seven rows for the other cards in the table are unchanged.
 
 No use was found that rests on a finding v4 dropped (the 2× at nine months, the v3
 release analysis, or a near-doubling as attainable). No README, protocol or report

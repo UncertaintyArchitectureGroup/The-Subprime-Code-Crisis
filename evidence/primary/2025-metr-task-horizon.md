@@ -233,6 +233,12 @@ than production assurance; conference publication does not enlarge it. No
 verdict rests on these rows. Legacy H3/H4 and comparison C8 are unchanged in
 substance; their locators now name v4. **Protocol outcome: No protocol change.**
 
+**Hypothesis register, HUM-3 matrices** (paragraph added on 2026-12-26 under
+#236; the source has had a row there since 2026-12-17, under #177). State on
+2026-12-26, after the re-labelling under #236: mechanism `Not informative`
+(`no-exposure`) / `Weak`. The matrices hold the current labels. The register is
+a non-resetting `Current use` path, so no state or date changes.
+
 ## Source strength
 
 Appraises arXiv v4 as recorded in the #158 sections above.

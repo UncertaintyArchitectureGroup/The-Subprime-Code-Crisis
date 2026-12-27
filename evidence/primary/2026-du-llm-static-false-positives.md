@@ -246,6 +246,12 @@ text read.
   Code, Review and Test evidence matrices (REV-2 `Cannot distinguish` / `Weak` (`tencent-alarm-triage`); TST-2 `Supports` / `Weak` (`tencent-alarm-triage`)) and the
   assessment sentences that name this source; see the
   [C1 implementation record](../../governance/reviews/issue-146-2026-11-29-c1-implementation.md).
+- `report/appendices/mechanism-hypotheses.md`, HUM-3 matrices (entry added on
+  2026-12-26 under #236; the source has had a row there since 2026-12-17, under
+  #177). State on 2026-12-26, after the re-labelling under #236: remedy
+  `Weakens` / `Weak`, on one labeller's reading and not yet resolved. The
+  matrices hold the current labels. The register is a non-resetting
+  `Current use` path, so no state or date changes.
 
 ## Repository integration audit
 

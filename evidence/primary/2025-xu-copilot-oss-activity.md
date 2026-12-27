@@ -206,6 +206,14 @@ Exposure is language availability in a selected OSS setting, not randomized or i
 - `report/01_the_illusion.md`: Ch1 observational comparison, source summary/conclusion/references; Ch4 bounded activity/WIP hypothesis and cross-reference. Detailed tables stay here rather than becoming a measured SDLC chain.
 - `README.md`: Evidence Map brief navigation, no general seniority finding.
 - `REFERENCES.md`: full title, pinned edition and brief link.
+- `report/appendices/mechanism-hypotheses.md`, HUM-3 matrices (entry added on
+  2026-12-26 under #236; the source has had a row there since 2026-12-25, under
+  #177). State on 2026-12-26, after the re-labelling under #236 and the addition
+  of an occurrence part: premise `Not informative` (`no-exposure`) / `Weak`;
+  occurrence part (pull requests per available reviewer; one firm)
+  `Not informative` (`no-exposure`) / `Weak`. The matrices hold the current
+  labels. The register is a non-resetting `Current use` path, so no state or
+  date changes.
 
 The [#58 occurrence trace](../../governance/reviews/issue-58-2026-10-20-xu-agarwal-audit.md) records numbers, interpretation and placement separately. **No protocol change:** existing local controls do not derive a threshold or validated review-capacity rule from these estimates.
 

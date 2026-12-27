@@ -232,6 +232,14 @@ metrics (p < 0.05, at least six companies), which favours larger effects; June
   Code, Review and Test evidence matrices (COD-1 `Supports` / `Weak` (`faros-vendor-telemetry`); COD-2 `Cannot distinguish` / `Weak` (`faros-vendor-telemetry`); REV-1 (review-process component) `Supports` / `Weak` (`faros-vendor-telemetry`); REV-1 (mechanism and consequences) `Cannot distinguish` / `Weak` (`faros-vendor-telemetry`)) and the
   assessment sentences that name this source; see the
   [C1 implementation record](../../governance/reviews/issue-146-2026-11-29-c1-implementation.md).
+- `report/appendices/mechanism-hypotheses.md`, HUM-3 matrices (entry added on
+  2026-12-26 under #236; the source has had rows there since 2026-12-17, under
+  #177). State on 2026-12-26, after the re-labelling under #236 and the addition
+  of an occurrence part: premise `Consistent` (`neighbour, ALT-3, ALT-5`) /
+  `Weak`; mechanism `Not informative` (`no-exposure`) / `Weak`; occurrence part
+  (pull requests per available reviewer; one firm) `Not informative`
+  (`no-measure`) / `Weak`. The matrices hold the current labels. The register is
+  a non-resetting `Current use` path, so no state or date changes.
 
 ## Repository integration audit
 

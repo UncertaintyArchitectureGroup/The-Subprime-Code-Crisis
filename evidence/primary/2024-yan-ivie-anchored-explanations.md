@@ -421,10 +421,14 @@ The record's numbers agree with the original. Differences and gaps:
 
 ## Repository locations using the source
 
-- `report/appendices/mechanism-hypotheses.md` (new in #177, 2026-12-25): rows
-  in the HUM-3 matrices (mechanism and remedy), each `Cannot distinguish`,
-  and a sentence in the card's matrix update. The register is a non-resetting
-  `Current use` path.
+- `report/appendices/mechanism-hypotheses.md` (new in #177, 2026-12-25): rows in
+  the HUM-3 matrices (mechanism and remedy), each `Cannot distinguish` when
+  added, and a sentence in the card's matrix update. State on 2026-12-26, after
+  the re-labelling under #236: mechanism `Not informative` (`no-exposure`) /
+  `Weak`; remedy `Weakens` / `Weak`, on one labeller's reading and not yet
+  resolved. The matrices hold the current labels; the judgments on this card
+  elsewhere in this brief are those made at intake and are not changed here. The
+  register is a non-resetting `Current use` path.
 - `REFERENCES.md`: bibliography entry added in the batch 3 intake PR (#225) by the calling session. No
   report, README, map or protocol use.
 - The #177 Flow E records under `governance/reviews/` mention the candidate; they

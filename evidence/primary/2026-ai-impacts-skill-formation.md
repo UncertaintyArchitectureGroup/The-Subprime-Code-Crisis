@@ -367,6 +367,13 @@ Accepted substantive uses implemented for #4:
 - `README.md`: a compact skill/understanding evidence row with source, brief and
   register routes, preserving the already accepted entry-point structure.
 
+`report/appendices/mechanism-hypotheses.md`, HUM-3 matrices (entry added on
+2026-12-26 under #236; the source has had a row there since 2026-12-17, under
+#177). State on 2026-12-26, after the re-labelling under #236: mechanism
+`Not informative` (`no-exposure`) / `Weak`. The matrices hold the current
+labels. The register is a non-resetting `Current use` path, so no state or date
+changes.
+
 **No protocol change.** Existing professional-development and
 independent-understanding practices remain proposals with local cost/benefit
 requirements. This paper tests neither the protocol stack nor a universal gate.

@@ -1,0 +1,22 @@
+record_version = 1
+title = "Issue #236 (AC-5): an occurrence part for HUM-3 (pull requests per available reviewer; one firm), labelled and rated twice, and the briefs of the 29 sources with HUM-3 rows aligned with the matrices"
+primary_flow = "Pilot of the #236 method on HUM-3, second half: one occurrence part under the Occurrence parts rules, with a retrospective pre-registration record committed before any row was labelled or rated; 13 rows labelled twice for direction and rated twice for strength by two models that did not write them, all four reports filed in full; the part derives Open (1 Consistent row, blocked; 12 Not informative; every row Weak; the three causal parts stay Open); a section in the card, a summary table under 'Occurrence, not cause' and a paragraph in the gap map; dated entries with the current labels in the briefs of the 29 sources with a row in a HUM-3 matrix, in answer to a review comment on PR #240 (register path, non-resetting Current use; no Flow D); two wording points of review 3 of the first half applied and two stated in the labelling record; no causal verdict, no finding of a brief and no source state changed; no source original read for the labelling, the rating or the briefs (the pre-registration record takes two quotations from a text copy of the original of P-2026-12)"
+human_decision = "On 2026-12-26 the maintainer chose 'First three, pilot on HUM-3' in #236 and approved the rule text, then merged PR #238 and PR #240 (the first half of the pilot). The questions this half raises, among them whether an undefined denominator blocks an occurrence row and whether a measurement rival blocks without a specific ground, are put to the maintainer and are not decided by this change. After two Corrections required outcomes on this change the round limit handed the next step to the maintainer, who chose 'Fix, then one short check' on 2026-12-27: correct, then a third review limited to those corrections."
+independent_review = "Confirmed"
+
+[changelog]
+decision = "Updated"
+reason = "Readers see a fourth HUM-3 matrix, for an occurrence part with the verdict Open (the three causal parts are Open too), a summary table under 'Occurrence, not cause', a dated section in the card, a paragraph in the gap map, and dated entries with the current HUM-3 labels in 29 briefs."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "doctrine", "repository-architecture", "reader-navigation", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
+
+[synchronization.non_applicable]
+contributor-guidance = "No playbook, template, AGENTS.md, role, skill, tool or test changes; the new files under governance/ are review records, and the pilot's findings about the rule text are put to the maintainer and change no rule."
+doctrine = "No term, claim class, claim boundary or attribution text changes."
+repository-architecture = "Uses the existing per-hypothesis card layout, register build, validator and review-record layers; the occurrence matrix is one more matrix file in the HUM-3 folder."
+reader-navigation = "README.md, report navigation and every anchor other files link to are unchanged; the new table and section are reached from the HUM-3 card and the register's summary of findings."
+source-registry = "No registry row or state changes. Current use in evidence/SOURCES.md lists paths, and each of the 29 sources already lists the register path there and in its brief's front matter."
+evidence-indexes = "No classification or index entry changes."
+references = "REFERENCES.md is unchanged; no source is added and no edition changes."
+protocols = "No protocol relies on these rows; no data collection is planned."

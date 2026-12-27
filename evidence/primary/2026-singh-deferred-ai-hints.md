@@ -180,8 +180,12 @@ HTML text (an honor code is mentioned in §3.1). No conflict is evident.
   map, protocol or attribution use.
 - `report/appendices/mechanism-hypotheses.md` (new in #177, 2026-12-17): named
   in the text of the HUM-3 card (mechanism, self-check) as one of three studies
-  with no clear later difference; not a matrix row. The register is a
-  non-resetting `Current use` path, so no state or date changes.
+  with no clear later difference; not a matrix row on that date. Since the
+  matrix update of 2026-12-25 it has a row in the HUM-3 mechanism matrix,
+  `Cannot distinguish` when added. State on 2026-12-26, after the re-labelling
+  under #236: mechanism `Not informative` (`no-exposure`) / `Weak`. The matrices
+  hold the current labels. The register is a non-resetting `Current use` path,
+  so no state or date changes.
 
 ## Repository integration audit
 

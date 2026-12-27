@@ -9,7 +9,7 @@ first observation: that coding gains leave the constraint elsewhere in
 delivery is public since at least 2023, and the review-specific form ("AI that
 codes faster than humans can review") is located from 2025
 ([R0](../../governance/reviews/issue-145-2026-11-28-discovery-report.md));
-P-2026-12 states the review case directly. The card has three parts that can
+P-2026-12 states the review case directly. The card has three causal parts that can
 receive different answers. **Starting verdicts, 2026-12-12: Open** for each
 part. The parts were assessed on 2026-12-17 from sources registered by then
 (see *Assessment after #177*, below): the premise was given **Provisional support**
@@ -26,7 +26,10 @@ P-2026-40*, below). Later on 2026-12-26 the three matrices were re-labelled
 under the method of #236 (see *Re-labelling*, below): `Cannot distinguish` is
 replaced by `Consistent` or `Not informative`, nine rows are now `Weakens`, all
 of them `Weak` (one in the premise and eight in the remedy, five of the eight
-on one labeller's reading), and all three parts stay **Open**.
+on one labeller's reading), and all three parts stay **Open**. An occurrence
+part was added the same day for pull requests per available reviewer in one
+firm (see *Occurrence part*, below). It claims no cause, it is **Open** as
+well, and it changes no verdict of the three causal parts.
 
 **Part 1 — premise (volume per receiver).** *Prediction:* at a node or handoff
 where AI assistance is used upstream, the volume of new content that one
@@ -509,9 +512,10 @@ in. On 2026-12-26 the maintainer decided to follow the check. The P-2026-12
 row is now `Cannot distinguish`, its strength `Weak` is unchanged, and with
 thirteen `Cannot distinguish` rows the derived verdict is `Open`. The figures
 in the premise paragraph above stay as observations and no longer carry a
-verdict. The brief's own table for this card still reads `Supports`, indirect
-and narrow, for the premise (dated 2026-12-25); the brief is `Verified` and is
-not edited here, and its next change aligns it. Whether an observed
+verdict. The brief's own table for this card reads `Supports`, indirect
+and narrow, for the premise (dated 2026-12-25). It is kept as the judgment made
+on that date; a dated note under that table, added in a later change of the same
+day (#236), gives the row's current label, and the brief stays `Verified`. Whether an observed
 rise can be graded separately from its cause is the question of
 [#236](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236).
 
@@ -608,9 +612,9 @@ The lines of earlier dates in this card that say every row is
   three projects and 73.8% of the tool's comments were resolved. In P-2026-17
   detection of seeded requirement smells was about 8% lower in F1 with
   ChatGPT, with overlapping intervals; the other labeller read this as no
-  difference detected (`null-imprecise`). In P-2026-07 the authors' own hybrid technique removed 94–98% of false alarms with recall of 0.75 to 0.88 (the other hybrid removed 84–96%, recall 0.65 to 0.86), below the firm's 90%
-  threshold; the other labeller read the two as results in different
-  directions (`mixed-results`). P-2026-39 and P-2026-40 report more correct
+  difference detected (`null-imprecise`). In P-2026-07 the authors' own hybrid LLM-filtering technique removed 94–98% of false alarms with recall of 0.75 to 0.88 (the other hybrid removed 84–96%, recall 0.65 to 0.86), below the firm's 90%
+  threshold; the other labeller read the removal and the recall as results in
+  different directions (`mixed-results`). P-2026-39 and P-2026-40 report more correct
   answers with AI-written explanations: 90.2% against 65.0% with explanations
   anchored to the code against a chat explainer, and 84.7% against 71.4% with
   the comments of the authors' AI pipeline against human-written ones. One
@@ -650,15 +654,151 @@ The lines of earlier dates in this card that say every row is
   outside the population should count in either direction, is put to the
   maintainer.
 
-The briefs are not edited here, and each is aligned at its next change. Those
-of the twelve sources registered from the #177 search (P-2026-31 to
-P-2026-42) still say that their rows in the HUM-3 matrices are each
-`Cannot distinguish`; a row is now `Weakens` for four of them (P-2026-32 in
-the premise; P-2026-39, P-2026-40 and P-2026-42 in the remedy) and
-`Consistent` for two (P-2026-33 and P-2026-35). The brief of P-2026-12 still
-says `Supports` for the premise. The briefs of the other five sources whose
-remedy rows are now `Weakens` (P-2026-13, P-2024-03, P-2026-08, P-2026-17 and
-P-2026-07) state no direction for this card.
+The briefs were not edited in the re-labelling itself. They were aligned in
+the next change of #236, the same day, with the occurrence part below: where
+it lists the repository's uses of the source, the brief of each of the 29
+sources with a row in these matrices now gives the direction, reason and
+strength of each of its HUM-3 rows on 2026-12-26 and says that the matrices
+hold the current labels. The judgments on this card that a brief made at
+intake are kept as written, with their dates. The briefs of the twelve
+sources registered from the #177 search (P-2026-31 to P-2026-42) now say that
+their rows were each `Cannot distinguish` when added; a row is now `Weakens`
+for four of them (P-2026-32 in the premise; P-2026-39, P-2026-40 and P-2026-42
+in the remedy) and `Consistent` for two (P-2026-33 and P-2026-35). The brief
+of P-2026-12 keeps `Supports` for the premise in its table of 2026-12-25, with
+a dated note under it. The briefs of the other five sources whose remedy rows
+are now `Weakens` (P-2026-13, P-2024-03, P-2026-08, P-2026-17 and P-2026-07)
+stated no direction for this card and now give the row's label. No finding,
+quotation, number, locator, interpretation or state of a brief was changed,
+and no original was read for it.
+
+**Occurrence part for load per reviewer (#236), 2026-12-26.** Beside its three
+causal parts the card now carries one occurrence part
+([rules](../../governance/hypothesis-evaluation.md#occurrence-parts)). It
+grades a description and claims no cause. The proposition is that, in one
+mid-sized business-to-business software company (the firm of P-2026-12), pull
+requests per available reviewer rose between January–April 2025 and April
+2026, and that the share of pull requests carrying the company's
+`created-by-ai` label rose there over the same period. The brief records the share at the end (about 90%) and over the whole window (30.2%); the climb from near zero is in the original (caption of Figure 2, p. 4), quoted in the pre-registration record. The
+[pre-registration record](../../governance/reviews/issue-236-2026-12-26-hum3-occurrence-preregistration.md)
+is retrospective. It was written after the results of all thirteen sources were
+known and after the three causal matrices had been re-labelled, and before any
+row of this matrix was labelled or rated. The rows are the thirteen sources of
+the premise matrix. Two labellers on different models (`claude-sonnet-5-6` and
+`claude-opus-5-6`) each labelled all 13 rows from the briefs and that record
+([labelling record](../../governance/reviews/issue-236-2026-12-26-hum3-occurrence-labelling.md)),
+and two raters on the same two models rated the strength of all 13 under the
+rule for occurrence rows
+([rating record](../../governance/reviews/issue-236-2026-12-26-hum3-occurrence-strength-rating.md)).
+The labellers gave the same direction to all 13 rows, and the raters gave
+`Weak` to all 13. They were not blind to earlier judgments: the briefs state
+directions for the causal parts, the record lists the figures, and the rule
+text gives this very part as its example of a label, with the verdict
+`Provisional support`. The verdict derived here is `Open`, as it is for the
+three causal parts. No original was read for the labelling or the rating; the
+pre-registration record takes two quotations on the label share from a text copy of the original of P-2026-12, and says so.
+
+<!-- include: HUM-3/matrix-occurrence.md -->
+
+This does not say that AI use caused the change. The part is `Open`, and the
+card's three causal parts (premise, mechanism and remedy) are `Open` as well.
+Of 13 sources, 1 reports a result consistent with the proposition, and that row
+is blocked by `denominator-undefined`, `definition-change`, `sample-change` and `selective-reporting` (both labellers named the first, one named all four, and independent review 1 resolved the row as blocked by all four); none is against it, none is null and 12 are not informative.
+
+- *The one row with the measure.* P-2026-12 states: "PR volume grew 3.1× over
+  the early-2025 baseline (Figure 4), while the pool of developers acting as
+  reviewers grew only 1.5×, so the load per reviewer roughly doubled (2.0×)."
+  This is consistent with the proposition and is blocked by
+  `denominator-undefined`: the brief found no rule for counting reviewers
+  beyond the words "developers acting as reviewers", and no pool size is
+  printed, so a count made differently in the two periods would give the
+  reported ratio. Both labellers named this reason. One also named
+  `definition-change`, `sample-change` and `selective-reporting`, reading the
+  record to say that a measurement rival blocks until the brief records
+  evidence that removes it; the other read it to say that a rival blocks only
+  when the brief gives a ground for it. Independent review 1 resolved the row as blocked by all four
+  ([review](../../governance/reviews/issue-236-2026-12-26-hum3-occurrence-review-1.md)): the rule text says that a blocking reason is removed only by evidence the brief records, and the brief records none that removes any of the four. The comparison is
+  April 2026 against January–April 2025, with no interval and no model. The
+  numerator includes pull requests that got no human review and pull requests
+  written without AI. Read off Figure 4 by the brief, most of the growth in
+  volume comes after January 2026.
+- *Other measures in the same firm.* The median reviewer's reviews with
+  comments stayed flat at about 3 a month, while approvals without comment
+  rose: read off Figure 7 by the brief, about 10 to 12 a month in January to
+  May 2025, 8 in December 2025 and 16 in April 2026. The brief records no
+  figure for reviews of every kind taken together. As the repository's own
+  illustration, and not a finding of the source: if the coverage shares apply
+  to the same pull requests and months as the volume series, pull requests with
+  any human review per reviewer rose about 1.6 times, and pull requests with
+  substantive review per reviewer about 1.1 times. Three figures are not
+  neighbours of the measure and are listed for the reader: mean pull requests
+  per active developer went from 21.2 to 44.3, the share of pull requests with
+  any human review fell from 89% to 68%, and substantive review fell from about
+  39% to about 21%.
+- *Other settings, a named neighbour.* Three sources report one, and each is
+  not informative here (`no-exposure`), because the record's indicator of AI
+  use is not measured in its setting: a measure of AI tools in use by the
+  authors of the changes, which rose over the period. In P-2026-31 pull
+  requests reviewed per maintainer rose (0.099, standard error 0.036, on a
+  log(1 + x) outcome) after the maintainer adopted an AI reviewer; the tool is
+  the reviewer's, and contributors' AI use is not observed. In P-2025-03 the
+  estimate for formal reviews per contributor-month, in the top quartile by
+  commit activity, is +6.5% with an interval that includes zero (−0.9% to
+  +14.4%); the comparison is by Copilot's language support, and individual use
+  is not observed. In P-2026-16, a survey, 59% of maintainers report increased
+  contribution volume and 4% decreased (n = 111); its one item on AI use in incoming
+  work is an estimate that 25% of incoming pull requests are low-quality
+  and/or AI-generated, which joins two things and gives no change over time.
+- *Other settings, no count per reviewer.* Nine sources are not informative
+  because they have no measure of the symptom or of a named neighbour
+  (`no-measure`). In P-2025-11 developers on teams with high AI adoption merge
+  98% more pull requests and touch 47% more pull requests per day, and average
+  pull-request size is up 154%. P-2026-04 has pull requests opened per active
+  worker-month up 1.73 (standard error 0.58) on 4.83, at month 12 after agent
+  adoption; its earlier edition of 4 August 2026 also gave the share of
+  workers reviewing at least one pull request a month, up 4.14 percentage
+  points on 29.42% (a pooled coefficient, not a month-12 one), which the current edition does not report. P-2026-33 has
+  diffs per developer up 51% year over year. P-2026-34 has pull-request
+  openings per repository from 5.1 to 6.3 after the first logged AI chat, with
+  reviewers described as "low and stable" and no number. P-2026-35 has agent reviews per month from about
+  0.4 to about 5.9 thousand, with reviewers per month not given. P-2026-32 has
+  89.2 reviews per reviewer over both periods together, by the brief's own
+  division, if all analysed reviews are by those reviewers, which the paper does not state, with no split by period. P-2026-38, P-2026-41 and P-2026-42 are
+  experiments with no count of changes per reviewer.
+- *What does not rise.* No listed measure of the symptom or of a named neighbour moves the other way. Two listed measures give little or no change, the first of them not a neighbour by the record: the median reviewer's reviews with comments in P-2026-12, and
+  reviews per top-quartile contributor in P-2025-03, where the interval
+  includes zero.
+- *What the part leaves open.* A rise in pull requests per available reviewer
+  would not say why it rose. The causal premise names two rivals, and both stay
+  open: changed task mix, scope or counting (ALT-3), and who adopts AI or a
+  concurrent change in staffing or review policy (ALT-5). In June 2025 the firm
+  set a goal of doubling merged pull requests per engineer, a concurrent change
+  aimed at the very count in this ratio. A rise would also not say that reviewers
+  took in more: the numerator includes pull requests that no human reviewed,
+  and the share with any human review fell while automated review rose from
+  about 19% to about 84%.
+- *What would change it.* The row leaves `Consistent` only when the brief
+  records evidence that removes each blocking reason: for
+  `denominator-undefined`, the source's rule for counting available reviewers
+  and its window; for `definition-change` and `sample-change`, the counting
+  rules and the counts in both periods; for `selective-reporting`, the measure
+  for the other baselines and months. The authors link their statistical code;
+  the brief records that it was not opened, and it was not opened here. A
+  second setting with the direct measure would add a row, and its setting would
+  enter the label whatever its result. Pull requests per available reviewer
+  stable or lower, in a setting where the indicator rose, would count against
+  the proposition.
+- *Strength.* All 13 rows are `Weak` under the rule for occurrence rows. For
+  P-2026-12 the reason is that the source does not define the denominator of
+  its ratio; both raters named `Moderate` as the alternative. That rule gives
+  `Weak` to any row with neither the symptom nor a named neighbour, so a
+  source can be rated differently here and in a causal matrix: P-2026-38 is
+  `Moderate` in the premise and mechanism matrices and `Weak` here. No
+  strength enters the verdict, because `Consistent` and `Not informative` rows
+  count for nothing.
+- *What this half of the pilot found.* The labelling record lists it. Two
+  findings decide this part, and both go to the maintainer. The rules treat an
+  undefined denominator in three places: one lets it block a row, one lowers the strength of any row that has it, and one sets where certainty starts for a `Supports` row that has it. And the rule text, which says that a blocking reason is removed only by evidence the brief records, does not spell out whether a measurement rival blocks when the brief gives no specific ground for it. Nothing in the rule text is changed here.
 
 **Method fields, #177, 2026-12-17.**
 
@@ -704,6 +844,23 @@ P-2026-07) state no direction for this card.
 - System links: each remedy displaces work to another role or node (ALT-6b)
   (inferred).
 
+*Occurrence part (2026-12-26).*
+
+- Context: one mid-sized business-to-business software company, April 2026
+  against January–April 2025. The label names every setting in which a
+  registered source reports the measure, whatever the result.
+- Mechanism: none is claimed. The part says what was observed, and its
+  proposition names an indicator of AI use that rose over the same period.
+- Outcome: pull requests per available reviewer, as the source defines both.
+- Test type: not applicable to an occurrence part; its summary row carries
+  `—`. The part is `Open`, and so are the three causal parts. Of 13 sources, 1
+  reports a result consistent with the proposition, blocked by
+  `denominator-undefined` on both labellers' reading and by
+  `definition-change`, `sample-change` and `selective-reporting` on one
+  labeller's; none is against it, none is null and 12 are not informative.
+- System links: none. An occurrence part does not support a link of the system
+  model.
+
 **Next.** [#177](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/177)
 has completed the bounded Flow E search, the Flow A intake of the accepted
 sources, the matrix update of 2026-12-25, the per-node lines in the
@@ -711,6 +868,7 @@ cluster issues (#147, #148, #149) and the #143 update (all by 2026-12-25).
 P-2026-12, on which the premise's only `Supports` row rested until 2026-12-26, was re-read from arXiv v4 and verified again on 2026-12-25.
 On 2026-12-26 the repository's Codex review, a model outside the Claude family, was asked about the premise verdict and its matrix and answered that it found no "major issues"; it gave no reasons ([record](../../governance/reviews/issue-177-2026-12-26-hum3-model-diversity-check.md)).
 Later that day a second reviewer outside the Claude family answered five claims with reasons and disagreed with the verdict, and the premise was lowered to `Open` (see *Outside check and change of the premise verdict*, above).
-The maintainer accepted #177 on 2026-12-26 and it is closed. The matrices were re-labelled the same day under [#236](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236), which also plans a separate occurrence part for the review-load observations. Parts with no public test are routed
+The maintainer accepted #177 on 2026-12-26 and it is closed. The matrices were re-labelled the same day under [#236](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236), and an occurrence part for pull requests per available reviewer in one firm was added and labelled (see *Occurrence part*, above); it is `Open`, as the three causal parts are.
+#236 next brings the pilot's findings and open questions to the maintainer. Parts with no public test are routed
 to primary data or a new published study in the gap map; no pilot or data
 collection is planned.
