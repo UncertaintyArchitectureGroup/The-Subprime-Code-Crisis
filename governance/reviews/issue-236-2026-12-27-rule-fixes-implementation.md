@@ -138,7 +138,7 @@ The cards and the maintainer's choices are in the maintainer's project thread. A
 | M4, "writes nothing while a label is left" | The reviewer's parenthesis on labels inside a field is added in `.claude/README.md` and `CHANGELOG.md`. |
 | M5 to M7, the approved wording | Not changed: the wording is the maintainer's. Recorded under *What is not settled*, with the proposal of replacement texts. |
 | Note 3, a gap of the validator | Added to step 7 of #236 and named under *What is not settled*. Differs from the reviewer's fix in one thing: the two sentences for the playbook's list of what the validator cannot check are not added, because this change puts only approved words into the playbook. |
-| Note 7, a first re-labelling | Both harness files now begin with the reviewer's words, "A matrix that is re-labelled, or labelled again after a change to the labelling rules". |
+| Note 7, a first re-labelling | Both harness sentences now have the reviewer's words, "A matrix that is re-labelled, or labelled again after a change to the labelling rules"; in `research/workflow.yaml` they stand after "For", with a small letter. |
 | Note 8, a line of 93 columns | The line is split in two, and the sentence of this record is corrected: only the playbook is wrapped at 79 columns. |
 | Note 9, the changelog on point 3 | The reviewer's clause is added. |
 | Notes 1, 2, 4, 5 and 6 | Carried to a later rule proposal; listed under *What is not settled*. |
