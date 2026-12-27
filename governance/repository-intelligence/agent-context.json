@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "84ca25339ca02cbdc3f27a42ee71f7920f494d398b1d2c71b66e4a738189f120",
+    "digest": "c1aab4bb6a8593b596bad9a3f158b414f1ca1e4593ccbca6d87235fa39ce57d9",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -842,7 +842,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "1352de5c43ef5d384d0e4023f94b183bbe642b8473c4679045d365c5aef75999"
+        "sha256": "e55a301bcbda446e8c1350cc4a4e7a50b0b518311ad1717bcf9390e3565f52fb"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -2572,7 +2572,7 @@
       {
         "path": "governance/reviews/issue-236-2026-12-27-p-2026-12-code-reading-implementation.md",
         "identity_mode": "content",
-        "sha256": "dc8709f27bd140259bb1cf5621fe33a5ee7cc365f314ab807a5d255db06ff640"
+        "sha256": "c496ba69ef2f83a8bb41f29c555e6f7cb2dae854b263071eb2824af60452370e"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-27-p-2026-12-code-reading-review-1.md",

@@ -7,9 +7,9 @@ Primary flow: Flow D for P-2026-12, with
 [same-PR final verification](../status-model.md#same-pr-final-verification).
 
 This is the author's record (Claude Fable 5.2, `claude-fable-5-2`). It is not
-an independent review, and it states no review outcome: the outcome of the
-independent review of this change is in its own record under
-`governance/reviews/`.
+an independent review. The outcome of each independent review of this change
+is in its own record under `governance/reviews/`; this record names the
+outcome of review 1 only to say how its corrections were applied.
 
 ## Start-of-work declaration
 
