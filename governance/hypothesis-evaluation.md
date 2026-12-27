@@ -826,7 +826,8 @@ A card may carry one or more **occurrence parts** beside its causal parts
    `Moderate` or `Strong`; where rows of both kinds are present, the best of
    them all): records with a defined measure, a defined denominator and a
    stated comparison, `Moderate`; self-report, `Low`; grey literature without a
-   stated method, `Very low`. It never starts at `High`. Rule 5 blocks a row whose measure or
+   stated method, `Very low`. It never starts at `High`. Rule 5 blocks a row
+   whose measure or
    denominator the source does not define, so such a row never stands as
    `Supports`; an assessment that finds one returns the row to labelling. The
    five downgrade reasons apply, read for description: `risk of bias` (how the

@@ -17,12 +17,12 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "355c98908d32b10d6bca2478b72a7797910bdabe96276866d0b9e7766fd05e06",
+    "digest": "c8b71137ae2e24ebf8d4e7a8fc09f42022cf3580dd28c978bd8e89d650006404",
     "inputs": [
       {
         "path": ".claude/README.md",
         "identity_mode": "content",
-        "sha256": "11a44f8c23870d03ccb1b3021f3ed0eda900933cba47ae26102c5685e0255b41"
+        "sha256": "2e0356bf8755cf09955e4e8d717eecea0f01aee4fb49ed03e5b47fd3648a2f68"
       },
       {
         "path": ".claude/agents/decision-digest.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "d6c9eabc949b80d1686aa79b90e24f07287f301a30c3d40369534ccf4fa4bf39"
+        "sha256": "2b7689f0199c34d181452e15a7dfb76388cdfc580a412ed174d15e0bb4ecc1a2"
       },
       {
         "path": "CITATION.cff",
@@ -817,7 +817,7 @@
       {
         "path": "governance/hypothesis-evaluation.md",
         "identity_mode": "content",
-        "sha256": "e75ee55b110f1c21fcd926e81cf7701b9a08a751e951fefff077e2fdda536171"
+        "sha256": "2d9908441efaa8d169396ab54a6a61ef72b2f557f195bb75e962608155108784"
       },
       {
         "path": "governance/independent-review.md",
@@ -842,7 +842,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "c78cf735affc2413db123b0433fe920317335aa314f7662e4f707e7b58c6fb17"
+        "sha256": "4e89f39903977e9ce97138912f075016e315a4b558cc9519088eb78e9db533d7"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -2592,7 +2592,7 @@
       {
         "path": "governance/reviews/issue-236-2026-12-27-rule-fixes-implementation.md",
         "identity_mode": "content",
-        "sha256": "f0a323ab78c48a5eefb2e98c6766fdcb7484a86b4e6259205b99215c7fca5cc1"
+        "sha256": "fd147cf745249b7907a27f96ab52c9b57051aaa886c367992d0a4e508fd46b59"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-27-rule-fixes-review-1-part-a.md",
@@ -3447,7 +3447,7 @@
       {
         "path": "governance/work-records/2026-12-27-issue-236-rule-fixes-labelling-copies.toml",
         "identity_mode": "content",
-        "sha256": "a443ec8d111fd2a2d605e9005d53ce4ba503bdfe41f8bbf0a24c95c768bc5d68"
+        "sha256": "fce5be2415b813e44a36be6c1be12e008493110d8be8d847f6e66cf303e31599"
       },
       {
         "path": "governance/work-records/README.md",
@@ -4077,7 +4077,7 @@
       {
         "path": "research/workflow.yaml",
         "identity_mode": "content",
-        "sha256": "1e04e4deeb4bbe0055197f8940f5ccf33c07c53edccccaf65732107c46fd808f"
+        "sha256": "8d1c51df40cd18d294872234f34702f14f43a354cdcda944ad16cb7a11800251"
       },
       {
         "path": "tests/.gitignore",
@@ -4147,7 +4147,7 @@
       {
         "path": "tests/test_labelling_copies.py",
         "identity_mode": "content",
-        "sha256": "85fb762581a0863009075aaad896642fd89c04a35fc2fe69d98cf11239746060"
+        "sha256": "278692a6583aa301ca116aebe6910abb5c754814c29d491c1f4522b607b502ff"
       },
       {
         "path": "tests/test_merge_tree_check.py",
@@ -4232,7 +4232,7 @@
       {
         "path": "tools/labelling_copies.py",
         "identity_mode": "content",
-        "sha256": "401749ea386f987cff6581e12fa0c9f4cc102bc5bdf3431b8921d3e5e9b953a1"
+        "sha256": "6421a1d3132103e06535d5ba50992b15ec310fa5c529526128cc93029d8563af"
       },
       {
         "path": "tools/merge_tree_check.py",

@@ -6,7 +6,7 @@ independent_review = "Corrections required"
 
 [changelog]
 decision = "Updated"
-reason = "The rules for labelling and rating matrix rows change for contributors and reviewers in five places, and a tool that contributors run before a labelling is added."
+reason = "The rules for labelling and rating matrix rows change for contributors and reviewers in five places, and a tool with which contributors can make the labellers' copies is added."
 
 [synchronization]
 assessed_surfaces = ["governance", "contributor-guidance", "history", "doctrine", "repository-architecture", "reader-navigation", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
