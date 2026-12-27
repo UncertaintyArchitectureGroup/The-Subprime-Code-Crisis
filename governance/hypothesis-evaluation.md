@@ -878,14 +878,15 @@ card lists the rows set aside because the exposure is not measured; that the
 label and the text after the coherence line name the settings rule 3 asks for;
 that an occurrence record names a size, or when it named it; whether a record
 that does not call itself retrospective in that field, or that answers it in
-another paragraph, was written before its results were seen; that every row of
-a matrix was labelled, or labelled again after a rule change; that the
-labelling record lists every changed label and gives an answer for each
-measurement rival; that the independent reviewer confirmed the rows that need
-it; that the card reports a neighbour from a setting the label does not name;
-what was removed from the labellers' copies; whether a task text put a field of
-the record into other words; or the quotation that a labeller owes for
-`outside-population`. Independent review checks those.
+another paragraph or on a wrapped line that the validator takes for the next
+list item, was written before its results were seen; that every row of a matrix
+was labelled, or labelled again after a rule change; that the labelling record
+lists every changed label and gives an answer for each measurement rival; that
+the independent reviewer confirmed the rows that need it; that the card reports
+a neighbour from a setting the label does not name; what was removed from the
+labellers' copies; whether a task text put a field of the record into other
+words; or the quotation that a labeller owes for `outside-population`.
+Independent review checks those.
 
 ## Source strength rubric
 

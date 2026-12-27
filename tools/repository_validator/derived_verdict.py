@@ -51,15 +51,22 @@ _DESIGN_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 # The field of the pre-registration template in which a record says whether it
 # was written before its evidence was assessed (governance/templates.md). The
 # field may stand in a bulleted or numbered list item, a block quote, a table
-# row or plain text, and its name may carry emphasis.
+# row or plain text, and its name may carry emphasis. A colon, or the bar that
+# closes a table cell, follows the name: the words alone, inside a sentence
+# that happens to wrap there, are not the field.
 _WRITTEN_BEFORE_RE = re.compile(
     r"^[ \t>]*(?:(?:[-*+]|[0-9]+[.)])[ \t]+)?(?:\|[ \t]*)?[*_`]*"
-    r"Written before assessing(?P<rest>.*)$",
+    r"Written before assessing(?P<rest>[*_`?]*[ \t]*[:|].*)$",
     re.IGNORECASE,
 )
-# A line that ends the paragraph or list item of the field: the next list
-# item, a heading or a table row. A blank line ends it too.
-_NEXT_UNIT_RE = re.compile(r"^[ \t>]*(?:(?:[-*+]|[0-9]+[.)])[ \t]+|#|\|)")
+# A line that ends the paragraph or list item of the field: a heading or a
+# table row. A blank line ends it too, and so does the next list item: one
+# indented no deeper than the field's own item or, where the field is not a
+# list item, one that is not indented. A deeper item is taken as part of the
+# field's item and is read.
+_NEXT_UNIT_RE = re.compile(r"^[ \t>]*(?:#{1,6}(?:[ \t]|$)|\|)")
+_ITEM_RE = re.compile(r"^(?P<indent>[ \t]*)(?:[-*+]|[0-9]{1,3}[.)])[ \t]+")
+_QUOTE_RE = re.compile(r"^(?:[ \t]*>[ \t]?)*")
 # Punctuation and marks that may stand between the field's name and its answer.
 _ANSWER_LEAD = "*_`:|?\"'\u201c\u201d( \t"
 # Verbs that state an established result. Under E8 they are reserved for
@@ -120,11 +127,14 @@ def record_says_results_seen(text: str) -> bool:
     forms of the template's own answer (#236).
 
     The answer is read to the end of the paragraph or list item of the field,
-    so it may begin on the next line or wrap. A file that holds several parts
+    with the items nested under it, so it may begin on the next line, wrap, or
+    stand in a sub-item. A wrapped line that begins like the next list item
+    ends the answer as that item would. A file that holds several parts
     answers the field once for each; one such answer is enough, so the check
     fails closed for a file that mixes a retrospective part with one written
     in advance. It also fails closed for an answer that uses the words
-    "results already seen" to deny them. An answer in another paragraph than
+    "results already seen" to deny them, and for a record that still holds the
+    template's placeholder for the field. An answer in another paragraph than
     the field, and a record without the field, are not seen.
     """
     lines = text.splitlines()
@@ -133,11 +143,18 @@ def record_says_results_seen(text: str) -> bool:
         if not match:
             continue
         parts = [match.group("rest")]
+        own = _ITEM_RE.match(_QUOTE_RE.sub("", line))
+        depth = len(own.group("indent")) if own else 0
         for following in lines[index + 1:]:
-            inner = following.strip(" \t>")
-            if not inner or _NEXT_UNIT_RE.match(following):
+            body = _QUOTE_RE.sub("", following)
+            if not body.strip() or _NEXT_UNIT_RE.match(following):
                 break
-            parts.append(inner)
+            item = _ITEM_RE.match(body)
+            if item:
+                if len(item.group("indent")) <= depth:
+                    break
+                body = body[item.end():]
+            parts.append(body.strip())
         value = " ".join(" ".join(parts).split()).lstrip(_ANSWER_LEAD).lower()
         if value.startswith("retrospective") or "results already seen" in value:
             return True

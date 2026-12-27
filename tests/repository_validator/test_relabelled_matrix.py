@@ -588,6 +588,20 @@ class OccurrencePartTests(unittest.TestCase):
             "Provisional support", "Low", "imprecision"
         )
         self.assertEqual(codes(text, {}), ["derived-verdict-record-missing"])
+        # Nor is a path of the wrong form read, even where such a file exists
+        # and says that its results were seen: it is reported once, as a path
+        # of the wrong form.
+        wrong = PRE.replace("governance/reviews/pre.md", "notes/pre.md")
+        text = self.occurrence(lines=[wrong, OCC_COHERENCE]) + occurrence_summary(
+            "Provisional support", "Low", "imprecision"
+        )
+        seen = "- Written before assessing: retrospective: results already seen.\n"
+        issues = validate_evidence_matrices(
+            text, SOURCES, lambda path: True, {"notes/pre.md": seen}.get
+        )
+        self.assertEqual(
+            [issue.code for issue in issues], ["derived-verdict-record-invalid"]
+        )
 
     def test_what_a_record_says_about_itself(self) -> None:
         for text in (
@@ -608,6 +622,19 @@ class OccurrencePartTests(unittest.TestCase):
             "WRITTEN BEFORE ASSESSING: RETROSPECTIVE",
             # Fails closed: the words are there, although the answer denies them.
             "- Written before assessing: no results already seen",
+            # An item nested under the field is part of its list item, and a
+            # wrapped line that begins with "#" or a year is no heading and no
+            # list item (independent review 2, point 2).
+            "- Written before assessing:\n  - retrospective: results already seen",
+            "- Written before assessing: no. Sources read for\n  #236; results already seen.",
+            "- Written before assessing: no. Read in\n2025. Results already seen then.",
+            "> 1. Written before assessing:\n>    - retrospective",
+            "Written before assessing:\n  * retrospective: results already seen",
+            # Emphasis or code marks around the name alone, and a question
+            # mark, may stand before the colon.
+            "- **Written before assessing**: retrospective: results already seen",
+            "- `Written before assessing`: retrospective",
+            "- Written before assessing?: retrospective",
         ):
             self.assertTrue(record_says_results_seen(text), text)
         for text in (
@@ -621,6 +648,19 @@ class OccurrencePartTests(unittest.TestCase):
             "- Written before assessing:\n\nretrospective",
             "- Written before assessing: the search of 2026-12-30\n- Retrospective parts: none",
             "The field Written before assessing: retrospective is the template's.",
+            # The words without the colon are not the field (independent
+            # review 2, point 3).
+            "- Comment: every entry below was\n  written before assessing, so none had results already seen.",
+            # Where the answer ends: the next list item, a heading, a table
+            # row (independent review 2, point 4), and an item that is no
+            # deeper than a nested field.
+            "- Written before assessing: yes\n- Earlier reading: results already seen",
+            "Written before assessing: yes\n## Results already seen",
+            "| Written before assessing | yes |\n| Note | results already seen |",
+            "- Part A\n  - Written before assessing: yes\n  - Note: results already seen",
+            "- Part A\n  - Written before assessing: yes\n- Part B: results already seen",
+            "> - Part A\n>   - Written before assessing: yes\n>   - Note: results already seen",
+            "Written before assessing: yes\n- retrospective",
         ):
             self.assertFalse(record_says_results_seen(text), text)
         # One retrospective part in a file of several is enough: the check
@@ -664,6 +704,20 @@ class OccurrencePartTests(unittest.TestCase):
             "In the COD-1 occurrence part the count rose *owing* to adoption.",
             "In the COD-1 occurrence part the count rose owing\u00a0to adoption.",
             "The rise in the COD-1 occurrence part is **attributable** to adoption.",
+            # A comparison sign before and after the word does not hide it
+            # (independent review 2, point 1).
+            "In the COD-1 occurrence part the count (p<0.001) rose because of AI use, "
+            "an effect of >10%.",
+            "In the COD-1 occurrence part the count (p<0.001) rose owing to adoption (>10%).",
+            # Nor does emphasis or a doubled space inside a phrase that has
+            # such signs around it.
+            "In the COD-1 occurrence part the count (p<0.001) rose owing **to** adoption (>10%).",
+            "In the COD-1 occurrence part the count (p<0.001) rose owing  to adoption (>10%).",
+            # A tag between the words of a phrase does not hide it.
+            "In the COD-1 occurrence part the count rose owing <br>to adoption.",
+            # Fails closed, as before version 3: a word of the list in the
+            # address of a link.
+            "In the COD-1 occurrence part the count rose ([note](notes/what-caused-it.md)).",
         ):
             text = self.occurrence(prose=phrase) + occurrence_summary(
                 "Provisional support", "Low", "imprecision"

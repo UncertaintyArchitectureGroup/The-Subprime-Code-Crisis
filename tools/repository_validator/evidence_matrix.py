@@ -1290,9 +1290,21 @@ def _relabelled_issues(
             continue
         if not (id_re.search(sentence) and re.search(r"occurrence", sentence, re.IGNORECASE)):
             continue
-        # Emphasis, links and runs of white space (a doubled or non-breaking
-        # space) do not hide a word of the list.
-        match = _ATTRIBUTION_RE.search(" ".join(visible_text(sentence).split()))
+        # Three forms of the sentence are searched. The first is the sentence
+        # as written, which is what was searched before version 3 of the
+        # rules. The second is its visible text, so that emphasis, a link, a
+        # tag or a run of white space (a doubled or non-breaking space) inside
+        # a phrase does not hide a word of the list; it is not enough alone,
+        # because it drops everything between "<" and ">", and a sentence may
+        # hold comparison signs. The third is the visible text with "<"
+        # written as an entity, so that nothing is dropped: it finds a phrase
+        # that has emphasis or odd white space inside it and comparison signs
+        # around it.
+        match = (
+            _ATTRIBUTION_RE.search(sentence)
+            or _ATTRIBUTION_RE.search(visible_text(sentence))
+            or _ATTRIBUTION_RE.search(visible_text(sentence.replace("<", "&lt;")))
+        )
         if match:
             issue(
                 "occurrence-attribution",

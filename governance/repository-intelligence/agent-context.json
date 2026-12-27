@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "a6837b54916cbcc3d02b6cf0c2b3aadd542c2ea6508c29fae7c795ff0c909dfe",
+    "digest": "1bc58f33e4d2960fb942cac2f4bbb98d1b8a8acd044e37e08029fef619c0e2da",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -817,7 +817,7 @@
       {
         "path": "governance/hypothesis-evaluation.md",
         "identity_mode": "content",
-        "sha256": "90f0961be9d7612ad46f939640fdc06b3c7a0f00d3ab0f1a6706cb08338016ac"
+        "sha256": "9f683816ab4a75b0318d966f868b26b612879e9a588b480dc37d7a7ad926d60c"
       },
       {
         "path": "governance/independent-review.md",
@@ -2552,7 +2552,7 @@
       {
         "path": "governance/reviews/issue-236-2026-12-27-method-rules-v3-implementation.md",
         "identity_mode": "content",
-        "sha256": "2c23c84485b5ea01b78e3e277e14c502f0fbeceb5d315fa59eb1f61978b63071"
+        "sha256": "4e0effa52e81cf250f59342daf4cbda3b089b103a5546d4a4fc72c10e28735f5"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-27-method-rules-v3-review-1.md",
@@ -4067,7 +4067,7 @@
       {
         "path": "tests/repository_validator/test_relabelled_matrix.py",
         "identity_mode": "content",
-        "sha256": "a0ae19bdb4281479e2ca115dbf362c3b5a5c47aacaadb02da5272a776dac7729"
+        "sha256": "bf45a08f409723b4838d39782ad7ab5b5792c2399297997855b08dec405c50fa"
       },
       {
         "path": "tests/repository_validator/test_validator.py",
@@ -4212,12 +4212,12 @@
       {
         "path": "tools/repository_validator/derived_verdict.py",
         "identity_mode": "content",
-        "sha256": "e04767682fe21b69c576660fb01e275081287e36c555610598c0335a699673a0"
+        "sha256": "bb101aa4efe32856134f83849751eb3826dadedf50d1165286f86bfde93d4b8d"
       },
       {
         "path": "tools/repository_validator/evidence_matrix.py",
         "identity_mode": "content",
-        "sha256": "646beb70fb39251c9fd96e973e24fb596063675a6648c7b24826534ff516cc78"
+        "sha256": "1e21cb74de423d40169875ab350be778b2c7f687ce509c8732f9bcd9441ccd9a"
       },
       {
         "path": "tools/repository_validator/evidence_state.py",
