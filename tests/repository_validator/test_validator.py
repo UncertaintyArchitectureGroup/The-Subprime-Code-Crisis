@@ -330,6 +330,60 @@ class ValidatorTests(unittest.TestCase):
             self._write_fixture(root, registry_text())
             self.assertEqual(RepositoryValidator(root, make_contract()).validate(), ())
 
+    def test_validator_reads_the_record_of_an_occurrence_part(self) -> None:
+        # #236, version 3: the validator opens the record that an occurrence
+        # part's pre-registration line names, and rejects a path where the
+        # record says that its results were already seen.
+        register = (
+            "### COD-1 — Example card\n\nProse.\n\n"
+            "**Evidence matrix — COD-1 (occurrence: a count; one firm) — verdict: Open**\n\n"
+            "| Source | Direction | Reason | Strength | Independence family |\n"
+            "| --- | --- | --- | --- | --- |\n"
+            "| P-2026-01 | Consistent | denominator-undefined | Weak | example |\n\n"
+            "**Assessment —** direction: Open · certainty: Not assessed · derived: yes\n\n"
+            "**Pre-registration —** record: governance/reviews/pre.md · date: 2026-12-27 "
+            "· post hoc: none\n\n"
+            "**Coherence —** supports: 0/0 · consistent: 1/1 · against: 0/0 · null: 0 "
+            "· not informative: 0 · blocked by: denominator-undefined ×1\n\n"
+            "This does not say that AI use caused the change.\n\n"
+            "### Occurrence, not cause\n\n"
+            "| Hypothesis | Outcome | Verdict | Direction | Certainty | Downgrades | Triangulated "
+            "| Supporting families | Test type | What would change it |\n"
+            "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n"
+            "| COD-1 (occurrence: a count; one firm) | A count | Open | Open | Not assessed "
+            "| — | — | 0 | — | A defined denominator |\n"
+        )
+        for answer, expected in (
+            ("the search of 2026-12-30", []),
+            ("retrospective: results already seen.", ["derived-verdict-preregistration"]),
+        ):
+            with TemporaryDirectory() as directory:
+                root = Path(directory)
+                self._write_fixture(root, registry_text())
+                (root / "report/appendices").mkdir(parents=True)
+                (root / "report/appendices/mechanism-hypotheses.md").write_text(
+                    register, encoding="utf-8"
+                )
+                (root / "governance/reviews").mkdir(parents=True)
+                (root / "governance/reviews/pre.md").write_text(
+                    f"# Pre-registration\n\n- Written before assessing: {answer}\n",
+                    encoding="utf-8",
+                )
+                issues = RepositoryValidator(root, make_contract()).validate()
+                self.assertEqual([issue.code for issue in issues], expected, answer)
+
+    def test_validator_does_not_read_a_record_outside_the_repository(self) -> None:
+        with TemporaryDirectory() as directory:
+            outer = Path(directory)
+            root = outer / "repo"
+            (root / "governance/reviews").mkdir(parents=True)
+            (root / "governance/reviews/pre.md").write_text("inside\n", encoding="utf-8")
+            (outer / "outside.md").write_text("outside\n", encoding="utf-8")
+            validator = RepositoryValidator(root, make_contract())
+            self.assertEqual(validator._read_text("governance/reviews/pre.md"), "inside\n")
+            self.assertIsNone(validator._read_text("governance/reviews/../../../outside.md"))
+            self.assertIsNone(validator._read_text("governance/reviews/absent.md"))
+
     def test_valid_dataset_fixture_passes(self) -> None:
         with TemporaryDirectory() as directory:
             root = Path(directory)

@@ -96,10 +96,15 @@ conflicts with this file, this file wins and the conflict is escalated.
   role file may add reading but never remove an item named here, with one
   exception: the `strength-rater` changes no source's use or status, does not
   read files that cite an in-scope source, and reads `evidence/SOURCES.md` for
-  identity and state only, so that its rating stays blind (E6). A session
-  without a role, whose role file is absent, whose work a role file does not
-  cover, or whose scope is uncertain follows step 4 in full. The start-of-work
-  declaration names the role.
+  identity and state only, so that its rating stays blind (E6). When the
+  calling session gives it copies of the briefs and of the pre-registration
+  record from which statements of a row's direction, reason code or strength
+  have been removed, as the
+  [re-labelling rules](governance/hypothesis-evaluation.md#consistent-and-not-informative)
+  require for a direction labelling, it reads those copies in place of the
+  briefs. A session without a role, whose role file is absent, whose work a
+  role file does not cover, or whose scope is uncertain follows step 4 in
+  full. The start-of-work declaration names the role.
 - **Reviewer model.** An independent-review, strength-rating or red-team role
   runs on a model that did not author the work it checks, as `research/models.yaml`
   assigns; until that file exists, the reviewer's model differs from the author's.

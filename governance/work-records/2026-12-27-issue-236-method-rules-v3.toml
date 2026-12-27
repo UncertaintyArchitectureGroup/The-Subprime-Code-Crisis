@@ -1,0 +1,23 @@
+record_version = 1
+title = "Issue #236: version 3 of the labelling rules (rule text, AGENTS.md sentence, templates, role file, validator, tests)"
+primary_flow = "Method change of governance/hypothesis-evaluation.md approved by the maintainer after a substantive-change discussion and three red-team checks: sixteen passages of Consistent and Not informative and of Occurrence parts (a sixth Not informative code with an order among the codes, reading rules for results, every row labelled from prepared copies, labelling again after a rule change, measurement rivals and the size of the change in occurrence parts); one sentence in the AGENTS.md role-scoped reading rule; templates, the strength-rater role file, validator, rating comparison and tests; no matrix, row, verdict or source state changes"
+human_decision = "On 2026-12-27 the maintainer chose 'Rule fixes, then the code' after the pilot report, then 'Approve, strict reading' for section 2 of draft 4 of version 3 (10:16 UTC), then 'Add the sentence' for one sentence in AGENTS.md (10:33 UTC); recorded in governance/reviews/issue-236-2026-12-27-method-rules-v3-implementation.md."
+independent_review = "Review unavailable"
+
+[changelog]
+decision = "Updated"
+reason = "The rules for labelling matrix rows change for contributors and reviewers: a sixth reason code, reading rules, labelling of every row from prepared copies, and new rules for occurrence parts; AGENTS.md gains a sentence."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "doctrine", "repository-architecture", "reader-navigation", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
+
+[synchronization.non_applicable]
+doctrine = "No term, claim class, claim boundary or attribution text of DOCTRINE.md or GLOSSARY.md changes; the reason codes are method vocabulary defined in the playbook."
+repository-architecture = "Uses the existing playbook, template, role-file, validator and review-record layers; no file or layer is added outside them."
+reader-navigation = "README.md and report navigation are unchanged; the changed passages sit in two existing sections of the playbook."
+source-registry = "No registry row or state changes."
+evidence = "No brief changes."
+evidence-indexes = "No classification or index entry changes."
+references = "REFERENCES.md is unchanged."
+report = "No card, matrix or register text changes; HUM-3, the only re-labelled card, keeps its merged labels until it is labelled again in a later change."
+protocols = "No protocol changes."

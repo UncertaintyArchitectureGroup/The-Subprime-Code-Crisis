@@ -12,8 +12,10 @@ from tools.repository_validator.derived_verdict import (
     SUPPORTED,
     Row,
     derive_verdict,
+    record_says_results_seen,
 )
 from tools.repository_validator.evidence_matrix import (
+    NOT_INFORMATIVE_CODES,
     OCCURRENCE_DISCLAIMER,
     coherence_line,
     validate_evidence_matrices,
@@ -83,10 +85,15 @@ def card(rows: str, assessment: str, lines: list[str], *, verdict: str = "Open",
     )
 
 
-def codes(text: str) -> list[str]:
+def codes(text: str, records: dict[str, str] | None = None) -> list[str]:
+    """Issue codes for ``text``. ``records`` maps a record path to its text;
+    without it the validator is not given a way to read record files."""
+    read_text = None if records is None else records.get
     return [
         issue.code
-        for issue in validate_evidence_matrices(text, SOURCES, lambda p: p in EXISTING)
+        for issue in validate_evidence_matrices(
+            text, SOURCES, lambda p: p in EXISTING, read_text
+        )
     ]
 
 
@@ -183,6 +190,34 @@ class RelabelledMatrixTests(unittest.TestCase):
             )
         )
         self.assertTrue(self.reason_codes("| P-2026-01 | Not informative | ALT-3 | Weak | nber |\n"))
+
+    def test_outside_population_is_the_sixth_code(self) -> None:
+        # Version 3 of the rules (#236): a favourable result from a setting
+        # outside the registered population has a code of its own.
+        row = "| P-2026-01 | Not informative | outside-population | Weak | nber |\n"
+        self.assertFalse(self.reason_codes(row))
+        coherence = (
+            "**Coherence —** supports: 0/0 · consistent: 0/0 · against: 0/0 · null: 0 "
+            "· not informative: 1 · blocked by: —"
+        )
+        self.assertEqual(codes(card(row, OPEN_LINE, [PRE, coherence]) + OPEN_SUMMARY), [])
+        self.assertEqual(len(NOT_INFORMATIVE_CODES), 6)
+        # Still exactly one code, and a code is not a blocking reason.
+        self.assertTrue(
+            self.reason_codes(
+                "| P-2026-01 | Not informative | no-exposure, outside-population | Weak | nber |\n"
+            )
+        )
+        self.assertTrue(
+            self.reason_codes("| P-2026-01 | Consistent | outside-population | Weak | nber |\n")
+        )
+
+    def test_outside_population_is_not_in_the_null_count(self) -> None:
+        rows = [
+            ("Not informative", "outside-population", "a"),
+            ("Not informative", "null-imprecise", "b"),
+        ]
+        self.assertIn("· null: 1 · not informative: 1 ·", coherence_line(rows))
 
     def test_supports_and_weakens_rows_carry_no_reason(self) -> None:
         self.assertTrue(self.reason_codes("| P-2026-01 | Weakens | ALT-3 | Weak | nber |\n"))
@@ -339,6 +374,46 @@ class OccurrencePartTests(unittest.TestCase):
         ) + occurrence_summary("Supported within scope", "Moderate", "none")
         self.assertIn("derived-verdict-override", codes(text))
 
+    def test_override_does_not_give_supported_to_a_moderate_row_below_moderate_certainty(
+        self,
+    ) -> None:
+        # Rule 8 as version 3 words it: the verdict is given "only when the rows
+        # and the assessment derive it". Here the row is Moderate and the
+        # certainty is Low, so the rows derive Provisional support.
+        override = (
+            "**Verdict override —** derived: Provisional support · reason: maintainer view "
+            "· decision: #236"
+        )
+        text = self.occurrence(
+            lines=[PRE, DIS, override, OCC_COHERENCE], verdict="Supported within scope",
+        ) + occurrence_summary("Supported within scope", "Low", "imprecision")
+        self.assertIn("derived-verdict-override", codes(text))
+        # Without the override the label is a plain mismatch.
+        plain = self.occurrence(
+            lines=[PRE, DIS, OCC_COHERENCE], verdict="Supported within scope",
+        ) + occurrence_summary("Supported within scope", "Low", "imprecision")
+        self.assertIn("derived-verdict-mismatch", codes(plain))
+
+    def test_override_can_still_give_another_verdict(self) -> None:
+        # Unchanged by version 3: an override may give a verdict other than
+        # Supported within scope, here Provisional support where the rows
+        # derive Open.
+        rows = "| P-2026-01 | Consistent | neighbour | Weak | nber |\n"
+        coherence = (
+            "**Coherence —** supports: 0/0 · consistent: 1/1 · against: 0/0 · null: 0 "
+            "· not informative: 0 · blocked by: neighbour ×1"
+        )
+        override = (
+            "**Verdict override —** derived: Open · reason: maintainer view · decision: #236"
+        )
+        text = self.occurrence(
+            rows=rows, assessment=OPEN_LINE, lines=[PRE, override, coherence],
+            verdict="Provisional support",
+        )
+        found = codes(text)
+        self.assertNotIn("derived-verdict-override", found)
+        self.assertNotIn("derived-verdict-mismatch", found)
+
     def test_any_spelling_of_the_part_name_keeps_the_guards(self) -> None:
         # Review 1, F1: the guards key on the word, not on one spelling.
         for part in (
@@ -452,6 +527,74 @@ class OccurrencePartTests(unittest.TestCase):
         ) + occurrence_summary("Provisional support", "Very low", "imprecision, risk of bias")
         self.assertEqual(codes(named), [])
 
+    def test_record_that_says_results_were_seen_needs_the_word_retrospective(self) -> None:
+        # Rule 4 (version 3): an occurrence part whose record was written after
+        # its results were seen writes ``record: retrospective``. Naming the
+        # record's path instead would skip the ``risk of bias`` check above.
+        path = "governance/reviews/pre.md"
+        seen = "# Pre-registration\n\n- Written before assessing: retrospective: results already seen.\n"
+        before = "# Pre-registration\n\n- Written before assessing: the search of 2026-12-30.\n"
+        text = self.occurrence() + occurrence_summary("Provisional support", "Low", "imprecision")
+        self.assertIn("derived-verdict-preregistration", codes(text, {path: seen}))
+        self.assertEqual(codes(text, {path: before}), [])
+        # A record that cannot be read, or no reader at all, raises nothing here.
+        self.assertEqual(codes(text, {}), [])
+        self.assertEqual(codes(text), [])
+        # The word on the line is what the rule asks for; the record is then
+        # not read, and the part names ``risk of bias``.
+        named = self.occurrence(
+            assessment=graded("Very low", "Moderate", "imprecision, risk of bias"),
+            lines=[RETRO, OCC_COHERENCE],
+        ) + occurrence_summary("Provisional support", "Very low", "imprecision, risk of bias")
+        self.assertEqual(codes(named, {path: seen}), [])
+
+    def test_record_check_applies_to_an_open_occurrence_part(self) -> None:
+        rows = "| P-2026-01 | Consistent | denominator-undefined | Weak | nber |\n"
+        coherence = (
+            "**Coherence —** supports: 0/0 · consistent: 1/1 · against: 0/0 · null: 0 "
+            "· not informative: 0 · blocked by: denominator-undefined ×1"
+        )
+        text = self.occurrence(
+            rows=rows, assessment=OPEN_LINE, lines=[PRE, coherence], verdict="Open",
+        ) + summary(OCC_NAME, "Open", "Open", "Not assessed", "—", "—", 0, "Occurrence, not cause")
+        self.assertEqual(codes(text), [])
+        seen = "- Written before assessing: retrospective: results already seen.\n"
+        self.assertEqual(
+            codes(text, {"governance/reviews/pre.md": seen}),
+            ["derived-verdict-preregistration"],
+        )
+
+    def test_record_check_is_for_occurrence_parts_only(self) -> None:
+        # E5 lets a causal part name a retrospective record; rule 4 of
+        # *Occurrence parts* is what ties the word to a required downgrade.
+        seen = "- Written before assessing: retrospective: results already seen.\n"
+        text = card(ROWS, OPEN_LINE, [PRE, ROWS_COHERENCE]) + OPEN_SUMMARY
+        self.assertEqual(codes(text, {"governance/reviews/pre.md": seen}), [])
+
+    def test_what_a_record_says_about_itself(self) -> None:
+        for text in (
+            "- Written before assessing: retrospective: results already seen.",
+            "- Written before assessing: Retrospective (every source was briefed first)",
+            "* **Written before assessing:** retrospective",
+            "> - Written before assessing: no; results already seen",
+            "Written before assessing: \"retrospective: results already seen\"",
+        ):
+            self.assertTrue(record_says_results_seen(text), text)
+        for text in (
+            "- Written before assessing: the search of 2026-12-30; sources P-2026-50 to 55",
+            "- Written before assessing: yes. No result was seen.",
+            "This record is not retrospective.",
+            "",
+        ):
+            self.assertFalse(record_says_results_seen(text), text)
+        # One retrospective part in a file of several is enough: the check
+        # fails closed for a file that mixes the two kinds.
+        mixed = (
+            "## A\n\n- Written before assessing: the search of 2026-12-30.\n\n"
+            "## B\n\n- Written before assessing: retrospective: results already seen.\n"
+        )
+        self.assertTrue(record_says_results_seen(mixed))
+
     def test_disclaimer_must_follow_the_coherence_line(self) -> None:
         text = self.occurrence(after="The count rose in one firm.") + occurrence_summary(
             "Provisional support", "Low", "imprecision"
@@ -469,6 +612,31 @@ class OccurrencePartTests(unittest.TestCase):
                 "Provisional support", "Low", "imprecision"
             )
             self.assertIn("occurrence-attribution", codes(text), phrase)
+
+    def test_the_three_words_added_in_version_3_are_rejected(self) -> None:
+        for phrase in (
+            "AI use causes the rise recorded in the COD-1 occurrence part.",
+            "In the COD-1 occurrence part the count rose owing to adoption.",
+            "The rise in the COD-1 occurrence part is attributable to adoption.",
+            "The rise in the COD-1 occurrence part is\nattributable to adoption.",
+        ):
+            text = self.occurrence(prose=phrase) + occurrence_summary(
+                "Provisional support", "Low", "imprecision"
+            )
+            self.assertIn("occurrence-attribution", codes(text), phrase)
+
+    def test_cause_and_causing_still_pass_the_word_list(self) -> None:
+        # Pinned limit, stated in rule 9's note of the approved text: the list
+        # has "caused" and "causes" only, and independent review checks the
+        # sense of the other forms.
+        for phrase in (
+            "The COD-1 occurrence part names no cause.",
+            "The COD-1 occurrence part does not speak of AI use causing the rise.",
+        ):
+            text = self.occurrence(prose=phrase) + occurrence_summary(
+                "Provisional support", "Low", "imprecision"
+            )
+            self.assertNotIn("occurrence-attribution", codes(text), phrase)
 
     def test_attribution_check_is_per_sentence(self) -> None:
         # Pinned limit: a colon ends a sentence, so the ID and the causal word
@@ -502,6 +670,27 @@ class OccurrencePartTests(unittest.TestCase):
         self.assertTrue(reason("ALT-3"))
         self.assertFalse(reason("denominator-undefined"))
         self.assertFalse(reason("neighbour, definition-change"))
+
+    def test_outside_population_is_a_code_in_an_occurrence_matrix(self) -> None:
+        # Rule 5 (version 3): a named neighbour from a setting the label does
+        # not name is Not informative (outside-population).
+        rows = (
+            "| P-2026-01 | Consistent | denominator-undefined | Weak | nber |\n"
+            "| P-2026-04 | Not informative | outside-population | Weak | chen |\n"
+        )
+        coherence = (
+            "**Coherence —** supports: 0/0 · consistent: 1/1 · against: 0/0 · null: 0 "
+            "· not informative: 1 · blocked by: denominator-undefined ×1"
+        )
+        text = self.occurrence(
+            rows=rows, assessment=OPEN_LINE, lines=[PRE, coherence], verdict="Open",
+        ) + summary(OCC_NAME, "Open", "Open", "Not assessed", "—", "—", 0, "Occurrence, not cause")
+        self.assertEqual(codes(text), [])
+        blocked = rows.replace("Not informative | outside-population", "Consistent | outside-population")
+        self.assertIn(
+            "evidence-matrix-reason-invalid",
+            codes(self.occurrence(rows=blocked, assessment=OPEN_LINE, verdict="Open")),
+        )
 
 
 class StatusTests(unittest.TestCase):

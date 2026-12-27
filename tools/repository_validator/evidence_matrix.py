@@ -56,12 +56,17 @@ DIRECTIONS = ("Supports", "Weakens", "Contradicts", "Cannot distinguish")
 DIRECTIONS_V2 = ("Supports", "Weakens", "Contradicts", "Consistent", "Not informative")
 NO_REASON = "—"
 NEIGHBOUR = "neighbour"
+# In the order of precedence the playbook gives for a row that more than one
+# code fits (*Consistent and Not informative*). ``outside-population`` is the
+# sixth code (#236, version 3 of the rules); in an occurrence matrix it marks
+# a named neighbour from a setting the label does not name.
 NOT_INFORMATIVE_CODES = (
     "no-measure",
     "no-exposure",
-    "null-imprecise",
-    "mixed-results",
     "other-part",
+    "mixed-results",
+    "null-imprecise",
+    "outside-population",
 )
 # Measurement rivals: the only reasons, with ``neighbour``, that block a row
 # of an occurrence part.
@@ -89,9 +94,12 @@ OCCURRENCE_DISCLAIMER = "This does not say that AI use caused the change."
 # Words that join an observed change to AI use as its cause. A sentence that
 # names an occurrence part (the hypothesis ID and the word "occurrence") must
 # not use them; the check fails closed on "with AI-assisted" and the like.
+# "cause" and "causing" are not in the list: the disclaimer itself says
+# "caused", and independent review checks the sense of other forms.
 _ATTRIBUTION_RE = re.compile(
-    r"(?<![A-Za-z])(because|caused|due to|led to|leads to|driven by|drives"
-    r"|result of|raises|effect of|thanks to|with AI)(?![A-Za-z])",
+    r"(?<![A-Za-z])(because|caused|causes|due to|owing to|attributable to"
+    r"|led to|leads to|driven by|drives|result of|raises|effect of|thanks to"
+    r"|with AI)(?![A-Za-z])",
     re.IGNORECASE,
 )
 STRENGTHS = ("Strong", "Moderate", "Weak")
@@ -184,11 +192,15 @@ def validate_evidence_matrices(
     text: str,
     source_ids: set[str] | None,
     path_exists: Callable[[str], bool] | None = None,
+    read_text: Callable[[str], str | None] | None = None,
 ) -> tuple[MatrixIssue, ...]:
     """Validate every evidence matrix in ``text``.
 
     ``source_ids`` is the set of registered Source IDs; ``None`` skips the
     registry check (used when the registry itself cannot be parsed).
+    ``read_text`` returns the text of a repository file, or ``None`` when it
+    cannot be read; without it the check of what a pre-registration record
+    file says about itself is skipped.
     """
     lines = scan_markdown_lines(text)
     labels: dict[int, re.Match[str]] = {}
@@ -269,7 +281,7 @@ def validate_evidence_matrices(
             issues.extend(
                 _derived_issues(
                     table, label, label_line, assessment, active_lines, headings,
-                    set(labels), path_exists,
+                    set(labels), path_exists, read_text,
                 )
             )
         if assessment is not None:
@@ -1046,7 +1058,8 @@ def _summary_issues(tables, matrices) -> list[MatrixIssue]:
 
 
 def _derived_issues(
-    table, label, label_line, assessment, active_lines, headings, label_lines, path_exists
+    table, label, label_line, assessment, active_lines, headings, label_lines,
+    path_exists, read_text=None,
 ) -> list[MatrixIssue]:
     """Run the derived-verdict checks (#181) for a matrix marked ``derived: yes``."""
     rows = _rows(table)
@@ -1075,6 +1088,7 @@ def _derived_issues(
             record_lines=record_lines,
             card_lines=card_lines,
             path_exists=path_exists,
+            read_text=read_text,
             occurrence=is_occurrence(label),
             relabelled=table.headers == MATRIX_HEADERS_V2,
         )

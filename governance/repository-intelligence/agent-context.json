@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "f319636db0b95ce49bfee144ba8f0bbde02c954222726b9ba906a2fb59c79813",
+    "digest": "3275f95004b798db2c073d9846e642bb8b9f43ad98a92ad3ebc105b6998da4d8",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -62,7 +62,7 @@
       {
         "path": ".claude/agents/strength-rater.md",
         "identity_mode": "content",
-        "sha256": "3c82eeb980a2bc8f0ea3209d5feca29f16906770bf7cf96370e95add45f29c4a"
+        "sha256": "3b21b7211fc19dbe5998efaffc5b5961ac8f62a4475227615850933eb6a57fd0"
       },
       {
         "path": ".claude/skills/SOURCES.md",
@@ -152,7 +152,7 @@
       {
         "path": "AGENTS.md",
         "identity_mode": "content",
-        "sha256": "4c6f2b2510288ad69dcbddc0a0ef22b63347de26d0d021ffa5241362d3983664"
+        "sha256": "10d8c527b212c61d2ea2bb479d52a46099ecceadbb0985af6f9cfed5b8546832"
       },
       {
         "path": "ARTIFACT_MODEL.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "a8503c283c52d0a7a61e58154c50bf27bd47cd64213b4626bfd4c9d687ee52c0"
+        "sha256": "7aace18f1a68a825e8e94330d69d475c8eff294846faa59bc0fbd7aee963f624"
       },
       {
         "path": "CITATION.cff",
@@ -817,7 +817,7 @@
       {
         "path": "governance/hypothesis-evaluation.md",
         "identity_mode": "content",
-        "sha256": "6be011a16e286f1b3cd494d03f38bc742945cc6921643cc57fa2f8e5fd3a33d8"
+        "sha256": "3167f67234307942be92d1fbce8cbf768f781bbcd2fac353643502e788cd6010"
       },
       {
         "path": "governance/independent-review.md",
@@ -842,7 +842,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "fe526c8bdf63337c8cd9a676005ed15dd88e3e1200d25fab6e14ae9804c446ad"
+        "sha256": "8702d2f17c9278695b813de245f1716d1ec55fe0b3ecf10f24f89944f489c6af"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -2550,6 +2550,11 @@
         "sha256": "dd689f003cf198c5f3e6bb6fcfd82e754c26faa7053f0c38680723f5cc62e81a"
       },
       {
+        "path": "governance/reviews/issue-236-2026-12-27-method-rules-v3-implementation.md",
+        "identity_mode": "content",
+        "sha256": "b351c2fafcdeb1542222e15edba2f623b7a4396eb1c5b48a6e7f19be63f52be3"
+      },
+      {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
         "identity_mode": "content",
         "sha256": "9887da42ea614c861d594eb26a8aec57a9bd0458fd8a4ff2365e61c3fa422a33"
@@ -2772,7 +2777,7 @@
       {
         "path": "governance/templates.md",
         "identity_mode": "content",
-        "sha256": "ba6e4267fd1e32c30c2e5d54efb1e81da1d10a4c7b6f6dbf323d67bfdcfab732"
+        "sha256": "8b092affb3c9256833ed4f87b944e43f1aacdc0fed768a65ce451df81f42a2c6"
       },
       {
         "path": "governance/work-records/2026-08-04-evidence-state-integrity.toml",
@@ -3378,6 +3383,11 @@
         "path": "governance/work-records/2026-12-26-issue-236-method-rules.toml",
         "identity_mode": "content",
         "sha256": "9af44f814053b41710f4cf27d007416b7dab6d7c648e35c276a4f1cd8dbc6b82"
+      },
+      {
+        "path": "governance/work-records/2026-12-27-issue-236-method-rules-v3.toml",
+        "identity_mode": "content",
+        "sha256": "468c3a33e5c370583f62cf0a3593ded17aed3ac1db6353e8b357400f1ae5e26c"
       },
       {
         "path": "governance/work-records/README.md",
@@ -4047,12 +4057,12 @@
       {
         "path": "tests/repository_validator/test_relabelled_matrix.py",
         "identity_mode": "content",
-        "sha256": "a1cace2d09b0047a0e31b974fb6b91d4015f6b6ab2b572be90add16ef214890d"
+        "sha256": "5cfe9d6d556f934caf45e689d156a9a29a28016ce85a6a1391894386defdad95"
       },
       {
         "path": "tests/repository_validator/test_validator.py",
         "identity_mode": "content",
-        "sha256": "e153efa7d8798e7d9067d3372e18cb23dea39f1cdd1e291abb7b33500fab99e9"
+        "sha256": "6ac84a0c2176bf697bb1f8df5d09f71d033ca76929648c6d5140d95c03bff40c"
       },
       {
         "path": "tests/test_agent_harness.py",
@@ -4087,7 +4097,7 @@
       {
         "path": "tests/test_rating_compare.py",
         "identity_mode": "content",
-        "sha256": "34faf1a2aa0e75e883c3245f1b75f532572e9ffeef1dc31ae08d6404e12b1cda"
+        "sha256": "d443bc7d3e8eddcca4374ff206ded453b1c1100b6271a9d429ec4bd9ad769e26"
       },
       {
         "path": "tests/test_repository_gate.py",
@@ -4162,7 +4172,7 @@
       {
         "path": "tools/rating_compare.py",
         "identity_mode": "content",
-        "sha256": "1588824d430e8ffb61452e3ad7ba1eacb2eec3130c311eaa53d6758ee09f6057"
+        "sha256": "0b26a5dc79a53e510e12e16eae2d1112873ae03fca43b1e3d3ec7d8ab254a3a9"
       },
       {
         "path": "tools/repository_gate.py",
@@ -4192,12 +4202,12 @@
       {
         "path": "tools/repository_validator/derived_verdict.py",
         "identity_mode": "content",
-        "sha256": "349c8e035721b8955a13260b630ded0e875713f339b2baa66eaa15b229666f1e"
+        "sha256": "97dd32576ca7f5266734e9fd6b639f7848e1eecd893145b71c380206ed5d0a93"
       },
       {
         "path": "tools/repository_validator/evidence_matrix.py",
         "identity_mode": "content",
-        "sha256": "472f6ed604f4564aff3b6bac2f388494135031b7d99aeddba38301cbf1d14f14"
+        "sha256": "c24a72d3f1c3c61e94cc0e8a3b86d4abb4fbe9ecf2099658277d52c5532e2663"
       },
       {
         "path": "tools/repository_validator/evidence_state.py",
@@ -4227,7 +4237,7 @@
       {
         "path": "tools/repository_validator/validator.py",
         "identity_mode": "content",
-        "sha256": "594ff26642d9b842b1eaa3d0fe30e16015dcbbcff8fda3103ea67f4b74ae411f"
+        "sha256": "3d8958f1fb5523c03f4397580718a230acdee315c2a836cc27fde6e52691af5b"
       },
       {
         "path": "tools/tco_sensitivity.py",
@@ -9449,6 +9459,13 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-236-2026-12-27-method-rules-v3-implementation.md",
+      "title": "Issue #236: version 3 of the labelling rules — implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
       "title": "#4 — final source verification after accepted main",
       "instructions": [
@@ -10606,6 +10623,13 @@
     {
       "path": "governance/work-records/2026-12-26-issue-236-method-rules.toml",
       "title": "governance/work-records/2026-12-26-issue-236-method-rules.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-27-issue-236-method-rules-v3.toml",
+      "title": "governance/work-records/2026-12-27-issue-236-method-rules-v3.toml",
       "instructions": [
         "AGENTS.md"
       ]

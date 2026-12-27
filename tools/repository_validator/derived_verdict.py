@@ -48,6 +48,12 @@ MINIMUM_DISCONFIRMATION_QUERIES = 6
 _RECORD_PATH_RE = re.compile(r"^governance/reviews/[A-Za-z0-9._/-]+\.md$")
 _DATE_RE = re.compile(r"^[0-9]{4}-[0-9]{2}-[0-9]{2}$")
 _DESIGN_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
+# The field of the pre-registration template in which a record says whether it
+# was written before its evidence was assessed (governance/templates.md).
+_WRITTEN_BEFORE_RE = re.compile(
+    r"^[ \t>]*(?:[-*+][ \t]+)?[*_`]*Written before assessing[*_`]*[ \t]*:(?P<value>.*)$",
+    re.IGNORECASE | re.MULTILINE,
+)
 # Verbs that state an established result. Under E8 they are reserved for
 # certainty High, in present and past forms; "not", "no", "never" or "n't"
 # directly before them is a negation.
@@ -97,6 +103,23 @@ def parse_record_line(text: str, prefix: str) -> dict[str, str] | None:
             return None
         fields[key] = value
     return fields
+
+
+def record_says_results_seen(text: str) -> bool:
+    """Whether a pre-registration record file says of itself that its results
+    were already seen: a ``Written before assessing:`` field whose answer
+    begins with "retrospective" or contains "results already seen", the two
+    forms of the template's own answer (#236).
+
+    A file that holds several parts answers the field once for each; one such
+    answer is enough, so the check fails closed for a file that mixes a
+    retrospective part with one written in advance.
+    """
+    for match in _WRITTEN_BEFORE_RE.finditer(text):
+        value = match.group("value").strip().strip("*_`\"'\u201c\u201d ").lower()
+        if value.startswith("retrospective") or "results already seen" in value:
+            return True
+    return False
 
 
 def material_against(rows: list[Row]) -> list[Row]:
@@ -166,6 +189,7 @@ def validate_derived(
     path_exists: Callable[[str], bool] | None,
     occurrence: bool = False,
     relabelled: bool = False,
+    read_text: Callable[[str], str | None] | None = None,
 ) -> list[DerivedIssue]:
     issues: list[DerivedIssue] = []
 
@@ -220,6 +244,21 @@ def validate_derived(
             else:
                 if fields["record"] != "retrospective":
                     check_path(fields["record"], line, "pre-registration record")
+                    record_text = (
+                        read_text(fields["record"])
+                        if occurrence
+                        and read_text is not None
+                        and _RECORD_PATH_RE.fullmatch(fields["record"])
+                        else None
+                    )
+                    if record_text is not None and record_says_results_seen(record_text):
+                        issue(
+                            "derived-verdict-preregistration",
+                            f"the record {fields['record']} says that its results "
+                            "were already seen; an occurrence part then writes "
+                            "'record: retrospective' on this line",
+                            line,
+                        )
                 if not _valid_date(fields["date"]):
                     issue("derived-verdict-record-invalid", "date must be YYYY-MM-DD", line)
                 if graded and fields["post hoc"] != "none" and "risk of bias" not in downgrades:
