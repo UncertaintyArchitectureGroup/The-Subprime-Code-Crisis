@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "c1abbfe558e96929c785dedee5903a8067eba0ecef9780200362eed7b67d350f",
+    "digest": "a6837b54916cbcc3d02b6cf0c2b3aadd542c2ea6508c29fae7c795ff0c909dfe",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -2558,6 +2558,11 @@
         "path": "governance/reviews/issue-236-2026-12-27-method-rules-v3-review-1.md",
         "identity_mode": "content",
         "sha256": "ec3cfe7bd32680d31de35ad5189b88141dce0ae0384e7712604b76307f487e0b"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-27-method-rules-v3-review-2.md",
+        "identity_mode": "content",
+        "sha256": "3ba08f7ab6c500897a40e3344fb44126e965a5295cf48240f17cb29dee085899"
       },
       {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
@@ -9473,6 +9478,13 @@
     {
       "path": "governance/reviews/issue-236-2026-12-27-method-rules-v3-review-1.md",
       "title": "Issue #236: version 3 of the labelling rules — independent review 1",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-27-method-rules-v3-review-2.md",
+      "title": "Issue #236: version 3 of the labelling rules — independent review 2 (the changes after review 1)",
       "instructions": [
         "AGENTS.md"
       ]
