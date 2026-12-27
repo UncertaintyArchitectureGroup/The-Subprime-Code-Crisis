@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "dde8c1b792714bda9212cbe427c5cf1907b1da381961f95c935dd89514253a14",
+    "digest": "2bf87068df6ca99859bcb1446dca7c9349eb11bee8def1c30066fc168826ef39",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -842,7 +842,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "71d95099d40bda6d2b002a85919b6faf85e4ffc983500f482023d19645729494"
+        "sha256": "b6d892ed454298e15b61596b1489c1e2db91a3ee1a257f28122f99e0edd0feb0"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -2482,7 +2482,7 @@
       {
         "path": "governance/reviews/issue-236-2026-12-26-hum3-occurrence-labelling.md",
         "identity_mode": "content",
-        "sha256": "6f3950fb1cdc521452d86ff7968d119ef44b76494f8adf9d5c14883df82309df"
+        "sha256": "b73f1961d90eaa807be3ceda4458a36c8a1de805f3f8e227a59f6647e5b1bdac"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-26-hum3-occurrence-preregistration.md",
@@ -3362,7 +3362,7 @@
       {
         "path": "governance/work-records/2026-12-26-issue-236-hum3-occurrence.toml",
         "identity_mode": "content",
-        "sha256": "63442e1db403078a69c3230d6e3945db1dc2ea450768d3b7e63ab209ba6009ed"
+        "sha256": "1c04dc2aa0301efbf2f994d0f38a1fc50328a3c810febd569659b1f4d827855e"
       },
       {
         "path": "governance/work-records/2026-12-26-issue-236-hum3-relabelling.toml",

@@ -270,6 +270,8 @@ I read all 13 briefs in full, plus the record, the required rule sections, `AGEN
 
 This was the second `Corrections required` on this change. Under the round limit of `governance/independent-review.md`, the author does not start a third round alone: the finding, the author's position (M3 is right, and the corrections above answer it) and the reviewer's position went to the maintainer on 2026-12-26.
 
+**Maintainer's decision, 2026-12-27.** On a decision card in the project thread the maintainer chose "Fix, then one short check" (06:02 UTC), the option described there as "A third review limited to these fixes, then the pull request." The corrections above had been made while the decision was pending; the third review was started only after it.
+
 ## What changed in the repository
 
 - `research/hypotheses/HUM-3/matrix-occurrence.md` is new: 13 rows, `Open` (as the three causal parts are), with its assessment, pre-registration and coherence lines.
