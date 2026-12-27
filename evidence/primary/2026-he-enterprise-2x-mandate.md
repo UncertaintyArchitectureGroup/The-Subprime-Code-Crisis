@@ -271,7 +271,8 @@ Vasilescu), Stanford University (Denisov-Blanch, Koyejo), Independent Researcher
   opened for the rewrite of 2026-12-25; it was read on 2026-12-27.
 - **Code copy (2026-12-27).** A clone of `https://github.com/CMUSTRUDEL/2x-mandate`
   made on 2026-12-27, when the remote head was
-  `eb565755e3c3d950639912aa19573035c0b13168`. Three commits: `a5f53539` and
+  `eb565755e3c3d950639912aa19573035c0b13168`; the remote has one branch, `main`,
+  and no tags. Three commits: `a5f53539` and
   `315b8ff2` (both of 23 October 2026, 12 minutes apart) and the head (committed
   `2026-12-01T00:57:27Z`, nine minutes before v4 was submitted to arXiv; message
   "Update analyses to match the revised paper"). The head has 14 files: a README,

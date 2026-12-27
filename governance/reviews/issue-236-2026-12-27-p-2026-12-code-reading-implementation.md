@@ -50,7 +50,8 @@ independent review of this change is in its own record under
   and Figures 2 and 4 read as images.
 - **The code**, `https://github.com/CMUSTRUDEL/2x-mandate`, cloned on
   2026-12-27. Remote head then and at a second check the same day:
-  `eb565755e3c3d950639912aa19573035c0b13168`. Three commits:
+  `eb565755e3c3d950639912aa19573035c0b13168`; the remote lists one branch,
+  `main`, and no tags. Three commits:
   `a5f53539cff0394196ea2a8d4de2a94069bafe1d` (23 October 2026, 17:51:49 UTC),
   `315b8ff2abff5a35776e7916cb313166b4427a1c` (23 October 2026, 18:04:13 UTC) and
   the head (1 December 2026, 00:57:27 UTC). All 14 files of the head were read

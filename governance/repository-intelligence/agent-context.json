@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "e48974a605ff7624a9d324a98c0e9d2e73fa97fd2a1e5ce6bfc5171ec2bb1829",
+    "digest": "60bd95004b7093d3bdc329865e4bd42cd109d9e17c902286c83af9786440deb1",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -632,7 +632,7 @@
       {
         "path": "evidence/primary/2026-he-enterprise-2x-mandate.md",
         "identity_mode": "content",
-        "sha256": "c830efe2e1d516f5613e47cfee9d3412254fb5a2c6d30b8f60221907b9c91b6a"
+        "sha256": "719aa61f00aa8373b1347f48e5ee53fd62f8f74eee71fea4c106fd317539097d"
       },
       {
         "path": "evidence/primary/2026-hill-specification-artifacts-defects.md",
@@ -2572,7 +2572,7 @@
       {
         "path": "governance/reviews/issue-236-2026-12-27-p-2026-12-code-reading-implementation.md",
         "identity_mode": "content",
-        "sha256": "a84d7dde264772f249ace2bfb38919fe49332d06f45d921d14c5bf6f4eb7f19c"
+        "sha256": "5566d4fd40fc82811ea2e849f3c270fe01ca1d33b521236c4acfba88f69da51b"
       },
       {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
