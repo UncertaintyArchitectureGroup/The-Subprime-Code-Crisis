@@ -702,12 +702,16 @@ review is a non-automated review by someone other than the PR author."
   which events are templated (`README.md:168`, `README.md:180-181`). v4 says how
   automated accounts were flagged, from lexical and behavioural signals, and
   that the authors "adjudicate borderline cases manually (Suppl. B)" (§III-B,
-  p. 4). It also says that an event is marked automated when "its body matches a
-  templated-tool pattern" (p. 4), and does not print the patterns. It gives the
-  size of the automated part: bots "account for about 38% of review rows"
-  (§III-B, p. 3), and "review-bot comments account for about half of all comment
-  events" (p. 4). The code cannot show whether the flags treat the two periods
-  alike.
+  p. 4). For high-volume accounts that the name and email patterns miss,
+  Supplement B gives the behavioural signals on the reviewer side, "a high
+  fraction of templated event bodies, low body diversity, and many events with
+  an empty body", and as an example of a borderline case "humans who invoke a
+  review bot via a mention" (p. 14). v4 also says that an event is marked
+  automated when "its body matches a templated-tool pattern" (p. 4), and does
+  not print the patterns. It gives the size of the automated part: bots "account
+  for about 38% of review rows" (§III-B, p. 3), and "review-bot comments account
+  for about half of all comment events" (p. 4). The code cannot show whether the
+  flags treat the two periods alike.
 - In the first computation an event counts for the month in which its PR was
   created, whenever the event happened (`R/figure_data.R:45-49`); the second
   counts it in the month of the event (`R/03_rq3.R:40`). The window ends with

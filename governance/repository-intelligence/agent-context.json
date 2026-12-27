@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "84e1a49dee5616844da192a25b5403068df1c7a7ca23c78812889ddaba2f1761",
+    "digest": "2214b37749ac0ccaec31f1bc606d62d8104d74b04496a6a5d7c8758507863d97",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -632,7 +632,7 @@
       {
         "path": "evidence/primary/2026-he-enterprise-2x-mandate.md",
         "identity_mode": "content",
-        "sha256": "cfd6c230907f498c639dced5a725676c7eca556c5d9bd16a1b80c5b21568d97d"
+        "sha256": "10ca0bad4eb2e439c31c8070a0bd9fa9d5cc1f6e07a1e7e3bc660f45d7a17925"
       },
       {
         "path": "evidence/primary/2026-hill-specification-artifacts-defects.md",
@@ -2572,7 +2572,7 @@
       {
         "path": "governance/reviews/issue-236-2026-12-27-p-2026-12-code-reading-implementation.md",
         "identity_mode": "content",
-        "sha256": "994d12062fec197a3c6becffa47643324317edeeae9e1d63aa8b81ea9c31c75c"
+        "sha256": "f7319c8aabe67874874b09f10ccaef8dc383675f03be186512d37352277aae20"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-27-p-2026-12-code-reading-review-1.md",
@@ -3477,7 +3477,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "ca9f55371dc1745eede076c5009793bf7635b5358a08a979961d65bb804e330e"
+        "sha256": "17e04b0d23e3cf9542bf696e5bb2285807c593fb1a0df8373a1300c8785d1967"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -3752,7 +3752,7 @@
       {
         "path": "research/hypotheses/HUM-3/card.md",
         "identity_mode": "content",
-        "sha256": "559a06114c3b5da457320d778ee40145f9fb6fd5e04c7199e6c1d722c9ec2384"
+        "sha256": "53837f0305ba3b8b06da843067b095beecadb9d1235df07bb141a95f834efc78"
       },
       {
         "path": "research/hypotheses/HUM-3/matrix-mechanism.md",

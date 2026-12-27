@@ -3452,7 +3452,7 @@ per core contributor rose 6.5% with an interval that includes zero (−0.9% to
 +14.4%), and the number of repositories each core contributor reviewed rose
 (β = .0530, p = .006). They count reviews, not content. It was not entered as
 a row on 2026-12-17; it is a row since the matrix update of 2026-12-25 (below). The difference between He et al. and the other three is small: the brief recorded no definition of how the
-reviewer pool was counted (since 2026-12-27 it records two computations of the pool from the authors' code, which differ, and no counts; see the occurrence part, below), so this row adds little to the per-author rows.
+reviewer pool was counted (since 2026-12-27 it records the paper's rule on which review events are automated and, from the authors' code, two computations of the pool, which differ, and no counts; see the occurrence part, below), so this row adds little to the per-author rows.
 
 Strength was rated blind in three runs on 2026-12-17 (E6); the reports of the first were lost, so two runs are filed. In the rating of record, made after each of the 13 briefs rated had a source strength checklist (#208), both
 raters gave the He et al. row `Weak` for this part: the series behind the 2.0

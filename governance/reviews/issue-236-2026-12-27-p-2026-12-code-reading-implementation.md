@@ -160,9 +160,10 @@ the findings with locators. In short:
 - **The REV card** (`research/hypotheses/nodes/REV.md`), after review 1: one
   sentence now names the frames of the load and coverage figures.
 - The register is rebuilt from these files.
-- **After review 2**: the brief; the HUM-3 card (the dated sentence in the
-  bullet on the row with the measure; one bullet and the last paragraph of the
-  dated paragraph on the code; *Next*) and its `next_action`; `CHANGELOG.md`;
+- **After review 2**: the brief; the HUM-3 card (the parenthesis in the
+  premise text; the dated sentence in the bullet on the row with the measure;
+  one bullet and the last paragraph of the dated paragraph on the code;
+  *Next*) and its `next_action`; `CHANGELOG.md`;
   in `governance/memory.md`, the entry of this change and one line under
   *Decisions*; the work record. See *Independent review 2, the maintainer's
   decision and the corrections*.
@@ -267,8 +268,8 @@ no protocol change.
 ## Checks made by the author
 
 - **Quotes and numbers.** `tools/claim_check.py` on the changed brief against
-  the v4 text alone, after the corrections that followed review 2: quotes 88
-  found and 46 not found; numbers 547 found and 9 not found. The 46 are the 31
+  the v4 text alone, after the corrections that followed review 2: quotes 90
+  found and 46 not found; numbers 548 found and 9 not found. The 46 are the 31
   quotations from the code and the 15 quotations from v3 in the differences
   section (the same 15 as before the change); the 9 are the 8 values of v3 in
   that section (the same 8 as before) and one value from the removed check
@@ -280,7 +281,7 @@ no protocol change.
   the 14 files of the head, three files of the first commit (the two that exist
   only there and its `README.md`) and the three commit messages (285,941 bytes;
   SHA-256 `2cddb0abf79469e52b349be2ed80bd71d2e12b65bd7e125d4376b6ea7c4c1e9b`):
-  quotes 119 found and 15 not found (the v3 quotations); numbers 548 found and
+  quotes 121 found and 15 not found (the v3 quotations); numbers 549 found and
   8 not found (seven v3 values, and the 2.3 of the removed check file, which
   the tool does not find in the comma-separated row
   `rq1.stayers_ratio,2.3,0.05`; read by eye there and in v3). At the head that
@@ -456,10 +457,13 @@ says where, and how the applied text differs from the reviewer's words.
    `R/figure_data.R` says of its review series (`R/figure_data.R:3-11`), a
    test of the account and a test of the event, and that the header does not
    name the series of the reviewer pool.
-3. In *Rules in the two periods*, one sentence follows the reviewer's: v4's
-   two figures for the size of the automated part (bots, about 38% of review
-   rows, p. 3; review-bot comments, about half of all comment events, p. 4).
-   They stand in the same passage of v4 and were not in the brief.
+3. In *Rules in the two periods*, two sentences stand beside the reviewer's.
+   One, before it, quotes Supplement B (p. 14) on the signals by which reviewer
+   accounts were flagged and on its example of a borderline case. One, after
+   it, gives v4's two figures for the size of the automated part (bots, about
+   38% of review rows, p. 3; review-bot comments, about half of all comment
+   events, p. 4). Both passages of v4 bear on the flags and were not in the
+   brief.
 4. In the limitations bullet the reviewer's clause on Table IV is joined to
    the clause that was there, so that the counts of Table IV are named once.
 5. A second sentence of the brief is now corrected, so the texts that said
@@ -477,11 +481,13 @@ says where, and how the applied text differs from the reviewer's words.
    item is not changed. The row for the occurrence part in the table of uses
    now lists that rule among what the brief records.
 7. In the HUM-3 card, beyond the sentence that the reviewer gave: the dated
-   sentence in the bullet on the row with the measure now says that the brief
-   quotes the paper's rule and had left it out when the row was labelled; and
-   the last paragraph on the code now counts three statements of the
-   pre-registration record that wait for step 4, and says which earlier
-   judgments gave the second sentence as their ground.
+   parenthesis in the premise text, on what the brief records of the reviewer
+   pool, now names the paper's rule; the dated sentence in the bullet on the
+   row with the measure now says that the brief quotes that rule and had left
+   it out when the row was labelled; and the last paragraph on the code now
+   counts three statements of the pre-registration record that wait for step
+   4, and says which earlier judgments gave the second sentence as their
+   ground.
 8. This record says the same under *What did not change, and why* (the bullet
    on merged records) and in item 7 of *For the maintainer to weigh*; the
    memory entry says it in one clause.
@@ -541,9 +547,10 @@ The corrections change the head, so the proposal of `Verified` needs a
      said that the REV card does not rest on the corrected sentence; and the
      brief gives the frames of two more series (Figures 12 and 13);
    - after review 2: the brief corrects a second sentence (how reviewers were
-     counted) and quotes v4's rule for automated review events, its two
-     figures for the size of the automated part and a header comment of
-     `R/figure_data.R`, none of which the report named.
+     counted) and quotes v4's rule for automated review events, Supplement B
+     on the flagging of reviewer accounts, v4's two figures for the size of
+     the automated part and a header comment of `R/figure_data.R`, none of
+     which the report named.
 
 ## For the maintainer to weigh
 
