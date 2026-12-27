@@ -227,7 +227,7 @@ coherence line.
 | --- | --- | --- | --- | --- |
 | <Source ID> | Supports / Weakens / Contradicts | — | Strong / Moderate / Weak | <label> |
 | <Source ID> | Consistent | neighbour, <rival ID>, <rival ID> | Strong / Moderate / Weak | <label> |
-| <Source ID> | Not informative | no-measure / no-exposure / null-imprecise / mixed-results / other-part | Strong / Moderate / Weak | <label> |
+| <Source ID> | Not informative | no-measure / no-exposure / other-part / mixed-results / null-imprecise / outside-population | Strong / Moderate / Weak | <label> |
 
 **Assessment —** direction: Open · certainty: Not assessed · derived: yes
 
@@ -235,6 +235,10 @@ coherence line.
 
 **Coherence —** supports: <rows>/<families> · consistent: <rows>/<families> · against: <rows>/<families> · null: <rows> · not informative: <rows> · blocked by: <reason> ×<rows>; <reason> ×<rows>
 ```
+
+A `Not informative` row gives one code. When more than one fits, the first in
+the order shown applies
+([rules](hypothesis-evaluation.md#consistent-and-not-informative)).
 
 An [occurrence part](hypothesis-evaluation.md#occurrence-parts) names its part
 `occurrence: <measure>; <settings>`. In its `Reason` column a `Consistent` row
@@ -271,16 +275,26 @@ matrix's `**Pre-registration —**` line links it.
 - Expected strongest test type:
 - Registered sources already known (IDs):
 
-<!-- For an occurrence part (hypothesis-evaluation.md, Occurrence parts, rules 2 to 4) also: -->
+<!-- For an occurrence part (hypothesis-evaluation.md, Occurrence parts, rules 2 to 5) the size under "Prediction: direction and meaningful size" is required, and also: -->
 - Occurrence proposition, in the measured quantity:
 - Settings and comparison period:
 - AI-use indicator in those settings (how the source shows AI was in use):
 - Sibling measures of the same symptom at this handoff, all listed:
-- Measurement rivals considered (definition-change, sample-change, denominator-undefined, selective-reporting):
+- Measurement rivals considered (definition-change, sample-change, denominator-undefined, selective-reporting), and anything this record asks beyond rule 5 before one is removed:
 
 ## Post hoc changes
 - <YYYY-MM-DD>: <what changed, why, after which results>
 ```
+
+An occurrence record names the size of the change before any row is labelled;
+a record without one adds it under *Post hoc changes*, dated and with its
+reason ([Occurrence parts](hypothesis-evaluation.md#occurrence-parts), rules 4
+and 5). A size, a threshold or a level that a record names after a result it
+applies to was known is read as the rule
+[*A size, threshold or level named late*](hypothesis-evaluation.md#consistent-and-not-informative)
+says. An occurrence part whose record answers `Written before assessing:` with
+`retrospective` writes `record: retrospective` on its `Pre-registration` line
+(rule 4); the validator checks this.
 
 ## Summary of findings
 

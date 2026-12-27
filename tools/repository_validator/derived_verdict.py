@@ -48,6 +48,27 @@ MINIMUM_DISCONFIRMATION_QUERIES = 6
 _RECORD_PATH_RE = re.compile(r"^governance/reviews/[A-Za-z0-9._/-]+\.md$")
 _DATE_RE = re.compile(r"^[0-9]{4}-[0-9]{2}-[0-9]{2}$")
 _DESIGN_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
+# The field of the pre-registration template in which a record says whether it
+# was written before its evidence was assessed (governance/templates.md). The
+# field may stand in a bulleted or numbered list item, a block quote, a table
+# row or plain text, and its name may carry emphasis. A colon, or the bar that
+# closes a table cell, follows the name: the words alone, inside a sentence
+# that happens to wrap there, are not the field.
+_WRITTEN_BEFORE_RE = re.compile(
+    r"^[ \t>]*(?:(?:[-*+]|[0-9]+[.)])[ \t]+)?(?:\|[ \t]*)?[*_`]*"
+    r"Written before assessing(?P<rest>[*_`?]*[ \t]*[:|].*)$",
+    re.IGNORECASE,
+)
+# A line that ends the paragraph or list item of the field: a heading or a
+# table row. A blank line ends it too, and so does the next list item: one
+# indented no deeper than the field's own item or, where the field is not a
+# list item, one that is not indented. A deeper item is taken as part of the
+# field's item and is read.
+_NEXT_UNIT_RE = re.compile(r"^[ \t>]*(?:#{1,6}(?:[ \t]|$)|\|)")
+_ITEM_RE = re.compile(r"^(?P<indent>[ \t]*)(?:[-*+]|[0-9]{1,3}[.)])[ \t]+")
+_QUOTE_RE = re.compile(r"^(?:[ \t]*>[ \t]?)*")
+# Punctuation and marks that may stand between the field's name and its answer.
+_ANSWER_LEAD = "*_`:|?\"'\u201c\u201d( \t"
 # Verbs that state an established result. Under E8 they are reserved for
 # certainty High, in present and past forms; "not", "no", "never" or "n't"
 # directly before them is a negation.
@@ -97,6 +118,47 @@ def parse_record_line(text: str, prefix: str) -> dict[str, str] | None:
             return None
         fields[key] = value
     return fields
+
+
+def record_says_results_seen(text: str) -> bool:
+    """Whether a pre-registration record file says of itself that its results
+    were already seen: a ``Written before assessing:`` field whose answer
+    begins with "retrospective" or contains "results already seen", the two
+    forms of the template's own answer (#236).
+
+    The answer is read to the end of the paragraph or list item of the field,
+    with the items nested under it, so it may begin on the next line, wrap, or
+    stand in a sub-item. A wrapped line that begins like the next list item
+    ends the answer as that item would. A file that holds several parts
+    answers the field once for each; one such answer is enough, so the check
+    fails closed for a file that mixes a retrospective part with one written
+    in advance. It also fails closed for an answer that uses the words
+    "results already seen" to deny them, and for a record that still holds the
+    template's placeholder for the field. An answer in another paragraph than
+    the field, and a record without the field, are not seen.
+    """
+    lines = text.splitlines()
+    for index, line in enumerate(lines):
+        match = _WRITTEN_BEFORE_RE.match(line)
+        if not match:
+            continue
+        parts = [match.group("rest")]
+        own = _ITEM_RE.match(_QUOTE_RE.sub("", line))
+        depth = len(own.group("indent")) if own else 0
+        for following in lines[index + 1:]:
+            body = _QUOTE_RE.sub("", following)
+            if not body.strip() or _NEXT_UNIT_RE.match(following):
+                break
+            item = _ITEM_RE.match(body)
+            if item:
+                if len(item.group("indent")) <= depth:
+                    break
+                body = body[item.end():]
+            parts.append(body.strip())
+        value = " ".join(" ".join(parts).split()).lstrip(_ANSWER_LEAD).lower()
+        if value.startswith("retrospective") or "results already seen" in value:
+            return True
+    return False
 
 
 def material_against(rows: list[Row]) -> list[Row]:
@@ -166,6 +228,7 @@ def validate_derived(
     path_exists: Callable[[str], bool] | None,
     occurrence: bool = False,
     relabelled: bool = False,
+    read_text: Callable[[str], str | None] | None = None,
 ) -> list[DerivedIssue]:
     issues: list[DerivedIssue] = []
 
@@ -220,6 +283,31 @@ def validate_derived(
             else:
                 if fields["record"] != "retrospective":
                     check_path(fields["record"], line, "pre-registration record")
+                    # Rule 4 of *Occurrence parts* (#236): the record of an
+                    # occurrence part is read. A path that is malformed or
+                    # missing is reported above and not read.
+                    if (
+                        occurrence
+                        and read_text is not None
+                        and _RECORD_PATH_RE.fullmatch(fields["record"])
+                        and (path_exists is None or path_exists(fields["record"]))
+                    ):
+                        record_text = read_text(fields["record"])
+                        if record_text is None:
+                            issue(
+                                "derived-verdict-record-invalid",
+                                f"the pre-registration record {fields['record']} "
+                                "cannot be read inside the repository",
+                                line,
+                            )
+                        elif record_says_results_seen(record_text):
+                            issue(
+                                "derived-verdict-preregistration",
+                                f"the record {fields['record']} says that its results "
+                                "were already seen; an occurrence part then writes "
+                                "'record: retrospective' on this line",
+                                line,
+                            )
                 if not _valid_date(fields["date"]):
                     issue("derived-verdict-record-invalid", "date must be YYYY-MM-DD", line)
                 if graded and fields["post hoc"] != "none" and "risk of bias" not in downgrades:

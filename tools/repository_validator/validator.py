@@ -277,8 +277,23 @@ class RepositoryValidator:
                 path.read_text(encoding="utf-8"),
                 source_ids,
                 lambda relative: self._path(relative).is_file(),
+                self._read_text,
             )
         ]
+
+    def _read_text(self, relative: str) -> str | None:
+        """The text of a file inside the repository, or ``None`` when it is
+        not a file there or cannot be read. A path that leaves the repository
+        root (``..``, or a link that points outside) is not read."""
+        path = self._path(relative)
+        try:
+            if not path.is_file():
+                return None
+            if not path.resolve().is_relative_to(self.root.resolve()):
+                return None
+            return path.read_text(encoding="utf-8")
+        except (OSError, UnicodeDecodeError):
+            return None
 
     def _validate_source_record(self, record: SourceRecord) -> list[Issue]:
         relative = self.contract.source_registry

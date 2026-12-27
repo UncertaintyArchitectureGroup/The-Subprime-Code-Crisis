@@ -479,15 +479,80 @@ a re-labelled matrix are exactly `Source`, `Direction`, `Reason`, `Strength`,
   precise enough to exclude the pre-registered meaningful size, or no size was
   registered); `mixed-results` (results on the outcome or its named neighbours
   point in different directions; the card names each); `other-part` (the result
-  concerns another part of the card).
+  concerns another part of the card); `outside-population` (a favourable result
+  from a setting outside the registered population, or from one that the brief
+  does not place; in an occurrence matrix, as rule 5 of *Occurrence parts*
+  defines it). When more than one code fits, the first in this order applies:
+  `no-measure`, `no-exposure`, `other-part`, `mixed-results`, `null-imprecise`,
+  `outside-population`. A row whose code is not `null-imprecise` is not in the
+  `null` count of the coherence line, even where its result is also a
+  non-detection.
+- **A level without a comparison.** `no-measure` also covers a level reported
+  at one time only, with no earlier period, no comparison group, no reference
+  measured on the same items and no registered threshold. Whether people
+  accepted or resolved a tool's own output is not such a reference. An
+  agreement rate is favourable only against a threshold the record names;
+  without one it is against where the source itself reads it as inadequate, and
+  otherwise `no-measure`.
+- **Mixed, pooled and two-part results.** `mixed-results` needs two results,
+  each with its own comparison, that point in different directions. A null
+  precise enough to exclude the registered size counts as against; any other
+  non-detection is not a direction. A pooled estimate against the prediction
+  sets aside a favourable subgroup result. A favourable pooled estimate never
+  sets aside a subgroup result against the prediction that the source detects:
+  the row is `mixed-results` and the card names both. A main effect in a model
+  with an interaction is not a pooled estimate. A favourable result that would
+  leave a row `Not informative` on its own does not make the row
+  `mixed-results`. A neighbour that names two quantities (one a gain, one
+  guarding the outcome) is one result: it is favourable only if the guarding
+  quantity is not worse than the level the record names or, where it names
+  none, than the level the source itself requires; it is against if it is worse
+  than that level; and where neither names a level it is `mixed-results`.
 - **Nulls and results against the prediction.** A null result precise enough to
   exclude the pre-registered meaningful size is `Weakens`. A result in the
   direction against the prediction, on the outcome or a named neighbour, is
-  `Weakens` or `Contradicts` at its rubric strength; it is not `Not
-  informative` merely because a rival could explain it. A favourable result
-  that a rival also predicts counts for nothing, and an unfavourable one counts
-  as contrary evidence: the treatment is deliberately stricter on favourable
-  results.
+  `Weakens` or `Contradicts` at its rubric strength; it is not
+  `Not informative` merely because a rival could explain it. A favourable
+  result that a rival also predicts counts for nothing, and an unfavourable one
+  counts as contrary evidence: the treatment is deliberately stricter on
+  favourable results. A result against the prediction counts where the source
+  measures the pre-registered exposure in at least one of the conditions
+  compared: the exposure present with the predicted response absent or reversed
+  is a result against, under the rules for nulls above. How well the exposure
+  is measured is a matter of strength, not of this test; for a remedy, an
+  evaluation of its output on a neighbour the record names measures it. Where
+  the exposure is absent or not measured the row is `Not informative`
+  (`no-exposure`) whatever its result. The card lists by Source ID every such
+  row whose result goes against the prediction, and says where a source found
+  the exposure absent. A result against the prediction from a setting outside
+  the registered population, or from one that the brief does not place, keeps
+  its rubric strength; in a causal matrix the rubric's fit item accounts for
+  the population, and in an occurrence matrix rule 5 of *Occurrence parts* says
+  which settings count.
+- **Detections and non-detections.** A test or an interval for the contrast
+  decides whether a result is a detection, at 5% or at the source's stated
+  level where that is stricter, after the source's own correction for multiple
+  tests. A tested result that does not exclude no difference is a
+  non-detection, whether the estimate is favourable or not; so is a result that
+  the source reports as no difference without printing the test. Overlap of two
+  group intervals is not by itself a test. Where the source reports neither,
+  the point estimate gives the direction, for either sign; a favourable one
+  that stands as `Supports` always names `imprecision`. Where any analysis of a
+  contrast is tested, an untested figure for the same contrast does not count
+  in the favourable direction. A favourable result that the source calls
+  negligible is not a direction. Analyses of the same outcome over the same
+  change of condition are analyses of one contrast even where their models or
+  controls differ. Where tested analyses of one contrast disagree, a favourable
+  result counts only if all of them detect it and an unfavourable one counts if
+  any does, and the row takes the checklist marks of the analysis that detects
+  it.
+- **A size, threshold or level named late.** A size, threshold or level that a
+  record names after a result it applies to was known counts only where it
+  makes the reading of that result less favourable to the hypothesis than the
+  reading without it. Without it, a non-detection is `Not informative`
+  (`null-imprecise`), as the definition of that code says; an agreement rate
+  has no threshold; and a guarding quantity is held to the level the source
+  itself requires.
 - **One reading for every row.** The test "does the source measure the
   pre-registered exposure" is applied the same way to every row of a matrix,
   whatever its result.
@@ -503,31 +568,63 @@ a re-labelled matrix are exactly `Source`, `Direction`, `Reason`, `Strength`,
 
 **How a row leaves `Consistent`.** Only when each blocking reason is removed by
 evidence the brief records: for a rival, a result that the rival does not
-predict; for `neighbour`, a measure of the outcome itself. The gap map names
-that observation for each reason.
+predict; for `neighbour`, a measure of the outcome itself; for a measurement
+rival of an occurrence row, the evidence that rule 5 of *Occurrence parts*
+names. The gap map names that observation for each reason.
 
 **Re-labelling an existing matrix.** Two raters on two models, neither of which
 authored the rows, each assign direction and reason from the brief and the
 pre-registration record, without seeing each other's table or the author's (the
-`strength-rater` role, with the labelling task the calling session gives). A
-change from `Cannot distinguish` to `Consistent` or `Not informative` alone
-does not trigger a strength rating under E6. Where the raters differ, `Not
-informative` prevails over `Consistent`, and any contrary label (`Weakens`,
-`Contradicts`) prevails over both, until the independent reviewer or the
-maintainer resolves it; `python3 tools/rating_compare.py <A> <B> --direction`
-reports the disagreements and the prevailing label. If re-labelling yields
-`Supports`, `Weakens` or `Contradicts` for a row, that row is a reassessment
-under E1 to E6, not a re-labelling, and the verdict may move in either
-direction. The record under `governance/reviews/` holds both tables, each
-resolution and the agreement rate, overall and separately for rows whose
-results favour and do not favour the hypothesis.
+`strength-rater` role, with the labelling task the calling session gives). They
+label every row of the matrix, including rows that already read `Supports`,
+`Weakens` or `Contradicts`, from copies of the briefs and the record prepared
+as *After a rule change* says. The task text given to each labeller is filed
+with the record. It does not put a field of the pre-registration record, a
+rival or what a rival predicts into other words: it quotes them word for word,
+or names the field and has the labeller quote it. A change from
+`Cannot distinguish` to `Consistent` or `Not informative` alone does not
+trigger a strength rating under E6. Where the raters differ, `Not informative`
+prevails over `Consistent`, and any contrary label (`Weakens`, `Contradicts`)
+prevails over both, and each of these prevails over `Supports`, until the
+independent reviewer or the maintainer resolves it;
+`python3 tools/rating_compare.py <A> <B> --direction` reports the disagreements
+and the prevailing label. If re-labelling yields `Supports`, `Weakens` or
+`Contradicts` for a row, that row is a reassessment under E1 to E6, not a
+re-labelling, and the verdict may move in either direction. The record under
+`governance/reviews/` holds both tables, each resolution and the agreement
+rate, overall and separately for rows whose results favour and do not favour
+the hypothesis. For an occurrence row that reports the direct measure, the
+record says for each measurement rival whether it applies and whether the brief
+records evidence that removes it, with the locator. A labeller who gives
+`outside-population` in a causal matrix quotes the brief's description of the
+setting and names the condition of the registered population that it does not
+meet or does not state. The record says what the labellers could see of earlier
+judgments.
+
+**After a rule change.** After a change to this section or to *Occurrence
+parts*, every row of each re-labelled matrix is labelled again, unless the
+maintainer agrees that the change cannot alter a label. Two labellers on two
+models, neither the author's, work from copies of the briefs and the
+pre-registration record from which every statement of the direction, reason
+code or strength that a source's row has, had or was expected to have has been
+removed by script, from a list of passages filed with the labelling record; the
+fields of the pre-registration record are not removed. They are not given the
+earlier labels or the expected effect of the change, and the record says what
+they could nevertheless see. The tie-break and E6 apply. The record lists every
+row whose label changed, old and new; a row that leaves `Weakens` or
+`Contradicts`, moves from `Contradicts` to `Weakens`, or moves to `Consistent`
+or `Supports` is confirmed by the independent reviewer.
 
 **Wording.** A sentence about a `Consistent` row says "consistent with" and
 names the blocking reason in the same sentence. It does not say "supports",
 "evidence for" or "in favour of". Independent review checks this.
 
 Adopting these values reassesses nothing. A matrix keeps `Cannot distinguish`
-until its owning cluster re-labels it; HUM-3 is the pilot (#236).
+until its owning cluster re-labels it; HUM-3 is the pilot (#236). The rules of
+this section bind a matrix from its re-labelling, and then every row of it,
+including rows that already read `Supports`, `Weakens` or `Contradicts`. A
+change to one of those is a reassessment under E1 to E6. They are not applied
+to single rows of a matrix that still carries `Cannot distinguish`.
 
 ### Coherence line
 
@@ -582,39 +679,103 @@ A card may carry one or more **occurrence parts** beside its causal parts
    begins exactly `occurrence: ` (a part whose name carries the word in any
    other spelling is still an occurrence part, and the validator rejects its
    name), for example
-   `**Evidence matrix — HUM-3 (occurrence: pull requests per available reviewer; one firm) — verdict: Provisional support**`.
-   A wider statement is not an occurrence verdict. A setting is not left out of
-   the label because of its result.
+   `**Evidence matrix — <ID> (occurrence: <measure>; <settings>) — verdict: <derived verdict>**`.
+   The label names every setting in which a registered source reports the
+   direct measure over a period in which the indicator of AI use rose, whatever
+   the result. A setting in which a source reports only a named neighbour is a
+   row and is named in the card's text; it is not in the label, because the
+   label's measure was not observed there. A setting that reports the direct
+   measure and is left out because the rise of the indicator is not shown is
+   named in the text after the coherence line, with its result. A wider
+   statement is not an occurrence verdict. A setting is not left out of the
+   label because of its result.
 4. **Pre-registration (E5)** applies: the symptom, its measure and neighbours,
    the settings, the comparison period, the indicator of AI use, what would
-   count against it (the measure stable or moving the other way) and the
-   measurement rivals. **Sibling measures:** the record lists every measure of
-   the same symptom at that handoff in each source, and every registered source
-   that measures it, including those that show no change or the opposite; the
-   card reports them beside the verdict. A `retrospective` occurrence part
-   always names `risk of bias` among its downgrades.
+   count against it (the measure stable or moving the other way), the size of
+   the change (rule 5) and the measurement rivals. **Sibling measures:** the
+   record lists every measure of the same symptom at that handoff in each
+   source, and every registered source that measures it, including those that
+   show no change or the opposite; the card reports them beside the verdict. A
+   `retrospective` occurrence part always names `risk of bias` among its
+   downgrades. Its certainty is therefore at most `Low`, so it cannot derive
+   `Supported within scope`; `Provisional support`, `Mixed / context-dependent`
+   and `Weakened / rejected within scope` remain possible. An occurrence part
+   whose record was written after its results were seen writes
+   `record: retrospective` on its `Pre-registration` line.
 5. **Format and directions.** An occurrence matrix is a re-labelled matrix.
    `Supports`: the source measures the symptom in such a setting and finds the
    stated change. `Weakens` / `Contradicts`: it measures it and finds no change
-   or the opposite; a result of no change that is too imprecise to exclude the
-   stated change is `Not informative` with the code `null-imprecise`, as in
-   the causal matrices. `Consistent`: it finds the change on a named neighbour, or
-   a measurement rival blocks it. `Not informative`: as in the causal matrices.
-   Only `neighbour` and the **measurement rivals** block an occurrence row,
-   each with its code in `Reason`: `definition-change`, `sample-change`,
-   `denominator-undefined`, `selective-reporting`. ALT-3 blocks an occurrence
-   row only through one of these codes. Causal rivals (who adopted, what else
-   changed) do not block it, because the proposition claims no cause; the card
-   names them as what the occurrence part leaves open.
+   or the opposite. `Consistent`: it finds the change on a named neighbour in a
+   setting the label names, or a measurement rival blocks it.
+   `Not informative`: as in the causal matrices. Only `neighbour` and the
+   **measurement rivals** block an occurrence row, each with its code in
+   `Reason`: `definition-change`, `sample-change`, `denominator-undefined`,
+   `selective-reporting`. ALT-3 blocks an occurrence row only through one of
+   these codes. Causal rivals (who adopted, what else changed) do not block it,
+   because the proposition claims no cause; the card names them as what the
+   occurrence part leaves open. The rules for detections and non-detections in
+   *Consistent and Not informative* apply to an occurrence row.
+
+   - *Measurement rivals.* A measurement rival blocks a row that reports the
+     stated change unless the brief records evidence that removes it; a source
+     or a brief that is silent on a rival does not remove it, and evidence that
+     the rival is true never does. It does not block a row that reports no
+     change or the opposite. The `Reason` cell names every rival that is not
+     removed. `definition-change`: what is counted as the measure changed
+     between the periods compared. `sample-change`: the units counted were
+     selected or filtered differently in the two periods, or the measure
+     describes a filtered sample whose membership differs between them;
+     ordinary entry and exit in a setting of which every unit is counted is
+     part of the change described. `denominator-undefined`: the measure is a
+     ratio and the source does not give the rule by which its denominator was
+     counted. `selective-reporting`: the source reports this measure, baseline
+     or period among several it could have reported, and the choice may follow
+     the result. `denominator-undefined` is removed by the source's rule for
+     counting the denominator. `definition-change` is removed by the source's
+     rules for numerator and denominator with evidence that the same rules were
+     applied in both periods. `sample-change` is removed by the counts in both
+     periods with evidence that every unit of the setting was counted, or by
+     the same measure for the units of the setting present in both periods.
+     `selective-reporting` is removed by a record in the brief that the
+     original was checked for it and that either a dated public plan fixed the
+     measure and the periods, or the source reports the measure for every
+     period its data cover, the stated change holds from every baseline that
+     series allows, and no measure of the symptom that the source says it has
+     is left out. The evidence is in the registered source or its published
+     supplement or code. A pre-registration record may ask for more, not for
+     less.
+   - *No change.* Where the proposition states a rise or a fall, a result of no
+     change is read under this rule. It is `Weakens`, unless the source's own
+     test or interval leaves room for a change of the size the record names, in
+     the stated direction; then it is `Not informative` (`null-imprecise`). A
+     change smaller than that size is a result of no change, whether or not the
+     source tests it. The record names the size before any row is labelled; a
+     record without one adds it first, as a dated `post hoc` entry with its
+     reason, and the rule for a size named late in *Consistent and Not
+     informative* applies to it.
+   - *Named neighbours.* In a setting the label names, a result on a named
+     neighbour is read as a result on the symptom is: the stated change is
+     `Consistent`, with `neighbour` and every measurement rival that is not
+     removed; no change or the opposite is `Weakens` or `Contradicts` at the
+     strength rule 6 gives a neighbour, or `Not informative`
+     (`null-imprecise`). In a setting the label does not name, a neighbour does
+     not test the proposition in either direction: the row is `Not informative`
+     (`outside-population`), and the card reports the result and its direction
+     beside the verdict.
+   - *The codes `no-exposure` and `outside-population`.* In an occurrence
+     matrix `no-exposure` means that the indicator of AI use named in the
+     pre-registration record is absent, not measured, or not shown to have
+     risen over the comparison period in the source's setting;
+     `outside-population` means a result on a named neighbour from a setting
+     the label does not name.
 6. **Strength of an occurrence row** (first match wins; marks come from the
    brief's checklist; the confounding item is `Not applicable`; a change in
    definition or counting during the period is a measurement concern):
    - `Strong`: taken from records, not self-report; the measure and its
      denominator are defined by the source; a comparison between periods or
-     settings that the source fixes; uncertainty reported, or a complete count
-     of the setting; no major concern in selection, measurement, precision,
-     conflict of interest or transparency; the measure is the pre-registered
-     symptom.
+     settings that the source fixes; uncertainty reported; no major concern in
+     selection, measurement, precision, conflict of interest or transparency;
+     the measure is the pre-registered symptom.
    - `Moderate`: taken from records, with the measure and its denominator
      defined by the source, at most one major concern, and the measure is the
      symptom; or a row that would be `Strong` but measures a named neighbour.
@@ -622,30 +783,42 @@ A card may carry one or more **occurrence parts** beside its causal parts
      that the source does not define, grey literature without a stated method,
      and any neighbour with a major concern.
 
+   A measure or its denominator is defined by the source when the source gives
+   the rule by which it was counted (who or what is counted, and over what
+   window), so that the count could be repeated on the same data. Words that
+   name the quantity without a counting rule do not define it. A complete count
+   is not by itself reported uncertainty for a comparison of two periods: the
+   precision item stays as the rubric gives it.
+
    The [E3 caps](#source-strength-rubric) apply unchanged, and E6 rates the
    strength twice, blind.
 7. **Certainty** starts from how the best `Supports` row was measured: records
    with a defined measure, a defined denominator and a stated comparison,
-   `Moderate`; self-report, `Low`; an undefined measure or denominator, or grey
-   literature without a stated method, `Very low`. It never starts at `High`.
-   The five downgrade reasons apply, read for description: `risk of bias` (how
-   the setting, sample or symptom was chosen; a definition that changed),
+   `Moderate`; self-report, `Low`; grey literature without a stated method,
+   `Very low`. It never starts at `High`. Rule 5 blocks a row whose measure or
+   denominator the source does not define, so such a row never stands as
+   `Supports`; an assessment that finds one returns the row to labelling. The
+   five downgrade reasons apply, read for description: `risk of bias` (how the
+   setting, sample or symptom was chosen; a definition that changed),
    `indirectness` (a neighbour of the symptom), `imprecision`, `inconsistency`,
    `publication bias`. A precision mark of `Major concern` on the row always
    names `imprecision`.
-8. **Verdict.** E1 and E3 to E5 apply. An occurrence part reaches `Supported
-   within scope` only with a `Supports` row of strength `Moderate` or `Strong`;
-   a verdict override does not lift this. It never carries `Plausible — triangulated`, `triangulated: yes` or a
-   `Triangulation` line. `Supported within scope` for an occurrence part means:
-   the change was observed in the settings the label names.
+8. **Verdict.** E1 and E3 to E5 apply. An occurrence part reaches
+   `Supported within scope` only with a `Supports` row of strength `Moderate`
+   or `Strong`, and only when the rows and the assessment derive it; a verdict
+   override does not give it. It never carries `Plausible — triangulated`,
+   `triangulated: yes` or a `Triangulation` line. `Supported within scope` for
+   an occurrence part means: the change was observed in the settings the label
+   names.
 9. **Wording.** The text that follows the coherence line of an occurrence
    matrix begins with the sentence "This does not say that AI use caused the
    change." A sentence that names an occurrence part (the hypothesis ID and the
    word "occurrence") gives its scope and does not join the change to AI use
-   with "because", "caused", "due to", "led to", "leads to", "driven by",
-   "drives", "result of", "raises", "effect of", "thanks to" or "with AI"; it
-   says "over the same period". A paragraph that cites an occurrence verdict
-   also gives the verdicts of the card's causal parts.
+   with "because", "caused", "causes", "due to", "owing to", "attributable to",
+   "led to", "leads to", "driven by", "drives", "result of", "raises", "effect
+   of", "thanks to" or "with AI"; it says "over the same period". A paragraph
+   that cites an occurrence verdict also gives the verdicts of the card's
+   causal parts.
 10. **Summary of findings.** Occurrence parts are listed in a separate summary
     table under a heading that contains the words "Occurrence, not cause" and
     names no hypothesis ID, never in a table of hypothesis verdicts.
@@ -656,9 +829,9 @@ Adopting this section adds no occurrence part and changes no verdict.
 
 **What the validator checks for re-labelled matrices and occurrence parts
 (#236):** the five columns and the allowed values, with no mixing of
-`Cannot distinguish` and the new values; the `Reason` cell (`—`, one
-`Not informative` code, or a list of `neighbour` and hypothesis IDs that have a
-card in the register; in an occurrence matrix `neighbour` and the measurement
+`Cannot distinguish` and the new values; the `Reason` cell (`—`, one of the six
+`Not informative` codes, or a list of `neighbour` and hypothesis IDs that have
+a card in the register; in an occurrence matrix `neighbour` and the measurement
 codes only); `derived: yes` and the `Pre-registration` line; the coherence
 line, recomputed from the table, and its banned words; that `Consistent` and
 `Not informative` rows count for nothing in the derived verdict, the flag and
@@ -666,23 +839,54 @@ the supporting families; that a `Consistent` row does not name its own
 hypothesis as the blocking reason. A part whose name carries the word
 "occurrence" in any spelling is an occurrence part for every check below, and
 its name must begin exactly `occurrence: `. For an occurrence part it also
-checks: the re-labelled format; a start no higher than `Moderate`; `Supported within scope` only with a
-`Supports` row of strength `Moderate` or `Strong`, which a verdict override
-does not lift; no triangulated verdict, flag or line; `risk of bias` named when the pre-registration is `retrospective`; the
-opening sentence after the coherence line; the wording list in every sentence
-of the register that names the part, read across line breaks within a
-paragraph or list item; the separate summary table; and that a system-model
-link does not carry the word "occurrence" or name a hypothesis whose only
-matrices are occurrence parts. It cannot check the label a row was given, the
-blocking reasons, that the proposition is stated in the measured quantity, that
-the scope equals the settings, that sibling measures are all listed, that
-`imprecision` is named where the precision mark is `Major concern`, or wording
-in sentences that do not name the part or that a colon, a semicolon or an
-abbreviation's full stop splits (each ends a sentence for the check), or a
-part name that misspells "occurrence". It also cannot check: the banned words and the citing
-rule in prose that cites a coherence line; the "consistent with" wording; that
-a paragraph citing an occurrence verdict gives the causal parts' verdicts; that
-the start follows rule 7. Independent review checks those.
+checks: the re-labelled format; a start no higher than `Moderate`;
+`Supported within scope` only with a `Supports` row of strength `Moderate` or
+`Strong` and only when the rows and the assessment derive it, which a verdict
+override does not give; no triangulated verdict, flag or line; `risk of bias`
+named when the pre-registration is `retrospective`; that the `Pre-registration`
+line says `retrospective`, and does not name the record's path, when the record
+file answers its `Written before assessing:` field, in the paragraph or list
+item of the field, with an answer that begins `retrospective` or has the words
+"results already seen" (one such answer in a file that holds several parts is
+enough, so a file that mixes a retrospective part with one written in advance
+fails, and so does an answer that uses those words to deny them); that the
+record which the line names can be read inside the repository; the opening
+sentence after the coherence line; the wording list in every prose sentence of
+the register that names the part (not in headings or table cells), read across
+line breaks within a paragraph or list item; the separate summary table; and
+that a system-model link does not carry the word "occurrence" or name a
+hypothesis whose only matrices are occurrence parts.
+`python3 tools/rating_compare.py <A> <B> --direction` also reports an item of a
+labeller's `Reason` cell that is not a known code; whether a known code fits
+the direction of its row is checked on the matrix, not there. The validator
+cannot check the label a row was given, the blocking reasons, that the
+proposition is stated in the measured quantity, that the scope equals the
+settings, that sibling measures are all listed, that `imprecision` is named
+where the precision mark is `Major concern`, or wording in sentences that do
+not name the part or that a colon, a semicolon or an abbreviation's full stop
+splits (each ends a sentence for the check), or a part name that misspells
+"occurrence"; and the wording list does not have "cause" or "causing". It also
+cannot check: the banned words and the citing rule in prose that cites a
+coherence line; the "consistent with" wording; that a paragraph citing an
+occurrence verdict gives the causal parts' verdicts; that the start follows
+rule 7. Nor can it check a rule that says how a result is read: which code
+applies when more than one fits; a level without a comparison; mixed, pooled
+and two-part results; detections and non-detections; a size, threshold or level
+named late; and, in an occurrence matrix, whether a measurement rival is
+removed, a result of no change and a named neighbour. It cannot check that the
+card lists the rows set aside because the exposure is not measured; that the
+label and the text after the coherence line name the settings rule 3 asks for;
+that an occurrence record names a size, or when it named it; whether a record
+that does not call itself retrospective in that field, or that answers it in
+another paragraph or on a wrapped line that the validator takes for the next
+list item, was written before its results were seen; that every row of a matrix
+was labelled, or labelled again after a rule change; that the labelling record
+lists every changed label and gives an answer for each measurement rival; that
+the independent reviewer confirmed the rows that need it; that the card reports
+a neighbour from a setting the label does not name; what was removed from the
+labellers' copies; whether a task text put a field of the record into other
+words; or the quotation that a labeller owes for `outside-population`.
+Independent review checks those.
 
 ## Source strength rubric
 

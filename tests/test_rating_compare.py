@@ -130,6 +130,78 @@ class DirectionCompareTest(unittest.TestCase):
             b.write_text(DIRECTION_A.replace("neighbour, ALT-3", "ALT-3,neighbour"), encoding="utf-8")
             self.assertEqual(rating_compare.main([str(a), str(b), "--direction"]), 0)
 
+    def test_unknown_reason_items_are_reported(self) -> None:
+        # #236, version 3: a ``Reason`` item that is not a code the rules
+        # define is reported, and the row stays unresolved.
+        table = DIRECTION_A.replace("no-measure", "no-data").replace(
+            "neighbour, ALT-3", "neighbour, a plausible rival"
+        )
+        reasons = rating_compare.read_ratings(table, "Reason", None)
+        clean = rating_compare.read_ratings(DIRECTION_A, "Reason", None)
+        found = rating_compare.unknown_reasons(reasons, clean)
+        self.assertEqual(
+            [(item["source"], item["rater"], item["items"]) for item in found],
+            [("P-2026-01", "A", ["a plausible rival"]), ("P-2026-03", "A", ["no-data"])],
+        )
+        self.assertEqual(rating_compare.unknown_reasons(clean, clean), [])
+        with tempfile.TemporaryDirectory() as directory:
+            a, b = Path(directory) / "a.md", Path(directory) / "b.md"
+            # Both labellers wrote the same unknown item: the directions and
+            # the reasons agree, and the row is still unresolved.
+            a.write_text(table, encoding="utf-8")
+            b.write_text(table, encoding="utf-8")
+            self.assertEqual(rating_compare.main([str(a), str(b), "--direction"]), 1)
+            self.assertEqual(
+                rating_compare.main([str(a), str(b), "--direction", "--json"]), 1
+            )
+            # A known code in place of the unknown items resolves the row.
+            a.write_text(DIRECTION_A, encoding="utf-8")
+            b.write_text(DIRECTION_A, encoding="utf-8")
+            self.assertEqual(rating_compare.main([str(a), str(b), "--direction"]), 0)
+
+    def test_known_reason_codes_are_the_validators(self) -> None:
+        from tools.repository_validator.evidence_matrix import (
+            MEASUREMENT_CODES,
+            NOT_INFORMATIVE_CODES,
+        )
+
+        self.assertIn("outside-population", NOT_INFORMATIVE_CODES)
+        for item in (*NOT_INFORMATIVE_CODES, *MEASUREMENT_CODES, "neighbour", "—",
+                     "ALT-3", "ALT-6b", "H0-A", "COD-1"):
+            self.assertTrue(rating_compare.is_known_reason(item), item)
+        for item in ("", "-", "no-data", "P-2026-01", "ALT-3 and ALT-5", "Neighbour",
+                     "outside population"):
+            self.assertFalse(rating_compare.is_known_reason(item), item)
+
+    def test_empty_reason_cell_is_reported(self) -> None:
+        table = DIRECTION_A.replace("| Supports | — |", "| Supports |  |")
+        reasons = rating_compare.read_ratings(table, "Reason", None)
+        found = rating_compare.unknown_reasons(reasons, reasons)
+        self.assertEqual(
+            [(item["source"], item["rater"], item["items"]) for item in found],
+            [("P-2026-04", "A", [""]), ("P-2026-04", "B", [""])],
+        )
+
+    def test_code_marks_around_reason_items_are_ignored(self) -> None:
+        # Independent review 1 of version 3, point 6: one labeller writes the
+        # items as code and the other does not; the reasons are the same.
+        marked = DIRECTION_A.replace("neighbour, ALT-3", "`neighbour`, `ALT-3`").replace(
+            "no-measure", "`no-measure`"
+        )
+        a = rating_compare.read_ratings(DIRECTION_A, "Direction", rating_compare.DIRECTION_LEVELS)
+        plain_reasons = rating_compare.read_ratings(DIRECTION_A, "Reason", None)
+        marked_reasons = rating_compare.read_ratings(marked, "Reason", None)
+        self.assertEqual(rating_compare.reason_differences(a, a, marked_reasons, plain_reasons), [])
+        self.assertEqual(rating_compare.unknown_reasons(marked_reasons, plain_reasons), [])
+        self.assertEqual(
+            rating_compare.reason_items(" `neighbour` , `ALT-3`"), ["neighbour", "ALT-3"]
+        )
+        with tempfile.TemporaryDirectory() as directory:
+            left, right = Path(directory) / "a.md", Path(directory) / "b.md"
+            left.write_text(marked, encoding="utf-8")
+            right.write_text(DIRECTION_A, encoding="utf-8")
+            self.assertEqual(rating_compare.main([str(left), str(right), "--direction"]), 0)
+
     def test_old_value_is_rejected(self) -> None:
         with self.assertRaises(rating_compare.TableError):
             rating_compare.read_ratings(
