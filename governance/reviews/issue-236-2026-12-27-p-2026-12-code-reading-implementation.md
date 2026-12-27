@@ -9,7 +9,8 @@ Primary flow: Flow D for P-2026-12, with
 This is the author's record (Claude Fable 5.2, `claude-fable-5-2`). It is not
 an independent review. The outcome of each independent review of this change
 is in its own record under `governance/reviews/`; this record names the
-outcome of review 1 only to say how its corrections were applied.
+outcomes of reviews 1 and 2 only to say how their corrections were applied,
+and it holds the maintainer's decision under the round limit.
 
 ## Start-of-work declaration
 
@@ -93,7 +94,11 @@ the findings with locators. In short:
    first commit, removed twelve minutes later, lists those three values under
    the names of the first. On another row, 44.3 pull requests per developer,
    the file's name does not fit the code and Figure 4 (point 6), so a name in
-   it is not proof of which computation gave a printed value.
+   it is not proof of which computation gave a printed value. v4 prints a rule
+   for which review events are automated (§III-B, p. 4). The first computation
+   leaves out both kinds of event that the rule names and the second only one,
+   and v4 does not say that the pool was counted by that rule (added after
+   review 2).
 3. **Rules in the two periods.** In each computation the same statements
    compute every month. The flags for automated accounts and templated events
    are inputs; the code cannot show how they were made.
@@ -112,11 +117,11 @@ the findings with locators. In short:
    comment, includes automated comments. Where review timing starts in Tables
    IV and VI is not settled by the code. The printed 0.3 points is a coefficient
    of a stacked model, not 5.3 − 4.8. For the 44.3 and the 43.4 pull requests
-   per developer the code holds three computations and does not show which gave
-   44.3: the removed check file puts 44.3 under a name whose computation should
-   give nearly the same April value as the one behind 43.4, and, read off
-   Figure 4 at 600 dpi, the last point of the line drawn from it stands at
-   about 43.4.
+   per developer the code holds three computations on the estimation sample
+   and does not show which gave 44.3: the removed check file puts 44.3 under a
+   name whose computation should give nearly the same April value as the one
+   behind 43.4, and, read off Figure 4 at 600 dpi, the last point of the line
+   drawn from it stands at about 43.4.
 
 ## What changed
 
@@ -155,6 +160,12 @@ the findings with locators. In short:
 - **The REV card** (`research/hypotheses/nodes/REV.md`), after review 1: one
   sentence now names the frames of the load and coverage figures.
 - The register is rebuilt from these files.
+- **After review 2**: the brief; the HUM-3 card (the dated sentence in the
+  bullet on the row with the measure; one bullet and the last paragraph of the
+  dated paragraph on the code; *Next*) and its `next_action`; `CHANGELOG.md`;
+  in `governance/memory.md`, the entry of this change and one line under
+  *Decisions*; the work record. See *Independent review 2, the maintainer's
+  decision and the corrections*.
 
 ## What did not change, and why
 
@@ -175,7 +186,9 @@ the findings with locators. In short:
   rows that cite the source are `Weak` already, and the REV-1 review-process row
   (`Supports` / `Moderate`; observational with controls, no major concern) would
   have one major concern, with which derivation rule 2 still gives `Moderate`.
-  The reviewer is asked to judge the mark.
+  The reviewer is asked to judge the mark. After review 2 the item no longer
+  says that rows using the load ratio keep the mark: that is left open (item 5
+  of *For the maintainer to weigh*).
 - **No merged record.** The pre-registration record of the HUM-3 occurrence
   part repeats the wrong sentence and says that the code was not opened. One
   labeller's report in the labelling record gives the numerator's frame among
@@ -185,8 +198,17 @@ the findings with locators. In short:
   reasons on the ground that the brief recorded no evidence that removes any of
   them, and both raters gave `Weak` because the source does not define the
   denominator, so neither the reasons nor the strength rest on the wrong
-  sentence. The pre-registration record is corrected by a dated entry in step 4
-  of #236, where the row is labelled and rated again.
+  sentence. The second corrected sentence, found by review 2, is another
+  matter. The pre-registration record repeats it as the brief had it from
+  2026-12-25 (no rule for counting reviewers found in v4 beyond the words
+  "developers acting as reviewers"); both labellers gave it as the ground for
+  `denominator-undefined`, both raters as the ground for `Weak`, and review 1
+  of the occurrence part quoted it. The corrected sentence still says that v4
+  gives no rule for the pool, and adds v4's rule on which review events are
+  automated. The author did not change the row on that account: what the
+  addition means for the reason and for the strength is for the labellers and
+  raters of step 4. The pre-registration record is corrected by a dated entry
+  in step 4 of #236, where the row is labelled and rated again.
 - **`REFERENCES.md`, the primary index line, the P-2026-20 brief, the COD and
   REV cards, the system model**: read again; nothing in them rests on the
   corrected sentence, on the label behind Figure 2 or on the comment counts of
@@ -203,10 +225,11 @@ the findings with locators. In short:
 - The source is unchanged: v4 is still the latest version. What changed is the
   brief, on which repository text relies. `governance/status-model.md` treats a
   correction of a finding in a brief as Flow D.
-- Evidence review stays `Reviewed brief`. One sentence was wrong; it is
-  corrected in this change, and the corrected and added text is what the
-  independent review of this change reads against v4 and the code. The
-  alternative, `Needs re-review`, is put to the reviewer.
+- Evidence review stays `Reviewed brief`. One sentence was wrong, and review 2
+  found a second (how reviewers were counted: it left out a rule that v4
+  prints). Both are corrected in this change, and the corrected and added text
+  is what the independent review of this change reads against v4 and the code.
+  The alternative, `Needs re-review`, is put to the reviewer.
 - The reset that Flow D asks for and the new verification are in one pull
   request, by the same-PR final verification path: the head under review carries
   the proposed `Verified` and `Last verified` 2026-12-27 in the registry and in
@@ -234,7 +257,7 @@ tracked text files:
 | `research/hypotheses/register.md` | gap-map paragraph | reworded here |
 | `research/hypotheses/nodes/COD.md`, `REV.md`; system model | prose | one sentence of `REV.md` now names the frames of the load and coverage figures (review 1, point 12); the rest is true of v4 and of the code where it applies and is unchanged |
 | `evidence/primary/2026-agarwal-spec-driven-development-practice.md` | dependence note | shared authorship; unchanged |
-| `governance/reviews/issue-236-2026-12-26-hum3-occurrence-preregistration.md`, `…-labelling.md`, `…-strength-rating.md` | merged records | carry the wrong sentence or reason from it; not changed (see above) |
+| `governance/reviews/issue-236-2026-12-26-hum3-occurrence-preregistration.md`, `…-labelling.md`, `…-strength-rating.md` | merged records | carry the wrong sentence on the numerator or reason from it, and the sentence on the counting rule as it read before this change; not changed (see above) |
 | `CHANGELOG.md`, `governance/memory.md` | dated history | new entries added |
 | Other records under `governance/` | merged records | unchanged |
 
@@ -244,26 +267,29 @@ no protocol change.
 ## Checks made by the author
 
 - **Quotes and numbers.** `tools/claim_check.py` on the changed brief against
-  the v4 text alone, after the corrections that followed review 1: quotes 82
-  found and 44 not found; numbers 531 found and 9 not found. The 44 are the 29
+  the v4 text alone, after the corrections that followed review 2: quotes 88
+  found and 46 not found; numbers 547 found and 9 not found. The 46 are the 31
   quotations from the code and the 15 quotations from v3 in the differences
   section (the same 15 as before the change); the 9 are the 8 values of v3 in
   that section (the same 8 as before) and one value from the removed check
-  file. At the head that review 1 read: quotes 81 and 43, numbers 517 and 9.
-  Before the change: quotes 65 and 15, numbers 412 and 8. Every quotation that
-  the brief attributes to v4 is found in the v4 text.
+  file. At the head that review 2 read: quotes 82 and 44, numbers 531 and 9.
+  At the head that review 1 read: quotes 81 and 43, numbers 517 and 9. Before
+  the change: quotes 65 and 15, numbers 412 and 8. Every quotation that the
+  brief attributes to v4 is found in the v4 text.
 - **Quotes from the code.** The same tool against one text made of the v4 text,
   the 14 files of the head, three files of the first commit (the two that exist
   only there and its `README.md`) and the three commit messages (285,941 bytes;
   SHA-256 `2cddb0abf79469e52b349be2ed80bd71d2e12b65bd7e125d4376b6ea7c4c1e9b`):
-  quotes 111 found and 15 not found (the v3 quotations); numbers 532 found and
+  quotes 119 found and 15 not found (the v3 quotations); numbers 548 found and
   8 not found (seven v3 values, and the 2.3 of the removed check file, which
   the tool does not find in the comma-separated row
   `rq1.stayers_ratio,2.3,0.05`; read by eye there and in v3). At the head that
-  review 1 read: quotes 109 and 15, numbers 518 and 8. This text is not an
-  original; it exists so that the tool can find a quotation in the code.
-- **Locators.** The brief has 110 distinct locators of the form file and lines
-  (91 at the head that review 1 read). A script printed the lines of each at
+  review 2 read: quotes 111 and 15, numbers 532 and 8. At the head that review
+  1 read: quotes 109 and 15, numbers 518 and 8. This text is not an original;
+  it exists so that the tool can find a quotation in the code.
+- **Locators.** The brief has 114 distinct locators of the form file and lines
+  (110 at the head that review 2 read, 91 at the head that review 1 read). A
+  script printed the lines of each at
   commit `eb565755`; all are in range, and each was read beside the sentence
   that cites it.
 - **Rule 5.** The nine quotations of rule 5 in the brief's table were compared
@@ -301,21 +327,21 @@ says where, and how the applied text differs from the reviewer's words.
 | M1: properties of the first computation stated for both | Brief, *Rules in the two periods* and *Counts and units*; `CHANGELOG.md`; finding 3 above | One clause added: the flag for templated events is an input of the first computation only; the second does not use it (`R/03_rq3.R:40`, `R/data_layer.R:76-77`) |
 | M2: the card's lead on rules in the two periods | HUM-3 card | None |
 | M3: the share with the `created-by-ai` label at the end | Brief (three places); HUM-3 card (two); `CHANGELOG.md`; `governance/memory.md`; finding 5 above | In the *Repository reading* on Figure 2 the upper limit is also stated on a condition: that the figure was drawn as the published code draws it |
-| M4: 44.3 against 43.4, and the check file | Brief: the throughput bullet, the bullet on 44.3 against 43.4, a new bullet under *Which computation gives the printed numbers*, the limitations bullet; a clause in the HUM-3 card and in `CHANGELOG.md`; findings 2 and 6 above | Four, below the table |
+| M4: 44.3 against 43.4, and the check file | Brief: the throughput bullet, the bullet on 44.3 against 43.4, a new bullet under *Which computation gives the printed numbers*, the limitations bullet; a clause in the HUM-3 card and in `CHANGELOG.md`; findings 2 and 6 above | Five, below the table |
 | 1: the registry summary was not "corrected" | `CHANGELOG.md`; work record (`primary_flow`, `changelog.reason`) | "names both frames" in place of "the frame of each figure": the summary holds other figures |
 | 2: differences from the report | Decision 6 and *For the maintainer to weigh*, item 1 | The list also holds the points added after review 1 |
 | 3: two files exist only in the first commit | *What was read* and *Checks made by the author* | None |
 | 4: Figure 9 takes the mean | Brief, *Periods, baselines and measures reported* | Locator `R/04_figures.R:500-502` added |
 | 5: one series "in Figure 4" | Brief, *Research question, design and population* | Two bullets added under *Frames of the other series*: the token spend of Figure 13, which the reviewer named, and the 90th-percentile cycle time of Figure 12, read for point 12 |
 | 6: two items missing between the paper and its code | Brief, *Limitations, conflicts and external validity* | Placed inside the list, beside the items they extend |
-| 7: "the size of the reviewer pool" | Brief, *Source strength*, measurement item | None |
+| 7: "the size of the reviewer pool" | Brief, *Source strength*, measurement item | None when applied. After review 2 the reviewer's second sentence, that rows using the load ratio keep the mark, was replaced (M2 of review 2, below) |
 | 8: "which only the authors hold" | Gap map; *What changed* above | None |
 | 9: the rule proposal before HUM-3 is labelled again | HUM-3 card (*Next*), `state.toml`, `governance/memory.md`; item 4 below | None |
 | 10: the denominator judgment predates the code reading | HUM-3 card, bullet on strength | None |
 | 11: an inference before its marker | Brief, *Rules in the two periods* | None |
 | 12: "organization-level" for the coverage figures | `research/hypotheses/nodes/REV.md`, register rebuilt; the brief's table of uses and audit bullet; trace above | The reviewer's words. Five more phrases were read and left, each with a row in the brief's table of uses |
 
-**M4, the four differences.**
+**M4, the five differences.**
 
 1. The reviewer's sentence said that the check file's row for 44.3 "names the
    frame of the first computation". The row's name is recorded beside the three
@@ -334,6 +360,11 @@ says where, and how the applied text differs from the reviewer's words.
    of its own. The HUM-3 card and `CHANGELOG.md` gained a clause that the
    reviewer did not ask for, so that neither states the tie to the first
    computation more firmly than the brief does.
+5. A phrase followed: in the brief's *Added* bullet and in `CHANGELOG.md`,
+   "where three discrepancies inside the paper can come from" became "what the
+   code shows about three discrepancies inside the paper", because for the
+   first of them the code no longer shows a source (listed after review 2,
+   point 5).
 
 **Point 12, the phrases left.** `nodes/REV.md` has "organization-level" or
 "organisation-level" in four more places and the system model in one. Three in
@@ -352,6 +383,125 @@ The corrections change the head, so the proposal of `Verified` needs a
 `Confirmed` review of the new head on 2026-12-27 (UTC). That outcome is in its
 own record.
 
+## Independent review 2, the maintainer's decision and the corrections (2026-12-27)
+
+Review 2 (`claude-opus-5-6`, clean session, head `1f04653`;
+[report](issue-236-2026-12-27-p-2026-12-code-reading-review-2.md), filed as
+returned) gave `Corrections required`: two material points and five
+non-material ones. It found all sixteen corrections of review 1 applied, and
+no matrix row, label, strength, mark, state or date changed by them.
+
+**The round limit.** This was the second `Corrections required` on the change,
+so the author did not start a third round alone
+([rule](../independent-review.md)). The findings and both positions went to the
+maintainer on a decision card of 2026-12-27 (13:49 UTC), "Decide what follows
+the second review that asked for corrections", with a link to the filed report
+and three options: "Correct, then a short review", "Accept with a recorded
+limit" and "Stop the change". The card listed what would be corrected: the
+paper's rule on which review events count as automated, added to the brief
+with the statements that depend on it; the sentence that fixed a mark for the
+load ratio, replaced; and five small wording fixes. While the card was open
+the author drafted the corrections and the task text for a repeat review in a
+scratch copy outside the branch; the branch was not changed and no review was
+started before the decision.
+
+- *The reviewer's position.* Correct: the edits are short and change no label,
+  row or state, and the new head then needs a repeat review. On M2 the report
+  leaves one question to the maintainer: whether the load ratio keeps `Minor
+  concern` on measurement now, or that is settled before step 4.
+- *The author's position.* Both material points and the five others are right;
+  each was checked against v4 and the code. Correct them, leave the mark for
+  the load ratio open until the row is rated again, and have the corrections
+  reviewed once more on a model other than the author's.
+- *The maintainer's decision.* Given in words, not by a tap on the card. At
+  14:44 UTC the maintainer wrote that this evidence is to be registered in the
+  way the repository's rules allow ("Але цей доказ як ми можемо за правилами
+  репо так зареєструйте"). The author answered that it recommended the card's
+  first option: the corrections, one more short review, and the source
+  `Verified` again. At 14:45 UTC the maintainer wrote "Так роби" ("Yes, do
+  it"). The author then closed the card on its first option, "Correct, then a
+  short review", as its note of that answer (14:46 UTC). By the text of that
+  option the open question on the measurement mark returns to the maintainer
+  later.
+
+Each point was checked against v4 and the code before it was applied, and so
+was every sentence the reviewer proposed. All seven were applied. The table
+says where, and how the applied text differs from the reviewer's words.
+
+| Point | Applied in | Difference from the reviewer's words |
+| --- | --- | --- |
+| M1: v4's rule for automated review events was missing | Brief: *Review load per reviewer* (the bullet on how reviewers were counted); *Which computation gives the printed numbers* (one bullet reworded, one added); *Rules in the two periods*; *What the source does not establish*; *Limitations* (between the paper and its code). HUM-3 card. `CHANGELOG.md`. Finding 2 and decision 4 here | Eight, below the table |
+| M2: a sentence fixed the measurement mark for the load ratio | Brief, *Source strength*, measurement item; item 5 below; the row for point 7 in the table of review 1 | None in the brief. The plan now names the open question, which the reviewer did not ask for: the HUM-3 card's *Next*, its `next_action`, the memory entry and item 4 below |
+| 1: no other value printed for the label | Brief, *Share of AI-labelled PRs* | Reworded: "The only other values that v4 prints for the share of AI-authored PRs are those of Figure 2 (above), and by the code that series counts more than this label". The reviewer's "certain to be for this label alone" would say more of the 30.2% than a code that is a simplified rendering can show |
+| 2: what the timing of Figure 11 leaves out | Brief, *Limitations* | None |
+| 3: three computations on the estimation sample | Brief (the bullet on 44.3 against 43.4, re-wrapped; the limitations bullet); finding 6 here | None |
+| 4: the page of Figure 13 | Brief, *Frames of the other series* | None |
+| 5: a changed phrase was not listed | The differences under M4 of review 1, now five | None |
+
+**M1, the eight differences.**
+
+1. Under the bullet on how reviewers were counted, a dated note quotes the
+   words that the bullet had from 2026-12-25, as the note on the numerator
+   does: "No rule was found in v4 beyond the words", and so on. The reviewer
+   quoted the bullet as this change had first reworded it ("v4 gives no rule
+   beyond the words"); the note gives both wordings. The pre-registration,
+   labelling and rating records of the occurrence part were written from the
+   words of 2026-12-25.
+2. The added bullet says that v4's rule "marks as automated" the two kinds of
+   event, where the reviewer wrote "leaves out": v4 states a marking, and
+   what a count leaves out is in the code. The bullet cites
+   `R/figure_data.R:48` beside `R/figure_data.R:40-41`. Its conclusion begins
+   "So v4's rule fits the first computation better", where the reviewer wrote
+   "This fits". After the conclusion it adds what the header of
+   `R/figure_data.R` says of its review series (`R/figure_data.R:3-11`), a
+   test of the account and a test of the event, and that the header does not
+   name the series of the reviewer pool.
+3. In *Rules in the two periods*, one sentence follows the reviewer's: v4's
+   two figures for the size of the automated part (bots, about 38% of review
+   rows, p. 3; review-bot comments, about half of all comment events, p. 4).
+   They stand in the same passage of v4 and were not in the brief.
+4. In the limitations bullet the reviewer's clause on Table IV is joined to
+   the clause that was there, so that the counts of Table IV are named once.
+5. A second sentence of the brief is now corrected, so the texts that said
+   "one sentence" follow: the brief's *Final verification proposal* (the
+   bullets *Corrected* and *States*) and its audit bullet, the title and one
+   bullet of the `CHANGELOG.md` entry, the memory entry, the work record
+   (`title`, `primary_flow`, `changelog.reason`) and *Why Flow D* above. Where
+   these texts say what the second sentence was, they give it as it stood on
+   `main`: that no rule was found.
+6. Three more places of the brief follow, which the reviewer did not name.
+   The measurement item of *Source strength* said that v4 gives no rule for
+   counting reviewers, and the note of 2026-12-27 under the table of judgments
+   for HUM-3 said that "the pool rule is not stated" holds for v4; each now
+   has a clause on the rule for automated review events, and the mark of the
+   item is not changed. The row for the occurrence part in the table of uses
+   now lists that rule among what the brief records.
+7. In the HUM-3 card, beyond the sentence that the reviewer gave: the dated
+   sentence in the bullet on the row with the measure now says that the brief
+   quotes the paper's rule and had left it out when the row was labelled; and
+   the last paragraph on the code now counts three statements of the
+   pre-registration record that wait for step 4, and says which earlier
+   judgments gave the second sentence as their ground.
+8. This record says the same under *What did not change, and why* (the bullet
+   on merged records) and in item 7 of *For the maintainer to weigh*; the
+   memory entry says it in one clause.
+
+**M2, what is left open.** The brief's measurement mark is one mark for the
+source: the rubric gives a class or a mark per named result for design,
+confounding and precision (`governance/hypothesis-evaluation.md`, *Several
+results*), not for measurement, and rule 6 of *Occurrence parts* takes the
+marks from the brief's checklist. How a rater is to read the brief's notes on
+rows that "would need a stricter mark" is therefore a question about the
+rules as much as about this brief. It goes to the maintainer with the short
+rule proposal that precedes step 4 (items 4 and 5 below).
+
+**Not changed after review 2.** No matrix row, direction, reason, strength,
+checklist mark, state or date.
+
+The corrections change the head, so the proposal of `Verified` needs a
+`Confirmed` review of the new head, on the date that the head carries as
+`Last verified`. That outcome is in its own record.
+
 ## Decisions of the author, for the reviewer
 
 1. Same-PR final verification, with `Reviewed brief` kept (above).
@@ -362,8 +512,10 @@ own record.
    history section), which is where the list of passages for the labellers'
    copies of step 4 will have to look.
 4. A file that the authors removed is cited, as history and with its status,
-   because it is the only place that ties the printed numbers to one of the
-   two computations.
+   because it is the only place that sets the printed numbers beside the
+   names of one of the two computations. v4's rule for automated review events
+   (p. 4) fits the first computation and is not stated for the pool (added
+   after review 2).
 5. Statements marked *Repository reading* are the author's inferences from the
    code, not statements of the authors: the plotted share as an upper limit on
    the `created-by-ai` share, and the shorter time that pull requests of late
@@ -387,7 +539,11 @@ own record.
      the card's occurrence text and one sentence of its premise text;
    - after review 1: one sentence of the REV card is edited, where the report
      said that the REV card does not rest on the corrected sentence; and the
-     brief gives the frames of two more series (Figures 12 and 13).
+     brief gives the frames of two more series (Figures 12 and 13);
+   - after review 2: the brief corrects a second sentence (how reviewers were
+     counted) and quotes v4's rule for automated review events, its two
+     figures for the size of the automated part and a header comment of
+     `R/figure_data.R`, none of which the report named.
 
 ## For the maintainer to weigh
 
@@ -399,21 +555,34 @@ None of these blocks the pull request.
    reading and is in the brief with locators. Outside the brief, the registry
    summary names two frames, one sentence of the REV card does, and the HUM-3
    card's *Next* and `next_action` are brought up to date (decision 6).
-2. The question on the open decision card, whether to draft a request to the
-   authors for the monthly counts. By rule 5 the evidence has to be in the
-   registered source or its published supplement or code, so a private reply
-   would not count; a published file would.
+2. A request to the authors for the monthly counts: decided, none is made. By
+   rule 5 the evidence has to be in the registered source or its published
+   supplement or code, so a private reply would not count; a published file
+   would. The question was on a decision card. On 2026-12-27 the maintainer
+   answered it in words (14:39 to 14:44 UTC): this one study is taken with
+   limited trust, and no request is made ("Не треба."). The maintainer's
+   direction on the systemic claim, from the same message, is in
+   `governance/memory.md` (*Decisions*).
 3. REV-1: for the owner of that card, the review-lead result of Table IV
    (+0.181) rests on timing columns whose start the code does not settle; the
    total cycle time (+0.202) does not depend on it.
 4. Steps 3 and 4 of #236 follow: the split of the HUM-3 remedy part, as its own
    proposal; the short rule proposal on points M1 to M3 of review 1 of version
-   3; a dated entry in each of the two HUM-3 pre-registration records; the
+   3, with the open question of the measurement mark for the load ratio (item
+   5); a dated entry in each of the two HUM-3 pre-registration records; the
    script for the labellers' copies; the four HUM-3 matrices labelled again in
    full.
 5. From review 1 of this change: step 4 may rate the strength of the occurrence
    row again. Rule 6 of *Occurrence parts* turns on whether the source defines
    the denominator, the code holds two counting rules for it, and both raters
-   named `Moderate` as the alternative. Nothing is rated here.
+   named `Moderate` as the alternative. Nothing is rated here. From review 2:
+   the measurement mark matters there too: the load series already has one
+   major concern (precision), and rule 6 allows at most one for `Moderate`.
+   The mark for the load ratio is therefore to be settled before the rating.
 6. Every author, labeller, rater and reviewer of this change is a Claude model.
    No model outside the family checked it.
+7. From the author's audit after review 2: the sentence on how reviewers were
+   counted, as it read before this change, is the ground that both labellers
+   of 2026-12-26 gave for `denominator-undefined` and both raters for `Weak`
+   (*What did not change, and why*). The row is not changed here. Step 4
+   labels and rates it again from the corrected brief.

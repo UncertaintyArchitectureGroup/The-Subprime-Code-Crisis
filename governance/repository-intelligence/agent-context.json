@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "cb3b09856069ba791d97e75852300799efaf116f1023f4b4c66e3dedcb98209e",
+    "digest": "84e1a49dee5616844da192a25b5403068df1c7a7ca23c78812889ddaba2f1761",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "d641154ae298f6eec5fb43d425a45e25e72c06998911921d9df15d1589f2d925"
+        "sha256": "6512ea9593b54f746c409102efe2db6900765b3ca4d1cfbb6524489dac891940"
       },
       {
         "path": "CITATION.cff",
@@ -632,7 +632,7 @@
       {
         "path": "evidence/primary/2026-he-enterprise-2x-mandate.md",
         "identity_mode": "content",
-        "sha256": "2d8909148f809c927425dde2ec8fab5c00d16834794cf012019e8e97ae86d8f5"
+        "sha256": "cfd6c230907f498c639dced5a725676c7eca556c5d9bd16a1b80c5b21568d97d"
       },
       {
         "path": "evidence/primary/2026-hill-specification-artifacts-defects.md",
@@ -842,7 +842,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "e55a301bcbda446e8c1350cc4a4e7a50b0b518311ad1717bcf9390e3565f52fb"
+        "sha256": "7d3840eb1868aab4ce405c5eca8f3385759511ba791e1c117c963317e6af55b3"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -2572,7 +2572,7 @@
       {
         "path": "governance/reviews/issue-236-2026-12-27-p-2026-12-code-reading-implementation.md",
         "identity_mode": "content",
-        "sha256": "c496ba69ef2f83a8bb41f29c555e6f7cb2dae854b263071eb2824af60452370e"
+        "sha256": "994d12062fec197a3c6becffa47643324317edeeae9e1d63aa8b81ea9c31c75c"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-27-p-2026-12-code-reading-review-1.md",
@@ -3422,7 +3422,7 @@
       {
         "path": "governance/work-records/2026-12-27-issue-236-p-2026-12-code-reading.toml",
         "identity_mode": "content",
-        "sha256": "bf407c11a18829a2775bfe9d2e4078cc6705fb6c2582f93bd6168f3f7b8f0671"
+        "sha256": "995f5064fb104bfd332b5a228a15c5e7d2e934dacc5d869c43d57fec1e7da482"
       },
       {
         "path": "governance/work-records/README.md",
@@ -3477,7 +3477,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "3ec5f1cbb6137ff4937399d0548858f1ea52829233b00edcddba03a724f7ba8a"
+        "sha256": "ca9f55371dc1745eede076c5009793bf7635b5358a08a979961d65bb804e330e"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -3752,7 +3752,7 @@
       {
         "path": "research/hypotheses/HUM-3/card.md",
         "identity_mode": "content",
-        "sha256": "42acd2ab6ccba4d8e0727548136401c9c34e0cd60cec6408b099503a8be4949f"
+        "sha256": "559a06114c3b5da457320d778ee40145f9fb6fd5e04c7199e6c1d722c9ec2384"
       },
       {
         "path": "research/hypotheses/HUM-3/matrix-mechanism.md",
@@ -3777,7 +3777,7 @@
       {
         "path": "research/hypotheses/HUM-3/state.toml",
         "identity_mode": "content",
-        "sha256": "4f3ab3e299acf26c479cc3dc2da3d4b82a764be88a0828a6ef1a2176acdff76b"
+        "sha256": "0cdbe09bfa881e43535f57b0ff2db7933f3093f4657d0c53118764c7633c6851"
       },
       {
         "path": "research/hypotheses/INT-1/matrix-main.md",
