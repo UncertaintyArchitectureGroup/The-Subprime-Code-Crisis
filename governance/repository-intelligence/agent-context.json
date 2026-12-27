@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "c1aab4bb6a8593b596bad9a3f158b414f1ca1e4593ccbca6d87235fa39ce57d9",
+    "digest": "cb3b09856069ba791d97e75852300799efaf116f1023f4b4c66e3dedcb98209e",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -2578,6 +2578,11 @@
         "path": "governance/reviews/issue-236-2026-12-27-p-2026-12-code-reading-review-1.md",
         "identity_mode": "content",
         "sha256": "4e0e79460cfb6aefaae9e61aae24174f43d06763277f53dd4bdf3ff56280cc3c"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-27-p-2026-12-code-reading-review-2.md",
+        "identity_mode": "content",
+        "sha256": "23514eed0bf0915784a078927bdc782e55eab3340647747f81c0f5e30b746fe5"
       },
       {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
@@ -9526,6 +9531,13 @@
     {
       "path": "governance/reviews/issue-236-2026-12-27-p-2026-12-code-reading-review-1.md",
       "title": "Issue #236, step 2: the authors' code for P-2026-12 (Flow D) — independent review 1",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-27-p-2026-12-code-reading-review-2.md",
+      "title": "Issue #236, step 2: the authors' code for P-2026-12 (Flow D) — independent review 2",
       "instructions": [
         "AGENTS.md"
       ]
