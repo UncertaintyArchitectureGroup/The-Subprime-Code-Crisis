@@ -147,6 +147,12 @@ def compare(
     }
 
 
+def reason_items(cell: str) -> list[str]:
+    """The items of a ``Reason`` cell: split at commas, each without the white
+    space and the code marks (backticks) around it."""
+    return [item.strip().strip("`").strip() for item in cell.split(",")]
+
+
 def reason_differences(
     a: dict[tuple[str, str], str],
     b: dict[tuple[str, str], str],
@@ -158,7 +164,7 @@ def reason_differences(
     items. No rule picks one of them: the difference is reported as open."""
 
     def items(cell: str) -> list[str]:
-        return sorted({item.strip() for item in cell.split(",") if item.strip()})
+        return sorted({item for item in reason_items(cell) if item})
 
     out = []
     for key in sorted(set(a) & set(b)):
@@ -198,7 +204,7 @@ def unknown_reasons(
     for rater, reasons in (("A", reasons_a), ("B", reasons_b)):
         for key in sorted(reasons):
             cell = reasons[key].strip()
-            items = [item.strip().strip("`") for item in cell.split(",")] if cell else [""]
+            items = reason_items(cell) if cell else [""]
             unknown = [item for item in items if not is_known_reason(item)]
             if unknown:
                 out.append(

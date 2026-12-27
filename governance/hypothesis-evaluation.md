@@ -845,14 +845,17 @@ checks: the re-labelled format; a start no higher than `Moderate`;
 override does not give; no triangulated verdict, flag or line; `risk of bias`
 named when the pre-registration is `retrospective`; that the `Pre-registration`
 line says `retrospective`, and does not name the record's path, when the record
-file answers its `Written before assessing:` field with `retrospective` or with
-the words "results already seen" (one such answer in a file that holds several
-parts is enough, so a file that mixes a retrospective part with one written in
-advance fails); the opening sentence after the coherence line; the wording list
-in every sentence of the register that names the part, read across line breaks
-within a paragraph or list item; the separate summary table; and that a
-system-model link does not carry the word "occurrence" or name a hypothesis
-whose only matrices are occurrence parts.
+file answers its `Written before assessing:` field, in the paragraph or list
+item of the field, with an answer that begins `retrospective` or has the words
+"results already seen" (one such answer in a file that holds several parts is
+enough, so a file that mixes a retrospective part with one written in advance
+fails, and so does an answer that uses those words to deny them); that the
+record which the line names can be read inside the repository; the opening
+sentence after the coherence line; the wording list in every prose sentence of
+the register that names the part (not in headings or table cells), read across
+line breaks within a paragraph or list item; the separate summary table; and
+that a system-model link does not carry the word "occurrence" or name a
+hypothesis whose only matrices are occurrence parts.
 `python3 tools/rating_compare.py <A> <B> --direction` also reports an item of a
 labeller's `Reason` cell that is not a known code; whether a known code fits
 the direction of its row is checked on the matrix, not there. The validator
@@ -874,11 +877,15 @@ removed, a result of no change and a named neighbour. It cannot check that the
 card lists the rows set aside because the exposure is not measured; that the
 label and the text after the coherence line name the settings rule 3 asks for;
 that an occurrence record names a size, or when it named it; whether a record
-that does not call itself retrospective was written before its results were
-seen; that every row of a matrix was labelled, or labelled again after a rule
-change; what was removed from the labellers' copies; whether a task text put a
-field of the record into other words; or the quotation that a labeller owes
-for `outside-population`. Independent review checks those.
+that does not call itself retrospective in that field, or that answers it in
+another paragraph, was written before its results were seen; that every row of
+a matrix was labelled, or labelled again after a rule change; that the
+labelling record lists every changed label and gives an answer for each
+measurement rival; that the independent reviewer confirmed the rows that need
+it; that the card reports a neighbour from a setting the label does not name;
+what was removed from the labellers' copies; whether a task text put a field of
+the record into other words; or the quotation that a labeller owes for
+`outside-population`. Independent review checks those.
 
 ## Source strength rubric
 

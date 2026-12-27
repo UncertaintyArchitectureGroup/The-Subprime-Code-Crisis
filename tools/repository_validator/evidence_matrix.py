@@ -94,8 +94,8 @@ OCCURRENCE_DISCLAIMER = "This does not say that AI use caused the change."
 # Words that join an observed change to AI use as its cause. A sentence that
 # names an occurrence part (the hypothesis ID and the word "occurrence") must
 # not use them; the check fails closed on "with AI-assisted" and the like.
-# "cause" and "causing" are not in the list: the disclaimer itself says
-# "caused", and independent review checks the sense of other forms.
+# "cause" and "causing" are not in the list; independent review checks the
+# sense of those forms.
 _ATTRIBUTION_RE = re.compile(
     r"(?<![A-Za-z])(because|caused|causes|due to|owing to|attributable to"
     r"|led to|leads to|driven by|drives|result of|raises|effect of|thanks to"
@@ -1290,7 +1290,9 @@ def _relabelled_issues(
             continue
         if not (id_re.search(sentence) and re.search(r"occurrence", sentence, re.IGNORECASE)):
             continue
-        match = _ATTRIBUTION_RE.search(sentence)
+        # Emphasis, links and runs of white space (a doubled or non-breaking
+        # space) do not hide a word of the list.
+        match = _ATTRIBUTION_RE.search(" ".join(visible_text(sentence).split()))
         if match:
             issue(
                 "occurrence-attribution",

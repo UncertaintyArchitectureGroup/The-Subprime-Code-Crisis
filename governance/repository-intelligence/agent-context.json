@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "3275f95004b798db2c073d9846e642bb8b9f43ad98a92ad3ebc105b6998da4d8",
+    "digest": "c1abbfe558e96929c785dedee5903a8067eba0ecef9780200362eed7b67d350f",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "7aace18f1a68a825e8e94330d69d475c8eff294846faa59bc0fbd7aee963f624"
+        "sha256": "0e26bfedb7b25bea8591f29ffa11d3a3bccabfc90cbecdc7e8ea2b8e6577b321"
       },
       {
         "path": "CITATION.cff",
@@ -817,7 +817,7 @@
       {
         "path": "governance/hypothesis-evaluation.md",
         "identity_mode": "content",
-        "sha256": "3167f67234307942be92d1fbce8cbf768f781bbcd2fac353643502e788cd6010"
+        "sha256": "90f0961be9d7612ad46f939640fdc06b3c7a0f00d3ab0f1a6706cb08338016ac"
       },
       {
         "path": "governance/independent-review.md",
@@ -2552,7 +2552,12 @@
       {
         "path": "governance/reviews/issue-236-2026-12-27-method-rules-v3-implementation.md",
         "identity_mode": "content",
-        "sha256": "b351c2fafcdeb1542222e15edba2f623b7a4396eb1c5b48a6e7f19be63f52be3"
+        "sha256": "2c23c84485b5ea01b78e3e277e14c502f0fbeceb5d315fa59eb1f61978b63071"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-27-method-rules-v3-review-1.md",
+        "identity_mode": "content",
+        "sha256": "ec3cfe7bd32680d31de35ad5189b88141dce0ae0384e7712604b76307f487e0b"
       },
       {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
@@ -4057,12 +4062,12 @@
       {
         "path": "tests/repository_validator/test_relabelled_matrix.py",
         "identity_mode": "content",
-        "sha256": "5cfe9d6d556f934caf45e689d156a9a29a28016ce85a6a1391894386defdad95"
+        "sha256": "a0ae19bdb4281479e2ca115dbf362c3b5a5c47aacaadb02da5272a776dac7729"
       },
       {
         "path": "tests/repository_validator/test_validator.py",
         "identity_mode": "content",
-        "sha256": "6ac84a0c2176bf697bb1f8df5d09f71d033ca76929648c6d5140d95c03bff40c"
+        "sha256": "09a5d6f2b7cee653f21b098c044ff6d441fbc2574fae29d8f13e5c7a4763767e"
       },
       {
         "path": "tests/test_agent_harness.py",
@@ -4097,7 +4102,7 @@
       {
         "path": "tests/test_rating_compare.py",
         "identity_mode": "content",
-        "sha256": "d443bc7d3e8eddcca4374ff206ded453b1c1100b6271a9d429ec4bd9ad769e26"
+        "sha256": "4caab4ce7369fae7a52cb40e9033e4520b1384a1ccaefae21c33c3f7a1666925"
       },
       {
         "path": "tests/test_repository_gate.py",
@@ -4172,7 +4177,7 @@
       {
         "path": "tools/rating_compare.py",
         "identity_mode": "content",
-        "sha256": "0b26a5dc79a53e510e12e16eae2d1112873ae03fca43b1e3d3ec7d8ab254a3a9"
+        "sha256": "0c30aa4e59397156b0ac1876b59a046d1b40e7b6444b73aae6feb24cd3e6d6b2"
       },
       {
         "path": "tools/repository_gate.py",
@@ -4202,12 +4207,12 @@
       {
         "path": "tools/repository_validator/derived_verdict.py",
         "identity_mode": "content",
-        "sha256": "97dd32576ca7f5266734e9fd6b639f7848e1eecd893145b71c380206ed5d0a93"
+        "sha256": "e04767682fe21b69c576660fb01e275081287e36c555610598c0335a699673a0"
       },
       {
         "path": "tools/repository_validator/evidence_matrix.py",
         "identity_mode": "content",
-        "sha256": "c24a72d3f1c3c61e94cc0e8a3b86d4abb4fbe9ecf2099658277d52c5532e2663"
+        "sha256": "646beb70fb39251c9fd96e973e24fb596063675a6648c7b24826534ff516cc78"
       },
       {
         "path": "tools/repository_validator/evidence_state.py",
@@ -9461,6 +9466,13 @@
     {
       "path": "governance/reviews/issue-236-2026-12-27-method-rules-v3-implementation.md",
       "title": "Issue #236: version 3 of the labelling rules — implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-27-method-rules-v3-review-1.md",
+      "title": "Issue #236: version 3 of the labelling rules — independent review 1",
       "instructions": [
         "AGENTS.md"
       ]

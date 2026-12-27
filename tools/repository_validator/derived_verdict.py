@@ -49,11 +49,19 @@ _RECORD_PATH_RE = re.compile(r"^governance/reviews/[A-Za-z0-9._/-]+\.md$")
 _DATE_RE = re.compile(r"^[0-9]{4}-[0-9]{2}-[0-9]{2}$")
 _DESIGN_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 # The field of the pre-registration template in which a record says whether it
-# was written before its evidence was assessed (governance/templates.md).
+# was written before its evidence was assessed (governance/templates.md). The
+# field may stand in a bulleted or numbered list item, a block quote, a table
+# row or plain text, and its name may carry emphasis.
 _WRITTEN_BEFORE_RE = re.compile(
-    r"^[ \t>]*(?:[-*+][ \t]+)?[*_`]*Written before assessing[*_`]*[ \t]*:(?P<value>.*)$",
-    re.IGNORECASE | re.MULTILINE,
+    r"^[ \t>]*(?:(?:[-*+]|[0-9]+[.)])[ \t]+)?(?:\|[ \t]*)?[*_`]*"
+    r"Written before assessing(?P<rest>.*)$",
+    re.IGNORECASE,
 )
+# A line that ends the paragraph or list item of the field: the next list
+# item, a heading or a table row. A blank line ends it too.
+_NEXT_UNIT_RE = re.compile(r"^[ \t>]*(?:(?:[-*+]|[0-9]+[.)])[ \t]+|#|\|)")
+# Punctuation and marks that may stand between the field's name and its answer.
+_ANSWER_LEAD = "*_`:|?\"'\u201c\u201d( \t"
 # Verbs that state an established result. Under E8 they are reserved for
 # certainty High, in present and past forms; "not", "no", "never" or "n't"
 # directly before them is a negation.
@@ -111,12 +119,26 @@ def record_says_results_seen(text: str) -> bool:
     begins with "retrospective" or contains "results already seen", the two
     forms of the template's own answer (#236).
 
-    A file that holds several parts answers the field once for each; one such
-    answer is enough, so the check fails closed for a file that mixes a
-    retrospective part with one written in advance.
+    The answer is read to the end of the paragraph or list item of the field,
+    so it may begin on the next line or wrap. A file that holds several parts
+    answers the field once for each; one such answer is enough, so the check
+    fails closed for a file that mixes a retrospective part with one written
+    in advance. It also fails closed for an answer that uses the words
+    "results already seen" to deny them. An answer in another paragraph than
+    the field, and a record without the field, are not seen.
     """
-    for match in _WRITTEN_BEFORE_RE.finditer(text):
-        value = match.group("value").strip().strip("*_`\"'\u201c\u201d ").lower()
+    lines = text.splitlines()
+    for index, line in enumerate(lines):
+        match = _WRITTEN_BEFORE_RE.match(line)
+        if not match:
+            continue
+        parts = [match.group("rest")]
+        for following in lines[index + 1:]:
+            inner = following.strip(" \t>")
+            if not inner or _NEXT_UNIT_RE.match(following):
+                break
+            parts.append(inner)
+        value = " ".join(" ".join(parts).split()).lstrip(_ANSWER_LEAD).lower()
         if value.startswith("retrospective") or "results already seen" in value:
             return True
     return False
@@ -244,21 +266,31 @@ def validate_derived(
             else:
                 if fields["record"] != "retrospective":
                     check_path(fields["record"], line, "pre-registration record")
-                    record_text = (
-                        read_text(fields["record"])
-                        if occurrence
+                    # Rule 4 of *Occurrence parts* (#236): the record of an
+                    # occurrence part is read. A path that is malformed or
+                    # missing is reported above and not read.
+                    if (
+                        occurrence
                         and read_text is not None
                         and _RECORD_PATH_RE.fullmatch(fields["record"])
-                        else None
-                    )
-                    if record_text is not None and record_says_results_seen(record_text):
-                        issue(
-                            "derived-verdict-preregistration",
-                            f"the record {fields['record']} says that its results "
-                            "were already seen; an occurrence part then writes "
-                            "'record: retrospective' on this line",
-                            line,
-                        )
+                        and (path_exists is None or path_exists(fields["record"]))
+                    ):
+                        record_text = read_text(fields["record"])
+                        if record_text is None:
+                            issue(
+                                "derived-verdict-record-invalid",
+                                f"the pre-registration record {fields['record']} "
+                                "cannot be read inside the repository",
+                                line,
+                            )
+                        elif record_says_results_seen(record_text):
+                            issue(
+                                "derived-verdict-preregistration",
+                                f"the record {fields['record']} says that its results "
+                                "were already seen; an occurrence part then writes "
+                                "'record: retrospective' on this line",
+                                line,
+                            )
                 if not _valid_date(fields["date"]):
                     issue("derived-verdict-record-invalid", "date must be YYYY-MM-DD", line)
                 if graded and fields["post hoc"] != "none" and "risk of bias" not in downgrades:

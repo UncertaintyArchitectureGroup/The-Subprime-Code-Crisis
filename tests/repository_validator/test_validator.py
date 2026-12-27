@@ -356,6 +356,8 @@ class ValidatorTests(unittest.TestCase):
         for answer, expected in (
             ("the search of 2026-12-30", []),
             ("retrospective: results already seen.", ["derived-verdict-preregistration"]),
+            # A record that exists and is not readable text is reported.
+            (None, ["derived-verdict-record-invalid"]),
         ):
             with TemporaryDirectory() as directory:
                 root = Path(directory)
@@ -365,12 +367,56 @@ class ValidatorTests(unittest.TestCase):
                     register, encoding="utf-8"
                 )
                 (root / "governance/reviews").mkdir(parents=True)
-                (root / "governance/reviews/pre.md").write_text(
-                    f"# Pre-registration\n\n- Written before assessing: {answer}\n",
-                    encoding="utf-8",
-                )
+                if answer is None:
+                    (root / "governance/reviews/pre.md").write_bytes(b"\xff\xfe\x00")
+                else:
+                    (root / "governance/reviews/pre.md").write_text(
+                        f"# Pre-registration\n\n- Written before assessing: {answer}\n",
+                        encoding="utf-8",
+                    )
                 issues = RepositoryValidator(root, make_contract()).validate()
                 self.assertEqual([issue.code for issue in issues], expected, answer)
+
+    def test_validator_reports_an_occurrence_record_outside_the_repository(self) -> None:
+        # Independent review 1 of version 3, point 2: a path that leaves the
+        # repository names a file that exists, the file is not read, and the
+        # part does not pass in silence.
+        register = (
+            "### COD-1 — Example card\n\nProse.\n\n"
+            "**Evidence matrix — COD-1 (occurrence: a count; one firm) — verdict: Open**\n\n"
+            "| Source | Direction | Reason | Strength | Independence family |\n"
+            "| --- | --- | --- | --- | --- |\n"
+            "| P-2026-01 | Consistent | denominator-undefined | Weak | example |\n\n"
+            "**Assessment —** direction: Open · certainty: Not assessed · derived: yes\n\n"
+            "**Pre-registration —** record: governance/reviews/../../../outside.md "
+            "· date: 2026-12-27 · post hoc: none\n\n"
+            "**Coherence —** supports: 0/0 · consistent: 1/1 · against: 0/0 · null: 0 "
+            "· not informative: 0 · blocked by: denominator-undefined ×1\n\n"
+            "This does not say that AI use caused the change.\n\n"
+            "### Occurrence, not cause\n\n"
+            "| Hypothesis | Outcome | Verdict | Direction | Certainty | Downgrades | Triangulated "
+            "| Supporting families | Test type | What would change it |\n"
+            "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n"
+            "| COD-1 (occurrence: a count; one firm) | A count | Open | Open | Not assessed "
+            "| — | — | 0 | — | A defined denominator |\n"
+        )
+        with TemporaryDirectory() as directory:
+            outer = Path(directory)
+            root = outer / "repo"
+            root.mkdir()
+            self._write_fixture(root, registry_text())
+            (root / "report/appendices").mkdir(parents=True)
+            (root / "report/appendices/mechanism-hypotheses.md").write_text(
+                register, encoding="utf-8"
+            )
+            (root / "governance/reviews").mkdir(parents=True)
+            (outer / "outside.md").write_text(
+                "- Written before assessing: the search of 2026-12-30\n", encoding="utf-8"
+            )
+            issues = RepositoryValidator(root, make_contract()).validate()
+            self.assertEqual(
+                [issue.code for issue in issues], ["derived-verdict-record-invalid"]
+            )
 
     def test_validator_does_not_read_a_record_outside_the_repository(self) -> None:
         with TemporaryDirectory() as directory:
@@ -383,6 +429,13 @@ class ValidatorTests(unittest.TestCase):
             self.assertEqual(validator._read_text("governance/reviews/pre.md"), "inside\n")
             self.assertIsNone(validator._read_text("governance/reviews/../../../outside.md"))
             self.assertIsNone(validator._read_text("governance/reviews/absent.md"))
+            # A link inside the repository that points outside it is not read.
+            (root / "governance/reviews/link.md").symlink_to(outer / "outside.md")
+            self.assertTrue((root / "governance/reviews/link.md").is_file())
+            self.assertIsNone(validator._read_text("governance/reviews/link.md"))
+            # Nor is a file that is not UTF-8 text.
+            (root / "governance/reviews/binary.md").write_bytes(b"\xff\xfe\x00")
+            self.assertIsNone(validator._read_text("governance/reviews/binary.md"))
 
     def test_valid_dataset_fixture_passes(self) -> None:
         with TemporaryDirectory() as directory:

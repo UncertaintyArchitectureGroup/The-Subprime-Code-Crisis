@@ -201,7 +201,13 @@ class RelabelledMatrixTests(unittest.TestCase):
             "· not informative: 1 · blocked by: —"
         )
         self.assertEqual(codes(card(row, OPEN_LINE, [PRE, coherence]) + OPEN_SUMMARY), [])
-        self.assertEqual(len(NOT_INFORMATIVE_CODES), 6)
+        # The tuple is in the order of precedence the playbook gives for a row
+        # that more than one code fits.
+        self.assertEqual(
+            NOT_INFORMATIVE_CODES,
+            ("no-measure", "no-exposure", "other-part", "mixed-results",
+             "null-imprecise", "outside-population"),
+        )
         # Still exactly one code, and a code is not a blocking reason.
         self.assertTrue(
             self.reason_codes(
@@ -537,8 +543,9 @@ class OccurrencePartTests(unittest.TestCase):
         text = self.occurrence() + occurrence_summary("Provisional support", "Low", "imprecision")
         self.assertIn("derived-verdict-preregistration", codes(text, {path: seen}))
         self.assertEqual(codes(text, {path: before}), [])
-        # A record that cannot be read, or no reader at all, raises nothing here.
-        self.assertEqual(codes(text, {}), [])
+        # A record that exists and cannot be read inside the repository is
+        # reported; without a reader the check is skipped.
+        self.assertEqual(codes(text, {}), ["derived-verdict-record-invalid"])
         self.assertEqual(codes(text), [])
         # The word on the line is what the rule asks for; the record is then
         # not read, and the part names ``risk of bias``.
@@ -570,6 +577,17 @@ class OccurrencePartTests(unittest.TestCase):
         seen = "- Written before assessing: retrospective: results already seen.\n"
         text = card(ROWS, OPEN_LINE, [PRE, ROWS_COHERENCE]) + OPEN_SUMMARY
         self.assertEqual(codes(text, {"governance/reviews/pre.md": seen}), [])
+        # Nor is the record of a causal part read at all.
+        self.assertEqual(codes(text, {}), [])
+
+    def test_missing_record_of_an_occurrence_part_is_reported_once(self) -> None:
+        # A path that does not exist is reported as missing, and the reader is
+        # not asked for it.
+        absent = PRE.replace("pre.md", "absent.md")
+        text = self.occurrence(lines=[absent, OCC_COHERENCE]) + occurrence_summary(
+            "Provisional support", "Low", "imprecision"
+        )
+        self.assertEqual(codes(text, {}), ["derived-verdict-record-missing"])
 
     def test_what_a_record_says_about_itself(self) -> None:
         for text in (
@@ -578,13 +596,31 @@ class OccurrencePartTests(unittest.TestCase):
             "* **Written before assessing:** retrospective",
             "> - Written before assessing: no; results already seen",
             "Written before assessing: \"retrospective: results already seen\"",
+            # The answer is read to the end of the field's paragraph or list
+            # item (independent review 1, point 1).
+            "- Written before assessing:\n  retrospective: results already seen",
+            "- Written before assessing: no. The results\n  already seen are listed below.",
+            "1. Written before assessing: retrospective",
+            "2) Written before assessing: retrospective",
+            "| Written before assessing | retrospective: results already seen |",
+            "- Written before assessing: (retrospective)",
+            "> - Written before assessing:\n>   retrospective",
+            "WRITTEN BEFORE ASSESSING: RETROSPECTIVE",
+            # Fails closed: the words are there, although the answer denies them.
+            "- Written before assessing: no results already seen",
         ):
             self.assertTrue(record_says_results_seen(text), text)
         for text in (
             "- Written before assessing: the search of 2026-12-30; sources P-2026-50 to 55",
             "- Written before assessing: yes. No result was seen.",
             "This record is not retrospective.",
+            "- Written before assessing: this is not retrospective",
             "",
+            # Not seen: an answer in another paragraph than the field, the
+            # next list item, and a mention of the field inside a sentence.
+            "- Written before assessing:\n\nretrospective",
+            "- Written before assessing: the search of 2026-12-30\n- Retrospective parts: none",
+            "The field Written before assessing: retrospective is the template's.",
         ):
             self.assertFalse(record_says_results_seen(text), text)
         # One retrospective part in a file of several is enough: the check
@@ -619,6 +655,15 @@ class OccurrencePartTests(unittest.TestCase):
             "In the COD-1 occurrence part the count rose owing to adoption.",
             "The rise in the COD-1 occurrence part is attributable to adoption.",
             "The rise in the COD-1 occurrence part is\nattributable to adoption.",
+            # Capitals, emphasis and odd white space do not hide a word
+            # (independent review 1, points 3 and 7).
+            "AI use CAUSES the rise recorded in the COD-1 occurrence part.",
+            "In the COD-1 occurrence part the count rose Owing To adoption.",
+            "The rise in the COD-1 occurrence part is ATTRIBUTABLE TO adoption.",
+            "In the COD-1 occurrence part the count rose owing  to adoption.",
+            "In the COD-1 occurrence part the count rose *owing* to adoption.",
+            "In the COD-1 occurrence part the count rose owing\u00a0to adoption.",
+            "The rise in the COD-1 occurrence part is **attributable** to adoption.",
         ):
             text = self.occurrence(prose=phrase) + occurrence_summary(
                 "Provisional support", "Low", "imprecision"
