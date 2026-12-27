@@ -25,7 +25,7 @@ The cards and the maintainer's choices are in the maintainer's project thread. A
 - Recommended next action: points 1 to 4 and the rule 6 sentence of point 5.
 - Maintainer decision and date: "Approve all five", 2026-12-27, 17:00 UTC.
 - Accepted direction and rejected alternatives: the texts of draft 3 as they stand. Not taken: the alternatives above.
-- Independent-review outcome: not yet reviewed when this record was written. The work record says `Review unavailable` until a report is filed beside this file; this record is then completed in the commit that files it.
+- Independent-review outcome: round 1 on 2026-12-27, of head `ad0fb6a`, in two parts with separate scopes, run at the same time on two models: [part A](issue-236-2026-12-27-rule-fixes-review-1-part-a.md) (the rule text and the records, `claude-opus-5-6`) and [part B](issue-236-2026-12-27-rule-fixes-review-1-part-b.md) (the script and its tests, `claude-sonnet-5-6`). Both: `Corrections required`. What was corrected, and what goes to the maintainer, is under *Independent review*, below.
 
 ## What changed
 
