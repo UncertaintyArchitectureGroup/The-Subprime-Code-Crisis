@@ -30,7 +30,8 @@ independent review of this change is in its own record under
 - Files in scope: the brief of P-2026-12; its row in `evidence/SOURCES.md`
   (one summary sentence and the state cells); the HUM-3 card, its `state.toml`
   (`next_action`) and the gap-map paragraph on the HUM-3 occurrence part in
-  `research/hypotheses/register.md`; the built register; `CHANGELOG.md`;
+  `research/hypotheses/register.md`; after review 1, one sentence of
+  `research/hypotheses/nodes/REV.md`; the built register; `CHANGELOG.md`;
   `governance/memory.md`; this record; the review record or records; the work
   record; RI output.
 - Evidence review required: yes, for the corrected and added text of the brief.
@@ -56,9 +57,9 @@ independent review of this change is in its own record under
   `315b8ff2abff5a35776e7916cb313166b4427a1c` (23 October 2026, 18:04:13 UTC) and
   the head (1 December 2026, 00:57:27 UTC). All 14 files of the head were read
   in full: `README.md`, `reproduce.Rmd`, `.gitignore` and eleven scripts under
-  `R/`. The two earlier commits were read as differences, with three files that
-  exist only in the first commit: its `README.md`, `expected/paper_values.csv`
-  and `R/check_paper.R`.
+  `R/`. The two earlier commits were read as differences, with two files that
+  exist only in the first commit, `expected/paper_values.csv` and
+  `R/check_paper.R`, and that commit's `README.md`.
 - **Nothing was run.** The clone was treated as untrusted data: it was read
   with `git show` and text tools only, and no script of it was executed. The
   repository holds no data and no output, so no number could be reproduced.
@@ -90,26 +91,32 @@ the findings with locators. In short:
    averaged. The README maps §IV-C to both. At the head of the repository no
    file says which gives the printed 3.1×, 1.5× and 2.0×; a check file in the
    first commit, removed twelve minutes later, lists those three values under
-   the names of the first.
-3. **Rules in the two periods.** One function computes every month. The flags
-   for automated accounts and templated events are inputs; the code cannot show
-   how they were made.
+   the names of the first. On another row, 44.3 pull requests per developer,
+   the file's name does not fit the code and Figure 4 (point 6), so a name in
+   it is not proof of which computation gave a printed value.
+3. **Rules in the two periods.** In each computation the same statements
+   compute every month. The flags for automated accounts and templated events
+   are inputs; the code cannot show how they were made.
 4. **Counts and periods.** No number of reviewers is given for any month, in
    v4 or in the code. The ratio is given for one pair of periods; the code
    computes the monthly numbers from January 2024 and records only the ratios.
    No dated plan was found.
 5. **Figure 2.** By the code its series counts any AI-attribution label, on the
-   estimation sample, where v4 names the one label `created-by-ai`. The share
-   with that label is printed for the whole window (30.2%) and not for its end.
+   estimation sample, where v4 names the one label `created-by-ai`. The paper's
+   about 90% for that label is, by the code, the broader series; for the label
+   alone it prints the whole-window share (30.2%).
 6. **Outside the load ratio.** The coverage shares are on the estimation
    sample, and the volume and the pool company-wide. Figure 11 comes from
    regressions of its own, on another sample and another timing variable than
    Table VI. The comment outcome of Table I uses a column that, by the code's
    comment, includes automated comments. Where review timing starts in Tables
    IV and VI is not settled by the code. The printed 0.3 points is a coefficient
-   of a stacked model, not 5.3 − 4.8. The 44.3 and the 43.4 pull requests per
-   developer come from different computations; read off Figure 4 at 600 dpi,
-   the last point of the plotted line stands at about 43.4.
+   of a stacked model, not 5.3 − 4.8. For the 44.3 and the 43.4 pull requests
+   per developer the code holds three computations and does not show which gave
+   44.3: the removed check file puts 44.3 under a name whose computation should
+   give nearly the same April value as the one behind 43.4, and, read off
+   Figure 4 at 600 dpi, the last point of the line drawn from it stands at
+   about 43.4.
 
 ## What changed
 
@@ -138,12 +145,15 @@ the findings with locators. In short:
   estimation sample; `Last verified` 2026-12-27.
 - **The HUM-3 card**: a dated paragraph on the code; dated sentences in the
   premise text (one parenthesis), where the occurrence part is introduced (the
-  indicator), and in three bullets of the occurrence part; *Next*. Its
-  `next_action` follows.
+  indicator), and in three bullets of the occurrence part; a dated parenthesis
+  in the bullet on strength (after review 1); *Next*. Its `next_action`
+  follows.
 - **The gap map** (`research/hypotheses/register.md`): the paragraph on the
   HUM-3 occurrence part no longer says that the code has not been opened; the
-  route is now the monthly counts, which only the authors hold, or a second
+  route is now the monthly counts, which are not published, or a second
   setting.
+- **The REV card** (`research/hypotheses/nodes/REV.md`), after review 1: one
+  sentence now names the frames of the load and coverage figures.
 - The register is rebuilt from these files.
 
 ## What did not change, and why
@@ -181,6 +191,12 @@ the findings with locators. In short:
   REV cards, the system model**: read again; nothing in them rests on the
   corrected sentence, on the label behind Figure 2 or on the comment counts of
   this source. The REV card already says "organization-wide PR volume 3.1×".
+  After review 1 the sentence that follows it, which called the load and
+  coverage figures "organization-level series", names the two frames. The
+  card's phrases on the "organisation-level" cycle time follow v4's heading for
+  that series and are left, as is its dated account of the rating of
+  2026-12-20, which names the result as the rating record does (the brief's
+  table of uses has a row for each).
 
 ## Why Flow D, and why in one pull request
 
@@ -216,7 +232,7 @@ tracked text files:
 | COD-1 (two rows), COD-2, REV-1 (two rows), REV-2 (two rows) matrices | seven rows | basis unchanged; unchanged. For REV-1's review-process row see the brief's table of uses |
 | `research/hypotheses/HUM-3/card.md` and the generated register | prose | handoff table and premise text agree with the corrected numerator; dated additions made here |
 | `research/hypotheses/register.md` | gap-map paragraph | reworded here |
-| `research/hypotheses/nodes/COD.md`, `REV.md`; system model | prose | true of v4 and of the code where it applies; unchanged |
+| `research/hypotheses/nodes/COD.md`, `REV.md`; system model | prose | one sentence of `REV.md` now names the frames of the load and coverage figures (review 1, point 12); the rest is true of v4 and of the code where it applies and is unchanged |
 | `evidence/primary/2026-agarwal-spec-driven-development-practice.md` | dependence note | shared authorship; unchanged |
 | `governance/reviews/issue-236-2026-12-26-hum3-occurrence-preregistration.md`, `…-labelling.md`, `…-strength-rating.md` | merged records | carry the wrong sentence or reason from it; not changed (see above) |
 | `CHANGELOG.md`, `governance/memory.md` | dated history | new entries added |
@@ -228,25 +244,28 @@ no protocol change.
 ## Checks made by the author
 
 - **Quotes and numbers.** `tools/claim_check.py` on the changed brief against
-  the v4 text alone: quotes 81 found and 43 not found; numbers 517 found and 9
-  not found. The 43 are the 28 quotations from the code and the 15 quotations
-  from v3 in the differences section (the same 15 as before the change); the 9
-  are the 8 values of v3 in that section (the same 8 as before) and one value
-  from the removed check file. Before the change: quotes 65 and 15, numbers 412
-  and 8. Every quotation that the brief attributes to v4 is found in the v4
-  text.
+  the v4 text alone, after the corrections that followed review 1: quotes 82
+  found and 44 not found; numbers 531 found and 9 not found. The 44 are the 29
+  quotations from the code and the 15 quotations from v3 in the differences
+  section (the same 15 as before the change); the 9 are the 8 values of v3 in
+  that section (the same 8 as before) and one value from the removed check
+  file. At the head that review 1 read: quotes 81 and 43, numbers 517 and 9.
+  Before the change: quotes 65 and 15, numbers 412 and 8. Every quotation that
+  the brief attributes to v4 is found in the v4 text.
 - **Quotes from the code.** The same tool against one text made of the v4 text,
-  the 14 files of the head, the three files that exist only in the first commit
-  and the three commit messages (285,941 bytes; SHA-256
-  `2cddb0abf79469e52b349be2ed80bd71d2e12b65bd7e125d4376b6ea7c4c1e9b`): quotes
-  109 found and 15 not found (the v3 quotations); numbers 518 found and 8 not
-  found (seven v3 values, and the 2.3 of the removed check file, which the tool
-  does not find in the comma-separated row `rq1.stayers_ratio,2.3,0.05`; read by
-  eye there and in v3). This text is not an original; it exists so that the
-  tool can find a quotation in the code.
-- **Locators.** The brief has 91 distinct locators of the form file and lines.
-  A script printed the lines of each at commit `eb565755`; all are in range,
-  and each was read beside the sentence that cites it.
+  the 14 files of the head, three files of the first commit (the two that exist
+  only there and its `README.md`) and the three commit messages (285,941 bytes;
+  SHA-256 `2cddb0abf79469e52b349be2ed80bd71d2e12b65bd7e125d4376b6ea7c4c1e9b`):
+  quotes 111 found and 15 not found (the v3 quotations); numbers 532 found and
+  8 not found (seven v3 values, and the 2.3 of the removed check file, which
+  the tool does not find in the comma-separated row
+  `rq1.stayers_ratio,2.3,0.05`; read by eye there and in v3). At the head that
+  review 1 read: quotes 109 and 15, numbers 518 and 8. This text is not an
+  original; it exists so that the tool can find a quotation in the code.
+- **Locators.** The brief has 110 distinct locators of the form file and lines
+  (91 at the head that review 1 read). A script printed the lines of each at
+  commit `eb565755`; all are in range, and each was read beside the sentence
+  that cites it.
 - **Rule 5.** The nine quotations of rule 5 in the brief's table were compared
   with `governance/hypothesis-evaluation.md` by script; all are exact.
 - **Counts.** Eleven matrix rows cite the source (HUM-3 four, COD three, REV
@@ -265,6 +284,74 @@ no protocol change.
   Results are in the pull request. Until the work record says `Confirmed`, the
   gate is expected to fail on that one point.
 
+## Independent review 1 and the corrections (2026-12-27)
+
+Review 1 (`claude-sonnet-5-6`, clean session, head `d6dc310`;
+[report](issue-236-2026-12-27-p-2026-12-code-reading-review-1.md), filed as
+returned) gave `Corrections required`: four material points and twelve
+non-material ones. It confirmed the corrected sentence and found no matrix row,
+label, strength or mark wrong.
+
+Each point was checked against v4 and the code before it was applied, and so
+was every sentence the reviewer proposed. All sixteen were applied. The table
+says where, and how the applied text differs from the reviewer's words.
+
+| Point | Applied in | Difference from the reviewer's words |
+| --- | --- | --- |
+| M1: properties of the first computation stated for both | Brief, *Rules in the two periods* and *Counts and units*; `CHANGELOG.md`; finding 3 above | One clause added: the flag for templated events is an input of the first computation only; the second does not use it (`R/03_rq3.R:40`, `R/data_layer.R:76-77`) |
+| M2: the card's lead on rules in the two periods | HUM-3 card | None |
+| M3: the share with the `created-by-ai` label at the end | Brief (three places); HUM-3 card (two); `CHANGELOG.md`; `governance/memory.md`; finding 5 above | In the *Repository reading* on Figure 2 the upper limit is also stated on a condition: that the figure was drawn as the published code draws it |
+| M4: 44.3 against 43.4, and the check file | Brief: the throughput bullet, the bullet on 44.3 against 43.4, a new bullet under *Which computation gives the printed numbers*, the limitations bullet; a clause in the HUM-3 card and in `CHANGELOG.md`; findings 2 and 6 above | Four, below the table |
+| 1: the registry summary was not "corrected" | `CHANGELOG.md`; work record (`primary_flow`, `changelog.reason`) | "names both frames" in place of "the frame of each figure": the summary holds other figures |
+| 2: differences from the report | Decision 6 and *For the maintainer to weigh*, item 1 | The list also holds the points added after review 1 |
+| 3: two files exist only in the first commit | *What was read* and *Checks made by the author* | None |
+| 4: Figure 9 takes the mean | Brief, *Periods, baselines and measures reported* | Locator `R/04_figures.R:500-502` added |
+| 5: one series "in Figure 4" | Brief, *Research question, design and population* | Two bullets added under *Frames of the other series*: the token spend of Figure 13, which the reviewer named, and the 90th-percentile cycle time of Figure 12, read for point 12 |
+| 6: two items missing between the paper and its code | Brief, *Limitations, conflicts and external validity* | Placed inside the list, beside the items they extend |
+| 7: "the size of the reviewer pool" | Brief, *Source strength*, measurement item | None |
+| 8: "which only the authors hold" | Gap map; *What changed* above | None |
+| 9: the rule proposal before HUM-3 is labelled again | HUM-3 card (*Next*), `state.toml`, `governance/memory.md`; item 4 below | None |
+| 10: the denominator judgment predates the code reading | HUM-3 card, bullet on strength | None |
+| 11: an inference before its marker | Brief, *Rules in the two periods* | None |
+| 12: "organization-level" for the coverage figures | `research/hypotheses/nodes/REV.md`, register rebuilt; the brief's table of uses and audit bullet; trace above | The reviewer's words. Five more phrases were read and left, each with a row in the brief's table of uses |
+
+**M4, the four differences.**
+
+1. The reviewer's sentence said that the check file's row for 44.3 "names the
+   frame of the first computation". The row's name is recorded beside the three
+   names of the first computation, but from the estimation-sample frame, where
+   the first computation uses the company-wide one (`R/figure_data.R:176`,
+   `R/figure_data.R:180-184`). The brief says that.
+2. The three computations of the mean are lettered (a) to (c): "the first" and
+   "the third" could be read as computations of the reviewer pool.
+3. "They should agree" is written for April 2026 and as "nearly the same
+   value", with two edge cases: the inclusion rule, which the reviewer named,
+   and Table XII's restriction to developer-months with an activity event in
+   the month (`R/05_supplement.R:132-133`), found on checking. The statement
+   was also checked at the first commit, to which the check file belongs: the
+   lines are the same there.
+4. The addition under *Which computation gives the printed numbers* is a bullet
+   of its own. The HUM-3 card and `CHANGELOG.md` gained a clause that the
+   reviewer did not ask for, so that neither states the tie to the first
+   computation more firmly than the brief does.
+
+**Point 12, the phrases left.** `nodes/REV.md` has "organization-level" or
+"organisation-level" in four more places and the system model in one. Three in
+the card and the one in the system model name the 90th-percentile cycle time,
+which v4 itself heads "Organization-Level Latency"; by the caption of Figure 12
+and by the code that series is on the estimation sample, and the brief now says
+so. The fifth is in a dated account of the strength rating of 2026-12-20 and
+names the result as the merged rating record does. The HUM-3 card's handoff
+table calls the volume series organisation-level, which agrees with the
+corrected numerator.
+
+**Not changed after review 1.** No matrix row, direction, reason, strength,
+checklist mark, state or date.
+
+The corrections change the head, so the proposal of `Verified` needs a
+`Confirmed` review of the new head on 2026-12-27 (UTC). That outcome is in its
+own record.
+
 ## Decisions of the author, for the reviewer
 
 1. Same-PR final verification, with `Reviewed brief` kept (above).
@@ -280,20 +367,38 @@ no protocol change.
 5. Statements marked *Repository reading* are the author's inferences from the
    code, not statements of the authors: the plotted share as an upper limit on
    the `created-by-ai` share, and the shorter time that pull requests of late
-   April 2026 had to collect review events.
-6. Against the report in the issue, the change differs in one point: the
-   report said that the source "is reset to `Needs re-verification` and
-   verified again after independent review". The reset and the verification are
-   in one pull request here, by the path named above.
+   April 2026 had to collect review events. After review 1 the first is stated
+   on the condition that the figure was drawn as the published code draws it,
+   and the second for the first computation only.
+6. Against the report in the issue, the change differs in these points:
+   - the report said that the source "is reset to `Needs re-verification` and
+     verified again after independent review"; the reset and the verification
+     are in one pull request here, by the path named above;
+   - the report proposed to record its table by rival in the brief; the brief
+     records the findings by measurement question, and a table in *Hypothesis
+     cards this source bears on* points from each rival of rule 5 to the
+     headings (decision 3);
+   - the registry summary is edited, where the report said only that the
+     registry row does not rest on the corrected sentence;
+   - the brief records what the code shows on the comment outcomes of Tables I
+     and IV and on 44.3 against 43.4 pull requests per developer, which the
+     report did not name;
+   - the card's *Next* and its `next_action` are edited, where the report named
+     the card's occurrence text and one sentence of its premise text;
+   - after review 1: one sentence of the REV card is edited, where the report
+     said that the REV card does not rest on the corrected sentence; and the
+     brief gives the frames of two more series (Figures 12 and 13).
 
 ## For the maintainer to weigh
 
 None of these blocks the pull request.
 
-1. The brief records more than the approved step names: the frames of the
-   series, the three discrepancies, the comment counts, the start of review
-   timing and the reading of Figure 4. Each is a finding of the same reading
-   and is in the brief with locators.
+1. The change does more than the approved step names. The brief records the
+   frames of the series, the three discrepancies, the comment counts, the start
+   of review timing and the reading of Figure 4; each is a finding of the same
+   reading and is in the brief with locators. Outside the brief, the registry
+   summary names two frames, one sentence of the REV card does, and the HUM-3
+   card's *Next* and `next_action` are brought up to date (decision 6).
 2. The question on the open decision card, whether to draft a request to the
    authors for the monthly counts. By rule 5 the evidence has to be in the
    registered source or its published supplement or code, so a private reply
@@ -302,6 +407,13 @@ None of these blocks the pull request.
    (+0.181) rests on timing columns whose start the code does not settle; the
    total cycle time (+0.202) does not depend on it.
 4. Steps 3 and 4 of #236 follow: the split of the HUM-3 remedy part, as its own
-   proposal; a dated entry in each of the two HUM-3 pre-registration records;
-   the script for the labellers' copies; the four HUM-3 matrices labelled again
-   in full.
+   proposal; the short rule proposal on points M1 to M3 of review 1 of version
+   3; a dated entry in each of the two HUM-3 pre-registration records; the
+   script for the labellers' copies; the four HUM-3 matrices labelled again in
+   full.
+5. From review 1 of this change: step 4 may rate the strength of the occurrence
+   row again. Rule 6 of *Occurrence parts* turns on whether the source defines
+   the denominator, the code holds two counting rules for it, and both raters
+   named `Moderate` as the alternative. Nothing is rated here.
+6. Every author, labeller, rater and reviewer of this change is a Claude model.
+   No model outside the family checked it.

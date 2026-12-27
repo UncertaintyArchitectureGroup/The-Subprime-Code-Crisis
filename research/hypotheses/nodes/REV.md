@@ -66,8 +66,9 @@ Table IV estimate is a per-PR regression on a non-randomized label. He et al.
 alone report per-reviewer load: organization-wide PR volume 3.1× against a
 reviewer pool 1.5× over a January–April 2025 baseline, so load per reviewer
 about 2.0×, and substantive human review falling from about 39% to about 21% of
-PRs. These load and coverage figures are descriptive organization-level series: the
-authors "report them descriptively rather than model them". PR volume is total
+PRs. These load and coverage figures are descriptive series (the load on the
+company's pull requests, coverage on the estimation sample): the authors "report
+them descriptively rather than model them". PR volume is total
 volume, not volume attributed to AI. Per-reviewer load therefore rests on
 one family and one descriptive series. Two weak families agree in direction:
 Faros's within-team telemetry (review time +91%, average PR size +154%) and the

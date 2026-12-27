@@ -1026,7 +1026,7 @@ review 1 resolved the row as blocked by all four. The statistical code that
 the authors of that source link was read on 2026-12-27: it holds two
 computations of the reviewer pool, which differ, and no counts, and the row
 keeps its label until every row is labelled again (#236, step 4). Route:
-the monthly counts behind the ratio, which only the authors hold, or a second
+the monthly counts behind the ratio, which are not published, or a second
 setting that reports the measure.
 
 | Hypothesis | Outcome the hypothesis needs | Rows: Supports / Weakens / Consistent / Not informative | Strongest test from public evidence | What the public evidence cannot tell apart | Route |
