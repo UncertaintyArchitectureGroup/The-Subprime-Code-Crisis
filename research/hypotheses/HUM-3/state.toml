@@ -6,5 +6,5 @@ owning_issue = 177
 # Workflow fields: set by the hypothesis-steward when it next works on this hypothesis.
 # review_rounds is added once a review round is recorded.
 stage = "review"
-next_action = "#236: the maintainer's decisions on the pilot's open questions: the five split remedy rows, the rule gaps of both halves, and whether an undefined denominator blocks an occurrence row"
+next_action = "#236: the split of the remedy part (its own proposal), the short rule proposal on points M1 to M3 of review 1 of version 3 with the open question of the measurement mark for the load ratio of P-2026-12, a dated entry in each of the two pre-registration records, then the four matrices labelled again in full under version 3 of the rules"
 blocked_on = ""

@@ -2,15 +2,92 @@
 source_ids = ["P-2026-12"]
 evidence_review = "Reviewed brief"
 integration_audit = "Verified"
-last_verified = "2026-12-25"
-verification_id = "issue-177-2026-12-25-p-2026-12-verification-review"
+last_verified = "2026-12-27"
+verification_id = "issue-236-2026-12-27-p-2026-12-code-reading-review"
 independent_review = "Confirmed"
 current_use = ["REFERENCES.md", "report/appendices/mechanism-hypotheses.md"]
 +++
 
 # He et al.: an enterprise "2×" mandate, AI adoption and review load
 
-## Final verification proposal — 2026-12-25, #177 (HUM-3)
+## Final verification proposal — 2026-12-27, #236 (step 2): the authors' code read
+
+This section supersedes the state sentences of the dated sections below.
+
+- **Trigger.** The source is unchanged: the arXiv listing, read again on
+  2026-12-27, gives v4 (1 December 2026) as the latest version. What changed is
+  this brief. The statistical code that v4 links was read for the first time,
+  under step 2 of
+  [#236](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236),
+  and that reading showed one sentence of the brief to be wrong. A change to a
+  brief that repository text relies on, with the source unchanged, is Flow D.
+  The findings went to the maintainer first
+  ([report](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236#issuecomment-8119750270)).
+- **Corrected.** The numerator of the review-load ratio. From 2026-12-25 the
+  brief said that it was the non-bot PRs per month *of the estimation sample*.
+  By the caption of Figure 4 and by the code it is the company-wide count
+  (*Review load per reviewer*). The summary in the registry row now names that
+  frame, and the frame of the coverage shares. Review 2 of this change found a
+  second sentence to correct. Under *How reviewers were counted* the brief said
+  that no rule was found in v4 beyond the words "developers acting as reviewers",
+  and it left out v4's sentence on which review events are treated as automated
+  (§III-B, p. 4). That sentence is now quoted, with what each computation in the
+  code does with it.
+- **Added.** The section *The statistical code linked by the authors*: the two
+  computations of the reviewer pool and the load ratio; what the code gives and
+  does not give on rules, counts, periods and measures; the label and the frame
+  behind Figure 2; the frames of the other series; and what the code shows
+  about three discrepancies inside the paper. Under the findings, *Share of
+  AI-labelled PRs*, with the caption of Figure 2 and the paper's sentences on
+  the label, which the brief had not quoted. Pointers to these from the
+  findings, the derived calculations, the limitations and the HUM-3 section.
+- **Reworded, marks unchanged.** Two items of the strength checklist
+  (measurement validity; transparency of data, method or code).
+- **Not changed.** Every other finding, quotation, number and locator; the
+  version read; the judgments recorded for HUM-3, which are kept as written
+  with a dated note; every label, reason, strength and verdict in the register.
+- **States.** Evidence review stays **Reviewed brief**: the two sentences are
+  corrected here, and the corrected and added text is under the independent
+  review of this change. Integration audit is proposed as **Verified** with
+  `Last verified` 2026-12-27, in the same pull request as the change
+  ([same-PR final verification](../../governance/status-model.md#same-pr-final-verification);
+  [implementation record](../../governance/reviews/issue-236-2026-12-27-p-2026-12-code-reading-implementation.md)).
+  The proposal stands only if the independent review of the head that carries
+  it is `Confirmed` on that date (record
+  `governance/reviews/issue-236-2026-12-27-p-2026-12-code-reading-review.md`,
+  which is also the `verification_id`) and the pull request merges as a merge
+  commit. The front-matter value `independent_review = "Confirmed"` is part of
+  that proposal (the evidence-state check requires it with `Verified`). The
+  reset that Flow D asks for and the new verification are in one pull request:
+  no merged state of the source is `Needs re-verification` in between, and
+  until the merge `main` keeps `Verified` / 2026-12-25, which describes the
+  brief before this change. Reviews 1 and 2 of this change (heads `d6dc310`
+  and `1f04653`) were `Corrections required`
+  ([record 1](../../governance/reviews/issue-236-2026-12-27-p-2026-12-code-reading-review-1.md),
+  [record 2](../../governance/reviews/issue-236-2026-12-27-p-2026-12-code-reading-review-2.md)).
+  With two such outcomes the round limit applied. On 2026-12-27 (14:45 UTC) the
+  maintainer answered the decision card in words and took its first option,
+  "Correct, then a short review": the corrections are made and then reviewed
+  once more.
+  The corrections of both reviews are in the head that carries this proposal.
+  See *Independent review*.
+- **Uses found on 2026-12-27.** Those of 2026-12-25 and the occurrence part of
+  HUM-3, added on 2026-12-26: the registry row, the primary index line,
+  `REFERENCES.md`, the independence note in the P-2026-20 brief, and the
+  hypothesis register built from `research/hypotheses/` (eleven matrix rows in
+  HUM-3, COD-1, COD-2, REV-1 and REV-2, and prose in the HUM-3, COD and REV
+  cards, the system model and the gap map). Each was compared with v4 and,
+  where it depends on how a number was computed, with the code; see
+  *Repository locations using the source*.
+
+## Earlier state — 2026-12-25, #177 (HUM-3) final verification (history)
+
+*History, kept as written. The review it awaited was filed: `Confirmed` for head
+`cfbd738`
+([record](../../governance/reviews/issue-177-2026-12-25-p-2026-12-verification-review.md)),
+and the pull request (#234) merged on 2026-12-26 as a merge commit. The state it
+proposed, `Verified` / 2026-12-25, described the brief until the change of
+2026-12-27 (above).*
 
 This section supersedes the state sentences of the dated sections below.
 Evidence review is **Reviewed brief** and integration audit is proposed as
@@ -40,7 +117,7 @@ see *Independent review*.
 This section describes the rewrite and supersedes every state and
 current-version statement in the dated sections below it, which are history.
 Its *States* and *Review* paragraphs are history since the final verification
-proposal above.
+of 2026-12-25 (above).
 
 - **Trigger.** This brief was written from arXiv v3. arXiv v4 (1 December 2026)
   supersedes v3. Part B of the final independent review of
@@ -182,7 +259,7 @@ Vasilescu), Stanford University (Denisov-Blanch, Koyejo), Independent Researcher
   | v1 | Thu, 2 Jul 2026 09:03:32 | Not opened (the #111 screen read it) |
   | v2 | Tue, 27 Oct 2026 16:28:21 | Not opened |
   | v3 | Tue, 10 Nov 2026 00:29:06 | Whole PDF text, for the comparison |
-  | v4 | Tue, 1 Dec 2026 01:06:45 | Whole PDF text; Figures 4, 6, 7, 10 and 12 also as images |
+  | v4 | Tue, 1 Dec 2026 01:06:45 | Whole PDF text; Figures 4, 6, 7, 10 and 12 also as images. On 2026-12-27: Figure 2 as an image, and Figures 2 and 4 enlarged (rendered at 600 dpi) to read values off them |
 
   The PDFs carry the same dates for v3 and v4. Earlier texts of this repository
   gave "11 November 2026" for v3 and "3 July 2026" for the first submission; the
@@ -203,8 +280,25 @@ Vasilescu), Stanford University (Denisov-Blanch, Koyejo), Independent Researcher
   limited to data sharing; it did not participate in the analysis or writing, and no
   company employee is an author." (footnote 1, p. 3).
 - **Data and replication.** "The data analyzed in this study are proprietary and
-  cannot be shared." (Data Availability, p. 11). The statistical code is said to be
-  at github.com/CMUSTRUDEL/2x-mandate; it was not opened.
+  cannot be shared." (Data Availability, p. 11). "Our statistical analysis code is
+  at" github.com/CMUSTRUDEL/2x-mandate (the same paragraph). The code was not
+  opened for the rewrite of 2026-12-25; it was read on 2026-12-27.
+- **Code copy (2026-12-27).** A clone of `https://github.com/CMUSTRUDEL/2x-mandate`
+  made on 2026-12-27, when the remote head was
+  `eb565755e3c3d950639912aa19573035c0b13168`; the remote has one branch, `main`,
+  and no tags. Three commits: `a5f53539` and
+  `315b8ff2` (both of 23 October 2026, 12 minutes apart) and the head (committed
+  `2026-12-01T00:57:27Z`, nine minutes before v4 was submitted to arXiv; message
+  "Update analyses to match the revised paper"). The head has 14 files: a README,
+  eleven R scripts under `R/`, `reproduce.Rmd` and `.gitignore`. Every file was
+  read in full, and the two earlier commits were read as differences. Nothing was
+  run, and the repository holds no data and no output. Quotes from the code in
+  this brief were checked against the files and messages of those commits, not
+  against the PDF text; the
+  [implementation record](../../governance/reviews/issue-236-2026-12-27-p-2026-12-code-reading-implementation.md)
+  gives the counts.
+- **Version check, 2026-12-27.** The arXiv listing gives v4 as the latest version,
+  with the four submission times above, and no comment or journal reference.
 
 ## Research question, design and population
 
@@ -220,8 +314,11 @@ Vasilescu), Stanford University (Denisov-Blanch, Koyejo), Independent Researcher
   developers; 196,212 non-bot pull requests (PRs) in 364 active repositories;
   30.2% of the PRs carry the `created-by-ai` label. "Our estimation sample keeps the 564
   developers with at least three active months (451 adopters and 113
-  never-adopters)". The overview figures are computed on that sample (footnote 5,
-  p. 6).
+  never-adopters)". Footnote 5 (p. 6), attached to the per-developer increase, says:
+  "Like the other overview figures, this is computed on the estimation sample (the
+  564 developers with 3+ active months)." One series in Figure 4 is not on that
+  sample: its PR volume is company-wide by the caption (*Review load per
+  reviewer*).
 - **AI use (§III-C, p. 4).** Measured from tool logs: a month counts as AI use if
   it has at least one accepted Cursor line or any Claude Code lines or spend; "a
   later month with no recorded use counts as not using AI". Other tools leave no log.
@@ -258,8 +355,10 @@ calculations*.
 - **Raw growth.** "mean PRs per active developer rose from 21.2 in the pre-mandate
   baseline (January–April 2025) to 44.3 in April 2026, a 2.09× increase" (§IV-A,
   p. 6). Tables X and XII (p. 18–19) print 43.4 for April 2026, which is not
-  explained. The 246 developers active in both periods rose 2.15× (22.9 to 49.3;
-  p. 6).
+  explained in v4; the code computes this mean with and without repeated
+  developer-months and does not show which computation gave 44.3 (*The
+  statistical code linked by the authors*). The 246 developers active in both
+  periods rose 2.15× (22.9 to 49.3; p. 6).
 - **Merged PRs.** Per engineer, months without output included, merged PRs rose
   2.31× (footnote 6, p. 6). "Re-estimating Eq. 1 on merged PRs barely changes the
   adoption coefficient (+0.354 to +0.347), since the merge rate drifts down only
@@ -309,7 +408,8 @@ calculations*.
 
 - **Median PR size.** "Median PR size nearly doubled from the baseline to April 2026
   (35 to 61 lines)" (§IV-A, p. 7; Suppl. E-A, p. 18). This is a descriptive
-  before/after figure with no uncertainty. PRs of ten lines or fewer fell from 31%
+  before/after figure with no uncertainty; by the code it is the median over the
+  PRs of estimation-sample developers. PRs of ten lines or fewer fell from 31%
   to 22%.
 - **Developer-level models.** The size result depends on the model:
 
@@ -335,21 +435,66 @@ calculations*.
   bound (active days 14.1 to 15.2; off-hours activity 7% to 11%). "They do not show
   the value of the added code."
 
+### Share of AI-labelled PRs (§III-B, p. 3–4; Figure 2, p. 4)
+
+- **The label.** "Throughout the paper, we call PRs with this label AI-authored"
+  (§III-B, p. 3); the label is the company's `created-by-ai`. "The label is sparse
+  before the mandate" (p. 3) "and marks most PRs by the end of our window (Figure
+  2)." (p. 4).
+- **Figure 2 (p. 4).** Caption: "The share of AI-authored PRs climbs from near zero
+  to ∼90%, with the steepest rise after the Opus 4.5 release." The vertical axis is
+  "Share of AI PRs"; the figure has one point a month from January 2025 to April
+  2026 and prints 91% at its end. §IV-C cites it: "As AI-authored PRs grew to ∼90%
+  of the total (Figure 2)" (p. 8).
+- ***Read off the figure.*** About zero in January to April 2025 and about 3% in
+  May; about 15% in June 2025, the month of the mandate; between about 22% and 37%
+  from July to December 2025; about 58% in January 2026, 79% in February and 90%
+  in March.
+- **Over the whole window.** 30.2% of the 196,212 non-bot PRs carry the label
+  (Table V, p. 14). The only other values that v4 prints for the share of
+  AI-authored PRs are those of Figure 2 (above), and by the code that series
+  counts more than this label (next bullet).
+- **By the code** the series in Figure 2 counts a PR that has *any*
+  AI-attribution label, on the estimation sample. v4's text gives about 90% as
+  the share of PRs with the `created-by-ai` label (p. 3, p. 8), but by the
+  published code that number is the broader series, so it cannot be confirmed as
+  the share with that label; see *The statistical code linked by the authors*.
+
 ### Review load per reviewer
 
 - **The series (§IV-C, p. 8).** "PR volume grew 3.1× over the early-2025 baseline
   (Figure 4), while the pool of developers acting as reviewers grew only 1.5×, so the
   load per reviewer roughly doubled (2.0×)."
-- **What is divided by what.** The non-bot PRs per month of the estimation sample
-  (Figure 4; footnote 5), divided by the pool of
-  reviewers. The numerator includes PRs that got no human review, a share that
-  grew over the window (next heading), and PRs written without AI. It is PRs *per
-  available reviewer*, not PRs reviewed, and not lines.
-- **How reviewers were counted.** No rule was found in v4 beyond the words
-  "developers acting as reviewers", and no pool size is printed.
+- **What is divided by what.** The company's non-bot PRs per month, divided by the
+  pool of reviewers. The volume is company-wide: the caption of Figure 4 says
+  "while the companywide PR volume (gray area, right) grows 3.1×" (p. 6), and the
+  code takes it from all PRs not flagged automated, by month of creation (*The
+  statistical code linked by the authors*). The numerator includes PRs that got no
+  human review, a share that grew over the window (next heading), and PRs written
+  without AI. It is PRs *per available reviewer*, not PRs reviewed, and not lines.
+
+  *Corrected 2026-12-27 (#236).* From 2026-12-25 this bullet began: *The non-bot
+  PRs per month of the estimation sample (Figure 4; footnote 5), divided by the
+  pool of reviewers.* That was wrong. Footnote 5 is attached to the per-developer
+  increase, and the volume in Figure 4 is company-wide by its caption.
+- **How reviewers were counted.** v4 gives no rule for the pool beyond the words
+  "developers acting as reviewers", and prints no pool size. It does say which
+  review events it treats as automated: "We also mark a review event as automated
+  when its author is a flagged bot or its body matches a templated-tool pattern."
+  (§III-B, p. 4). It does not say whether the pool was counted with that rule.
+  The authors' code holds two computations of the pool, which differ, and no
+  counts; see *The statistical code linked by the authors*.
+
+  *Corrected 2026-12-27 (#236, after review 2 of the code reading).* From
+  2026-12-25 this bullet read: *No rule was found in v4 beyond the words
+  "developers acting as reviewers", and no pool size is printed.* It left out
+  v4's sentence on automated review events. So did the first wording of this
+  change, which review 2 read: *v4 gives no rule beyond the words
+  "developers acting as reviewers", and prints no pool size.*
 - **Period and uncertainty.** April 2026 against January–April 2025. No interval and
   no model. Read off Figure 4 (p. 6), most of the growth in volume comes after
-  January 2026.
+  January 2026; its right-hand axis gives total PRs a month, about 6 thousand in
+  January–April 2025 and about 19 thousand in April 2026.
 - **Per reviewer (§IV-C, p. 9; Figure 7, p. 8).** "the median reviewer's commented
   reviews stayed flat (∼3 per month) while their silent approvals roughly doubled
   (Figure 7), so most of the added load went to approvals without comment". Figure 7
@@ -377,6 +522,13 @@ calculations*.
   in June 2025.
 - Automated review "replaced part of human review rather than only adding to it"
   (p. 9).
+- **Frame.** The coverage shares are computed on the estimation sample. Footnote
+  5 (p. 6) says so of "the other overview figures", without listing them; Figure
+  10 is captioned "among non-bot PRs on the estimation sample" (p. 14); and by
+  the code the figure of the coverage shares (Figure 6) is one of the overview
+  figures and is drawn from the estimation-sample series (`R/04_figures.R:210-212`,
+  `R/04_figures.R:258-261`, `R/04_figures.R:349`). The volume and the reviewer
+  pool of the previous heading are company-wide.
 
 ### AI-labelled PRs under review (Table IV, p. 9; Table VI, p. 15)
 
@@ -398,9 +550,14 @@ calculations*.
 - These are elapsed times, not reviewing time. Late auto-approval "biases the measured
   effect toward zero" (p. 9).
 - Figure 11 (p. 15) labels review lead +23% and pickup +9%, where Table VI gives
-  about 20% and 15% (derived). The paper does not explain this.
+  about 20% and 15% (derived). The paper does not explain this; it says that
+  Figure 11 "visualizes the post-mandate column" of Table VI (Suppl. C-C, p. 15).
+  By the code they are two computations (*The statistical code linked by the
+  authors*).
 - By developer (Table I): average review time +0.111\* with adoption, −0.029 after
-  the mandate; average review comments +0.037 (p < 0.10) and +0.340\*\*\*.
+  the mandate; average review comments +0.037 (p < 0.10) and +0.340\*\*\*. By the
+  code, the comment outcome of Table I is not limited to human comments (the same
+  section).
 
 ### Cycle time of the organisation (Suppl. C-D, p. 15; Figure 12)
 
@@ -429,6 +586,307 @@ no uncertainty.
 - **Limits stated.** Both proxies "miss defects, incidents, and maintainability"
   (p. 9); "we cannot rule out quality costs" (§V-C, p. 10).
 
+## The statistical code linked by the authors
+
+*Read on 2026-12-27 (#236, step 2). Everything in this section comes from the code
+repository that v4 links, not from the PDF, unless a page of v4 is given. A locator
+such as `R/figure_data.R:62-65` is a file and its lines at commit `eb565755`.
+Nothing was run and the repository holds no data, so each statement says what the
+published code does; none is a result.*
+
+### What the code is, in the authors' words
+
+- It lets readers "see exactly how every table, figure, and in-text number is
+  computed" (`README.md:5`).
+- "No data is included" (`README.md:11`). A generator of synthetic data is
+  provided, and "The synthetic data exists only so the code can be run end to end"
+  (`README.md:16`).
+- Automated accounts and templated bot messages "are taken as given flags"
+  (`README.md:29`): the columns `is_automated`, `is_templated` and `is_generated`
+  of the input. "How automation is detected upstream is out of scope"
+  (`R/data_layer.R:19`).
+- "The paper reflects the actual research process; this code is a faithful but
+  deliberately simplified rendering of the statistical analyses built on top of
+  it." (`README.md:31-33`).
+
+So the code can show how a number is computed from the input tables. It cannot
+show any count, and it cannot show how the flags were made.
+
+### The reviewer pool and the load ratio: two computations
+
+v4 prints three numbers in §IV-C (p. 8): volume 3.1×, reviewer pool 1.5×, load
+2.0×. The code computes each twice. The README's table of results maps the row
+"Sec. IV-C review volume, reviewer pool, review shares, AI-PR size" to both
+places (`README.md:82`), and `R/run_all.R:44` and `R/run_all.R:53` list the
+paper label `sec:process` for the results of both.
+
+| | First: the end of `R/figure_data.R` | Second: section (3) of `R/03_rq3.R` |
+| --- | --- | --- |
+| PRs counted | PRs not flagged automated, created from January 2024 to April 2026, by any author and in any state, by month of creation (`R/figure_data.R:27-32`, `R/figure_data.R:72`, `R/figure_data.R:103`) | The same PRs (`R/data_layer.R:72-73`, `R/03_rq3.R:39`) |
+| Who is a reviewer in a month | An account, in the field `author`, with at least one review or comment event on one of the counted PRs created in that month. Events from accounts flagged automated, events flagged templated and events by the PR's own author do not count (`R/figure_data.R:35-49`, `R/figure_data.R:62-65`) | An account, in the field `identity`, not flagged automated, with at least one event dated in that month (`R/data_layer.R:76-77`, `R/03_rq3.R:40-41`). Events by the PR's own author and events flagged templated are not excluded, and the event need not be on a counted PR |
+| Month of an event | The month in which its PR was created | The month of the event |
+| Baseline and end | The mean of the four monthly values of January–April 2025, and April 2026 (`R/figure_data.R:175-178`) | The same months (`R/data_layer.R:31-32`, `R/03_rq3.R:43-46`) |
+| Load ratio | PRs per reviewer in April 2026, over the baseline mean of PRs divided by the baseline mean of reviewers (`R/figure_data.R:184`) | PRs per reviewer in April 2026, over the mean of the four monthly values of PRs per reviewer (`R/03_rq3.R:42-46`) |
+| Result names | `ov.volume_ratio`, `ov.reviewers_ratio`, `ov.load_ratio` (`R/figure_data.R:182-184`) | `rq3.volume_ratio`, `rq3.reviewers_ratio`, `rq3.load_ratio` (`R/03_rq3.R:49-50`) |
+
+An event is one row of the review table, of one of six types: `comment`,
+`review_thread`, `review:commented`, `review:changes_requested`,
+`review:approved`, `review:dismissed` (`README.md:178`). The README describes
+`identity` as the reviewer's account and `author` as the "reviewer account ID as
+recorded on the event" (`README.md:176-177`). The code's own definition: "A human
+review is a non-automated review by someone other than the PR author."
+(`R/figure_data.R:14`).
+
+### Which computation gives the printed numbers
+
+- At the head of the repository no file says which of the two gives the numbers
+  printed in §IV-C. The README's layout lists `R/03_rq3.R` as "RQ3: review shares,
+  reviewer load, per-PR effects." and `R/figure_data.R` as the series behind the
+  figures "and the in-text numbers read off them" (`README.md:109`,
+  `README.md:112-113`). The last block of `R/figure_data.R` is headed as the
+  in-text numbers read off the overview figures, with "baseline = mean of Jan-Apr
+  2025, end = Apr 2026" (`R/figure_data.R:171-172`). Section (3) of `R/03_rq3.R`
+  is headed "Per-reviewer load (descriptive): volume vs reviewer pool"
+  (`R/03_rq3.R:38`). The section before it, on the review shares, says of itself
+  "this all-PR version is a cross-check" (`R/03_rq3.R:27`); section (3) has no
+  such note.
+- The first commit (`a5f53539`, 23 October 2026) had a file
+  `expected/paper_values.csv`, which that commit's README describes as "Every
+  number the paper reports: value, tolerance implied by the paper's rounding,
+  comparison, and LaTeX label." A script, `R/check_paper.R`, compared each
+  computed value with it. The file gives 3.1 for `ov.volume_ratio`, 1.5 for
+  `ov.reviewers_ratio` and 2.0 for `ov.load_ratio`, each with the paper label
+  `sec:process`, under which it also lists the 89% and 68% of §IV-C. It has no
+  row for the three `rq3.` names; the script lists names without a row as
+  "Recorded but not compared (cross-checks)".
+- Both files were removed in the second commit, 12 minutes later. Its message
+  says: "A pass/fail check against the paper only helps someone holding the study
+  data".
+- So the only place that sets the printed 3.1×, 1.5× and 2.0× beside the names
+  of one computation, the first, is a file that the authors removed, and that
+  file is older than v2 of the paper (it gives 2.3 for the developers active
+  throughout, as v3 does, where v4 prints 2.15). Its three values for the load
+  are the ones v4 prints. The first computation is the same at the first commit
+  and at the head, and §IV-C is the same in v3 and v4 (*Differences between v3
+  and v4*); v1 and v2 were not opened.
+- The file holds the paper's values, not the results of a run. Its row for 44.3
+  PRs per developer has the name `ov.prs_per_author_end`, which the code records
+  beside the three names of the first computation (`R/figure_data.R:180-184`),
+  from the column that Figure 4 draws as its per-developer line
+  (`R/04_figures.R:347-349`); read off the figure, that line ends at about 43.4
+  (*Review timing, comments and three discrepancies*). So a name in the file is
+  not proof of which computation gave a printed value.
+- v4's own rule for automated review events (§III-B, p. 4; quoted under *Review
+  load per reviewer*) marks as automated the events of flagged accounts and the
+  events with a templated body. The first computation leaves out both kinds
+  (`R/figure_data.R:40-41`, `R/figure_data.R:48`); the second leaves out only
+  the first kind (`R/data_layer.R:77`). So v4's rule fits the first computation
+  better, but v4 does not say that the reviewer pool was counted by that rule.
+  The header of `R/figure_data.R` says that its series follow the
+  "classifier choices of the original figure code", and that in the
+  review-share and reviews-given series "a review event is automated if" its
+  account is automated or the event itself is flagged (`R/figure_data.R:3-11`).
+  It does not name the series of the reviewer pool.
+- The value of the second computation is not given anywhere.
+
+### Rules in the two periods
+
+- In the first computation one function computes every month
+  (`R/figure_data.R:62-65`, `R/figure_data.R:68-96`), and the baseline and the
+  end value are read from its output (`R/figure_data.R:175-184`). In the code,
+  April 2026 and the months of the baseline are counted by the same statements.
+  The second computation also applies the same statements to every month
+  (`R/03_rq3.R:39-46`).
+- What those statements count depends on flags that the code takes as given:
+  which PRs and review accounts are automated and, in the first computation,
+  which events are templated (`README.md:168`, `README.md:180-181`). v4 says how
+  automated accounts were flagged, from lexical and behavioural signals, and
+  that the authors "adjudicate borderline cases manually (Suppl. B)" (§III-B,
+  p. 4). For high-volume accounts that the name and email patterns miss,
+  Supplement B gives the behavioural signals on the reviewer side, "a high
+  fraction of templated event bodies, low body diversity, and many events with
+  an empty body", and as an example of a borderline case "humans who invoke a
+  review bot via a mention" (p. 14). v4 also says that an event is marked
+  automated when "its body matches a templated-tool pattern" (p. 4), and does
+  not print the patterns. It gives the size of the automated part: bots "account
+  for about 38% of review rows" (§III-B, p. 3), and "review-bot comments account
+  for about half of all comment events" (p. 4). The code cannot show whether the
+  flags treat the two periods alike.
+- In the first computation an event counts for the month in which its PR was
+  created, whenever the event happened (`R/figure_data.R:45-49`); the second
+  counts it in the month of the event (`R/03_rq3.R:40`). The window ends with
+  "PRs created through Apr 2026 (drop partial May)" (`R/figure_data.R:20`;
+  `R/theme.R:68` says the same). *Repository reading* (first computation): the
+  data then reach into May 2026, and a PR created late in April 2026 had less
+  time to collect review events before the data end than a PR of early 2025
+  had. The code does not say when the data were taken, and the size of any
+  difference is not known.
+
+### Counts and units
+
+- No number of reviewers is given for any month, in v4 or in the code. v4 prints
+  the three ratios; the code repository has no data and no output files.
+- For the numerator, Figure 4 has a right-hand axis, "total PRs / month". *Read
+  off the figure:* about 6 thousand a month in January–April 2025 and about 19
+  thousand in April 2026. Table V gives 196,212 non-bot PRs for the whole window.
+- In both computations the PR units are every PR not flagged automated that was
+  created in the month, in any repository and by any author. The reviewer units
+  are, in the first, every account with a counted event on one of those PRs and,
+  in the second, every account not flagged automated with any event dated in the
+  month. Neither computation restricts the series to developers, reviewers or
+  repositories present in both periods.
+- v4 does give one figure for a fixed group, the 246 developers active in both
+  periods (2.15×, p. 6; `R/01_rq1.R:27-35`). It is PRs authored per developer,
+  not PRs per reviewer.
+
+### Periods, baselines and measures reported
+
+- **Plan.** No pre-registration, registered report or analysis plan is named in
+  v4 or in the code repository. The v4 text was searched for "regist", "analysis
+  plan", "protocol", "pre-specif" and "a priori"; the README and the three commit
+  messages were read. The first commit of the repository is of 23 October 2026,
+  after the end of the data window and after v1.
+- **Periods.** v4 gives the load ratio for one pair of periods, April 2026 against
+  January–April 2025. The code computes the monthly numbers of PRs and reviewers
+  for every month from January 2024 to April 2026 (`R/figure_data.R:19-20`,
+  `R/figure_data.R:68-96`) and records only the three ratios
+  (`R/figure_data.R:182-184`). No figure plots the number of reviewers or the
+  load, and the overview figures begin in January 2025 (`R/04_figures.R:216-217`).
+- **Baselines.** No other baseline and no other end month is reported for the
+  load: not the year 2024, and not the months just before the mandate.
+- **Measures.** The second computation of the same ratio is in the code, and its
+  value is not printed. Reviews per reviewer are reported separately (Figures 7
+  and 9), from a third series: by `identity`, with one row for each reviewer and
+  PR, in the month of that reviewer's first event on the PR, and with the median
+  (Figure 7) or the mean (Figure 9) taken over the accounts that have at least
+  one such row in the month (`R/figure_data.R:105-132`, `R/04_figures.R:448-449`,
+  `R/04_figures.R:500-502`).
+
+### The series behind Figure 2
+
+- Figure 2 plots `ai_share` of the estimation-sample frame
+  (`R/04_figures.R:236-239`, `R/04_figures.R:349`, `R/figure_data.R:102`), the
+  monthly mean of a flag that is true when `ai_any_label` is true
+  (`R/figure_data.R:32`, `R/figure_data.R:73`).
+- The README defines `ai_any_label` as true if the PR carries any AI-attribution
+  label, `created-by-ai` "or a tool-specific one", and says that it is "used only
+  for the descriptive AI-share series" (`README.md:157`). Its list of definitions
+  repeats that "the descriptive AI-share series uses the broader" flag
+  (`README.md:218`).
+- The models and Table V use the narrow label: a PR is AI-authored when its
+  labels contain `created-by-ai` (`R/data_layer.R:62`), and the 30.2% of Table V
+  is the mean of that over all PRs of the window not flagged automated
+  (`R/data_layer.R:169`).
+- In the first commit the series of Figure 2 used the `created-by-ai` label. The
+  second commit changed it, saying that "the descriptive figures follow the
+  original broader AI-label and bot rules (passed in as boolean flags)" (message
+  of `315b8ff2`). The check file of the first commit listed 90, within 3, for the
+  end of the series; it holds the paper's values, and nothing shows what the
+  series with the narrow label gave on the firm's data.
+- v4 does not mention a broader label. It calls PRs "with this label"
+  AI-authored and cites Figure 2 for the label's rise (*Share of AI-labelled
+  PRs*).
+- *Repository reading.* By the README's definition, every PR with `created-by-ai`
+  has the broader flag. If the figure in v4 was drawn as the published code draws
+  it, the plotted share is an upper limit, month by month, on the
+  `created-by-ai` share of the same PRs: near zero in early 2025 for both, and
+  at most 91% in April 2026 for the narrow label. v4's text gives about 90% as
+  the share with the label (§III-B, p. 3; §IV-C, p. 8), but by the published
+  code that number is the broader series; no other value of the narrow share at
+  the end of the window is given.
+
+### Frames of the other series
+
+- **Review coverage** (any human, automated, substantive, silent): the PRs of
+  the estimation sample (`R/figure_data.R:102`, `R/figure_data.R:176`,
+  `R/figure_data.R:185-188`).
+- **Volume and reviewer pool:** company-wide (`R/figure_data.R:103`,
+  `R/figure_data.R:176`, `R/figure_data.R:182-184`). In Figure 4 the
+  per-developer line is from the estimation sample and "the gray volume from the
+  full company-wide n_prs" (`R/04_figures.R:213`; also `R/04_figures.R:345-348`).
+- **Median PR size, 35 to 61 lines:** the PRs of estimation-sample developers,
+  pooled over the four baseline months and over April 2026
+  (`R/05_supplement.R:86-95`).
+- **90th-percentile cycle time (Figure 12):** the merged PRs of the estimation
+  sample (`R/figure_data.R:82-89`, `R/figure_data.R:102`,
+  `R/figure_data.R:189-194`). The caption says so: "Monthly, on the estimation
+  sample, excluding bot-authored PRs" (p. 15). v4 heads the passage
+  "Organization-Level Latency" (Suppl. C-D, p. 15).
+- **Token spend per PR author (Figure 13, p. 16):** every developer with a PR in
+  the month, in or out of the estimation sample (`R/04_figures.R:351-356`; the
+  values in the text of §IV-A, `R/01_rq1.R:37-44`).
+- A comment in `R/03_rq3.R:26-27` says that the overview figures and their
+  in-text numbers are computed on the estimation sample. For the volume, the pool
+  and the load, `R/figure_data.R:182-184` uses the company-wide frame.
+
+### Review timing, comments and three discrepancies
+
+- **Figure 11 against Table VI.** They are two computations. Tables IV and VI
+  come from section (4) of `R/03_rq3.R` (`README.md:68`, `README.md:70`): all
+  merged PRs, the timing columns of the PR table, missing values set to zero
+  (`R/03_rq3.R:59-64`, `R/03_rq3.R:82-88`). Figure 11 comes from regressions of
+  its own (`R/04_figures.R:514-544`), on merged post-mandate PRs that have a
+  human review (`R/04_figures.R:520-521`), with pickup and review lead recomputed
+  from the first event that is not flagged templated and is not by the PR's
+  author (`R/figure_data.R:146-168`). v4 says that Figure 11 "visualizes the
+  post-mandate column" of Table VI (Suppl. C-C, p. 15); by the code it has another
+  sample and another timing variable. That is where +23% and +9% in the figure
+  against about 20% and 15% from the table can come from.
+- **Where review timing starts in Tables IV and VI.** v4: "we take the first
+  review to be the first nonauthor human review or PR-thread comment" (§III-B,
+  p. 3). The code's comments do not agree about the PR-table columns that these
+  tables use. One says that the split between pickup and review lead in those
+  columns is "set by the first review of ANY kind" (`R/figure_data.R:136`).
+  Another speaks of "the human-bounded review-timing and coverage measures"
+  (`R/data_layer.R:82`). The README calls the columns "DORA-style cycle-time
+  phases (hours)" (`README.md:167`) and does not say where they start. Whether
+  the review lead (+0.181) and pickup (+0.139) of Tables IV and VI start at the
+  first human review is therefore not settled by the code. Total cycle time
+  (+0.202) does not depend on that boundary. The same holds for average review
+  time in Table I (`R/data_layer.R:129`, `R/01_rq1.R:65`).
+- **Comments.** v4: "per-PR comment counts include only human comments" (§III-B,
+  p. 4). In Table IV the outcome is the number of comment events on the PR from
+  accounts not flagged automated (`R/data_layer.R:83-86`, `R/03_rq3.R:60`); the
+  PR author's own comments are counted, and so are events flagged templated. In
+  Table I the outcome is the mean of the PR table's `comment_count`
+  (`R/data_layer.R:128`, `R/01_rq1.R:66`), which by the code's own comment "folds
+  in automated comments" (`R/data_layer.R:80`). So, by the code, the +0.340 after
+  the mandate in Table I is not a count of human comments only. Figure 11 uses the
+  same column (`R/04_figures.R:517`).
+- **0.3 points against 5.3 − 4.8.** The 5.3 and the 4.8 are coefficients of two
+  models estimated separately (`R/05_supplement.R:297-298`). The printed
+  difference is the interaction coefficient of a third, stacked model
+  (`R/05_supplement.R:300-302`, `R/05_supplement.R:306`), in which the three
+  control terms have one coefficient each for both outcomes. It need not equal
+  the difference between the two.
+- **44.3 against 43.4 PRs per developer.** The mean per developer has three
+  computations on the estimation sample: (a) on the frame of the figures, as PRs
+  over distinct authors (`R/figure_data.R:94`, `R/figure_data.R:180`); (b) on
+  the developer-month panel, as a mean over its rows (`R/01_rq1.R:14`,
+  `R/01_rq1.R:17-25`); and (c) on that panel with repeated developer-months
+  removed, for Tables X and XII
+  (`R/05_supplement.R:20-26`, `R/05_supplement.R:73`, `R/05_supplement.R:152`).
+  The panel is joined to the tool logs (`R/data_layer.R:137-138`), and "A few
+  developer-months can carry two tool-seat rows" (`R/05_supplement.R:20`). The
+  removed check file gave 44.3 for (a) and 43.4 for (c), and had no row for (b).
+  By the code, at the first commit as at the head, (a) and (c) hold the same
+  developer-months for April 2026, apart from two edge cases: the inclusion
+  rule counts panel rows for the panel (`R/data_layer.R:150-151`) and distinct
+  months for the figures (`R/figure_data.R:99-100`), and Table XII keeps the
+  developer-months that also have an activity event in that month as dated in
+  the organization's home time zone (`R/05_supplement.R:111`,
+  `R/05_supplement.R:132-133`, `R/05_supplement.R:150`). So (a) and (c) should
+  give nearly the same value, and the difference that the code does show is
+  between the panel with and without repeated developer-months. The README maps
+  the in-text numbers of §IV-A to both `R/01_rq1.R` and the end of
+  `R/figure_data.R` (`README.md:78`). The file therefore does not show which
+  computation gave 44.3. *Read off Figure 4 (p. 6), enlarged:* the last point of
+  the per-developer line, which the code draws from (a)
+  (`R/04_figures.R:347-349`), stands at about 43.4, not at 44.3.
+- **`is_generated`.** PRs flagged as machine-generated from human accounts are
+  "excluded from the PR-type analysis only" (`README.md:169`;
+  `R/05_supplement.R:208-211`). They stay in the volume and in every other series.
+
 ## Derived calculations
 
 Repository computations by script from numbers printed in v4; none is printed there
@@ -443,12 +901,17 @@ unless said.
   +0.45, 56.8%.
 - 61 / 35 = 1.74; 12,505 / 5,246 = 2.38; 451 + 113 = 564.
 - 5.3 − 4.8 = 0.5 points, where the paper prints 0.3 for the fix-minus-placebo
-  difference. Not resolved here; the printed value is reported.
+  difference. The printed value is reported. By the code the 0.3 is not this
+  subtraction but a coefficient of a third model (*The statistical code linked by
+  the authors*); nothing was run, so the value itself was not reproduced.
 - *Illustration, not a finding.* If the coverage shares apply to the same PRs and
   months as the volume series, PRs with any human review per reviewer rose about
   3.1 × (0.68 / 0.89) / 1.5 = 1.6 times, and PRs with substantive review per
   reviewer about 3.1 × (0.21 / 0.39) / 1.5 = 1.1 times. The second fits the flat
-  median of commented reviews.
+  median of commented reviews. *Note, 2026-12-27.* By the code the condition does
+  not hold as stated: the coverage shares are computed on the estimation sample,
+  and the volume and the pool company-wide, for the same months. The illustration
+  joins the two frames and stays an illustration.
 
 No estimate can be recomputed, because the data are not shared.
 
@@ -565,6 +1028,14 @@ premise, but on a neighbour of the outcome and also predicted by ALT-3 and
 ALT-5. The mechanism and remedy rows are `Not informative` (`no-exposure`). The
 matrices hold the current labels; see *Repository locations using the source*.
 
+*Note, 2026-12-27.* The authors' code was read (*The statistical code linked by
+the authors*). Two statements below are affected and are kept as written. "the
+pool rule is not stated" holds for v4, which says only which review events it
+treats as automated (p. 4); the code holds two computations of the pool.
+"about 90% of PRs were AI-labelled at the end (Figure 2; p. 8)": by the code
+the series in Figure 2 counts any AI-attribution label, on the estimation sample,
+not the `created-by-ai` label alone. No judgment in this section was changed.
+
 **Premise, element by element.**
 
 - *New content:* PR counts and PR size, separately. Content per reviewer is not
@@ -620,6 +1091,26 @@ automated review. It does not scale any of them to volume per reviewer.
 | ALT-5: selection or concurrent change | `Cannot distinguish` | As above. For the throughput estimate, month effects remove shared change but not selection into adoption at a given date |
 | ALT-6b: cost exceeds benefit | `Cannot distinguish` | Spend per author about 20×, with no value or review-time cost (p. 6–7) |
 
+### HUM-3, occurrence part: where this brief records what rule 5 names (2026-12-27)
+
+No label, reason or strength is set here; the row is labelled again in step 4 of
+#236. Rule 5 of
+[*Occurrence parts*](../../governance/hypothesis-evaluation.md#occurrence-parts)
+names, for each measurement rival, the evidence that removes it, and says that
+it is "in the registered source or its published supplement or code". The table
+says where this brief records what was found on each, from v4 and from the code.
+
+| Rival | Rule 5: removed by | Recorded under *The statistical code linked by the authors* |
+| --- | --- | --- |
+| `denominator-undefined` | "the source's rule for counting the denominator" | *The reviewer pool and the load ratio: two computations*; *Which computation gives the printed numbers* |
+| `definition-change` | "the source's rules for numerator and denominator with evidence that the same rules were applied in both periods" | The same two headings, and *Rules in the two periods* |
+| `sample-change` | "the counts in both periods with evidence that every unit of the setting was counted, or by the same measure for the units of the setting present in both periods" | *Counts and units* |
+| `selective-reporting` | A record "that the original was checked for it" and either "a dated public plan" or the measure "for every period its data cover", from "every baseline that series allows", with "no measure of the symptom that the source says it has" left out | *Periods, baselines and measures reported* |
+
+The indicator of AI use that the pre-registration record names is the share of
+PRs with the `created-by-ai` label; what v4 and the code give on it is under
+*Share of AI-labelled PRs* and *The series behind Figure 2*.
+
 ### Other cards (not re-assessed)
 
 The source also has rows in COD-1, COD-2, REV-1 and REV-2. Those cards were not
@@ -668,9 +1159,24 @@ Appraises v4. Marks that differ by named result are given per result.
   - the descriptive series: Major concern. Mandate, tools, review bots and
     calendar trend move together and nothing separates them.
 - Measurement validity: Minor concern. AI use comes from logs. Outcomes are counts,
-  sizes and elapsed times; the rule for counting reviewers was not found; the quality
-  proxies are short-term and, by the authors, miss defects. A row that relied on the
-  proxies for quality would need a stricter mark.
+  sizes and elapsed times; v4 gives no rule for counting the reviewer pool, though
+  it says which review events it treats as automated (p. 4), and the authors'
+  code holds two computations of the pool, which differ, and no counts; by the code
+  the comment outcome of Table I includes automated comments, the series of Figure 2
+  uses a broader label than the one v4 names, and where review timing starts in
+  Tables IV and VI is not settled (*The statistical code linked by the authors*);
+  the quality proxies are short-term and, by the authors, miss defects. A row that
+  relied on the proxies for quality would need a stricter mark. *Reworded on
+  2026-12-27 after the code was read; the mark was not changed. PR counts, sizes
+  and total cycle time do not depend on the points added, and by its README the
+  code is a simplified rendering, so it does not show what was run for the paper.
+  A row that relied on the number of reviewers in a month, on the comment
+  outcome of Table I, on review lead or pickup taken alone, or on Figure 2 as
+  the share of the `created-by-ai` label would need a stricter mark as well.
+  The load ratio also depends on how the pool was counted, for which the code
+  has two computations. The mark above is for the source as a whole; whether a
+  row that rests on the load ratio needs a stricter one is not settled by this
+  change and is decided before that row is rated again.*
 - Precision and reported uncertainty, a mark per named result:
   - developer-level results and AI-labelled PRs: Minor concern. Significance marks or
     p-values only in the tables; the event-study figures show 95% bands. No interval is
@@ -682,7 +1188,10 @@ Appraises v4. Marks that differ by named result are given per result.
   features in its product; the paper does not say that it sells coding tools.
   Hao He's post at Microsoft came after the work (p. 1), so it is not counted.
 - Transparency of data, method or code: Minor concern. Models and rules are described
-  and code is linked (not opened); the data cannot be shared (p. 11).
+  and the statistical code is public (read 2026-12-27); by its README it is a
+  simplified rendering that takes the automation flags as given, and it comes with
+  no data and no output; the data cannot be shared (p. 11). *Reworded on 2026-12-27;
+  the mark was not changed.*
 - Grey literature only: Not applicable.
 - Design class and number of major concerns, per named result (strength itself is
   derived per hypothesis, with fit, beside each matrix row):
@@ -701,8 +1210,14 @@ apply; the decision is not this brief's.
 ## What the source does not establish
 
 - That AI use caused the 2.0× load per reviewer, or how much of the 2.09×.
-- How much new content each reviewer took in, how reviewers were counted, or how
-  much time they spent checking.
+- How much new content each reviewer took in, how many reviewers there were in any
+  month, or how much time they spent checking. The rule by which the pool was
+  counted is not in v4, which says only which review events it treats as
+  automated (p. 4); the code has two rules, and only a file that the authors
+  removed sets the printed numbers beside one of them.
+- What share of PRs carried the `created-by-ai` label at the end of the window: by
+  the published code, the about 90% of Figure 2, which v4's text gives as the
+  share of PRs with that label, counts any AI-attribution label.
 - That larger PRs hold more useful work, or that PR size did not change with AI use:
   the model with month effects detects no difference at 5%, which is not equivalence.
 - That review became thinner because load rose.
@@ -723,8 +1238,24 @@ apply; the decision is not this brief's.
 - The window ends in April 2026, with volume still rising and human coverage falling.
 - Discrepancies inside the paper: 44.3 against 43.4 PRs; +0.369 outside the stated
   range; 0.3 points against 5.3 − 4.8; 84% against 85%; Figure 11 against Table VI.
-- Copy limits: v1, v2 and the code repository were not opened. Figure readings are
-  approximate and marked.
+  The code shows where the third and the fifth can come from; for the first it
+  holds three computations on the estimation sample and does not show which
+  gave 44.3 (*The statistical code linked by the authors*). The other two stand.
+- Between the paper and its code (read 2026-12-27): the series of Figure 2 uses a
+  broader label than the one the paper names; the comment outcome of Table I
+  includes automated comments, where the paper says that per-PR comment counts
+  include only human comments; v4 marks a review event as automated when its
+  account is a flagged bot or its body is templated (p. 4), and the comment
+  counts of Table IV apply only the first test, so they include events flagged
+  templated; Figure 11 is not a picture of the post-mandate column of Table VI,
+  and its timing leaves out events by the PR's author and events flagged
+  templated, but not events of accounts flagged automated, so one of those can
+  start it (`R/figure_data.R:151`); and the reviewer pool has two computations,
+  neither of which the paper describes.
+- Copy limits: v1 and v2 were not opened. The code was read, not run. It comes
+  without data, and by its README it is a simplified rendering of the analysis, so
+  a statement about it here says what the published code does, not what was run on
+  the firm's data. Figure readings are approximate and marked.
 
 ## Repository locations using the source
 
@@ -766,6 +1297,39 @@ resolved by independent review 1 of the occurrence part (both labellers named
 `denominator-undefined`, and one named all four). The matrices hold the current
 labels. The seven rows for the other cards in the table are unchanged.
 
+**Change of 2026-12-27 (#236, step 2).** Every use was read again against v4 and,
+where it depends on how a number was computed, against the code. No matrix row,
+direction, reason, strength or verdict was changed.
+
+| Use | What the code reading bears on | Changed on 2026-12-27 |
+| --- | --- | --- |
+| HUM-3 occurrence part, `Consistent` (`definition-change, sample-change, denominator-undefined, selective-reporting`) / `Weak` | The row rests on the load ratio. The brief now records v4's rule for automated review events, two computations of the reviewer pool, the company-wide numerator, the absence of counts, and what is reported for other periods and measures | The row is not changed; it is labelled again in step 4 of #236. Card prose: a dated paragraph on the code, a dated sentence in each of three bullets (the row with the measure; other measures in the same firm; what would change it), a dated parenthesis in the bullet on strength, and *Next* |
+| HUM-3 occurrence part, the indicator of AI use | By the code the series of Figure 2 counts any AI-attribution label, on the estimation sample | Card prose: one dated sentence where the part is introduced |
+| HUM-3 premise, `Consistent` (`neighbour, ALT-3, ALT-5`) / `Weak` | The same ratio, and median PR size 35 to 61 (its frame is now recorded) | Card prose: one parenthesis on the reviewer pool |
+| HUM-3 mechanism and remedy, `Not informative` (`no-exposure`) / `Weak` | Coverage shares (estimation sample); review lead of Table IV; automated review | None |
+| COD-1 (two rows), COD-2 | Merged PRs and merge rate; median PR size | None |
+| REV-1 review-process component, `Supports` / `Moderate` | Table IV: total cycle time (+0.202) does not depend on where review timing starts; for review lead (+0.181) the code does not settle it | None. For the owner of REV-1 when its matrices are labelled again |
+| REV-1 demand/capacity mechanism and REV-2 (two rows), `Cannot distinguish` / `Weak` | Load and coverage series; automated review | None |
+| REV card, the sentences on per-reviewer load | "organization-wide PR volume 3.1×" agrees with the corrected numerator. The next sentence called the load and coverage figures "organization-level series"; the coverage shares are on the estimation sample | That sentence now names the two frames: the load on the company's pull requests, coverage on the estimation sample |
+| REV card (three places) and system model (one), the "organisation-level" cycle time | The words follow v4's heading for the series, "Organization-Level Latency"; by its caption and by the code the series is on the estimation sample (*Frames of the other series*) | None |
+| REV card, the account of the strength rating of 2026-12-20 | It names the result as the rating record does, "the organisation-level review-load and review-share series" | None: a dated account in the words of a merged record |
+| COD and REV cards, other prose; system model | Nothing was found that rests on the corrected sentence, on the label behind Figure 2 or on the comment counts of this source | None |
+| Gap map, paragraph on the HUM-3 occurrence part | Said that the code "has not been opened" | Reworded |
+| Registry row | Its summary gave the 3.1× and the coverage shares without their frames | The summary now says that the pull requests are the company's and that the coverage shares are those of the estimation sample; `Last verified` 2026-12-27 |
+| `REFERENCES.md`, the primary index line, the P-2026-20 brief | Nothing | None |
+
+The pre-registration record of the occurrence part repeats the sentence corrected
+above and says that the code was not opened. The labelling and strength-rating
+records of 2026-12-26 took the numerator's frame from the same sentence: one
+labeller gave it among the grounds for `sample-change` and in a note, and both
+raters, for that reason, did not take the series as a complete count of the firm.
+Neither the reasons nor the strength of the row rest on it. Independent review 1
+resolved the four reasons on the ground that the brief recorded no evidence that
+removes any of them, and both raters gave `Weak` because the source does not
+define the denominator. All three are merged records and are not changed here.
+The pre-registration record is corrected by a dated entry in step 4 of #236,
+where the row is labelled and rated again.
+
 No use was found that rests on a finding v4 dropped (the 2× at nine months, the v3
 release analysis, or a near-doubling as attainable). No README, protocol or report
 chapter names the source. Records under `governance/` and `CHANGELOG.md` mention it;
@@ -782,9 +1346,23 @@ they are records, not uses.
   HUM-3 card and its `next_action` were changed in the same change as this rewrite.
   No matrix row, direction, strength or verdict was changed.
 - Protocol outcome: **No protocol change**.
-- Integration status: proposed **Verified**, `Last verified` 2026-12-25, in the final
-  verification PR (see *Final verification proposal*). Until then it was
-  **Needs re-verification**, `Last verified` —, from the reset of 2026-12-25.
+- Integration status on 2026-12-25: proposed **Verified**, `Last verified`
+  2026-12-25, in the final verification PR (#234; see *Earlier state — 2026-12-25*).
+  Until then it was **Needs re-verification**, `Last verified` —, from the reset of
+  2026-12-25.
+- **Change of 2026-12-27 (#236, step 2), Flow D.** Source ID and version
+  unchanged: P-2026-12, arXiv v4, listing read again 2026-12-27. Read in addition:
+  the authors' code at commit `eb565755e3c3d950639912aa19573035c0b13168`, in full,
+  nothing run. Search on 2026-12-27 (read-only) for "P-2026-12", "He et al.",
+  "2607.01904" and "2x-mandate" across the working tree: the locations above. One
+  sentence of this brief was corrected, and after review 2 a second (*How
+  reviewers were counted*); the HUM-3 card, the gap map, the `next_action` of
+  HUM-3, one sentence of the REV card and the registry row (one sentence of its
+  summary and the state cells) were changed in the same change.
+  No matrix row, direction, reason, strength or verdict was changed.
+  Protocol outcome: **No protocol change**. Integration status: proposed
+  **Verified**, `Last verified` 2026-12-27, in the same pull request (see *Final
+  verification proposal*).
 
 ## Independent review
 
@@ -795,6 +1373,22 @@ they are records, not uses.
   Review 2 (head `7fbe9db`, `claude-sonnet-5-6`) returned **Confirmed**;
   [record](../../governance/reviews/issue-177-2026-12-25-p-2026-12-flow-c-review-2.md).
   Later outcomes are recorded under `governance/reviews/`.
+- **Change of 2026-12-27 (#236, step 2).** Primary agent: Claude Fable 5.2
+  (`claude-fable-5-2`), which read the code and wrote the change. The independent
+  reviews of this change are on other models, in clean sessions that open v4 and
+  the code themselves. Review 1 (head `d6dc310`, `claude-sonnet-5-6`) returned
+  **Corrections required**, since applied;
+  [record](../../governance/reviews/issue-236-2026-12-27-p-2026-12-code-reading-review-1.md).
+  Review 2 (head `1f04653`, `claude-opus-5-6`) returned **Corrections
+  required**;
+  [record](../../governance/reviews/issue-236-2026-12-27-p-2026-12-code-reading-review-2.md).
+  With two such outcomes the round limit applied. On 2026-12-27 (14:45 UTC) the
+  maintainer answered the decision card in words and took its first option,
+  "Correct, then a short review": the corrections are made and then reviewed
+  once more.
+  The corrections are applied.
+  The record of the review on which the proposal rests is the one named in
+  *Final verification proposal*.
 - *History: reviews of the text written from v3, all by Claude Fable 5.2
   (`claude-fable-5-2`) in clean sessions. They do not cover this text.*
   - #153, first review, part 2 (2026-11-29, head `37153f9`): **Corrections required**,

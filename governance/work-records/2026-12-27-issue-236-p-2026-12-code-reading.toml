@@ -1,0 +1,22 @@
+record_version = 1
+title = "Issue #236, step 2: the authors' code for P-2026-12 read; two sentences of the brief corrected (Flow D, same-PR final verification)"
+primary_flow = "Flow D for P-2026-12 with same-PR final verification: the source is unchanged (arXiv v4); the brief gains a reading of the statistical code that the authors link, two sentences of the brief are corrected (the numerator of the load ratio; how reviewers were counted), the registry summary now names the frames of the volume and of the coverage shares, and the HUM-3 card, the gap map, one sentence of the REV card and the built register follow; no matrix row, direction, reason, strength, checklist mark, verdict or protocol changes"
+human_decision = "On 2026-12-27 the maintainer chose 'Rule fixes, then the code' after the pilot report (07:33 UTC) and 'Approve, strict reading' for draft 4 of version 3 of the rules (10:16 UTC), whose list of work after the pilot names this step: the authors' code for P-2026-12, as a new reading of a Verified source (Flow D). The findings were reported in issue #236 before the change (comment 8119750270). After two 'Corrections required' outcomes on the change the round limit applied: on 2026-12-27 (14:45 UTC) the maintainer answered the decision card in words and took its first option, 'Correct, then a short review'. Recorded in governance/reviews/issue-236-2026-12-27-p-2026-12-code-reading-implementation.md."
+# Records: governance/reviews/issue-236-2026-12-27-p-2026-12-code-reading-review-1.md and -review-2.md (Corrections required) and issue-236-2026-12-27-p-2026-12-code-reading-review.md (head 69f1097: Confirmed).
+independent_review = "Confirmed"
+
+[changelog]
+decision = "Updated"
+reason = "Changes what readers see for P-2026-12: two corrected sentences in the brief, a registry summary that names the frames of two figures, a new section of the brief on the authors' code, and Last verified 2026-12-27."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "doctrine", "repository-architecture", "reader-navigation", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
+
+[synchronization.non_applicable]
+contributor-guidance = "No contributor rule changes."
+doctrine = "No term, claim class, claim boundary or attribution text changes."
+repository-architecture = "Uses the existing brief, registry, card and review-record layers."
+reader-navigation = "No navigation surface changes."
+evidence-indexes = "The index line names the version and the kind of study; neither changes."
+references = "The REFERENCES.md entry does not rest on the corrected sentence; unchanged."
+protocols = "No protocol relies on the source; no data collection is planned."
