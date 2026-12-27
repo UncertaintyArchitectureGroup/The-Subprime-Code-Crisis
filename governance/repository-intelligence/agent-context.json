@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "2bf87068df6ca99859bcb1446dca7c9349eb11bee8def1c30066fc168826ef39",
+    "digest": "c68f9d4cb4373b0c143bb917ebe03369a606afeb9ae6375a4626f460dc883ddc",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -2498,6 +2498,11 @@
         "path": "governance/reviews/issue-236-2026-12-26-hum3-occurrence-review-2.md",
         "identity_mode": "content",
         "sha256": "479ac26cc7ee3f6140c9a2700f663bccadee57aed7cf246341df74ae85d3b32a"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-26-hum3-occurrence-review-3.md",
+        "identity_mode": "content",
+        "sha256": "2e7ceb3a8c9461b51a9d60478da60bf551d1258532afec4ce805912cc0132593"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-26-hum3-occurrence-strength-rating.md",
@@ -9369,6 +9374,13 @@
     {
       "path": "governance/reviews/issue-236-2026-12-26-hum3-occurrence-review-2.md",
       "title": "Issue #236 (AC-5): the HUM-3 occurrence part and the alignment of the briefs - independent review 2",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-26-hum3-occurrence-review-3.md",
+      "title": "Issue #236 (AC-5): the HUM-3 occurrence part and the alignment of the briefs - independent review 3",
       "instructions": [
         "AGENTS.md"
       ]
