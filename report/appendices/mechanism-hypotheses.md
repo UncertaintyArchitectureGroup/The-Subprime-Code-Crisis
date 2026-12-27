@@ -3126,9 +3126,12 @@ counting available reviewers and its window; for `definition-change` and
 `sample-change`, the counting rules and the counts in both periods; for
 `selective-reporting`, the measure for the other baselines and months. Both
 labellers named `denominator-undefined` and one named all four; independent
-review 1 resolved the row as blocked by all four. Route:
-the statistical code that the authors of that source link, which has not been
-opened, or a second setting that reports the measure.
+review 1 resolved the row as blocked by all four. The statistical code that
+the authors of that source link was read on 2026-12-27: it holds two
+computations of the reviewer pool, which differ, and no counts, and the row
+keeps its label until every row is labelled again (#236, step 4). Route:
+the monthly counts behind the ratio, which only the authors hold, or a second
+setting that reports the measure.
 
 | Hypothesis | Outcome the hypothesis needs | Rows: Supports / Weakens / Consistent / Not informative | Strongest test from public evidence | What the public evidence cannot tell apart | Route |
 | --- | --- | --- | --- | --- | --- |
@@ -3447,8 +3450,8 @@ language-availability difference-in-differences: formal pull-request reviews
 per core contributor rose 6.5% with an interval that includes zero (−0.9% to
 +14.4%), and the number of repositories each core contributor reviewed rose
 (β = .0530, p = .006). They count reviews, not content. It was not entered as
-a row on 2026-12-17; it is a row since the matrix update of 2026-12-25 (below). The difference between He et al. and the other three is small: the brief records no definition of how the
-reviewer pool was counted, so this row adds little to the per-author rows.
+a row on 2026-12-17; it is a row since the matrix update of 2026-12-25 (below). The difference between He et al. and the other three is small: the brief recorded no definition of how the
+reviewer pool was counted (since 2026-12-27 it records two computations of the pool from the authors' code, which differ, and no counts; see the occurrence part, below), so this row adds little to the per-author rows.
 
 Strength was rated blind in three runs on 2026-12-17 (E6); the reports of the first were lost, so two runs are filed. In the rating of record, made after each of the 13 briefs rated had a source strength checklist (#208), both
 raters gave the He et al. row `Weak` for this part: the series behind the 2.0
@@ -4009,7 +4012,7 @@ grades a description and claims no cause. The proposition is that, in one
 mid-sized business-to-business software company (the firm of P-2026-12), pull
 requests per available reviewer rose between January–April 2025 and April
 2026, and that the share of pull requests carrying the company's
-`created-by-ai` label rose there over the same period. The brief records the share at the end (about 90%) and over the whole window (30.2%); the climb from near zero is in the original (caption of Figure 2, p. 4), quoted in the pre-registration record. The
+`created-by-ai` label rose there over the same period. The brief records the share at the end (about 90%) and over the whole window (30.2%); the climb from near zero is in the original (caption of Figure 2, p. 4), quoted in the pre-registration record. Since 2026-12-27 the brief quotes that caption too, and records that by the authors' code the plotted share counts any AI-attribution label, on the estimation sample, so that the share of pull requests with the `created-by-ai` label at the end of the window is given nowhere (see the paragraph on the authors' code, below). The
 [pre-registration record](../../governance/reviews/issue-236-2026-12-26-hum3-occurrence-preregistration.md)
 is retrospective. It was written after the results of all thirteen sources were
 known and after the three causal matrices had been re-labelled, and before any
@@ -4073,7 +4076,7 @@ is blocked by `denominator-undefined`, `definition-change`, `sample-change` and 
   April 2026 against January–April 2025, with no interval and no model. The
   numerator includes pull requests that got no human review and pull requests
   written without AI. Read off Figure 4 by the brief, most of the growth in
-  volume comes after January 2026.
+  volume comes after January 2026. Since 2026-12-27 the brief records more on each of the four reasons, from the authors' code; the row keeps its label until every row is labelled again (see the paragraph on the authors' code, below).
 - *Other measures in the same firm.* The median reviewer's reviews with
   comments stayed flat at about 3 a month, while approvals without comment
   rose: read off Figure 7 by the brief, about 10 to 12 a month in January to
@@ -4082,7 +4085,7 @@ is blocked by `denominator-undefined`, `definition-change`, `sample-change` and 
   illustration, and not a finding of the source: if the coverage shares apply
   to the same pull requests and months as the volume series, pull requests with
   any human review per reviewer rose about 1.6 times, and pull requests with
-  substantive review per reviewer about 1.1 times. Three figures are not
+  substantive review per reviewer about 1.1 times. Since 2026-12-27 the brief notes that the condition does not hold as stated: by the authors' code the coverage shares are computed on the estimation sample, and the volume and the reviewer pool on the whole company. Three figures are not
   neighbours of the measure and are listed for the reader: mean pull requests
   per active developer went from 21.2 to 44.3, the share of pull requests with
   any human review fell from 89% to 68%, and substantive review fell from about
@@ -4135,7 +4138,7 @@ is blocked by `denominator-undefined`, `definition-change`, `sample-change` and 
   and its window; for `definition-change` and `sample-change`, the counting
   rules and the counts in both periods; for `selective-reporting`, the measure
   for the other baselines and months. The authors link their statistical code;
-  the brief records that it was not opened, and it was not opened here. A
+  it was read on 2026-12-27, and the brief records what it gives and does not give (see the paragraph on the authors' code, below). A
   second setting with the direct measure would add a row, and its setting would
   enter the label whatever its result. Pull requests per available reviewer
   stable or lower, in a setting where the indicator rose, would count against
@@ -4151,6 +4154,16 @@ is blocked by `denominator-undefined`, `definition-change`, `sample-change` and 
 - *What this half of the pilot found.* The labelling record lists it. Two
   findings decide this part, and both go to the maintainer. The rules treat an
   undefined denominator in three places: one lets it block a row, one lowers the strength of any row that has it, and one sets where certainty starts for a `Supports` row that has it. And the rule text, which says that a blocking reason is removed only by evidence the brief records, does not spell out whether a measurement rival blocks when the brief gives no specific ground for it. Nothing in the rule text is changed here.
+
+**The authors' code for P-2026-12 (#236, step 2), 2026-12-27.** The statistical code that the authors link was read in full at one commit. Nothing was run: the code comes without data, and its README calls it a simplified rendering of the analysis that takes the flags for automated accounts as given. The [brief](../../evidence/primary/2026-he-enterprise-2x-mandate.md#the-statistical-code-linked-by-the-authors) records what the code gives and does not give; the [report to the maintainer](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236#issuecomment-8119750270) came before the change. No label, reason, strength or verdict was changed. The row of P-2026-12 stays as labelled on 2026-12-26: consistent with the proposition, and blocked by `denominator-undefined`, `definition-change`, `sample-change` and `selective-reporting`. This part is `Open`, and the card's three causal parts (premise, mechanism and remedy) are `Open` as well. Whether what the brief now records removes any of the four reasons is not judged here: every row is labelled again in step 4 of #236, by two labellers on models that did not write the rows. The brief now records the following.
+
+- *The rule for counting reviewers.* The code computes the reviewer pool and the load ratio twice. The two computations differ in the account field that is counted, in the events that are left out and in the month an event is counted in, and for the load ratio in how the baseline is averaged. In the first, a reviewer of a month is an account with at least one review or comment event on a pull request created in that month; events from automated accounts, templated events and the author's own events do not count. The code's README maps the section of the paper that prints the ratio to both. Only a check file in the first commit of the code repository, which the authors removed in the second commit, ties the printed 3.1, 1.5 and 2.0 to the first computation.
+- *The same rules in both periods.* One function computes every month. The flags that say which accounts and events are automated are inputs to it; how they were made is described in the paper and is not in the code.
+- *Counts and units.* No number of reviewers is given for any month, in the paper or in the code. The pull requests counted are all those of the company that are not flagged automated. The brief of 2026-12-25 said that they were those of the estimation sample; that was wrong and is corrected. Neither computation is limited to developers, reviewers or repositories present in both periods.
+- *Periods, baselines and other measures.* No dated plan was found in the paper or in the code repository. The paper gives the ratio for one pair of periods. The code computes the monthly numbers from January 2024 and records only the ratios, and the value of its second computation is printed nowhere.
+- *The indicator of AI use.* The record's indicator is the share of pull requests with the `created-by-ai` label. By the code, the series in Figure 2 of the paper counts a pull request that has any AI-attribution label, on the estimation sample; the paper's text names only the one label. The share with the `created-by-ai` label is printed for the whole window (30.2%) and not for its end.
+
+Two statements of the pre-registration record wait for the dated entries of step 4 and are not changed here: it repeats the brief's wrong sentence on the numerator, and it says that the code was not opened. The labelling and rating records of 2026-12-26 took the numerator from the same sentence (one labeller among the grounds for `sample-change`, both raters for the question of a complete count); the brief says why the reasons and the strength of the row do not rest on it. The monthly numbers of pull requests and of reviewers behind the ratio, counted by a stated rule, would bear on all four reasons; they are not public.
 
 **Method fields, #177, 2026-12-17.**
 
@@ -4221,7 +4234,7 @@ P-2026-12, on which the premise's only `Supports` row rested until 2026-12-26, w
 On 2026-12-26 the repository's Codex review, a model outside the Claude family, was asked about the premise verdict and its matrix and answered that it found no "major issues"; it gave no reasons ([record](../../governance/reviews/issue-177-2026-12-26-hum3-model-diversity-check.md)).
 Later that day a second reviewer outside the Claude family answered five claims with reasons and disagreed with the verdict, and the premise was lowered to `Open` (see *Outside check and change of the premise verdict*, above).
 The maintainer accepted #177 on 2026-12-26 and it is closed. The matrices were re-labelled the same day under [#236](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236), and an occurrence part for pull requests per available reviewer in one firm was added and labelled (see *Occurrence part*, above); it is `Open`, as the three causal parts are.
-#236 next brings the pilot's findings and open questions to the maintainer. Parts with no public test are routed
+On 2026-12-27 the maintainer accepted the pilot with its recorded limits and approved version 3 of the labelling rules, and the authors' code for P-2026-12 was read (above). Next under #236: the split of the remedy part, as its own proposal; a dated entry in each of the two pre-registration records; then the four matrices labelled again in full under version 3. Parts with no public test are routed
 to primary data or a new published study in the gap map; no pilot or data
 collection is planned.
 
