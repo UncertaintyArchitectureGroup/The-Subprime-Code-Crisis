@@ -7,9 +7,9 @@ of the briefs and of the pre-registration record "from which every statement
 of the direction, reason code or strength that a source's row has, had or was
 expected to have has been removed by script, from a list of passages filed
 with the labelling record; the fields of the pre-registration record are not
-removed". This tool is that script. It removes the listed passages, refuses to
-remove any part of a field, and writes nothing while a label is left that the
-list does not account for.
+removed". This tool is that script. It removes the listed sections and
+passages, refuses to remove any part of a field, and writes nothing while a
+label is left that the list does not account for.
 
 The list is a TOML file:
 
@@ -17,6 +17,7 @@ The list is a TOML file:
 
     [[file]]
     path = "evidence/primary/2026-example.md"
+    remove_sections = ["Hypothesis cards this source bears on (AC-2)"]
 
     [[file.remove]]
     text = '''
@@ -40,6 +41,13 @@ under ``governance/reviews/`` (a pre-registration record), relative to the
 repository root. A file is listed once; a file with nothing to remove is
 listed without passages, and is still checked.
 
+``remove_sections`` names whole sections by the text of their headings. A
+heading is a line that begins with one to six ``#`` marks and is not inside a
+fenced code block; a name must be the text of exactly one heading of the
+file. The heading and all that stands under it, to the next heading of the
+same or a higher level, give way to one marker. Sections are removed before
+passages, and a section that lies in another listed section is refused.
+
 ``remove`` passages are taken in the order of the list. A passage is found
 wherever its words follow one another, with any white space between them, so
 line breaks and indentation need not be copied; letter case and every other
@@ -55,26 +63,38 @@ which the validator reads the field ``Written before assessing``. A field
 runs to the end of its list item or paragraph, with the items nested under it
 and, after a blank line, whatever is indented under its list item; a table
 row is a field by itself. Every section whose heading ``field_sections``
-names is a field too. A passage that reaches into a field is refused. A
-record in which one of the ten fields that every part has is not found at all
-is refused as well. The report counts the fields found under each name, and
-the summary says so when the ten are not found the same number of times: a
-dated entry may restate some fields only, and a field written in a form this
-tool does not read would show in the same way.
+names is a field too. A passage or a section that reaches into a field is
+refused. A record in which one of the ten fields that every part has is not
+found at all is refused as well. The report counts the fields found under
+each name, and the summary says so when the ten are not found the same number
+of times: a dated entry may restate some fields only, and a field written in
+a form this tool does not read would show in the same way.
 
-After the removal the copy is searched for labels, written exactly as the
-rules write them: the direction values of both matrix formats, the six
-``Not informative`` codes, the four measurement rivals, a code span that
-contains the word ``neighbour``, and the strength levels ``Weak``,
-``Moderate`` and ``Strong``. A label inside a field is
-reported and left. Any other label must lie inside a ``keep`` passage, which
-is found in the copy in the same way as a ``remove`` passage and gives the
-reason why the label is not a statement about a row. A ``keep`` passage that
-covers no label is refused.
+After the removal the copy is searched for labels: the direction values of
+both matrix formats, the six ``Not informative`` codes and the four
+measurement rivals, written exactly as the rules write them; a code span that
+contains the word ``neighbour``; and the strength words ``weak``,
+``moderate`` and ``strong`` in any letter case. A letter, a digit or an
+underscore beside such a word makes it another word; a hyphen does not.
+
+What is left of a table cell under a column headed ``Direction``,
+``Reason``, ``Strength``, ``Verdict`` or ``Certainty`` is a label too,
+whatever its words: a brief's table of the cards it bears on has a
+``Direction`` column with values such as ``Context`` and ``Mixed``, which are
+not labels of a matrix. A table is a row that begins with a bar and has a row
+of dashes under it, with the rows that follow. The columns are read in the
+file of the repository, so a removed header row does not hide the rows under
+it.
+
+A label inside a field is reported and left. Any other label must lie inside
+a ``keep`` passage, which is found in the copy in the same way as a
+``remove`` passage and gives the reason why the label is not a statement
+about a row. A ``keep`` passage that covers no label is refused.
 
 The report also lists, as ``prose``, every place outside the fields where a
 word of direction is left in running text (forms of ``supports``,
-``weakens`` and ``contradicts``; ``consistent with``, ``cannot distinguish``
+``weakens`` and ``contradicts``, with ``support`` after a helping word such
+as ``not``, ``may`` or ``to``; ``consistent with``, ``cannot distinguish``
 and ``not informative``; in any letter case), where a verdict is named, or
 where a table cell or a code span begins with ``Not applicable``. These are
 not checked. They are listed so that the labelling record can say what the
@@ -91,15 +111,16 @@ Usage:
 ``--out`` names a directory outside the repository that does not exist or is
 empty; each copy is written under it at the path of its source. ``--json``
 prints the report as JSON in place of the summary; it is the same in both
-modes, and it gives the SHA-256 of the list, of each file and of each copy.
+modes, and it gives the SHA-256 of the list, of each file and of each copy,
+and for each file how many of its characters were removed.
 In the report a ``source_line`` counts lines of the file in the repository
 and a ``copy_line`` counts lines of the copy.
 
 Exit status: 0 when the copies are, or with ``--check`` would be, written; 1
 when a label is left that the list does not account for; 2 when the list or a
-file cannot be read, a passage is not found the stated number of times, a
-passage reaches into a field, or the output directory cannot be used. No copy
-is written unless every check has passed.
+file cannot be read, a section is not found once or a passage is not found
+the stated number of times, either reaches into a field, or the output
+directory cannot be used. No copy is written unless every check has passed.
 """
 
 from __future__ import annotations
@@ -131,9 +152,11 @@ PREREGISTRATION = "pre-registration"
 ROOTS = {"evidence/": EVIDENCE, "governance/reviews/": PREREGISTRATION}
 STRENGTHS = ("Weak", "Moderate", "Strong")
 # The lists are the validator's own, so the two cannot drift apart.
-LABEL_TERMS = tuple(
-    dict.fromkeys(DIRECTIONS_V2 + DIRECTIONS + NOT_INFORMATIVE_CODES + MEASUREMENT_CODES + STRENGTHS)
-)
+LABEL_TERMS = tuple(dict.fromkeys(DIRECTIONS_V2 + DIRECTIONS + NOT_INFORMATIVE_CODES + MEASUREMENT_CODES))
+# The columns of a matrix and of the summary of findings that hold labels. A
+# brief's table of the cards it bears on has the first of them, with values
+# such as "Context" and "Mixed" that are not labels of a matrix.
+LABEL_COLUMNS = ("Direction", "Reason", "Strength", "Verdict", "Certainty")
 # Field names of the pre-registration template (governance/templates.md). The
 # first ten are in every part of every record.
 CORE_FIELDS = (
@@ -156,13 +179,14 @@ OCCURRENCE_FIELDS = (
     "Measurement rivals considered",
 )
 
-_EDGE = r"A-Za-z0-9_-"
+_EDGE = r"A-Za-z0-9_"
 _LABEL = re.compile(
     "|".join(
         rf"(?<![{_EDGE}])" + r"\s+".join(re.escape(word) for word in term.split()) + rf"(?![{_EDGE}])"
         for term in sorted(LABEL_TERMS, key=len, reverse=True)
     )
 )
+_STRENGTH = re.compile(rf"(?<![{_EDGE}])(?:{'|'.join(STRENGTHS)})(?![{_EDGE}])", re.IGNORECASE)
 _CODE_SPAN = re.compile(r"`([^`]*)`")
 _NEIGHBOUR = re.compile(rf"(?<![{_EDGE}]){re.escape(NEIGHBOUR)}(?![{_EDGE}])")
 # A field of the record: its name at the start of a list item, a paragraph, a
@@ -183,12 +207,23 @@ _ITEM = re.compile(r"(?P<indent>[ \t]*)(?:[-*+]|[0-9]{1,3}[.)])[ \t]+")
 _QUOTE = re.compile(r"(?:[ \t]*>[ \t]?)*")
 _NEXT_UNIT = re.compile(r"[ \t>]*(?:#{1,6}(?:[ \t]|$)|\|)")
 _HEADING = re.compile(r"(#{1,6})[ \t]+(.*?)[ \t]*$")
+_FENCE = re.compile(r"[ \t>]*(`{3,}|~{3,})")
+_ROW = re.compile(r"[ \t>]*\|")
+_DELIMITER = re.compile(r"[ \t>]*\|?[ \t]*:?-+:?[ \t]*(?:\|[ \t]*:?-+:?[ \t]*)*\|?[ \t]*$")
+_BAR = re.compile(r"(?<!\\)\|")
 _VERDICT = (
     r"Provisional\s+support|Plausible\s*[—–-]\s*triangulated|Supported\s+within\s+scope"
     r"|Mixed\s*/\s*context-dependent|Weakened\s*/\s*rejected\s+within\s+scope|`Open`"
 )
 PROSE_TERMS = (
-    ("supports", re.compile(r"\bsupport(?:s|ed|ing)\b|\bin\s+support\s+of\b|\bsupport\s+for\b", re.I)),
+    (
+        "supports",
+        re.compile(
+            r"\bsupport(?:s|ed|ing|ive)\b|\bin\s+support\s+of\b|\bsupport\s+for\b"
+            r"|\b(?:not|to|may|might|would|could|can|cannot|does|do|did|will|should)\s+support\b",
+            re.I,
+        ),
+    ),
     ("weakens", re.compile(r"\bweaken(?:s|ed|ing)?\b", re.I)),
     ("contradicts", re.compile(r"\bcontradict(?:s|ed|ing|ion|ions|ory)?\b", re.I)),
     ("consistent with", re.compile(r"\b(?:in)?consistent\s+with\b", re.I)),
@@ -217,6 +252,7 @@ class FileEntry:
     remove: tuple[Passage, ...] = ()
     keep: tuple[Passage, ...] = ()
     field_sections: tuple[str, ...] = ()
+    remove_sections: tuple[str, ...] = ()
 
 
 @dataclass(frozen=True)
@@ -301,7 +337,7 @@ def read_list(text: str) -> list[FileEntry]:
     for number, item in enumerate(files, 1):
         if not isinstance(item, dict):
             raise ListError(f"file {number}: not a table")
-        _only_keys(item, {"path", "remove", "keep", "field_sections"}, f"file {number}")
+        _only_keys(item, {"path", "remove", "keep", "field_sections", "remove_sections"}, f"file {number}")
         path = item.get("path")
         if not isinstance(path, str) or not path:
             raise ListError(f"file {number}: path is missing")
@@ -309,9 +345,14 @@ def read_list(text: str) -> list[FileEntry]:
         if path in seen:
             raise ListError(f"{path}: listed twice")
         seen.add(path)
-        sections = item.get("field_sections", [])
-        if not isinstance(sections, list) or not all(isinstance(name, str) and name.strip() for name in sections):
-            raise ListError(f"{path}: field_sections must be an array of heading texts")
+        named = {}
+        for key in ("field_sections", "remove_sections"):
+            named[key] = item.get(key, [])
+            if not isinstance(named[key], list) or not all(
+                isinstance(name, str) and name.strip() for name in named[key]
+            ):
+                raise ListError(f"{path}: {key} must be an array of heading texts")
+        sections = named["field_sections"]
         if sections and kind != PREREGISTRATION:
             raise ListError(f"{path}: field_sections applies to a pre-registration record only")
         entries.append(
@@ -321,6 +362,7 @@ def read_list(text: str) -> list[FileEntry]:
                 remove=_passages(item.get("remove", []), f"{path}, remove", keep=False),
                 keep=_passages(item.get("keep", []), f"{path}, keep", keep=True),
                 field_sections=tuple(name.strip() for name in sections),
+                remove_sections=tuple(name.strip() for name in named["remove_sections"]),
             )
         )
     return entries
@@ -392,6 +434,38 @@ def _field_end(lines: list[str], index: int) -> int:
     return end
 
 
+def headings(text: str) -> list[tuple[int, int, str]]:
+    """The headings of the text as (index of the line, level, text). A line
+    inside a fenced code block is not a heading."""
+    found: list[tuple[int, int, str]] = []
+    fence = ""
+    for number, line in enumerate(text.splitlines()):
+        mark = _FENCE.match(line)
+        if mark and not fence:
+            # Code marks that are closed on their own line open no block.
+            if "`" not in line[mark.end():]:
+                fence = mark.group(1)
+        elif mark and mark.group(1)[0] == fence[0] and len(mark.group(1)) >= len(fence) and not line[mark.end():].strip():
+            fence = ""
+        elif not fence and (match := _HEADING.match(line)):
+            found.append((number, len(match.group(1)), match.group(2)))
+    return found
+
+
+def section_span(text: str, name: str, key: str, where: str) -> tuple[int, int]:
+    """The section under the one heading that reads ``name``: from the start
+    of the heading's line to the next heading of the same or a higher level,
+    or to the end of the text."""
+    found = headings(text)
+    hits = [item for item in found if item[2] == name]
+    if len(hits) != 1:
+        raise ListError(f"{where}: {key} names '{name}', found as a heading {len(hits)} time(s)")
+    number, level, _ = hits[0]
+    starts = _line_starts(text) + [len(text)]
+    after = [other for other, other_level, _ in found if other > number and other_level <= level]
+    return starts[number], starts[after[0]] if after else len(text)
+
+
 def field_regions(text: str, sections: tuple[str, ...] = (), where: str = "the record") -> list[Region]:
     """The fields of a pre-registration record: each list item, paragraph or
     table row that begins with a field name of the template, to its end, and
@@ -414,26 +488,66 @@ def field_regions(text: str, sections: tuple[str, ...] = (), where: str = "the r
             raise ListError(
                 f"{where}: no field '{name}', so this is not a pre-registration record in the template's form"
             )
-    headings = [
-        (number, len(match.group(1)), match.group(2))
-        for number, line in enumerate(lines)
-        if (match := _HEADING.match(line.rstrip("\r\n")))
-    ]
     for name in sections:
-        hits = [item for item in headings if item[2] == name]
-        if len(hits) != 1:
-            raise ListError(f"{where}: field_sections names '{name}', found as a heading {len(hits)} time(s)")
-        number, level, _ = hits[0]
-        after = [other for other, other_level, _ in headings if other > number and other_level <= level]
-        regions.append(Region(starts[number], starts[after[0]] if after else len(text), f"section {name}"))
+        start, end = section_span(text, name, "field_sections", where)
+        regions.append(Region(start, end, f"section {name}"))
     return sorted(regions, key=lambda region: region.start)
 
 
+def _cells(line: str) -> list[tuple[int, int]]:
+    """The cells of a table row as (start, end) in the line, without the white
+    space around them. A bar after a backslash does not end a cell."""
+    body = line.rstrip("\r\n")
+    edges = [match.start() for match in _BAR.finditer(body)]
+    if body[edges[-1] + 1:].strip():
+        edges.append(len(body))  # a last cell without a closing bar
+    cells = []
+    for left, right in zip(edges, edges[1:]):
+        inner = body[left + 1:right]
+        start = left + 1 + len(inner) - len(inner.lstrip())
+        cells.append((start, start + len(inner.strip())))
+    return cells
+
+
+def column_cells(text: str) -> list[tuple[int, int, str]]:
+    """Every cell under a label column, as (start, end, column): in each table
+    whose header has a cell that reads ``Direction``, ``Reason``,
+    ``Strength``, ``Verdict`` or ``Certainty`` (in any letter case, with or
+    without emphasis marks), the cells of that column in the rows below the
+    header. Empty cells are left out."""
+    lines = text.splitlines(keepends=True)
+    starts = _line_starts(text)
+    names = {name.casefold(): name for name in LABEL_COLUMNS}
+    cells: list[tuple[int, int, str]] = []
+    index = 0
+    while index + 1 < len(lines):
+        if not (_ROW.match(lines[index]) and _DELIMITER.match(lines[index + 1].rstrip("\r\n"))):
+            index += 1
+            continue
+        header = lines[index]
+        columns = {
+            number: names[key]
+            for number, (start, end) in enumerate(_cells(header))
+            if (key := header[start:end].strip("*_` \t").casefold()) in names
+        }
+        index += 2
+        while index < len(lines) and _ROW.match(lines[index]):
+            for number, (start, end) in enumerate(_cells(lines[index])):
+                if number in columns and start < end:
+                    cells.append((starts[index] + start, starts[index] + end, columns[number]))
+            index += 1
+    return cells
+
+
 def label_hits(text: str) -> list[tuple[int, int, str]]:
-    """Every label in the text as (start, end, label): a direction value, a
-    reason code or a strength level written as the rules write it, and the
-    word ``neighbour`` inside a code span."""
-    hits = [(match.start(), match.end(), " ".join(match.group(0).split())) for match in _LABEL.finditer(text)]
+    """Every label in the text as (start, end, label): a direction value or a
+    reason code written as the rules write it, a strength word in any letter
+    case, and the word ``neighbour`` inside a code span."""
+    hits = [
+        (match.start(), match.end(), " ".join(match.group(0).split()))
+        for pattern in (_LABEL, _STRENGTH)
+        for match in pattern.finditer(text)
+    ]
     for span in _CODE_SPAN.finditer(text):
         for match in _NEIGHBOUR.finditer(span.group(1)):
             start = span.start(1) + match.start()
@@ -474,22 +588,54 @@ def _subtract(live: list[tuple[int, int]], spans: list[tuple[int, int]]) -> list
     return left
 
 
+def _left(start: int, end: int, removed: list[tuple[int, int, dict]]) -> list[tuple[int, int]]:
+    """What is left of the stretch from ``start`` to ``end`` after the
+    removals, which are sorted and do not overlap."""
+    left, position = [], start
+    for span_start, span_end, _ in removed:
+        if span_end <= position or span_start >= end:
+            continue
+        if span_start > position:
+            left.append((position, span_start))
+        position = span_end
+    if position < end:
+        left.append((position, end))
+    return left
+
+
 def _heading_before(text: str, position: int) -> str:
-    heading = ""
-    for line in text[:position].splitlines():
-        if _HEADING.match(line):
-            heading = line.strip()
-    return heading
+    found = headings(text[:position])
+    return "#" * found[-1][1] + " " + found[-1][2] if found else ""
+
+
+def _refuse_fields(spans: list[tuple[int, int]], regions: list[Region], source: str, where: str) -> None:
+    for start, end in spans:
+        for region in regions:
+            if start < region.end and region.start < end:
+                raise ListError(
+                    f"{where}: line {_line(source, max(start, region.start))} lies in a field of the "
+                    f"pre-registration record ({region.name}); the fields are not removed"
+                )
 
 
 def make_copy(entry: FileEntry, source: str) -> FileResult:
     """The copy of one file and its part of the report. Raises ``ListError``
-    when a passage is not found as stated or reaches into a field."""
+    when a section or a passage is not found as stated or reaches into a
+    field."""
     if MARKER in source:
         raise ListError(f"{entry.path}: the file already contains the marker {MARKER}")
     regions = field_regions(source, entry.field_sections, entry.path) if entry.kind == PREREGISTRATION else []
     live = [(0, len(source))]
-    removed: list[tuple[int, int, int]] = []
+    removed: list[tuple[int, int, dict]] = []
+    for name in entry.remove_sections:
+        start, end = section_span(source, name, "remove_sections", entry.path)
+        end = start + len(source[start:end].rstrip())  # the lines between it and the next heading stay
+        where = f"{entry.path}, section '{name}'"
+        _refuse_fields([(start, end)], regions, source, where)
+        if _overlaps(start, end, [item[:2] for item in removed]):
+            raise ListError(f"{where}: lies in, or holds, a section that the list already removes")
+        live = _subtract(live, [(start, end)])
+        removed.append((start, end, {"section": name}))
     for number, passage in enumerate(entry.remove, 1):
         pattern = passage_pattern(passage.text)
         spans = [
@@ -500,16 +646,10 @@ def make_copy(entry: FileEntry, source: str) -> FileResult:
             raise ListError(
                 f"{where}: found {len(spans)} time(s), the list says {passage.occurrences}: {_shorten(passage.text)}"
             )
-        for start, end in spans:
-            for region in regions:
-                if start < region.end and region.start < end:
-                    raise ListError(
-                        f"{where}: line {_line(source, start)} lies in a field of the pre-registration "
-                        f"record ({region.name}); the fields are not removed"
-                    )
+        _refuse_fields(spans, regions, source, where)
         live = _subtract(live, spans)
-        removed.extend((start, end, number) for start, end in spans)
-    removed.sort()
+        removed.extend((start, end, {"passage": number}) for start, end in spans)
+    removed.sort(key=lambda item: item[0])
     parts, position = [], 0
     for start, end, _ in removed:
         parts += [source[position:start], MARKER]
@@ -532,7 +672,21 @@ def make_copy(entry: FileEntry, source: str) -> FileResult:
             )
         kept_spans.extend((start, end, number, passage.reason) for start, end in spans)
 
-    labels = label_hits(copy)
+    def moved(position: int) -> int:
+        """Where a place of the source that was not removed lies in the copy."""
+        return position + sum(len(MARKER) - (end - start) for start, end, _ in removed if end <= position)
+
+    # The cells are found in the source, so that a removed header row, or a
+    # removed row in the middle of a table, does not hide the rows after it.
+    cells = []
+    for cell_start, cell_end, column in column_cells(source):
+        for start, end in _left(cell_start, cell_end, removed):
+            rest = source[start:end]
+            start += len(rest) - len(rest.lstrip())
+            end = start + len(rest.strip())
+            if start < end:
+                cells.append((moved(start), moved(end), f"cell under {column}"))
+    labels = sorted(label_hits(copy) + cells)
     in_fields, kept, unaccounted = [], [], []
     used: set[tuple[int, int]] = set()
     for start, end, term in labels:
@@ -568,10 +722,12 @@ def make_copy(entry: FileEntry, source: str) -> FileResult:
         "kind": entry.kind,
         "source_sha256": hashlib.sha256(source.encode("utf-8")).hexdigest(),
         "copy_sha256": hashlib.sha256(copy.encode("utf-8")).hexdigest(),
+        "source_characters": len(source),
+        "removed_characters": sum(end - start for start, end, _ in removed),
         "removed": [
-            {"passage": number, "source_line": _line(source, start), "source_end_line": _line(source, end - 1),
+            {**what, "source_line": _line(source, start), "source_end_line": _line(source, end - 1),
              "characters": end - start, "heading": _heading_before(source, start)}
-            for start, end, number in removed
+            for start, end, what in removed
         ],
         "kept": kept,
         "in_fields": in_fields,
@@ -606,6 +762,7 @@ def build(entries: list[FileEntry], root: Path) -> tuple[dict, dict[str, str]]:
         "totals": {
             "files": len(files),
             "passages": sum(len(entry.remove) for entry in entries),
+            "sections": sum(len(entry.remove_sections) for entry in entries),
             "removed": sum(len(item["removed"]) for item in files),
             "labels_kept": sum(len(item["kept"]) for item in files),
             "labels_in_fields": sum(len(item["in_fields"]) for item in files),
@@ -651,14 +808,16 @@ def _by_line(items: list[dict]) -> list[tuple[int, str, str]]:
 def render(report: dict) -> str:
     totals = report["totals"]
     out = [
-        f"Files: {totals['files']}; passages listed: {totals['passages']}; places removed: {totals['removed']}",
+        f"Files: {totals['files']}; passages listed: {totals['passages']}; sections listed: {totals['sections']}; "
+        f"places removed: {totals['removed']}",
         f"Labels left: {totals['labels_kept']} kept with a reason, {totals['labels_in_fields']} in fields, "
         f"{len(report['unaccounted'])} not accounted for",
         f"Words of direction left in running text (not checked): {totals['prose']}",
     ]
     for item in report["files"]:
         out.append(
-            f"  {item['path']} ({item['kind']}): {len(item['removed'])} removed, {len(item['kept'])} kept, "
+            f"  {item['path']} ({item['kind']}): {len(item['removed'])} removed "
+            f"({item['removed_characters']} of {item['source_characters']} characters), {len(item['kept'])} kept, "
             f"{len(item['in_fields'])} in fields, {len(item['prose'])} in running text"
         )
         if "fields" in item:

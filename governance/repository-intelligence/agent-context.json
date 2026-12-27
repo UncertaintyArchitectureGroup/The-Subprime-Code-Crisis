@@ -17,12 +17,12 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "afec27741ede934a2412d557a4750422b6916e07f662c5f493e9f00e0f766a01",
+    "digest": "c0442b3e95002c1cfd97b097b6c28ee50af9f850daeff2140d91797617a75734",
     "inputs": [
       {
         "path": ".claude/README.md",
         "identity_mode": "content",
-        "sha256": "9deaeccdf85680cc895ea9335e4ffbdc93487f6c4b58c443d367961f2d7775f5"
+        "sha256": "11a44f8c23870d03ccb1b3021f3ed0eda900933cba47ae26102c5685e0255b41"
       },
       {
         "path": ".claude/agents/decision-digest.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "64955ce9a57ca31273438cac9b938a990b6890a2578f88d3fdbd5e32e51022b5"
+        "sha256": "d6c9eabc949b80d1686aa79b90e24f07287f301a30c3d40369534ccf4fa4bf39"
       },
       {
         "path": "CITATION.cff",
@@ -2592,7 +2592,7 @@
       {
         "path": "governance/reviews/issue-236-2026-12-27-rule-fixes-implementation.md",
         "identity_mode": "content",
-        "sha256": "b6e8bea111e9820e77d6a4860393c300e229a90a2560b91989bb3722137a7b59"
+        "sha256": "54aec0ce19e9dac9c4340729797a43380444878422f39a7f00e81a7b9c1c45c6"
       },
       {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
@@ -4137,7 +4137,7 @@
       {
         "path": "tests/test_labelling_copies.py",
         "identity_mode": "content",
-        "sha256": "7a84c07fcd0559a6af04aaccdf602f30d0a8034fb5550d641c92f67b3129782d"
+        "sha256": "85fb762581a0863009075aaad896642fd89c04a35fc2fe69d98cf11239746060"
       },
       {
         "path": "tests/test_merge_tree_check.py",
@@ -4222,7 +4222,7 @@
       {
         "path": "tools/labelling_copies.py",
         "identity_mode": "content",
-        "sha256": "38157fcbab0698b1ba8420c033047bfe64c231bdef849e50d7f8d3bd6c0b9ff6"
+        "sha256": "401749ea386f987cff6581e12fa0c9f4cc102bc5bdf3431b8921d3e5e9b953a1"
       },
       {
         "path": "tools/merge_tree_check.py",

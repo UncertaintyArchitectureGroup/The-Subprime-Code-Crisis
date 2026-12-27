@@ -16,6 +16,7 @@ from tools.labelling_copies import MARKER, ListError
 
 REPOSITORY = Path(__file__).resolve().parents[1]
 BRIEF_PATH = "evidence/primary/2026-example.md"
+CARDS_PATH = "evidence/primary/2026-cards.md"
 RECORD_PATH = "governance/reviews/issue-1-2026-01-01-preregistration.md"
 
 BRIEF = """# Example brief
@@ -67,6 +68,35 @@ RECORD = """# Pre-registration — HUM-3 (premise) — 2026-01-01
 - 2026-01-02: the row of P-2026-01 was expected to read `Supports` / `Moderate`.
 """
 
+# The table and the paragraph under it have the form that the briefs of this
+# repository give them.
+CARDS = """# Example brief
+
+## Directly observed findings
+
+Closure time rose by 42% (Table 3).
+
+## Hypothesis cards this source bears on (AC-2)
+
+| Card | Direction | Why |
+| --- | --- | --- |
+| REV-2 | Mixed | Comments were resolved, but closure time rose. |
+| REV-1 | Context | Not the REV-1 exposure. |
+| ALT-6b | Supports (weak) | Extra closure time. |
+| ALT-5 |  | Single firm. |
+
+**Source hypothesis comparison.** REV-2 predicts lower cost. Strength if
+used: weak (one firm, unadjusted).
+
+### Later note
+
+The row stays as it is.
+
+## Source strength
+
+- Design: before and after, one firm.
+"""
+
 HEADER = """
 [[file.remove]]
 text = '''
@@ -92,6 +122,14 @@ def brief_list(*parts: str) -> str:
 
 def record_list(*parts: str, sections: str = "") -> str:
     return f'version = 1\n\n[[file]]\npath = "{RECORD_PATH}"\n{sections}' + "".join(parts)
+
+
+def cards_list(*parts: str, sections: str = "") -> str:
+    return f'version = 1\n\n[[file]]\npath = "{CARDS_PATH}"\n{sections}' + "".join(parts)
+
+
+def lines_of(items: list[dict]) -> list[tuple[str, int]]:
+    return [(item["term"], item["copy_line"]) for item in items]
 
 
 def one(listed: str, source: str) -> labelling_copies.FileResult:
@@ -230,14 +268,31 @@ class LabelCheckTest(unittest.TestCase):
     def test_labels_are_found_as_the_rules_write_them(self) -> None:
         text = (
             "It is `Not\n  informative` (`no-exposure`), earlier Cannot distinguish; `Consistent`\n"
-            "(`neighbour, ALT-3`) / `Moderate`. A neighbour of it. Consistently weak. Weakens.\n"
-            "no-measurement, sample-change, Strong-form, `Supports`, Contradicts."
+            "(`neighbour, ALT-3`) / `Moderate`. A neighbour of it. Consistently so. Weakens.\n"
+            "no-measurement, sample-change, `Supports`, Contradicts, cannot distinguish, not informative."
         )
         self.assertEqual(
             [term for _, _, term in labelling_copies.label_hits(text)],
             ["Not informative", "no-exposure", "Cannot distinguish", "Consistent", "neighbour", "Moderate",
              "Weakens", "sample-change", "Supports", "Contradicts"],
         )
+        # Beside a hyphen a label is still a label; beside a letter or a digit it is part of another word.
+        self.assertEqual(
+            [term for _, _, term in labelling_copies.label_hits(
+                "Supports-like, non-Consistent, no-exposure-like, Supportsx, 2Weak, Weak_x")],
+            ["Supports", "Consistent", "no-exposure"],
+        )
+
+    def test_a_strength_word_is_a_label_in_any_letter_case(self) -> None:
+        text = "Strength if used: weak to moderate. STRONG; Weak-to-Moderate; strong-form. Weaker, strongly, Weakens."
+        self.assertEqual(
+            [term for _, _, term in labelling_copies.label_hits(text)],
+            ["weak", "moderate", "STRONG", "Weak", "Moderate", "strong", "Weakens"],
+        )
+        # The sentence in which a brief states the strength it expects stops the run until it is listed.
+        result = one(cards_list(sections='remove_sections = ["Hypothesis cards this source bears on (AC-2)"]\n'),
+                     CARDS + "\nStrength if used: moderate.\n")
+        self.assertEqual(lines_of(result.unaccounted), [("moderate", 13)])
 
     def test_words_of_direction_in_running_text_are_listed_not_checked(self) -> None:
         result = one(brief_list(HEADER, CELLS, KEEP), BRIEF)
@@ -257,6 +312,210 @@ class LabelCheckTest(unittest.TestCase):
             [term for _, _, term in labelling_copies.prose_hits(text)],
             ["supports", "supports", "contradicts", "consistent with", "verdict", "verdict", "verdict",
              "not applicable"],
+        )
+        # "support" as a verb after a helping word is listed; as a noun ("funding support") it is not.
+        verbs = "It does not support ALT-5, may\nsupport a rival and is supportive; funding support from a project."
+        self.assertEqual(
+            [verbs[start:end] for start, end, _ in labelling_copies.prose_hits(verbs)],
+            ["not support", "may\nsupport", "supportive"],
+        )
+
+
+class ColumnTest(unittest.TestCase):
+    def test_the_cells_under_a_label_column_are_found(self) -> None:
+        self.assertEqual(
+            [(CARDS[start:end], column) for start, end, column in labelling_copies.column_cells(CARDS)],
+            [("Mixed", "Direction"), ("Context", "Direction"), ("Supports (weak)", "Direction")],
+        )
+        # The header may be in bold, in a code span or in another letter case; a last cell needs no closing bar;
+        # a bar after a backslash is part of its cell.
+        table = (
+            "| Source | **direction** | `Strength`\n|---|:--|--:|\n| a \\| b | Context | weak\n| c | Mixed |\n\n"
+            "After | the | table\n"
+        )
+        self.assertEqual(
+            [(table[start:end], column) for start, end, column in labelling_copies.column_cells(table)],
+            [("Context", "Direction"), ("weak", "Strength"), ("Mixed", "Direction")],
+        )
+        # Rows with bars and no row of dashes under the first are not a table.
+        rows = "| Card | Direction |\n| REV-1 | Context |\n| REV-2 | Mixed |\n"
+        self.assertEqual(labelling_copies.column_cells(rows), [])
+        # A column with another heading is not read in this way ("Reading" in the first brief of these tests).
+        self.assertEqual(labelling_copies.column_cells(BRIEF), [])
+        self.assertEqual(
+            labelling_copies.LABEL_COLUMNS, ("Direction", "Reason", "Strength", "Verdict", "Certainty")
+        )
+
+    def test_what_is_left_of_such_a_cell_must_be_accounted_for(self) -> None:
+        # "Mixed" and "Context" are no labels of a matrix; under "Direction" they state a direction all the same.
+        result = one(cards_list(), CARDS)
+        self.assertEqual(
+            lines_of(result.unaccounted),
+            [("cell under Direction", 11), ("cell under Direction", 12), ("Supports", 13),
+             ("cell under Direction", 13), ("weak", 13), ("weak", 17)],
+        )
+        # A cell is accounted for when it is removed whole or kept whole with a reason. The marker of an earlier
+        # removal is longer than the word it replaces, and the kept cell is still found in its place.
+        removals = "".join(
+            f'\n[[file.remove]]\ntext = "{text}"\n'
+            for text in ("Mixed", "Supports (weak)", "Strength if used: weak (one firm, unadjusted).")
+        )
+        keep = '\n[[file.keep]]\ntext = "| REV-1 | Context |"\nreason = "says that the source is no evidence on REV-1"\n'
+        result = one(cards_list(removals, keep), CARDS)
+        self.assertEqual(result.unaccounted, [])
+        self.assertEqual(lines_of(result.report["kept"]), [("cell under Direction", 12)])
+        self.assertIn(f"| REV-2 | {MARKER} | Comments were resolved", result.copy)
+        # A keep passage that covers part of a cell accounts for that part only.
+        partly = removals.replace('text = "Supports (weak)"', 'text = "Extra closure time."')
+        result = one(cards_list(partly, keep, '\n[[file.keep]]\ntext = "Supports"\nreason = "r"\n'), CARDS)
+        self.assertEqual(lines_of(result.unaccounted), [("cell under Direction", 13), ("weak", 13)])
+        self.assertEqual(lines_of(result.report["kept"]), [("cell under Direction", 12), ("Supports", 13)])
+
+    def test_part_of_a_cell_removed_leaves_the_rest_to_account_for(self) -> None:
+        result = one(cards_list('\n[[file.remove]]\ntext = "Supports"\n'), CARDS)
+        self.assertIn(f"| ALT-6b | {MARKER} (weak) | Extra closure time. |", result.copy)
+        self.assertEqual(
+            [item["term"] for item in result.unaccounted if item["copy_line"] == 13], ["cell under Direction", "weak"]
+        )
+        # A removal that begins before the cell and ends inside it, and one that ends after it.
+        result = one(cards_list('\n[[file.remove]]\ntext = "| ALT-6b | Supports"\n'), CARDS)
+        self.assertEqual(
+            [item["term"] for item in result.unaccounted if item["copy_line"] == 13], ["cell under Direction", "weak"]
+        )
+        result = one(cards_list('\n[[file.remove]]\ntext = "(weak) | Extra closure time."\n'), CARDS)
+        self.assertEqual(
+            [item["term"] for item in result.unaccounted if item["copy_line"] == 13], ["Supports", "cell under Direction"]
+        )
+        # What is left is taken without the white space around it, so a keep passage of its words covers it.
+        for removed, kept in (("Supports", "(weak)"), ("(weak)", "Supports")):
+            with self.subTest(removed=removed):
+                result = one(
+                    cards_list(
+                        f'\n[[file.remove]]\ntext = "{removed}"\n',
+                        f'\n[[file.keep]]\ntext = "{kept}"\nreason = "r"\n',
+                    ),
+                    CARDS,
+                )
+                self.assertEqual([item for item in result.unaccounted if item["copy_line"] == 13], [])
+        # Two removals with a space between them leave nothing of the cell.
+        both = '\n[[file.remove]]\ntext = "Supports"\n\n[[file.remove]]\ntext = "(weak)"\n'
+        result = one(cards_list(both), CARDS)
+        self.assertIn(f"| ALT-6b | {MARKER} {MARKER} | Extra closure time. |", result.copy)
+        self.assertEqual([item for item in result.unaccounted if item["copy_line"] == 13], [])
+
+    def test_a_removed_header_or_row_does_not_hide_the_rows_after_it(self) -> None:
+        for text in ("| Card | Direction | Why |", "| --- | --- | --- |",
+                     "| REV-2 | Mixed | Comments were resolved, but closure time rose. |"):
+            with self.subTest(text=text):
+                result = one(cards_list(f"\n[[file.remove]]\ntext = '{text}'\n"), CARDS)
+                self.assertIn(("cell under Direction", 12), lines_of(result.unaccounted))
+                self.assertIn(("cell under Direction", 13), lines_of(result.unaccounted))
+
+    def test_a_cell_in_a_field_of_a_record_is_left(self) -> None:
+        record = RECORD.replace(
+            "## Sibling measures\n",
+            "## Sibling measures\n\n| Source | Direction |\n| --- | --- |\n| P-2026-01 | Context |\n",
+        )
+        sections = 'field_sections = ["Sibling measures"]\n'
+        result = one(record_list(PreRegistrationTest.POST_HOC, sections=sections), record)
+        self.assertEqual(result.unaccounted, [])
+        self.assertIn(
+            {"term": "cell under Direction", "copy_line": 23, "field": "section Sibling measures"},
+            result.report["in_fields"],
+        )
+        # Outside a field the same cell stops the run.
+        result = one(record_list(PreRegistrationTest.SIBLING, PreRegistrationTest.POST_HOC), record)
+        self.assertEqual(lines_of(result.unaccounted), [("cell under Direction", 23)])
+
+
+class SectionTest(unittest.TestCase):
+    CARDS_SECTION = 'remove_sections = ["Hypothesis cards this source bears on (AC-2)"]\n'
+
+    def test_a_named_section_is_removed_whole(self) -> None:
+        result = one(cards_list(sections=self.CARDS_SECTION), CARDS)
+        start, after = CARDS.index("## Hypothesis cards"), CARDS.index("\n\n## Source strength")
+        # The heading, the table, the paragraph and the sub-section under it give way to one marker.
+        self.assertEqual(result.copy, CARDS[:start] + MARKER + CARDS[after:])
+        self.assertEqual(result.unaccounted, [])
+        self.assertEqual(
+            result.report["removed"],
+            [{"section": "Hypothesis cards this source bears on (AC-2)", "source_line": 7, "source_end_line": 21,
+              "characters": after - start, "heading": "## Directly observed findings"}],
+        )
+        self.assertEqual(
+            (result.report["source_characters"], result.report["removed_characters"]), (len(CARDS), after - start)
+        )
+        # The heading after it is still a heading of the copy.
+        self.assertEqual(
+            [name for _, _, name in labelling_copies.headings(result.copy)],
+            ["Example brief", "Directly observed findings", "Source strength"],
+        )
+
+    def test_sections_are_removed_before_passages(self) -> None:
+        # A passage inside a removed section is no longer there to be found.
+        with self.assertRaisesRegex(ListError, "remove 1: found 0"):
+            one(cards_list('\n[[file.remove]]\ntext = "Mixed"\n', sections=self.CARDS_SECTION), CARDS)
+        # A sub-section can be removed by itself; the rest of its parent stays and is still checked.
+        result = one(cards_list(sections='remove_sections = ["Later note"]\n'), CARDS)
+        self.assertIn(f"used: weak (one firm, unadjusted).\n\n{MARKER}\n\n## Source strength", result.copy)
+        self.assertEqual(result.report["removed"][0]["heading"], "## Hypothesis cards this source bears on (AC-2)")
+        self.assertEqual(len(result.unaccounted), 6)
+        # A section at the end of the file ends with the file.
+        result = one(cards_list(sections='remove_sections = ["Source strength"]\n'), CARDS)
+        self.assertTrue(result.copy.endswith(f"The row stays as it is.\n\n{MARKER}\n"))
+
+    def test_a_section_is_named_by_one_heading_and_removed_once(self) -> None:
+        with self.assertRaisesRegex(ListError, "remove_sections names 'Findings', found as a heading 0 time"):
+            one(cards_list(sections='remove_sections = ["Findings"]\n'), CARDS)
+        with self.assertRaisesRegex(ListError, "found as a heading 2 time"):
+            one(cards_list(sections='remove_sections = ["Later note"]\n'), CARDS + "\n### Later note\n\nAgain.\n")
+        for names in ('"Later note", "Hypothesis cards this source bears on (AC-2)"',
+                      '"Hypothesis cards this source bears on (AC-2)", "Later note"',
+                      '"Later note", "Later note"'):
+            with self.subTest(names=names):
+                with self.assertRaisesRegex(ListError, "a section that the list already removes"):
+                    one(cards_list(sections=f"remove_sections = [{names}]\n"), CARDS)
+
+    def test_a_line_in_a_fenced_block_is_not_a_heading(self) -> None:
+        fenced = CARDS.replace(
+            "The row stays as it is.\n", "```text\n## Source strength\n# a comment\n```\n\n~~~\n## Not a heading\n~~~\n"
+        )
+        self.assertEqual(
+            [name for _, _, name in labelling_copies.headings(fenced)],
+            ["Example brief", "Directly observed findings", "Hypothesis cards this source bears on (AC-2)",
+             "Later note", "Source strength"],
+        )
+        # The sub-section runs past the fenced lines to the heading that ends it.
+        result = one(cards_list(sections='remove_sections = ["Later note"]\n'), fenced)
+        self.assertNotIn("a comment", result.copy)
+        self.assertTrue(result.copy.endswith(f"{MARKER}\n\n## Source strength\n\n- Design: before and after, one firm.\n"))
+        # A fence is closed by a line of the same mark, at least as long, with nothing after it.
+        for block, names in (
+            ("# A\n\n````\n```\n# no\n````\n\n## B\n", ["A", "B"]),
+            ("```\n~~~\n# no\n```\n## C\n", ["C"]),
+            ("```\n```python\n# no\n```\n## D\n", ["D"]),
+            ("> ```\n> # no\n> ```\n## E\n", ["E"]),
+            ("```a``` b\n# F\n```\n# no\n```\n", ["F"]),
+        ):
+            with self.subTest(block=block):
+                self.assertEqual([name for _, _, name in labelling_copies.headings(block)], names)
+
+    def test_a_section_of_a_record_that_holds_a_field_is_refused(self) -> None:
+        with self.assertRaisesRegex(
+            ListError,
+            r"section 'HUM-3 premise': line 5 lies in a field of the pre-registration record \(Written before assessing\)",
+        ):
+            one(record_list(sections='remove_sections = ["HUM-3 premise"]\n'), RECORD)
+        both = 'field_sections = ["Sibling measures"]\nremove_sections = ["Sibling measures"]\n'
+        with self.assertRaisesRegex(ListError, r"\(section Sibling measures\); the fields are not removed"):
+            one(record_list(sections=both), RECORD)
+        result = one(record_list(PreRegistrationTest.SIBLING, sections='remove_sections = ["Post hoc changes"]\n'), RECORD)
+        self.assertEqual(result.unaccounted, [])
+        self.assertTrue(
+            result.copy.endswith(f"## Sibling measures\n\n1. P-2026-01 reports a ratio; {MARKER}.\n\n{MARKER}\n")
+        )
+        self.assertEqual(
+            [sorted(item)[2] for item in result.report["removed"]], ["passage", "section"]
         )
 
 
@@ -293,6 +552,9 @@ class PreRegistrationTest(unittest.TestCase):
             with self.subTest(text=text):
                 with self.assertRaisesRegex(ListError, "the fields are not removed"):
                     one(record_list(f"\n[[file.remove]]\ntext = '''{text}'''\n", self.SIBLING, self.POST_HOC), RECORD)
+        # The message names the line of the field, also where the passage begins above it.
+        with self.assertRaisesRegex(ListError, r"remove 1: line 5 lies in a field .*\(Written before assessing\)"):
+            one(record_list("\n[[file.remove]]\ntext = '''## HUM-3 premise\n\n- Written before'''\n"), RECORD)
 
     def test_a_named_section_is_a_field(self) -> None:
         sections = 'field_sections = ["Sibling measures"]\n'
@@ -385,7 +647,8 @@ class PreRegistrationTest(unittest.TestCase):
         self.assertEqual(result.report["fields"]["Prediction"], 2)
         report = {
             "files": [result.report], "unaccounted": [],
-            "totals": {"files": 1, "passages": 2, "removed": 2, "labels_kept": 0, "labels_in_fields": 1, "prose": 0},
+            "totals": {"files": 1, "passages": 2, "sections": 0, "removed": 2, "labels_kept": 0,
+                       "labels_in_fields": 1, "prose": 0},
         }
         summary = labelling_copies.render(report)
         self.assertIn("fields found: 11", summary)
@@ -421,7 +684,12 @@ class ListFormatTest(unittest.TestCase):
             "not Markdown": ('version = 1\n[[file]]\npath = "evidence/primary/x.txt"\n', "not a Markdown file"),
             "listed twice": (brief_list() + f'\n[[file]]\npath = "{BRIEF_PATH}"\n', "listed twice"),
             "sections on a brief": (brief_list('field_sections = ["Findings"]\n'), "pre-registration record only"),
-            "sections not texts": (record_list(sections="field_sections = [1]\n"), "array of heading texts"),
+            "sections not texts": (record_list(sections="field_sections = [1]\n"),
+                                   "field_sections must be an array of heading texts"),
+            "sections to remove not texts": (brief_list('remove_sections = [" "]\n'),
+                                             "remove_sections must be an array of heading texts"),
+            "sections to remove not an array": (brief_list('remove_sections = "Findings"\n'),
+                                                "remove_sections must be an array of heading texts"),
             "empty text": (brief_list('\n[[file.remove]]\ntext = "  "\n'), "text is missing or empty"),
             "marker in a removal": (brief_list(f'\n[[file.remove]]\ntext = "x {MARKER}"\n'), "cannot contain the marker"),
             "occurrences zero": (brief_list('\n[[file.remove]]\ntext = "x"\noccurrences = 0\n'), "whole number of 1 or more"),
@@ -452,7 +720,11 @@ class CommandTest(RepositoryCase):
     def test_check_writes_nothing_and_reports(self) -> None:
         status, out, err = self.run_tool(self.FULL, "--check")
         self.assertEqual((status, err), (0, ""))
-        self.assertIn("Files: 2; passages listed: 3; places removed: 4", out)
+        self.assertIn("Files: 2; passages listed: 3; sections listed: 0; places removed: 4", out)
+        header = "This source appears in these matrix rows: HUM-3\n(premise) `Weakens` / `Weak` (`example-family`)."
+        self.assertIn(header, BRIEF)
+        characters = len(header) + 2 * len("Cannot distinguish (indirect)")
+        self.assertIn(f"{BRIEF_PATH} (evidence): 3 removed ({characters} of {len(BRIEF)} characters), 1 kept", out)
         self.assertIn("Labels left: 1 kept with a reason, 2 in fields, 0 not accounted for", out)
         self.assertIn("kept, line 7: Consistent (the authors' own words about earlier work, not a row)", out)
         self.assertIn("running text, line 18:", out)
@@ -546,6 +818,14 @@ class CommandTest(RepositoryCase):
         self.assertEqual(status, 1)
         self.assertIn(f"not accounted for: {BRIEF_PATH}, line 4 of the copy: Weakens, Weak:", out)
         self.assertIn(f"not accounted for: {BRIEF_PATH}, line 15 of the copy: Cannot distinguish:", out)
+
+    def test_the_summary_counts_sections_and_characters(self) -> None:
+        listed = record_list(PreRegistrationTest.SIBLING, sections='remove_sections = ["Post hoc changes"]\n')
+        status, out, _ = self.run_tool(listed, "--check")
+        self.assertEqual(status, 0)
+        self.assertIn("Files: 1; passages listed: 1; sections listed: 1; places removed: 2", out)
+        characters = len("the row was expected to read `Supports`") + len(RECORD[RECORD.index("## Post hoc changes"):].rstrip())
+        self.assertIn(f"2 removed ({characters} of {len(RECORD)} characters)", out)
 
     def test_one_of_check_and_out_is_required(self) -> None:
         self.listed.write_text(self.FULL, encoding="utf-8")
