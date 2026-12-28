@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "5902eb22ad3294a47e0fcece2cfd05663e39ae97a59e263f90bc62b1525205cd",
+    "digest": "8a3821f265ea9935dac955120e76c542644aa7263eedf46b8011d123a6ff2b5b",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -182,7 +182,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "065355d394c5a6e76e6b100150340909a1fdf073f10df22e3859989b2d74ad8e"
+        "sha256": "193f73bdc4113bb2521609794cc599e4d00d3589a7750f3f5311420af87eb99d"
       },
       {
         "path": "CITATION.cff",
@@ -862,7 +862,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "c38811b4e58c37d96d8d69ca239612d43376cb7aad81944f663b164e2d92faba"
+        "sha256": "88cadf6cf273076ab91b40bce7917a32b40a2b29df99a16b47cd450f39e0d65b"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -2507,7 +2507,7 @@
       {
         "path": "governance/reviews/issue-236-2026-12-26-hum3-occurrence-preregistration.md",
         "identity_mode": "content",
-        "sha256": "d341a8c89cd7cd6b37c98b43bcb62ed75acb766a00ae350336ce48ce208dd383"
+        "sha256": "c367ce384215f4e1870874f0955b694ac3871e637bf1bf2d90a9282d70e0f35e"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-26-hum3-occurrence-review-1.md",
@@ -2692,7 +2692,12 @@
       {
         "path": "governance/reviews/issue-236-2026-12-28-rule-wording-implementation.md",
         "identity_mode": "content",
-        "sha256": "fc1e36cdde98c0fcba4da8189070ecdf7a7f4b6c8bf16858b132e8202415dba8"
+        "sha256": "623d05941bb6e11da292cccbfaa21700bc4af8b5f0d18a08eafccd5d99e22bfa"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-28-rule-wording-review-1.md",
+        "identity_mode": "content",
+        "sha256": "2c9d7f8f219b9e910f92834e17dbfef016f39ff16aa8655635da2bc94d967019"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-28-validator-points-implementation.md",
@@ -3632,7 +3637,7 @@
       {
         "path": "governance/work-records/2026-12-28-issue-236-rule-wording.toml",
         "identity_mode": "content",
-        "sha256": "37addc931c655762faab264563ee81aec68e76fa6d0a74b9a768d139c619b121"
+        "sha256": "3f3e22638d6963434889034f39ed709d2d4906fdabc99b2f2ab099c8f728fa80"
       },
       {
         "path": "governance/work-records/2026-12-28-issue-236-validator-points.toml",
@@ -9927,6 +9932,13 @@
     {
       "path": "governance/reviews/issue-236-2026-12-28-rule-wording-implementation.md",
       "title": "Issue #236: four repairs of the rule wording — implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-28-rule-wording-review-1.md",
+      "title": "Issue #236, four repairs of the rule wording: independent review 1",
       "instructions": [
         "AGENTS.md"
       ]

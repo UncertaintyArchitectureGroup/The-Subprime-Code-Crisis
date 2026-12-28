@@ -1,8 +1,8 @@
 record_version = 1
 title = "Issue #236: four repairs of the rule wording approved by the maintainer"
-primary_flow = "Method change of governance/hypothesis-evaluation.md approved by the maintainer: four passages reworded (how the indicator of AI use was measured does not lower the strength of an occurrence row and is stated beside the verdict; which row certainty starts from where several share the highest start; who is told which result a row relies on, and what a brief's one mark means; when the indicator of AI use is shown to have risen), with a dated entry in the pre-registration record of the HUM-3 occurrence part; no matrix, row, label, strength, checklist mark, verdict, brief or source state changes"
+primary_flow = "Method change of governance/hypothesis-evaluation.md approved by the maintainer: four passages reworded (how the indicator of AI use was measured does not lower the strength of an occurrence row, and where the row is not Not informative each recorded limit on it is stated beside the verdict; which row certainty starts from where several share the highest start; who is told which result a row relies on, and what a brief's one mark means; when the indicator of AI use is shown to have risen), with a dated entry in the pre-registration record of the HUM-3 occurrence part; no matrix, row, label, strength, checklist mark, verdict, brief or source state changes"
 human_decision = "On 2026-12-28 at 20:05 UTC the maintainer answered 'Ок те що радиш' (OK, what you recommend) to a request that recommended approving all four texts of the wording repairs: texts 1 to 3 as in comment 8155339479 of issue #236 and text 4 as in comment 8162402713. Recorded in governance/reviews/issue-236-2026-12-28-rule-wording-implementation.md."
-independent_review = "Review unavailable"
+independent_review = "Corrections required"
 
 [changelog]
 decision = "Updated"
