@@ -120,22 +120,36 @@ def parse_record_line(text: str, prefix: str) -> dict[str, str] | None:
     return fields
 
 
+def _unquoted(line: str) -> str:
+    """``line`` without its block-quote marks and with tabs written as spaces,
+    so that the indentation of a list item is counted in columns. Tabs are
+    expanded before the marks are dropped, because a tab ends at a tab stop
+    (every four columns) of the whole line, its quote marks included.
+    """
+    return _QUOTE_RE.sub("", line.expandtabs(4))
+
+
 def record_says_results_seen(text: str) -> bool:
     """Whether a pre-registration record file says of itself that its results
     were already seen: a ``Written before assessing:`` field whose answer
     begins with "retrospective" or contains "results already seen", the two
     forms of the template's own answer (#236).
 
-    The answer is read to the end of the paragraph or list item of the field,
-    with the items nested under it, so it may begin on the next line, wrap, or
-    stand in a sub-item. A wrapped line that begins like the next list item
-    ends the answer as that item would. A file that holds several parts
-    answers the field once for each; one such answer is enough, so the check
-    fails closed for a file that mixes a retrospective part with one written
-    in advance. It also fails closed for an answer that uses the words
-    "results already seen" to deny them, and for a record that still holds the
-    template's placeholder for the field. An answer in another paragraph than
-    the field, and a record without the field, are not seen.
+    The answer is read to the end of the paragraph or list item of the
+    field, with the items nested under it, so it may begin on the next
+    line, wrap, or stand in a sub-item. A wrapped line that begins like the
+    next list item ends the answer as that item would. Because indentation
+    is counted in columns, a tab can make such a line end the answer where
+    a count of characters read on, for instance under a field line that
+    Markdown shows as running text (indented far past the item above it, or
+    numbered other than 1 under a paragraph). A file that holds several
+    parts answers the field once for each; one such answer is enough, so
+    the check fails closed for a file that mixes a retrospective part with
+    one written in advance. It also fails closed for an answer that uses
+    the words "results already seen" to deny them, and for a record that
+    still holds the template's placeholder for the field. An answer in
+    another paragraph than the field, and a record without the field, are
+    not seen.
     """
     lines = text.splitlines()
     for index, line in enumerate(lines):
@@ -143,10 +157,10 @@ def record_says_results_seen(text: str) -> bool:
         if not match:
             continue
         parts = [match.group("rest")]
-        own = _ITEM_RE.match(_QUOTE_RE.sub("", line))
+        own = _ITEM_RE.match(_unquoted(line))
         depth = len(own.group("indent")) if own else 0
         for following in lines[index + 1:]:
-            body = _QUOTE_RE.sub("", following)
+            body = _unquoted(following)
             if not body.strip() or _NEXT_UNIT_RE.match(following):
                 break
             item = _ITEM_RE.match(body)
@@ -431,6 +445,19 @@ def validate_derived(
             "derived-verdict-mismatch",
             "a graded Open needs material Weakens or Contradicts rows; any other "
             "Open uses 'direction: Open · certainty: Not assessed'",
+        )
+    # The other half of the same rule (E1): a material contrary row is graded.
+    # Without a Supports row the verdict depends on the certainty, and without
+    # this check such a matrix would pass as an ungraded Open; with a Supports
+    # row it derives Mixed, which has an assessed form only.
+    if not graded and material_against(rows):
+        issue(
+            "derived-verdict-mismatch",
+            "a Weakens or Contradicts row of strength Moderate or Strong needs a "
+            "graded assessment (certainty, start, downgrades, triangulated): "
+            "without a Supports row it derives Open at certainty Very low and "
+            "Weakened / rejected within scope above that; 'certainty: Not "
+            "assessed' is for a matrix without such a row",
         )
     if computed in (TRIANGULATED, SUPPORTED) and not disconfirmation_done:
         issue(

@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-28 — #236 (step 7): five small points of the validator
+
+- A derived matrix with a `Weakens` or `Contradicts` row of strength `Moderate` or `Strong` and `certainty: Not assessed` is now reported (`derived-verdict-mismatch`). The rule is not new; the validator did not check it for a matrix without a `Supports` row. No matrix of the repository has this form.
+- The search for causal wording about an occurrence part no longer passes a phrase with doubled white space before a mark that is dropped, and the check that reads whether a pre-registration record was written after its results counts a tab in columns.
+- No rule text, matrix, row, verdict, brief or source state changes.
+
 ## 2026-12-28 — #236 (step 4): two briefs and both pre-registration records completed before HUM-3 is labelled again
 
 - P-2026-12 (a software firm that asked its developers to double their output with AI). The brief now gives a measurement mark for each named result, as the rule approved on 2026-12-27 asks. The mark is `Major concern` for the load per reviewer (2.0×), which had been left open, and for the growth of the reviewer pool (1.5×); for review lead, pickup and average review time, each taken alone; for average review comments; for the series of AI-labelled pull requests read as the share of the one label `created-by-ai`; and for merge rate, revert rate and follow-up fixes read as measures of quality. The other results keep `Minor concern` for measurement. Every result that the brief reports now has a class and a mark in the other items too. Some of those marks become `Major concern`: precision, for values that the paper prints without any measure of uncertainty, and confounding, for the terms that hold every shift after the firm's target was set and for one estimate that leaves out the developers who never adopted AI. No strength in the register changes.
