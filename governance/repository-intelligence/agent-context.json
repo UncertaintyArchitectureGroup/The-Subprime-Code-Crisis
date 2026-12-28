@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "8850732f8281f7e99f1c9b7a467bcd743b5d4c80e7329e93340aaf87f69eddb3",
+    "digest": "247b1ebe91ae4591bb3536371e89fe05866ff4c792be37d14c9e38c0bf049d41",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "8f71f1e0bcc9e21897a04df490a8bec12fcd282bddc2fb93e0c0cd63a883d11d"
+        "sha256": "2aa215f6ec451409ce68f4b89e7caf6693406fc947f3314df7a8a11941d10749"
       },
       {
         "path": "CITATION.cff",
@@ -232,7 +232,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "bb3b2796ae4080709b52576747ee238a17f2faa0d471540c3b6c807557409a77"
+        "sha256": "a79fbf4b10da5e5d91797a156b1cca3636e0f0fb1889884941567fad80d5d729"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -632,7 +632,7 @@
       {
         "path": "evidence/primary/2026-he-enterprise-2x-mandate.md",
         "identity_mode": "content",
-        "sha256": "625adaef52f3c52ce841221ed3e21f0e8383d5aca4be46c233d0ee5debec9cff"
+        "sha256": "e67b3cfce450591cc82ef04226327991e30c30f0efd9f8fe6270327788e4e9eb"
       },
       {
         "path": "evidence/primary/2026-hill-specification-artifacts-defects.md",
@@ -642,7 +642,7 @@
       {
         "path": "evidence/primary/2026-kaufman-llm-assertion-judgment.md",
         "identity_mode": "content",
-        "sha256": "e118ddd75cbc2f53ca573252e1838526455f2f7f17b5c51d43a83ea4ea21126b"
+        "sha256": "b06f832ec78f4e82f6ce70390cebcab9175662e88d40c17bd7c289a9c94b822f"
       },
       {
         "path": "evidence/primary/2026-khojah-same-scrutiny-more-time.md",
@@ -737,7 +737,7 @@
       {
         "path": "evidence/primary/README.md",
         "identity_mode": "content",
-        "sha256": "f02af9172fe17f33404579efc8765db8ae5df1d67b1a92a0b554cfbf2fb03032"
+        "sha256": "774df3b81f604b5c21f9223dc498f8a07cf0bbc2e45e21decb76c46e2fc4e39c"
       },
       {
         "path": "evidence/secondary/2023-boeckeler-genai-delivery.md",
@@ -842,7 +842,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "3838f80dc6c13f1ac72602905464349293d9acb1167c2884596c37d8bc6591ab"
+        "sha256": "5ab2e1244637cc5af362f047dd3e38143eaae8939e4c1436cc565096c00e1bab"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -1767,7 +1767,7 @@
       {
         "path": "governance/reviews/issue-177-2026-12-17-hum3-preregistration.md",
         "identity_mode": "content",
-        "sha256": "569b152da10f6df2a8c33cc4cf27aaa2543f7a20ab1fe2b8725cdc81c91a4e13"
+        "sha256": "a8cd668ba4a511e64579e36b079c08d807353bc73ecf95761c0a8d5627b0da03"
       },
       {
         "path": "governance/reviews/issue-177-2026-12-17-hum3-strength-rating.md",
@@ -2487,7 +2487,7 @@
       {
         "path": "governance/reviews/issue-236-2026-12-26-hum3-occurrence-preregistration.md",
         "identity_mode": "content",
-        "sha256": "edd337bda4c74a03752aa03c5da1e968f2ff87afcae7e246b3138fb77115b4ae"
+        "sha256": "a1593344997f4cecf7f7f1d7edd280f311b390d4256c0d96de4696ccdf020b5c"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-26-hum3-occurrence-review-1.md",
@@ -2637,7 +2637,7 @@
       {
         "path": "governance/reviews/issue-236-2026-12-28-hum3-step-4-preparation-implementation.md",
         "identity_mode": "content",
-        "sha256": "64e7943fc9c0291e721e90b2a6f2600152a3bf48571eb76ed18ba735898def2a"
+        "sha256": "6ece0897e5b1150d6575af382fcea1e5779f2fb47d8967690fc82008582b6728"
       },
       {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
@@ -3487,7 +3487,7 @@
       {
         "path": "governance/work-records/2026-12-28-issue-236-hum3-step-4-preparation.toml",
         "identity_mode": "content",
-        "sha256": "a0c7aeaaf35c35282a08a5556b921cf67b596aae0cf70b3f01fa6f315e3b9c2d"
+        "sha256": "e56bee3e993c7182cbf96d055d8f1e2f6a1fbf8fb0a9d41e825a21bc3f128f18"
       },
       {
         "path": "governance/work-records/README.md",
@@ -3542,7 +3542,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "ff3b5d818abb679486daca3d711a6d669616d949020a17afbf53ba4489f6db7a"
+        "sha256": "f33ec9302075c535e0e05ed91c8c75e1ed6baabf5ad0dde5580326dc2939647c"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -3817,7 +3817,7 @@
       {
         "path": "research/hypotheses/HUM-3/card.md",
         "identity_mode": "content",
-        "sha256": "97e1369d586e6b026848a91b46616a022e3976652e202136bc28dce44bb37af2"
+        "sha256": "e2a18906571d2cac50ad6bb67eb8ff717bc3768f6f991d937c6b736dfe03ea92"
       },
       {
         "path": "research/hypotheses/HUM-3/matrix-mechanism.md",
@@ -3842,7 +3842,7 @@
       {
         "path": "research/hypotheses/HUM-3/state.toml",
         "identity_mode": "content",
-        "sha256": "9316dba25b2fee3425a3896e8b91a3543d0e9442af537bdfda0bb519327bd92b"
+        "sha256": "0f9cb22a57c26603471cc224d9eec38adc9e5f1595f3874fc430295705949e2b"
       },
       {
         "path": "research/hypotheses/INT-1/matrix-main.md",
@@ -4092,7 +4092,7 @@
       {
         "path": "research/hypotheses/nodes/REV.md",
         "identity_mode": "content",
-        "sha256": "1788e2e0c5a6fa962389225fd1120ea453ef5a61fb997ab0ccd1d82ba8df1307"
+        "sha256": "eb80b98f106a2c6e6368d27dc63a345b06ad280298f2978ee329083f4e5a8b0d"
       },
       {
         "path": "research/hypotheses/nodes/TST.md",
@@ -5156,7 +5156,7 @@
       "evidence_review": "Reviewed brief",
       "integration_audit": "Verified",
       "last_verified": "2026-12-28",
-      "can_support": "Controlled task, 86 programmers: 49% accuracy on incorrect assertions; generated comments no overall benefit; participants less accurate with under-specified than with exact comments",
+      "can_support": "Controlled task, 86 programmers: 49% accuracy on incorrect assertions; no overall accuracy benefit of generated comments detected; participants less accurate with under-specified than with exact comments",
       "current_use": "`REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2026-kaufman-llm-assertion-judgment.md"
     },

@@ -48,6 +48,8 @@ This section supersedes the state sentences of the dated sections below.
   | "Every comment condition took longer than no comment"; "every comment condition lengthened responses"; "at a time cost" | The estimated mean is longer in every comment condition. There is one test for the comment condition as a whole and none for a pair |
   | "Under-specified comments were less accurate than exact ones" | Participants were less accurate with under-specified than with exact comments |
   | "equally confident either way" | "similarly confident", as the paper says |
+  | ALT-6b row: "no meaningful added benefit in judgment accuracy" | No added benefit in judgment accuracy was detected. The paper sets no size below which a benefit would not be meaningful |
+  | "Completeness ratings tracked mutation-based completeness" | They did for correct postconditions, the only ones for which the paper compares the two (§6.3, p. 7) |
   | "Experience, Python expertise and LLM use did not predict accuracy" | The paper "found no evidence" that these, or assertion-writing experience, predicted it |
   | "Every summary result of §6" | It was not every one. The complexity result and the sentence on comments and correctness were missing |
   | "This is direct evidence against one specific proposed review aid" | "This bears directly on one specific proposed review aid". The paper gives no estimate for comments against none |
@@ -63,13 +65,14 @@ This section supersedes the state sentences of the dated sections below.
   - design: still quasi-experimental for the results by comment condition and by correctness
     of the postcondition; observational with controls for the results by whether the judgment
     was right; descriptive for complexity, construction patterns, completeness against
-    mutation scores, and the think-aloud;
+    mutation scores, experience and LLM use, and the think-aloud;
   - confounding: from `No concern` to `Minor concern` for the results by comment condition, by
     correctness and by whether the judgment was right; to `Major concern` for complexity,
-    construction patterns and completeness against mutation scores; to `Not applicable` for
-    the think-aloud;
-  - precision: from `Minor concern` to `Major concern` for the four results without any measure
-    of uncertainty; `Minor concern` as before for the others.
+    construction patterns, completeness against mutation scores, and experience and LLM use;
+    to `Not applicable` for the think-aloud;
+  - precision: from `Minor concern` to `Major concern` for the five results without any measure
+    of uncertainty, experience and LLM use among them; `Minor concern` as before for the
+    others.
 - **Not changed.** The other findings and numbers that the brief had; the directions recorded
   on 2026-11-29 and the paragraph under them, kept with dated notes; every label, reason,
   strength and verdict in the register; `Current use`.
@@ -97,7 +100,8 @@ This section supersedes the state sentences of the dated sections below.
   the hypothesis register built from `research/hypotheses/`: matrix rows in REV-1, REV-2 (two
   parts), TST-1, TST-2 and HUM-3 (remedy), and prose in the Review, Test and HUM-3 cards. Each
   was compared with the paper; see *Repository locations using the source*. The summary in the
-  registry row is reworded in one place, and six passages in the Review and HUM-3 cards.
+  registry row is reworded in two places, the index line in one, and six passages in the
+  Review and HUM-3 cards.
 
 ## Earlier state — 2026-11-30, #146 (C1) final verification (history)
 
@@ -155,8 +159,10 @@ state.
 ([record](../../governance/reviews/issue-153-2026-11-29-batch-b-review-part-2.md)). After the
 corrections, the review it awaited was filed on 2026-11-29: `Confirmed` for head `0132044`
 ([record](../../governance/reviews/issue-153-2026-11-29-batch-b-rereview.md)). The pull
-request (#156) merged on 2026-11-29 as a merge commit. #146 reset the state on the same
-day.*
+request then changed for another source (P-2026-15), and that change was `Confirmed` for
+head `ad1f91b` ([record](../../governance/reviews/issue-153-2026-11-29-batch-b-review-4.md)).
+The pull request (#156) merged on 2026-11-29 as a merge commit. #146 reset the state on the
+same day.*
 
 Registered and briefed under Flow A in [#153](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/153)
 Batch B (#111 candidate D17, routed "Accept for Flow A" in the
@@ -238,7 +244,12 @@ conditions.
 
 **Analysis** (§4.1, p. 5). Mixed-effects models for accuracy, response time and
 confidence, with random effects for participant and stimulus. Significance threshold
-p < 0.05. No correction for multiple comparisons.
+p < 0.05. No correction for multiple comparisons: the primary analyses for RQ1 and the
+pre-registered ones for RQ2 "each centered on only three mixed-effects models", which
+estimate all effects jointly, "rather than requiring separate post hoc comparisons". The
+exploratory results for RQ3 (§6.3, p. 7) also come from a rank correlation (completeness
+against mutation scores), a Wilcoxon rank-sum test (completeness ratings by correctness),
+a mediation analysis (complexity) and χ² tests (construction patterns).
 
 ## What the participants were given
 
@@ -362,7 +373,7 @@ All values are from §6.2, p. 7.
   paper does not say which one it uses here. Times were log-transformed before analysis
   (§4.1, p. 5), and the paper does not say how these means were converted back. The sentence
   with the times gives no unit; elsewhere the paper gives times in seconds, for example a
-  mean of 133.5 seconds for a question (§5, p. 5; §6.1, p. 6).
+  mean of 133.5 seconds for a question (§5, p. 5), and 123.0 s and 97.1 s (§6.1, p. 6).
 - **Separately for correct and for incorrect postconditions: not reported**, for
   accuracy, for confidence and for response time.
 - The number of responses behind each value: not reported.
@@ -462,8 +473,10 @@ comment condition.
 - **Experience** (§6.3.1, p. 7). "we found no evidence that developer experience, Python
   expertise, assertion-writing experience, or LLM usage predicted participant accuracy". No
   statistic is given.
-- **Think-aloud (RQ4)** (§6.4, p. 9). Of 50 responses, 11 were wrong. Intuition was used in
-  12, and 7 of these were wrong. All stimuli had exact comments (§3.2, p. 4).
+- **Think-aloud (RQ4)** (§6.4, pp. 7–9). Of 50 responses, 11 were wrong. Intuition was used
+  in 12, and 7 of these were wrong (p. 9). In 31 of the 50 the participant went top-down,
+  first reading the docstring or comment and then parsing the code; in 7 bottom-up; in 10 as
+  needed, moving between the two (pp. 7–8). All stimuli had exact comments (§3.2, p. 4).
 
 ## Derived calculations
 
@@ -505,14 +518,14 @@ Recomputed by script on 2026-12-28 from the numbers in the paper.
 ## Repository interpretation
 
 In a controlled, small-function task, people who judged LLM-generated specifications
-accepted about half of the incorrect ones. With generated natural-language comments no
-difference in accuracy was detected (p > 0.1, no estimate reported). Estimated response
-times were longer in every comment condition than with no comment (105.3 to 114.5 against
-94.3), with one test for the comment condition as a whole and none for a single pair.
-Participants were
-less accurate with under-specified than with exact comments (OR 0.58), and more confident
-with under-specified comments than with none (4.25 against 3.99). Against no comment, their
-accuracy with under-specified comments was lower (54.3% against 62.7%) but untested.
+accepted about half of the incorrect ones. With generated natural-language comments, against
+no comment, no difference in accuracy was detected (p > 0.1, no estimate reported). Estimated
+response times were longer in every comment condition than with no comment (105.3 to 114.5
+against 94.3), with one test for the comment condition as a whole and none for a single pair.
+Participants were less accurate with under-specified than with exact comments (OR 0.58), and
+more confident with under-specified comments than with none (4.25 against 3.99). Against no
+comment, their accuracy with under-specified comments was lower (54.3% against 62.7%) but
+untested.
 This bears directly on one specific proposed review aid (generated explanations) in this
 setting, and is a reminder that a human approval of generated artifacts does not establish
 that errors were detected. It is not production review, multi-function code or current
@@ -571,6 +584,8 @@ given for each named result.
     random effects for participant and stimulus (§4.1, p. 5);
   - complexity, construction patterns and completeness against mutation scores (RQ3):
     descriptive. The features were not varied by design (§6.3, p. 7);
+  - experience, Python expertise, assertion-writing experience and LLM use against accuracy
+    (§6.3.1, p. 7): descriptive. None was set by design, and the paper names no analysis;
   - think-aloud (RQ4): descriptive (§4.2, p. 5).
 - Selection: Minor concern. Recruitment, inclusion rules and exclusions are stated with
   counts: 86 of 106 submissions kept, 18 of 737 records removed (§5, p. 5). Email lists and
@@ -593,6 +608,8 @@ given for each named result.
     effects;
   - complexity, construction patterns and completeness against mutation scores: Major
     concern. §6.3 (p. 7) names no control for other features of the assertions;
+  - experience and LLM use against accuracy: Major concern. §6.3.1 (p. 7) names no model and
+    no control;
   - think-aloud: Not applicable (no effect is estimated).
 - Measurement validity, a mark per named result:
   - accuracy (all comparisons): Minor concern. A direct measure of right and wrong
@@ -609,6 +626,8 @@ given for each named result.
   - completeness rating, complexity and construction patterns: Minor concern. The scale of
     the rating is not reported; the mutation scores and the pattern list come from the
     earlier study (§6.3, p. 7);
+  - experience and LLM use against accuracy: Minor concern. Self-reported (§5, pp. 5–6); how
+    the answers were grouped for this result is not given;
   - think-aloud: Minor concern. Two authors coded one transcript together, and one author
     coded the rest; no agreement figure is reported (§4.2, p. 5).
 - Precision and reported uncertainty, a mark per named result. The paper prints no interval,
@@ -635,6 +654,8 @@ given for each named result.
     p = 0.002, §6.1, p. 6): Minor concern;
   - complexity, construction patterns and completeness against mutation scores (p-values,
     some with an odds ratio or a correlation, §6.3, p. 7): Minor concern;
+  - experience and LLM use against accuracy ("we found no evidence", §6.3.1, p. 7): Major
+    concern. No measure of uncertainty;
   - think-aloud (counts, §6.4, pp. 7–9): Major concern. No measure of uncertainty.
 - Conflict of interest: No concern. Funding statement: "This work is supported by the National
   Science Foundation under grant no. CCF-2210243" (Acknowledgments, p. 10). A separate
@@ -664,6 +685,7 @@ given for each named result.
     controls; none;
   - complexity, construction patterns and completeness against mutation scores: descriptive;
     one (confounding);
+  - experience and LLM use against accuracy: descriptive; two (confounding, precision);
   - think-aloud: descriptive; one (precision).
 
 ## What the source does not establish
@@ -712,13 +734,15 @@ those cells. The column *Repository claim* quotes the words as they were before.
 | TST-1: matrix row. Test card: "programmers accepted about half of incorrect LLM-generated postconditions in a controlled single-function task" | `research/hypotheses/TST-1/matrix-main.md`; `research/hypotheses/nodes/TST.md` | 51.0% (§6.1 and Figure 4, p. 6) | Direct | None |
 | TST-2: matrix row. Test card: the study bears on oracle independence "only indirectly, through humans checking generated oracles" | `research/hypotheses/TST-2/matrix-main.md`; `research/hypotheses/nodes/TST.md` | The paper calls the assertions test oracles (§2, p. 2) | Synthesis; agrees | None |
 | HUM-3, remedy: matrix row. Card: "no overall accuracy benefit of generated comments was detected", and "estimated mean responses were longer" with a comment, with one overall test and none of a pair | `research/hypotheses/HUM-3/matrix-remedy.md`; `research/hypotheses/HUM-3/card.md` | The same (§6.2, p. 7) | Direct, in the form of this brief. "in one laboratory task": it was an online survey. "the material received was produced with AI": true of the assertion and of the comment; the docstring is human-written (§8.2, p. 10), and the paper does not say who wrote the code of the function | Both passages reworded: "in one controlled online task"; and for this source the material received is named as the assertion. A dated entry in the pre-registration record says in what sense its list of neighbours uses "laboratory". The HUM-3 matrices are labelled again in step 4 of #236 |
-| Summary: "under-specified ones less accurate than exact ones" | `evidence/SOURCES.md` | Participants were less accurate with under-specified than with exact comments (§6.2, p. 7) | Direct, but it reads as if the comments were inaccurate | Reworded; `Last verified` |
-| "Poor accuracy on incorrect assertions; comments no overall help." | `evidence/primary/README.md` | 49.0% (§6.1, p. 6); "no overall benefit" (abstract, p. 1) | Direct | None |
+| Summary: "generated comments no overall benefit"; "under-specified ones less accurate than exact ones" | `evidence/SOURCES.md` | "no overall benefit" (abstract, p. 1); what the test shows is that no difference in accuracy was detected (p > 0.1). Participants were less accurate with under-specified than with exact comments (§6.2, p. 7) | Direct. The first says more than the test shows; the second reads as if the comments were inaccurate | Both reworded; `Last verified` |
+| "Poor accuracy on incorrect assertions; comments no overall help." | `evidence/primary/README.md` | 49.0% (§6.1, p. 6); "no overall benefit" (abstract, p. 1) | Direct; the second part says more than the test shows | The second part reworded: "no overall accuracy benefit of comments detected" |
 | This brief "records accuracy on incorrect assertions and the null and adverse comment results" | `REFERENCES.md` | p > 0.1 for comments against none; p = 0.037 for under-specified against exact comments (§6.2, p. 7) | Describes this brief | None |
 
 The root `README.md`, the report chapters, the protocols, `TERMINOLOGY_AND_ATTRIBUTION.md`,
-`GLOSSARY.md`, `DOCTRINE.md` and the other briefs do not name the source. `CHANGELOG.md` and
-the records under `governance/` mention it; they are records, not uses.
+`GLOSSARY.md` and `DOCTRINE.md` do not name the source. Of the other briefs, only that of
+P-2026-12 names it, in its first section, to say that one review serves both briefs; it uses
+none of its findings. `CHANGELOG.md` and the records under `governance/` mention it; they are
+records, not uses.
 `governance/repository-intelligence/agent-context.json` is generated.
 `tests/test_claim_check.py` has the arXiv number in a made-up example.
 
@@ -744,7 +768,8 @@ the records under `governance/` mention it; they are records, not uses.
   "postcondition", "assertion judgment", "under-specified" and "86 programmers" across the
   working tree: the locations above. The claim-to-source trace is the table of 2026-12-28
   under *Repository locations using the source*. Changed with this brief: the registry row,
-  and in the same pull request the passages of the Review and HUM-3 cards named there.
+  and in the same pull request the index line and the passages of the Review and HUM-3 cards
+  named there.
   No matrix row, direction, reason, strength or verdict was changed.
   Protocol outcome: **No protocol change**. Integration status: proposed **Verified**,
   `Last verified` 2026-12-28, in the same pull request (see the first section).
@@ -777,10 +802,12 @@ The bullets below are history.
   review record. Later edits to those sections added quotations and made wording exact; no
   mark changed. This brief already gave directions and strengths of matrix rows, so the
   session had seen those. A second session on the same model, which prepares the pull request,
-  filled in the column *Action* and the sentences on it, and changed nothing else here. The
-  independent review of this change is on another model, in a
-  clean session that opens the original. Its outcome belongs in the record named in the first
-  section, not in this brief.
+  filled in the column *Action* and the sentences on it, and made the corrections after review
+  1, among them the marks for experience and LLM use. The independent review of this change is
+  on another model, in clean sessions that open the original. Review 1 (head `3418e76`,
+  `claude-sonnet-5-6`) returned **Corrections required**, since applied
+  ([record](../../governance/reviews/issue-236-2026-12-28-hum3-briefs-review-1-part-a.md)). The
+  outcome for the state proposed here belongs in the record named in the first section.
 
 *The bullets below are history, kept as written. The two records that they call "not yet
 written" have been filed since; see the notes under the two* Earlier state *headings.*

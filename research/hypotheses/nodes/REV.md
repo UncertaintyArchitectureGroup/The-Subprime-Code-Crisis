@@ -104,7 +104,7 @@ not yet visible. METR's internal scoring exercise, where scoring was faster than
 implementation, weakens equating checking time with doing time (arXiv v1,
 unchanged in the current v4, Appendix C.2; [version note](#e-metr-horizon)). Kaufman et al.
 find that programmers accepted about half of incorrect LLM-generated
-postconditions in a task that neither varied nor measured load, so the gap was
+postconditions in a task that neither varied nor measured load, so this quality gap was
 found outside any test of the demand mechanism (reworded on 2026-12-28 after the
 paper was read in full; the earlier words were "without any overload"). Individual comprehension results (Shen–Tamkin, Bergh et al.,
 Balepur et al.) are adjacent to the ownership gate and measure no team ownership.
@@ -125,7 +125,8 @@ cost. Kaufman et al. (a controlled single-function task, so weak for production
 review): no overall accuracy benefit of generated comments was detected in
 judging assertions, estimated response times were longer with a comment (one test
 for the comment conditions together, none for a pair), and confidence was higher
-with under-specified comments than with none. Cihan et al.: with an LLM reviewer, 73.8% of automated comments were
+with under-specified comments than with none (Kaufman et al. reworded on
+2026-12-28). Cihan et al.: with an LLM reviewer, 73.8% of automated comments were
 resolved but average closure time rose, with one of three projects faster. These
 weaken the narrower claim that the tested aids preserve detection at lower cost,
 and fit ALT-6b for those aids. None evaluates the specified combination of AI
@@ -382,7 +383,8 @@ re-derivation below):
   equivalence margin), and estimated response times were longer with a comment
   (94.3 s with none against 105.3–114.5 s with one; one test for the comment
   conditions together, p = 0.022, none for a pair); accuracy on incorrect
-  postconditions was 49% across conditions.
+  postconditions was 49% across conditions. (The words on response times were
+  changed on 2026-12-28.)
 - Cihan et al. (P-2024-03): in one firm, with the tool used beside human
   reviewers, average PR closure rose from 5 h 52 min to 8 h 20 min in
   unadjusted before/after observations, while 73.8% of automated comments were
@@ -401,7 +403,8 @@ and smaller batches), which stays `Open`, nor about later models or tools.
   assignment is not confirmed from the original, so the start is not `High`.
   It is lowered two levels to the `Very low` floor: one for indirectness
   (very serious; the floor stops a second level: a controlled online
-  judgment of generated assertions, not review in delivery; one 2024-era model
+  judgment ("laboratory" until 2026-12-28) of generated assertions, not review in
+  delivery; one 2024-era model
   retrospectively; one firm without adjustment) and one for imprecision (the
   experiment's relevant result is a non-significant difference without an
   equivalence margin). The verdict `Weakened / rejected within scope` was

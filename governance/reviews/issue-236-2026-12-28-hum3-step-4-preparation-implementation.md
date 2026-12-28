@@ -9,7 +9,8 @@ Primary flow: Flow D for P-2026-12 and for P-2026-13, with
 
 This is the author's record (Claude Opus 5.6, `claude-opus-5-6`). It is not an
 independent review. The outcome of each independent review of this change is in
-its own record under `governance/reviews/`.
+its own record under `governance/reviews/`; what was done with the findings of
+review 1 is under *Independent review 1 and the corrections*.
 
 ## Start-of-work declaration
 
@@ -40,7 +41,8 @@ its own record under `governance/reviews/`.
   same section 7 says that "the maintainer approves the values in the change that
   adds them". See *For the maintainer*.
 - Files in scope: the briefs of P-2026-12 and P-2026-13; their rows in
-  `evidence/SOURCES.md`; the two pre-registration records of HUM-3; the HUM-3
+  `evidence/SOURCES.md` and the line of P-2026-13 in `evidence/primary/README.md`;
+  the two pre-registration records of HUM-3; the HUM-3
   card and its `state.toml` (`next_action`); four passages of
   `research/hypotheses/nodes/REV.md`; the built register; `CHANGELOG.md`;
   `governance/memory.md`; this record; the review records; the work record; RI
@@ -61,7 +63,12 @@ its own record under `governance/reviews/`.
   page 8 also as an image, with the inset of Figure 7 rendered at 1200 dpi. The
   code passages that the changed text cites were read at commit
   `eb565755e3c3d950639912aa19573035c0b13168` of the authors' repository, in a
-  clone treated as untrusted data; nothing was run.
+  clone treated as untrusted data; nothing was run. After review 1, for the marks
+  that were missing: pages 8, 18 and 19 as images (Figure 5 and Tables X to XIII),
+  the text of §III-C, §IV-A to §IV-C and Supplements A to F once more, and the
+  scripts that compute the groups and model releases (`R/02_rq2.R`), the results of
+  AI-labelled pull requests (`R/03_rq3.R`), Tables X to XII (`R/05_supplement.R`) and
+  the inset of Figure 7 (`R/04_figures.R`).
 - **P-2026-13.** The arXiv listing on 2026-12-28: v1 (9 July 2026) is the only
   version. The source-review session read the PDF in full (SHA-256
   `9c01c70d7f469faea0b637584dee8d37e23f05303c286c0069aa20119311ce9c`). The
@@ -93,8 +100,10 @@ brief's first section.
   - Marks by result. The measurement item of the checklist gives a mark for each
     named result, the load per reviewer included. The design, confounding and
     precision items and the last bullet also name results that they had left out
-    (listed in the brief's first section); no mark that a result had was changed
-    in these items.
+    (listed in the brief's first section). In these items the mark of a result
+    changes in two cases, both to `Major concern`: the precision of values that the
+    paper prints without any measure of uncertainty, and the confounding of the
+    terms of Table I for the months after the mandate (decision 3).
   - Four passages from v4: the sentence of the introduction on how many pull
     requests a reviewer handled (p. 2); the caption and inset of Figure 7, with
     values read off it and the code that draws it; the sentence on how the
@@ -112,9 +121,12 @@ brief's first section.
   session filled in the column *Action* of the table of uses and the sentences on
   it, one clause in *Uses found on 2026-12-28*, one bullet of the audit and one
   sentence under *Independent review*; it changed nothing else.
-- **The registry rows.** Both: `Last verified` 2026-12-28. P-2026-13: one clause
+- **The registry rows.** Both: `Last verified` 2026-12-28. P-2026-13: two clauses
   of the summary ("under-specified ones less accurate than exact ones" read as if
-  the comments were inaccurate).
+  the comments were inaccurate; "generated comments no overall benefit" said more
+  than that no difference was detected).
+- **The primary index** (`evidence/primary/README.md`), P-2026-13: "comments no
+  overall help", for the same reason.
 - **The pre-registration record of the causal parts**
   (`issue-177-2026-12-17-hum3-preregistration.md`), three dated entries: the split
   of the remedy part, which is section 3 of the approved proposal word for word
@@ -166,7 +178,8 @@ brief's first section.
      scale, which is a ratio of 1.10. The size stands very near this result. It was
      not chosen for it, and it has no consequence: this source, like P-2025-03, is
      in a setting that the label does not name, where a neighbour does not test the
-     proposition.
+     proposition. The entry names the result and leaves this consequence out, because
+     the labellers read the record and decide it themselves.
 
    So the size changes the reading of no row today, and the entry says so.
 2. **"Laboratory".** The neighbour "accuracy or time in a laboratory judgement task"
@@ -176,15 +189,33 @@ brief's first section.
    result on a named neighbour. The entry fixes the wider sense. Both labellers of
    2026-12-26 took the results of both studies as results on that neighbour. The
    wider sense is also the stricter one for the hypothesis: it keeps the result of
-   P-2026-40, a benefit from prose, in view.
+   P-2026-40, a benefit from prose, in view. The entry does not say what a "judgement
+   task" is. P-2026-40 asked questions about code, and both labellers of 2026-12-26 read
+   the answers as such a task; the entry says only that the term is not defined.
 3. **The marks.** Where the earlier item said in words that a row would need a
    stricter mark, the result now has it. Two marks were not decided by those words.
    The load per reviewer, which the item left open: `Major concern`, because the
    paper gives no rule for who counts as a reviewer and no number of reviewers, and
    the code has two computations of the pool, of which neither is shown for certain
    to be the one printed. Average review time of Table I: `Major concern`, because by
-   the code it rests on the same column as review lead. The marks are the author's
-   judgments, not findings of the paper, and the reviewer is asked to judge them.
+   the code it rests on the same column as review lead. Review 1 found results
+   without a mark. Every result in the brief's findings was then compared with the
+   checklist, and four judgments were made that neither the paper nor the earlier
+   checklist settles:
+   - throughput by usage tier is classed as descriptive, the authors' own word, with
+     `Major concern` for confounding, because a tier is defined by use after adoption;
+   - values that the paper prints without a mark, a p-value, an interval or a band are
+     `Major concern` for precision. This is the rubric's rule. The brief lists them, and
+     one of them is the coefficient on merged pull requests (+0.347), on which the rows
+     of COD-1 rest; those rows are `Weak` already;
+   - the terms of Table I for the months after the mandate are `Major concern` for
+     confounding: they hold every shift that all developers shared after June 2025, and
+     are not effects of AI use;
+   - pull-request types, the working-time measures and tool spend are `Minor concern`
+     for measurement, the mark that the whole source had, now with a reason for each.
+
+   The marks are the author's judgments, not findings of the paper, and the reviewer is
+   asked to judge them.
 4. **No strength is derived again.** A stricter mark can only lower a strength. Ten
    of the eleven rows of P-2026-12 are `Weak`. The eleventh, REV-1 (review-process
    component), is `Moderate`; its results are review lead and total cycle time of
@@ -211,11 +242,17 @@ brief's first section.
   in place of one and changes the lines in the summary of findings and the gap map.
   These go into the change that labels the rows, because a matrix without labels
   cannot stand. Until then the card says that the division is approved and that they
-  follow.
+  follow. The same section leaves three more things for that change: the card's
+  current-state sentences that say "three causal parts", the disclosures of the
+  proposal's section 5, and the lines of the briefs that state a judgment or a label.
+- **One review record for two briefs.** Step 4 of #236 says "each under its own
+  review". In review 1 each brief had a reviewer of its own (parts A and B). The
+  confirming review is one record for one head, because both sources carry one
+  `verification_id`.
 - **No merged review, labelling or rating record.** They say what was done and known
   on their dates.
-- **`REFERENCES.md`, the primary index, the Test card, the system model and the gap
-  map**: compared with both briefs; nothing in them is wrong.
+- **`REFERENCES.md`, the index line of P-2026-12, the Test card, the system model and
+  the gap map**: compared with both briefs; nothing in them is wrong.
 - **In the REV card**, "random assignment is not confirmed from the original" (the
   paper, now read in full, does not state it), and the marks of 2026-12-12, which are
   a dated account.
@@ -268,10 +305,16 @@ survey also led to the entry on "laboratory".
    [replacement texts](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236#issuecomment-8127270138)**
    for the approved rule wording. The marks of P-2026-12 are written so that they hold
    under both the present and the proposed text.
-4. **To know: what P-2026-13 cannot settle.** The paper reports no accuracy with
-   incorrect comments. So it does not show whether people accept a wrong assertion more
+4. **To know: what P-2026-13 cannot settle.** The paper reports no accuracy by comment
+   condition for incorrect postconditions alone, and none at all for exact, over-specified
+   or incorrect comments. So it does not show whether people accept a wrong assertion more
    often when a comment asserts it, which is one of the two forms of the predicted move
-   in the approved entry. How the row reads is for the labellers.
+   in the approved entry. It says only that the effects of comments "did not differ between
+   correct and incorrect postconditions", with no statistic (§6.2, p. 7). How the row reads
+   is for the labellers.
+5. **To know: the mark for selection in P-2026-13** stays `Minor concern`. Reviewer A would
+   keep it too, and says that the 123 records that the paper does not account for (14% of
+   860) could support `Major concern`. No strength in the register depends on it today.
 
 ## Integration audit trace (2026-12-28, final tree)
 
@@ -286,8 +329,10 @@ Search for `P-2026-12`, `He et al.`, `2607.01904` and `2x-mandate`, and for `P-2
 | P-2026-12 | `research/hypotheses/HUM-3/card.md` | prose | changed here |
 | P-2026-12 | `research/hypotheses/nodes/COD.md`, `REV.md`; system model and gap map in `register.md` | prose | nothing rests on what changed; unchanged for this source |
 | P-2026-12 | `evidence/primary/2026-agarwal-spec-driven-development-practice.md` | note on shared authors | unchanged |
-| P-2026-13 | `evidence/SOURCES.md` | registry row | one clause reworded; `Last verified` changed here |
-| P-2026-13 | `evidence/primary/README.md`, `REFERENCES.md` | index line, bibliography entry | agree; unchanged |
+| P-2026-13 | `evidence/SOURCES.md` | registry row | two clauses reworded; `Last verified` changed here |
+| P-2026-13 | `evidence/primary/README.md` | index line | reworded here |
+| P-2026-13 | `REFERENCES.md` | bibliography entry | agrees; unchanged |
+| P-2026-13 | the brief of P-2026-12, first section | pointer | says that one review serves both briefs; uses no finding |
 | P-2026-13 | six matrix rows (HUM-3 remedy; REV-1; REV-2 two; TST-1; TST-2) | rows | unchanged |
 | P-2026-13 | `research/hypotheses/HUM-3/card.md`, `research/hypotheses/nodes/REV.md` | prose | two and four passages reworded here |
 | P-2026-13 | `research/hypotheses/nodes/TST.md` | prose | agrees; unchanged |
@@ -295,24 +340,28 @@ Search for `P-2026-12`, `He et al.`, `2607.01904` and `2x-mandate`, and for `P-2
 | both | `CHANGELOG.md`, `governance/memory.md` | dated history | new entries; N2 and N3 in the entries of 2026-12-27 |
 | both | other records under `governance/`, the built register, RI | records, generated files | records unchanged; generated files rebuilt |
 
-Other mentions of "He et al." in briefs and cards are of the Cursor study P-2025-12, not
-of P-2026-12. `tests/test_claim_check.py` has the arXiv number of P-2026-13 in a made-up
+"He et al." without the ID stands for P-2026-12 in several places of the HUM-3 card, the
+COD and REV cards and the system model, and for the Cursor study P-2025-12 in others (the
+COD, REV and DES cards, and briefs). The mentions of P-2026-12 are among the uses in the
+brief's table. Nothing in them rests on what changed here, except in the HUM-3 card, which
+is changed. `tests/test_claim_check.py` has the arXiv number of P-2026-13 in a made-up
 test text and does not read the brief. No README outside `evidence/`, map, protocol or
 report chapter names either source. Protocol outcome: no protocol change.
 
 ## Checks made by the author
 
 - **Quotations and numbers, P-2026-12.** `tools/claim_check.py` on the changed brief
-  against the text of v4: 97 quotations found and 49 not found; 612 numbers found and 15
+  against the text of v4: 106 quotations found and 49 not found; 646 numbers found and 15
   not found. The 49 are 32 quotations from the authors' code and its README, the 15
   quotations from v3 (as before this change), the caption of Figure 7 (hyphens at line
   breaks) and the sentence that runs from page 8 to page 9; the last two were compared by
   eye. The 15 are six values read off the inset, the eight values of v3 and the 2.3 of
   the removed check file.
-- **Quotations and numbers, P-2026-13.** The same tool against the text of v1: 78
+- **Quotations and numbers, P-2026-13.** The same tool against the text of v1: 81
   quotations found and 3 not found (the example comments of Figure 2, compared on the
-  page image); 263 numbers found and 4 not found (860 three times and 719 once, which
-  the brief gives as its own computations).
+  page image); 279 numbers found and 4 not found (860 three times and 719 once, which
+  the brief gives as its own computations). The items not found are the same as before the
+  corrections, compared by script, for both briefs.
 - **Code.** Each cited line of the changed passages was read at commit `eb565755`.
 - **The inset of Figure 7.** Rendered at 1200 dpi and read against its axis ticks, twice.
 - **The split.** Section 3 of the proposal as posted in #236 was compared by script with
@@ -325,16 +374,68 @@ report chapter names either source. Protocol outcome: no protocol change.
 - **Repository checks** on the final tree: see the pull request. Until the work record
   says `Confirmed`, the Repository Gate is expected to fail on that one point.
 
+## Independent review 1 and the corrections
+
+Two sessions on `claude-sonnet-5-6` read the head `3418e76` on 2026-12-28:
+[part A](issue-236-2026-12-28-hum3-briefs-review-1-part-a.md) the P-2026-13 brief and its
+uses, [part B](issue-236-2026-12-28-hum3-briefs-review-1-part-b.md) the P-2026-12 brief, the
+two pre-registration records and the records of the change. Both outcomes are
+`Corrections required`. Neither found a number, a matrix row, a label, a strength or a state
+wrong. Each finding was checked against the paper, the code or the record that it names
+before it was applied. Every finding held. The text proposed for two of them (B-M3 and B-N5)
+is not taken over in full, for the reasons given below. This is the first `Corrections
+required` on this change. After a second one the round limit sends what remains to the
+maintainer.
+
+| Finding | Where it is applied | Difference from the reviewer's words |
+| --- | --- | --- |
+| A-M1: one result of P-2026-13 (experience and LLM use) has no mark | The brief's first section and five items of its checklist | The first section counts five results without a measure of uncertainty, "experience and LLM use among them", in one clause. The measurement mark says that it is not given how the answers were grouped |
+| A-M2: "the other briefs do not name the source" | *Repository locations using the source* | None |
+| A-N1: the analysis | *Research question, design and population* | The paper says it of the primary analyses for RQ1 as well, so both are named, and the sentence is quoted. The rank correlation and the mediation analysis of §6.3 are named too |
+| A-N2: how participants worked in the think-aloud | *Other results* | The 7 and the 10 responses of the other two kinds are given as well |
+| A-N3, A-N4: a locator; a reference condition | *Results by comment condition*; *Repository interpretation* | None |
+| A-N5: two rows in the table of old and new words | The first section | The first says that the paper sets no size, in place of "no margin was set" |
+| A-N6: two notes in the Review card | `REV.md`, the assessment of 2026-11-29 | Dated notes are added to the two other passages that this change reworded, in the section of 2026-12-12 |
+| A-N7: two short summaries | The registry row and the primary index line | None. The brief's table of uses and its audit say so |
+| A-N8: the entry on "laboratory" | The record of the causal parts | "calls its own study": as proposed. The entry says that it does not define "judgement task". What the labellers of 2026-12-26 did is not put into the entry, because the next labellers read it; it is in decision 2. And "would leave both without a result on a named neighbour", which took the answer for granted, is now "the word alone would keep both studies out of this neighbour" |
+| A-N9: a wrong reason in this record | *For the maintainer*, item 4 | The paper's one sentence on comments and correctness is added |
+| A-N10: a review that a history note left out | The brief, *Earlier state — 2026-11-29* | "that change" for "that delta" |
+| B-M1: the size is missing from what comes next | HUM-3 card (*Next*) and `state.toml` | None |
+| B-M2: a false sentence in this record on "He et al." | *Integration audit trace* | The places were looked up first; briefs are named among the places that mean P-2025-12 |
+| B-M3: results of P-2026-12 without a mark | The brief's first section and five items of its checklist | See below |
+| B-N1: a locator | *Review timing, comments and three discrepancies* | None |
+| B-N2: the last point of the inset holds all later months | The occurrence record, the HUM-3 card, `CHANGELOG.md` | None |
+| B-N3: a second result known when the size was chosen | The occurrence record, the entry on the size | "it is from a setting that the label does not name" is left out of the entry and is in decision 1, for the reason given there. Two limits that the reviewer put to the maintainer are added to the entry: the calendar between two single months (up to 15%), and a source that gives only shares of respondents |
+| B-N4: what the about 90% can and cannot show | The occurrence record, the entry on the indicator | None |
+| B-N5: how the record's own demands stand beside rule 5 | The occurrence record, the entry on version 3 | The reviewer's sentence leaves `selective-reporting` to rule 5 alone. The record asks there for "the other measures and baselines reported in full", which is more than rule 5 asks where a dated plan exists, so it is named. The source's counting rule is named for the first three, as the record has it |
+| B-N6: the rule on a gain with a loss | The record of the causal parts, the entry on values | None |
+| B-N7: what is left for the next change | *What did not change, and why* | The point on "each under its own review" is a bullet of its own |
+| B-N8, B-N9: a record left out of a list; a condition of the inset | The brief's audit; *Review load per reviewer* | None |
+
+**B-M3, what differs.** The reviewer proposed text for five results, for the month-effects
+column of Table X and for the raw growth. Comparing every result in the brief's findings with
+the checklist showed more that lacked a mark in at least one item: the results by group
+(Table III), the size of AI-labelled pull requests, coding lead, the merge rate over time,
+the means of Tables X to XII and the event study on adopters only. They have marks now. Three marks are not as proposed or go beyond it. Throughput by
+usage tier has `Minor concern` for precision and so one major concern, not two: Figure 5 draws
+95% bands and the text gives joint p-values. Values without any measure of uncertainty, and
+the terms for the months after the mandate, are marked as decision 3 says. And each mark has a
+reason of its own in place of "the mark that they had until 2026-12-28".
+
+The corrections were made by the calling session (`claude-opus-5-6`).
+
 ## Next
 
-1. The first independent review of this change, and its corrections.
-2. The maintainer's answer on the size of the change, recorded in the entry and here.
-3. After the merge of #245: `main` is merged into this branch, the dates are set to the
-   day of the confirming review if that is a later day, and that review reads the head.
-4. After a `Confirmed` review one record-only commit follows (the review record, the
+1. The maintainer's answer on the size of the change, recorded in the entry and here.
+2. After the merge of #245: `main` is merged into this branch, the dates are set to the
+   day of the confirming review if that is a later day, and that review reads the head. Its
+   record has to cover both sources.
+3. After a `Confirmed` review one record-only commit follows (the review record, the
    work record's `independent_review`, RI), and the pull request.
-5. The next part of step 4: the copies made with `tools/labelling_copies.py`, the four
-   matrices labelled and rated again, the remedy part in two matrices.
+4. The next part of step 4: the copies made with `tools/labelling_copies.py`, the four
+   matrices labelled and rated again, the remedy part in two matrices. The
+   `Pre-registration` line of the remedy matrices then names under `post hoc` the split and
+   the entry on "laboratory".
 
 ## Appendix: the task text of the source-review session
 

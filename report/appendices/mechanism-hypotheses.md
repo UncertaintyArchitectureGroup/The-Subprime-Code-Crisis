@@ -2240,7 +2240,7 @@ not yet visible. METR's internal scoring exercise, where scoring was faster than
 implementation, weakens equating checking time with doing time (arXiv v1,
 unchanged in the current v4, Appendix C.2; [version note](#e-metr-horizon)). Kaufman et al.
 find that programmers accepted about half of incorrect LLM-generated
-postconditions in a task that neither varied nor measured load, so the gap was
+postconditions in a task that neither varied nor measured load, so this quality gap was
 found outside any test of the demand mechanism (reworded on 2026-12-28 after the
 paper was read in full; the earlier words were "without any overload"). Individual comprehension results (Shen–Tamkin, Bergh et al.,
 Balepur et al.) are adjacent to the ownership gate and measure no team ownership.
@@ -2261,7 +2261,8 @@ cost. Kaufman et al. (a controlled single-function task, so weak for production
 review): no overall accuracy benefit of generated comments was detected in
 judging assertions, estimated response times were longer with a comment (one test
 for the comment conditions together, none for a pair), and confidence was higher
-with under-specified comments than with none. Cihan et al.: with an LLM reviewer, 73.8% of automated comments were
+with under-specified comments than with none (Kaufman et al. reworded on
+2026-12-28). Cihan et al.: with an LLM reviewer, 73.8% of automated comments were
 resolved but average closure time rose, with one of three projects faster. These
 weaken the narrower claim that the tested aids preserve detection at lower cost,
 and fit ALT-6b for those aids. None evaluates the specified combination of AI
@@ -2567,7 +2568,8 @@ re-derivation below):
   equivalence margin), and estimated response times were longer with a comment
   (94.3 s with none against 105.3–114.5 s with one; one test for the comment
   conditions together, p = 0.022, none for a pair); accuracy on incorrect
-  postconditions was 49% across conditions.
+  postconditions was 49% across conditions. (The words on response times were
+  changed on 2026-12-28.)
 - Cihan et al. (P-2024-03): in one firm, with the tool used beside human
   reviewers, average PR closure rose from 5 h 52 min to 8 h 20 min in
   unadjusted before/after observations, while 73.8% of automated comments were
@@ -2586,7 +2588,8 @@ and smaller batches), which stays `Open`, nor about later models or tools.
   assignment is not confirmed from the original, so the start is not `High`.
   It is lowered two levels to the `Very low` floor: one for indirectness
   (very serious; the floor stops a second level: a controlled online
-  judgment of generated assertions, not review in delivery; one 2024-era model
+  judgment ("laboratory" until 2026-12-28) of generated assertions, not review in
+  delivery; one 2024-era model
   retrospectively; one firm without adjustment) and one for imprecision (the
   experiment's relevant result is a non-significant difference without an
   equivalence margin). The verdict `Weakened / rejected within scope` was
@@ -4089,7 +4092,7 @@ is blocked by `denominator-undefined`, `definition-change`, `sample-change` and 
   brief recorded no figure for reviews of every kind taken together. It records one
   now, from the inset of Figure 7 of the paper, which it had left out. By months since a
   developer's own first use of an AI tool, reviews of every kind stand at about +0.66
-  nine months after it and reviews with comments at about +0.4, on a log(1 + x) scale
+  nine months or more after it and reviews with comments at about +0.4, on a log(1 + x) scale
   against the month before, both read off the figure. The inset covers only developers
   who adopted AI and follows the reviewer's own use of it; a rise that all developers
   shared, beyond one step at the mandate, stays in it. It does not compare the two
@@ -4253,7 +4256,7 @@ P-2026-12, on which the premise's only `Supports` row rested until 2026-12-26, w
 On 2026-12-26 the repository's Codex review, a model outside the Claude family, was asked about the premise verdict and its matrix and answered that it found no "major issues"; it gave no reasons ([record](../../governance/reviews/issue-177-2026-12-26-hum3-model-diversity-check.md)).
 Later that day a second reviewer outside the Claude family answered five claims with reasons and disagreed with the verdict, and the premise was lowered to `Open` (see *Outside check and change of the premise verdict*, above).
 The maintainer accepted #177 on 2026-12-26 and it is closed. The matrices were re-labelled the same day under [#236](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236), and an occurrence part for pull requests per available reviewer in one firm was added and labelled (see *Occurrence part*, above); it is `Open`, as the three causal parts are.
-On 2026-12-27 the maintainer accepted the pilot with its recorded limits and approved version 3 of the labelling rules, the authors' code for P-2026-12 was read (above), and the maintainer approved the split of the remedy part and five small rule fixes. On 2026-12-28 the dated entries were made in both pre-registration records and the briefs of P-2026-12 and P-2026-13 were completed (above). Next under #236: the maintainer's answer on three replacement texts for the rule fixes; then the four matrices labelled again in full under the current rules, with the remedy part in two matrices and four parts without a row. Parts with no public test are routed
+On 2026-12-27 the maintainer accepted the pilot with its recorded limits and approved version 3 of the labelling rules, the authors' code for P-2026-12 was read (above), and the maintainer approved the split of the remedy part and five small rule fixes. On 2026-12-28 the dated entries were made in both pre-registration records and the briefs of P-2026-12 and P-2026-13 were completed (above). Next under #236: the maintainer's answers on the size of the change for the occurrence part (one tenth) and on three replacement texts for the rule fixes; then the four matrices labelled again in full under the current rules, with the remedy part in two matrices and four parts without a row. Parts with no public test are routed
 to primary data or a new published study in the gap map; no pilot or data
 collection is planned.
 

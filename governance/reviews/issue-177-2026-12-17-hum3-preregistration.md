@@ -130,7 +130,7 @@ All of it is written with the results of the thirteen sources known, as far as t
 
 ### 2026-12-28: one word in the list of neighbours (#236, step 4)
 
-`post hoc`, and written by `claude-opus-5-6` with the results known. The remedy part names as a neighbour "accuracy or time in a laboratory judgement task". "Laboratory" stands there for a set task under conditions that the experimenter controls, wherever it is carried out. The card used the word in that sense of P-2026-13 ("in one laboratory task"), a controlled experiment run as an online survey; its brief says so since this date. The brief of P-2026-40 calls that study "an online experiment in two trials". Read as a place, the word would leave both without a result on a named neighbour. The entry holds for every part that keeps the neighbours of the record of 2026-12-17.
+`post hoc`, and written by `claude-opus-5-6` with the results known. The remedy part names as a neighbour "accuracy or time in a laboratory judgement task". "Laboratory" stands there for a set task under conditions that the experimenter controls, wherever it is carried out. The card used the word in that sense of P-2026-13 ("in one laboratory task"), a controlled experiment run as an online survey; its brief says so since this date. The brief of P-2026-40 calls its own study "an online experiment in two trials". Read as a place, the word alone would keep both studies out of this neighbour. The entry does not define "judgement task". It holds for every part that keeps the neighbours of the record of 2026-12-17.
 
 ### 2026-12-28: the values that the rules let a record name (#236, step 4)
 
@@ -138,6 +138,6 @@ All of it is written with the results of the thirteen sources known, as far as t
 
 - *Size.* "The card states no size." A result in which no difference is detected gives no direction.
 - *Agreement rate.* It counts against the hypothesis where the source itself reads it as inadequate; otherwise the rules do not read it as a measure of the outcome.
-- *Guarding quantity.* It is held to the level that the source itself requires. Where the source names none, the result counts as mixed.
+- *Guarding quantity.* It is held to the level that the source itself requires. Where the source names none, the result counts as mixed. The rule under *A benefit* in the entry on the remedy part above, that a gain with a detected loss in later understanding or detection is not a benefit, stays as written.
 
 The measurement rivals of *Occurrence parts* do not apply to the parts of this record. The entry changes the reading of no row.

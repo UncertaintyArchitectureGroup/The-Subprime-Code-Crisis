@@ -730,7 +730,7 @@ is blocked by `denominator-undefined`, `definition-change`, `sample-change` and 
   brief recorded no figure for reviews of every kind taken together. It records one
   now, from the inset of Figure 7 of the paper, which it had left out. By months since a
   developer's own first use of an AI tool, reviews of every kind stand at about +0.66
-  nine months after it and reviews with comments at about +0.4, on a log(1 + x) scale
+  nine months or more after it and reviews with comments at about +0.4, on a log(1 + x) scale
   against the month before, both read off the figure. The inset covers only developers
   who adopted AI and follows the reviewer's own use of it; a rise that all developers
   shared, beyond one step at the mandate, stays in it. It does not compare the two
@@ -894,6 +894,6 @@ P-2026-12, on which the premise's only `Supports` row rested until 2026-12-26, w
 On 2026-12-26 the repository's Codex review, a model outside the Claude family, was asked about the premise verdict and its matrix and answered that it found no "major issues"; it gave no reasons ([record](../../governance/reviews/issue-177-2026-12-26-hum3-model-diversity-check.md)).
 Later that day a second reviewer outside the Claude family answered five claims with reasons and disagreed with the verdict, and the premise was lowered to `Open` (see *Outside check and change of the premise verdict*, above).
 The maintainer accepted #177 on 2026-12-26 and it is closed. The matrices were re-labelled the same day under [#236](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236), and an occurrence part for pull requests per available reviewer in one firm was added and labelled (see *Occurrence part*, above); it is `Open`, as the three causal parts are.
-On 2026-12-27 the maintainer accepted the pilot with its recorded limits and approved version 3 of the labelling rules, the authors' code for P-2026-12 was read (above), and the maintainer approved the split of the remedy part and five small rule fixes. On 2026-12-28 the dated entries were made in both pre-registration records and the briefs of P-2026-12 and P-2026-13 were completed (above). Next under #236: the maintainer's answer on three replacement texts for the rule fixes; then the four matrices labelled again in full under the current rules, with the remedy part in two matrices and four parts without a row. Parts with no public test are routed
+On 2026-12-27 the maintainer accepted the pilot with its recorded limits and approved version 3 of the labelling rules, the authors' code for P-2026-12 was read (above), and the maintainer approved the split of the remedy part and five small rule fixes. On 2026-12-28 the dated entries were made in both pre-registration records and the briefs of P-2026-12 and P-2026-13 were completed (above). Next under #236: the maintainer's answers on the size of the change for the occurrence part (one tenth) and on three replacement texts for the rule fixes; then the four matrices labelled again in full under the current rules, with the remedy part in two matrices and four parts without a row. Parts with no public test are routed
 to primary data or a new published study in the gap map; no pilot or data
 collection is planned.
