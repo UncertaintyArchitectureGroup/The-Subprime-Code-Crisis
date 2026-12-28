@@ -64,11 +64,12 @@ review 1 is under *Independent review 1 and the corrections*.
   code passages that the changed text cites were read at commit
   `eb565755e3c3d950639912aa19573035c0b13168` of the authors' repository, in a
   clone treated as untrusted data; nothing was run. After review 1, for the marks
-  that were missing: pages 8, 18 and 19 as images (Figure 5 and Tables X to XIII),
-  the text of §III-C, §IV-A to §IV-C and Supplements A to F once more, and the
-  scripts that compute the groups and model releases (`R/02_rq2.R`), the results of
-  AI-labelled pull requests (`R/03_rq3.R`), Tables X to XII (`R/05_supplement.R`) and
-  the inset of Figure 7 (`R/04_figures.R`).
+  that were missing: pages 8, 15, 18 and 19 as images (Figures 5 and 11 and Tables X
+  to XIII), the text of §III-C, §IV-A to §IV-C and Supplements A to F once more, and the
+  scripts that compute the throughput models (`R/01_rq1.R`), the groups and model
+  releases (`R/02_rq2.R`), the results of AI-labelled pull requests (`R/03_rq3.R`),
+  Tables X to XII (`R/05_supplement.R`), and Figure 11 and the inset of Figure 7
+  (`R/04_figures.R`).
 - **P-2026-13.** The arXiv listing on 2026-12-28: v1 (9 July 2026) is the only
   version. The source-review session read the PDF in full (SHA-256
   `9c01c70d7f469faea0b637584dee8d37e23f05303c286c0069aa20119311ce9c`). The
@@ -101,9 +102,11 @@ brief's first section.
     named result, the load per reviewer included. The design, confounding and
     precision items and the last bullet also name results that they had left out
     (listed in the brief's first section). In these items the mark of a result
-    changes in two cases, both to `Major concern`: the precision of values that the
-    paper prints without any measure of uncertainty, and the confounding of the
-    terms of Table I for the months after the mandate (decision 3).
+    changes in three cases, each to `Major concern`: the precision of values that the
+    paper prints without any measure of uncertainty, the confounding of the terms of
+    Table I for the months after the mandate, and the confounding of the throughput
+    estimate without never-adopters (decision 3). The last two also change their class,
+    from quasi-experimental to observational with controls.
   - Four passages from v4: the sentence of the introduction on how many pull
     requests a reviewer handled (p. 2); the caption and inset of Figure 7, with
     values read off it and the code that draws it; the sentence on how the
@@ -120,7 +123,8 @@ brief's first section.
   what was added, corrected and left, and the marks that changed. The calling
   session filled in the column *Action* of the table of uses and the sentences on
   it, one clause in *Uses found on 2026-12-28*, one bullet of the audit and one
-  sentence under *Independent review*; it changed nothing else.
+  sentence under *Independent review*. It changed nothing else before review 1, and
+  made the corrections after it.
 - **The registry rows.** Both: `Last verified` 2026-12-28. P-2026-13: two clauses
   of the summary ("under-specified ones less accurate than exact ones" read as if
   the comments were inaccurate; "generated comments no overall benefit" said more
@@ -200,7 +204,7 @@ brief's first section.
    to be the one printed. Average review time of Table I: `Major concern`, because by
    the code it rests on the same column as review lead. Review 1 found results
    without a mark. Every result in the brief's findings was then compared with the
-   checklist, and four judgments were made that neither the paper nor the earlier
+   checklist, and five judgments were made that neither the paper nor the earlier
    checklist settles:
    - throughput by usage tier is classed as descriptive, the authors' own word, with
      `Major concern` for confounding, because a tier is defined by use after adoption;
@@ -211,6 +215,10 @@ brief's first section.
    - the terms of Table I for the months after the mandate are `Major concern` for
      confounding: they hold every shift that all developers shared after June 2025, and
      are not effects of AI use;
+   - the two throughput results on adopters only, the event study (1.99× at nine months)
+     and the estimate without never-adopters (+0.369), have the class of the inset of
+     Figure 7 and its `Major concern` for confounding. Their models have no month effects
+     and no never-adopters either;
    - pull-request types, the working-time measures and tool spend are `Minor concern`
      for measurement, the mark that the whole source had, now with a reason for each.
 
@@ -351,7 +359,7 @@ report chapter names either source. Protocol outcome: no protocol change.
 ## Checks made by the author
 
 - **Quotations and numbers, P-2026-12.** `tools/claim_check.py` on the changed brief
-  against the text of v4: 106 quotations found and 49 not found; 646 numbers found and 15
+  against the text of v4: 106 quotations found and 49 not found; 650 numbers found and 15
   not found. The 49 are 32 quotations from the authors' code and its README, the 15
   quotations from v3 (as before this change), the caption of Figure 7 (hyphens at line
   breaks) and the sentence that runs from page 8 to page 9; the last two were compared by
@@ -416,11 +424,13 @@ maintainer.
 column of Table X and for the raw growth. Comparing every result in the brief's findings with
 the checklist showed more that lacked a mark in at least one item: the results by group
 (Table III), the size of AI-labelled pull requests, coding lead, the merge rate over time,
-the means of Tables X to XII and the event study on adopters only. They have marks now. Three marks are not as proposed or go beyond it. Throughput by
-usage tier has `Minor concern` for precision and so one major concern, not two: Figure 5 draws
-95% bands and the text gives joint p-values. Values without any measure of uncertainty, and
-the terms for the months after the mandate, are marked as decision 3 says. And each mark has a
-reason of its own in place of "the mark that they had until 2026-12-28".
+the means of Tables X to XII, the event study on adopters only, and the lead and pickup of
+Figure 11. They have marks now. Four marks are not as proposed or go beyond the proposal.
+Throughput by usage tier has `Minor concern` for precision and so one major concern, not two:
+Figure 5 draws 95% bands and the text gives joint p-values. Values without any measure of
+uncertainty, the terms for the months after the mandate, and the two results on adopters only
+are marked as decision 3 says. And each mark has a reason of its own in place of "the mark
+that they had until 2026-12-28".
 
 The corrections were made by the calling session (`claude-opus-5-6`).
 

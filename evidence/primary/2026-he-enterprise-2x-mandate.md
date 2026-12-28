@@ -36,8 +36,8 @@ This section supersedes the state sentences of the dated sections below.
   AI-labelled PRs, and the inset of Figure 7; and, since independent review 1 of
   this change, the results by group and by usage tier, PR types, the working-time
   measures, the model releases, the size of AI-labelled PRs, the raw growth per
-  developer and per engineer, tool spend, the event study on adopters only, and the
-  terms of Table I for the months after the mandate.
+  developer and per engineer, tool spend, the two throughput results on adopters
+  only, and the terms of Table I for the months after the mandate.
 - **Corrected.** The bullet on PRs flagged `is_generated` (*Review timing,
   comments and three discrepancies*) repeated the README's statement, which is
   narrower than what the code does.
@@ -50,10 +50,11 @@ This section supersedes the state sentences of the dated sections below.
 - **Completed.** The account of what the merged labelling and rating records
   took from this brief now names both sentences corrected on 2026-12-27, and the
   passage on templated events says how far the code's flag reaches (points N1
-  and N5 of review 3 of that change).
+  and N5 of review 3 of that change). The Poisson estimate of throughput is now said
+  to come from a model with month effects.
 - **Not changed.** Every other finding, quotation, number and locator; the
   version read; the judgments recorded for HUM-3; the marks of the other
-  checklist items for every result that had one, with two exceptions (the inset of
+  checklist items for every result that had one, with three exceptions (the inset of
   Figure 7, new in this brief, gets its own); every row of the register. The first
   exception is the precision mark of the values that the paper prints without any
   measure of uncertainty; the precision item lists them. By the rubric they are
@@ -61,8 +62,10 @@ This section supersedes the state sentences of the dated sections below.
   and AI-labelled PRs. Of the rows, only those of COD-1 rest on one of them (merged
   PRs, +0.347), and they are `Weak` already. The second is the confounding mark of
   the terms of Table I for the months after the mandate, which are not effects of AI
-  use: from Minor concern, as for the rest of that table, to Major concern. No row
-  rests on them.
+  use: from Minor concern, as for the rest of that table, to Major concern, with
+  their class from quasi-experimental to observational with controls. The third is the
+  same change for the estimate without never-adopters (+0.369, Table IX), whose model
+  has no month effects. No row rests on either.
 - **States.** Evidence review stays **Reviewed brief**. Integration audit is
   proposed as **Verified** with `Last verified` 2026-12-28, in the same pull
   request as the change
@@ -452,8 +455,8 @@ calculations*.
   +0.143\*\*\*, use +0.041\*\*\*, mandate −0.05).
 - **Other estimators (Table IX, p. 17).** Month effects +0.201\*\*\*; without
   never-adopters +0.369\*\*\*; Borusyak et al. imputation +0.132 (p < 0.10);
-  Callaway–Sant'Anna +0.162, no difference detected. A Poisson model that keeps
-  zero-output months gives +0.24 (p < 0.001; p. 7). §V-C (p. 10) gives the range as "+0.13
+  Callaway–Sant'Anna +0.162, no difference detected. A Poisson model with month effects
+  that keeps zero-output months gives +0.24 (p < 0.001; p. 7; p. 17). §V-C (p. 10) gives the range as "+0.13
   to +0.35 across estimators"; +0.369 lies outside it. Counting a month as AI use when
   either the logs or a `created-by-ai` PR show it gives +0.410 in the baseline model, against +0.354 (p < 0.001; Suppl. D-B,
   p. 15–16).
@@ -1264,7 +1267,8 @@ Appraises v4. Marks that differ by named result are given per result.
     main estimate), PR size, lines and files (Tables I and X), average review time and
     comments, merge and revert rates (Table I), PR types (Table XI), the working-time
     measures (Table XII) and the model releases (Table XIII): quasi-experimental,
-    staggered difference-in-differences (§III-C, p. 4–6);
+    staggered difference-in-differences (§III-C, p. 4–6). Not the two throughput
+    results on adopters only (below);
   - the terms of Table I for the months after the mandate: observational with controls.
     The same models give one shift of all developers after June 2025;
   - throughput by usage tier (Figure 5): descriptive, as the authors treat it, because
@@ -1278,9 +1282,11 @@ Appraises v4. Marks that differ by named result are given per result.
     developer and per engineer, the merge rate over time (footnote 6), the baseline and
     April 2026 means of Tables X to XII, and tool spend: descriptive time series (for
     review, §III-C, p. 6);
-  - reviews around a developer's own adoption (Figure 7, inset) and the event study of
-    throughput on adopters only (p. 16): observational with controls. Both compare a
-    developer before and after adoption, among adopters only (for the inset, by the code).
+  - reviews around a developer's own adoption (Figure 7, inset) and the two throughput
+    results on adopters only, the event study (p. 16) and the estimate without
+    never-adopters (+0.369, Table IX): observational with controls. They compare a
+    developer before and after adoption, among adopters only and without month effects
+    (for the inset, by the code).
 - Selection: Minor concern (one mark for the source). Adoption was not randomised,
   and early adopters had much higher throughput before adopting, "nearly two standard
   deviations above other developers" (§III-C, p. 4); each developer is compared with
@@ -1288,11 +1294,14 @@ Appraises v4. Marks that differ by named result are given per result.
   stated rule (p. 4). One AI-forward firm. The label "may select toward safer
   changes" (p. 9).
 - Confounding, a mark per named result:
-  - developer-level throughput with month effects (main estimate; Tables VII, VIII and
-    IX): Minor concern. Month effects absorb the mandate and every other shared change, and
-    no pre-adoption coefficient of the throughput event study is significant (joint
-    p = 0.28; p. 16); two estimators shrink the estimate, one to no difference detected
-    (Table IX). A change of behaviour that starts at adoption is not excluded (p. 10);
+  - developer-level throughput with month effects, or compared only with developers who
+    had not adopted yet (main estimate; Tables VII and VIII; the second, fourth and fifth
+    estimates of Table IX; the Poisson model, p. 17): Minor concern. Month effects absorb
+    the mandate and every other shared change, and no pre-adoption coefficient of the
+    throughput event study is significant (joint p = 0.28; p. 16); two estimators shrink
+    the estimate, one to no difference detected (Table IX). A change of behaviour that
+    starts at adoption is not excluded (p. 10). The slope for accumulated use, which is
+    part of the main estimate, "is an association" (§V-C, p. 10);
   - the other results with month effects (the "+Mo. FE" column of Tables X to XII; the
     model releases, Table XIII): Minor concern. For size, lines, PR types and working
     time no pre-adoption test is printed. After each release few developers were left
@@ -1300,23 +1309,24 @@ Appraises v4. Marks that differ by named result are given per result.
     a month is not seen;
   - developer-level results from the baseline model (Table I: monthly PRs, average PR
     size, average review time and comments, revert and merge rates; merged PRs, footnote
-    6; Tables II and III; Tables X to XII, adoption column and values at April 2026
-    usage): Minor concern. Shared change is handled only by one post-mandate term, not by
-    month effects; no pre-adoption test is printed for size, review time, comments, merge,
-    revert, PR types or working time; and with month effects no difference is detected at
-    5% in lines per PR (+0.11, p < 0.10; Table X). For newer against older repositories
-    "we cannot fully separate code age from technology" (p. 8);
+    6; Tables II and III; the wider count of AI use, +0.410, Suppl. D-B; Tables X to XII,
+    adoption column and values at April 2026 usage): Minor concern. Shared change is
+    handled only by one post-mandate term, not by month effects; no pre-adoption test is
+    printed for size, review time, comments, merge, revert, PR types or working time; and
+    with month effects no difference is detected at 5% in lines per PR (+0.11, p < 0.10;
+    Table X). For newer against older repositories "we cannot fully separate code age from
+    technology" (p. 8);
   - the terms of Table I for the months after the mandate: Major concern. Such a term
     "captures any organization-wide shift after the mandate" (§III-C, p. 5), whatever its
     cause;
   - throughput by usage tier (Figure 5): Major concern. "heavy use may result from high
     productivity as much as cause it" (§IV-A, p. 7), and the coefficients of heavy users
     before adoption are not flat (joint p < 0.001);
-  - reviews around a developer's own adoption (Figure 7, inset) and the event study of
-    throughput on adopters only (p. 16): Major concern. They have no month effects and no
-    developer without AI use (for the inset, by the code), so a rise that all developers
-    shared, beyond one step at the mandate, stays in them. For throughput that model
-    gives 1.99× at nine months (p. 16), against 1.41× with month effects and
+  - reviews around a developer's own adoption (Figure 7, inset) and the two throughput
+    results on adopters only: Major concern. They have no month effects and no
+    never-adopters (for the inset, by the code), so a rise that all developers shared,
+    beyond one step at the mandate, stays in them. For throughput the event study of this
+    kind gives 1.99× at nine months (p. 16), against 1.41× with month effects and
     never-adopters (p. 7);
   - AI-labelled PRs, their size and the follow-up fixes included: Minor concern. Author,
     month and size are controlled (for the size itself, author and month);
@@ -1350,10 +1360,11 @@ Appraises v4. Marks that differ by named result are given per result.
     the label is attached" (§III-B, p. 3), and it "may miss or misattribute AI
     assistance" (footnote 4, p. 4); by the code the comment count includes comments by
     the PR's own author and events flagged templated;
-  - review lead and pickup (Tables IV and VI) and average review time (Table I),
-    each taken alone: Major concern. The paper starts the timing at the first human
-    review (§III-B, p. 3–4); the code's comments do not agree about the columns
-    that these tables use, so what the two phases measure is not settled;
+  - review lead and pickup (Tables IV and VI; Figure 11) and average review time
+    (Table I), each taken alone: Major concern. The paper starts the timing at the first
+    human review (§III-B, p. 3–4); the code's comments do not agree about the columns
+    that these tables use, and Figure 11 has another sample and another start than
+    Table VI, so what the two phases measure is not settled;
   - average review comments per developer (Table I): Major concern. By the code the
     count includes automated comments, where the paper says that only human
     comments are counted (p. 4);
@@ -1418,10 +1429,10 @@ Appraises v4. Marks that differ by named result are given per result.
 - Grey literature only: Not applicable.
 - Design class and number of major concerns, per named result (strength itself is
   derived per hypothesis, with fit, beside each matrix row):
-  - the results of the within-developer models, but for the next bullet:
-    quasi-experimental; none; one (measurement) where merge and revert rates are read as
-    measures of quality; and one (precision) for the values without a measure of
-    uncertainty that the precision item lists;
+  - the results of the within-developer models, but for the next bullet and the two
+    throughput results on adopters only: quasi-experimental; none; one (measurement) where
+    merge and revert rates are read as measures of quality; and one (precision) for the
+    values without a measure of uncertainty that the precision item lists;
   - average review time and average review comments (Table I): quasi-experimental;
     one (measurement);
   - the terms of Table I for the months after the mandate: observational with controls;
@@ -1443,8 +1454,9 @@ Appraises v4. Marks that differ by named result are given per result.
     (measurement);
   - reviews around a developer's own adoption (Figure 7, inset): observational with
     controls; one (confounding);
-  - the event study of throughput on adopters only: observational with controls; two
-    (confounding, precision).
+  - the two throughput results on adopters only: observational with controls; one
+    (confounding) for the estimate without never-adopters, and two (precision as well)
+    for the event study.
 
 **Facts for the E3 cap.** The cap concerns a study that a vendor runs on its own
 customers' or users' data (`governance/hypothesis-evaluation.md`, *Caps (#181,

@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "247b1ebe91ae4591bb3536371e89fe05866ff4c792be37d14c9e38c0bf049d41",
+    "digest": "b8d433745473a310145b9a4b23b1fc5c9d6b1910279581908ae477f425fd9fbf",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "2aa215f6ec451409ce68f4b89e7caf6693406fc947f3314df7a8a11941d10749"
+        "sha256": "745a97e48e6a438ae30f92bdd8e196bb7df25029599313b0e65815008743cfcf"
       },
       {
         "path": "CITATION.cff",
@@ -632,7 +632,7 @@
       {
         "path": "evidence/primary/2026-he-enterprise-2x-mandate.md",
         "identity_mode": "content",
-        "sha256": "e67b3cfce450591cc82ef04226327991e30c30f0efd9f8fe6270327788e4e9eb"
+        "sha256": "708b94d28954c9cf7608fc4cf42a8f5db348c4fe71ff9834fe9c44db854fb9cb"
       },
       {
         "path": "evidence/primary/2026-hill-specification-artifacts-defects.md",
@@ -2637,7 +2637,7 @@
       {
         "path": "governance/reviews/issue-236-2026-12-28-hum3-step-4-preparation-implementation.md",
         "identity_mode": "content",
-        "sha256": "6ece0897e5b1150d6575af382fcea1e5779f2fb47d8967690fc82008582b6728"
+        "sha256": "e280a0891dc8fa497b151cacd39792ecf997a5df340beb132fa9d2549cf62425"
       },
       {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
