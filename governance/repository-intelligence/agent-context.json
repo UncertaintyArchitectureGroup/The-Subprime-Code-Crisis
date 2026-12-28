@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "df69c38ae39b011a66693bfb61cf9a1e1116fa8888ab516e08f81bfaa645ac18",
+    "digest": "90dfe6b0f6b3befd3d421e602c0eecbfd1f748d5d08a32037e51ad81b6b4d44a",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -2713,6 +2713,11 @@
         "path": "governance/reviews/issue-236-2026-12-28-validator-points-review-4.md",
         "identity_mode": "content",
         "sha256": "89ea340d1dcd6ae3fb6beeda11381c49b7fb5d403db713522009f8b5cbaf3a30"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-28-validator-points-review-5.md",
+        "identity_mode": "content",
+        "sha256": "4fcae4f4eb8acb063e83805cb14dbd882993cf28b47afc9c3f048e22b7cc208a"
       },
       {
         "path": "governance/reviews/issue-242-2026-12-28-system-analyst-implementation.md",
@@ -9940,6 +9945,13 @@
     {
       "path": "governance/reviews/issue-236-2026-12-28-validator-points-review-4.md",
       "title": "Issue #236, step 7: independent review 4 of the five validator points (the corrections after review 3)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-28-validator-points-review-5.md",
+      "title": "Issue #236, step 7: check of the merge of `main` into the five validator points (after independent review 4)",
       "instructions": [
         "AGENTS.md"
       ]
