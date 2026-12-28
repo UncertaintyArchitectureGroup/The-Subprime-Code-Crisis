@@ -12,7 +12,7 @@ reason = "A contributor can now see one more validator report, for a derived mat
 assessed_surfaces = ["governance", "contributor-guidance", "history", "doctrine", "repository-architecture", "reader-navigation", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
 
 [synchronization.non_applicable]
-contributor-guidance = "No rule, template, role file or command changes; the new report enforces a sentence that the playbook already has."
+contributor-guidance = "No rule, template, role file or command changes; the new report enforces the E1 table that the playbook already has."
 doctrine = "No term, claim class, claim boundary or attribution text of DOCTRINE.md or GLOSSARY.md changes."
 repository-architecture = "Two existing validator modules and two existing test files change; no layer or tool is added."
 reader-navigation = "README.md and report navigation are unchanged."

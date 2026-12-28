@@ -31,7 +31,7 @@ The scripts for the last three points are not part of the repository.
 
 - A tag, a reference-style link, an image, a character entity or a backslash line break inside a phrase can still hide it (a tag when no space stands beside it, or after a `<` with no `>` between). Independent review reads such sentences.
 - Counting tabs in columns also ends the answer earlier than before for some unevenly indented lines that GitHub shows as running text; the generated documents of this record did not include them.
-- The check of a record misses some forms of an answer that it also missed before this change: a wrapped line that begins with a number of two digits, with `#` after four or more spaces, or with `|`, and an answer with a character entity or a backslash line break inside the words. Review 1 lists them. No record of the repository has such a line.
+- The check of a record misses some forms of an answer that it also missed before this change: a wrapped line that begins with a number of up to three digits other than 1, such as `10.`, with `#` after four or more spaces, or with `|`, and an answer with a character entity or a backslash line break inside the words. Review 1 lists them. No record of the repository has such a line.
 - This record says nothing about the four wording repairs proposed to the maintainer; they change rule text and are a separate change.
 
 ## Independent review
@@ -49,6 +49,15 @@ Review 1 (2026-12-28, head `92f9f87`, an `independent-reviewer` session on `clau
 | N3: an ambiguous sentence in a comment | Replaced | The words are fitted to the sentence around them |
 | N4: the work record | `Corrections required` until the repeat review | None |
 
-Beyond the findings: the sentence on the 30,000 documents under *How it was checked* now says that other forms are still missed, and the last point under *What is not settled* names the forms that review 1 found missed before and after the change. No condition of the two modules was changed after review 1, only comments, tests and records.
+Beyond the findings: the sentence on the 30,000 documents under *How it was checked* now says that other forms are still missed, and the third point under *What is not settled* names the forms that review 1 found missed before and after the change. No condition of the two modules was changed after review 1, only comments, tests and records.
 
-Review 2 (2026-12-28, head `1155eea`, a new session on `claude-sonnet-5-6`, limited to these corrections; [report](issue-236-2026-12-28-validator-points-review-2.md)): `Corrections required` again. It found no fault in the code and two false sentences written after review 1, one in this record (M1) and one in a test comment (M2), with five non-material points (N1 to N5). It is the second `Corrections required` on this change, so under the round limit what remains goes to the maintainer. The author holds that all seven points are right and proposes to correct them and to have only the corrected lines read again.
+Review 2 (2026-12-28, head `1155eea`, a new session on `claude-sonnet-5-6`, limited to these corrections; [report](issue-236-2026-12-28-validator-points-review-2.md)): `Corrections required` again. It found no fault in the code and two false sentences written after review 1, one in this record (M1) and one in a test comment (M2), with five non-material points (N1 to N5). It is the second `Corrections required` on this change, so under the round limit what remains goes to the maintainer. The author holds that all seven points are right and proposes to correct them and to have only the corrected lines read again. The corrections are on the branch, so that the decision can be carried out at once; no further review starts before it.
+
+| Finding | What was done | Difference from the reviewer's words |
+| --- | --- | --- |
+| M1: this record points to the wrong bullet | *Independent review*, above | None |
+| M2: a test comment false for one of two inputs | Replaced | None |
+| N1, N2: the comment on the three forms | Two places narrowed, one more way named; a test holds the reviewer's input for N2 | The test is added |
+| N3: which numbers | *What is not settled*, third point | "of up to three digits" is added, because a line that begins with a year is read |
+| N4: the work record's words on the rule | `contributor-guidance` | None |
+| N5: two overlong lines | The comment and the docstring are wrapped again | None |

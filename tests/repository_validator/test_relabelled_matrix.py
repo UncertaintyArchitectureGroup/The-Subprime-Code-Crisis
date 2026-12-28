@@ -698,9 +698,10 @@ class OccurrencePartTests(unittest.TestCase):
 
     def test_a_tab_can_end_the_answer_early(self) -> None:
         # Pinned limit, stated in the function (independent review 1 of step
-        # 7, M3): Markdown shows the field line as running text with the
-        # answer listed under it, and the function reads the answer as the
-        # next item.
+        # 7, M3): Markdown shows each field line as running text with the
+        # answer under it (as a list in the first input, as running text in
+        # the second), and the function reads the answer's line as the next
+        # item.
         for text in (
             "- Part A\n\t10. Written before assessing:\n    1. retrospective",
             "- Part A\n\t\t- Written before assessing:\n\t  - retrospective",
@@ -786,14 +787,16 @@ class OccurrencePartTests(unittest.TestCase):
     def test_a_mark_inside_a_phrase_can_still_hide_it(self) -> None:
         # Pinned limits, stated in the comment on the three forms: a tag with
         # no space beside it, a tag after a "<" with no ">" between
-        # (independent review 3 of version 3, point 4), a reference-style
-        # link, an image, a character entity and a line break written with a
-        # backslash (independent review 1 of step 7, M4). Independent review
-        # reads such sentences.
+        # (independent review 3 of version 3, point 4), a tag with ">" inside
+        # an attribute value (review 2 of step 7, N2), a reference-style link,
+        # an image, a character entity and a line break written with a
+        # backslash (review 1 of step 7, M4). Independent review reads such
+        # sentences.
         for phrase in (
             "In the COD-1 occurrence part the count rose due<br>to adoption.",
             "In the COD-1 occurrence part the count (p<0.001) rose due <br>to adoption (>10%).",
             "In the COD-1 occurrence part the count rose (p<0.001) due <br>to adoption.",
+            'In the COD-1 occurrence part the count rose due <span title="a>b">to</span> adoption.',
             "In the COD-1 occurrence part the count rose due [to][r] adoption.",
             "In the COD-1 occurrence part the count rose due ![to](i.png) adoption.",
             "In the COD-1 occurrence part the count rose due&nbsp;to adoption.",

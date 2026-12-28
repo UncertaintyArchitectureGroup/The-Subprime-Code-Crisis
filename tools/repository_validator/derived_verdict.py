@@ -135,19 +135,21 @@ def record_says_results_seen(text: str) -> bool:
     begins with "retrospective" or contains "results already seen", the two
     forms of the template's own answer (#236).
 
-    The answer is read to the end of the paragraph or list item of the field,
-    with the items nested under it, so it may begin on the next line, wrap, or
-    stand in a sub-item. A wrapped line that begins like the next list item
-    ends the answer as that item would. Because indentation is counted in
-    columns, a tab can make such a line end the answer where a count of
-    characters read on, for instance under a field line that Markdown shows
-    as running text (indented far past the item above it, or numbered other
-    than 1 under a paragraph). A file that holds several parts answers the
-    field once for each; one such answer is enough, so the check fails closed
-    for a file that mixes a retrospective part with one written in advance. It also fails closed for an answer that uses the words
-    "results already seen" to deny them, and for a record that still holds the
-    template's placeholder for the field. An answer in another paragraph than
-    the field, and a record without the field, are not seen.
+    The answer is read to the end of the paragraph or list item of the
+    field, with the items nested under it, so it may begin on the next
+    line, wrap, or stand in a sub-item. A wrapped line that begins like the
+    next list item ends the answer as that item would. Because indentation
+    is counted in columns, a tab can make such a line end the answer where
+    a count of characters read on, for instance under a field line that
+    Markdown shows as running text (indented far past the item above it, or
+    numbered other than 1 under a paragraph). A file that holds several
+    parts answers the field once for each; one such answer is enough, so
+    the check fails closed for a file that mixes a retrospective part with
+    one written in advance. It also fails closed for an answer that uses
+    the words "results already seen" to deny them, and for a record that
+    still holds the template's placeholder for the field. An answer in
+    another paragraph than the field, and a record without the field, are
+    not seen.
     """
     lines = text.splitlines()
     for index, line in enumerate(lines):
