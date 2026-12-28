@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "8a3821f265ea9935dac955120e76c542644aa7263eedf46b8011d123a6ff2b5b",
+    "digest": "34dbd8bcb1e20b88e05dd974f4e1c9c9cb652803ed8bf5a4aac800d4c378b8a2",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -2700,6 +2700,11 @@
         "sha256": "2c9d7f8f219b9e910f92834e17dbfef016f39ff16aa8655635da2bc94d967019"
       },
       {
+        "path": "governance/reviews/issue-236-2026-12-28-rule-wording-review-2.md",
+        "identity_mode": "content",
+        "sha256": "b9e4e489db6da6fc66498d3b004d6e6c1a3084029828f8a399b2c0c1a5f8ad0c"
+      },
+      {
         "path": "governance/reviews/issue-236-2026-12-28-validator-points-implementation.md",
         "identity_mode": "content",
         "sha256": "1fb5d1873d8cd64bbc0d14d905fdd5860742cd0feb4bb25ffab77dd863a30d70"
@@ -3637,7 +3642,7 @@
       {
         "path": "governance/work-records/2026-12-28-issue-236-rule-wording.toml",
         "identity_mode": "content",
-        "sha256": "3f3e22638d6963434889034f39ed709d2d4906fdabc99b2f2ab099c8f728fa80"
+        "sha256": "1d4ecc162b9b54cc6ed015a5865672ad017fe5b182d7e251a38652ed7f218553"
       },
       {
         "path": "governance/work-records/2026-12-28-issue-236-validator-points.toml",
@@ -9939,6 +9944,13 @@
     {
       "path": "governance/reviews/issue-236-2026-12-28-rule-wording-review-1.md",
       "title": "Issue #236, four repairs of the rule wording: independent review 1",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-28-rule-wording-review-2.md",
+      "title": "Issue #236, four repairs of the rule wording: independent review 2, the corrections after review 1",
       "instructions": [
         "AGENTS.md"
       ]
