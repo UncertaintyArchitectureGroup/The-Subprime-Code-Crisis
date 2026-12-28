@@ -100,6 +100,10 @@ class AgentHarnessTest(unittest.TestCase):
         for skill in skills:
             self.assertTrue((SKILLS_DIR / skill / "SKILL.md").is_file(), skill)
 
+    def test_every_role_has_a_place_in_the_workflow(self) -> None:
+        roles, _ = workflow_roles_and_skills()
+        self.assertEqual(set(self.agents) - roles, set())
+
     def test_agent_skills_exist_and_are_listed(self) -> None:
         listed = (SKILLS_DIR / "SOURCES.md").read_text(encoding="utf-8")
         for stem, fields in self.agents.items():

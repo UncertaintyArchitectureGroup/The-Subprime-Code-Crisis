@@ -122,13 +122,14 @@ One per register, under a heading that names no hypothesis ID, following
 - Clusters covered and date:
 - Diagram: nodes, flows, queues and loops (Mermaid flowchart)
 
-| Link (from → to) | What flows or waits | Effect when the upstream node speeds up | Supporting hypothesis ID and verdict, or inferred |
-| --- | --- | --- | --- |
+| Link (from → to) | What flows or waits | Sign | What accumulates | Delay | Effect when the upstream node speeds up | Brief and location | Supporting hypothesis ID and verdict, or inferred |
+| --- | --- | --- | --- | --- | --- | --- | --- |
 
 - Current constraint and the evidence for it:
 - How the constraint moves when one node changes:
 - Reinforcing and balancing loops:
 - Links that are inferred only, and what observation would test them:
+- Gaps: node or link, what is unknown, the observation that would settle it, the hypothesis or rival it bears on, a registered source that may hold it:
 ```
 
 ## Source hypothesis comparison

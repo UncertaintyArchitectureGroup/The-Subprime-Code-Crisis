@@ -1,12 +1,46 @@
 # How the agent harness works
 
-This page explains the agent harness of [#181](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/181). It covers the roles, their skills, the pipeline they run and how a session orchestrates them. It is a description, not a rule. [`AGENTS.md`](../AGENTS.md) is canonical, and its playbooks under [`governance/`](../governance/) win over this page, the role files and the skills. `tests/test_agent_harness.py` checks that this page names every role and skill.
+This is the architecture document for the agents of this repository ([#181](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/181)). It covers the roles, their skills, the pipeline they run, the two steps outside it and how a session orchestrates them. It is a description, not a rule. [`AGENTS.md`](../AGENTS.md) is canonical, and its playbooks under [`governance/`](../governance/) win over this page, the role files and the skills. `tests/test_agent_harness.py` checks that this page names every role and skill.
 
 - Entry point for Claude Code: [`CLAUDE.md`](../CLAUDE.md)
 - Roles: [`agents/`](agents/)
 - Skills: [`skills/`](skills/), with sources and licenses in [`skills/SOURCES.md`](skills/SOURCES.md)
 - Pipeline: [`research/workflow.yaml`](../research/workflow.yaml)
 - Models per role: [`research/models.yaml`](../research/models.yaml)
+
+## At a glance
+
+Each hypothesis or cluster goes through the pipeline on its own. When its matrices are merged, the `system-analyst` reads all merged matrices together as one delivery system. Whatever needs the maintainer's decision goes to them as a request that the `review-preparer` wrote.
+
+```mermaid
+flowchart TD
+    subgraph one["One hypothesis or cluster: the pipeline, section 3"]
+        direction LR
+        A1["scope, preregister<br/>hypothesis-steward"] --> A2["discover<br/>evidence-scout, falsifier"]
+        A2 --> A3["intake<br/>source-reviewer"]
+        A3 --> A4["rate<br/>strength-rater, two models"]
+        A4 --> A5["assess<br/>hypothesis-steward"]
+        A5 --> A6["attack, then review<br/>red-team, independent-reviewer"]
+    end
+    subgraph all["All merged matrices together: system-synthesis, section 2a"]
+        direction LR
+        B1["system model and gap list<br/>system-analyst"] --> B2["attack, then review<br/>red-team, independent-reviewer"]
+    end
+    one -- "something to decide" --> P["request<br/>review-preparer"]
+    P --> M(["Maintainer decides"])
+    D["list of what waits<br/>decision-digest"] --> M
+    M -- "matrices merged,<br/>pass approved" --> all
+    all -- "something to decide" --> P
+    all -. "gap list, for the next<br/>approved search" .-> one
+```
+
+| Question | Where |
+| --- | --- |
+| Who does what, on which model, with which skills | Section 2 |
+| The system analyst and the review preparer: purpose, skills and why, when each is called | Section 2a |
+| The order of the stages and what stops the work | Section 3 |
+| Who calls whom | Section 4 |
+| How a verdict is derived | Section 5 |
 
 ## 1. Layers
 
@@ -16,9 +50,9 @@ Each layer may only narrow or order what the layer above already requires. A low
 flowchart TD
     A["AGENTS.md<br/>canonical operating specification"] --> P["governance/*.md playbooks<br/>Flows A to E, review, evaluation, templates"]
     P --> C["CLAUDE.md<br/>entry point for Claude Code"]
-    C --> W["research/workflow.yaml<br/>stages, roles, gates, outputs"]
+    C --> W["research/workflow.yaml<br/>stages, steps outside them, gates, outputs"]
     C --> M["research/models.yaml<br/>model per role"]
-    W --> R[".claude/agents/*.md<br/>nine roles"]
+    W --> R[".claude/agents/*.md<br/>ten roles"]
     M --> R
     R --> S[".claude/skills/*<br/>techniques a role applies"]
     A -. "checked by" .-> V["tools/repository_validator<br/>tools/repository_gate.py<br/>CI: Repository Gate, Main health"]
@@ -34,12 +68,13 @@ flowchart TD
 | [falsifier](agents/falsifier.md) | sonnet | discover | evidence-scout, competing-hypotheses | contrary, null and successful-adaptation candidates; the disconfirmation record (E4) | does not soften findings to protect the thesis or invent a contrary source |
 | [source-reviewer](agents/source-reviewer.md) | opus | intake | flow-a-intake, validator-pitfalls | registry row, brief, integration audit (Flow A or C) | never sets `Verified` without a `Confirmed` independent review; an original it cannot open stays unresolved |
 | [strength-rater](agents/strength-rater.md) | sonnet (fable) | rate | validator-pitfalls | one blind strength table per run (E6) | never sees the matrix value or the other rater's table; runs once on each model |
-| [red-team](agents/red-team.md) | sonnet (opus) | red-team | red-team, pre-mortem, competing-hypotheses | ranked objections with fixes (advisory) | names the model it ran on and the model that wrote the card |
+| [red-team](agents/red-team.md) | sonnet (opus) | red-team; after system-synthesis | red-team, pre-mortem, competing-hypotheses | ranked objections with fixes (advisory) | names the model it ran on and the model that wrote the work |
 | [independent-reviewer](agents/independent-reviewer.md) | sonnet (opus) | review | independent-review, validator-pitfalls | review record and one outcome | read-only: never edits, commits, pushes or comments on GitHub |
+| [system-analyst](agents/system-analyst.md) | opus | none: the step system-synthesis, over all merged matrices | constraint-first, systems-thinking, control-loop, competing-hypotheses, validator-pitfalls | the register's system model, a pass record, the gap list | never changes a verdict, certainty, strength or matrix row; a link is never stronger than the hypothesis it rests on |
 | [review-preparer](agents/review-preparer.md) | opus | any: each time something goes to the maintainer | approval-request | the complete request for one maintainer decision | read-only; a merge is `Not ready` while the last review is not `Confirmed` for the current head; an unread text is disclosed at the top |
 | [decision-digest](agents/decision-digest.md) | haiku | decide | none | one-screen status for the maintainer | reports only observed live state; never calls a PR ready without `Confirmed` |
 
-The strength-rater runs twice, once on sonnet and once on fable, so the two blind ratings of each row come from two different models, neither of which wrote the rows (E6); if the author used one of them, opus takes its place. The red-team and the independent reviewer check work. They therefore run on a model that did not write it: when the author used their default model, they switch to the alternate. Once per research cluster, a human or a model outside the Claude family also checks a sample of verdicts (`governance/independent-review.md`). No role here replaces that check.
+The strength-rater runs twice, once on sonnet and once on fable, so the two blind ratings of each row come from two different models, neither of which wrote the rows (E6); if the author used one of them, opus takes its place. The red-team and the independent reviewer check work. They therefore run on a model that did not write it: when the author used their default model, they switch to the alternate. The system analyst runs on opus, so both check its model on sonnet by default. Once per research cluster, a human or a model outside the Claude family also checks a sample of verdicts (`governance/independent-review.md`). No role here replaces that check.
 
 ### Skills per role
 
@@ -53,6 +88,7 @@ flowchart LR
         SRT[strength-rater]
         RT[red-team]
         IR[independent-reviewer]
+        SA[system-analyst]
         RP[review-preparer]
     end
     subgraph adapted["Adapted (MIT, pinned upstream)"]
@@ -61,6 +97,7 @@ flowchart LR
         RTS[red-team]
         ST[systems-thinking]
         CF[constraint-first]
+        CL[control-loop]
     end
     subgraph original["Original to this repository"]
         EV[evidence-scout]
@@ -77,6 +114,7 @@ flowchart LR
     SRT --> VP
     RT --> RTS & PM & CH
     IR --> IRS & VP
+    SA --> CF & ST & CL & CH & VP
     RP --> AR
 ```
 
@@ -85,14 +123,79 @@ flowchart LR
 | [competing-hypotheses](skills/competing-hypotheses/SKILL.md) | adapted | Rivals stated before the evidence, and the observations that tell them apart |
 | [pre-mortem](skills/pre-mortem/SKILL.md) | adapted | "Assume the verdict was wrong a year later: why?" |
 | [red-team](skills/red-team/SKILL.md) | adapted | Atomic claims, ranked objections, steelman and counter-argument |
-| [systems-thinking](skills/systems-thinking/SKILL.md) | adapted | Feedback loops, delays and links in the system model |
-| [constraint-first](skills/constraint-first/SKILL.md) | adapted | Find the bottleneck before proposing interventions |
+| [systems-thinking](skills/systems-thinking/SKILL.md) | adapted | Stocks, flows, delays and loops, and when no loop closes |
+| [constraint-first](skills/constraint-first/SKILL.md) | adapted | Find the bottleneck before proposing interventions: is there a stable one, on what evidence, resource or policy |
+| [control-loop](skills/control-loop/SKILL.md) | adapted | Who notices an imbalance, who corrects it, with what delay, and where correction runs out |
 | [evidence-scout](skills/evidence-scout/SKILL.md) | original | Mechanism-level queries, snowballing, alternate copies, stop rules |
 | [preregister-hypothesis](skills/preregister-hypothesis/SKILL.md) | original | Population, exposure, comparator, outcome, effect size, falsifier, written before assessment |
 | [flow-a-intake](skills/flow-a-intake/SKILL.md) | original | Flow A step by step, with locators and verbatim quotes |
 | [independent-review](skills/independent-review/SKILL.md) | original | Open originals, recompute numbers, return exactly one outcome |
 | [validator-pitfalls](skills/validator-pitfalls/SKILL.md) | original | Known traps of the repository validator and gate |
 | [approval-request](skills/approval-request/SKILL.md) | original | What needs approval, why, the context, and the effect of each option on results and artifacts |
+
+## 2a. The two roles outside the stages
+
+A hypothesis is never "in" either of these steps, so they are not stages. They have their own keys in `research/workflow.yaml`: `whole_system` and `before_maintainer`.
+
+### System analyst
+
+**What it is for.** `hypothesis-steward` works on one hypothesis or cluster and sees that part. The master plan (#143) has a phase in which all SDLC nodes are read as one system, and until #242 no role performed it. The `system-analyst` asks where work accumulates, where the constraint is, which loops make a problem better or worse, who notices it and after what delay. It owns the register's system model. It does not search for evidence and does not grade it.
+
+**Skills, and why these.**
+
+| Skill | Why this role needs it |
+| --- | --- |
+| constraint-first (theory of constraints) | The thesis asks whether faster code gives more finished work or a longer queue. That is a question about the constraint |
+| systems-thinking | A local fix can bring the problem back later or somewhere else; stocks, delays and loops show how |
+| control-loop (control theory) | Review and tests are control loops. The skill asks when they stop keeping up |
+| competing-hypotheses | A theory is easy to fit to data. Each conclusion names a rival and what would separate the two |
+| validator-pitfalls | The role edits the register, and a format error stops the PR |
+
+It has no `evidence-scout` skill, because it does not search, and no `red-team` or `pre-mortem` skill, because another role attacks its model.
+
+**When it is called.** By the `hypothesis-steward` after a merge, or by the session that keeps the master plan.
+
+| Event | Called? | Reads |
+| --- | --- | --- |
+| The re-labelled matrices of C1, C2 and HUM-3 are merged | Yes, first pass | All matrices that exist; the nodes of C3 and C4 are listed as unknown |
+| The C3 matrices are merged | Yes, full pass | All matrices |
+| The C4 matrices are merged | Yes, final pass, before the whole-thesis verdict | All matrices and the whole model |
+| After the first pass, a merged change moves a verdict the model cites | Yes, partial pass | Only the links, loops and conclusions that rest on it |
+| The whole-thesis verdict is due and the list of what may be stale is not empty | Yes, again before the verdict | The items on the list |
+| A new matrix outside these groups, or a changed certainty with the same verdict | No, it waits for the next full pass | — |
+| A source or a row is added and the verdict stays | No | — |
+| Matrices not merged yet; a single card to assess | No; the card is the steward's work | — |
+
+It starts only when the scope is approved, the matrices are on `main`, their last review is `Confirmed` (or the maintainer accepted them with a recorded limit) and the validator passes. Otherwise it returns what is missing.
+
+**What it reads and returns.** It reads every card, matrix, summary and gap map, and the brief of each source that a link, loop or constraint rests on. It does not open originals; it lists a re-read request instead. It returns the updated system model (for each link the sign, what accumulates, the delay, the brief and location, and the hypothesis with its verdict or `inferred`), a record of the pass, and a list of gaps that a later search can start from. The register's link table gets these columns in the first pass; until then it keeps the earlier four. `red-team` then attacks the model and `independent-reviewer` checks it.
+
+**Border with the steward.** Each card's own system links stay with `hypothesis-steward`. When a PR changes a verdict, the same PR updates the verdict's name in the model, because the validator requires it, and lists under the model what may have become stale. The analyst clears that list in the next pass. The rule is *System links* in `governance/hypothesis-evaluation.md`.
+
+**Access.** Read, edit and repository commands; no web search tools. `Bash` does not close the network, so not searching for sources is a rule of the role, not a technical block.
+
+**Not known yet.** Sources rarely measure queues and delays, so many links may stay `inferred`. After the first pass the maintainer gets a short report and decides whether the role is worth keeping (#242, AC-7).
+
+### Review preparer
+
+**What it is for.** The maintainer decides from a text, often without opening GitHub. The `review-preparer` writes that text for one decision, or for a few small ones of one kind: what needs approval, why it needs the maintainer, the context, the effect of each option on the results and on the artifacts, and what has been checked by whom (#246). It explains the work; it does not check or defend it.
+
+**Skill, and why only one.** `approval-request` holds the seven parts of a request, written from the maintainer's own questions. It has no analytical skill on purpose: the role explains the work, and checking it is the reviewer's job.
+
+**When it is called.** By any stage and any session, each time something goes to the maintainer.
+
+| Event | Called? |
+| --- | --- |
+| A scope, a rule text or a parameter to approve | Yes |
+| A design or a draft shown for comments | Yes |
+| A review that did not end in `Confirmed` | Yes |
+| A merge | Yes |
+| Progress updates, answers to a question | No |
+| Routine work already authorized; record-only PRs that may auto-merge | No |
+
+**What it returns.** The request with a source list, or `Not ready` with what is missing. A merge is `Not ready` while the last review is not `Confirmed` for the current head. Any other text that no second model has read is not blocked; the request says so at the top. The calling session checks the facts against the source list and posts the request. The role is read-only and runs in a clean session. It may share the author's model, because it does not check the work.
+
+**What holds "every time".** Nothing blocks a session that skips the step. Four things make it expected or visible: the rule in `CLAUDE.md`, the `before_maintainer` entry, the line in the PR template, and the mark `request not prepared` in the digest.
 
 ## 3. Pipeline
 
@@ -128,7 +231,7 @@ flowchart TD
 | Stage | Output | Gate |
 | --- | --- | --- |
 | scope | start-of-work declaration naming the role | the maintainer approved the issue's scope |
-| preregister | pre-registration record (required once E5 is canonical) | none |
+| preregister | pre-registration record (E5), before evidence is assessed, or marked `retrospective` | none here; the validator checks the line in `assess` |
 | discover | strategy, query log, Candidate Register, report | Independent Search Review `Confirmed` |
 | intake | registry row, brief (quotes and numbers checked by `tools/claim_check.py`, E7), integration audit | independent review `Confirmed` before any `Verified` |
 | rate | rating record: two blind tables, resolutions, agreement rate (E6) | none; independent review checks the record |
@@ -136,11 +239,12 @@ flowchart TD
 | red-team | objections with fixes | none (advisory) |
 | review | review record and outcome in the work record | `Confirmed`; after two `Corrections required` the maintainer decides |
 | decide | digest comment on the owning issue | the maintainer's merge decision |
+| *after matrices are merged: `system-synthesis`* (not a stage) | updated system model, pass record, gap list | none of its own; its PR needs the validator and an independent review `Confirmed` |
 | *before anything goes to the maintainer* (not a stage) | the request, or `Not ready` | none |
 
 ## 4. Orchestration
 
-The hypothesis-steward session is the orchestrator. It runs the other roles as subagents, each a clean session with its own role file, model and skills. It passes them file paths and the scope, never its own conclusions. The subagents return results to the steward and never merge.
+For one hypothesis or cluster, the hypothesis-steward session is the orchestrator. It runs the other roles as subagents, each a clean session with its own role file, model and skills. It passes them file paths and the scope, never its own conclusions. The subagents return results to the steward and never merge.
 
 ```mermaid
 sequenceDiagram
@@ -199,9 +303,41 @@ sequenceDiagram
     M->>M: merge or decide
 ```
 
+A whole-system pass is shorter. The steward's session or the session that keeps the master plan calls it, in a PR of its own:
+
+```mermaid
+sequenceDiagram
+    autonumber
+    actor M as Maintainer
+    participant O as calling session
+    participant SA as system-analyst (opus)
+    participant RT as red-team (sonnet)
+    participant IR as independent-reviewer (sonnet)
+    participant RP as review-preparer (opus)
+    M->>O: matrices merged, scope of the pass approved
+    O->>SA: main commit, file paths, kind of pass
+    alt something is missing
+        SA-->>O: what is missing
+    else ready
+        SA->>SA: links, constraint, loops, control points, gaps
+        SA-->>O: system model, pass record, gap list
+        O->>RT: the whole model
+        RT-->>O: ranked objections
+        O->>SA: objections to answer
+        SA-->>O: corrected model
+        O->>IR: diff and materials
+        IR-->>O: Confirmed or Corrections required
+        O->>RP: the decision, issue, diff, review records
+        RP-->>O: complete request, or Not ready
+        O->>M: the request
+    end
+    M->>M: merge, or decide
+```
+
 Rules the orchestration keeps, from `AGENTS.md` and its playbooks:
 
 - **Independence.** The reviewer gets the diff and the materials, not the author's notes, and returns exactly one of `Confirmed`, `Corrections required`, `Unresolved disagreement` or `Review unavailable`.
+- **One approved issue at a time.** Parallel implementation needs the maintainer's recorded exception.
 - **One work record per PR.** Merged records are never edited.
 - **Record-only merges.** A narrow class of PRs that only add records, with `Repository Gate` and `Main health` green and a work record saying `Confirmed`, may use GitHub auto-merge. The allowed paths and conditions are in `AGENTS.md` (*Record-only merges*).
 - **Requests to the maintainer.** At any stage and outside the pipeline, whatever is shown to the maintainer to approve, choose, merge or review goes as a request that `review-preparer` wrote (`before_maintainer` in `research/workflow.yaml`). Progress updates and answers do not. The calling session checks its facts against the source list and posts it. The digest lists the open requests; it does not replace them.
@@ -232,7 +368,9 @@ Two further rules (phase 3 of #181) check the inputs to that derivation rather t
 - **E6, blind double rating.** Each added or changed row's strength is rated twice, by `strength-rater` on two different models, without the matrix value. `tools/rating_compare.py` reports the agreement rate, Cohen's kappa and each disagreement; the independent reviewer or the maintainer resolves disagreements, and the more cautious value applies until then.
 - **E7, quotes and numbers checked by code.** `tools/claim_check.py` checks a brief's quotes and attributed numbers against a plain-text copy of the original kept outside the repository. A quote not found is a finding, a number not found is checked by hand, and no copy means `not checked`, never a pass.
 
-The validator also checks the system-model graph: the diagram and the link table must describe the same links, no node may be left without a link, and every verdict the table cites must match its matrix.
+No role writes a verdict by hand, and the system model does not change one.
+
+The validator also checks the system-model graph: the diagram and the link table must describe the same links, no node may be left without a link, and every verdict the table cites must match its matrix. It reads the first and the last column; the sign, accumulation, delay and brief columns are checked by review.
 
 ## 5a. Hypothesis cards
 
@@ -274,20 +412,22 @@ All adapted skills so far are MIT. Which licenses are acceptable is a maintainer
 | evidence-scout | [semanticscholar-skill](https://github.com/agents365-ai/semanticscholar-skill) | MIT | Paper, citation and author search via Semantic Scholar | Calls an external API |
 | evidence-scout | [scholar-deep-research](https://github.com/agents365-ai/scholar-deep-research) | MIT | Eight-phase review with deduplication, citation chasing and a self-critique gate | The deduplication and self-critique steps fit; its own gate does not replace Independent Search Review |
 | falsifier | [oneshot-academic-research-skill](https://github.com/orhoncan/oneshot-academic-research-skill) | MIT | Iterative search with gap tracking and source-diversity checks | Diversity checks help E2 and E4 |
-| source-reviewer | [grounded-research-skill](https://github.com/arturseo-geo/grounded-research-skill) | MIT | Quotes before analysis; a citation for every claim | Matches E7 (quotes checked against the original; phase 3, pending) |
+| source-reviewer | [grounded-research-skill](https://github.com/arturseo-geo/grounded-research-skill) | MIT | Quotes before analysis; a citation for every claim | Matches E7 (quotes checked against the original), which is in force |
 | source-reviewer | [econometrics-skill](https://github.com/xiaomihu1992/econometrics-skill) | MIT | Matching, IV, difference-in-differences, regression discontinuity | Helps judge design labels and strength for quasi-experiments; use the checklists, not the estimation code |
 | source-reviewer | [diogenes](https://github.com/diogenes-project/diogenes) | GPL-3.0 | 14-step appraisal with GRADE, PRISMA and Cochrane risk of bias | GPL; reference only unless the maintainer accepts GPL; compare with the strength rubric |
 | hypothesis-steward | [literature-review-skill](https://github.com/yanzhanlin/literature-review-skill) | MIT | PRISMA-S and PICO/SPIDER framing | PICO fields for pre-registration (E5) |
 | red-team | [ai-peer-review-skill](https://github.com/alexwortega/ai-peer-review-skill) | MIT | Several independent reviews and a meta-review | Ranks objections from several angles |
-| independent-reviewer | [fact-check (open-science-skills)](https://github.com/scdenney/open-science-skills) | not stated | Claim inventory, verbatim support check, labels from Supported to Contradicted | Closest to E7 (phase 3, pending); reference only until a license is confirmed |
+| independent-reviewer | [fact-check (open-science-skills)](https://github.com/scdenney/open-science-skills) | not stated | Claim inventory, verbatim support check, labels from Supported to Contradicted | Closest to E7, which is in force; reference only until a license is confirmed |
 | independent-reviewer | [mean-reviewer-skill](https://github.com/xz-liu/mean-reviewer-skill) | none | Adversarial worst-case reviewer | Reference only |
+
+The skills considered for the system analyst (#242) are listed in `skills/SOURCES.md`.
 
 Not taken: skills for manuscript writing, journal submission, formatting, Chinese-language databases and biomedical search. They do not fit a synthesis about software delivery.
 
 ## 7. Adding or changing a role
 
 1. Write `agents/<role>.md` with front matter (`name`, `description`, `model`, optional `tools` and `skills`) and a `## Read first` section with the role-scoped reading minimum.
-2. Add the role to `research/models.yaml` and to a stage in `research/workflow.yaml`.
+2. Add the role to `research/models.yaml` and, in `research/workflow.yaml`, to a stage or to a step outside the stages. Such a step has its own key and uses `- name:`, not `- id:`, because `tests/test_hypothesis_cards.py` reads every `- id:` as a stage a hypothesis card can be in.
 3. Add it to the tables and diagrams on this page.
 4. Run `python3 -m unittest tests.test_agent_harness`. It fails if roles, models or skills disagree between the role files, the YAML files and the role and skill tables on this page. It does not check the diagrams.
 5. Open a PR with one work record and an independent review. The harness is canonical governance under `governance/synchronization-matrix.toml`.

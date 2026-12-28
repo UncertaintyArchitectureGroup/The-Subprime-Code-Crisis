@@ -163,6 +163,30 @@ class SystemModelTest(unittest.TestCase):
         unfenced = MODEL.replace("```mermaid", "```")
         self.assertEqual(codes(unfenced), ["system-model-diagram-missing"])
 
+    def test_template_columns_are_accepted(self) -> None:
+        """The link table of governance/templates.md: extra columns between the link and its support."""
+        template = (ROOT / "governance/templates.md").read_text(encoding="utf-8")
+        header = next(line for line in template.splitlines() if line.startswith("| Link (from"))
+        columns = [cell.strip() for cell in header.strip("|").split("|")]
+        self.assertEqual(columns[-1], "Supporting hypothesis ID and verdict, or inferred")
+        for column in ("Sign", "What accumulates", "Delay", "Brief and location"):
+            self.assertIn(column, columns)
+
+        def widen(line: str) -> str:
+            cells = [cell.strip() for cell in line.strip("|").split("|")]
+            filler = ["not measured"] * (len(columns) - 2)
+            return "| " + " | ".join([cells[0], *filler, cells[-1]]) + " |"
+
+        rows = [line for line in MODEL.splitlines() if line.startswith("|")]
+        wide = MODEL.replace(rows[0], header).replace(rows[1], "| --- " * len(columns) + "|")
+        for row in rows[2:]:
+            wide = wide.replace(row, widen(row))
+        self.assertEqual(codes(wide), [])
+        self.assertEqual(
+            codes(wide.replace("REV-1 (process) is Open", "REV-1 (process) is Provisional support")),
+            ["system-model-verdict-mismatch"],
+        )
+
     def test_repository_model_passes(self) -> None:
         text = (ROOT / "report/appendices/mechanism-hypotheses.md").read_text(encoding="utf-8")
         self.assertEqual(validate_system_model(text), ())

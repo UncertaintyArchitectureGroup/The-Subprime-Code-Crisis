@@ -7,8 +7,8 @@ An evidence-governed research synthesis on how AI-assisted development changes s
 
 ## Working in a role
 - How it all fits together, with diagrams: [`.claude/README.md`](.claude/README.md).
-- Roles: `.claude/agents/` (hypothesis-steward, evidence-scout, falsifier, source-reviewer, strength-rater, red-team, independent-reviewer, review-preparer, decision-digest).
-- Pipeline stages, gates and outputs: `research/workflow.yaml`.
+- Roles: `.claude/agents/` (hypothesis-steward, evidence-scout, falsifier, source-reviewer, strength-rater, red-team, independent-reviewer, system-analyst, review-preparer, decision-digest).
+- Pipeline stages, gates and outputs: `research/workflow.yaml`, with two steps outside the stages: `whole_system` (the `system-analyst` reads all merged matrices as one system) and `before_maintainer` (`review-preparer`).
 - Model per role: `research/models.yaml`. A role that checks work runs on a model that did not write it.
 - Skills: `.claude/skills/`, sources and licenses in `.claude/skills/SOURCES.md`.
 - A session in a role may use role-scoped reading (`AGENTS.md`, *Agent roles and harness*); without a role, read step 4 of the start-of-work gate in full. Name the role in the start-of-work declaration.

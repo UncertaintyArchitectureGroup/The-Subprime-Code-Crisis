@@ -67,6 +67,21 @@ stages:
     does: "One-screen summary for the maintainer: what is ready, what needs a decision, what is blocked, with links, including the link to each prepared request."
     output: "comment on the owning issue"
     gate: "Maintainer merge decision; record-only PRs follow AGENTS.md record-only merges."
+# Not a stage: a step over all reviewed clusters at once, not over one hypothesis.
+# A hypothesis is never "in" it. It runs inside its own approved scope and PR.
+whole_system:
+  - name: system-synthesis
+    role: system-analyst
+    skills: [constraint-first, systems-thinking, control-loop, competing-hypotheses, validator-pitfalls]
+    when: "First pass: the re-labelled matrices of C1, C2 and HUM-3 are merged. Full pass: the C3 matrices are merged. Final pass: the C4 matrices are merged, before the whole-thesis verdict. Partial pass, after the first: a merged change moves a verdict the system model cites. Again before the whole-thesis verdict if the list of what may be stale under the model is not empty."
+    not_when: "A single card, a source intake, unmerged rows, a row added without a change of verdict. A new matrix outside these groups, or a changed certainty with the same verdict, waits for the next full pass."
+    needs: "An approved scope; the matrices in scope on main, with their last review Confirmed or accepted by the maintainer with a recorded limit; a passing validator; the main commit named by the calling session."
+    called_by: "The hypothesis-steward after a merge, or the session that keeps the master plan (#143)."
+    does: "Reads every matrix, card, summary and gap map as one delivery system and updates the system model: sign, accumulation, delay, and brief and location for each link, the constraint or that it cannot be told, the loops, the control points and the gaps. Changes no verdict, certainty, strength or matrix row."
+    playbooks: [governance/hypothesis-evaluation.md, governance/templates.md, governance/independent-review.md]
+    output: "### System model in research/hypotheses/register.md, built into the register, and a pass record under governance/reviews/ with the gap list and the re-read requests"
+    then: "red-team on the whole model (advisory), then independent-reviewer, both on a model that did not write it."
+    gate: "none of its own; its PR passes the repository validator and an independent review Confirmed, as every substantive change does"
 # Not a stage: a step that any stage, and any session outside the pipeline, runs
 # each time something goes to the maintainer. A hypothesis is never "in" it.
 before_maintainer:
