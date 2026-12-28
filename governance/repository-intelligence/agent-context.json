@@ -17,12 +17,12 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "37e7e6ef96874bdcfb729e0fda4e214d6c4ee28f0f485d50bff9e0b33b4143f2",
+    "digest": "304b41e8aaceb7efbd915c18ac213395558710dcdd176f3ea01b9280e0f62ea9",
     "inputs": [
       {
         "path": ".claude/README.md",
         "identity_mode": "content",
-        "sha256": "6b3dfb2cb8024feca1320283cb3b12e7f8676deaa40ee6582122e726263da0e8"
+        "sha256": "51632ca9ff71226f913d783f98750d748daed9de68d1a492243807126be16e60"
       },
       {
         "path": ".claude/agents/decision-digest.md",
@@ -72,7 +72,7 @@
       {
         "path": ".claude/agents/system-analyst.md",
         "identity_mode": "content",
-        "sha256": "58b1d0965155ceae0f8e51d84d0c555834bd9e7c026b89366d53c6f8b287a94f"
+        "sha256": "53afa8befab854f1711bed004f65393f693b1a65de2415e49994fb0de2a8021f"
       },
       {
         "path": ".claude/skills/SOURCES.md",
@@ -2657,7 +2657,7 @@
       {
         "path": "governance/reviews/issue-242-2026-12-28-system-analyst-implementation.md",
         "identity_mode": "content",
-        "sha256": "8983264c35a3a8c811d77c7c717eb4b87480bc2050ec20614df2f6f06c857a47"
+        "sha256": "7cc7324b19ea1b853d0d80ff17f5ad526151ba2d00abc9948b7616f5a2e7d3e2"
       },
       {
         "path": "governance/reviews/issue-242-2026-12-28-system-analyst-review-1.md",
@@ -2673,6 +2673,11 @@
         "path": "governance/reviews/issue-242-2026-12-28-system-analyst-review-3.md",
         "identity_mode": "content",
         "sha256": "1693f0919f547938e47ac519b78e3d1eb3900e3c103fb612ab92031ee91e1fc6"
+      },
+      {
+        "path": "governance/reviews/issue-242-2026-12-28-system-analyst-review-4.md",
+        "identity_mode": "content",
+        "sha256": "306f3b96f9ad0583e10a2a8c593eb507827696ea50b3cde0a0bf4324309fbd68"
       },
       {
         "path": "governance/reviews/issue-246-2026-12-28-review-preparer-implementation.md",
@@ -3547,7 +3552,7 @@
       {
         "path": "governance/work-records/2026-12-28-issue-242-system-analyst.toml",
         "identity_mode": "content",
-        "sha256": "74687e9fe03f0806539310e395056b47503e0ba97641b208d6bb1a3c1d3ddec5"
+        "sha256": "f48d0280ecdb60e7525d67086c4e84355d6a9e4febf56ac639270f4b16a79be3"
       },
       {
         "path": "governance/work-records/2026-12-28-issue-246-review-preparer.toml",
@@ -9804,6 +9809,13 @@
     {
       "path": "governance/reviews/issue-242-2026-12-28-system-analyst-review-3.md",
       "title": "Issue #242, Phase A: independent review 3",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-242-2026-12-28-system-analyst-review-4.md",
+      "title": "Issue #242, Phase A: independent review 4",
       "instructions": [
         "AGENTS.md"
       ]
