@@ -64,6 +64,18 @@ stages:
     gate: "Confirmed. After two Corrections required, the maintainer decides."
   - id: decide
     role: decision-digest
-    does: "One-screen summary for the maintainer: what is ready, what needs a decision, what is blocked, with links."
+    does: "One-screen summary for the maintainer: what is ready, what needs a decision, what is blocked, with links, including the link to each prepared request."
     output: "comment on the owning issue"
     gate: "Maintainer merge decision; record-only PRs follow AGENTS.md record-only merges."
+# Not a stage: a step that any stage, and any session outside the pipeline, runs
+# each time something goes to the maintainer. A hypothesis is never "in" it.
+before_maintainer:
+  - name: prepare-request
+    role: review-preparer
+    skills: [approval-request]
+    when: "Every time something is shown to the maintainer to approve, choose, merge or review: a scope, a rule text, a parameter, a design or draft, a review that did not end in Confirmed, a merge."
+    not_when: "Progress updates, answers to a question, routine work already authorized, and PRs that AGENTS.md lets auto-merge as record-only."
+    does: "The complete request: what is asked, why it needs the maintainer, the context, the effect of each option on the results and on the artifacts, the options with a recommendation, and what a second model has and has not read."
+    playbooks: [governance/templates.md, governance/independent-review.md]
+    output: "request text for the session to post where the maintainer answers, or Not ready with what is missing; its link, or where it was posted, goes in the PR body"
+    gate: none

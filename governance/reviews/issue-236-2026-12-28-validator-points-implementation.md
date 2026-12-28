@@ -1,6 +1,6 @@
 # Issue #236, step 7: five small points of the validator — implementation record
 
-Author: `claude-opus-5-6` (session of #236). Date: 2026-12-28. Base: head `3a30547` of the change that carries the five rule fixes (#245), which was merged on the same day; `main` at `5db0f8a`, which holds it, is merged into this branch.
+Author: `claude-opus-5-6` (session of #236). Date: 2026-12-28. Base: head `3a30547` of the change that carries the five rule fixes (#245), which was merged on the same day; `main` is merged into this branch, first at `5db0f8a`, which holds it, then at `148c3af` (#247).
 
 ## Scope and approval
 
@@ -20,7 +20,7 @@ Files: `tools/repository_validator/evidence_matrix.py`, `tools/repository_valida
 
 ## How it was checked
 
-- 469 tests pass with `main` merged in (465 on `main` at `5db0f8a`), and the repository passes its own validator. The next three points were run before that merge, which changed neither validator module.
+- 469 tests pass with `main` merged in (465 on `main` at `148c3af`), and the repository passes its own validator. The next three points were run before those merges, which changed neither validator module.
 - 22 changes of one condition were made in a copy, one at a time. Two passed the tests at first; each got a test case. The tests now fail on all 22.
 - The record check gives the same answer before and after on all 622 Markdown files of the base. No field line in them holds a tab.
 - On 30,000 generated documents, compared with GitHub's parser (cmark-gfm): the check at the base misses 2,757 fields that say the results were seen, all with tabs; the present one misses none of them. The documents of review 1 reach forms that these do not hold: there it still misses fields, though fewer than before (see *What is not settled* and the review). Both also read too much in some documents, where the next list item is indented by a space or so more than the field and GitHub still reads it beside the field, not in it: 942 documents without a tab, before and now, and with a tab 3,510 before and 3,191 now. Reading too much makes the validator ask for `record: retrospective` where it need not, which is the safe side.
