@@ -17,17 +17,17 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "9ac1395d5ac2a168c74cb61abce337ec97987c49ab3606fc9425aee98a049474",
+    "digest": "ffee7c12cc777aabdbd7ad3795c282478a6283a76575c7105a233ac2637adf62",
     "inputs": [
       {
         "path": ".claude/README.md",
         "identity_mode": "content",
-        "sha256": "2d1c7c2f403c8b223e55f3131cf59aa67c37507c76520dd9d77f6405cf0d7f8c"
+        "sha256": "2f9b9a9bfb3d4671688a480c47ddefa2ba80106bda52645e227504cf8c975d82"
       },
       {
         "path": ".claude/agents/decision-digest.md",
         "identity_mode": "content",
-        "sha256": "0a4d56b008e335d3b415bbf91974256e8af35f78c6f058ee21019d6b385ca636"
+        "sha256": "273e958092dffbf4e7d4246c81876ad2a219d2b517402b5a6a15470e04156c2c"
       },
       {
         "path": ".claude/agents/evidence-scout.md",
@@ -42,7 +42,7 @@
       {
         "path": ".claude/agents/hypothesis-steward.md",
         "identity_mode": "content",
-        "sha256": "79e724cc32efb128b5a5cddf8d093ac439f3da7d857615776994537da1cd7d92"
+        "sha256": "34705bee9cf60aa74dd8d7bdcbeed1cb88cef1a9af759b2b4e9432320cd80831"
       },
       {
         "path": ".claude/agents/independent-reviewer.md",
@@ -53,6 +53,11 @@
         "path": ".claude/agents/red-team.md",
         "identity_mode": "content",
         "sha256": "b0d169f6792fb80afeb14e72f00e53709693d211cd646be8d5c133846a46c227"
+      },
+      {
+        "path": ".claude/agents/review-preparer.md",
+        "identity_mode": "content",
+        "sha256": "eff08325cebc3f2fcd29d4106d6ec7c229da59f623ef08629db8667c37329cd2"
       },
       {
         "path": ".claude/agents/source-reviewer.md",
@@ -67,7 +72,12 @@
       {
         "path": ".claude/skills/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "eedf39732aa2b86eebae6827a4492e60023578abcf98bdbcadbf0e3bc8533715"
+        "sha256": "42d8f443cd6ee347427162b9a0589145466819408fabf7829933bda8414ce4fd"
+      },
+      {
+        "path": ".claude/skills/approval-request/SKILL.md",
+        "identity_mode": "content",
+        "sha256": "b59ecbf7853956592ef3ca42722e06216f3db1612440dee77a9038bc36d16f4c"
       },
       {
         "path": ".claude/skills/competing-hypotheses/SKILL.md",
@@ -132,7 +142,7 @@
       {
         "path": ".github/pull_request_template.md",
         "identity_mode": "content",
-        "sha256": "6238ed21d57c12c1c9de75143dbd91c56ec3f7aaf0ec32302f99b9c8017e3978"
+        "sha256": "89bb076028a9767f65073d9cc6524fefa26d290f3d1b0bdb4626dfd604b82919"
       },
       {
         "path": ".github/workflows/main-health.yml",
@@ -152,7 +162,7 @@
       {
         "path": "AGENTS.md",
         "identity_mode": "content",
-        "sha256": "10d8c527b212c61d2ea2bb479d52a46099ecceadbb0985af6f9cfed5b8546832"
+        "sha256": "84611296323d722ea02080bbd78cdcece4c1b300c2f291ad041e36e881d4c8f8"
       },
       {
         "path": "ARTIFACT_MODEL.md",
@@ -162,7 +172,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "e50fc8f9ba70f85597dfda7c9defce53c9a49ad9b30754b935f2936419ae34b2"
+        "sha256": "926d89b7d121fa6b55c260fcf43f531f71c2ed8d415a9147d51b2d8719c38cf9"
       },
       {
         "path": "CITATION.cff",
@@ -172,7 +182,7 @@
       {
         "path": "CLAUDE.md",
         "identity_mode": "content",
-        "sha256": "ed72e01255b61925e8831e2bc336861e155587dae4810b90c364cd53ea5b3589"
+        "sha256": "126049a800067db310071c3952ca2813a0d3d857a853a2d63146494d1291a4cc"
       },
       {
         "path": "CONTRIBUTING.md",
@@ -842,7 +852,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "e0da635b645265410800cf6f9e62e68b9dd7b333baa41003d6910b669c48b49c"
+        "sha256": "f6fbad6b267c040c5dc9bc94ec73237f500d0b17d16f41983d3e52f1c6b6f612"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -2635,6 +2645,31 @@
         "sha256": "882df017b7fd1ff160d10a61dd72dcb64f742b24bea517154d4e970302a5497a"
       },
       {
+        "path": "governance/reviews/issue-246-2026-12-28-review-preparer-implementation.md",
+        "identity_mode": "content",
+        "sha256": "59b08c11f66b64365acf362a7b2e4fab91df288138b0826ff3a7d921ea7bf164"
+      },
+      {
+        "path": "governance/reviews/issue-246-2026-12-28-review-preparer-review-1.md",
+        "identity_mode": "content",
+        "sha256": "130aed0266ef3b34e011167e27821f412d5fe2b61823a2ddb4f09f74082f0376"
+      },
+      {
+        "path": "governance/reviews/issue-246-2026-12-28-review-preparer-review-2.md",
+        "identity_mode": "content",
+        "sha256": "346b19415c27701ed6a38ced80165dba554949a34065900bf7b2d437ffab1ccf"
+      },
+      {
+        "path": "governance/reviews/issue-246-2026-12-28-review-preparer-review-3.md",
+        "identity_mode": "content",
+        "sha256": "91c9a4cd996456be5abb0fc7060d5fad38947c01f2f3c6f34cd8dc48b0813da0"
+      },
+      {
+        "path": "governance/reviews/issue-246-2026-12-28-review-preparer-review-4.md",
+        "identity_mode": "content",
+        "sha256": "108f9600f3cdee7e85c385f7f37f5121ec4108d91b34fe84a107625bd387b434"
+      },
+      {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
         "identity_mode": "content",
         "sha256": "9887da42ea614c861d594eb26a8aec57a9bd0458fd8a4ff2365e61c3fa422a33"
@@ -3480,6 +3515,11 @@
         "sha256": "1beb35e1353a6a669e7394b2bd833df8ef07e197276e4e9af244a625d2084017"
       },
       {
+        "path": "governance/work-records/2026-12-28-issue-246-review-preparer.toml",
+        "identity_mode": "content",
+        "sha256": "b35ee334c5e17d73d2c9c87ddb60f36b64830a036278216393ecf3f1bcb96eb3"
+      },
+      {
         "path": "governance/work-records/README.md",
         "identity_mode": "content",
         "sha256": "23b6a23e11c7ef8791537c19f6d4b1161bf68208a0fdce39ace0e4168d1e3540"
@@ -4102,12 +4142,12 @@
       {
         "path": "research/models.yaml",
         "identity_mode": "content",
-        "sha256": "5a1e76328562585cb239ed9e52f1903da03d436caba6eda70fe1619c06073d51"
+        "sha256": "b7c4ca4e058b3b4449ead0cef1e81dfda5ec91911f7acc6f56f9d7ba06e5bef9"
       },
       {
         "path": "research/workflow.yaml",
         "identity_mode": "content",
-        "sha256": "8d1c51df40cd18d294872234f34702f14f43a354cdcda944ad16cb7a11800251"
+        "sha256": "6752cb0ef040e66ce092f61bcf12d84a4e7e462b136e618e658f698c1c9dcdd6"
       },
       {
         "path": "tests/.gitignore",
@@ -6066,6 +6106,13 @@
       ]
     },
     {
+      "path": ".claude/agents/review-preparer.md",
+      "title": "Review preparer",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": ".claude/agents/source-reviewer.md",
       "title": "Source reviewer",
       "instructions": [
@@ -6082,6 +6129,13 @@
     {
       "path": ".claude/skills/SOURCES.md",
       "title": "Skills: sources and licenses",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": ".claude/skills/approval-request/SKILL.md",
+      "title": "Approval request",
       "instructions": [
         "AGENTS.md"
       ]
@@ -9678,6 +9732,41 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-246-2026-12-28-review-preparer-implementation.md",
+      "title": "Issue #246: the `review-preparer` role — implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-246-2026-12-28-review-preparer-review-1.md",
+      "title": "Issue #246: independent review 1 of the `review-preparer` change",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-246-2026-12-28-review-preparer-review-2.md",
+      "title": "Issue #246: independent review 2 of the `review-preparer` change",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-246-2026-12-28-review-preparer-review-3.md",
+      "title": "Issue #246: independent review 3, the `AGENTS.md` sentence",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-246-2026-12-28-review-preparer-review-4.md",
+      "title": "Issue #246: independent review 4, after `main` with PR #245 was merged in",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
       "title": "#4 — final source verification after accepted main",
       "instructions": [
@@ -10856,6 +10945,13 @@
     {
       "path": "governance/work-records/2026-12-27-issue-236-rule-fixes-labelling-copies.toml",
       "title": "governance/work-records/2026-12-27-issue-236-rule-fixes-labelling-copies.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-28-issue-246-review-preparer.toml",
+      "title": "governance/work-records/2026-12-28-issue-246-review-preparer.toml",
       "instructions": [
         "AGENTS.md"
       ]

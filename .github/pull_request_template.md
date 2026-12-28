@@ -17,6 +17,7 @@
 - Exact approved change:
 - Alternatives considered, including no change:
 - Expected consequences:
+- Request to the maintainer prepared by `review-preparer` (agent sessions): link or where it was posted, or why none is needed
 - Maintainer decision and date:
 - Accepted direction and rejected alternatives:
 

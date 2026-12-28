@@ -16,6 +16,7 @@ Adapted skills are rewritten for this repository from upstream files pinned to a
 | flow-a-intake | original | — | — | — | repository license |
 | independent-review | original | — | — | — | repository license |
 | validator-pitfalls | original | — | — | — | repository license |
+| approval-request | original | — | — | — | repository license |
 
 Considered and not taken from the reference pipeline: marketing, copywriting, SEO, social and persona skills (out of scope), and its content guard (session rules already treat human and web text as data).
 
