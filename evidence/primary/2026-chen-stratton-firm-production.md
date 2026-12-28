@@ -647,10 +647,11 @@ trace is in that record's *Inventory addition (2026-11-30)*.
 
 **Hypothesis register, HUM-3 matrices** (entry added on 2026-12-26 under #236;
 the source has had rows there since 2026-12-17, under #177). State on
-2026-12-26, after the re-labelling under #236 and the addition of an occurrence
-part: premise `Consistent` (`neighbour, ALT-3, ALT-5`) / `Weak`; mechanism
+2026-12-28, after every row was labelled again and the remedy part was divided
+(#236): premise: `Not informative` (`mixed-results`) / `Weak`, by the rule for
+two labellers who differ (the other label was `Consistent`); mechanism:
 `Not informative` (`no-exposure`) / `Weak`; occurrence part (pull requests per
-available reviewer; one firm) `Not informative` (`no-measure`) / `Weak`. The
+available reviewer; one firm): `Not informative` (`no-measure`) / `Weak`. The
 matrices hold the current labels. The register is a non-resetting `Current use`
 path, so no state or date changes.
 

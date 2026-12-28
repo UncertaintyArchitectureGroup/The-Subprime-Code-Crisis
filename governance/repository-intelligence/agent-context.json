@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "34dbd8bcb1e20b88e05dd974f4e1c9c9cb652803ed8bf5a4aac800d4c378b8a2",
+    "digest": "fbe5968c7e88f3d5dbd9e4285015f00efdd990dd4f2caec47ef3e0925edee43a",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -182,7 +182,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "193f73bdc4113bb2521609794cc599e4d00d3589a7750f3f5311420af87eb99d"
+        "sha256": "3683c73f66d4c6b57c1d4cfd7faac712a4bff7076635a01e38e8ff96c62a53ab"
       },
       {
         "path": "CITATION.cff",
@@ -412,7 +412,7 @@
       {
         "path": "evidence/primary/2024-cihan-automated-code-review.md",
         "identity_mode": "content",
-        "sha256": "df22546c309e7842cba51952777410644252a0f634236b564d1b92f37d0d0fc5"
+        "sha256": "27c7fc0aff3e273bb4e4e6b5088ec058ee3c2ef2d52477d7f8208bd34dd50a66"
       },
       {
         "path": "evidence/primary/2024-dora-accelerate-state-of-devops.md",
@@ -422,7 +422,7 @@
       {
         "path": "evidence/primary/2024-grandel-comcat-documentation-comprehension.md",
         "identity_mode": "content",
-        "sha256": "dddbda2585cef937ba88b3e3cb8718f9686448c2129f132cfd56df74fd6ec4f5"
+        "sha256": "5cfcd566a62d2f8010fbf67c81a113826bcf8b42836210d4480cb31b0a8c7548"
       },
       {
         "path": "evidence/primary/2024-hoffmann-generative-ai-nature-of-work.md",
@@ -442,12 +442,12 @@
       {
         "path": "evidence/primary/2024-tufano-deep-learning-code-reviews.md",
         "identity_mode": "content",
-        "sha256": "20d292e36711b31afd909e1548df91dbe67ed8dd6adb7c91ac01c0bced5d4a21"
+        "sha256": "bd63849e1c1e1072e13282e05d630931bcb4d0056cd2bc09bda01bfac4ddce9b"
       },
       {
         "path": "evidence/primary/2024-yan-ivie-anchored-explanations.md",
         "identity_mode": "content",
-        "sha256": "a0607c11b241a83212c516f78eb5a23094f72aed4f3deb45eaa1afa01c431fff"
+        "sha256": "313c2ed6100cdb3e9431bb89b9896cee43bc3bbc059bad56acdff6242bf79dab"
       },
       {
         "path": "evidence/primary/2024-yeverechyahu-copilot-open-source-innovation.md",
@@ -477,7 +477,7 @@
       {
         "path": "evidence/primary/2025-collante-llms-code-review-process.md",
         "identity_mode": "content",
-        "sha256": "3a2b0ef0718aad20619cda68a445269c1c196fc21997a2ce62d8f9c779017620"
+        "sha256": "9d1aa9f1e5b5748651bb677ea71066bab4384e4ef86f8be74dfd9ff14dd0ed9e"
       },
       {
         "path": "evidence/primary/2025-deloitte-genai-q4.md",
@@ -522,7 +522,7 @@
       {
         "path": "evidence/primary/2025-maddila-ai-assisted-fixes-review-comments.md",
         "identity_mode": "content",
-        "sha256": "6fc46548fd504f612fbcfe8c169c51a6db70108d5d7c2d46c52346e73aa23ad7"
+        "sha256": "4b5561f2e8f78647876c84b4cd9e7a17d118744b3a97c037a3be82bf6d3e9eaf"
       },
       {
         "path": "evidence/primary/2025-mckinsey-ai-adoption-value.md",
@@ -587,7 +587,7 @@
       {
         "path": "evidence/primary/2026-ai-reviewer-maintenance-burden.md",
         "identity_mode": "content",
-        "sha256": "fc2f978f3b00d5e018697c3ebc7572b9146c51d6b7504ea8fe7eeafbe7d3718c"
+        "sha256": "84e3d544c82be0fd1ce20d8cbbce34d12f227f9fbc29aa7e75b2062a7b4e6e39"
       },
       {
         "path": "evidence/primary/2026-anthropic-employment-and-organization.md",
@@ -612,22 +612,22 @@
       {
         "path": "evidence/primary/2026-broccia-llm-requirements-inspection.md",
         "identity_mode": "content",
-        "sha256": "6c7428420b91735459013e2d09793b124cd2d0540ac02c9cdea889ecbebd55ec"
+        "sha256": "edaca027eeab87d0ead738a2f2dff01bf8809f7dd42ea1dd249457e8686f57b3"
       },
       {
         "path": "evidence/primary/2026-chen-stratton-firm-production.md",
         "identity_mode": "content",
-        "sha256": "3a3f2f0f1c6e55e6a83c0007dc17377df7dd2000aad3bd29972dd3dbd7687911"
+        "sha256": "9e3373df78cb4ae6ca8481c9afee42be1c4d744420e70c593e8b65a529b61c0d"
       },
       {
         "path": "evidence/primary/2026-crupi-manual-vs-automated-review.md",
         "identity_mode": "content",
-        "sha256": "eeed618285681f15765b083e4872f36d464cbd347a261e88cbc30dc17913cd16"
+        "sha256": "39b55ebe531b9c852397e84baa4d188539f69e572d3c3bc1f5d51b6e75f1fe2f"
       },
       {
         "path": "evidence/primary/2026-du-llm-static-false-positives.md",
         "identity_mode": "content",
-        "sha256": "0e9618febe5008716df8e3a20343b2d649964eb6df04717a05a6d9319f967920"
+        "sha256": "2a077a72c9601ed0a0fcaed251c9b8d4d54b4d4ed477d2a6c36473d49d54072e"
       },
       {
         "path": "evidence/primary/2026-eun-boundary-contracts-pilot.md",
@@ -637,7 +637,7 @@
       {
         "path": "evidence/primary/2026-fang-conversation-to-contribution.md",
         "identity_mode": "content",
-        "sha256": "676085bcc439fa3a06712683525d2b14a9c4c1b10a550db1d25d312eebc19976"
+        "sha256": "6cd466c4a103b1794d1da508a414beb4f29f9e34dede7eefa08606156d977dda"
       },
       {
         "path": "evidence/primary/2026-gardella-pair-programming-retention.md",
@@ -652,7 +652,7 @@
       {
         "path": "evidence/primary/2026-he-enterprise-2x-mandate.md",
         "identity_mode": "content",
-        "sha256": "426fdec585be420983abe7694e426db1f6399e986c53b14ef3cd096eea783273"
+        "sha256": "a8c2e7a056f08829c57fa83e8d678d065c8e069a02a87b46d440499bbaa2acbd"
       },
       {
         "path": "evidence/primary/2026-hill-specification-artifacts-defects.md",
@@ -662,7 +662,7 @@
       {
         "path": "evidence/primary/2026-kaufman-llm-assertion-judgment.md",
         "identity_mode": "content",
-        "sha256": "b06f832ec78f4e82f6ce70390cebcab9175662e88d40c17bd7c289a9c94b822f"
+        "sha256": "6f8d4f2a3e1a6fa1393729d606dba1609ada91b349c842ccd962277e25b8e43c"
       },
       {
         "path": "evidence/primary/2026-khojah-same-scrutiny-more-time.md",
@@ -692,7 +692,7 @@
       {
         "path": "evidence/primary/2026-meta-radar-low-risk-code-review.md",
         "identity_mode": "content",
-        "sha256": "af51f9d2a3f18019e8487a7f7b1c80fe78a66afb92f22e5d6112b9c0459e7ce9"
+        "sha256": "aa5814391d4ae5f47cb357e7c10f045222a33ba124e662f6a7941fbf1726358e"
       },
       {
         "path": "evidence/primary/2026-metr-productivity-design-update.md",
@@ -862,7 +862,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "88cadf6cf273076ab91b40bce7917a32b40a2b29df99a16b47cd450f39e0d65b"
+        "sha256": "85720776d35150097f2e924b706ff7c96a8757e16bea2d102385c4d2f70efead"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -2685,9 +2685,54 @@
         "sha256": "68ac50ead35dde8e7642a7699e3ae24d6003cd76da8a944c757bc7a2722c2537"
       },
       {
+        "path": "governance/reviews/issue-236-2026-12-28-hum3-labelling-copies.txt",
+        "identity_mode": "content",
+        "sha256": "86d8d9190f48754d2eed9cde3ba1c4ea25b7b2bc3c97f24cf921a9e2397320f0"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-28-hum3-labelling-implementation.md",
+        "identity_mode": "content",
+        "sha256": "65977f73138a62da4d53ed574c3ba0e582904a37727b5ee227b2312dae720844"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-28-hum3-labelling-mechanism.md",
+        "identity_mode": "content",
+        "sha256": "c2170cffd24586d77817ce28263a9d4438a25029fd748f1c5ebf80a9f81a89b5"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-28-hum3-labelling-occurrence.md",
+        "identity_mode": "content",
+        "sha256": "618891cf103acbd25382e32c01061dc0822bbba2e78512b3312775af0c52e247"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-28-hum3-labelling-passages.toml",
+        "identity_mode": "content",
+        "sha256": "1f5ffb7fe4cabcf9d85420bfb3d898e42987c2c05cc17c39c3452082f7f42b63"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-28-hum3-labelling-premise.md",
+        "identity_mode": "content",
+        "sha256": "098455c13fd51af4719442cf049d1cb00d134d9ab77015c4269738fa83c8a67d"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-28-hum3-labelling-remedy.md",
+        "identity_mode": "content",
+        "sha256": "afc049271696bc0fdbe06e17ebc6c9d8aa8601b10e77aa468872cd2c19df1889"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-28-hum3-labelling.md",
+        "identity_mode": "content",
+        "sha256": "5fafb635a90df18be060d5c274e17b730fbc99ee7c0f81fa4e40c9d70c5681e9"
+      },
+      {
         "path": "governance/reviews/issue-236-2026-12-28-hum3-step-4-preparation-implementation.md",
         "identity_mode": "content",
         "sha256": "9591828dccb964140340351a5000408609b170e97ac59fa6e43980158d3e1c4a"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-28-hum3-strength-rating.md",
+        "identity_mode": "content",
+        "sha256": "ea3bc826f01a037feca9cd3cd164dcf898e4ddc0febde79755b028f3bee933c7"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-28-rule-wording-implementation.md",
@@ -3635,6 +3680,11 @@
         "sha256": "1beb35e1353a6a669e7394b2bd833df8ef07e197276e4e9af244a625d2084017"
       },
       {
+        "path": "governance/work-records/2026-12-28-issue-236-hum3-labelling.toml",
+        "identity_mode": "content",
+        "sha256": "3c59f07b3b3391a9824affa24b1fe1d0fd9411c74554a40cd6bfbf18a88d233d"
+      },
+      {
         "path": "governance/work-records/2026-12-28-issue-236-hum3-step-4-preparation.toml",
         "identity_mode": "content",
         "sha256": "ba7c6c762bea8bdc784a8e5a0863682db29f27d2afe6272d8d74b59e425682e9"
@@ -3712,7 +3762,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "fac7cf01fdcb44e7c0de0b0996ed283130850afdec900cb9e565ad19a5a90111"
+        "sha256": "98186d057ade23635538447596c605ab91b0eedbaf65adfbb6b315733b466026"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -3987,32 +4037,37 @@
       {
         "path": "research/hypotheses/HUM-3/card.md",
         "identity_mode": "content",
-        "sha256": "e2ff79eb7f5f9bd1f8160271dd5abfa0cd0c01071d05b5cafda584cd752c543c"
+        "sha256": "07b0f6689ad0b58c672be1c3f50026ed169bc1dbf0460057c718a9d0ea2fb945"
       },
       {
         "path": "research/hypotheses/HUM-3/matrix-mechanism.md",
         "identity_mode": "content",
-        "sha256": "4deb2975e7f7434a7eb151a61691b5afa7949456040f8d45bee452c66fd10a1b"
+        "sha256": "20ed1f432d430b12028f72577de764b26f83aae8cb5886b5c6037ed5514c0f60"
       },
       {
         "path": "research/hypotheses/HUM-3/matrix-occurrence.md",
         "identity_mode": "content",
-        "sha256": "981e73910e3bdbca39171014f47140150aec04afd128bc3f2499384f4c9cd63d"
+        "sha256": "bae37df0951e06f9c6804a5283204cb4b20e78ad31e1b5b48443e34f19f30212"
       },
       {
         "path": "research/hypotheses/HUM-3/matrix-premise.md",
         "identity_mode": "content",
-        "sha256": "d45156a53905f383d6306f100bee8efdfadf840422fb619c4af839af493aa87b"
+        "sha256": "311381dda8856aa16553a640290866f8408a0073d86a55486c49a318e620833a"
       },
       {
-        "path": "research/hypotheses/HUM-3/matrix-remedy.md",
+        "path": "research/hypotheses/HUM-3/matrix-remedy-prose.md",
         "identity_mode": "content",
-        "sha256": "f493c075bc7c1283ccae61ea43f1d9a6b1e4d448d71d634090454470dab21f4c"
+        "sha256": "c9c8ca3cc7350d74d1adcb5f485152be81d20257d09147c6da5cca0b5e5a3b5a"
+      },
+      {
+        "path": "research/hypotheses/HUM-3/matrix-remedy-tools.md",
+        "identity_mode": "content",
+        "sha256": "541dd4801a77c6e66e3da80cd00780106cf9eb7091d35b6564fa36cb04d20bfe"
       },
       {
         "path": "research/hypotheses/HUM-3/state.toml",
         "identity_mode": "content",
-        "sha256": "1cb11eae125bad60a65d892e4d574446e139793618666af7475132aa9ee3c0a8"
+        "sha256": "4143d34c22bec35f5ff4ef05d25d05768135aac51681275be4edb537149bef59"
       },
       {
         "path": "research/hypotheses/INT-1/matrix-main.md",
@@ -4277,7 +4332,7 @@
       {
         "path": "research/hypotheses/register.md",
         "identity_mode": "content",
-        "sha256": "ddb865d64cf5479364cc3c7d7ecb6eead41c58c9b42b99f43363ab0df74304a1"
+        "sha256": "c14c95814edfb1a47512972d0e733e5c0eee438d0032112ae30bbf0ee18a3264"
       },
       {
         "path": "research/models.yaml",
@@ -9928,8 +9983,71 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-236-2026-12-28-hum3-labelling-copies.txt",
+      "title": "governance/reviews/issue-236-2026-12-28-hum3-labelling-copies.txt",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-28-hum3-labelling-implementation.md",
+      "title": "Issue #236, step 4: HUM-3 labelled again under the current rules and its remedy part divided — implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-28-hum3-labelling-mechanism.md",
+      "title": "Issue #236 (step 4): HUM-3 mechanism, the two labelling reports and the task text (2026-12-28)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-28-hum3-labelling-occurrence.md",
+      "title": "Issue #236 (step 4): HUM-3 occurrence, the two labelling reports and the task text (2026-12-28)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-28-hum3-labelling-passages.toml",
+      "title": "governance/reviews/issue-236-2026-12-28-hum3-labelling-passages.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-28-hum3-labelling-premise.md",
+      "title": "Issue #236 (step 4): HUM-3 premise, the two labelling reports and the task text (2026-12-28)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-28-hum3-labelling-remedy.md",
+      "title": "Issue #236 (step 4): HUM-3 remedy, the two labelling reports and the task text (2026-12-28)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-28-hum3-labelling.md",
+      "title": "Issue #236 (step 4): every HUM-3 row labelled again under the current rules (2026-12-28)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-236-2026-12-28-hum3-step-4-preparation-implementation.md",
       "title": "Issue #236, step 4: what has to stand before HUM-3 is labelled again — implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-28-hum3-strength-rating.md",
+      "title": "Issue #236 (step 4): blind strength ratings of sixteen HUM-3 rows (2026-12-28)",
       "instructions": [
         "AGENTS.md"
       ]
@@ -11258,6 +11376,13 @@
       ]
     },
     {
+      "path": "governance/work-records/2026-12-28-issue-236-hum3-labelling.toml",
+      "title": "governance/work-records/2026-12-28-issue-236-hum3-labelling.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/work-records/2026-12-28-issue-236-hum3-step-4-preparation.toml",
       "title": "governance/work-records/2026-12-28-issue-236-hum3-step-4-preparation.toml",
       "instructions": [
@@ -11776,8 +11901,15 @@
       ]
     },
     {
-      "path": "research/hypotheses/HUM-3/matrix-remedy.md",
-      "title": "research/hypotheses/HUM-3/matrix-remedy.md",
+      "path": "research/hypotheses/HUM-3/matrix-remedy-prose.md",
+      "title": "research/hypotheses/HUM-3/matrix-remedy-prose.md",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "research/hypotheses/HUM-3/matrix-remedy-tools.md",
+      "title": "research/hypotheses/HUM-3/matrix-remedy-tools.md",
       "instructions": [
         "AGENTS.md"
       ]

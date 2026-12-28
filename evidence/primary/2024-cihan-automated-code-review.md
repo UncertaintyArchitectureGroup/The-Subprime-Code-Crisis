@@ -216,9 +216,9 @@ no response rates, one company, summer seasonality, late-2024 GPT-4-class tool.
   [C1 implementation record](../../governance/reviews/issue-146-2026-11-29-c1-implementation.md).
 - `report/appendices/mechanism-hypotheses.md`, HUM-3 matrices (entry added on
   2026-12-26 under #236; the source has had a row there since 2026-12-17, under
-  #177). State on 2026-12-26, after the re-labelling under #236: remedy
-  `Weakens` / `Weak`, on one labeller's reading and not yet resolved. The
-  matrices hold the current labels. The register is a non-resetting
+  #177). State on 2026-12-28, after every row was labelled again and the remedy
+  part was divided (#236): remedy, AI tools for the receiving role: `Weakens` /
+  `Weak`. The matrices hold the current labels. The register is a non-resetting
   `Current use` path, so no state or date changes.
 
 ## Repository integration audit

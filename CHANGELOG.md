@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-28 — #236 (step 4): HUM-3 labelled again, its remedy part divided into six
+
+- HUM-3 is the hypothesis that people take in new content more slowly than AI-assisted work produces it. All 62 rows of its evidence matrices were labelled again under the current rules by two models that did not write them, from copies of the briefs without the earlier labels. The models agreed on the direction of 59 rows. No verdict changes: every part of the card stays `Open`.
+- The remedy part, which had held five different remedies, is now six parts, as the maintainer approved on 2026-12-27. Two have evidence: AI tools for the person who receives the work (10 rows, 7 against, 1 consistent with it) and AI-written explanations that cannot be checked against the work, for which the card predicts no benefit (3 rows, 2 against). The other four have no registered source.
+- Eight rows have another label or reason. Four now read against a part or are consistent with one where they had said nothing: P-2026-34 (premise), P-2026-12 and P-2026-31 (AI tools) read against, and P-2026-12 (mechanism) is consistent with the part but also predicted by three rival explanations. P-2026-13 no longer reads against, because its study detected no difference and reports no estimate. P-2026-04 (premise) moves to mixed results on one labeller's reading. Two rows change only their reason.
+- All eleven rows that read against a part are `Weak`. Two raters rated sixteen rows for strength without seeing the labels or each other's ratings, and gave `Weak` to each.
+- Beside the verdict on pull requests per reviewer the card now says how the use of AI was measured in that study, as the rule approved on 2026-12-28 asks. The gap map has a row for each remedy part. The system model lists what this change may have made out of date.
+- The labelling record puts three questions on the method to the maintainer. No rule, source state or finding of a brief changes.
+
 ## 2026-12-28 — #236: four repairs of the rule wording before HUM-3 is labelled again
 
 - Four passages of `governance/hypothesis-evaluation.md` that two careful readers could read differently are reworded, each approved by the maintainer. Three stem from the independent review of the five rule fixes of 2026-12-27, the fourth from the automated review of the same change.

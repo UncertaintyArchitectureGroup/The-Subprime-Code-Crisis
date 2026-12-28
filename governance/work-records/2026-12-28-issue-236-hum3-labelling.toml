@@ -1,0 +1,22 @@
+record_version = 1
+title = "Issue #236, step 4: every HUM-3 row labelled again under the current rules, and the remedy part divided into six parts"
+primary_flow = "Re-labelling of an existing card after a rule change, with the approved division of its remedy part: 62 rows labelled twice from script-made copies by two models that did not write them; sixteen rows rated twice for strength (the thirteen remedy rows and the three causal rows that change direction); eight rows get another label or reason, no verdict changes; two new matrix files, four remedy parts without a row; no original read, no rule, checklist mark or source state changed"
+human_decision = "On 2026-12-27 at 16:59 UTC the maintainer approved the division of the remedy part as proposed (draft 3 on #236). The labelling is step 4 of #236, whose order the maintainer set on 2026-12-28. No new approval is used. The labelling record puts three questions on the method to the maintainer; none is decided here."
+independent_review = "Review unavailable"
+
+[changelog]
+decision = "Updated"
+reason = "Readers see five HUM-3 matrices in place of four, eight rows with another label or reason, a remedy part in six parts and new statements beside the occurrence verdict."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "doctrine", "repository-architecture", "reader-navigation", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
+
+[synchronization.non_applicable]
+doctrine = "No term, claim class, claim boundary or attribution text changes."
+contributor-guidance = "No rule, template, role file or skill changes."
+repository-architecture = "Uses the existing per-hypothesis card layout, register build and review-record layers; a remedy part with rows gets its own matrix file."
+reader-navigation = "README.md, report navigation and every anchor that other files link to are unchanged."
+source-registry = "No registry row or state changes; the edited lines of fifteen briefs record locations and labels in a non-resetting use path."
+evidence-indexes = "No classification or index entry changes."
+references = "REFERENCES.md is unchanged."
+protocols = "No protocol relies on these rows; no data collection is planned."
