@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "3807adfb12988edfa7a664717673a2af0468e9f6fe2b7bba4bd4c82ae1218674",
+    "digest": "9ac1395d5ac2a168c74cb61abce337ec97987c49ab3606fc9425aee98a049474",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -842,7 +842,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "f3d85f88c6cb3100ab5d5e04606433e258c3bada838c860e4834342fa820f7b6"
+        "sha256": "e0da635b645265410800cf6f9e62e68b9dd7b333baa41003d6910b669c48b49c"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -2592,7 +2592,7 @@
       {
         "path": "governance/reviews/issue-236-2026-12-27-rule-fixes-implementation.md",
         "identity_mode": "content",
-        "sha256": "f24eebb6820c71a10356ba7ea76841b0e078c8a23c8fe8e46a83baab793252c6"
+        "sha256": "55f10915b7c59136fa8275ccab54ed3938085763922c355a999eb578c0d2b321"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-27-rule-fixes-review-1-part-a.md",
@@ -2628,6 +2628,11 @@
         "path": "governance/reviews/issue-236-2026-12-27-rule-fixes-review-5.md",
         "identity_mode": "content",
         "sha256": "79c6e10e47b0d6c103f294ce510c4c1b296220c046007b884fd83a91ce7ed970"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-27-rule-fixes-review-6.md",
+        "identity_mode": "content",
+        "sha256": "882df017b7fd1ff160d10a61dd72dcb64f742b24bea517154d4e970302a5497a"
       },
       {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
@@ -3472,7 +3477,7 @@
       {
         "path": "governance/work-records/2026-12-27-issue-236-rule-fixes-labelling-copies.toml",
         "identity_mode": "content",
-        "sha256": "155dce94ca3ec8fd9a2b2a4e9b879fbda9163d42cb2b1bf1e4e9b1b4d6e7a607"
+        "sha256": "1beb35e1353a6a669e7394b2bd833df8ef07e197276e4e9af244a625d2084017"
       },
       {
         "path": "governance/work-records/README.md",
@@ -9661,6 +9666,13 @@
     {
       "path": "governance/reviews/issue-236-2026-12-27-rule-fixes-review-5.md",
       "title": "Issue #236: five small rule fixes and the script for the labellers' copies — independent review 5 (the last lines, after review 4)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-27-rule-fixes-review-6.md",
+      "title": "Issue #236: five small rule fixes and the script for the labellers' copies — independent review 6 (the corrections after review 5)",
       "instructions": [
         "AGENTS.md"
       ]
