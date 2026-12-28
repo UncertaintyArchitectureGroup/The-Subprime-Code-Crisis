@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "f8a890a15472589ecb3e8b98fc5ecfd32c920024762dda5ecef1b4f8cfa19fad",
+    "digest": "ffee7c12cc777aabdbd7ad3795c282478a6283a76575c7105a233ac2637adf62",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -2665,6 +2665,11 @@
         "sha256": "91c9a4cd996456be5abb0fc7060d5fad38947c01f2f3c6f34cd8dc48b0813da0"
       },
       {
+        "path": "governance/reviews/issue-246-2026-12-28-review-preparer-review-4.md",
+        "identity_mode": "content",
+        "sha256": "108f9600f3cdee7e85c385f7f37f5121ec4108d91b34fe84a107625bd387b434"
+      },
+      {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
         "identity_mode": "content",
         "sha256": "9887da42ea614c861d594eb26a8aec57a9bd0458fd8a4ff2365e61c3fa422a33"
@@ -3512,7 +3517,7 @@
       {
         "path": "governance/work-records/2026-12-28-issue-246-review-preparer.toml",
         "identity_mode": "content",
-        "sha256": "6197e56f419319793ad1bf3613312f46a19d837af023702e7e70cbd02961e0ca"
+        "sha256": "b35ee334c5e17d73d2c9c87ddb60f36b64830a036278216393ecf3f1bcb96eb3"
       },
       {
         "path": "governance/work-records/README.md",
@@ -9750,6 +9755,13 @@
     {
       "path": "governance/reviews/issue-246-2026-12-28-review-preparer-review-3.md",
       "title": "Issue #246: independent review 3, the `AGENTS.md` sentence",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-246-2026-12-28-review-preparer-review-4.md",
+      "title": "Issue #246: independent review 4, after `main` with PR #245 was merged in",
       "instructions": [
         "AGENTS.md"
       ]
