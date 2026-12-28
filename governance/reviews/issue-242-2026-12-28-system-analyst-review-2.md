@@ -22,3 +22,5 @@ After PR #245 and PR #247 merge, this branch is brought up to date. The lines re
 ## Short check of the last edits
 
 `Confirmed` stands for head `7ae8d8b` (before it was pushed; `claude-sonnet-5-6`): the edits apply the four points and nothing else is found.
+
+The same reviewer then read the merge with the new head of PR #247 (`b605f0b`, which adds a sentence to `AGENTS.md`): `Confirmed` stands for the merge commit `a5a034b`. Nothing of PR #247 is lost, and the one new sentence in `.claude/README.md` is right.
