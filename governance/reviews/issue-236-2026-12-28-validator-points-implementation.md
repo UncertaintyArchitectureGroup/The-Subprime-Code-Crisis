@@ -1,6 +1,6 @@
 # Issue #236, step 7: five small points of the validator — implementation record
 
-Author: `claude-opus-5-6` (session of #236). Date: 2026-12-28. Base: head `3a30547` of the change that carries the five rule fixes (#245), which was merged on the same day; `main` is merged into this branch, first at `5db0f8a`, which holds it, then at `148c3af` (#247).
+Author: `claude-opus-5-6` (session of #236). Date: 2026-12-28. Base: head `3a30547` of the change that carries the five rule fixes (#245), which was merged on the same day; `main` is merged into this branch, first at `5db0f8a`, which holds it, then at `148c3af` (#247) and at `e6de200` (#248).
 
 ## Scope and approval
 
@@ -20,7 +20,7 @@ Files: `tools/repository_validator/evidence_matrix.py`, `tools/repository_valida
 
 ## How it was checked
 
-- 469 tests pass with `main` merged in (465 on `main` at `148c3af`), and the repository passes its own validator. The next three points were run before those merges, which changed neither validator module.
+- 471 tests pass with `main` merged in (467 on `main` at `e6de200`), and the repository passes its own validator. The next three points were run before those merges, which changed neither validator module.
 - 22 changes of one condition were made in a copy, one at a time. Two passed the tests at first; each got a test case. The tests now fail on all 22.
 - The record check gives the same answer before and after on all 622 Markdown files of the base. No field line in them holds a tab.
 - On 30,000 generated documents, compared with GitHub's parser (cmark-gfm): the check at the base misses 2,757 fields that say the results were seen, all with tabs; the present one misses none of them. The documents of review 1 reach forms that these do not hold: there it still misses fields, though fewer than before (see *What is not settled* and the review). Both also read too much in some documents, where the next list item is indented by a space or so more than the field and GitHub still reads it beside the field, not in it: 942 documents without a tab, before and now, and with a tab 3,510 before and 3,191 now. Reading too much makes the validator ask for `record: retrospective` where it need not, which is the safe side.
@@ -62,7 +62,7 @@ Review 2 (2026-12-28, head `1155eea`, a new session on `claude-sonnet-5-6`, limi
 | N4: the work record's words on the rule | `contributor-guidance` | None |
 | N5: two overlong lines | The comment and the docstring are wrapped again | None |
 
-Review 3 (2026-12-28, head `af55a64`, a new session on `claude-sonnet-5-6`, limited to the corrections made after review 2; [report](issue-236-2026-12-28-validator-points-review-3.md)): `Corrections required`. It found all seven points of review 2 corrected and no fault in the code. It has one material finding (M1): the comment on the three forms says that an inline link or a tag does not hide a phrase except in the cases it lists, and more cases exist. The code behaves the same on `main`, whose comment names no exception at all. Three non-material points (N1 to N3) are on this record and the handoff. Under the round limit this goes to the maintainer again. The author holds that all four points are right; they are corrected on the branch, and nothing has read these corrections yet.
+Review 3 (2026-12-28, head `af55a64`, a new session on `claude-sonnet-5-6`, limited to the corrections made after review 2; [report](issue-236-2026-12-28-validator-points-review-3.md)): `Corrections required`. It found all seven points of review 2 corrected and no fault in the code. It has one material finding (M1): the comment on the three forms says that an inline link or a tag does not hide a phrase except in the cases it lists, and more cases exist. The code behaves the same on `main`, whose comment names no exception at all. Three non-material points (N1 to N3) are on this record and the handoff. Under the round limit this went to the maintainer again. The author holds that all four points are right and proposed to have the corrected lines read once more. The maintainer decided so on 2026-12-28 (19:41 UTC): "Перевірити ще раз" ("Check once more"), on the decision card "Дозволити четверту перевірку двох змін чи прийняти їх без неї?" ("Allow a fourth check of two changes, or accept them without it?"); the other change is again the first part of step 4. The corrections were on the branch before the answer, and no reviewer had read them when the maintainer was asked.
 
 | Finding | What was done | Difference from the reviewer's words |
 | --- | --- | --- |

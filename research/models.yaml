@@ -16,6 +16,7 @@ roles:
   strength-rater:       { model: sonnet, alternate: fable, checks_author: true, note: "E6: run twice, once on each model; neither may be the model that authored the rows (if it is, use opus in its place)." }
   red-team:             { model: sonnet, alternate: opus, checks_author: true }
   independent-reviewer: { model: sonnet, alternate: opus, checks_author: true }
+  system-analyst:       { model: opus, note: "Writes the system model; red-team and independent-reviewer check it on another model." }
   review-preparer:      { model: opus, note: "Runs in a clean session, not the author's. It explains the work and does not check it, so it may share the author's model." }
   decision-digest:      { model: haiku }
 # Once per research cluster a human or a model outside the Claude family checks a

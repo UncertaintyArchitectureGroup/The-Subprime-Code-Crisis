@@ -1245,8 +1245,16 @@ and a citation written `<ID> (<part>), <verdict>` (or with ` is `, ` has ` or
 `: `, with the verdict capitalised as in the register) names an existing matrix part and its current verdict. Citations in other
 wordings, and IDs that have no matrix yet, are not checked; unrecognised Mermaid
 syntax fails the check. It does not check that a link is causally right or that
-the hypothesis supports it; review does. Each cluster updates the model; the C4 whole-thesis verdict is written against
-it.
+the hypothesis supports it; review does. The `system-analyst` role updates the
+model in the `system-synthesis` step: when the first re-labelled matrices (C1,
+C2, HUM-3) are merged, after each later cluster, and, once that first pass is
+done, for the affected links when a merged change moves a verdict the model
+cites. A change that adds or re-labels a matrix, or moves a verdict the model
+names, keeps the verdict names in the model current and lists under the model
+each link or statement it may have made stale; the next pass clears the list.
+The C4 whole-thesis verdict is written against the model after the pass that
+follows the C4 matrices, once that list is empty; if it is not, the analyst runs
+again first.
 
 ## Node output for the playbook
 
