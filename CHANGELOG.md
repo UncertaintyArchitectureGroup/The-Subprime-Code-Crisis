@@ -11,6 +11,12 @@
 - No matrix row, direction, reason, strength or verdict changes. The HUM-3 matrices are labelled again in full in a later change.
 - Both sources follow Flow D. They stay `Reviewed brief`, and `Verified` is proposed again with `Last verified` 2026-12-28 in the same pull request.
 
+## 2026-12-28 — #246: a role that prepares each request for the maintainer's approval
+
+- New agent role `review-preparer` (`.claude/agents/`) with a new skill, `approval-request`. Every time something is shown to the maintainer to approve, choose, merge or review, the role writes the request: what needs approval, why it needs the maintainer, the context, the effect of each option on the study's results and on its artifacts, the options with a recommendation, and what a second model has and has not read. For a merge it returns `Not ready` while the last review is not `Confirmed` for the current head. When another final text has not been read by a second model, the request says so at the top.
+- `research/workflow.yaml` names the role under `before_maintainer`, a step that any stage runs and that is not a stage of a hypothesis. The pull request template asks for the link to the request. `decision-digest` still lists what waits and now links the prepared requests. `CLAUDE.md` tells every session to use the role.
+- `AGENTS.md` (*Agent roles and harness*) gains one sentence, approved by the maintainer on 2026-12-28: before an agent session shows the maintainer something to approve, choose, merge or review, the role prepares the request, and a session that cannot run it follows the skill and says so. No playbook, gate, source state, verdict or matrix row changes.
+
 ## 2026-12-27 — #236: five small rule fixes before HUM-3 is labelled again, and a script for the labellers' copies
 
 - Five points of the labelling and rating rules (`governance/hypothesis-evaluation.md`), each approved by the maintainer. None changes a label, a mark, a strength or a verdict that stands today.

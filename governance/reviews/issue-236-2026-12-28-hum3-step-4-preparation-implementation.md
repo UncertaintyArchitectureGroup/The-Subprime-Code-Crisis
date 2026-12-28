@@ -3,8 +3,8 @@
 Date: 2026-12-28. Owning issue: [#236](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236)
 (*Work after the pilot*, step 4, first part). Live plan: [#143](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/143).
 Branch: `issue-236-hum3-records`, from `3a30547`, a head of pull request #245
-(step 3). #245 was merged on 2026-12-28, and `main` at `5db0f8a` is merged into
-this branch.
+(step 3). #245 was merged on 2026-12-28. `main` is merged into this branch, first
+at `5db0f8a` (#245), then at `148c3af` (#247, the role that prepares requests).
 Primary flow: Flow D for P-2026-12 and for P-2026-13, with
 [same-PR final verification](../status-model.md#same-pr-final-verification).
 
@@ -415,7 +415,7 @@ maintainer.
 | A-N8: the entry on "laboratory" | The record of the causal parts | "calls its own study": as proposed. The entry says that it does not define "judgement task". What the labellers of 2026-12-26 did is not put into the entry, because the next labellers read it; it is in decision 2. And "would leave both without a result on a named neighbour", which took the answer for granted, is now "the word alone would keep both studies out of this neighbour" |
 | A-N9: a wrong reason in this record | *For the maintainer*, item 4 | The paper's one sentence on comments and correctness is added |
 | A-N10: a review that a history note left out | The brief, *Earlier state — 2026-11-29* | "that change" for "that delta" |
-| B-M1: the size is missing from what comes next | HUM-3 card (*Next*) and `state.toml` | None when applied; since then the size was approved and left the list, and the list now names four proposed texts and the two agent roles |
+| B-M1: the size is missing from what comes next | HUM-3 card (*Next*) and `state.toml` | None when applied; since then the size was approved and left the list, and the list now names four proposed texts and what the maintainer put before the labelling |
 | B-M2: a false sentence in this record on "He et al." | *Integration audit trace* | The places were looked up first; briefs are named among the places that mean P-2025-12 |
 | B-M3: results of P-2026-12 without a mark | The brief's first section and five items of its checklist | See below |
 | B-N1: a locator | *Review timing, comments and three discrepancies* | None |
@@ -463,7 +463,7 @@ been written on the branch before the answer; review 3 was started after it.
 | M1: a false count | *Independent review 1 and the corrections* | None |
 | N1: the criterion for precision | The brief of P-2026-12, precision item | None |
 | N2: the residual mandate term of Table II (θ, −0.05) | The same brief: the class, confounding and count items and two places of the first section; here, *What changed* and decision 3 | The two places in this record are added. The mark of this term goes from `Minor concern` to `Major concern` for confounding and its class from quasi-experimental to observational with controls. No matrix row rests on it |
-| N3: an outdated cell | The table on review 1, row B-M1 | None |
+| N3: an outdated cell | The table on review 1, row B-M1 | "what the maintainer put before the labelling" for "the two agent roles", because one of the two (#246) was merged after review 2 |
 | N4: four matrices or five | HUM-3 card (*Next*), `state.toml`, *Next* below | The sentence around the reviewer's words is fitted: "with four remedy parts without a row" |
 | N5: a quotation that breaks at a line end | The brief of P-2026-12; the occurrence record | None |
 
@@ -475,8 +475,8 @@ been written on the branch before the answer; review 3 was started after it.
 2. After a `Confirmed` review one record-only commit follows (the review record, the
    work record's `independent_review`, RI), and the pull request.
 3. The next part of step 4, after the maintainer's answer on the four proposed texts and
-   after the two agent roles that the maintainer put first on 2026-12-28 (#246 and Phase A
-   of #242): the copies made with `tools/labelling_copies.py`, the matrices of the
+   after Phase A of #242 (the system analyst's role), which the maintainer put first on
+   2026-12-28: the copies made with `tools/labelling_copies.py`, the matrices of the
    premise, the mechanism and the occurrence part and two matrices of the remedy (five in
    all) labelled and rated again. The
    `Pre-registration` line of the remedy matrices then names under `post hoc` the split and
