@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "8c2b2624f79c7f3984446e2830566f8a8b5985bc0c62a27058f2550ccb5bf209",
+    "digest": "66b94be8ec83832401b44d54a1a1b487824458b4da7726a01ef03c314801a538",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -852,7 +852,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "dd53018e64e490610b9c2d74e4ed7a5cd454e5b0f711226a716160e0f9efa9f6"
+        "sha256": "95eec32a7436b5aef5442364d745e9b21113aa48216a83b623c65c206e00f204"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -2602,7 +2602,7 @@
       {
         "path": "governance/reviews/issue-246-2026-12-28-review-preparer-implementation.md",
         "identity_mode": "content",
-        "sha256": "9522a6be86531946cf58575e9b6f437a5a5a7c8b590855695ad5f69a0fa0d3ee"
+        "sha256": "5719135f01d21e77a7a992ea00fa699fae140733a31f78eadd2389e029fd26f4"
       },
       {
         "path": "governance/reviews/issue-246-2026-12-28-review-preparer-review-1.md",
@@ -2613,6 +2613,11 @@
         "path": "governance/reviews/issue-246-2026-12-28-review-preparer-review-2.md",
         "identity_mode": "content",
         "sha256": "346b19415c27701ed6a38ced80165dba554949a34065900bf7b2d437ffab1ccf"
+      },
+      {
+        "path": "governance/reviews/issue-246-2026-12-28-review-preparer-review-3.md",
+        "identity_mode": "content",
+        "sha256": "91c9a4cd996456be5abb0fc7060d5fad38947c01f2f3c6f34cd8dc48b0813da0"
       },
       {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
@@ -3457,7 +3462,7 @@
       {
         "path": "governance/work-records/2026-12-28-issue-246-review-preparer.toml",
         "identity_mode": "content",
-        "sha256": "15715054f995f456912ec6a89c16719dfe3b05733fa7ccf98d134ec68d9051e3"
+        "sha256": "232c38fa506a444689e619d77961298135bff0e2510b713b15d469ec9d9e4d87"
       },
       {
         "path": "governance/work-records/README.md",
@@ -9615,6 +9620,13 @@
     {
       "path": "governance/reviews/issue-246-2026-12-28-review-preparer-review-2.md",
       "title": "Issue #246: independent review 2 of the `review-preparer` change",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-246-2026-12-28-review-preparer-review-3.md",
+      "title": "Issue #246: independent review 3, the `AGENTS.md` sentence",
       "instructions": [
         "AGENTS.md"
       ]

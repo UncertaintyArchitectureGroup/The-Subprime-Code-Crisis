@@ -13,7 +13,7 @@ Date: 2026-12-28. Author: Claude (`claude-opus-5-6`). Base: `main` `066d32d`.
 - **`AGENTS.md`:** the role applies the existing gate and the existing rule that a PR without a `Confirmed` review is not described as ready for merge. It adds no approval, gate or source state. That every session uses the role is the maintainer's own instruction (below). At first it stood only in supporting files. On 2026-12-28 (16:32 UTC) the maintainer chose "Додати речення" (add the sentence) on a decision card that quoted the sentence in full, over leaving `AGENTS.md` as it was. The sentence was added word for word after reviews 1 and 2 and is read in review 3.
 
 - **Second instruction, the same day, 15:14 UTC** (paraphrase): make sure this agent is called every time something is shown for review; show the design of the role; the architecture document is updated too (that part is done in the maintainer's thread on #242, so that two branches do not edit it at once; the division was made by the coordinating session, not by the maintainer).
-- **How "every time" is held:** the instruction in `CLAUDE.md`, the workflow entry, the digest's mark `request not prepared`, for merges and for decisions, and the PR template line. These make a skipped request visible for PRs. They do not technically block a session from posting a card without one.
+- **How "every time" is held:** the sentence in `AGENTS.md`, the instruction in `CLAUDE.md`, the workflow entry, the digest's mark `request not prepared`, for merges and for decisions, and the PR template line. These make a skipped request visible for PRs. They do not technically block a session from posting a card without one.
 
 ## Trial
 
