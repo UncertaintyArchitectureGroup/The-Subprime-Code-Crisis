@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "3452a43410ab025676e46e6b4209194447626687e82026183af3a5b44b98d3fa",
+    "digest": "ba2e4adb2e637a84d9739a0def98e1264575822e648333ebfc82d417d46fc626",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -632,7 +632,7 @@
       {
         "path": "evidence/primary/2026-he-enterprise-2x-mandate.md",
         "identity_mode": "content",
-        "sha256": "708b94d28954c9cf7608fc4cf42a8f5db348c4fe71ff9834fe9c44db854fb9cb"
+        "sha256": "52dfd1ad03e9ec0b4357209fceda4d6029b2f2b7e98e9cae5e171d5757de2145"
       },
       {
         "path": "evidence/primary/2026-hill-specification-artifacts-defects.md",
@@ -2487,7 +2487,7 @@
       {
         "path": "governance/reviews/issue-236-2026-12-26-hum3-occurrence-preregistration.md",
         "identity_mode": "content",
-        "sha256": "2a37e0461c4b8857b0dd9d377f1bac8137ea4fd73a7bdbef6f52091e83485a44"
+        "sha256": "2095fd8403afbb2a125d82284e67996e7d6ef363a2c24f0d89d4ea9848ef17bc"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-26-hum3-occurrence-review-1.md",
@@ -2652,7 +2652,7 @@
       {
         "path": "governance/reviews/issue-236-2026-12-28-hum3-step-4-preparation-implementation.md",
         "identity_mode": "content",
-        "sha256": "de11795878779ee7796502161700a4d982965732d83d9cf680e11b14703d7ea5"
+        "sha256": "392d413a93f88492345a6dce4b0e7d5db2fdeb486e53b4f463cc06f6917dc915"
       },
       {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
@@ -3557,7 +3557,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "340b1cb8aa6e8b78d25810b8bf64143d781e39e5af54c54b03c718aa8289b6c4"
+        "sha256": "86bf34ea5933727491f7536b7408972dada6a2dd1070ada6297ea20fe4b0e28e"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -3832,7 +3832,7 @@
       {
         "path": "research/hypotheses/HUM-3/card.md",
         "identity_mode": "content",
-        "sha256": "a6abe9dd2a9c9697239262816b98ddefecec03692b2ba8231be8504c0240e865"
+        "sha256": "02762c55842123fb5381ebfa49c3819e48b550f76d5ad96172a5f6e239c0fb07"
       },
       {
         "path": "research/hypotheses/HUM-3/matrix-mechanism.md",
@@ -3857,7 +3857,7 @@
       {
         "path": "research/hypotheses/HUM-3/state.toml",
         "identity_mode": "content",
-        "sha256": "51f46affe50684702d66b612ae700fd3d5dcd54da4f267636ecf43bbd2fe694b"
+        "sha256": "5f7f728adc4951e86db2073c0d82de99fca3e46c8135246bb36fa8dfa816ede6"
       },
       {
         "path": "research/hypotheses/INT-1/matrix-main.md",

@@ -107,7 +107,8 @@ brief's first section.
     (listed in the brief's first section). In these items the mark of a result
     changes in three cases, each to `Major concern`: the precision of values that the
     paper prints without any measure of uncertainty, the confounding of the terms of
-    Table I for the months after the mandate, and the confounding of the throughput
+    Table I, and of the residual mandate term of Table II, for the months after the
+    mandate, and the confounding of the throughput
     estimate without never-adopters (decision 3). The last two also change their class,
     from quasi-experimental to observational with controls.
   - Four passages from v4: the sentence of the introduction on how many pull
@@ -215,7 +216,8 @@ brief's first section.
      `Major concern` for precision. This is the rubric's rule. The brief lists them, and
      one of them is the coefficient on merged pull requests (+0.347), on which the rows
      of COD-1 rest; those rows are `Weak` already;
-   - the terms of Table I for the months after the mandate are `Major concern` for
+   - the terms of Table I, and the residual mandate term of Table II, for the months after
+     the mandate are `Major concern` for
      confounding: they hold every shift that all developers shared after June 2025, and
      are not effects of AI use;
    - the two throughput results on adopters only, the event study (1.99× at nine months)
@@ -363,17 +365,18 @@ report chapter names either source. Protocol outcome: no protocol change.
 ## Checks made by the author
 
 - **Quotations and numbers, P-2026-12.** `tools/claim_check.py` on the changed brief
-  against the text of v4: 106 quotations found and 49 not found; 650 numbers found and 15
-  not found. The 49 are 32 quotations from the authors' code and its README, the 15
-  quotations from v3 (as before this change), the caption of Figure 7 (hyphens at line
-  breaks) and the sentence that runs from page 8 to page 9; the last two were compared by
-  eye. The 15 are six values read off the inset, the eight values of v3 and the 2.3 of
+  against the text of v4: 105 quotations found and 50 not found; 651 numbers found and 15
+  not found. The 50 are 32 quotations from the authors' code and its README, the 15
+  quotations from v3 (as before this change), the captions of Figures 4 and 7 (hyphens at
+  line breaks) and the sentence that runs from page 8 to page 9; the last three were
+  compared by eye. The 15 are six values read off the inset, the eight values of v3 and the 2.3 of
   the removed check file.
 - **Quotations and numbers, P-2026-13.** The same tool against the text of v1: 81
   quotations found and 3 not found (the example comments of Figure 2, compared on the
   page image); 279 numbers found and 4 not found (860 three times and 719 once, which
   the brief gives as its own computations). The items not found are the same as before the
-  corrections, compared by script, for both briefs.
+  corrections of review 1, compared by script, for both briefs; after those of review 2 one
+  more is not found, the caption of Figure 4, whose hyphen the text of the PDF drops.
 - **Code.** Each cited line of the changed passages was read at commit `eb565755`.
 - **The inset of Figure 7.** Rendered at 1200 dpi and read against its axis ticks, twice.
 - **The split.** Section 3 of the proposal as posted in #236 was compared by script with
@@ -394,8 +397,8 @@ uses, [part B](issue-236-2026-12-28-hum3-briefs-review-1-part-b.md) the P-2026-1
 two pre-registration records and the records of the change. Both outcomes are
 `Corrections required`. Neither found a number, a matrix row, a label, a strength or a state
 wrong. Each finding was checked against the paper, the code or the record that it names
-before it was applied. Every finding held. The text proposed for two of them (B-M3 and B-N5)
-is not taken over in full, for the reasons given below. This is the first `Corrections
+before it was applied. Every finding held. The text proposed for four of them (A-N8, B-M3,
+B-N3 and B-N5) is not taken over in full, for the reasons given below or in the table. This is the first `Corrections
 required` on this change. After a second one the round limit sends what remains to the
 maintainer.
 
@@ -412,7 +415,7 @@ maintainer.
 | A-N8: the entry on "laboratory" | The record of the causal parts | "calls its own study": as proposed. The entry says that it does not define "judgement task". What the labellers of 2026-12-26 did is not put into the entry, because the next labellers read it; it is in decision 2. And "would leave both without a result on a named neighbour", which took the answer for granted, is now "the word alone would keep both studies out of this neighbour" |
 | A-N9: a wrong reason in this record | *For the maintainer*, item 4 | The paper's one sentence on comments and correctness is added |
 | A-N10: a review that a history note left out | The brief, *Earlier state — 2026-11-29* | "that change" for "that delta" |
-| B-M1: the size is missing from what comes next | HUM-3 card (*Next*) and `state.toml` | None |
+| B-M1: the size is missing from what comes next | HUM-3 card (*Next*) and `state.toml` | None when applied; since then the size was approved and left the list, and the list now names four proposed texts and the two agent roles |
 | B-M2: a false sentence in this record on "He et al." | *Integration audit trace* | The places were looked up first; briefs are named among the places that mean P-2025-12 |
 | B-M3: results of P-2026-12 without a mark | The brief's first section and five items of its checklist | See below |
 | B-N1: a locator | *Review timing, comments and three discrepancies* | None |
@@ -448,7 +451,18 @@ non-material points (N1 to N5). It found no mark, label, row, state or entry of 
 pre-registration records wrong, and did not confirm the state `Verified` for that head.
 This is the second `Corrections required` on this change, so under the round limit what
 remains goes to the maintainer. The author holds that all six points are right and
-proposes to correct them and to have only the corrected lines read again.
+proposes to correct them and to have only the corrected lines read again. The corrections
+are on the branch, so that the decision can be carried out at once; no further review
+starts before it.
+
+| Finding | Where it is applied | Difference from the reviewer's words |
+| --- | --- | --- |
+| M1: a false count | *Independent review 1 and the corrections* | None |
+| N1: the criterion for precision | The brief of P-2026-12, precision item | None |
+| N2: the residual mandate term of Table II (θ, −0.05) | The same brief: the class, confounding and count items and two places of the first section; here, *What changed* and decision 3 | The two places in this record are added. The mark of this term goes from `Minor concern` to `Major concern` for confounding and its class from quasi-experimental to observational with controls. No matrix row rests on it |
+| N3: an outdated cell | The table on review 1, row B-M1 | None |
+| N4: four matrices or five | HUM-3 card (*Next*), `state.toml`, *Next* below | The sentence around the reviewer's words is fitted: "with four remedy parts without a row" |
+| N5: a quotation that breaks at a line end | The brief of P-2026-12; the occurrence record | None |
 
 ## Next
 
@@ -459,8 +473,9 @@ proposes to correct them and to have only the corrected lines read again.
    work record's `independent_review`, RI), and the pull request.
 3. The next part of step 4, after the maintainer's answer on the four proposed texts and
    after the two agent roles that the maintainer put first on 2026-12-28 (#246 and Phase A
-   of #242): the copies made with `tools/labelling_copies.py`, the four
-   matrices labelled and rated again, the remedy part in two matrices. The
+   of #242): the copies made with `tools/labelling_copies.py`, the matrices of the
+   premise, the mechanism and the occurrence part and two matrices of the remedy (five in
+   all) labelled and rated again. The
    `Pre-registration` line of the remedy matrices then names under `post hoc` the split and
    the entry on "laboratory".
 

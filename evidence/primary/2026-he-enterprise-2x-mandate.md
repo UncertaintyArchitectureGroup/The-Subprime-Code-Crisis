@@ -37,7 +37,8 @@ This section supersedes the state sentences of the dated sections below.
   this change, the results by group and by usage tier, PR types, the working-time
   measures, the model releases, the size of AI-labelled PRs, the raw growth per
   developer and per engineer, tool spend, the two throughput results on adopters
-  only, and the terms of Table I for the months after the mandate.
+  only, and the terms of Table I, and the residual mandate term of Table II, for the
+  months after the mandate.
 - **Corrected.** The bullet on PRs flagged `is_generated` (*Review timing,
   comments and three discrepancies*) repeated the README's statement, which is
   narrower than what the code does.
@@ -61,11 +62,12 @@ This section supersedes the state sentences of the dated sections below.
   Major concern; until now they had the Minor concern of all developer-level results
   and AI-labelled PRs. Of the rows, only those of COD-1 rest on one of them (merged
   PRs, +0.347), and they are `Weak` already. The second is the confounding mark of
-  the terms of Table I for the months after the mandate, which are not effects of AI
-  use: from Minor concern, as for the rest of that table, to Major concern, with
-  their class from quasi-experimental to observational with controls. The third is the
-  same change for the estimate without never-adopters (+0.369, Table IX), whose model
-  has no month effects. No row rests on either.
+  the terms of Table I, and the residual mandate term of Table II, for the months after
+  the mandate, which are not effects of AI use: from Minor concern, as for the rest of
+  those tables, to Major concern, with their class from quasi-experimental to
+  observational with controls. The third is the same change for the estimate without
+  never-adopters (+0.369, Table IX), whose model has no month effects. No row rests on
+  either.
 - **States.** Evidence review stays **Reviewed brief**. Integration audit is
   proposed as **Verified** with `Last verified` 2026-12-28, in the same pull
   request as the change
@@ -548,7 +550,7 @@ calculations*.
   load per reviewer roughly doubled (2.0×)."
 - **What is divided by what.** The company's non-bot PRs per month, divided by the
   pool of reviewers. The volume is company-wide: the caption of Figure 4 says
-  "while the companywide PR volume (gray area, right) grows 3.1×" (p. 6), and the
+  "while the company-wide PR volume (gray area, right) grows 3.1×" (p. 6), and the
   code takes it from all PRs not flagged automated, by month of creation (*The
   statistical code linked by the authors*). The numerator includes PRs that got no
   human review, a share that grew over the window (next heading), and PRs written
@@ -1269,8 +1271,9 @@ Appraises v4. Marks that differ by named result are given per result.
     measures (Table XII) and the model releases (Table XIII): quasi-experimental,
     staggered difference-in-differences (§III-C, p. 4–6). Not the two throughput
     results on adopters only (below);
-  - the terms of Table I for the months after the mandate: observational with controls.
-    The same models give one shift of all developers after June 2025;
+  - the terms of Table I, and the residual mandate term of Table II, for the months after
+    the mandate: observational with controls. The same models give one shift of all
+    developers after June 2025;
   - throughput by usage tier (Figure 5): descriptive, as the authors treat it, because
     the tiers "are defined by actual usage after adoption" (§IV-A, p. 7);
   - AI-labelled PRs under review (Tables IV and VI), their size (§IV-C, p. 9) and the
@@ -1316,9 +1319,9 @@ Appraises v4. Marks that differ by named result are given per result.
     with month effects no difference is detected at 5% in lines per PR (+0.11, p < 0.10;
     Table X). For newer against older repositories "we cannot fully separate code age from
     technology" (p. 8);
-  - the terms of Table I for the months after the mandate: Major concern. Such a term
-    "captures any organization-wide shift after the mandate" (§III-C, p. 5), whatever its
-    cause;
+  - the terms of Table I, and the residual mandate term of Table II, for the months after
+    the mandate: Major concern. Such a term "captures any organization-wide shift after
+    the mandate" (§III-C, p. 5), whatever its cause;
   - throughput by usage tier (Figure 5): Major concern. "heavy use may result from high
     productivity as much as cause it" (§IV-A, p. 7), and the coefficients of heavy users
     before adoption are not flat (joint p < 0.001);
@@ -1405,7 +1408,9 @@ Appraises v4. Marks that differ by named result are given per result.
   - developer-level results, throughput by usage tier included, and AI-labelled PRs,
     but for the values in the next bullet: Minor concern. Significance marks or
     p-values only in the tables; the event-study figures show 95% bands (Figure 5 for
-    the tiers). No interval is given for 1.46×;
+    the tiers). No interval is given for 1.46×; its two terms each have p < 0.05, so it
+    keeps this mark, as do totals built from marked terms. A coefficient left unmarked in
+    a table that marks significance is a tested result and keeps it too;
   - values of these models that the paper prints without a significance mark, a p-value,
     an interval or a band: Major concern. They are the values at April 2026 usage in
     Tables X to XII (for example +0.81 for lines per developer-month, 2.1× for feature
@@ -1435,9 +1440,10 @@ Appraises v4. Marks that differ by named result are given per result.
     values without a measure of uncertainty that the precision item lists;
   - average review time and average review comments (Table I): quasi-experimental;
     one (measurement);
-  - the terms of Table I for the months after the mandate: observational with controls;
-    one (confounding), and two (measurement as well) for average review time and
-    comments, and for merge and revert rates read as measures of quality;
+  - the terms of Table I, and the residual mandate term of Table II, for the months after
+    the mandate: observational with controls; one (confounding), and two (measurement as
+    well) for average review time and comments, and for merge and revert rates read as
+    measures of quality;
   - throughput by usage tier (Figure 5): descriptive; one (confounding);
   - AI-labelled PRs under review and follow-up fixes: observational with controls;
     none, and one (measurement) for review lead or pickup taken alone and where
