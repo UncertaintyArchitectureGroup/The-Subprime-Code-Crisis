@@ -111,6 +111,10 @@ conflicts with this file, this file wins and the conflict is escalated.
   The record names both models. This applies
   [reviewer independence](governance/independent-review.md#reviewer-independence)
   and does not replace it.
+- **Requests to the maintainer.** Before an agent session shows the maintainer
+  something to approve, choose, merge or review, the `review-preparer` role
+  prepares the request; a session that cannot run it follows the skill
+  `approval-request` itself and says so.
 
 ## Human approval and substantive-change gate
 

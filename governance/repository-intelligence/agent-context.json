@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "060b72c48e802a62680342f1ca512cefb9fa773b1de6a17a2c4ea6184976c7f7",
+    "digest": "8c2b2624f79c7f3984446e2830566f8a8b5985bc0c62a27058f2550ccb5bf209",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "AGENTS.md",
         "identity_mode": "content",
-        "sha256": "10d8c527b212c61d2ea2bb479d52a46099ecceadbb0985af6f9cfed5b8546832"
+        "sha256": "84611296323d722ea02080bbd78cdcece4c1b300c2f291ad041e36e881d4c8f8"
       },
       {
         "path": "ARTIFACT_MODEL.md",
@@ -172,7 +172,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "378345593b38e0d141aa2757cfc6cd8ce4c64bd754c39b2535d81f5c8c6f303f"
+        "sha256": "addb403cd7649ae080cc89b1f17b0b82466759e21f0b79cd5d70445bc59b053c"
       },
       {
         "path": "CITATION.cff",
@@ -2602,7 +2602,7 @@
       {
         "path": "governance/reviews/issue-246-2026-12-28-review-preparer-implementation.md",
         "identity_mode": "content",
-        "sha256": "abe375ad815bfff7a9923eda07c1ed967e072b789e35114fbad183c4a7e35ea4"
+        "sha256": "9522a6be86531946cf58575e9b6f437a5a5a7c8b590855695ad5f69a0fa0d3ee"
       },
       {
         "path": "governance/reviews/issue-246-2026-12-28-review-preparer-review-1.md",
@@ -3457,7 +3457,7 @@
       {
         "path": "governance/work-records/2026-12-28-issue-246-review-preparer.toml",
         "identity_mode": "content",
-        "sha256": "ce287e08842fd8fc522bfddb8fe2920bc0c3a4da84cf0c62841100fa392740a5"
+        "sha256": "15715054f995f456912ec6a89c16719dfe3b05733fa7ccf98d134ec68d9051e3"
       },
       {
         "path": "governance/work-records/README.md",
