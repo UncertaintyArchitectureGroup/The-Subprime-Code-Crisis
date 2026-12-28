@@ -451,9 +451,12 @@ non-material points (N1 to N5). It found no mark, label, row, state or entry of 
 pre-registration records wrong, and did not confirm the state `Verified` for that head.
 This is the second `Corrections required` on this change, so under the round limit what
 remains goes to the maintainer. The author holds that all six points are right and
-proposes to correct them and to have only the corrected lines read again. The corrections
-are on the branch, so that the decision can be carried out at once; no further review
-starts before it.
+proposed to correct them and to have only the corrected lines read again. The maintainer
+decided so on 2026-12-28 (19:16 UTC):
+"Виправити й звірити" ("Correct and check"), on the decision card "Виправити дрібні
+помилки у двох змінах і звірити лише їх?" ("Correct small errors in two changes and check
+only them?"; the other change is the one of the five validator points). The corrections had
+been written on the branch before the answer; review 3 was started after it.
 
 | Finding | Where it is applied | Difference from the reviewer's words |
 | --- | --- | --- |

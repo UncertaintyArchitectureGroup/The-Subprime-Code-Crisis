@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "ba2e4adb2e637a84d9739a0def98e1264575822e648333ebfc82d417d46fc626",
+    "digest": "d21e6ced524c74b91c0f713af88f7abef3371b617aa6a322dfe71e0b6edcbe7a",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -842,7 +842,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "7d1b7ebb2d1dd51e64e1dfbe69236d21afc24e52ddef8fa545b1612a28758b17"
+        "sha256": "aba3e131f2ef6342841e67f9e441ed06ca4a114301306a66713925f89a730719"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -2652,7 +2652,7 @@
       {
         "path": "governance/reviews/issue-236-2026-12-28-hum3-step-4-preparation-implementation.md",
         "identity_mode": "content",
-        "sha256": "392d413a93f88492345a6dce4b0e7d5db2fdeb486e53b4f463cc06f6917dc915"
+        "sha256": "18e7825d7e270a0c9ddea3871b1e30883e147d3e3f274ece77f7dcbf5638d23e"
       },
       {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
@@ -3502,7 +3502,7 @@
       {
         "path": "governance/work-records/2026-12-28-issue-236-hum3-step-4-preparation.toml",
         "identity_mode": "content",
-        "sha256": "751f5d661b0cb64d3b487fa81b9b811ea90ec2dc918c2b6bbc308f9bc0fd30ad"
+        "sha256": "ab365ac05f77285a1d6835251a557480a2fa3dda0455847c1c639272c4690f59"
       },
       {
         "path": "governance/work-records/README.md",
