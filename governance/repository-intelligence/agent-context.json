@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "3f47ad33f0b4d432bcdd283635bdf2bd62acdb6458e4f863d035ea3ccd8d7089",
+    "digest": "df69c38ae39b011a66693bfb61cf9a1e1116fa8888ab516e08f81bfaa645ac18",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -182,7 +182,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "5789ae35a342cc0a1e9725bf8f95eac5f7bfad4b346cbc6f73c3115d896cf3f1"
+        "sha256": "62c877968daf2ae3af6c8b85cd48da7fa9b8f4bf2a6c3b17228c3157dda1ba80"
       },
       {
         "path": "CITATION.cff",
@@ -252,7 +252,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "2e269c8c2fe84619b5fba2e3f7cb7a4937df5ad6d62ea734e9a03d172daf3df1"
+        "sha256": "a79fbf4b10da5e5d91797a156b1cca3636e0f0fb1889884941567fad80d5d729"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -652,7 +652,7 @@
       {
         "path": "evidence/primary/2026-he-enterprise-2x-mandate.md",
         "identity_mode": "content",
-        "sha256": "10ca0bad4eb2e439c31c8070a0bd9fa9d5cc1f6e07a1e7e3bc660f45d7a17925"
+        "sha256": "426fdec585be420983abe7694e426db1f6399e986c53b14ef3cd096eea783273"
       },
       {
         "path": "evidence/primary/2026-hill-specification-artifacts-defects.md",
@@ -662,7 +662,7 @@
       {
         "path": "evidence/primary/2026-kaufman-llm-assertion-judgment.md",
         "identity_mode": "content",
-        "sha256": "fad848f172a8dc8faf26f2ba2f2553f26c4151e11d74f9c9ce5e28520cf237e5"
+        "sha256": "b06f832ec78f4e82f6ce70390cebcab9175662e88d40c17bd7c289a9c94b822f"
       },
       {
         "path": "evidence/primary/2026-khojah-same-scrutiny-more-time.md",
@@ -757,7 +757,7 @@
       {
         "path": "evidence/primary/README.md",
         "identity_mode": "content",
-        "sha256": "f02af9172fe17f33404579efc8765db8ae5df1d67b1a92a0b554cfbf2fb03032"
+        "sha256": "774df3b81f604b5c21f9223dc498f8a07cf0bbc2e45e21decb76c46e2fc4e39c"
       },
       {
         "path": "evidence/secondary/2023-boeckeler-genai-delivery.md",
@@ -862,7 +862,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "fc4aaa35742f5c979af1ad14bafbe506bdade99fe463010e65b699a2d8e6c22f"
+        "sha256": "bb778213c4fe7a5ef083182ba38f8f0a3064a6e2acfc42942aa8daf680a65bcb"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -1787,7 +1787,7 @@
       {
         "path": "governance/reviews/issue-177-2026-12-17-hum3-preregistration.md",
         "identity_mode": "content",
-        "sha256": "06471d189a5007f8c6df4a2703ac7860cf06619835ba3956451adcb6b59b324b"
+        "sha256": "a8cd668ba4a511e64579e36b079c08d807353bc73ecf95761c0a8d5627b0da03"
       },
       {
         "path": "governance/reviews/issue-177-2026-12-17-hum3-strength-rating.md",
@@ -2507,7 +2507,7 @@
       {
         "path": "governance/reviews/issue-236-2026-12-26-hum3-occurrence-preregistration.md",
         "identity_mode": "content",
-        "sha256": "f7f009529608471f87bcfb102b787fb005efeea6de94e3b00d4351d97004bd0b"
+        "sha256": "2095fd8403afbb2a125d82284e67996e7d6ef363a2c24f0d89d4ea9848ef17bc"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-26-hum3-occurrence-review-1.md",
@@ -2653,6 +2653,41 @@
         "path": "governance/reviews/issue-236-2026-12-27-rule-fixes-review-6.md",
         "identity_mode": "content",
         "sha256": "882df017b7fd1ff160d10a61dd72dcb64f742b24bea517154d4e970302a5497a"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-28-hum3-briefs-review-1-part-a.md",
+        "identity_mode": "content",
+        "sha256": "8c351505317434f0f7b73d96c65c069d25608285e6e0bbcd4e68c58723eb97cb"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-28-hum3-briefs-review-1-part-b.md",
+        "identity_mode": "content",
+        "sha256": "4e4716a8b2098d3eb30d079de6e54ef6ae6fcd5b61e0f0856e0e5d5fd6c14336"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-28-hum3-briefs-review-2.md",
+        "identity_mode": "content",
+        "sha256": "06b15520b544ac21387a4a09b670d0a36f2d96b9947c666a3923f18beaf5980c"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-28-hum3-briefs-review-3.md",
+        "identity_mode": "content",
+        "sha256": "66e46ff91c84d574635b8c20270d4dd19f69307050d00ab6cd8d65bdb131585f"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-28-hum3-briefs-review-4.md",
+        "identity_mode": "content",
+        "sha256": "8ceb4c039444c389d7a8a31a678ff661d06c13f376832ca3e34336ffc583734a"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-28-hum3-briefs-review.md",
+        "identity_mode": "content",
+        "sha256": "68ac50ead35dde8e7642a7699e3ae24d6003cd76da8a944c757bc7a2722c2537"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-28-hum3-step-4-preparation-implementation.md",
+        "identity_mode": "content",
+        "sha256": "9591828dccb964140340351a5000408609b170e97ac59fa6e43980158d3e1c4a"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-28-validator-points-implementation.md",
@@ -3580,6 +3615,11 @@
         "sha256": "1beb35e1353a6a669e7394b2bd833df8ef07e197276e4e9af244a625d2084017"
       },
       {
+        "path": "governance/work-records/2026-12-28-issue-236-hum3-step-4-preparation.toml",
+        "identity_mode": "content",
+        "sha256": "ba7c6c762bea8bdc784a8e5a0863682db29f27d2afe6272d8d74b59e425682e9"
+      },
+      {
         "path": "governance/work-records/2026-12-28-issue-236-validator-points.toml",
         "identity_mode": "content",
         "sha256": "10ad0a3d8e311eef2bf94ea59a617fa3619015de6a467d2901e8589ce31175e8"
@@ -3647,7 +3687,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "17e04b0d23e3cf9542bf696e5bb2285807c593fb1a0df8373a1300c8785d1967"
+        "sha256": "8a6a8f965c137e4d9cda0b704fe53457112a738d7e95a848794f85371e17bcaf"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -3922,7 +3962,7 @@
       {
         "path": "research/hypotheses/HUM-3/card.md",
         "identity_mode": "content",
-        "sha256": "53837f0305ba3b8b06da843067b095beecadb9d1235df07bb141a95f834efc78"
+        "sha256": "0965936a7dd2be308d6b0ea336ae71bf91e67a8ee8c01e71969ea53bbd692150"
       },
       {
         "path": "research/hypotheses/HUM-3/matrix-mechanism.md",
@@ -3947,7 +3987,7 @@
       {
         "path": "research/hypotheses/HUM-3/state.toml",
         "identity_mode": "content",
-        "sha256": "0cdbe09bfa881e43535f57b0ff2db7933f3093f4657d0c53118764c7633c6851"
+        "sha256": "b227dd05174b31b2ab25073db6a8604ec98a39ca412e748a3612374b4f462ced"
       },
       {
         "path": "research/hypotheses/INT-1/matrix-main.md",
@@ -4197,7 +4237,7 @@
       {
         "path": "research/hypotheses/nodes/REV.md",
         "identity_mode": "content",
-        "sha256": "48c00ecf1fd20622d73f7b35819d0f98c03ede1a53dec398d8bed909197f5cd3"
+        "sha256": "eb80b98f106a2c6e6368d27dc63a345b06ad280298f2978ee329083f4e5a8b0d"
       },
       {
         "path": "research/hypotheses/nodes/TST.md",
@@ -5249,7 +5289,7 @@
       "source": "He, Agarwal, Denisov-Blanch, Azaletskiy, Koyejo & Vasilescu, [*AI Writes Faster Than Humans Can Review*](https://arxiv.org/abs/2607.01904v4), arXiv v4, 1 December 2026 (v1: 2 July 2026; v2: 27 October 2026; [v3](https://arxiv.org/abs/2607.01904v3): 10 November 2026, retained as history); preprint",
       "evidence_review": "Reviewed brief",
       "integration_audit": "Verified",
-      "last_verified": "2026-12-27",
+      "last_verified": "2026-12-28",
       "can_support": "One AI-forward firm's observational panel (564 developers, January 2024 to April 2026): authored pull requests per developer rose 2.09× (April 2026 against January-April 2025), of which adoption and use of AI account for 1.46× in the authors' main estimate; the authors say AI's effect on the company lies between about 1.5× and 2.09× and cannot be placed within that range. The company's pull requests grew 3.1× against 1.5× for the reviewer pool (about 2.0× per reviewer, a descriptive series that includes pull requests without human review); in the estimation sample, any human review fell from 89% to 68% and automated review rose from about 19% to about 84%. AI-labelled pull requests take about 20% longer from first human review to merge; no difference is detected in follow-up fixes (p = 0.78), and defects, checking time and understanding are not measured. Same author family as P-2025-12/P-2026-02",
       "current_use": "`REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2026-he-enterprise-2x-mandate.md"
@@ -5260,8 +5300,8 @@
       "source": "Kaufman, Brun, Murali & Endres, [*Programmers Are Poor and Overconfident Judges of LLM-Generated Assertions*](https://arxiv.org/abs/2607.08885v1), arXiv v1, 9 July 2026; preprint",
       "evidence_review": "Reviewed brief",
       "integration_audit": "Verified",
-      "last_verified": "2026-11-30",
-      "can_support": "Controlled task, 86 programmers: 49% accuracy on incorrect assertions; generated comments no overall benefit, under-specified ones less accurate than exact ones",
+      "last_verified": "2026-12-28",
+      "can_support": "Controlled task, 86 programmers: 49% accuracy on incorrect assertions; no overall accuracy benefit of generated comments detected; participants less accurate with under-specified than with exact comments",
       "current_use": "`REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2026-kaufman-llm-assertion-judgment.md"
     },
@@ -9821,6 +9861,55 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-236-2026-12-28-hum3-briefs-review-1-part-a.md",
+      "title": "Issue #236, step 4 (first part): independent review 1, part A — P-2026-13",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-28-hum3-briefs-review-1-part-b.md",
+      "title": "Issue #236, step 4 (first part): independent review 1, part B — P-2026-12, the two pre-registration records and the records of the change",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-28-hum3-briefs-review-2.md",
+      "title": "Issue #236, step 4 (first part): independent review 2, the confirming review — P-2026-12, P-2026-13 and the two HUM-3 pre-registration records",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-28-hum3-briefs-review-3.md",
+      "title": "Issue #236, step 4 (first part): independent review 3, the corrections after review 2 — P-2026-12, P-2026-13 and the two HUM-3 pre-registration records",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-28-hum3-briefs-review-4.md",
+      "title": "Issue #236, step 4 (first part): independent review 4",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-28-hum3-briefs-review.md",
+      "title": "Issue #236, step 4 (first part): independent review 4, the corrections after review 3 — P-2026-12, P-2026-13 and the two HUM-3 pre-registration records",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-28-hum3-step-4-preparation-implementation.md",
+      "title": "Issue #236, step 4: what has to stand before HUM-3 is labelled again — implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-236-2026-12-28-validator-points-implementation.md",
       "title": "Issue #236, step 7: five small points of the validator — implementation record",
       "instructions": [
@@ -11111,6 +11200,13 @@
     {
       "path": "governance/work-records/2026-12-27-issue-236-rule-fixes-labelling-copies.toml",
       "title": "governance/work-records/2026-12-27-issue-236-rule-fixes-labelling-copies.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-28-issue-236-hum3-step-4-preparation.toml",
+      "title": "governance/work-records/2026-12-28-issue-236-hum3-step-4-preparation.toml",
       "instructions": [
         "AGENTS.md"
       ]

@@ -2240,8 +2240,9 @@ not yet visible. METR's internal scoring exercise, where scoring was faster than
 implementation, weakens equating checking time with doing time (arXiv v1,
 unchanged in the current v4, Appendix C.2; [version note](#e-metr-horizon)). Kaufman et al.
 find that programmers accepted about half of incorrect LLM-generated
-postconditions without any overload, so a quality gap can arise without the
-demand mechanism. Individual comprehension results (Shen–Tamkin, Bergh et al.,
+postconditions in a task that neither varied nor measured load, so this quality gap was
+found outside any test of the demand mechanism (reworded on 2026-12-28 after the
+paper was read in full; the earlier words were "without any overload"). Individual comprehension results (Shen–Tamkin, Bergh et al.,
 Balepur et al.) are adjacent to the ownership gate and measure no team ownership.
 NBER, Faros, Xu et al., the Linux Foundation survey, He et al.'s Cursor panel,
 DORA 2025 (no relationship with friction; its verification-cost reading is an
@@ -2257,9 +2258,11 @@ reproduced 10% of 447 human review recommendations (23% with partial matches),
 about 43% of sampled extra comments were meaningful, and with fuller context it
 approved 56% of changes with no issues; the authors expect it to increase review
 cost. Kaufman et al. (a controlled single-function task, so weak for production
-review): generated comments gave no overall accuracy benefit in
-judging assertions, lengthened responses, and under-specified comments raised
-confidence. Cihan et al.: with an LLM reviewer, 73.8% of automated comments were
+review): no overall accuracy benefit of generated comments was detected in
+judging assertions, estimated response times were longer with a comment (one test
+for the comment conditions together, none for a pair), and confidence was higher
+with under-specified comments than with none (Kaufman et al. reworded on
+2026-12-28). Cihan et al.: with an LLM reviewer, 73.8% of automated comments were
 resolved but average closure time rose, with one of three projects faster. These
 weaken the narrower claim that the tested aids preserve detection at lower cost,
 and fit ALT-6b for those aids. None evaluates the specified combination of AI
@@ -2562,9 +2565,11 @@ re-derivation below):
   sampled extra comments (115 of 269) were meaningful.
 - Kaufman et al. (P-2026-13): generated comments gave 86 programmers no overall
   accuracy benefit in judging LLM-generated postconditions (not significant; no
-  equivalence margin) and lengthened responses (94.3 s with no comment against
-  105.3–114.5 s with one); accuracy on incorrect postconditions was 49% across
-  conditions.
+  equivalence margin), and estimated response times were longer with a comment
+  (94.3 s with none against 105.3–114.5 s with one; one test for the comment
+  conditions together, p = 0.022, none for a pair); accuracy on incorrect
+  postconditions was 49% across conditions. (The words on response times were
+  changed on 2026-12-28.)
 - Cihan et al. (P-2024-03): in one firm, with the tool used beside human
   reviewers, average PR closure rose from 5 h 52 min to 8 h 20 min in
   unadjusted before/after observations, while 73.8% of automated comments were
@@ -2582,8 +2587,9 @@ and smaller batches), which stays `Open`, nor about later models or tools.
   with conditions balanced within and across participants, but random
   assignment is not confirmed from the original, so the start is not `High`.
   It is lowered two levels to the `Very low` floor: one for indirectness
-  (very serious; the floor stops a second level: a laboratory judgment
-  of generated assertions, not review in delivery; one 2024-era model
+  (very serious; the floor stops a second level: a controlled online
+  judgment ("laboratory" until 2026-12-28) of generated assertions, not review in
+  delivery; one 2024-era model
   retrospectively; one firm without adjustment) and one for imprecision (the
   experiment's relevant result is a non-significant difference without an
   equivalence margin). The verdict `Weakened / rejected within scope` was
@@ -3595,7 +3601,7 @@ understanding or detection. On 2026-12-17 six rows came near with a different ou
 - AI-written explanation. In Kaufman et al. (P-2026-13) no overall accuracy benefit of generated comments was detected (not significant; no equivalence margin), and estimated mean responses were longer with
   a comment (94.3 s with no comment against 105.3–114.5 s with one; p = 0.022
   for the comment condition overall, with no pairwise tests or intervals
-  printed) in one laboratory task. This is what the
+  printed) in one controlled online task. This is what the
   card predicts for verification of a representation that cannot be checked
   against the artifact; the falsifier also says that no gain weakens the
   remedy tested. The re-labelling of 2026-12-26 records the row as `Weakens`.
@@ -3981,7 +3987,8 @@ The lines of earlier dates in this card that say every row is
   record does not predict. The method requires a setting inside the
   hypothesis's population for `Consistent` and sets no such condition on a
   contrary result. Two of the eight rows are from settings where the brief
-  says the material received was produced with AI (P-2026-13 and P-2026-39);
+  says the material received was produced with AI (P-2026-13, where it is the
+  assertion that participants judged, and P-2026-39);
   in P-2026-42 the patches shown were AI-written, and whether the reviewed
   changes were is not stated; for the other five the briefs do not say that it
   was. Whether the part should be split by remedy, and whether a result from
@@ -4081,8 +4088,15 @@ is blocked by `denominator-undefined`, `definition-change`, `sample-change` and 
 - *Other measures in the same firm.* The median reviewer's reviews with
   comments stayed flat at about 3 a month, while approvals without comment
   rose: read off Figure 7 by the brief, about 10 to 12 a month in January to
-  May 2025, 8 in December 2025 and 16 in April 2026. The brief records no
-  figure for reviews of every kind taken together. As the repository's own
+  May 2025, 8 in December 2025 and 16 in April 2026. Until 2026-12-28 the
+  brief recorded no figure for reviews of every kind taken together. It records one
+  now, from the inset of Figure 7 of the paper, which it had left out. By months since a
+  developer's own first use of an AI tool, reviews of every kind stand at about +0.66
+  nine months or more after it and reviews with comments at about +0.4, on a log(1 + x) scale
+  against the month before, both read off the figure. The inset covers only developers
+  who adopted AI and follows the reviewer's own use of it; a rise that all developers
+  shared, beyond one step at the mandate, stays in it. It does not compare the two
+  periods of this part. As the repository's own
   illustration, and not a finding of the source: if the coverage shares apply
   to the same pull requests and months as the volume series, pull requests with
   any human review per reviewer rose about 1.6 times, and pull requests with
@@ -4164,7 +4178,14 @@ is blocked by `denominator-undefined`, `definition-change`, `sample-change` and 
 - *Periods, baselines and other measures.* No dated plan was found in the paper or in the code repository. The paper gives the ratio for one pair of periods. The code computes the monthly numbers from January 2024 and records only the ratios, and the value of its second computation is printed nowhere.
 - *The indicator of AI use.* The record's indicator is the share of pull requests with the `created-by-ai` label. By the code, the series in Figure 2 of the paper counts a pull request that has any AI-attribution label, on the estimation sample; the paper's text names only the one label. The paper's text gives about 90% at the end for pull requests with this label; by the published code that is the broader series. For the label alone, the paper prints the whole-window share (30.2%).
 
-Three statements of the pre-registration record wait for the dated entries of step 4 and are not changed here: it repeats the brief's wrong sentence on the numerator, it repeats the brief's earlier sentence that no rule for counting reviewers was found in the paper beyond the words "developers acting as reviewers", and it says that the code was not opened. The labelling and rating records of 2026-12-26 took the numerator from the first of these sentences (one labeller among the grounds for `sample-change`, both raters for the question of a complete count); the brief says why the reasons and the strength of the row do not rest on it. They give the second as the ground for `denominator-undefined` (both labellers) and for rating the row `Weak` (both raters). The corrected sentence still says that the paper gives no rule for the pool, and adds the paper's rule on which review events are automated; what that means for the reason and for the strength is not judged here and is for the labellers and raters of step 4. The monthly numbers of pull requests and of reviewers behind the ratio, counted by a stated rule, would bear on all four reasons; they are not public.
+Three statements of the pre-registration record wait for the dated entries of step 4 and are not changed here: it repeats the brief's wrong sentence on the numerator, it repeats the brief's earlier sentence that no rule for counting reviewers was found in the paper beyond the words "developers acting as reviewers", and it says that the code was not opened. The labelling and rating records of 2026-12-26 took the numerator from the first of these sentences (one labeller among the grounds for `sample-change`, both raters for the question of a complete count); the brief says why the reasons and the strength of the row do not rest on it. They give the second as the ground for `denominator-undefined` (both labellers) and for rating the row `Weak` (both raters). One labeller, the resolution of the reason cell and the two reviews of that part also give the absence of a counting rule as a ground for `definition-change`. The corrected sentence still says that the paper gives no rule for the pool, and adds the paper's rule on which review events are automated; what that means for the reason and for the strength is not judged here and is for the labellers and raters of step 4. The monthly numbers of pull requests and of reviewers behind the ratio, counted by a stated rule, would bear on all four reasons; they are not public.
+
+**Before the matrices are labelled again (#236, step 4), 2026-12-28.** The dated entries that the paragraph above waits for are made, and two briefs are completed. No label, reason, strength or verdict is changed: the premise, the mechanism and the remedy are `Open`, and so is the occurrence part.
+
+- *The remedy part.* On 2026-12-27 the maintainer approved its division into six parts, by remedy, with AI-written summaries, explanations and comments divided by whether they can be checked against the artifact. The approved text is a dated entry in the [record of the causal parts](../../governance/reviews/issue-177-2026-12-17-hum3-preregistration.md), with two more entries: on what "laboratory" means among its neighbours, and on the sizes, thresholds and levels that the rules let a record name (it names none). Part 3 of this card, its matrix and its lines in the summary of findings and in the gap map follow when the rows are labelled again.
+- *The occurrence part.* Its [record](../../governance/reviews/issue-236-2026-12-26-hum3-occurrence-preregistration.md) corrects the three statements named above. It now names a size of the change, one tenth, which the rules ask for before a row is labelled; being named late, it can count only against the proposition. The maintainer approved it on 2026-12-28, before any row is labelled again. It also lists the inset of Figure 7 among the measures of the same symptom.
+- *P-2026-12.* The [brief](../../evidence/primary/2026-he-enterprise-2x-mandate.md#source-strength) gives a measurement mark for each named result. For the load per reviewer and the growth of the reviewer pool it is `Major concern`; a strict mark can only lower a strength, and the row is `Weak` already.
+- *P-2026-13.* The [brief](../../evidence/primary/2026-kaufman-llm-assertion-judgment.md#what-the-participants-were-given) was completed from the original by a session that did not write the rows. It now says what each comment condition was. The paper does not report how accurate participants were with incorrect comments, or with exact or over-specified ones. It gives the accuracy with no comment (62.7%) and with under-specified comments (54.3%), with no test between the two.
 
 **Method fields, #177, 2026-12-17.**
 
@@ -4235,7 +4256,7 @@ P-2026-12, on which the premise's only `Supports` row rested until 2026-12-26, w
 On 2026-12-26 the repository's Codex review, a model outside the Claude family, was asked about the premise verdict and its matrix and answered that it found no "major issues"; it gave no reasons ([record](../../governance/reviews/issue-177-2026-12-26-hum3-model-diversity-check.md)).
 Later that day a second reviewer outside the Claude family answered five claims with reasons and disagreed with the verdict, and the premise was lowered to `Open` (see *Outside check and change of the premise verdict*, above).
 The maintainer accepted #177 on 2026-12-26 and it is closed. The matrices were re-labelled the same day under [#236](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236), and an occurrence part for pull requests per available reviewer in one firm was added and labelled (see *Occurrence part*, above); it is `Open`, as the three causal parts are.
-On 2026-12-27 the maintainer accepted the pilot with its recorded limits and approved version 3 of the labelling rules, and the authors' code for P-2026-12 was read (above). Next under #236: the split of the remedy part, as its own proposal; the short rule proposal on points M1 to M3 of review 1 of version 3, with the open question of the measurement mark for the load ratio of P-2026-12; a dated entry in each of the two pre-registration records; then the four matrices labelled again in full under version 3. Parts with no public test are routed
+On 2026-12-27 the maintainer accepted the pilot with its recorded limits and approved version 3 of the labelling rules, the authors' code for P-2026-12 was read (above), and the maintainer approved the split of the remedy part and five small rule fixes. On 2026-12-28 the dated entries were made in both pre-registration records and the briefs of P-2026-12 and P-2026-13 were completed (above). On the same day the maintainer approved the size of the change for the occurrence part (one tenth). Phase A of #242 (the system analyst's role), which the maintainer put before the labelling, was merged on that day too. Next under #236: the maintainer's answer on four proposed texts for the rule wording; then the matrices of the premise, the mechanism and the occurrence part and two matrices of the remedy (five in all) labelled again in full under the current rules, with four remedy parts without a row. Parts with no public test are routed
 to primary data or a new published study in the gap map; no pilot or data
 collection is planned.
 
