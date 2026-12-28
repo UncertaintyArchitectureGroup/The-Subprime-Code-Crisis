@@ -31,7 +31,7 @@ All of these hold: the scope is approved; the matrices in scope are on `main`; t
 You have no web search tools. `Bash` does not block the network, so this is a rule: use it for the repository, `gh` and a registered original you check, not to look for sources.
 
 ## How you work
-1. For each link record the sign, what accumulates, the delay, the brief and location, and the hypothesis ID with its verdict, or `inferred`. Write "not measured" where the brief has nothing.
+1. For each link record the sign, what accumulates, the delay, the brief and location, and the hypothesis ID with its verdict, or `inferred`. Write "not measured" where the brief has nothing, or `re-read requested` where a conclusion depends on it.
 2. Skill `constraint-first`: is there a stable constraint, where, on what evidence, and is it a resource or a policy.
 3. Skill `systems-thinking`: close and sign the loops; leave an open chain open.
 4. Skill `control-loop` on each balancing loop.

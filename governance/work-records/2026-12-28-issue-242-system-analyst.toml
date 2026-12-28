@@ -1,9 +1,9 @@
 record_version = 1
 title = "Issue #242, Phase A: a role that reads the reviewed evidence as one delivery system"
 primary_flow = "Governance change procedure (AGENTS.md): a new role, a new skill, additions to two skills, a workflow step, one paragraph of governance/hypothesis-evaluation.md, the system-model template, and the architecture document that describes them; no AGENTS.md rule, gate, source state, verdict or matrix row changes"
-human_decision = "On 2026-12-27 (10:29 UTC) the maintainer approved the scope of issue #242. On 2026-12-28 (15:15 UTC) the maintainer agreed to the order in which this phase runs while #236 is open, and at 16:28 UTC answered the request to approve the design and both exact rule texts with 'Ок' and asked that the architecture description go into the document the repository already has. Recorded in issue #242 (comments 8118111439, 8155152368 and 8157043119)."
-# Records: governance/reviews/issue-242-2026-12-28-system-analyst-implementation.md, -review-1.md (Corrections required), -review-2.md and -review-3.md (Confirmed), -review-4.md (Unresolved disagreement).
-independent_review = "Unresolved disagreement"
+human_decision = "On 2026-12-27 (10:29 UTC) the maintainer approved the scope of issue #242. On 2026-12-28 (15:15 UTC) the maintainer agreed to the order in which this phase runs while #236 is open, and at 16:28 UTC answered the request to approve the design and both exact rule texts with 'Ок' and asked that the architecture description go into the document the repository already has. One departure from that design, that the analyst may open a registered original to check a doubt, awaits the maintainer's confirmation with the merge. Recorded in issue #242 (comments 8118111439, 8155152368 and 8157043119)."
+# Records: governance/reviews/issue-242-2026-12-28-system-analyst-implementation.md, -review-1.md (Corrections required), -review-2.md and -review-3.md (Confirmed), -review-4.md (Unresolved disagreement) and -review-5.md (Confirmed).
+independent_review = "Confirmed"
 
 [changelog]
 decision = "Updated"
