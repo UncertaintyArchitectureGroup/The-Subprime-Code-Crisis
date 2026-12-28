@@ -1312,10 +1312,10 @@ Appraises v4. Marks that differ by named result are given per result.
     a month is not seen;
   - developer-level results from the baseline model (Table I: monthly PRs, average PR
     size, average review time and comments, revert and merge rates; merged PRs, footnote
-    6; Tables II and III; the wider count of AI use, +0.410, Suppl. D-B; Tables X to XII,
-    adoption column and values at April 2026 usage): Minor concern. Shared change is
-    handled only by one post-mandate term, not by month effects; no pre-adoption test is
-    printed for size, review time, comments, merge, revert, PR types or working time; and
+    6; Tables II and III, the residual mandate term of Table II apart (next bullet); the
+    wider count of AI use, +0.410, Suppl. D-B; Tables X to XII, adoption column and values
+    at April 2026 usage): Minor concern. Shared change is handled only by one post-mandate
+    term, not by month effects; no pre-adoption test is printed for size, review time, comments, merge, revert, PR types or working time; and
     with month effects no difference is detected at 5% in lines per PR (+0.11, p < 0.10;
     Table X). For newer against older repositories "we cannot fully separate code age from
     technology" (p. 8);
@@ -1409,8 +1409,9 @@ Appraises v4. Marks that differ by named result are given per result.
     but for the values in the next bullet: Minor concern. Significance marks or
     p-values only in the tables; the event-study figures show 95% bands (Figure 5 for
     the tiers). No interval is given for 1.46×; its two terms each have p < 0.05, so it
-    keeps this mark, as do totals built from marked terms. A coefficient left unmarked in
-    a table that marks significance is a tested result and keeps it too;
+    keeps this mark, as do totals built from tested terms, marked or not (+0.59, +0.54).
+    A coefficient left unmarked in a table that marks significance is a tested result and
+    keeps it too;
   - values of these models that the paper prints without a significance mark, a p-value,
     an interval or a band: Major concern. They are the values at April 2026 usage in
     Tables X to XII (for example +0.81 for lines per developer-month, 2.1× for feature
@@ -1434,7 +1435,7 @@ Appraises v4. Marks that differ by named result are given per result.
 - Grey literature only: Not applicable.
 - Design class and number of major concerns, per named result (strength itself is
   derived per hypothesis, with fit, beside each matrix row):
-  - the results of the within-developer models, but for the next bullet and the two
+  - the results of the within-developer models, but for the next two bullets and the two
     throughput results on adopters only: quasi-experimental; none; one (measurement) where
     merge and revert rates are read as measures of quality; and one (precision) for the
     values without a measure of uncertainty that the precision item lists;

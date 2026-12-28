@@ -447,8 +447,11 @@ A session on `claude-sonnet-5-6` read the head `13611ec`, with `main` merged in,
 2026-12-28 as the confirming review
 ([report](issue-236-2026-12-28-hum3-briefs-review-2.md)). The outcome is `Corrections
 required`: one material finding (M1), which is a false count in this record, and five
-non-material points (N1 to N5). It found no mark, label, row, state or entry of the two
-pre-registration records wrong, and did not confirm the state `Verified` for that head.
+non-material points (N1 to N5). Its material finding touches no brief, mark, label or
+row. Among the non-material points, N2 found the mark and class of one result wrong (the
+residual mandate term of Table II), and N5 a quotation in the brief of P-2026-12 and in
+one entry of the occurrence pre-registration record. It found no matrix row or label and
+no proposed state wrong, and did not confirm the state `Verified` for that head.
 This is the second `Corrections required` on this change, so under the round limit what
 remains goes to the maintainer. The author holds that all six points are right and
 proposed to correct them and to have only the corrected lines read again. The maintainer
@@ -467,11 +470,30 @@ been written on the branch before the answer; review 3 was started after it.
 | N4: four matrices or five | HUM-3 card (*Next*), `state.toml`, *Next* below | The sentence around the reviewer's words is fitted: "with four remedy parts without a row" |
 | N5: a quotation that breaks at a line end | The brief of P-2026-12; the occurrence record | None |
 
+## Independent review 3
+
+A new session on `claude-sonnet-5-6` read the corrections made after review 2, at the head
+`7c4f8cf`, on 2026-12-28 ([report](issue-236-2026-12-28-hum3-briefs-review-3.md)). The
+outcome is `Corrections required`: one material finding (M1), a false sentence of this
+record on what review 2 had found, and four non-material points (N1 to N4). It found all
+six points of review 2 applied and no defect in the marks of the briefs that would mislead
+a labeller, and did not confirm the state `Verified` for that head. Under the round limit
+this goes to the maintainer again. The author holds that all five points are right; they
+are corrected on the branch, and nothing has read these corrections yet.
+
+| Finding | Where it is applied | Difference from the reviewer's words |
+| --- | --- | --- |
+| M1: what review 2 found | *Independent review 2*, first paragraph | None |
+| N1: Table II listed whole under `Minor concern` | The brief of P-2026-12, confounding item | None |
+| N2: which bullets are apart | The same brief, class and count item | None |
+| N3: totals that hold an unmarked term | The same brief, precision item | None |
+| N4: an outdated step | *Next*, point 1 | The review is not numbered there and its report not named, because which review confirms is not known yet |
+
 ## Next
 
-1. The confirming review reads the head with `main` merged in, and its record covers both
-   sources. The dates in the head are 2026-12-28; if the review ends on a later day, they
-   are changed and the review is repeated.
+1. A confirming review reads the head with `main` merged in, and its record covers both
+   sources. The dates in the head are 2026-12-28; if that review ends on a later day, they
+   are changed first, because the head must carry the day on which the review ends.
 2. After a `Confirmed` review one record-only commit follows (the review record, the
    work record's `independent_review`, RI), and the pull request.
 3. The next part of step 4, after the maintainer's answer on the four proposed texts and

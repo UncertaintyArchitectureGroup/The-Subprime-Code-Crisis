@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "cef50c9d2eeb1b20ac094257b7b9db43f72cb733326c43f2d0b7186ca3ae3756",
+    "digest": "5ad68cb5e58a5b0de9c9ab53e62192da8527637324e1d63f242978e898456b5b",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -642,7 +642,7 @@
       {
         "path": "evidence/primary/2026-he-enterprise-2x-mandate.md",
         "identity_mode": "content",
-        "sha256": "52dfd1ad03e9ec0b4357209fceda4d6029b2f2b7e98e9cae5e171d5757de2145"
+        "sha256": "85a5078fac55820634517b3eb1034c5457478f3d2ac31801de53ad66b4c2d9e0"
       },
       {
         "path": "evidence/primary/2026-hill-specification-artifacts-defects.md",
@@ -852,7 +852,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "39356a4e8a2d91ccba8ee51cd03d68b8c5c86cfcb37be077fdef5c823ce19d7f"
+        "sha256": "377ea61a3a175ab4cb165d2989835743ec8720d36afe383dbcc9d793d72587f0"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -2660,9 +2660,14 @@
         "sha256": "06b15520b544ac21387a4a09b670d0a36f2d96b9947c666a3923f18beaf5980c"
       },
       {
+        "path": "governance/reviews/issue-236-2026-12-28-hum3-briefs-review-3.md",
+        "identity_mode": "content",
+        "sha256": "66e46ff91c84d574635b8c20270d4dd19f69307050d00ab6cd8d65bdb131585f"
+      },
+      {
         "path": "governance/reviews/issue-236-2026-12-28-hum3-step-4-preparation-implementation.md",
         "identity_mode": "content",
-        "sha256": "feb8307345e53bbb2223eb6b894dd0b4427f8fc397c14c614346ac4e9b47a352"
+        "sha256": "941d2902faf9b6c904bbc2d31e5439365cb143165f84e36fd34a9ec79b1ea65f"
       },
       {
         "path": "governance/reviews/issue-246-2026-12-28-review-preparer-implementation.md",
@@ -3537,7 +3542,7 @@
       {
         "path": "governance/work-records/2026-12-28-issue-236-hum3-step-4-preparation.toml",
         "identity_mode": "content",
-        "sha256": "ab365ac05f77285a1d6835251a557480a2fa3dda0455847c1c639272c4690f59"
+        "sha256": "f634c70961f0d6c3f63ec492db8a951d78155577c4ed3f9b743cc15a39486927"
       },
       {
         "path": "governance/work-records/2026-12-28-issue-246-review-preparer.toml",
@@ -9773,6 +9778,13 @@
     {
       "path": "governance/reviews/issue-236-2026-12-28-hum3-briefs-review-2.md",
       "title": "Issue #236, step 4 (first part): independent review 2, the confirming review — P-2026-12, P-2026-13 and the two HUM-3 pre-registration records",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-28-hum3-briefs-review-3.md",
+      "title": "Issue #236, step 4 (first part): independent review 3, the corrections after review 2 — P-2026-12, P-2026-13 and the two HUM-3 pre-registration records",
       "instructions": [
         "AGENTS.md"
       ]
