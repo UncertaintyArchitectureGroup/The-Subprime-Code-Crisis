@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "ea0aa02127cb98c18ef98e4a8641336f407d54651ca93b5a7825ef3e5dcf4d70",
+    "digest": "1f4ea7e589e1dd6a83054f250f5e5475987c10bc730299496b8cc71e0b66fe51",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -182,7 +182,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "3683c73f66d4c6b57c1d4cfd7faac712a4bff7076635a01e38e8ff96c62a53ab"
+        "sha256": "e397b2d6227a942551f9bc06797d436012d76c0822b928a47da3581c859045c5"
       },
       {
         "path": "CITATION.cff",
@@ -617,7 +617,7 @@
       {
         "path": "evidence/primary/2026-chen-stratton-firm-production.md",
         "identity_mode": "content",
-        "sha256": "9e3373df78cb4ae6ca8481c9afee42be1c4d744420e70c593e8b65a529b61c0d"
+        "sha256": "c4e75155c6b07ccf477c6aa2f8a5f76d197723d4580d819c8719f336cd9928e1"
       },
       {
         "path": "evidence/primary/2026-crupi-manual-vs-automated-review.md",
@@ -652,7 +652,7 @@
       {
         "path": "evidence/primary/2026-he-enterprise-2x-mandate.md",
         "identity_mode": "content",
-        "sha256": "a8c2e7a056f08829c57fa83e8d678d065c8e069a02a87b46d440499bbaa2acbd"
+        "sha256": "32c9f0f4688aa4e3104bf256376e4fe32aeab9615396596b9cc2750b596ec45c"
       },
       {
         "path": "evidence/primary/2026-hill-specification-artifacts-defects.md",
@@ -662,7 +662,7 @@
       {
         "path": "evidence/primary/2026-kaufman-llm-assertion-judgment.md",
         "identity_mode": "content",
-        "sha256": "6f8d4f2a3e1a6fa1393729d606dba1609ada91b349c842ccd962277e25b8e43c"
+        "sha256": "9fcfbde684c2b24640c8cec2118872d7f98b9d734f09d590810706bc01302af3"
       },
       {
         "path": "evidence/primary/2026-khojah-same-scrutiny-more-time.md",
@@ -862,7 +862,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "85720776d35150097f2e924b706ff7c96a8757e16bea2d102385c4d2f70efead"
+        "sha256": "d292d99f02a952709359a5595903aa48a56af856ebb6db013a693201a2c9989b"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -2692,7 +2692,7 @@
       {
         "path": "governance/reviews/issue-236-2026-12-28-hum3-labelling-implementation.md",
         "identity_mode": "content",
-        "sha256": "65977f73138a62da4d53ed574c3ba0e582904a37727b5ee227b2312dae720844"
+        "sha256": "f813f730b8e3fc5c6f89f905804613d1f2d522bea92983d112e54c08ff34a64f"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-28-hum3-labelling-mechanism.md",
@@ -2720,9 +2720,19 @@
         "sha256": "afc049271696bc0fdbe06e17ebc6c9d8aa8601b10e77aa468872cd2c19df1889"
       },
       {
+        "path": "governance/reviews/issue-236-2026-12-28-hum3-labelling-review-1-part-a.md",
+        "identity_mode": "content",
+        "sha256": "54fbd2dff73dc2312d69cc1d59d632765c8f0fd476d0ab2343974d3d5a2a36f7"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-28-hum3-labelling-review-1-part-b.md",
+        "identity_mode": "content",
+        "sha256": "59e7fec1f493bd0f5396b7dd6220d3f10ac81dab08988ffa3df31d7d0b1b0c89"
+      },
+      {
         "path": "governance/reviews/issue-236-2026-12-28-hum3-labelling.md",
         "identity_mode": "content",
-        "sha256": "5fafb635a90df18be060d5c274e17b730fbc99ee7c0f81fa4e40c9d70c5681e9"
+        "sha256": "67bf8a1661f4da7131abab87756a5604d53041796950f0e4065226a7bcc318d9"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-28-hum3-step-4-preparation-implementation.md",
@@ -3682,7 +3692,7 @@
       {
         "path": "governance/work-records/2026-12-28-issue-236-hum3-labelling.toml",
         "identity_mode": "content",
-        "sha256": "3c59f07b3b3391a9824affa24b1fe1d0fd9411c74554a40cd6bfbf18a88d233d"
+        "sha256": "c6adfd75373f59d8f2b29d164584265b93992e04228f2c8675e3a497b4b8f830"
       },
       {
         "path": "governance/work-records/2026-12-28-issue-236-hum3-step-4-preparation.toml",
@@ -3762,7 +3772,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "0db700d82b6acfe675ce01a90a6630f9f3ba4328a295a9bd76756a9bf4b306f6"
+        "sha256": "e5929cf4538b1ce4ea1323521d74561b7bdf5220882ba6afd516d264d9a00181"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -4037,7 +4047,7 @@
       {
         "path": "research/hypotheses/HUM-3/card.md",
         "identity_mode": "content",
-        "sha256": "07b0f6689ad0b58c672be1c3f50026ed169bc1dbf0460057c718a9d0ea2fb945"
+        "sha256": "c20a1a1c95782cba63e449433af2fa6bcb33e2487e9e04c16a4831fd33ab0202"
       },
       {
         "path": "research/hypotheses/HUM-3/matrix-mechanism.md",
@@ -4332,7 +4342,7 @@
       {
         "path": "research/hypotheses/register.md",
         "identity_mode": "content",
-        "sha256": "2050e0daa49ada8dad5afaaaaea2e1a4ec834fb0ff9049ffeb5aa20e0d943a52"
+        "sha256": "ca98e07327df46bf1c1e03950ffcccdd3c64c192cd14ae14f99df93173b64eeb"
       },
       {
         "path": "research/models.yaml",
@@ -10027,6 +10037,20 @@
     {
       "path": "governance/reviews/issue-236-2026-12-28-hum3-labelling-remedy.md",
       "title": "Issue #236 (step 4): HUM-3 remedy, the two labelling reports and the task text (2026-12-28)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-28-hum3-labelling-review-1-part-a.md",
+      "title": "Issue #236, HUM-3 labelled again: independent review 1, part A",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-28-hum3-labelling-review-1-part-b.md",
+      "title": "Issue #236, HUM-3 labelled again: independent review 1, part B",
       "instructions": [
         "AGENTS.md"
       ]

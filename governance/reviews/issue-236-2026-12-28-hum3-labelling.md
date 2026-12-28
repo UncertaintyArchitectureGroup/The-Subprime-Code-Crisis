@@ -34,7 +34,7 @@ The columns on favouring rows use section 3 of each report, where a labeller say
 
 | Row | Label until now | Label now | Given by | Named results |
 | --- | --- | --- | --- | --- |
-| P-2026-04, premise | `Consistent` (`neighbour, ALT-3, ALT-5`) | `Not informative` (`mixed-results`) | tie-break (B) | Merge time +1.99 days after agent adoption (Fig. 7A) and pull requests opened +1.73 per worker (Fig. 3F); merge time −30.0% and −24.3% (App. Fig. A21), −22.5% and −25.4% (App. Fig. A27) in subgroups after assistant adoption |
+| P-2026-04, premise | `Consistent` (`neighbour, ALT-3, ALT-5`) | `Not informative` (`mixed-results`) | tie-break (B), then resolved so | Each against firms that had not yet adopted: merge time +1.99 days after agent adoption (Fig. 7A) and pull requests opened +1.73 per worker (Fig. 3F); merge time −30.0% and −24.3% (App. Fig. A21), −22.5% and −25.4% (App. Fig. A27) in subgroups after assistant adoption |
 | P-2026-34, premise | `Not informative` (`mixed-results`) | `Weakens` | both | Commits per repository-month 19.2 to 7.7 (§IV-B1) |
 | P-2026-41, premise | `Not informative` (`no-exposure`) | `Not informative` (`no-measure`) | both | No measure of the outcome or of a named neighbour |
 | P-2026-12, mechanism | `Not informative` (`no-exposure`) | `Consistent` (`ALT-1, ALT-5, REV-1`) | both | Any human review 89% to 68% of pull requests, automated review about 19% to about 84% (§IV-C, p. 9); load per reviewer about 2.0× |
@@ -45,7 +45,7 @@ The columns on favouring rows use section 3 of each report, where a labeller say
 
 "Label until now" for the remedy rows is their label in the single remedy matrix, which the approved division replaces. All other rows keep direction and reason. The rows of the remedy that keep `Weakens` now rest on both labellers; on 2026-12-26 five of them rested on one.
 
-**Rows that the independent reviewer has to confirm** (*After a rule change*): P-2026-13, which leaves `Weakens`, and P-2026-12 in the mechanism, which moves to `Consistent`.
+**Rows that the independent reviewer has to confirm** (*After a rule change*): P-2026-13, which leaves `Weakens`, and P-2026-12 in the mechanism, which moves to `Consistent`. Both are confirmed (*Resolutions*, below).
 
 ## Where the labellers differ
 
@@ -61,6 +61,23 @@ The tie-break of *Re-labelling an existing matrix* gives the label until the ind
 For `outside-population` labeller A quotes the brief: "The study does not say which side used GPT. It is therefore neither a study of AI-written code arriving at reviewers nor a study of a tool given to reviewers." The condition not stated is "receivers of AI-assisted output who are given an AI tool for their own role".
 
 If a review resolves P-2026-14 or P-2026-38 as `Consistent`, the row changes direction and is rated for strength (E6) before the matrix changes.
+
+### Resolutions
+
+By [independent review 1, part A](issue-236-2026-12-28-hum3-labelling-review-1-part-a.md) (`claude-sonnet-5-6`, 2026-12-28). It gives the rule sentence for each.
+
+| Row | Resolution | What it rests on |
+| --- | --- | --- |
+| P-2026-13, prose | Confirmed: `Not informative` (`null-imprecise`) | No other label is open under the text |
+| P-2026-12, mechanism | Confirmed: `Consistent` (`ALT-1, ALT-5, REV-1`) | A reading that the text "allows but does not force"; `no-exposure` is open too, because the checking time is not measured |
+| P-2026-04, premise | Resolved: `Not informative` (`mixed-results`) | A detected subgroup result against is not set aside by a favourable pooled estimate. The original could not be opened; the intervals are those of the brief |
+| P-2026-38, mechanism | Resolved: `Not informative` (`no-exposure`) | No volume by condition is printed |
+| P-2026-14, mechanism | Not decided by the rule text; the tie-break stands | Whether an author's own longer file is "volume per receiver against the checking time" is not stated. For the maintainer |
+| P-2026-37, AI tools, code | Not decided by the rule text; the code stands | Whether pooled use of the tool by either side measures "an AI tool for the receiving role" is not stated. For the maintainer |
+
+No resolution changes the label that a matrix carries, so no further strength rating is needed.
+
+**A third reading before the labels were seen.** The reviewer first gave its own direction for eleven rows: the eight whose label changed and three of those on which the labellers differ. It agreed with the matrix on five. Of the other six it gave up four on finding a result or a rule it had missed (P-2026-04 in the premise; P-2026-12, P-2026-31 and P-2026-37 in the part on AI tools), accepted one on the reading that commits per repository stand for output per author (P-2026-34), and left one undecided (P-2026-14). These are the hardest rows and not a sample; still, a careful reader who works alone does not arrive at these labels at once.
 
 ## The occurrence row with the direct measure
 
@@ -87,7 +104,7 @@ Both labellers also answered for the inset of Figure 7, a neighbour result in th
 1. **The labellers could still see something of earlier judgments.** Section 5 of each report lists the places. Among them: interpretation sections of briefs that say how a source relates to a part of HUM-3; the statement that the E3 cap applies to a source, which bears on strength; the record's list of which rows go to which remedy part and that they had been labelled in two rounds; and, in the occurrence record, that a rule once showed this part with the verdict `Provisional support`. No report says that a label was seen for a row it was labelling.
 2. **What the removal cost.** Three facts of sources stood only or mostly in removed passages and were not before the labellers: in P-2026-40 that the authors' pipeline runs in less than a minute for each 100 lines of code (§6.2); in P-2026-41 that reviewers mostly commented on the places that the provided review had commented on (p. 7); and part of the split of reviewers in P-2026-35 (p. 4). None is a result on an outcome or a named neighbour.
 3. **Two sentences of the pre-registration records.** One sentence of the record of the causal parts was removed, although it states no label, because it steers a reading: "Read as a place, the word alone would keep both studies out of this neighbour." One of the occurrence record, on what the card has to state about the AI-use indicator, was kept with a reason.
-4. **The labelling models had a part in the material.** `claude-opus-5-6` (labeller B) wrote or rewrote several of the briefs, among them P-2026-12 and P-2026-37 to P-2026-42, filed the entry on the division of the remedy part, wrote the other entries of 2026-12-28 in both records and the present rule wording, and is the calling session's model. `claude-sonnet-5-6` (labeller A) reviewed several of these briefs in other sessions. All models are of the Claude family; this is not a model-diversity check.
+4. **The labelling models had a part in the material.** `claude-opus-5-6` (labeller B) wrote or rewrote several of the briefs, among them P-2026-12 and P-2026-37 to P-2026-42, filed the entry on the division of the remedy part, wrote the other entries of 2026-12-28 in both records and the present rule wording, and is the calling session's model. `claude-sonnet-5-6` (labeller A) reviewed several of these briefs in other sessions, and other sessions of it are the independent reviewer of this change. All models are of the Claude family; this is not a model-diversity check.
 5. **One labeller looked outside its directory.** The report of labeller B on the mechanism says that it listed the file names in the directory of the task texts once and opened only its own task. The names show that parallel tasks exist, and no label.
 6. **The labels rest on briefs.** No original was opened. The subgroup intervals in P-2026-04 were read off plots by the brief's author.
 7. **Neighbours and parts are `post hoc`**, as each matrix says on its pre-registration line.
@@ -106,10 +123,12 @@ These are findings and not changes. No rule or field was changed after the label
 
 ## Questions for the maintainer
 
-None of them blocks this change, and none is needed to read the labels.
+None of them blocks this change, and none is needed to read the labels. The fourth and fifth come from the independent review.
 
 1. Should the mechanism keep an exposure with two terms? As registered, it is tested by no source we have, and P-2026-12 counts only on a lenient reading (findings 1 and 2).
 2. Should the rules say when a contrary result needs the registered comparator, or a comparison that isolates the exposure (finding 4)?
 3. Should the rules limit what one subgroup among many can do (finding 6)?
+4. Is the longer file that a person writes with AI a higher volume for that person as its receiver (P-2026-14 in the mechanism)? If yes, the row can become `Consistent` after a strength rating; the verdict stays `Open`.
+5. Does use of a tool by either side of a review, not told apart, measure a tool for the receiving role (P-2026-37)? Only the code of the row depends on it.
 
 The other gaps are for the next proposal of rule changes.

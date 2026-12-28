@@ -1722,6 +1722,8 @@ they are records, not uses.
   a false statement in the implementation record of the change; since applied; records
   [2](../../governance/reviews/issue-236-2026-12-28-hum3-briefs-review-2.md) and
   [3](../../governance/reviews/issue-236-2026-12-28-hum3-briefs-review-3.md).
+  Review 4 (head `f47ec27`, `claude-sonnet-5-6`) returned **Confirmed**
+  ([record](../../governance/reviews/issue-236-2026-12-28-hum3-briefs-review.md)).
   The record of the review on which the proposal rests is the one named in *Final
   verification proposal*.
 - *History: reviews of the text written from v3, all by Claude Fable 5.2

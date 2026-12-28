@@ -5,7 +5,7 @@ Author: `claude-opus-5-6` (session of #236, `hypothesis-steward` role). Date: 20
 ## Approval
 
 - Step 4 of [#236](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236) asks that every HUM-3 row be labelled again after the rule changes; *After a rule change* in `governance/hypothesis-evaluation.md` asks for the same.
-- On 2026-12-27 at 16:59 UTC the maintainer approved the division of the remedy part as proposed in [draft 3](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236#issuecomment-8125325449). Its text is in the pre-registration record since #248. Its section 8 names the changes that follow with the labelling: the card, the matrix files, the register lines and the lines of the briefs.
+- On 2026-12-27 at 16:59 UTC the maintainer approved the division of the remedy part as proposed in [draft 3](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236#issuecomment-8125325449). Its text is in the pre-registration record since #249. Its section 8 names the changes that follow with the labelling: the card, the matrix files, the register lines and the lines of the briefs.
 - No new approval is used, and no rule text is changed.
 
 ## What changed
@@ -19,7 +19,7 @@ Author: `claude-opus-5-6` (session of #236, `hypothesis-steward` role). Date: 20
 | `research/hypotheses/HUM-3/state.toml` | `next_action` |
 | `research/hypotheses/register.md` | The gap map (counts and the rows of the six remedy parts), one sentence of the history, and the list of what this change may have made stale in the system model |
 | `report/appendices/mechanism-hypotheses.md` | Built from the files above |
-| Fifteen briefs under `evidence/primary/` | The dated sentence on the labels of the source's HUM-3 rows, for each source whose label changed or whose row was in the remedy matrix. For P-2026-12 and P-2026-13 also the history of the reviews of #248 (point N3 of [its review 4](issue-236-2026-12-28-hum3-briefs-review.md)), and in P-2026-13 the new place of its row |
+| Fifteen briefs under `evidence/primary/` | The dated sentence on the labels of the source's HUM-3 rows, for each source whose label changed or whose row was in the remedy matrix. For P-2026-12 and P-2026-13 also the history of the reviews of #249 (point N3 of [its review 4](issue-236-2026-12-28-hum3-briefs-review.md)), and in P-2026-13 the new place of its row |
 | `governance/reviews/` | The [labelling record](issue-236-2026-12-28-hum3-labelling.md) with its six files, the [rating record](issue-236-2026-12-28-hum3-strength-rating.md) and this record |
 
 The labels, every changed row with its old and new label, the agreement and the limits are in the labelling record and are not repeated here.
@@ -37,13 +37,35 @@ The labels, every changed row with its old and new label, the agreement and the 
 
 ## What is not settled
 
-- Three rows on which the labellers differ, one reason code, and the two rows that have to be confirmed: for the independent reviewer (labelling record, *Where the labellers differ* and *Every row whose label changed*).
-- The findings on the method and the three questions for the maintainer in the labelling record. No rule is changed on their account here.
+- One row on which the labellers differ (P-2026-14, mechanism) and one reason code (P-2026-37, AI tools): review 1 found that the rule text does not decide them. Both are among the questions for the maintainer in the labelling record. The other rows on which they differ are resolved there, and the two that had to be confirmed are confirmed.
+- The findings on the method and the questions for the maintainer in the labelling record. No rule is changed on their account here.
+- **The brief of P-2026-07 leaves out a result.** Review 1 (A-N1) found that Table 2 of the original gives the recall of prompts without static analysis, 0.54 to 0.94, and that two of them pass the 90% the firm asks for while they remove about a quarter of the false alarms. By the reviewer no label changes, because a favourable result from a setting that the brief does not place does not make the row mixed. Adding a finding to the brief of a `Verified` source is a Flow D change with its own review, so it waits for the next change of that brief.
 - Small points of earlier reviews that touch other files wait for the next change of those files: `.claude/agents/strength-rater.md` and the summary templates (pointers to the duties approved on 2026-12-28), one comment of `tools/repository_validator/evidence_matrix.py`, and `tools/labelling_copies.py`. Point N6 of [review 2 of #251](issue-236-2026-12-28-rule-wording-review-2.md) is applied in `governance/memory.md`; its other points concern a merged record, which stays as it is.
 
 ## Independent review
 
-To be done by an `independent-reviewer` session on `claude-sonnet-5-6`, which did not write this change. That model was also labeller A and rater A, in other sessions. The work record gives the outcome.
+Review 1 (2026-12-28, head `8dde86b`) was done in two parts by two `independent-reviewer` sessions on `claude-sonnet-5-6`. That model did not write this change; it was also labeller A and rater A, in other sessions.
+
+- [Part A](issue-236-2026-12-28-hum3-labelling-review-1-part-a.md), the labels, strengths, originals and the labelling record: `Confirmed`, with three non-material points. It confirmed the two rows and resolved the differences as the labelling record says.
+- [Part B](issue-236-2026-12-28-hum3-labelling-review-1-part-b.md), the card, the register, the briefs, the records and the flow: `Corrections required`, with seven material findings in texts and none on a label, a strength, a count or a verdict.
+
+| Finding | What was done | Difference from the reviewer's words |
+| --- | --- | --- |
+| B-M1: P-2026-04 missing among the rows set aside | Added | None |
+| B-M2: who read P-2023-03 as against | Replaced | None |
+| B-M3: the rise in merge time is against firms that had not yet adopted | Replaced | "in the same comparison" added for the pull requests. The same comparison is now also named for the four subgroups, and in the labelling record's table |
+| B-M4: the reason given in the changelog for P-2026-13 | Replaced | None |
+| B-M5: #248 in place of #249 | Replaced in this record and in the pull request | None |
+| B-M6: the counts in the changelog without what must stand beside them | Replaced | None |
+| B-M7: P-2026-17 reports an F1 score, not a count | Replaced | "in finding defects in requirements" for "in finding seeded requirement defects", because the brief speaks of smells against a ground truth |
+| B-N1 to B-N4, B-N7 | Applied | None |
+| B-N5: the changelog for a reader who does not know the codes | One sentence added | `Open` and `Weak` are explained in other words, since strength belongs to a result and not to a source |
+| B-N6: review 4 in the histories of two briefs | Added, with its head and model | None |
+| A-N1: the brief of P-2026-07 | Not applied here (*What is not settled*) | — |
+| A-N2: the resolutions in the labelling record | Added, as a table with the reasons | The reviewer's own first reading of eleven rows is reported too |
+| A-N3: which techniques of P-2026-07 the recall is about | Applied | None |
+
+The corrections go to a new session on the same model. The work record gives the outcome.
 
 ## Next
 

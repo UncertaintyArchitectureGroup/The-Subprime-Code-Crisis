@@ -990,7 +990,7 @@ or data collection is planned.
 | HUM-3 (premise: volume per receiver) | New content per receiving person and period at a handoff (measured only as pull requests per reviewer and pull-request size in one firm) | Open | Open | Not assessed | — | — | 0 | None available | Content per receiver measured against a comparator at more than one handoff; stable or lower volume per receiver under measured AI use would weaken it |
 | HUM-3 (mechanism: comprehension as the binding limit, and its consequences) | Waiting, checking depth, coverage and displaced work scaled to volume per receiver, then later understanding and detection | Open | Open | Not assessed | — | — | 0 | None available | Active checking time and later understanding measured against volume per receiver; preserved understanding and detection at higher volume without more waiting or checking time would weaken it |
 | HUM-3 (remedy: AI tools for the receiving role) | Intake time with later understanding or detection and total effort, with an AI tool for the receiving role | Open | Open | Not assessed | — | — | 0 | None available | An AI tool for the receiver compared with the unchanged AI-assisted workflow, with displaced costs counted |
-| HUM-3 (remedy: AI-written prose that cannot be checked against the artifact, no benefit predicted) | A benefit from the prose, or where verification goes when prose is given; no benefit is predicted | Open | Open | Not assessed | — | — | 0 | None available | Time or gaze on the artifact and on the prose, against a condition without prose |
+| HUM-3 (remedy: AI-written prose that cannot be checked against the artifact, no benefit predicted) | A benefit from the prose, or where verification goes when prose is given; no benefit is predicted | Open | Open | Not assessed | — | — | 0 | None available | A demonstrated benefit from the prose, or time or gaze on the artifact and on the prose, against a condition without prose |
 
 ### Occurrence, not cause — comprehension asymmetry (cross-cutting card)
 
@@ -1018,15 +1018,16 @@ included. The `Consistent` rows are blocked by neighbour, ALT-3 and ALT-5
 (remedy, AI tools). One row of each remedy part with rows is null
 (`null-imprecise`) and is counted under `Not informative` in the table; no
 other row is null. All eleven `Weakens` rows are `Weak`. A `Consistent` row
-leaves that label only when each of its blocking reasons is removed by
-evidence the brief records. For neighbour, that is a measure of the outcome
-itself (second column); for ALT-3, a rise in content per receiver with task
-mix, scope and counting unchanged; for ALT-5, a comparison in which adopters do
-not select themselves and no change in staffing or review policy coincides; for
-ALT-1, thinner human checking where existing practice, spare capacity or
-automated checks are shown not to absorb the volume, seen in lower later
-understanding or detection; for REV-1, a response that follows the content per
-reviewer at an equal count of changes; for ALT-6b, a comparison with the
+leaves that label only when each of its blocking reasons is removed by evidence
+the brief records. For neighbour, that is a measure of the outcome itself
+(second column); for ALT-3, a rise in content per receiver with task mix, scope
+and counting unchanged; for ALT-5, a comparison in which adopters do not select
+themselves and no change in staffing or review policy coincides; for ALT-1,
+thinner human checking where existing practice, spare capacity or automated
+checks are shown not to absorb the volume, seen in lower later understanding or
+detection; for REV-1, a response that follows the content per reviewer at an
+equal count of changes, which separates the two only once REV-1 specifies
+whether its demand counts changes or content; for ALT-6b, a comparison with the
 unchanged AI-assisted workflow that counts the remedy's cost and the work it
 displaces.
 

@@ -885,18 +885,18 @@ again, under the rules as they stand at `6a3cace`. Two labellers on two models
 (`claude-sonnet-5-6` and `claude-opus-5-6`), neither of which wrote the rows,
 worked from copies of the briefs and of the two pre-registration records from
 which a script had removed the statements of earlier labels
-([record](../../governance/reviews/issue-236-2026-12-28-hum3-labelling.md)). They
-gave the same direction to 59 of 62 rows: 12 of 13 in the premise, 21 of 23 in
-the mechanism, 10 of 10 and 3 of 3 in the two remedy parts, and 13 of 13 in the
-occurrence part. Where they differ, the rule's tie-break gives the label, until
-the independent reviewer or the maintainer resolves it; the record names who
-resolved each row. The thirteen remedy rows, which stand in new matrices, and
-the three premise and mechanism rows whose direction changed were rated for
-strength by two raters, blind, and every rating is `Weak`
-([rating record](../../governance/reviews/issue-236-2026-12-28-hum3-strength-rating.md)).
-No verdict changed, and no original was read. The labels in the dated
-paragraphs above and below are those of their dates; the matrices hold the
-current ones.
+([record](../../governance/reviews/issue-236-2026-12-28-hum3-labelling.md)).
+They gave the same direction to 59 of 62 rows: 12 of 13 in the premise, 21 of 23
+in the mechanism, 10 of 10 and 3 of 3 in the two remedy parts, and 13 of 13 in
+the occurrence part. Where they differ, the rule's tie-break gives the label,
+until the independent reviewer or the maintainer resolves it; the record names
+each such row, the label each labeller gave and how it was resolved. The
+thirteen remedy rows, which stand in new matrices, and the three premise and
+mechanism rows whose direction changed were rated for strength by two raters,
+blind, and every rating is `Weak` ([rating
+record](../../governance/reviews/issue-236-2026-12-28-hum3-strength-rating.md)).
+No verdict changed, and no original was read. The labels in the dated paragraphs
+above and below are those of their dates; the matrices hold the current ones.
 
 - *Premise.* The premise is `Open`. Of 13 sources, 4 report results consistent
   with it, each on a neighbour of the outcome and each also predicted by ALT-3
@@ -911,17 +911,20 @@ current ones.
   detects counts, and a rise counts only if all of them detect it. Commits per
   repository stand here for output per author, because the median repository has
   one committing contributor. P-2026-04 was consistent and is now mixed
-  (`mixed-results`), by the tie-break. After firms adopted agents, the time from
-  submission to merge rose by 1.99 days and pull requests opened per worker by
-  1.73 a month. After firms adopted assistants, that time fell in four of the
-  subgroups the source shows: by 30.0% in the least active tercile of workers,
-  by 24.3% in the software area "other technical", and by 22.5% and 25.4% in the
-  middle terciles of firms by repositories and by branches. The plotted
-  intervals of these four exclude zero; the estimate over all assistant adopters
-  (−0.44 days, standard error 0.35) does not. The labeller who gave `Consistent`
-  did not name these subgroups. P-2026-41 is still not informative, now because
-  it has no measure of the outcome (`no-measure`), which comes first in the
-  order of the codes.
+  (`mixed-results`), by the tie-break and by the independent reviewer's
+  resolution. After firms adopted agents, the time from submission to merge rose
+  by 1.99 days relative to firms that had not yet adopted them (the adopters'
+  own mean did not rise: 2.49 to 2.36 days, untested), and pull requests opened
+  per worker rose by 1.73 a month in the same comparison. After firms adopted
+  assistants, that time fell, again relative to firms that had not yet adopted
+  them, in four of the subgroups the source shows: by 30.0% in the least active
+  tercile of workers, by 24.3% in the software area "other technical", and by
+  22.5% and 25.4% in the middle terciles of firms by repositories and by
+  branches. The plotted intervals of these four exclude zero; the estimate over
+  all assistant adopters (−0.44 days, standard error 0.35) does not. The
+  labeller who gave `Consistent` did not name these subgroups. P-2026-41 is
+  still not informative, now because it has no measure of the outcome
+  (`no-measure`), which comes first in the order of the codes.
 - *Mechanism.* The mechanism is `Open`. Of 23 sources, 1 reports a result
   consistent with it (P-2026-12), which ALT-1, ALT-5 and REV-1 also predict;
   none is against it, none is null and 22 are not informative. In all 22 the
@@ -938,30 +941,37 @@ current ones.
   the mechanism from its rivals: automated review replaced part of human review
   (ALT-1), the mandate, the tools and the review bots came together (ALT-5), and
   the load is a count of changes and not their content (REV-1). For P-2026-14
-  and P-2026-38 one labeller gave `Consistent` (`neighbour, HUM-1`) and the other
-  `Not informative` (`no-exposure`); the second label stands by the tie-break.
+  and P-2026-38 one labeller gave `Consistent` (`neighbour, HUM-1`) and the
+  other `Not informative` (`no-exposure`). The second label stands: for
+  P-2026-38 the independent reviewer resolved it so, because no volume by
+  condition is printed; for P-2026-14 the reviewer found that the rule text does
+  not decide, so the tie-break stands and the question is with the maintainer.
   P-2026-40 is still not informative, now with the code `no-exposure`.
 - *Rows set aside because the exposure is not measured, whose result goes
-  against the prediction.* In the mechanism: P-2025-02 (every issue was faster to
-  score than to complete), P-2026-37 (pull requests with GPT in the conversation
-  merged sooner and got a first response sooner) and P-2026-32 (review turnaround
-  fell within reviewers; against controls no fall is detected). In part, beside
-  results in the predicted direction: P-2026-16, P-2026-31, P-2026-33. By one
-  labeller's reading also P-2023-03 (a subgroup with more prior knowledge did
-  better with the code generator), and by the other's P-2026-36 (more fixation
-  time on code labelled as AI-written) and P-2026-40 (more correct answers with
-  the AI pipeline's comments). In the premise, in part: P-2025-03 (fewer commits
-  by the most active contributors) and P-2026-31 (smaller human pull requests).
-  In the remedy parts, none: the one such row, P-2026-37, has a favourable
-  result. No brief says that the exposure was looked for and found absent; in
-  P-2026-36 and P-2026-41 the volume per reviewer was fixed by design.
+  against the prediction.* In the mechanism: P-2025-02 (every issue was faster
+  to score than to complete), P-2026-37 (pull requests with GPT in the
+  conversation merged sooner and got a first response sooner) and P-2026-32
+  (review turnaround fell within reviewers; against controls no fall is
+  detected). In part, beside results in the predicted direction: P-2026-04
+  (after firms adopted assistants, merge time fell in the four subgroups named
+  under the premise, above), P-2026-16, P-2026-31, P-2026-33. Both labellers
+  also read a subgroup of P-2023-03 as against (learners with more prior
+  knowledge did better with the code generator). By one labeller's reading the
+  same holds for P-2026-36 (more fixation time on code labelled as AI-written)
+  and P-2026-40 (more correct answers with the AI pipeline's comments). In the
+  premise, in part: P-2025-03 (fewer commits by the most active contributors)
+  and P-2026-31 (smaller human pull requests). In the remedy parts, none: the
+  one such row, P-2026-37, has a favourable result. No brief says that the
+  exposure was looked for and found absent; in P-2026-36 and P-2026-41 the
+  volume per reviewer was fixed by design.
 - *Remedy: AI tools for the receiving role.* This part is `Open`. Of 10 sources,
   1 reports a result consistent with it, on a neighbour and also predicted by
   ALT-6b (P-2026-33); 7 are against it, all `Weak` (P-2026-12, P-2024-03,
   P-2026-08, P-2026-17, P-2026-07, P-2026-31, P-2026-42), 1 is null (P-2026-41)
-  and 1 is not informative (P-2026-37). Both labellers gave these ten directions.
-  Because the seven are `Weak`, they do not grade the part. Three of them
-  (P-2024-03, P-2026-17, P-2026-07) stood on one labeller's reading until now.
+  and 1 is not informative (P-2026-37). Both labellers gave these ten
+  directions. Because the seven are `Weak`, they do not grade the part. Three of
+  them (P-2024-03, P-2026-17, P-2026-07) stood on one labeller's reading until
+  now.
 - *Remedy: AI tools, what changed.* P-2026-31 was mixed and is now against. Bot
   pull requests that the AI reviewer reviewed merged later than those it did not
   (hazard ratio 0.785); human ones merged sooner (1.042), but contributors' use
@@ -975,21 +985,23 @@ current ones.
   "anything about a remedy" among what the source does not establish.
 - *Remedy: AI tools, what the seven rows do and do not say.* They report slower
   closure (P-2024-03, P-2026-12, P-2026-31), more time on the review page
-  (P-2026-42), fewer seeded defects found (P-2026-17), recall below the level
-  the firm asks for (P-2026-07) and little agreement with human reviewers
+  (P-2026-42), a lower F1 score in finding defects in requirements, with
+  overlapping intervals (P-2026-17), recall of the hybrid techniques below the
+  level the firm asks for (P-2026-07) and little agreement with human reviewers
   (P-2026-08). None measures intake time together with later understanding or
-  detection. The rules ask for a setting inside the hypothesis's population for a
-  favourable result and not for a contrary one, and of the seven only P-2026-12
-  has output that the brief places as AI-assisted. In P-2026-33 the source does
-  not separate the automated checks from the AI reviewer, and the diffs it
-  handled were selected as low-risk. P-2026-37 pools use of GPT by reviewers and
-  by contributors; for this row the labellers gave two codes (`no-exposure`,
-  `outside-population`), and the first in the order stands.
+  detection. The rules ask for a setting inside the hypothesis's population for
+  a favourable result and not for a contrary one, and of the seven only
+  P-2026-12 has output that the brief places as AI-assisted. In P-2026-33 the
+  source does not separate the automated checks from the AI reviewer, and the
+  diffs it handled were selected as low-risk. P-2026-37 pools use of GPT by
+  reviewers and by contributors; for this row the labellers gave two codes
+  (`no-exposure`, `outside-population`), and the first in the order stands; the
+  independent reviewer found that the rule text does not decide between them.
 - *Remedy: AI-written prose that cannot be checked against the artifact.* This
-  part is `Open`, and it predicts no benefit. Of 3 sources, none reports a result
-  consistent with it; 2 are against it, both `Weak` (P-2026-39, P-2026-40), 1 is
-  null (P-2026-13) and none is not informative in another way. No blocking
-  reason is named, because no row is consistent.
+  part is `Open`, and it predicts no benefit. Of 3 sources, none reports a
+  result consistent with it; 2 are against it, both `Weak` (P-2026-39,
+  P-2026-40), 1 is null (P-2026-13) and none is not informative in another way.
+  No blocking reason is named, because no row is consistent.
   - The two rows against are benefits. In P-2026-39 explanations placed beside
     the code brought 90.2% correct answers against 65.0% with a chat explainer.
     Both conditions had AI-written prose, so this does not show a benefit over
@@ -998,9 +1010,9 @@ current ones.
     said to be AI-written. Its difference from plain ChatGPT comments (68.4%) is
     one between two AI-written representations and is not read as a benefit.
   - P-2026-13 counts against the remedy as a practice. No gain in accuracy was
-    detected with comments against none (p > 0.1, no estimate printed), and mean
-    responses were longer with a comment (105.3 to 114.5 seconds against 94.3;
-    p = 0.022 for the comment condition as a whole). Accuracy with
+    detected with comments against none (p > 0.1, no estimate printed), and
+    estimated mean responses were longer with a comment (105.3 to 114.5 seconds
+    against 94.3; p = 0.022 for the comment condition as a whole). Accuracy with
     under-specified comments was 54.3%, against 62.7% with none, without a test
     of that pair; it was lower than with exact comments (p = 0.037), again two
     AI-written representations. A cost gives this part no direction, because the
@@ -1012,10 +1024,10 @@ current ones.
   both rounds gave it `Weakens`, and independent review 2 found that the rule
   text decided so; it wrote: "`Consistent` would need a measure of verification
   moving onto the summary, and the study records none." The row is now
-  `Not informative` (`null-imprecise`) for both labellers. The study is the same:
-  what changed is the division of the part, by which a cost or no gain from prose
-  gives no direction. That is a move toward the hypothesis. The maintainer
-  approved the division with this cost named.
+  `Not informative` (`null-imprecise`) for both labellers. The study is the
+  same: what changed is the division of the part, by which a cost or no gain
+  from prose gives no direction. That is a move toward the hypothesis. The
+  maintainer approved the division with this cost named.
 - *What is `post hoc` in the two remedy parts.* The entry was written after the
   results of all thirteen sources were known and after two rounds of labelling.
   It adds the division, the words "or comment", the test of what can be checked
@@ -1035,10 +1047,10 @@ current ones.
 - *Occurrence part.* Every direction and reason stands: this part is `Open`, and
   so are the causal parts. Of 13 sources, 1 reports a result consistent with the
   proposition, blocked by `denominator-undefined`, `definition-change`,
-  `sample-change` and `selective-reporting`; none is against it, none is null and
-  12 are not informative. The labelling record says for each of the four what the
-  brief now records and why that does not remove it. The size of the change named
-  on 2026-12-28 (one tenth) changed no label.
+  `sample-change` and `selective-reporting`; none is against it, none is null
+  and 12 are not informative. The labelling record says for each of the four
+  what the brief now records and why that does not remove it. The size of the
+  change named on 2026-12-28 (one tenth) changed no label.
 
 **Method fields, #177, 2026-12-17.**
 
