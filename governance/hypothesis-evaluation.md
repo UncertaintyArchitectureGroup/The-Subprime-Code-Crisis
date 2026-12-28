@@ -786,13 +786,21 @@ A card may carry one or more **occurrence parts** beside its causal parts
      pre-registration record is absent, not measured, or not shown to have
      risen over the comparison period in the source's setting;
      `outside-population` means a result on a named neighbour from a setting
-     the label does not name. Where a source has results on the symptom or a
-     named neighbour from a setting the label names, those results alone give
-     the row its direction and code, and the card reports the others beside the
-     verdict. A row whose only results on the symptom or a named neighbour are
-     neighbour results from settings the label does not name takes
-     `outside-population` where `mixed-results` or `null-imprecise` would also
-     fit; `no-measure`, `no-exposure` and `other-part` still come first.
+     the label does not name. For `no-exposure`, the indicator is shown to have
+     risen where the source reports it higher at the end of the comparison
+     period than at its start and, where the source tests that difference or
+     gives an interval for it, the rise is a detection as *Detections and
+     non-detections* in *Consistent and Not informative* reads one; a rise that
+     the source reports as not detected, as no difference or as negligible,
+     with or without a printed test, is not shown. Weak measurement of the
+     indicator is not by itself a reason for this code. Where a source has
+     results on the symptom or a named neighbour from a setting the label
+     names, those results alone give the row its direction and code, and the
+     card reports the others beside the verdict. A row whose only results on
+     the symptom or a named neighbour are neighbour results from settings the
+     label does not name takes `outside-population` where `mixed-results` or
+     `null-imprecise` would also fit; `no-measure`, `no-exposure` and
+     `other-part` still come first.
 6. **Strength of an occurrence row** (first match wins; marks come from the
    brief's checklist; the confounding item is `Not applicable`; a change in
    definition or counting during the period is a measurement concern):
@@ -809,8 +817,10 @@ A card may carry one or more **occurrence parts** beside its causal parts
      and any neighbour with a major concern.
 
    The marks are those of the result on the measure. How the indicator of AI
-   use was measured is read under `no-exposure` (rule 5) and is not counted as
-   a concern here.
+   use was measured is not counted as a concern here, although *Consistent and
+   Not informative* calls it a matter of strength. Where the row is not `Not
+   informative`, the card states beside the verdict each limit on how the
+   indicator was measured that the brief records.
 
    A measure or its denominator is defined by the source when the source gives
    the rule by which it was counted (who or what is counted, and over what
@@ -835,9 +845,10 @@ A card may carry one or more **occurrence parts** beside its causal parts
    `indirectness` (a neighbour of the symptom), `imprecision`, `inconsistency`,
    `publication bias`. A precision mark of `Major concern` on the row from
    which certainty starts always names `imprecision`. Where several rows that
-   count are measured equally well, that row is the one of highest strength;
-   where their strength is equal too, `imprecision` is named unless one of them
-   is without that mark.
+   count share the highest start that any row that counts has (`Moderate`,
+   `Low` or `Very low`), that row is the one of highest strength among them;
+   where more than one of them has that highest strength, `imprecision` is
+   named unless one of those is without that mark.
 8. **Verdict.** E1 and E3 to E5 apply. An occurrence part reaches
    `Supported within scope` only with a `Supports` row of strength `Moderate`
    or `Strong`, and only when the rows and the assessment derive it; a verdict
@@ -1031,12 +1042,19 @@ What the source itself leaves unstated is marked by these rules (#208):
 - **Measurement by result.** Where a source's results are measured differently,
   the measurement item gives a mark for each named result, with its reason and
   source location, the last bullet gives a count for each, and a matrix row
-  takes the mark of the result it relies on. The session that calls the raters
-  names that result for each row before they start, and the rating record gives
-  it. Where a brief says in words that a row relying on a named result needs a
-  stricter mark, or leaves the mark for that result open, the change that adds
-  or changes such a row first gives the result its mark in the brief. A row is
-  not left out, and its rating is not put off, because the mark is missing.
+  takes the mark of the result it relies on. The session that calls the
+  strength raters (E6) names that result for each row before they start, by its
+  measure, comparison and source location and without its direction or value,
+  and the rating record gives it. Apart from fields of the pre-registration
+  record that the task text quotes or names, the session that calls the
+  labellers does not tell them which result a row relies on. Where a brief says
+  in words that a row relying on a named result needs a stricter mark, or
+  leaves the mark for that result open, the change that adds or changes such a
+  row first gives the result its mark in the brief. Where a brief gives one
+  mark and does neither of these for the result a row relies on, a rater takes
+  that mark; where it does either and gives that result no mark, the
+  measurement item counts as `Major concern` for that row. A row is not left
+  out, and its rating is not put off, because the mark is missing.
 - **Other items.** Where the source does not say who was selected or who
   dropped out, what else changed, or whether data, method or code can be
   inspected, the item is `Major concern`, and the brief writes "not stated".

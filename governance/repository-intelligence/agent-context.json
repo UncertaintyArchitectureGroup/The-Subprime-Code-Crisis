@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "90dfe6b0f6b3befd3d421e602c0eecbfd1f748d5d08a32037e51ad81b6b4d44a",
+    "digest": "34dbd8bcb1e20b88e05dd974f4e1c9c9cb652803ed8bf5a4aac800d4c378b8a2",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -182,7 +182,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "62c877968daf2ae3af6c8b85cd48da7fa9b8f4bf2a6c3b17228c3157dda1ba80"
+        "sha256": "193f73bdc4113bb2521609794cc599e4d00d3589a7750f3f5311420af87eb99d"
       },
       {
         "path": "CITATION.cff",
@@ -837,7 +837,7 @@
       {
         "path": "governance/hypothesis-evaluation.md",
         "identity_mode": "content",
-        "sha256": "f65e31ae803b51cdc2c11e94984081d6d9d8dfb7e3550ed39ba39887c73a1417"
+        "sha256": "c6d480787de58079d8cc8998744ae32ec7810c68e7cf513ec883e972f5fb4465"
       },
       {
         "path": "governance/independent-review.md",
@@ -862,7 +862,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "bb778213c4fe7a5ef083182ba38f8f0a3064a6e2acfc42942aa8daf680a65bcb"
+        "sha256": "88cadf6cf273076ab91b40bce7917a32b40a2b29df99a16b47cd450f39e0d65b"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -2507,7 +2507,7 @@
       {
         "path": "governance/reviews/issue-236-2026-12-26-hum3-occurrence-preregistration.md",
         "identity_mode": "content",
-        "sha256": "2095fd8403afbb2a125d82284e67996e7d6ef363a2c24f0d89d4ea9848ef17bc"
+        "sha256": "c367ce384215f4e1870874f0955b694ac3871e637bf1bf2d90a9282d70e0f35e"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-26-hum3-occurrence-review-1.md",
@@ -2688,6 +2688,21 @@
         "path": "governance/reviews/issue-236-2026-12-28-hum3-step-4-preparation-implementation.md",
         "identity_mode": "content",
         "sha256": "9591828dccb964140340351a5000408609b170e97ac59fa6e43980158d3e1c4a"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-28-rule-wording-implementation.md",
+        "identity_mode": "content",
+        "sha256": "623d05941bb6e11da292cccbfaa21700bc4af8b5f0d18a08eafccd5d99e22bfa"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-28-rule-wording-review-1.md",
+        "identity_mode": "content",
+        "sha256": "2c9d7f8f219b9e910f92834e17dbfef016f39ff16aa8655635da2bc94d967019"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-28-rule-wording-review-2.md",
+        "identity_mode": "content",
+        "sha256": "b9e4e489db6da6fc66498d3b004d6e6c1a3084029828f8a399b2c0c1a5f8ad0c"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-28-validator-points-implementation.md",
@@ -3625,6 +3640,11 @@
         "sha256": "ba7c6c762bea8bdc784a8e5a0863682db29f27d2afe6272d8d74b59e425682e9"
       },
       {
+        "path": "governance/work-records/2026-12-28-issue-236-rule-wording.toml",
+        "identity_mode": "content",
+        "sha256": "1d4ecc162b9b54cc6ed015a5865672ad017fe5b182d7e251a38652ed7f218553"
+      },
+      {
         "path": "governance/work-records/2026-12-28-issue-236-validator-points.toml",
         "identity_mode": "content",
         "sha256": "10ad0a3d8e311eef2bf94ea59a617fa3619015de6a467d2901e8589ce31175e8"
@@ -3692,7 +3712,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "8a6a8f965c137e4d9cda0b704fe53457112a738d7e95a848794f85371e17bcaf"
+        "sha256": "fac7cf01fdcb44e7c0de0b0996ed283130850afdec900cb9e565ad19a5a90111"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -3967,7 +3987,7 @@
       {
         "path": "research/hypotheses/HUM-3/card.md",
         "identity_mode": "content",
-        "sha256": "0965936a7dd2be308d6b0ea336ae71bf91e67a8ee8c01e71969ea53bbd692150"
+        "sha256": "e2ff79eb7f5f9bd1f8160271dd5abfa0cd0c01071d05b5cafda584cd752c543c"
       },
       {
         "path": "research/hypotheses/HUM-3/matrix-mechanism.md",
@@ -3992,7 +4012,7 @@
       {
         "path": "research/hypotheses/HUM-3/state.toml",
         "identity_mode": "content",
-        "sha256": "b227dd05174b31b2ab25073db6a8604ec98a39ca412e748a3612374b4f462ced"
+        "sha256": "1cb11eae125bad60a65d892e4d574446e139793618666af7475132aa9ee3c0a8"
       },
       {
         "path": "research/hypotheses/INT-1/matrix-main.md",
@@ -9915,6 +9935,27 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-236-2026-12-28-rule-wording-implementation.md",
+      "title": "Issue #236: four repairs of the rule wording — implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-28-rule-wording-review-1.md",
+      "title": "Issue #236, four repairs of the rule wording: independent review 1",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-28-rule-wording-review-2.md",
+      "title": "Issue #236, four repairs of the rule wording: independent review 2, the corrections after review 1",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-236-2026-12-28-validator-points-implementation.md",
       "title": "Issue #236, step 7: five small points of the validator — implementation record",
       "instructions": [
@@ -11219,6 +11260,13 @@
     {
       "path": "governance/work-records/2026-12-28-issue-236-hum3-step-4-preparation.toml",
       "title": "governance/work-records/2026-12-28-issue-236-hum3-step-4-preparation.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-28-issue-236-rule-wording.toml",
+      "title": "governance/work-records/2026-12-28-issue-236-rule-wording.toml",
       "instructions": [
         "AGENTS.md"
       ]
