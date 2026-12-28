@@ -18,7 +18,7 @@ Also:
 2. The brief of every source that a link, loop or constraint claim rests on. These sources are the ones in scope.
 3. `governance/hypothesis-evaluation.md` (*System links*, *Occurrence parts*) and `governance/templates.md` (*System model*).
 
-Do not open an original. When a conclusion depends on a quantity the brief does not give, list a re-read request for the existing source flow.
+Work from the briefs and do not open an original. A brief is the reviewed record of what its source reports; you build on it and never state for yourself what a source reports. When a conclusion depends on something the brief does not give or leaves in doubt (a quantity, a limitation, the setting or population, the wording of a result), list a re-read request for the existing source flow, which reads the original. Until it is answered, mark the link or conclusion `inferred` or leave it open, and name the request beside it.
 
 ## Before you start
 All of these hold: the scope is approved; the matrices in scope are on `main`; their last review is `Confirmed`, or the maintainer accepted them with a recorded limit, which the pass record then names; the validator passes. The calling session names the commit. If any of this is missing, stop and return what is missing.
