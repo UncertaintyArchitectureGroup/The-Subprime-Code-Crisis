@@ -73,7 +73,7 @@ whole_system:
   - name: system-synthesis
     role: system-analyst
     skills: [constraint-first, systems-thinking, control-loop, competing-hypotheses, validator-pitfalls]
-    when: "First pass: the re-labelled matrices of C1, C2 and HUM-3 are merged. Full pass: the C3 matrices are merged. Final pass: the C4 matrices are merged, before the whole-thesis verdict. Partial pass, after the first: a merged change moves a verdict the system model cites. Again before the whole-thesis verdict if the list of what may be stale under the model is not empty."
+    when: "First pass: the re-labelled matrices of C1, C2 and HUM-3 are merged. Full pass: the C3 matrices are merged. Final pass: the C4 matrices are merged, before the whole-thesis verdict. Partial pass, after the first: a merged change moves a verdict the system model cites; it reads what rests on that verdict and every item on the list of what may be stale. Again before the whole-thesis verdict if the list of what may be stale under the model is not empty."
     not_when: "A single card, a source intake, unmerged rows, a row added without a change of verdict. A new matrix outside these groups, or a changed certainty with the same verdict, waits for the next full pass."
     needs: "An approved scope; the matrices in scope on main, with their last review Confirmed or accepted by the maintainer with a recorded limit; a passing validator; the main commit named by the calling session."
     called_by: "The hypothesis-steward after a merge, or the session that keeps the master plan (#143)."

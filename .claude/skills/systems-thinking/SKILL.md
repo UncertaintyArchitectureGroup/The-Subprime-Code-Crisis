@@ -11,7 +11,7 @@ adapted: true
 ## Adaptation for Subprime
 Adapted from upstream; sub-commands, simulations, tool lists and references removed. Output feeds the system model and the system links defined in `governance/hypothesis-evaluation.md#mechanism-test-type-and-system-links`. Every link names its supporting hypothesis ID and verdict or is marked `inferred`. No numbers without a registered source; an illustrative number is labelled as a thought experiment.
 
-Added in #242: delays, the overshoot check, the refuting test and "no closed loop" as a result, adapted from [`thinking-systems`](https://github.com/tjboudreaux/cc-thinking-skills/blob/7b8fece345dfaa11773be7152ccd194589cb5437/skills/thinking-systems/SKILL.md) (MIT (c) 2025 TJ Boudreaux). Left out: its ranking of interventions, which stays with the node cards.
+Added in #242: delays, the overshoot check, the refuting test and an archetype only for a problem that returns, adapted from [`thinking-systems`](https://github.com/tjboudreaux/cc-thinking-skills/blob/7b8fece345dfaa11773be7152ccd194589cb5437/skills/thinking-systems/SKILL.md) (MIT (c) 2025 TJ Boudreaux). Left out: its ranking of interventions, which stays with the node cards. "No closed loop" as a valid result was added for this repository.
 
 ## Concepts
 - **Feedback loops.** Reinforcing (R) and balancing (B). Every persistent problem has a structure maintaining it.

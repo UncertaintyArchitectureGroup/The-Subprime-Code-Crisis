@@ -30,7 +30,8 @@ Date: 2026-12-28. Author: Claude (`claude-opus-5-6`). Base: branch `review-prepa
 - The list of what may be stale has the form of one line under the model, `- May be stale since the last pass:`. The approved rule says "lists under the model" and gives no form. The line is named in the role files, not in the template.
 - A pass has its own PR and an approved scope. This applies the existing issue rules and adds none.
 - Skill `constraint-first` lets four answers stand: a stable constraint, demand or intake as the limit, no stable constraint, cannot tell. It leaves out the upstream default that a constraint is usually a policy.
-- Skill `control-loop` has a seventh check that the draft in #242 did not have: name the rival before calling a pattern a failed loop.
+- Skill `control-loop` has a seventh check that the draft in #242 did not have: name the rival before calling a pattern a failed loop. Its sixth check now separates feedforward from a limit on work in progress, which is feedback; the draft called both feedforward (review 1, finding 6).
+- Every pass, a partial one too, checks every item on the list of what may be stale. The approved role draft said only that the analyst clears the list; the approved rule says that the next pass does.
 - Two outdated statements in `.claude/README.md` are corrected: the pre-registration record was said to wait for E5, and E7 was called pending. Both rules are in `governance/hypothesis-evaluation.md`.
 - `AGENTS.md` is not edited. The role adds no gate, source state, verdict rule or contributor obligation there; the change of who updates the model is in the playbook, where the old sentence was.
 

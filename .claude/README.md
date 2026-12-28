@@ -10,7 +10,7 @@ This is the architecture document for the agents of this repository ([#181](http
 
 ## At a glance
 
-Each hypothesis or cluster goes through the pipeline on its own. When its matrices are merged, the `system-analyst` reads all merged matrices together as one delivery system. Whatever needs the maintainer's decision goes to them as a request that the `review-preparer` wrote.
+Each hypothesis or cluster goes through the pipeline on its own. The `system-analyst` then reads all merged matrices together as one delivery system: when the re-labelled matrices of C1, C2 and HUM-3 are merged, then those of C3, then those of C4, and later when a merged change moves a verdict the system model cites (section 2a). Whatever needs the maintainer's decision goes to them as a request that the `review-preparer` wrote.
 
 ```mermaid
 flowchart TD
@@ -29,7 +29,7 @@ flowchart TD
     one -- "something to decide" --> P["request<br/>review-preparer"]
     P --> M(["Maintainer decides"])
     D["list of what waits<br/>decision-digest"] --> M
-    M -- "matrices merged,<br/>pass approved" --> all
+    M -- "matrices of a cluster merged,<br/>pass approved" --> all
     all -- "something to decide" --> P
     all -. "gap list, for the next<br/>approved search" .-> one
 ```
@@ -69,7 +69,7 @@ flowchart TD
 | [source-reviewer](agents/source-reviewer.md) | opus | intake | flow-a-intake, validator-pitfalls | registry row, brief, integration audit (Flow A or C) | never sets `Verified` without a `Confirmed` independent review; an original it cannot open stays unresolved |
 | [strength-rater](agents/strength-rater.md) | sonnet (fable) | rate | validator-pitfalls | one blind strength table per run (E6) | never sees the matrix value or the other rater's table; runs once on each model |
 | [red-team](agents/red-team.md) | sonnet (opus) | red-team; after system-synthesis | red-team, pre-mortem, competing-hypotheses | ranked objections with fixes (advisory) | names the model it ran on and the model that wrote the work |
-| [independent-reviewer](agents/independent-reviewer.md) | sonnet (opus) | review | independent-review, validator-pitfalls | review record and one outcome | read-only: never edits, commits, pushes or comments on GitHub |
+| [independent-reviewer](agents/independent-reviewer.md) | sonnet (opus) | review; after system-synthesis | independent-review, validator-pitfalls | review record and one outcome | read-only: never edits, commits, pushes or comments on GitHub |
 | [system-analyst](agents/system-analyst.md) | opus | none: the step system-synthesis, over all merged matrices | constraint-first, systems-thinking, control-loop, competing-hypotheses, validator-pitfalls | the register's system model, a pass record, the gap list | never changes a verdict, certainty, strength or matrix row; a link is never stronger than the hypothesis it rests on |
 | [review-preparer](agents/review-preparer.md) | opus | any: each time something goes to the maintainer | approval-request | the complete request for one maintainer decision | read-only; a merge is `Not ready` while the last review is not `Confirmed` for the current head; an unread text is disclosed at the top |
 | [decision-digest](agents/decision-digest.md) | haiku | decide | none | one-screen status for the maintainer | reports only observed live state; never calls a PR ready without `Confirmed` |
@@ -160,7 +160,7 @@ It has no `evidence-scout` skill, because it does not search, and no `red-team` 
 | The re-labelled matrices of C1, C2 and HUM-3 are merged | Yes, first pass | All matrices that exist; the nodes of C3 and C4 are listed as unknown |
 | The C3 matrices are merged | Yes, full pass | All matrices |
 | The C4 matrices are merged | Yes, final pass, before the whole-thesis verdict | All matrices and the whole model |
-| After the first pass, a merged change moves a verdict the model cites | Yes, partial pass | Only the links, loops and conclusions that rest on it |
+| After the first pass, a merged change moves a verdict the model cites | Yes, partial pass | Only the links, loops and conclusions that rest on it, and every item on the list of what may be stale |
 | The whole-thesis verdict is due and the list of what may be stale is not empty | Yes, again before the verdict | The items on the list |
 | A new matrix outside these groups, or a changed certainty with the same verdict | No, it waits for the next full pass | — |
 | A source or a row is added and the verdict stays | No | — |
@@ -170,7 +170,7 @@ It starts only when the scope is approved, the matrices are on `main`, their las
 
 **What it reads and returns.** It reads every card, matrix, summary and gap map, and the brief of each source that a link, loop or constraint rests on. It does not open originals; it lists a re-read request instead. It returns the updated system model (for each link the sign, what accumulates, the delay, the brief and location, and the hypothesis with its verdict or `inferred`), a record of the pass, and a list of gaps that a later search can start from. The register's link table gets these columns in the first pass; until then it keeps the earlier four. `red-team` then attacks the model and `independent-reviewer` checks it.
 
-**Border with the steward.** Each card's own system links stay with `hypothesis-steward`. When a PR changes a verdict, the same PR updates the verdict's name in the model, because the validator requires it, and lists under the model what may have become stale. The analyst clears that list in the next pass. The rule is *System links* in `governance/hypothesis-evaluation.md`.
+**Border with the steward.** Each card's own system links stay with `hypothesis-steward`. When a PR adds or re-labels a matrix, or moves a verdict the model names, the same PR keeps the verdict names in the model current, because the validator requires it, and lists under the model what may have become stale. The next pass of any kind clears that list. The rule is *System links* in `governance/hypothesis-evaluation.md`.
 
 **Access.** Read, edit and repository commands; no web search tools. `Bash` does not close the network, so not searching for sources is a rule of the role, not a technical block.
 
@@ -193,7 +193,7 @@ It starts only when the scope is approved, the matrices are on `main`, their las
 | Progress updates, answers to a question | No |
 | Routine work already authorized; record-only PRs that may auto-merge | No |
 
-**What it returns.** The request with a source list, or `Not ready` with what is missing. A merge is `Not ready` while the last review is not `Confirmed` for the current head. Any other text that no second model has read is not blocked; the request says so at the top. The calling session checks the facts against the source list and posts the request. The role is read-only and runs in a clean session. It may share the author's model, because it does not check the work.
+**What it returns.** The request with a source list, or `Not ready` with what is missing. A merge is `Not ready` while the last review is not `Confirmed` for the current head (commits that only file the review do not count). Any other text that no second model has read is not blocked; the request says so at the top. The calling session checks the facts against the source list and posts the request. The role is read-only and runs in a clean session. It may share the author's model, because it does not check the work.
 
 **What holds "every time".** Nothing blocks a session that skips the step. Four things make it expected or visible: the rule in `CLAUDE.md`, the `before_maintainer` entry, the line in the PR template, and the mark `request not prepared` in the digest.
 
@@ -326,12 +326,22 @@ sequenceDiagram
         O->>SA: objections to answer
         SA-->>O: corrected model
         O->>IR: diff and materials
-        IR-->>O: Confirmed or Corrections required
+        IR-->>O: outcome
+        loop until Confirmed or a second Corrections required
+            O->>SA: findings
+            SA-->>O: corrected model
+            O->>IR: the corrections
+            IR-->>O: outcome
+        end
         O->>RP: the decision, issue, diff, review records
-        RP-->>O: complete request, or Not ready
-        O->>M: the request
+        alt complete request
+            RP-->>O: the request
+            O->>M: merge if Confirmed, otherwise a decision on the review
+            M->>M: merge, or decide
+        else Not ready
+            RP-->>O: what is missing
+        end
     end
-    M->>M: merge, or decide
 ```
 
 Rules the orchestration keeps, from `AGENTS.md` and its playbooks:

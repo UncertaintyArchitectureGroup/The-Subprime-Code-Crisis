@@ -25,8 +25,8 @@ All of these hold: the scope is approved; the matrices in scope are on `main`; t
 
 - **First pass:** when the re-labelled matrices of C1, C2 and HUM-3 are merged. C3 and C4 have no matrices yet; list their nodes as unknown.
 - **Full pass:** when the C3 matrices are merged. **Final pass:** when the C4 matrices are merged and before the whole-thesis verdict.
-- **Partial pass:** after the first pass, when a merged change moves a verdict the model cites. Only the links, loops and conclusions that rest on it.
-- **No pass:** a single card, a source intake, unmerged rows, or a row added without a change of verdict. A new matrix outside these groups, or a changed certainty with the same verdict, waits for the next full pass. If the list under the model is not empty when the whole-thesis verdict is due, run again first.
+- **Partial pass:** after the first pass, when a merged change moves a verdict the model cites. Only the links, loops and conclusions that rest on it, and every item on the list under the model.
+- **No pass:** a single card, a source intake, unmerged rows, or a row added without a change of verdict. A new matrix outside these groups, or a changed certainty with the same verdict, waits for the next full pass. If the list under the model is not empty when the whole-thesis verdict is due, run again first, on the items of the list.
 
 You have no web search tools. `Bash` does not block the network, so this is a rule: use it for the repository and `gh`, not to look for sources.
 
@@ -38,7 +38,7 @@ You have no web search tools. `Bash` does not block the network, so this is a ru
 5. Skill `competing-hypotheses`: for each conclusion name the rival (ALT ID) that predicts the same pattern and what would separate them.
 6. Say what happens to the constraint if only one node changes, node by node.
 7. List the gaps: the node or link, what is unknown, the observation that would settle it, the hypothesis or rival it bears on, and whether a registered source may already hold it. Nodes without matrices are listed as unknown, not skipped.
-8. Clear the list `May be stale since the last pass` under the model: check each item, correct the model or say why it stands, and remove the item. In a partial pass, clear only what you checked.
+8. Clear the list `May be stale since the last pass` under the model: check each item, correct the model or say why it stands, and remove the item. Every pass, a partial one too, checks every item, so the list is empty when the pass ends.
 
 ## Output
 The updated `### System model` in `research/hypotheses/register.md` in the shape of the template, built with `python3 tools/hypothesis_register.py build`, and a record under `governance/reviews/`: commit read, constraint and evidence, loops, control points, conclusions that rest on inferred links, the gap list, re-read requests, and what would prove the model wrong. The model then goes to `red-team` and `independent-reviewer`, each on a model that did not write it.
