@@ -187,6 +187,38 @@ class DerivedMatrixTests(unittest.TestCase):
         text = register(OPEN, no_contrary, graded, [PRE])
         self.assertIn("derived-verdict-mismatch", all_codes(text))
 
+    def test_material_contrary_rows_need_a_graded_assessment(self) -> None:
+        # The other half of the graded Open: with a material contrary row the
+        # verdict depends on the certainty (E1), so "Not assessed" is not for
+        # such a matrix (#236, step 7).
+        ungraded = "**Assessment —** direction: Open · certainty: Not assessed · derived: yes"
+        listed = summary(OPEN, "Open", "Not assessed", "—", "—", 0)
+        for direction in ("Weakens", "Contradicts"):
+            for strength in ("Moderate", "Strong"):
+                rows = f"| P-2026-01 | {direction} | {strength} | nber |\n"
+                text = register(OPEN, rows, ungraded, []) + listed
+                self.assertEqual(all_codes(text), ["derived-verdict-mismatch"], rows)
+            weak = f"| P-2026-01 | {direction} | Weak | nber |\n"
+            self.assertEqual(all_codes(register(OPEN, weak, ungraded, []) + listed), [], weak)
+        rows = "| P-2026-01 | Weakens | Moderate | nber |\n"
+        # A verdict override does not lift it: the assessment still grades the
+        # derived verdict that the override names.
+        override = "**Verdict override —** derived: Open · reason: maintainer view · decision: #181"
+        text = register(PROVISIONAL, rows, ungraded, [override]) + summary(
+            PROVISIONAL, "Open", "Not assessed", "—", "—", 0
+        )
+        self.assertEqual(all_codes(text), ["derived-verdict-mismatch"])
+        # With a Supports row as well the rows derive Mixed: the label and the
+        # missing grade are both reported.
+        both = rows + "| P-2025-03 | Supports | Weak | lab |\n"
+        text = register(OPEN, both, ungraded, []) + summary(
+            OPEN, "Open", "Not assessed", "—", "—", 1
+        )
+        self.assertEqual(all_codes(text), ["derived-verdict-mismatch"] * 2)
+        # A matrix without "derived: yes" keeps the earlier checks only.
+        text = register(OPEN, rows, ungraded.replace(" · derived: yes", ""), []) + listed
+        self.assertEqual(all_codes(text), [])
+
     def test_calibrated_language(self) -> None:
         prose = "The NBER result shows that COD-1 holds."
         text = register(

@@ -1,0 +1,24 @@
+record_version = 1
+title = "Issue #236, step 7: five small points of the validator"
+primary_flow = "Validator maintenance inside the active issue #236 (step 7 of the work after the pilot): white space in the wording search of an occurrence part, test cases for branches without a test, tabs in the check of a pre-registration record, one comment on a known limit, and a report of a derived matrix that has a material row against it and no graded certainty, which the rule E1 already asks for; no rule text, matrix, row, label, strength, verdict, brief or source state changes"
+human_decision = "No new decision is needed: the five points are listed as step 7 in issue #236, the active issue, and bring the validator to rules that stand."
+independent_review = "Review unavailable"
+
+[changelog]
+decision = "Updated"
+reason = "A contributor can now see one more validator report, for a derived matrix with a material row against it and no graded certainty."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "doctrine", "repository-architecture", "reader-navigation", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
+
+[synchronization.non_applicable]
+contributor-guidance = "No rule, template, role file or command changes; the new report enforces a sentence that the playbook already has."
+doctrine = "No term, claim class, claim boundary or attribution text of DOCTRINE.md or GLOSSARY.md changes."
+repository-architecture = "Two existing validator modules and two existing test files change; no layer or tool is added."
+reader-navigation = "README.md and report navigation are unchanged."
+source-registry = "No registry row or state changes."
+evidence = "No brief changes."
+evidence-indexes = "No classification or index entry changes."
+references = "REFERENCES.md is unchanged."
+report = "No card, matrix or register text changes, and no matrix of the register has the form that is now reported."
+protocols = "No protocol changes."

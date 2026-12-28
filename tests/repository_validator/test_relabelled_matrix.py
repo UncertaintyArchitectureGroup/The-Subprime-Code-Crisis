@@ -635,6 +635,14 @@ class OccurrencePartTests(unittest.TestCase):
             "- **Written before assessing**: retrospective: results already seen",
             "- `Written before assessing`: retrospective",
             "- Written before assessing?: retrospective",
+            # Seven number signs make no heading (independent review 3,
+            # point 2), so the paragraph goes on.
+            "- Written before assessing: no\n####### results already seen",
+            # A tab is counted in columns (independent review 3, point 3): the
+            # item is deeper than a field that is indented by two spaces, and
+            # six spaces are deeper than one tab.
+            "  - Written before assessing:\n\t- retrospective",
+            "- Part A\n\t- Written before assessing:\n      - retrospective",
         ):
             self.assertTrue(record_says_results_seen(text), text)
         for text in (
@@ -661,6 +669,22 @@ class OccurrencePartTests(unittest.TestCase):
             "- Part A\n  - Written before assessing: yes\n- Part B: results already seen",
             "> - Part A\n>   - Written before assessing: yes\n>   - Note: results already seen",
             "Written before assessing: yes\n- retrospective",
+            # The other forms of a next list item and of a heading, and two
+            # quote marks (independent review 3, point 2). A number of one to
+            # three digits begins an item; a year does not (above).
+            "- Written before assessing: no; read on\n26. December. Results already seen then.",
+            "- Written before assessing: yes\n100. Results already seen",
+            "- Written before assessing: yes\n* Note: results already seen",
+            "- Written before assessing: yes\n+ Note: results already seen",
+            "Written before assessing: yes\n##\nresults already seen",
+            "> Written before assessing: yes\n> ## Results already seen",
+            "> > - A\n> >   - Written before assessing: yes\n> >   - Note: results already seen",
+            # A tab is counted in columns (independent review 3, point 3): the
+            # next item is no deeper than the field. After a quote mark the
+            # tab ends at the tab stop of the whole line.
+            "\t- Written before assessing: yes\n    - Note: results already seen",
+            "- Part A\n\t- Written before assessing: yes\n    - Note: results already seen",
+            "> - Part A\n>\t- Written before assessing: yes\n>   - Note: results already seen",
         ):
             self.assertFalse(record_says_results_seen(text), text)
         # One retrospective part in a file of several is enough: the check
@@ -670,6 +694,25 @@ class OccurrencePartTests(unittest.TestCase):
             "## B\n\n- Written before assessing: retrospective: results already seen.\n"
         )
         self.assertTrue(record_says_results_seen(mixed))
+
+    def test_material_contrary_row_needs_a_graded_assessment(self) -> None:
+        # Rule 7 gives an occurrence part whose material rows are all against
+        # it a start of certainty, so it is not "Not assessed" (#236, step 7).
+        def occurrence_open(strength: str) -> list[str]:
+            rows = f"| P-2026-01 | Weakens | — | {strength} | nber |\n"
+            counts = coherence_line([("Weakens", "—", "nber")])
+            return codes(
+                self.occurrence(
+                    rows=rows, assessment=OPEN_LINE, verdict="Open", lines=[PRE, counts]
+                )
+                + summary(
+                    OCC_NAME, "Open", "Open", "Not assessed", "—", "—", 0,
+                    "Occurrence, not cause",
+                )
+            )
+
+        self.assertEqual(occurrence_open("Moderate"), ["derived-verdict-mismatch"])
+        self.assertEqual(occurrence_open("Weak"), [])
 
     def test_disclaimer_must_follow_the_coherence_line(self) -> None:
         text = self.occurrence(after="The count rose in one firm.") + occurrence_summary(
@@ -715,6 +758,9 @@ class OccurrencePartTests(unittest.TestCase):
             "In the COD-1 occurrence part the count (p<0.001) rose owing  to adoption (>10%).",
             # A tag between the words of a phrase does not hide it.
             "In the COD-1 occurrence part the count rose owing <br>to adoption.",
+            # Nor does odd white space before a mark that joins the phrase to
+            # a letter once the mark is dropped (independent review 3, point 1).
+            "In the COD-1 occurrence part the count rose with  AI_assisted tools.",
             # Fails closed, as before version 3: a word of the list in the
             # address of a link.
             "In the COD-1 occurrence part the count rose ([note](notes/what-caused-it.md)).",
@@ -723,6 +769,20 @@ class OccurrencePartTests(unittest.TestCase):
                 "Provisional support", "Low", "imprecision"
             )
             self.assertIn("occurrence-attribution", codes(text), phrase)
+
+    def test_a_tag_can_still_hide_a_phrase(self) -> None:
+        # Pinned limit, stated in the comment on the three forms (independent
+        # review 3, point 4): a tag with no space beside it, and a tag inside
+        # a phrase that also has comparison signs around it. Independent
+        # review reads such sentences.
+        for phrase in (
+            "In the COD-1 occurrence part the count rose due<br>to adoption.",
+            "In the COD-1 occurrence part the count (p<0.001) rose due <br>to adoption (>10%).",
+        ):
+            text = self.occurrence(prose=phrase) + occurrence_summary(
+                "Provisional support", "Low", "imprecision"
+            )
+            self.assertNotIn("occurrence-attribution", codes(text), phrase)
 
     def test_cause_and_causing_still_pass_the_word_list(self) -> None:
         # Pinned limit, stated in rule 9's note of the approved text: the list

@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-28 — #236 (step 7): five small points of the validator
+
+- A derived matrix with a `Weakens` or `Contradicts` row of strength `Moderate` or `Strong` and `certainty: Not assessed` is now reported (`derived-verdict-mismatch`). The rule is not new; the validator did not check it. No matrix of the repository has this form.
+- The search for causal wording about an occurrence part no longer passes a phrase with doubled white space before a mark that is dropped, and the check that reads whether a pre-registration record was written after its results counts a tab in columns.
+- No rule text, matrix, row, verdict, brief or source state changes.
+
 ## 2026-12-27 — #236: five small rule fixes before HUM-3 is labelled again, and a script for the labellers' copies
 
 - Five points of the labelling and rating rules (`governance/hypothesis-evaluation.md`), each approved by the maintainer. None changes a label, a mark, a strength or a verdict that stands today.

@@ -120,6 +120,15 @@ def parse_record_line(text: str, prefix: str) -> dict[str, str] | None:
     return fields
 
 
+def _unquoted(line: str) -> str:
+    """``line`` without its block-quote marks and with tabs written as spaces,
+    so that the indentation of a list item is counted in columns. Tabs are
+    expanded before the marks are dropped, because a tab ends at a tab stop
+    (every four columns) of the whole line, its quote marks included.
+    """
+    return _QUOTE_RE.sub("", line.expandtabs(4))
+
+
 def record_says_results_seen(text: str) -> bool:
     """Whether a pre-registration record file says of itself that its results
     were already seen: a ``Written before assessing:`` field whose answer
@@ -143,10 +152,10 @@ def record_says_results_seen(text: str) -> bool:
         if not match:
             continue
         parts = [match.group("rest")]
-        own = _ITEM_RE.match(_QUOTE_RE.sub("", line))
+        own = _ITEM_RE.match(_unquoted(line))
         depth = len(own.group("indent")) if own else 0
         for following in lines[index + 1:]:
-            body = _QUOTE_RE.sub("", following)
+            body = _unquoted(following)
             if not body.strip() or _NEXT_UNIT_RE.match(following):
                 break
             item = _ITEM_RE.match(body)
@@ -431,6 +440,18 @@ def validate_derived(
             "derived-verdict-mismatch",
             "a graded Open needs material Weakens or Contradicts rows; any other "
             "Open uses 'direction: Open · certainty: Not assessed'",
+        )
+    # The other half of the same rule (E1): with a material contrary row the
+    # verdict depends on the certainty, so the assessment is graded. Without
+    # this check such a matrix would pass as an ungraded Open.
+    if not graded and material_against(rows):
+        issue(
+            "derived-verdict-mismatch",
+            "a Weakens or Contradicts row of strength Moderate or Strong needs a "
+            "graded assessment (certainty, start, downgrades, triangulated): "
+            "without a Supports row it derives Open at certainty Very low and "
+            "Weakened / rejected within scope above that; 'certainty: Not "
+            "assessed' is for a matrix without such a row",
         )
     if computed in (TRIANGULATED, SUPPORTED) and not disconfirmation_done:
         issue(

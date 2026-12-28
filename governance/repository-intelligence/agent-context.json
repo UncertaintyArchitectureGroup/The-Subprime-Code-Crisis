@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "6e3c57320c12aa62de8d7c1090c434a8c375ae28cf36c26e12989c820893e776",
+    "digest": "d62c86a612cf5cf2d7faa3f64e4d29a46fa537f1b758e37937c125e75ebbb7e8",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "e50fc8f9ba70f85597dfda7c9defce53c9a49ad9b30754b935f2936419ae34b2"
+        "sha256": "c12b681a9dc1857cf44229a75e800e9d8db2d0abc00e1c48b7b0a36fc3585186"
       },
       {
         "path": "CITATION.cff",
@@ -842,7 +842,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "087c9a563127c639706d36c2932a307416e9e517e9ff27c7758467a32ab47843"
+        "sha256": "b7954ba0c3628d588add6f7d4e0204fa5e4707647fa7836804abf588b4380095"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -2625,6 +2625,11 @@
         "sha256": "f7d9f819701af394725317fa847d81a0f563b0b3cb7ac492adddd07566b3e5a0"
       },
       {
+        "path": "governance/reviews/issue-236-2026-12-28-validator-points-implementation.md",
+        "identity_mode": "content",
+        "sha256": "f24133424b66f0b28d3d963d37f98e6c5b00376dc19df5241be84ab7b0758b6d"
+      },
+      {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
         "identity_mode": "content",
         "sha256": "9887da42ea614c861d594eb26a8aec57a9bd0458fd8a4ff2365e61c3fa422a33"
@@ -3470,6 +3475,11 @@
         "sha256": "50d8aaaea44e269f33c073477a2b62eda8dc56341a09f95b6398aebfd84bd9bf"
       },
       {
+        "path": "governance/work-records/2026-12-28-issue-236-validator-points.toml",
+        "identity_mode": "content",
+        "sha256": "140ea0ba9b008cbf8745b562215b6498cb4bcadd7b65ffeaf79be6beb039504a"
+      },
+      {
         "path": "governance/work-records/README.md",
         "identity_mode": "content",
         "sha256": "23b6a23e11c7ef8791537c19f6d4b1161bf68208a0fdce39ace0e4168d1e3540"
@@ -4127,7 +4137,7 @@
       {
         "path": "tests/repository_validator/test_derived_verdict.py",
         "identity_mode": "content",
-        "sha256": "847079d09a9d12b1f18586cdd42c017f7be64d47e75b2297d7563b0baf6935af"
+        "sha256": "3f28f1433671d973a212b23f22fef0cb66ebf890d9e7df3033abd1f11a542f0c"
       },
       {
         "path": "tests/repository_validator/test_evidence_matrix.py",
@@ -4137,7 +4147,7 @@
       {
         "path": "tests/repository_validator/test_relabelled_matrix.py",
         "identity_mode": "content",
-        "sha256": "bf45a08f409723b4838d39782ad7ab5b5792c2399297997855b08dec405c50fa"
+        "sha256": "6bc4f2b0154a990509ffa9148a6d04a0889f6015b42482f63ae81bbf8c82465b"
       },
       {
         "path": "tests/repository_validator/test_validator.py",
@@ -4292,12 +4302,12 @@
       {
         "path": "tools/repository_validator/derived_verdict.py",
         "identity_mode": "content",
-        "sha256": "bb101aa4efe32856134f83849751eb3826dadedf50d1165286f86bfde93d4b8d"
+        "sha256": "432864b3b5eebd92b11c9695fff60a075a7ba421e10b125386c879eb26edd78f"
       },
       {
         "path": "tools/repository_validator/evidence_matrix.py",
         "identity_mode": "content",
-        "sha256": "1e21cb74de423d40169875ab350be778b2c7f687ce509c8732f9bcd9441ccd9a"
+        "sha256": "f94f52307d3c1202498bb410453d671075e040f7503a932e8b89984ee5f2c234"
       },
       {
         "path": "tools/repository_validator/evidence_state.py",
@@ -9654,6 +9664,13 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-236-2026-12-28-validator-points-implementation.md",
+      "title": "Issue #236, step 7: five small points of the validator — implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
       "title": "#4 — final source verification after accepted main",
       "instructions": [
@@ -10832,6 +10849,13 @@
     {
       "path": "governance/work-records/2026-12-27-issue-236-rule-fixes-labelling-copies.toml",
       "title": "governance/work-records/2026-12-27-issue-236-rule-fixes-labelling-copies.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-28-issue-236-validator-points.toml",
+      "title": "governance/work-records/2026-12-28-issue-236-validator-points.toml",
       "instructions": [
         "AGENTS.md"
       ]
