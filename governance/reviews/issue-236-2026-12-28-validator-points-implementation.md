@@ -29,9 +29,9 @@ The scripts for the last three points are not part of the repository.
 
 ## What is not settled
 
-- A tag, a reference-style link, an image, a character entity or a backslash line break inside a phrase can still hide it (a tag when no space stands beside it, or after a `<` with no `>` between). Independent review reads such sentences.
+- A tag, a reference-style link, an image, a character entity or a backslash line break inside a phrase can still hide it (a tag when no space stands beside it, after a `<` with no `>` between, or with `>` inside an attribute value), and so can some inline links and a sentence mark inside a tag or a link title (see the comment on the three forms). Independent review reads such sentences.
 - Counting tabs in columns also ends the answer earlier than before for some unevenly indented lines that GitHub shows as running text; the generated documents of this record did not include them.
-- The check of a record misses some forms of an answer that it also missed before this change: a wrapped line that begins with a number of up to three digits other than 1, such as `10.`, with `#` after four or more spaces, or with `|`, and an answer with a character entity or a backslash line break inside the words. Review 1 lists them. No record of the repository has such a line.
+- The check of a record misses some forms of an answer that it also missed before this change: a wrapped line, indented no deeper than the field's list mark (or not at all where the field has none), that begins with a number of up to three digits other than 1 followed by `.` or `)`, such as `10.`; a wrapped line that begins with `#` after four or more spaces, or with `|`; and an answer with a character entity or a backslash line break inside the words. Review 1 lists them. No record of the repository has such a line.
 - This record says nothing about the four wording repairs proposed to the maintainer; they change rule text and are a separate change.
 
 ## Independent review
@@ -61,3 +61,13 @@ Review 2 (2026-12-28, head `1155eea`, a new session on `claude-sonnet-5-6`, limi
 | N3: which numbers | *What is not settled*, third point | "of up to three digits" is added, because a line that begins with a year is read |
 | N4: the work record's words on the rule | `contributor-guidance` | None |
 | N5: two overlong lines | The comment and the docstring are wrapped again | None |
+
+Review 3 (2026-12-28, head `af55a64`, a new session on `claude-sonnet-5-6`, limited to the corrections made after review 2; [report](issue-236-2026-12-28-validator-points-review-3.md)): `Corrections required`. It found all seven points of review 2 corrected and no fault in the code. It has one material finding (M1): the comment on the three forms says that an inline link or a tag does not hide a phrase except in the cases it lists, and more cases exist. The code behaves the same on `main`, whose comment names no exception at all. Three non-material points (N1 to N3) are on this record and the handoff. Under the round limit this goes to the maintainer again. The author holds that all four points are right; they are corrected on the branch, and nothing has read these corrections yet.
+
+| Finding | What was done | Difference from the reviewer's words |
+| --- | --- | --- |
+| M1: more ways to hide a phrase than the comment lists | The list at the end of the comment is replaced | None in the list. The claim before it is also softened ("does not, as a rule, hide", "the known exceptions"), because the reviewer says that the list may still be incomplete |
+| N1, N2: two points under *What is not settled* | Replaced | None |
+| N3: what the maintainer decided | `governance/memory.md` | None |
+
+Each form that the new list names was run through the three searches: each kind can hide the phrase, and the same phrase in plain emphasis, a plain link or a plain tag is found. No condition of the two modules was changed after review 1.

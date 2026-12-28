@@ -1297,17 +1297,21 @@ def _relabelled_issues(
         # phrase to a letter there ("with  AI_assisted"). The second is its
         # visible text, so that emphasis, an inline link, a tag or a run of
         # white space (a doubled or non-breaking space) inside a phrase does
-        # not hide a word of the list (the exceptions are at the end); it is
-        # not enough alone, because it drops everything between "<" and ">",
-        # and a sentence may hold comparison signs. The third is the visible
-        # text with "<" written as an entity, so that nothing is dropped: it
-        # finds a phrase that has emphasis or odd white space inside it and
-        # comparison signs around it. A tag inside a phrase still hides it when
-        # no space stands beside the tag, or when a "<" stands earlier in the
-        # sentence with no ">" between. A tag with ">" inside an attribute
-        # value can hide it too. So do a reference-style link or an image
-        # inside the phrase, a character entity such as "&nbsp;" and a line
-        # break written with a backslash.
+        # not, as a rule, hide a word of the list (the known exceptions are at
+        # the end); it is not enough alone, because it drops everything between
+        # "<" and ">", and a sentence may hold comparison signs. The third is
+        # the visible text with "<" written as an entity, so that nothing is
+        # dropped: it finds a phrase that has emphasis or odd white space
+        # inside it and comparison signs around it. A tag between two words of
+        # a phrase still hides it when no space stands beside the tag. A tag
+        # anywhere in a phrase can hide it when a "<" stands earlier in the
+        # sentence with no ">" between, or when ">" stands inside an attribute
+        # value. So can an inline link whose text holds a bracket, whose
+        # address or title holds ")", or whose text or address is empty, and so
+        # can a tag or a link title that holds ".", ";", ":", "!" or "?" before
+        # a space, where the check ends the sentence. So do a reference-style
+        # link or an image inside the phrase, a character entity such as
+        # "&nbsp;" and a line break written with a backslash.
         match = (
             _ATTRIBUTION_RE.search(" ".join(sentence.split()))
             or _ATTRIBUTION_RE.search(visible_text(sentence))
