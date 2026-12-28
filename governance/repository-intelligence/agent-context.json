@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "3b4826b13ae0d800a36d95a421f640ed97a4ab1afc75e9e0d88f7c8bb12a2e77",
+    "digest": "e923e6cc30d01217a13d52ee1707b857c4c0222ab663df70a0b75e9cd7435eb1",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -842,7 +842,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "3ab50b57752ff76fd193dfe694e9c90fc245c6d40bf03121e186cd5992a4affd"
+        "sha256": "5f40695d67ca18c4ddd54dd2f97d36017a832e4014d870cfb8b1f20611daa9d7"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -2637,7 +2637,7 @@
       {
         "path": "governance/reviews/issue-236-2026-12-28-validator-points-implementation.md",
         "identity_mode": "content",
-        "sha256": "89e99ef86c0dcbf27fc1bb6898ca6ae20c99f233a99768b8fc4e9f9311e1aefb"
+        "sha256": "87f337fc62bc68f03feab7d4768c92817f377ded8fcbcf3fd4ef41129423bfe3"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-28-validator-points-review-1.md",
@@ -3497,7 +3497,7 @@
       {
         "path": "governance/work-records/2026-12-28-issue-236-validator-points.toml",
         "identity_mode": "content",
-        "sha256": "8d4bd38ed48520dfaf413dce429ef96a64a5662c16559b943cdf689cdb35d6cd"
+        "sha256": "ca410f9bafa40e6b097365085375510a6fb7aaccfbcf321c99a7d14009732caa"
       },
       {
         "path": "governance/work-records/README.md",
