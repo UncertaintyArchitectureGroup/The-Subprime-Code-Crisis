@@ -188,9 +188,10 @@ class DerivedMatrixTests(unittest.TestCase):
         self.assertIn("derived-verdict-mismatch", all_codes(text))
 
     def test_material_contrary_rows_need_a_graded_assessment(self) -> None:
-        # The other half of the graded Open: with a material contrary row the
-        # verdict depends on the certainty (E1), so "Not assessed" is not for
-        # such a matrix (#236, step 7).
+        # The other half of the graded Open: a material contrary row is graded
+        # (E1: without a Supports row the verdict depends on the certainty,
+        # with one it is Mixed), so "Not assessed" is not for such a matrix
+        # (#236, step 7).
         ungraded = "**Assessment —** direction: Open · certainty: Not assessed · derived: yes"
         listed = summary(OPEN, "Open", "Not assessed", "—", "—", 0)
         for direction in ("Weakens", "Contradicts"):

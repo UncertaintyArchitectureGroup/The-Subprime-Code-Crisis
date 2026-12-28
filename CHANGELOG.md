@@ -2,7 +2,7 @@
 
 ## 2026-12-28 — #236 (step 7): five small points of the validator
 
-- A derived matrix with a `Weakens` or `Contradicts` row of strength `Moderate` or `Strong` and `certainty: Not assessed` is now reported (`derived-verdict-mismatch`). The rule is not new; the validator did not check it. No matrix of the repository has this form.
+- A derived matrix with a `Weakens` or `Contradicts` row of strength `Moderate` or `Strong` and `certainty: Not assessed` is now reported (`derived-verdict-mismatch`). The rule is not new; the validator did not check it for a matrix without a `Supports` row. No matrix of the repository has this form.
 - The search for causal wording about an occurrence part no longer passes a phrase with doubled white space before a mark that is dropped, and the check that reads whether a pre-registration record was written after its results counts a tab in columns.
 - No rule text, matrix, row, verdict, brief or source state changes.
 

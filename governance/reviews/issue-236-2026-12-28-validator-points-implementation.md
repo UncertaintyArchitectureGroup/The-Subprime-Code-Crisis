@@ -4,7 +4,7 @@ Author: `claude-opus-5-6` (session of #236). Date: 2026-12-28. Base: head `3a305
 
 ## Scope and approval
 
-Step 7 of *Work after the pilot* in [#236](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236): four points of independent review 3 of the version 3 change (#243) and one of independent review 1 of #245 (part A, note 3). The work after the pilot is part of the active issue. No rule text, matrix, row, label, strength, verdict, brief or source state changes. No substantive-change discussion was opened, because the validator is brought to rules that stand: point 5 enforces a sentence of E1, "any other `Open` uses the `Not assessed` form", read together with the graded `Open` for a part with a material row against it.
+Step 7 of *Work after the pilot* in [#236](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236): four points of independent review 3 of the version 3 change (#243) and one of independent review 1 of #245 (part A, note 3). The work after the pilot is part of the active issue. No rule text, matrix, row, label, strength, verdict, brief or source state changes. No substantive-change discussion was opened, because the validator is brought to rules that stand: point 5 enforces the E1 table, which gives a matrix with a material row against it a verdict only from a certainty (or `Mixed`, beside a `Supports` row).
 
 ## What changed
 
@@ -14,24 +14,39 @@ Step 7 of *Work after the pilot* in [#236](https://github.com/UncertaintyArchite
 | 2. Cases without a test | Branches of the check that reads whether a record says its results were already seen (other list marks, a number of three digits, an empty heading, seven number signs, two quotation marks) had no test. | A test case for each. |
 | 3. Tabs | A tab counted as one character of indentation in that check. | Tabs are written out to tab stops of four columns before quotation marks are dropped. The reviewer's fix writes them out after; a tab after a quotation mark ends at a tab stop of the whole line, so the order matters. |
 | 4. Tags | The comment did not say that a tag can still hide a phrase. | It does, and a test holds the limit. |
-| 5. A row against, and no certainty | A derived matrix with a `Weakens` or `Contradicts` row of strength `Moderate` or `Strong` and `certainty: Not assessed` passed. | It is reported as `derived-verdict-mismatch`. No matrix of the repository has this form. |
+| 5. A row against, and no certainty | A derived matrix with no `Supports` row, a `Weakens` or `Contradicts` row of strength `Moderate` or `Strong` and `certainty: Not assessed` passed when its label was `Open`, or another label given by a verdict override. | It is reported as `derived-verdict-mismatch`. No matrix of the repository has this form. |
 
 Files: `tools/repository_validator/evidence_matrix.py`, `tools/repository_validator/derived_verdict.py`, `tests/repository_validator/test_relabelled_matrix.py`, `tests/repository_validator/test_derived_verdict.py`.
 
 ## How it was checked
 
-- 468 tests pass with `main` merged in (465 on `main` at `5db0f8a`), and the repository passes its own validator. The next three points were run before that merge, which changed neither validator module.
+- 469 tests pass with `main` merged in (465 on `main` at `5db0f8a`), and the repository passes its own validator. The next three points were run before that merge, which changed neither validator module.
 - 22 changes of one condition were made in a copy, one at a time. Two passed the tests at first; each got a test case. The tests now fail on all 22.
 - The record check gives the same answer before and after on all 622 Markdown files of the base. No field line in them holds a tab.
-- On 30,000 generated documents, compared with GitHub's parser (cmark-gfm): the check at the base misses 2,757 fields that say the results were seen, all with tabs; the present one misses none. Both also read too much in some documents, where the next list item is indented by a space or so more than the field and GitHub still reads it beside the field, not in it: 942 documents without a tab, before and now, and with a tab 3,510 before and 3,191 now. Reading too much makes the validator ask for `record: retrospective` where it need not, which is the safe side.
+- On 30,000 generated documents, compared with GitHub's parser (cmark-gfm): the check at the base misses 2,757 fields that say the results were seen, all with tabs; the present one misses none of them. The documents of review 1 reach forms that these do not hold: there it still misses fields, though fewer than before (see *What is not settled* and the review). Both also read too much in some documents, where the next list item is indented by a space or so more than the field and GitHub still reads it beside the field, not in it: 942 documents without a tab, before and now, and with a tab 3,510 before and 3,191 now. Reading too much makes the validator ask for `record: retrospective` where it need not, which is the safe side.
 
 The scripts for the last three points are not part of the repository.
 
 ## What is not settled
 
-- A tag with no space beside it, or a tag inside a phrase that also has comparison signs around it, still hides the phrase. Independent review reads such sentences.
+- A tag, a reference-style link, an image, a character entity or a backslash line break inside a phrase can still hide it (a tag when no space stands beside it, or after a `<` with no `>` between). Independent review reads such sentences.
+- Counting tabs in columns also ends the answer earlier than before for some unevenly indented lines that GitHub shows as running text; the generated documents of this record did not include them.
+- The check of a record misses some forms of an answer that it also missed before this change: a wrapped line that begins with a number of two digits, with `#` after four or more spaces, or with `|`, and an answer with a character entity or a backslash line break inside the words. Review 1 lists them. No record of the repository has such a line.
 - This record says nothing about the four wording repairs proposed to the maintainer; they change rule text and are a separate change.
 
 ## Independent review
 
-Not yet done. It runs on a model other than the author's.
+Review 1 (2026-12-28, head `92f9f87`, an `independent-reviewer` session on `claude-sonnet-5-6`; [report](issue-236-2026-12-28-validator-points-review-1.md)): `Corrections required`. It has four material findings on what the comments and this record say, one of them on a loss of the tab change that neither named, and asks for no change of a condition in the code. Each finding was checked before it was applied.
+
+| Finding | What was done | Difference from the reviewer's words |
+| --- | --- | --- |
+| M1: two comments say that the verdict depends on the certainty also beside a `Supports` row | Both comments replaced | None |
+| M2: what passed before | The table above and `CHANGELOG.md` | None |
+| M3: a tab can end the answer earlier than a count of characters did | The limit is stated in the function and under *What is not settled* | A test holds the reviewer's two inputs |
+| M4: what still hides a phrase | The comment on the three forms and *What is not settled* | The test of the earlier limit is renamed and holds the reviewer's five further inputs |
+| N1: the sentence of E1 cited for point 5 | *Scope and approval* | None |
+| N2: two variants without a test | Both cases added | None |
+| N3: an ambiguous sentence in a comment | Replaced | The words are fitted to the sentence around them |
+| N4: the work record | `Corrections required` until the repeat review | None |
+
+Beyond the findings: the sentence on the 30,000 documents under *How it was checked* now says that other forms are still missed, and the last point under *What is not settled* names the forms that review 1 found missed before and after the change. No condition of the two modules was changed after review 1, only comments, tests and records.

@@ -138,10 +138,13 @@ def record_says_results_seen(text: str) -> bool:
     The answer is read to the end of the paragraph or list item of the field,
     with the items nested under it, so it may begin on the next line, wrap, or
     stand in a sub-item. A wrapped line that begins like the next list item
-    ends the answer as that item would. A file that holds several parts
-    answers the field once for each; one such answer is enough, so the check
-    fails closed for a file that mixes a retrospective part with one written
-    in advance. It also fails closed for an answer that uses the words
+    ends the answer as that item would. Because indentation is counted in
+    columns, a tab can make such a line end the answer where a count of
+    characters read on, for instance under a field line that Markdown shows
+    as running text (indented far past the item above it, or numbered other
+    than 1 under a paragraph). A file that holds several parts answers the
+    field once for each; one such answer is enough, so the check fails closed
+    for a file that mixes a retrospective part with one written in advance. It also fails closed for an answer that uses the words
     "results already seen" to deny them, and for a record that still holds the
     template's placeholder for the field. An answer in another paragraph than
     the field, and a record without the field, are not seen.
@@ -441,9 +444,10 @@ def validate_derived(
             "a graded Open needs material Weakens or Contradicts rows; any other "
             "Open uses 'direction: Open · certainty: Not assessed'",
         )
-    # The other half of the same rule (E1): with a material contrary row the
-    # verdict depends on the certainty, so the assessment is graded. Without
-    # this check such a matrix would pass as an ungraded Open.
+    # The other half of the same rule (E1): a material contrary row is graded.
+    # Without a Supports row the verdict depends on the certainty, and without
+    # this check such a matrix would pass as an ungraded Open; with a Supports
+    # row it derives Mixed, which has an assessed form only.
     if not graded and material_against(rows):
         issue(
             "derived-verdict-mismatch",

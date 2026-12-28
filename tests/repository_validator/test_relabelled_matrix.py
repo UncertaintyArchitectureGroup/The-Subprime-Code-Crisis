@@ -684,6 +684,7 @@ class OccurrencePartTests(unittest.TestCase):
             # tab ends at the tab stop of the whole line.
             "\t- Written before assessing: yes\n    - Note: results already seen",
             "- Part A\n\t- Written before assessing: yes\n    - Note: results already seen",
+            "- Part A\n    - Written before assessing: yes\n\t- Note: results already seen",
             "> - Part A\n>\t- Written before assessing: yes\n>   - Note: results already seen",
         ):
             self.assertFalse(record_says_results_seen(text), text)
@@ -694,6 +695,17 @@ class OccurrencePartTests(unittest.TestCase):
             "## B\n\n- Written before assessing: retrospective: results already seen.\n"
         )
         self.assertTrue(record_says_results_seen(mixed))
+
+    def test_a_tab_can_end_the_answer_early(self) -> None:
+        # Pinned limit, stated in the function (independent review 1 of step
+        # 7, M3): Markdown shows the field line as running text with the
+        # answer listed under it, and the function reads the answer as the
+        # next item.
+        for text in (
+            "- Part A\n\t10. Written before assessing:\n    1. retrospective",
+            "- Part A\n\t\t- Written before assessing:\n\t  - retrospective",
+        ):
+            self.assertFalse(record_says_results_seen(text), text)
 
     def test_material_contrary_row_needs_a_graded_assessment(self) -> None:
         # Rule 7 gives an occurrence part whose material rows are all against
@@ -761,6 +773,7 @@ class OccurrencePartTests(unittest.TestCase):
             # Nor does odd white space before a mark that joins the phrase to
             # a letter once the mark is dropped (independent review 3, point 1).
             "In the COD-1 occurrence part the count rose with  AI_assisted tools.",
+            "In the COD-1 occurrence part the count rose with   AI_assisted tools.",
             # Fails closed, as before version 3: a word of the list in the
             # address of a link.
             "In the COD-1 occurrence part the count rose ([note](notes/what-caused-it.md)).",
@@ -770,14 +783,21 @@ class OccurrencePartTests(unittest.TestCase):
             )
             self.assertIn("occurrence-attribution", codes(text), phrase)
 
-    def test_a_tag_can_still_hide_a_phrase(self) -> None:
-        # Pinned limit, stated in the comment on the three forms (independent
-        # review 3, point 4): a tag with no space beside it, and a tag inside
-        # a phrase that also has comparison signs around it. Independent
-        # review reads such sentences.
+    def test_a_mark_inside_a_phrase_can_still_hide_it(self) -> None:
+        # Pinned limits, stated in the comment on the three forms: a tag with
+        # no space beside it, a tag after a "<" with no ">" between
+        # (independent review 3 of version 3, point 4), a reference-style
+        # link, an image, a character entity and a line break written with a
+        # backslash (independent review 1 of step 7, M4). Independent review
+        # reads such sentences.
         for phrase in (
             "In the COD-1 occurrence part the count rose due<br>to adoption.",
             "In the COD-1 occurrence part the count (p<0.001) rose due <br>to adoption (>10%).",
+            "In the COD-1 occurrence part the count rose (p<0.001) due <br>to adoption.",
+            "In the COD-1 occurrence part the count rose due [to][r] adoption.",
+            "In the COD-1 occurrence part the count rose due ![to](i.png) adoption.",
+            "In the COD-1 occurrence part the count rose due&nbsp;to adoption.",
+            "In the COD-1 occurrence part the count rose due\\\nto adoption.",
         ):
             text = self.occurrence(prose=phrase) + occurrence_summary(
                 "Provisional support", "Low", "imprecision"
