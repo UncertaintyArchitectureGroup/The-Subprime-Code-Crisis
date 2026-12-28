@@ -6,5 +6,5 @@ owning_issue = 177
 # Workflow fields: set by the hypothesis-steward when it next works on this hypothesis.
 # review_rounds is added once a review round is recorded.
 stage = "review"
-next_action = "#236, step 4: after the maintainer's answers on the size of the change for the occurrence part and on the three replacement texts for the rule fixes, the four matrices labelled and rated again in full from script-made copies, by claude-sonnet-5-6 and claude-opus-5-6, with the remedy part in two matrices and four parts without a row, as the dated entries of 2026-12-28 in the two pre-registration records say"
+next_action = "#236, step 4: after the maintainer's answer on the three replacement texts for the rule fixes, the four matrices labelled and rated again in full from script-made copies, by claude-sonnet-5-6 and claude-opus-5-6, with the remedy part in two matrices and four parts without a row, as the dated entries of 2026-12-28 in the two pre-registration records say"
 blocked_on = ""

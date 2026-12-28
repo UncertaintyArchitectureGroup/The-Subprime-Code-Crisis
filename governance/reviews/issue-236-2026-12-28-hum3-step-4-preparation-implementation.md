@@ -37,9 +37,11 @@ review 1 is under *Independent review 1 and the corrections*.
   of the split asks that what a brief does not say about a representation be
   added "under the brief's own flow, by a session that did not write the card's
   rows".
-- Still to be approved: the one value named late, the size of one tenth. The
+- Approved during this change: the one value named late, the size of one tenth. The
   same section 7 says that "the maintainer approves the values in the change that
-  adds them". See *For the maintainer*.
+  adds them". The maintainer approved it on 2026-12-28 (15:05 UTC, "Approve one
+  tenth", on the decision card "Approve one tenth as the smallest rise that
+  counts?").
 - Files in scope: the briefs of P-2026-12 and P-2026-13; their rows in
   `evidence/SOURCES.md` and the line of P-2026-13 in `evidence/primary/README.md`;
   the two pre-registration records of HUM-3; the HUM-3
@@ -304,9 +306,9 @@ survey also led to the entry on "laboratory".
 
 ## For the maintainer
 
-1. **To approve: the size of the change, one tenth** (decision 1). It can only make a
-   reading stricter, and it changes no row today. It is asked for in this change, and
-   no row is labelled before the answer.
+1. **Approved on 2026-12-28: the size of the change, one tenth** (decision 1). It can
+   only make a reading stricter, and it changes no row today. The answer came before
+   any row is labelled again, and the entry in the occurrence record gives it.
 2. **To know: the sense of "laboratory"** (decision 2). It is an interpretation of the
    record, made with the results known.
 3. **Still open from #245: the three
@@ -436,13 +438,12 @@ The corrections were made by the calling session (`claude-opus-5-6`).
 
 ## Next
 
-1. The maintainer's answer on the size of the change, recorded in the entry and here.
-2. After the merge of #245: `main` is merged into this branch, the dates are set to the
+1. After the merge of #245: `main` is merged into this branch, the dates are set to the
    day of the confirming review if that is a later day, and that review reads the head. Its
    record has to cover both sources.
-3. After a `Confirmed` review one record-only commit follows (the review record, the
+2. After a `Confirmed` review one record-only commit follows (the review record, the
    work record's `independent_review`, RI), and the pull request.
-4. The next part of step 4: the copies made with `tools/labelling_copies.py`, the four
+3. The next part of step 4: the copies made with `tools/labelling_copies.py`, the four
    matrices labelled and rated again, the remedy part in two matrices. The
    `Pre-registration` line of the remedy matrices then names under `post hoc` the split and
    the entry on "laboratory".
