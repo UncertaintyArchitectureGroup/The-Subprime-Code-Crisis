@@ -97,7 +97,7 @@ This section supersedes the state sentences of the dated sections below.
   the hypothesis register built from `research/hypotheses/`: matrix rows in REV-1, REV-2 (two
   parts), TST-1, TST-2 and HUM-3 (remedy), and prose in the Review, Test and HUM-3 cards. Each
   was compared with the paper; see *Repository locations using the source*. The summary in the
-  registry row is reworded in one place.
+  registry row is reworded in one place, and six passages in the Review and HUM-3 cards.
 
 ## Earlier state — 2026-11-30, #146 (C1) final verification (history)
 
@@ -699,19 +699,19 @@ given for each named result.
 **Every use found on 2026-12-28 (#236, step 4)**, compared with the paper and with what
 changed in this brief. The hypothesis register `report/appendices/mechanism-hypotheses.md` is
 built from the files under `research/hypotheses/` and has the same text. The table gives no
-label: the matrices hold the current ones. *Point for the pull request* marks a passage in
-another file that the session which wrote this change was not to touch. These points went to
-the session that prepares the pull request; what was done with them belongs in the
-implementation record named in the first section.
+label: the matrices hold the current ones. The session that wrote this change was not to
+touch other files; it gave its points on them to the session that prepares the pull request.
+That session made the changes named under *Action*, in the same pull request, and filled in
+those cells. The column *Repository claim* quotes the words as they were before.
 
 | Repository claim | Location | What the paper reports | Relation | Action |
 | --- | --- | --- | --- | --- |
-| REV-1 (demand/capacity mechanism and quality/ownership consequences): matrix row. Review card: programmers "accepted about half of incorrect LLM-generated postconditions without any overload" | `research/hypotheses/REV-1/matrix-demand-capacity-mechanism.md`; `research/hypotheses/nodes/REV.md`, assessment of 2026-11-29 | 51.0% of incorrect postconditions were accepted (§6.1 and Figure 4, p. 6). Load was neither varied nor reported | Direct for the number. "without any overload" is not in the paper | Point for the pull request |
-| REV-2 (specified combination): matrix row. Review card: comments "gave no overall accuracy benefit in judging assertions, lengthened responses", and under-specified comments "raised confidence" | `research/hypotheses/REV-2/matrix-specified-combination.md`; `research/hypotheses/nodes/REV.md`, assessment of 2026-11-29 | No difference in accuracy detected (p > 0.1). Estimated times longer with a comment, with one test for the comment condition as a whole (p = 0.022). Confidence higher with under-specified comments than with none (p = 0.005) (§6.2, p. 7) | Direct. "lengthened responses" says more than that one test shows | Point for the pull request |
-| REV-2 (tested AI review aids), a row since 2026-12-12 (#146) that the earlier entries below do not name: matrix row. Review card: the summary of results, the start of the certainty grading and the marks of 2026-12-12. Two tables of `register.md` name "assertion judgment" without naming the source | `research/hypotheses/REV-2/matrix-tested-ai-review-aids.md`; `research/hypotheses/nodes/REV.md`, *Narrowed REV-1 and REV-2*; `research/hypotheses/register.md` | As in the row above. Random allocation is not stated anywhere in the paper. The study is an online survey (§3.1.2, p. 3) | Direct for the results. "lengthened responses" as above. "random assignment is not confirmed from the original": the paper, now read in full, does not state it. "a laboratory judgment" is not the paper's word | Point for the pull request. The marks of 2026-12-12 are a dated account; the marks of this brief are now given per result |
+| REV-1 (demand/capacity mechanism and quality/ownership consequences): matrix row. Review card: programmers "accepted about half of incorrect LLM-generated postconditions without any overload" | `research/hypotheses/REV-1/matrix-demand-capacity-mechanism.md`; `research/hypotheses/nodes/REV.md`, assessment of 2026-11-29 | 51.0% of incorrect postconditions were accepted (§6.1 and Figure 4, p. 6). Load was neither varied nor reported | Direct for the number. "without any overload" is not in the paper | Reworded: "in a task that neither varied nor measured load" |
+| REV-2 (specified combination): matrix row. Review card: comments "gave no overall accuracy benefit in judging assertions, lengthened responses", and under-specified comments "raised confidence" | `research/hypotheses/REV-2/matrix-specified-combination.md`; `research/hypotheses/nodes/REV.md`, assessment of 2026-11-29 | No difference in accuracy detected (p > 0.1). Estimated times longer with a comment, with one test for the comment condition as a whole (p = 0.022). Confidence higher with under-specified comments than with none (p = 0.005) (§6.2, p. 7) | Direct. "lengthened responses" says more than that one test shows | Reworded: no benefit "was detected", and the estimated times with the one test they have |
+| REV-2 (tested AI review aids), a row since 2026-12-12 (#146) that the earlier entries below do not name: matrix row. Review card: the summary of results, the start of the certainty grading and the marks of 2026-12-12. Two tables of `register.md` name "assertion judgment" without naming the source | `research/hypotheses/REV-2/matrix-tested-ai-review-aids.md`; `research/hypotheses/nodes/REV.md`, *Narrowed REV-1 and REV-2*; `research/hypotheses/register.md` | As in the row above. Random allocation is not stated anywhere in the paper. The study is an online survey (§3.1.2, p. 3) | Direct for the results. "lengthened responses" as above. "random assignment is not confirmed from the original": the paper, now read in full, does not state it. "a laboratory judgment" is not the paper's word | The sentence on response times is reworded, and "laboratory" is now "controlled online". The sentence on random assignment stays: it is still true. The marks of 2026-12-12 are a dated account; the marks of this brief are now given per result |
 | TST-1: matrix row. Test card: "programmers accepted about half of incorrect LLM-generated postconditions in a controlled single-function task" | `research/hypotheses/TST-1/matrix-main.md`; `research/hypotheses/nodes/TST.md` | 51.0% (§6.1 and Figure 4, p. 6) | Direct | None |
 | TST-2: matrix row. Test card: the study bears on oracle independence "only indirectly, through humans checking generated oracles" | `research/hypotheses/TST-2/matrix-main.md`; `research/hypotheses/nodes/TST.md` | The paper calls the assertions test oracles (§2, p. 2) | Synthesis; agrees | None |
-| HUM-3, remedy: matrix row. Card: "no overall accuracy benefit of generated comments was detected", and "estimated mean responses were longer" with a comment, with one overall test and none of a pair | `research/hypotheses/HUM-3/matrix-remedy.md`; `research/hypotheses/HUM-3/card.md` | The same (§6.2, p. 7) | Direct, in the form of this brief. "in one laboratory task": it was an online survey. "the material received was produced with AI": true of the assertion and of the comment; the docstring is human-written (§8.2, p. 10), and the paper does not say who wrote the code of the function | Point for the pull request. The HUM-3 matrices are labelled again in step 4 of #236 |
+| HUM-3, remedy: matrix row. Card: "no overall accuracy benefit of generated comments was detected", and "estimated mean responses were longer" with a comment, with one overall test and none of a pair | `research/hypotheses/HUM-3/matrix-remedy.md`; `research/hypotheses/HUM-3/card.md` | The same (§6.2, p. 7) | Direct, in the form of this brief. "in one laboratory task": it was an online survey. "the material received was produced with AI": true of the assertion and of the comment; the docstring is human-written (§8.2, p. 10), and the paper does not say who wrote the code of the function | Both passages reworded: "in one controlled online task"; and for this source the material received is named as the assertion. A dated entry in the pre-registration record says in what sense its list of neighbours uses "laboratory". The HUM-3 matrices are labelled again in step 4 of #236 |
 | Summary: "under-specified ones less accurate than exact ones" | `evidence/SOURCES.md` | Participants were less accurate with under-specified than with exact comments (§6.2, p. 7) | Direct, but it reads as if the comments were inaccurate | Reworded; `Last verified` |
 | "Poor accuracy on incorrect assertions; comments no overall help." | `evidence/primary/README.md` | 49.0% (§6.1, p. 6); "no overall benefit" (abstract, p. 1) | Direct | None |
 | This brief "records accuracy on incorrect assertions and the null and adverse comment results" | `REFERENCES.md` | p > 0.1 for comments against none; p = 0.037 for under-specified against exact comments (§6.2, p. 7) | Describes this brief | None |
@@ -743,7 +743,8 @@ the records under `governance/` mention it; they are records, not uses.
   "P-2026-13", "2607.08885", "Kaufman", "kaufman-assertion-study", fragments of the title,
   "postcondition", "assertion judgment", "under-specified" and "86 programmers" across the
   working tree: the locations above. The claim-to-source trace is the table of 2026-12-28
-  under *Repository locations using the source*. Changed with this brief: the registry row.
+  under *Repository locations using the source*. Changed with this brief: the registry row,
+  and in the same pull request the passages of the Review and HUM-3 cards named there.
   No matrix row, direction, reason, strength or verdict was changed.
   Protocol outcome: **No protocol change**. Integration status: proposed **Verified**,
   `Last verified` 2026-12-28, in the same pull request (see the first section).
@@ -775,7 +776,9 @@ The bullets below are history.
   the findings and the strength marks, before it opened a hypothesis card, a matrix or a
   review record. Later edits to those sections added quotations and made wording exact; no
   mark changed. This brief already gave directions and strengths of matrix rows, so the
-  session had seen those. The independent review of this change is on another model, in a
+  session had seen those. A second session on the same model, which prepares the pull request,
+  filled in the column *Action* and the sentences on it, and changed nothing else here. The
+  independent review of this change is on another model, in a
   clean session that opens the original. Its outcome belongs in the record named in the first
   section, not in this brief.
 

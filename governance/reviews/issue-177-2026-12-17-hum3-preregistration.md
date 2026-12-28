@@ -127,3 +127,7 @@ All of it is written with the results of the thirteen sources known, as far as t
 6. The sentence that the artifact's being written with AI is a matter of the population.
 7. The reading rules of 3.2: a benefit with its guard; the comparison; the move; the code of a row without a direction.
 8. That the sentence "no durable gain ... weakens the remedy tested" gives no label in the prose part.
+
+### 2026-12-28: one word in the list of neighbours (#236, step 4)
+
+`post hoc`, and written by `claude-opus-5-6` with the results known. The remedy part names as a neighbour "accuracy or time in a laboratory judgement task". "Laboratory" stands there for a set task under conditions that the experimenter controls, wherever it is carried out. The card used the word in that sense of P-2026-13 ("in one laboratory task"), a controlled experiment run as an online survey; its brief says so since this date. Read as a place, the word would leave that study without a result on a named neighbour. The entry holds for every part that keeps the neighbours of the record of 2026-12-17.
