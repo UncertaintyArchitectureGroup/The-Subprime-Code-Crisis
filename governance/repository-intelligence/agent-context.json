@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "87c561d9cc7a88c23fd6bc3c9c95750b547d89a3652a5c56796da83668e8ec63",
+    "digest": "1d532dfbebea890afd52423d4abdf76a1f5f3b8aad25e84a2c5249b1f68649b9",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -2682,7 +2682,7 @@
       {
         "path": "governance/reviews/issue-242-2026-12-28-system-analyst-review-5.md",
         "identity_mode": "content",
-        "sha256": "55a977951f718f1e324333691a5561829ab64020f1d45e668346662c2608ee3c"
+        "sha256": "ba3f1e8e130e7302e9a1169f48c46eabc484a4abf470a048fa303efa836b1059"
       },
       {
         "path": "governance/reviews/issue-246-2026-12-28-review-preparer-implementation.md",
@@ -3557,7 +3557,7 @@
       {
         "path": "governance/work-records/2026-12-28-issue-242-system-analyst.toml",
         "identity_mode": "content",
-        "sha256": "10dc030818398ea3c04931e042c00b436a3777942d4f84f371a36d6268c9dfba"
+        "sha256": "856797bed6f28a9e93b25fa5e51634e887c33897745d34e1deefc5532d5475de"
       },
       {
         "path": "governance/work-records/2026-12-28-issue-246-review-preparer.toml",

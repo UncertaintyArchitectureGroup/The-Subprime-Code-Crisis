@@ -11,3 +11,5 @@ The wording follows `AGENTS.md`, and the role file, the workflow, the skills and
 One optional point was applied after the review: where the brief has nothing, the analyst writes "not measured", or `re-read requested` where a conclusion depends on it, because a silent brief does not show that the source measured nothing.
 
 Checks the reviewer ran, all passed: repository validator, Repository Intelligence `verify`, Repository Gate against `main`. Not checked: the full test suite, how the diagrams render, CI on GitHub and the pull request text. This is not a model-diversity check.
+
+A short check by the same reviewer: `Confirmed` stands for `9ead2ca`, which holds that edit and this record. Its one point, the order of two sentences in the work record, is applied with this line.
