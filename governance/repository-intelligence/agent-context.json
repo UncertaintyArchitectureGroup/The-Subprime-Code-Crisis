@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "507f382ed3a026ad0258dd79f899391391b19bc3301a24596e487ede3501c14f",
+    "digest": "9fa20ce441a74702c89b5cd12b90d0c1cd343668fdf0afc905aa98544142ea47",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -842,7 +842,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "6b8259a03b052ad5bb53eb7bc78ed118244305437ee316c87feb2003f8c4e5fd"
+        "sha256": "db6d92afef93174e24758adf6e89a0b05f4f64fb28394be878cbdb62dbcdc690"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -2592,7 +2592,7 @@
       {
         "path": "governance/reviews/issue-236-2026-12-27-rule-fixes-implementation.md",
         "identity_mode": "content",
-        "sha256": "0f43f745d052cc4bb6fa075ba48a6845be3cd61197a2b94d96816d105c2ae849"
+        "sha256": "55f10915b7c59136fa8275ccab54ed3938085763922c355a999eb578c0d2b321"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-27-rule-fixes-review-1-part-a.md",
@@ -2625,6 +2625,16 @@
         "sha256": "f7d9f819701af394725317fa847d81a0f563b0b3cb7ac492adddd07566b3e5a0"
       },
       {
+        "path": "governance/reviews/issue-236-2026-12-27-rule-fixes-review-5.md",
+        "identity_mode": "content",
+        "sha256": "79c6e10e47b0d6c103f294ce510c4c1b296220c046007b884fd83a91ce7ed970"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-27-rule-fixes-review-6.md",
+        "identity_mode": "content",
+        "sha256": "882df017b7fd1ff160d10a61dd72dcb64f742b24bea517154d4e970302a5497a"
+      },
+      {
         "path": "governance/reviews/issue-236-2026-12-28-hum3-briefs-review-1-part-a.md",
         "identity_mode": "content",
         "sha256": "8c351505317434f0f7b73d96c65c069d25608285e6e0bbcd4e68c58723eb97cb"
@@ -2637,7 +2647,7 @@
       {
         "path": "governance/reviews/issue-236-2026-12-28-hum3-step-4-preparation-implementation.md",
         "identity_mode": "content",
-        "sha256": "4483c69fd51f684ab560a62f9ca6aaab93279e8519ae7222cbc376fea1af5278"
+        "sha256": "20ec88f9a03f3440c8ed24784cf88c8ecdeadea600f7288ce67571e2b77b3825"
       },
       {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
@@ -3482,7 +3492,7 @@
       {
         "path": "governance/work-records/2026-12-27-issue-236-rule-fixes-labelling-copies.toml",
         "identity_mode": "content",
-        "sha256": "50d8aaaea44e269f33c073477a2b62eda8dc56341a09f95b6398aebfd84bd9bf"
+        "sha256": "1beb35e1353a6a669e7394b2bd833df8ef07e197276e4e9af244a625d2084017"
       },
       {
         "path": "governance/work-records/2026-12-28-issue-236-hum3-step-4-preparation.toml",
@@ -3542,7 +3552,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "6279a8cb9a002487c62a3275b3fc614abc82097f3cc759d25007598fee0088eb"
+        "sha256": "340b1cb8aa6e8b78d25810b8bf64143d781e39e5af54c54b03c718aa8289b6c4"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -3817,7 +3827,7 @@
       {
         "path": "research/hypotheses/HUM-3/card.md",
         "identity_mode": "content",
-        "sha256": "7b52b85126cb5e8acf29d096bb359a155a189a967cd2d68660915bbf73ff7758"
+        "sha256": "a6abe9dd2a9c9697239262816b98ddefecec03692b2ba8231be8504c0240e865"
       },
       {
         "path": "research/hypotheses/HUM-3/matrix-mechanism.md",
@@ -3842,7 +3852,7 @@
       {
         "path": "research/hypotheses/HUM-3/state.toml",
         "identity_mode": "content",
-        "sha256": "9316dba25b2fee3425a3896e8b91a3543d0e9442af537bdfda0bb519327bd92b"
+        "sha256": "51f46affe50684702d66b612ae700fd3d5dcd54da4f267636ecf43bbd2fe694b"
       },
       {
         "path": "research/hypotheses/INT-1/matrix-main.md",
@@ -4187,7 +4197,7 @@
       {
         "path": "tests/test_labelling_copies.py",
         "identity_mode": "content",
-        "sha256": "c8409a7b9a622678030787b13153b2fca9dc911ea2e8118a0a49d60d41e99f11"
+        "sha256": "e11dc5f4590e63277692cae17b2f6957bfd4292ea35eeea96c45c6e4fcd93a65"
       },
       {
         "path": "tests/test_merge_tree_check.py",
@@ -4272,7 +4282,7 @@
       {
         "path": "tools/labelling_copies.py",
         "identity_mode": "content",
-        "sha256": "7bb83caab4b5939be443d5d44a00eaffbcb7917f612c26ff33c722ccbbed8c0c"
+        "sha256": "0204e9d89fda036f3d1475aa415bf54eb2cffb3ed01d75a599c5f93db9185a55"
       },
       {
         "path": "tools/merge_tree_check.py",
@@ -9669,6 +9679,20 @@
     {
       "path": "governance/reviews/issue-236-2026-12-27-rule-fixes-review-4.md",
       "title": "Issue #236: five small rule fixes and the script for the labellers' copies — independent review 4 (the small check of the corrections after review 3)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-27-rule-fixes-review-5.md",
+      "title": "Issue #236: five small rule fixes and the script for the labellers' copies — independent review 5 (the last lines, after review 4)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-27-rule-fixes-review-6.md",
+      "title": "Issue #236: five small rule fixes and the script for the labellers' copies — independent review 6 (the corrections after review 5)",
       "instructions": [
         "AGENTS.md"
       ]

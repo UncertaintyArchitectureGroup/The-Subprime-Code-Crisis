@@ -2,8 +2,9 @@
 
 Date: 2026-12-28. Owning issue: [#236](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236)
 (*Work after the pilot*, step 4, first part). Live plan: [#143](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/143).
-Branch: `issue-236-hum3-records`, from `3a30547`, the head of pull request #245
-(step 3), which has to be merged first.
+Branch: `issue-236-hum3-records`, from `3a30547`, a head of pull request #245
+(step 3). #245 was merged on 2026-12-28, and `main` at `5db0f8a` is merged into
+this branch.
 Primary flow: Flow D for P-2026-12 and for P-2026-13, with
 [same-PR final verification](../status-model.md#same-pr-final-verification).
 
@@ -311,10 +312,11 @@ survey also led to the entry on "laboratory".
    any row is labelled again, and the entry in the occurrence record gives it.
 2. **To know: the sense of "laboratory"** (decision 2). It is an interpretation of the
    record, made with the results known.
-3. **Still open from #245: the three
-   [replacement texts](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236#issuecomment-8127270138)**
-   for the approved rule wording. The marks of P-2026-12 are written so that they hold
-   under both the present and the proposed text.
+3. **Still open from #245: the four
+   [proposed texts](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236#issuecomment-8155339479)**
+   for the rule wording (draft 3; until 2026-12-28, 15:34 UTC, there were three). The
+   marks of P-2026-12 are written so that they hold under both the present and the
+   proposed text.
 4. **To know: what P-2026-13 cannot settle.** The paper reports no accuracy by comment
    condition for incorrect postconditions alone, and none at all for exact, over-specified
    or incorrect comments. So it does not show whether people accept a wrong assertion more
@@ -438,12 +440,14 @@ The corrections were made by the calling session (`claude-opus-5-6`).
 
 ## Next
 
-1. After the merge of #245: `main` is merged into this branch, the dates are set to the
-   day of the confirming review if that is a later day, and that review reads the head. Its
-   record has to cover both sources.
+1. The confirming review reads the head with `main` merged in, and its record covers both
+   sources. The dates in the head are 2026-12-28; if the review ends on a later day, they
+   are changed and the review is repeated.
 2. After a `Confirmed` review one record-only commit follows (the review record, the
    work record's `independent_review`, RI), and the pull request.
-3. The next part of step 4: the copies made with `tools/labelling_copies.py`, the four
+3. The next part of step 4, after the maintainer's answer on the four proposed texts and
+   after the two agent roles that the maintainer put first on 2026-12-28 (#246 and Phase A
+   of #242): the copies made with `tools/labelling_copies.py`, the four
    matrices labelled and rated again, the remedy part in two matrices. The
    `Pre-registration` line of the remedy matrices then names under `post hoc` the split and
    the entry on "laboratory".

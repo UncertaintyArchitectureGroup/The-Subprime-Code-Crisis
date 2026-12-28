@@ -2575,9 +2575,7 @@ class CommandTest(RepositoryCase):
         shut.close()
         shut_file = open(os.devnull, "w", encoding="utf-8")
         shut_file.close()
-        # The last one has no ``fileno``; the others that are there answer it with an error.
-        no_file = mock.Mock(spec=["write"], write=mock.Mock(side_effect=OSError(28, "No space left on device")))
-        for stderr in (None, Failing(), shut, shut_file, no_file):
+        for stderr in (None, Failing(), shut, shut_file):
             with self.subTest(stderr=stderr):
                 out = io.StringIO()
                 self.assertEqual(run(unfound, out, stderr, "--check"), 2)
@@ -2647,6 +2645,22 @@ class CommandTest(RepositoryCase):
                 self.assertIn(done.stdout, (None, b""))
                 self.assertEqual(sorted(path.name for path in self.tmp.iterdir()), ["passages.toml", "repository"])
 
+    def test_the_streams_of_a_caller_are_left_as_they_are(self) -> None:
+        # Code that calls ``main`` keeps its streams: what it had written there before the message or the report
+        # that cannot be written, and what it writes there later, arrives.
+        self.listed.write_text(self.FULL, encoding="utf-8")
+        no_list, kept = str(self.tmp / "\u03bb.toml"), self.tmp / "kept.txt"
+        failing = mock.patch.object(labelling_copies, "render", return_value="\u03bb")
+        for name, first, expected in (("stderr", no_list, 2), ("stdout", str(self.listed), 3)):
+            with self.subTest(name=name):
+                with open(kept, "w", encoding="ascii", errors="strict") as stream:
+                    stream.write("before\n")
+                    with failing, contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+                        with mock.patch.object(sys, name, stream):
+                            status = labelling_copies.main([first, "--root", str(self.root), "--check"])
+                    stream.write("after\n")
+                self.assertEqual((status, kept.read_text(encoding="ascii")), (expected, "before\nafter\n"))
+
     def test_the_tool_run_from_a_shell_with_its_output_closed_gives_status_3_and_no_copies(self) -> None:
         shell = shutil.which("sh")
         if shell is None:
@@ -2679,12 +2693,12 @@ class CommandTest(RepositoryCase):
     def test_a_reader_that_has_gone_away_gives_status_3_and_no_copies(self) -> None:
         # The tool as it is run, with a pipe whose reading end is closed as its output, and with the output
         # held back as it is unless the environment says otherwise. The tool sends the report on at once, so
-        # that the failure shows while the copies can still be removed. It then turns the output away, because
-        # what could not be sent on may still be held (the short summary is) and would be tried again when the
-        # interpreter ends: that would fail once more, and the status would be 120.
+        # that the failure shows while the copies can still be removed. What could not be sent on may still be
+        # held (the short summary is). The interpreter would try it again when it ends: that would fail once
+        # more, and the status would be 120. An encoding that the environment sets could be the ground instead.
         out_dir = self.tmp / "copies"
         self.listed.write_text(self.FULL, encoding="utf-8")
-        env = {name: value for name, value in os.environ.items() if name != "PYTHONUNBUFFERED"}
+        env = {name: value for name, value in os.environ.items() if name not in ("PYTHONUNBUFFERED", "PYTHONIOENCODING")}
         env["PYTHONDONTWRITEBYTECODE"] = "1"
         for form in (["--json"], []):
             with self.subTest(form=form):
