@@ -1,0 +1,23 @@
+record_version = 1
+title = "Issue #236: four repairs of the rule wording approved by the maintainer"
+primary_flow = "Method change of governance/hypothesis-evaluation.md approved by the maintainer: four passages reworded (how the indicator of AI use was measured does not lower the strength of an occurrence row and is stated beside the verdict; which row certainty starts from where several share the highest start; who is told which result a row relies on, and what a brief's one mark means; when the indicator of AI use is shown to have risen), with a dated entry in the pre-registration record of the HUM-3 occurrence part; no matrix, row, label, strength, checklist mark, verdict, brief or source state changes"
+human_decision = "On 2026-12-28 at 20:05 UTC the maintainer answered 'Ок те що радиш' (OK, what you recommend) to a request that recommended approving all four texts of the wording repairs: texts 1 to 3 as in comment 8155339479 of issue #236 and text 4 as in comment 8162402713. Recorded in governance/reviews/issue-236-2026-12-28-rule-wording-implementation.md."
+independent_review = "Review unavailable"
+
+[changelog]
+decision = "Updated"
+reason = "The rules for labelling and rating matrix rows are reworded in four places, and two duties of the calling session and of the card are now stated."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "doctrine", "repository-architecture", "reader-navigation", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
+
+[synchronization.non_applicable]
+doctrine = "No term, claim class, claim boundary or attribution text of DOCTRINE.md or GLOSSARY.md changes; the reworded passages use the playbook's own method vocabulary."
+repository-architecture = "No layer, tool, test, role or workflow stage is added or changed."
+reader-navigation = "README.md and report navigation are unchanged; the four passages sit in existing items of the playbook."
+source-registry = "No registry row or state changes."
+evidence = "No brief changes; a mark that a brief leaves open for the result of a row is given by the change that adds or changes the row."
+evidence-indexes = "No classification or index entry changes."
+references = "REFERENCES.md is unchanged."
+report = "Only the HUM-3 card's paragraph on the next step changes, and the generated register with it; no matrix, verdict or synthesis text changes."
+protocols = "No protocol changes."

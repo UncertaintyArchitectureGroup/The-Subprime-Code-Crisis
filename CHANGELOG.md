@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-28 — #236: four repairs of the rule wording before HUM-3 is labelled again
+
+- Four passages of `governance/hypothesis-evaluation.md` that two careful readers could read differently are reworded, each approved by the maintainer. Three stem from the independent review of the five rule fixes of 2026-12-27, the fourth from the automated review of the same change.
+- *Occurrence parts*, rule 6. How the indicator of AI use was measured does not lower the strength of an occurrence row. The card now states beside the verdict each limit on that measurement that the brief records.
+- *Occurrence parts*, rule 7. Where several rows share the highest start of certainty that any of them has, the row from which certainty starts is the strongest of them. The words "measured equally well", which could be read in two ways, are gone.
+- *Measurement by result*. The strength raters are told which result a row relies on, without its direction or value; the labellers are not told. Where a brief gives one mark for results that are measured differently, that mark is taken as it stands. Where the brief itself says that a result needs a stricter mark, or leaves it open, and gives none, the item counts as `Major concern`.
+- *Occurrence parts*, rule 5. A new sentence says when the indicator of AI use is shown to have risen: the source reports it higher at the end of the period than at its start, does not call the rise undetected, no difference or negligible, and, where it tests the rise or gives an interval for it, detects it. Weak measurement of the indicator is not by itself a reason for `no-exposure`.
+- The pre-registration record of the HUM-3 occurrence part has a dated entry on these texts. No matrix row, label, strength, verdict, brief or source state changes; HUM-3 is labelled again in full in a later change.
+
 ## 2026-12-28 — #236 (step 7): five small points of the validator
 
 - A derived matrix with a `Weakens` or `Contradicts` row of strength `Moderate` or `Strong` and `certainty: Not assessed` is now reported (`derived-verdict-mismatch`). The rule is not new; the validator did not check it for a matrix without a `Supports` row. No matrix of the repository has this form.
