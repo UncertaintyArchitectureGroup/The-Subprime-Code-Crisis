@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "d2f1ed993dac1b58818ff01a86fe24b88efffd79effee05357f3907a5126a90c",
+    "digest": "3f47ad33f0b4d432bcdd283635bdf2bd62acdb6458e4f863d035ea3ccd8d7089",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -2675,6 +2675,11 @@
         "sha256": "925d376d6bf70ddf196ceeb18f8d9429303da7280f2d497911bb15c88b0c8952"
       },
       {
+        "path": "governance/reviews/issue-236-2026-12-28-validator-points-review-4.md",
+        "identity_mode": "content",
+        "sha256": "89ea340d1dcd6ae3fb6beeda11381c49b7fb5d403db713522009f8b5cbaf3a30"
+      },
+      {
         "path": "governance/reviews/issue-242-2026-12-28-system-analyst-implementation.md",
         "identity_mode": "content",
         "sha256": "7cc7324b19ea1b853d0d80ff17f5ad526151ba2d00abc9948b7616f5a2e7d3e2"
@@ -3577,7 +3582,7 @@
       {
         "path": "governance/work-records/2026-12-28-issue-236-validator-points.toml",
         "identity_mode": "content",
-        "sha256": "2bfd8341d3766defe8e9401d7ca4602b2727c89e294db37997211a504fff346a"
+        "sha256": "10ad0a3d8e311eef2bf94ea59a617fa3619015de6a467d2901e8589ce31175e8"
       },
       {
         "path": "governance/work-records/2026-12-28-issue-242-system-analyst.toml",
@@ -9839,6 +9844,13 @@
     {
       "path": "governance/reviews/issue-236-2026-12-28-validator-points-review-3.md",
       "title": "Issue #236, step 7: independent review 3 of the five validator points (the corrections after review 2)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-28-validator-points-review-4.md",
+      "title": "Issue #236, step 7: independent review 4 of the five validator points (the corrections after review 3)",
       "instructions": [
         "AGENTS.md"
       ]
