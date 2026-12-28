@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "9968c3bd22da6f1ef8df28ff9b556ab424f565ae3565005af7f73dfd5bb3fea8",
+    "digest": "6e3c57320c12aa62de8d7c1090c434a8c375ae28cf36c26e12989c820893e776",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -2592,7 +2592,7 @@
       {
         "path": "governance/reviews/issue-236-2026-12-27-rule-fixes-implementation.md",
         "identity_mode": "content",
-        "sha256": "7831646d9bd985eb545372201574d6c57d2a33e72740be7801bf7eb7ffbdb213"
+        "sha256": "0f43f745d052cc4bb6fa075ba48a6845be3cd61197a2b94d96816d105c2ae849"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-27-rule-fixes-review-1-part-a.md",
