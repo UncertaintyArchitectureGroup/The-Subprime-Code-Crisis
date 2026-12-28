@@ -96,9 +96,10 @@ letter case, in a block quote, behind a list mark or number, behind the bar
 of a table row, and in emphasis or code marks: these are the forms in which
 the validator reads the field ``Written before assessing``. A line that
 begins with a field name in another form (a dash in place of the colon, no
-colon at all, a check box before the name, the name as a link) is neither a
-field nor listed in the report; what it says can be removed, and a label in
-it must be accounted for like any other.
+colon on the line (also where the label wraps before it), a check box, a
+second list mark or a quotation behind the list mark, a heading, a tag, the
+name as a link) is neither a field nor listed in the report; what it says can
+be removed, and a label in it must be accounted for like any other.
 
 Unlike the validator, this tool reads the name only where its line begins a
 list item, a paragraph or a table row as Markdown reads the lines directly
@@ -113,9 +114,9 @@ HTML comment:
   directly after a field that is a list item. A list mark that is indented by
   four or more characters is read only where it plainly stands in another
   list item: the nearest line above it that is indented less, in the same
-  quotation, begins a list item whose text begins at the mark's indentation
-  or up to three characters to the left of it, and that item is plainly one
-  in the same way, through no more than twenty such levels.
+  quotation, begins a list item whose text begins on that line at the mark's
+  indentation or up to three characters to the left of it, and that item is
+  plainly one in the same way, through no more than twenty such levels.
 - Behind no list mark and no bar the line is a field where a paragraph
   plainly begins a block: on the first line of the file; after a blank line,
   also one that is blank inside its quotation; after a fenced code block or
@@ -149,10 +150,11 @@ names the line. In particular it stops at a field name
   before it is neither blank, nor a heading or a rule that is indented by
   three characters or less, nor (for a paragraph, which then is no field)
   plainly a line of text: so after a table row, after a list item without
-  text or with a heading, a quotation or code behind its mark, and after a
-  line of two hyphens or of equal signs; and where one of the lines directly
-  above it is indented with a tab or is a link definition, a footnote or a
-  row of dashes with a bar or a colon;
+  text, with a heading, a quotation or code behind its mark, or with its text
+  behind more than twenty list marks, and after a line of two hyphens or of
+  equal signs; and where one of the lines directly above it is indented with
+  a tab, also before a line that is blank only in its quotation, or is a link
+  definition, a footnote or a row of dashes with a bar or a colon;
 - as a paragraph that is indented by four or more characters, as a code block
   is, and as a list item that is indented so far without plainly standing in
   another list item.
@@ -179,7 +181,9 @@ with bars and under it a row of dashes that begins with a bar and has as many
 cells). A line of text is a wrapped line of a paragraph, also without the
 marks of the field's quotation; so are a link definition, a line that begins
 like a list number other than 1, and any line that is indented four or more
-characters further than the paragraph and opens no fenced block or comment.
+characters further than the paragraph and does not begin with a fence or with
+the beginning of a comment. A fence behind a list mark is read by its list
+mark here.
 
 Any other line directly after a field stops the tool, which names it. After a
 list item that is every line that is not indented under the item and does not
@@ -194,11 +198,13 @@ with bars that begins no table, a list mark without text other than one
 hyphen, the list number 1 without text, a list number written with zeros
 before the 1, a line that begins like another list number and stands outside
 the field's quotation or to the left of the paragraph, a row of dashes with a
-bar or a colon, a line of HTML and a footnote. After either it is a line that
-would end the field but is indented otherwise than said above, a line that is
-indented with a tab, and a line with a mark of a block quote in another place
-than the field's line has it. A field whose name stands behind a tab, or
-behind a list mark with more than four spaces after it, is not read either.
+bar or a colon, a line of HTML, a footnote, and the line after a wrapped line
+that has a fence behind a list mark, which the tool would read as a line of a
+fenced block. After either it is a line that would end the field but is
+indented otherwise than said above, a line that is indented with a tab, and a
+line with a mark of a block quote in another place than the field's line has
+it. A field whose name stands behind a tab, or behind a list mark with more
+than four spaces after it, is not read either.
 
 Where the field stands in a block quote, each line after it is read as it
 stands in that quotation: a blank line without the quotation's marks ends the
@@ -244,8 +250,10 @@ section that reaches into a field is refused. A record in which one of the
 ten fields that every part has is not found at all is refused as well. The
 report counts the fields found under each name, and the summary says so when
 the ten are not found the same number of times: a dated entry may restate
-some fields only, and a field written in a form this tool does not read would
-show in the same way.
+some fields only, and a field written in a form this tool does not read shows
+only where one of the ten names is then found fewer times than another. The
+summary does not say which of the five further names of an occurrence part
+are not found.
 
 After the removal the copy is searched for labels: the direction values of
 both matrix formats, the six ``Not informative`` codes and the four
@@ -269,10 +277,15 @@ word ``Direction``, ``Reason``, ``Strength``, ``Verdict``, ``Certainty`` or
 ``Judgment`` is a label too, whatever its words: a brief's table of the cards
 it bears on has a ``Direction`` column with values such as ``Context`` and
 ``Mixed``, which are not labels of a matrix. Here a table is a row that
-begins with a bar and has a row of dashes under it, with the rows that follow
-and begin with a bar; a bar that a backslash escapes does not end a cell. The
-columns are read in the file of the repository, so a removed header row does
-not hide the rows under it.
+begins with a bar and has a row of dashes under it, with the rows that begin
+with a bar below it, down to the next blank line. Such a row among the rows
+of a table begins a table too, as it does on GitHub where a quotation begins
+or ends, or a list item ends, directly before it: the rows under it are read
+under its label columns and under those of the tables above it, and the row
+itself and its row of dashes as rows of those. A bar with a backslash
+directly before it does not end a cell, also after two backslashes, as GitHub
+reads a table. The columns are read in the file of the repository, so a
+removed header row does not hide the rows under it.
 
 A label inside a field is reported and left. Any other label must lie inside
 a ``keep`` passage, which is found in the copy in the same way as a
@@ -299,11 +312,13 @@ reason, for the certainty levels ``Very low``, ``Low`` and ``High`` outside a
 ``Certainty`` column, or for a direction word in lower case outside the forms
 listed as ``prose``. It does not read a label that markup splits or that is
 spelt with other characters than the rules' own (a character reference, a
-soft hyphen or a space of no width inside a word, another kind of hyphen), a
-table whose rows do not begin with a bar (one that begins on the line of a
-list mark among them), a label column under another heading than the six or
-with a tag or a number before the word (``<b>Direction</b>``, ``1.
-Direction``), or an HTML table.
+soft hyphen or a space of no width inside a word, another kind of hyphen),
+the code ``neighbour`` in other marks than backticks
+(``<code>neighbour</code>``, ``**neighbour**``), a row of a table that does
+not begin with a bar, a table whose header row does not (one that begins on
+the line of a list mark among them), a label column under another heading
+than the six or with a tag or a number before the word (``<b>Direction</b>``,
+``1. Direction``), or an HTML table.
 
 The headings and sections of a file are read by simpler rules than the fields
 of a record, and without stopping. A heading that is underlined with ``=`` or
@@ -316,9 +331,14 @@ indented. A fenced block or an HTML comment that is never closed runs to the
 end of the file, also where the quotation or the list item that holds it has
 ended, and a code block that is marked by indentation alone is read as
 ordinary text. A tab counts as one character of indentation. A byte order
-mark at the start of a brief is read as part of its first line. Whether every
-source of a matrix has its file in the list is not checked here: the list
-names files, not rows.
+mark at the start of a brief is read as part of its first line, a carriage
+return without a line feed does not end a line of a brief, and a row of
+dashes with a vertical tab or a form feed in it is not read as one (a record
+with such a character is refused, see above). A line under an alert mark of
+GitHub such as ``[!NOTE]`` is read as the next line of that mark's text, so a
+field name there begins no field, although GitHub's site shows the line as a
+paragraph of its own. Whether every source of a matrix has its file in the
+list is not checked here: the list names files, not rows.
 
 Usage:
     python3 tools/labelling_copies.py passages.toml --check
@@ -335,7 +355,15 @@ the copies are written. Where it cannot be printed (the reader of a pipe has
 gone away, the output cannot hold one of its characters, the device is full),
 the copies are removed again, because copies without their report are of no
 use to a labelling record, and the status is 3; should the copies not let
-themselves be removed, the message says where they are.
+themselves be removed, the message says where they are. Where the standard
+output is closed, the output directory is not looked at and nothing is
+written: the status is 3, also where a label is left that the list does not
+account for, or 2 where the call, the list or a file is refused first. The
+tool's messages and the trace of an error go to the standard error where
+there is one that can be written to, and never to the standard output; the
+status is the same without it. Only Python's argument parser, which answers a
+call that is not one of the forms above, prints its lines of usage on the
+standard output where there is no standard error.
 
 ``--json`` prints the report as JSON in place of the summary; it is the same
 with ``--check`` and with ``--out``. It gives the SHA-256 of this tool, of
@@ -532,17 +560,18 @@ _HTML_LONG = (
 _INNER = re.compile(r"(?:[ \t>]|(?:[-*+]|[0-9]{1,9}[.)])(?:[ \t]+|$))*")
 # A fence or the start of a comment behind marks that ``_block_lines`` does
 # not read: a list mark and then a further list mark or a mark of a block
-# quote.
-_DEEP_OPEN = re.compile(r"[ \t>]*(?:(?:[-*+]|[0-9]{1,9}[.)])[ \t]+[ \t>]*)+(`{3,}|~{3,}|<!--)")
+# quote. The white space after each list mark can be read in one way only,
+# so a line of many list marks is not searched many times over.
+_DEEP_OPEN = re.compile(r"[ \t>]*(?:(?:[-*+]|[0-9]{1,9}[.)])[ \t][ \t>]*)+(`{3,}|~{3,}|<!--)")
 _FENCE = re.compile(r"[ \t>]*(`{3,}|~{3,})")
 _FENCE_OPEN = re.compile(r"[ \t>]*(?:(?:[-*+]|[0-9]{1,9}[.)])[ \t]+)?(`{3,}|~{3,})")
 _COMMENT_START = re.compile(r"[ \t>]*<!--")
 _LINE = re.compile(r"[^\n]*\n|[^\n]+")
 _ROW = re.compile(r"[ \t>]*\|")
 _DELIMITER = re.compile(r"[ \t>]*(?:\|[ \t]*)?:?-+:?(?:[ \t]*\|[ \t]*:?-+:?)*[ \t]*(?:\|[ \t]*)?$")
-# A bar ends a cell unless a backslash escapes it; two backslashes are a
-# backslash that escapes nothing.
-_BAR = re.compile(r"(?<!\\)(?:\\\\)*(\|)")
+# A bar ends a cell unless a backslash stands directly before it, as GitHub
+# reads a table: also after two backslashes.
+_BAR = re.compile(r"(?<!\\)(\|)")
 _HEADER_WORD = re.compile(r"[\W_]*([^\W\d_]+)")
 _COLUMN_NAMES = {name.casefold(): name for name in LABEL_COLUMNS}
 
@@ -925,8 +954,10 @@ def _behind_marks(rest: str) -> str:
     behind further list marks, and ``item other`` where it is, or may be,
     something else (a heading, a quotation, a row, a code block, which the
     text is after more than four spaces or a tab, a link definition): a
-    line under it then is no wrapped line of it."""
-    while True:
+    line under it then is no wrapped line of it. No more than twenty list
+    marks are read, so that a line of many marks is not searched once for
+    each of them; behind more it is ``item other``."""
+    for _ in range(20):
         item = _ITEM.match(rest)
         if not item or len(item.group("space")) > 4 or "\t" in item.group(0):
             return "item other"
@@ -936,6 +967,7 @@ def _behind_marks(rest: str) -> str:
             return "item text"
         if not begins.startswith(("bullet", "number")):
             return "item other"
+    return "item other"
 
 
 class _Fact(NamedTuple):
@@ -1084,8 +1116,9 @@ class _Reading:
         """Whether the list mark that begins ``lines[index]``, indented by
         four or more characters, plainly stands in a list item: the nearest
         line above it that is indented less, in the same quotation, begins a
-        list item whose text begins no more than three characters to the
-        left of the mark, and that item is plainly one itself."""
+        list item whose text begins on that line, no more than three
+        characters to the left of the mark, and that item is plainly one
+        itself."""
         lines = self.lines
         layout = _quote_layout(lines[index])
         indent = _indent(_in_quotation(lines[index], layout)[1])
@@ -1110,6 +1143,10 @@ class _Reading:
         above = _ITEM.match(body)
         if not above or self.lies[at] or "\t" in above.group(0):
             return False  # no list mark, a line of a fenced block or a comment, or a tab
+        if not body[above.end():].strip(_WS):
+            # A list mark without text on its line: its item may be empty, with code under it, or may be
+            # no item (the underline of a heading).
+            return False
         if len(above.group("space")) > 4:
             return False  # the item's text is a code block, which begins one character after the mark
         if not len(above.group(0)) <= indent <= len(above.group(0)) + 3:
@@ -1403,10 +1440,14 @@ def _field_end(lines: list[str], index: int, blocks: list[str], opens: list[bool
         return found
 
     def in_block(line: int) -> ListError:
-        return ListError(
-            f"line {line + 1}, after {field}, lies in a fenced code block or an HTML comment that begins under the "
-            f"field, and is not indented under it; {untold}"
+        # After a paragraph no line of a block is passed but the wrapped line that this tool reads as its fence.
+        where = (
+            "lies in a fenced code block or an HTML comment that begins under the field, and is not indented under it"
+            if own
+            else "follows a wrapped line of the field with a fence behind a list mark, which this tool would read as "
+            "the beginning of a fenced code block"
         )
+        return ListError(f"line {line + 1}, after {field}, {where}; {untold}")
 
     end = index + 1
     while end < len(lines):
@@ -1438,7 +1479,9 @@ def _field_end(lines: list[str], index: int, blocks: list[str], opens: list[bool
             continue
         if blocks[end] and not opens[end]:
             raise in_block(end)
-        begins = "block" if opens[end] else _begins(body.strip(_WS))
+        # A fence behind a list mark opens a block only where that mark begins a list item, so such a line
+        # is read by its list mark: after a paragraph a list number other than 1 begins none.
+        begins = "block" if opens[end] and not _ITEM.match(body) else _begins(body.strip(_WS))
         if not own and marks == quote and indent >= margin + 4 and begins != "block":
             end += 1  # four or more beyond a paragraph's own indentation, any line is a wrapped line
             continue
@@ -1470,8 +1513,8 @@ def _field_end(lines: list[str], index: int, blocks: list[str], opens: list[bool
             break
         if own:
             raise ListError(
-                f"line {end + 1} stands directly after {field} and is not indented under it; {untold} (indent it "
-                "under the field, or put a blank line before it)"
+                f"line {end + 1} stands directly after {field} and is not indented under it; {untold} (put a blank "
+                "line before it, or, where it belongs to the field, indent it under the field)"
             )
         raise ListError(
             f"line {end + 1} stands directly after {field}, which is a paragraph, and reads neither as a wrapped "
@@ -1590,7 +1633,8 @@ def field_regions(text: str, sections: tuple[str, ...] = (), where: str = "the r
 
 def _cells(line: str) -> list[tuple[int, int]]:
     """The cells of a table row as (start, end) in the line, without the white
-    space around them. A bar that a backslash escapes does not end a cell."""
+    space around them. A bar with a backslash directly before it does not
+    end a cell."""
     body = line.rstrip("\r\n")
     edges = [match.start(1) for match in _BAR.finditer(body)]
     if body[edges[-1] + 1:].strip(_CELL_WS):
@@ -1615,27 +1659,38 @@ def column_cells(text: str) -> list[tuple[int, int, str]]:
     whose header has a cell that begins with the word ``Direction``,
     ``Reason``, ``Strength``, ``Verdict``, ``Certainty`` or ``Judgment`` (in
     any letter case, with or without emphasis marks), the cells of that column
-    in the rows below the header. Empty cells are left out."""
+    in the rows below the header that begin with a bar, down to the next
+    blank line. Empty cells are left out. A row with a row of dashes under it
+    is a header also among the rows of a table. GitHub begins a second table
+    there where a quotation begins or ends, or a list item ends, directly
+    before it, and elsewhere reads on in the first: so the rows below it are
+    read under its label columns and under those of the headers above it, and
+    the row itself and its row of dashes as rows under those above."""
     lines = _lines(text)
     starts = _line_starts(text)
     cells: list[tuple[int, int, str]] = []
+    columns: dict[int, str] | None = None  # the label columns above the line, in the rows that it stands in
     index = 0
-    while index + 1 < len(lines):
-        if not (_ROW.match(lines[index]) and _DELIMITER.match(lines[index + 1].rstrip("\r\n"))):
+    while index < len(lines):
+        if not _ROW.match(lines[index]):
+            # Only a blank line ends the rows: GitHub reads a line without a bar as a row of the table too.
+            if not lines[index].strip(_WS + ">"):
+                columns = None
             index += 1
             continue
-        header = lines[index]
-        columns = {
-            number: column
-            for number, (start, end) in enumerate(_cells(header))
-            if (column := _label_column(header[start:end]))
-        }
-        index += 2
-        while index < len(lines) and _ROW.match(lines[index]):
-            for number, (start, end) in enumerate(_cells(lines[index])):
+        header = index + 1 < len(lines) and bool(_DELIMITER.match(lines[index + 1].rstrip("\r\n")))
+        # The row of dashes under a header need not begin with a bar; it is read as a row where it does.
+        rows = (index, index + 1) if header and _ROW.match(lines[index + 1]) else (index,)
+        for row in rows if columns else ():
+            for number, (start, end) in enumerate(_cells(lines[row])):
                 if number in columns and start < end:
-                    cells.append((starts[index] + start, starts[index] + end, columns[number]))
-            index += 1
+                    cells.append((starts[row] + start, starts[row] + end, columns[number]))
+        if header:
+            columns = columns or {}
+            for number, (start, end) in enumerate(_cells(lines[index])):
+                if column := _label_column(lines[index][start:end]):
+                    columns[number] = column
+        index += 2 if header else 1
     return cells
 
 
@@ -2089,6 +2144,19 @@ def render(report: dict) -> str:
     return "\n".join(out)
 
 
+def _say(message: str) -> None:
+    """Print a message on the standard error, where there is one and it can
+    be written to. Without this, ``print`` would send the message to the
+    standard output where the standard error is closed, and a failure to
+    write it would end the run with another status than the one it has."""
+    if sys.stderr is None:
+        return
+    try:
+        print(message, file=sys.stderr)
+    except (OSError, ValueError):
+        pass
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("passages", type=Path, help="the list of passages (TOML)")
@@ -2114,6 +2182,9 @@ def main(argv: list[str] | None = None) -> int:
             **report,
         }
         text = json.dumps(report, indent=2, ensure_ascii=False) if args.json else render(report)
+        if sys.stdout is None:
+            # ``print`` does nothing then, and the copies would stand without their report.
+            raise OSError("the standard output is closed, so the report cannot be printed")
         written = None
         if args.out is not None and not report["unaccounted"]:
             written = write_copies(copies, args.out, args.root)
@@ -2124,12 +2195,11 @@ def main(argv: list[str] | None = None) -> int:
             if written is not None:
                 try:
                     withdraw_copies(*written)
-                    print("error: the report could not be printed, so the copies were removed again", file=sys.stderr)
+                    _say("error: the report could not be printed, so the copies were removed again")
                 except OSError as error:
-                    print(
+                    _say(
                         f"error: the report could not be printed, and the copies in {written[0]} could not be "
-                        f"removed again ({error}); remove them by hand",
-                        file=sys.stderr,
+                        f"removed again ({error}); remove them by hand"
                     )
             try:
                 # What is left in the buffer would be written again, and
@@ -2142,10 +2212,10 @@ def main(argv: list[str] | None = None) -> int:
                 pass
             raise
     except ListError as error:
-        print(f"error: {error}", file=sys.stderr)
+        _say(f"error: {error}")
         return 2
     except Exception:  # noqa: BLE001 - a fault of the tool must not read as "a label is left"
-        traceback.print_exc()
+        _say(traceback.format_exc().rstrip("\n"))
         return 3
     return 1 if report["unaccounted"] else 0
 

@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "25beca91ea55b61721e7b5d280730a514f0deb71ef0cbd3bc68c52efccba82b3",
+    "digest": "44720840effe7a1c8512668e4f3767dc1e28b554f4860faa7b524b3af63a530a",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -842,7 +842,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "c763bb8020ffacf27103ec4836f72d54bf86a08931eec9f35e4b1181e1fc4282"
+        "sha256": "dd2d105483c8cfe8a099541fa80a2c4f74012d9d496b14de67d7027dc1d91a6d"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -2592,7 +2592,7 @@
       {
         "path": "governance/reviews/issue-236-2026-12-27-rule-fixes-implementation.md",
         "identity_mode": "content",
-        "sha256": "f39163d970cc6e81931dc3efb3f7c7de286434918b9b0dbc06ef0d5b75296936"
+        "sha256": "d59bf9c2fe09ac09e1f6d219ac514e46fdc7fde0fbdc1d05a858876ac04b10fb"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-27-rule-fixes-review-1-part-a.md",
@@ -3462,7 +3462,7 @@
       {
         "path": "governance/work-records/2026-12-27-issue-236-rule-fixes-labelling-copies.toml",
         "identity_mode": "content",
-        "sha256": "4a7938a5134bba05fb56945cbc36ce442c46958d11f9acb2c0943c5ecdb61608"
+        "sha256": "db942c78d19606d4bac5b222611fd2a973e853f4bcf4e4a21cc8b21d8b4defb0"
       },
       {
         "path": "governance/work-records/README.md",
@@ -4162,7 +4162,7 @@
       {
         "path": "tests/test_labelling_copies.py",
         "identity_mode": "content",
-        "sha256": "7390a35130194a9b669a17698114f6f9ea159758ee0793c53cb62473d2addad1"
+        "sha256": "231c65a59363fa4aeb91d396557000a98e6dd694ff9b0b30736137517dc8dcf5"
       },
       {
         "path": "tests/test_merge_tree_check.py",
@@ -4247,7 +4247,7 @@
       {
         "path": "tools/labelling_copies.py",
         "identity_mode": "content",
-        "sha256": "9ca9165a6cd3d9b8e2876139abf1155f15b7e74226feed6cb32af1724ed0a750"
+        "sha256": "913955272a95969a93f2757736cc1a28da4b1342905e0dfc8c2329ab1834e7a3"
       },
       {
         "path": "tools/merge_tree_check.py",

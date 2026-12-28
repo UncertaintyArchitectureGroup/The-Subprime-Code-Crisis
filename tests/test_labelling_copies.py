@@ -9,6 +9,7 @@ import io
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -605,15 +606,83 @@ class ColumnTest(unittest.TestCase):
             [(table[start:end], column) for start, end, column in labelling_copies.column_cells(table)],
             [("Context", "Direction"), ("weak", "Strength"), ("Mixed", "Direction")],
         )
-        # Two backslashes are a backslash that escapes nothing, so the bar after them ends the cell; three escape it.
+        # A bar ends a cell unless a backslash stands directly before it, as GitHub reads a table: that is so
+        # after two backslashes too, although in running text two backslashes are a backslash that escapes
+        # nothing. So the first row has one cell and none under ``Direction``, and the second row has two.
         table = "| Source | Direction |\n|---|---|\n| a \\\\| Context |\n| a \\\\\\| b | Mixed |\n"
         self.assertEqual(
             [(table[start:end], column) for start, end, column in labelling_copies.column_cells(table)],
-            [("Context", "Direction"), ("Mixed", "Direction")],
+            [("Mixed", "Direction")],
         )
+        # The cell after such a bar stands one column further to the left than a count of all bars puts it, and
+        # what it says must be accounted for.
+        table = "| Card | Direction |\n| - | - |\n| x \\\\| | Context |\n"
+        self.assertEqual(
+            [(table[start:end], column) for start, end, column in labelling_copies.column_cells(table)],
+            [("Context", "Direction")],
+        )
+        result = one(brief_list(), "# Example brief\n\n" + table)
+        self.assertEqual(lines_of(result.unaccounted), [("cell under Direction", 5)])
         # Rows with bars and no row of dashes under the first are not a table.
         rows = "| Card | Direction |\n| REV-1 | Context |\n| REV-2 | Mixed |\n"
         self.assertEqual(labelling_copies.column_cells(rows), [])
+        # A row with a row of dashes under it begins a table also among the rows of another. Where a quotation
+        # or a list item begins or ends there, GitHub shows a second table, and the cell stands under the
+        # header of that one.
+        first = ("| Card | Why |\n", "| --- | --- |\n", "| REV-1 | x |\n")
+        second = ("| Why | Direction |\n", "| --- | --- |\n", "| y | Context |\n")
+
+        def behind(lead: str, rows: tuple[str, ...]) -> str:
+            return "".join(lead + row for row in rows)
+
+        for table in (behind("", first) + behind("> ", second), behind("> ", first) + behind("", second),
+                      "- An item\n\n" + behind("  ", first) + behind("", second),
+                      behind("", first) + second[0] + "--- | ---\n" + second[2]):
+            with self.subTest(table=table):
+                self.assertEqual(
+                    [(table[start:end], column) for start, end, column in labelling_copies.column_cells(table)],
+                    [("Context", "Direction")],
+                )
+        table = behind("", first) + behind("> ", second)
+        result = one(brief_list(), "# Example brief\n\n" + table)
+        self.assertEqual(lines_of(result.unaccounted), [("cell under Direction", 8)])
+        # Where none begins or ends there, GitHub reads on in the first table: the row, its row of dashes and
+        # the rows below them are rows of that table. The tool reads them so, and the rows below also under
+        # the label columns that the row names; a column that both name has the name given last.
+        table = "| Direction | Why |\n| --- | --- |\n| Context | a |\n| Card | Verdict |\n| --- | --- |\n| Mixed | Openish |\n"
+        self.assertEqual(
+            [(table[start:end], column) for start, end, column in labelling_copies.column_cells(table)],
+            [("Context", "Direction"), ("Card", "Direction"), ("---", "Direction"), ("Mixed", "Direction"),
+             ("Openish", "Verdict")],
+        )
+        table = "| Direction | B |\n| - | - |\n| a | b |\n| Card | Strength |\n--- | ---\n| Mixed | weak |\n"
+        self.assertEqual(
+            [(table[start:end], column) for start, end, column in labelling_copies.column_cells(table)],
+            [("a", "Direction"), ("Card", "Direction"), ("Mixed", "Direction"), ("weak", "Strength")],
+        )
+        table = "| Direction |\n| - |\n| a |\n> | Reason |\n> | - |\n> | b |\n"
+        self.assertEqual(
+            [(table[start:end], column) for start, end, column in labelling_copies.column_cells(table)],
+            [("a", "Direction"), ("Reason", "Direction"), ("-", "Direction"), ("b", "Reason")],
+        )
+        # A blank line ends the rows of a table, also one that is blank in its quotation. A line without a bar
+        # at its beginning does not: for GitHub it is a row of the table too, and the rows go on under it. What
+        # stands in that line is not read (a limit that the documentation states).
+        for between, cells in (
+            ("Some text\n", ["Context", "Mixed"]), ("c | Supports\n", ["Context", "Mixed"]), ("\n", ["Context"]),
+            (" \t\n", ["Context"]), ("\xa0\n", ["Context", "Mixed"]),
+        ):
+            with self.subTest(between=between):
+                table = "| Card | Direction |\n| - | - |\n| a | Context |\n" + between + "| b | Mixed |\n"
+                self.assertEqual(
+                    [table[start:end] for start, end, column in labelling_copies.column_cells(table)], cells
+                )
+        for between, cells in ((">\n", ["Context"]), ("> \n", ["Context"]), ("> Some text\n", ["Context", "Mixed"])):
+            with self.subTest(between=between):
+                table = "> | Card | Direction |\n> | - | - |\n> | a | Context |\n" + between + "> | b | Mixed |\n"
+                self.assertEqual(
+                    [table[start:end] for start, end, column in labelling_copies.column_cells(table)], cells
+                )
         # A cell of white space only is empty. White space is what GitHub's reading of a table takes from the
         # ends of a cell: a vertical tab and a form feed too, and not a no-break space.
         table = (
@@ -642,16 +711,6 @@ class ColumnTest(unittest.TestCase):
             with self.subTest(dashes=dashes):
                 table = f"| Card | Direction |\n{dashes}\n| REV-1 | Context |\n"
                 self.assertEqual(len(labelling_copies.column_cells(table)), found)
-
-    def test_a_long_run_of_white_space_is_read_in_a_time_that_grows_with_its_length(self) -> None:
-        # Under a row with bars, a line of a hundred thousand spaces is tried as the row of dashes of a table.
-        started = time.perf_counter()
-        for line in ("|" + " " * 100000 + "x", "| --- |" + " " * 100000 + "x", " " * 100000 + "x"):
-            self.assertEqual(labelling_copies.column_cells(f"| Card | Direction |\n{line}\n| REV-1 | Context |\n"), [])
-        # And a heading with as many spaces before its last word is read whole.
-        text = "# A" + " " * 100000 + "B #\n"
-        self.assertEqual(labelling_copies.headings(text), [(0, 1, "A" + " " * 100000 + "B")])
-        self.assertLess(time.perf_counter() - started, 5)
         # A column with another heading is not read in this way ("Reading" in the first brief of these tests).
         self.assertEqual(labelling_copies.column_cells(BRIEF), [])
         self.assertEqual(
@@ -670,6 +729,16 @@ class ColumnTest(unittest.TestCase):
             with self.subTest(heading=heading):
                 table = f"| Card | {heading} |\n| --- | --- |\n| REV-1 | Context |\n"
                 self.assertEqual(labelling_copies.column_cells(table), [])
+
+    def test_a_long_run_of_white_space_is_read_in_a_time_that_grows_with_its_length(self) -> None:
+        # Under a row with bars, a line of a hundred thousand spaces is tried as the row of dashes of a table.
+        started = time.perf_counter()
+        for line in ("|" + " " * 100000 + "x", "| --- |" + " " * 100000 + "x", " " * 100000 + "x"):
+            self.assertEqual(labelling_copies.column_cells(f"| Card | Direction |\n{line}\n| REV-1 | Context |\n"), [])
+        # And a heading with as many spaces before its last word is read whole.
+        text = "# A" + " " * 100000 + "B #\n"
+        self.assertEqual(labelling_copies.headings(text), [(0, 1, "A" + " " * 100000 + "B")])
+        self.assertLess(time.perf_counter() - started, 5)
 
     def test_what_is_left_of_such_a_cell_must_be_accounted_for(self) -> None:
         # "Mixed" and "Context" are no labels of a matrix; under "Direction" they state a direction all the same.
@@ -1034,8 +1103,8 @@ class PreRegistrationTest(unittest.TestCase):
                 with self.assertRaisesRegex(
                     ListError,
                     r"the record: line 1[5-8] stands directly after the bulleted field 'Falsifier' and is not "
-                    r"indented under it; this tool cannot tell whether it continues the field \(indent it under the "
-                    r"field, or put a blank line before it\)",
+                    r"indented under it; this tool cannot tell whether it continues the field \(put a blank line "
+                    r"before it, or, where it belongs to the field, indent it under the field\)$",
                 ):
                     labelling_copies.field_regions(record)
         # Indented under the item, the same line is part of the field; after a blank line it is not.
@@ -1085,6 +1154,36 @@ class PreRegistrationTest(unittest.TestCase):
                 record = RECORD.replace(self.FALSIFIER, "\n" + plain + line + "\n")
                 self.assertEqual(self.field_text(record, "Falsifier"), plain + line)
                 self.refused(record, " ".join(line.split()[-2:]), "Falsifier")
+        # A fence behind a list number other than 1 opens no block in the middle of a paragraph, and neither
+        # does one behind a list mark that is indented by four or more: Markdown reads a wrapped line, and the
+        # lines after it as wrapped lines too. This tool would read those as lines of a fenced block, so it stops
+        # at the first of them. It does not end the field before the fence, which would leave the rest of the
+        # paragraph to a list.
+        for fence in ("2. ``` by a fifth\n", "2. ~~~ by a fifth\n", "3) ~~~ by a fifth\n", "   2. ``` by a fifth\n",
+                      "    - ``` by a fifth\n"):
+            for rest in ("and more of the size\n\n", "\n"):
+                with self.subTest(fence=fence, rest=rest):
+                    with self.assertRaisesRegex(
+                        ListError,
+                        "the record: line 17, after the field 'Falsifier', follows a wrapped line of the field with "
+                        "a fence behind a list mark, which this tool would read as the beginning of a fenced code "
+                        "block; this tool cannot tell whether it continues the field$",
+                    ):
+                        labelling_copies.field_regions(RECORD.replace(self.FALSIFIER, "\n" + plain + fence + rest))
+        # In a quotation too. At the end of the record such a line is the last line of the field.
+        with self.assertRaisesRegex(ListError, "line 17, after the field 'Falsifier', follows a wrapped line"):
+            labelling_copies.field_regions(
+                RECORD.replace(self.FALSIFIER, "\n> " + plain + "> 2. ``` by a fifth\n> and more of the size\n\n")
+            )
+        last = "Comparator: the same handoff before.\n2. ``` by a fifth\n"
+        self.assertEqual(self.field_text(self.after_heading(last), "Comparator"), last)
+        # Behind a bullet or the number 1 the fence stands in a list item that begins there, which ends the
+        # paragraph as any such item does. (A field name further down would stop the run, as after every fence
+        # behind a list mark, so these stand at the end of the record.)
+        for item in ("- ``` text\n", "1. ~~~\n"):
+            with self.subTest(item=item):
+                record = self.after_heading("Comparator: the same handoff before.\n" + item)
+                self.assertEqual(self.field_text(record, "Comparator"), "Comparator: the same handoff before.\n")
         # A table that begins under it ends it: a row with bars and under it a row of dashes with as many cells.
         table = "| a | b |\n| - | - |\n| the row | `Weakens` |\n\n"
         record = RECORD.replace(self.FALSIFIER, "\n" + plain + table)
@@ -1216,6 +1315,11 @@ class PreRegistrationTest(unittest.TestCase):
         # Between two marks of a quotation, no space and one space are the same place.
         double = "> > - Falsifier: as computed.\n>>   more of the field\n"
         self.assertEqual(self.field_text(RECORD.replace(self.FALSIFIER, double + "\n"), "Falsifier"), double)
+        # Any other distance is another place: three spaces between the marks of the field's line and one
+        # between those of the line after it.
+        wide = ">   > - Falsifier: as computed.\n> >   more of the field\n"
+        with self.assertRaisesRegex(ListError, "line 15, after the bulleted field 'Falsifier', has a mark of a block"):
+            labelling_copies.field_regions(RECORD.replace(self.FALSIFIER, wide + "\n"))
 
     def test_a_line_that_begins_like_a_list_number_continues_a_paragraph_only(self) -> None:
         # After a field that is a paragraph such a line is a wrapped line, as Markdown reads it.
@@ -1232,8 +1336,10 @@ class PreRegistrationTest(unittest.TestCase):
         )
         later = RECORD.replace(self.FALSIFIER, "- Falsifier: as computed:\n2. The row of P-2026-01 reads `Weakens` / `Strong`.\n")
         bare = RECORD.replace(self.PREDICTION, "- Prediction: the volume rises over month\n12.\n")
+        # The same where a fence stands behind the number: the line is read by its number, not as a block.
+        fenced = RECORD.replace(self.PREDICTION, "- Prediction: the volume rises over month\n2. ~~~\n")
         for record, line, name in ((wrapped, 14, "Prediction"), (bare, 14, "Prediction"), (outer, 31, "Falsifier"),
-                                   (later, 15, "Falsifier")):
+                                   (later, 15, "Falsifier"), (fenced, 14, "Prediction")):
             with self.subTest(line=line):
                 with self.assertRaisesRegex(
                     ListError,
@@ -1252,6 +1358,13 @@ class PreRegistrationTest(unittest.TestCase):
             with self.subTest(text=text):
                 record = RECORD.replace(self.PREDICTION, text)
                 self.assertEqual(self.field_text(record, "Prediction"), text.lstrip("\n").splitlines(keepends=True)[0])
+        # A fence behind the number changes none of this. (These stand at the end of the record: a field name
+        # after a fence behind a list mark would stop the run.)
+        for text in ("- Comparator: the same handoff before.\n1. ~~~\n", "6. Comparator: the same handoff before.\n7. ~~~\n",
+                     "- Comparator: the same handoff before.\n- ~~~\n"):
+            with self.subTest(text=text):
+                found = self.field_text(self.after_heading(text), "Comparator")
+                self.assertEqual(found, text.splitlines(keepends=True)[0])
         # A number of thousands of digits is no list number: after a paragraph it is a wrapped line, and after a
         # bulleted field the run stops as for any line of text.
         long = "1" * 5000 + ". The size is a fifth.\n"
@@ -1331,10 +1444,11 @@ class PreRegistrationTest(unittest.TestCase):
         self.assertEqual(self.field_text(plain + "\n" + RECORD.replace(self.COMPARATOR, ""), "Comparator"), plain)
         self.assertEqual(self.field_text(self.after_heading("   " + plain), "Comparator"), "   " + plain)
         # After a line of text it is the next line of that text: no field, and listed as such. The line of text
-        # may be that of a list item, behind one mark or two, or a wrapped line that hangs on such a line.
-        # A row with bars that no row of dashes follows is a line of text for the line after it, and a line of
-        # text is one after whatever stands above it.
+        # may be that of a list item, behind one mark or two and up to twenty, or a wrapped line that hangs on
+        # such a line. A row with bars that no row of dashes follows is a line of text for the line after it,
+        # and a line of text is one after whatever stands above it.
         for before in ("Some text that goes on\n", "- An item that goes on\n", "1. - An item in an item\n",
+                       "- " * 20 + "An item behind twenty marks\n", "1. - " * 10 + "An item behind twenty marks\n",
                        "Some text\n      that goes on, indented\n", "> Some quoted text that goes on\n",
                        ">    > Text in a quotation inside a quotation\n",
                        "\xa0\n", "---\xa0\n", "-\xa0no list mark\n", "1234567890. no list number\n",
@@ -1345,6 +1459,13 @@ class PreRegistrationTest(unittest.TestCase):
                 (unread,) = labelling_copies._scan_fields(record)[1]
                 self.assertEqual((unread["name"], unread["in"]), ("Comparator", WRAPPED))
                 self.assertEqual(record.splitlines()[unread["source_line"] - 1], plain.rstrip("\n"))
+        # A line that is blank in its quotation is a blank line for the line after it, also where a link
+        # definition, a footnote or a row of dashes stands above it.
+        for before in ("> Some quoted text\n>\n", "> [note]: /address\n>\n", "> [^1]: A footnote.\n>\n",
+                       "> a | b\n> - | -\n>\n"):
+            with self.subTest(before=before):
+                record = self.after_heading(before + "> " + plain)
+                self.assertEqual(self.field_text(record, "Comparator"), "> " + plain)
         # A quotation that opens with the line begins a paragraph.
         opened = RECORD.replace(self.COMPARATOR, "\nSome text that goes on\n> " + plain + "\n")
         self.assertEqual(self.field_text(opened, "Comparator"), "> " + plain)
@@ -1362,6 +1483,9 @@ class PreRegistrationTest(unittest.TestCase):
         for before, why in (
             ("| a | b |\n", neither), ("a | b\n- | -\n", neither), ("-\n", neither),
             ("- # A heading in an item\n", neither), ("-     code in an item\n", neither),
+            # Behind more than twenty list marks the text is not looked for.
+            ("- " * 21 + "An item behind twenty-one marks\n", neither),
+            ("1. - " * 10 + "+ An item behind twenty-one marks\n", neither),
             ("- > A quotation in an item\n", neither), ("[note]: /address\n", neither),
             ("[^1]: A footnote.\n", neither), ("Some text\n===\n", neither), ("\tSome text behind a tab\n", neither),
             ("        code, by its indentation\n", neither), (">     code in a quotation\n", neither),
@@ -1371,10 +1495,13 @@ class PreRegistrationTest(unittest.TestCase):
             ("-\tAn item behind a tab\n", neither), ("\tSome text behind a tab\nmore text\n", neither),
             ('[note]: /address\n"A title"\n', neither), ('[^1]: /address\n"A title"\n', neither),
             ("[a label that\ngoes on]: /address\n", neither),
+            ("[a label with an escaped \\] bracket, which does not close it\n", neither),
+            ("> Some quoted text\n>\tmore of it behind a tab\n>\n> ", neither),
             ("a | b\n- | -\nc | d\n", neither), ("Some text\n:--\nmore text\n", neither),
             ("> Some quoted text\nthat goes on without its mark\n> ", neither),
             ("- An item\n  > A quotation in the item\n>     code in another quotation\n", neither),
             ("<div>\n", html), ("<div>\nSome text in it\n", html), ("- <details>\n", html), ("</div>\n", html),
+            ("<h2>A heading in HTML</h2>\n", html), ("</h2>\n", html),
             ("<?php\n\ncode\n?>\n", html),
             ("    > Some text\n", displaced), (">     > Some text\n", displaced),
             ("    > Some text\n## A heading\n", displaced), ("  > Some text\n> ", displaced),
@@ -1437,13 +1564,17 @@ class PreRegistrationTest(unittest.TestCase):
         # quotation, where a line between the two is indented with a tab, and where the item above is itself
         # not plainly one: indented by four or more characters without an item of its own above it, behind a
         # list number other than 1 in the middle of a paragraph, or after a line that may open a block of HTML.
+        # Nor where the list mark above has only white space after it on its line: Markdown then reads an item
+        # without text, or the underline of a heading, and the indented line as code.
         for parent, indent in (("", "    "), ("- Part:\n", "      "), ("Some text\n", "    "), ("12. Part:\n", "        "),
                                ("-     code\n", "      "), ("\t- Part:\n", "    "), ("- - -\n", "    "),
                                ("- Part:\n  more of it\n", "    "), ("- Part:\n```\ncode\n```\n", "    "),
                                ("12345678. Part:\n", "    "), ("-\tPart:\n", "    "),
                                ("<!--\n- Part:\n    -->\n", "    "), ("- Part:\n", ">     "),
                                ("- Part:\n  \t  under a tab\n", "    "), ("    - Part:\n", "        "),
-                               ("Some text\n12. Part:\n", "    "), ("<div>\n- Part:\n\n", "    ")):
+                               ("Some text\n12. Part:\n", "    "), ("<div>\n- Part:\n\n", "    "),
+                               ("- \n\n", "    "), ("1. \n\n", "    "), ("Some text\n- \n", "    "),
+                               ("-   \n", "      "), ("- \t\n\n", "    ")):
             with self.subTest(parent=parent, indent=indent):
                 with self.assertRaisesRegex(
                     ListError, f"begins with the field name 'Comparator' {nowhere}; {self.UNTOLD}$"
@@ -1470,6 +1601,7 @@ class PreRegistrationTest(unittest.TestCase):
 
         # A header row that begins a block, under it a row of dashes with as many cells, and rows with bars.
         for table in (head + row, head + "| Note | x |\n| y |\n" + row, row + "| --- | --- |\n",
+                      "| Field \\\\| name | Value |\n| --- | --- |\n" + row,
                       "| Field | Value |\n|:--|--:|\n" + row, indented(head + row, 2), indented(head + row, 3),
                       "> " + head.replace("\n|", "\n> |") + "> " + row):
             with self.subTest(table=table):
@@ -1505,8 +1637,10 @@ class PreRegistrationTest(unittest.TestCase):
         # behind a no-break space, and rows inside a comment.
         # The same for a header without a row of dashes under it, a row of dashes or a row between that is
         # indented otherwise or stands outside the quotation, a table whose first rows lie in a comment, and a
-        # header that is indented as a code block is.
+        # header that is indented as a code block is. And for a header with a bar after two backslashes, which
+        # is part of its cell as GitHub reads a table, so that the header has a cell fewer than the row of dashes.
         for table in (row, "Some text\n" + head + row, "| Field | Value |\n| --- |\n" + row,
+                      "| Field \\\\| Value |\n| --- | --- |\n" + row,
                       "| Field | Value |\n\t| --- | --- |\n" + row, head + "|\n" + row, head + "Some text\n" + row,
                       indented(head, 2) + row, head + "  " + row, indented(head + row, 4),
                       "| Field | Value |\xa0\n| --- | --- |\n" + row, "<!-- note\n" + head + "-->\n" + row,
@@ -1533,13 +1667,14 @@ class PreRegistrationTest(unittest.TestCase):
                 self.assertEqual([item["in"] for item in unread], [COMMENT if "<!--" in block else FENCED])
         # One that Markdown may read otherwise does not: it is indented by four or more characters or by a tab,
         # stands behind a list mark, has a line that is not under its first line in the same quotation, or is
-        # closed by a fence that is indented too far to close it.
+        # closed by a fence that is indented too far to close it. A fence of tildes behind two list marks is
+        # one also with a backtick after it, which only makes a code span of backticks.
         for block in ("    ```\n" + note + "    ```\n", "\t<!--\n" + note + "-->\n", "- ```\n  " + note + "  ```\n",
                       "- - <!--\n" + note + "-->\n", "> ```\n" + note + "> ```\n", "  ```\n" + note + "```\n",
                       "```\n" + note + "    ```\n```\n", "<div>\n```\n" + note + "```\n",
                       "    ```\n    " + note + "    ```\n", "\t<!-- a note -->\n", "  ```\n \t " + note + "  ```\n",
                       "```\n" + note + "\t```\n", "```\n" + note + "> ```\n", "    > Some text\n```\n" + note + "```\n",
-                      "  > Some text\n> ```\n> " + note + "> ```\n"):
+                      "  > Some text\n> ```\n> " + note + "> ```\n", "- - ~~~ a `b`\n" + note + "~~~\n"):
             with self.subTest(block=block):
                 with self.assertRaisesRegex(
                     ListError,
@@ -1555,15 +1690,19 @@ class PreRegistrationTest(unittest.TestCase):
         self.assertEqual((len(regions), unread), (10, [{"name": "Prediction", "source_line": 28, "in": FENCED}]))
         with self.assertRaisesRegex(ListError, "line 28 begins with the field name 'Prediction' after line 27, where"):
             labelling_copies.field_regions(RECORD + "\n    ```\n    " + note)
-        # A code span behind two list marks is no fence, and neither is what looks like one inside a block.
-        for text in ("- - ```a span``` and text\n", "```\n- - ~~~\n- - <!--\n```\n"):
+        # A code span behind two list marks is no fence, and neither is what looks like one inside a block, nor
+        # what stands directly behind a hyphen or a number without white space between them: that is text.
+        for text in ("- - ```a span``` and text\n", "```\n- - ~~~\n- - <!--\n```\n", "-~~~\n", "1.~~~ and text\n",
+                     "- -~~~\n", "- 2)<!-- no comment\n"):
             with self.subTest(text=text):
                 regions, unread = labelling_copies._scan_fields(RECORD + "\n" + text + "\n" + note)
                 self.assertEqual(([region.name for region in regions][-1], unread), ("Prediction", []))
         # A block of HTML that Markdown carries across blank lines hides a field name in it the same way.
         for block in ("<pre>\n\n" + note + "</pre>\n", "<script>\n\n" + note + "\n</script>\n", "<?php\n\n" + note + "?>\n",
                       "<pre>\n\n" + note, "<PRE>\n\n" + note + "</PRE>\n", "<![CDATA[\n\n" + note + "]]>\n",
-                      "<!DOCTYPE html\n\n" + note + ">\n", "- <pre>\n\n  " + note + "  </pre>\n"):
+                      "<!DOCTYPE html\n\n" + note + ">\n", "- <pre>\n\n  " + note + "  </pre>\n",
+                      # In a quotation: the mark of the quotation before the declaration does not end it.
+                      "> <!DOCTYPE html\n> " + note):
             with self.subTest(block=block):
                 with self.assertRaisesRegex(
                     ListError, f"begins with the field name 'Prediction' inside a block of HTML; {self.UNTOLD}$"
@@ -1590,6 +1729,8 @@ class PreRegistrationTest(unittest.TestCase):
                     labelling_copies.field_regions(RECORD + "\n" + text + "\n")
         with self.assertRaisesRegex(ListError, "line 1 holds a byte order mark"):
             labelling_copies.field_regions("\ufeff" + RECORD)
+        # Elsewhere than at the start it is a character of the text, and the record is read.
+        self.assertEqual(len(labelling_copies.field_regions(RECORD + "\nA mark\ufeff in the middle.\n")), 10)
         # Lines that end with a carriage return and a line feed are read as they are, and so are tabs inside a line.
         crlf = RECORD.replace("\n", "\r\n")
         self.assertEqual([region.name for region in labelling_copies.field_regions(crlf)], list(CORE_FIELDS))
@@ -1614,6 +1755,25 @@ class PreRegistrationTest(unittest.TestCase):
             regions, unread = labelling_copies._scan_fields(text)
             self.assertEqual((len(regions), len(unread)), (fields, others))
         self.assertLess(time.monotonic() - started, 5)
+        # A line of list marks with two or more spaces after each, and a list mark with a long run of spaces
+        # after it, are tried once as the beginning of a block behind such marks. Were the spaces after a mark
+        # read in more ways than one, the first two lines would take twice and three times as long with each
+        # mark, and the third a time that grows with the square of its length. The counts are small enough
+        # that such a reading fails this test in seconds, where a few marks more would take hours.
+        started = time.monotonic()
+        for line in ("*  " * 25, "-   " * 14, "- " + " " * 16000 + "x"):
+            regions, unread = labelling_copies._scan_fields(RECORD + "\n" + line + "\n")
+            self.assertEqual((len(regions), unread), (10, []))
+        self.assertLess(time.monotonic() - started, 3)
+        # A line of thousands of list marks, read for the field under it: the text behind the marks is looked
+        # for behind twenty of them at most. Were it looked for behind every mark, each of these lines would
+        # take seconds (the time would grow with the square of the number of marks), and the two together
+        # more than this test allows.
+        started = time.monotonic()
+        for line in ("- " * 8000 + "x", "*  " * 8000 + "x"):
+            regions, unread = labelling_copies._scan_fields(RECORD.replace(self.COMPARATOR, line + "\n" + self.COMPARATOR))
+            self.assertEqual((len(regions), unread), (10, []))
+        self.assertLess(time.monotonic() - started, 3)
 
     def test_what_stands_above_a_line_does_not_depend_on_which_lines_were_asked_before(self) -> None:
         # What a line finds above it is kept for the lines under it. The answers must be the same whether the
@@ -2275,8 +2435,8 @@ class CommandTest(RepositoryCase):
         self.assertEqual(
             err,
             f"error: {RECORD_PATH}: line 15 stands directly after the bulleted field 'Falsifier' and is not indented "
-            "under it; this tool cannot tell whether it continues the field (indent it under the field, or put a "
-            "blank line before it)\n",
+            "under it; this tool cannot tell whether it continues the field (put a blank line before it, or, where "
+            "it belongs to the field, indent it under the field)\n",
         )
         self.assertEqual(sorted(path.name for path in self.tmp.iterdir()), ["passages.toml", "repository"])
         # A list that cannot be read at all.
@@ -2340,6 +2500,125 @@ class CommandTest(RepositoryCase):
             err[:300],
         )
         self.assertTrue((out_dir / BRIEF_PATH).is_file())
+
+    def test_a_closed_output_gives_status_3_and_nothing_is_written(self) -> None:
+        # An interpreter that is started with its standard output closed has none, and printing does nothing
+        # then: the copies would stand without their report, and the status would be 0.
+        out_dir = self.tmp / "copies"
+        for arguments in (["--out", str(out_dir), "--json"], ["--out", str(out_dir)], ["--check"]):
+            with self.subTest(arguments=arguments):
+                status, err = self.run_with_stdout(None, *arguments)
+                self.assertEqual(status, 3)
+                self.assertTrue(err.startswith("Traceback"), err[:200])
+                self.assertTrue(
+                    err.endswith("OSError: the standard output is closed, so the report cannot be printed\n"), err[-200:]
+                )
+                self.assertEqual(sorted(path.name for path in self.tmp.iterdir()), ["passages.toml", "repository"])
+
+    def test_a_closed_output_and_another_ground_to_stop(self) -> None:
+        def run(listed: str, *arguments: str) -> tuple[int, str]:
+            self.listed.write_text(listed, encoding="utf-8")
+            err = io.StringIO()
+            with contextlib.redirect_stdout(None), contextlib.redirect_stderr(err):
+                status = labelling_copies.main([str(self.listed), "--root", str(self.root), *arguments])
+            return status, err.getvalue()
+
+        closed = "OSError: the standard output is closed, so the report cannot be printed\n"
+        out_dir = self.tmp / "copies"
+        # A label that the list does not account for: the report that would name it cannot be printed.
+        for arguments in (["--out", str(out_dir)], ["--check"]):
+            with self.subTest(arguments=arguments):
+                status, err = run(brief_list(HEADER, CELLS), *arguments)
+                self.assertEqual(status, 3)
+                self.assertTrue(err.endswith(closed), err[-200:])
+                self.assertFalse(out_dir.exists())
+        # A list or a file that cannot be used is refused first, as with an output.
+        for listed, message in (
+            ("version = 1\n", "error: the list names no file\n"),
+            (brief_list("\n[[file.remove]]\ntext = 'words that the brief does not have'\n"),
+             f"error: {BRIEF_PATH}, remove 1: "),
+            (brief_list().replace(BRIEF_PATH, "evidence/primary/no-such-brief.md"),
+             "error: evidence/primary/no-such-brief.md: "),
+        ):
+            with self.subTest(listed=listed):
+                status, err = run(listed, "--out", str(out_dir))
+                self.assertEqual(status, 2)
+                self.assertTrue(err.startswith(message), err)
+                self.assertFalse(out_dir.exists())
+        # An output directory that cannot be used is not looked at: it is as it was, and the status is 3.
+        out_dir.mkdir()
+        (out_dir / "kept.txt").write_text("as it was\n", encoding="utf-8")
+        status, err = run(self.FULL, "--out", str(out_dir))
+        self.assertEqual(status, 3)
+        self.assertTrue(err.endswith(closed), err[-200:])
+        self.assertEqual([path.name for path in out_dir.iterdir()], ["kept.txt"])
+        self.assertEqual(sorted(path.name for path in self.tmp.iterdir()), ["copies", "passages.toml", "repository"])
+        # With an output, that directory is refused.
+        self.assertEqual(self.run_tool(self.FULL, "--out", str(out_dir))[0], 2)
+
+    def test_messages_go_to_the_standard_error_only_and_the_status_is_the_same_without_it(self) -> None:
+        class Failing(io.StringIO):
+            def write(self, text: str) -> int:
+                raise OSError(28, "No space left on device")
+
+        def run(listed: str, stdout: object, stderr: object, *arguments: str) -> int:
+            self.listed.write_text(listed, encoding="utf-8")
+            with contextlib.redirect_stdout(stdout), contextlib.redirect_stderr(stderr):
+                return labelling_copies.main([str(self.listed), "--root", str(self.root), *arguments])
+
+        out_dir = self.tmp / "copies"
+        unfound = brief_list("\n[[file.remove]]\ntext = 'words that the brief does not have'\n")
+        # Without a standard error (it was closed before the start), with one that cannot be written to, and
+        # with one that was closed since: an error of the list ends with status 2, and its message is not sent
+        # to the standard output in its place.
+        shut = io.StringIO()
+        shut.close()
+        for stderr in (None, Failing(), shut):
+            with self.subTest(stderr=stderr):
+                out = io.StringIO()
+                self.assertEqual(run(unfound, out, stderr, "--check"), 2)
+                self.assertEqual(out.getvalue(), "")
+                # A report that cannot be printed ends with status 3 and takes the copies away, also where the
+                # message about it cannot be given.
+                self.assertEqual(run(self.FULL, Failing(), stderr, "--out", str(out_dir)), 3)
+                self.assertEqual(sorted(path.name for path in self.tmp.iterdir()), ["passages.toml", "repository"])
+        # Neither stream: nothing is written, and the status is 3.
+        self.assertEqual(run(self.FULL, None, None, "--out", str(out_dir)), 3)
+        self.assertFalse(out_dir.exists())
+        # With both, the message of an error of the list is on the standard error.
+        out, err = io.StringIO(), io.StringIO()
+        self.assertEqual(run(unfound, out, err, "--check"), 2)
+        self.assertEqual(out.getvalue(), "")
+        self.assertTrue(err.getvalue().startswith(f"error: {BRIEF_PATH}, remove 1: "), err.getvalue())
+
+    def test_the_tool_run_from_a_shell_with_its_output_closed_gives_status_3_and_no_copies(self) -> None:
+        shell = shutil.which("sh")
+        if shell is None:
+            self.skipTest("no shell with which to close the standard output of the tool")
+        out_dir = self.tmp / "copies"
+        self.listed.write_text(self.FULL, encoding="utf-8")
+        env = {name: value for name, value in os.environ.items() if name != "PYTHONUNBUFFERED"}
+        env["PYTHONDONTWRITEBYTECODE"] = "1"
+        call = [sys.executable, labelling_copies.__file__, str(self.listed), "--root", str(self.root),
+                "--out", str(out_dir), "--json"]
+        # The standard output closed, as a shell closes it with ">&-".
+        done = subprocess.run(
+            [shell, "-c", 'exec "$0" "$@" >&-', *call], stderr=subprocess.PIPE, timeout=120, check=False, env=env
+        )
+        err = done.stderr.decode("utf-8", "replace")
+        self.assertEqual(done.returncode, 3, err)
+        self.assertIn("OSError: the standard output is closed, so the report cannot be printed", err)
+        self.assertEqual(sorted(path.name for path in self.tmp.iterdir()), ["passages.toml", "repository"])
+        # The standard error closed as well: the same status, and no copies.
+        done = subprocess.run([shell, "-c", 'exec "$0" "$@" >&- 2>&-', *call], timeout=120, check=False, env=env)
+        self.assertEqual(done.returncode, 3)
+        self.assertEqual(sorted(path.name for path in self.tmp.iterdir()), ["passages.toml", "repository"])
+        # The standard error closed and a list that cannot be used: status 2, and nothing on the standard output.
+        self.listed.write_text("version = 1\n", encoding="utf-8")
+        done = subprocess.run(
+            [shell, "-c", 'exec "$0" "$@" 2>&-', *call], stdout=subprocess.PIPE, timeout=120, check=False, env=env
+        )
+        self.assertEqual((done.returncode, done.stdout), (2, b""))
 
     def test_a_reader_that_has_gone_away_gives_status_3_and_no_copies(self) -> None:
         # The tool as it is run, with a pipe whose reading end is closed as its output, and with the output
