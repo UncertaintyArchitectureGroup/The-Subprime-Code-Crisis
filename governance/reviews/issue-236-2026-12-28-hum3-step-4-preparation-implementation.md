@@ -4,7 +4,8 @@ Date: 2026-12-28. Owning issue: [#236](https://github.com/UncertaintyArchitectur
 (*Work after the pilot*, step 4, first part). Live plan: [#143](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/143).
 Branch: `issue-236-hum3-records`, from `3a30547`, a head of pull request #245
 (step 3). #245 was merged on 2026-12-28. `main` is merged into this branch, first
-at `5db0f8a` (#245), then at `148c3af` (#247, the role that prepares requests).
+at `5db0f8a` (#245), then at `148c3af` (#247, the role that prepares requests), then at
+`e6de200` (#248, the system analyst's role).
 Primary flow: Flow D for P-2026-12 and for P-2026-13, with
 [same-PR final verification](../status-model.md#same-pr-final-verification).
 
@@ -478,8 +479,13 @@ outcome is `Corrections required`: one material finding (M1), a false sentence o
 record on what review 2 had found, and four non-material points (N1 to N4). It found all
 six points of review 2 applied and no defect in the marks of the briefs that would mislead
 a labeller, and did not confirm the state `Verified` for that head. Under the round limit
-this goes to the maintainer again. The author holds that all five points are right; they
-are corrected on the branch, and nothing has read these corrections yet.
+this went to the maintainer again. The author holds that all five points are right and
+proposed to have the corrected lines read once more. The maintainer decided so on
+2026-12-28 (19:41 UTC): "Перевірити ще раз" ("Check once more"), on the decision card
+"Дозволити четверту перевірку двох змін чи прийняти їх без неї?" ("Allow a fourth check of
+two changes, or accept them without it?"; the other change is again the one of the five
+validator points). The corrections were on the branch before the answer, and no reviewer
+had read them when the maintainer was asked.
 
 | Finding | Where it is applied | Difference from the reviewer's words |
 | --- | --- | --- |
@@ -487,7 +493,11 @@ are corrected on the branch, and nothing has read these corrections yet.
 | N1: Table II listed whole under `Minor concern` | The brief of P-2026-12, confounding item | None |
 | N2: which bullets are apart | The same brief, class and count item | None |
 | N3: totals that hold an unmarked term | The same brief, precision item | None |
-| N4: an outdated step | *Next*, point 1 | The review is not numbered there and its report not named, because which review confirms is not known yet |
+| N4: an outdated step | *Next*, point 1 | The review is not numbered there and its report not named, because which review confirms was not known when this was written |
+
+After review 3 `main` was merged in again (`e6de200`, #248). Because of it, *Next* below, the
+card, `state.toml` and `governance/memory.md` no longer say that the labelling waits for
+Phase A of #242, and *Next* names the duty that #248 adds.
 
 ## Next
 
@@ -496,13 +506,15 @@ are corrected on the branch, and nothing has read these corrections yet.
    are changed first, because the head must carry the day on which the review ends.
 2. After a `Confirmed` review one record-only commit follows (the review record, the
    work record's `independent_review`, RI), and the pull request.
-3. The next part of step 4, after the maintainer's answer on the four proposed texts and
-   after Phase A of #242 (the system analyst's role), which the maintainer put first on
-   2026-12-28: the copies made with `tools/labelling_copies.py`, the matrices of the
+3. The next part of step 4, after the maintainer's answer on the four proposed texts. Phase A
+   of #242 (the system analyst's role), which the maintainer put first on 2026-12-28, was
+   merged on that day (#248). The work: the copies made with `tools/labelling_copies.py`, the matrices of the
    premise, the mechanism and the occurrence part and two matrices of the remedy (five in
    all) labelled and rated again. The
    `Pre-registration` line of the remedy matrices then names under `post hoc` the split and
-   the entry on "laboratory".
+   the entry on "laboratory". That change also keeps the verdict names in the register's
+   system model current and lists under the model what it may have made stale
+   (`governance/hypothesis-evaluation.md`, *System links*).
 
 ## Appendix: the task text of the source-review session
 
