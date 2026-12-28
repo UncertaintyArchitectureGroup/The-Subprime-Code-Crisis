@@ -17,12 +17,12 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "d0a3cb500018a060cc2e90c92fc3f75df6d9c286f184294053ce0ec989dbc50a",
+    "digest": "03177ed5da601b3daf18973fc1223798d41b042dbdeb18c14c7d2ff3f0428e29",
     "inputs": [
       {
         "path": ".claude/README.md",
         "identity_mode": "content",
-        "sha256": "e3f79e52a114a6e0c4b12ce976baa8e4b0513b8084c1e07255b85b3aea528672"
+        "sha256": "d8556d80f2e90176280e8c60605ce7c96ee2b9dade226adf5d8226425c0d23d5"
       },
       {
         "path": ".claude/agents/decision-digest.md",
@@ -172,7 +172,7 @@
       {
         "path": "AGENTS.md",
         "identity_mode": "content",
-        "sha256": "10d8c527b212c61d2ea2bb479d52a46099ecceadbb0985af6f9cfed5b8546832"
+        "sha256": "84611296323d722ea02080bbd78cdcece4c1b300c2f291ad041e36e881d4c8f8"
       },
       {
         "path": "ARTIFACT_MODEL.md",
@@ -182,7 +182,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "12c832954e5b8ee095dbc278690dfddf1bf61288d85f6e688a06a7220259c8e9"
+        "sha256": "d356368dfef89d81bb7f1d7bc7af3dd9d8bd9518ca051dafba39c83c89fc3827"
       },
       {
         "path": "CITATION.cff",
@@ -862,7 +862,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "c5f7e3061bbcc5d16e3ed3ae9247f2eb6b863eabdebdeede62f73d9eebe3899e"
+        "sha256": "57005740b0c1f15ba2151896e34c32a9a0a47d558665040731c7e559ec7783bc"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -2612,7 +2612,7 @@
       {
         "path": "governance/reviews/issue-242-2026-12-28-system-analyst-implementation.md",
         "identity_mode": "content",
-        "sha256": "e87f0d1935d5acb02f9199f83a5f9dec6a722c83037a3d83688da2f082fa56a6"
+        "sha256": "bc77b61cac984ac6fcb707a1a3fae00eefe4c4e925ad7b98e58774f43c77f18c"
       },
       {
         "path": "governance/reviews/issue-242-2026-12-28-system-analyst-review-1.md",
@@ -2627,7 +2627,7 @@
       {
         "path": "governance/reviews/issue-246-2026-12-28-review-preparer-implementation.md",
         "identity_mode": "content",
-        "sha256": "abe375ad815bfff7a9923eda07c1ed967e072b789e35114fbad183c4a7e35ea4"
+        "sha256": "5719135f01d21e77a7a992ea00fa699fae140733a31f78eadd2389e029fd26f4"
       },
       {
         "path": "governance/reviews/issue-246-2026-12-28-review-preparer-review-1.md",
@@ -2638,6 +2638,11 @@
         "path": "governance/reviews/issue-246-2026-12-28-review-preparer-review-2.md",
         "identity_mode": "content",
         "sha256": "346b19415c27701ed6a38ced80165dba554949a34065900bf7b2d437ffab1ccf"
+      },
+      {
+        "path": "governance/reviews/issue-246-2026-12-28-review-preparer-review-3.md",
+        "identity_mode": "content",
+        "sha256": "91c9a4cd996456be5abb0fc7060d5fad38947c01f2f3c6f34cd8dc48b0813da0"
       },
       {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
@@ -3487,7 +3492,7 @@
       {
         "path": "governance/work-records/2026-12-28-issue-246-review-preparer.toml",
         "identity_mode": "content",
-        "sha256": "ce287e08842fd8fc522bfddb8fe2920bc0c3a4da84cf0c62841100fa392740a5"
+        "sha256": "232c38fa506a444689e619d77961298135bff0e2510b713b15d469ec9d9e4d87"
       },
       {
         "path": "governance/work-records/README.md",
@@ -9680,6 +9685,13 @@
     {
       "path": "governance/reviews/issue-246-2026-12-28-review-preparer-review-2.md",
       "title": "Issue #246: independent review 2 of the `review-preparer` change",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-246-2026-12-28-review-preparer-review-3.md",
+      "title": "Issue #246: independent review 3, the `AGENTS.md` sentence",
       "instructions": [
         "AGENTS.md"
       ]

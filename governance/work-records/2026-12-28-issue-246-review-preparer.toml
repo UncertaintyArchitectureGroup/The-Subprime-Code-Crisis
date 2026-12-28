@@ -1,8 +1,8 @@
 record_version = 1
 title = "Issue #246: a role that prepares each request for the maintainer's approval"
-primary_flow = "Governance change procedure (AGENTS.md), harness files only: a new role, a new skill, a workflow step, a line in the PR template and the entry points that name them; no AGENTS.md rule, playbook, gate, source state, verdict or matrix row changes"
-human_decision = "On 2026-12-28 (15:07 UTC) the maintainer asked in words, in the maintainer's Claude project, to add to the orchestration an agent that prepares all materials for human review, with what needs approval and why, the context, and the effect on results or artifacts. At 15:14 UTC the maintainer added that it must run every time something is shown for review. Recorded in issue #246 with the exception that it runs while #236 is the active issue."
-# Records: governance/reviews/issue-246-2026-12-28-review-preparer-implementation.md, -review-1.md (Corrections required) and -review-2.md (Confirmed).
+primary_flow = "Governance change procedure (AGENTS.md): a new role, a new skill, a workflow step, a line in the PR template, the entry points that name them, and one sentence in AGENTS.md; no playbook, gate, source state, verdict or matrix row changes"
+human_decision = "On 2026-12-28 (15:07 UTC) the maintainer asked in words, in the maintainer's Claude project, to add to the orchestration an agent that prepares all materials for human review, with what needs approval and why, the context, and the effect on results or artifacts. At 15:14 UTC the maintainer added that it must run every time something is shown for review. At 16:32 UTC the maintainer chose to add the quoted sentence to AGENTS.md ('Додати речення' on a decision card). Recorded in issue #246 with the exception that it runs while #236 is the active issue."
+# Records: governance/reviews/issue-246-2026-12-28-review-preparer-implementation.md, -review-1.md (Corrections required) -review-2.md and -review-3.md (Confirmed).
 independent_review = "Confirmed"
 
 [changelog]

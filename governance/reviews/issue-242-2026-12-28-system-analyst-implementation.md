@@ -1,6 +1,6 @@
 # Issue #242, Phase A: the `system-analyst` role — implementation record
 
-Date: 2026-12-28. Author: Claude (`claude-opus-5-6`). Base: branch `review-preparer-role` (PR #247) at `c9d018f`, itself on `main` `066d32d`.
+Date: 2026-12-28. Author: Claude (`claude-opus-5-6`). Base: branch `review-preparer-role` (PR #247), written on `c9d018f` and then brought up to `b605f0b`; `main` is `066d32d`.
 
 ## Human decision
 

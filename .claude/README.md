@@ -195,7 +195,7 @@ It starts only when the scope is approved, the matrices are on `main`, their las
 
 **What it returns.** The request with a source list, or `Not ready` with what is missing. A merge is `Not ready` while the last review is not `Confirmed` for the current head (commits that only file the review do not count). Any other text that no second model has read is not blocked; the request says so at the top. The calling session checks the facts against the source list and posts the request. The role is read-only and runs in a clean session. It may share the author's model, because it does not check the work.
 
-**What holds "every time".** Nothing blocks a session that skips the step. Four things make it expected or visible: the rule in `CLAUDE.md`, the `before_maintainer` entry, the line in the PR template, and the mark `request not prepared` in the digest.
+**What holds "every time".** Nothing blocks a session that skips the step. Five things make it expected or visible: the sentence *Requests to the maintainer* in `AGENTS.md`, the rule in `CLAUDE.md`, the `before_maintainer` entry, the line in the PR template, and the mark `request not prepared` in the digest.
 
 ## 3. Pipeline
 
