@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "dfb9be042339ad430f323c6a8b3e27b4290526b0013cc880d7ace63ff688dcea",
+    "digest": "e8471797a34dece3a68bf8f5d3ac7d081a30077114a7bcfb5222921f42afc6ee",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -652,7 +652,7 @@
       {
         "path": "evidence/primary/2026-he-enterprise-2x-mandate.md",
         "identity_mode": "content",
-        "sha256": "85a5078fac55820634517b3eb1034c5457478f3d2ac31801de53ad66b4c2d9e0"
+        "sha256": "426fdec585be420983abe7694e426db1f6399e986c53b14ef3cd096eea783273"
       },
       {
         "path": "evidence/primary/2026-hill-specification-artifacts-defects.md",
@@ -2677,7 +2677,7 @@
       {
         "path": "governance/reviews/issue-236-2026-12-28-hum3-step-4-preparation-implementation.md",
         "identity_mode": "content",
-        "sha256": "e62b1720174ffedfb950cd99d2c269fa831cbc0cd1b81123bf941cc3a7f5c309"
+        "sha256": "9591828dccb964140340351a5000408609b170e97ac59fa6e43980158d3e1c4a"
       },
       {
         "path": "governance/reviews/issue-242-2026-12-28-system-analyst-implementation.md",

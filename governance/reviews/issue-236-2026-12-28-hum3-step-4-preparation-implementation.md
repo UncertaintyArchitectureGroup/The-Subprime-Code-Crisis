@@ -366,8 +366,8 @@ report chapter names either source. Protocol outcome: no protocol change.
 ## Checks made by the author
 
 - **Quotations and numbers, P-2026-12.** `tools/claim_check.py` on the changed brief
-  against the text of v4: 105 quotations found and 50 not found; 651 numbers found and 15
-  not found. The 50 are 32 quotations from the authors' code and its README, the 15
+  against the text of v4: 105 quotations found and 50 not found; 653 numbers found and 15
+  not found (651 found before the corrections of review 3, which name two totals once more). The 50 are 32 quotations from the authors' code and its README, the 15
   quotations from v3 (as before this change), the captions of Figures 4 and 7 (hyphens at
   line breaks) and the sentence that runs from page 8 to page 9; the last three were
   compared by eye. The 15 are six values read off the inset, the eight values of v3 and the 2.3 of

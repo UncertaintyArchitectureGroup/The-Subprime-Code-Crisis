@@ -1315,7 +1315,8 @@ Appraises v4. Marks that differ by named result are given per result.
     6; Tables II and III, the residual mandate term of Table II apart (next bullet); the
     wider count of AI use, +0.410, Suppl. D-B; Tables X to XII, adoption column and values
     at April 2026 usage): Minor concern. Shared change is handled only by one post-mandate
-    term, not by month effects; no pre-adoption test is printed for size, review time, comments, merge, revert, PR types or working time; and
+    term, not by month effects; no pre-adoption test is printed for size, review time,
+    comments, merge, revert, PR types or working time; and
     with month effects no difference is detected at 5% in lines per PR (+0.11, p < 0.10;
     Table X). For newer against older repositories "we cannot fully separate code age from
     technology" (p. 8);
