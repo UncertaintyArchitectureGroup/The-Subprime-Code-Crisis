@@ -48,3 +48,82 @@ Sources already known when this was written: P-2024-03, P-2025-02, P-2025-11, P-
 ## Post hoc changes
 
 The "Neighbours" lists and the "Expected strongest test type" in the three parts were written after the results of the sources named above were known; they are not in the card. They are a post hoc judgement, not a pre-registered condition (found by the independent reviews of 2026-12-17: part C in the first round, part A in the second). The premise matrix therefore names this under `post hoc` on its pre-registration line, and its assessment names `risk of bias` among its downgrades.
+
+### 2026-12-28: the remedy part becomes six parts (#236, step 4)
+
+`post hoc`. The maintainer approved this entry on 2026-12-27 (16:59:57 UTC, "Approve as proposed", on the card "Approve the split of the HUM-3 remedy part?"). From the next paragraph to the end of 3.7 it is section 3 of the approved [proposal, draft 3](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236#issuecomment-8125325449), word for word. Only the headings are one level lower; their numbers are kept, because the text refers to them. "The record of 2026-12-17" is this record as it stands above. `claude-fable-5-2` wrote the text, and also the card and its rows; `claude-opus-5-6` filed it here, before any row of the new parts is labelled.
+
+For every new part the fields not named below stay as the record of 2026-12-17 has them for the remedy part: the comparator ("the unchanged AI-assisted workflow, counting every displaced cost"), the outcome and its list of neighbours, the rivals (ALT-6b, ALT-1, tool or model improvement over time) and "The card states no size." The entry is `post hoc`: it is written after the results of all thirteen sources were known and after the rows had been labelled in two rounds.
+
+#### 3.1 Part `remedy: AI tools for the receiving role`
+
+- Population and setting: receivers of AI-assisted output who are given an AI tool for their own role.
+- Exposure or intervention: an AI tool for the receiving role.
+- Prediction: intake time improves without lower later understanding or detection.
+- Falsifier: no durable gain sufficient to justify total effort, or a loss in understanding or detection.
+
+#### 3.2 Part `remedy: AI-written prose that cannot be checked against the artifact, no benefit predicted`
+
+- Population and setting: receivers of AI-assisted output who are given an AI-written summary, explanation or comment on it that cannot be checked against the artifact (3.4).
+- Exposure or intervention: an AI-written summary, explanation or comment that cannot be checked against the artifact. Whether the artifact it describes was written with AI is a matter of the population, not of the exposure.
+- Outcome: for a benefit, the outcome and the neighbours of the record of 2026-12-17. For the predicted move, against a condition without an AI-written representation: less time or gaze on the artifact together with time or gaze on the representation; or more frequent acceptance of a statement that does not hold for the artifact when the representation asserts it than when it does not. No neighbour is named for the move.
+- Prediction: verification moves onto the representation; no benefit is predicted.
+- Falsifier: a demonstrated benefit from the representation; or the move measured and found reversed, or found absent with a precision that excludes a meaningful move (no size is registered, so a mere non-detection of the move is not a direction).
+- How a row is read:
+  - *A benefit.* A benefit is a gain on the record's outcome or on one of its neighbours with no detected loss in later understanding or detection. A gain with such a loss is not a benefit; a row with no other result that has a direction is then `Not informative` (`mixed-results`), and the card names both results.
+  - *The comparison.* A benefit is read, outcome by outcome, against a condition without an AI-written representation where the source has one for that outcome, as the record's comparator asks; a difference between two AI-written representations is then not a benefit, and the card names it. Where no condition lacks an AI-written representation, an advantage of a representation that cannot be checked over the condition the source treats as its comparator is read as a benefit, and the card says that the result does not show a benefit over having none. Whether an advantage counts is decided as *Detections and non-detections* says, for either sign. Where the source treats neither condition as its comparator, this entry does not settle the reading: the row goes to the maintainer before it is labelled.
+  - *The move.* Where the source measures the move, its result is read like any result on a predicted outcome: found, it is in the predicted direction; reversed, it is against the prediction; not detected, it gives no direction, because no size is registered.
+  - *No gain, or a cost.* A cost or no gain, without a measure of the move, gives no direction for this part, and the card reports it as a result against the remedy as a practice. The record's sentence "no durable gain ... weakens the remedy tested" gives no label in this matrix, because the part predicts no gain.
+  - *The code of a row without a direction.* The neighbours of the record are measures of this part. The code is chosen by the row's results on a benefit and on the move, the two results the falsifier names; a cost is reported in the text after the coherence line.
+  - The rules of *Consistent and Not informative* apply as everywhere.
+
+#### 3.3 Part `remedy: AI-written representation that can be checked against the artifact`
+
+- Population and setting: receivers of AI-assisted output who are given an AI-written summary, explanation or comment on it that can be checked against the artifact (3.4).
+- Exposure or intervention: an AI-written summary, explanation or comment that can be checked against the artifact. Whether the artifact it describes was written with AI is a matter of the population, not of the exposure.
+- Prediction: intake time improves without lower later understanding or detection.
+- Falsifier: no durable gain sufficient to justify total effort, or a loss in understanding or detection.
+
+No registered source has a row for it.
+
+#### 3.4 The test: can a representation be checked against the artifact?
+
+> A representation can be checked against the artifact only where the brief records an operation, other than the receiver reading the artifact, that decides whether what the representation states holds for the artifact: running it (a test, an assertion, an invariant, a type check or a static check), or comparing a stated behaviour change, whose expected observable result is given, with what the artifact does. The operation must have been run before the handoff or have been available to the receiver. Prose that describes, summarises or explains the artifact, and states no behaviour with an expected observable result that such an operation decides, cannot be checked in this sense, also where it is placed beside the code that it describes or points to it.
+
+- This is narrower than the card, whose examples are "tests, invariants, a stated behaviour change", the last without a condition.
+- An AI-written test or check that is itself what is handed over belongs to *automated tests or checks before handoff*. One that comes with a summary, as the operation that checks it, makes that summary a representation of the part in 3.3.
+- The line is a convention, chosen because two labellers can apply it from a brief; it is not derived from evidence.
+- **Settling the kind.** The kind is settled from the description of the representation alone, the same way whatever the result. The labeller quotes what the brief records of the original's description of what the receiver was given. A representation described as text in natural language is prose unless the brief records, for what it states, an operation of the test above. Where the brief does not say what the representation consists of, the row is not labelled until the brief says so from the original. That addition is made under the brief's own flow, by a session that did not write the card's rows, and records what the representation consists of and whether the original's description of what the receiver was given names such an operation. Where the original does not describe what the receiver was given, the row is `Not informative` (`no-exposure`) in both parts, whatever its result, and the card lists it with its result.
+
+#### 3.5 The parts without a row
+
+The part of 3.3 and the parts *smaller batches*, *automated tests or checks before handoff* and *verification returned to the author* have no row today. Each has the verdict `Open` and no matrix. They have no row in the summary of findings, because the validator allows a row only for a matrix. The card and the gap map name each of them as `Open` with no registered row. The fields of the last three are written, as a dated entry, before the first source for one of them is labelled. The test of 3.4 applies to *automated tests or checks before handoff* as well.
+
+#### 3.6 Where each row goes, and how the rows are labelled
+
+By the remedy that the card's own account gives for each source (its paragraphs of 2026-12-17 and 2026-12-25):
+
+| Part | Rows |
+| --- | --- |
+| AI tools for the receiving role | P-2024-03, P-2026-07, P-2026-08, P-2026-12, P-2026-17, P-2026-31, P-2026-33, P-2026-37, P-2026-41, P-2026-42 |
+| AI-written prose that cannot be checked | P-2026-13, P-2026-39, P-2026-40 |
+
+- The card counts one of the six rows of 2026-12-25 as "a combination of automated checks and an AI reviewer". By the card's description that is P-2026-33, a system that reviews and lands diffs selected as low-risk. It goes to the part of the AI tool, and the card will say that the source does not separate the two.
+- P-2026-37 pools use by reviewers and by contributors and stays a row of the first part.
+- The briefs of P-2026-42, P-2026-31 and P-2026-41 also give an indirect judgment for a second remedy (verification returned to the author, smaller batches, and an AI-written summary or explanation). No row is added for it.
+- The brief of P-2026-40 says of its inline comments that "it is not clear on which side of the card's line they fall". By the test of 3.4 they are prose.
+- A labeller who finds that a row tests another remedy gives `Not informative` (`no-exposure`), because that code comes first in the order, and names the remedy the source tests; the row is then labelled in that part. A row that reads `Weakens` or `Contradicts` leaves its matrix only in the change that labels it in the other part.
+- By this entry, the procedure of *After a rule change* applies to the labelling of the new matrices, including the independent reviewer's confirmation of the rows it names.
+
+#### 3.7 What the entry adds to the record of 2026-12-17
+
+All of it is written with the results of the thirteen sources known, as far as the briefs record them.
+
+1. The division of one part into six.
+2. The words "or comment". The record says "summary or explanation". The rows of P-2026-13 and P-2026-40 concern comments.
+3. The test of 3.4, and the rule for settling the kind. The record and the card give examples and no test.
+4. The words "no benefit is predicted" for prose. The record says that a benefit is predicted "only for representations that can be checked against the artifact", and its falsifier counts a demonstrated benefit from one that cannot.
+5. The measure of the move, with no neighbour named for it, and the second half of the falsifier: the move measured and found reversed or absent. This makes the prediction about prose easier to weaken, not harder.
+6. The sentence that the artifact's being written with AI is a matter of the population.
+7. The reading rules of 3.2: a benefit with its guard; the comparison; the move; the code of a row without a direction.
+8. That the sentence "no durable gain ... weakens the remedy tested" gives no label in the prose part.
