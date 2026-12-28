@@ -63,6 +63,7 @@ Review 1 (2026-12-28, head `8dde86b`) was done in two parts by two `independent-
 | B-N6: review 4 in the histories of two briefs | Added, with its head and model | None |
 | A-N1: the brief of P-2026-07 | Not applied here (*What is not settled*) | — |
 | A-N2: the resolutions in the labelling record | Added, as a table with the reasons | The reviewer's own first reading of eleven rows is reported too |
+| Part A, matters for the maintainer, 3: a count per repository read as output per author | Added to the findings on the method in the labelling record | Shortened |
 | A-N3: which techniques of P-2026-07 the recall is about | Applied | None |
 
 The corrections go to a new session on the same model. The work record gives the outcome.

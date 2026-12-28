@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "1f4ea7e589e1dd6a83054f250f5e5475987c10bc730299496b8cc71e0b66fe51",
+    "digest": "b6d5c730917287e7b639bd8295c0516da33f7c29d31c21b9058e4cbb8d42bc7a",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -2692,7 +2692,7 @@
       {
         "path": "governance/reviews/issue-236-2026-12-28-hum3-labelling-implementation.md",
         "identity_mode": "content",
-        "sha256": "f813f730b8e3fc5c6f89f905804613d1f2d522bea92983d112e54c08ff34a64f"
+        "sha256": "eab0ef9ad24bf4a60087ac179a50e2ada2de0a9740494a71d82b2e6752ab377e"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-28-hum3-labelling-mechanism.md",
@@ -2732,7 +2732,7 @@
       {
         "path": "governance/reviews/issue-236-2026-12-28-hum3-labelling.md",
         "identity_mode": "content",
-        "sha256": "67bf8a1661f4da7131abab87756a5604d53041796950f0e4065226a7bcc318d9"
+        "sha256": "ccae234836039a75efa9a288e1970ebeaa1238d77a328eace1c062973a529b7a"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-28-hum3-step-4-preparation-implementation.md",
@@ -2742,7 +2742,7 @@
       {
         "path": "governance/reviews/issue-236-2026-12-28-hum3-strength-rating.md",
         "identity_mode": "content",
-        "sha256": "ea3bc826f01a037feca9cd3cd164dcf898e4ddc0febde79755b028f3bee933c7"
+        "sha256": "edf96a3bb2d8f4fc3e97935c125fbcf9b48367f64c3dc87d8e46e50375d92060"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-28-rule-wording-implementation.md",

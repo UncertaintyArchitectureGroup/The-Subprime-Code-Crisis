@@ -8,7 +8,7 @@ Owning issue: [#236](https://github.com/UncertaintyArchitectureGroup/The-Subprim
 - Rated: the thirteen remedy rows, because they stand in two new matrices, and the three causal rows whose direction changed (P-2026-04 and P-2026-34 in the premise, P-2026-12 in the mechanism). The other rows of the premise and the mechanism and all rows of the occurrence part keep their direction, so E6 asks for no rating; their strengths are those of the earlier rating records.
 - `python3 tools/rating_compare.py <A> <B>`: agreed 3 of 3 and 13 of 13. Cohen's kappa is undefined, because both raters used one value throughout.
 - The raters agree on the design, the marks and the rule for each row. They differ on fit in one row: rater A reads P-2026-12 in the mechanism as direct "with a unit reservation", rater B as indirect. The value is `Weak` either way, because of two major concerns.
-- For the three rows of the prose part rater B notes that the value depends on fit: with direct fit each would be `Moderate`. Both raters read the fit as indirect. Two of the three rows stand against the part (P-2026-39 and P-2026-40), so their strength bears on its verdict; the independent reviewer is asked to check the three.
+- For the three rows of the prose part rater B notes that the value depends on fit: with direct fit each would be `Moderate`. Both raters read the fit as indirect. Two of the three rows stand against the part (P-2026-39 and P-2026-40), so their strength bears on its verdict. The independent reviewer judged the three as well and also came to indirect fit and `Weak`.
 
 ## How it was run
 
