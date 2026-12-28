@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "ed5e941c623906d92af02df79dac95064768f85702b90f9b99da817fd2b2f587",
+    "digest": "56445ef08db6156829bd3eb4305f442873ad40f7066925fcc6e9614b82a2b1fa",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -2487,7 +2487,7 @@
       {
         "path": "governance/reviews/issue-236-2026-12-26-hum3-occurrence-preregistration.md",
         "identity_mode": "content",
-        "sha256": "f24afc009ae1eae03234799ae1e5adf752a3d69201789bad71aacb2dbaa8f235"
+        "sha256": "edd337bda4c74a03752aa03c5da1e968f2ff87afcae7e246b3138fb77115b4ae"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-26-hum3-occurrence-review-1.md",
@@ -2627,7 +2627,7 @@
       {
         "path": "governance/reviews/issue-236-2026-12-28-hum3-step-4-preparation-implementation.md",
         "identity_mode": "content",
-        "sha256": "967aa4f53f3684527b164ed1637eb35dbf3a66a54769daf00ba112c4d9bd8746"
+        "sha256": "64e7943fc9c0291e721e90b2a6f2600152a3bf48571eb76ed18ba735898def2a"
       },
       {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",

@@ -172,12 +172,11 @@ brief's first section.
 2. **"Laboratory".** The neighbour "accuracy or time in a laboratory judgement task"
    was written when P-2026-13 was one of the six sources known for this part, and
    the card called that study "one laboratory task". The paper calls it an online
-   survey. If "laboratory" meant a
-   place, P-2026-13 and P-2026-40 would have no result on a named neighbour. The
-   entry fixes the wider sense. Both labellers of 2026-12-26 took the results of
-   both studies as results on that neighbour. The wider sense is also the stricter
-   one for the hypothesis: it keeps the result of P-2026-40, a benefit from prose,
-   in view.
+   survey. If "laboratory" meant a place, P-2026-13 and P-2026-40 would have no
+   result on a named neighbour. The entry fixes the wider sense. Both labellers of
+   2026-12-26 took the results of both studies as results on that neighbour. The
+   wider sense is also the stricter one for the hypothesis: it keeps the result of
+   P-2026-40, a benefit from prose, in view.
 3. **The marks.** Where the earlier item said in words that a row would need a
    stricter mark, the result now has it. Two marks were not decided by those words.
    The load per reviewer, which the item left open: `Major concern`, because the
@@ -304,7 +303,7 @@ report chapter names either source. Protocol outcome: no protocol change.
 ## Checks made by the author
 
 - **Quotations and numbers, P-2026-12.** `tools/claim_check.py` on the changed brief
-  against the text of v4: 97 quotations found and 49 not found; 611 numbers found and 15
+  against the text of v4: 97 quotations found and 49 not found; 612 numbers found and 15
   not found. The 49 are 32 quotations from the authors' code and its README, the 15
   quotations from v3 (as before this change), the caption of Figure 7 (hyphens at line
   breaks) and the sentence that runs from page 8 to page 9; the last two were compared by
