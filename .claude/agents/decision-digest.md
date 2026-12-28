@@ -15,8 +15,8 @@ Role-scoped reading minimum (`AGENTS.md`, *Agent roles and harness*): steps 1–
 Also: live PR, check and review state through `gh api`, and `python3 tools/hypothesis_register.py status` for each hypothesis's stage, verdicts, next action and blocker. Read-only.
 
 ## Output (at most about 250 words)
-1. **Ready to merge**: PR link, one line on what it changes, `Repository Gate` and `Main health` state, review outcome. Mark record-only PRs that auto-merge may take.
-2. **Needs your decision**: one line each, with the options and the recommended one.
+1. **Ready to merge**: PR link, one line on what it changes, `Repository Gate` and `Main health` state, review outcome. Link the prepared request, or mark `request not prepared`. Mark record-only PRs that auto-merge may take; they need no request.
+2. **Needs your decision**: one line each, with the options and the recommended one, and the link to the request `review-preparer` wrote. Mark a decision that has no such request as `request not prepared`; do not ask for it here.
 3. **Blocked**: what blocks it and who can unblock it.
 4. **Merge order**, when PRs are stacked.
 

@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-28 — #246: a role that prepares each request for the maintainer's approval
+
+- New agent role `review-preparer` (`.claude/agents/`) with a new skill, `approval-request`. Every time something is shown to the maintainer to approve, choose, merge or review, the role writes the request: what needs approval, why it needs the maintainer, the context, the effect of each option on the study's results and on its artifacts, the options with a recommendation, and what a second model has and has not read. For a merge it returns `Not ready` while the last review is not `Confirmed` for the current head. When another final text has not been read by a second model, the request says so at the top.
+- `research/workflow.yaml` names the role under `before_maintainer`, a step that any stage runs and that is not a stage of a hypothesis. The pull request template asks for the link to the request. `decision-digest` still lists what waits and now links the prepared requests. `CLAUDE.md` tells every session to use the role.
+- No rule in `AGENTS.md`, playbook, gate, source state, verdict or matrix row changes. The role applies the existing human approval gate.
+
 ## 2026-12-27 — #236 (step 2): the authors' code for P-2026-12 read, and two sentences of the brief corrected
 
 - The statistical code that the authors of P-2026-12 link (`github.com/CMUSTRUDEL/2x-mandate`) was read in full. Nothing was run, and the code comes without data. The brief gains a section on it, *The statistical code linked by the authors*, with a locator for each statement.
