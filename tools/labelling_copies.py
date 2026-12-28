@@ -364,10 +364,10 @@ written: the status is 3, also where a label is left that the list does not
 account for, or 2 where the call, the list or a file is refused first. The
 tool's messages and the trace of an error go to the standard error where
 there is one that can be written to, and never to the standard output; the
-status is the same without it. Only Python's argument parser, which answers a
-call that is not one of the forms above, prints its lines of usage on the
-standard output where there is no standard error. Where that parser cannot
-write its message, the status can be 120.
+status of the tool, run as a program, is the same without it. Only Python's
+argument parser, which answers a call that is not one of the forms above,
+prints its lines of usage on the standard output where there is no standard
+error. Where that parser cannot write its message, the status can be 120.
 
 ``--json`` prints the report as JSON in place of the summary; it is the same
 with ``--check`` and with ``--out``. It gives the SHA-256 of this tool, of
@@ -1665,12 +1665,13 @@ def column_cells(text: str) -> list[tuple[int, int, str]]:
     any letter case, with or without emphasis marks), the cells of that column
     in the rows below the header that begin with a bar, down to the next
     blank line. Empty cells are left out. A row with a row of dashes under it
-    is a header also among the rows of a table. GitHub begins a second table
-    there where the first has ended (for one, where a quotation begins or
-    ends, or a list item ends, directly before it), and else reads on in the
-    first: so the rows below it are read under its label columns and under
-    those of the headers above it, and the row itself and its row of dashes
-    as rows under those above."""
+    is a header also among the rows of a table. Where the first table has
+    ended before such a row, GitHub can begin a second table at it (for one,
+    where a quotation begins or ends, or a list item ends, directly before
+    it), and where the first has not ended it reads on in the first. The tool
+    does not tell these apart: the rows below are read under its label
+    columns and under those of the headers above it, and the row itself and
+    its row of dashes as rows under those above."""
     lines = _lines(text)
     starts = _line_starts(text)
     cells: list[tuple[int, int, str]] = []
@@ -2159,15 +2160,21 @@ def _say(message: str) -> None:
     try:
         print(message, file=sys.stderr, flush=True)
     except (OSError, ValueError):
+        pass
+
+
+def _end(status: int) -> None:
+    """End the program with ``status``. What could not be written to a
+    standard stream may still be held for it. The interpreter would try to
+    write it once more, fail again and end with status 120, so where that
+    happens here it is not left to do so."""
+    for stream in (sys.stdout, sys.stderr):
         try:
-            # What is left in the buffer would be written again, and fail
-            # again, when the interpreter ends.
-            descriptor = sys.stderr.fileno()
-            null = os.open(os.devnull, os.O_WRONLY)
-            os.dup2(null, descriptor)
-            os.close(null)
-        except (AttributeError, OSError, ValueError):
-            pass
+            if stream is not None:
+                stream.flush()
+        except OSError:
+            os._exit(status)
+    sys.exit(status)
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -2214,15 +2221,6 @@ def main(argv: list[str] | None = None) -> int:
                         f"error: the report could not be printed, and the copies in {written[0]} could not be "
                         f"removed again ({error}); remove them by hand"
                     )
-            try:
-                # What is left in the buffer would be written again, and
-                # fail again, when the interpreter ends.
-                descriptor = sys.stdout.fileno()
-                null = os.open(os.devnull, os.O_WRONLY)
-                os.dup2(null, descriptor)
-                os.close(null)
-            except (AttributeError, OSError, ValueError):
-                pass
             raise
     except ListError as error:
         _say(f"error: {error}")
@@ -2234,4 +2232,4 @@ def main(argv: list[str] | None = None) -> int:
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    _end(main())
