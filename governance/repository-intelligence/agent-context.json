@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "e8471797a34dece3a68bf8f5d3ac7d081a30077114a7bcfb5222921f42afc6ee",
+    "digest": "95d4d86ce4abc9d28fc8320d91f6bf8e18bd72f33f4cc2522b8a9301ce6bf23a",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -2675,6 +2675,16 @@
         "sha256": "66e46ff91c84d574635b8c20270d4dd19f69307050d00ab6cd8d65bdb131585f"
       },
       {
+        "path": "governance/reviews/issue-236-2026-12-28-hum3-briefs-review-4.md",
+        "identity_mode": "content",
+        "sha256": "8ceb4c039444c389d7a8a31a678ff661d06c13f376832ca3e34336ffc583734a"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-28-hum3-briefs-review.md",
+        "identity_mode": "content",
+        "sha256": "68ac50ead35dde8e7642a7699e3ae24d6003cd76da8a944c757bc7a2722c2537"
+      },
+      {
         "path": "governance/reviews/issue-236-2026-12-28-hum3-step-4-preparation-implementation.md",
         "identity_mode": "content",
         "sha256": "9591828dccb964140340351a5000408609b170e97ac59fa6e43980158d3e1c4a"
@@ -3582,7 +3592,7 @@
       {
         "path": "governance/work-records/2026-12-28-issue-236-hum3-step-4-preparation.toml",
         "identity_mode": "content",
-        "sha256": "f233dd94e24a384936a22e18e5cd2ac46a81323a867f1b50f92f1e7da712d218"
+        "sha256": "ba7c6c762bea8bdc784a8e5a0863682db29f27d2afe6272d8d74b59e425682e9"
       },
       {
         "path": "governance/work-records/2026-12-28-issue-242-system-analyst.toml",
@@ -9844,6 +9854,20 @@
     {
       "path": "governance/reviews/issue-236-2026-12-28-hum3-briefs-review-3.md",
       "title": "Issue #236, step 4 (first part): independent review 3, the corrections after review 2 — P-2026-12, P-2026-13 and the two HUM-3 pre-registration records",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-28-hum3-briefs-review-4.md",
+      "title": "Issue #236, step 4 (first part): independent review 4",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-28-hum3-briefs-review.md",
+      "title": "Issue #236, step 4 (first part): independent review 4, the corrections after review 3 — P-2026-12, P-2026-13 and the two HUM-3 pre-registration records",
       "instructions": [
         "AGENTS.md"
       ]
