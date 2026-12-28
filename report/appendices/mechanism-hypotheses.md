@@ -3004,14 +3004,14 @@ flowchart LR
 - May be stale since the last pass: (1) the link Review → Shared ownership and
   the sentence on He et al.'s review coverage: since 2026-12-28 the same
   coverage result is read as consistent with the HUM-3 mechanism, and as
-  predicted by ALT-1, ALT-5 and REV-1 too; the mechanism is `Open` (@PR@); (2)
+  predicted by ALT-1, ALT-5 and REV-1 too; the mechanism is `Open` (#252); (2)
   the balancing loop, which cites He et al.'s cycle time "peaking and
   receding": the HUM-3 row on AI tools for the receiving role, `Weakens` at
   `Weak`, rests on the same series for pull requests with substantive human
-  review, which stayed above its earlier level (@PR@); (3) the link Code →
+  review, which stayed above its earlier level (#252); (3) the link Code →
   Review queue, "More PRs arrive": P-2026-34, where commits and merged pull
   requests per repository fell, now stands against the HUM-3 premise, which is
-  `Open` (@PR@).
+  `Open` (#252).
 
 ### Summary of findings — C1 (Code, Review, Test)
 

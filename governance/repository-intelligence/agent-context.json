@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "fbe5968c7e88f3d5dbd9e4285015f00efdd990dd4f2caec47ef3e0925edee43a",
+    "digest": "ea0aa02127cb98c18ef98e4a8641336f407d54651ca93b5a7825ef3e5dcf4d70",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -3762,7 +3762,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "98186d057ade23635538447596c605ab91b0eedbaf65adfbb6b315733b466026"
+        "sha256": "0db700d82b6acfe675ce01a90a6630f9f3ba4328a295a9bd76756a9bf4b306f6"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -4332,7 +4332,7 @@
       {
         "path": "research/hypotheses/register.md",
         "identity_mode": "content",
-        "sha256": "c14c95814edfb1a47512972d0e733e5c0eee438d0032112ae30bbf0ee18a3264"
+        "sha256": "2050e0daa49ada8dad5afaaaaea2e1a4ec834fb0ff9049ffeb5aa20e0d943a52"
       },
       {
         "path": "research/models.yaml",
