@@ -646,7 +646,7 @@ class ColumnTest(unittest.TestCase):
         table = behind("", first) + behind("> ", second)
         result = one(brief_list(), "# Example brief\n\n" + table)
         self.assertEqual(lines_of(result.unaccounted), [("cell under Direction", 8)])
-        # Where none begins or ends there, GitHub reads on in the first table: the row, its row of dashes and
+        # Where the first table has not ended there, GitHub reads on in it: the row, its row of dashes and
         # the rows below them are rows of that table. The tool reads them so, and the rows below also under
         # the label columns that the row names; a column that both name has the name given last.
         table = "| Direction | Why |\n| --- | --- |\n| Context | a |\n| Card | Verdict |\n| --- | --- |\n| Mixed | Openish |\n"
@@ -2573,7 +2573,11 @@ class CommandTest(RepositoryCase):
         # to the standard output in its place.
         shut = io.StringIO()
         shut.close()
-        for stderr in (None, Failing(), shut):
+        shut_file = open(os.devnull, "w", encoding="utf-8")
+        shut_file.close()
+        # The last one has no ``fileno``; the others that are there answer it with an error.
+        no_file = mock.Mock(spec=["write"], write=mock.Mock(side_effect=OSError(28, "No space left on device")))
+        for stderr in (None, Failing(), shut, shut_file, no_file):
             with self.subTest(stderr=stderr):
                 out = io.StringIO()
                 self.assertEqual(run(unfound, out, stderr, "--check"), 2)
@@ -2590,6 +2594,58 @@ class CommandTest(RepositoryCase):
         self.assertEqual(run(unfound, out, err, "--check"), 2)
         self.assertEqual(out.getvalue(), "")
         self.assertTrue(err.getvalue().startswith(f"error: {BRIEF_PATH}, remove 1: "), err.getvalue())
+
+    def test_the_removal_message_does_not_go_to_the_standard_output(self) -> None:
+        # Where there is no standard error, ``print`` would send the message to the standard output, which can work
+        # again after it failed once (at a character that it cannot hold).
+        class FailsOnce(io.StringIO):
+            failed = False
+
+            def write(self, text: str) -> int:
+                if not self.failed:
+                    self.failed = True
+                    raise OSError(28, "No space left on device")
+                return super().write(text)
+
+        out_dir = self.tmp / "copies"
+        self.listed.write_text(self.FULL, encoding="utf-8")
+        arguments = [str(self.listed), "--root", str(self.root), "--out", str(out_dir)]
+        out = FailsOnce()
+        with contextlib.redirect_stdout(out), contextlib.redirect_stderr(None):
+            status = labelling_copies.main(arguments)
+        self.assertEqual((status, out.getvalue(), out_dir.exists()), (3, "", False))
+        # The same for the message that the copies could not be removed.
+        out = FailsOnce()
+        with mock.patch.object(labelling_copies, "withdraw_copies", side_effect=OSError("not removed")) as withdraw:
+            with contextlib.redirect_stdout(out), contextlib.redirect_stderr(None):
+                status = labelling_copies.main(arguments)
+        withdraw.assert_called_once()
+        self.assertEqual((status, out.getvalue()), (3, ""))
+
+    def test_a_standard_error_that_cannot_be_written_to_does_not_change_the_status(self) -> None:
+        # The tool as it is run, with a pipe whose reading end is closed as its standard error, and with what it
+        # writes there held back as it is unless the environment says otherwise. What could not be sent on would
+        # be tried again when the interpreter ends: that would fail once more, and the status would be 120.
+        out_dir = self.tmp / "copies"
+        env = {name: value for name, value in os.environ.items() if name != "PYTHONUNBUFFERED"}
+        env["PYTHONDONTWRITEBYTECODE"] = "1"
+        # A list that cannot be used, and a report that cannot be printed because its reader has gone away too.
+        for listed, both, expected in (("version = 1\n", False, 2), (self.FULL, True, 3)):
+            with self.subTest(expected=expected):
+                self.listed.write_text(listed, encoding="utf-8")
+                reading, writing = os.pipe()
+                os.close(reading)
+                try:
+                    done = subprocess.run(
+                        [sys.executable, labelling_copies.__file__, str(self.listed), "--root", str(self.root),
+                         "--out", str(out_dir)],
+                        stdout=writing if both else subprocess.PIPE, stderr=writing, timeout=120, check=False, env=env,
+                    )
+                finally:
+                    os.close(writing)
+                self.assertEqual(done.returncode, expected)
+                self.assertIn(done.stdout, (None, b""))
+                self.assertEqual(sorted(path.name for path in self.tmp.iterdir()), ["passages.toml", "repository"])
 
     def test_the_tool_run_from_a_shell_with_its_output_closed_gives_status_3_and_no_copies(self) -> None:
         shell = shutil.which("sh")

@@ -318,7 +318,9 @@ the code ``neighbour`` in other marks than backticks
 not begin with a bar, a table whose header row does not (one that begins on
 the line of a list mark among them), a label column under another heading
 than the six or with a tag or a number before the word (``<b>Direction</b>``,
-``1. Direction``), or an HTML table.
+``1. Direction``), an HTML table, or a table whose header row lacks the mark
+of the quotation, or the indentation of the list item, that holds it (such a
+table can be read one column off).
 
 The headings and sections of a file are read by simpler rules than the fields
 of a record, and without stopping. A heading that is underlined with ``=`` or
@@ -336,9 +338,10 @@ return without a line feed does not end a line of a brief, and a row of
 dashes with a vertical tab or a form feed in it is not read as one (a record
 with such a character is refused, see above). A line under an alert mark of
 GitHub such as ``[!NOTE]`` is read as the next line of that mark's text, so a
-field name there begins no field, although GitHub's site shows the line as a
-paragraph of its own. Whether every source of a matrix has its file in the
-list is not checked here: the list names files, not rows.
+field name there, without a list mark before it, begins no field, although
+GitHub's site shows the line as a paragraph of its own. Whether every source
+of a matrix has its file in the list is not checked here: the list names
+files, not rows.
 
 Usage:
     python3 tools/labelling_copies.py passages.toml --check
@@ -363,7 +366,8 @@ tool's messages and the trace of an error go to the standard error where
 there is one that can be written to, and never to the standard output; the
 status is the same without it. Only Python's argument parser, which answers a
 call that is not one of the forms above, prints its lines of usage on the
-standard output where there is no standard error.
+standard output where there is no standard error. Where that parser cannot
+write its message, the status can be 120.
 
 ``--json`` prints the report as JSON in place of the summary; it is the same
 with ``--check`` and with ``--out``. It gives the SHA-256 of this tool, of
@@ -1662,10 +1666,11 @@ def column_cells(text: str) -> list[tuple[int, int, str]]:
     in the rows below the header that begin with a bar, down to the next
     blank line. Empty cells are left out. A row with a row of dashes under it
     is a header also among the rows of a table. GitHub begins a second table
-    there where a quotation begins or ends, or a list item ends, directly
-    before it, and elsewhere reads on in the first: so the rows below it are
-    read under its label columns and under those of the headers above it, and
-    the row itself and its row of dashes as rows under those above."""
+    there where the first has ended (for one, where a quotation begins or
+    ends, or a list item ends, directly before it), and else reads on in the
+    first: so the rows below it are read under its label columns and under
+    those of the headers above it, and the row itself and its row of dashes
+    as rows under those above."""
     lines = _lines(text)
     starts = _line_starts(text)
     cells: list[tuple[int, int, str]] = []
@@ -2152,9 +2157,17 @@ def _say(message: str) -> None:
     if sys.stderr is None:
         return
     try:
-        print(message, file=sys.stderr)
+        print(message, file=sys.stderr, flush=True)
     except (OSError, ValueError):
-        pass
+        try:
+            # What is left in the buffer would be written again, and fail
+            # again, when the interpreter ends.
+            descriptor = sys.stderr.fileno()
+            null = os.open(os.devnull, os.O_WRONLY)
+            os.dup2(null, descriptor)
+            os.close(null)
+        except (AttributeError, OSError, ValueError):
+            pass
 
 
 def main(argv: list[str] | None = None) -> int:
