@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "f0b8b9af47927db0d9d91111b19947068138052f254149cf5e53a6746ce1db6a",
+    "digest": "d0a3cb500018a060cc2e90c92fc3f75df6d9c286f184294053ce0ec989dbc50a",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -2622,7 +2622,7 @@
       {
         "path": "governance/reviews/issue-242-2026-12-28-system-analyst-review-2.md",
         "identity_mode": "content",
-        "sha256": "399e5c079ae38926adaf23c6c7a55d50b71d4a86e139e1e8511c2dbf3f8f9dd8"
+        "sha256": "d99cc33929320d7314c1647493689e4f8f5bad21166fb17c102f65c11e58d4f9"
       },
       {
         "path": "governance/reviews/issue-246-2026-12-28-review-preparer-implementation.md",

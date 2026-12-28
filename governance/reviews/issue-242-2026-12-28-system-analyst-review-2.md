@@ -18,3 +18,7 @@ All eight findings of review 1 are resolved, and review 1 is reported faithfully
 Not checked by the reviewer: how the diagrams render (the author rendered all eight with Mermaid 11), the full test suite, the merge with PR #245 at this head, that each upstream file was read in full, and the upstreams of the older skills. This is not a model-diversity check: author and reviewer are Claude-family models.
 
 After PR #245 and PR #247 merge, this branch is brought up to date. The lines resolved then need a short check before the merge is asked for.
+
+## Short check of the last edits
+
+`Confirmed` stands for head `7ae8d8b` (before it was pushed; `claude-sonnet-5-6`): the edits apply the four points and nothing else is found.
