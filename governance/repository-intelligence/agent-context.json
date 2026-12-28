@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "b6d5c730917287e7b639bd8295c0516da33f7c29d31c21b9058e4cbb8d42bc7a",
+    "digest": "00903310dac641e02ef7fe4c0f5b620644fa8a52df4445c1fac68864e00fe549",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -2728,6 +2728,11 @@
         "path": "governance/reviews/issue-236-2026-12-28-hum3-labelling-review-1-part-b.md",
         "identity_mode": "content",
         "sha256": "59e7fec1f493bd0f5396b7dd6220d3f10ac81dab08988ffa3df31d7d0b1b0c89"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-28-hum3-labelling-review-2.md",
+        "identity_mode": "content",
+        "sha256": "7104c96018d80d5d114bd27e5be38015b448b996c04ddb5f9cc0878e0b633008"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-28-hum3-labelling.md",
@@ -10051,6 +10056,13 @@
     {
       "path": "governance/reviews/issue-236-2026-12-28-hum3-labelling-review-1-part-b.md",
       "title": "Issue #236, HUM-3 labelled again: independent review 1, part B",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-28-hum3-labelling-review-2.md",
+      "title": "Issue #236, HUM-3 labelled again: independent review 2, the corrections after review 1",
       "instructions": [
         "AGENTS.md"
       ]
