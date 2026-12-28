@@ -30,7 +30,10 @@ This section supersedes the state sentences of the dated sections below.
   each named result, the load per reviewer included, and the last bullet counts
   the major concerns of each. The earlier item had one mark for the source, named
   the results that would need a stricter one, and left the mark for the load
-  ratio open.
+  ratio open. The design, confounding and precision items and the last bullet now
+  also name results that they had left out: average review time and comments,
+  merge and revert rates, follow-up fixes, the company's PR volume, the share of
+  AI-labelled PRs, and the inset of Figure 7.
 - **Corrected.** The bullet on PRs flagged `is_generated` (*Review timing,
   comments and three discrepancies*) repeated the README's statement, which is
   narrower than what the code does.
@@ -46,7 +49,8 @@ This section supersedes the state sentences of the dated sections below.
   and N5 of review 3 of that change).
 - **Not changed.** Every other finding, quotation, number and locator; the
   version read; the judgments recorded for HUM-3; the marks of the other
-  checklist items; every row of the register.
+  checklist items for every result that had one (the inset of Figure 7, new in
+  this brief, gets its own); every row of the register.
 - **States.** Evidence review stays **Reviewed brief**. Integration audit is
   proposed as **Verified** with `Last verified` 2026-12-28, in the same pull
   request as the change
@@ -1245,8 +1249,9 @@ Appraises v4. Marks that differ by named result are given per result.
   - developer-level throughput, PR size, average review time and comments, merge and
     revert rates (Tables I, IX, X; main estimate): quasi-experimental, staggered
     difference-in-differences (§III-C, p. 4–5);
-  - AI-labelled PRs under review (Tables IV and VI): observational with controls
-    (Eq. 4, p. 6);
+  - AI-labelled PRs under review (Tables IV and VI) and the follow-up fixes after
+    them: observational with controls (Eq. 4, p. 6; for the fixes, within author and
+    month with size controlled, Suppl. E-D, p. 19);
   - review load, review coverage, reviews per reviewer, median PR size,
     organisation cycle time and the share of AI-labelled PRs: descriptive time
     series (§III-C, p. 6);
@@ -1276,8 +1281,8 @@ Appraises v4. Marks that differ by named result are given per result.
     that all developers shared, beyond one step at the mandate, stays in it; for
     throughput the paper's own version of that kind gives 1.99× at nine months
     (p. 16), against 1.41× with month effects and never-adopters (p. 7);
-  - AI-labelled PRs: Minor concern. Author, month and size are controlled;
-    "unmeasured complexity" is not (p. 9);
+  - AI-labelled PRs, the follow-up fixes included: Minor concern. Author, month and
+    size are controlled; "unmeasured complexity" is not (p. 9);
   - the descriptive series: Major concern. Mandate, tools, review bots and
     calendar trend move together and nothing separates them.
 - Measurement validity, a mark per named result. AI use comes from tool logs

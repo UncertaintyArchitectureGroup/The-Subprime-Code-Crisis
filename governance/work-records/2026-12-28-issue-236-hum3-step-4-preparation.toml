@@ -1,0 +1,22 @@
+record_version = 1
+title = "Issue #236, step 4 (first part): the briefs of P-2026-12 and P-2026-13 and both HUM-3 pre-registration records completed before HUM-3 is labelled again (Flow D, same-PR final verification)"
+primary_flow = "Flow D for P-2026-12 and P-2026-13 with same-PR final verification: both sources are unchanged (arXiv v4; arXiv v1); the P-2026-12 brief gets a measurement mark for each named result, four passages it had left out and one corrected sentence; the P-2026-13 brief is completed from the original by a source-review session; the two HUM-3 pre-registration records get dated entries, among them the approved division of the remedy part; the HUM-3 and REV cards and the built register follow; no matrix row, direction, reason, strength, verdict, rule or protocol changes"
+human_decision = "On 2026-12-27 the maintainer approved draft 4 of version 3 of the rules (10:16 UTC, 'Approve, strict reading'), whose order of work names the dated entries; the split of the HUM-3 remedy part (16:59 UTC, 'Approve as proposed'), filed here word for word; and measurement marks by result (17:00 UTC, 'Approve all five'). One value named late, a size of the change of one tenth, is put to the maintainer in this change and is not yet approved. Recorded in governance/reviews/issue-236-2026-12-28-hum3-step-4-preparation-implementation.md."
+# No independent review of this change has been made yet. The value changes with the review records under governance/reviews/.
+independent_review = "Review unavailable"
+
+[changelog]
+decision = "Updated"
+reason = "Changes what readers see for two registered sources (strength marks by result, added and corrected findings, Last verified 2026-12-28), for the HUM-3 and REV cards, and for what the HUM-3 pre-registration records say before the next labelling."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "doctrine", "repository-architecture", "reader-navigation", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
+
+[synchronization.non_applicable]
+contributor-guidance = "No contributor rule changes."
+doctrine = "No term, claim class, claim boundary or attribution text changes."
+repository-architecture = "Uses the existing brief, registry, card, pre-registration and review-record layers."
+reader-navigation = "No navigation surface changes."
+evidence-indexes = "The index lines of both sources agree with the changed briefs; unchanged."
+references = "The REFERENCES.md entries of both sources agree with the changed briefs; unchanged."
+protocols = "No protocol relies on either source; no data collection is planned."

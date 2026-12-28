@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "6e3c57320c12aa62de8d7c1090c434a8c375ae28cf36c26e12989c820893e776",
+    "digest": "ed5e941c623906d92af02df79dac95064768f85702b90f9b99da817fd2b2f587",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -162,7 +162,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "e50fc8f9ba70f85597dfda7c9defce53c9a49ad9b30754b935f2936419ae34b2"
+        "sha256": "8f71f1e0bcc9e21897a04df490a8bec12fcd282bddc2fb93e0c0cd63a883d11d"
       },
       {
         "path": "CITATION.cff",
@@ -232,7 +232,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "2e269c8c2fe84619b5fba2e3f7cb7a4937df5ad6d62ea734e9a03d172daf3df1"
+        "sha256": "bb3b2796ae4080709b52576747ee238a17f2faa0d471540c3b6c807557409a77"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -632,7 +632,7 @@
       {
         "path": "evidence/primary/2026-he-enterprise-2x-mandate.md",
         "identity_mode": "content",
-        "sha256": "10ca0bad4eb2e439c31c8070a0bd9fa9d5cc1f6e07a1e7e3bc660f45d7a17925"
+        "sha256": "625adaef52f3c52ce841221ed3e21f0e8383d5aca4be46c233d0ee5debec9cff"
       },
       {
         "path": "evidence/primary/2026-hill-specification-artifacts-defects.md",
@@ -642,7 +642,7 @@
       {
         "path": "evidence/primary/2026-kaufman-llm-assertion-judgment.md",
         "identity_mode": "content",
-        "sha256": "fad848f172a8dc8faf26f2ba2f2553f26c4151e11d74f9c9ce5e28520cf237e5"
+        "sha256": "e118ddd75cbc2f53ca573252e1838526455f2f7f17b5c51d43a83ea4ea21126b"
       },
       {
         "path": "evidence/primary/2026-khojah-same-scrutiny-more-time.md",
@@ -842,7 +842,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "087c9a563127c639706d36c2932a307416e9e517e9ff27c7758467a32ab47843"
+        "sha256": "3838f80dc6c13f1ac72602905464349293d9acb1167c2884596c37d8bc6591ab"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -1767,7 +1767,7 @@
       {
         "path": "governance/reviews/issue-177-2026-12-17-hum3-preregistration.md",
         "identity_mode": "content",
-        "sha256": "06471d189a5007f8c6df4a2703ac7860cf06619835ba3956451adcb6b59b324b"
+        "sha256": "569b152da10f6df2a8c33cc4cf27aaa2543f7a20ab1fe2b8725cdc81c91a4e13"
       },
       {
         "path": "governance/reviews/issue-177-2026-12-17-hum3-strength-rating.md",
@@ -2487,7 +2487,7 @@
       {
         "path": "governance/reviews/issue-236-2026-12-26-hum3-occurrence-preregistration.md",
         "identity_mode": "content",
-        "sha256": "f7f009529608471f87bcfb102b787fb005efeea6de94e3b00d4351d97004bd0b"
+        "sha256": "f24afc009ae1eae03234799ae1e5adf752a3d69201789bad71aacb2dbaa8f235"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-26-hum3-occurrence-review-1.md",
@@ -2623,6 +2623,11 @@
         "path": "governance/reviews/issue-236-2026-12-27-rule-fixes-review-4.md",
         "identity_mode": "content",
         "sha256": "f7d9f819701af394725317fa847d81a0f563b0b3cb7ac492adddd07566b3e5a0"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-28-hum3-step-4-preparation-implementation.md",
+        "identity_mode": "content",
+        "sha256": "967aa4f53f3684527b164ed1637eb35dbf3a66a54769daf00ba112c4d9bd8746"
       },
       {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
@@ -3470,6 +3475,11 @@
         "sha256": "50d8aaaea44e269f33c073477a2b62eda8dc56341a09f95b6398aebfd84bd9bf"
       },
       {
+        "path": "governance/work-records/2026-12-28-issue-236-hum3-step-4-preparation.toml",
+        "identity_mode": "content",
+        "sha256": "a0c7aeaaf35c35282a08a5556b921cf67b596aae0cf70b3f01fa6f315e3b9c2d"
+      },
+      {
         "path": "governance/work-records/README.md",
         "identity_mode": "content",
         "sha256": "23b6a23e11c7ef8791537c19f6d4b1161bf68208a0fdce39ace0e4168d1e3540"
@@ -3522,7 +3532,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "17e04b0d23e3cf9542bf696e5bb2285807c593fb1a0df8373a1300c8785d1967"
+        "sha256": "ff3b5d818abb679486daca3d711a6d669616d949020a17afbf53ba4489f6db7a"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -3797,7 +3807,7 @@
       {
         "path": "research/hypotheses/HUM-3/card.md",
         "identity_mode": "content",
-        "sha256": "53837f0305ba3b8b06da843067b095beecadb9d1235df07bb141a95f834efc78"
+        "sha256": "97e1369d586e6b026848a91b46616a022e3976652e202136bc28dce44bb37af2"
       },
       {
         "path": "research/hypotheses/HUM-3/matrix-mechanism.md",
@@ -3822,7 +3832,7 @@
       {
         "path": "research/hypotheses/HUM-3/state.toml",
         "identity_mode": "content",
-        "sha256": "0cdbe09bfa881e43535f57b0ff2db7933f3093f4657d0c53118764c7633c6851"
+        "sha256": "9316dba25b2fee3425a3896e8b91a3543d0e9442af537bdfda0bb519327bd92b"
       },
       {
         "path": "research/hypotheses/INT-1/matrix-main.md",
@@ -4072,7 +4082,7 @@
       {
         "path": "research/hypotheses/nodes/REV.md",
         "identity_mode": "content",
-        "sha256": "48c00ecf1fd20622d73f7b35819d0f98c03ede1a53dec398d8bed909197f5cd3"
+        "sha256": "1788e2e0c5a6fa962389225fd1120ea453ef5a61fb997ab0ccd1d82ba8df1307"
       },
       {
         "path": "research/hypotheses/nodes/TST.md",
@@ -5124,7 +5134,7 @@
       "source": "He, Agarwal, Denisov-Blanch, Azaletskiy, Koyejo & Vasilescu, [*AI Writes Faster Than Humans Can Review*](https://arxiv.org/abs/2607.01904v4), arXiv v4, 1 December 2026 (v1: 2 July 2026; v2: 27 October 2026; [v3](https://arxiv.org/abs/2607.01904v3): 10 November 2026, retained as history); preprint",
       "evidence_review": "Reviewed brief",
       "integration_audit": "Verified",
-      "last_verified": "2026-12-27",
+      "last_verified": "2026-12-28",
       "can_support": "One AI-forward firm's observational panel (564 developers, January 2024 to April 2026): authored pull requests per developer rose 2.09× (April 2026 against January-April 2025), of which adoption and use of AI account for 1.46× in the authors' main estimate; the authors say AI's effect on the company lies between about 1.5× and 2.09× and cannot be placed within that range. The company's pull requests grew 3.1× against 1.5× for the reviewer pool (about 2.0× per reviewer, a descriptive series that includes pull requests without human review); in the estimation sample, any human review fell from 89% to 68% and automated review rose from about 19% to about 84%. AI-labelled pull requests take about 20% longer from first human review to merge; no difference is detected in follow-up fixes (p = 0.78), and defects, checking time and understanding are not measured. Same author family as P-2025-12/P-2026-02",
       "current_use": "`REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2026-he-enterprise-2x-mandate.md"
@@ -5135,8 +5145,8 @@
       "source": "Kaufman, Brun, Murali & Endres, [*Programmers Are Poor and Overconfident Judges of LLM-Generated Assertions*](https://arxiv.org/abs/2607.08885v1), arXiv v1, 9 July 2026; preprint",
       "evidence_review": "Reviewed brief",
       "integration_audit": "Verified",
-      "last_verified": "2026-11-30",
-      "can_support": "Controlled task, 86 programmers: 49% accuracy on incorrect assertions; generated comments no overall benefit, under-specified ones less accurate than exact ones",
+      "last_verified": "2026-12-28",
+      "can_support": "Controlled task, 86 programmers: 49% accuracy on incorrect assertions; generated comments no overall benefit; participants less accurate with under-specified than with exact comments",
       "current_use": "`REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2026-kaufman-llm-assertion-judgment.md"
     },
@@ -9654,6 +9664,13 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-236-2026-12-28-hum3-step-4-preparation-implementation.md",
+      "title": "Issue #236, step 4: what has to stand before HUM-3 is labelled again — implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
       "title": "#4 — final source verification after accepted main",
       "instructions": [
@@ -10832,6 +10849,13 @@
     {
       "path": "governance/work-records/2026-12-27-issue-236-rule-fixes-labelling-copies.toml",
       "title": "governance/work-records/2026-12-27-issue-236-rule-fixes-labelling-copies.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-28-issue-236-hum3-step-4-preparation.toml",
+      "title": "governance/work-records/2026-12-28-issue-236-hum3-step-4-preparation.toml",
       "instructions": [
         "AGENTS.md"
       ]

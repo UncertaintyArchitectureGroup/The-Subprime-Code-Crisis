@@ -4085,9 +4085,9 @@ is blocked by `denominator-undefined`, `definition-change`, `sample-change` and 
 - *Other measures in the same firm.* The median reviewer's reviews with
   comments stayed flat at about 3 a month, while approvals without comment
   rose: read off Figure 7 by the brief, about 10 to 12 a month in January to
-  May 2025, 8 in December 2025 and 16 in April 2026. The brief records no
-  figure for reviews of every kind taken together. Since 2026-12-28 it records one,
-  from the inset of Figure 7 of the paper, which it had left out. By months since a
+  May 2025, 8 in December 2025 and 16 in April 2026. Until 2026-12-28 the
+  brief recorded no figure for reviews of every kind taken together. It records one
+  now, from the inset of Figure 7 of the paper, which it had left out. By months since a
   developer's own first use of an AI tool, reviews of every kind stand at about +0.66
   nine months after it and reviews with comments at about +0.4, on a log(1 + x) scale
   against the month before, both read off the figure. The inset covers only developers
@@ -4179,8 +4179,8 @@ Three statements of the pre-registration record wait for the dated entries of st
 
 **Before the matrices are labelled again (#236, step 4), 2026-12-28.** The dated entries that the paragraph above waits for are made, and two briefs are completed. No label, reason, strength or verdict is changed: the premise, the mechanism and the remedy are `Open`, and so is the occurrence part.
 
-- *The remedy part.* On 2026-12-27 the maintainer approved its division into six parts, by remedy, with AI-written summaries, explanations and comments divided by whether they can be checked against the artifact. The approved text is a dated entry in the [record of the causal parts](../../governance/reviews/issue-177-2026-12-17-hum3-preregistration.md), with a second entry on what "laboratory" means among its neighbours. Part 3 of this card, its matrix and its lines in the summary of findings and in the gap map follow when the rows are labelled again.
-- *The occurrence part.* Its [record](../../governance/reviews/issue-236-2026-12-26-hum3-occurrence-preregistration.md) corrects the three statements named above. It now registers a size of the change, one tenth, which the rules ask for before a row is labelled; being named late, it can count only against the proposition. It also lists the inset of Figure 7 among the measures of the same symptom.
+- *The remedy part.* On 2026-12-27 the maintainer approved its division into six parts, by remedy, with AI-written summaries, explanations and comments divided by whether they can be checked against the artifact. The approved text is a dated entry in the [record of the causal parts](../../governance/reviews/issue-177-2026-12-17-hum3-preregistration.md), with two more entries: on what "laboratory" means among its neighbours, and on the sizes, thresholds and levels that the rules let a record name (it names none). Part 3 of this card, its matrix and its lines in the summary of findings and in the gap map follow when the rows are labelled again.
+- *The occurrence part.* Its [record](../../governance/reviews/issue-236-2026-12-26-hum3-occurrence-preregistration.md) corrects the three statements named above. It now names a size of the change, one tenth, which the rules ask for before a row is labelled; being named late, it can count only against the proposition, and it is put to the maintainer before any row is labelled. It also lists the inset of Figure 7 among the measures of the same symptom.
 - *P-2026-12.* The [brief](../../evidence/primary/2026-he-enterprise-2x-mandate.md#source-strength) gives a measurement mark for each named result. For the load per reviewer and the growth of the reviewer pool it is `Major concern`; a strict mark can only lower a strength, and the row is `Weak` already.
 - *P-2026-13.* The [brief](../../evidence/primary/2026-kaufman-llm-assertion-judgment.md#what-the-participants-were-given) was completed from the original by a session that did not write the rows. It now says what each comment condition was. The paper does not report how accurate participants were with incorrect comments, or with exact or over-specified ones. It gives the accuracy with no comment (62.7%) and with under-specified comments (54.3%), with no test between the two.
 
