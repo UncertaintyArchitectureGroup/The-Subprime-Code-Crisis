@@ -438,6 +438,18 @@ that they had until 2026-12-28".
 
 The corrections were made by the calling session (`claude-opus-5-6`).
 
+## Independent review 2
+
+A session on `claude-sonnet-5-6` read the head `13611ec`, with `main` merged in, on
+2026-12-28 as the confirming review
+([report](issue-236-2026-12-28-hum3-briefs-review-2.md)). The outcome is `Corrections
+required`: one material finding (M1), which is a false count in this record, and five
+non-material points (N1 to N5). It found no mark, label, row, state or entry of the two
+pre-registration records wrong, and did not confirm the state `Verified` for that head.
+This is the second `Corrections required` on this change, so under the round limit what
+remains goes to the maintainer. The author holds that all six points are right and
+proposes to correct them and to have only the corrected lines read again.
+
 ## Next
 
 1. The confirming review reads the head with `main` merged in, and its record covers both

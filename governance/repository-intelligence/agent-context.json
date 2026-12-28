@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "9fa20ce441a74702c89b5cd12b90d0c1cd343668fdf0afc905aa98544142ea47",
+    "digest": "3452a43410ab025676e46e6b4209194447626687e82026183af3a5b44b98d3fa",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -842,7 +842,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "db6d92afef93174e24758adf6e89a0b05f4f64fb28394be878cbdb62dbcdc690"
+        "sha256": "7d1b7ebb2d1dd51e64e1dfbe69236d21afc24e52ddef8fa545b1612a28758b17"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -2645,9 +2645,14 @@
         "sha256": "4e4716a8b2098d3eb30d079de6e54ef6ae6fcd5b61e0f0856e0e5d5fd6c14336"
       },
       {
+        "path": "governance/reviews/issue-236-2026-12-28-hum3-briefs-review-2.md",
+        "identity_mode": "content",
+        "sha256": "06b15520b544ac21387a4a09b670d0a36f2d96b9947c666a3923f18beaf5980c"
+      },
+      {
         "path": "governance/reviews/issue-236-2026-12-28-hum3-step-4-preparation-implementation.md",
         "identity_mode": "content",
-        "sha256": "20ec88f9a03f3440c8ed24784cf88c8ecdeadea600f7288ce67571e2b77b3825"
+        "sha256": "de11795878779ee7796502161700a4d982965732d83d9cf680e11b14703d7ea5"
       },
       {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
@@ -3497,7 +3502,7 @@
       {
         "path": "governance/work-records/2026-12-28-issue-236-hum3-step-4-preparation.toml",
         "identity_mode": "content",
-        "sha256": "24aa7c3a4ae86e4f974ed5771c7a995f87b46e7b6718973872701ead53f77ab4"
+        "sha256": "751f5d661b0cb64d3b487fa81b9b811ea90ec2dc918c2b6bbc308f9bc0fd30ad"
       },
       {
         "path": "governance/work-records/README.md",
@@ -9707,6 +9712,13 @@
     {
       "path": "governance/reviews/issue-236-2026-12-28-hum3-briefs-review-1-part-b.md",
       "title": "Issue #236, step 4 (first part): independent review 1, part B — P-2026-12, the two pre-registration records and the records of the change",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-28-hum3-briefs-review-2.md",
+      "title": "Issue #236, step 4 (first part): independent review 2, the confirming review — P-2026-12, P-2026-13 and the two HUM-3 pre-registration records",
       "instructions": [
         "AGENTS.md"
       ]
