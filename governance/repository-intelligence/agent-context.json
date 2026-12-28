@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "56445ef08db6156829bd3eb4305f442873ad40f7066925fcc6e9614b82a2b1fa",
+    "digest": "8850732f8281f7e99f1c9b7a467bcd743b5d4c80e7329e93340aaf87f69eddb3",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -2623,6 +2623,16 @@
         "path": "governance/reviews/issue-236-2026-12-27-rule-fixes-review-4.md",
         "identity_mode": "content",
         "sha256": "f7d9f819701af394725317fa847d81a0f563b0b3cb7ac492adddd07566b3e5a0"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-28-hum3-briefs-review-1-part-a.md",
+        "identity_mode": "content",
+        "sha256": "8c351505317434f0f7b73d96c65c069d25608285e6e0bbcd4e68c58723eb97cb"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-28-hum3-briefs-review-1-part-b.md",
+        "identity_mode": "content",
+        "sha256": "4e4716a8b2098d3eb30d079de6e54ef6ae6fcd5b61e0f0856e0e5d5fd6c14336"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-28-hum3-step-4-preparation-implementation.md",
@@ -9659,6 +9669,20 @@
     {
       "path": "governance/reviews/issue-236-2026-12-27-rule-fixes-review-4.md",
       "title": "Issue #236: five small rule fixes and the script for the labellers' copies — independent review 4 (the small check of the corrections after review 3)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-28-hum3-briefs-review-1-part-a.md",
+      "title": "Issue #236, step 4 (first part): independent review 1, part A — P-2026-13",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-28-hum3-briefs-review-1-part-b.md",
+      "title": "Issue #236, step 4 (first part): independent review 1, part B — P-2026-12, the two pre-registration records and the records of the change",
       "instructions": [
         "AGENTS.md"
       ]
