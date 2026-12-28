@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "58cdff9a84553f9b8e70679ccfd655985057cb250127fd3e094dfe7dd025710b",
+    "digest": "25beca91ea55b61721e7b5d280730a514f0deb71ef0cbd3bc68c52efccba82b3",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -842,7 +842,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "6a4370fbbc97db811583a808a86ba103a72a75e8b823169cdb6096da28af072d"
+        "sha256": "c763bb8020ffacf27103ec4836f72d54bf86a08931eec9f35e4b1181e1fc4282"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -2592,7 +2592,7 @@
       {
         "path": "governance/reviews/issue-236-2026-12-27-rule-fixes-implementation.md",
         "identity_mode": "content",
-        "sha256": "a19e69ffdf0fb6a8c6580aec23728354dcc50400c412ff5942def9cbd6db5e65"
+        "sha256": "f39163d970cc6e81931dc3efb3f7c7de286434918b9b0dbc06ef0d5b75296936"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-27-rule-fixes-review-1-part-a.md",
@@ -2613,6 +2613,11 @@
         "path": "governance/reviews/issue-236-2026-12-27-rule-fixes-review-2-part-b.md",
         "identity_mode": "content",
         "sha256": "07dba15e1ecc36c77067a91ed70713d1484a84ead66a77988106ca04503f050b"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-27-rule-fixes-review-3.md",
+        "identity_mode": "content",
+        "sha256": "00ce03e46ef51281018a97894471caaba5d772a14fc33556ef7ab9fdb19e891e"
       },
       {
         "path": "governance/reviews/issue-4-2026-10-22-final-verification.md",
@@ -9625,6 +9630,13 @@
     {
       "path": "governance/reviews/issue-236-2026-12-27-rule-fixes-review-2-part-b.md",
       "title": "Issue #236: five small rule fixes and the script for the labellers' copies — independent review 2, part B (the script and its tests: check of the corrections)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-27-rule-fixes-review-3.md",
+      "title": "Issue #236: five small rule fixes and the script for the labellers' copies — independent review 3 (the check of the corrections after round 2)",
       "instructions": [
         "AGENTS.md"
       ]
