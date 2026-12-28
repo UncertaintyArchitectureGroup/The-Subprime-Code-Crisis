@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-12-28 — #242, Phase A: a role that reads the evidence as one delivery system, and the architecture document
+
+- New agent role `system-analyst` (`.claude/agents/`). It reads every merged matrix, card and gap map together and maintains the register's system model: where work accumulates, whether there is a stable constraint, which loops close, who notices an imbalance and after what delay, and what is not known. It cannot change a verdict, certainty, strength or matrix row.
+- New skill `control-loop` (control theory in words: goal, sensor, controller, actuator, delay, saturation). `constraint-first` now asks first whether a stable constraint exists, on what evidence and whether it is a resource or a policy; `systems-thinking` now covers delays and accepts "no closed loop" as a result. All are adapted from MIT-licensed skills pinned to a commit.
+- `research/workflow.yaml` has a step `system-synthesis` under `whole_system`, outside the stages of a hypothesis, with the events that start a first, full, final or partial pass and those that do not.
+- `governance/hypothesis-evaluation.md`, *System links*: the `system-analyst` updates the system model, where before each cluster did. A change that adds or re-labels a matrix, or moves a verdict the model names, keeps the verdict names current and lists what it may have made stale. The whole-thesis verdict is written after the pass that follows the C4 matrices, once that list is empty.
+- `governance/templates.md`: the link table of the system model also records the sign, what accumulates, the delay, and the brief and location; a line lists the gaps. The register's own table changes in the first pass.
+- `.claude/README.md` is now named as the architecture document of the agents. It describes the `system-analyst` and the `review-preparer`: purpose, skills with the reasons, when each is called, what it returns, and how the orchestration runs. Two outdated statements on E5 and E7 are corrected.
+- No verdict, matrix row, system-model link or source state changes. No pass has been run yet.
+
 ## 2026-12-28 — #246: a role that prepares each request for the maintainer's approval
 
 - New agent role `review-preparer` (`.claude/agents/`) with a new skill, `approval-request`. Every time something is shown to the maintainer to approve, choose, merge or review, the role writes the request: what needs approval, why it needs the maintainer, the context, the effect of each option on the study's results and on its artifacts, the options with a recommendation, and what a second model has and has not read. For a merge it returns `Not ready` while the last review is not `Confirmed` for the current head. When another final text has not been read by a second model, the request says so at the top.

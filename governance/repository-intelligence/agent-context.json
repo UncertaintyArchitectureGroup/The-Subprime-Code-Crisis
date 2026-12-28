@@ -17,12 +17,12 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "ffee7c12cc777aabdbd7ad3795c282478a6283a76575c7105a233ac2637adf62",
+    "digest": "1d532dfbebea890afd52423d4abdf76a1f5f3b8aad25e84a2c5249b1f68649b9",
     "inputs": [
       {
         "path": ".claude/README.md",
         "identity_mode": "content",
-        "sha256": "2f9b9a9bfb3d4671688a480c47ddefa2ba80106bda52645e227504cf8c975d82"
+        "sha256": "51632ca9ff71226f913d783f98750d748daed9de68d1a492243807126be16e60"
       },
       {
         "path": ".claude/agents/decision-digest.md",
@@ -42,7 +42,7 @@
       {
         "path": ".claude/agents/hypothesis-steward.md",
         "identity_mode": "content",
-        "sha256": "34705bee9cf60aa74dd8d7bdcbeed1cb88cef1a9af759b2b4e9432320cd80831"
+        "sha256": "2135f055ec111748afc95f3310fcf9c27ef61978d05fd51987178d0d1258aa9b"
       },
       {
         "path": ".claude/agents/independent-reviewer.md",
@@ -52,7 +52,7 @@
       {
         "path": ".claude/agents/red-team.md",
         "identity_mode": "content",
-        "sha256": "b0d169f6792fb80afeb14e72f00e53709693d211cd646be8d5c133846a46c227"
+        "sha256": "6e0cd1f4ae92797afccfa995f9a5ccda73fa65097e8fc4e15be41ad9612213ed"
       },
       {
         "path": ".claude/agents/review-preparer.md",
@@ -70,9 +70,14 @@
         "sha256": "add69eb26ef48f1e8c0088542b37f39e1cc170d003e0d1a1f3f7417e3cb262a9"
       },
       {
+        "path": ".claude/agents/system-analyst.md",
+        "identity_mode": "content",
+        "sha256": "67628e8d389542ca55bb7d0d1215b491e323f7bd02259c032cde00bee78a3fa5"
+      },
+      {
         "path": ".claude/skills/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "42d8f443cd6ee347427162b9a0589145466819408fabf7829933bda8414ce4fd"
+        "sha256": "93642ee56b2f3d0bd06205b1a4b574446cccfd5b9232f2cbd4ccddbbb0634e56"
       },
       {
         "path": ".claude/skills/approval-request/SKILL.md",
@@ -87,7 +92,12 @@
       {
         "path": ".claude/skills/constraint-first/SKILL.md",
         "identity_mode": "content",
-        "sha256": "08287aa75c3cc0f1db4bd085a4e68c1e2488a40d462291b908709c642933cef8"
+        "sha256": "39a20b75cbea518ab7db98fa99cb253f111daea997a5b8727fa61df6caff9add"
+      },
+      {
+        "path": ".claude/skills/control-loop/SKILL.md",
+        "identity_mode": "content",
+        "sha256": "34787c3d41c1467fe722f7e2302b6a2e3260fb06d6f296bd8d7af51c2ba5fa78"
       },
       {
         "path": ".claude/skills/evidence-scout/SKILL.md",
@@ -122,7 +132,7 @@
       {
         "path": ".claude/skills/systems-thinking/SKILL.md",
         "identity_mode": "content",
-        "sha256": "d1ff1479d9b54b5ddce5f4f45ea917efbe19a92ccd4e6f833101e18839a3bbe7"
+        "sha256": "c697b6de574a9393de949c386f4e50ddd99dc76d45cc521d852f3795e22d9227"
       },
       {
         "path": ".claude/skills/validator-pitfalls/SKILL.md",
@@ -172,7 +182,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "926d89b7d121fa6b55c260fcf43f531f71c2ed8d415a9147d51b2d8719c38cf9"
+        "sha256": "1fe76e8490f83bb25e642bdaf427cb3eae1bb5e7293fd6c26819c460859bdb41"
       },
       {
         "path": "CITATION.cff",
@@ -182,7 +192,7 @@
       {
         "path": "CLAUDE.md",
         "identity_mode": "content",
-        "sha256": "126049a800067db310071c3952ca2813a0d3d857a853a2d63146494d1291a4cc"
+        "sha256": "9c0563762e8b84992eaecbf693de99533308b926823c82c71a30676dcc016fc5"
       },
       {
         "path": "CONTRIBUTING.md",
@@ -827,7 +837,7 @@
       {
         "path": "governance/hypothesis-evaluation.md",
         "identity_mode": "content",
-        "sha256": "2d9908441efaa8d169396ab54a6a61ef72b2f557f195bb75e962608155108784"
+        "sha256": "f65e31ae803b51cdc2c11e94984081d6d9d8dfb7e3550ed39ba39887c73a1417"
       },
       {
         "path": "governance/independent-review.md",
@@ -852,7 +862,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "f6fbad6b267c040c5dc9bc94ec73237f500d0b17d16f41983d3e52f1c6b6f612"
+        "sha256": "4749c235292de14bcbe3cf4b67f328532990fb02d0c495971092c457fa4a7cd3"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -2645,6 +2655,36 @@
         "sha256": "882df017b7fd1ff160d10a61dd72dcb64f742b24bea517154d4e970302a5497a"
       },
       {
+        "path": "governance/reviews/issue-242-2026-12-28-system-analyst-implementation.md",
+        "identity_mode": "content",
+        "sha256": "7cc7324b19ea1b853d0d80ff17f5ad526151ba2d00abc9948b7616f5a2e7d3e2"
+      },
+      {
+        "path": "governance/reviews/issue-242-2026-12-28-system-analyst-review-1.md",
+        "identity_mode": "content",
+        "sha256": "6d52f9b8d214c948b61a750a6efe6545f85180de8cd0a9957e7b4705222c015f"
+      },
+      {
+        "path": "governance/reviews/issue-242-2026-12-28-system-analyst-review-2.md",
+        "identity_mode": "content",
+        "sha256": "be289875f8f3132a532dc16a5a56174effca15db677050e40b27fadd9cb2a491"
+      },
+      {
+        "path": "governance/reviews/issue-242-2026-12-28-system-analyst-review-3.md",
+        "identity_mode": "content",
+        "sha256": "1693f0919f547938e47ac519b78e3d1eb3900e3c103fb612ab92031ee91e1fc6"
+      },
+      {
+        "path": "governance/reviews/issue-242-2026-12-28-system-analyst-review-4.md",
+        "identity_mode": "content",
+        "sha256": "306f3b96f9ad0583e10a2a8c593eb507827696ea50b3cde0a0bf4324309fbd68"
+      },
+      {
+        "path": "governance/reviews/issue-242-2026-12-28-system-analyst-review-5.md",
+        "identity_mode": "content",
+        "sha256": "ba3f1e8e130e7302e9a1169f48c46eabc484a4abf470a048fa303efa836b1059"
+      },
+      {
         "path": "governance/reviews/issue-246-2026-12-28-review-preparer-implementation.md",
         "identity_mode": "content",
         "sha256": "59b08c11f66b64365acf362a7b2e4fab91df288138b0826ff3a7d921ea7bf164"
@@ -2892,7 +2932,7 @@
       {
         "path": "governance/templates.md",
         "identity_mode": "content",
-        "sha256": "d178a9be0479cd5d2bf6b7db8c999cadba371199962d3475e1a9ef92b98173c7"
+        "sha256": "fae6f9c0ca18c9c4be119cd1d9bf3cd628c67191f453242e9955900c31aa3587"
       },
       {
         "path": "governance/work-records/2026-08-04-evidence-state-integrity.toml",
@@ -3513,6 +3553,11 @@
         "path": "governance/work-records/2026-12-27-issue-236-rule-fixes-labelling-copies.toml",
         "identity_mode": "content",
         "sha256": "1beb35e1353a6a669e7394b2bd833df8ef07e197276e4e9af244a625d2084017"
+      },
+      {
+        "path": "governance/work-records/2026-12-28-issue-242-system-analyst.toml",
+        "identity_mode": "content",
+        "sha256": "856797bed6f28a9e93b25fa5e51634e887c33897745d34e1deefc5532d5475de"
       },
       {
         "path": "governance/work-records/2026-12-28-issue-246-review-preparer.toml",
@@ -4142,12 +4187,12 @@
       {
         "path": "research/models.yaml",
         "identity_mode": "content",
-        "sha256": "b7c4ca4e058b3b4449ead0cef1e81dfda5ec91911f7acc6f56f9d7ba06e5bef9"
+        "sha256": "a14b7d7dd391be1882427ae722e502b2300d73807cda711194fb92a8958c1d34"
       },
       {
         "path": "research/workflow.yaml",
         "identity_mode": "content",
-        "sha256": "6752cb0ef040e66ce092f61bcf12d84a4e7e462b136e618e658f698c1c9dcdd6"
+        "sha256": "78b505e4677bab1046f40b0e431f0c367c9937a0e0a262635aabbd87627fe614"
       },
       {
         "path": "tests/.gitignore",
@@ -4197,7 +4242,7 @@
       {
         "path": "tests/test_agent_harness.py",
         "identity_mode": "content",
-        "sha256": "a631cbb0ddc1d3df0365175599d17c92244658a7e829289e2a25be5667481bb7"
+        "sha256": "d4fb065b0a2c8f8ae173bc92cce99422f35de873c64170722937464f4cc3ee6d"
       },
       {
         "path": "tests/test_claim_check.py",
@@ -4247,7 +4292,7 @@
       {
         "path": "tests/test_system_model.py",
         "identity_mode": "content",
-        "sha256": "642ad278e1d76b1c8cc1d03907f9e09c4af1b052d3991d1e20b49272aa54b908"
+        "sha256": "c0fa469fcba2529d687254374fa7d2a03c3e98d80b4e55b042a65fd831858be8"
       },
       {
         "path": "tests/test_tco_sensitivity.py",
@@ -6127,6 +6172,13 @@
       ]
     },
     {
+      "path": ".claude/agents/system-analyst.md",
+      "title": "System analyst",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": ".claude/skills/SOURCES.md",
       "title": "Skills: sources and licenses",
       "instructions": [
@@ -6150,6 +6202,13 @@
     {
       "path": ".claude/skills/constraint-first/SKILL.md",
       "title": "Constraint first",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": ".claude/skills/control-loop/SKILL.md",
+      "title": "Control loop",
       "instructions": [
         "AGENTS.md"
       ]
@@ -9732,6 +9791,48 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-242-2026-12-28-system-analyst-implementation.md",
+      "title": "Issue #242, Phase A: the `system-analyst` role — implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-242-2026-12-28-system-analyst-review-1.md",
+      "title": "Issue #242, Phase A: independent review 1",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-242-2026-12-28-system-analyst-review-2.md",
+      "title": "Issue #242, Phase A: independent review 2",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-242-2026-12-28-system-analyst-review-3.md",
+      "title": "Issue #242, Phase A: independent review 3",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-242-2026-12-28-system-analyst-review-4.md",
+      "title": "Issue #242, Phase A: independent review 4",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-242-2026-12-28-system-analyst-review-5.md",
+      "title": "Issue #242, Phase A: independent review 5",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-246-2026-12-28-review-preparer-implementation.md",
       "title": "Issue #246: the `review-preparer` role — implementation record",
       "instructions": [
@@ -10945,6 +11046,13 @@
     {
       "path": "governance/work-records/2026-12-27-issue-236-rule-fixes-labelling-copies.toml",
       "title": "governance/work-records/2026-12-27-issue-236-rule-fixes-labelling-copies.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-28-issue-242-system-analyst.toml",
+      "title": "governance/work-records/2026-12-28-issue-242-system-analyst.toml",
       "instructions": [
         "AGENTS.md"
       ]
