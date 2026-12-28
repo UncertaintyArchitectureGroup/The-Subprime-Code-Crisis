@@ -1,6 +1,6 @@
 # Issue #242, Phase A: the `system-analyst` role — implementation record
 
-Date: 2026-12-28. Author: Claude (`claude-opus-5-6`). Base: branch `review-preparer-role` (PR #247), written on `c9d018f` and then brought up to `b605f0b`; `main` is `066d32d`.
+Date: 2026-12-28. Author: Claude (`claude-opus-5-6`). Written on the branch of PR #247 (`c9d018f`, then `b605f0b`). After PR #245 and PR #247 merged, `main` `148c3af` was merged in; the base is `main`.
 
 ## Human decision
 
@@ -46,4 +46,4 @@ Each adopted file was read in full at the pinned commit; nothing was run. `human
 - No system-model row, verdict, certainty, strength, matrix row or source state changes.
 - No control-theory source is registered, and *The Goal* (M-1984-01) is `Needs re-review`. The report cannot cite either theory from these skills.
 - The diagrams in `.claude/README.md` were rendered with Mermaid 11 and looked at; the tests do not check them.
-- PR #245 changes `.claude/README.md`, `research/workflow.yaml`, `governance/hypothesis-evaluation.md`, `governance/templates.md`, `CHANGELOG.md`, `governance/memory.md` and the generated Repository Intelligence file too. This branch is brought up to date after #245 and #247 merge, and checked again.
+- PR #245 and PR #247 changed several of the same files. In the merge of `main`, `.claude/README.md` had one conflict (section 5: the paragraph of PR #245 on labelling copies and two sentences of this change; both are kept), and Repository Intelligence was rebuilt. The two approved texts are unchanged by it.

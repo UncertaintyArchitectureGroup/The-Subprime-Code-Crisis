@@ -484,7 +484,8 @@ a re-labelled matrix are exactly `Source`, `Direction`, `Reason`, `Strength`,
   does not place; in an occurrence matrix, as rule 5 of *Occurrence parts*
   defines it). When more than one code fits, the first in this order applies:
   `no-measure`, `no-exposure`, `other-part`, `mixed-results`, `null-imprecise`,
-  `outside-population`. A row whose code is not `null-imprecise` is not in the
+  `outside-population` (an occurrence matrix has one exception, in rule 5 of
+  *Occurrence parts*). A row whose code is not `null-imprecise` is not in the
   `null` count of the coherence line, even where its result is also a
   non-detection.
 - **A level without a comparison.** `no-measure` also covers a level reported
@@ -613,7 +614,24 @@ earlier labels or the expected effect of the change, and the record says what
 they could nevertheless see. The tie-break and E6 apply. The record lists every
 row whose label changed, old and new; a row that leaves `Weakens` or
 `Contradicts`, moves from `Contradicts` to `Weakens`, or moves to `Consistent`
-or `Supports` is confirmed by the independent reviewer.
+or `Supports` is confirmed by the independent reviewer. After such a change,
+and until the matrix is labelled again under it, a re-labelled matrix keeps its
+labels as given under the rules at the commit its labelling record names and
+its strengths as its rating records give them, and its card and its
+pre-registration record need not yet meet what the change asks of them. The
+rules on certainty, on the derived verdict and on wording, and the validator,
+apply at once. A row added or changed in that time is labelled under the
+current rules, and the record of that change says so. Every row of the matrix
+is labelled again in the same change where a row is added as `Supports`,
+becomes `Supports`, or leaves `Weakens` or `Contradicts`, or where any other
+change to the matrix or to its assessment would raise the certainty of a
+verdict that carries `Supports` or move the verdict to a later place in this
+order: `Weakened / rejected within scope`, `Open`, `Mixed / context-dependent`,
+`Provisional support`, `Supported within scope`, `Plausible — triangulated`.
+The change that labels the matrix again applies the changed rules to the
+matrix, to its card and, by dated entries, to its pre-registration record.
+Where the maintainer agrees that a change cannot alter a label, it applies to
+every re-labelled matrix from its merge.
 
 **Wording.** A sentence about a `Consistent` row says "consistent with" and
 names the blocking reason in the same sentence. It does not say "supports",
@@ -621,10 +639,11 @@ names the blocking reason in the same sentence. It does not say "supports",
 
 Adopting these values reassesses nothing. A matrix keeps `Cannot distinguish`
 until its owning cluster re-labels it; HUM-3 is the pilot (#236). The rules of
-this section bind a matrix from its re-labelling, and then every row of it,
-including rows that already read `Supports`, `Weakens` or `Contradicts`. A
-change to one of those is a reassessment under E1 to E6. They are not applied
-to single rows of a matrix that still carries `Cannot distinguish`.
+this section bind a matrix from its re-labelling (after a later change of the
+rules, as *After a rule change* says), and then every row of it, including rows
+that already read `Supports`, `Weakens` or `Contradicts`. A change to one of
+those is a reassessment under E1 to E6. They are not applied to single rows of
+a matrix that still carries `Cannot distinguish`.
 
 ### Coherence line
 
@@ -767,7 +786,13 @@ A card may carry one or more **occurrence parts** beside its causal parts
      pre-registration record is absent, not measured, or not shown to have
      risen over the comparison period in the source's setting;
      `outside-population` means a result on a named neighbour from a setting
-     the label does not name.
+     the label does not name. Where a source has results on the symptom or a
+     named neighbour from a setting the label names, those results alone give
+     the row its direction and code, and the card reports the others beside the
+     verdict. A row whose only results on the symptom or a named neighbour are
+     neighbour results from settings the label does not name takes
+     `outside-population` where `mixed-results` or `null-imprecise` would also
+     fit; `no-measure`, `no-exposure` and `other-part` still come first.
 6. **Strength of an occurrence row** (first match wins; marks come from the
    brief's checklist; the confounding item is `Not applicable`; a change in
    definition or counting during the period is a measurement concern):
@@ -783,6 +808,10 @@ A card may carry one or more **occurrence parts** beside its causal parts
      that the source does not define, grey literature without a stated method,
      and any neighbour with a major concern.
 
+   The marks are those of the result on the measure. How the indicator of AI
+   use was measured is read under `no-exposure` (rule 5) and is not counted as
+   a concern here.
+
    A measure or its denominator is defined by the source when the source gives
    the rule by which it was counted (who or what is counted, and over what
    window), so that the count could be repeated on the same data. Words that
@@ -792,17 +821,23 @@ A card may carry one or more **occurrence parts** beside its causal parts
 
    The [E3 caps](#source-strength-rubric) apply unchanged, and E6 rates the
    strength twice, blind.
-7. **Certainty** starts from how the best `Supports` row was measured: records
-   with a defined measure, a defined denominator and a stated comparison,
-   `Moderate`; self-report, `Low`; grey literature without a stated method,
-   `Very low`. It never starts at `High`. Rule 5 blocks a row whose measure or
+7. **Certainty** starts from how the best row that counts under E1 was
+   measured (a `Supports` row, or a `Weakens` or `Contradicts` row of strength
+   `Moderate` or `Strong`; where rows of both kinds are present, the best of
+   them all): records with a defined measure, a defined denominator and a
+   stated comparison, `Moderate`; self-report, `Low`; grey literature without a
+   stated method, `Very low`. It never starts at `High`. Rule 5 blocks a row
+   whose measure or
    denominator the source does not define, so such a row never stands as
    `Supports`; an assessment that finds one returns the row to labelling. The
    five downgrade reasons apply, read for description: `risk of bias` (how the
    setting, sample or symptom was chosen; a definition that changed),
    `indirectness` (a neighbour of the symptom), `imprecision`, `inconsistency`,
-   `publication bias`. A precision mark of `Major concern` on the row always
-   names `imprecision`.
+   `publication bias`. A precision mark of `Major concern` on the row from
+   which certainty starts always names `imprecision`. Where several rows that
+   count are measured equally well, that row is the one of highest strength;
+   where their strength is equal too, `imprecision` is named unless one of them
+   is without that mark.
 8. **Verdict.** E1 and E3 to E5 apply. An occurrence part reaches
    `Supported within scope` only with a `Supports` row of strength `Moderate`
    or `Strong`, and only when the rows and the assessment derive it; a verdict
@@ -993,6 +1028,15 @@ What the source itself leaves unstated is marked by these rules (#208):
   each, and a matrix row takes those of the result it relies on (approved by
   the maintainer on the decision card "Approve all four" and, for the trigger,
   class and count, on the card "Approve all four details", both 2026-12-17).
+- **Measurement by result.** Where a source's results are measured differently,
+  the measurement item gives a mark for each named result, with its reason and
+  source location, the last bullet gives a count for each, and a matrix row
+  takes the mark of the result it relies on. The session that calls the raters
+  names that result for each row before they start, and the rating record gives
+  it. Where a brief says in words that a row relying on a named result needs a
+  stricter mark, or leaves the mark for that result open, the change that adds
+  or changes such a row first gives the result its mark in the brief. A row is
+  not left out, and its rating is not put off, because the mark is missing.
 - **Other items.** Where the source does not say who was selected or who
   dropped out, what else changed, or whether data, method or code can be
   inspected, the item is `Major concern`, and the brief writes "not stated".

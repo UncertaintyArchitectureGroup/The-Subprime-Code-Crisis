@@ -28,4 +28,4 @@ The role ran twice (`claude-opus-5-6`, clean session) on a real open decision: t
 
 - Whether requests in this form are good enough is for the maintainer to say (AC-4).
 - The role runs on the same model family as the authors and does not replace independent review or the model-diversity check.
-- `.claude/README.md`, `research/workflow.yaml`, `CHANGELOG.md`, `governance/memory.md` and the generated Repository Intelligence file are also changed by PR #245; whichever merges second is brought up to date.
+- `.claude/README.md`, `research/workflow.yaml`, `CHANGELOG.md`, `governance/memory.md` and the generated Repository Intelligence file were also changed by PR #245, which merged first (`5db0f8a`). This branch then took `main` in: both changelog and memory entries are kept, and Repository Intelligence is rebuilt.
