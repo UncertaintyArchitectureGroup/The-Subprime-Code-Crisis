@@ -50,3 +50,5 @@ Review 1 (2026-12-28, head `92f9f87`, an `independent-reviewer` session on `clau
 | N4: the work record | `Corrections required` until the repeat review | None |
 
 Beyond the findings: the sentence on the 30,000 documents under *How it was checked* now says that other forms are still missed, and the last point under *What is not settled* names the forms that review 1 found missed before and after the change. No condition of the two modules was changed after review 1, only comments, tests and records.
+
+Review 2 (2026-12-28, head `1155eea`, a new session on `claude-sonnet-5-6`, limited to these corrections; [report](issue-236-2026-12-28-validator-points-review-2.md)): `Corrections required` again. It found no fault in the code and two false sentences written after review 1, one in this record (M1) and one in a test comment (M2), with five non-material points (N1 to N5). It is the second `Corrections required` on this change, so under the round limit what remains goes to the maintainer. The author holds that all seven points are right and proposes to correct them and to have only the corrected lines read again.
