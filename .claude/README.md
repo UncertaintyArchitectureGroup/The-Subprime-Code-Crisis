@@ -10,7 +10,7 @@ This is the architecture document for the agents of this repository ([#181](http
 
 ## At a glance
 
-Each hypothesis or cluster goes through the pipeline on its own. The `system-analyst` then reads all merged matrices together as one delivery system: when the re-labelled matrices of C1, C2 and HUM-3 are merged, then those of C3, then those of C4, and later when a merged change moves a verdict the system model cites (section 2a). Whatever needs the maintainer's decision goes to them as a request that the `review-preparer` wrote.
+Each hypothesis or cluster goes through the pipeline on its own. The `system-analyst` then reads all merged matrices together as one delivery system: when the re-labelled matrices of C1, C2 and HUM-3 are merged, then those of C3, then those of C4, and, at any time after the first pass, when a merged change moves a verdict the system model cites (section 2a). Whatever needs the maintainer's decision goes to them as a request that the `review-preparer` wrote.
 
 ```mermaid
 flowchart TD
@@ -29,7 +29,7 @@ flowchart TD
     one -- "something to decide" --> P["request<br/>review-preparer"]
     P --> M(["Maintainer decides"])
     D["list of what waits<br/>decision-digest"] --> M
-    M -- "matrices of a cluster merged,<br/>pass approved" --> all
+    M -- "a pass is due<br/>and approved" --> all
     all -- "something to decide" --> P
     all -. "gap list, for the next<br/>approved search" .-> one
 ```
@@ -327,7 +327,7 @@ sequenceDiagram
         SA-->>O: corrected model
         O->>IR: diff and materials
         IR-->>O: outcome
-        loop until Confirmed or a second Corrections required
+        opt the first outcome is Corrections required
             O->>SA: findings
             SA-->>O: corrected model
             O->>IR: the corrections
