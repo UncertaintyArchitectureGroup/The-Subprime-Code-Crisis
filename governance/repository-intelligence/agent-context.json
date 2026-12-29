@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "5162bc05505a820016990bd4664a5913b0b4083da5a599b7f9535f2af60d5f76",
+    "digest": "1af3474276ec8a3fdd15ff0bc15daae7c7b73c8d8864973aa548bd2b67add2d6",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -2807,7 +2807,7 @@
       {
         "path": "governance/reviews/issue-236-2026-12-29-req1-labelling-implementation.md",
         "identity_mode": "content",
-        "sha256": "e3f2f61c069b0c507b9e956bd10a2e387f1a4849b5c8ef0ac669dfb431e851b7"
+        "sha256": "7969cc8954528db9bb4bde5a93424c06425dfedb3aac45a2cd5702c9e68aacfb"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-29-req1-labelling-passages.toml",
@@ -2837,7 +2837,7 @@
       {
         "path": "governance/reviews/issue-236-2026-12-29-req1-labelling.md",
         "identity_mode": "content",
-        "sha256": "9315f75f5927ad48232b0ffb3646215530bf0faf122603255009acce841dd420"
+        "sha256": "ce7c49326654afed640aa63632fdd88ef100a46f50a239938802efd97f04c667"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-29-req1-strength-rating.md",

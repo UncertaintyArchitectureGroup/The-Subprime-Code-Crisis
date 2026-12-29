@@ -5,7 +5,7 @@ Author: `claude-opus-5-6` (session of #236, `hypothesis-steward` role). Date: 20
 ## Approval
 
 - Step 5 of [#236](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236) asks for this trial: "A trial on REQ-1, a matrix that was not used to write the rules, before any other matrix is labelled; its record goes to the maintainer." It comes from [draft 4, part 2, section 7](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236#issuecomment-8116896396), which the maintainer approved on 2026-12-27; #143 places it in the order of work of 2026-12-28. #236 itself calls the order of its steps 3 to 6 the author's proposal. Draft 4 said that the verdict would "most likely fall from `Provisional support` to `Open`".
-- No new approval is used, and no rule text is changed.
+- No new approval is used for the trial itself (the maintainer's choice under the round limit is recorded below), and no rule text is changed.
 
 ## What changed
 
@@ -65,7 +65,11 @@ From the reviewer's matters for the maintainer, the undefined "assisted" in the 
 | N3: where two added sentences come from | Replaced | None |
 | N4: the review reports in the table of changed files | Added | "the reports of its reviews" for "the report of review 1" |
 
-With two such outcomes the round limit applied. On 2026-12-29 (12:08 UTC) the maintainer chose, on a request that said what is wrong in the cell and what will stand there, to have the corrections made and then read once more ("Виправити й звірити", "correct and check"). The other options were to correct without a further reading and to stop. The corrections go to a new session, which reads only them. It runs on the model of reviews 1 and 2, whose words most of them are. The work record gives the outcome.
+With two such outcomes the round limit applied. On 2026-12-29 (12:08 UTC) the maintainer chose, on a request that said what is wrong in the cell and what will stand there, to have the corrections made and then read once more ("Виправити й звірити", "correct and check"). The other options were to correct without a further reading and to stop. The corrections went to a new session, which read only them. It ran on the model of reviews 1 and 2, whose words most of them are.
+
+[Review 3](issue-236-2026-12-29-req1-labelling-review-3.md) (2026-12-29, head `228e605`) is that reading. Outcome: `Confirmed`, with three small points on wording. They are applied since, in the reviewer's words: the note under the table to the maintainer now also names P-2023-04, "the last two rows" there is replaced by the two Source IDs, and the second line under *Approval* here names the maintainer's choice.
+
+**Originals.** None of the three reviews opened the originals of P-2026-17, P-2026-20, P-2025-17 and P-2025-18, and review 3 opened that of P-2023-04 for its ratings only. `governance/independent-review.md` asks for a full check of every matrix row that changed, with the originals opened by the reviewer. Codex, the automated reviewer on GitHub, pointed out the four on the pull request after review 3. A further session checks these five rows against their originals and reads the three small points as applied. It fills a gap of reviews 1 to 3 and is not a new round of corrections by the author. The work record gives the outcome.
 
 ## Next
 
