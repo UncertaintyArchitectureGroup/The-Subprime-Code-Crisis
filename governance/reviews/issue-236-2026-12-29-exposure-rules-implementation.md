@@ -28,7 +28,7 @@ All in *Consistent and Not informative*.
 | Text | Place | Before | Now |
 | --- | --- | --- | --- |
 | *An exposure with several elements* | New item after *One reading for every row* | No rule for a source that measures a part of the exposure | The record lists the elements before the labelling and says where one of several is enough; a source measures the exposure when it measures every element that is needed, whatever its result |
-| *The conditions compared* | New item after it | Neither `Consistent` nor a contrary result asked that the conditions differ in the exposure | A difference between two conditions gives a direction only where they differ in the exposure, by the source's own measure of it. A result read against a threshold, a reference on the same items or a level that the source requires needs the exposure only in what is evaluated. An approved entry of the record may say how such a difference is read; the comparison rule of 3.2 of the HUM-3 entry of 2026-12-28 stays in force |
+| *The conditions compared* | New item after it | Neither `Consistent` nor a contrary result asked that the conditions differ in the exposure | A difference between two conditions gives a direction only where they differ in the exposure, by the source's own measure of it. A result read against a threshold, a reference on the same items or a level that the source requires needs the exposure only in what is evaluated. A dated entry of the record, approved by the maintainer before the matrix is labelled, may say how a difference is read where the measure shows both conditions alike or is reported for neither, and a new entry of this kind treats a difference for and against the hypothesis the same way; the comparison rule of 3.2 of the HUM-3 entry of 2026-12-28 stays in force. Neither this item nor *An exposure with several elements* applies to an occurrence matrix |
 | *Nulls and results against the prediction*, one sentence | In place | A contrary result needed the exposure "in at least one of the conditions compared" | It needs the exposure and, for a difference between conditions, that they differ in it |
 | *Mixed, pooled and two-part results*, last sentence | Added | One detected subgroup result could decide a row, with nothing said about how many were examined | The card gives the number and whether the source corrected for it, or says that the brief does not record this |
 
@@ -43,7 +43,7 @@ The table is a summary; the playbook has the approved words. A script took the t
 
 ## Other files
 
-- `research/hypotheses/HUM-3/card.md` (the note on P-2026-14 and the paragraph on what comes next), its `state.toml`, `research/hypotheses/REQ-1/state.toml` and one passage of `research/hypotheses/nodes/REQ.md`, with the generated register: they named the questions as open.
+- `research/hypotheses/HUM-3/card.md` (the notes on P-2026-14 and P-2026-37 and the paragraph on what comes next), its `state.toml`, `research/hypotheses/REQ-1/state.toml` and one passage of `research/hypotheses/nodes/REQ.md`, with the generated register: they named the questions as open.
 - `governance/memory.md`, `CHANGELOG.md`, the work record and the regenerated Repository Intelligence.
 
 **Not changed.** No matrix row, label, reason, strength, checklist mark, verdict, brief or source state; no template, role file, tool or test.
@@ -51,7 +51,7 @@ The table is a summary; the playbook has the approved words. A script took the t
 ## What it does to the labels
 
 - **Labelled again, in the next change:** the premise, the mechanism and both remedy matrices of HUM-3 (49 rows), and P-2025-16 in REQ-1. Until then they keep their labels, and their cards and pre-registration records need not yet meet what the change asks of them (*After a rule change*). The duty of the gap map to name the missing element is met in the same change that labels them. The proposal expects P-2026-12 in the mechanism and P-2026-35 in the premise to lose `Consistent`; that is not tested.
-- **Not labelled again:** the occurrence matrix of HUM-3 and the other ten rows of REQ-1, for which the maintainer agreed that no label can change. The duty of the card to name the missing element of their rows is met in the change that labels P-2025-16 again, because it is one card.
+- **Not labelled again:** the occurrence matrix of HUM-3 and the other ten rows of REQ-1, for which the maintainer agreed that no label can change. The duties of the card and of the gap map for their rows are met in the change that labels P-2025-16 again, because it is one card and one gap-map row.
 
 ## Who wrote and read the texts
 
@@ -62,7 +62,7 @@ The table is a summary; the playbook has the approved words. A script took the t
 - **How ratings on several criteria are combined** into one direction. P-2025-16 depends on it.
 - **Whether a participant's own "faster than before" is a comparison.** It decides the code, and not the direction, of P-2026-20, P-2025-18 and P-2025-17.
 - **The template and the skill for a pre-registration record** do not have a line for the elements, and the playbook's list of what the validator cannot check does not name the new duties. The approval named the playbook and the lists. The playbook governs; the lines are for the next change that touches these files, with those carried from #251. `research/workflow.yaml` lists the fields of the record without the elements too.
-- **Two points of the wording, from review 1.** The replaced sentence in *Nulls and results against the prediction* does not repeat the exception for an approved entry of the record; the exception stands in *The conditions compared*, which says that *The comparison* stays in force, and P-2026-39 is read by it. And for an exposure of two elements that pull in opposite ways, as volume and checking time do, "more of it" does not say which condition has more where both rise. No registered source measures checking time, so no label depends on it today.
+- **Two points of the wording, from review 1.** The replaced sentence in *Nulls and results against the prediction* does not repeat the exception for an approved entry of the record; the exception stands in *The conditions compared*, which says that *The comparison* stays in force, and P-2026-39 is read by it. And for an exposure of two elements that pull in opposite ways, as volume and checking time do, "more of it" does not say which condition has more where both rise. No registered source records the checking time available to a receiver (some record the time spent), so no label depends on it today.
 - **The playbook does not say when the gap map has to meet a changed rule**; *After a rule change* names the card and the pre-registration record.
 - **Whether the rules reduce disagreement between labellers** is not tested. The next labelling of HUM-3 is their first use.
 
@@ -77,10 +77,21 @@ The table is a summary; the playbook has the approved words. A script took the t
 | M3: summaries of *The conditions compared* without its conditions | Replaced in all three places | None |
 | M4: summaries of the duty on subgroups without its second half | Replaced in all four places | None |
 | M5: a deferral for gap maps that the rule does not give | Replaced | None |
-| N1 to N7 | Applied in each place named | None |
+| N1 to N7 | Applied in each place named | None, except that for N3 the sentence is quoted |
+| Matter 1: how the approval was read | Stays with the maintainer, to be confirmed at the merge; see *Approval* | — |
 | Matters 2 to 5 for the maintainer | Named under *What is not settled* | The author's words |
 
-The corrections go to a new session on the same model, which is not the author's; most of the corrected words are ones that review 1 proposed. The work record gives the outcome.
+Most of the corrected words are ones that review 1 proposed.
+
+[Review 2](issue-236-2026-12-29-exposure-rules-review-2.md) (2026-12-29, head `8ef606e`, a new session on the same model, which is not the author's): `Corrections required`. The playbook did not change between the two reviews, and the points of review 1 are corrected. It has one material finding and five smaller points.
+
+| Finding | What was done | Difference from the reviewer's words |
+| --- | --- | --- |
+| M1: three summaries of *The conditions compared* give the permission for a new entry of the record without its limit | Replaced in all three places | None |
+| N1 to N5 | Applied in each place named, all in this record | None |
+| Not named by the review: `primary_flow` of the work record gave the comparison rule without its exception and without the matrices it leaves out | Both added | The author's words |
+
+This is the second `Corrections required`, so the maintainer decides how to go on (`governance/independent-review.md`, round limit). The author's and the reviewer's position is the same: correct, and have only the corrected lines read again.
 
 ## Next
 

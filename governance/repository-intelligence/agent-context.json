@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "428dcd917e081b1b37f8b6bd051caf41f3dfcfac3d077f673b99601e5fbc357f",
+    "digest": "473c85ae0d006d69eec399867534f512ce144d7aaf4db57b39dd1f8adcbf7f1f",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -182,7 +182,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "491eb1f0ec91d6430e75a3a7c1e1e3e741df13306b21f83710d6aa5607358225"
+        "sha256": "655d45a90f7413e18740929d1a36f8bab4c733b3d55b6704c248e80c8bb655d0"
       },
       {
         "path": "CITATION.cff",
@@ -862,7 +862,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "5549d6b6de3dbe3f543112e0aea5394195646c9e5f4b21d9f2addd93225bf63b"
+        "sha256": "bcd9dd7d3a72cb8f34906fa8eb34df54ceac5f081dc2d9ed0adeec8b2878f33c"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -2802,7 +2802,7 @@
       {
         "path": "governance/reviews/issue-236-2026-12-29-exposure-rules-implementation.md",
         "identity_mode": "content",
-        "sha256": "a48bbb83bfb129237e9695442596bf444390590cd2c006f2746887dc0265805c"
+        "sha256": "7ce79af36331abad3a8744012e21ab3636899eb3c10005fa8bf4eb44a58485db"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-29-exposure-rules-review-1.md",
@@ -3797,7 +3797,7 @@
       {
         "path": "governance/work-records/2026-12-29-issue-236-exposure-rules.toml",
         "identity_mode": "content",
-        "sha256": "70c13199674fa4a6beffa24adeda6b4f7f966937e3ff05d5e06662047679d47e"
+        "sha256": "0684ff076868a6321e9133501a99fa0c21e4ebc656a948f66a3f56dac3904fdf"
       },
       {
         "path": "governance/work-records/2026-12-29-issue-236-req1-labelling.toml",
