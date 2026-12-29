@@ -19,7 +19,7 @@ Author: `claude-opus-5-6` (session of #236, `hypothesis-steward` role). Date: 20
 | `report/appendices/mechanism-hypotheses.md` | Built from the files above |
 | Eleven briefs under `evidence/primary/` | A dated sentence with the label of the source's REQ-1 row; in the brief of P-2026-19 also a note that its row for REQ-1 records the earlier reading |
 | `governance/reviews/issue-147-2026-12-16-c2-preregistration.md` | The dated entry on REQ-1, written before the labelling |
-| `governance/reviews/` | The [labelling record](issue-236-2026-12-29-req1-labelling.md) with its three files, the [rating record](issue-236-2026-12-29-req1-strength-rating.md) this record and the reports of its reviews |
+| `governance/reviews/` | The [labelling record](issue-236-2026-12-29-req1-labelling.md) with its three files, the [rating record](issue-236-2026-12-29-req1-strength-rating.md), this record and the reports of its reviews |
 
 **Not changed.** No finding, quotation, locator, class or mark of a brief; no source state, `Last verified` date or registry row; no row or verdict of another hypothesis; no rule, template, role file, tool or test. `report/01_the_illusion.md` points to the card for REQ-1 and says that neither Requirements hypothesis has been tested in delivery settings, which stays true.
 
