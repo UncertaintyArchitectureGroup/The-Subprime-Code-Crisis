@@ -138,8 +138,10 @@ assumptions in it that are found to be unresolved. Both labellers asked for both
 parts, and the rules do not say that they must. If a draft made with AI were
 enough, P-2025-15 and P-2023-04 would weaken REQ-1, P-2026-22 would weaken it or
 be mixed, and P-2024-04 would be mixed. All four rows are `Weak` today; if a new
-rating left them so, REQ-1 would be `Open` on that reading too. The question is
-put to the maintainer in the labelling record.
+rating left them so, REQ-1 would be `Open` on that reading too. The question
+was put to the maintainer in the labelling record. On the same day the maintainer
+approved that a source must measure every element of the exposure, and which
+elements those are ([record](../../governance/reviews/issue-236-2026-12-29-exposure-rules-implementation.md)).
 
 *Results that go against the prediction in rows without the exposure.* The rules
 ask the card to list them. In P-2025-15 idea owners rated a GPT-4 draft as better

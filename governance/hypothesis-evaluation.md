@@ -509,6 +509,10 @@ a re-labelled matrix are exactly `Source`, `Direction`, `Reason`, `Strength`,
   quantity is not worse than the level the record names or, where it names
   none, than the level the source itself requires; it is against if it is worse
   than that level; and where neither names a level it is `mixed-results`.
+  Wherever the direction or the code of a row rests on a subgroup result,
+  favourable or contrary, the card gives the number of subgroups examined and
+  whether the source corrected for it, or says that the brief does not record
+  this.
 - **Nulls and results against the prediction.** A null result precise enough to
   exclude the pre-registered meaningful size is `Weakens`. A result in the
   direction against the prediction, on the outcome or a named neighbour, is
@@ -517,19 +521,18 @@ a re-labelled matrix are exactly `Source`, `Direction`, `Reason`, `Strength`,
   result that a rival also predicts counts for nothing, and an unfavourable one
   counts as contrary evidence: the treatment is deliberately stricter on
   favourable results. A result against the prediction counts where the source
-  measures the pre-registered exposure in at least one of the conditions
-  compared: the exposure present with the predicted response absent or reversed
-  is a result against, under the rules for nulls above. How well the exposure
-  is measured is a matter of strength, not of this test; for a remedy, an
-  evaluation of its output on a neighbour the record names measures it. Where
-  the exposure is absent or not measured the row is `Not informative`
-  (`no-exposure`) whatever its result. The card lists by Source ID every such
-  row whose result goes against the prediction, and says where a source found
-  the exposure absent. A result against the prediction from a setting outside
-  the registered population, or from one that the brief does not place, keeps
-  its rubric strength; in a causal matrix the rubric's fit item accounts for
-  the population, and in an occurrence matrix rule 5 of *Occurrence parts* says
-  which settings count.
+  measures the pre-registered exposure and, for a difference between
+  conditions, they differ in it; it is then read under the rules for nulls
+  above. How well the exposure is measured is a matter of strength, not of this
+  test; for a remedy, an evaluation of its output on a neighbour the record
+  names measures it. Where the exposure is absent or not measured the row is
+  `Not informative` (`no-exposure`) whatever its result. The card lists by
+  Source ID every such row whose result goes against the prediction, and says
+  where a source found the exposure absent. A result against the prediction
+  from a setting outside the registered population, or from one that the brief
+  does not place, keeps its rubric strength; in a causal matrix the rubric's
+  fit item accounts for the population, and in an occurrence matrix rule 5 of
+  *Occurrence parts* says which settings count.
 - **Detections and non-detections.** A test or an interval for the contrast
   decides whether a result is a detection, at 5% or at the source's stated
   level where that is stricter, after the source's own correction for multiple
@@ -557,6 +560,42 @@ a re-labelled matrix are exactly `Source`, `Direction`, `Reason`, `Strength`,
 - **One reading for every row.** The test "does the source measure the
   pre-registered exposure" is applied the same way to every row of a matrix,
   whatever its result.
+- **An exposure with several elements.** Before a matrix is labelled, a dated
+  entry of its pre-registration record lists the elements of the exposure,
+  numbered, in the words of the record's fields, and says where one of several
+  is enough. A requirement that the cause be established before, or apart from,
+  the outcome is an element. The entry names every other word of the exposure
+  field that it leaves out, and why; how far a source meets such a word is a
+  matter of strength. A source measures the exposure when it measures every
+  element that does not belong to a set of which one is enough, and at least
+  one element of each such set, whatever its result. The entry is written by a
+  session that labels no row of the matrix, is marked `post hoc` where results
+  are known, and is approved by the maintainer; the request shows by Source ID
+  which rows this list and the nearest other reading would treat differently. A
+  later change to the list is a rule change for that matrix. The card names the
+  missing element of each `no-exposure` row whose source measures some of them,
+  and the gap map names it as the observation to look for.
+- **The conditions compared.** A difference between two conditions gives a
+  direction only where they differ in the registered exposure: one has it and
+  the other does not, or one has more of it. Where the exposure has several
+  elements, the conditions differ where they differ in at least one. The source
+  measures every element in the condition that has the exposure, or more of it;
+  the other condition may lack an element without the source measuring it
+  there. Which condition has the exposure, or more of it, is read from the
+  source's measure of it for the conditions as the source splits them. A
+  condition in which that measure shows none has none; use that the measure
+  does not observe is a matter of strength. Where the measure shows both alike,
+  or is reported for neither, the difference gives no direction, and a row left
+  without a result for this reason is `no-exposure`. A dated entry of the
+  record, approved by the maintainer before the matrix is labelled, may say how
+  such a difference is read. A new entry of this kind treats a difference for
+  and against the hypothesis the same way. *The comparison* in 3.2 of the HUM-3
+  entry of 2026-12-28, approved before this rule, stays in force. A result read
+  against a threshold, a reference on the same items or a level that the source
+  requires needs the exposure only in what is evaluated. That something else
+  changed at the same time is a matter of strength and, for a favourable
+  result, of the rivals. Neither this item nor the one above applies to an
+  occurrence matrix: rule 5 of *Occurrence parts* gives its test.
 - `Consistent` is not a weaker `Supports`. For every rule that derives a
   verdict, a certainty, the triangulated flag or the number of supporting
   families, `Consistent` and `Not informative` rows count for nothing.

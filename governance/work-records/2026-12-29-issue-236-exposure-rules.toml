@@ -1,0 +1,23 @@
+record_version = 1
+title = "Issue #236: two rules on the exposure and a duty on subgroups approved by the maintainer"
+primary_flow = "Method change of governance/hypothesis-evaluation.md approved by the maintainer: two new items in Consistent and Not informative (an exposure with several elements counts as measured only when every needed element is; a difference between conditions gives a direction only where they differ in the exposure), one sentence replaced to match, and a duty to give the number of subgroups examined; the approved lists of elements for HUM-3 and REQ-1 as dated entries in two pre-registration records; no matrix, row, label, strength, checklist mark, verdict, brief or source state changes"
+human_decision = "On 2026-12-29 at 20:08 UTC the maintainer wrote 'Злив в так' (merged [and] yes) in the project, after a request of 12:47 UTC that recommended approving the proposal in comment 8185644381 of issue #236 and named 'Так' (yes) as that answer. It covers the three texts, the lists of elements for HUM-3 and REQ-1, and the agreement that no label can change in the occurrence matrix of HUM-3 and in ten rows of REQ-1. Recorded, with how the words were read, in governance/reviews/issue-236-2026-12-29-exposure-rules-implementation.md."
+independent_review = "Review unavailable"
+
+[changelog]
+decision = "Updated"
+reason = "The rules that decide which results count for or against a hypothesis have two new items and one new duty of the card."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "doctrine", "repository-architecture", "reader-navigation", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
+
+[synchronization.non_applicable]
+doctrine = "No term, claim class, claim boundary or attribution text of DOCTRINE.md or GLOSSARY.md changes; the new items use the playbook's own method vocabulary."
+repository-architecture = "No layer, tool, test, role or workflow stage is added or changed."
+reader-navigation = "README.md and report navigation are unchanged; the new items sit in an existing section of the playbook."
+source-registry = "No registry row or state changes."
+evidence = "No brief changes."
+evidence-indexes = "No classification or index entry changes."
+references = "REFERENCES.md is unchanged."
+report = "Only passages on open questions and next steps change in the HUM-3 card and the Requirements node, and the generated register with them; no matrix, verdict or synthesis text changes."
+protocols = "No protocol changes."

@@ -6,5 +6,5 @@ owning_issue = 177
 # Workflow fields: set by the hypothesis-steward when it next works on this hypothesis.
 # review_rounds is added once a review round is recorded.
 stage = "review"
-next_action = "#236, step 4: every row of the five matrices was labelled again on 2026-12-28 under the current rules; the open points are the questions for the maintainer in the labelling record of that day. What would move the card is a source that measures new content per reviewer and the time available for checking it, or a remedy compared with the unchanged AI-assisted workflow with later understanding or detection measured"
+next_action = "#236, step 4: every row of the five matrices was labelled again on 2026-12-28 under the current rules; the maintainer answered the questions of the labelling record on 2026-12-29 with two rules on the exposure and a duty on subgroups. Next: the premise, the mechanism and the two remedy matrices are labelled again under them; the occurrence matrix is not concerned. What would move the card is a source that measures new content per reviewer and the time available for checking it, or a remedy compared with the unchanged AI-assisted workflow with later understanding or detection measured"
 blocked_on = ""

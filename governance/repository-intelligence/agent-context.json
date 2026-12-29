@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "0007fa911c7d7c47022cbcf61c7916ba9b04bdab3b28eab0c1695a5f4cf3cbca",
+    "digest": "e3431f1675f5ac2583ebc05c546a190c712871d9d5ad0ed4ec7b05c4687fe857",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -182,7 +182,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "5df0d3a7a072c6d9478820f45dfc303aedfcdb9ea1cbe448cc7c4a2ce59c3334"
+        "sha256": "b1f76bcea24f8db1d1c7ec2c501dfd4a0c44a8499135ea2c354f7e8f301ac54f"
       },
       {
         "path": "CITATION.cff",
@@ -837,7 +837,7 @@
       {
         "path": "governance/hypothesis-evaluation.md",
         "identity_mode": "content",
-        "sha256": "c6d480787de58079d8cc8998744ae32ec7810c68e7cf513ec883e972f5fb4465"
+        "sha256": "4d1a4150abd63eb784b950264aae8af2cff86b48327f31c803763ebff003b011"
       },
       {
         "path": "governance/independent-review.md",
@@ -862,7 +862,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "79985fb333d74cfccf201f8195e796057e196fb6802811f8c969f1d495a39ec1"
+        "sha256": "3778626f683b23fd0ef24ad3939da268dd8427d8e568d873dc695e9468b28bf8"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -1542,7 +1542,7 @@
       {
         "path": "governance/reviews/issue-147-2026-12-16-c2-preregistration.md",
         "identity_mode": "content",
-        "sha256": "8e194013f1a602aa8efbe4cdcb62a9abfa5d7030b43466457777838bc1432950"
+        "sha256": "e5c9a253db30588ce6c0e8c7525544560b3af797bc4723d768651a7198f22f1f"
       },
       {
         "path": "governance/reviews/issue-147-2026-12-16-strength-rating.md",
@@ -1787,7 +1787,7 @@
       {
         "path": "governance/reviews/issue-177-2026-12-17-hum3-preregistration.md",
         "identity_mode": "content",
-        "sha256": "a8cd668ba4a511e64579e36b079c08d807353bc73ecf95761c0a8d5627b0da03"
+        "sha256": "72144a85b5a0dbe6e2d557b5151e953f90d412066cd3374b25f5dd8df60f0749"
       },
       {
         "path": "governance/reviews/issue-177-2026-12-17-hum3-strength-rating.md",
@@ -2800,6 +2800,11 @@
         "sha256": "4fcae4f4eb8acb063e83805cb14dbd882993cf28b47afc9c3f048e22b7cc208a"
       },
       {
+        "path": "governance/reviews/issue-236-2026-12-29-exposure-rules-implementation.md",
+        "identity_mode": "content",
+        "sha256": "62eb177ff20c44c368eff2db60d5584d5bde34c23f76a5cec35fd8206a168a2b"
+      },
+      {
         "path": "governance/reviews/issue-236-2026-12-29-req1-labelling-copies.txt",
         "identity_mode": "content",
         "sha256": "8e295e4deba4e8407d153eb5218b3e8cf66923f8900c62ec6bfdc0729be40ddc"
@@ -3780,6 +3785,11 @@
         "sha256": "b35ee334c5e17d73d2c9c87ddb60f36b64830a036278216393ecf3f1bcb96eb3"
       },
       {
+        "path": "governance/work-records/2026-12-29-issue-236-exposure-rules.toml",
+        "identity_mode": "content",
+        "sha256": "d5fff2d60b928d1fffba5d1f4c14025c9c917656e02ab1b1c53ee87f3e1042cc"
+      },
+      {
         "path": "governance/work-records/2026-12-29-issue-236-req1-labelling.toml",
         "identity_mode": "content",
         "sha256": "d2bddca149947817931e58d0e229470c5f680ebddd89443efc83dd0739b073a2"
@@ -3837,7 +3847,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "cc6f556797c884c9c73a5e22339d9bc9f59c324a7adfe19b0b6e269f784a5dae"
+        "sha256": "000c820e59d14fbf980346ccca45358f1376a0bd9b56ffeca36f2c73bd8f781c"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -4112,7 +4122,7 @@
       {
         "path": "research/hypotheses/HUM-3/card.md",
         "identity_mode": "content",
-        "sha256": "9bf95684dfbfb7c988b6dccb53a1ff954eab0de1b8880e6e4b2666a6d47fa7dc"
+        "sha256": "60da2019846e8afc1fe26a7d3e5b5d6cb92ba8ef41a60041d299721992fd6997"
       },
       {
         "path": "research/hypotheses/HUM-3/matrix-mechanism.md",
@@ -4142,7 +4152,7 @@
       {
         "path": "research/hypotheses/HUM-3/state.toml",
         "identity_mode": "content",
-        "sha256": "4143d34c22bec35f5ff4ef05d25d05768135aac51681275be4edb537149bef59"
+        "sha256": "a5ef304a7012ba6b86bc7cf005b8dedea45e028657fe7477217df0be5dee0894"
       },
       {
         "path": "research/hypotheses/INT-1/matrix-main.md",
@@ -4237,7 +4247,7 @@
       {
         "path": "research/hypotheses/REQ-1/state.toml",
         "identity_mode": "content",
-        "sha256": "4af75b069e7d47ebffc8d163082e9cc4b05b539320e33000f29aed164ba5a965"
+        "sha256": "c0b138a86572dda07c59f9d1d36b7c1be2d0170df88e94dc44181ab1f24fec50"
       },
       {
         "path": "research/hypotheses/REQ-1/statement.md",
@@ -4387,7 +4397,7 @@
       {
         "path": "research/hypotheses/nodes/REQ.md",
         "identity_mode": "content",
-        "sha256": "f212326a689f036f7cefdcdf46f0a04f51794bd80c4c506d61abe4ea0998ba86"
+        "sha256": "40ba11c6805554c41b522da43075eaf45d0ea2f537ba9fabcc432aa653e055aa"
       },
       {
         "path": "research/hypotheses/nodes/REV.md",
@@ -10219,6 +10229,13 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-236-2026-12-29-exposure-rules-implementation.md",
+      "title": "Issue #236: two rules on the exposure and a duty on subgroups — implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-236-2026-12-29-req1-labelling-copies.txt",
       "title": "governance/reviews/issue-236-2026-12-29-req1-labelling-copies.txt",
       "instructions": [
@@ -11586,6 +11603,13 @@
     {
       "path": "governance/work-records/2026-12-28-issue-246-review-preparer.toml",
       "title": "governance/work-records/2026-12-28-issue-246-review-preparer.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-29-issue-236-exposure-rules.toml",
+      "title": "governance/work-records/2026-12-29-issue-236-exposure-rules.toml",
       "instructions": [
         "AGENTS.md"
       ]
