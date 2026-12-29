@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "1195640a952223b9e8a9bc144451570e95b72c87b25b6ef35775967f09dbdc83",
+    "digest": "494c8d42d9dd92da1f6e272fb606c91220874413df56dcca512a7dbac5f064b1",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -2813,6 +2813,11 @@
         "path": "governance/reviews/issue-236-2026-12-29-exposure-rules-review-2.md",
         "identity_mode": "content",
         "sha256": "530dd52cbf828bde3732b90a486de541c3d33c61b5034a5db9a5c230e90f5dad"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-29-exposure-rules-review-3.md",
+        "identity_mode": "content",
+        "sha256": "ee0300ffaa063aa02254a3f67407ffd83384fe8936e846a4360131d91e8c2223"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-29-req1-labelling-copies.txt",
@@ -10255,6 +10260,13 @@
     {
       "path": "governance/reviews/issue-236-2026-12-29-exposure-rules-review-2.md",
       "title": "Issue #236, rules on the exposure: independent review 2",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-29-exposure-rules-review-3.md",
+      "title": "Issue #236, rules on the exposure: independent review 3",
       "instructions": [
         "AGENTS.md"
       ]
