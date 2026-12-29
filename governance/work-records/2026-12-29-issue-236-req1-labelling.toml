@@ -1,7 +1,7 @@
 record_version = 1
 title = "Issue #236, step 5: the labelling method tried on REQ-1; all eleven rows labelled again, and the verdict goes from Provisional support to Open"
-primary_flow = "Re-labelling of an existing matrix after a rule change, as a trial of the method on a matrix that was not used to write the rules: eleven rows labelled twice from script-made copies by two models that did not write them; one row (P-2026-19) leaves Supports and was rated twice for strength; no original read, no rule, checklist mark or source state changed"
-human_decision = "Step 5 of #236 comes from draft 4 (part 2, section 7), which the maintainer approved on 2026-12-27; #143 places it in the order of work of 2026-12-28. No new approval is used. The labelling record puts one question on the method to the maintainer, to be asked with the five of the HUM-3 labelling record; none is decided here."
+primary_flow = "Re-labelling of an existing matrix after a rule change, as a trial of the method on a further matrix: eleven rows labelled twice from script-made copies by two models that did not write them; one row (P-2026-19) leaves Supports and was rated twice for strength; no original read, no rule, checklist mark or source state changed"
+human_decision = "Step 5 of #236 comes from draft 4 (part 2, section 7), which the maintainer approved on 2026-12-27; #143 places it in the order of work of 2026-12-28. On 2026-12-29 at 12:08 UTC, under the round limit, the maintainer chose to have the findings of review 2 corrected and then read once more. No other new approval is used. The labelling record puts one question on the method to the maintainer, to be asked with the five of the HUM-3 labelling record; none is decided here."
 independent_review = "Corrections required"
 
 [changelog]

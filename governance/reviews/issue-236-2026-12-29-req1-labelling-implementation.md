@@ -19,7 +19,7 @@ Author: `claude-opus-5-6` (session of #236, `hypothesis-steward` role). Date: 20
 | `report/appendices/mechanism-hypotheses.md` | Built from the files above |
 | Eleven briefs under `evidence/primary/` | A dated sentence with the label of the source's REQ-1 row; in the brief of P-2026-19 also a note that its row for REQ-1 records the earlier reading |
 | `governance/reviews/issue-147-2026-12-16-c2-preregistration.md` | The dated entry on REQ-1, written before the labelling |
-| `governance/reviews/` | The [labelling record](issue-236-2026-12-29-req1-labelling.md) with its three files, the [rating record](issue-236-2026-12-29-req1-strength-rating.md) and this record |
+| `governance/reviews/` | The [labelling record](issue-236-2026-12-29-req1-labelling.md) with its three files, the [rating record](issue-236-2026-12-29-req1-strength-rating.md) this record and the reports of its reviews |
 
 **Not changed.** No finding, quotation, locator, class or mark of a brief; no source state, `Last verified` date or registry row; no row or verdict of another hypothesis; no rule, template, role file, tool or test. `report/01_the_illusion.md` points to the card for REQ-1 and says that neither Requirements hypothesis has been tested in delivery settings, which stays true.
 
@@ -38,7 +38,7 @@ Author: `claude-opus-5-6` (session of #236, `hypothesis-steward` role). Date: 20
 
 ## Independent review
 
-[Review 1](issue-236-2026-12-29-req1-labelling-review-1.md) (2026-12-29, head `125244d`) was done by an `independent-reviewer` session on `claude-sonnet-5-6`, which did not write this change; other sessions of that model were labeller A and rater A. Outcome: `Corrections required`, with three material findings in texts. It confirmed the labels, the strength, the coherence line and the verdict, and its own reading of six rows, given before it saw the matrix, agrees with the matrix on all six. It opened the originals of these six.
+[Review 1](issue-236-2026-12-29-req1-labelling-review-1.md) (2026-12-29, head `125244d`) was done by an `independent-reviewer` session on `claude-sonnet-5-6`, which did not write this change; other sessions of that model were labeller A and rater A. Outcome: `Corrections required`, with three material findings in texts. It confirmed the labels, the strength, the coherence line and the verdict, and its own reading of six rows, given before it saw the matrix, agrees with the matrix on all six (its task had told it that P-2026-19 left `Supports`). It opened the originals of these six.
 
 | Finding | What was done | Difference from the reviewer's words |
 | --- | --- | --- |
@@ -53,9 +53,19 @@ Author: `claude-opus-5-6` (session of #236, `hypothesis-steward` role). Date: 20
 | N6: the row was discussed when the rules were written | Added as limit 8 | One sentence added on what follows |
 | N7: one source fact went with the removed sections | Added | None |
 
-From the reviewer's matters for the maintainer, the undefined "assisted" in the falsifier is now among the smaller gaps in the labelling record, and the record says that the reviewer reads the alternative label of P-2026-19 as labeller B does.
+From the reviewer's matters for the maintainer, the undefined "assisted" in the falsifier is now among the smaller gaps in the labelling record. From section 3 of the review, the labelling record now also says that the reviewer reads the alternative label of P-2026-19 as labeller B does.
 
-The corrections are read by a new session before the change is shown for merge. The work record gives the outcome.
+[Review 2](issue-236-2026-12-29-req1-labelling-review-2.md) (2026-12-29, head `4e4fc83`, a new session on the same model) read the corrections. Outcome: `Corrections required`, with one material finding in one cell of the table under the question to the maintainer, and four small points. No label, strength or verdict is concerned.
+
+| Finding | What was done | Difference from the reviewer's words |
+| --- | --- | --- |
+| M1: the third answer in that table | Replaced | None in the cell. The author added one sentence under the table: what is said of P-2024-04 takes a rating on a single criterion as a result |
+| N1: "a matrix that was not used to write the rules" | Replaced in the changelog, the labelling record and the work record | None. The same words are changed in the pull request too. They stay where they quote step 5 of #236 |
+| N2: what the task of review 1 had told the reviewer | Added | None |
+| N3: where two added sentences come from | Replaced | None |
+| N4: the review reports in the table of changed files | Added | "the reports of its reviews" for "the report of review 1" |
+
+With two such outcomes the round limit applied. On 2026-12-29 (12:08 UTC) the maintainer chose, on a request that said what is wrong in the cell and what will stand there, to have the corrections made and then read once more ("Виправити й звірити", "correct and check"). The other options were to correct without a further reading and to stop. The corrections go to a new session, which reads only them. It runs on the model of reviews 1 and 2, whose words most of them are. The work record gives the outcome.
 
 ## Next
 

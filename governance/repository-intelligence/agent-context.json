@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "0e816f017f0889026a76093c7cfa4d084a13e5777608fa5b675c160c1540ee76",
+    "digest": "273c9ab79bcaf7440d324a70a8e36bea2fbe6b68d32013040872e5e58a40f29b",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -182,7 +182,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "795609be0cbe8898688508ac7f4faaebd236b90c8100b5f0b0aefd40b45b57b0"
+        "sha256": "5df0d3a7a072c6d9478820f45dfc303aedfcdb9ea1cbe448cc7c4a2ce59c3334"
       },
       {
         "path": "CITATION.cff",
@@ -2807,7 +2807,7 @@
       {
         "path": "governance/reviews/issue-236-2026-12-29-req1-labelling-implementation.md",
         "identity_mode": "content",
-        "sha256": "fd687f06e91cb697cbf1069ba22b5a807f776ea224148ab1d5fae07cf210351f"
+        "sha256": "b44ec186a8f9c43ee06bd9b4a38bd051c4e5141a0d053a7fc30d94eb3c3779f5"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-29-req1-labelling-passages.toml",
@@ -2832,7 +2832,7 @@
       {
         "path": "governance/reviews/issue-236-2026-12-29-req1-labelling.md",
         "identity_mode": "content",
-        "sha256": "7eee19c8691cd41ab35502b7922f7d49c3a74d9f9b4f30621c42d8fe0835094d"
+        "sha256": "9315f75f5927ad48232b0ffb3646215530bf0faf122603255009acce841dd420"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-29-req1-strength-rating.md",
@@ -3772,7 +3772,7 @@
       {
         "path": "governance/work-records/2026-12-29-issue-236-req1-labelling.toml",
         "identity_mode": "content",
-        "sha256": "16a975bb1c25b67dba6047f93a2dfd27f80dda4d3de2a1074cecebacbdfc6036"
+        "sha256": "dfb101cd5b3d1cac68e5e039dd91b8357a2f1aba8012a3aaf94c777d28c89931"
       },
       {
         "path": "governance/work-records/README.md",
