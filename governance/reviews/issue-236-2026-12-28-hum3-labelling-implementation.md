@@ -39,7 +39,7 @@ The labels, every changed row with its old and new label, the agreement and the 
 
 - One row on which the labellers differ (P-2026-14, mechanism) and one reason code (P-2026-37, AI tools): review 1 found that the rule text does not decide them. Both are among the questions for the maintainer in the labelling record. The other rows on which they differ are resolved there, and the two that had to be confirmed are confirmed.
 - The findings on the method and the questions for the maintainer in the labelling record. No rule is changed on their account here.
-- **The brief of P-2026-07 leaves out a result.** Review 1 (A-N1) found that Table 2 of the original gives the recall of prompts without static analysis, 0.54 to 0.94, and that two of them pass the 90% the firm asks for while they remove about a quarter of the false alarms. By the reviewer no label changes, because a favourable result from a setting that the brief does not place does not make the row mixed. Adding a finding to the brief of a `Verified` source is a Flow D change with its own review, so it waits for the next change of that brief.
+- **The brief of P-2026-07 leaves out a result.** Review 1 (A-N1) found that Table 2 of the original gives the recall of prompts without static analysis, 0.54 to 0.94, and that two of them reach the 90% the firm asks for (0.94 and 0.90) while they remove about a quarter of the false alarms. By the reviewer no label changes, because a favourable result from a setting that the brief does not place does not make the row mixed. Adding a finding to the brief of a `Verified` source is a Flow D change with its own review, so it waits for the next change of that brief.
 - Small points of earlier reviews that touch other files wait for the next change of those files: `.claude/agents/strength-rater.md` and the summary templates (pointers to the duties approved on 2026-12-28), one comment of `tools/repository_validator/evidence_matrix.py`, and `tools/labelling_copies.py`. Point N6 of [review 2 of #251](issue-236-2026-12-28-rule-wording-review-2.md) is applied in `governance/memory.md`; its other points concern a merged record, which stays as it is.
 
 ## Independent review
@@ -57,16 +57,23 @@ Review 1 (2026-12-28, head `8dde86b`) was done in two parts by two `independent-
 | B-M4: the reason given in the changelog for P-2026-13 | Replaced | None |
 | B-M5: #248 in place of #249 | Replaced in this record and in the pull request | None |
 | B-M6: the counts in the changelog without what must stand beside them | Replaced | None |
-| B-M7: P-2026-17 reports an F1 score, not a count | Replaced | "in finding defects in requirements" for "in finding seeded requirement defects", because the brief speaks of smells against a ground truth |
+| B-M7: P-2026-17 reports an F1 score, not a count | Replaced | At first "in finding defects in requirements" for "in finding seeded requirement defects"; review 2 found that wrong too (below) |
 | B-N1 to B-N4, B-N7 | Applied | None |
 | B-N5: the changelog for a reader who does not know the codes | One sentence added | `Open` and `Weak` are explained in other words, since strength belongs to a result and not to a source |
 | B-N6: review 4 in the histories of two briefs | Added, with its head and model | None |
 | A-N1: the brief of P-2026-07 | Not applied here (*What is not settled*) | — |
-| A-N2: the resolutions in the labelling record | Added, as a table with the reasons | The reviewer's own first reading of eleven rows is reported too |
+| A-N2: the resolutions in the labelling record | Added, as a table with the reasons; the card, the brief of P-2026-04, the rating record, the changelog and the handoff now say the resolutions too | The reviewer's own first reading of eleven rows is reported too |
 | Part A, matters for the maintainer, 3: a count per repository read as output per author | Added to the findings on the method in the labelling record | Shortened |
 | A-N3: which techniques of P-2026-07 the recall is about | Applied | None |
 
-The corrections go to a new session on the same model. The work record gives the outcome.
+[Review 2](issue-236-2026-12-28-hum3-labelling-review-2.md) (2026-12-28, head `1ce2a23`, a new session on the same model) read the corrections: `Corrections required`, with one material finding and six small points. No label, strength, count or verdict is concerned.
+
+| Finding | What was done | Difference from the reviewer's words |
+| --- | --- | --- |
+| M1: P-2026-17 measures requirement smells and not defects | Corrected in the card and in the table above | The card says "requirement smells" without "seeded". By the original one author extended two earlier documents and "injected additional smells"; it does not say that every smell was put in on purpose |
+| N1 to N6 | Applied | In N5 for the handoff the words fit the sentence in brackets |
+
+With two such outcomes the round limit applied. On 2026-12-29 (08:40 UTC) the maintainer chose, on a request with the old and the new wording, to have the corrections made and then read once more ("Виправити й звірити", "correct and check"); the other option was to correct without a further reading. The request showed the wording "requirement smells". The corrections go to a new session on the same model, which reads only them. The work record gives the outcome.
 
 ## Next
 

@@ -77,7 +77,7 @@ By [independent review 1, part A](issue-236-2026-12-28-hum3-labelling-review-1-p
 
 No resolution changes the label that a matrix carries, so no further strength rating is needed.
 
-**A third reading before the labels were seen.** The reviewer first gave its own direction for eleven rows: the eight whose label changed and three of those on which the labellers differ. It agreed with the matrix on five. Of the other six it gave up four on finding a result or a rule it had missed (P-2026-04 in the premise; P-2026-12, P-2026-31 and P-2026-37 in the part on AI tools), accepted one on the reading that commits per repository stand for output per author (P-2026-34), and left one undecided (P-2026-14). These are the hardest rows and not a sample; still, a careful reader who works alone does not arrive at these labels at once.
+**A third reading before the labels were seen.** The reviewer first gave its own direction for eleven rows: the eight whose label changed and three of those on which the labellers differ. It agreed with the matrix on five. Of the other six it gave up four on finding a result or a rule it had missed (P-2026-04 in the premise; P-2026-12, P-2026-31 and P-2026-37 in the part on AI tools), accepted one on the reading that commits per repository stand for output per author (P-2026-34), and left one undecided (P-2026-14). These rows were chosen because their labels changed or the labellers differed on them; they are not a sample, and one first reading says nothing about the other rows.
 
 ## The occurrence row with the direct measure
 
@@ -128,7 +128,7 @@ None of them blocks this change, and none is needed to read the labels. The four
 1. Should the mechanism keep an exposure with two terms? As registered, it is tested by no source we have, and P-2026-12 counts only on a lenient reading (findings 1 and 2).
 2. Should the rules say when a contrary result needs the registered comparator, or a comparison that isolates the exposure (finding 4)?
 3. Should the rules limit what one subgroup among many can do (finding 6)?
-4. Is the longer file that a person writes with AI a higher volume for that person as its receiver (P-2026-14 in the mechanism)? If yes, the row can become `Consistent` after a strength rating; the verdict stays `Open`.
+4. Is the longer file that a person writes with AI a higher volume for that person as its receiver (P-2026-14 in the mechanism)? If yes, the row can become consistent with the mechanism, blocked by `neighbour` and HUM-1, after a strength rating; the verdict stays `Open`.
 5. Does use of a tool by either side of a review, not told apart, measure a tool for the receiving role (P-2026-37)? Only the code of the row depends on it.
 
 The other gaps are for the next proposal of rule changes.

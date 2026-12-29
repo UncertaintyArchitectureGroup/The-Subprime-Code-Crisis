@@ -890,7 +890,7 @@ They gave the same direction to 59 of 62 rows: 12 of 13 in the premise, 21 of 23
 in the mechanism, 10 of 10 and 3 of 3 in the two remedy parts, and 13 of 13 in
 the occurrence part. Where they differ, the rule's tie-break gives the label,
 until the independent reviewer or the maintainer resolves it; the record names
-each such row, the label each labeller gave and how it was resolved. The
+each such row, the label each labeller gave and, where it was resolved, how. The
 thirteen remedy rows, which stand in new matrices, and the three premise and
 mechanism rows whose direction changed were rated for strength by two raters,
 blind, and every rating is `Weak` ([rating
@@ -985,9 +985,9 @@ above and below are those of their dates; the matrices hold the current ones.
   "anything about a remedy" among what the source does not establish.
 - *Remedy: AI tools, what the seven rows do and do not say.* They report slower
   closure (P-2024-03, P-2026-12, P-2026-31), more time on the review page
-  (P-2026-42), a lower F1 score in finding defects in requirements, with
-  overlapping intervals (P-2026-17), recall of the hybrid techniques below the
-  level the firm asks for (P-2026-07) and little agreement with human reviewers
+  (P-2026-42), a lower F1 score in finding requirement smells, with overlapping
+  intervals (P-2026-17), recall of the hybrid techniques below the level the
+  firm asks for (P-2026-07) and little agreement with human reviewers
   (P-2026-08). None measures intake time together with later understanding or
   detection. The rules ask for a setting inside the hypothesis's population for
   a favourable result and not for a contrary one, and of the seven only
