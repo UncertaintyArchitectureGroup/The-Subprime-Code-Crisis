@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "1af3474276ec8a3fdd15ff0bc15daae7c7b73c8d8864973aa548bd2b67add2d6",
+    "digest": "0007fa911c7d7c47022cbcf61c7916ba9b04bdab3b28eab0c1695a5f4cf3cbca",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -2833,6 +2833,11 @@
         "path": "governance/reviews/issue-236-2026-12-29-req1-labelling-review-3.md",
         "identity_mode": "content",
         "sha256": "978622e1f5ce8ccf4520d35a06c4209a5292925d9bc20c8015f7d12c15bfca14"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-29-req1-labelling-review-4.md",
+        "identity_mode": "content",
+        "sha256": "84d13b6d4d01423f5167529b14ede7b79341ef247f356f763fcd88d83fdec969"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-29-req1-labelling.md",
@@ -10258,6 +10263,13 @@
     {
       "path": "governance/reviews/issue-236-2026-12-29-req1-labelling-review-3.md",
       "title": "Issue #236, REQ-1 labelled again: independent review 3",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-29-req1-labelling-review-4.md",
+      "title": "Issue #236, REQ-1 labelled again: independent review 4",
       "instructions": [
         "AGENTS.md"
       ]
