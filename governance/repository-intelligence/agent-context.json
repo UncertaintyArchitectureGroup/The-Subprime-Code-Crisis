@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "af81d96e0745399d37226629a710bcbdc5eb343f6ccdb7e63b4065d3d53e195a",
+    "digest": "d6c361044e3a80011cc7e46862db6c3ebf567d9c2ea45ad78373cab78e05ec39",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -2692,7 +2692,7 @@
       {
         "path": "governance/reviews/issue-236-2026-12-28-hum3-labelling-implementation.md",
         "identity_mode": "content",
-        "sha256": "bde4962419d7d9c9280a20173018fe4ab7b320ab098c94c2bc0e5829a1c4c216"
+        "sha256": "6bd36d1509621f1e031202e000d31275163e7dbd9ce1c4631e770b2288254630"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-28-hum3-labelling-mechanism.md",

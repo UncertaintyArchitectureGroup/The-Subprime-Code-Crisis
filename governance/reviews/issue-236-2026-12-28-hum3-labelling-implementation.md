@@ -70,7 +70,7 @@ Review 1 (2026-12-28, head `8dde86b`) was done in two parts by two `independent-
 
 | Finding | What was done | Difference from the reviewer's words |
 | --- | --- | --- |
-| M1: P-2026-17 measures requirement smells and not defects | Corrected in the card and in the table above | The card says "requirement smells" without "seeded". By the original one author extended two earlier documents and "injected additional smells"; it does not say that every smell was put in on purpose |
+| M1: P-2026-17 measures requirement smells and not defects | Corrected in the card and in the table above | The card says "requirement smells" without "seeded". By the original one author extended two earlier documents and "injected additional smells"; it does not say that every smell was put in on purpose. Earlier passages of the card and the brief say "seeded" and are left as they are |
 | N1 to N6 | Applied | In N5 for the handoff the words fit the sentence in brackets |
 
 With two such outcomes the round limit applied. On 2026-12-29 (08:40 UTC) the maintainer chose, on a request with the old and the new wording, to have the corrections made and then read once more ("Виправити й звірити", "correct and check"); the other option was to correct without a further reading. The request showed the wording "requirement smells". The corrections go to a new session on the same model, which reads only them. The work record gives the outcome.
