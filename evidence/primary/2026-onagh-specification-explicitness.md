@@ -248,7 +248,15 @@ benefit of a template.
   register is a non-resetting `Current use` path; any earlier sentence in this
   brief that says it has no hypothesis-register use describes the state before
   that date.
+  State on 2026-12-29, after every row of REQ-1 was labelled again (#236,
+  step 5): REQ-1: `Not informative` (`no-exposure`) / `Weak`. The matrices hold
+  the current labels.
 - Note of 2026-12-16 (#147 follow-up): the register enters this source for REQ-2 as `Cannot distinguish`, because the obligations are self-written and not independently grounded, following the independent review of 2026-12-16; the REQ-2 row of this brief records the earlier partial-support reading.
+- Note of 2026-12-29 (#236, step 5): the REQ-1 row of this brief records the
+  earlier reading, `Supports`. The register no longer enters this source as
+  support for REQ-1: this brief reports neither that a specification was drafted
+  with AI nor how long the writing took, so the exposure that REQ-1 names is
+  not measured. No finding of this brief changes.
 
 ## Repository integration audit
 

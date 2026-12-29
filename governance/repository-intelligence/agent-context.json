@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "ff57eae605571a9ec96c667abd93b6fcd7ffc94b14589f143f13a50c125155d7",
+    "digest": "0007fa911c7d7c47022cbcf61c7916ba9b04bdab3b28eab0c1695a5f4cf3cbca",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -182,7 +182,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "ab9414f47974a9b32d2d90ac30a184ceacd3f4eff84c936cb19077bc010d5529"
+        "sha256": "5df0d3a7a072c6d9478820f45dfc303aedfcdb9ea1cbe448cc7c4a2ce59c3334"
       },
       {
         "path": "CITATION.cff",
@@ -402,7 +402,7 @@
       {
         "path": "evidence/primary/2023-ronanki-chatgpt-requirements-elicitation.md",
         "identity_mode": "content",
-        "sha256": "8d55fe92113616440bab2fd70012b3685104a5380b58d2fb41df8bf6021ac21b"
+        "sha256": "0297f16a4d91dd0a206b9458164c712c855cdf907f328db7a04a49118f040f32"
       },
       {
         "path": "evidence/primary/2024-asam-heller-genai-startup-funding.md",
@@ -432,7 +432,7 @@
       {
         "path": "evidence/primary/2024-krishna-llm-srs-drafting.md",
         "identity_mode": "content",
-        "sha256": "489fd321e1ad4f8dd812056c3f9921c4c8135e3d6faf7a8ec3e4477baccb567f"
+        "sha256": "853554295322d48eb1dade9feaae73e852c2e2168c67a73feb2418eb452c4598"
       },
       {
         "path": "evidence/primary/2024-stackoverflow-ai-attitudes.md",
@@ -512,12 +512,12 @@
       {
         "path": "evidence/primary/2025-hymel-llm-vs-expert-requirements.md",
         "identity_mode": "content",
-        "sha256": "6ba6212c9c264f26a921af238eef287d3dd241284bb513c0b806b546b4da7d62"
+        "sha256": "4d62ea2731d604d6aa5f0f124994db34ed48a4de00a75761eb0734573eb123f3"
       },
       {
         "path": "evidence/primary/2025-li-vibe-coding-product-teams.md",
         "identity_mode": "content",
-        "sha256": "46ffe4d6de32001833d2ea6eea92fa4a3d9d28aa8c654f51389e63604eaa7f25"
+        "sha256": "251d5e34779d01a19b7a18faf79da39eb18f79088376bf82e7e7c55f5f38f7f1"
       },
       {
         "path": "evidence/primary/2025-maddila-ai-assisted-fixes-review-comments.md",
@@ -547,7 +547,7 @@
       {
         "path": "evidence/primary/2025-pasquale-llm-requirements-specification-consulting.md",
         "identity_mode": "content",
-        "sha256": "d0024cae2e39d3cb3fa24d2cb0d828dc277de3cec272252750596fe7d8251550"
+        "sha256": "604f7b1e22f54b183832258d0bc22431845112ff6c2d696b3a5023ec30bbfb43"
       },
       {
         "path": "evidence/primary/2025-stray-nav-copilot-longitudinal.md",
@@ -557,7 +557,7 @@
       {
         "path": "evidence/primary/2025-ulloa-product-manager-genai-delegation.md",
         "identity_mode": "content",
-        "sha256": "540cbf89a63ce93bf8774bb6e1a4a4c65b96c7e8ec9abdccad5f618601005811"
+        "sha256": "89d0d2e5a89511900666adae42720d9c2deb70b34af107d1c94a1494607fc91f"
       },
       {
         "path": "evidence/primary/2025-xu-copilot-oss-activity.md",
@@ -577,7 +577,7 @@
       {
         "path": "evidence/primary/2026-agarwal-spec-driven-development-practice.md",
         "identity_mode": "content",
-        "sha256": "69dfaaef5b12bd66ed818ce9562a7104c70ec7abb8f086de4b33f09cc2231f31"
+        "sha256": "2184e29d65ce7d76c94044a46f88aacb596e9491d5f52aed6f15ae9d29cc0f06"
       },
       {
         "path": "evidence/primary/2026-ai-impacts-skill-formation.md",
@@ -612,7 +612,7 @@
       {
         "path": "evidence/primary/2026-broccia-llm-requirements-inspection.md",
         "identity_mode": "content",
-        "sha256": "edaca027eeab87d0ead738a2f2dff01bf8809f7dd42ea1dd249457e8686f57b3"
+        "sha256": "2f65242efabd64410aa44a22288cb72512f6650c653ed17949d4406850c214d3"
       },
       {
         "path": "evidence/primary/2026-chen-stratton-firm-production.md",
@@ -657,7 +657,7 @@
       {
         "path": "evidence/primary/2026-hill-specification-artifacts-defects.md",
         "identity_mode": "content",
-        "sha256": "13d026270912f793aec1bbe632576d4802c0efffc94c5fa3f6f1972474ef2994"
+        "sha256": "f4ca18a86bf162b717e9f3a87c3dd36b1af5d26032512ad2fe07e10e87c681cf"
       },
       {
         "path": "evidence/primary/2026-kaufman-llm-assertion-judgment.md",
@@ -702,7 +702,7 @@
       {
         "path": "evidence/primary/2026-onagh-specification-explicitness.md",
         "identity_mode": "content",
-        "sha256": "39eef37954e62a72afbacae5b053fc20dcee6ada703ddcf81f01eb7e580114a7"
+        "sha256": "d21b0328e016dd21b4495fd3d90f54e5f9c651f4829c94b10d83ee3160122bed"
       },
       {
         "path": "evidence/primary/2026-rahman-fate-of-agent-authored-code.md",
@@ -717,7 +717,7 @@
       {
         "path": "evidence/primary/2026-salgado-neto-ai-supported-requirements-elicitation.md",
         "identity_mode": "content",
-        "sha256": "fd7878d371ba50e51fe1bb8a31fef5211b4ac057e304b80efea312fb551b4590"
+        "sha256": "6964629c64943c542d676755fa703eba11052b8d4c6a8d0b0371f85b1b991c67"
       },
       {
         "path": "evidence/primary/2026-sawada-maintenance-of-agent-generated-files.md",
@@ -862,7 +862,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "006ab739bd724084e5c729803600fd9f7dc9eecfd35cc7940e8a210020d76d08"
+        "sha256": "79985fb333d74cfccf201f8195e796057e196fb6802811f8c969f1d495a39ec1"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -1542,7 +1542,7 @@
       {
         "path": "governance/reviews/issue-147-2026-12-16-c2-preregistration.md",
         "identity_mode": "content",
-        "sha256": "426820126045625d5c3e2fee9a1c1210ea6635984da853809e7a4840903b5da0"
+        "sha256": "8e194013f1a602aa8efbe4cdcb62a9abfa5d7030b43466457777838bc1432950"
       },
       {
         "path": "governance/reviews/issue-147-2026-12-16-strength-rating.md",
@@ -2800,6 +2800,56 @@
         "sha256": "4fcae4f4eb8acb063e83805cb14dbd882993cf28b47afc9c3f048e22b7cc208a"
       },
       {
+        "path": "governance/reviews/issue-236-2026-12-29-req1-labelling-copies.txt",
+        "identity_mode": "content",
+        "sha256": "8e295e4deba4e8407d153eb5218b3e8cf66923f8900c62ec6bfdc0729be40ddc"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-29-req1-labelling-implementation.md",
+        "identity_mode": "content",
+        "sha256": "7969cc8954528db9bb4bde5a93424c06425dfedb3aac45a2cd5702c9e68aacfb"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-29-req1-labelling-passages.toml",
+        "identity_mode": "content",
+        "sha256": "013e9944060232daccb3e79522fec3f619ca7f2253bf3e21d434853f128b5bc6"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-29-req1-labelling-reports.md",
+        "identity_mode": "content",
+        "sha256": "ca8956b01c2e42c7aafbcac48373bfb98150327591a90522620bc63281a398ba"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-29-req1-labelling-review-1.md",
+        "identity_mode": "content",
+        "sha256": "289b9ee26267334349d580becfa93aec33ab3b47ec9925ff84c885e8f02083c9"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-29-req1-labelling-review-2.md",
+        "identity_mode": "content",
+        "sha256": "39a963c0d66322ffe167d111986fff363f9a17190debe227af0083f28a082041"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-29-req1-labelling-review-3.md",
+        "identity_mode": "content",
+        "sha256": "978622e1f5ce8ccf4520d35a06c4209a5292925d9bc20c8015f7d12c15bfca14"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-29-req1-labelling-review-4.md",
+        "identity_mode": "content",
+        "sha256": "84d13b6d4d01423f5167529b14ede7b79341ef247f356f763fcd88d83fdec969"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-29-req1-labelling.md",
+        "identity_mode": "content",
+        "sha256": "ce7c49326654afed640aa63632fdd88ef100a46f50a239938802efd97f04c667"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-29-req1-strength-rating.md",
+        "identity_mode": "content",
+        "sha256": "5c82fad2d3a741d5c5b68f477468c30bb2310173e5f8700d16391a889ff68df3"
+      },
+      {
         "path": "governance/reviews/issue-242-2026-12-28-system-analyst-implementation.md",
         "identity_mode": "content",
         "sha256": "7cc7324b19ea1b853d0d80ff17f5ad526151ba2d00abc9948b7616f5a2e7d3e2"
@@ -3730,6 +3780,11 @@
         "sha256": "b35ee334c5e17d73d2c9c87ddb60f36b64830a036278216393ecf3f1bcb96eb3"
       },
       {
+        "path": "governance/work-records/2026-12-29-issue-236-req1-labelling.toml",
+        "identity_mode": "content",
+        "sha256": "d2bddca149947817931e58d0e229470c5f680ebddd89443efc83dd0739b073a2"
+      },
+      {
         "path": "governance/work-records/README.md",
         "identity_mode": "content",
         "sha256": "23b6a23e11c7ef8791537c19f6d4b1161bf68208a0fdce39ace0e4168d1e3540"
@@ -3782,7 +3837,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "311248cf3b1e1ffe35debbad423df6150265685770a5f00c437aff1797eab880"
+        "sha256": "cc6f556797c884c9c73a5e22339d9bc9f59c324a7adfe19b0b6e269f784a5dae"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -4057,7 +4112,7 @@
       {
         "path": "research/hypotheses/HUM-3/card.md",
         "identity_mode": "content",
-        "sha256": "c7569b50fe593e9eef62a96c8acc7016c65105cfdf5245d1505549a40426a3b0"
+        "sha256": "9bf95684dfbfb7c988b6dccb53a1ff954eab0de1b8880e6e4b2666a6d47fa7dc"
       },
       {
         "path": "research/hypotheses/HUM-3/matrix-mechanism.md",
@@ -4177,12 +4232,12 @@
       {
         "path": "research/hypotheses/REQ-1/matrix-main.md",
         "identity_mode": "content",
-        "sha256": "732d4f39109b6a5a5ba97918508a166ab62c1380dca9c420ec9d9195ae93e749"
+        "sha256": "926ef55666fad3b618b9d782553e5f64cbb0254f95e83394d36555a0a6640084"
       },
       {
         "path": "research/hypotheses/REQ-1/state.toml",
         "identity_mode": "content",
-        "sha256": "278249deea6d16b8062601b717afe8456344f6b9fa0831165c4cb35286c0a5ea"
+        "sha256": "4af75b069e7d47ebffc8d163082e9cc4b05b539320e33000f29aed164ba5a965"
       },
       {
         "path": "research/hypotheses/REQ-1/statement.md",
@@ -4332,7 +4387,7 @@
       {
         "path": "research/hypotheses/nodes/REQ.md",
         "identity_mode": "content",
-        "sha256": "104f7cfb59a1416cf07927a9847b53df89480afcf9433d8bc01d8126d41aa6de"
+        "sha256": "f212326a689f036f7cefdcdf46f0a04f51794bd80c4c506d61abe4ea0998ba86"
       },
       {
         "path": "research/hypotheses/nodes/REV.md",
@@ -4352,7 +4407,7 @@
       {
         "path": "research/hypotheses/register.md",
         "identity_mode": "content",
-        "sha256": "ca98e07327df46bf1c1e03950ffcccdd3c64c192cd14ae14f99df93173b64eeb"
+        "sha256": "291e600c3ac9427e38d67f71995ad840804b2451c2e3b051d86436a927cf0422"
       },
       {
         "path": "research/models.yaml",
@@ -10164,6 +10219,76 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-236-2026-12-29-req1-labelling-copies.txt",
+      "title": "governance/reviews/issue-236-2026-12-29-req1-labelling-copies.txt",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-29-req1-labelling-implementation.md",
+      "title": "Issue #236, step 5: the method tried on REQ-1 — implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-29-req1-labelling-passages.toml",
+      "title": "governance/reviews/issue-236-2026-12-29-req1-labelling-passages.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-29-req1-labelling-reports.md",
+      "title": "Issue #236 (step 5): REQ-1, the two labelling reports and the task text (2026-12-29)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-29-req1-labelling-review-1.md",
+      "title": "Issue #236, REQ-1 labelled again: independent review 1",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-29-req1-labelling-review-2.md",
+      "title": "Issue #236, REQ-1 labelled again: independent review 2",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-29-req1-labelling-review-3.md",
+      "title": "Issue #236, REQ-1 labelled again: independent review 3",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-29-req1-labelling-review-4.md",
+      "title": "Issue #236, REQ-1 labelled again: independent review 4",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-29-req1-labelling.md",
+      "title": "Issue #236 (step 5): the method tried on REQ-1, every row labelled again under the current rules (2026-12-29)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-29-req1-strength-rating.md",
+      "title": "Issue #236 (step 5): blind strength rating of one REQ-1 row (2026-12-29)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-242-2026-12-28-system-analyst-implementation.md",
       "title": "Issue #242, Phase A: the `system-analyst` role — implementation record",
       "instructions": [
@@ -11461,6 +11586,13 @@
     {
       "path": "governance/work-records/2026-12-28-issue-246-review-preparer.toml",
       "title": "governance/work-records/2026-12-28-issue-246-review-preparer.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-29-issue-236-req1-labelling.toml",
+      "title": "governance/work-records/2026-12-29-issue-236-req1-labelling.toml",
       "instructions": [
         "AGENTS.md"
       ]
