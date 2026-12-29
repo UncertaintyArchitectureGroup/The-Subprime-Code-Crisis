@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "7c914eb910db5e0f733776112b189fafd2e0538d5dd1b2d73a726ac1ec23bad9",
+    "digest": "5162bc05505a820016990bd4664a5913b0b4083da5a599b7f9535f2af60d5f76",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -2830,6 +2830,11 @@
         "sha256": "39a963c0d66322ffe167d111986fff363f9a17190debe227af0083f28a082041"
       },
       {
+        "path": "governance/reviews/issue-236-2026-12-29-req1-labelling-review-3.md",
+        "identity_mode": "content",
+        "sha256": "978622e1f5ce8ccf4520d35a06c4209a5292925d9bc20c8015f7d12c15bfca14"
+      },
+      {
         "path": "governance/reviews/issue-236-2026-12-29-req1-labelling.md",
         "identity_mode": "content",
         "sha256": "9315f75f5927ad48232b0ffb3646215530bf0faf122603255009acce841dd420"
@@ -3772,7 +3777,7 @@
       {
         "path": "governance/work-records/2026-12-29-issue-236-req1-labelling.toml",
         "identity_mode": "content",
-        "sha256": "dfb101cd5b3d1cac68e5e039dd91b8357a2f1aba8012a3aaf94c777d28c89931"
+        "sha256": "d2bddca149947817931e58d0e229470c5f680ebddd89443efc83dd0739b073a2"
       },
       {
         "path": "governance/work-records/README.md",
@@ -10246,6 +10251,13 @@
     {
       "path": "governance/reviews/issue-236-2026-12-29-req1-labelling-review-2.md",
       "title": "Issue #236, REQ-1 labelled again: independent review 2",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-29-req1-labelling-review-3.md",
+      "title": "Issue #236, REQ-1 labelled again: independent review 3",
       "instructions": [
         "AGENTS.md"
       ]
