@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "ff57eae605571a9ec96c667abd93b6fcd7ffc94b14589f143f13a50c125155d7",
+    "digest": "3ec7bd26c796a013fb1785f35e16b2b13f9d9833a5ceb15ec22cd4d21f86c326",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -1542,7 +1542,7 @@
       {
         "path": "governance/reviews/issue-147-2026-12-16-c2-preregistration.md",
         "identity_mode": "content",
-        "sha256": "426820126045625d5c3e2fee9a1c1210ea6635984da853809e7a4840903b5da0"
+        "sha256": "8e194013f1a602aa8efbe4cdcb62a9abfa5d7030b43466457777838bc1432950"
       },
       {
         "path": "governance/reviews/issue-147-2026-12-16-strength-rating.md",
@@ -2798,6 +2798,11 @@
         "path": "governance/reviews/issue-236-2026-12-28-validator-points-review-5.md",
         "identity_mode": "content",
         "sha256": "4fcae4f4eb8acb063e83805cb14dbd882993cf28b47afc9c3f048e22b7cc208a"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-29-req1-labelling-passages.toml",
+        "identity_mode": "content",
+        "sha256": "013e9944060232daccb3e79522fec3f619ca7f2253bf3e21d434853f128b5bc6"
       },
       {
         "path": "governance/reviews/issue-242-2026-12-28-system-analyst-implementation.md",
@@ -10159,6 +10164,13 @@
     {
       "path": "governance/reviews/issue-236-2026-12-28-validator-points-review-5.md",
       "title": "Issue #236, step 7: check of the merge of `main` into the five validator points (after independent review 4)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-29-req1-labelling-passages.toml",
+      "title": "governance/reviews/issue-236-2026-12-29-req1-labelling-passages.toml",
       "instructions": [
         "AGENTS.md"
       ]

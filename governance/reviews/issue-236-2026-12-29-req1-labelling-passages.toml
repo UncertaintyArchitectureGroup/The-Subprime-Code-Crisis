@@ -1,0 +1,158 @@
+version = 1
+
+[[file]]
+path = "evidence/primary/2023-ronanki-chatgpt-requirements-elicitation.md"
+remove_sections = ["Hypothesis cards this source bears on (AC-2)"]
+
+[[file.remove]]
+text = ''', favourable to ChatGPT'''
+
+[[file.remove]]
+text = '''Authors' adverse conclusion'''
+
+[[file.keep]]
+text = '''Atomic, Consistent, Correct'''
+reason = "the authors' own word for the text of the requirements; not a label"
+
+[[file]]
+path = "evidence/primary/2024-krishna-llm-srs-drafting.md"
+remove_sections = ["Hypothesis cards this source bears on (AC-2)"]
+
+[[file.remove]]
+text = '''favourable)'''
+
+[[file.keep]]
+text = '''strong on performance requirements'''
+reason = "how the raters judged the documents; not the strength of a row"
+
+[[file]]
+path = "evidence/primary/2025-hymel-llm-vs-expert-requirements.md"
+remove_sections = ["Hypothesis cards this source bears on (AC-2)"]
+
+[[file.remove]]
+text = '''(favourable to the LLM)'''
+
+[[file]]
+path = "evidence/primary/2025-li-vibe-coding-product-teams.md"
+remove_sections = ["Hypothesis cards this source bears on (AC-2)"]
+
+[[file.remove]]
+text = '''(favourable)'''
+occurrences = 2
+
+[[file.remove]]
+text = '''(favourable; one participant quoted)'''
+
+[[file.remove]]
+text = '''(adverse;'''
+occurrences = 5
+
+[[file.remove]]
+text = '''(favourable to useful'''
+
+[[file.remove]]
+text = '''(adverse)'''
+
+[[file]]
+path = "evidence/primary/2025-pasquale-llm-requirements-specification-consulting.md"
+remove_sections = ["Hypothesis cards this source bears on (AC-2)"]
+
+[[file.remove]]
+text = '''(adverse in part)'''
+
+[[file.remove]]
+text = '''favourable for two models'''
+
+[[file]]
+path = "evidence/primary/2025-ulloa-product-manager-genai-delegation.md"
+remove_sections = ["Hypothesis cards this source bears on (AC-2)"]
+
+[[file.remove]]
+text = '''(favourable)'''
+
+[[file.remove]]
+text = '''(adverse to a net saving)'''
+
+[[file]]
+path = "evidence/primary/2026-agarwal-spec-driven-development-practice.md"
+remove_sections = ["Hypothesis cards this source bears on (AC-2)"]
+
+[[file.remove]]
+text = '''(favourable, qualified)'''
+
+[[file.remove]]
+text = '''(favourable)'''
+
+[[file.remove]]
+text = '''adverse; reported'''
+
+[[file.remove]]
+text = '''(adverse)'''
+occurrences = 2
+
+[[file.remove]]
+text = '''adverse; one example'''
+
+[[file]]
+path = "evidence/primary/2026-broccia-llm-requirements-inspection.md"
+remove_sections = ["Hypothesis cards this source bears on (AC-2)"]
+
+[[file.remove]]
+text = ''', adverse)'''
+
+[[file.remove]]
+text = '''State on 2026-12-28, after every row was labelled again and the remedy
+  part was divided (#236): remedy, AI tools for the receiving role: `Weakens` /
+  `Weak`.'''
+
+[[file]]
+path = "evidence/primary/2026-hill-specification-artifacts-defects.md"
+remove_sections = ["Hypothesis cards this source bears on (AC-2)"]
+
+[[file.remove]]
+text = '''(adverse association)'''
+occurrences = 2
+
+[[file.remove]]
+text = '''adverse within-author'''
+
+[[file.remove]]
+text = '''favourable; not robust'''
+
+[[file.keep]]
+text = '''enriched for strong specification practice'''
+reason = "how the repositories were sampled; not the strength of a row"
+
+[[file.keep]]
+text = '''Overall agreement was moderate'''
+reason = "the author's word for an agreement rate; not the strength of a row"
+
+[[file]]
+path = "evidence/primary/2026-onagh-specification-explicitness.md"
+remove_sections = ["Hypothesis cards this source bears on (AC-2)"]
+
+[[file.remove]]
+text = '''favourable for the fullest template'''
+
+[[file.remove]]
+text = '''adverse in occurrence'''
+
+[[file.remove]]
+text = '''the register enters this source for REQ-2 as `Cannot distinguish`, because the obligations are self-written and not independently grounded, following the independent review of 2026-12-16; the REQ-2 row of this brief records the earlier partial-support reading.'''
+
+[[file]]
+path = "evidence/primary/2026-salgado-neto-ai-supported-requirements-elicitation.md"
+remove_sections = ["Hypothesis cards this source bears on (AC-2)"]
+
+[[file.remove]]
+text = '''favourable to the three AI conditions'''
+
+[[file.remove]]
+text = '''(favourable to'''
+
+[[file]]
+path = "governance/reviews/issue-147-2026-12-16-c2-preregistration.md"
+
+[[file.keep]]
+text = '''*Consistent and Not informative*'''
+reason = "the name of a section of the rules; not a label"
