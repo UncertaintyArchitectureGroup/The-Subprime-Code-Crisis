@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "e3431f1675f5ac2583ebc05c546a190c712871d9d5ad0ed4ec7b05c4687fe857",
+    "digest": "cdc5f0b84aef92b58bcf3c2c50d352f489099d14af2dfd7568f6cf12bfbde4ed",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -182,7 +182,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "b1f76bcea24f8db1d1c7ec2c501dfd4a0c44a8499135ea2c354f7e8f301ac54f"
+        "sha256": "491eb1f0ec91d6430e75a3a7c1e1e3e741df13306b21f83710d6aa5607358225"
       },
       {
         "path": "CITATION.cff",
@@ -862,7 +862,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "3778626f683b23fd0ef24ad3939da268dd8427d8e568d873dc695e9468b28bf8"
+        "sha256": "5549d6b6de3dbe3f543112e0aea5394195646c9e5f4b21d9f2addd93225bf63b"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -1787,7 +1787,7 @@
       {
         "path": "governance/reviews/issue-177-2026-12-17-hum3-preregistration.md",
         "identity_mode": "content",
-        "sha256": "72144a85b5a0dbe6e2d557b5151e953f90d412066cd3374b25f5dd8df60f0749"
+        "sha256": "a109f5cc684c8ee43a6dc6b15897995a5cefef86945055e399df7d36d67d99c3"
       },
       {
         "path": "governance/reviews/issue-177-2026-12-17-hum3-strength-rating.md",
@@ -2802,7 +2802,12 @@
       {
         "path": "governance/reviews/issue-236-2026-12-29-exposure-rules-implementation.md",
         "identity_mode": "content",
-        "sha256": "62eb177ff20c44c368eff2db60d5584d5bde34c23f76a5cec35fd8206a168a2b"
+        "sha256": "a48bbb83bfb129237e9695442596bf444390590cd2c006f2746887dc0265805c"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-29-exposure-rules-review-1.md",
+        "identity_mode": "content",
+        "sha256": "c94d266f78e59a81b7f427c247d3b17d30baa447709ee0860eade8e84d421501"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-29-req1-labelling-copies.txt",
@@ -3787,7 +3792,7 @@
       {
         "path": "governance/work-records/2026-12-29-issue-236-exposure-rules.toml",
         "identity_mode": "content",
-        "sha256": "d5fff2d60b928d1fffba5d1f4c14025c9c917656e02ab1b1c53ee87f3e1042cc"
+        "sha256": "70c13199674fa4a6beffa24adeda6b4f7f966937e3ff05d5e06662047679d47e"
       },
       {
         "path": "governance/work-records/2026-12-29-issue-236-req1-labelling.toml",
@@ -3847,7 +3852,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "000c820e59d14fbf980346ccca45358f1376a0bd9b56ffeca36f2c73bd8f781c"
+        "sha256": "0c84c3a97225e8d5421e26f2f5cac4f0056a7fc078288a8332ec7b149de8d2de"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -4122,7 +4127,7 @@
       {
         "path": "research/hypotheses/HUM-3/card.md",
         "identity_mode": "content",
-        "sha256": "60da2019846e8afc1fe26a7d3e5b5d6cb92ba8ef41a60041d299721992fd6997"
+        "sha256": "3076c0683bb3c6408887f8694dbdaed432a6e6592826be619f216e7229cfb97d"
       },
       {
         "path": "research/hypotheses/HUM-3/matrix-mechanism.md",
@@ -4397,7 +4402,7 @@
       {
         "path": "research/hypotheses/nodes/REQ.md",
         "identity_mode": "content",
-        "sha256": "40ba11c6805554c41b522da43075eaf45d0ea2f537ba9fabcc432aa653e055aa"
+        "sha256": "6d2deeacb92cd42c0afe7286c8c14ec7251bd4fe4ff94a72f559402366a54e90"
       },
       {
         "path": "research/hypotheses/nodes/REV.md",
@@ -10231,6 +10236,13 @@
     {
       "path": "governance/reviews/issue-236-2026-12-29-exposure-rules-implementation.md",
       "title": "Issue #236: two rules on the exposure and a duty on subgroups — implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-29-exposure-rules-review-1.md",
+      "title": "Issue #236, rules on the exposure: independent review 1",
       "instructions": [
         "AGENTS.md"
       ]

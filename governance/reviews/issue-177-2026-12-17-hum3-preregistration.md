@@ -151,4 +151,4 @@ The measurement rivals of *Occurrence parts* do not apply to the parts of this r
 - **Remedy, AI tools for the receiving role.** 1. an AI tool for the receiving role. As the rules say, an evaluation of its output on a named neighbour measures it. Use that the source does not separate from the use by another role does not.
 - **Remedy, AI-written prose that cannot be checked against the artifact**, and **remedy, AI-written representation that can be checked.** 1. the AI-written summary, explanation or comment that the part names.
 
-*The comparison* in 3.2 of the entry of 2026-12-28 stays in force, as the rule *The conditions compared* says. The remedy parts without a source get their lists with their other fields, before the first source for one of them is labelled (3.5).
+*The comparison* in 3.2 of the entry of 2026-12-28 stays in force, as the rule *The conditions compared* says. The three remedy parts that have no fields of their own yet (smaller batches, automated tests or checks before handoff, verification returned to the author) get their lists with their other fields, before the first source for one of them is labelled (3.5).

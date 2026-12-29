@@ -133,15 +133,18 @@ names requirements left implicit in prompts, which is the condition of this
 experiment without a specification; the pre-registration record's population
 does not, and the labels follow the record.
 
-*What this reading rests on.* The exposure has two parts, a quick draft and
-assumptions in it that are found to be unresolved. Both labellers asked for both
-parts, and the rules do not say that they must. If a draft made with AI were
-enough, P-2025-15 and P-2023-04 would weaken REQ-1, P-2026-22 would weaken it or
-be mixed, and P-2024-04 would be mixed. All four rows are `Weak` today; if a new
+*What this reading rests on.* The labellers read the exposure as two parts, a
+quick draft and assumptions in it that are found to be unresolved. Both asked for
+both parts, and the rules of that labelling did not say that they had to. If a
+draft made with AI had been enough, P-2025-15 and P-2023-04 would have weakened
+REQ-1, P-2026-22 would have weakened it or been mixed, and P-2024-04 would have
+been mixed. All four rows are `Weak` today; if a new
 rating left them so, REQ-1 would be `Open` on that reading too. The question
 was put to the maintainer in the labelling record. On the same day the maintainer
-approved that a source must measure every element of the exposure, and which
-elements those are ([record](../../governance/reviews/issue-236-2026-12-29-exposure-rules-implementation.md)).
+approved that a source must measure every needed element of the exposure, and that
+REQ-1 needs three: requirements drafted quickly with AI assistance, intent or
+domain assumptions left unresolved, and the mistaken assumptions identified
+independently before downstream failures are scored ([record](../../governance/reviews/issue-236-2026-12-29-exposure-rules-implementation.md)).
 
 *Results that go against the prediction in rows without the exposure.* The rules
 ask the card to list them. In P-2025-15 idea owners rated a GPT-4 draft as better

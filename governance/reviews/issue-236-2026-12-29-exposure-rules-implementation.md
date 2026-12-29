@@ -13,11 +13,11 @@ Author: `claude-opus-5-6` (session of #236, `hypothesis-steward` role). Date: 20
 
 - Current position: version 3 of the rules with the fixes of #245 and #251. They ask whether a source measures the registered exposure, and do not say what holds when it measures a part of it, or when the conditions compared do not differ in it.
 - Triggering evidence: the labelling of HUM-3 and the trial on REQ-1. The same two models asked for one part of the exposure in the mechanism of HUM-3 and for both in REQ-1. P-2026-35 counts as consistent with the premise of HUM-3 although both of its periods have the exposure.
-- Classification of the signal: workflow ambiguity. No flow, gate, state or transition is added or removed.
-- Exact change: the texts below, in one file, `governance/hypothesis-evaluation.md`, and the lists as dated entries in two pre-registration records.
+- Classification of the signal: workflow ambiguity. No flow, gate, state or transition is added or removed. The proposal as posted did not name this classification; it is given here.
+- Exact change: the texts of the proposal, summarised below, in one file, `governance/hypothesis-evaluation.md`, and the lists as dated entries in two pre-registration records.
 - Alternatives, from the proposal: one element is enough; all elements for a favourable result and one for a contrary one; the registered comparator itself in place of conditions that differ in the exposure; no change.
 - What it costs, as the request said: results against a hypothesis are set aside as well as those for it. In REQ-1, P-2025-15, P-2023-04 and P-2026-22 do not count against it, and no registered source can weaken the mechanism of HUM-3.
-- Duties that change: a dated and approved entry with the elements of the exposure before a matrix is labelled; the request for that approval shows by Source ID which rows the nearest other reading would treat differently; the card names the missing element of a `no-exposure` row whose source measures some of them, and the gap map names it as the observation to look for; the card gives the number of subgroups examined where a row rests on one.
+- Duties that change: a dated and approved entry with the elements of the exposure before a matrix is labelled; the request for that approval shows by Source ID which rows the nearest other reading would treat differently; the card names the missing element of a `no-exposure` row whose source measures some of them, and the gap map names it as the observation to look for; where the direction or the code of a row rests on a subgroup result, the card gives the number of subgroups examined and whether the source corrected for it, or says that the brief does not record this.
 - Reversibility: the texts can be changed by a later approved change; the matrices labelled under them are then labelled again, unless the maintainer agrees that no label can change.
 - `AGENTS.md`: not changed. No sentence there states any of the three.
 
@@ -28,7 +28,7 @@ All in *Consistent and Not informative*.
 | Text | Place | Before | Now |
 | --- | --- | --- | --- |
 | *An exposure with several elements* | New item after *One reading for every row* | No rule for a source that measures a part of the exposure | The record lists the elements before the labelling and says where one of several is enough; a source measures the exposure when it measures every element that is needed, whatever its result |
-| *The conditions compared* | New item after it | Neither `Consistent` nor a contrary result asked that the conditions differ in the exposure | A difference between two conditions gives a direction only where they differ in the exposure, by the source's own measure of it. A result read against a threshold, a reference on the same items or a level that the source requires needs the exposure only in what is evaluated. An approved entry of the record may say how another difference is read |
+| *The conditions compared* | New item after it | Neither `Consistent` nor a contrary result asked that the conditions differ in the exposure | A difference between two conditions gives a direction only where they differ in the exposure, by the source's own measure of it. A result read against a threshold, a reference on the same items or a level that the source requires needs the exposure only in what is evaluated. An approved entry of the record may say how such a difference is read; the comparison rule of 3.2 of the HUM-3 entry of 2026-12-28 stays in force |
 | *Nulls and results against the prediction*, one sentence | In place | A contrary result needed the exposure "in at least one of the conditions compared" | It needs the exposure and, for a difference between conditions, that they differ in it |
 | *Mixed, pooled and two-part results*, last sentence | Added | One detected subgroup result could decide a row, with nothing said about how many were examined | The card gives the number and whether the source corrected for it, or says that the brief does not record this |
 
@@ -39,7 +39,7 @@ The table is a summary; the playbook has the approved words. A script took the t
 - [HUM-3](issue-177-2026-12-17-hum3-preregistration.md), entry of 2026-12-29: the premise, the mechanism, AI tools, and the two parts on AI-written explanations.
 - [REQ-1](issue-147-2026-12-16-c2-preregistration.md), entry of 2026-12-29.
 - The record of the occurrence part has no entry, because neither rule applies to an occurrence matrix.
-- The other cards get their lists before their first row is labelled, each with its own request.
+- The other cards get their lists before their first row is labelled.
 
 ## Other files
 
@@ -50,7 +50,7 @@ The table is a summary; the playbook has the approved words. A script took the t
 
 ## What it does to the labels
 
-- **Labelled again, in the next change:** the premise, the mechanism and both remedy matrices of HUM-3 (49 rows), and P-2025-16 in REQ-1. Until then they keep their labels, and their cards and gap maps need not yet meet the new duties (*After a rule change*). The proposal expects P-2026-12 in the mechanism and P-2026-35 in the premise to lose `Consistent`; that is not tested.
+- **Labelled again, in the next change:** the premise, the mechanism and both remedy matrices of HUM-3 (49 rows), and P-2025-16 in REQ-1. Until then they keep their labels, and their cards and pre-registration records need not yet meet what the change asks of them (*After a rule change*). The duty of the gap map to name the missing element is met in the same change that labels them. The proposal expects P-2026-12 in the mechanism and P-2026-35 in the premise to lose `Consistent`; that is not tested.
 - **Not labelled again:** the occurrence matrix of HUM-3 and the other ten rows of REQ-1, for which the maintainer agreed that no label can change. The duty of the card to name the missing element of their rows is met in the change that labels P-2025-16 again, because it is one card.
 
 ## Who wrote and read the texts
@@ -61,13 +61,27 @@ The table is a summary; the playbook has the approved words. A script took the t
 
 - **How ratings on several criteria are combined** into one direction. P-2025-16 depends on it.
 - **Whether a participant's own "faster than before" is a comparison.** It decides the code, and not the direction, of P-2026-20, P-2025-18 and P-2025-17.
-- **The template and the skill for a pre-registration record** do not have a line for the elements, and the playbook's list of what the validator cannot check does not name the new duties. The approval named the playbook and the lists. The playbook governs; the lines are for the next change that touches these files, with those carried from #251.
+- **The template and the skill for a pre-registration record** do not have a line for the elements, and the playbook's list of what the validator cannot check does not name the new duties. The approval named the playbook and the lists. The playbook governs; the lines are for the next change that touches these files, with those carried from #251. `research/workflow.yaml` lists the fields of the record without the elements too.
+- **Two points of the wording, from review 1.** The replaced sentence in *Nulls and results against the prediction* does not repeat the exception for an approved entry of the record; the exception stands in *The conditions compared*, which says that *The comparison* stays in force, and P-2026-39 is read by it. And for an exposure of two elements that pull in opposite ways, as volume and checking time do, "more of it" does not say which condition has more where both rise. No registered source measures checking time, so no label depends on it today.
+- **The playbook does not say when the gap map has to meet a changed rule**; *After a rule change* names the card and the pre-registration record.
 - **Whether the rules reduce disagreement between labellers** is not tested. The next labelling of HUM-3 is their first use.
 
 ## Independent review
 
-An `independent-reviewer` session on `claude-sonnet-5-6`, which did not write this change, reads it. The work record gives the outcome.
+[Review 1](issue-236-2026-12-29-exposure-rules-review-1.md) (2026-12-29, head `1e01ed0`, an `independent-reviewer` session on `claude-sonnet-5-6`): `Corrections required`. By the reviewer's own script the playbook holds the approved texts exactly, and the lists match the approved table. It has five material findings on how the records and summaries describe the change, and seven smaller points.
+
+| Finding | What was done | Difference from the reviewer's words |
+| --- | --- | --- |
+| M1: a false sentence on the remedy parts without a source | Replaced | None |
+| M2: the Requirements node still called the question open | Both passages replaced | None |
+| M3: summaries of *The conditions compared* without its conditions | Replaced in all three places | None |
+| M4: summaries of the duty on subgroups without its second half | Replaced in all four places | None |
+| M5: a deferral for gap maps that the rule does not give | Replaced | None |
+| N1 to N7 | Applied in each place named | None |
+| Matters 2 to 5 for the maintainer | Named under *What is not settled* | The author's words |
+
+The corrections go to a new session on the same model, which is not the author's; most of the corrected words are ones that review 1 proposed. The work record gives the outcome.
 
 ## Next
 
-After the merge: the four HUM-3 matrices and P-2025-16 labelled again by two models from copies made by script, with strength ratings where E6 asks for them. Then #236, step 6, with COD-1 proposed first.
+After the merge: the four HUM-3 matrices and P-2025-16 labelled again by two models from copies made by script, with strength ratings where E6 asks for them. The sentence "Both labellers of 2026-12-29 read P-2025-16 so." of the REQ-1 entry goes on the list of passages removed from the labellers' copies. Then #236, step 6, with COD-1 proposed first.
