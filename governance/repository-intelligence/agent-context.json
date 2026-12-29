@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "473c85ae0d006d69eec399867534f512ce144d7aaf4db57b39dd1f8adcbf7f1f",
+    "digest": "1195640a952223b9e8a9bc144451570e95b72c87b25b6ef35775967f09dbdc83",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -2802,7 +2802,7 @@
       {
         "path": "governance/reviews/issue-236-2026-12-29-exposure-rules-implementation.md",
         "identity_mode": "content",
-        "sha256": "7ce79af36331abad3a8744012e21ab3636899eb3c10005fa8bf4eb44a58485db"
+        "sha256": "fc00ab5ca11a3f9e12a1af171bef3fe8c39556bc9425a2e54f418842df978c18"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-29-exposure-rules-review-1.md",

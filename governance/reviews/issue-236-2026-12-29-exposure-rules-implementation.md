@@ -91,7 +91,9 @@ Most of the corrected words are ones that review 1 proposed.
 | N1 to N5 | Applied in each place named, all in this record | None |
 | Not named by the review: `primary_flow` of the work record gave the comparison rule without its exception and without the matrices it leaves out | Both added | The author's words |
 
-This is the second `Corrections required`, so the maintainer decides how to go on (`governance/independent-review.md`, round limit). The author's and the reviewer's position is the same: correct, and have only the corrected lines read again.
+This is the second `Corrections required`, so the maintainer decided how to go on (`governance/independent-review.md`, round limit). The author's and the reviewer's position was the same: correct, and have only the corrected lines read again.
+
+**Decision of the maintainer** (2026-12-29, 20:53 UTC, on a card in the project). The question was whether to allow one more reading of the descriptions this time or from now on too. The options were: this time (another model reads what was corrected, then the merge is requested); from now on too (the same now, and later a third reading of descriptions without asking, once the maintainer has approved an exact text for that); and no further reading. The choice was "Цього разу" (this time). It is no standing permission, and no acceptance of the change. The corrections go to a new session on `claude-sonnet-5-6`, the model of both reviews, which proposed most of the corrected words. The work record gives the outcome.
 
 ## Next
 
