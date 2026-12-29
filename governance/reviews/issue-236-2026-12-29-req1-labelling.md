@@ -46,7 +46,7 @@ The record names the exposure as "fast drafting that leaves intent or domain ass
 
 The card said the substance of this on 2026-12-16: "the participants wrote the specifications themselves, in templates the authors supplied, so that contrast neither meets nor tests" the falsifier. It kept the `Supports` row for "that one link only", from unresolved assumptions to unnoticed failure. The rules of that day did not ask of a row whether its source measures the exposure. The present rules do, and the answer comes before the direction.
 
-If the exposure were taken as met, the row would still not be `Supports`. Labeller A names `Consistent` as the alternative, and labeller B `Not informative` (`null-imprecise` or `mixed-results`). Both say that the favourable contrast is not a detection, because the adjusted analysis does not survive the paper's own correction.
+If the exposure were taken as met, the row would still not be `Supports`. Labeller A names `Consistent` as the alternative, and labeller B `Not informative` (`null-imprecise` or `mixed-results`). Both say that the favourable contrast is not a detection, because the adjusted analysis does not survive the paper's own correction. The independent reviewer reads the rules as labeller B does.
 
 ## How it was run
 
@@ -59,11 +59,12 @@ If the exposure were taken as met, the row would still not be `Supports`. Labell
 
 1. **Full agreement on one label shows little.** The rules could be applied to a matrix that was not used to write them, and both labellers reached the same end for each row by much the same steps. But no row called for a choice between directions, so the trial does not show that the rules tell a supporting row from a contrary one. Both models are of the Claude family; this is not a model-diversity check.
 2. **What the labellers could see.** Neither saw a direction, code or strength of a REQ-1 row. Section 5 of each report lists the places that come near. Among them: the entry of 2026-12-29 in the record says "The labelling record says for which rows this mattered" and so hints that a rival without an ID mattered for some row; the record expects "straw in the wind from a controlled task"; interpretation sections of briefs say what a study cannot show.
-3. **What the removal cost.** The removed sections of the briefs, *Hypothesis cards this source bears on*, held two readings of the exposure by the author of the briefs that differ from both labellers'. For P-2024-04: "Shows the exposure (drafts 7–47× faster than self-reported human writing)". For P-2025-15: "Establishes the exposure side only". The labellers did not know them. They bear on the first finding below.
+3. **What the removal cost.** The removed sections of the briefs, *Hypothesis cards this source bears on*, held three readings of the exposure by the author of the briefs that differ from both labellers'. For P-2024-04: "Shows the exposure (drafts 7–47× faster than self-reported human writing)". For P-2025-15: "Establishes the exposure side only". For P-2025-17: "The exposure exists in this setting". The labellers did not know them. They bear on the first finding below; the P-2025-17 row is `no-measure`, a code that comes before `no-exposure`. One source fact also went with those sections: the median of prior commits in P-2026-21 (§6.1).
 4. **The labelling models had a part in the material.** Labeller B's model wrote the entry of 2026-12-29 in the record and the present wording of the rules, and it is the calling session's model. Labeller A's model reviewed several of these texts in other sessions.
 5. **One labeller looked outside its directory.** Labeller B's first command listed the file names of the calling session's working folder. It opened only its task. The names show no label.
 6. **The labels rest on briefs.** No original was opened.
 7. **The record is retrospective**, as the matrix says on its pre-registration line.
+8. **The row was looked at when the rules were written.** Draft 4 of version 3, section 1, discussed the REQ-1 row and expected it to fall; the labellers were not given that. So "a matrix that was not used to write the rules" holds only in part.
 
 ## What was found about the method
 
@@ -75,8 +76,9 @@ These are findings and not changes. No rule or field was changed after the label
 4. **Rivals without an ID.** Four of five have none and no stated prediction. No row was `Consistent`, so it had no effect here; the validator accepts only `neighbour` or an ID that has a card as a blocking reason, so a later row could not name them.
 5. **The registered comparator is in no definition**, as in finding 4 of the HUM-3 record. It bears on P-2025-15 (a freelancer without access to the client) and P-2023-04 (spoken answers).
 6. **An unnamed proxy of the direct outcome.** Hidden tests (P-2026-19) and defects traced to earlier changes (P-2026-21) are neither the outcome as registered nor a named neighbour. Both labellers took them as proxies of the outcome; the rules do not say whether they may.
-7. **Smaller gaps.** Whether a test of three groups and an adjusted comparison of two of them are analyses of one contrast; whether an interviewee's own "less rework than before" is a comparison; whether rating criteria count as subgroups.
+7. **Smaller gaps.** Whether a test of three groups and an adjusted comparison of two of them are analyses of one contrast; whether an interviewee's own "less rework than before" is a comparison; whether rating criteria count as subgroups; what "assisted" means in the record's falsifier, "clearer assisted specifications".
 8. **A verdict under the earlier rules could rest on a row that does not measure the hypothesis's own exposure.** REQ-1 was the only card of C2 with a `Supports` row. COD-1, the review-process component of REV-1 and TST-2 have such rows too, labelled under the earlier rules. Whether they keep them is open until their matrices are labelled again.
+9. **The card is wider than its record.** The *Context* line of the card also names requirements "left implicit in prompts", which is the condition of P-2026-19 without a specification. The population and the exposure of the record do not name it, and the labels follow the record. On the wider reading the row would still not be `Supports`, for the reason given above.
 
 ## Question for the maintainer
 
@@ -87,7 +89,7 @@ It joins the five questions of the HUM-3 record, and like them it is best settle
 | Answer | What it does to REQ-1 | What it does to HUM-3 |
 | --- | --- | --- |
 | All parts, for every row | The labels stand | No row of the mechanism has the exposure, and P-2026-12 there is no longer `Consistent` |
-| One part is enough, for every row | P-2025-15 and P-2023-04 turn against REQ-1, and P-2026-22 turns against it or becomes mixed | The labels of the mechanism stand |
+| One part is enough, for every row | P-2025-15 and P-2023-04 turn against REQ-1, P-2026-22 turns against it or becomes mixed, P-2024-04 becomes mixed, and, if unresolved assumptions alone count, P-2026-19 becomes `null-imprecise` or `mixed-results` | The labels of the mechanism stand |
 | All parts for a favourable result, one part for a contrary one | As in the line above | P-2026-12 in the mechanism is no longer `Consistent` |
 | The pre-registration record names the part that decides | Decided for each hypothesis; for the present cards that is done with the results known | The same |
 

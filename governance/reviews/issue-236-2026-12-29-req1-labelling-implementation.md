@@ -4,7 +4,7 @@ Author: `claude-opus-5-6` (session of #236, `hypothesis-steward` role). Date: 20
 
 ## Approval
 
-- Step 5 of [#236](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236) asks for this trial: "A trial on REQ-1, a matrix that was not used to write the rules, before any other matrix is labelled; its record goes to the maintainer." The maintainer set the order of the steps on 2026-12-28.
+- Step 5 of [#236](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236) asks for this trial: "A trial on REQ-1, a matrix that was not used to write the rules, before any other matrix is labelled; its record goes to the maintainer." It comes from [draft 4, part 2, section 7](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236#issuecomment-8116896396), which the maintainer approved on 2026-12-27; #143 places it in the order of work of 2026-12-28. #236 itself calls the order of its steps 3 to 6 the author's proposal. Draft 4 said that the verdict would "most likely fall from `Provisional support` to `Open`".
 - No new approval is used, and no rule text is changed.
 
 ## What changed
@@ -14,7 +14,7 @@ Author: `claude-opus-5-6` (session of #236, `hypothesis-steward` role). Date: 20
 | `research/hypotheses/REQ-1/matrix-main.md` | New labels with the column *Reason*, the assessment `Open` / `Not assessed`, the coherence line |
 | `research/hypotheses/REQ-1/state.toml` | `next_action` |
 | `research/hypotheses/nodes/REQ.md` | A dated section on this labelling, a pointer to it at the assessment of 2026-12-16, the test type, the paragraph on missing measures, the verdict by function and the sentence above the detection metrics |
-| `research/hypotheses/register.md` | The support cell of the link Requirements → Code, the list of what may be stale in the system model, the C2 summary of findings, the C2 gap map and the paragraph under it |
+| `research/hypotheses/register.md` | The support cell of the link Requirements → Code, the list of what may be stale in the system model, the C2 summary of findings, the C2 gap map and the paragraph under it. The summary row of REQ-1 no longer says "or implicit" |
 | `research/hypotheses/HUM-3/card.md` | One sentence of *Next* |
 | `report/appendices/mechanism-hypotheses.md` | Built from the files above |
 | Eleven briefs under `evidence/primary/` | A dated sentence with the label of the source's REQ-1 row; in the brief of P-2026-19 also a note that its row for REQ-1 records the earlier reading |
@@ -38,7 +38,24 @@ Author: `claude-opus-5-6` (session of #236, `hypothesis-steward` role). Date: 20
 
 ## Independent review
 
-The change goes to an `independent-reviewer` session on a model that did not write it. Its report is filed beside this record, and the work record gives the outcome.
+[Review 1](issue-236-2026-12-29-req1-labelling-review-1.md) (2026-12-29, head `125244d`) was done by an `independent-reviewer` session on `claude-sonnet-5-6`, which did not write this change; other sessions of that model were labeller A and rater A. Outcome: `Corrections required`, with three material findings in texts. It confirmed the labels, the strength, the coherence line and the verdict, and its own reading of six rows, given before it saw the matrix, agrees with the matrix on all six. It opened the originals of these six.
+
+| Finding | What was done | Difference from the reviewer's words |
+| --- | --- | --- |
+| M1: the changelog said that the gap map says `Open` | Replaced | None |
+| M2: no agreement rate in the rating record | Added | None |
+| M3: three readings of the exposure went with the removed sections, not two | Replaced | None |
+| N1: who approved the trial, and when | Replaced here, in the work record and in the pull request | "comes from draft 4 (part 2, section 7)" for "is in draft 4, section 7". The expectation of draft 4 is quoted here too |
+| N2: two rows missing in the table under the question | Added | None |
+| N3: GPT-3.5 in the mixed row | Added | None |
+| N4: the *Context* of the card is wider than the record | Added to the card and here, and as finding 9 in the labelling record | The card also says that this is the experiment's condition without a specification |
+| N5: an association against the prediction in P-2026-19, and the absence of spec-driven output in P-2026-21 | Added | The interval and the authors' reading as a sign of task complexity are left out, because the brief does not record them; the card gives the brief's words, "associative rather than causal", in their place |
+| N6: the row was discussed when the rules were written | Added as limit 8 | One sentence added on what follows |
+| N7: one source fact went with the removed sections | Added | None |
+
+From the reviewer's matters for the maintainer, the undefined "assisted" in the falsifier is now among the smaller gaps in the labelling record, and the record says that the reviewer reads the alternative label of P-2026-19 as labeller B does.
+
+The corrections are read by a new session before the change is shown for merge. The work record gives the outcome.
 
 ## Next
 

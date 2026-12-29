@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "5e43c12bad7c13476302d129e0b2539ffe81eaf0d6a33d2262e2e2979fd9a1af",
+    "digest": "20b1979a53002ba3835f46fa6ef4c148ce29f637371e0409e4fd4f574e45d85f",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -182,7 +182,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "769579a93e652a29e8487c468e7b7c9d9ef2c62b37a61130b6eb6c70975a8d4a"
+        "sha256": "795609be0cbe8898688508ac7f4faaebd236b90c8100b5f0b0aefd40b45b57b0"
       },
       {
         "path": "CITATION.cff",
@@ -2807,7 +2807,7 @@
       {
         "path": "governance/reviews/issue-236-2026-12-29-req1-labelling-implementation.md",
         "identity_mode": "content",
-        "sha256": "e161a2cf1c49c4fd063f8130b302730a75f4bcdea316838930aa9b02c66406b8"
+        "sha256": "fd687f06e91cb697cbf1069ba22b5a807f776ea224148ab1d5fae07cf210351f"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-29-req1-labelling-passages.toml",
@@ -2820,14 +2820,19 @@
         "sha256": "ca8956b01c2e42c7aafbcac48373bfb98150327591a90522620bc63281a398ba"
       },
       {
+        "path": "governance/reviews/issue-236-2026-12-29-req1-labelling-review-1.md",
+        "identity_mode": "content",
+        "sha256": "289b9ee26267334349d580becfa93aec33ab3b47ec9925ff84c885e8f02083c9"
+      },
+      {
         "path": "governance/reviews/issue-236-2026-12-29-req1-labelling.md",
         "identity_mode": "content",
-        "sha256": "192bb024935c2a9321dfaf412f3e7bc4588af7f252085ea7a513270ee35c8ec4"
+        "sha256": "7eee19c8691cd41ab35502b7922f7d49c3a74d9f9b4f30621c42d8fe0835094d"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-29-req1-strength-rating.md",
         "identity_mode": "content",
-        "sha256": "764aae88498300d1e33eb5f8c3f8bc3de49816e0443d9fbbbb416fe42660195c"
+        "sha256": "5c82fad2d3a741d5c5b68f477468c30bb2310173e5f8700d16391a889ff68df3"
       },
       {
         "path": "governance/reviews/issue-242-2026-12-28-system-analyst-implementation.md",
@@ -3762,7 +3767,7 @@
       {
         "path": "governance/work-records/2026-12-29-issue-236-req1-labelling.toml",
         "identity_mode": "content",
-        "sha256": "709d72afde755e88c57c9391352b76cfe8790783cc266b1a2e3d7b5c4728b102"
+        "sha256": "16a975bb1c25b67dba6047f93a2dfd27f80dda4d3de2a1074cecebacbdfc6036"
       },
       {
         "path": "governance/work-records/README.md",
@@ -3817,7 +3822,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "ae50b8c198d14817f2ce209c3a5cc2af8ce1658a7dd8857dbaa0c9d5f5780362"
+        "sha256": "cc6f556797c884c9c73a5e22339d9bc9f59c324a7adfe19b0b6e269f784a5dae"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -4367,7 +4372,7 @@
       {
         "path": "research/hypotheses/nodes/REQ.md",
         "identity_mode": "content",
-        "sha256": "f57d14e48175b88f180b70e16ac4065fde00f36a7646f3e6dadee7c8716ea1c3"
+        "sha256": "f212326a689f036f7cefdcdf46f0a04f51794bd80c4c506d61abe4ea0998ba86"
       },
       {
         "path": "research/hypotheses/nodes/REV.md",
@@ -10222,6 +10227,13 @@
     {
       "path": "governance/reviews/issue-236-2026-12-29-req1-labelling-reports.md",
       "title": "Issue #236 (step 5): REQ-1, the two labelling reports and the task text (2026-12-29)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-29-req1-labelling-review-1.md",
+      "title": "Issue #236, REQ-1 labelled again: independent review 1",
       "instructions": [
         "AGENTS.md"
       ]

@@ -128,7 +128,10 @@ as the exposure, the row would still not support REQ-1: labeller A names
 the test. Where tested analyses of one contrast disagree, the present rules count
 a favourable result only if all of them detect it, and the adjusted contrast
 does not survive the paper's own correction (Holm-adjusted p = 0.205). What the
-experiment observed stands as described above.
+experiment observed stands as described above. The card's *Context* below also
+names requirements left implicit in prompts, which is the condition of this
+experiment without a specification; the pre-registration record's population
+does not, and the labels follow the record.
 
 *What this reading rests on.* The exposure has two parts, a quick draft and
 assumptions in it that are found to be unresolved. Both labellers asked for both
@@ -152,15 +155,19 @@ detected no difference in either. In the first three a model drafts, and no one
 identifies what the draft leaves unresolved; in P-2023-04 the questions concerned
 no particular system, so there was no intent to miss. In P-2026-21 a
 specification is almost always a reference to an issue or ticket, and drafting
-with AI is not measured. The ratings of P-2024-04, also without the exposure,
-point both ways.
+with AI is not measured; the source found no output of a spec-driven tool in its
+sample (§6.3). P-2026-19 also reports an association against the prediction:
+acceptance criteria in a specification went with lower odds of passing the hidden
+tests (odds ratio 0.37), which its authors read as associative and not causal. The ratings of
+P-2024-04, also without the exposure, point both ways.
 
 *Mixed results in the one row with the exposure.* P-2025-16 compares models'
 user stories with those of analysts for one feature, without a test. More of the
 models' stories were rejected on a semantic criterion (23.08%, 20% and 28.57%
 against 15.79%), which is the predicted direction for the rated quality of a
 draft. Fewer stories of two of the three models had a syntactic defect (10% and
-7.14% against 37%), which is the other direction. GPT-4o's mean ratings were
+7.14% against 37%), which is the other direction; GPT-3.5 had more (53.85%),
+which is the predicted direction. GPT-4o's mean ratings were
 lower than the analysts' on language clarity and higher on the other four
 criteria.
 

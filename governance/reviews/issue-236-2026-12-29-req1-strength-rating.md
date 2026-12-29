@@ -6,6 +6,7 @@ Owning issue: [#236](https://github.com/UncertaintyArchitectureGroup/The-Subprim
 
 - One row was rated, P-2026-19, because its direction changes from `Supports` to `Not informative`. For the other ten rows the change is from `Cannot distinguish` to `Not informative` alone, for which E6 asks no rating; they keep `Weak`, from the ratings of 2026-12-16.
 - Rater A (`claude-sonnet-5-6`) and rater B (`claude-opus-5-6`) both gave **`Weak`**. The row had `Weak` before, by a resolution of the independent review of 2026-12-16 between `Moderate` and `Weak`.
+- Agreement: 1 of 1 row (100%) by `python3 tools/rating_compare.py`, cluster C2; Cohen's kappa is undefined for one row. There is no disagreement to resolve.
 - Both count one major concern (measurement validity) and both say that the value turns on fit: with direct fit the row would be `Moderate`. Both read the fit as indirect, because the population of the pre-registration record is changes "whose requirements or specifications are drafted quickly with AI assistance" and the brief does not say that a specification was drafted with AI.
 - The value does not bear on the verdict: a `Not informative` row counts for nothing in it.
 
