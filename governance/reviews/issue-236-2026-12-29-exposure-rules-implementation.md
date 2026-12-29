@@ -51,7 +51,7 @@ The table is a summary; the playbook has the approved words. A script took the t
 ## What it does to the labels
 
 - **Labelled again, in the next change:** the premise, the mechanism and both remedy matrices of HUM-3 (49 rows), and P-2025-16 in REQ-1. Until then they keep their labels, and their cards and pre-registration records need not yet meet what the change asks of them (*After a rule change*). The duty of the gap map to name the missing element is met in the same change that labels them. The proposal expects P-2026-12 in the mechanism and P-2026-35 in the premise to lose `Consistent`; that is not tested.
-- **Not labelled again:** the occurrence matrix of HUM-3 and the other ten rows of REQ-1, for which the maintainer agreed that no label can change. The duties of the card and of the gap map for their rows are met in the change that labels P-2025-16 again, because it is one card and one gap-map row.
+- **Not labelled again:** the occurrence matrix of HUM-3 and the other ten rows of REQ-1, for which the maintainer agreed that no label can change. The duties of the card and of the gap map for the ten rows of REQ-1 are met in the change that labels P-2025-16 again, because it is one card and one gap-map row.
 
 ## Who wrote and read the texts
 
@@ -89,11 +89,13 @@ Most of the corrected words are ones that review 1 proposed.
 | --- | --- | --- |
 | M1: three summaries of *The conditions compared* give the permission for a new entry of the record without its limit | Replaced in all three places | None |
 | N1 to N5 | Applied in each place named, all in this record | None |
-| Not named by the review: `primary_flow` of the work record gave the comparison rule without its exception and without the matrices it leaves out | Both added | The author's words |
+| Not named by the review: `primary_flow` of the work record gave the rule on the conditions compared without its exception and without the matrices it leaves out | Both added | The author's words |
 
 This is the second `Corrections required`, so the maintainer decided how to go on (`governance/independent-review.md`, round limit). The author's and the reviewer's position was the same: correct, and have only the corrected lines read again.
 
-**Decision of the maintainer** (2026-12-29, 20:53 UTC, on a card in the project). The question was whether to allow one more reading of the descriptions this time or from now on too. The options were: this time (another model reads what was corrected, then the merge is requested); from now on too (the same now, and later a third reading of descriptions without asking, once the maintainer has approved an exact text for that); and no further reading. The choice was "Цього разу" (this time). It is no standing permission, and no acceptance of the change. The corrections go to a new session on `claude-sonnet-5-6`, the model of both reviews, which proposed most of the corrected words. The work record gives the outcome.
+**Decision of the maintainer** (2026-12-29, 20:53 UTC, on a card in the project). The question was whether to allow one more reading of the descriptions this time or from now on too. The options were: this time (another model reads what was corrected, then the merge is requested); from now on too (the same now, and later a third reading of descriptions without asking, once the maintainer has approved an exact text for that); and no further reading. The choice was "Цього разу" (this time). It is no standing permission, and no acceptance of the change. The corrections go to a new session on `claude-sonnet-5-6`, the model of both reviews, which proposed most of the corrected words. The card did not name stopping. The work record gives the outcome.
+
+[Review 3](issue-236-2026-12-29-exposure-rules-review-3.md) (2026-12-29, head `9706b1c`, a new session on `claude-sonnet-5-6`): `Corrections required`. The points of review 2 are corrected. The material finding, M1, is the phrase that the author had added to `primary_flow` of the work record (last row of the table above). M1, N1 and N2 are applied in the reviewer's words. The next step is again the maintainer's.
 
 ## Next
 
