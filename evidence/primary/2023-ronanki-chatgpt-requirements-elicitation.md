@@ -196,6 +196,9 @@ Vinnova (Swedish innovation agency).
   register is a non-resetting `Current use` path; any earlier sentence in this
   brief that says it has no hypothesis-register use describes the state before
   that date.
+  State on 2026-12-29, after every row of REQ-1 was labelled again (#236,
+  step 5): REQ-1: `Not informative` (`no-exposure`) / `Weak`. The matrices hold
+  the current labels.
 
 ## Repository integration audit
 

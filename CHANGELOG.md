@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-29 — #236 (step 5): REQ-1 labelled again; its verdict goes from `Provisional support` to `Open`
+
+- REQ-1 is the hypothesis that quickly drafted requirements carry unresolved assumptions into code and tests and so raise rework. All eleven rows of its evidence matrix were labelled again under the current rules by two models that did not write them, from copies of the briefs without the earlier labels. This was the trial of the method on a matrix that was not used to write its rules. (`Open` means that the evidence does not settle the claim; a P- number names a registered source.)
+- Both models gave every row the same label, `Not informative`. No row supports REQ-1 and none is against it. The registered sources do not test the hypothesis; this does not say that quickly drafted requirements do no harm.
+- The verdict had rested on one row, P-2026-19, an experiment in which code written without a written specification failed more hidden tests. Its participants wrote the specifications themselves, and its brief does not report that any was drafted with AI. The present rules ask whether a source measures the exposure that the hypothesis names, and the earlier ones did not. What the experiment observed stands. Two raters gave the row the strength `Weak`, as before.
+- The requirements card lists the results that go against the prediction in sources without the exposure. The C2 summary, the gap map and the system model say `Open`, and REQ-1 now has no test from public evidence.
+- The labelling record puts one more question on the method to the maintainer: how many parts of an exposure a source must measure. No rule, source state or finding of a brief changes.
+
 ## 2026-12-28 — #236 (step 4): HUM-3 labelled again, its remedy part divided into six
 
 - HUM-3 is the hypothesis that people take in new content more slowly than AI-assisted work produces it. All 62 rows of its evidence matrices were labelled again under the current rules by two models that did not write them, from copies of the briefs without the earlier labels. The models agreed on the direction of 59 rows. No verdict changes: every part of the card stays `Open`. (`Open` means that the evidence does not settle the claim; `Weak`, below, is the lowest strength a result can have; a P- number names a registered source.)

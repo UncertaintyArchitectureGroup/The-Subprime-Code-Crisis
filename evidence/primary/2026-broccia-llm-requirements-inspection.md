@@ -231,6 +231,9 @@ was found in the text.
   register is a non-resetting `Current use` path; any earlier sentence in this
   brief that says it has no hypothesis-register use describes the state before
   that date.
+  State on 2026-12-29, after every row of REQ-1 was labelled again (#236,
+  step 5): REQ-1: `Not informative` (`no-exposure`) / `Weak`. The matrices hold
+  the current labels.
 - `report/appendices/mechanism-hypotheses.md`, HUM-3 matrices (entry added on
   2026-12-26 under #236; the source has had a row there since 2026-12-17, under
   #177). State on 2026-12-28, after every row was labelled again and the remedy

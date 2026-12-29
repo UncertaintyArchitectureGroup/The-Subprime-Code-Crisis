@@ -1346,7 +1346,8 @@ two rows report stated accountability only.
 
 **Starting verdict, 2026-10-22:** REQ-1 **Open**; REQ-2 **Open**. The logical possibility of a shared mistaken assumption does not establish its frequency or an AI-caused increase. No direct full comparison is assessed here. Next owner: [#90](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/90), coordinated with #94 for the oracle link.
 
-**Assessment after #147 (C2), 2026-12-16:** REQ-1 moves from `Open` to
+**Assessment after #147 (C2), 2026-12-16** (for REQ-1 replaced on 2026-12-29 by
+*REQ-1 labelled again under the current rules*, below)**:** REQ-1 moves from `Open` to
 **Provisional support** at `Very low` certainty, for one narrow part. REQ-2
 remains **Open**. The verdicts are derived from the matrices below under the
 #181 rules: one `Supports` row at any strength yields `Provisional support`.
@@ -1433,6 +1434,65 @@ Ulloa et al. report validation as practice and as a barrier. Krishna et al. and
 Salgado Neto et al. apply no independent check. ALT-6b is undecided for this
 remedy: no source measures its human cost.
 
+**REQ-1 labelled again under the current rules, 2026-12-29 (#236, step 5):** REQ-1
+moves from `Provisional support` back to **Open**. Two labellers on two models,
+neither of which wrote the rows, labelled all eleven rows from copies of the
+briefs without the earlier labels
+([labelling record](../../governance/reviews/issue-236-2026-12-29-req1-labelling.md)).
+They gave every row the same direction and the same reason: `Not informative`.
+No row supports REQ-1, none is consistent with it, none is against it and none
+is a null. This says that the registered sources do not test REQ-1. It does not
+say that quickly drafted requirements do no harm.
+
+*Why the row that supported REQ-1 no longer does.* The pre-registration record
+names the exposure as "fast drafting that leaves intent or domain assumptions
+unresolved, with the mistaken assumptions identified independently before
+downstream failures are scored". In Onagh and Nayebi's experiment (P-2026-19)
+the participants wrote the specifications themselves, in the authors' templates,
+or wrote none. The brief does not say that any was drafted with AI, and the
+time spent on them is not reported. The experiment therefore compares levels of
+explicitness, and not quick drafting with another practice. If this were taken
+as the exposure, the row would still not support REQ-1: labeller A names
+`Consistent` as the alternative and labeller B `Not informative`. One reason is
+the test. Where tested analyses of one contrast disagree, the present rules count
+a favourable result only if all of them detect it, and the adjusted contrast
+does not survive the paper's own correction (Holm-adjusted p = 0.205). What the
+experiment observed stands as described above.
+
+*What this reading rests on.* The exposure has two parts, a quick draft and
+assumptions in it that are found to be unresolved. Both labellers asked for both
+parts, and the rules do not say that they must. If a draft made with AI were
+enough, P-2025-15 and P-2023-04 would weaken REQ-1, P-2026-22 would weaken it or
+be mixed, and P-2024-04 would be mixed. All four rows are `Weak` today; if a new
+rating left them so, REQ-1 would be `Open` on that reading too. The question is
+put to the maintainer in the labelling record.
+
+*Results that go against the prediction in rows without the exposure.* The rules
+ask the card to list them. In P-2025-15 idea owners rated a GPT-4 draft as better
+aligned with their idea than a freelancer's (8.450 against 7.347 of 10,
+p = 0.002). In P-2023-04 the average rating of ChatGPT's answers was above that
+of experts' answers in 38 of 42 cells, without a test. In P-2026-22 each of the
+three documents that a model wrote or wrote up was rated above the document of
+the group without AI on all seven criteria, by two raters and without a test.
+In P-2026-21 the same author's pull requests with a specification had more
+rework (1.2 points, p = 0.001) and more defects (1.4 points, p = 0.003; not
+detected with further controls) than those without; the matched comparison
+detected no difference in either. In the first three a model drafts, and no one
+identifies what the draft leaves unresolved; in P-2023-04 the questions concerned
+no particular system, so there was no intent to miss. In P-2026-21 a
+specification is almost always a reference to an issue or ticket, and drafting
+with AI is not measured. The ratings of P-2024-04, also without the exposure,
+point both ways.
+
+*Mixed results in the one row with the exposure.* P-2025-16 compares models'
+user stories with those of analysts for one feature, without a test. More of the
+models' stories were rejected on a semantic criterion (23.08%, 20% and 28.57%
+against 15.79%), which is the predicted direction for the rated quality of a
+draft. Fewer stories of two of the three models had a syntactic defect (10% and
+7.14% against 37%), which is the other direction. GPT-4o's mean ratings were
+lower than the analysts' on language clarity and higher on the other four
+criteria.
+
 **Method fields, #147 (C2), 2026-12-16.** These restate the card in the fields of
 the [evaluation method](../../governance/hypothesis-evaluation.md#mechanism-test-type-and-system-links).
 
@@ -1445,10 +1505,13 @@ the [evaluation method](../../governance/hypothesis-evaluation.md#mechanism-test
 - Mechanism: unresolved assumptions pass into generated code and tests, and the
   author over-estimates correctness, so the error is found late.
 - Outcome: semantic errors and semantic rework per assigned change.
-- Test type: straw in the wind. In one controlled task, code written without a
-  written specification failed more hidden tests while its authors
-  over-estimated its correctness; no source measures rework in delivery or
-  compares with work without an LLM.
+- Test type: none available since 2026-12-29 (straw in the wind on 2026-12-16).
+  No registered source identifies what quickly drafted requirements leave
+  unresolved and follows it to later errors. The one that shows gaps in models'
+  drafts (P-2025-16) observes nothing after the draft. The controlled task in
+  which code written without a written specification failed more hidden tests
+  (P-2026-19) does not study quick drafting. REQ-1 is routed to a new study or
+  primary data in the gap map; no pilot or data collection is planned.
 - System links: upstream, Intent supplies the goal (INT-1); downstream,
   unresolved assumptions reach Code and Test, where jointly generated tests may
   share them (TST-1) (inferred).
@@ -1468,25 +1531,27 @@ the [evaluation method](../../governance/hypothesis-evaluation.md#mechanism-test
 - System links: fewer propagated assumptions lower rework returned from Test and
   Review to Code; the added specification work sits in Requirements (inferred).
 
-**Evidence matrix — REQ-1 — verdict: Provisional support**
+**Evidence matrix — REQ-1 — verdict: Open**
 
-| Source | Direction | Strength | Independence family |
-| --- | --- | --- | --- |
-| P-2026-19 | Supports | Weak | onagh-specification-experiment |
-| P-2025-16 | Cannot distinguish | Weak | pasquale-consulting-case |
-| P-2026-17 | Cannot distinguish | Weak | broccia-inspection-experiment |
-| P-2026-20 | Cannot distinguish | Weak | cmu-vasilescu-group |
-| P-2026-21 | Cannot distinguish | Weak | hill-pr-specification |
-| P-2025-18 | Cannot distinguish | Weak | li-vibe-coding-interviews |
-| P-2025-17 | Cannot distinguish | Weak | ulloa-microsoft-pm-survey |
-| P-2024-04 | Cannot distinguish | Weak | krishna-srs-drafting |
-| P-2025-15 | Cannot distinguish | Weak | crowdbotics-sponsor-study |
-| P-2023-04 | Cannot distinguish | Weak | ronanki-chatgpt-elicitation |
-| P-2026-22 | Cannot distinguish | Weak | salgado-neto-elicitation |
+| Source | Direction | Reason | Strength | Independence family |
+| --- | --- | --- | --- | --- |
+| P-2026-19 | Not informative | no-exposure | Weak | onagh-specification-experiment |
+| P-2025-16 | Not informative | mixed-results | Weak | pasquale-consulting-case |
+| P-2026-17 | Not informative | no-exposure | Weak | broccia-inspection-experiment |
+| P-2026-20 | Not informative | no-measure | Weak | cmu-vasilescu-group |
+| P-2026-21 | Not informative | no-exposure | Weak | hill-pr-specification |
+| P-2025-18 | Not informative | no-measure | Weak | li-vibe-coding-interviews |
+| P-2025-17 | Not informative | no-measure | Weak | ulloa-microsoft-pm-survey |
+| P-2024-04 | Not informative | no-exposure | Weak | krishna-srs-drafting |
+| P-2025-15 | Not informative | no-exposure | Weak | crowdbotics-sponsor-study |
+| P-2023-04 | Not informative | no-exposure | Weak | ronanki-chatgpt-elicitation |
+| P-2026-22 | Not informative | no-exposure | Weak | salgado-neto-elicitation |
 
-**Assessment —** direction: Supports · certainty: Very low · start: High · downgrades: indirectness, imprecision · triangulated: no · derived: yes
+**Assessment —** direction: Open · certainty: Not assessed · derived: yes
 
-**Pre-registration —** record: retrospective · date: 2026-12-16 · post hoc: none
+**Pre-registration —** record: retrospective · date: 2026-12-16 · post hoc: the list of neighbouring measures, which was written with the results known, as the whole record was
+
+**Coherence —** supports: 0/0 · consistent: 0/0 · against: 0/0 · null: 0 · not informative: 11 · blocked by: —
 
 **Evidence matrix — REQ-2 — verdict: Open**
 
@@ -1502,8 +1567,10 @@ the [evaluation method](../../governance/hypothesis-evaluation.md#mechanism-test
 
 **Assessment —** direction: Open · certainty: Not assessed · derived: yes
 
-*Measures REQ-1 and REQ-2 lack.* For REQ-1, certainty starts at `High` (the one
-`Supports` row is a randomised experiment) and is lowered to `Very low`:
+*Measures REQ-1 and REQ-2 lack.* The next sentences, up to "either value", are
+the assessment of REQ-1 of 2026-12-16; since 2026-12-29 REQ-1 has no `Supports`
+row and its certainty is not assessed. Certainty started at `High` (the one
+`Supports` row was a randomised experiment) and was lowered to `Very low`:
 indirectness, two levels (a designed task with the LLM always present, hidden
 tests that encode the authors' intended rules, no delivery setting, no rework or
 effort measure), and imprecision, one level (24 participants per condition; the
@@ -1512,7 +1579,9 @@ wider than the group means suggest, unexplained). The pre-registration is
 retrospective. The strength of the P-2026-19 row for REQ-1 was rated `Moderate`
 by one blind rater and `Weak` by the other; the independent review of
 2026-12-16 resolved it as `Weak`, because the fit is indirect, and the derived
-verdict is the same under either value. REQ-1 needs independently identified
+verdict was the same under either value. On 2026-12-29 two blind raters gave it
+`Weak` ([rating record](../../governance/reviews/issue-236-2026-12-29-req1-strength-rating.md)).
+REQ-1 needs independently identified
 mistaken assumptions followed to semantic rework, against requirements practice
 without the assistance. REQ-2 needs the independent-check practice compared with
 actual checking, with total effort; its seven rows cannot distinguish.
@@ -1521,14 +1590,13 @@ actual checking, with total effort; its seven rows cannot distinguish.
 
 | Function | Verdict | Matrix label |
 | --- | --- | --- |
-| Discover ambiguity, edge cases and conflicting domain assumptions | Provisional support at Very low certainty, for one link in one controlled task: without a written specification, generated code failed more hidden tests and its authors over-estimated its correctness (2026-12-16) | REQ-1 |
+| Discover ambiguity, edge cases and conflicting domain assumptions | Open (since 2026-12-29; from 2026-12-16 until then Provisional support at Very low certainty, for one link in one controlled task) | REQ-1 |
 | Negotiate scope, constraints and meaningful acceptance examples | Open | REQ-2 |
 | Build shared meaning and retain ownership of consequential decisions | Open | — (no Requirements hypothesis) |
 | Preserve intent-to-design/code/test traceability and feed corrections back | Open | — (traceability in REQ-2 is untested) |
 
-**Detection metrics (Requirements).** REQ-1 has only `Provisional support` at
-`Very low` certainty and REQ-2 is `Open`, so these are framed as "measure this
-to find out".
+**Detection metrics (Requirements).** REQ-1 and REQ-2 are `Open`, so these are
+framed as "measure this to find out".
 
 | Metric | Exact definition and unit | Data source | Problem signal (direction) | Leading or lagging | Minimum window | Gaming risk |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2968,7 +3036,7 @@ flowchart LR
 | --- | --- | --- | --- |
 | Intent → Requirements | Admitted initiatives | Not measured; market proxies (launches, survival, project starts) point both ways | inferred (INT-1 is Open) |
 | Requirements → Design | Requirements, constraints and acceptance examples | Not measured | inferred |
-| Requirements → Code | Specifications and the assumptions they leave unresolved | In one controlled task, code written without a written specification failed more hidden tests while its authors over-estimated its correctness, which is consistent with unresolved assumptions passing unnoticed into code; frequency in delivery and a comparison with work without an LLM are not measured | REQ-1, Provisional support, for that one link in one task; the rest inferred |
+| Requirements → Code | Specifications and the assumptions they leave unresolved | In one controlled task, code written without a written specification failed more hidden tests while its authors over-estimated its correctness, which is consistent with unresolved assumptions passing unnoticed into code; frequency in delivery and a comparison with work without an LLM are not measured | REQ-1, Open; inferred |
 | Design → Code | Selected tasks and the structure they must fit | Not measured; structure after adoption is measured by proxies in both directions, later change effort once on a small system | inferred (DES-1 is Open) |
 | Code → Review queue | Candidate changes (PRs), their number and size | More PRs arrive, and activity grows faster than later-stage completion; larger PRs are a descriptive observation (Faros, He et al.) | COD-1 (activity versus delivery output), Provisional support for this association; COD-1 (correct accepted useful change), Provisional support; PR size descriptive, not covered by a verdict |
 | Review queue → Review | Waiting changes | With adoption, changes wait longer before and after the first comment (association, not volume-linked); the link to upstream volume is inferred | REV-1 (review-process component), Provisional support (association only); volume link inferred (REV-1 demand/capacity mechanism is Open) |
@@ -3011,7 +3079,10 @@ flowchart LR
   review, which stayed above its earlier level (#252); (3) the link Code →
   Review queue, "More PRs arrive": P-2026-34, where commits and merged pull
   requests per repository fell, now stands against the HUM-3 premise, which is
-  `Open` (#252).
+  `Open` (#252); (4) the link Requirements → Code: its text rests on P-2026-19,
+  whose REQ-1 row is `Not informative` since 2026-12-29, because the source does
+  not measure quick or AI-assisted drafting of the specifications; REQ-1 is
+  `Open` (#236, step 5).
 
 ### Summary of findings — C1 (Code, Review, Test)
 
@@ -3067,7 +3138,7 @@ no pilot or data collection is planned.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | INT-1 | Need-to-admission fit and realised value per invested effort, per evaluated initiative | Open | Open | Not assessed | — | — | 0 | Straw in the wind | Admission decisions observed with justification and incentive, and value per effort for admitted and stopped initiatives |
 | INT-2 | Value or useful learning per invested effort under explicit hypotheses, owners and stop criteria | Open | Open | Not assessed | — | — | 0 | None available | A comparison of the defined practice with actual selection, with decision cost |
-| REQ-1 | Semantic errors and rework from unresolved assumptions in quickly drafted or implicit requirements (measured only as hidden-test failures and over-estimated correctness in one controlled task) | Provisional support | Supports | Very low | indirectness, imprecision | no | 1 | Straw in the wind | Independently identified mistaken assumptions followed to semantic rework in delivery, against practice without the assistance; lower rework with assisted specifications would weaken it |
+| REQ-1 | Semantic errors and rework from unresolved assumptions in quickly drafted requirements | Open | Open | Not assessed | — | — | 0 | None available | Independently identified mistaken assumptions followed to semantic rework in delivery, against practice without the assistance; lower rework with assisted specifications would weaken it |
 | REQ-2 | Semantic errors or rework per change with total effort under independently grounded examples, oracles and traceability | Open | Open | Not assessed | — | — | 0 | Straw in the wind | The independent-check practice compared with actual checking, with total effort; no reduction, or a burden above the benefit, would weaken it |
 | DES-1 | Later change or maintenance effort for comparable work after faster local implementation | Open | Open | Not assessed | — | — | 0 | Straw in the wind | Coupling and later change effort measured in the same systems with assessment and ownership recorded; stable or lower later effort under that exposure would weaken it |
 | DES-2 | Later change, maintenance or recovery burden with total cost under a specified design intervention | Open | Open | Not assessed | — | — | 0 | None available | A specified intervention compared with equivalent capability without it, at an agreed horizon, with its cost |
@@ -3076,20 +3147,21 @@ no pilot or data collection is planned.
 
 Written for #147 on 2026-12-16 from the C2 matrices, method fields and summary
 of findings above. It assigns no verdict and changes no matrix row. Row counts
-are per matrix; a source can appear in several matrices.
+are per matrix; a source can appear in several matrices. The row of REQ-1 and the
+paragraph below the table were brought up to date on 2026-12-29 (#236, step 5).
 
 | Hypothesis | Outcome the hypothesis needs | Rows: Supports / Weakens / Cannot distinguish | Strongest test from public evidence | What the public evidence cannot tell apart | Route |
 | --- | --- | --- | --- | --- | --- |
 | INT-1 | Need-to-admission fit and value per invested effort | 0 / 0 / 8 | Straw in the wind | Weakly justified admission against cheap useful experiments (ALT-3) and against effects that follow selection or another change (ALT-5); no source observes justification or value | Primary data or a new study: admission decisions with justification, and later value for admitted and stopped initiatives |
 | INT-2 | Value or learning per invested effort under the defined practice | 0 / 0 / 2 | None available | Whether the practice helps at all; stated accountability is not an outcome | Primary data: the practice against actual selection |
-| REQ-1 | Semantic errors and rework from unresolved assumptions | 1 / 0 / 10 | Straw in the wind | Propagation caused by fast drafting against ambiguity that any practice would leave; adequate drafts (ALT-1) against drafts whose gaps surface later | A new study or primary data: mistaken assumptions identified independently and followed to rework, with and without assisted drafting |
+| REQ-1 | Semantic errors and rework from unresolved assumptions | 0 / 0 / 0; labelled again on 2026-12-29: 11 `Not informative` | None available | Propagation caused by fast drafting against ambiguity that any practice would leave; adequate drafts (ALT-1) against drafts whose gaps surface later. The sources that rate AI drafts do not follow a gap in a draft to later errors, and the one experiment on later errors does not study AI drafting | A new study or primary data: mistaken assumptions identified independently and followed to rework, with and without assisted drafting |
 | REQ-2 | Semantic errors or rework per change, with total effort | 0 / 0 / 7 | Straw in the wind | A benefit of independent grounding against a benefit of any written obligations; benefit against cost (ALT-6b); specification as remedy against specification as a marker of hard work | A new study or primary data: the independent-check practice against actual checking, with effort |
 | DES-1 | Later change or maintenance effort for comparable work | 0 / 0 / 11 | Straw in the wind | Added coupling against purposeful added functionality; no later cost (ALT-1) against a cost not yet visible at six months or on small systems; task assignment (ALT-5) | Primary data or a new study: coupling, later effort and ownership in the same systems over a declared horizon |
 | DES-2 | Later burden and total cost under a specified intervention | 0 / 0 / 3 | None available | Whether boundaries or checks lower later burden; immediate acceptance is not later burden | Primary data: a specified intervention against equivalent capability without it |
 
-**Hypotheses that need primary data (C2).** From the test types: INT-2 and DES-2
-have no available test from public evidence. INT-1, REQ-1, REQ-2 and DES-1 have
-only straws in the wind, and their direct tests need data that no registered
+**Hypotheses that need primary data (C2).** From the test types: INT-2, DES-2 and,
+since 2026-12-29, REQ-1 have no available test from public evidence. INT-1, REQ-2
+and DES-1 have only straws in the wind, and their direct tests need data that no registered
 source has. No C2 hypothesis has its needed outcome measured directly by a
 registered public source. The report records these as open questions; no pilot
 or data collection is planned.
@@ -4525,7 +4597,7 @@ P-2026-12, on which the premise's only `Supports` row rested until 2026-12-26, w
 On 2026-12-26 the repository's Codex review, a model outside the Claude family, was asked about the premise verdict and its matrix and answered that it found no "major issues"; it gave no reasons ([record](../../governance/reviews/issue-177-2026-12-26-hum3-model-diversity-check.md)).
 Later that day a second reviewer outside the Claude family answered five claims with reasons and disagreed with the verdict, and the premise was lowered to `Open` (see *Outside check and change of the premise verdict*, above).
 The maintainer accepted #177 on 2026-12-26 and it is closed. The matrices were re-labelled the same day under [#236](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236), and an occurrence part for pull requests per available reviewer in one firm was added and labelled (see *Occurrence part*, above); it is `Open`, as the three causal parts are.
-On 2026-12-27 the maintainer accepted the pilot with its recorded limits and approved version 3 of the labelling rules, the authors' code for P-2026-12 was read (above), and the maintainer approved the split of the remedy part and five small rule fixes. On 2026-12-28 the dated entries were made in both pre-registration records and the briefs of P-2026-12 and P-2026-13 were completed (above). On the same day the maintainer approved the size of the change for the occurrence part (one tenth). Phase A of #242 (the system analyst's role), which the maintainer put before the labelling, was merged on that day too. The maintainer then approved four repairs of the rule wording ([record](../../governance/reviews/issue-236-2026-12-28-rule-wording-implementation.md)); they changed no label, strength or verdict that stood then. Every row of the five matrices was then labelled again under the current rules, with the remedy part divided into six parts, two of which have rows (*Labelled again under the current rules*, above); no verdict changed. Next under #236: a trial of the method on the hypothesis REQ-1, and the order in which the matrices of the other cards are labelled. What would move HUM-3 is a source that measures new content per reviewer and the time available for checking it, or a remedy compared with the unchanged AI-assisted workflow with later understanding or detection measured. Parts with no public test are routed
+On 2026-12-27 the maintainer accepted the pilot with its recorded limits and approved version 3 of the labelling rules, the authors' code for P-2026-12 was read (above), and the maintainer approved the split of the remedy part and five small rule fixes. On 2026-12-28 the dated entries were made in both pre-registration records and the briefs of P-2026-12 and P-2026-13 were completed (above). On the same day the maintainer approved the size of the change for the occurrence part (one tenth). Phase A of #242 (the system analyst's role), which the maintainer put before the labelling, was merged on that day too. The maintainer then approved four repairs of the rule wording ([record](../../governance/reviews/issue-236-2026-12-28-rule-wording-implementation.md)); they changed no label, strength or verdict that stood then. Every row of the five matrices was then labelled again under the current rules, with the remedy part divided into six parts, two of which have rows (*Labelled again under the current rules*, above); no verdict changed. On 2026-12-29 the method was tried on the hypothesis REQ-1. Next under #236: the questions on the method in both labelling records, and then the order in which the matrices of the other cards are labelled. What would move HUM-3 is a source that measures new content per reviewer and the time available for checking it, or a remedy compared with the unchanged AI-assisted workflow with later understanding or detection measured. Parts with no public test are routed
 to primary data or a new published study in the gap map; no pilot or data
 collection is planned.
 
