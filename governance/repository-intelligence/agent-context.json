@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "d6c361044e3a80011cc7e46862db6c3ebf567d9c2ea45ad78373cab78e05ec39",
+    "digest": "ff57eae605571a9ec96c667abd93b6fcd7ffc94b14589f143f13a50c125155d7",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -2735,6 +2735,11 @@
         "sha256": "7104c96018d80d5d114bd27e5be38015b448b996c04ddb5f9cc0878e0b633008"
       },
       {
+        "path": "governance/reviews/issue-236-2026-12-28-hum3-labelling-review-3.md",
+        "identity_mode": "content",
+        "sha256": "b6a56862c2beb73836b5b707320845c3238aca856f07595d3ff0118e1a0a78ba"
+      },
+      {
         "path": "governance/reviews/issue-236-2026-12-28-hum3-labelling.md",
         "identity_mode": "content",
         "sha256": "eedc5a32185d6f5304a76e61914e9155cd6bf02ffa4f4e831fde5d6ebfd36acc"
@@ -3697,7 +3702,7 @@
       {
         "path": "governance/work-records/2026-12-28-issue-236-hum3-labelling.toml",
         "identity_mode": "content",
-        "sha256": "c6adfd75373f59d8f2b29d164584265b93992e04228f2c8675e3a497b4b8f830"
+        "sha256": "5f996b7701ac951b5d27e45f9bf27ba374167f1fbb8eb2ea3eef08ab11cb93f5"
       },
       {
         "path": "governance/work-records/2026-12-28-issue-236-hum3-step-4-preparation.toml",
@@ -10063,6 +10068,13 @@
     {
       "path": "governance/reviews/issue-236-2026-12-28-hum3-labelling-review-2.md",
       "title": "Issue #236, HUM-3 labelled again: independent review 2, the corrections after review 1",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-28-hum3-labelling-review-3.md",
+      "title": "Issue #236, HUM-3 labelled again: independent review 3, the corrections after review 2",
       "instructions": [
         "AGENTS.md"
       ]
