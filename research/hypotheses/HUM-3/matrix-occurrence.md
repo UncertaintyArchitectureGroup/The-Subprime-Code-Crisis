@@ -18,6 +18,6 @@
 
 **Assessment —** direction: Open · certainty: Not assessed · derived: yes
 
-**Pre-registration —** record: retrospective · date: 2026-12-26 · post hoc: the whole record was written after the results were known, with its measure, named neighbours, rule for the label, indicator of AI use and reading of no-exposure, and three points were added after the labelling
+**Pre-registration —** record: retrospective · date: 2026-12-26 · post hoc: the whole record was written after the results were known, with its measure, named neighbours, rule for the label, indicator of AI use and reading of no-exposure, three points were added after the labelling of 2026-12-26, and the entries of 2026-12-28, among them the size of the change, were added before every row was labelled again
 
 **Coherence —** supports: 0/0 · consistent: 1/1 · against: 0/0 · null: 0 · not informative: 12 · blocked by: definition-change ×1; denominator-undefined ×1; sample-change ×1; selective-reporting ×1

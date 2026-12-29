@@ -733,7 +733,7 @@ those cells. The column *Repository claim* quotes the words as they were before.
 | REV-2 (tested AI review aids), a row since 2026-12-12 (#146) that the earlier entries below do not name: matrix row. Review card: the summary of results, the start of the certainty grading and the marks of 2026-12-12. Two tables of `register.md` name "assertion judgment" without naming the source | `research/hypotheses/REV-2/matrix-tested-ai-review-aids.md`; `research/hypotheses/nodes/REV.md`, *Narrowed REV-1 and REV-2*; `research/hypotheses/register.md` | As in the row above. Random allocation is not stated anywhere in the paper. The study is an online survey (§3.1.2, p. 3) | Direct for the results. "lengthened responses" as above. "random assignment is not confirmed from the original": the paper, now read in full, does not state it. "a laboratory judgment" is not the paper's word | The sentence on response times is reworded, and "laboratory" is now "controlled online". The sentence on random assignment stays: it is still true. The marks of 2026-12-12 are a dated account; the marks of this brief are now given per result |
 | TST-1: matrix row. Test card: "programmers accepted about half of incorrect LLM-generated postconditions in a controlled single-function task" | `research/hypotheses/TST-1/matrix-main.md`; `research/hypotheses/nodes/TST.md` | 51.0% (§6.1 and Figure 4, p. 6) | Direct | None |
 | TST-2: matrix row. Test card: the study bears on oracle independence "only indirectly, through humans checking generated oracles" | `research/hypotheses/TST-2/matrix-main.md`; `research/hypotheses/nodes/TST.md` | The paper calls the assertions test oracles (§2, p. 2) | Synthesis; agrees | None |
-| HUM-3, remedy: matrix row. Card: "no overall accuracy benefit of generated comments was detected", and "estimated mean responses were longer" with a comment, with one overall test and none of a pair | `research/hypotheses/HUM-3/matrix-remedy.md`; `research/hypotheses/HUM-3/card.md` | The same (§6.2, p. 7) | Direct, in the form of this brief. "in one laboratory task": it was an online survey. "the material received was produced with AI": true of the assertion and of the comment; the docstring is human-written (§8.2, p. 10), and the paper does not say who wrote the code of the function | Both passages reworded: "in one controlled online task"; and for this source the material received is named as the assertion. A dated entry in the pre-registration record says in what sense its list of neighbours uses "laboratory". The HUM-3 matrices are labelled again in step 4 of #236 |
+| HUM-3, remedy: matrix row. Card: "no overall accuracy benefit of generated comments was detected", and "estimated mean responses were longer" with a comment, with one overall test and none of a pair | `research/hypotheses/HUM-3/matrix-remedy.md`; `research/hypotheses/HUM-3/card.md` | The same (§6.2, p. 7) | Direct, in the form of this brief. "in one laboratory task": it was an online survey. "the material received was produced with AI": true of the assertion and of the comment; the docstring is human-written (§8.2, p. 10), and the paper does not say who wrote the code of the function | Both passages reworded: "in one controlled online task"; and for this source the material received is named as the assertion. A dated entry in the pre-registration record says in what sense its list of neighbours uses "laboratory". The HUM-3 matrices are labelled again in step 4 of #236. (Since that labelling, on 2026-12-28, the row stands in `research/hypotheses/HUM-3/matrix-remedy-prose.md`) |
 | Summary: "generated comments no overall benefit"; "under-specified ones less accurate than exact ones" | `evidence/SOURCES.md` | "no overall benefit" (abstract, p. 1); what the test shows is that no difference in accuracy was detected (p > 0.1). Participants were less accurate with under-specified than with exact comments (§6.2, p. 7) | Direct. The first says more than the test shows; the second reads as if the comments were inaccurate | Both reworded; `Last verified` |
 | "Poor accuracy on incorrect assertions; comments no overall help." | `evidence/primary/README.md` | 49.0% (§6.1, p. 6); "no overall benefit" (abstract, p. 1) | Direct; the second part says more than the test shows | The second part reworded: "no overall accuracy benefit of comments detected" |
 | This brief "records accuracy on incorrect assertions and the null and adverse comment results" | `REFERENCES.md` | p > 0.1 for comments against none; p = 0.037 for under-specified against exact comments (§6.2, p. 7) | Describes this brief | None |
@@ -755,9 +755,10 @@ records, not uses.
   [C1 implementation record](../../governance/reviews/issue-146-2026-11-29-c1-implementation.md).
 - `report/appendices/mechanism-hypotheses.md`, HUM-3 matrices (entry added on
   2026-12-26 under #236; the source has had a row there since 2026-12-17, under
-  #177). State on 2026-12-26, after the re-labelling under #236: remedy
-  `Weakens` / `Weak`. The matrices hold the current labels. The register is a
-  non-resetting `Current use` path, so no state or date changes.
+  #177). State on 2026-12-28, after every row was labelled again and the remedy
+  part was divided (#236): remedy, AI-written prose: `Not informative`
+  (`null-imprecise`) / `Weak`. The matrices hold the current labels. The
+  register is a non-resetting `Current use` path, so no state or date changes.
 
 ## Repository integration audit
 
@@ -806,7 +807,14 @@ The bullets below are history.
   1, among them the marks for experience and LLM use. The independent review of this change is
   on another model, in clean sessions that open the original. Review 1 (head `3418e76`,
   `claude-sonnet-5-6`) returned **Corrections required**, since applied
-  ([record](../../governance/reviews/issue-236-2026-12-28-hum3-briefs-review-1-part-a.md)). The
+  ([record](../../governance/reviews/issue-236-2026-12-28-hum3-briefs-review-1-part-a.md)).
+  Review 2 (head `13611ec`) and review 3 (head `7c4f8cf`), both on `claude-sonnet-5-6`,
+  returned **Corrections required**, each on one material finding, a false statement in the
+  implementation record of the change; since applied (records
+  [2](../../governance/reviews/issue-236-2026-12-28-hum3-briefs-review-2.md) and
+  [3](../../governance/reviews/issue-236-2026-12-28-hum3-briefs-review-3.md)).
+  Review 4 (head `f47ec27`, `claude-sonnet-5-6`) returned **Confirmed**
+  ([record](../../governance/reviews/issue-236-2026-12-28-hum3-briefs-review.md)). The
   outcome for the state proposed here belongs in the record named in the first section.
 
 *The bullets below are history, kept as written. The two records that they call "not yet

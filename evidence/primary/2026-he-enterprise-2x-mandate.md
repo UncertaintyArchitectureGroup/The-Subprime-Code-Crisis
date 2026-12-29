@@ -1167,6 +1167,11 @@ treats as automated (p. 4); the code holds two computations of the pool.
 the series in Figure 2 counts any AI-attribution label, on the estimation sample,
 not the `created-by-ai` label alone. No judgment in this section was changed.
 
+*Note, 2026-12-28.* The note of 2026-12-26 above gives the labels of that day. Every
+HUM-3 row was labelled again on 2026-12-28 (#236, step 4): the mechanism row and the row
+on AI tools for the receiving role no longer read `Not informative`. The labels are in
+*Repository locations using the source*; the matrices hold the current ones.
+
 **Premise, element by element.**
 
 - *New content:* PR counts and PR size, separately. Content per reviewer is not
@@ -1224,8 +1229,8 @@ automated review. It does not scale any of them to volume per reviewer.
 
 ### HUM-3, occurrence part: where this brief records what rule 5 names (2026-12-27)
 
-No label, reason or strength is set here; the row is labelled again in step 4 of
-#236. Rule 5 of
+No label, reason or strength is set here; the row was labelled again on 2026-12-28 in
+step 4 of #236. Rule 5 of
 [*Occurrence parts*](../../governance/hypothesis-evaluation.md#occurrence-parts)
 names, for each measurement rival, the evidence that removes it, and says that
 it is "in the registered source or its published supplement or code". The table
@@ -1564,6 +1569,16 @@ resolved by independent review 1 of the occurrence part (both labellers named
 `denominator-undefined`, and one named all four). The matrices hold the current
 labels. The seven rows for the other cards in the table are unchanged.
 
+**State of the HUM-3 rows on 2026-12-28,** after every row was labelled again and the
+remedy part was divided (#236, step 4; [labelling record](../../governance/reviews/issue-236-2026-12-28-hum3-labelling.md)):
+premise `Consistent` (`neighbour, ALT-3, ALT-5`) / `Weak`; mechanism `Consistent`
+(`ALT-1, ALT-5, REV-1`) / `Weak`, on the coverage shares of §IV-C (p. 9); remedy, AI
+tools for the receiving role, `Weakens` / `Weak`, on the 90th-percentile cycle time of
+pull requests with substantive review (Suppl. C-D, p. 15); occurrence part, unchanged,
+`Consistent` (`definition-change, sample-change, denominator-undefined,
+selective-reporting`) / `Weak`. Both labellers gave each of these labels. No new reading
+of the source was made. The paragraph above is history for the mechanism and the remedy.
+
 **Change of 2026-12-27 (#236, step 2).** Every use was read again against v4 and,
 where it depends on how a number was computed, against the code. No matrix row,
 direction, reason, strength or verdict was changed.
@@ -1702,6 +1717,13 @@ they are records, not uses.
   open v4 and the code themselves. Review 1 (head `3418e76`, `claude-sonnet-5-6`)
   returned **Corrections required**, since applied;
   [record](../../governance/reviews/issue-236-2026-12-28-hum3-briefs-review-1-part-b.md).
+  Review 2 (head `13611ec`) and review 3 (head `7c4f8cf`), both on
+  `claude-sonnet-5-6`, returned **Corrections required**, each on one material finding,
+  a false statement in the implementation record of the change; since applied; records
+  [2](../../governance/reviews/issue-236-2026-12-28-hum3-briefs-review-2.md) and
+  [3](../../governance/reviews/issue-236-2026-12-28-hum3-briefs-review-3.md).
+  Review 4 (head `f47ec27`, `claude-sonnet-5-6`) returned **Confirmed**
+  ([record](../../governance/reviews/issue-236-2026-12-28-hum3-briefs-review.md)).
   The record of the review on which the proposal rests is the one named in *Final
   verification proposal*.
 - *History: reviews of the text written from v3, all by Claude Fable 5.2

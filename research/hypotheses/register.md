@@ -163,7 +163,10 @@ the HUM-3 premise was lowered to `Open`; all three parts are `Open`. Later
 that day the three HUM-3 matrices were re-labelled under #236 (`Consistent`
 and `Not informative` in place of `Cannot distinguish`; nine rows became
 `Weakens`, all `Weak`, five of them on one labeller's reading); no verdict
-changed.
+changed. On 2026-12-28 every HUM-3 row was labelled again under the current rules
+(#236, step 4), and the remedy part was divided into six parts, two of which have
+rows. Eleven rows are `Weakens`, all `Weak`; no verdict changed, and every part of
+the card is `Open`.
 No full-chain **Plausible — triangulated** verdict
 is assigned. Under the derived verdicts, that verdict needs `Supports` rows of at
 least `Moderate` strength from two independence families with different study
@@ -887,6 +890,17 @@ flowchart LR
   automated review (REV-1, demand/capacity mechanism and quality/ownership
   consequences); the PR size loop needs PR size and waiting time series within
   the same teams.
+- May be stale since the last pass: (1) the link Review → Shared ownership and
+  the sentence on He et al.'s review coverage: since 2026-12-28 the same
+  coverage result is read as consistent with the HUM-3 mechanism, and as
+  predicted by ALT-1, ALT-5 and REV-1 too; the mechanism is `Open` (#252); (2)
+  the balancing loop, which cites He et al.'s cycle time "peaking and
+  receding": the HUM-3 row on AI tools for the receiving role, `Weakens` at
+  `Weak`, rests on the same series for pull requests with substantive human
+  review, which stayed above its earlier level (#252); (3) the link Code →
+  Review queue, "More PRs arrive": P-2026-34, where commits and merged pull
+  requests per repository fell, now stands against the HUM-3 premise, which is
+  `Open` (#252).
 
 ### Summary of findings — C1 (Code, Review, Test)
 
@@ -975,7 +989,8 @@ or data collection is planned.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | HUM-3 (premise: volume per receiver) | New content per receiving person and period at a handoff (measured only as pull requests per reviewer and pull-request size in one firm) | Open | Open | Not assessed | — | — | 0 | None available | Content per receiver measured against a comparator at more than one handoff; stable or lower volume per receiver under measured AI use would weaken it |
 | HUM-3 (mechanism: comprehension as the binding limit, and its consequences) | Waiting, checking depth, coverage and displaced work scaled to volume per receiver, then later understanding and detection | Open | Open | Not assessed | — | — | 0 | None available | Active checking time and later understanding measured against volume per receiver; preserved understanding and detection at higher volume without more waiting or checking time would weaken it |
-| HUM-3 (remedy: verifiable compression) | Intake time with later understanding or detection and total effort under one specified remedy | Open | Open | Not assessed | — | — | 0 | None available | One remedy compared with the unchanged AI-assisted workflow, with displaced costs counted |
+| HUM-3 (remedy: AI tools for the receiving role) | Intake time with later understanding or detection and total effort, with an AI tool for the receiving role | Open | Open | Not assessed | — | — | 0 | None available | An AI tool for the receiver compared with the unchanged AI-assisted workflow, with displaced costs counted |
+| HUM-3 (remedy: AI-written prose that cannot be checked against the artifact, no benefit predicted) | A benefit from the prose, or where verification goes when prose is given; no benefit is predicted | Open | Open | Not assessed | — | — | 0 | None available | A demonstrated benefit from the prose, or time or gaze on the artifact and on the prose, against a condition without prose |
 
 ### Occurrence, not cause — comprehension asymmetry (cross-cutting card)
 
@@ -983,8 +998,8 @@ This table lists what is graded as observed, under the
 [rules for occurrence parts](../../governance/hypothesis-evaluation.md#occurrence-parts).
 A row here is not a hypothesis verdict: it claims no cause, it passes no gate
 that asks for a verdict, and it supports no link of the system model. The
-three causal parts of the same card are in the table above, and all three are
-`Open`.
+causal parts of the same card that have a matrix are in the table above, and
+all of them are `Open`.
 
 | Hypothesis | Outcome | Verdict | Direction | Certainty | Downgrades | Triangulated | Supporting families | Test type | What would change it |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -993,25 +1008,31 @@ three causal parts of the same card are in the table above, and all three are
 ### Evidence gap map — comprehension asymmetry (cross-cutting card)
 
 Written for #177 on 2026-12-17 from the HUM-3 matrices and method fields; the
-row counts were updated on 2026-12-25 after the matrix update of AC-6 and on 2026-12-26 when the premise's one `Supports` row became `Cannot distinguish`, and again that day when the matrices were re-labelled under #236. It
+row counts were updated on 2026-12-25 after the matrix update of AC-6 and on 2026-12-26 when the premise's one `Supports` row became `Cannot distinguish`, and again that day when the matrices were re-labelled under #236. On 2026-12-28 every row was labelled again and the remedy part was divided into six; the rows and counts below are of that date. It
 assigns no verdict and changes no matrix row. Row counts are per matrix; a
 source can appear in several matrices.
 
-All three causal parts are `Open`. The `Consistent` rows are blocked by neighbour,
-ALT-3 and ALT-5 (premise) and by neighbour and ALT-6b (remedy). One remedy row
-is null (`null-imprecise`) and is counted under `Not informative` in the
-table; no other row is null. Five of the eight `Weakens` rows of the remedy
-stand on one labeller's reading until they are resolved. A `Consistent` row
-leaves that label only when each of its blocking reasons is removed by
-evidence the brief records: for neighbour, a measure of the outcome itself
-(second column); for ALT-3, a rise in content per receiver with task mix,
-scope and counting unchanged; for ALT-5, a comparison in which adopters do not
-select themselves and no change in staffing or review policy coincides; for
-ALT-6b, a comparison with the unchanged AI-assisted workflow that counts the
-remedy's cost and the work it displaces.
+All causal parts are `Open`, the four remedy parts without a registered row
+included. The `Consistent` rows are blocked by neighbour, ALT-3 and ALT-5
+(premise), by ALT-1, ALT-5 and REV-1 (mechanism) and by neighbour and ALT-6b
+(remedy, AI tools). One row of each remedy part with rows is null
+(`null-imprecise`) and is counted under `Not informative` in the table; no
+other row is null. All eleven `Weakens` rows are `Weak`. A `Consistent` row
+leaves that label only when each of its blocking reasons is removed by evidence
+the brief records. For neighbour, that is a measure of the outcome itself
+(second column); for ALT-3, a rise in content per receiver with task mix, scope
+and counting unchanged; for ALT-5, a comparison in which adopters do not select
+themselves and no change in staffing or review policy coincides; for ALT-1,
+thinner human checking where existing practice, spare capacity or automated
+checks are shown not to absorb the volume, seen in lower later understanding or
+detection; for REV-1, a response that follows the content per reviewer at an
+equal count of changes, which separates the two only once REV-1 specifies
+whether its demand counts changes or content; for ALT-6b, a comparison with the
+unchanged AI-assisted workflow that counts the remedy's cost and the work it
+displaces.
 
 The card's occurrence part (pull requests per available reviewer; one firm) is
-`Open`, like its three causal parts. It is listed under *Occurrence, not
+`Open`, like its causal parts. It is listed under *Occurrence, not
 cause* above, not in the table below. Of 13 sources, 1 reports a result
 consistent with the proposition and is blocked by measurement rivals; none is
 against it, none is null and 12 are not informative, nine for lack of the
@@ -1021,19 +1042,22 @@ rival that blocks it: for `denominator-undefined`, the source's rule for
 counting available reviewers and its window; for `definition-change` and
 `sample-change`, the counting rules and the counts in both periods; for
 `selective-reporting`, the measure for the other baselines and months. Both
-labellers named `denominator-undefined` and one named all four; independent
-review 1 resolved the row as blocked by all four. The statistical code that
+labellers of 2026-12-28 named all four. The statistical code that
 the authors of that source link was read on 2026-12-27: it holds two
-computations of the reviewer pool, which differ, and no counts, and the row
-keeps its label until every row is labelled again (#236, step 4). Route:
+computations of the reviewer pool, which differ, and no counts. Route:
 the monthly counts behind the ratio, which are not published, or a second
 setting that reports the measure.
 
 | Hypothesis | Outcome the hypothesis needs | Rows: Supports / Weakens / Consistent / Not informative | Strongest test from public evidence | What the public evidence cannot tell apart | Route |
 | --- | --- | --- | --- | --- | --- |
-| HUM-3 (premise: volume per receiver) | New content per receiving person and period | 0 / 1 / 5 / 7 | None available | More content per receiver caused by AI use against changed task mix or counting (ALT-3) and against adopter selection or staffing change (ALT-5); any handoff other than code to review | Primary data or a new study: content per receiver before and after measured AI use, at several handoffs |
-| HUM-3 (mechanism: comprehension as the binding limit, and its consequences) | The four responses scaled to volume, then later understanding and detection | 0 / 0 / 0 / 23 | None available | Comprehension as the limit against queueing or policy; a volume mechanism against delegated practice (HUM-1); content against count of changes (REV-1); overload against spare capacity or a working substitute (ALT-1) | Primary data or a new study: generation time against active comprehension time per unit of content, with a delayed understanding check |
-| HUM-3 (remedy: verifiable compression) | Intake time with later understanding or detection, and total effort | 0 / 8 / 1 / 4 | None available | Whether any of the five remedies helps against the unchanged workflow; benefit against displaced cost (ALT-6b) | A new study per remedy: the remedy against the unchanged AI-assisted workflow, with a delayed understanding or detection measure |
+| HUM-3 (premise: volume per receiver) | New content per receiving person and period | 0 / 2 / 4 / 7 | None available | More content per receiver caused by AI use against changed task mix or counting (ALT-3) and against adopter selection or staffing change (ALT-5); any handoff other than code to review | Primary data or a new study: content per receiver before and after measured AI use, at several handoffs |
+| HUM-3 (mechanism: comprehension as the binding limit, and its consequences) | The four responses scaled to volume, then later understanding and detection | 0 / 0 / 1 / 22 | None available | Comprehension as the limit against queueing or policy; a volume mechanism against delegated practice (HUM-1); content against count of changes (REV-1); overload against spare capacity or a working substitute (ALT-1) | Primary data or a new study: generation time against active comprehension time per unit of content, with a delayed understanding check |
+| HUM-3 (remedy: AI tools for the receiving role) | Intake time with later understanding or detection, and total effort | 0 / 7 / 1 / 2 | None available | Whether an AI tool for the receiver helps against the unchanged AI-assisted workflow; a benefit against displaced cost (ALT-6b) | A new study: receivers of AI-assisted output with and without the tool, with a delayed understanding or detection measure |
+| HUM-3 (remedy: AI-written prose that cannot be checked against the artifact, no benefit predicted) | A benefit from the prose on the same outcome, or where verification goes when prose is given | 0 / 2 / 0 / 1 | None available | Whether verification moves onto the prose; no registered source reports a measure of it | A new study: time or gaze on the artifact and on the prose, or acceptance of false statements, against a condition without prose |
+| HUM-3 (remedy: AI-written representation that can be checked against the artifact) | Intake time with later understanding or detection, and total effort | no registered row | None available | Whether it helps at all | A new study, as in the row on AI tools |
+| HUM-3 (remedy: smaller batches) | Intake time with later understanding or detection, and total effort | no registered row | None available | Whether it helps at all | A new study, as in the row on AI tools |
+| HUM-3 (remedy: automated tests or checks before handoff) | Intake time with later understanding or detection, and total effort | no registered row | None available | Whether it helps at all | A new study, as in the row on AI tools |
+| HUM-3 (remedy: verification returned to the author) | Intake time with later understanding or detection, and total effort | no registered row | None available | Whether it helps at all | A new study, as in the row on AI tools |
 
 ## Cross-cutting mechanisms
 

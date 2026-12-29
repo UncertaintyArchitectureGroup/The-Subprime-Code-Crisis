@@ -695,13 +695,14 @@ the journal version changes:
 - `report/appendices/mechanism-hypotheses.md` (new in #177, 2026-12-25, after
   the final verification): rows in the HUM-3 matrices (mechanism and remedy),
   each `Cannot distinguish` when added, and a paragraph in the card's matrix
-  update. State on 2026-12-26, after the re-labelling under #236: mechanism
-  `Not informative` (`no-measure`) / `Weak`; remedy `Weakens` / `Weak`, on one
-  labeller's reading and not yet resolved. The matrices hold the current labels;
-  the judgments on this card elsewhere in this brief are those made at intake
-  and are not changed here. The register is a non-resetting `Current use` path.
-  This replaces the earlier statement here that the card named the source only
-  as having no row yet. No other report, README, map or protocol use.
+  update. State on 2026-12-28, after every row was labelled again and the remedy
+  part was divided (#236): mechanism: `Not informative` (`no-exposure`) /
+  `Weak`; remedy, AI-written prose: `Weakens` / `Weak`. The matrices hold the
+  current labels; the judgments on this card elsewhere in this brief are those
+  made at intake and are not changed here. The register is a non-resetting
+  `Current use` path. This replaces the earlier statement here that the card
+  named the source only as having no row yet. No other report, README, map or
+  protocol use.
 - Records under `governance/` and `CHANGELOG.md` mention the source; they are
   records, not uses.
 
