@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "1f021b160f660f2ea133d03b7a6a03d641dc043d104eb9236f97d738f822f763",
+    "digest": "08e91b1fc83bbe1856b277c9a93bd9d1f10d028a4a6106ada8cdbb0ea6fe7cb3",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -2877,7 +2877,7 @@
       {
         "path": "governance/reviews/issue-236-2026-12-30-cod1-preregistration.md",
         "identity_mode": "content",
-        "sha256": "2c15d1d2a57fd44f6acc1b6a32c52b5f4ce277f4089b1564854cf3e4d9020cdd"
+        "sha256": "d0d4a9af123c05de2b3ba62bc45b62df147598b0406b4aa8ed9f0a63929b59b1"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-30-hum3-exposure-labelling-copies.txt",

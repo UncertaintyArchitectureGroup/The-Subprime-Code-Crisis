@@ -13,11 +13,11 @@ Owning issue: [#236](https://github.com/UncertaintyArchitectureGroup/The-Subprim
 - Exposure or intervention (defined independently of the outcome): the use or adoption of an AI coding assistant or agent.
 - Comparator: the same or comparable developers, teams or repositories without that use or adoption, or with less of it.
 - Outcome, unit and horizon; direct measure or neighbouring proxy: direct, growth in correct, accepted useful change relative to growth in candidate coding activity, per assigned task or per active worker-month. Neighbours: growth in a later-stage proxy (releases, resolved issues, merged PRs) relative to growth in candidate coding activity.
-- Prediction: direction and meaningful size: the gain in candidate coding activity exceeds the gain in correct, accepted useful change. The card states no size.
-- Falsifier: proportional or larger end-to-end gains at comparable quality.
-- Competing explanations and what each predicts: ALT-3 (broader scope, useful exploration, finer counting or release batching explains some or all of the gap); ALT-5 (who adopts, what work they choose or another change at the same time explains the gap); ALT-1 and ALT-2 (merged or released counts keep pace with activity).
+- Prediction: direction and meaningful size: the gain in candidate coding activity exceeds the gain in correct, accepted useful change, "in some task/tool contexts". The card states no size.
+- Falsifier: "Proportional or larger end-to-end gains at comparable quality weaken attenuation in that setting." A proportional result counts against the claim in the setting in which it was observed.
+- Competing explanations and what each predicts: ALT-3 (broader scope, useful exploration, finer counting or release batching explains some or all of the gap); ALT-5 (who adopts, what work they choose or another change at the same time explains the gap); ALT-1 (useful delivery keeps pace with activity). ALT-2 is no rival of a gap: its card accepts an early mismatch as real and predicts that it shrinks, and COD-1 does not claim that the gap lasts. The node names ALT-2 beside ALT-1 where it says in which settings no gap is expected.
 - Expected strongest test type: straw in the wind. A comparison of candidate activity with an independently assessed measure of correct and accepted change in two independent settings would test the claim directly.
-- Registered sources already known (IDs): P-2023-01, P-2023-03, P-2025-01, P-2025-03, P-2025-10, P-2025-11, P-2025-12, P-2025-13, P-2025-14, P-2026-01, P-2026-02, P-2026-03, P-2026-04, P-2026-05, P-2026-10, P-2026-12, P-2026-14, P-2026-15.
+- Registered sources already known (IDs): P-2023-01, P-2023-03, P-2025-01, P-2025-03, P-2025-10, P-2025-11, P-2025-12, P-2025-13, P-2025-14, P-2026-01, P-2026-02, P-2026-03, P-2026-04, P-2026-05, P-2026-10, P-2026-12, P-2026-14, P-2026-15; and P-2024-07, which has a judgment for COD-1 in its brief and no row in the matrix.
 
 ## COD-1, part "activity versus delivery output"
 
@@ -30,11 +30,13 @@ The maintainer narrowed COD-1 to this part on 2026-12-12, after the results were
 - Outcome, unit and horizon; direct measure or neighbouring proxy: direct, growth in measured later-stage delivery output (repository releases, resolved tracked issues) relative to growth in measured coding activity (commits, PRs opened). No neighbour is named.
 - Prediction: direction and meaningful size: coding activity grows more than later-stage delivery output. The card states no size.
 - Falsifier: release or completion output that grows in step with activity in comparable settings, or a pre-trend or selection test that removes the gap.
-- Competing explanations and what each predicts: ALT-3 and ALT-5, as in the first part. The card makes no claim about the cause of the gap and calls ALT-3 an open explanation of it.
+- Competing explanations and what each predicts: ALT-3 and ALT-5, as in the first part. The card makes no claim about the cause of the gap. It calls ALT-3 an open explanation of it, and says that selection into adoption and calendar effects (ALT-5) remain.
 - Expected strongest test type: hoop.
 - Registered sources already known (IDs): P-2025-10, P-2025-11, P-2026-01, P-2026-04, P-2026-12.
 
 ## The elements of the exposure
+
+Entry of 2026-12-30, `post hoc`: the results and the labels of all sources were known.
 
 For both parts there is one element:
 
@@ -45,15 +47,18 @@ For both parts there is one element:
 ## How the outcome is read
 
 1. **Two sides in one source.** The outcome and its neighbours are a difference between two growths, over the same change of condition and in the same source. A source that reports one side only does not measure them, whatever that side shows (`no-measure`).
-2. **Which side a count is on.** Lines, commits and PRs opened are candidate coding activity. Merged PRs are on the later side in the first part, as its field says, and on neither side in the second.
-3. **What a detection is.** A test or an interval for the difference between the two growths decides. Intervals for each growth alone are no test of the difference. Where the source gives neither, the point estimates give the direction, for either sign, as the rules say.
-4. **What "proportional" means.** The later growth is proportional where it is at least nine tenths of the growth in activity, on the scale on which the source reports both. Such a result is against the hypothesis, also where the source calls the difference negligible. This value is named with the results known; it can only make a reading less favourable.
+2. **Which side a count is on.** Lines, commits and PRs opened, submitted or authored are candidate coding activity. Merged PRs are on the later side in the first part, as its field says, and on neither side in the second. A PR count that the brief does not call merged is read as PRs opened.
+3. **What a detection is.** A test or an interval for the difference between the two growths decides. Intervals for each growth alone are no test of the difference. Where the source gives neither, the point estimates give the direction, for either sign, as the rules say. Where the source tests the growth in activity and does not detect a rise, there is no gain to compare with, and the pair gives no direction.
+4. **Which growths are compared, and what "proportional" means.** A growth is taken relative to the source's own baseline (per cent or log points), never as a raw count. Each later measure is compared with PRs opened, submitted or authored where the source reports them, otherwise with commits, otherwise with lines; the comparison is made for each tool, time point and sample that the source reports. The later growth is proportional where its point estimate is at least nine tenths of that growth in activity. Such a result is against the hypothesis, whether or not the source tests the difference and also where it calls the difference negligible. Where the source gives no baseline for one of the two measures, no baseline is borrowed from another sample, and the pair gives no direction.
+5. **Comparable quality.** A proportional result on a named later measure is against the hypothesis also where the source does not show that quality stayed comparable, or that the measure is the end of the process. What the source records on quality, on a changed standard of review and on the size of changes is reported in the text beside the row.
+
+All five are named with the results known. The value in 4 and the fifth reading can only make the reading of a result less favourable to the hypothesis. Three sentences can also set aside a result against it: the last ones of 1, 3 and 4. The last one of 4 does so today for one pair, merged PRs against PRs opened after the adoption of AI assistants in P-2026-04, whose brief gives no baseline of merged PRs; with the baseline of the sample of AI agents the merged PRs would have grown nearly in step.
 
 ## What this record adds
 
 Everything here is written with the results known, so each item is `post hoc`.
 
 1. The comparator, which the card leaves to "tasks with similar capability/risk under specified tool versions".
-2. The four readings of the outcome. The card has the second one for the narrowed part only.
+2. The five readings of the outcome. The card has the second one for the narrowed part only. The fifth goes beyond the card, whose falsifier asks for "comparable quality" and "end-to-end".
 3. The falsifier and the expected test type of the narrowed part, from the summary of findings in `research/hypotheses/register.md`.
-4. The predictions of ALT-3 and ALT-5, shortened from their cards.
+4. The predictions of ALT-1, ALT-3 and ALT-5, shortened from their cards, and the sentence that ALT-2 is no rival of a gap.
