@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "cd5162a686d1b86b683cd2a77ba720373db3e2bc924a3ce5af5de2bf49f56cb5",
+    "digest": "1f021b160f660f2ea133d03b7a6a03d641dc043d104eb9236f97d738f822f763",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -2873,6 +2873,11 @@
         "path": "governance/reviews/issue-236-2026-12-29-req1-strength-rating.md",
         "identity_mode": "content",
         "sha256": "5c82fad2d3a741d5c5b68f477468c30bb2310173e5f8700d16391a889ff68df3"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-30-cod1-preregistration.md",
+        "identity_mode": "content",
+        "sha256": "2c15d1d2a57fd44f6acc1b6a32c52b5f4ce277f4089b1564854cf3e4d9020cdd"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-30-hum3-exposure-labelling-copies.txt",
@@ -10409,6 +10414,13 @@
     {
       "path": "governance/reviews/issue-236-2026-12-29-req1-strength-rating.md",
       "title": "Issue #236 (step 5): blind strength rating of one REQ-1 row (2026-12-29)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-30-cod1-preregistration.md",
+      "title": "Issue #236, step 6: retrospective pre-registration for the two parts of COD-1 (2026-12-30)",
       "instructions": [
         "AGENTS.md"
       ]
