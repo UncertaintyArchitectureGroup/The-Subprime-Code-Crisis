@@ -141,3 +141,14 @@ All of it is written with the results of the thirteen sources known, as far as t
 - *Guarding quantity.* It is held to the level that the source itself requires. Where the source names none, the result counts as mixed. The rule under *A benefit* in the entry on the remedy part above, that a gain with a detected loss in later understanding or detection is not a benefit, stays as written.
 
 The measurement rivals of *Occurrence parts* do not apply to the parts of this record. The entry changes the reading of no row.
+
+### 2026-12-29: the elements of each exposure (#236, after step 5)
+
+`post hoc`. The rules (*Consistent and Not informative*, *An exposure with several elements*) ask for this entry before a matrix is labelled under them. The maintainer approved the lists on 2026-12-29 with the [proposal, draft 5](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236#issuecomment-8185644381), section 1; its table also says which rows the nearest other reading would treat differently. `claude-opus-5-6` wrote the lists with the results of all sources and the labels of 2026-12-28 known. The session that wrote them labels no row. No field of this record changes, and no row is labelled here.
+
+- **Premise.** 1. measured AI use upstream of the handoff.
+- **Mechanism**, both needed. 1. the volume per receiver; 2. the checking time available to that receiver. Both are recorded before outcomes are measured and not inferred from them. A time limit on a whole task is not checking time. Left out: "from duties and schedules", which says how the exposure is recorded; how far a source meets it is a matter of strength. Added: "not inferred from them", from the card.
+- **Remedy, AI tools for the receiving role.** 1. an AI tool for the receiving role. As the rules say, an evaluation of its output on a named neighbour measures it. Use that the source does not separate from the use by another role does not.
+- **Remedy, AI-written prose that cannot be checked against the artifact**, and **remedy, AI-written representation that can be checked.** 1. the AI-written summary, explanation or comment that the part names.
+
+*The comparison* in 3.2 of the entry of 2026-12-28 stays in force, as the rule *The conditions compared* says. The three remedy parts that have no fields of their own yet (smaller batches, automated tests or checks before handoff, verification returned to the author) get their lists with their other fields, before the first source for one of them is labelled (3.5).

@@ -6,6 +6,6 @@ owning_issue = 90
 # Workflow fields: set by the hypothesis-steward on 2026-12-16 (#147, C2 matrices).
 # review_rounds is added once a review round is recorded.
 stage = "review"
-next_action = "#236, step 5: every row was labelled again on 2026-12-29 as the trial of the labelling rules, and the verdict went from Provisional support to Open. Open points: the questions for the maintainer in the labelling record of that day. What would move the card is a study that identifies what quickly drafted requirements leave unresolved and follows it to rework"
+next_action = "#236, step 5: every row was labelled again on 2026-12-29 as the trial of the labelling rules, and the verdict went from Provisional support to Open. The maintainer answered the question of the labelling record the same day: a source measures every element of the exposure. Next: P-2025-16 is labelled again under that rule; the maintainer agreed that the labels of the other ten rows cannot change. What would move the card is a study that identifies what quickly drafted requirements leave unresolved and follows it to rework"
 blocked_on = ""
 review_rounds = 2

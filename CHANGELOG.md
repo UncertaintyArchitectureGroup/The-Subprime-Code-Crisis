@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-29 — #236: when a source measures the cause a hypothesis names
+
+- Two rules are added to `governance/hypothesis-evaluation.md`, approved by the maintainer. They answer the questions on the method that the labelling of HUM-3 and the trial on REQ-1 had raised. (The exposure is the cause that a hypothesis names; a P- number names a registered source.)
+- *An exposure with several elements.* Before an evidence matrix is labelled, the pre-registration record lists the elements of the exposure, and the maintainer approves the list. A result counts for or against the hypothesis only where the source measures every element that the list needs. The card names what is missing.
+- *The conditions compared.* A difference between two groups or periods gives a direction only where they differ in the exposure. A result read against a threshold, a reference on the same items or a level that the source requires needs the exposure only in what is evaluated. A dated entry of the pre-registration record that the maintainer approves before the matrix is labelled may say how a difference between conditions is read where the source's measure shows both alike in the exposure or is reported for neither; a new entry of this kind treats a difference for and against the hypothesis the same way. The comparison rule for AI-written prose in the HUM-3 record stays in force. Neither of the two new rules applies to an occurrence matrix.
+- Where the direction or the code of a row rests on a subgroup result, the card gives the number of subgroups examined and whether the source corrected for it, or says that the brief does not record this.
+- The rules also set aside results against a hypothesis, so one whose exposure no source measures whole stays `Open` and cannot be weakened by the registered sources. In REQ-1 three such results do not count (P-2025-15, P-2023-04, P-2026-22).
+- The lists for HUM-3 and REQ-1 are entered in their records. No row, label, strength, verdict, brief or source state changes here. Four HUM-3 matrices and one row of REQ-1 are labelled again in the next change; the occurrence matrix of HUM-3 and the other ten rows of REQ-1 are not, because the maintainer agreed that no label can change there.
+
 ## 2026-12-29 — #236 (step 5): REQ-1 labelled again; its verdict goes from `Provisional support` to `Open`
 
 - REQ-1 is the hypothesis that quickly drafted requirements carry unresolved assumptions into code and tests and so raise rework. All eleven rows of its evidence matrix were labelled again under the current rules by two models that did not write them, from copies of the briefs without the earlier labels. This was the trial of the method on a further matrix; a draft of the rules had discussed the row P-2026-19 and expected it to fall, and the labellers were not given that. (`Open` means that the evidence does not settle the claim; a P- number names a registered source.)

@@ -1462,13 +1462,18 @@ names requirements left implicit in prompts, which is the condition of this
 experiment without a specification; the pre-registration record's population
 does not, and the labels follow the record.
 
-*What this reading rests on.* The exposure has two parts, a quick draft and
-assumptions in it that are found to be unresolved. Both labellers asked for both
-parts, and the rules do not say that they must. If a draft made with AI were
-enough, P-2025-15 and P-2023-04 would weaken REQ-1, P-2026-22 would weaken it or
-be mixed, and P-2024-04 would be mixed. All four rows are `Weak` today; if a new
-rating left them so, REQ-1 would be `Open` on that reading too. The question is
-put to the maintainer in the labelling record.
+*What this reading rests on.* The labellers read the exposure as two parts, a
+quick draft and assumptions in it that are found to be unresolved. Both asked for
+both parts, and the rules of that labelling did not say that they had to. If a
+draft made with AI had been enough, P-2025-15 and P-2023-04 would have weakened
+REQ-1, P-2026-22 would have weakened it or been mixed, and P-2024-04 would have
+been mixed. All four rows are `Weak` today; if a new
+rating left them so, REQ-1 would be `Open` on that reading too. The question
+was put to the maintainer in the labelling record. On the same day the maintainer
+approved that a source must measure every needed element of the exposure, and that
+REQ-1 needs three: requirements drafted quickly with AI assistance, intent or
+domain assumptions left unresolved, and the mistaken assumptions identified
+independently before downstream failures are scored ([record](../../governance/reviews/issue-236-2026-12-29-exposure-rules-implementation.md)).
 
 *Results that go against the prediction in rows without the exposure.* The rules
 ask the card to list them. In P-2025-15 idea owners rated a GPT-4 draft as better
@@ -4419,7 +4424,9 @@ above and below are those of their dates; the matrices hold the current ones.
   other `Not informative` (`no-exposure`). The second label stands: for
   P-2026-38 the independent reviewer resolved it so, because no volume by
   condition is printed; for P-2026-14 the reviewer found that the rule text does
-  not decide, so the tie-break stands and the question is with the maintainer.
+  not decide, so the tie-break stands. The question went to the maintainer, who
+  approved on 2026-12-29 that a time limit on a whole task is not checking time
+  ([record](../../governance/reviews/issue-177-2026-12-17-hum3-preregistration.md), entry of 2026-12-29).
   P-2026-40 is still not informative, now with the code `no-exposure`.
 - *Rows set aside because the exposure is not measured, whose result goes
   against the prediction.* In the mechanism: P-2025-02 (every issue was faster
@@ -4471,6 +4478,9 @@ above and below are those of their dates; the matrices hold the current ones.
   reviewers and by contributors; for this row the labellers gave two codes
   (`no-exposure`, `outside-population`), and the first in the order stands; the
   independent reviewer found that the rule text does not decide between them.
+  The maintainer approved on 2026-12-29 that use which the source does not
+  separate from the use by another role does not measure the exposure, so
+  `no-exposure` stands.
 - *Remedy: AI-written prose that cannot be checked against the artifact.* This
   part is `Open`, and it predicts no benefit. Of 3 sources, none reports a
   result consistent with it; 2 are against it, both `Weak` (P-2026-39,
@@ -4604,7 +4614,7 @@ P-2026-12, on which the premise's only `Supports` row rested until 2026-12-26, w
 On 2026-12-26 the repository's Codex review, a model outside the Claude family, was asked about the premise verdict and its matrix and answered that it found no "major issues"; it gave no reasons ([record](../../governance/reviews/issue-177-2026-12-26-hum3-model-diversity-check.md)).
 Later that day a second reviewer outside the Claude family answered five claims with reasons and disagreed with the verdict, and the premise was lowered to `Open` (see *Outside check and change of the premise verdict*, above).
 The maintainer accepted #177 on 2026-12-26 and it is closed. The matrices were re-labelled the same day under [#236](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236), and an occurrence part for pull requests per available reviewer in one firm was added and labelled (see *Occurrence part*, above); it is `Open`, as the three causal parts are.
-On 2026-12-27 the maintainer accepted the pilot with its recorded limits and approved version 3 of the labelling rules, the authors' code for P-2026-12 was read (above), and the maintainer approved the split of the remedy part and five small rule fixes. On 2026-12-28 the dated entries were made in both pre-registration records and the briefs of P-2026-12 and P-2026-13 were completed (above). On the same day the maintainer approved the size of the change for the occurrence part (one tenth). Phase A of #242 (the system analyst's role), which the maintainer put before the labelling, was merged on that day too. The maintainer then approved four repairs of the rule wording ([record](../../governance/reviews/issue-236-2026-12-28-rule-wording-implementation.md)); they changed no label, strength or verdict that stood then. Every row of the five matrices was then labelled again under the current rules, with the remedy part divided into six parts, two of which have rows (*Labelled again under the current rules*, above); no verdict changed. On 2026-12-29 the method was tried on the hypothesis REQ-1. Next under #236: the questions on the method in both labelling records, and then the order in which the matrices of the other cards are labelled. What would move HUM-3 is a source that measures new content per reviewer and the time available for checking it, or a remedy compared with the unchanged AI-assisted workflow with later understanding or detection measured. Parts with no public test are routed
+On 2026-12-27 the maintainer accepted the pilot with its recorded limits and approved version 3 of the labelling rules, the authors' code for P-2026-12 was read (above), and the maintainer approved the split of the remedy part and five small rule fixes. On 2026-12-28 the dated entries were made in both pre-registration records and the briefs of P-2026-12 and P-2026-13 were completed (above). On the same day the maintainer approved the size of the change for the occurrence part (one tenth). Phase A of #242 (the system analyst's role), which the maintainer put before the labelling, was merged on that day too. The maintainer then approved four repairs of the rule wording ([record](../../governance/reviews/issue-236-2026-12-28-rule-wording-implementation.md)); they changed no label, strength or verdict that stood then. Every row of the five matrices was then labelled again under the current rules, with the remedy part divided into six parts, two of which have rows (*Labelled again under the current rules*, above); no verdict changed. On 2026-12-29 the method was tried on the hypothesis REQ-1. On the same day the maintainer approved two rules on the exposure and a duty to state how many subgroups were examined and whether the source corrected for it, which answer the questions on the method in both labelling records ([record](../../governance/reviews/issue-236-2026-12-29-exposure-rules-implementation.md)). Next under #236: the premise, the mechanism and the two remedy matrices labelled again under them, and then the order in which the matrices of the other cards are labelled. Until then these four matrices keep their labels of 2026-12-28. What would move HUM-3 is a source that measures new content per reviewer and the time available for checking it, or a remedy compared with the unchanged AI-assisted workflow with later understanding or detection measured. Parts with no public test are routed
 to primary data or a new published study in the gap map; no pilot or data
 collection is planned.
 

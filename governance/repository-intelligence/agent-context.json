@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "0007fa911c7d7c47022cbcf61c7916ba9b04bdab3b28eab0c1695a5f4cf3cbca",
+    "digest": "5223498460c300b387def7a9c9fb49ed7fa0994b20357587690c85b89bfd66f7",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -182,7 +182,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "5df0d3a7a072c6d9478820f45dfc303aedfcdb9ea1cbe448cc7c4a2ce59c3334"
+        "sha256": "655d45a90f7413e18740929d1a36f8bab4c733b3d55b6704c248e80c8bb655d0"
       },
       {
         "path": "CITATION.cff",
@@ -837,7 +837,7 @@
       {
         "path": "governance/hypothesis-evaluation.md",
         "identity_mode": "content",
-        "sha256": "c6d480787de58079d8cc8998744ae32ec7810c68e7cf513ec883e972f5fb4465"
+        "sha256": "4d1a4150abd63eb784b950264aae8af2cff86b48327f31c803763ebff003b011"
       },
       {
         "path": "governance/independent-review.md",
@@ -862,7 +862,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "79985fb333d74cfccf201f8195e796057e196fb6802811f8c969f1d495a39ec1"
+        "sha256": "bcd9dd7d3a72cb8f34906fa8eb34df54ceac5f081dc2d9ed0adeec8b2878f33c"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -1542,7 +1542,7 @@
       {
         "path": "governance/reviews/issue-147-2026-12-16-c2-preregistration.md",
         "identity_mode": "content",
-        "sha256": "8e194013f1a602aa8efbe4cdcb62a9abfa5d7030b43466457777838bc1432950"
+        "sha256": "e5c9a253db30588ce6c0e8c7525544560b3af797bc4723d768651a7198f22f1f"
       },
       {
         "path": "governance/reviews/issue-147-2026-12-16-strength-rating.md",
@@ -1787,7 +1787,7 @@
       {
         "path": "governance/reviews/issue-177-2026-12-17-hum3-preregistration.md",
         "identity_mode": "content",
-        "sha256": "a8cd668ba4a511e64579e36b079c08d807353bc73ecf95761c0a8d5627b0da03"
+        "sha256": "a109f5cc684c8ee43a6dc6b15897995a5cefef86945055e399df7d36d67d99c3"
       },
       {
         "path": "governance/reviews/issue-177-2026-12-17-hum3-strength-rating.md",
@@ -2800,6 +2800,31 @@
         "sha256": "4fcae4f4eb8acb063e83805cb14dbd882993cf28b47afc9c3f048e22b7cc208a"
       },
       {
+        "path": "governance/reviews/issue-236-2026-12-29-exposure-rules-implementation.md",
+        "identity_mode": "content",
+        "sha256": "1cc28dbcb87289f6ca40a653f83822a515b695c7ecf5170e2515ff17c9d3fcf0"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-29-exposure-rules-review-1.md",
+        "identity_mode": "content",
+        "sha256": "c94d266f78e59a81b7f427c247d3b17d30baa447709ee0860eade8e84d421501"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-29-exposure-rules-review-2.md",
+        "identity_mode": "content",
+        "sha256": "530dd52cbf828bde3732b90a486de541c3d33c61b5034a5db9a5c230e90f5dad"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-29-exposure-rules-review-3.md",
+        "identity_mode": "content",
+        "sha256": "ee0300ffaa063aa02254a3f67407ffd83384fe8936e846a4360131d91e8c2223"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-29-exposure-rules-review-4.md",
+        "identity_mode": "content",
+        "sha256": "2752715dcdbbcd2b3b70213438c53fe6d62e427b6e9260d8ee9d6bf61fa96e7a"
+      },
+      {
         "path": "governance/reviews/issue-236-2026-12-29-req1-labelling-copies.txt",
         "identity_mode": "content",
         "sha256": "8e295e4deba4e8407d153eb5218b3e8cf66923f8900c62ec6bfdc0729be40ddc"
@@ -3780,6 +3805,11 @@
         "sha256": "b35ee334c5e17d73d2c9c87ddb60f36b64830a036278216393ecf3f1bcb96eb3"
       },
       {
+        "path": "governance/work-records/2026-12-29-issue-236-exposure-rules.toml",
+        "identity_mode": "content",
+        "sha256": "1f608dee6810d4341bed2c12f027d67ba4413f8ec241d5da2b887c4781acf17c"
+      },
+      {
         "path": "governance/work-records/2026-12-29-issue-236-req1-labelling.toml",
         "identity_mode": "content",
         "sha256": "d2bddca149947817931e58d0e229470c5f680ebddd89443efc83dd0739b073a2"
@@ -3837,7 +3867,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "cc6f556797c884c9c73a5e22339d9bc9f59c324a7adfe19b0b6e269f784a5dae"
+        "sha256": "0c84c3a97225e8d5421e26f2f5cac4f0056a7fc078288a8332ec7b149de8d2de"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -4112,7 +4142,7 @@
       {
         "path": "research/hypotheses/HUM-3/card.md",
         "identity_mode": "content",
-        "sha256": "9bf95684dfbfb7c988b6dccb53a1ff954eab0de1b8880e6e4b2666a6d47fa7dc"
+        "sha256": "3076c0683bb3c6408887f8694dbdaed432a6e6592826be619f216e7229cfb97d"
       },
       {
         "path": "research/hypotheses/HUM-3/matrix-mechanism.md",
@@ -4142,7 +4172,7 @@
       {
         "path": "research/hypotheses/HUM-3/state.toml",
         "identity_mode": "content",
-        "sha256": "4143d34c22bec35f5ff4ef05d25d05768135aac51681275be4edb537149bef59"
+        "sha256": "a5ef304a7012ba6b86bc7cf005b8dedea45e028657fe7477217df0be5dee0894"
       },
       {
         "path": "research/hypotheses/INT-1/matrix-main.md",
@@ -4237,7 +4267,7 @@
       {
         "path": "research/hypotheses/REQ-1/state.toml",
         "identity_mode": "content",
-        "sha256": "4af75b069e7d47ebffc8d163082e9cc4b05b539320e33000f29aed164ba5a965"
+        "sha256": "c0b138a86572dda07c59f9d1d36b7c1be2d0170df88e94dc44181ab1f24fec50"
       },
       {
         "path": "research/hypotheses/REQ-1/statement.md",
@@ -4387,7 +4417,7 @@
       {
         "path": "research/hypotheses/nodes/REQ.md",
         "identity_mode": "content",
-        "sha256": "f212326a689f036f7cefdcdf46f0a04f51794bd80c4c506d61abe4ea0998ba86"
+        "sha256": "6d2deeacb92cd42c0afe7286c8c14ec7251bd4fe4ff94a72f559402366a54e90"
       },
       {
         "path": "research/hypotheses/nodes/REV.md",
@@ -10219,6 +10249,41 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-236-2026-12-29-exposure-rules-implementation.md",
+      "title": "Issue #236: two rules on the exposure and a duty on subgroups — implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-29-exposure-rules-review-1.md",
+      "title": "Issue #236, rules on the exposure: independent review 1",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-29-exposure-rules-review-2.md",
+      "title": "Issue #236, rules on the exposure: independent review 2",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-29-exposure-rules-review-3.md",
+      "title": "Issue #236, rules on the exposure: independent review 3",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-29-exposure-rules-review-4.md",
+      "title": "Issue #236, rules on the exposure: independent review 4",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-236-2026-12-29-req1-labelling-copies.txt",
       "title": "governance/reviews/issue-236-2026-12-29-req1-labelling-copies.txt",
       "instructions": [
@@ -11586,6 +11651,13 @@
     {
       "path": "governance/work-records/2026-12-28-issue-246-review-preparer.toml",
       "title": "governance/work-records/2026-12-28-issue-246-review-preparer.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-29-issue-236-exposure-rules.toml",
+      "title": "governance/work-records/2026-12-29-issue-236-exposure-rules.toml",
       "instructions": [
         "AGENTS.md"
       ]
