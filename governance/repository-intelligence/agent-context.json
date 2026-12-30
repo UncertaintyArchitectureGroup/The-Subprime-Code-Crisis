@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "3c9991ba323f67dae423191c43d36a255e0883e0720de10435a9c97311c1c37c",
+    "digest": "78918baf02effafa5ad85c8b8940c5055c160a69c4790e6b18292c815d1ea8ac",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -182,7 +182,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "e261077eced8ead05c5f11c3126c1f3d8c41947e0522f2050092fb198db3aa0c"
+        "sha256": "991456741a2e4579949ab0914d4ebc2f99d3b8dd8d3c16e215536b2521a56773"
       },
       {
         "path": "CITATION.cff",
@@ -2882,7 +2882,7 @@
       {
         "path": "governance/reviews/issue-236-2026-12-30-hum3-exposure-labelling-implementation.md",
         "identity_mode": "content",
-        "sha256": "2a2f616cb815b06b3210b96bf39f541d9e5b4d703e15e98020aff8d696e333c0"
+        "sha256": "1835d5710cfaf8acfb7490cbe577e8e76ccd8d14560f2d079307b5e8833f875b"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-30-hum3-exposure-labelling-mechanism.md",
@@ -2910,9 +2910,14 @@
         "sha256": "24c7409d95fd4feb58f84494da9157d4855e2aa772f9fa69cf5f16c5f94a449a"
       },
       {
+        "path": "governance/reviews/issue-236-2026-12-30-hum3-exposure-labelling-review-1.md",
+        "identity_mode": "content",
+        "sha256": "b923f01682388cb25fbd12915c1834d6b30c412e4a06fd0befdfe270e5a5a27b"
+      },
+      {
         "path": "governance/reviews/issue-236-2026-12-30-hum3-exposure-labelling.md",
         "identity_mode": "content",
-        "sha256": "1c68bd06acd4f2efd4e87c5791410d74bbf58a6c64038fa11e3a8c379d6fd693"
+        "sha256": "10ee3bb41b265cf80b0630c36bb01904da40654753f396ca1cec147c2005a00f"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-30-hum3-exposure-strength-rating.md",
@@ -3917,7 +3922,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "4352d0eb9a6a61ae5e767d9390113b961415de4e52035a95c74cec3d22b547ab"
+        "sha256": "6ef4f104616c91ca78a909b26042c9e09cb2e68b3956645433c4513bef50cd0c"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -4467,7 +4472,7 @@
       {
         "path": "research/hypotheses/nodes/REQ.md",
         "identity_mode": "content",
-        "sha256": "d76f4f42ec77c276c18f8e79d8a76b43cbb95bc891b648ed843d3c715e63b7c6"
+        "sha256": "6b7a9c730916d9c5c262fc5105f817995cea1096faf49c0ecb4f37bbdca3b60b"
       },
       {
         "path": "research/hypotheses/nodes/REV.md",
@@ -10448,6 +10453,13 @@
     {
       "path": "governance/reviews/issue-236-2026-12-30-hum3-exposure-labelling-req1.md",
       "title": "Issue #236: REQ-1, P-2025-16, the two labelling reports and the task text (2026-12-30)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-30-hum3-exposure-labelling-review-1.md",
+      "title": "Issue #236, HUM-3 and P-2025-16 labelled again under the rules on the exposure: independent review 1",
       "instructions": [
         "AGENTS.md"
       ]

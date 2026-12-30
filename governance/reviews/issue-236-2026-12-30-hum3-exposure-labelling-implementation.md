@@ -39,7 +39,17 @@ The gaps in the rules that the labellers met are in the labelling record, *What 
 
 ## Independent review
 
-The reports are filed under the name of this record with `-review-1` and so on in place of `-implementation`. The work record gives the outcome.
+[Review 1](issue-236-2026-12-30-hum3-exposure-labelling-review-1.md) (2026-12-30, head `152eb28`) was done by an `independent-reviewer` session on `claude-sonnet-5-6`, which did not write this change; other sessions of that model were labeller A and rater A. Outcome: `Confirmed`, with three points that are not material. It opened the originals of ten sources, those of both changed rows and P-2025-16 among them; that of P-2026-04 was refused. Its own reading of twelve rows, given before it saw a matrix, agrees with the matrices on ten. On P-2026-04 it gave up its first reading, which had overlooked the four subgroups; labeller A does not name them either. On P-2026-38 in the premise it had read permission to use AI as the exposure and calls the label in the matrix defensible; the gap is finding 3 of the labelling record.
+
+| Point | What was done | Difference from the reviewer's words |
+| --- | --- | --- |
+| N1: a source fact lost in the copies | Added as limit 8 of the labelling record | One sentence added on two more facts that the record of 2026-12-28 names |
+| N2: why nothing is named for P-2026-17 and P-2026-21 | Added in the Requirements node | "seeded in the given documents" without "by the authors", because the brief does not say who placed them |
+| N3: a phrase broader than what the node covers | Replaced in the changelog and in the node | None |
+
+From its matters for the maintainer: whether smells seeded in a document are "assumptions left unresolved" (P-2026-17) is not settled by the approved list, and no label depends on it. It goes with the other gaps into the next proposal.
+
+These corrections change the head. The reviewer reads them once more, and the work record gives the outcome for the last reading.
 
 ## Next
 

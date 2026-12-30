@@ -74,6 +74,7 @@ For P-2026-04 in the premise both gave `mixed-results`, on different contrary re
 5. **Labeller B on the mechanism** worked over a summary of its own notes after the seventeenth brief.
 6. **The labels rest on briefs.** No original was opened for them.
 7. **Neighbours and parts are `post hoc`**, as each matrix says on its pre-registration line.
+8. **What the removal cost.** One fact of a source stood only in a removed passage and was not before the labellers: in P-2026-40 that the authors' pipeline runs in less than a minute for each 100 lines of code (§6.2). It is not a result on the outcome or a named neighbour. The record of 2026-12-28 names two more facts that stood mostly in removed passages, in P-2026-41 and in P-2026-35; those passages are removed here too.
 
 ## What was found about the method
 
