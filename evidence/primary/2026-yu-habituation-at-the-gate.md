@@ -521,8 +521,11 @@ Differences found against the v1 PDF:
   the re-labelling under #236 and the addition of an occurrence part: premise
   `Consistent` (`neighbour, ALT-3, ALT-5`) / `Weak`; mechanism `Not informative`
   (`no-exposure`) / `Weak`; occurrence part (pull requests per available
-  reviewer; one firm) `Not informative` (`no-measure`) / `Weak`. The matrices
-  hold the current labels; the judgments on this card elsewhere in this brief
+  reviewer; one firm) `Not informative` (`no-measure`) / `Weak`. On 2026-12-30
+  (#236, under the rules on the exposure) the premise row became
+  `Not informative` (`no-exposure`) / `Weak`: the early and the late reviews are
+  all of pull requests by AI agents, so the two do not differ in AI use upstream.
+  The matrices hold the current labels; the judgments on this card elsewhere in this brief
   are those made at intake and are not changed here. The register is a
   non-resetting `Current use` path.
 - `REFERENCES.md`: bibliography entry added in the batch 2 intake PR (#223) by the calling session. No report, README, map or protocol use.

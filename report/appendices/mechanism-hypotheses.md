@@ -166,7 +166,9 @@ and `Not informative` in place of `Cannot distinguish`; nine rows became
 changed. On 2026-12-28 every HUM-3 row was labelled again under the current rules
 (#236, step 4), and the remedy part was divided into six parts, two of which have
 rows. Eleven rows are `Weakens`, all `Weak`; no verdict changed, and every part of
-the card is `Open`.
+the card is `Open`. On 2026-12-30 four of its five matrices were labelled again under
+two new rules on the exposure (#236): two `Consistent` rows became `Not informative`,
+and no verdict changed.
 No full-chain **Plausible — triangulated** verdict
 is assigned. Under the derived verdicts, that verdict needs `Supports` rows of at
 least `Moderate` strength from two independence families with different study
@@ -1504,6 +1506,27 @@ draft. Fewer stories of two of the three models had a syntactic defect (10% and
 which is the predicted direction. GPT-4o's mean ratings were
 lower than the analysts' on language clarity and higher on the other four
 criteria.
+
+**P-2025-16 labelled again under the rules on the exposure, 2026-12-30 (#236):**
+REQ-1 stays **Open**. The maintainer approved the list of three elements above on
+2026-12-29, and agreed that it cannot change the label of the other ten rows, so
+only this row was labelled again. Two labellers on two models, neither of which
+wrote the row, gave it the label it had: `Not informative` (`mixed-results`)
+([labelling record](../../governance/reviews/issue-236-2026-12-30-hum3-exposure-labelling.md)).
+Both find all three elements measured: models drafted the stories, some stories
+of the analysts were covered by no model, and the reference for that was written
+by the analysts. The code rests on results by model and by criterion: three
+models, five semantic criteria, the share of stories rejected on any of them and
+the share with a syntactic defect. The brief records no test for them, and so no
+correction for their number.
+
+*What the other rows lack.* P-2025-15, P-2023-04, P-2026-22 and P-2024-04 have
+the first element, a draft written by a model. They lack the other two: nobody
+identified, apart from the rating of the draft, what it left unresolved.
+P-2026-19 has assumptions left unresolved, which its authors built into the
+tasks, and lacks requirements drafted quickly with AI assistance. For P-2026-17
+and P-2026-21 both labellers of 2026-12-29 found the exposure absent. The gap map
+names what to look for.
 
 **Method fields, #147 (C2), 2026-12-16.** These restate the card in the fields of
 the [evaluation method](../../governance/hypothesis-evaluation.md#mechanism-test-type-and-system-links).
@@ -3082,9 +3105,11 @@ flowchart LR
   consequences); the PR size loop needs PR size and waiting time series within
   the same teams.
 - May be stale since the last pass: (1) the link Review → Shared ownership and
-  the sentence on He et al.'s review coverage: since 2026-12-28 the same
-  coverage result is read as consistent with the HUM-3 mechanism, and as
-  predicted by ALT-1, ALT-5 and REV-1 too; the mechanism is `Open` (#252); (2)
+  the sentence on He et al.'s review coverage: from 2026-12-28 to 2026-12-30
+  the same coverage result was read as consistent with the HUM-3 mechanism, and
+  as predicted by ALT-1, ALT-5 and REV-1 too; since then it counts neither for
+  nor against it, because the checking time available to a reviewer is not
+  measured; the mechanism is `Open` (#252, #236); (2)
   the balancing loop, which cites He et al.'s cycle time "peaking and
   receding": the HUM-3 row on AI tools for the receiving role, `Weakens` at
   `Weak`, rests on the same series for pull requests with substantive human
@@ -3160,13 +3185,14 @@ no pilot or data collection is planned.
 Written for #147 on 2026-12-16 from the C2 matrices, method fields and summary
 of findings above. It assigns no verdict and changes no matrix row. Row counts
 are per matrix; a source can appear in several matrices. The row of REQ-1 and the
-paragraph below the table were brought up to date on 2026-12-29 (#236, step 5).
+paragraph below the table were brought up to date on 2026-12-29 (#236, step 5),
+and the route of REQ-1 on 2026-12-30.
 
 | Hypothesis | Outcome the hypothesis needs | Rows: Supports / Weakens / Cannot distinguish | Strongest test from public evidence | What the public evidence cannot tell apart | Route |
 | --- | --- | --- | --- | --- | --- |
 | INT-1 | Need-to-admission fit and value per invested effort | 0 / 0 / 8 | Straw in the wind | Weakly justified admission against cheap useful experiments (ALT-3) and against effects that follow selection or another change (ALT-5); no source observes justification or value | Primary data or a new study: admission decisions with justification, and later value for admitted and stopped initiatives |
 | INT-2 | Value or learning per invested effort under the defined practice | 0 / 0 / 2 | None available | Whether the practice helps at all; stated accountability is not an outcome | Primary data: the practice against actual selection |
-| REQ-1 | Semantic errors and rework from unresolved assumptions | 0 / 0 / 0; labelled again on 2026-12-29: 11 `Not informative` | None available | Propagation caused by fast drafting against ambiguity that any practice would leave; adequate drafts (ALT-1) against drafts whose gaps surface later. The sources that rate AI drafts do not follow a gap in a draft to later errors, and the one experiment on later errors does not study AI drafting | A new study or primary data: mistaken assumptions identified independently and followed to rework, with and without assisted drafting |
+| REQ-1 | Semantic errors and rework from unresolved assumptions | 0 / 0 / 0; labelled again on 2026-12-29: 11 `Not informative` | None available | Propagation caused by fast drafting against ambiguity that any practice would leave; adequate drafts (ALT-1) against drafts whose gaps surface later. The sources that rate AI drafts do not follow a gap in a draft to later errors, and the one experiment on later errors does not study AI drafting | A new study or primary data: mistaken assumptions identified independently and followed to rework, with and without assisted drafting. The element of the exposure to look for is, in sources that rate drafts written by a model (P-2025-15, P-2023-04, P-2026-22, P-2024-04), what the draft leaves unresolved, identified independently before later errors are scored; in P-2026-19 it is requirements drafted quickly with AI assistance |
 | REQ-2 | Semantic errors or rework per change, with total effort | 0 / 0 / 7 | Straw in the wind | A benefit of independent grounding against a benefit of any written obligations; benefit against cost (ALT-6b); specification as remedy against specification as a marker of hard work | A new study or primary data: the independent-check practice against actual checking, with effort |
 | DES-1 | Later change or maintenance effort for comparable work | 0 / 0 / 11 | Straw in the wind | Added coupling against purposeful added functionality; no later cost (ALT-1) against a cost not yet visible at six months or on small systems; task assignment (ALT-5) | Primary data or a new study: coupling, later effort and ownership in the same systems over a declared horizon |
 | DES-2 | Later burden and total cost under a specified intervention | 0 / 0 / 3 | None available | Whether boundaries or checks lower later burden; immediate acceptance is not later burden | Primary data: a specified intervention against equivalent capability without it |
@@ -3203,28 +3229,32 @@ all of them are `Open`.
 ### Evidence gap map — comprehension asymmetry (cross-cutting card)
 
 Written for #177 on 2026-12-17 from the HUM-3 matrices and method fields; the
-row counts were updated on 2026-12-25 after the matrix update of AC-6 and on 2026-12-26 when the premise's one `Supports` row became `Cannot distinguish`, and again that day when the matrices were re-labelled under #236. On 2026-12-28 every row was labelled again and the remedy part was divided into six; the rows and counts below are of that date. It
+row counts were updated on 2026-12-25 after the matrix update of AC-6 and on 2026-12-26 when the premise's one `Supports` row became `Cannot distinguish`, and again that day when the matrices were re-labelled under #236. On 2026-12-28 every row was labelled again and the remedy part was divided into six. On 2026-12-30 the rows of the four causal matrices were labelled again under the two rules on the exposure; the counts below are of that date. It
 assigns no verdict and changes no matrix row. Row counts are per matrix; a
 source can appear in several matrices.
 
 All causal parts are `Open`, the four remedy parts without a registered row
 included. The `Consistent` rows are blocked by neighbour, ALT-3 and ALT-5
-(premise), by ALT-1, ALT-5 and REV-1 (mechanism) and by neighbour and ALT-6b
-(remedy, AI tools). One row of each remedy part with rows is null
+(premise) and by neighbour and ALT-6b (remedy, AI tools). The mechanism has no
+`Consistent` row since 2026-12-30: none of its 23 sources records the checking
+time available to the receiver, so the observation to look for is that time,
+recorded together with the volume that the receiver gets and before the outcomes
+are measured. One row of each remedy part with rows is null
 (`null-imprecise`) and is counted under `Not informative` in the table; no
 other row is null. All eleven `Weakens` rows are `Weak`. A `Consistent` row
 leaves that label only when each of its blocking reasons is removed by evidence
 the brief records. For neighbour, that is a measure of the outcome itself
 (second column); for ALT-3, a rise in content per receiver with task mix, scope
 and counting unchanged; for ALT-5, a comparison in which adopters do not select
-themselves and no change in staffing or review policy coincides; for ALT-1,
-thinner human checking where existing practice, spare capacity or automated
-checks are shown not to absorb the volume, seen in lower later understanding or
-detection; for REV-1, a response that follows the content per reviewer at an
-equal count of changes, which separates the two only once REV-1 specifies
-whether its demand counts changes or content; for ALT-6b, a comparison with the
-unchanged AI-assisted workflow that counts the remedy's cost and the work it
-displaces.
+themselves and no change in staffing or review policy coincides; for ALT-6b, a
+comparison with the unchanged AI-assisted workflow that counts the remedy's cost
+and the work it displaces. A later source that measures both elements of the
+mechanism's exposure would still have to separate it from its rivals: from
+ALT-1, by thinner human checking where existing practice, spare capacity or
+automated checks are shown not to absorb the volume, seen in lower later
+understanding or detection; and from REV-1, by a response that follows the
+content per reviewer at an equal count of changes, which separates the two only
+once REV-1 specifies whether its demand counts changes or content.
 
 The card's occurrence part (pull requests per available reviewer; one firm) is
 `Open`, like its causal parts. It is listed under *Occurrence, not
@@ -3245,8 +3275,8 @@ setting that reports the measure.
 
 | Hypothesis | Outcome the hypothesis needs | Rows: Supports / Weakens / Consistent / Not informative | Strongest test from public evidence | What the public evidence cannot tell apart | Route |
 | --- | --- | --- | --- | --- | --- |
-| HUM-3 (premise: volume per receiver) | New content per receiving person and period | 0 / 2 / 4 / 7 | None available | More content per receiver caused by AI use against changed task mix or counting (ALT-3) and against adopter selection or staffing change (ALT-5); any handoff other than code to review | Primary data or a new study: content per receiver before and after measured AI use, at several handoffs |
-| HUM-3 (mechanism: comprehension as the binding limit, and its consequences) | The four responses scaled to volume, then later understanding and detection | 0 / 0 / 1 / 22 | None available | Comprehension as the limit against queueing or policy; a volume mechanism against delegated practice (HUM-1); content against count of changes (REV-1); overload against spare capacity or a working substitute (ALT-1) | Primary data or a new study: generation time against active comprehension time per unit of content, with a delayed understanding check |
+| HUM-3 (premise: volume per receiver) | New content per receiving person and period | 0 / 2 / 3 / 8 | None available | More content per receiver caused by AI use against changed task mix or counting (ALT-3) and against adopter selection or staffing change (ALT-5); any handoff other than code to review | Primary data or a new study: content per receiver before and after measured AI use, at several handoffs |
+| HUM-3 (mechanism: comprehension as the binding limit, and its consequences) | The four responses scaled to volume, then later understanding and detection | 0 / 0 / 0 / 23 | None available | Comprehension as the limit against queueing or policy; a volume mechanism against delegated practice (HUM-1); content against count of changes (REV-1); overload against spare capacity or a working substitute (ALT-1) | Primary data or a new study: the volume per receiver and the checking time available to that receiver, both recorded before the outcomes; generation time against active comprehension time per unit of content, with a delayed understanding check |
 | HUM-3 (remedy: AI tools for the receiving role) | Intake time with later understanding or detection, and total effort | 0 / 7 / 1 / 2 | None available | Whether an AI tool for the receiver helps against the unchanged AI-assisted workflow; a benefit against displaced cost (ALT-6b) | A new study: receivers of AI-assisted output with and without the tool, with a delayed understanding or detection measure |
 | HUM-3 (remedy: AI-written prose that cannot be checked against the artifact, no benefit predicted) | A benefit from the prose on the same outcome, or where verification goes when prose is given | 0 / 2 / 0 / 1 | None available | Whether verification moves onto the prose; no registered source reports a measure of it | A new study: time or gaze on the artifact and on the prose, or acceptance of false statements, against a condition without prose |
 | HUM-3 (remedy: AI-written representation that can be checked against the artifact) | Intake time with later understanding or detection, and total effort | no registered row | None available | Whether it helps at all | A new study, as in the row on AI tools |
@@ -3408,7 +3438,11 @@ was divided (see *Labelled again under the current rules*, below). Eleven rows
 are now `Weakens`, all of them `Weak`: two in the premise, seven in the remedy
 part on AI tools and two in the remedy part on prose. No row is `Supports`. All
 causal parts, the six remedy parts included, and the occurrence part are
-**Open**.
+**Open**. On 2026-12-30 four of the five matrices, all but the occurrence matrix,
+were labelled again under two new rules on the exposure (see *Labelled again under
+the rules on the exposure*, below). Two rows that were `Consistent`, one in the
+premise and one in the mechanism, are now `Not informative`. The eleven `Weakens`
+rows stand, and no verdict changed.
 
 **Part 1 — premise (volume per receiver).** *Prediction:* at a node or handoff
 where AI assistance is used upstream, the volume of new content that one
@@ -3620,7 +3654,7 @@ with either value.
 | P-2026-32 | Weakens | — | Weak | aidev-agent-prs |
 | P-2026-33 | Consistent | neighbour, ALT-3, ALT-5 | Weak | meta-internal-telemetry |
 | P-2026-34 | Weakens | — | Weak | fang-chat-log-repositories |
-| P-2026-35 | Consistent | neighbour, ALT-3, ALT-5 | Weak | aidev-agent-prs |
+| P-2026-35 | Not informative | no-exposure | Weak | aidev-agent-prs |
 | P-2026-38 | Not informative | no-exposure | Moderate | martin-lopez-comprehension-crossover |
 | P-2026-41 | Not informative | no-measure | Weak | tufano-automated-review-experiment |
 | P-2026-42 | Not informative | no-exposure | Weak | meta-internal-telemetry |
@@ -3629,7 +3663,7 @@ with either value.
 
 **Pre-registration —** record: retrospective · date: 2026-12-17 · post hoc: lists of neighbouring measures and the expected test type written after the results were known
 
-**Coherence —** supports: 0/0 · consistent: 4/4 · against: 2/2 · null: 0 · not informative: 7 · blocked by: ALT-3 ×4; ALT-5 ×4; neighbour ×4
+**Coherence —** supports: 0/0 · consistent: 3/3 · against: 2/2 · null: 0 · not informative: 8 · blocked by: ALT-3 ×3; ALT-5 ×3; neighbour ×3
 
 *Mechanism and consequences.* No registered brief records a measure of comprehension rate
 or active checking time against volume per receiver, so every row cannot
@@ -3704,7 +3738,7 @@ would be `Strong`" in the rubric's second derivation rule. The independent revie
 
 | Source | Direction | Reason | Strength | Independence family |
 | --- | --- | --- | --- | --- |
-| P-2026-12 | Consistent | ALT-1, ALT-5, REV-1 | Weak | cmu-vasilescu-group |
+| P-2026-12 | Not informative | no-exposure | Weak | cmu-vasilescu-group |
 | P-2026-04 | Not informative | no-exposure | Weak | jellyfish-firm-telemetry |
 | P-2025-11 | Not informative | no-exposure | Weak | faros-vendor-telemetry |
 | P-2026-16 | Not informative | no-exposure | Weak | linux-foundation-survey |
@@ -3732,7 +3766,7 @@ would be `Strong`" in the rubric's second derivation rule. The independent revie
 
 **Pre-registration —** record: retrospective · date: 2026-12-17 · post hoc: lists of neighbouring measures and the expected test type written after the results were known
 
-**Coherence —** supports: 0/0 · consistent: 1/1 · against: 0/0 · null: 0 · not informative: 22 · blocked by: ALT-1 ×1; ALT-5 ×1; REV-1 ×1
+**Coherence —** supports: 0/0 · consistent: 0/0 · against: 0/0 · null: 0 · not informative: 23 · blocked by: —
 
 *Remedy.* No registered source compares any of the five remedies with the
 unchanged AI-assisted workflow on intake time together with later
@@ -4375,7 +4409,8 @@ mechanism rows whose direction changed were rated for strength by two raters,
 blind, and every rating is `Weak` ([rating
 record](../../governance/reviews/issue-236-2026-12-28-hum3-strength-rating.md)).
 No verdict changed, and no original was read. The labels in the dated paragraphs
-above and below are those of their dates; the matrices hold the current ones.
+above and below are those of their dates; the matrices hold the current ones. Two
+of the labels given here changed on 2026-12-30 (next section).
 
 - *Premise.* The premise is `Open`. Of 13 sources, 4 report results consistent
   with it, each on a neighbour of the outcome and each also predicted by ALT-3
@@ -4536,6 +4571,108 @@ above and below are those of their dates; the matrices hold the current ones.
   what the brief now records and why that does not remove it. The size of the
   change named on 2026-12-28 (one tenth) changed no label.
 
+**Labelled again under the rules on the exposure (#236), 2026-12-30.** On
+2026-12-29 the maintainer approved two rules on the exposure, a duty to disclose
+subgroups, and for each part of this card a list of the elements of its exposure
+([record](../../governance/reviews/issue-177-2026-12-17-hum3-preregistration.md),
+entry of 2026-12-29). All 49 rows of the premise, the mechanism and the two
+remedy matrices were labelled again under them. The occurrence matrix was not:
+the rules do not apply to it, and the maintainer agreed that none of its labels
+can change. Two labellers on two models (`claude-sonnet-5-6` and
+`claude-opus-5-6`), neither of which wrote the rows, worked from copies of the
+briefs and of the record from which a script had removed the statements of
+earlier labels
+([record](../../governance/reviews/issue-236-2026-12-30-hum3-exposure-labelling.md)).
+They gave the same direction to all 49 rows and the same reason to 48. Two rows
+changed, and both labellers changed both: P-2026-35 in the premise and P-2026-12
+in the mechanism were `Consistent` and are now `Not informative`
+(`no-exposure`). Two raters, blind, gave each of the two `Weak` ([rating
+record](../../governance/reviews/issue-236-2026-12-30-hum3-exposure-strength-rating.md)).
+No verdict changed, no row is `Supports`, and no original was read for the
+labels. The matrices hold these labels.
+
+- *Premise.* The premise is `Open`. Of 13 sources, 3 report results consistent
+  with it, each on a neighbour of the outcome and each also predicted by ALT-3
+  and ALT-5 (P-2026-12, P-2025-11, P-2026-33); 2 are against it (P-2026-32 and
+  P-2026-34, both `Weak`), none is null and 8 are not informative.
+- *Premise, what changed.* In P-2026-35 the median time from opening to review
+  rose from 3.9 to 13.5 hours between the early and the late reviews of the same
+  reviewers. All of these reviews are of pull requests by AI agents, so by the
+  source's own measure the two periods do not differ in AI use upstream, and a
+  difference between them gives the premise no direction. What the source
+  observed stands.
+- *Premise, one reason on which the labellers differ.* For P-2026-41 one
+  labeller gave `no-measure` and the other `no-exposure`. The first in the order
+  of the codes stands, which is also the code of the row until now.
+- *Mechanism.* The mechanism is `Open`. Of 23 sources, none reports a result that
+  counts as consistent with it, none is against it, none is null and all 23 are
+  not informative (`no-exposure`). The exposure has two elements, both needed:
+  the volume per receiver, and the checking time available to that receiver. None
+  of the 23 sources records the second, so these sources can neither support the
+  mechanism nor weaken it. This does not say that the mechanism is absent.
+- *Mechanism, what changed.* In P-2026-12 the share of pull requests with any
+  human review fell from 89% to 68%, and the share with automated review rose
+  from about 19% to about 84%, while pull requests per available reviewer rose
+  about 2.0 times. On 2026-12-28 that load stood for the exposure. Under the
+  list it is the first element only, as a count of pull requests and not as
+  content, and the brief records no checking time available to a reviewer.
+- *Mechanism, the missing element.* It is the same in every row whose source
+  measures something of the exposure: the checking time available to the
+  receiver. P-2026-12 and P-2026-31 measure the first element as a count of pull
+  requests per reviewer or maintainer. In P-2026-14 the size of the file that a
+  person wrote with the tool would be at most a rough measure of it. In
+  P-2026-36 and P-2026-41 the design fixes the volume, alike in all conditions.
+  The gap map names the missing observation.
+- *Results set aside because the exposure is not measured, although they go
+  against the prediction.* This list takes the place of that of 2026-12-28. In
+  the mechanism: P-2025-02 (issues were faster to score than to complete),
+  P-2026-37 (pull requests with GPT in the conversation merged sooner),
+  P-2026-32 (review turnaround fell within reviewers; against controls no fall
+  is detected), P-2026-36 (more fixation time on code labelled as AI-written)
+  and P-2026-40 (more correct answers with the AI pipeline's comments). In part,
+  beside other results: P-2026-12 (pull requests with the AI label were less
+  often reverts themselves; it is not measured whether they were reverted
+  later), P-2026-04 (after firms adopted assistants, merge time fell in four
+  subgroups, below), P-2026-16, P-2026-31, P-2026-33 and P-2023-03 (learners
+  with more prior knowledge did better with the code generator, an exploratory
+  subgroup). By the sign alone, on contrasts that are not about volume, one
+  labeller also names P-2026-39 and P-2026-41. In the premise, in part:
+  P-2025-03 (fewer commits by the most active contributors) and P-2026-31
+  (smaller human pull requests). In the remedy parts, none: the one such row,
+  P-2026-37, has a favourable result. No brief says that the exposure was looked
+  for and found absent.
+- *Remedy: AI tools for the receiving role.* This part is `Open`, and no label
+  changed. Of 10 sources, 1 reports a result consistent with it, on a neighbour
+  and also predicted by ALT-6b (P-2026-33); 7 are against it, all `Weak`, 1 is
+  null (P-2026-41) and 1 is not informative (P-2026-37). Both labellers call
+  P-2026-12 a hard row: the rules do not say whether the exposure must be
+  reported for the very subset that is compared. The source gives the share of
+  automated review for all pull requests by month, and the cycle time, on which
+  the row rests, for those with substantive human review.
+- *Remedy: AI-written prose that cannot be checked against the artifact.* This
+  part is `Open`, it predicts no benefit, and no label changed. Of 3 sources,
+  none reports a result consistent with it, 2 are against it, both `Weak`
+  (P-2026-39 and P-2026-40), 1 is null (P-2026-13) and none is not informative
+  in another way.
+- *Subgroups.* The rules ask how many subgroups were examined where a direction
+  or a code rests on one.
+  - P-2026-04 in the premise (`mixed-results`). Beside the longer merge time
+    after firms adopted agents, one labeller rests the code on the four
+    subgroups of assistant adopters in which merge time fell (−30.0% and −24.3%,
+    App. Fig. A21; −22.5% and −25.4%, App. Fig. A27). The brief lists about 24
+    groups for this comparison, by activity, software area, take-up, firm size,
+    industry, product or input, repositories and branches, and further ones by
+    seniority. It records no correction for their number, and says that tests of
+    equality between the groups are mentioned in the paper and not reported. The
+    other labeller rests the code on the agent adopters' own mean merge time,
+    which did not rise (2.49 to 2.36 days, untested).
+  - P-2026-12 in the part on AI tools (`Weakens`). The row rests on pull requests
+    with substantive human review, one of two series that the brief records for
+    this measure; the other is all merged pull requests. No test is reported, and
+    the brief records no correction.
+  - P-2026-31 in the part on AI tools (`Weakens`). The row rests on bot pull
+    requests, one of two author types. The brief does not record a correction.
+
 **Method fields, #177, 2026-12-17.**
 
 *Premise.*
@@ -4549,7 +4686,7 @@ above and below are those of their dates; the matrices hold the current ones.
 - Test type: none available since 2026-12-26 (straw in the wind on 2026-12-17). One firm's series has pull requests per
   available reviewer and pull-request size both rising; content per reviewer is not
   measured as such, the count includes pull requests that no human reviewed, and the series is not attributed to AI use. Since
-  2026-12-26 no row is `Supports`. The premise is `Open`; of 13 sources, 4 report results consistent with it, each on a neighbour and also predicted by ALT-3 and ALT-5; 2 are against it, none is null and 7 are not informative (labels of 2026-12-28).
+  2026-12-26 no row is `Supports`. The premise is `Open`; of 13 sources, 3 report results consistent with it, each on a neighbour and also predicted by ALT-3 and ALT-5; 2 are against it, none is null and 8 are not informative (labels of 2026-12-30).
 - System links: Code to Review, the one handoff with registered observations
   (inferred for every other handoff).
 
@@ -4563,9 +4700,10 @@ above and below are those of their dates; the matrices hold the current ones.
   understanding and detection.
 - Test type: none available. Waiting, coverage and understanding are observed
   separately; none is measured against content per receiver and checking time.
-  The mechanism is `Open`; of 23 sources, 1 reports a result consistent with it,
-  also predicted by ALT-1, ALT-5 and REV-1; none is against it, none is null and
-  22 are not informative (labels of 2026-12-28).
+  The mechanism is `Open`; of 23 sources, none reports a result that counts as
+  consistent with it, none is against it, none is null and all 23 are not
+  informative, because none records the checking time available to the receiver
+  (labels of 2026-12-30).
 - System links: shallower checking would lower later understanding (HUM-1) and
   detection (REV-1, TST-1), and displaced work links to HUM-2 (inferred).
 
@@ -4584,7 +4722,7 @@ above and below are those of their dates; the matrices hold the current ones.
   neighbour and also predicted by ALT-6b; 7 are against it, 1 is null and 1 is
   not informative. Prose that cannot be checked: of 3 sources, none is
   consistent with this part, 2 are against it, 1 is null and none is not
-  informative in another way (labels of 2026-12-28). The other four have no
+  informative in another way (labels of 2026-12-30). The other four have no
   registered row.
 - System links: each remedy displaces work to another role or node (ALT-6b)
   (inferred).
@@ -4614,7 +4752,7 @@ P-2026-12, on which the premise's only `Supports` row rested until 2026-12-26, w
 On 2026-12-26 the repository's Codex review, a model outside the Claude family, was asked about the premise verdict and its matrix and answered that it found no "major issues"; it gave no reasons ([record](../../governance/reviews/issue-177-2026-12-26-hum3-model-diversity-check.md)).
 Later that day a second reviewer outside the Claude family answered five claims with reasons and disagreed with the verdict, and the premise was lowered to `Open` (see *Outside check and change of the premise verdict*, above).
 The maintainer accepted #177 on 2026-12-26 and it is closed. The matrices were re-labelled the same day under [#236](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236), and an occurrence part for pull requests per available reviewer in one firm was added and labelled (see *Occurrence part*, above); it is `Open`, as the three causal parts are.
-On 2026-12-27 the maintainer accepted the pilot with its recorded limits and approved version 3 of the labelling rules, the authors' code for P-2026-12 was read (above), and the maintainer approved the split of the remedy part and five small rule fixes. On 2026-12-28 the dated entries were made in both pre-registration records and the briefs of P-2026-12 and P-2026-13 were completed (above). On the same day the maintainer approved the size of the change for the occurrence part (one tenth). Phase A of #242 (the system analyst's role), which the maintainer put before the labelling, was merged on that day too. The maintainer then approved four repairs of the rule wording ([record](../../governance/reviews/issue-236-2026-12-28-rule-wording-implementation.md)); they changed no label, strength or verdict that stood then. Every row of the five matrices was then labelled again under the current rules, with the remedy part divided into six parts, two of which have rows (*Labelled again under the current rules*, above); no verdict changed. On 2026-12-29 the method was tried on the hypothesis REQ-1. On the same day the maintainer approved two rules on the exposure and a duty to state how many subgroups were examined and whether the source corrected for it, which answer the questions on the method in both labelling records ([record](../../governance/reviews/issue-236-2026-12-29-exposure-rules-implementation.md)). Next under #236: the premise, the mechanism and the two remedy matrices labelled again under them, and then the order in which the matrices of the other cards are labelled. Until then these four matrices keep their labels of 2026-12-28. What would move HUM-3 is a source that measures new content per reviewer and the time available for checking it, or a remedy compared with the unchanged AI-assisted workflow with later understanding or detection measured. Parts with no public test are routed
+On 2026-12-27 the maintainer accepted the pilot with its recorded limits and approved version 3 of the labelling rules, the authors' code for P-2026-12 was read (above), and the maintainer approved the split of the remedy part and five small rule fixes. On 2026-12-28 the dated entries were made in both pre-registration records and the briefs of P-2026-12 and P-2026-13 were completed (above). On the same day the maintainer approved the size of the change for the occurrence part (one tenth). Phase A of #242 (the system analyst's role), which the maintainer put before the labelling, was merged on that day too. The maintainer then approved four repairs of the rule wording ([record](../../governance/reviews/issue-236-2026-12-28-rule-wording-implementation.md)); they changed no label, strength or verdict that stood then. Every row of the five matrices was then labelled again under the current rules, with the remedy part divided into six parts, two of which have rows (*Labelled again under the current rules*, above); no verdict changed. On 2026-12-29 the method was tried on the hypothesis REQ-1. On the same day the maintainer approved two rules on the exposure and a duty to state how many subgroups were examined and whether the source corrected for it, which answer the questions on the method in both labelling records ([record](../../governance/reviews/issue-236-2026-12-29-exposure-rules-implementation.md)). On 2026-12-30 the premise, the mechanism and the two remedy matrices were labelled again under them (above); two rows changed and no verdict did. Next under #236: the order in which the matrices of the other cards are labelled. What would move HUM-3 is a source that measures new content per reviewer and the time available for checking it, or a remedy compared with the unchanged AI-assisted workflow with later understanding or detection measured. Parts with no public test are routed
 to primary data or a new published study in the gap map; no pilot or data
 collection is planned.
 

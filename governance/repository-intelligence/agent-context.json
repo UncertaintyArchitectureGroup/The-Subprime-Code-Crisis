@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "5223498460c300b387def7a9c9fb49ed7fa0994b20357587690c85b89bfd66f7",
+    "digest": "3c9991ba323f67dae423191c43d36a255e0883e0720de10435a9c97311c1c37c",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -182,7 +182,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "655d45a90f7413e18740929d1a36f8bab4c733b3d55b6704c248e80c8bb655d0"
+        "sha256": "e261077eced8ead05c5f11c3126c1f3d8c41947e0522f2050092fb198db3aa0c"
       },
       {
         "path": "CITATION.cff",
@@ -652,7 +652,7 @@
       {
         "path": "evidence/primary/2026-he-enterprise-2x-mandate.md",
         "identity_mode": "content",
-        "sha256": "32c9f0f4688aa4e3104bf256376e4fe32aeab9615396596b9cc2750b596ec45c"
+        "sha256": "86474895047ec171a9783a2bbdd597f466edfe063175252d17cc85b1cd8595c1"
       },
       {
         "path": "evidence/primary/2026-hill-specification-artifacts-defects.md",
@@ -752,7 +752,7 @@
       {
         "path": "evidence/primary/2026-yu-habituation-at-the-gate.md",
         "identity_mode": "content",
-        "sha256": "bf6352d02a86ad6fba1281dc17d8130e8ff1ec9d14bdbf6e29f0cb060a5b9392"
+        "sha256": "367da36e4928830a701a0c96732e735d57bcdb5092becd8464bd43245e5d19d0"
       },
       {
         "path": "evidence/primary/README.md",
@@ -862,7 +862,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "bcd9dd7d3a72cb8f34906fa8eb34df54ceac5f081dc2d9ed0adeec8b2878f33c"
+        "sha256": "9e154aea522a71d7926030847da549e2eeacb81bfec00b618bf551b4e2cbc6b6"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -2875,6 +2875,51 @@
         "sha256": "5c82fad2d3a741d5c5b68f477468c30bb2310173e5f8700d16391a889ff68df3"
       },
       {
+        "path": "governance/reviews/issue-236-2026-12-30-hum3-exposure-labelling-copies.txt",
+        "identity_mode": "content",
+        "sha256": "f9a7d2af1758279f73dc0bea1f454a47ee160fff3c784ae353a115401a1d496e"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-30-hum3-exposure-labelling-implementation.md",
+        "identity_mode": "content",
+        "sha256": "2a2f616cb815b06b3210b96bf39f541d9e5b4d703e15e98020aff8d696e333c0"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-30-hum3-exposure-labelling-mechanism.md",
+        "identity_mode": "content",
+        "sha256": "06bb937d833d656e8a8eaaa145a2847fc9d56143b84b9664276088bdc20bdae4"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-30-hum3-exposure-labelling-passages.toml",
+        "identity_mode": "content",
+        "sha256": "415fb5cad0f69e58a7714e07981b675d68e70b19a54b975cf8d3fb1507632016"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-30-hum3-exposure-labelling-premise.md",
+        "identity_mode": "content",
+        "sha256": "4e9ddf6bb2c62ddb65a057b941285738aeee98a786d4445245250c0b99320641"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-30-hum3-exposure-labelling-remedy.md",
+        "identity_mode": "content",
+        "sha256": "bb154c88333c24dca1fa0475014648e3c6649d258de55030374c9bb89471140b"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-30-hum3-exposure-labelling-req1.md",
+        "identity_mode": "content",
+        "sha256": "24c7409d95fd4feb58f84494da9157d4855e2aa772f9fa69cf5f16c5f94a449a"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-30-hum3-exposure-labelling.md",
+        "identity_mode": "content",
+        "sha256": "1c68bd06acd4f2efd4e87c5791410d74bbf58a6c64038fa11e3a8c379d6fd693"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-30-hum3-exposure-strength-rating.md",
+        "identity_mode": "content",
+        "sha256": "3c8752b7ffe56d20e8af8e065f9d83b51cff5f35691090f80cb866db7cca0a80"
+      },
+      {
         "path": "governance/reviews/issue-242-2026-12-28-system-analyst-implementation.md",
         "identity_mode": "content",
         "sha256": "7cc7324b19ea1b853d0d80ff17f5ad526151ba2d00abc9948b7616f5a2e7d3e2"
@@ -3815,6 +3860,11 @@
         "sha256": "d2bddca149947817931e58d0e229470c5f680ebddd89443efc83dd0739b073a2"
       },
       {
+        "path": "governance/work-records/2026-12-30-issue-236-hum3-exposure-labelling.toml",
+        "identity_mode": "content",
+        "sha256": "0ac9583127056fd2a27732ec3cd89446f3675f86e24da4f567152dcde4fd5cec"
+      },
+      {
         "path": "governance/work-records/README.md",
         "identity_mode": "content",
         "sha256": "23b6a23e11c7ef8791537c19f6d4b1161bf68208a0fdce39ace0e4168d1e3540"
@@ -3867,7 +3917,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "0c84c3a97225e8d5421e26f2f5cac4f0056a7fc078288a8332ec7b149de8d2de"
+        "sha256": "4352d0eb9a6a61ae5e767d9390113b961415de4e52035a95c74cec3d22b547ab"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -4142,12 +4192,12 @@
       {
         "path": "research/hypotheses/HUM-3/card.md",
         "identity_mode": "content",
-        "sha256": "3076c0683bb3c6408887f8694dbdaed432a6e6592826be619f216e7229cfb97d"
+        "sha256": "5457f24e7586ffc51e009c84cfb7a0d44526ab7f89331df656f2dedd071485c9"
       },
       {
         "path": "research/hypotheses/HUM-3/matrix-mechanism.md",
         "identity_mode": "content",
-        "sha256": "20ed1f432d430b12028f72577de764b26f83aae8cb5886b5c6037ed5514c0f60"
+        "sha256": "1d97ac8602f84511d8e94996554a372bf8da9f0a0670a0d0d913fecac6c44570"
       },
       {
         "path": "research/hypotheses/HUM-3/matrix-occurrence.md",
@@ -4157,7 +4207,7 @@
       {
         "path": "research/hypotheses/HUM-3/matrix-premise.md",
         "identity_mode": "content",
-        "sha256": "311381dda8856aa16553a640290866f8408a0073d86a55486c49a318e620833a"
+        "sha256": "450db614a16194039307fe53ce1ab23f2084e6b1dba47b77d1111de36ad5e561"
       },
       {
         "path": "research/hypotheses/HUM-3/matrix-remedy-prose.md",
@@ -4172,7 +4222,7 @@
       {
         "path": "research/hypotheses/HUM-3/state.toml",
         "identity_mode": "content",
-        "sha256": "a5ef304a7012ba6b86bc7cf005b8dedea45e028657fe7477217df0be5dee0894"
+        "sha256": "4b21d652d5a03566b319eccd5968be2e8b3d14239388a859c0302d83557d993f"
       },
       {
         "path": "research/hypotheses/INT-1/matrix-main.md",
@@ -4267,7 +4317,7 @@
       {
         "path": "research/hypotheses/REQ-1/state.toml",
         "identity_mode": "content",
-        "sha256": "c0b138a86572dda07c59f9d1d36b7c1be2d0170df88e94dc44181ab1f24fec50"
+        "sha256": "f7dd3acb7a0093de829b4d1d18aff88d95516dd56af3f4b030fee499878314e4"
       },
       {
         "path": "research/hypotheses/REQ-1/statement.md",
@@ -4417,7 +4467,7 @@
       {
         "path": "research/hypotheses/nodes/REQ.md",
         "identity_mode": "content",
-        "sha256": "6d2deeacb92cd42c0afe7286c8c14ec7251bd4fe4ff94a72f559402366a54e90"
+        "sha256": "d76f4f42ec77c276c18f8e79d8a76b43cbb95bc891b648ed843d3c715e63b7c6"
       },
       {
         "path": "research/hypotheses/nodes/REV.md",
@@ -4437,7 +4487,7 @@
       {
         "path": "research/hypotheses/register.md",
         "identity_mode": "content",
-        "sha256": "291e600c3ac9427e38d67f71995ad840804b2451c2e3b051d86436a927cf0422"
+        "sha256": "3c807891eac67424c2aa7341770061109a7581814ce28cf1f13e6c8e6f6a9c7d"
       },
       {
         "path": "research/models.yaml",
@@ -10354,6 +10404,69 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-236-2026-12-30-hum3-exposure-labelling-copies.txt",
+      "title": "governance/reviews/issue-236-2026-12-30-hum3-exposure-labelling-copies.txt",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-30-hum3-exposure-labelling-implementation.md",
+      "title": "Issue #236: four HUM-3 matrices and P-2025-16 in REQ-1 labelled again under the rules on the exposure — implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-30-hum3-exposure-labelling-mechanism.md",
+      "title": "Issue #236: HUM-3 mechanism, the two labelling reports and the task text (2026-12-30)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-30-hum3-exposure-labelling-passages.toml",
+      "title": "governance/reviews/issue-236-2026-12-30-hum3-exposure-labelling-passages.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-30-hum3-exposure-labelling-premise.md",
+      "title": "Issue #236: HUM-3 premise, the two labelling reports and the task text (2026-12-30)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-30-hum3-exposure-labelling-remedy.md",
+      "title": "Issue #236: HUM-3 remedy parts with rows, the two labelling reports and the task text (2026-12-30)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-30-hum3-exposure-labelling-req1.md",
+      "title": "Issue #236: REQ-1, P-2025-16, the two labelling reports and the task text (2026-12-30)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-30-hum3-exposure-labelling.md",
+      "title": "Issue #236: four HUM-3 matrices and one row of REQ-1 labelled again under the rules on the exposure (2026-12-30)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-30-hum3-exposure-strength-rating.md",
+      "title": "Issue #236: blind strength ratings of the two HUM-3 rows that changed direction (2026-12-30)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-242-2026-12-28-system-analyst-implementation.md",
       "title": "Issue #242, Phase A: the `system-analyst` role — implementation record",
       "instructions": [
@@ -11665,6 +11778,13 @@
     {
       "path": "governance/work-records/2026-12-29-issue-236-req1-labelling.toml",
       "title": "governance/work-records/2026-12-29-issue-236-req1-labelling.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-30-issue-236-hum3-exposure-labelling.toml",
+      "title": "governance/work-records/2026-12-30-issue-236-hum3-exposure-labelling.toml",
       "instructions": [
         "AGENTS.md"
       ]
