@@ -2,7 +2,7 @@ record_version = 1
 title = "Issue #236: four HUM-3 matrices and one row of REQ-1 labelled again under the rules on the exposure; two rows lose their direction and no verdict changes"
 primary_flow = "Re-labelling of existing matrices after a rule change: the 49 rows of the HUM-3 premise, mechanism and two remedy matrices and P-2025-16 in REQ-1, labelled twice from script-made copies by two models that did not write the rows; P-2026-35 (premise) and P-2026-12 (mechanism) go from Consistent to Not informative (no-exposure) and were rated twice for strength; no original read for the labels, no rule, checklist mark or source state changed"
 human_decision = "On 2026-12-29 the maintainer approved draft 5 of the proposal on issue #236, whose section 5 names the rows to be labelled again, and agreed that no label can change in the occurrence matrix of HUM-3 and in the other ten rows of REQ-1 (governance/reviews/issue-236-2026-12-29-exposure-rules-implementation.md). No new approval is used for the labelling."
-independent_review = "Review unavailable"
+independent_review = "Confirmed"
 
 [changelog]
 decision = "Updated"

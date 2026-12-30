@@ -49,7 +49,7 @@ The gaps in the rules that the labellers met are in the labelling record, *What 
 
 From its matters for the maintainer: whether smells seeded in a document are "assumptions left unresolved" (P-2026-17) is not settled by the approved list, and no label depends on it. It goes with the other gaps into the next proposal.
 
-These corrections change the head. The reviewer reads them once more, and the work record gives the outcome for the last reading.
+These corrections changed the head. The same reviewer read them in [review 2](issue-236-2026-12-30-hum3-exposure-labelling-review-2.md) (2026-12-30, head `5647c6e`, only `152eb28..5647c6e`). Outcome: `Confirmed`, without a finding. The commit after that head files the report, this paragraph and the outcome in the work record.
 
 ## Next
 
