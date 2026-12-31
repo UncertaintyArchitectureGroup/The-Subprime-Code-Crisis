@@ -37,7 +37,7 @@ The columns on favouring rows use section 4 of each report. Both labellers read 
 | P-2026-33 | no row | `Consistent` (`neighbour, ALT-5`) | Reverts at one third and production incidents at one fiftieth of the rate of the other diffs (Table 4). The tool takes diffs that were selected as low-risk |
 | P-2026-12 | no row | `Not informative` (`null-imprecise`) | Share of pull requests that are reverts, about 3.2% to about 1.7% while automated review rose from about 19% to about 84%; no test; the source calls it stable and flat (Figure 8). Term for the months after the mandate +0.003, no mark (Table I) |
 
-**P-2026-07 loses its `Supports`.** The earlier label counted the false alarms alone and named the lost detections beside it. The approved record says what detection is held to: where the source states the level that it requires, that level decides. The maintainer had been asked about this case and answered that they think it is not a success.
+**P-2026-07 loses its `Supports`.** False alarms are a neighbouring measure, and human effort is not measured, so under the present rules the row could not be `Supports` with any level of detection. The level decides between `Consistent` and `mixed-results`: the earlier label named the lost detections beside the false alarms, and the approved record says that where the source states the level that it requires, that level decides. The maintainer had been asked about this case and answered that they think it is not a success.
 
 **Three rows are new.** The record names the three sources as known without a row. The brief of P-2026-18 has had a judgment for TST-2, `Supports (weak; detection only)`, and the matrix had no row for it.
 
@@ -55,7 +55,7 @@ The columns on favouring rows use section 4 of each report. Both labellers read 
 
 ## Before the labels: the look for what the briefs leave out
 
-A session that had seen no label compared the brief of each of the six sources with its original before the labelling ([implementation record](issue-236-2026-12-31-tst2-rev1-look-implementation.md)). Its findings were entered in the briefs first. All six originals could be opened.
+A session that had seen no label compared the brief of each of the six sources with its original before the labelling ([implementation record](issue-236-2026-12-31-tst2-rev1-look-implementation.md)). Its findings were entered in the briefs first. All six originals could be opened. After the labelling, a check of the card's new texts against the originals led to two more rows in the briefs: the false alarms removed and the precision of the two variants of P-2026-07 whose recall reaches 90% (25% and 24%; .29 and .28), and a sentence of the authors of P-2026-12 that shares of reverts are diluted as the number of pull requests grows. The labellers had the range of the first (24–40%) and not the second. Neither changes a direction: the two variants still remove false alarms at the required level, and the row of P-2026-12 gives no direction.
 
 ## How it was run
 
@@ -69,7 +69,7 @@ A session that had seen no label compared the brief of each of the six sources w
 1. **What the labellers could see.** The record says that the brief of P-2026-18 judges the source `Supports (weak; detection only)` for TST-2. Fields of a record are not removed, so both labellers saw it; both name it and say that they did not use it, and both gave another label. Labeller B adds that three sentences of the record are recognisably written with P-2026-18, P-2026-13 and P-2026-12 in view. Section 6 of each report lists the other places.
 2. **Labeller B's model wrote the pre-registration record.** The record says of its author, `claude-opus-5-6`, that it labels no row of TST-2. The calling session read this of the session and not of the model, as for [COD-1](issue-236-2026-12-31-cod1-labelling.md): the rules bar the session that wrote the list of elements, and the models that wrote the rows. Labeller B raises the point and leaves it to the caller. Labeller A, on another model, gave the same labels.
 3. **The author expected `Open`.** The draft of the record says so, in a section that is not in the approved record. The labellers were not told.
-4. **The record is retrospective.** It was written with every result known, and its readings decide much: with the lost detection only named beside the result, as in the earlier label, P-2026-07 would favour TST-2 on false alarms.
+4. **The record is retrospective.** It was written with every result known, and its readings decide much: with the lost detection only named beside the result, as in the earlier label, P-2026-07 would be `Consistent`.
 5. **The labels rest on briefs.**
 6. **Both models are of the Claude family.** This is not a model-diversity check.
 

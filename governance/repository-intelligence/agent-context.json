@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "01d9acd2856083849bd785876baff85abb2f3ae8c4526ee4fd69e581178071b7",
+    "digest": "a5f7a7cd6cfa1ed68718551dbccaebad1e6f86ebf5ad3fab57010f8e43f9ec5e",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -627,7 +627,7 @@
       {
         "path": "evidence/primary/2026-du-llm-static-false-positives.md",
         "identity_mode": "content",
-        "sha256": "2ca943477af55108fb7aa305e45bfcef72503fbe1621c5c3d1bdbbfb2cbb069c"
+        "sha256": "2134ad24c9d005928bcd99827bba3d3926e4f88f852d7f4f6149f4aace7fb4f2"
       },
       {
         "path": "evidence/primary/2026-eun-boundary-contracts-pilot.md",
@@ -652,7 +652,7 @@
       {
         "path": "evidence/primary/2026-he-enterprise-2x-mandate.md",
         "identity_mode": "content",
-        "sha256": "949f58a5d1b9250cd5d994751ef727f09e353c94cf5773ca7b11cdda6803700a"
+        "sha256": "5a8d7e18bdd59659ddb796b4f09d0fe6164ec1e685a26e29135eeada35821365"
       },
       {
         "path": "evidence/primary/2026-hill-specification-artifacts-defects.md",
@@ -3202,7 +3202,7 @@
       {
         "path": "governance/reviews/issue-236-2026-12-31-tst2-labelling.md",
         "identity_mode": "content",
-        "sha256": "726766afe28dd0b30f9b1907769b5de59684e5816a0d80093bad069f4c594f31"
+        "sha256": "c3de96bd415562db770081aa25e376f1f380943896ce96226ad52ee6e481f5c6"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-31-tst2-preregistration.md",
