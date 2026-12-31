@@ -22,7 +22,8 @@ This section supersedes the state sentences of the dated sections below.
   N4 and N5). A change to a brief that repository text relies on, with the source
   unchanged, is Flow D.
 - **Added.** The 89% credible intervals of Figure 28, among them that of delivery
-  throughput, which includes zero; two second-hand quotations from p. 10.
+  throughput, which includes zero, also where this brief itself uses higher throughput;
+  two second-hand quotations from p. 10.
 - **Not changed.** Every association as the report's text states it, the direction of
   every card row, every other finding and locator, and every mark of the strength
   checklist. Pages 52 to 142

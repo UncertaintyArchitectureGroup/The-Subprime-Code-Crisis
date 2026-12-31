@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "7249e2d6c82da7b2ebb870dd5f0ed2c8eec514631496e171621021854813d586",
+    "digest": "5ae3a6e6a04a63762b8524e958b722b4fd1cc9cda81f69787f9d7de0b38d7170",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -487,7 +487,7 @@
       {
         "path": "evidence/primary/2025-dora-ai-assisted-development.md",
         "identity_mode": "content",
-        "sha256": "ff4cf109ffba3ba37fcc0988c14cdc922c39dd8a03dd6721d07ffd16f8da2c61"
+        "sha256": "829a0c438eff94cb65b8c0527eb9f8bc231c298a069874d350be7c349c3a152b"
       },
       {
         "path": "evidence/primary/2025-faros-ai-productivity-paradox.md",
@@ -602,7 +602,7 @@
       {
         "path": "evidence/primary/2026-balepur-agent-comprehension.md",
         "identity_mode": "content",
-        "sha256": "ff8a0011b4a13b4c70c170856d7610e2d543de6a6f30f29294b0e37432452f8e"
+        "sha256": "6590d5c13850351e0f975f703fb78fbbeff989e8a1a6c5bff2066d39b57b5ad4"
       },
       {
         "path": "evidence/primary/2026-bergh-chatgpt-retention-ownership.md",
@@ -2937,7 +2937,7 @@
       {
         "path": "governance/reviews/issue-236-2026-12-31-brief-corrections-implementation.md",
         "identity_mode": "content",
-        "sha256": "b54a53ea55ef7c1b2573bd1665e2a550701c2680035ae7e3c14f7faedadd415a"
+        "sha256": "18789b9e5e2b091f38bf1a042e85a9dee07e921db253133e41275811031b28ce"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-31-brief-corrections-review-1-part-a.md",
@@ -4042,7 +4042,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "c56abccf7e22436cf1d5145b54de97018a03713d0eaf1215e3eacd116cada8c5"
+        "sha256": "7479f57c8f176f3cdaf1d8fd79a4122e377a9e3acb30fb397d4390446a64c32e"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -4557,7 +4557,7 @@
       {
         "path": "research/hypotheses/nodes/COD.md",
         "identity_mode": "content",
-        "sha256": "a532825c3ef10f0e48aa957253a755f12d48f255e8c30dbb145136150a3520ed"
+        "sha256": "09023a1e8636eece05c708b4d0ba19094e9a2d5beb11284f81da1219b7837f54"
       },
       {
         "path": "research/hypotheses/nodes/DEP.md",

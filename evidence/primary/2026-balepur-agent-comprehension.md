@@ -25,10 +25,10 @@ This section supersedes the state sentences of the dated sections below.
 - **Not changed.** Every number, quotation and locator recorded before, and every other
   mark of the strength checklist.
 - **Uses.** The rows of this source in COD-1 and in the HUM-3 mechanism were labelled
-  again from this text by two models. The Code card now names the result, and the entry in
-  `REFERENCES.md` and the registry row no longer say that the means are not read. The
-  other uses give comprehension, lines and the extension result, and nothing in them
-  changes.
+  again by two models from this brief as it stood before independent review 1. The Code
+  card now names the result. The entry in `REFERENCES.md` no longer says that the means
+  are not read, and the registry row says that they were read. The other uses give
+  comprehension, lines and the extension result, and nothing in them changes.
 - **States.** Evidence review stays **Reviewed brief**. Integration audit is
   proposed as **Verified** with `Last verified` 2026-12-31, in the same pull
   request as the change
@@ -245,7 +245,8 @@ means within rounding (0.701 − 0.793 = −0.092, printed −0.093; −0.367; �
 Figure 9: 0.065 + 0.177 − 0.204 = **0.038**, the printed total effect, and
 0.177 − 0.204 = −0.027, the printed total indirect effect; Table 5 lines
 124.89 / 83.08 = 1.50 for the whole file, the starter code included; Table 6 lines
-144.79 / 103.56 = 1.40 for the whole file, the code of the initial task included. The regression R²
+144.79 / 103.56 = 1.40 for the whole file, the code of the initial task included. The
+regression R²
 values for the extension model differ between §4.3 and the Figure 7 caption (as
 extracted; not re-checked verbatim) and are not adopted.
 

@@ -94,9 +94,9 @@ Review 1 (2026-12-31, head `f46eae0`) was done by two `independent-reviewer` ses
 | Point | What was done | Difference from the reviewer's words |
 | --- | --- | --- |
 | A, M1: one mean of Figure 4 rounded wrongly | 0.69 in the brief; a limit in the labelling record | None |
-| A, M2: the brief of P-2025-10 used higher throughput without its interval | Eight places of the brief and the registry row | None |
+| A, M2: the brief of P-2025-10 used higher throughput without its interval | Eight places of the brief and the registry row | The bullet *Added* of the brief says it too |
 | A, M3: "no standard error for any of these results" is false | Replaced | None |
-| A, M4: the bullet on uses of P-2026-14 left out two changed uses | Replaced | None |
+| A, M4: the bullet on uses of P-2026-14 left out two changed uses | Replaced | The registry row is described as it is: its *Source* cell keeps the older words. The bullet also says which state of the brief the labellers had |
 | B, M1: the lines of P-2026-14 count a whole file with starter code | The card and the brief say that the starter code is included; the card, the labelling record, the changelog, the handoff and this record name three readings in place of two | §3.2 in place of §3. *Derived calculations* of the brief says it too. The threshold of about 32 lines was computed again |
 | B, M2: "no person accepted or rejected the code" is false as written | Replaced in the card, the brief, the changelog, the labelling record and the handoff | The sentence on the two authors' scoring is joined with A, N2 |
 | B, M3: a strength for the first task had been given in #208, and what follows from the first question was left out | Replaced in both records | "says" and "because" are added before the quotation |

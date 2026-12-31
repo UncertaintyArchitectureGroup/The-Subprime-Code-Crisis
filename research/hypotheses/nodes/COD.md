@@ -325,8 +325,8 @@ started from starter files (§3.2) whose length the source does not give; with m
 about 32 starter lines in the JavaScript file, the accuracy would have grown by less
 than nine tenths of the growth in added lines, and the comparison would point the other
 way. The approved record settles none of the three, and they go to the maintainer with
-the next proposal of rule changes. The group means were read from Figure 4 on 2026-12-31, and two models then labelled the row
-again with the same result ([labelling
+the next proposal of rule changes. The group means were read from Figure 4 on
+2026-12-31, and two models then labelled the row again with the same result ([labelling
 record](../../governance/reviews/issue-236-2026-12-31-p-2026-14-labelling.md)).
 
 *What rests on these rows elsewhere.* H0-A and the attenuation premise of H0-B have
