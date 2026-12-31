@@ -2206,9 +2206,19 @@ neither for nor against COD-1. It would not count in any case: a language model 
 the code against a list of requirements, and no reviewer or recipient decided whether
 to accept the finished work, while the record asks for correct and accepted change.
 Whether such a score is accepted change, and whether an agent is more use of AI than a
-chatbot, stay open. The row stays `Not informative` (`no-measure`; labelling record of
+chatbot, stay open. The row stays `Not informative` (`no-measure`; [labelling
+record](../../governance/reviews/issue-236-2026-12-31-released-data-labelling.md) of
 2026-12-31). From #257 until this correction the card called the comparison a result
 against this part, on the line count of the whole file.
+
+*Strength of the row of P-2026-14.* On 2026-12-31 two raters rated both results of this
+experiment again, from the corrected brief. Both gave `Weak` for the first task, which
+has p-values and no interval, and `Moderate` for the next task, which has a standard
+error ([rating
+record](../../governance/reviews/issue-236-2026-12-31-p-2026-14-strength-rating.md)).
+The labels of that day rest on the first task, so the row is `Weak`. Since 2026-12-20
+it had been `Moderate`, on the next task. The row counts for no verdict under either
+value.
 
 *What rests on these rows elsewhere.* H0-A and the attenuation premise of H0-B have
 `Provisional support` on P-2026-01, and H0-A on P-2026-04 too. They have no matrix,
@@ -2232,7 +2242,7 @@ them.
 | P-2026-03 | Not informative | no-measure | Weak | metr-productivity |
 | P-2025-14 | Not informative | no-measure | Weak | stray-nav-case |
 | P-2025-13 | Not informative | no-measure | Moderate | openhands-agent-study |
-| P-2026-14 | Not informative | no-measure | Moderate | balepur-comprehension-rct |
+| P-2026-14 | Not informative | no-measure | Weak | balepur-comprehension-rct |
 | P-2026-05 | Not informative | no-measure | Weak | shen-tamkin-rct |
 | P-2026-15 | Not informative | no-measure | Weak | bergh-novice-rct |
 | P-2026-10 | Not informative | no-measure | Moderate | gardella-pairing-study |

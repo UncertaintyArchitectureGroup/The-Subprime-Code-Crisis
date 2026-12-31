@@ -33,6 +33,11 @@ This section supersedes the state sentences of the dated sections below.
   the length of the starter file is not given, or rested on it, and are changed. The other
   uses give comprehension, lines of the whole file and the extension result; none of these
   numbers changed.
+- **Rows.** The rows of this source in COD-1 and in the HUM-3 mechanism were labelled and
+  rated again by two models from copies of this brief
+  ([labels](../../governance/reviews/issue-236-2026-12-31-released-data-labelling.md),
+  [strengths](../../governance/reviews/issue-236-2026-12-31-p-2026-14-strength-rating.md)).
+  The labels stay. The strength of the COD-1 row goes from `Moderate` to `Weak`.
 - **States.** Evidence review stays **Reviewed brief**. Integration audit is
   proposed as **Verified** with `Last verified` 2026-12-31, in the same pull
   request as the change
@@ -148,6 +153,8 @@ Table 3 is garbled in the PDF conversion and was read from the HTML. The authors
 judge outputs and notebooks (`https://github.com/nbalepur/impaired-programming`, commit
 `5bab733`, no license file) were read on 2026-12-31 as text and data; nothing in them was
 run. The release has no answers to single questions, so Table 7 cannot be checked from it.
+It has time-stamped editor events of the agent users, among them edits by the AI and
+the user's keeping or rejecting them. The paper reports no checking time, and none was calculated here.
 
 ## Research question, design and population
 
@@ -205,7 +212,8 @@ reject its edits to their own code (§3.2, Figure 3). Two authors scored the cod
 agent and ten chatbot users by the same rubric and agreed on 98% of rules; the model's
 agreement with one of them was κ = 0.96 (§3.2). The median accuracy in the initial task
 is 0.40 with the chatbot and 1.00 with the agent; 9 chatbot users and 18 agent users met
-every rule (released data).
+every rule (released data). Two chatbot users have no reasoning score in the released
+data, so the reasoning row of panel (d) rests on 25 chatbot users there.
 
 **Figure 1 (added 2026-12-31).** Two of its four panels are not in Figure 4. The means come
 from the released data; the p and d are printed.
@@ -352,8 +360,8 @@ Every summary result available in text, captions and tables:
 ## Derived calculations
 
 59 − 5 = 54. Figure 4 gives no standard deviation, so no main-outcome effect size can
-be recomputed; the Figure 1 caption's "d > 0.80" is a bound, not a value. From the
-means read from Figure 4 (0.548 and 0.951; 0.454 and 0.534): accuracy agent over
+be recomputed from the paper; the Figure 1 caption's "d > 0.80" is a bound, and the panel
+prints 0.9. From the means read from Figure 4 (0.548 and 0.951; 0.454 and 0.534): accuracy agent over
 chatbot is 1.74 in the initial task and 1.18 in the extension task, where no
 difference is detected. From Appendix A: the Table 7 Δ values equal agent minus chatbot
 means within rounding (0.701 − 0.793 = −0.092, printed −0.093; −0.367; −0.230;
@@ -532,8 +540,10 @@ Carnegie Mellon University. No conflict statement was seen.
 **COD-1 on 2026-12-31,** after every row of its two matrices was labelled again (#236,
 step 6;
 [labelling record](../../governance/reviews/issue-236-2026-12-31-cod1-labelling.md)):
-correct accepted useful change, `Not informative` (`no-measure`) / `Moderate`. The
-matrices hold the current labels, and what this brief says elsewhere of its COD-1 rows
+correct accepted useful change, `Not informative` (`no-measure`) / `Moderate`, and
+`Weak` since the
+[rating](../../governance/reviews/issue-236-2026-12-31-p-2026-14-strength-rating.md)
+of the same day. The matrices hold the current labels, and what this brief says elsewhere of its COD-1 rows
 is history. The register is a non-resetting `Current use` path.
 
 ## Repository integration audit

@@ -1,0 +1,21 @@
+record_version = 1
+title = "Issue #236: the released data of P-2026-14 and a corrected Code card (Flow D, same-PR final verification); the rule What a brief leaves out; the rows of P-2026-14 in COD-1 and the HUM-3 mechanism labelled and rated again"
+primary_flow = "Governance change of one approved rule in governance/hypothesis-evaluation.md, and Flow D with same-PR final verification for P-2026-14 as its first use; a labelling and a strength rating of its two rows under the present rules by two models that did not write them, from script-made copies; one strength changes, no direction, verdict or protocol"
+human_decision = "The maintainer accepted all four parts of the proposal of 2026-12-31 (draft 3) on 2026-12-31 (15:37 UTC), in words, in the project chat, in answer to a request in Ukrainian that listed the parts with their consequences: the text of the Code card, the rule, no other general rules now, and the order of the remaining matrices. The decision record is a comment on #236."
+independent_review = "Review unavailable"
+
+[changelog]
+decision = "Updated"
+reason = "A rule on the labelling of evidence matrices is added, the Code card reads one source differently, and the brief of that source gains results."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "doctrine", "repository-architecture", "reader-navigation", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
+
+[synchronization.non_applicable]
+doctrine = "No term, claim class, claim boundary or attribution text changes."
+contributor-guidance = "AGENTS.md, CONTRIBUTING.md, the role files, the skills and the templates state no rule that the new item changes; the item stands in the playbook that they refer to."
+repository-architecture = "Uses the existing per-hypothesis card layout, register build, brief, registry and review-record layers."
+reader-navigation = "README.md, report navigation and every anchor that other files link to are unchanged."
+evidence-indexes = "No classification or index entry changes."
+references = "The identity of the source and its bibliography entry are unchanged."
+protocols = "No protocol names the source; no data collection is planned."
