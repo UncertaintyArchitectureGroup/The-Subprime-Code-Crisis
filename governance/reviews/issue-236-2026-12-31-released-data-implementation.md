@@ -52,7 +52,7 @@ A session of `claude-sonnet-5-6` read the whole paper, all figures and appendice
 1. **A strength changes.** The proposal expected no change of a label or a strength. The labels stay. The strength of the COD-1 row goes from `Moderate` to `Weak`, because the labels concern the first task and both raters gave that result `Weak` ([rating record](issue-236-2026-12-31-p-2026-14-strength-rating.md)). The row counts for no verdict.
 2. **The Code card has a second short paragraph** that states this change of the strength. It gives facts and no reading of the evidence. The maintainer has not approved it in advance.
 3. **The HUM-3 row was rated twice, and both rows were labelled twice.** The two records say why.
-4. **Edits of approved words, each approved by the maintainer.** After the approval the look showed that counts of the JavaScript file without comments grew about as much as the requirements or less, and that the medians rest on few users. Both are now in the card, and in the brief Cohen's d takes the place of "by a large margin": the maintainer chose all three on a decision card on 2026-12-31 (16:23 UTC, "Внести всі три", "Make all three"). Review 1 then found that "It would not count in any case" says more than the record does, and that the card is silent on the other counts of the whole file, which all grew less than the requirements. Two more corrections of the card were [proposed](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236#issuecomment-8259396828) on the same day. There was no answer when this record was written, so the approved words stand.
+4. **Edits of approved words, each approved by the maintainer.** After the approval the look showed that counts of the JavaScript file without comments grew about as much as the requirements or less, and that the medians rest on few users. Both are now in the card, and in the brief Cohen's d takes the place of "by a large margin": the maintainer chose all three on a decision card on 2026-12-31 (16:23 UTC, "Внести всі три", "Make all three"). Review 1 then found that "It would not count in any case" says more than the record does, and that the card is silent on the other counts of the whole file, which all grew less than the requirements. The maintainer approved two more corrections of the card (2026-12-31, 18:53 UTC, on a decision card, "Внести обидві", "Make both"; [proposal](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236#issuecomment-8259396828)). A script put each edit in place word for word: that on Cohen's d in the brief, the others in the card.
 5. **P-2025-10.** One sentence of its brief said "no measure of coding activity", and the report has two self-reported items on activity, commit frequency and the lines of the most recent change, which it does not use as outcomes of adoption; it now says "no outcome that measures coding activity". Review 3 of #257 had noted it. No finding changes, and the source gets no new date. The Code card had the same sentence and is corrected in the same way.
 
 ## Other files
@@ -92,7 +92,7 @@ P-2026-14 keeps `Reviewed brief`, and `Verified` is proposed with `Last verified
 
 - **The registry's *Source* cell of P-2026-14** still says "main-outcome group means are figure-only and not read". The transition gate takes a change of that cell for a changed source. *Can support* in the same row says what holds.
 - **Figure 8 on the HUM-3 card.** Within the agent group a longer file goes with lower comprehension by the point estimate (−0.055 per standard deviation, 95% CI −0.116 to 0.006), which is not detected. The card does not name it. A new text of the card needs the maintainer's approval and comes with the look at the other sources of HUM-3.
-- **The other 38 sources of HUM-3 and REQ-1.** The one-time look is the next change; the original of P-2026-16 is missing.
+- **The other 38 sources of HUM-3 and REQ-1.** The one-time look is the next change.
 - **Older merged records** call the comparison of P-2026-14 a result against COD-1 (the records of #257 and the changelog of that date). They are history and are not edited; the card says what it called the comparison before.
 
 ## Independent review
@@ -104,14 +104,14 @@ P-2026-14 keeps `Reviewed brief`, and `Verified` is proposed with `Last verified
 | A M1, Figures 5 and 7 as drawn | Corrected | None in substance; Figure 7 is its own item |
 | A M2 and B M1, every count tried | Tables C0 to C4 and the table of the growth in accuracy copied into the brief; the 15 rules in one sentence; both rows labelled again | A table of the report's accuracy growth is added to what A asked. One sentence says that among the 54 users the requirements grew more than the code on every count of whole files |
 | A M3 and B M7, what the registry row said | Corrected | A's words |
-| A M4, an open decision while `Verified` is proposed | Three of the wordings are approved and in place; two more are with the maintainer | |
+| A M4, an open decision while `Verified` is proposed | All wordings were put to the maintainer, are approved and in place (point 4 of *What changed beyond the approved words*) | |
 | B M2, "went into the brief first" | The second labelling was made after the brief was complete; the record says what the first lacked | |
 | B M3, what the look session had read | B's words in both places | |
 | B M4, the list behind the look's copies | Corrected in the head of the report file | |
 | B M5, a reason ascribed to the maintainer | B's words | |
 | B M6, what the card says of the counts | B's words | |
 | B M8, the order of the last eight cards | B's words in `governance/memory.md` | |
-| B M9, "in any case" | Proposed to the maintainer; no answer yet | |
+| B M9, "in any case" | B's words, approved by the maintainer | |
 | A N1 to N6 | Corrected | N5 is one sentence longer |
 | A N7 and B N2, the same sentence on P-2025-10 in the Code card | Corrected | |
 | A N8 and B N1, the paragraph on the strength | Corrected | Both wordings joined |
@@ -119,7 +119,7 @@ P-2026-14 keeps `Reviewed brief`, and `Verified` is proposed with `Last verified
 | B N4 | Named under *Not changed*, not changed | The texts need the maintainer's approval |
 | B N6 | Not here | It is for the next change of the HUM-3 card |
 
-**Review 2** follows when the maintainer has answered.
+**Review 2** reads the corrections. Its outcome is in the work record and in its own report beside this record.
 
 ## Next
 

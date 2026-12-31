@@ -309,22 +309,26 @@ informative.
 website with an editing agent or with a chatbot that gives short snippets. With the
 agent the mean share of the task's rubric rules that the code met was 0.95 against
 0.55, about 1.7 times as high. The source gives about 1.5 times as many lines for the
-whole JavaScript file. The data that its authors released indicate that the starter
-file had 36 lines (inferred; the authors do not print it). How the two growths compare
-depends on the count (repository calculation). Mean lines beyond 36 grew by 88% and the
-requirements met by 73%, and characters and non-blank lines grew more still. In the
-JavaScript file, counts that leave comments out grew about as much as the requirements
-or less: lines of code beyond the starter file by 74%, tokens by 62%. In log points,
-lines added or changed grew nearly in step with the requirements (ratio 0.91). By
-medians the requirements met grew far more (+150% against +69%), but the medians rest
-on few users: without the two who submitted the starter file unchanged they are +50%
-against +57%. The share met also has a ceiling: from 0.55 it could grow by 82% at most.
-So the comparison is read neither for nor against COD-1. It would not count in any
-case: a language model scored the code against a list of requirements, and no reviewer
-or recipient decided whether to accept the finished work, while the record asks for
-correct and accepted change. Whether such a score is accepted change, and whether an
-agent is more use of AI than a chatbot, stay open. The row stays `Not informative`
-(`no-measure`; [labelling
+whole JavaScript file, and by every other count of the whole file too (the starter code
+included) the code grew less than the requirements. The data that its authors released
+indicate that the starter file had 36 lines (inferred; the authors do not print it).
+How the two growths compare depends on the count (repository calculation). Mean lines
+beyond 36 grew by 88% and the requirements met by 73%, and characters and non-blank
+lines beyond the starter file grew more still. In the JavaScript file, counts that
+leave comments out grew about as much as the requirements or less: lines of code beyond
+the starter file by 74%, tokens by 62%. In log points, lines added or changed grew
+nearly in step with the requirements (ratio 0.91). By medians the requirements met grew
+far more (+150% against +69%), but the medians rest on few users: without the two who
+submitted the starter file unchanged they are +50% against +57%. The share met also has
+a ceiling: from 0.55 it could grow by 82% at most. So the comparison is read neither
+for nor against COD-1. It does not count under the record as it stands: a language
+model scored the code against a list of requirements, and no reviewer or recipient
+decided whether to accept the finished work, while the record asks for correct and
+accepted change. Whether such a score is accepted change, and whether an agent is more
+use of AI than a chatbot, stay open. If both were answered yes, the paper's own count
+of the whole file would put the comparison against COD-1, unless the record says that a
+file with its starter code does not measure coding activity. The row stays `Not
+informative` (`no-measure`; [labelling
 record](../../governance/reviews/issue-236-2026-12-31-released-data-labelling.md) of
 2026-12-31). From #257 until this correction the card called the comparison a result
 against this part, on the line count of the whole file.
