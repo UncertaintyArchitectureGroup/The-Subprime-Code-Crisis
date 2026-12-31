@@ -305,29 +305,43 @@ informative.
   reports shares of a developer's public events. It is a new row: its brief has had a
   judgment for COD-1 and the matrix had no row for it.
 
-*A result that points against this part and is not counted.* In the experiment of
-P-2026-14 students built a website with an editing agent or with a chatbot that gives
-short snippets. With the agent the share of the task's requirements that the code met
-was about 1.7 times as high (0.95 against 0.55), and the whole JavaScript file, starter
-code included, had about 1.5 times as many lines, so accuracy grew more than the lines
-of the file. In the next task, in which both groups used the chatbot, the accuracy is
-0.53 against 0.45, with no difference detected (p = 0.45), and the file has about 1.4
-times as many lines, those of the first task included. The source does not test how the
-two growths differ. The row stays `Not informative` (`no-measure`): a language model
-scored the code against a list of requirements (close to one author's scoring on twenty
-submissions, κ = 0.96), and no reviewer or recipient decided whether to accept the
-finished work (users of the agent accepted or rejected its edits to their own code),
-while the record asks for correct and accepted change. The first result would count
-against COD-1 on three other readings together: that such a score measures correct,
-accepted change, that an editing agent is more use of AI than a chatbot, and that the
-lines of a whole file, starter code included, measure the coding activity. Users
-started from starter files (§3.2) whose length the source does not give; with more than
-about 32 starter lines in the JavaScript file, the accuracy would have grown by less
-than nine tenths of the growth in added lines, and the comparison would point the other
-way. The approved record settles none of the three, and they go to the maintainer with
-the next proposal of rule changes. The group means were read from Figure 4 on
-2026-12-31, and two models then labelled the row again with the same result ([labelling
-record](../../governance/reviews/issue-236-2026-12-31-p-2026-14-labelling.md)).
+*A comparison that gives no direction.* In the experiment of P-2026-14 students built a
+website with an editing agent or with a chatbot that gives short snippets. With the
+agent the mean share of the task's rubric rules that the code met was 0.95 against
+0.55, about 1.7 times as high. The source gives about 1.5 times as many lines for the
+whole JavaScript file, and by every other count of the whole file too (the starter code
+included) the code grew less than the requirements. The data that its authors released
+indicate that the starter file had 36 lines (inferred; the authors do not print it).
+How the two growths compare depends on the count (repository calculation). Mean lines
+beyond 36 grew by 88% and the requirements met by 73%, and characters and non-blank
+lines beyond the starter file grew more still. In the JavaScript file, counts that
+leave comments out grew about as much as the requirements or less: lines of code beyond
+the starter file by 74%, tokens by 62%. In log points, lines added or changed grew
+nearly in step with the requirements (ratio 0.91). By medians the requirements met grew
+far more (+150% against +69%), but the medians rest on few users: without the two who
+submitted the starter file unchanged they are +50% against +57%. The share met also has
+a ceiling: from 0.55 it could grow by 82% at most. So the comparison is read neither
+for nor against COD-1. It does not count under the record as it stands: a language
+model scored the code against a list of requirements, and no reviewer or recipient
+decided whether to accept the finished work, while the record asks for correct and
+accepted change. Whether such a score is accepted change, and whether an agent is more
+use of AI than a chatbot, stay open. If both were answered yes, the paper's own count
+of the whole file would put the comparison against COD-1, unless the record says that a
+file with its starter code does not measure coding activity. The row stays `Not
+informative` (`no-measure`; [labelling
+record](../../governance/reviews/issue-236-2026-12-31-released-data-labelling.md) of
+2026-12-31). From #257 until this correction the card called the comparison a result
+against this part, on the line count of the whole file.
+
+*Strength of the row of P-2026-14.* On 2026-12-31 two raters rated both results of this
+experiment again, from the corrected brief. Both gave `Weak` for the first task
+(building the website), whose requirements met have a p-value and no interval or
+standard error, and `Moderate` for the next task, an extension that both groups did
+with the chatbot, which has a standard error ([rating
+record](../../governance/reviews/issue-236-2026-12-31-p-2026-14-strength-rating.md)).
+The labels of that day concern the first task, so the row is `Weak`. Since 2026-12-20
+it had been `Moderate`, on the next task. The row counts for no verdict under either
+value.
 
 *What rests on these rows elsewhere.* H0-A and the attenuation premise of H0-B have
 `Provisional support` on P-2026-01, and H0-A on P-2026-04 too. They have no matrix,
@@ -432,7 +446,7 @@ it, none is null and three are not informative.
   and by 2.2% against 25.3% sixteen months after the adoption of assistants (pooled
   0.0% against 14.5%). Neither source tests the difference.
 - P-2025-11 and P-2026-12 report merged pull requests, which this part counts on
-  neither side, and P-2025-10 has no measure of activity. For the same reason the
+  neither side, and P-2025-10 has no outcome that measures activity. For the same reason the
   results against the first part, merged pull requests that grow almost as much as
   authored or opened ones (P-2026-12, and P-2026-04 after the adoption of
   assistants), do not count here.

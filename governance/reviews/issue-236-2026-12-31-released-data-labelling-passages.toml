@@ -1,0 +1,81 @@
+version = 1
+
+[[file]]
+path = "evidence/primary/2026-balepur-agent-comprehension.md"
+remove_sections = ["Hypothesis cards this source bears on (AC-2)"]
+
+[[file.remove]]
+text = '''COD-1 `Cannot distinguish` / `Weak` (`balepur-comprehension-rct`); REV-1 (mechanism and consequences) `Cannot distinguish` / `Weak` (`balepur-comprehension-rct`); REV-2 `Cannot distinguish` / `Weak` (`balepur-comprehension-rct`)'''
+occurrences = 2
+
+[[file.remove]]
+text = '''State on 2026-12-26, after the re-labelling under #236: mechanism `Not informative` (`no-exposure`) / `Weak`.'''
+
+[[file.remove]]
+text = '''(favourable to the agent)'''
+occurrences = 2
+
+[[file.remove]]
+text = '''(adverse)'''
+
+[[file.remove]]
+text = '''(null)'''
+
+[[file.keep]]
+text = '''is still moderate, so all analyses are exploratory'''
+reason = "the authors' own words about their sample size"
+occurrences = 2
+
+[[file.remove]]
+text = '''correct accepted useful change, `Not informative` (`no-measure`) / `Moderate`.'''
+
+[[file]]
+path = "governance/reviews/issue-236-2026-12-30-cod1-preregistration.md"
+
+[[file.remove]]
+text = '''The last one of 4 does so today for one pair, merged PRs against PRs opened after the adoption of AI assistants in P-2026-04, whose brief gives no baseline of merged PRs. If PRs were merged at the same share as in the sample of AI agents (86%), the merged PRs would have grown nearly in step (about 0.94); the agents' baseline count itself would give about 0.68. Reading 2 also sets one aside: in the narrowed part merged PRs are on neither side, as the card has it, so the proportional result of P-2026-12 does not count there.'''
+
+[[file.remove]]
+text = ''', whose section 3 names the rows that another reading would treat differently'''
+
+[[file.keep]]
+text = '''*Consistent and Not informative*'''
+reason = "a heading of the rules, not a label"
+
+[[file.keep]]
+text = '''whatever that side shows (`no-measure`)'''
+reason = "a rule of the approved record on when the code applies; not the code of a row"
+
+[[file]]
+path = "governance/reviews/issue-177-2026-12-17-hum3-preregistration.md"
+
+[[file.remove]]
+text = '''The card's own text names several of them as adjacent observations and records that reading P-2026-04 as "wait longer" and P-2026-12 as "hand checking to automation" was done after the results were known.'''
+
+[[file.remove]]
+text = '''Read as a place, the word alone would keep both studies out of this neighbour.'''
+
+[[file.keep]]
+text = '''a row with no other result that has a direction is then `Not informative` (`mixed-results`), and the card names both results.'''
+reason = "a reading rule of the record for any row of the part"
+
+[[file.keep]]
+text = '''The rules of *Consistent and Not informative* apply as everywhere.'''
+reason = "the heading of the rules"
+
+[[file.keep]]
+text = '''Where the original does not describe what the receiver was given, the row is `Not informative` (`no-exposure`) in both parts, whatever its result, and the card lists it with its result.'''
+reason = "a reading rule of the record for any row of the two parts"
+
+[[file.keep]]
+text = '''A labeller who finds that a row tests another remedy gives `Not informative` (`no-exposure`), because that code comes first in the order, and names the remedy the source tests; the row is then labelled in that part. A row that reads `Weakens` or `Contradicts` leaves its matrix only in the change that labels it in the other part.'''
+reason = "a procedure of the record for any row of the six parts"
+
+[[file.keep]]
+text = '''Version 3 of the rules (*Consistent and Not informative*) reads some results'''
+reason = "the heading of the rules"
+
+[[file.keep]]
+text = '''The rules (*Consistent and Not informative*, *An exposure'''
+reason = "the heading of the rules"
+

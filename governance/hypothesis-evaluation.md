@@ -641,6 +641,22 @@ setting and names the condition of the registered population that it does not
 meet or does not state. The record says what the labellers could see of earlier
 judgments.
 
+**What a brief leaves out.** Before any row of a matrix is labelled, a session
+that has seen no label of the matrix and wrote none of its rows looks in the
+original of every source that is to have a row in it, figures and appendices
+included, for results on the outcome, the named neighbours and the exposure
+that the brief does not record, whichever way they point. It records for each
+source what was opened and searched and what was found, or that it could not be
+opened; such a source is labelled from its brief and the record names the
+limit. It names any data or code that the source links and says whether that
+was opened. What is found goes into the brief first. A figure that the
+repository calculates from released data is recorded in the brief as a derived
+calculation, with every count that was tried, and gives no row a direction. In
+a matrix already labelled, a row whose source's brief changes in what it
+records on the outcome, a neighbour or the exposure is labelled again from
+copies prepared as *After a rule change* says, and E1 to E6 apply. No other row
+is labelled again for this item.
+
 **After a rule change.** After a change to this section or to *Occurrence
 parts*, every row of each re-labelled matrix is labelled again, unless the
 maintainer agrees that the change cannot alter a label. Two labellers on two

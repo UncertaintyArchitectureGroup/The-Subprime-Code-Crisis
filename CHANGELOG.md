@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-31 — #236 (step 6): the experiment with 54 students gives no direction for COD-1; a rule on what a brief leaves out
+
+- The previous change said that P-2026-14, an experiment with students, points against COD-1, the hypothesis that AI raises coding activity more than it raises correct, accepted useful change. That rested on the number of lines in a whole file, starter code included. The authors' released data, which we had not opened, show that the starter file very probably has 36 lines. On some counts of the code it grew more than the requirements met, on others less. The Code card now says that the comparison is read neither for nor against COD-1.
+- The brief of P-2026-14 has every count that was tried, with the limits, and other results and corrections that it had left out. Among them: within the group with the AI agent, a longer file goes with lower comprehension by the point estimate, and the difference is not statistically detected.
+- A rule is added to `governance/hypothesis-evaluation.md`, approved by the maintainer: before an evidence matrix is labelled, someone who has not seen its labels looks in the original of every source for results that our brief does not record, whichever way they point. A figure that we calculate from released data goes into the brief and decides no row. The same look will be made once for the sources of two hypotheses that were labelled before the rule: HUM-3 (a person takes in and checks output more slowly than AI produces it) and REQ-1 (fast drafting carries unresolved intent or mistaken assumptions into the code and the tests).
+- Two models labelled the two rows of P-2026-14 in COD-1 and HUM-3 again, twice, and gave them the same direction as before. The strength of the COD-1 row goes from `Moderate` to `Weak` (the lowest of the three levels), because the row now rests on the first task, whose result is reported without an interval. No verdict changes: both parts of COD-1 stay `Open`, which means that the evidence does not settle them.
+- P-2026-14 is proposed as `Verified` with the date 2026-12-31, with a trace of where it is used. No protocol change.
+
 ## 2026-12-31 — #236 (step 6): eight briefs corrected from their originals; the Code card names a result against COD-1 that is not counted
 
 - The independent reviews of the COD-1 labelling had opened seven originals and listed where our briefs say less than the source or say it wrongly. Each point was checked against the original and corrected: P-2025-11, P-2026-03, P-2025-10, P-2026-01, P-2026-10, P-2023-03 and P-2026-15. The brief of an eighth source, P-2026-14, now has the group means of its main figure. No verdict, label or strength changes.

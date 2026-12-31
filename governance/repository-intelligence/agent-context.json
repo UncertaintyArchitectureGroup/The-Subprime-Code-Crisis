@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "f602fe5f0f89ae5598e067dadf3b49650ea82935b91f92397b8b630cd09db49c",
+    "digest": "e22d585a8508b20ba94d76c307d28993425aa68c17b48c99e6cf55af87b9a521",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -182,7 +182,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "fc3945383727229dd6ce06c222c3114de44d28550f1e792da7dbd4c0c0e5679f"
+        "sha256": "4a4efabd02764fd7295cbbc865fa342bcfc4ca247ac252ba6d6427517f0f880f"
       },
       {
         "path": "CITATION.cff",
@@ -252,7 +252,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "93adc5c9443a0cd7b50d4165b42a33ce9011310d7d1bc68d7add2616f4f78663"
+        "sha256": "5d6f34c0e6b399365dca53de58defd694a749d3ca776a062410223734480a95a"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -487,7 +487,7 @@
       {
         "path": "evidence/primary/2025-dora-ai-assisted-development.md",
         "identity_mode": "content",
-        "sha256": "d4bbefa5b0bb6e74cb790c4ed2e0901b5451da9690965ea1ea292c1a4be7275f"
+        "sha256": "44c4b93af1201a4c67afa020614102e2954b5a2f543aeab39a5132b72b3356f4"
       },
       {
         "path": "evidence/primary/2025-faros-ai-productivity-paradox.md",
@@ -602,7 +602,7 @@
       {
         "path": "evidence/primary/2026-balepur-agent-comprehension.md",
         "identity_mode": "content",
-        "sha256": "6590d5c13850351e0f975f703fb78fbbeff989e8a1a6c5bff2066d39b57b5ad4"
+        "sha256": "048b16a404a1fafb58711e05b132257c69a802b6258d1ebe0af87267af51900b"
       },
       {
         "path": "evidence/primary/2026-bergh-chatgpt-retention-ownership.md",
@@ -837,7 +837,7 @@
       {
         "path": "governance/hypothesis-evaluation.md",
         "identity_mode": "content",
-        "sha256": "4d1a4150abd63eb784b950264aae8af2cff86b48327f31c803763ebff003b011"
+        "sha256": "0158f52cbd13ac9d3ed03c49c94898ab9598cb1320f83ceeeb0c6847e1405fcc"
       },
       {
         "path": "governance/independent-review.md",
@@ -862,7 +862,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "7de9e358d4a8800309e6bea304cc9b5c64987276783b161e5eadf21fe2218d36"
+        "sha256": "e03229a15aaedfa92cfb71ddad15ffb42b39466699820d8ce19a38692fafab89"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -3045,6 +3045,61 @@
         "sha256": "1bf8cb4dd07533cd9b8beb2e1f5f1a9ab5cde479730125fd78c39664c42aa6e2"
       },
       {
+        "path": "governance/reviews/issue-236-2026-12-31-p-2026-14-strength-rating.md",
+        "identity_mode": "content",
+        "sha256": "7cbc12317e68e5c01a9de5f7b6a2b5fa2875b7ddffbbba90ae0881ad847f69db"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-31-released-data-implementation.md",
+        "identity_mode": "content",
+        "sha256": "ec0788258a4a6de29c2f82692f0f32e6697c0dd0057f313310390c798e2f9064"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-31-released-data-labelling-copies.txt",
+        "identity_mode": "content",
+        "sha256": "99eeb4eb0760ff4b9c90bbfb094b7fe425aca0146b92881fe540bcc60d11460d"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-31-released-data-labelling-passages-2.toml",
+        "identity_mode": "content",
+        "sha256": "69d3a08a3a349e0d4fc75d51ba89b88314e795e95a3e082f3288be2f78672379"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-31-released-data-labelling-passages.toml",
+        "identity_mode": "content",
+        "sha256": "a56c9f0f42717768b380ba136654e3356a79e37c3288d96a13072b94e4e1b0f9"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-31-released-data-labelling-reports.md",
+        "identity_mode": "content",
+        "sha256": "0590bfd2f1fc50dc44c5fdf54975641ca34434680aef4e818dbe05afca0348d9"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-31-released-data-labelling.md",
+        "identity_mode": "content",
+        "sha256": "0f5111e9bc76f9e8e8f16d161129397e08956e1e4084fc7517853b2a3976f99f"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-31-released-data-look-report.md",
+        "identity_mode": "content",
+        "sha256": "1dd39b96bb614adccda111ec07faacd8b75f13a86e33698f7d101a2cb0cc8988"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-31-released-data-review-1-part-a.md",
+        "identity_mode": "content",
+        "sha256": "a253bbcaaf79be1d324882b93543587f98862850272c91ef5046e7020a0830a6"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-31-released-data-review-1-part-b.md",
+        "identity_mode": "content",
+        "sha256": "447de49f41d025c25357367e117eb944758e29d7ccc2344698425635697e8831"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-31-released-data-review-2.md",
+        "identity_mode": "content",
+        "sha256": "9ec68e65c29f8091d5f017c81f4fab107afd6223e412441ad5126f58a67d16c6"
+      },
+      {
         "path": "governance/reviews/issue-242-2026-12-28-system-analyst-implementation.md",
         "identity_mode": "content",
         "sha256": "7cc7324b19ea1b853d0d80ff17f5ad526151ba2d00abc9948b7616f5a2e7d3e2"
@@ -4000,6 +4055,11 @@
         "sha256": "7ab46f39f71753fdea4a7557f7b75902a22efe8b776bec0a81b33000185d16db"
       },
       {
+        "path": "governance/work-records/2026-12-31-issue-236-released-data-and-brief-gaps.toml",
+        "identity_mode": "content",
+        "sha256": "b74e8d17269b66b9ed905047da1f224606a6bb7764ca1931a9c76b747a5c4133"
+      },
+      {
         "path": "governance/work-records/README.md",
         "identity_mode": "content",
         "sha256": "23b6a23e11c7ef8791537c19f6d4b1161bf68208a0fdce39ace0e4168d1e3540"
@@ -4052,7 +4112,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "3de8a908f5debfd1c3be3e657208d02c903d592223edd997379335f3698394e8"
+        "sha256": "4e40509930a8bf2b296bd3469bdc16fcc862a59f84100c925534f9dd72ece207"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -4147,7 +4207,7 @@
       {
         "path": "research/hypotheses/COD-1/matrix-correct-accepted-useful-change.md",
         "identity_mode": "content",
-        "sha256": "de30c4caa6212bd7e0133ef77b45f430a9bf3e66b766423e6ea356440c99f070"
+        "sha256": "8ffd9a8a73ec7e857a61da2d92013295697ec66f2557f864ebf8b67c64d9a6b7"
       },
       {
         "path": "research/hypotheses/COD-1/state.toml",
@@ -4567,7 +4627,7 @@
       {
         "path": "research/hypotheses/nodes/COD.md",
         "identity_mode": "content",
-        "sha256": "d74b4ed240c6020e57e0057ef88b528e80c70ea33d76de419d2a7aacdf576fb2"
+        "sha256": "9bd4eccd1a5c435b86174c20f52dc58ac972a38e25320b1cbab504c9c3559f1c"
       },
       {
         "path": "research/hypotheses/nodes/DEP.md",
@@ -5682,7 +5742,7 @@
       "evidence_review": "Reviewed brief",
       "integration_audit": "Verified",
       "last_verified": "2026-12-31",
-      "can_support": "Randomized, 54 students: editing agent raised initial success, lowered comprehension; extension with chatbot not better after adjustment. The group means were read from Figure 4 on 2026-12-31; the words \"not read\" in the column *Source* are older",
+      "can_support": "Randomized, 54 students: editing agent raised initial success, lowered comprehension; extension with chatbot not better after adjustment. The group means were read from Figure 4 on 2026-12-31; the words \"not read\" in the column *Source* are older. The data that the authors released were opened on the same day: the starter JavaScript file very probably has 36 lines (inferred), and whether the code or the requirements met grew more depends on the count",
       "current_use": "`REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2026-balepur-agent-comprehension.md"
     },
@@ -10777,6 +10837,83 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-236-2026-12-31-p-2026-14-strength-rating.md",
+      "title": "Issue #236: blind strength ratings of the rows of P-2026-14 (2026-12-31)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-31-released-data-implementation.md",
+      "title": "Issue #236 (step 6): the released data of P-2026-14, a corrected Code card, and the rule on what a brief leaves out — implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-31-released-data-labelling-copies.txt",
+      "title": "governance/reviews/issue-236-2026-12-31-released-data-labelling-copies.txt",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-31-released-data-labelling-passages-2.toml",
+      "title": "governance/reviews/issue-236-2026-12-31-released-data-labelling-passages-2.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-31-released-data-labelling-passages.toml",
+      "title": "governance/reviews/issue-236-2026-12-31-released-data-labelling-passages.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-31-released-data-labelling-reports.md",
+      "title": "Issue #236: P-2026-14 after the released data were read, the four labelling reports and the task texts (2026-12-31)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-31-released-data-labelling.md",
+      "title": "Issue #236 (step 6): the rows of P-2026-14 labelled again after its released data were read (2026-12-31)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-31-released-data-look-report.md",
+      "title": "Issue #236: what the brief of P-2026-14 left out, the report and its task text (2026-12-31)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-31-released-data-review-1-part-a.md",
+      "title": "Issue #236, the released data of P-2026-14 and the rule on what a brief leaves out: independent review 1, part A",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-31-released-data-review-1-part-b.md",
+      "title": "Issue #236, the released data of P-2026-14 and the rule on what a brief leaves out: independent review 1, part B",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-31-released-data-review-2.md",
+      "title": "Issue #236, the released data of P-2026-14 and the rule on what a brief leaves out: independent review 2",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-242-2026-12-28-system-analyst-implementation.md",
       "title": "Issue #242, Phase A: the `system-analyst` role — implementation record",
       "instructions": [
@@ -12109,6 +12246,13 @@
     {
       "path": "governance/work-records/2026-12-31-issue-236-cod1-labelling.toml",
       "title": "governance/work-records/2026-12-31-issue-236-cod1-labelling.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-31-issue-236-released-data-and-brief-gaps.toml",
+      "title": "governance/work-records/2026-12-31-issue-236-released-data-and-brief-gaps.toml",
       "instructions": [
         "AGENTS.md"
       ]
