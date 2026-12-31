@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "e5f66baeb0f4fed66287abde1e602395836e1f4ed06cc58af2c4fbd9852b736b",
+    "digest": "b7b3ebece5a5ce25647173ec969ac76acf69aad65cce066a16fb9111fdca4b8e",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -562,7 +562,7 @@
       {
         "path": "evidence/primary/2025-xu-copilot-oss-activity.md",
         "identity_mode": "content",
-        "sha256": "3fad6bd68981a0bb361d0e53501a99511e3c42efd28b1ee135da281f57b32340"
+        "sha256": "e137d06920c5d7c46410b7789bff676f0b664c623894039f48b289be5740951e"
       },
       {
         "path": "evidence/primary/2025-ye-genai-effort-reallocation-firm-value.md",
@@ -652,7 +652,7 @@
       {
         "path": "evidence/primary/2026-he-enterprise-2x-mandate.md",
         "identity_mode": "content",
-        "sha256": "152f847cb5599b51a54d0081691cbf328c4e3d203f7368fbfa1bc3f0e6567148"
+        "sha256": "3d15d9acd698c8ae29769ee70ac52734412511966dd8ac1215ae38b3f9bee7f4"
       },
       {
         "path": "evidence/primary/2026-hill-specification-artifacts-defects.md",
