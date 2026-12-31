@@ -1,6 +1,6 @@
 # Issue #236, step 6: retrospective pre-registration for the two parts of COD-1 (2026-12-30)
 
-**State: a draft and not an approval. No row of COD-1 is labelled under it before the maintainer approves the elements of the exposure and the readings below.**
+**Approval.** The maintainer approved this text on 2026-12-31 (08:33 UTC) with the answer "А" to a request in the project thread that offered three ways to judge the narrowed part and said that each answer also approves the rest of the record. Option A is the text as it stands here: draft 4 of the [proposal](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236#issuecomment-8237415790), whose section 3 names the rows that another reading would treat differently. After the approval only this paragraph was changed; before it, it said that the text was a draft. No row of COD-1 had been labelled under it by then.
 
 Owning issue: [#236](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236), step 6. Rules: `governance/hypothesis-evaluation.md`, *Consistent and Not informative* and *Derived verdicts* (E5). Author: `claude-opus-5-6` (session of #236, `hypothesis-steward` role), which labels no row of COD-1.
 
