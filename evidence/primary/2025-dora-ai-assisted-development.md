@@ -23,12 +23,15 @@ This section supersedes the state sentences of the dated sections below.
   unchanged, is Flow D.
 - **Added.** The 89% credible intervals of Figure 28, among them that of delivery
   throughput, which includes zero; two second-hand quotations from p. 10.
-- **Not changed.** Every association as the report's text states it, every other
-  finding and locator, and every mark of the strength checklist. Pages 52 to 142
+- **Not changed.** Every association as the report's text states it, the direction of
+  every card row, every other finding and locator, and every mark of the strength
+  checklist. Pages 52 to 142
   stay unread for this brief; the reviewer searched them as text.
-- **Uses.** The Code card and the table of the brief on H0-B name higher throughput
-  as the report's text gives it; the Code card now adds what Figure 28 shows. No
-  report, README or protocol text uses an estimate.
+- **Uses.** The Code card, this brief's repository interpretation and its H0-A, H0-B
+  and ALT-2 rows, the registry row and the ALT-2 row of the 2024 DORA brief name higher
+  throughput as the report's text gives it. The Code card, this brief and the registry
+  row now add what Figure 28 shows; the 2024 row only says what the 2025 report states.
+  No report, README or protocol text uses an estimate.
 - **States.** Evidence review stays **Reviewed brief**. Integration audit is
   proposed as **Verified** with `Last verified` 2026-12-31, in the same pull
   request as the change
@@ -121,7 +124,7 @@ links was not read and is not part of this registration.
 
 **Access boundary.** Both blog posts were retrieved as raw HTML through the proxy
 and parsed by script; quotes from them are byte-checked. The report PDF could not
-be downloaded (egress proxy refused the host). Through WebFetch its text
+be downloaded on 2026-11-29 (egress proxy refused the host). Through WebFetch its text
 conversion is 117,615 characters and ends inside **p. 51** (first capability of
 the capabilities-model chapter); quotes from it were confirmed by exact-string
 prompts against that conversion (helper model; no byte-level copy). **Unread:**
@@ -207,29 +210,31 @@ supports; this brief records it as source-author interpretation.
 
 ## Derived findings
 
-None. No numbers behind the figures were read, so nothing was recomputed.
+None. The interval ends of Figure 28 were read from the drawing on 2026-12-31 (top
+section); nothing was recomputed from data.
 
 ## Repository interpretation
 
 Large-sample cross-sectional survey associations: in 2025, higher AI adoption
-goes with higher self-reported throughput and product performance but also higher
-delivery instability. DORA's own interpretation is the whole-system argument
+goes with higher self-reported product performance and higher delivery instability;
+the report's text also gives higher throughput, whose 89% interval in Figure 28
+includes zero. DORA's own interpretation is the whole-system argument
 (amplifier, downstream loss) and a set of capabilities said to moderate AI's
 association (small batches, platforms, VSM); within the pages read only the
 AI-stance capability has a moderation result (p. 51), and the change-volume
 account of instability is stated in the announcement post, not in the report
-pages read. The positive throughput association weakens a strong claim that
-AI gains do not reach delivery; the instability association fits a downstream-cost
-claim. Neither is causal, and the moderation results are not intervention tests.
+pages read. The throughput estimate is positive but its interval includes zero, so
+it weakens a strong claim that AI gains do not reach delivery only slightly; the
+instability association fits a downstream-cost claim. Neither is causal, and the moderation results are not intervention tests.
 
 ## Hypothesis cards this source bears on (AC-2)
 
 | Card | Direction | Why |
 | --- | --- | --- |
-| H0-A | Mixed | Positive associations with throughput and product performance alongside higher instability; whole-system capacity ratio not measured. |
-| H0-B | Mixed | Throughput now positive weakens strong attenuation; the instability association (pp. 38–42) and the authors' "downstream chaos" reading (p. 3) support a partial loss. Associations only. |
+| H0-A | Mixed | Positive associations with throughput (89% interval includes zero) and product performance alongside higher instability; whole-system capacity ratio not measured. |
+| H0-B | Mixed | Throughput, positive in the report's text with an 89% interval that includes zero (Figure 28), weakens strong attenuation only slightly; the instability association (pp. 38–42) and the authors' "downstream chaos" reading (p. 3) support a partial loss. Associations only. |
 | DEP-1 / OPS-1 | Supports (weak) | Instability (change fail and rework rates) rises with adoption (pp. 38–42); self-reported, cross-sectional. The change-volume explanation is the announcement post's, not a report finding. |
-| ALT-2 | Supports (weak) | The authors read the 2024→2025 throughput reversal as adaptation; separate annual samples cannot show within-team adaptation. |
+| ALT-2 | Supports (weak) | The authors read the 2024→2025 throughput reversal (the 2025 interval includes zero) as adaptation; separate annual samples cannot show within-team adaptation. |
 | ALT-1 | Context | Within pp. 1–51 only the AI-stance capability has a moderation result (p. 51). Platforms, small batches and version control as moderators rest on the two posts and the p. 50 summary sentence ("shown to amplify the benefits of AI adoption"), with the capabilities chapter unread; no direction is assigned until that chapter is read. |
 | REV-2 / INTG-2 / DEP-2 / BAL-1 | Context | Small batches, platforms and VSM are proposed remedies, as moderators asserted in the posts and the p. 50 summary (chapter unread); any moderation estimates would not be tests of a specified intervention against a comparator. |
 | VAL-1 | Context | User-centric focus is said to amplify AI's benefit to team performance; user-task outcomes not measured. |

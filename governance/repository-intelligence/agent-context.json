@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "aa19ff86b419fffe0cfe5a252b1f7e7a6fe886825cef1dbd6f667af5ea242702",
+    "digest": "7249e2d6c82da7b2ebb870dd5f0ed2c8eec514631496e171621021854813d586",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -182,7 +182,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "59af03a779a599af245f0140facbbed71341b0ed94701cc0bd08bad87620e5c3"
+        "sha256": "f649190950f72d87c9a058f22c12425385d58e868b1ae185a4c2cf199dadb822"
       },
       {
         "path": "CITATION.cff",
@@ -252,7 +252,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "8568bba89de240350bf68e7acf409046ff579ebdf58355639bb5cb3a5f1eb4cd"
+        "sha256": "93adc5c9443a0cd7b50d4165b42a33ce9011310d7d1bc68d7add2616f4f78663"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -487,7 +487,7 @@
       {
         "path": "evidence/primary/2025-dora-ai-assisted-development.md",
         "identity_mode": "content",
-        "sha256": "d364b87c6993ba42c01150a041ebe9f98489fe292305d1f0b7cd704cf989c933"
+        "sha256": "ff4cf109ffba3ba37fcc0988c14cdc922c39dd8a03dd6721d07ffd16f8da2c61"
       },
       {
         "path": "evidence/primary/2025-faros-ai-productivity-paradox.md",
@@ -602,7 +602,7 @@
       {
         "path": "evidence/primary/2026-balepur-agent-comprehension.md",
         "identity_mode": "content",
-        "sha256": "61937a89813be8d4c548ed2ad6e1542b962364f6724866983672266dd7f286db"
+        "sha256": "ff8a0011b4a13b4c70c170856d7610e2d543de6a6f30f29294b0e37432452f8e"
       },
       {
         "path": "evidence/primary/2026-bergh-chatgpt-retention-ownership.md",
@@ -742,7 +742,7 @@
       {
         "path": "evidence/primary/2026-writing-code-vs-shipping-code.md",
         "identity_mode": "content",
-        "sha256": "b6aa9ad6d47f49e6eb2ead325fb15ef02b90c790b2695604485aea8d999da72e"
+        "sha256": "8b3632c014ed2daabbfdb2ffa7097ec34d733c5cd34466ecb2409bf193c5904b"
       },
       {
         "path": "evidence/primary/2026-xia-post-merge-fate-of-agentic-code.md",
@@ -862,7 +862,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "311b0b4fc9bee30c2c97d982ebcab37f91d907b3273cc54d23ffe98c0e2b3247"
+        "sha256": "7de9e358d4a8800309e6bea304cc9b5c64987276783b161e5eadf21fe2218d36"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -2937,7 +2937,17 @@
       {
         "path": "governance/reviews/issue-236-2026-12-31-brief-corrections-implementation.md",
         "identity_mode": "content",
-        "sha256": "9db4f4bb3e4d75b5f35f50e352dfc3e508d8c6443de05fca80e94d49a01672b9"
+        "sha256": "b54a53ea55ef7c1b2573bd1665e2a550701c2680035ae7e3c14f7faedadd415a"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-31-brief-corrections-review-1-part-a.md",
+        "identity_mode": "content",
+        "sha256": "5c49a1b81dafb07fbb40d5cd694135a703acd60c0d401cd2b78dc7a51ff01b07"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-31-brief-corrections-review-1-part-b.md",
+        "identity_mode": "content",
+        "sha256": "9a90bc4c6dd38e53cc2381d23f6d2d6f601a03d9196534d5d6db69f58d639fb1"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-31-cod1-labelling-copies.txt",
@@ -3022,7 +3032,7 @@
       {
         "path": "governance/reviews/issue-236-2026-12-31-p-2026-14-labelling.md",
         "identity_mode": "content",
-        "sha256": "008e0c0f0553ae8304d121b68cda48bc6107458656a5b12e43e42c0f91b70703"
+        "sha256": "71e1d97e1034bae4cb6ab77f1a2ddc2f0a71ab075de0cd6850c5126b95e6a70c"
       },
       {
         "path": "governance/reviews/issue-242-2026-12-28-system-analyst-implementation.md",
@@ -3972,7 +3982,7 @@
       {
         "path": "governance/work-records/2026-12-31-issue-236-brief-corrections.toml",
         "identity_mode": "content",
-        "sha256": "f6a9f4124785d5f275d0e15cbd3f07947111c5029dba72e4fa047ff2d106cc25"
+        "sha256": "c55f41dafe12b724531f66cc5a95cb3d27353daec5c590dee9b8d4581410b2ec"
       },
       {
         "path": "governance/work-records/2026-12-31-issue-236-cod1-labelling.toml",
@@ -4032,7 +4042,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "a3549a05862bd1ebc445ea6fda28d529134be66a5b5c5aa2c00e026349536ddc"
+        "sha256": "c56abccf7e22436cf1d5145b54de97018a03713d0eaf1215e3eacd116cada8c5"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -4547,7 +4557,7 @@
       {
         "path": "research/hypotheses/nodes/COD.md",
         "identity_mode": "content",
-        "sha256": "fc463dde58d9edaa941bc9edd9b032de21f72f7e13054b6df1e0ca28c9c383a7"
+        "sha256": "a532825c3ef10f0e48aa957253a755f12d48f255e8c30dbb145136150a3520ed"
       },
       {
         "path": "research/hypotheses/nodes/DEP.md",
@@ -5519,7 +5529,7 @@
       "evidence_review": "Reviewed brief",
       "integration_audit": "Verified",
       "last_verified": "2026-12-31",
-      "can_support": "Cross-sectional survey associations of AI adoption with higher throughput and instability, and DORA's capability interpretation; not causal, magnitudes not adopted",
+      "can_support": "Cross-sectional survey associations of AI adoption with higher instability and with higher throughput as the report's text states it (its 89% interval in Figure 28 includes zero), and DORA's capability interpretation; not causal, magnitudes not adopted",
       "current_use": "`TERMINOLOGY_AND_ATTRIBUTION.md`; `REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`; `evidence/primary/2024-dora-accelerate-state-of-devops.md`",
       "brief_path": "evidence/primary/2025-dora-ai-assisted-development.md"
     },
@@ -10605,6 +10615,20 @@
     {
       "path": "governance/reviews/issue-236-2026-12-31-brief-corrections-implementation.md",
       "title": "Issue #236 (step 6): eight briefs corrected from their originals after the COD-1 labelling — implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-31-brief-corrections-review-1-part-a.md",
+      "title": "Issue #236, eight briefs corrected: independent review 1, part A",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-31-brief-corrections-review-1-part-b.md",
+      "title": "Issue #236, eight briefs corrected: independent review 1, part B",
       "instructions": [
         "AGENTS.md"
       ]

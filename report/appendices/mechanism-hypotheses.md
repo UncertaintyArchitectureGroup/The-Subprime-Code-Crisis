@@ -2132,10 +2132,12 @@ and who adopts and when (ALT-5). P-2026-01 itself reports such a gap for Docker,
 of its two placebo tools, which is not an AI tool: pull requests +13.6% (SE 1.2),
 releases −5.3% (SE 2.6), while commits rose by 6.6% (SE 1.4) and the lines changed
 fell. For the other, GitHub Pro, pull requests are +23.4% (SE 7.9) and releases +12.1%
-(SE 22.1) (Table OA10). The authors find no attenuation in the two placebos. The
-present rules count a gap that a rival also predicts for nothing; under the earlier
-rules it could stand as support. No registered source measures correct, accepted
-useful change. `Open` does not say that the gap is absent or harmless.
+(SE 22.1) (Table OA-10). The authors find no attenuation in the two placebos. They also
+say that Docker itself likely has a positive productivity effect (Appendix E.3). So
+such a gap can appear without AI. The present rules count a gap that a rival also
+predicts for nothing; under the earlier rules it could stand as support. No registered
+source measures correct, accepted useful change. `Open` does not say that the gap is
+absent or harmless.
 
 *Correct accepted useful change.* The part is `Open`. Of its 19 sources one,
 P-2026-01, reports results consistent with it, on a neighbouring measure and also
@@ -2192,18 +2194,24 @@ informative.
 *A result that points against this part and is not counted.* In the experiment of
 P-2026-14 students built a website with an editing agent or with a chatbot that gives
 short snippets. With the agent the share of the task's requirements that the code met
-was about 1.7 times as high (0.95 against 0.55), and the JavaScript file had about 1.5
-times as many lines, so accuracy grew more than the lines. In the next task, in which
-both groups used the chatbot, the accuracy is 0.53 against 0.45, with no difference
-detected (p = 0.45), and the file has about 1.4 times as many lines, those of the
-first task included. The source does not test how the two growths differ. The row
-stays `Not informative` (`no-measure`): a language model scored the code against a
-list of requirements and no person accepted or rejected it, while the record asks for
-correct and accepted change. The first result would count against COD-1 on two other
-readings together: that such a score measures correct, accepted change, and that an
-editing agent is more use of AI than a chatbot. The approved record says neither, and
-both questions go to the maintainer with the next proposal of rule changes. The group
-means were read from Figure 4 on 2026-12-31, and two models then labelled the row
+was about 1.7 times as high (0.95 against 0.55), and the whole JavaScript file, starter
+code included, had about 1.5 times as many lines, so accuracy grew more than the lines
+of the file. In the next task, in which both groups used the chatbot, the accuracy is
+0.53 against 0.45, with no difference detected (p = 0.45), and the file has about 1.4
+times as many lines, those of the first task included. The source does not test how the
+two growths differ. The row stays `Not informative` (`no-measure`): a language model
+scored the code against a list of requirements (close to one author's scoring on twenty
+submissions, κ = 0.96), and no reviewer or recipient decided whether to accept the
+finished work (users of the agent accepted or rejected its edits to their own code),
+while the record asks for correct and accepted change. The first result would count
+against COD-1 on three other readings together: that such a score measures correct,
+accepted change, that an editing agent is more use of AI than a chatbot, and that the
+lines of a whole file, starter code included, measure the coding activity. Users
+started from starter files (§3.2) whose length the source does not give; with more than
+about 32 starter lines in the JavaScript file, the accuracy would have grown by less
+than nine tenths of the growth in added lines, and the comparison would point the other
+way. The approved record settles none of the three, and they go to the maintainer with
+the next proposal of rule changes. The group means were read from Figure 4 on 2026-12-31, and two models then labelled the row
 again with the same result ([labelling
 record](../../governance/reviews/issue-236-2026-12-31-p-2026-14-labelling.md)).
 

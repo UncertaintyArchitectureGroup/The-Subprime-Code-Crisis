@@ -25,8 +25,9 @@ This section supersedes the state sentences of the dated sections below.
 - **Not changed.** Every number, quotation and locator recorded before, and every other
   mark of the strength checklist.
 - **Uses.** The rows of this source in COD-1 and in the HUM-3 mechanism were labelled
-  again from this text by two models. The Code card now names the result. The other
-  uses give comprehension, lines and the extension result, and nothing in them
+  again from this text by two models. The Code card now names the result, and the entry in
+  `REFERENCES.md` and the registry row no longer say that the means are not read. The
+  other uses give comprehension, lines and the extension result, and nothing in them
   changes.
 - **States.** Evidence review stays **Reviewed brief**. Integration audit is
   proposed as **Verified** with `Last verified` 2026-12-31, in the same pull
@@ -139,8 +140,10 @@ comparison.
 **Group means of Figure 4 (added 2026-12-31).** The figure is a box plot of the 27
 chatbot and 27 agent users with a circle for each mean. The means are printed nowhere
 as numbers; those below are read from the coordinates of the drawing. The p and d are
-printed under each panel, as "p=0.00" where they are smallest. The source gives no
-interval and no standard error for any of these results.
+printed under each panel, as "p=0.00" where they are smallest. Figure 4 gives no
+interval and no standard error for any of these results; for the group difference in
+extension accuracy the path model of Figure 9 gives a standard error (total effect
+0.038, SE 0.103).
 
 | Panel | Chatbot | Agent | Printed |
 | --- | --- | --- | --- |
@@ -150,12 +153,15 @@ interval and no standard error for any of these results.
 | (c) Minutes until submission, initial task | 30.2 | 13.0 | p=0.00, d=1.2 |
 | (c) Minutes until submission, extension task | 14.0 | 14.7 | p=0.69, d=0.1 |
 | (d) Comprehension accuracy, code recall | 0.85 | 0.65 | p=0.00, d=1.3 |
-| (d) Comprehension accuracy, code reasoning | 0.81 | 0.68 | p=0.08, d=0.5 |
+| (d) Comprehension accuracy, code reasoning | 0.81 | 0.69 | p=0.08, d=0.5 |
 
 Task accuracy is "the proportion of met rubric rules" (§3.2), judged by a language
-model: 15 rules in the initial task, 12 in the extension task. No person accepts or
-rejects the code. The median accuracy in the initial task is 0.40 with the chatbot and
-1.00 with the agent.
+model: 15 rules in the initial task, 12 in the extension task. No reviewer or
+recipient decides whether to accept the submitted work. Users of the agent accept or
+reject its edits to their own code (§3.2, Figure 3). Two authors scored the code of ten
+agent and ten chatbot users by the same rubric and agreed on 98% of rules; the model's
+agreement with one of them was κ = 0.96 (§3.2). The median accuracy in the initial task
+is 0.40 with the chatbot and 1.00 with the agent.
 
 Every summary result available in text, captions and tables:
 
@@ -238,8 +244,8 @@ means within rounding (0.701 − 0.793 = −0.092, printed −0.093; −0.367; �
 −0.009; 0.691 − 0.895 = −0.204, printed −0.203; −0.128, printed −0.127; −0.309);
 Figure 9: 0.065 + 0.177 − 0.204 = **0.038**, the printed total effect, and
 0.177 − 0.204 = −0.027, the printed total indirect effect; Table 5 lines
-124.89 / 83.08 = 1.50; Table 6 lines 144.79 / 103.56 = 1.40 for the whole file, the
-code of the initial task included. The regression R²
+124.89 / 83.08 = 1.50 for the whole file, the starter code included; Table 6 lines
+144.79 / 103.56 = 1.40 for the whole file, the code of the initial task included. The regression R²
 values for the extension model differ between §4.3 and the Figure 7 caption (as
 extracted; not re-checked verbatim) and are not adopted.
 
@@ -267,7 +273,7 @@ that suggests, but does not test, a review-based remedy.
 | Card | Direction | Why |
 | --- | --- | --- |
 | HUM-1 | Supports (immediate individual component, bounded) | Randomized agent use lowered comprehension of one's own code (caption: p < 0.002, d > 0.80) while raising initial completion; self-rated ownership was also lower ("feels like my own" 2.5 versus 3.7, Table 3, no test reported); no delayed, unaided or team measure. |
-| COD-1 | Context | In the initial task rubric-scored accuracy is higher with the agent (0.95 against 0.55), and the JavaScript file has 1.50 times as many lines; no person accepts or rejects the code, and both groups used AI. The extension comparison is a different task done with a different tool (the restricted chatbot for both groups), where accuracy was similar (total effect 0.038, p = .712). That is not a comparison of candidate activity with correct, accepted change. |
+| COD-1 | Context | In the initial task rubric-scored accuracy is higher with the agent (0.95 against 0.55), and the whole JavaScript file, starter code included (§3.2; its length is not given), has 1.50 times as many lines; no reviewer or recipient decides whether to accept the submitted work, and both groups used AI. The extension comparison is a different task done with a different tool (the restricted chatbot for both groups), where accuracy was similar (total effect 0.038, p = .712). That is not a comparison of candidate activity with correct, accepted change. |
 | ALT-1 | Weakens (within scope) | The agent supplied task completion but not the understanding needed to explain and extend the code. |
 | REV-2 | Context | File-by-file acceptance of agent edits is associated with higher comprehension (n = 7 versus 6), exploratory and not randomized. |
 | ALT-5 | Context | CS students at two US colleges, LLM-scored rubrics and LLM-generated questions (checked by the authors, as extracted), one agent setup. |
