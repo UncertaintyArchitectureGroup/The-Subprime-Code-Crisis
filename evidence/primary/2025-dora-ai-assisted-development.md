@@ -244,7 +244,7 @@ instability association fits a downstream-cost claim. Neither is causal, and the
 
 **Source hypothesis comparison.** The same pattern (higher instability beside a
 throughput that the report's text gives as higher, with an 89% interval in Figure 28
-that includes zero; no measure of coding activity) is predicted by H0-B and by
+that includes zero; no outcome that measures coding activity) is predicted by H0-B and by
 ALT-2 (early instability while teams adapt); a cross-sectional survey cannot tell
 them apart. Same entity as P-2024-02: the two
 DORA reports share a programme and method and form **one independence family**.

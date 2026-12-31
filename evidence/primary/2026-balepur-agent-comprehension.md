@@ -3,16 +3,47 @@ source_ids = ["P-2026-14"]
 evidence_review = "Reviewed brief"
 integration_audit = "Verified"
 last_verified = "2026-12-31"
-verification_id = "issue-236-2026-12-31-brief-corrections-review"
+verification_id = "issue-236-2026-12-31-released-data-review"
 independent_review = "Confirmed"
 current_use = ["REFERENCES.md", "report/appendices/mechanism-hypotheses.md"]
 +++
 
 # Balepur et al.: a code-editing agent versus a restricted chatbot, and code comprehension
 
-## Final verification proposal — 2026-12-31, #236 (step 6): the group means of Figure 4
+## Final verification proposal — 2026-12-31, #236 (step 6): the released data and what this brief left out
 
 This section supersedes the state sentences of the dated sections below.
+
+- **Trigger.** The source is unchanged (arXiv v1). The paper links the authors' data and
+  code, which this brief had marked as not opened. They were opened on 2026-12-31 after
+  the change below was merged. A session on another model then read the whole paper and
+  the released data for what this brief does not record on the outcome, the named
+  neighbours and the exposure of COD-1 and of the HUM-3 mechanism
+  ([its report](../../governance/reviews/issue-236-2026-12-31-released-data-look-report.md)).
+  This is the first use of the rule *What a brief leaves out*. It is Flow D.
+- **Added.** What the released data show about the starter file, and every count of the
+  code that was tried (*Released data*); the combined comprehension score and the fourth
+  panel of Figure 1; Figures 5 and 8 with intervals, the regressions of Appendix A.4, the
+  other rows of Tables 1 and 2 and Table 4; the design of the extension task; the checks
+  of the questions; §6.2; the values of Tables 5, 6 and 9(a) marked as not read before.
+- **Corrected.** The five users who were dropped, by condition; the number of files behind
+  Tables 5 and 6; the chatbot's time in Figure 4(c); which score the plotted Figures 5 to 7
+  use.
+- **Uses.** The COD-1 entry of this brief, the Code card and the registry row said that
+  the length of the starter file is not given, or rested on it, and are changed. The other
+  uses give comprehension, lines of the whole file and the extension result; none of these
+  numbers changed.
+- **States.** Evidence review stays **Reviewed brief**. Integration audit is
+  proposed as **Verified** with `Last verified` 2026-12-31, in the same pull
+  request as the change
+  ([same-PR final verification](../../governance/status-model.md#same-pr-final-verification);
+  [implementation record](../../governance/reviews/issue-236-2026-12-31-released-data-implementation.md), which has the claim-to-source
+  trace and the protocol outcome, **No protocol change**). It stands only if an
+  independent review confirms the head that carries it.
+
+## Final verification proposal — 2026-12-31, #236 (step 6): the group means of Figure 4
+
+This section is history; the section above supersedes it.
 
 - **Trigger.** The source is unchanged (arXiv v1, read again on 2026-12-31). What
   changed is this brief. It marked the group means of Figure 4 as not read, among them
@@ -111,10 +142,12 @@ ends in the reference list; in correction round 1, the v1 PDF at
 carries Appendix A; quotes confirmed by exact-string prompts). Recorded here: the
 values printed in text, captions and tables, including the appendix Tables 5–8
 and the Figure 9 path-model values; since 2026-12-31 also the group means of Figure 4,
-read from the vector drawing of page 5 of the v1 PDF. **Not read:** the Figure 9 panel (a) standardized coefficients
-(not legible in the conversion); the number-of-functions column of Tables 5 and 6
-and the entropy row of Table 6 (missing from the conversion). Table 3 is garbled in
-the PDF conversion and was read from the HTML.
+read from the vector drawing of page 5 of the v1 PDF, and what the conversion had left
+out (Figure 9 panel (a), the function counts of Tables 5 and 6, the entropy of Table 6).
+Table 3 is garbled in the PDF conversion and was read from the HTML. The authors' data,
+judge outputs and notebooks (`https://github.com/nbalepur/impaired-programming`, commit
+`5bab733`, no license file) were read on 2026-12-31 as text and data; nothing in them was
+run. The release has no answers to single questions, so Table 7 cannot be checked from it.
 
 ## Research question, design and population
 
@@ -128,12 +161,22 @@ only (as extracted). Stages: a background quiz; an initial website task (50
 minutes, rubric-scored with an LLM, as extracted); twelve comprehension questions
 about the user's own code; an extension task in which "All users finish this task
 with the chatbot." The paper does not state how many users were assigned to each
-condition. §5 (verbatim): "Our sample size (n=27) matches Shen and Tamkin (2026) but
+condition; the released data have 30 with the chatbot and 29 with the agent, and the
+notebooks drop three of the first and two of the second ("failed attention checks"),
+which leaves 27 and 27. The checks were in the background quiz and in the comprehension
+quiz after the task (§3.5). §5 (verbatim): "Our sample size (n=27) matches Shen and Tamkin (2026) but
 is still moderate, so all analyses are exploratory." §5 studies the agent workflow
 ("We study steps of our agent workflow", partial quote), so n = 27 is the sample of
 the §5 interaction analyses (by implication the agent group; not stated
 explicitly), and "all analyses are exploratory" refers to §5, not to the main
 comparison.
+
+Users start from "HTML/CSS/JS starter files" (§3.2). They were not told that questions
+about their code and a second task would follow (§3.2); 16% said that they had expected to
+be asked to extend the code (Appendix A.8.3). The extension task followed in the same
+session, with a limit of 20 minutes; agent users first did a five-minute warm-up with the
+chatbot (§3.4). The agent proposes its edits as diffs that the user accepts or rejects, and
+summarises what it did (§3.2).
 
 ## Directly observed findings
 
@@ -161,7 +204,25 @@ recipient decides whether to accept the submitted work. Users of the agent accep
 reject its edits to their own code (§3.2, Figure 3). Two authors scored the code of ten
 agent and ten chatbot users by the same rubric and agreed on 98% of rules; the model's
 agreement with one of them was κ = 0.96 (§3.2). The median accuracy in the initial task
-is 0.40 with the chatbot and 1.00 with the agent.
+is 0.40 with the chatbot and 1.00 with the agent; 9 chatbot users and 18 agent users met
+every rule (released data).
+
+**Figure 1 (added 2026-12-31).** Two of its four panels are not in Figure 4. The means come
+from the released data; the p and d are printed.
+
+| Panel | Chatbot | Agent | Printed |
+| --- | --- | --- | --- |
+| Comprehension, recall and reasoning together | 0.82 | 0.67 | p=0.00, d=0.9 |
+| Extension accuracy, users with initial accuracy above 0.50 | 0.69 (n = 13) | 0.53 (n = 27) | p=0.18, d=0.5 |
+
+The second is a subgroup chosen on a result of the treatment, and the paper gives no n for
+it. No difference is detected. The caption says of it that the extension result "reverses
+when controlling for initial task accuracy".
+
+**The chatbot's time in Figure 4(c).** The plotted mean of 30.2 minutes fits the released
+data only without one user (80.6 minutes, all rules met). With all 27 the mean is 32.0
+and the median 34.2 (agent: 13.0 and 11.1). Six chatbot users and no agent user went over
+the limit of 50 minutes.
 
 Every summary result available in text, captions and tables:
 
@@ -183,6 +244,20 @@ Every summary result available in text, captions and tables:
   significantly lower comprehension" (partial quote), after controlling for
   initial accuracy. Figure 6 caption (verbatim): "Initial accuracy barely improves
   adjusted R^2 (0.40 → 0.42), so comprehension is distinct from task completion."
+  The caption and the text fit the regression in the authors' notebook, which uses recall
+  and reasoning together: chatbot against agent 0.399, 95% CI 0.095 to 0.703. The figure as
+  drawn has adjusted R² 0.15 and no asterisk at the group; it fits the reasoning questions
+  alone (52 users), where the same coefficient is 0.385, −0.15 to 0.92 (repository
+  calculation). So the difference that the sentence states is detected on the combined
+  score and not on reasoning alone.
+- **A limit that the authors name.** Appendix A.9.2: "perhaps faulty implementations of
+  zic-zac-zoe lead to easier LLM-generated questions, artificially boosting comprehension"
+  of chatbot users. They answer it with Figure 6, where initial accuracy has little effect.
+- **Checks of the questions (§3.3, Appendix A.9.1).** Two students who had not seen the code
+  got 0.38 of twelve pilot questions right (chance is 0.5). In the study the answers to the
+  recall questions were right in 94% to 100% of the checked cases, much alike in the two
+  groups. Of 40 reasoning questions all had the right answer, and one took the wrong
+  function from a chatbot user's code (two of 50 after a further check).
 - **Comprehension by question and file type (Appendix A, Table 7, PDF, as
   extracted; agent / chatbot mean, Δ, p, d).** Select names and IDs 0.701 / 0.793,
   Δ −0.093, p = 0.035, d 0.592; identify own code 0.593 / 0.960, Δ −0.367,
@@ -193,7 +268,10 @@ Every summary result available in text, captions and tables:
   and a positive sign for question types). The conversion stacks the agent column,
   so agent values were matched to rows by order; each matches its printed Δ.
   Figure 4 caption (verbatim): "Appendix A.9.2 shows poor comprehension persists
-  for 3/4 question types (all but change questions)."
+  for 3/4 question types (all but change questions)." The "±" values of the four question
+  types, agent and chatbot: 0.022 and 0.037, 0.048 and 0.022, 0.057 and 0.052, 0.054 and
+  0.069 (the paper does not say what they are; by the released data those of Table 5 are
+  standard errors).
 - **Extension (similar accuracy; offsetting paths).** §4.1 (verbatim): "these gains
   do not largely transfer to the extension task." Figure 1 caption (verbatim, in
   parts): "Agent users can better extend their code without agents, but this
@@ -207,18 +285,53 @@ Every summary result available in text, captions and tables:
   better extend", the Figure 4 caption says agent users are more accurate in the
   initial task "but not when extending code without agents", and §4.3 speaks of
   "similar extension accuracy over ai groups" (partial quote). The printed total
-  effect is small and not significant; the group means are in Figure 4, above.
+  effect is small and not significant; the group means are in Figure 4, above. Panel (a)
+  of Figure 9: agent use → initial accuracy 0.38 (p < .001) and → comprehension −0.19
+  (p < .001); initial accuracy → extension 0.48 (p < .05); comprehension → extension 1.06
+  (p < .001); direct 0.07 (not significant). It is headed "Standardized", but the numbers
+  are those of the unstandardized model (repository calculation).
+- **Background (Figure 5; intervals from the authors' notebook).** Initial accuracy rises
+  with background ability with the chatbot (0.70, 95% CI 0.10 to 1.30) and not detectably
+  with the agent (−0.09, −0.68 to 0.49). Comprehension, both kinds of question together:
+  0.41 (0.10 to 0.71) and 0.56 (0.27 to 0.86). Extension accuracy: 0.85 (0.05 to 1.65) and
+  0.23 (−0.55 to 1.01).
 - **Code produced (Appendix A, Tables 5–6, JavaScript file, as extracted).** Initial
   task: lines 124.89 ± 3.61 (agent) versus 83.08 ± 5.27 (chatbot); volume 3929.71
   versus 2786.78; entropy 5.40 versus 5.21; comment-line proportion 0.13 versus
-  0.07. Extension task: lines 144.79 versus 103.56; volume 4870.47 versus 3765.15;
-  comment-line proportion 0.12 versus 0.07.
+  0.07. Extension task: lines 144.79 versus 103.56; volume 4870.47 versus 3765.15; entropy 5.40
+  versus 5.26; comment-line proportion 0.12 versus 0.07. Functions: 8.30 ± 0.31 versus
+  7.46 ± 0.40, then 9.17 ± 0.36 versus 9.07 ± 0.54. The tables print no n. The released
+  data give these numbers for 26 of the 27 chatbot users in the initial task and 24 of the
+  27 agent users in the extension task: without the files that the authors' parser rejects
+  (inferred). Appendix A.11 says that agent users write "less comments"; the tables and
+  their captions show more.
+- **Length and comprehension among agent users (§5.3, Figure 8; exploratory).** Four
+  regressions of comprehension on a property of the final JavaScript file, per standard
+  deviation (values from the authors' notebook): lines −0.055 (95% CI −0.116 to 0.006),
+  share of comments −0.054 (−0.115 to 0.008), volume −0.026 (−0.091 to 0.038), entropy
+  0.017 (−0.048 to 0.082). None is detected at 5%. The paper's Takeaway 3 nevertheless says:
+  "Users with JS code of fewer lines, comments, and volume had higher comprehension".
 - **Interaction patterns (exploratory, Tables 1–2, as extracted).** Mean
   comprehension 0.654 for users who copied the criteria into the prompt (n = 25)
   versus 0.743 for users who turned criteria into code-level instructions (n = 9);
   0.615 for users who auto-accepted edits (n = 6) versus 0.777 for those accepting
   file by file (n = 7). §5 (verbatim): "so all analyses are exploratory." (partial
-  quote).
+  quote). The other rows: asking the agent to explain the codebase 0.635 (n = 6),
+  iterative debugging 0.692 (n = 5); accepting all changes at once 0.664 (n = 20),
+  overriding changes 0.661 (n = 15). One user can be in several rows. "Copying criteria"
+  includes prompts that put the criteria into the user's own words (authors' notebook).
+  Appendix A.4 regresses comprehension on the shares of each kind of interaction and on
+  background; the p-values are in the authors' notebooks. Against accepting file by file:
+  auto-accept −0.334 (p = .21), overriding −0.214 (p = .044), accepting all −0.159
+  (p = .10), n = 26. Against prompts with code syntax: copied criteria −0.469 (p = .043),
+  exploratory −0.745 (p = .069), debugging −0.338 (p = .36), n = 25. With the chatbot
+  (Table 4) comprehension runs from 0.853 for users who asked for a snippet (n = 9) to
+  0.583 for the one user who expressed frustration.
+- **Written feedback (§6.2).** Users of the agent wrote that they "didn't have to think at
+  all"; two "felt no desire to review changes" because they could preview the website; one
+  said that agents would "change somewhere unexpected or even destroy the original
+  functions". In one submission "the agent eagerly included features not needed in the
+  task (e.g., board styling), further obscuring the code". No numbers are given.
 - **Perceptions (Table 3, HTML, as extracted; 1–5 agreement, agent versus
   chatbot).** Helpful 4.7 ± 0.2 versus 3.3 ± 0.2; "took mental effort" 1.9 ± 0.2
   versus 3.7 ± 0.2; reviewed responses 3.2 ± 0.3 versus 4.0 ± 0.2; "The code I
@@ -229,9 +342,9 @@ Every summary result available in text, captions and tables:
   (both groups favour the agent); prefer switching 4.6 versus 4.1. No tests for
   these rows are reported in the text read.
 - **Perceived versus measured (Appendix A, Table 8, as extracted).** Perceived
-  comprehension against measured comprehension: adjusted R² 0.327, p < .001;
-  perceived modifiability against extension accuracy: adjusted R² 0.203,
-  p < .001.
+  comprehension against measured comprehension: adjusted R² 0.327, p < .001,
+  coefficient 0.467 ± 0.181; perceived modifiability against extension accuracy: adjusted
+  R² 0.203, p < .001, coefficient 0.694 ± 0.366.
 
 ## Derived calculations
 
@@ -249,6 +362,56 @@ Figure 9: 0.065 + 0.177 − 0.204 = **0.038**, the printed total effect, and
 regression R²
 values for the extension model differ between §4.3 and the Figure 7 caption (as
 extracted; not re-checked verbatim) and are not adopted.
+
+### Released data: the starter file and the growth of the code (2026-12-31)
+
+Calculated by the repository from the authors' data, twice and separately: by the session
+that wrote this section and by the session of the [report](../../governance/reviews/issue-236-2026-12-31-released-data-look-report.md)
+on another model, which has the full tables and the method. The paper gives none of the
+results under this heading, except where it is named. By the rule *What a brief leaves out*
+they give no row a direction.
+
+**The starter file.** The JavaScript starter file very probably has 36 lines. The authors do
+not print it and the release does not mark it. It is inferred from this: the first saved
+state of the editor is one and the same file of 36 lines for 22 of the 29 agent users in the
+data (20 of the 27 that the paper counts), and two chatbot users submitted exactly that
+file. One of these two submitted the whole starter and met none of the 15 rules.
+
+**Reproduction.** Requirements met in the initial task (task accuracy): 0.548 with the
+chatbot and 0.951 with the agent, as in Figure 4. Lines: 124.89 with the agent, as printed;
+83.19 with the chatbot, and the printed 83.08 without the one file that does not parse.
+
+**Growth from the chatbot to the agent, initial task, 54 users.** Requirements met grew by
+73% in the mean (55 log points) and by 150% in the median (0.40 to 1.00). From 0.548 the
+share can grow by 82% at most. The code of the final JavaScript file:
+
+| Count of the code | Chatbot, agent (means) | Growth of the mean | Growth in requirements over growth in code, per cent | The same in log points | Growth of the median |
+| --- | --- | --- | --- | --- | --- |
+| Lines, whole file, as the paper counts | 83.2, 124.9 | +50% | 1.46 | 1.35 | +41% |
+| Lines beyond the starter's 36 | 47.2, 88.9 | +88% | 0.83 | 0.87 | +69% |
+| Lines added or changed | 50.7, 93.0 | +83% | 0.88 | 0.91 | +57% |
+| Non-blank lines beyond the starter | 39.7, 79.3 | +100% | 0.74 | 0.80 | +74% |
+| Characters beyond the starter | 1,021, 2,192 | +115% | 0.64 | 0.72 | +103% |
+| Lines without blank lines and comments, beyond the starter | 39.5, 68.7 | +74% | 0.99 | 0.99 | +54% |
+| The same, added or changed | 42.2, 71.6 | +70% | 1.05 | 1.04 | +51% |
+| Tokens (comments left out) beyond the starter | 263, 427 | +62% | 1.18 | 1.14 | +38% |
+| Halstead volume beyond the starter | 1,827, 2,960 | +62% | 1.18 | 1.14 | +39% |
+| Lines added or changed in all three files | 54.9, 100.5 | +83% | 0.88 | 0.91 | +63% |
+
+The report has more counts of the same kinds (whole files, all three files together, HTML
+and CSS alone, lines removed); their ratios for the JavaScript file and for the three files
+together lie on both sides of nine tenths as well. A first run of the last row took one
+user's changed HTML file for the starter and gave +62%; it was wrong and is not used.
+
+- **The 95% bootstrap interval** of the difference between the two growths for lines beyond
+  the 36 runs from −32 to +52 percentage points.
+- **The medians rest on few users.** Without the two chatbot users who submitted the starter
+  file unchanged, the median of requirements met grows by 50% and that of lines beyond the
+  36 by 57%; the means grow by 61% and 74%. On the paper's sample of 53 files the medians
+  grow by 88% and 63%.
+- **Limits.** The counts measure the final file, not the work done or what the tool wrote.
+  The requirements are the released judgments of a language model. One experiment, 54
+  students.
 
 ## Source-author interpretation
 
@@ -274,7 +437,7 @@ that suggests, but does not test, a review-based remedy.
 | Card | Direction | Why |
 | --- | --- | --- |
 | HUM-1 | Supports (immediate individual component, bounded) | Randomized agent use lowered comprehension of one's own code (caption: p < 0.002, d > 0.80) while raising initial completion; self-rated ownership was also lower ("feels like my own" 2.5 versus 3.7, Table 3, no test reported); no delayed, unaided or team measure. |
-| COD-1 | Context | In the initial task rubric-scored accuracy is higher with the agent (0.95 against 0.55), and the whole JavaScript file, starter code included (§3.2; its length is not given), has 1.50 times as many lines; no reviewer or recipient decides whether to accept the submitted work, and both groups used AI. The extension comparison is a different task done with a different tool (the restricted chatbot for both groups), where accuracy was similar (total effect 0.038, p = .712). That is not a comparison of candidate activity with correct, accepted change. |
+| COD-1 | Context | In the initial task rubric-scored accuracy is higher with the agent (0.95 against 0.55), and the whole JavaScript file, starter code included, has 1.50 times as many lines. Which of the two grew more depends on how the code is counted once the starter file is taken off (*Released data*, above). No reviewer or recipient decides whether to accept the submitted work, and both groups used AI. The extension comparison is a different task done with a different tool (the restricted chatbot for both groups), where accuracy was similar (total effect 0.038, p = .712). That is not a comparison of candidate activity with correct, accepted change. |
 | ALT-1 | Weakens (within scope) | The agent supplied task completion but not the understanding needed to explain and extend the code. |
 | REV-2 | Context | File-by-file acceptance of agent edits is associated with higher comprehension (n = 7 versus 6), exploratory and not randomized. |
 | ALT-5 | Context | CS students at two US colleges, LLM-scored rubrics and LLM-generated questions (checked by the authors, as extracted), one agent setup. |
@@ -297,14 +460,11 @@ concern different outcomes (task correctness versus comprehension).
   assign users one of two prompt-based ai using GPT-4.1" (§3, partial quote).
 - Selection: Minor concern. 59 CS students at two US colleges; five who failed
   attention checks or comprehension quizzes were dropped, leaving 54 (§3,
-  §3.5). The source identifies who was dropped (users who failed the checks)
-  but does not state the condition of those five or the number assigned to each
-  condition before they were dropped; the figure legends give n=27 for each of
-  the two groups (Figure 1 legend; Figure 4 legend), that is 54 after dropping
-  (read in the original on 2026-12-17, §3.5, Figures 1, 2 and 4; not recorded
-  elsewhere in this brief). Attrition by condition cannot be checked, which
-  limits but does not remove the comparison; marked `Minor concern`, not `Major
-  concern`, because the dropped users are identified and are 5 of 59.
+  §3.5). The paper does not state the condition of those five. The released data
+  have three of 30 chatbot users and two of 29 agent users (read on 2026-12-31),
+  which leaves 27 and 27, as in the figure legends. Some of the checks were in the
+  comprehension quiz, after the treatment (§3.5). Marked `Minor concern`, not `Major
+  concern`, because the dropped users are 5 of 59 and alike in the two groups.
 - Confounding: Minor concern. Assignment was random; the comparator is a
   restricted chatbot, not unassisted work; the extension stage gave everyone
   the chatbot; one agent setup (Aider-based, as extracted) (§3; Figure 1
@@ -317,7 +477,9 @@ concern different outcomes (task correctness versus comprehension).
   result, which is reported as "(Cohen, 2013, p<0.002, Cohen's d>0.80)" (Figure
   1 caption), a bound, with per-type p and d in Table 7. Minor concern for the
   initial-task accuracy and time: Figure 4 prints p and d and no interval or
-  standard error (read on 2026-12-31). Minor concern
+  standard error (read on 2026-12-31). The authors' notebook gives a 95% interval for the
+  group difference in comprehension from a regression with background and initial
+  accuracy (0.095 to 0.703). Minor concern
   for the extension result: the path model gives a standard error (total effect
   0.038, SE 0.103), wide relative to the estimate.
 - Conflict of interest: No concern. Public funding: "This material is based
@@ -327,8 +489,8 @@ concern different outcomes (task correctness versus comprehension).
   repository (https://github.com/nbalepur/impaired-programming, footnote 1)
   and states that the authors "release data where users are associated with a
   randomized ID" (read in the original on 2026-12-17, v1 HTML, footnote 1 and
-  Appendix A.1; not recorded elsewhere in this brief). The repository was not
-  opened.
+  Appendix A.1). The repository was opened on 2026-12-31: it has the submitted code, the
+  judge outputs, the editor events and the notebooks, and no license file.
 - Grey literature only: Not applicable.
 - Design class and number of major concerns (strength itself is derived per
   hypothesis, with fit, beside each matrix row): randomised; no major concerns.
