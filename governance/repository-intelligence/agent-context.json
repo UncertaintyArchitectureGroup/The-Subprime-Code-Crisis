@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "e5f66baeb0f4fed66287abde1e602395836e1f4ed06cc58af2c4fbd9852b736b",
+    "digest": "ec8f27f73a29cea574944305b88af479e19cfd731386330571e09a641cb1aaab",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -3173,6 +3173,31 @@
         "path": "governance/reviews/issue-236-2026-12-31-released-data-review-2.md",
         "identity_mode": "content",
         "sha256": "9ec68e65c29f8091d5f017c81f4fab107afd6223e412441ad5126f58a67d16c6"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-31-rev1-preregistration.md",
+        "identity_mode": "content",
+        "sha256": "0b154f2505e792e3cfa8a99c7003e2727d0496a9de42589e7ab0e5cb905a6f55"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-31-rev1-red-team.md",
+        "identity_mode": "content",
+        "sha256": "3cc0137d42763defa0251852a11344bdbbd00ef190b6697bb8fefaaa0edd5bc4"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-31-tst2-preregistration.md",
+        "identity_mode": "content",
+        "sha256": "be39fe502c1e47f9a8bb2fab39792d24f3bf1fe36ab88600f4b0e1b669782315"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-31-tst2-red-team.md",
+        "identity_mode": "content",
+        "sha256": "92c3db798123b5c1cf7e56dc4664ab55de35cf116f2f4cec5ebaab5f09deba75"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-31-tst2-rev1-look-passages.toml",
+        "identity_mode": "content",
+        "sha256": "26fb4c65b26145aeb10ad2d675186b6a998ea31ed34f97adf79d3a9749b8d26a"
       },
       {
         "path": "governance/reviews/issue-242-2026-12-28-system-analyst-implementation.md",
@@ -11089,6 +11114,41 @@
     {
       "path": "governance/reviews/issue-236-2026-12-31-released-data-review-2.md",
       "title": "Issue #236, the released data of P-2026-14 and the rule on what a brief leaves out: independent review 2",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-31-rev1-preregistration.md",
+      "title": "Issue #236, step 6: retrospective pre-registration for the two parts of REV-1 (2026-12-31)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-31-rev1-red-team.md",
+      "title": "Issue #236: red team on the pre-registration record of REV-1, two reports (2026-12-31)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-31-tst2-preregistration.md",
+      "title": "Issue #236, step 6: retrospective pre-registration for TST-2 (2026-12-31)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-31-tst2-red-team.md",
+      "title": "Issue #236: red team on the pre-registration record of TST-2, two reports (2026-12-31)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-31-tst2-rev1-look-passages.toml",
+      "title": "governance/reviews/issue-236-2026-12-31-tst2-rev1-look-passages.toml",
       "instructions": [
         "AGENTS.md"
       ]
