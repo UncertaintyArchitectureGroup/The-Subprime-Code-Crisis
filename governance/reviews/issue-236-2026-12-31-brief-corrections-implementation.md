@@ -35,7 +35,7 @@ All other findings, quotations, numbers and locators, every design class and eve
 | `research/hypotheses/HUM-3/card.md` | One cell: the recall test of P-2026-15 is not on one's own code alone |
 | `research/hypotheses/register.md` | Comparison *C5*: the level of the interval of P-2026-03 |
 | `research/hypotheses/COD-1/state.toml` | `review_rounds` counts the third round of the merged change |
-| `REFERENCES.md`, `evidence/SOURCES.md` | The entries of P-2026-14 no longer say that its means are not read; the dates |
+| `REFERENCES.md`, `evidence/SOURCES.md` | The entry of P-2026-14 in `REFERENCES.md` no longer says that its means are not read; its registry row says in *Can support* that they were read; the dates |
 | `report/appendices/mechanism-hypotheses.md` | Built from the files above |
 | `governance/reviews/` | The [labelling record](issue-236-2026-12-31-p-2026-14-labelling.md) of P-2026-14 with its three files; this record; the reports of its reviews |
 | `CHANGELOG.md`, `governance/memory.md`, the work record, Repository Intelligence | As every change |
@@ -63,7 +63,7 @@ Search over the working tree for each Source ID and for `Faros`, `METR` with `fo
 | B-2 | `HUM-3/card.md` (lower cued recall), `nodes/COD.md`, `nodes/REV.md`, the rows in COD-1, REV-1 and HUM-3, the brief of P-2026-13, listing | Recall or comprehension; scores | As B-1 | Keep |
 | P-1 | `nodes/COD.md`, the paragraph on the 17 rows that are not informative | No level of accuracy in the brief | Figure 4 | Changed here, with the paragraph on the result |
 | P-2 | `HUM-3/card.md` (comprehension, lines, the extension task), `nodes/REV.md`, `nodes/COD.md` (the rating of 2026-12-20), the rows in REV-1, REV-2 and HUM-3, the brief of P-2025-13 | Comprehension; about 1.5 times as many lines; the extension result | Figure 4 adds the means and changes none of these | Keep |
-| P-3 | Listing | The main-outcome means are not read | Figure 4 | `REFERENCES.md` and the registry changed here; the index line keeps |
+| P-3 | Listing | The main-outcome means are not read | Figure 4 | `REFERENCES.md` and *Can support* in the registry changed here; the index line keeps |
 
 No file under `protocols/` names one of the eight sources.
 
@@ -82,6 +82,7 @@ The eight sources keep `Reviewed brief`, and `Verified` is proposed with `Last v
 
 ## Not in this change
 
+- **The registry's *Source* cell of P-2026-14** still says "main-outcome group means are figure-only and not read". The transition gate takes any change of that cell for a changed source, and the source is unchanged (as in the final verification of P-2026-04, [record](issue-158-2026-11-30-chen-stratton-final-implementation.md)). *Can support* in the same row says that they were read. The cell is corrected when the identity of the source next changes.
 - **P-2026-07.** Its brief leaves out results of its Table 2 on recall. They bear on TST-2 and on the HUM-3 part on AI tools, so they come with the labelling of TST-2.
 - **The two questions on P-2026-14** and the other gaps in the rules go to the maintainer in one proposal.
 

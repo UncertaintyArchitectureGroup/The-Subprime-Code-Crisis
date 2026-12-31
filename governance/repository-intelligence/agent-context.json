@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "022fd4046cb18dfce812e68b4033ee067cd9198fe974ef78329248f0701d6c4d",
+    "digest": "aa19ff86b419fffe0cfe5a252b1f7e7a6fe886825cef1dbd6f667af5ea242702",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -252,7 +252,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "08b424bc0bf296fe5341f99d998d9b2b8496213a57fa8086119c13defdbc1bee"
+        "sha256": "8568bba89de240350bf68e7acf409046ff579ebdf58355639bb5cb3a5f1eb4cd"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -2937,7 +2937,7 @@
       {
         "path": "governance/reviews/issue-236-2026-12-31-brief-corrections-implementation.md",
         "identity_mode": "content",
-        "sha256": "7f3080b6751f04a391f21755bbb1e535527cd995e52cd43d5cb331a2de8744fe"
+        "sha256": "9db4f4bb3e4d75b5f35f50e352dfc3e508d8c6443de05fca80e94d49a01672b9"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-31-cod1-labelling-copies.txt",
@@ -5658,11 +5658,11 @@
     {
       "id": "P-2026-14",
       "path": "evidence/SOURCES.md",
-      "source": "Balepur, Baumler, Chen, Choi, Rudinger & Boyd-Graber, [*(Im)Paired Programming*](https://arxiv.org/abs/2607.26375v1), arXiv v1, 29 July 2026; preprint; main-outcome group means are printed in Figure 4 only and were read from the drawing",
+      "source": "Balepur, Baumler, Chen, Choi, Rudinger & Boyd-Graber, [*(Im)Paired Programming*](https://arxiv.org/abs/2607.26375v1), arXiv v1, 29 July 2026; preprint; main-outcome group means are figure-only and not read",
       "evidence_review": "Reviewed brief",
       "integration_audit": "Verified",
       "last_verified": "2026-12-31",
-      "can_support": "Randomized, 54 students: editing agent raised initial success, lowered comprehension; extension with chatbot not better after adjustment",
+      "can_support": "Randomized, 54 students: editing agent raised initial success, lowered comprehension; extension with chatbot not better after adjustment. The group means were read from Figure 4 on 2026-12-31; the words \"not read\" in the column *Source* are older",
       "current_use": "`REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2026-balepur-agent-comprehension.md"
     },
