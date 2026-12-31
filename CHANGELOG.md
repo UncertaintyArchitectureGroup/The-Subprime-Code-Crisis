@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-30 — #236: HUM-3 labelled again under the rules on the exposure; two results no longer count for it
+
+- HUM-3 is the hypothesis that people take in new content more slowly than AI-assisted work produces it. The 49 rows of its premise, its mechanism and its two remedy parts with sources were labelled again under the rules approved on 2026-12-29, by two models that did not write them, from copies of the briefs without the earlier labels. So was one row of REQ-1, P-2025-16. The models agreed on the direction of all 50. No verdict changes: every part of HUM-3 stays `Open`, and so does REQ-1. (`Open` means that the evidence does not settle the claim; the exposure is the cause that a hypothesis names; a P- number names a registered source.)
+- Two rows that were consistent with HUM-3 no longer count. P-2026-35 (premise) compares early with late reviews of the same reviewers, and all of them are reviews of pull requests by AI agents, so the two do not differ in the use of AI upstream. P-2026-12 (mechanism) has pull requests per reviewer and not the checking time available to a reviewer, which the exposure also needs. Two raters gave both rows the strength `Weak`, as before.
+- The premise is `Open`: of 13 sources, 3 report results consistent with it, each on a neighbouring measure and also predicted by two rivals (ALT-3, changed task mix or counting; ALT-5, selection or a concurrent change); 2 are against it, none is null and 8 are not informative. The mechanism is `Open`: none of its 23 sources records the checking time available to the person who receives the work, so they can neither support nor weaken it. The remedy parts keep their labels.
+- The card lists every result that goes against HUM-3 in a source that does not measure the exposure, and says how many subgroups were examined where a row rests on one. The requirements card says what each source of REQ-1 whose row is set aside for lack of the exposure lacks. The gap maps name what a new source has to measure.
+- No rule, source state or finding of a brief changes.
+
 ## 2026-12-29 — #236: when a source measures the cause a hypothesis names
 
 - Two rules are added to `governance/hypothesis-evaluation.md`, approved by the maintainer. They answer the questions on the method that the labelling of HUM-3 and the trial on REQ-1 had raised. (The exposure is the cause that a hypothesis names; a P- number names a registered source.)

@@ -2,7 +2,7 @@
 
 | Source | Direction | Reason | Strength | Independence family |
 | --- | --- | --- | --- | --- |
-| P-2026-12 | Consistent | ALT-1, ALT-5, REV-1 | Weak | cmu-vasilescu-group |
+| P-2026-12 | Not informative | no-exposure | Weak | cmu-vasilescu-group |
 | P-2026-04 | Not informative | no-exposure | Weak | jellyfish-firm-telemetry |
 | P-2025-11 | Not informative | no-exposure | Weak | faros-vendor-telemetry |
 | P-2026-16 | Not informative | no-exposure | Weak | linux-foundation-survey |
@@ -30,4 +30,4 @@
 
 **Pre-registration —** record: retrospective · date: 2026-12-17 · post hoc: lists of neighbouring measures and the expected test type written after the results were known
 
-**Coherence —** supports: 0/0 · consistent: 1/1 · against: 0/0 · null: 0 · not informative: 22 · blocked by: ALT-1 ×1; ALT-5 ×1; REV-1 ×1
+**Coherence —** supports: 0/0 · consistent: 0/0 · against: 0/0 · null: 0 · not informative: 23 · blocked by: —

@@ -1172,6 +1172,10 @@ HUM-3 row was labelled again on 2026-12-28 (#236, step 4): the mechanism row and
 on AI tools for the receiving role no longer read `Not informative`. The labels are in
 *Repository locations using the source*; the matrices hold the current ones.
 
+*Note, 2026-12-30.* The mechanism row reads `Not informative` (`no-exposure`) again,
+under the rules on the exposure that the maintainer approved on 2026-12-29 (#236); see
+*Repository locations using the source*.
+
 **Premise, element by element.**
 
 - *New content:* PR counts and PR size, separately. Content per reviewer is not
@@ -1578,6 +1582,16 @@ pull requests with substantive review (Suppl. C-D, p. 15); occurrence part, unch
 `Consistent` (`definition-change, sample-change, denominator-undefined,
 selective-reporting`) / `Weak`. Both labellers gave each of these labels. No new reading
 of the source was made. The paragraph above is history for the mechanism and the remedy.
+
+**State of the HUM-3 rows on 2026-12-30,** after the premise, the mechanism and the
+remedy matrices were labelled again under the rules on the exposure (#236;
+[labelling record](../../governance/reviews/issue-236-2026-12-30-hum3-exposure-labelling.md)):
+the mechanism row is `Not informative` (`no-exposure`) / `Weak`. The registered exposure
+needs the volume per receiver and the checking time available to that receiver; this
+brief has the first as a count of pull requests per reviewer and does not have the
+second. The premise row and the row on AI tools for the receiving role keep the labels
+of 2026-12-28, and the occurrence row was not labelled again. Both labellers gave each
+of these labels. No new reading of the source was made.
 
 **Change of 2026-12-27 (#236, step 2).** Every use was read again against v4 and,
 where it depends on how a number was computed, against the code. No matrix row,

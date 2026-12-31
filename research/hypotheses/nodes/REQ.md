@@ -176,6 +176,30 @@ which is the predicted direction. GPT-4o's mean ratings were
 lower than the analysts' on language clarity and higher on the other four
 criteria.
 
+**P-2025-16 labelled again under the rules on the exposure, 2026-12-30 (#236):**
+REQ-1 stays **Open**. The maintainer approved the list of three elements above on
+2026-12-29, and agreed that it cannot change the label of the other ten rows, so
+only this row was labelled again. Two labellers on two models, neither of which
+wrote the row, gave it the label it had: `Not informative` (`mixed-results`)
+([labelling record](../../governance/reviews/issue-236-2026-12-30-hum3-exposure-labelling.md)).
+Both find all three elements measured: models drafted the stories, some stories
+of the analysts were covered by no model, and the reference for that was written
+by the analysts. The code rests on results by model and by criterion: three
+models, five semantic criteria, the share of stories rejected on any of them and
+the share with a syntactic defect. The brief records no test for them, and so no
+correction for their number.
+
+*What the other `no-exposure` rows lack.* P-2025-15, P-2023-04, P-2026-22 and
+P-2024-04 have the first element, a draft written by a model. They lack the
+other two: nobody identified, apart from the rating of the draft, what it left
+unresolved.
+P-2026-19 has assumptions left unresolved, which its authors built into the
+tasks, and lacks requirements drafted quickly with AI assistance. For P-2026-17
+and P-2026-21 both labellers of 2026-12-29 found the exposure absent: in
+P-2026-17 nothing is drafted, and the smells that students look for were seeded
+in the given documents; in P-2026-21 drafting with AI is not measured. The gap
+map names what to look for.
+
 **Method fields, #147 (C2), 2026-12-16.** These restate the card in the fields of
 the [evaluation method](../../governance/hypothesis-evaluation.md#mechanism-test-type-and-system-links).
 
