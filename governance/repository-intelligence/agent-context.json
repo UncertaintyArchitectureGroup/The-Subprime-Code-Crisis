@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "5ae3a6e6a04a63762b8524e958b722b4fd1cc9cda81f69787f9d7de0b38d7170",
+    "digest": "f311d801f8ebeb63f181705a83d4b0e5d4b4d5ba710ba0464cfee931612fbe04",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -2950,6 +2950,11 @@
         "sha256": "9a90bc4c6dd38e53cc2381d23f6d2d6f601a03d9196534d5d6db69f58d639fb1"
       },
       {
+        "path": "governance/reviews/issue-236-2026-12-31-brief-corrections-review-2.md",
+        "identity_mode": "content",
+        "sha256": "965972b79b4dadf34bb38c7d851e81de1b9963cb76e1912f95bbc6ef93a504a8"
+      },
+      {
         "path": "governance/reviews/issue-236-2026-12-31-cod1-labelling-copies.txt",
         "identity_mode": "content",
         "sha256": "657b0e3fe0914a1163661f0de91894daad2620d131b173cd2ec2bc49e88659f5"
@@ -3982,7 +3987,7 @@
       {
         "path": "governance/work-records/2026-12-31-issue-236-brief-corrections.toml",
         "identity_mode": "content",
-        "sha256": "c55f41dafe12b724531f66cc5a95cb3d27353daec5c590dee9b8d4581410b2ec"
+        "sha256": "3b76297377410feb3ab0faa6a48e35e16a5e18af28301d6ab8ba211411025a32"
       },
       {
         "path": "governance/work-records/2026-12-31-issue-236-cod1-labelling.toml",
@@ -10629,6 +10634,13 @@
     {
       "path": "governance/reviews/issue-236-2026-12-31-brief-corrections-review-1-part-b.md",
       "title": "Issue #236, eight briefs corrected: independent review 1, part B",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-31-brief-corrections-review-2.md",
+      "title": "Issue #236, eight briefs corrected: independent review 2",
       "instructions": [
         "AGENTS.md"
       ]
