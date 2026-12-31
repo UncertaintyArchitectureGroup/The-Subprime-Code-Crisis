@@ -2,7 +2,7 @@
 
 Owning issue: [#236](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236). This is the look that the rule *What a brief leaves out* asks for, made for one source, P-2026-14 (Balepur et al.), as the first use of the rule. The [implementation record](issue-236-2026-12-31-released-data-implementation.md) says what was taken over from it. A session of `claude-sonnet-5-6` wrote the report to a file. It wrote none of the rows of this source and worked from copies of the brief and of the two pre-registration records from which the labels had been removed. No line of the report was changed. Paths that begin with `/tmp/` or `/home/` name working directories of that session's machine.
 
-The copies were made at `e38af82` with `tools/labelling_copies.py`, from the list of passages filed with the [earlier labelling](issue-236-2026-12-31-p-2026-14-labelling.md). SHA-256 of each file:
+The copies were made at `e38af82` with `tools/labelling_copies.py`, from the list of passages filed with the [earlier labelling](issue-236-2026-12-31-p-2026-14-labelling.md) without its last entry for the brief (the passage that begins "- **Uses.**"), which no longer matched the brief. SHA-256 of each file:
 
 ```text
 ## look236-p14: 8 files, commit e38af82b81fced4599530eaf41197fbe181a2b30, and the rule text of this change

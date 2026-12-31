@@ -581,8 +581,8 @@ prompting, encourage active review of edits and produce readable code.
 ## Repository interpretation
 
 A randomized, short, single-task study with CS students: the editing agent raised
-initial task success and lowered comprehension of the resulting code by a large
-margin on three of four question types (change questions: Δ −0.009, p = 0.916); over
+initial task success and lowered comprehension of the resulting code on three of four
+question types (Cohen's d 1.87, 0.83 and 0.59; change questions: Δ −0.009, p = 0.916); over
 the two reasoning types together no difference is detected at .05 (Figure 4, p = 0.08). On
 the extension task the total group effect is 0.038 (p = .712): a positive path
 through initial accuracy (+0.177) and a negative path through comprehension

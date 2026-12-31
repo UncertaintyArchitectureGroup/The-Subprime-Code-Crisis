@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "9d95e4afdf89a867316a750f14bb7abd9e014827c87904fbca33f9c1f540f6e6",
+    "digest": "f9063193d316c2d5a780a39f2a3ff1722ead630581651f128c51b3cc9ef4cfa1",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -182,7 +182,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "c5014fba7033e14d8496af0b6b0e88f0e2f0148e2f07fa91bb9b4fce0852a5e9"
+        "sha256": "4a4efabd02764fd7295cbbc865fa342bcfc4ca247ac252ba6d6427517f0f880f"
       },
       {
         "path": "CITATION.cff",
@@ -602,7 +602,7 @@
       {
         "path": "evidence/primary/2026-balepur-agent-comprehension.md",
         "identity_mode": "content",
-        "sha256": "a56add7ddc7eb08c4d30b00a6c5b876d526f23a094660e4eb3736bd96216e911"
+        "sha256": "048b16a404a1fafb58711e05b132257c69a802b6258d1ebe0af87267af51900b"
       },
       {
         "path": "evidence/primary/2026-bergh-chatgpt-retention-ownership.md",
@@ -862,7 +862,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "6066c9aabda04be7376f57b2451248f76487553d0aef58bdb3b5b552afbecd9a"
+        "sha256": "87dabc91b6ae3f76026436e2f7316706d0d2c4ccb0cd9583e21b4a2098a0e47f"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -3047,17 +3047,22 @@
       {
         "path": "governance/reviews/issue-236-2026-12-31-p-2026-14-strength-rating.md",
         "identity_mode": "content",
-        "sha256": "95b58ba9685e9d01b6a49caa3066bcec5d5e96bcd868a7853ad66f5eff03befa"
+        "sha256": "7cbc12317e68e5c01a9de5f7b6a2b5fa2875b7ddffbbba90ae0881ad847f69db"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-31-released-data-implementation.md",
         "identity_mode": "content",
-        "sha256": "f4948f55b285ce976ec5253a47756b009f4a7ade75e6b676731a3310a744f5c4"
+        "sha256": "60b82cbf238af3c10843d7c3be235f90b16b68dac477c1cad8776244ed2abd1a"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-31-released-data-labelling-copies.txt",
         "identity_mode": "content",
-        "sha256": "21a43a9455daeb140e658b1e817ba3fb35c93b9a5ccd6757b422a6dc40b1fd4b"
+        "sha256": "99eeb4eb0760ff4b9c90bbfb094b7fe425aca0146b92881fe540bcc60d11460d"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-31-released-data-labelling-passages-2.toml",
+        "identity_mode": "content",
+        "sha256": "69d3a08a3a349e0d4fc75d51ba89b88314e795e95a3e082f3288be2f78672379"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-31-released-data-labelling-passages.toml",
@@ -3067,17 +3072,27 @@
       {
         "path": "governance/reviews/issue-236-2026-12-31-released-data-labelling-reports.md",
         "identity_mode": "content",
-        "sha256": "8b47cba57f82d0ec2d907ac85203afc9c3bd08da00be6614bc2af4b06586ff13"
+        "sha256": "0590bfd2f1fc50dc44c5fdf54975641ca34434680aef4e818dbe05afca0348d9"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-31-released-data-labelling.md",
         "identity_mode": "content",
-        "sha256": "6520f5b1a153358b556ee2c19ecd6163bcebd55195f558d0194961665de5c28b"
+        "sha256": "0f5111e9bc76f9e8e8f16d161129397e08956e1e4084fc7517853b2a3976f99f"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-31-released-data-look-report.md",
         "identity_mode": "content",
-        "sha256": "006d3b9899266f7d8a8a8f6a6959eac2aff1d559685ce7d530db6db4e5663414"
+        "sha256": "1dd39b96bb614adccda111ec07faacd8b75f13a86e33698f7d101a2cb0cc8988"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-31-released-data-review-1-part-a.md",
+        "identity_mode": "content",
+        "sha256": "a253bbcaaf79be1d324882b93543587f98862850272c91ef5046e7020a0830a6"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-31-released-data-review-1-part-b.md",
+        "identity_mode": "content",
+        "sha256": "447de49f41d025c25357367e117eb944758e29d7ccc2344698425635697e8831"
       },
       {
         "path": "governance/reviews/issue-242-2026-12-28-system-analyst-implementation.md",
@@ -4037,7 +4052,7 @@
       {
         "path": "governance/work-records/2026-12-31-issue-236-released-data-and-brief-gaps.toml",
         "identity_mode": "content",
-        "sha256": "ebe82a246b757b4536c04856457a99c790a14066d23e5819bfc16a2a93151118"
+        "sha256": "5aa064e146c065672b945cf3442c9e20b4f038c161d046bb70d6a65c2fa5b1b5"
       },
       {
         "path": "governance/work-records/README.md",
@@ -4092,7 +4107,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "7b872cc62aaafb31a8757abd51786ebe465a5a6103b8d430e9dc5c8f8528ea56"
+        "sha256": "edaa107fb2501a16efc1fc581138b0f19a00b9394f84b1a292c03160b70260cf"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -4607,7 +4622,7 @@
       {
         "path": "research/hypotheses/nodes/COD.md",
         "identity_mode": "content",
-        "sha256": "e2614d09e7752719520722db9b56fc2586ed340564de4b90105d38c94e4e8bc1"
+        "sha256": "b3506b0a7ba9f5e373ab6e2452668dd3e6d832155329caacced247de1f146b2f"
       },
       {
         "path": "research/hypotheses/nodes/DEP.md",
@@ -10838,6 +10853,13 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-236-2026-12-31-released-data-labelling-passages-2.toml",
+      "title": "governance/reviews/issue-236-2026-12-31-released-data-labelling-passages-2.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-236-2026-12-31-released-data-labelling-passages.toml",
       "title": "governance/reviews/issue-236-2026-12-31-released-data-labelling-passages.toml",
       "instructions": [
@@ -10846,7 +10868,7 @@
     },
     {
       "path": "governance/reviews/issue-236-2026-12-31-released-data-labelling-reports.md",
-      "title": "Issue #236: P-2026-14 after the released data were read, the two labelling reports and the task text (2026-12-31)",
+      "title": "Issue #236: P-2026-14 after the released data were read, the four labelling reports and the task texts (2026-12-31)",
       "instructions": [
         "AGENTS.md"
       ]
@@ -10861,6 +10883,20 @@
     {
       "path": "governance/reviews/issue-236-2026-12-31-released-data-look-report.md",
       "title": "Issue #236: what the brief of P-2026-14 left out, the report and its task text (2026-12-31)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-31-released-data-review-1-part-a.md",
+      "title": "Issue #236, the released data of P-2026-14 and the rule on what a brief leaves out: independent review 1, part A",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-31-released-data-review-1-part-b.md",
+      "title": "Issue #236, the released data of P-2026-14 and the rule on what a brief leaves out: independent review 1, part B",
       "instructions": [
         "AGENTS.md"
       ]

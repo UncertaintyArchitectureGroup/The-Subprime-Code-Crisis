@@ -2198,25 +2198,30 @@ agent the mean share of the task's rubric rules that the code met was 0.95 again
 whole JavaScript file. The data that its authors released indicate that the starter
 file had 36 lines (inferred; the authors do not print it). How the two growths compare
 depends on the count (repository calculation). Mean lines beyond 36 grew by 88% and the
-requirements met by 73%, and characters and non-blank lines grew more still. In log
-points, lines added or changed grew nearly in step with the requirements (ratio 0.91).
-By medians the requirements met grew far more (+150% against +69%). The share met also
-has a ceiling: from 0.55 it could grow by 82% at most. So the comparison is read
-neither for nor against COD-1. It would not count in any case: a language model scored
-the code against a list of requirements, and no reviewer or recipient decided whether
-to accept the finished work, while the record asks for correct and accepted change.
-Whether such a score is accepted change, and whether an agent is more use of AI than a
-chatbot, stay open. The row stays `Not informative` (`no-measure`; [labelling
+requirements met by 73%, and characters and non-blank lines grew more still. In the
+JavaScript file, counts that leave comments out grew about as much as the requirements
+or less: lines of code beyond the starter file by 74%, tokens by 62%. In log points,
+lines added or changed grew nearly in step with the requirements (ratio 0.91). By
+medians the requirements met grew far more (+150% against +69%), but the medians rest
+on few users: without the two who submitted the starter file unchanged they are +50%
+against +57%. The share met also has a ceiling: from 0.55 it could grow by 82% at most.
+So the comparison is read neither for nor against COD-1. It would not count in any
+case: a language model scored the code against a list of requirements, and no reviewer
+or recipient decided whether to accept the finished work, while the record asks for
+correct and accepted change. Whether such a score is accepted change, and whether an
+agent is more use of AI than a chatbot, stay open. The row stays `Not informative`
+(`no-measure`; [labelling
 record](../../governance/reviews/issue-236-2026-12-31-released-data-labelling.md) of
 2026-12-31). From #257 until this correction the card called the comparison a result
 against this part, on the line count of the whole file.
 
 *Strength of the row of P-2026-14.* On 2026-12-31 two raters rated both results of this
-experiment again, from the corrected brief. Both gave `Weak` for the first task, which
-has p-values and no interval, and `Moderate` for the next task, which has a standard
-error ([rating
+experiment again, from the corrected brief. Both gave `Weak` for the first task
+(building the website), whose requirements met have a p-value and no interval or
+standard error, and `Moderate` for the next task, an extension that both groups did
+with the chatbot, which has a standard error ([rating
 record](../../governance/reviews/issue-236-2026-12-31-p-2026-14-strength-rating.md)).
-The labels of that day rest on the first task, so the row is `Weak`. Since 2026-12-20
+The labels of that day concern the first task, so the row is `Weak`. Since 2026-12-20
 it had been `Moderate`, on the next task. The row counts for no verdict under either
 value.
 
@@ -2351,7 +2356,7 @@ it, none is null and three are not informative.
   and by 2.2% against 25.3% sixteen months after the adoption of assistants (pooled
   0.0% against 14.5%). Neither source tests the difference.
 - P-2025-11 and P-2026-12 report merged pull requests, which this part counts on
-  neither side, and P-2025-10 has no measure of activity. For the same reason the
+  neither side, and P-2025-10 has no outcome that measures activity. For the same reason the
   results against the first part, merged pull requests that grow almost as much as
   authored or opened ones (P-2026-12, and P-2026-04 after the adoption of
   assistants), do not count here.

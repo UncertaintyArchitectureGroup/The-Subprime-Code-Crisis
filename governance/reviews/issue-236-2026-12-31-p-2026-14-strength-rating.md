@@ -13,7 +13,7 @@ P-2026-14 (Balepur et al.) is an experiment with 54 students who built a website
 | HUM-3 mechanism, comprehension | `Weak` | `Moderate`, `Moderate` | `Weak`, `Weak` | **`Weak`** |
 
 - `python3 tools/rating_compare.py <A> <B>`: agreed 3 of 3 (kappa 1.0) in the first rating and 1 of 1 in the second (kappa undefined).
-- **The COD-1 row goes from `Moderate` to `Weak`.** The raters agree on each result, so the value depends on the result that the row relies on. Both labellers of this date say that their label rests on the first task. The value of 2026-12-20 took the extension task, because the brief named it for COD-1 and had no values for the first task ([record](issue-208-2026-12-20-c1-strength-rating.md)); it has them since. The first task has p-values and no interval, which with indirect fit gives `Weak`. `Weak` is also the more cautious of the two.
+- **The COD-1 row goes from `Moderate` to `Weak`.** The raters agree on each result, so the value depends on the result that the row relies on. The labellers of this date say that their label concerns the first task. The value of 2026-12-20 took the extension task, because the brief named it for COD-1 and had no values for the first task ([record](issue-208-2026-12-20-c1-strength-rating.md)); it has them since. The first task has p-values and no interval, which with indirect fit gives `Weak`. `Weak` is also the more cautious of the two.
 - **The HUM-3 row keeps `Weak`, after two ratings that disagree.** See the next section.
 - Both rows are `Not informative` and count for no verdict. If the maintainer or a later record made the first task the outcome itself, its fit would be direct and rule 2 of the rubric would give `Moderate`.
 
@@ -21,7 +21,7 @@ P-2026-14 (Balepur et al.) is an experiment with 54 students who built a website
 
 The first two raters gave `Moderate`, against the `Weak` of the matrix. Both said that the value rests on one interval, of which the brief said: "The authors' notebook gives a 95% interval for the group difference in comprehension" (0.095 to 0.703). Labeller B, who worked at the same time, noted that the coefficient, 0.399, is larger than the difference of the means, 0.15. The calling session then looked at the model. It lets the effect of background differ between the groups, so the coefficient is the difference for a user with a background score of zero. The brief had described it wrongly, and the calling session had written that description on this date.
 
-The brief was corrected (`43f10fa`), and two new sessions rated the row from new copies. The location named to them is "Figures 1 and 4(d); Table 7", without Figure 6 and the notebook, because the row relies on the average difference and those two give another quantity. Both gave `Weak`: the average difference has p and d and no interval that the source reports. Both ratings are filed below. The value that enters is the one that the matrix had, and a reader may ask whether the second rating was made to get it back. The independent reviewer is asked to check the regression in the data, the corrected wording and the narrowed location, and to choose the value.
+The brief was corrected (`43f10fa`), and two new sessions rated the row from new copies. The location named to them is "Figures 1 and 4(d); Table 7", without Figure 6 and the notebook, because the row relies on the average difference and those two give another quantity. Both gave `Weak`: the average difference has p and d and no interval that the source reports. Both ratings are filed below. The value that enters is the one that the matrix had, and a reader may ask whether the second rating was made to get it back. Independent review 1 refitted the regression from the data and confirmed the corrected wording, the narrowed location and `Weak` ([part A](issue-236-2026-12-31-released-data-review-1-part-a.md); [part B](issue-236-2026-12-31-released-data-review-1-part-b.md) refitted it too). It also confirmed `Weak` for the COD-1 row.
 
 ## How it was run
 
@@ -31,7 +31,7 @@ Four sessions of the `strength-rater` role, two on each model. Each worked in it
 
 - The raters could see that rows exist for this source; section 3 of each report lists the places. None saw a strength of a row it was rating. Rater B of the first rating saw the name of one file of the calling session (`look-p14.md`) and did not open it.
 - `claude-opus-5-6` is the calling session's model. That session wrote the corrected brief, the pre-registration record of COD-1 and the list of elements of HUM-3. The rows are by `claude-opus-5-5` and `claude-fable-5-2`.
-- After the second rating the brief got one sentence each on the number of reasoning scores, on the editor events and on the printed d of Figure 1. No mark changed.
+- After the second rating the brief got one sentence each on the number of reasoning scores, on the editor events and on the printed d of Figure 1. No mark changed. After review 1 the brief got every count of the code that was tried and the values of Figures 5 and 7 as drawn. None of them is an interval that the source reports for a result that the rows rely on, and no mark changed, so there was no third rating.
 - All raters are of the Claude family; this is not a model-diversity check.
 
 ## What the raters found unclear in the rules
