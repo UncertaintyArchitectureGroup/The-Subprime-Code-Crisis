@@ -648,6 +648,15 @@ above. No conflict statement.
   that date.
 - Note of 2026-12-16 (#147 follow-up): the maintainer decided on 2026-12-16 that the E3 strength cap applies to this source (`governance/hypothesis-evaluation.md`, caps paragraph). The sentences in this brief that leave that question open predate the decision.
 
+**COD-1 on 2026-12-31,** after every row of its two matrices was labelled again (#236,
+step 6;
+[labelling record](../../governance/reviews/issue-236-2026-12-31-cod1-labelling.md)):
+correct accepted useful change, `Not informative` (`no-measure`) / `Weak`. The row is
+new; until this date the matrix had none for this source, although this brief has a
+judgment for COD-1. The matrices hold the current labels, and what this brief says
+elsewhere of its COD-1 rows is history. The register is a non-resetting `Current use`
+path.
+
 ## Repository integration audit
 
 - Source ID and exact version: P-2024-07, Harvard Business School Working

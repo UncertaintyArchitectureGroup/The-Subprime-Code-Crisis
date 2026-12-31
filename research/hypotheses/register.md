@@ -168,7 +168,9 @@ changed. On 2026-12-28 every HUM-3 row was labelled again under the current rule
 rows. Eleven rows are `Weakens`, all `Weak`; no verdict changed, and every part of
 the card is `Open`. On 2026-12-30 four of its five matrices were labelled again under
 two new rules on the exposure (#236): two `Consistent` rows became `Not informative`,
-and no verdict changed.
+and no verdict changed. On 2026-12-31 every row of both COD-1 matrices was labelled
+again (#236, step 6). No row is `Supports`, and both parts went from `Provisional
+support` to `Open`.
 No full-chain **Plausible — triangulated** verdict
 is assigned. Under the derived verdicts, that verdict needs `Supports` rows of at
 least `Moderate` strength from two independence families with different study
@@ -264,9 +266,12 @@ attenuation coexist. Different outcome populations, specification sensitivity an
 no separate async release estimate prevent a common-cohort conversion interpretation.
 Releases are recently contributed-to repositories releasing, not deployed features
 or user benefit. Complementarity is model-calibrated. Separate marketplace proxies
-include modest Android usage growth. This supports the H0-A/H0-B and COD-1 premise;
-review overload, ownership loss and full TCO remain unmeasured. The brief preserves
-the May attachment as history; this assessment uses September.
+include modest Android usage growth. This supports the H0-A/H0-B premise. Since
+2026-12-31 it no longer counts as support for COD-1: it is consistent with both of
+its parts and is also predicted by ALT-3 and ALT-5 (see the
+[Code card](#code--cod-1-and-cod-2)). Review overload, ownership loss and full TCO
+remain unmeasured. The brief preserves the May attachment as history; this
+assessment uses September.
 
 ### E-CHEN-STRATTON
 
@@ -310,12 +315,16 @@ a capacity constraint and the longer post-comment time as lower code quality; it
 measures that quality channel by the share of PRs drawing a comment, and it does
 not identify review saturation or prove that AI review is ineffective.
 
-This extends H0-A/H0-B/COD-1's bounded premise and gives REV-1 provisional process
+This extends the bounded premise of H0-A/H0-B and gives REV-1 provisional process
 support (current verdict in the [Review card](#review--rev-1-and-rev-2)). The causal demand/capacity mechanism, quality/ownership consequences,
 INTG-1/2 and remedies remain Open. The brief records coefficients, standard
 errors, derived intervals, reporting discrepancies and the NBER comparison; the
 [#87 impact report](../../governance/reviews/issue-87-2026-10-22-source-impact.md)
 maps every affected Code/Review/Integration function, including the unmeasured ones.
+For COD-1 the source counts as support for neither part since 2026-12-31: its
+results on merged pull requests and resolved issues point both ways in the first
+part, and in the narrowed part they are consistent with it and also predicted by
+ALT-3 and ALT-5 ([Code card](#code--cod-1-and-cod-2)).
 
 **Edition note, 2026-11-29 (#158 part 2):** this entry now describes the 19
 November 2026 edition, re-reviewed from a maintainer-supplied text extract (see
@@ -334,7 +343,8 @@ Study Design, Results/Figure 6, Table 1 and Discussion. A randomized 2022 Copilo
 experiment on one JavaScript HTTP-server task reports **55.8% less completion time**
 among completers (95% CI 21–89%). Assignment and completion denominators differ.
 This is positive local task evidence, not lifecycle quality, team ownership or
-enterprise delivery. It supports the bounded acceleration premise in H0-A/COD-1;
+enterprise delivery. It supports the bounded acceleration premise in H0-A; for
+COD-1 it is not informative, because it reports no lines, commits or pull requests;
 differences from METR do not identify a universal seniority or task-type cause.
 
 ### E-METR-Productivity
@@ -863,7 +873,7 @@ flowchart LR
 | Requirements → Design | Requirements, constraints and acceptance examples | Not measured | inferred |
 | Requirements → Code | Specifications and the assumptions they leave unresolved | In one controlled task, code written without a written specification failed more hidden tests while its authors over-estimated its correctness, which is consistent with unresolved assumptions passing unnoticed into code; frequency in delivery and a comparison with work without an LLM are not measured | REQ-1, Open; inferred |
 | Design → Code | Selected tasks and the structure they must fit | Not measured; structure after adoption is measured by proxies in both directions, later change effort once on a small system | inferred (DES-1 is Open) |
-| Code → Review queue | Candidate changes (PRs), their number and size | More PRs arrive, and activity grows faster than later-stage completion; larger PRs are a descriptive observation (Faros, He et al.) | COD-1 (activity versus delivery output), Provisional support for this association; COD-1 (correct accepted useful change), Provisional support; PR size descriptive, not covered by a verdict |
+| Code → Review queue | Candidate changes (PRs), their number and size | More PRs arrive, and activity grows faster than later-stage completion; larger PRs are a descriptive observation (Faros, He et al.) | inferred; COD-1 is Open in both parts since 2026-12-31, and the growth gap is what P-2026-01 and P-2026-04 report; PR size descriptive, not covered by a verdict |
 | Review queue → Review | Waiting changes | With adoption, changes wait longer before and after the first comment (association, not volume-linked); the link to upstream volume is inferred | REV-1 (review-process component), Provisional support (association only); volume link inferred (REV-1 demand/capacity mechanism is Open) |
 | Review → Code | Change requests and rework | With adoption, more comments per PR (association, not volume-linked) | REV-1 (review-process component), Provisional support (comments per PR); the volume link and the rework consequence are inferred |
 | Review → Test | Admitted changes | Not measured | inferred |
@@ -873,13 +883,13 @@ flowchart LR
 
 - Current constraint and the evidence for it: the observed signal sits at
   Review, as longer elapsed waiting (REV-1, review-process component), while
-  Code activity outpaces later-stage completion (COD-1, activity versus
-  delivery output). Whether Review is the
+  Code activity outpaces later-stage completion in P-2026-01 and P-2026-04
+  (COD-1, activity versus delivery output, is Open). Whether Review is the
   constraint, meaning demand above competent capacity, is Open (REV-1,
   demand/capacity mechanism). Test is unmeasured.
 - How the constraint moves when one node changes: if only Code speeds up, more
-  work arrives at Review (supported by COD-1, activity versus delivery output,
-  at the proxy level). In He et
+  work arrives at Review (inferred: opened pull requests rise after adoption in
+  P-2026-01, P-2026-04 and P-2026-12, and COD-1 is Open). In He et
   al.'s enterprise, substantive human review fell as automated review grew
   (descriptive); whether quality and ownership functions then move to Test or
   Operation is inferred and untested.
@@ -909,14 +919,17 @@ flowchart LR
   `Open` (#252); (4) the link Requirements → Code: its text rests on P-2026-19,
   whose REQ-1 row is `Not informative` since 2026-12-29, because the source does
   not measure quick or AI-assisted drafting of the specifications; REQ-1 is
-  `Open` (#236, step 5).
+  `Open` (#236, step 5); (5) the link Code → Review queue, the current constraint
+  and how it moves: they rested on COD-1 as a supported hypothesis, and both of
+  its parts are `Open` since 2026-12-31 (#236, step 6). Their words were changed
+  to say what is observed and what is inferred; the model was not assessed again.
 
 ### Summary of findings — C1 (Code, Review, Test)
 
 | Hypothesis | Outcome | Verdict | Direction | Certainty | Downgrades | Triangulated | Supporting families | Test type | What would change it |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| COD-1 (correct accepted useful change) | Correct accepted useful change against candidate activity; proxies only | Provisional support | Supports | Very low | indirectness, risk of bias | no | 3 | Straw in the wind | Activity compared with an independently assessed correct, accepted change measure in two independent settings; proportional gains at comparable quality would weaken it there |
-| COD-1 (activity versus delivery output) | Measured coding activity against later-stage delivery output (releases, resolved tracked issues) after adoption | Provisional support | Supports | Very low | risk of bias, imprecision | no | 2 | Hoop | Comparable settings where release or completion output grows in step with activity, or a pre-trend or selection test that removes the gap (ALT-5) |
+| COD-1 (correct accepted useful change) | Correct accepted useful change against candidate activity; proxies only | Open | Open | Not assessed | — | — | 0 | Straw in the wind | Activity compared with an independently assessed correct, accepted change measure in two independent settings; proportional gains at comparable quality would weaken it there |
+| COD-1 (activity versus delivery output) | Measured coding activity against later-stage delivery output (releases, resolved tracked issues) after adoption | Open | Open | Not assessed | — | — | 0 | Hoop | A gap that remains where adopters do not select themselves and scope and counting are unchanged would support it; release or completion output that grows in step with activity in comparable settings, or a pre-trend or selection test that removes the gap (ALT-5), would weaken it |
 | COD-2 | Correct useful completions per total effort under task selection and change-size limits | Open | Open | Not assessed | — | — | 0 | None available | A comparison of a predefined policy with actual practice that keeps rejected and failed tasks in the count |
 | REV-1 (review-process component) | Review elapsed time per PR with adoption | Provisional support | Supports | Very low | risk of bias, inconsistency | no | 4 | Hoop | Comparable settings where adoption leaves review elapsed time unchanged, or evidence that the pattern comes from selection or pre-existing trends (ALT-5) |
 | REV-1 (demand/capacity mechanism and quality/ownership consequences) | Demand against competent capacity; escaped defects; ownership | Open | Open | Not assessed | — | — | 0 | None available | Independent estimates of review demand and competent capacity, with escaped defects and ownership checks |
@@ -930,11 +943,13 @@ flowchart LR
 Written for #163 Phase 3 (M8) on 2026-11-30 from the C1 matrices, method
 fields and summary of findings above. It assigns no verdict and changes no
 matrix row. Row counts are per matrix; a source can appear in several matrices.
+The two rows of COD-1 and the text on COD-1 below the table were brought up to
+date on 2026-12-31 (#236, step 6).
 
 | Hypothesis | Outcome the hypothesis needs | Rows: Supports / Weakens / Cannot distinguish | Strongest test from public evidence | What the public evidence cannot tell apart | Route |
 | --- | --- | --- | --- | --- | --- |
-| COD-1 (correct accepted useful change) | Correct, accepted useful change against candidate activity | 3 / 1 / 14 | Straw in the wind | Attenuation against changed scope, experimentation and counting (ALT-3) and selection or calendar effects (ALT-5); no family measures correct accepted change | Primary data or a new study: activity against an independently assessed correct and accepted change measure in two independent settings |
-| COD-1 (activity versus delivery output) | Later-stage delivery output against coding activity after adoption | 2 / 0 / 3 | Hoop | Adoption effect against selection and calendar effects (ALT-5); why the gap arises (ALT-3) | Public evidence measures the association; a study with a pre-trend or selection test would test it further |
+| COD-1 (correct accepted useful change) | Correct, accepted useful change against candidate activity | 0 / 1 / 0; labelled again on 2026-12-31: 1 `Consistent`, 17 `Not informative` | Straw in the wind | Attenuation against changed scope, experimentation and counting (ALT-3) and selection or calendar effects (ALT-5); no family measures correct accepted change | Primary data or a new study: activity against an independently assessed correct and accepted change measure in two independent settings |
+| COD-1 (activity versus delivery output) | Later-stage delivery output against coding activity after adoption | 0 / 0 / 0; labelled again on 2026-12-31: 2 `Consistent`, 3 `Not informative` | Hoop | Adoption effect against selection and calendar effects (ALT-5); a gap in delivery against a change in scope, experimentation or counting (ALT-3) | Public evidence measures the association. A new study or edition in which adopters do not select themselves, or with a pre-trend test for both sides, and with scope and counting held or measured |
 | COD-2 | Correct useful completions per total effort under task selection and change-size limits | 0 / 0 / 4 | None available | Whether the policy helps at all; rising PR size is exposure, not an evaluation | Primary data: a predefined policy against actual practice |
 | REV-1 (review-process component) | Review elapsed time per PR with adoption | 4 / 0 / 2 | Hoop | Adoption effect against pre-existing trend and selection (ALT-5); the merge-time pre-period drifts upward | Public evidence measures the association; a new edition or study with a pre-trend test would test the drift (ALT-5). Passing would not confirm the mechanism |
 | REV-1 (demand/capacity mechanism and quality/ownership consequences) | Demand against competent capacity; active review effort; escaped defects; ownership | 0 / 1 / 14 | None available | Overload against absorbed load (ALT-1) or adaptation (ALT-2); a preserved function against one weakened but not yet visible | Primary data: active review effort, competent capacity, escaped defects and a delayed ownership check |
@@ -942,6 +957,20 @@ matrix row. Row counts are per matrix; a source can appear in several matrices.
 | REV-2 (tested AI review aids) | Review detection or judgment accuracy at equal or lower review time, for the tested aids as studied (measured only by neighbours: recommendation overlap, assertion judgment, PR closure time) | 0 / 3 / 1 | Straw in the wind | Later models and tools; aids used inside the specified combination | A study of a current aid in delivery settings, measuring detection and total cost |
 | TST-1 | Missed requirement violations with jointly generated code and tests | 0 / 0 / 3 | None available | Whether shared-assumption errors are common or rise with AI | Primary data: a controlled task comparing jointly generated tests with independently grounded checks |
 | TST-2 | Relevant detection per total checking effort | 1 / 0 / 2 | Straw in the wind | Better assurance per effort against fewer false alarms with lost true detections; human effort unmeasured | Primary data or a new study that measures detection, false alarms and human effort together against actual checking |
+
+**What would move the COD-1 rows.** Both parts are `Open`. In the first part one row
+is `Consistent`, blocked by neighbour, ALT-3 and ALT-5; one is against it, none is
+null and 17 are not informative. In the second two are `Consistent`, both blocked by
+ALT-3 and ALT-5; none is against it, none is null and three are not informative.
+Such a row leaves that label only when each of its reasons is removed by evidence
+that the brief records: for neighbour, a measure of correct and accepted change
+itself; for ALT-3, the gap with task mix, scope, release practice and counting
+unchanged; for ALT-5, a comparison in which adopters do not select themselves and no
+other change coincides. The 16 rows of the first part that are `no-measure`, and the
+three of the second, lack one side of the comparison or both. The observation to
+look for is a growth in lines, commits or opened pull requests beside a growth in
+correct and accepted change, or in a later-stage measure, over the same change in AI
+use.
 
 **Hypotheses that need primary data.** From the test types: COD-2, REV-1
 (demand/capacity mechanism and quality/ownership consequences), REV-2 (specified

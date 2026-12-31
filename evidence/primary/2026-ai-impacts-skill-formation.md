@@ -381,6 +381,13 @@ No AGENTS/workflow, causal diagram or global confidence change is implemented
 by this source treatment. The maintainer's later competing-hypothesis direction
 is separately owned planning work under #84.
 
+**COD-1 on 2026-12-31,** after every row of its two matrices was labelled again (#236,
+step 6;
+[labelling record](../../governance/reviews/issue-236-2026-12-31-cod1-labelling.md)):
+correct accepted useful change, `Not informative` (`no-measure`) / `Weak`. The matrices
+hold the current labels, and what this brief says elsewhere of its COD-1 rows is
+history. The register is a non-resetting `Current use` path.
+
 ## Repository integration audit
 
 **Verified; Last verified 2026-10-22.** The [occurrence-level audit](../../governance/reviews/issue-4-2026-10-22-integration.md)

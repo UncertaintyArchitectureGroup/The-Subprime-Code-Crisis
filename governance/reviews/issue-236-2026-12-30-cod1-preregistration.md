@@ -1,6 +1,6 @@
 # Issue #236, step 6: retrospective pre-registration for the two parts of COD-1 (2026-12-30)
 
-**Approval.** The maintainer approved this text on 2026-12-31 (08:33 UTC) with the answer "А" to a request in the project thread that offered three ways to judge the narrowed part and said that each answer also approves the rest of the record. Option A is the text as it stands here: draft 4 of the [proposal](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236#issuecomment-8237415790), whose section 3 names the rows that another reading would treat differently. After the approval only this paragraph was changed; before it, it said that the text was a draft. No row of COD-1 had been labelled under it by then.
+**Approval.** The maintainer approved this text on 2026-12-31 (08:33 UTC) with the answer "А" to a request in the project thread that offered three ways to judge the narrowed part and said that each answer also approves the rest of the record. Option A is the text as it stands here: draft 4 of the [proposal](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236#issuecomment-8237415790), whose section 3 names the rows that another reading would treat differently. After the approval only this paragraph was changed, and the dated entry at the end was added; before the approval this paragraph said that the text was a draft. No row of COD-1 had been labelled under it by then.
 
 Owning issue: [#236](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236), step 6. Rules: `governance/hypothesis-evaluation.md`, *Consistent and Not informative* and *Derived verdicts* (E5). Author: `claude-opus-5-6` (session of #236, `hypothesis-steward` role), which labels no row of COD-1.
 
@@ -62,3 +62,11 @@ Everything here is written with the results known, so each item is `post hoc`.
 2. The five readings of the outcome. The card has the second one for the narrowed part only. The fifth goes beyond the card, whose falsifier asks for "comparable quality" and "end-to-end".
 3. The falsifier and the expected test type of the narrowed part, from the summary of findings in `research/hypotheses/register.md`.
 4. The predictions of ALT-1, ALT-3 and ALT-5, shortened from their cards, and the sentence that ALT-2 is no rival of a gap.
+
+## Entry of 2026-12-31, `post hoc`: a fact about P-2026-04
+
+Written by the calling session after the approval and after the rows had been labelled. It changes no field, no element of the exposure and no reading.
+
+The last paragraph of *How the outcome is read* says that the brief of P-2026-04 gives no baseline of merged pull requests after the adoption of AI assistants, so that the last sentence of reading 4 sets that pair aside. This was true of the brief and not of the paper. App. Figure A13A (p. 81) prints the baseline, 3.00, and §4.3 (p. 31) makes the comparison: merged pull requests +19.4% against opened ones +20.9% at month 12. The brief has both since 2026-12-31, with the values for month 16 (+24.0% against +25.3%) and the pooled ones (+14.0% against +14.5%).
+
+So reading 4 sets nothing aside for this pair. Each of these ratios is above nine tenths (0.93, 0.95 and 0.97), and by reading 4 the result is against the hypothesis in the first part. The two estimates in that paragraph, about 0.94 and about 0.68, were formed without the printed baseline and are replaced by these values. A labeller had asked for the baseline; the [labelling record](issue-236-2026-12-31-cod1-labelling.md) says what was done.

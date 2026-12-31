@@ -1656,6 +1656,14 @@ release analysis, or a near-doubling as attainable). No README, protocol or repo
 chapter names the source. Records under `governance/` and `CHANGELOG.md` mention it;
 they are records, not uses.
 
+**COD-1 on 2026-12-31,** after every row of its two matrices was labelled again (#236,
+step 6;
+[labelling record](../../governance/reviews/issue-236-2026-12-31-cod1-labelling.md)):
+correct accepted useful change, `Weakens` / `Weak`; activity versus delivery output,
+`Not informative` (`no-measure`) / `Weak`. The matrices hold the current labels, and
+what this brief says elsewhere of its COD-1 rows is history. The register is a
+non-resetting `Current use` path.
+
 ## Repository integration audit
 
 - Source ID and exact version: P-2026-12, arXiv v4 (1 December 2026), PDF SHA-256

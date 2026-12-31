@@ -1246,6 +1246,16 @@ identified broad employment loss remain part of the finding.
   comparison followed Flow D while retaining its September source/version and
   May/July history. Final metadata acceptance is recorded separately in the issue.
 
+**COD-1 on 2026-12-31,** after every row of its two matrices was labelled again (#236,
+step 6;
+[labelling record](../../governance/reviews/issue-236-2026-12-31-cod1-labelling.md)):
+correct accepted useful change, `Not informative` (`mixed-results`) / `Weak`; activity
+versus delivery output, `Consistent` (`ALT-3, ALT-5`) / `Weak`. The matrices hold the
+current labels, and what this brief says elsewhere of its COD-1 rows is history. The
+first label rests in part on the results on merged pull requests after assistant
+adoption that were added to this brief on the same day. The register is a non-resetting
+`Current use` path.
+
 ## Independent review
 
 - Primary author: `/root`; source and context analysts named above are coauthors,

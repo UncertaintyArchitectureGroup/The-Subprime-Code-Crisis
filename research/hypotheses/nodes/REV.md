@@ -264,9 +264,9 @@ They change no verdict and no matrix row.
   maintainers reports of reduced review time approach or exceed reports of an
   increase). The flag is `no`: the conditional proposal to raise this component was
   not supported.
-- System links: upstream, Code supplies more changes (COD-1; larger ones in
-  the descriptive Faros and He et al. series);
-  downstream, admitted changes go to Test and Integration, and change requests
+- System links: upstream, Code supplies more changes (observed after adoption;
+  COD-1 is `Open` since 2026-12-31; larger ones in the descriptive Faros and He et
+  al. series); downstream, admitted changes go to Test and Integration, and change requests
   return work to Code. See the [system model](#system-model).
 
 *REV-1, demand/capacity mechanism and quality/ownership consequences.*

@@ -226,6 +226,13 @@ Selection, imperfect PR/configuration attribution, unknown actual exposure/inten
 
 Detailed coefficients stay in this brief; the report retains the heterogeneous activity/structure result without repeating a false per-unit rate. The [#58 trace](../../governance/reviews/issue-58-2026-10-20-xu-agarwal-audit.md) records all-use and placement checks. **No protocol change:** local complexity/review/quality controls remain diagnostic proposed practices, not validated thresholds from this study.
 
+**COD-1 on 2026-12-31,** after every row of its two matrices was labelled again (#236,
+step 6;
+[labelling record](../../governance/reviews/issue-236-2026-12-31-cod1-labelling.md)):
+correct accepted useful change, `Not informative` (`no-measure`) / `Moderate`. The
+matrices hold the current labels, and what this brief says elsewhere of its COD-1 rows
+is history. The register is a non-resetting `Current use` path.
+
 ## Repository integration audit and independent review
 
 - Integration: Verified; Last verified: 2026-10-20. Independently Confirmed corrections merged in PR #68; default branch `bc0e4621d87e28137215573f963ae66b9a78da2b` checked on that date. The #58 trace records every completion gate, exact CI and source-state acceptance; this does not resolve the original study's stated limitations.

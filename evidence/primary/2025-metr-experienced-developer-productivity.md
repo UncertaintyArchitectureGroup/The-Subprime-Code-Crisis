@@ -25,9 +25,9 @@ This section supersedes the state sentences of the dated sections below.
 - **Not changed.** Every other finding, quotation, number and locator, and every
   mark of the task-time result.
 - **Uses.** `README.md`, Chapters 1 and 3, `REFERENCES.md`, the two briefs that
-  name this source and the register use the task-time and perception results;
-  none says anything on the volume of code, and nothing in them changes for
-  this addition.
+  name this source and the register use the task-time and perception results,
+  and nothing in them changes for this addition. The Code card's text of
+  2026-12-31 on COD-1 names the new result, as coding activity only.
 - **States.** Evidence review stays **Reviewed brief**. Integration audit is
   proposed as **Verified** with `Last verified` 2026-12-31, in the same pull
   request as the change
@@ -238,6 +238,13 @@ Selection was nonrandom; developers knew their repositories well; the sample was
 - `evidence/primary/2026-metr-productivity-design-update.md`: historical +19% result remains distinct from the later uncertain estimates.
 
 The [issue #57 trace](../../governance/reviews/issue-57-2026-10-20-productivity-audit.md) records every reader occurrence. METR's long-task horizon study is **P-2025-02**, a different source outside this audit; it cannot inherit this brief's status.
+
+**COD-1 on 2026-12-31,** after every row of its two matrices was labelled again (#236,
+step 6;
+[labelling record](../../governance/reviews/issue-236-2026-12-31-cod1-labelling.md)):
+correct accepted useful change, `Not informative` (`no-measure`) / `Moderate`. The
+matrices hold the current labels, and what this brief says elsewhere of its COD-1 rows
+is history. The register is a non-resetting `Current use` path.
 
 ## Repository integration audit
 

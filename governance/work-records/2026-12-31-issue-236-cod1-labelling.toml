@@ -1,0 +1,22 @@
+record_version = 1
+title = "Issue #236: both matrices of COD-1 labelled again under the approved pre-registration record; both verdicts go from Provisional support to Open; the briefs of P-2026-04 and P-2025-01 corrected from the originals (Flow D, same-PR final verification)"
+primary_flow = "Re-labelling of two existing matrices (24 rows, one of them new) by two models that did not write the rows, from script-made copies, with a blind double rating of seven rows; and Flow D with same-PR final verification for P-2026-04 and P-2025-01, whose unchanged originals report one result each that their briefs had left out; three rows labelled again after the correction; the register, the Code card and the system links that rested on COD-1 follow; no rule, checklist class or protocol changes"
+human_decision = "On 2026-12-31 (08:33 UTC) the maintainer approved the pre-registration record of COD-1 with the answer 'А' in the project thread: the element of the exposure, the five readings of the outcome and that ALT-3 and ALT-5 also block rows of the narrowed part (governance/reviews/issue-236-2026-12-30-cod1-preregistration.md). No new approval is used for the labelling or for the corrections of the briefs."
+# No independent review of this change has been made yet. The value changes with the review records under governance/reviews/.
+independent_review = "Review unavailable"
+
+[changelog]
+decision = "Updated"
+reason = "Both parts of COD-1 change their verdict, a new source row is added, two briefs of registered sources gain a result with a new Last verified date, and the summary of findings, the gap map and the system model follow."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "doctrine", "repository-architecture", "reader-navigation", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
+
+[synchronization.non_applicable]
+doctrine = "No term, claim class, claim boundary or attribution text changes."
+contributor-guidance = "No rule, template, role file or skill changes."
+repository-architecture = "Uses the existing per-hypothesis card layout, register build, brief, registry and review-record layers."
+reader-navigation = "README.md, report navigation and every anchor that other files link to are unchanged."
+evidence-indexes = "No classification or index entry changes."
+references = "The REFERENCES.md entries of both corrected sources agree with their briefs; unchanged."
+protocols = "No protocol relies on these rows or on the two added results; no data collection is planned."

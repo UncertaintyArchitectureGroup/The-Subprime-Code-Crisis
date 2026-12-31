@@ -356,6 +356,14 @@ The source does not establish universal review overload, fixed verification capa
 
 Added in #147 C2 matrices, 2026-12-16: a `Cannot distinguish` / `Weak` row in the INT-1 matrix of the [mechanism appendix](../../report/appendices/mechanism-hypotheses.md) and one sentence in the Intent node text, on the marketplace analysis above. The register is a non-resetting `Current use` path.
 
+**COD-1 on 2026-12-31,** after every row of its two matrices was labelled again (#236,
+step 6;
+[labelling record](../../governance/reviews/issue-236-2026-12-31-cod1-labelling.md)):
+correct accepted useful change, `Consistent` (`neighbour, ALT-3, ALT-5`) / `Weak`;
+activity versus delivery output, `Consistent` (`ALT-3, ALT-5`) / `Weak`. The matrices
+hold the current labels, and what this brief says elsewhere of its COD-1 rows is
+history. The register is a non-resetting `Current use` path.
+
 ## Review and integration state
 
 Flow C, with pre-edit treatment [6310154890](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/63#issuecomment-6310154890), following the maintainer's authorized correction/hypothesis scope. Primary Astra; independent reviewer `/root/astra_review_issue63` inspected originals and all dependent surfaces without implementing. Initial outcome **Corrections required** on Sol candidate ef5b228/tree809141fe. Corrected-candidate outcome **Confirmed**, 21 October 2026, on `317bc1a3103840866f7d353c29b55ec001cfebd0`, tree `b45614fcee03100bc58d643c5626229250755d43`, for source, argument and all-use integration scope. The dated audit preserves the correction trail. Acceptance does not establish merge or final source verification.

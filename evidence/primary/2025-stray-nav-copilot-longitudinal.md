@@ -242,6 +242,13 @@ Kairos). Affiliations: University of Oslo and SINTEF. No conflict is evident.
   assessment sentences that name this source; see the
   [C1 implementation record](../../governance/reviews/issue-146-2026-11-29-c1-implementation.md).
 
+**COD-1 on 2026-12-31,** after every row of its two matrices was labelled again (#236,
+step 6;
+[labelling record](../../governance/reviews/issue-236-2026-12-31-cod1-labelling.md)):
+correct accepted useful change, `Not informative` (`no-measure`) / `Weak`. The matrices
+hold the current labels, and what this brief says elsewhere of its COD-1 rows is
+history. The register is a non-resetting `Current use` path.
+
 ## Repository integration audit
 
 - Source ID and exact version: P-2025-14, arXiv v2 (2026-01-28), read 2026-11-29.

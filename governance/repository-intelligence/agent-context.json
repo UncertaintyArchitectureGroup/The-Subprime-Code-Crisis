@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "9d0e138ed601be3ce47049bbe3d6d84838d10e3e00d220893ebb9bd9f017a498",
+    "digest": "a3a06e1696538885b0e2dc091322273aa4c6358aa95fd251438cfc7ddb22a002",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -182,7 +182,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "991456741a2e4579949ab0914d4ebc2f99d3b8dd8d3c16e215536b2521a56773"
+        "sha256": "214b356df60d923a0e81c8e5e88b9cdf80312702ad9b18c76a67c6f73ca8d4d2"
       },
       {
         "path": "CITATION.cff",
@@ -387,12 +387,12 @@
       {
         "path": "evidence/primary/2023-copilot-task-productivity.md",
         "identity_mode": "content",
-        "sha256": "d0e65b7c7cc1de349631febe62521ce7cf8a342861b3e0ed2e212a6298e085b5"
+        "sha256": "1324f0e1faf8e32515421b600c361df892e6ecae22e855413890f01fb1756f93"
       },
       {
         "path": "evidence/primary/2023-kazemitabaar-novice-code-generators.md",
         "identity_mode": "content",
-        "sha256": "9adf1cb724b38b5973ace4bc95075412a71c9a7a9d098941c4178fa3d56d122b"
+        "sha256": "719794894b6e47c74f028b56d6e8224e0eb05b61d5301461007aea306a503366"
       },
       {
         "path": "evidence/primary/2023-mckinsey-developer-task-study.md",
@@ -427,7 +427,7 @@
       {
         "path": "evidence/primary/2024-hoffmann-generative-ai-nature-of-work.md",
         "identity_mode": "content",
-        "sha256": "dacf3a8995f07b35ae3fff7b562439eae60618cd7ce52218cfc493cfeb66c345"
+        "sha256": "a00183a804105398d467ef84f4ab7ccd69895358f1f41151846f90b89135b5e9"
       },
       {
         "path": "evidence/primary/2024-krishna-llm-srs-drafting.md",
@@ -467,7 +467,7 @@
       {
         "path": "evidence/primary/2025-chen-agent-vs-copilot.md",
         "identity_mode": "content",
-        "sha256": "336a383ebff53f8e287bd5ae360b91630794b310dc90bf3c5f7d0f7124e4eb49"
+        "sha256": "d7638ca3c68fd69b24da8d3aa52d371b77fd84b818de5a54f9ee5c51cba14e0f"
       },
       {
         "path": "evidence/primary/2025-cloudzero-ai-budget-intentions.md",
@@ -487,12 +487,12 @@
       {
         "path": "evidence/primary/2025-dora-ai-assisted-development.md",
         "identity_mode": "content",
-        "sha256": "03758811b22f44fd59956945a468d3f3a9d3b331e25489eaf171d8aede3ddfbe"
+        "sha256": "1081b8241897249a701a676732089d0f161246255bf0701642483cec749241a0"
       },
       {
         "path": "evidence/primary/2025-faros-ai-productivity-paradox.md",
         "identity_mode": "content",
-        "sha256": "f8c3b32406c37d01d75a4ae62c131955103a4f0dd304ffee5e28ac8504816858"
+        "sha256": "12baf84f3934f6dea5294af5181e5ab4847fccc2bf0a72e0b5cb77834df514cf"
       },
       {
         "path": "evidence/primary/2025-gitclear-code-quality.md",
@@ -507,7 +507,7 @@
       {
         "path": "evidence/primary/2025-he-cursor-velocity-quality.md",
         "identity_mode": "content",
-        "sha256": "0708c858a04f8cf178a4b3bde0e1442c477327f0d353b46635e2242dc1545581"
+        "sha256": "4dfd82412d04441bdc1c04f99a3bf3a74392060af078aab75ec627f77618fab2"
       },
       {
         "path": "evidence/primary/2025-hymel-llm-vs-expert-requirements.md",
@@ -537,7 +537,7 @@
       {
         "path": "evidence/primary/2025-metr-experienced-developer-productivity.md",
         "identity_mode": "content",
-        "sha256": "9ae9e3d466744f58a9b8b9e3e52e4094c441e3808f52c57bcf193cf5b7c6ebbc"
+        "sha256": "8cac3a4c9219947eaa222a0fba5aaf942a11d09c134ab46f67733aee264f0356"
       },
       {
         "path": "evidence/primary/2025-metr-task-horizon.md",
@@ -552,7 +552,7 @@
       {
         "path": "evidence/primary/2025-stray-nav-copilot-longitudinal.md",
         "identity_mode": "content",
-        "sha256": "5f5e16fb229b1dc7823c32768a240b58785df8b059682fa45b64da493696f11d"
+        "sha256": "495e73a6354abf549f1cf492c56316f3947a1230767c288eb7a686795db6df65"
       },
       {
         "path": "evidence/primary/2025-ulloa-product-manager-genai-delegation.md",
@@ -562,7 +562,7 @@
       {
         "path": "evidence/primary/2025-xu-copilot-oss-activity.md",
         "identity_mode": "content",
-        "sha256": "3539057178a0712378bf532f39ae6311f6043a50814837d44263424e37ad333f"
+        "sha256": "0f00fc97e44e666f81f8e4d04035507c554ee1504502e1055fa8f27c0233c5ac"
       },
       {
         "path": "evidence/primary/2025-ye-genai-effort-reallocation-firm-value.md",
@@ -572,7 +572,7 @@
       {
         "path": "evidence/primary/2026-agarwal-agent-adoption.md",
         "identity_mode": "content",
-        "sha256": "5e10fc58b3c404e32e58603d10a554681b05f22bcdbe8354873dab4f544cd3af"
+        "sha256": "51ca3f37c4140673499cd513d65ac2e838908e81e14c6497ada0404bf422c27f"
       },
       {
         "path": "evidence/primary/2026-agarwal-spec-driven-development-practice.md",
@@ -582,7 +582,7 @@
       {
         "path": "evidence/primary/2026-ai-impacts-skill-formation.md",
         "identity_mode": "content",
-        "sha256": "7f272c78e0a801e7b39cf0295209eab051a276c2da3007b9431a33f03e0c78a3"
+        "sha256": "ef26a350191454976581137de6df8a38cbc1cebd5303d3753137e8a0c87b4c87"
       },
       {
         "path": "evidence/primary/2026-ai-reviewer-maintenance-burden.md",
@@ -602,12 +602,12 @@
       {
         "path": "evidence/primary/2026-balepur-agent-comprehension.md",
         "identity_mode": "content",
-        "sha256": "a1552c0e13ab4e3d12a66021c0de35d19c7c3241d1592cd3f118941adccdcb44"
+        "sha256": "e90aa86bb71f073a24c11808a07547f45a54e651404c35c9d5a5e04c9838721d"
       },
       {
         "path": "evidence/primary/2026-bergh-chatgpt-retention-ownership.md",
         "identity_mode": "content",
-        "sha256": "a9ee62a193d238cf2bdc8bcb3af63a551f6d2e0fbbff0205e83d163321db9616"
+        "sha256": "ba12a663e3e7e942b3a39fc46cab4c58b7a0956b98591b4325dfb75db163a764"
       },
       {
         "path": "evidence/primary/2026-broccia-llm-requirements-inspection.md",
@@ -617,7 +617,7 @@
       {
         "path": "evidence/primary/2026-chen-stratton-firm-production.md",
         "identity_mode": "content",
-        "sha256": "e175ceff54e0b1a8a995c4922b0c32a665fdfd6ca873c9045a3f3b008e4ac30a"
+        "sha256": "ab668a6654150e3ee5ddf150dedc1a1650e6caf73d3f7e142fef254b1c86b0fa"
       },
       {
         "path": "evidence/primary/2026-crupi-manual-vs-automated-review.md",
@@ -642,7 +642,7 @@
       {
         "path": "evidence/primary/2026-gardella-pair-programming-retention.md",
         "identity_mode": "content",
-        "sha256": "2af31fb8c50cbe4971dff90961e36378a9a8b557aa2f4f0e8619c427e6b5b28f"
+        "sha256": "fbfbec7a7efab5554f425be679dd13517c38e255c6717f8dd2494b16c810c4ca"
       },
       {
         "path": "evidence/primary/2026-ghimire-agent-context-files-architecture.md",
@@ -652,7 +652,7 @@
       {
         "path": "evidence/primary/2026-he-enterprise-2x-mandate.md",
         "identity_mode": "content",
-        "sha256": "86474895047ec171a9783a2bbdd597f466edfe063175252d17cc85b1cd8595c1"
+        "sha256": "56f8008b08ada2a0324ae093b33c584a64aacbac7a0e0d05f4dcf711f707b69c"
       },
       {
         "path": "evidence/primary/2026-hill-specification-artifacts-defects.md",
@@ -697,7 +697,7 @@
       {
         "path": "evidence/primary/2026-metr-productivity-design-update.md",
         "identity_mode": "content",
-        "sha256": "f9647949808a89f2928c94501332e467b1536a348f2609ef0ad6fbfe01bd8a36"
+        "sha256": "5e9dde606a5f5d543c5e28e90315a7fe3cc1938bee4b1098bbada0d5b37aac45"
       },
       {
         "path": "evidence/primary/2026-onagh-specification-explicitness.md",
@@ -742,7 +742,7 @@
       {
         "path": "evidence/primary/2026-writing-code-vs-shipping-code.md",
         "identity_mode": "content",
-        "sha256": "1504b26b3f4a2da5d3514bcda36bcf8d825126591269ca82540312aca01a0dbe"
+        "sha256": "310bc09457c598c73701fb6ad08a9f04c7908753d75c68d78b00b15b6f29f727"
       },
       {
         "path": "evidence/primary/2026-xia-post-merge-fate-of-agentic-code.md",
@@ -862,7 +862,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "9e154aea522a71d7926030847da549e2eeacb81bfec00b618bf551b4e2cbc6b6"
+        "sha256": "949674ced2f165bb90a94e855769c8e3a851ba758e47cb0db5357d223187acb0"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -2877,7 +2877,7 @@
       {
         "path": "governance/reviews/issue-236-2026-12-30-cod1-preregistration.md",
         "identity_mode": "content",
-        "sha256": "54ca0bd4deda1b8615c4a89f6ee9858ca08fad801983741f29300e2c62a50a8f"
+        "sha256": "0ce60181eec38e78d63eddcf65be01f4ef3aad3518cc0f631fd7a99eaea0f016"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-30-hum3-exposure-labelling-copies.txt",
@@ -2935,9 +2935,34 @@
         "sha256": "3c8752b7ffe56d20e8af8e065f9d83b51cff5f35691090f80cb866db7cca0a80"
       },
       {
+        "path": "governance/reviews/issue-236-2026-12-31-cod1-labelling-copies.txt",
+        "identity_mode": "content",
+        "sha256": "657b0e3fe0914a1163661f0de91894daad2620d131b173cd2ec2bc49e88659f5"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-31-cod1-labelling-implementation.md",
+        "identity_mode": "content",
+        "sha256": "600f64ff48f076a914f56946085e6bc47e199c513d09b4c811cf9d7c6ac1dbca"
+      },
+      {
         "path": "governance/reviews/issue-236-2026-12-31-cod1-labelling-passages.toml",
         "identity_mode": "content",
         "sha256": "0a8becb42fdc470a3a1eae086bcc081bdb911c315c454e57aac54122702f56c6"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-31-cod1-labelling-reports.md",
+        "identity_mode": "content",
+        "sha256": "13ab8d99f6414f8582aded1ae34b5bd1e9fe680339307ac115f473653cda8e89"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-31-cod1-labelling.md",
+        "identity_mode": "content",
+        "sha256": "ea6b813b1c355cad5b7d0c834940865dadb12fa52ad6d338602a718dd2603fb8"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-31-cod1-strength-rating.md",
+        "identity_mode": "content",
+        "sha256": "9c29169e3d151b1d563c6750fcfb9568721225362a57ad8dd77c0ca283266666"
       },
       {
         "path": "governance/reviews/issue-242-2026-12-28-system-analyst-implementation.md",
@@ -3885,6 +3910,11 @@
         "sha256": "99f0993ef2646b538e40fc809b37abbbb5436e85e62c5b411a9e470189caec04"
       },
       {
+        "path": "governance/work-records/2026-12-31-issue-236-cod1-labelling.toml",
+        "identity_mode": "content",
+        "sha256": "1754ec343ffefb7f9f791e10cf15d850f3d5c674ed6ce0f38428a07df5376a66"
+      },
+      {
         "path": "governance/work-records/README.md",
         "identity_mode": "content",
         "sha256": "23b6a23e11c7ef8791537c19f6d4b1161bf68208a0fdce39ace0e4168d1e3540"
@@ -3937,7 +3967,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "6d9d42a8154fdbd4efc8dbb049e7a07b06da1c8cf7fa72800656a74c691333e0"
+        "sha256": "2399192a089728a40dc83e25b371d256f0d102176454b837a9cdd2d576a782b5"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -4027,17 +4057,17 @@
       {
         "path": "research/hypotheses/COD-1/matrix-activity-versus-delivery-output.md",
         "identity_mode": "content",
-        "sha256": "74ba33554173eee460dfea844916cb1bdeb5e35f47101669d8a078f36cc7a5ef"
+        "sha256": "5124abe96e2865cfcb25c6c82ccc90b818abd7cb9a94ead6619340db5f23f8d5"
       },
       {
         "path": "research/hypotheses/COD-1/matrix-correct-accepted-useful-change.md",
         "identity_mode": "content",
-        "sha256": "18e428945dc2b2f0abf312cf4668edd98411ed6f69474dfeb0ad014ec18b4ce6"
+        "sha256": "de30c4caa6212bd7e0133ef77b45f430a9bf3e66b766423e6ea356440c99f070"
       },
       {
         "path": "research/hypotheses/COD-1/state.toml",
         "identity_mode": "content",
-        "sha256": "1c23f23fe4f172c3cec311278bbf5b991ab6cf12f13d3b3bfb1415e6f8d34b8f"
+        "sha256": "c891f89741a5943659522b43970143e606f373cf4db4b7499263b79c7cf516ee"
       },
       {
         "path": "research/hypotheses/COD-1/statement.md",
@@ -4142,7 +4172,7 @@
       {
         "path": "research/hypotheses/H0-A/card.md",
         "identity_mode": "content",
-        "sha256": "394a144d56231f3015dccea990f399531f6ccf5f6d64a24ca856e16a6b56380a"
+        "sha256": "bad1fa53d6aa453103832cf1179d3e7154db3707c0c945bbd6e78ab22ce1797f"
       },
       {
         "path": "research/hypotheses/H0-A/state.toml",
@@ -4152,7 +4182,7 @@
       {
         "path": "research/hypotheses/H0-B/card.md",
         "identity_mode": "content",
-        "sha256": "decf6cdbbc139e582eb51ba1e393ddc28bc1c2f2fb2184a79b024af49cda11f1"
+        "sha256": "435d0ff2ba8b835bcf079c8d45e80c93d7bd9d5301d64efb8e8844579654aa5c"
       },
       {
         "path": "research/hypotheses/H0-B/state.toml",
@@ -4452,7 +4482,7 @@
       {
         "path": "research/hypotheses/nodes/COD.md",
         "identity_mode": "content",
-        "sha256": "0db027cc6b050725cb7765ec5a31b7b5a632a0beeaef108a11f7fc63f6226bc6"
+        "sha256": "e971da8fa55ec8afb2cc3f01bae88d7f17f32a194c1ac2559225e662c96067bf"
       },
       {
         "path": "research/hypotheses/nodes/DEP.md",
@@ -4492,7 +4522,7 @@
       {
         "path": "research/hypotheses/nodes/REV.md",
         "identity_mode": "content",
-        "sha256": "eb80b98f106a2c6e6368d27dc63a345b06ad280298f2978ee329083f4e5a8b0d"
+        "sha256": "b6bc75f2a6b3561f2390e68004014b3041fb769e6b19372292f0f1dc5626f04f"
       },
       {
         "path": "research/hypotheses/nodes/TST.md",
@@ -4507,7 +4537,7 @@
       {
         "path": "research/hypotheses/register.md",
         "identity_mode": "content",
-        "sha256": "4f337dbdaadb91d026e12cb72a1e9a18dd76f88a8ed726f2679469121a6c1640"
+        "sha256": "28259ea1022d390821c2475d36a5de2f7b8a4ed653f62a459c4214ca6051373f"
       },
       {
         "path": "research/models.yaml",
@@ -10508,8 +10538,43 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-236-2026-12-31-cod1-labelling-copies.txt",
+      "title": "governance/reviews/issue-236-2026-12-31-cod1-labelling-copies.txt",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-31-cod1-labelling-implementation.md",
+      "title": "Issue #236 (step 6): COD-1 labelled again, and the briefs of P-2026-04 and P-2025-01 corrected — implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-236-2026-12-31-cod1-labelling-passages.toml",
       "title": "governance/reviews/issue-236-2026-12-31-cod1-labelling-passages.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-31-cod1-labelling-reports.md",
+      "title": "Issue #236: COD-1, the four labelling reports and the two task texts (2026-12-31)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-31-cod1-labelling.md",
+      "title": "Issue #236 (step 6): both matrices of COD-1 labelled again under the current rules (2026-12-31)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-31-cod1-strength-rating.md",
+      "title": "Issue #236: blind strength ratings of seven COD-1 rows (2026-12-31)",
       "instructions": [
         "AGENTS.md"
       ]
@@ -11833,6 +11898,13 @@
     {
       "path": "governance/work-records/2026-12-30-issue-236-hum3-exposure-labelling.toml",
       "title": "governance/work-records/2026-12-30-issue-236-hum3-exposure-labelling.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2026-12-31-issue-236-cod1-labelling.toml",
+      "title": "governance/work-records/2026-12-31-issue-236-cod1-labelling.toml",
       "instructions": [
         "AGENTS.md"
       ]
