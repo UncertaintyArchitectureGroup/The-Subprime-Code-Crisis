@@ -241,6 +241,14 @@ metrics (p < 0.05, at least six companies), which favours larger effects; June
   (`no-measure`) / `Weak`. The matrices hold the current labels. The register is
   a non-resetting `Current use` path, so no state or date changes.
 
+**COD-1 on 2026-12-31,** after every row of its two matrices was labelled again (#236,
+step 6;
+[labelling record](../../governance/reviews/issue-236-2026-12-31-cod1-labelling.md)):
+correct accepted useful change, `Not informative` (`no-measure`) / `Weak`; activity
+versus delivery output, `Not informative` (`no-measure`) / `Weak`. The matrices hold the
+current labels, and what this brief says elsewhere of its COD-1 rows is history. The
+register is a non-resetting `Current use` path.
+
 ## Repository integration audit
 
 - Source ID and exact version: P-2025-11, report page dated 2025-07-23, read 2026-11-29.

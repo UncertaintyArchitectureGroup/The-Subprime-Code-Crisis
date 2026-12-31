@@ -46,3 +46,10 @@ rise in formal change requests is marginally insignificant and reviewer
 participation is not reported; longer merge time, a longer wait for a first
 reviewer comment, a longer time after it and more comments per PR are reported
 ([E-CHEN-STRATTON](#e-chen-stratton)). The split verdict above is unchanged.
+
+**Note, 2026-12-31 (#236, step 6):** this card was not assessed again. COD-1 has the
+attenuation result of E-NBER among its rows and is `Open` since this date in both
+parts, because the present rules count a favourable result for nothing where another
+explanation predicts it too, as ALT-3 and ALT-5 do there. This card has no evidence
+matrix, and those rules have not been applied to it ([Code
+card](#code--cod-1-and-cod-2)).

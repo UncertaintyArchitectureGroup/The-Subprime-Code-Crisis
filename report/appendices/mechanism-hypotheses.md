@@ -168,7 +168,9 @@ changed. On 2026-12-28 every HUM-3 row was labelled again under the current rule
 rows. Eleven rows are `Weakens`, all `Weak`; no verdict changed, and every part of
 the card is `Open`. On 2026-12-30 four of its five matrices were labelled again under
 two new rules on the exposure (#236): two `Consistent` rows became `Not informative`,
-and no verdict changed.
+and no verdict changed. On 2026-12-31 every row of both COD-1 matrices was labelled
+again (#236, step 6). No row is `Supports`, and both parts went from `Provisional
+support` to `Open`.
 No full-chain **Plausible — triangulated** verdict
 is assigned. Under the derived verdicts, that verdict needs `Supports` rows of at
 least `Moderate` strength from two independence families with different study
@@ -214,6 +216,13 @@ observable scope to [Chen–Stratton's firm-level coding/completion pattern](#e-
 The small positive completion estimate is uncertain; neither study measures the
 whole-system capacity/cost ratio or proves an industry-wide loss. Positive NBER
 release gains remain benefits. Next: [Code #92](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/92).
+
+**Note, 2026-12-31 (#236, step 6):** this card was not assessed again. COD-1 has the
+results of E-NBER and Chen–Stratton among its rows and is `Open` since this date in
+both parts, because the present rules count a favourable result for nothing where
+another explanation predicts it too, as ALT-3 and ALT-5 do there. This card has no
+evidence matrix, and those rules have not been applied to it ([Code
+card](#code--cod-1-and-cod-2)).
 
 ### H0-B — Complementary constraints attenuate useful outcomes
 
@@ -263,6 +272,13 @@ rise in formal change requests is marginally insignificant and reviewer
 participation is not reported; longer merge time, a longer wait for a first
 reviewer comment, a longer time after it and more comments per PR are reported
 ([E-CHEN-STRATTON](#e-chen-stratton)). The split verdict above is unchanged.
+
+**Note, 2026-12-31 (#236, step 6):** this card was not assessed again. COD-1 has the
+attenuation result of E-NBER among its rows and is `Open` since this date in both
+parts, because the present rules count a favourable result for nothing where another
+explanation predicts it too, as ALT-3 and ALT-5 do there. This card has no evidence
+matrix, and those rules have not been applied to it ([Code
+card](#code--cod-1-and-cod-2)).
 
 ### H0-C — Local targets sustain the mismatch
 
@@ -629,9 +645,13 @@ attenuation coexist. Different outcome populations, specification sensitivity an
 no separate async release estimate prevent a common-cohort conversion interpretation.
 Releases are recently contributed-to repositories releasing, not deployed features
 or user benefit. Complementarity is model-calibrated. Separate marketplace proxies
-include modest Android usage growth. This supports the H0-A/H0-B and COD-1 premise;
-review overload, ownership loss and full TCO remain unmeasured. The brief preserves
-the May attachment as history; this assessment uses September.
+include modest Android usage growth. This supports the H0-A/H0-B premise. Since
+2026-12-31 it no longer counts as support for COD-1: it is consistent with both of
+its parts, on a neighbouring measure for the first, and is also predicted by ALT-3
+and ALT-5 (see the
+[Code card](#code--cod-1-and-cod-2)). Review overload, ownership loss and full TCO
+remain unmeasured. The brief preserves the May attachment as history; this
+assessment uses September.
 
 ### E-CHEN-STRATTON
 
@@ -643,7 +663,9 @@ months after agent adoption the authors report about **36% more PRs opened and
 marginally insignificant. Resolved Jira issues rise an estimated **13.7%, with an
 approximate 95% interval of −3% to +31%** (pooled post-adoption coefficients:
 PRs about +16%, issues about +6%, interval −3% to +16%). PRs merged rise less than
-PRs opened. These are different outcomes, not a loss funnel or evidence of zero
+PRs opened (+26.0% against +35.7%). After assistant adoption they rise almost as
+much (month 12: +19.4% against +20.9%; month 16: +24.0% against +25.3%), while
+resolved issues do not rise detectably. These are different outcomes, not a loss funnel or evidence of zero
 completion gain; a formal test of their difference is not supplied. Jira
 resolution is the authors' completion proxy, not an independent deployment or
 user-benefit audit.
@@ -673,12 +695,17 @@ a capacity constraint and the longer post-comment time as lower code quality; it
 measures that quality channel by the share of PRs drawing a comment, and it does
 not identify review saturation or prove that AI review is ineffective.
 
-This extends H0-A/H0-B/COD-1's bounded premise and gives REV-1 provisional process
+This extends the bounded premise of H0-A/H0-B and gives REV-1 provisional process
 support (current verdict in the [Review card](#review--rev-1-and-rev-2)). The causal demand/capacity mechanism, quality/ownership consequences,
 INTG-1/2 and remedies remain Open. The brief records coefficients, standard
 errors, derived intervals, reporting discrepancies and the NBER comparison; the
 [#87 impact report](../../governance/reviews/issue-87-2026-10-22-source-impact.md)
 maps every affected Code/Review/Integration function, including the unmeasured ones.
+For COD-1 the source counts as support for neither part since 2026-12-31: its
+results on merged pull requests and resolved issues point both ways in the first
+part. In the narrowed part, which counts merged pull requests on neither side, its
+results on resolved issues are consistent with it and also predicted by ALT-3 and
+ALT-5 ([Code card](#code--cod-1-and-cod-2)).
 
 **Edition note, 2026-11-29 (#158 part 2):** this entry now describes the 19
 November 2026 edition, re-reviewed from a maintainer-supplied text extract (see
@@ -697,7 +724,8 @@ Study Design, Results/Figure 6, Table 1 and Discussion. A randomized 2022 Copilo
 experiment on one JavaScript HTTP-server task reports **55.8% less completion time**
 among completers (95% CI 21–89%). Assignment and completion denominators differ.
 This is positive local task evidence, not lifecycle quality, team ownership or
-enterprise delivery. It supports the bounded acceleration premise in H0-A/COD-1;
+enterprise delivery. It supports the bounded acceleration premise in H0-A; for
+COD-1 it is not informative, because it reports no lines, commits or pull requests;
 differences from METR do not identify a universal seniority or task-type cause.
 
 ### E-METR-Productivity
@@ -707,7 +735,8 @@ differences from METR do not identify a universal seniority or task-type cause.
 active implementer task time in familiar mature OSS work: **19% longer** (95% CI
 +2 to +39%, interval restated in the dated follow-up). Completion, exclusion and
 imputation boundaries matter. Perceived savings differ from measured time. This
-qualifies automatic acceleration in H0-A/COD-1; it measures neither other reviewers'
+qualifies automatic acceleration in H0-A; for COD-1 it is not informative, because
+it reports no growth in correct, accepted change. It measures neither other reviewers'
 hours nor lost understanding, and it does not estimate today's tools.
 
 ### E-METR-Update
@@ -908,7 +937,7 @@ The May PDF supplied with the task is the 97-page May edition, not the accepted 
 
 [Current-edition source card](../../evidence/primary/2026-chen-stratton-firm-production.md) · [Existing coverage](#e-chen-stratton)
 
-**Source observation and scope.** The 19 November 2026 edition covers 655 selected firms overall; outcome-specific regression firm counts are not reported. The adoption analysis uses firm-month observations. Coding and tracked-completion totals are divided by active Jellyfish workers in each firm-month, not by labor-hours. On this basis, twelve months after agent adoption, the authors report +35.7% PRs opened, +36.0% commits and a marginally insignificant +13.7% resolved issues (they rule out more than +30.7%); PRs merged rise +26.0%. Submission-to-merge elapsed time rises 1.99 days (SE 0.64) on a 3.56-day baseline (pooled +1.09 days, SE 0.35). Among PRs with a comment, waiting for a first human comment and the time from that comment to merge both lengthen; comments per PR rise; formal change requests rise by a marginally insignificant amount; reviewer participation is not reported; Jira bug reports do not rise significantly. Figures 3–4 and 7 and App. Figures A12–A13, pp.51–52, 55, 80–81. [Original](https://fion.ac/jellyfish.pdf). This comparison was prepared with the 4 August 2026 edition (pooled +29.8% lines, +20.2% commits, +3.3% issues, +3.45 days on 7.03); the [brief](../../evidence/primary/2026-chen-stratton-firm-production.md) keeps that edition as history.
+**Source observation and scope.** The 19 November 2026 edition covers 655 selected firms overall; outcome-specific regression firm counts are not reported. The adoption analysis uses firm-month observations. Coding and tracked-completion totals are divided by active Jellyfish workers in each firm-month, not by labor-hours. On this basis, twelve months after agent adoption, the authors report +35.7% PRs opened, +36.0% commits and a marginally insignificant +13.7% resolved issues (they rule out more than +30.7%); PRs merged rise +26.0%; after assistant adoption they rise almost as much as PRs opened (month 12: +19.4% against +20.9%). Submission-to-merge elapsed time rises 1.99 days (SE 0.64) on a 3.56-day baseline (pooled +1.09 days, SE 0.35). Among PRs with a comment, waiting for a first human comment and the time from that comment to merge both lengthen; comments per PR rise; formal change requests rise by a marginally insignificant amount; reviewer participation is not reported; Jira bug reports do not rise significantly. Figures 3–4 and 7 and App. Figures A12–A13, pp.51–52, 55, 80–81. [Original](https://fion.ac/jellyfish.pdf). This comparison was prepared with the 4 August 2026 edition (pooled +29.8% lines, +20.2% commits, +3.3% issues, +3.45 days on 7.03); the [brief](../../evidence/primary/2026-chen-stratton-firm-production.md) keeps that edition as history.
 
 | Explanation and prediction | Comparison with the finding | What would separate the accounts |
 |---|---|---|
@@ -2004,13 +2033,14 @@ They change no verdict and no matrix row. Certainty grades the existing verdict
   candidate coding activity, per assigned task or per active worker-month. The
   registered evidence measures only later-stage proxies: releases, resolved
   issues and merged PRs.
-- Test type: straw in the wind. The supporting rows compare activity with
-  later-stage proxies in non-randomised designs, and ALT-3 and ALT-5 remain
+- Test type: straw in the wind. The rows that measure both sides compare activity
+  with later-stage proxies in non-randomised designs, and ALT-3 and ALT-5 remain
   live. The comparison named above, candidate activity against an independently
   assessed correct and accepted change measure in two independent settings,
   would test the claim directly.
-- Certainty: starts at `Moderate`, because Chen–Stratton's staggered adoption is
-  a quasi-experimental design in the
+- Certainty: not assessed since 2026-12-31, because no row supports COD-1. The
+  assessment of 2026-11-30, now history: it starts at `Moderate`, because
+  Chen–Stratton's staggered adoption is a quasi-experimental design in the
   [rubric's design classes](../../governance/hypothesis-evaluation.md#source-strength-rubric)
   (the card's "observational" means non-randomised). It is lowered two levels
   to `Very low`: one for indirectness (no family measures correct accepted
@@ -2020,7 +2050,8 @@ They change no verdict and no matrix row. Certainty grades the existing verdict
   `no`: the verdict was not raised to the triangulated verdict, for the reasons
   above.
 - System links: upstream, Design and Requirements decide which work is
-  generated; downstream, more candidate changes reach Review (REV-1), and in
+  generated; downstream, more candidate changes reach Review (REV-1) (inferred from
+  opened pull requests after adoption; COD-1 is `Open` since 2026-12-31), and in
   the descriptive Faros and He et al. series they are larger. That they then
   reach Test (TST-1) is inferred. If only Code speeds up, the constraint is expected to move
   to Review or a later acceptance stage; this is inferred, because REV-1's
@@ -2080,39 +2111,121 @@ the derived verdict stays **Provisional support** at `Very low`; the certainty
 start follows study design and is unchanged. Earlier dated paragraphs of this
 node that call the NBER row or family `Moderate` are history.
 
-**Evidence matrix — COD-1 (correct accepted useful change) — verdict: Provisional support**
+**COD-1 labelled again under the current rules, 2026-12-31 (#236, step 6):** both
+parts of COD-1 move from `Provisional support` at `Very low` certainty to **Open**.
+The maintainer approved the
+[pre-registration record](../../governance/reviews/issue-236-2026-12-30-cod1-preregistration.md)
+of both parts that day, before any row was labelled. Two labellers on two models,
+neither of which wrote the rows, then labelled every row from copies of the briefs
+without the earlier labels and gave each row the same direction ([labelling
+record](../../governance/reviews/issue-236-2026-12-31-cod1-labelling.md)). Two
+raters on two models rated seven rows for strength, among them every row that no
+longer reads `Supports`, and gave `Weak` to each ([rating
+record](../../governance/reviews/issue-236-2026-12-31-cod1-strength-rating.md)).
 
-| Source | Direction | Strength | Independence family |
-| --- | --- | --- | --- |
-| P-2026-01 | Supports | Weak | nber-github-cohorts |
-| P-2026-04 | Supports | Weak | jellyfish-firm-telemetry |
-| P-2025-11 | Supports | Weak | faros-vendor-telemetry |
-| P-2026-12 | Weakens | Weak | cmu-vasilescu-group |
-| P-2025-12 | Cannot distinguish | Weak | cmu-vasilescu-group |
-| P-2026-02 | Cannot distinguish | Moderate | cmu-vasilescu-group |
-| P-2025-03 | Cannot distinguish | Weak | xu-oss-did |
-| P-2025-10 | Cannot distinguish | Weak | dora-survey |
-| P-2023-01 | Cannot distinguish | Weak | github-copilot-rct |
-| P-2025-01 | Cannot distinguish | Moderate | metr-productivity |
-| P-2026-03 | Cannot distinguish | Weak | metr-productivity |
-| P-2025-14 | Cannot distinguish | Weak | stray-nav-case |
-| P-2025-13 | Cannot distinguish | Moderate | openhands-agent-study |
-| P-2026-14 | Cannot distinguish | Moderate | balepur-comprehension-rct |
-| P-2026-05 | Cannot distinguish | Weak | shen-tamkin-rct |
-| P-2026-15 | Cannot distinguish | Weak | bergh-novice-rct |
-| P-2026-10 | Cannot distinguish | Moderate | gardella-pairing-study |
-| P-2023-03 | Cannot distinguish | Weak | kazemitabaar-novice-rct |
+*What this means.* The gap itself stays on record. In both sources that measure
+coding activity together with releases or resolved issues, P-2026-01 and P-2026-04,
+activity grew more, for each kind of tool that they report both for. That gap no
+longer counts as support for COD-1, because two other explanations predict it too,
+and neither source removes them: changed scope, experimentation or counting (ALT-3),
+and who adopts and when (ALT-5). The present rules count such a result for nothing;
+under the earlier rules it could stand as support. No registered source measures
+correct, accepted useful change. `Open` does not say that the gap is absent or
+harmless.
 
-**Assessment —** direction: Supports · certainty: Very low · start: Moderate · downgrades: indirectness, risk of bias · triangulated: no · derived: yes
+*Correct accepted useful change.* The part is `Open`. Of its 19 sources one,
+P-2026-01, reports results consistent with it, on a neighbouring measure and also
+predicted by ALT-3 and ALT-5. One is against it, none is null and 17 are not
+informative.
 
-**Pre-registration —** record: retrospective · date: 2026-12-15 · post hoc: none
+- P-2026-01 (was `Supports`). In weeks 21–30 releases grew by 9.0% and pull requests
+  by 18.3% with autocomplete; synchronous agents added 19.8% and 86.0% (Table 6).
+  The source does not test the difference.
+- P-2026-12 (`Weakens`, as before). With adoption merged pull requests grew almost
+  as much as authored ones: +0.347 against +0.354 log points, a ratio of 0.98. By
+  the record a later measure that grows at least nine tenths as much as the activity
+  counts against COD-1, also where the source does not show that quality stayed
+  comparable. What this source reports on that: over its window the share of pull
+  requests merged fell from 91% to 85%, the share with any human review from 89% to
+  68%, and the median pull request grew from 35 to 61 lines; its authors "cannot
+  rule out quality costs" (p. 10). The row is `Weak`, so it does not lower the
+  verdict (E1).
+- P-2026-04 (was `Supports`) has results in both directions. After the adoption of
+  agents merged pull requests grew less than opened ones (+26.0% against +35.7% at
+  month 12; pooled +11.5% against +16.4%), and resolved issues grew less than opened
+  pull requests after the adoption of agents and of assistants. That is the
+  predicted direction. After the adoption of assistants merged pull requests grew
+  almost as much as opened ones (+19.4% against +20.9% at month 12, +24.0% against
+  +25.3% at month 16, pooled +14.0% against +14.5%), which is against COD-1. What
+  this source records beside that result: Jira bug reports, a coarse proxy for
+  quality, show no significant change (p. 34). After the adoption of assistants, at
+  month 16, the share of pull requests with a comment was 5.7 points lower (95%
+  interval −9.1 to −2.3), while comments per pull request (−0.18, −0.46 to 0.10),
+  formal change requests (0.0 points, −0.9 to 0.9) and days from submission to merge
+  (−0.44, SE 0.35, on 3.95) show no detected change (App. Figs. A14A, A14C–D); lines
+  added per pull request show none either (+92.8, SE 173.9; App. Fig. A15). The
+  brief of this source had left out the assistants' result; it was added from the
+  original on the same day, and the row was then labelled again. The statement of
+  COD-1 speaks of "some task/tool contexts", and a gap in merged pull requests with
+  agents and none with assistants would fit those words. The rules make no exception
+  for that, and the row counts for neither side. The two results come from two event
+  studies, one for each kind of tool, and not from groups within one estimate.
+- P-2025-11 (was `Supports`) reports merged pull requests (+98%) and completed tasks
+  (+21%), both on the later side, and no growth in lines, commits or opened pull
+  requests to compare them with.
+- The other 15 rows have no growth on one of the two sides. P-2025-12, P-2026-02,
+  P-2025-03 and P-2025-14 report coding activity only, and P-2025-01 lines of code
+  and task time. P-2026-03 reports task time, and P-2025-10 self-reported
+  throughput. P-2023-01, P-2025-13, P-2026-05, P-2026-15, P-2026-10 and P-2023-03
+  report correctness, scores, time or completion of assigned tasks, without lines,
+  commits or pull requests. P-2026-14 reports lines and accuracy, and its brief
+  gives no level of accuracy from which a growth could be taken; both of its groups
+  used AI. P-2024-07 reports shares of a developer's public events. It is a new row:
+  its brief has had a judgment for COD-1 and the matrix had no row for it.
+
+*What rests on these rows elsewhere.* H0-A and the attenuation premise of H0-B have
+`Provisional support` on P-2026-01, and H0-A on P-2026-04 too. They have no matrix,
+they were not assessed again here, and the reading of these sources above bears on
+them.
+
+**Evidence matrix — COD-1 (correct accepted useful change) — verdict: Open**
+
+| Source | Direction | Reason | Strength | Independence family |
+| --- | --- | --- | --- | --- |
+| P-2026-01 | Consistent | neighbour, ALT-3, ALT-5 | Weak | nber-github-cohorts |
+| P-2026-04 | Not informative | mixed-results | Weak | jellyfish-firm-telemetry |
+| P-2025-11 | Not informative | no-measure | Weak | faros-vendor-telemetry |
+| P-2026-12 | Weakens | — | Weak | cmu-vasilescu-group |
+| P-2025-12 | Not informative | no-measure | Weak | cmu-vasilescu-group |
+| P-2026-02 | Not informative | no-measure | Moderate | cmu-vasilescu-group |
+| P-2025-03 | Not informative | no-measure | Weak | xu-oss-did |
+| P-2025-10 | Not informative | no-measure | Weak | dora-survey |
+| P-2023-01 | Not informative | no-measure | Weak | github-copilot-rct |
+| P-2025-01 | Not informative | no-measure | Moderate | metr-productivity |
+| P-2026-03 | Not informative | no-measure | Weak | metr-productivity |
+| P-2025-14 | Not informative | no-measure | Weak | stray-nav-case |
+| P-2025-13 | Not informative | no-measure | Moderate | openhands-agent-study |
+| P-2026-14 | Not informative | no-measure | Moderate | balepur-comprehension-rct |
+| P-2026-05 | Not informative | no-measure | Weak | shen-tamkin-rct |
+| P-2026-15 | Not informative | no-measure | Weak | bergh-novice-rct |
+| P-2026-10 | Not informative | no-measure | Moderate | gardella-pairing-study |
+| P-2023-03 | Not informative | no-measure | Weak | kazemitabaar-novice-rct |
+| P-2024-07 | Not informative | no-measure | Weak | hoffmann-copilot-eligibility |
+
+**Assessment —** direction: Open · certainty: Not assessed · derived: yes
+
+**Pre-registration —** record: retrospective · date: 2026-12-30 · post hoc: the whole record, the neighbouring measures and the reading of the outcome included, was written with the results known; the maintainer approved it on 2026-12-31, before the rows were labelled
+
+**Coherence —** supports: 0/0 · consistent: 1/1 · against: 1/1 · null: 0 · not informative: 17 · blocked by: ALT-3 ×1; ALT-5 ×1; neighbour ×1
 
 **Narrowed COD-1, maintainer decision of 2026-12-12.** The maintainer chose to
 narrow hypotheses to what the registered evidence can test
 ([#146](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/146)).
-The original COD-1 and its matrix above are kept unchanged. The narrowed part
-drops the claim about *correct, useful* change, which no registered family
-measures:
+The original COD-1 and its matrix above were kept unchanged on that date. Both
+matrices were labelled again on 2026-12-31 (see above for the first part and below
+for the narrowed part); the row labels and the certainty in this section are
+history. The narrowed part drops the claim about *correct, useful* change, which no
+registered family measures:
 
 *COD-1 (activity versus delivery output):* in the observed settings, after AI
 coding-assistant or agent adoption, measured coding activity (commits, PRs
@@ -2153,14 +2266,14 @@ step.
   bias (selection; ALT-5) and one for imprecision (Chen–Stratton reports no
   interval for the difference, and its intervals overlap). Indirectness is not
   named, because the narrowed outcome is the one measured.
-- Verdict: **Provisional support**. Two independence families have `Supports`
-  rows, but the Chen–Stratton row derives `Weak` under the
+- Verdict of 2026-12-12 (`Open` since 2026-12-31, see below): **Provisional
+  support**. Two independence families have `Supports` rows, but the Chen–Stratton
+  row derives `Weak` under the
   [source strength rubric](../../governance/hypothesis-evaluation.md#source-strength-rubric)
-  (marks below), so the convergence rests on one `Moderate` row and one `Weak`
-  row and the triangulation assessment is not met. The maintainer decided on
-  2026-12-12, before the derivation, that a `Weak` Chen–Stratton row keeps this
-  part at provisional support. The verdict stands only if independent review
-  is `Confirmed`.
+  (marks below), so the convergence rests on one `Moderate` row and one `Weak` row
+  and the triangulation assessment is not met. The maintainer decided on 2026-12-12,
+  before the derivation, that a `Weak` Chen–Stratton row keeps this part at
+  provisional support. The verdict stands only if independent review is `Confirmed`.
 - Row strength, derived from the rubric on 2026-12-12 from the reviewed briefs.
   The briefs carry no `Source strength` section yet, so the marks for study
   items 2–7 are recorded here, beside the rows; no brief is changed. Marks:
@@ -2190,19 +2303,53 @@ stays **Provisional support** at `Very low`. The sentence 'the convergence
 rests on one `Moderate` row and one `Weak` row' in the verdict bullet of the
 2026-12-12 section above is history: both supporting rows are now `Weak`.
 
-**Evidence matrix — COD-1 (activity versus delivery output) — verdict: Provisional support**
+**The narrowed part labelled again, 2026-12-31 (#236, step 6).** COD-1 (activity
+versus delivery output) is `Open`. Of its five sources two, P-2026-01 and P-2026-04,
+report results consistent with it, and ALT-3 and ALT-5 predict both. None is against
+it, none is null and three are not informative.
 
-| Source | Direction | Strength | Independence family |
-| --- | --- | --- | --- |
-| P-2026-01 | Supports | Weak | nber-github-cohorts |
-| P-2026-04 | Supports | Weak | jellyfish-firm-telemetry |
-| P-2025-11 | Cannot distinguish | Weak | faros-vendor-telemetry |
-| P-2026-12 | Cannot distinguish | Weak | cmu-vasilescu-group |
-| P-2025-10 | Cannot distinguish | Weak | dora-survey |
+- In P-2026-01 releases grew less than pull requests in both comparisons given
+  above. In P-2026-04 resolved issues grew by 13.7% against 35.7% for opened pull
+  requests twelve months after the adoption of agents (pooled 6.3% against 16.4%),
+  and by 2.2% against 25.3% sixteen months after the adoption of assistants (pooled
+  0.0% against 14.5%). Neither source tests the difference.
+- P-2025-11 and P-2026-12 report merged pull requests, which this part counts on
+  neither side, and P-2025-10 has no measure of activity. For the same reason the
+  results against the first part, merged pull requests that grow almost as much as
+  authored or opened ones (P-2026-12, and P-2026-04 after the adoption of
+  assistants), do not count here.
 
-**Assessment —** direction: Supports · certainty: Very low · start: Moderate · downgrades: risk of bias, imprecision · triangulated: no · derived: yes
+*The choice behind this verdict.* The part claims no cause, and it is still held to
+two explanations of the cause. The maintainer approved this on 2026-12-31. The
+reason is in the text above: it counts selection into adoption (ALT-5) against the
+certainty of this part and calls ALT-3 an open explanation of the gap. Without those
+two reasons both rows would read `Supports` and the part would keep `Provisional
+support`. A part that says only what is observed, an occurrence part, can be added
+later, with a record and an approval of its own.
 
-**Pre-registration —** record: retrospective · date: 2026-12-15 · post hoc: the part was narrowed on 2026-12-12 to the outcomes registered sources measure, after their results were known
+*Groups within P-2026-04.* The labels rest on the estimates for each kind of tool as
+a whole. The source also splits its firms and developers into groups (App. Figs.
+A21–A28). In some groups resolved issues grew as much as opened pull requests or
+more after the adoption of agents (senior individual contributors: +22.3% against
++15.3%). No rise in pull requests is detected in those groups, so by the record they
+give no direction; the labelling record has the reading of the figures. The brief
+records no correction for the number of groups.
+
+**Evidence matrix — COD-1 (activity versus delivery output) — verdict: Open**
+
+| Source | Direction | Reason | Strength | Independence family |
+| --- | --- | --- | --- | --- |
+| P-2026-01 | Consistent | ALT-3, ALT-5 | Weak | nber-github-cohorts |
+| P-2026-04 | Consistent | ALT-3, ALT-5 | Weak | jellyfish-firm-telemetry |
+| P-2025-11 | Not informative | no-measure | Weak | faros-vendor-telemetry |
+| P-2026-12 | Not informative | no-measure | Weak | cmu-vasilescu-group |
+| P-2025-10 | Not informative | no-measure | Weak | dora-survey |
+
+**Assessment —** direction: Open · certainty: Not assessed · derived: yes
+
+**Pre-registration —** record: retrospective · date: 2026-12-30 · post hoc: the part was narrowed on 2026-12-12, and its record written, with the results of the registered sources known; no neighbouring measure is named; the maintainer approved the record on 2026-12-31, before the rows were labelled
+
+**Coherence —** supports: 0/0 · consistent: 2/2 · against: 0/0 · null: 0 · not informative: 3 · blocked by: ALT-3 ×2; ALT-5 ×2
 
 **Evidence matrix — COD-2 — verdict: Open**
 
@@ -2219,15 +2366,15 @@ rests on one `Moderate` row and one `Weak` row' in the verdict bullet of the
 
 | Function | Verdict | Matrix label |
 | --- | --- | --- |
-| Produce correct executable behavior and expose implementation realities | Provisional support for activity growing more than release or completion output (narrowed, 2026-12-12); Provisional support for the original COD-1, for the bounded attenuation only; correctness is not measured | COD-1 (activity versus delivery output); COD-1 (correct accepted useful change) |
+| Produce correct executable behavior and expose implementation realities | Open since 2026-12-31 for both parts of COD-1. Activity grew more than releases or resolved issues in the two sources that measure both, which ALT-3 and ALT-5 predict too; correctness is not measured | COD-1 (activity versus delivery output); COD-1 (correct accepted useful change) |
 | Develop implementation and debugging knowledge | Open; Shen–Tamkin informs it, and HUM-1 owns the capability question | — (no Code hypothesis) |
 | Produce change another maintainer can understand, own and safely modify | Open | — (no Code hypothesis; HUM-1 and DEBT-1 are related) |
 | Feed feasibility, defects and unused work back to selection and design | Open | — (no Code hypothesis) |
 
-**Detection metrics (Code).** COD-1 (correct accepted useful change) has
-`Provisional support` only for a bounded attenuation, and COD-1 (activity
-versus delivery output) covers activity against later-stage output only, so
-these are framed as "measure this to find out".
+**Detection metrics (Code).** Both parts of COD-1 are `Open`: no registered source
+measures correct, accepted useful change, and the gap between activity and releases
+or resolved issues is also predicted by ALT-3 and ALT-5, so these are framed as
+"measure this to find out".
 
 | Metric | Exact definition and unit | Data source | Problem signal (direction) | Leading or lagging | Minimum window | Gaming risk |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2509,9 +2656,9 @@ They change no verdict and no matrix row.
   maintainers reports of reduced review time approach or exceed reports of an
   increase). The flag is `no`: the conditional proposal to raise this component was
   not supported.
-- System links: upstream, Code supplies more changes (COD-1; larger ones in
-  the descriptive Faros and He et al. series);
-  downstream, admitted changes go to Test and Integration, and change requests
+- System links: upstream, Code supplies more changes (observed after adoption;
+  COD-1 is `Open` since 2026-12-31; larger ones in the descriptive Faros and He et
+  al. series); downstream, admitted changes go to Test and Integration, and change requests
   return work to Code. See the [system model](#system-model).
 
 *REV-1, demand/capacity mechanism and quality/ownership consequences.*
@@ -3076,7 +3223,7 @@ flowchart LR
 | Requirements → Design | Requirements, constraints and acceptance examples | Not measured | inferred |
 | Requirements → Code | Specifications and the assumptions they leave unresolved | In one controlled task, code written without a written specification failed more hidden tests while its authors over-estimated its correctness, which is consistent with unresolved assumptions passing unnoticed into code; frequency in delivery and a comparison with work without an LLM are not measured | REQ-1, Open; inferred |
 | Design → Code | Selected tasks and the structure they must fit | Not measured; structure after adoption is measured by proxies in both directions, later change effort once on a small system | inferred (DES-1 is Open) |
-| Code → Review queue | Candidate changes (PRs), their number and size | More PRs arrive, and activity grows faster than later-stage completion; larger PRs are a descriptive observation (Faros, He et al.) | COD-1 (activity versus delivery output), Provisional support for this association; COD-1 (correct accepted useful change), Provisional support; PR size descriptive, not covered by a verdict |
+| Code → Review queue | Candidate changes (PRs), their number and size | More PRs arrive, and activity grows faster than later-stage completion; larger PRs are a descriptive observation (Faros, He et al.) | inferred; COD-1 is Open in both parts since 2026-12-31, and the growth gap is what P-2026-01 and P-2026-04 report; PR size descriptive, not covered by a verdict |
 | Review queue → Review | Waiting changes | With adoption, changes wait longer before and after the first comment (association, not volume-linked); the link to upstream volume is inferred | REV-1 (review-process component), Provisional support (association only); volume link inferred (REV-1 demand/capacity mechanism is Open) |
 | Review → Code | Change requests and rework | With adoption, more comments per PR (association, not volume-linked) | REV-1 (review-process component), Provisional support (comments per PR); the volume link and the rework consequence are inferred |
 | Review → Test | Admitted changes | Not measured | inferred |
@@ -3086,13 +3233,13 @@ flowchart LR
 
 - Current constraint and the evidence for it: the observed signal sits at
   Review, as longer elapsed waiting (REV-1, review-process component), while
-  Code activity outpaces later-stage completion (COD-1, activity versus
-  delivery output). Whether Review is the
+  Code activity outpaces later-stage completion in P-2026-01 and P-2026-04
+  (COD-1, activity versus delivery output, is Open). Whether Review is the
   constraint, meaning demand above competent capacity, is Open (REV-1,
   demand/capacity mechanism). Test is unmeasured.
 - How the constraint moves when one node changes: if only Code speeds up, more
-  work arrives at Review (supported by COD-1, activity versus delivery output,
-  at the proxy level). In He et
+  work arrives at Review (inferred: opened pull requests rise after adoption in
+  P-2026-01, P-2026-04 and P-2026-12, and COD-1 is Open). In He et
   al.'s enterprise, substantive human review fell as automated review grew
   (descriptive); whether quality and ownership functions then move to Test or
   Operation is inferred and untested.
@@ -3122,14 +3269,17 @@ flowchart LR
   `Open` (#252); (4) the link Requirements → Code: its text rests on P-2026-19,
   whose REQ-1 row is `Not informative` since 2026-12-29, because the source does
   not measure quick or AI-assisted drafting of the specifications; REQ-1 is
-  `Open` (#236, step 5).
+  `Open` (#236, step 5); (5) the link Code → Review queue, the current constraint
+  and how it moves: they rested on COD-1 as a supported hypothesis, and both of
+  its parts are `Open` since 2026-12-31 (#236, step 6). Their words were changed
+  to say what is observed and what is inferred; the model was not assessed again.
 
 ### Summary of findings — C1 (Code, Review, Test)
 
 | Hypothesis | Outcome | Verdict | Direction | Certainty | Downgrades | Triangulated | Supporting families | Test type | What would change it |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| COD-1 (correct accepted useful change) | Correct accepted useful change against candidate activity; proxies only | Provisional support | Supports | Very low | indirectness, risk of bias | no | 3 | Straw in the wind | Activity compared with an independently assessed correct, accepted change measure in two independent settings; proportional gains at comparable quality would weaken it there |
-| COD-1 (activity versus delivery output) | Measured coding activity against later-stage delivery output (releases, resolved tracked issues) after adoption | Provisional support | Supports | Very low | risk of bias, imprecision | no | 2 | Hoop | Comparable settings where release or completion output grows in step with activity, or a pre-trend or selection test that removes the gap (ALT-5) |
+| COD-1 (correct accepted useful change) | Correct accepted useful change against candidate activity; proxies only | Open | Open | Not assessed | — | — | 0 | Straw in the wind | Activity compared with an independently assessed correct, accepted change measure in two independent settings; proportional gains at comparable quality would weaken it there |
+| COD-1 (activity versus delivery output) | Measured coding activity against later-stage delivery output (releases, resolved tracked issues) after adoption | Open | Open | Not assessed | — | — | 0 | Hoop | A gap that remains where adopters do not select themselves and scope and counting are unchanged would support it; release or completion output that grows in step with activity in comparable settings, or a pre-trend or selection test that removes the gap (ALT-5), would weaken it |
 | COD-2 | Correct useful completions per total effort under task selection and change-size limits | Open | Open | Not assessed | — | — | 0 | None available | A comparison of a predefined policy with actual practice that keeps rejected and failed tasks in the count |
 | REV-1 (review-process component) | Review elapsed time per PR with adoption | Provisional support | Supports | Very low | risk of bias, inconsistency | no | 4 | Hoop | Comparable settings where adoption leaves review elapsed time unchanged, or evidence that the pattern comes from selection or pre-existing trends (ALT-5) |
 | REV-1 (demand/capacity mechanism and quality/ownership consequences) | Demand against competent capacity; escaped defects; ownership | Open | Open | Not assessed | — | — | 0 | None available | Independent estimates of review demand and competent capacity, with escaped defects and ownership checks |
@@ -3143,11 +3293,13 @@ flowchart LR
 Written for #163 Phase 3 (M8) on 2026-11-30 from the C1 matrices, method
 fields and summary of findings above. It assigns no verdict and changes no
 matrix row. Row counts are per matrix; a source can appear in several matrices.
+The two rows of COD-1 and the text on COD-1 below the table were brought up to
+date on 2026-12-31 (#236, step 6).
 
 | Hypothesis | Outcome the hypothesis needs | Rows: Supports / Weakens / Cannot distinguish | Strongest test from public evidence | What the public evidence cannot tell apart | Route |
 | --- | --- | --- | --- | --- | --- |
-| COD-1 (correct accepted useful change) | Correct, accepted useful change against candidate activity | 3 / 1 / 14 | Straw in the wind | Attenuation against changed scope, experimentation and counting (ALT-3) and selection or calendar effects (ALT-5); no family measures correct accepted change | Primary data or a new study: activity against an independently assessed correct and accepted change measure in two independent settings |
-| COD-1 (activity versus delivery output) | Later-stage delivery output against coding activity after adoption | 2 / 0 / 3 | Hoop | Adoption effect against selection and calendar effects (ALT-5); why the gap arises (ALT-3) | Public evidence measures the association; a study with a pre-trend or selection test would test it further |
+| COD-1 (correct accepted useful change) | Correct, accepted useful change against candidate activity | 0 / 1 / 0; labelled again on 2026-12-31: 1 `Consistent`, 17 `Not informative` | Straw in the wind | Attenuation against changed scope, experimentation and counting (ALT-3) and selection or calendar effects (ALT-5); no family measures correct accepted change | Primary data or a new study: activity against an independently assessed correct and accepted change measure in two independent settings |
+| COD-1 (activity versus delivery output) | Later-stage delivery output against coding activity after adoption | 0 / 0 / 0; labelled again on 2026-12-31: 2 `Consistent`, 3 `Not informative` | Hoop | Adoption effect against selection and calendar effects (ALT-5); a gap in delivery against a change in scope, experimentation or counting (ALT-3) | Public evidence measures the association. A new study or edition in which adopters do not select themselves and no other change coincides, and with scope and counting held or measured |
 | COD-2 | Correct useful completions per total effort under task selection and change-size limits | 0 / 0 / 4 | None available | Whether the policy helps at all; rising PR size is exposure, not an evaluation | Primary data: a predefined policy against actual practice |
 | REV-1 (review-process component) | Review elapsed time per PR with adoption | 4 / 0 / 2 | Hoop | Adoption effect against pre-existing trend and selection (ALT-5); the merge-time pre-period drifts upward | Public evidence measures the association; a new edition or study with a pre-trend test would test the drift (ALT-5). Passing would not confirm the mechanism |
 | REV-1 (demand/capacity mechanism and quality/ownership consequences) | Demand against competent capacity; active review effort; escaped defects; ownership | 0 / 1 / 14 | None available | Overload against absorbed load (ALT-1) or adaptation (ALT-2); a preserved function against one weakened but not yet visible | Primary data: active review effort, competent capacity, escaped defects and a delayed ownership check |
@@ -3155,6 +3307,21 @@ matrix row. Row counts are per matrix; a source can appear in several matrices.
 | REV-2 (tested AI review aids) | Review detection or judgment accuracy at equal or lower review time, for the tested aids as studied (measured only by neighbours: recommendation overlap, assertion judgment, PR closure time) | 0 / 3 / 1 | Straw in the wind | Later models and tools; aids used inside the specified combination | A study of a current aid in delivery settings, measuring detection and total cost |
 | TST-1 | Missed requirement violations with jointly generated code and tests | 0 / 0 / 3 | None available | Whether shared-assumption errors are common or rise with AI | Primary data: a controlled task comparing jointly generated tests with independently grounded checks |
 | TST-2 | Relevant detection per total checking effort | 1 / 0 / 2 | Straw in the wind | Better assurance per effort against fewer false alarms with lost true detections; human effort unmeasured | Primary data or a new study that measures detection, false alarms and human effort together against actual checking |
+
+**What would move the COD-1 rows.** Both parts are `Open`. In the first part one row
+is `Consistent`, blocked by neighbour, ALT-3 and ALT-5; one is against it, none is
+null and 17 are not informative. In the second two are `Consistent`, both blocked by
+ALT-3 and ALT-5; none is against it, none is null and three are not informative.
+Such a row leaves that label only when each of its reasons is removed by evidence
+that the brief records: for neighbour, a measure of correct and accepted change
+itself; for ALT-3, the gap with task mix, scope, release practice and counting
+unchanged; for ALT-5, a comparison in which adopters do not select themselves and no
+other change coincides. The row of P-2026-04 in the first part has results in both
+directions, and P-2026-12 stays against it. The 16 rows of the first part that are
+`no-measure`, and the three of the second, lack one side of the comparison or both.
+The observation to look for is a growth in lines, commits or opened pull requests
+beside a growth in correct and accepted change, or in a later-stage measure (for the
+narrowed part, releases or resolved tracked issues), over the same change in AI use.
 
 **Hypotheses that need primary data.** From the test types: COD-2, REV-1
 (demand/capacity mechanism and quality/ownership consequences), REV-2 (specified

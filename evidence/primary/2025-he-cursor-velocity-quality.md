@@ -302,6 +302,13 @@ Mellon University.
   DES-1 matrix and one sentence in the Design node text. The register is a
   non-resetting `Current use` path.
 
+**COD-1 on 2026-12-31,** after every row of its two matrices was labelled again (#236,
+step 6;
+[labelling record](../../governance/reviews/issue-236-2026-12-31-cod1-labelling.md)):
+correct accepted useful change, `Not informative` (`no-measure`) / `Weak`. The matrices
+hold the current labels, and what this brief says elsewhere of its COD-1 rows is
+history. The register is a non-resetting `Current use` path.
+
 ## Repository integration audit
 
 - Source ID and exact version: P-2025-12, arXiv v3 (2026-01-26), read 2026-11-29.

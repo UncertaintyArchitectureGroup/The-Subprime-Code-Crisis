@@ -217,6 +217,13 @@ Exposure is language availability in a selected OSS setting, not randomized or i
 
 The [#58 occurrence trace](../../governance/reviews/issue-58-2026-10-20-xu-agarwal-audit.md) records numbers, interpretation and placement separately. **No protocol change:** existing local controls do not derive a threshold or validated review-capacity rule from these estimates.
 
+**COD-1 on 2026-12-31,** after every row of its two matrices was labelled again (#236,
+step 6;
+[labelling record](../../governance/reviews/issue-236-2026-12-31-cod1-labelling.md)):
+correct accepted useful change, `Not informative` (`no-measure`) / `Weak`. The matrices
+hold the current labels, and what this brief says elsewhere of its COD-1 rows is
+history. The register is a non-resetting `Current use` path.
+
 ## Repository integration audit and independent review
 
 - Integration: Verified; Last verified: 2026-10-20. Independently Confirmed corrections merged in PR #68; default branch `bc0e4621d87e28137215573f963ae66b9a78da2b` checked on that date. The #58 trace records every completion gate, exact CI and source-state acceptance; this does not resolve the original study's stated limitations.

@@ -197,6 +197,13 @@ Selection into participation and submitted tasks, changed compensation ($50/hour
 
 See the [issue #57 trace](../../governance/reviews/issue-57-2026-10-20-productivity-audit.md). The original study and follow-up remain distinct source objects; this entry was registered before adding any report use.
 
+**COD-1 on 2026-12-31,** after every row of its two matrices was labelled again (#236,
+step 6;
+[labelling record](../../governance/reviews/issue-236-2026-12-31-cod1-labelling.md)):
+correct accepted useful change, `Not informative` (`no-measure`) / `Weak`. The matrices
+hold the current labels, and what this brief says elsewhere of its COD-1 rows is
+history. The register is a non-resetting `Current use` path.
+
 ## Repository integration audit
 
 - Integration status: Verified — independently Confirmed corrections merged in PR #66; main `21af254361dbd4f8d158516c1699fec7661e6312` checked on 2026-10-20. See the issue #57 trace for default-branch acceptance and remaining source limitations.

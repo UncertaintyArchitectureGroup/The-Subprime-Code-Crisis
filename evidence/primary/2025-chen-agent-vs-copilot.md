@@ -252,6 +252,13 @@ affiliation is a disclosed relationship, not alleged influence.
   matches §4.1 (25% correct with the copilot versus 60% with the agent, p = 0.02, read
   as described above) and the author list, on which Chen is first author.
 
+**COD-1 on 2026-12-31,** after every row of its two matrices was labelled again (#236,
+step 6;
+[labelling record](../../governance/reviews/issue-236-2026-12-31-cod1-labelling.md)):
+correct accepted useful change, `Not informative` (`no-measure`) / `Moderate`. The
+matrices hold the current labels, and what this brief says elsewhere of its COD-1 rows
+is history. The register is a non-resetting `Current use` path.
+
 ## Repository integration audit
 
 - Source ID and exact version: P-2025-13, arXiv v2 (2025-09-13), read 2026-11-29.

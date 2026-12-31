@@ -290,6 +290,14 @@ outcomes, cross-sectional associations, 2025 tools. Partial read (pp. 1–51).
   brief's p. 42 statement that throughput's relationship "has turned from negative to
   positive" relative to 2024. Same programme, separate samples, one independence family.
 
+**COD-1 on 2026-12-31,** after every row of its two matrices was labelled again (#236,
+step 6;
+[labelling record](../../governance/reviews/issue-236-2026-12-31-cod1-labelling.md)):
+correct accepted useful change, `Not informative` (`no-measure`) / `Weak`; activity
+versus delivery output, `Not informative` (`no-measure`) / `Weak`. The matrices hold the
+current labels, and what this brief says elsewhere of its COD-1 rows is history. The
+register is a non-resetting `Current use` path.
+
 ## Repository integration audit
 
 - Source ID and exact version: P-2025-10, report v. 2025.2 (pp. 1–51 read),

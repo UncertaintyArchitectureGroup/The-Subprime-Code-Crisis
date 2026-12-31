@@ -30,3 +30,10 @@ observable scope to [Chen–Stratton's firm-level coding/completion pattern](#e-
 The small positive completion estimate is uncertain; neither study measures the
 whole-system capacity/cost ratio or proves an industry-wide loss. Positive NBER
 release gains remain benefits. Next: [Code #92](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/92).
+
+**Note, 2026-12-31 (#236, step 6):** this card was not assessed again. COD-1 has the
+results of E-NBER and Chen–Stratton among its rows and is `Open` since this date in
+both parts, because the present rules count a favourable result for nothing where
+another explanation predicts it too, as ALT-3 and ALT-5 do there. This card has no
+evidence matrix, and those rules have not been applied to it ([Code
+card](#code--cod-1-and-cod-2)).
