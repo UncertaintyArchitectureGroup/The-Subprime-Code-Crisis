@@ -75,10 +75,10 @@ Empirical Study in Industry*. [arXiv:2601.18844v1](https://arxiv.org/abs/2601.18
 26 January 2026, the only version listed. No comment, journal reference or venue;
 preprint.
 
-**P-2026-07; primary empirical research; industrial evaluation study.** Reviewed
-object: arXiv **v1**. Read on 2026-11-29 through WebFetch (abstract page and the
-whole v1 HTML text in three passes; quotes confirmed by exact-string prompts).
-Figure 3 (results by bug type) is an image and was not read.
+**P-2026-07; primary empirical research; industrial evaluation study.** Reviewed object:
+arXiv **v1**. Read on 2026-11-29 through WebFetch (abstract page and the whole v1 HTML
+text in three passes; quotes confirmed by exact-string prompts). Figure 3 (results by
+bug type) is an image; it was read on 2026-12-31.
 
 ## Research question, design and population
 
@@ -125,10 +125,30 @@ Every summary result of §4 (as extracted from Tables 2–4):
 - **Prevalence.** The dataset is 76% false positives; the RQ1 answer cites about 90%
   including excluded records (two figures for different denominators).
 - **Failure cases (§4.5).** Failures concentrated in long functions and many
-  conditionals; most methods did best on divide-by-zero and worst on null pointers
-  (figure values not read).
+  conditionals; the text says that performance "is lowest on Null Pointer Dereference".
+  In Figure 3 the accuracy of the hybrid methods is not always lowest there: LLM4PFA is
+  lower on out-of-bounds with both models, and LLM4SA with Qwen (see *Further results of
+  the original*).
 - **Unmeasured claim.** §5.1.1: explanations cut reviewer time "from about 10
   minutes to approximately 3 minutes" (partial quote); no method is described.
+
+### Further results of the original (2026-12-31, #236)
+
+Before the rows of this source for HUM-3 are labelled again, a second session compared
+this brief with the original for results that it did not record (rule *What a brief
+leaves out*, `governance/hypothesis-evaluation.md`;
+[report](../../governance/reviews/issue-236-2026-12-31-look-report-08.md)). The table
+gives what it found. Values read off a figure are approximate. The table does not say
+what a result means for a hypothesis.
+
+| Result | What the original says | Where |
+| --- | --- | --- |
+| Results by type of bug, in the order NPD/OOB/DBZ, for basic, CoT, few-shot, bug-type, LLM4SA and LLM4PFA | GPT-4o accuracy: .33/.51/.64; .49/.52/.46; .36/.42/.70; .35/.63/.59; .77/.83/.95; .92/.88/.97. GPT-4o FPR_R: .32/.35/.61; .42/.38/.39; .27/.26/.65; .23/.77/.59; .75/.82/.94; .95/1.00/.99. Qwen accuracy: .47/.50/.66; .40/.46/.56; .56/.79/.78; .41/.68/.82; .92/.84/.98; .96/.86/.98. Qwen FPR_R: .48/.34/.67; .31/.23/.51; .52/.87/.78; .30/.79/.83; .93/.96/.99; .95/1.00/.99. Recall by type is not given. | p. 9, Figure 3 (values printed on bars) |
+| Recall of the other methods | Recall: basic .66/.83/.62/.84 (GPT-4o/Claude/Qwen/DeepSeek); CoT .76/.94/.79/.90 (two reach 90%); few-shot .64/.74/.59/.83; bug-type .54/.87/.64/.83; Devign .61, ReGVD .87, LLMAO .67 (LineVul .00) | p. 8, Tables 2 and 3 |
+| What the authors conclude for practice | "recall remains below the enterprise-expected threshold of 90% ... Nevertheless, LLM-based methods can feasibly replace at least one round of manual review in multi-stage validation workflows, reducing overall human effort significantly" (not measured) | p. 9, §5.1.1 |
+| Where the results may not hold | Strong performance "partly reflects the limited context sensitivity of the static analyzers used, where most warnings involve only short code fragments. For cases requiring deeper interprocedural reasoning, effectiveness degrades" | pp. 9-10, §5.1.1 |
+| Cases that every method got wrong | Functions of all-method failures: 95.6 lines longer than the dataset average, 67.7 longer than cases only LLM4PFA got right; conditionals 21 and 18.9 higher. | p. 9, §4.5 |
+| Prose and Figure 3 on the type of bug | The prose says performance "is lowest on Null Pointer Dereference", but Figure 3 has OOB below NPD for LLM4PFA accuracy (GPT-4o .88 vs .92; Qwen .86 vs .96) and LLM4SA Qwen accuracy (.84 vs .92); CoT GPT-4o is lowest on DBZ for accuracy (.46) | p. 9, §4.5 and Figure 3 |
 
 ## Derived calculations
 

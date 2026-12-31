@@ -269,6 +269,24 @@ under reliable automation" (§1).
   PRs; high exposure: >14"). Exposure results are printed only for
   description length.
 
+### Further results of the original (2026-12-31, #236)
+
+Before the rows of this source for HUM-3 are labelled again, a second session compared
+this brief with the original for results that it did not record (rule *What a brief
+leaves out*, `governance/hypothesis-evaluation.md`;
+[report](../../governance/reviews/issue-236-2026-12-31-look-report-03.md)). The table
+gives what it found. Values read off a figure are approximate. The table does not say
+what a result means for a hypothesis.
+
+| Result | What the original says | Where |
+| --- | --- | --- |
+| Column "Conf." of Table 5 | Table 5 column "Conf.": PR Size 0/4, Files Changed 1/4, Commits/PR 1/4, PR Description 4/4, Test File Ratio 3/4, Co-change 4/4, Prod. Co-change 3/4, Inline Comments 1/4, Turnaround 2/4, Changes Req'd 1/4, Approval Rate 1/4. The column is not defined. If it counts how many of four analyses support a change (repository reading), two do so for turnaround; the difference-in-differences estimate for turnaround has p = 0.090. | p. 67:10, Table 5 |
+| Medians before and after (Figure 2) | Median labels: PR size 57.0 lines before and 57.0 after; files 3.0 and 3.0; commits 2.0 and 2.0; PR description 317.5 and 587.0 characters. The text gives 304.0 and 537.5 for the same before/after. The paper does not reconcile them. | p. 67:6, Figure 2; text p. 67:5 |
+| Reviews that request changes | The Changes Requested Ratio median is 0.00 before and 0.00 after. The text gives "3.5% → 2.6%" for the proportion of reviews requesting changes, so those are not the plotted medians (the statistic is not said) | p. 67:8, Figure 4 |
+| Files and commits per pull request | For files and commits the within-developer differences "reflect compression in the upper tails": developers with broader multi-file PRs "narrow their scope". The text says the same pattern is seen in controls; Table 2 prints control +0.0. | p. 67:5 |
+| Earlier use of assistants | "Earlier exposure to AI coding assistants may also attenuate observable changes in coding-related metrics, such as pull request size" | p. 67:10, §5 |
+| Size of pull requests by month since adoption | After adoption the treatment PR size stays at about 0.87 to 1.0 of its pre-period mean (months 1 to 6) and files changed stays flat at about 0.92; the control is below treatment in size in every post month (about 0.5 to 0.97), with wide bands. | p. 67:5, Figure 1 |
+
 ## Derived calculations
 
 Recomputed by script (repository computations from the paper's printed

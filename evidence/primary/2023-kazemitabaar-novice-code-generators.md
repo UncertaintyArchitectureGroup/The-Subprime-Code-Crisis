@@ -103,11 +103,11 @@ February 2023). Published at CHI '23 (Hamburg), DOI 10.1145/3544548.3580919, per
 the arXiv record and the manuscript; the ACM version was not opened and
 equivalence is not confirmed.
 
-**P-2023-03; primary empirical research; between-subjects controlled study.**
-Reviewed object: arXiv **v2**. Read on 2026-11-29 through WebFetch (abstract page
-and the whole v2 HTML text in two parts; quotes confirmed by exact-string prompts).
-Figures 10 and 11, which carry the prior-competency subgroup statistics and
-perception distributions, are images and were not read.
+**P-2023-03; primary empirical research; between-subjects controlled study.** Reviewed
+object: arXiv **v2**. Read on 2026-11-29 through WebFetch (abstract page and the whole
+v2 HTML text in two parts; quotes confirmed by exact-string prompts). Figures 10 and 11,
+which carry the prior-competency subgroup statistics and perception distributions, are
+images; they were read on 2026-12-31.
 
 ## Research question, design and population
 
@@ -155,18 +155,41 @@ Every summary result of §5 (Codex versus Baseline):
   detail: more errors per authoring task with Codex (1.58 versus 0.99, p = .042),
   alongside fewer skipped tasks (14% versus 33%, p < .001).
 - **Prior competency (Codex-by-competency, exploratory).** Abstract (verbatim, in
-  parts): "learners with higher Scratch pre-test scores performed significantly
-  better on retention post-tests," "if they had prior access to Codex." §5.3: the
-  Codex-High group (n = 16) "performed significantly better than the Baseline-High
-  group on multiple measures during the retention post-tests" (Baseline-High
-  n = 18); the low-pre-test groups (Codex-Low n = 17, Baseline-Low n = 18) "had
-  nearly similar performance levels" except on training-phase authoring. Subgroup
-  test statistics are in Figure 10 only (not read).
+  parts): "learners with higher Scratch pre-test scores performed significantly better
+  on retention post-tests," "if they had prior access to Codex." §5.3: the Codex-High
+  group (n = 16) "performed significantly better than the Baseline-High group on
+  multiple measures during the retention post-tests" (Baseline-High n = 18); the
+  low-pre-test groups (Codex-Low n = 17, Baseline-Low n = 18) "had nearly similar
+  performance levels" except on training-phase authoring. The subgroup statistics of
+  Figure 10 are under *Further results of the original*.
 - **Perceptions.** Less stress (p = .056, not significant); more eagerness to
   continue (p = .025).
 - Abstract (verbatim, partial): learners "performed slightly better on the
   evaluation post-tests conducted one week later". §6 (verbatim): "having access to
   an AI code generator does not impede learning gains" (partial quote).
+
+### Further results of the original (2026-12-31, #236)
+
+Before the rows of this source for HUM-3 are labelled again, a second session compared
+this brief with the original for results that it did not record (rule *What a brief
+leaves out*, `governance/hypothesis-evaluation.md`;
+[report](../../governance/reviews/issue-236-2026-12-31-look-report-07.md)). The table
+gives what it found. Values read off a figure are approximate. The table does not say
+what a result means for a hypothesis.
+
+| Result | What the original says | Where |
+| --- | --- | --- |
+| Subgroup with higher pre-test scores, tests without the tool | Codex (n=16) vs Baseline (n=18), retention test: authoring 86 vs 63 (p=.011, d=0.95); modifying 71 vs 49 (p=.015, d=0.90); multiple-choice 65 vs 44 (p=.014, d=0.93). Immediate: 81 vs 76 (p=.566); 82 vs 76 (p=.418); 71 vs 53 (p=.011). Exploratory subgroup, many tests. | Fig 10, p12 |
+| Subgroup with lower pre-test scores, tests without the tool | Codex (n=17) vs Baseline (n=18), retention: 34 vs 36 (p=.805); 26 vs 21 (p=.569); 24 vs 25 (p=.856). Immediate: 43 vs 50 (p=.505); 38 vs 42 (p=.758); 28 vs 31 (p=.706). | Fig 10, p12 |
+| Both subgroups, pre-test and training | High: pre-test 86 vs 83 (p=.332); training authoring 90 vs 59 (p<.001), modifying 81 vs 73 (p=.179), multiple-choice 66 vs 55 (p=.110). Low: training authoring 71 vs 29 (p<.001), modifying 52 vs 44 (p=.311), multiple-choice 33 vs 36 (p=.617). | Fig 10, p12 |
+| Feedback of the researchers during training | Researchers graded each training submission live, returned or accepted it with personalised feedback, and the learner fixed it before going on. Feedback per task 0.33 vs 0.31 (p=.805); direct hints 2.9 vs 3.7 (p=.25); length 65.8 vs 67.5 characters (p=.60). | §4.1.2, pp6-7; §5.1, p8 |
+| Testing of generated code by learners | Apart from the 32% of tasks where the prompt was written with almost no effort, learners "almost always actively tested the AI generated code before submission". No count given. | §6, RQ1, p12 |
+| Use of the generator | Share of tasks with generator use by topic 48 / 61 / 75 / 84 / 85%; fully generated 36 / 34 / 38 / 60 / 52%; 1.21 uses per task (SD .66); final solution 63% similar to generated code (SD 42); 10 of 33 used the copy-the-whole-task pattern on fewer than 4 of 45 tasks, 14 of 33 on more than half; 12.9% broke the task into subgoals. Lines of generated code are not measured. | Fig 8 and text, p10 |
+| Time and errors on the later tests | No meaningful difference in completion time or error rate on the immediate post-test; similar completion times at retention. | §5.2, p11 |
+| Tasks left out of the evaluation | Evaluation tasks were excluded for topics where the learner progressed less than 50% in training. | §5.2, p11 |
+| Other measures during training | Training multiple-choice 48.8 vs 45.2% (p=.510), arrays 37.6 vs 10.5% (p=.001). Documentation access on authoring 22.1 vs 54.3% (p<.001), on modifying 13.4 vs 17.7% (p=.129). Syntax errors 0.87 vs 1.67 (p=.001). | §5.1, pp8-10 |
+| Definition of the training times | The training times (210 vs 361 s) are active time: gaps of inactivity over one minute are removed. | §4.4, Table 2 |
+| Remarks of participants on understanding | Perception items include feeling confident without Codex and learning after using it; P18 reports never getting an explanation of why the generated code was what it was. | Fig 11 and §5.4, p12 onward |
 
 ## Derived calculations
 

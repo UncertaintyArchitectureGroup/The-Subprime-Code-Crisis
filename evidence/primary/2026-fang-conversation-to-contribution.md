@@ -67,19 +67,18 @@ arXiv comment on the abstract page: "10 pages, 3 figures"; subjects cs.SE and cs
 reference, DOI or venue is stated. Preprint; not peer reviewed as far as the
 text and the abstract page show.
 
-**P-2026-34; primary empirical research; repository mining of public GitHub
-repositories that commit AI chat logs, with before-and-after comparisons and
-interrupted time series around the first logged chat in each repository, and
-a small developer survey.** Read on 2026-12-21: the abstract page
-(https://arxiv.org/abs/2607.05677) and the v1 PDF
+**P-2026-34; primary empirical research; repository mining of public GitHub repositories
+that commit AI chat logs, with before-and-after comparisons and interrupted time series
+around the first logged chat in each repository, and a small developer survey.** Read on
+2026-12-21: the abstract page (https://arxiv.org/abs/2607.05677) and the v1 PDF
 (https://arxiv.org/pdf/2607.05677; 12 pages; SHA-256
-`fc6aaa86c4db34e8076e8ae07ca2ffa3dbfde5d7bbd33ff891d404a556829943`), each
-fetched once with `curl -sL` and converted with `pdftotext` in layout and raw
-modes. Read in full: every page, including Tables I and II, Figures 1 to 3
-and the reference list. Figure 3 (page 7) and Table II (page 9) were rendered
-and read; Figures 1 and 2 were read only for their captions and labels. The
-replication package is mentioned but no location is given, so it was not
-opened.
+`fc6aaa86c4db34e8076e8ae07ca2ffa3dbfde5d7bbd33ff891d404a556829943`), each fetched once
+with `curl -sL` and converted with `pdftotext` in layout and raw modes. Read in full:
+every page, including Tables I and II, Figures 1 to 3 and the reference list. Figure 3
+(page 7) and Table II (page 9) were rendered and read; Figures 1 and 2 were read only
+for their captions and labels. The words "replication package" on page 3 link to
+https://anonymous.4open.science/r/vibe_coding_oss-CFE4/ (the address is not printed as
+text); the package was not opened.
 
 Dependence notes. Tang, Huang, McMillan and Li are also authors of HUM-3
 candidate H19 (Tang et al. 2024, eye tracking and IDE actions), which is a
@@ -298,6 +297,26 @@ finding of no effect or of equivalence.
   more years; 76% very or extremely familiar with vibe coding; 84% use it for
   OSS contributions.
 
+### Further results of the original (2026-12-31, #236)
+
+Before the rows of this source for HUM-3 are labelled again, a second session compared
+this brief with the original for results that it did not record (rule *What a brief
+leaves out*, `governance/hypothesis-evaluation.md`;
+[report](../../governance/reviews/issue-236-2026-12-31-look-report-04.md)). The table
+gives what it found. Values read off a figure are approximate. The table does not say
+what a result means for a hypothesis.
+
+| Result | What the original says | Where |
+| --- | --- | --- |
+| Length of the periods compared | Unequal pre and post windows: "To handle imbalanced pre- and post-adoption periods, we used normalized measures where appropriate". The PR openings result is described as "a significant before/after shift in raw volume: mean PR openings increased from 5.1 to 6.3". | p. 4-5 (III-B3); p. 8 (IV-B3) |
+| Communication and review in the validation cohort | "The validation cohort showed the same overall lack of broadening in communication and review activity." | p. 8 (IV-B4) |
+| Time to merge | Table II, row "PR merge time": main-cohort arrow up (not FDR-significant), validation "same pattern" (tick). | p. 9, Table II |
+| Bug-labelled issues, bug-fix commits and CI results | Bug-labelled issue share "rose non-significantly from a mean of 5.5% to 7.3%" (median 0.0% both). Bug/fix commits after the immediate rise "declined non-significantly month over month". CI medians: failure 12.2% to 13.8%, success 87.8% to 86.2% (means 29.1 to 27.4, 70.9 to 72.6). Testing and CI: "The validation cohort showed broadly consistent but more pronounced trends." | p. 8 (IV-B2) |
+| Chat sessions per repository | "Repositories had an average of 9.8 chat sessions (median = 2.0) and used an average of 2.1 distinct chat purposes" | p. 6 (IV-A2) |
+| Lines changed in the commit that follows a chat | Table I, lines changed in the commit that follows a chat, mean/median by purpose. Total: Code Writing 97,755/1,224; Failure Reporting 16,400/293; Delegation 18,460/1,104; Inquiry 25,246/205; Context 18,931/958; Workflow 10,213/644; Validation 15,835/48. Source: 3,792/88; 2,797/32; 3,342/37; 2,152/7; 2,574/156; 1,982/115; 1,728/0. A level under AI use, with no pre-adoption value. | p. 6, Table I |
+| Commits per repository in the validation cohort | Figure 3, validation cohort after month 0, read off the figure: about 15.5 (+1), 10 (+2), 7 (+3), 6.5 to 8 (+4 to +6), 5.5 to 6 (+7, +8), 1 to 3 (+9 to +12). | p. 7, Figure 3 |
+| Replication package | "Our replication package includes all scripts and materials." The words "replication package" are a hyperlink to https://anonymous.4open.science/r/vibe_coding_oss-CFE4/ (two link annotations on p. 3, because the words wrap). The address is not printed as text. | p. 3 (III-A) |
+
 ## Derived calculations (repository computations)
 
 Recomputed by script from the paper's numbers.
@@ -491,11 +510,10 @@ measured and most repositories have a single maintainer. It tests no remedy.
   studied (Cursor, GitHub Copilot, Claude Code) are named but no author is
   listed with their vendors. Product and judgment: no product of an author's
   or sponsor's employer is visible; not a vendor study.
-- Transparency of data, method or code: Minor concern. The method is
-  described in detail and the repositories are public; the paper states "Our
-  replication package includes all scripts and materials." (§III-A, page 3)
-  but gives no location in v1, so it could not be inspected; classifier
-  prompts are not shown.
+- Transparency of data, method or code: Minor concern. The method is described in detail
+  and the repositories are public; the paper states "Our replication package includes
+  all scripts and materials." (§III-A, page 3) and links to it without printing the
+  address; it was not opened; classifier prompts are not shown.
 - Grey literature only: Not applicable.
 - Design class and number of major concerns, per named result (strength
   itself is derived per hypothesis, with fit, beside each matrix row):
@@ -582,8 +600,8 @@ Differences found against the v1 PDF:
    validation-cohort reversal.
 8. *Dependence.* The record does not note the four authors shared with H19
    (search review 4, N-6) or the reliance on reference [32].
-9. *Replication package.* The record does not mention that a package is
-   stated without a location.
+9. *Replication package.* The record does not mention the package that the paper links
+   to.
 10. *Routing and relevance.* Accept for Flow A and Tier A are consistent with
     the original; ALT-3 and ALT-5 are recorded here as Cannot distinguish (indirect); the
     screening record's support is not kept.

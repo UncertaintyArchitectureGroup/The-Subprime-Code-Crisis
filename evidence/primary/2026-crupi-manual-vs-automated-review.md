@@ -101,11 +101,11 @@ comment was rated for validity by two authors.
 
 Every summary result of §4:
 
-- **Overlap (adverse for substitution).** §4 (verbatim): "only for 45 of them
-  (10%) ChatGPT managed to match the human reviewer recommendation"; "If we
-  consider both the matched and partially matched comments, this number goes up
-  to 103 (23%)". No category exceeded 33% (as extracted); refactoring, the largest
-  category (266 comments), was 8% matched.
+- **Overlap (adverse for substitution).** §4 (verbatim): "only for 45 of them (10%)
+  ChatGPT managed to match the human reviewer recommendation"; "If we consider both the
+  matched and partially matched comments, this number goes up to 103 (23%)". No root
+  category exceeded 33%; some small subcategories did (see *Further results of the
+  original*). Refactoring, the largest category (266 comments), was 8% matched.
 - **Additional suggestions (favourable in part).** 1,290 ChatGPT comments, of
   which 1,189 matched no human comment; 142 of 179 PRs (79%) had at least one
   (Table 2, categories led by bugs, robustness and error handling in 126 PRs).
@@ -127,13 +127,31 @@ Every summary result of §4:
   cost rather than reducing it"; the authors add that the cost may be offset by
   later quality gains.
 
+### Further results of the original (2026-12-31, #236)
+
+Before the rows of this source for HUM-3 are labelled again, a second session compared
+this brief with the original for results that it did not record (rule *What a brief
+leaves out*, `governance/hypothesis-evaluation.md`;
+[report](../../governance/reviews/issue-236-2026-12-31-look-report-08.md)). The table
+gives what it found. Values read off a figure are approximate. The table does not say
+what a result means for a hypothesis.
+
+| Result | What the original says | Where |
+| --- | --- | --- |
+| Unmatched comments with the prompt that has more context | 384 unmatched comments (1,189 with the original prompt); 194 classified; 48% "not meaningful" (25% before); generic 11%, 9%, 1%. | p. 9, §4.2 |
+| Other root categories of human comments | Bug-fixing: 90 comments (80 PRs), about 11% matched and 31% matched or partial (bars). Other roots: Documentation 56, Other 60, Testing 31, Logging 10, Object design 10; "10% of human comments matched" for Logging, Object design and Other. | pp. 6-7, Figure 1 and §4 |
+| A wrong statement of the tool | ChatGPT said a method was "already annotated with '@Transactional'"; it was not. Practitioners should expect "wrong/misleading comments posted in some cases" | p. 7, §4; p. 10 |
+| Subcategories above one third | The under-33% statement is about root categories only (dark grey). Figure 1 has light-grey subcategories, defined as "more than 33% but less than 66%": e.g. Remove magic number (about 50%, 4 comments), Replace string literals (about 50%, 2), Simplify method call (about 50%, 2), Remove unneeded annotation (about 50%, 4), Introduce if statement (about 43%, 7), Annotation (about 38%, 8), Fix syntax error (about 33%, 9), Simplify if condition, Fix typo, Remove deprecated comment, Add env variable (about 33%, 3 each) | p. 5, §4 (colour scheme and root categories); p. 6, Figure 1 |
+| Number of recommended changes | "ChatGPT tends to recommend a higher number of code changes as compared to human reviewers (~2.4x more)", printed twice (the basis of 2.4 is not shown; 1,290/447 is 2.9) | p. 1, abstract and §1 |
+| Where the replication package is cited | The replication package is reference [12]; [44] is the BLEU paper. | p. 2, §3; p. 11, references |
+
 ## Derived calculations
 
-Recomputed by script: 45 / 447 = **10.1%**; 103 / 447 = **23.0%**; 115 / 269 =
-**42.8%** meaningful, 68 / 269 = 25.3% not meaningful, 86 / 269 = 32.0% generic;
-142 / 179 = 79.3%; 739 − 447 = 292. The abstract's "∼40%" rounds the §4.1 value
-42.8%. The abstract also says ChatGPT tends to recommend more code changes than
-human reviewers; a ratio for this was not confirmed verbatim and is not adopted.
+Recomputed by script: 45 / 447 = **10.1%**; 103 / 447 = **23.0%**; 115 / 269 = **42.8%**
+meaningful, 68 / 269 = 25.3% not meaningful, 86 / 269 = 32.0% generic; 142 / 179 =
+79.3%; 739 − 447 = 292. The abstract's "∼40%" rounds the §4.1 value 42.8%. The abstract
+also says ChatGPT tends to recommend more code changes than human reviewers "(~2.4x
+more)"; the basis of this ratio is not shown, and 1,290 / 447 is 2.9.
 
 ## Source-author interpretation
 
@@ -194,10 +212,10 @@ value.
   financial support of the Swiss National Science Foundation for the PARSED
   project" (partial quote; Acknowledgment); all authors at Università della
   Svizzera italiana.
-- Transparency of data, method or code: No concern. §3: "All code and data used
-  in our study is publicly available", citing a replication package on GitHub
-  (reference [44]; repository not opened) (read in the original on 2026-12-17,
-  §3, §4.2, §6; not recorded elsewhere in this brief).
+- Transparency of data, method or code: No concern. §3: "All code and data used in our
+  study is publicly available", citing a replication package on GitHub (reference [12];
+  repository not opened) (read in the original on 2026-12-17, §3, §4.2, §6; not recorded
+  elsewhere in this brief).
 - Grey literature only: Not applicable.
 - Design class and number of major concerns (strength itself is derived per
   hypothesis, with fit, beside each matrix row): descriptive (retrospective

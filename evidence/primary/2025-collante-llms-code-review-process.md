@@ -195,6 +195,20 @@ process?"
 - **Most assisted PRs were merged.** Locator: §3.2.3, page 11; Table A.7, page
   29. 1,367 of 1,600 merged. No merge rate is given for the non-assisted group.
 
+### Further results of the original (2026-12-31, #236)
+
+Before the rows of this source for HUM-3 are labelled again, a second session compared
+this brief with the original for results that it did not record (rule *What a brief
+leaves out*, `governance/hypothesis-evaluation.md`;
+[report](../../governance/reviews/issue-236-2026-12-31-look-report-05.md)). The table
+gives what it found. Values read off a figure are approximate. The table does not say
+what a result means for a hypothesis.
+
+| Result | What the original says | Where |
+| --- | --- | --- |
+| Pull requests left out of the time analysis | "only pull requests with sequential timestamps were included in the analysis"; also "excluding anomalous data". No counts. | p. 12, 3.3.2; p. 22, 6.1 |
+| Accuracy of the rules that detect AI use | Accuracy by rule H1 to H4: Round 1 82, 98, 96, 66%; Round 3 98, 100, 97, 97%. | p. 29, Table A.6 |
+
 ## Derived calculations (repository computations)
 
 Recomputed by script from the paper's numbers.

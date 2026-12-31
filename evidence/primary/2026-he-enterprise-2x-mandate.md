@@ -623,8 +623,9 @@ calculations*.
   "increased from ∼19% to ∼84%" (§IV-C, p. 9; Figure 6, p. 8, whose label
   says 85%). After June 2025, "82% of PRs received an automated review, whether or not
   their author used AI that month" (§III-C, p. 5).
-- **Substantive review** (with a human-written comment) "fell from ∼39% to ∼21% of
-  PRs while silent approvals stayed at ∼50%" (p. 9; Figure 10, p. 14).
+- **Substantive review** (with a human-written comment) "fell from ∼39% to ∼21% of PRs
+  while silent approvals stayed at ∼50%" (p. 9; Figure 10, p. 14). Read off Figure 10,
+  silent approvals are not flat (see *Further results of the original*).
 - **Timing, *read off the figures*.** Substantive review was about 29% in January
   2025, 36% in February, 45% in March, 47% in April, 28% in May and 25% in June;
   after that it stays between about 18% and 27%. So most of the fall came in May
@@ -664,7 +665,8 @@ calculations*.
   "take about 20% longer from first human review to merge and 22% longer in total
   cycle time". No difference is detected in rounds or in human coverage.
 - These are elapsed times, not reviewing time. Late auto-approval "biases the measured
-  effect toward zero" (p. 9).
+  effect toward zero" (p. 9); it is part of an AI review and auto-approval route that
+  the company introduced late in the window (see *Further results of the original*).
 - Figure 11 (p. 15) labels review lead +23% and pickup +9%, where Table VI gives
   about 20% and 15% (derived). The paper does not explain this; it says that
   Figure 11 "visualizes the post-mandate column" of Table VI (Suppl. C-C, p. 15).
@@ -702,6 +704,28 @@ no uncertainty.
   detected.
 - **Limits stated.** Both proxies "miss defects, incidents, and maintainability"
   (p. 9); "we cannot rule out quality costs" (§V-C, p. 10).
+
+### Further results of the original (2026-12-31, #236)
+
+Before the rows of this source for HUM-3 are labelled again, a second session compared
+this brief with the original for results that it did not record (rule *What a brief
+leaves out*, `governance/hypothesis-evaluation.md`;
+[report](../../governance/reviews/issue-236-2026-12-31-look-report-01.md)). The table
+gives what it found. Values read off a figure are approximate. The table does not say
+what a result means for a hypothesis.
+
+| Result | What the original says | Where |
+| --- | --- | --- |
+| Reviews per reviewer, both kinds of review | Mean reviews per reviewer per month, read off. Silent approvals: January to April 2025 about 15.3, 14.3, 15.4, 16.0 (mean 15.3); April 2026 about 26 (March 27). Commented reviews: about 7.7, 9.2, 12.7, 14.0 (mean 10.9); April 2026 about 11.8. Sum of the two series (repository calculation, not printed): about 26 to about 38 (about 1.4 times). By the code the two kinds cover every review type and are averaged over the same accounts, so they can be added, unlike the medians of Figure 7. No test or interval. The March to April 2025 commented peak makes the ratio depend on the baseline (April 2025 sum about 30) | p. 14, Figure 9 |
+| Reverts and merges, company-wide | "the share of PRs that are reverts declined slightly company-wide (Figure 8)"; caption: "Merge and revert rates stayed stable as review was automated." Read off: revert rate about 3.2% on average in January to April 2025 and about 1.7% in April 2026; merge rate about 90% and about 85%. No test. | p. 9, text and Figure 8 (also p. 2: "Revert rates and post-merge fixes stayed flat") |
+| Human-review coverage and slowest cycle times of merged pull requests | Among merged PRs, human-review coverage, read off: about 95% on average in January to April 2025 (97% in January), about 90% to 93% from May to December 2025, 76% in April 2026 (printed label). The 90th-percentile cycle time of all merged PRs, read off: about 38 hours on average in January to April 2025, about 66 at the peak in October and November 2025, about 41 in April 2026, so back near the baseline. | p. 15, Figure 12 |
+| Active days, weekend days and hours of pull-request authors | Active weekend days per developer-month 0.29 to 0.59 (adoption +0.47*, with month effects +0.27). Daily span 4.7 to 5.6 hours (+0.63*, +0.34*; "about 40 minutes"). PRs per active day 1.4 to 2.5 (+0.23*, +0.08*). The measures "overstate any change in hours". This is activity time, not checking time, and among PR authors. | p. 18 to 19, Suppl. E-C, Table XII |
+| Output per developer by months since adoption, second estimator | Event study by the imputation estimator at months 1, 3, 6, 9: +0.13*, +0.20, +0.15 (no mark), +0.19 (no mark), against +0.24*, +0.28*, +0.24*, +0.34 with month effects. "from six months after adoption on they are not significant"; "the effect in the months after adoption is thus between about 1.2x and 1.4x" | p. 16, Table VII and text |
+| Number of developers using each tool | Developers using each tool per month, read off. Cursor: about 80 (February 2025), 99, 119, 142 (May), about 195 (January 2026), last point about 108 (February 2026). Claude Code: about 169 (July 2025) to about 439 (April 2026). "Other": near zero early 2025, about 110 at the end. Also: "In-house agents arrived near the end of our window" | p. 3, Figure 1 and §III-A |
+| Size of changes, further rows of Table X | Share of PRs of 500 lines or more 0.10 to 0.14 (adoption +0.01, month effects -0.00, no marks). Commits per developer-month 79 to 150 (+0.32*, +0.13 no mark). log(1+commits/PR) 1.40 to 1.40 (+0.00, +0.01) | p. 18, Table X |
+| Pull requests per engineer, months without output included | Per engineer, zero-output months included, authored PRs rose 2.42x (merged 2.31x) | p. 17, Suppl. D-D |
+| AI review and auto-approval late in the window | "late in the window the company began routing PRs through AI review and auto-approval, which reduced human-review latency for many PRs. This bypass biases the measured effect toward zero". Also: "a review process rebuilt around AI review bots and auto-approval"; "the fast bypassed lanes pull the aggregate down even as the queue stays slow"; Figure 12 caption: "PRs increasingly bypass human review". No number, test or comparison is given for the latency reduction. | p. 9, §IV-C b; p. 10, §V-A a; p. 15, Suppl. C-D and Figure 12 |
+| Silent approvals by month | The text says silent approvals "stayed at ∼50%" and Suppl. C-B "roughly flat". The figure it cites does not show a flat series. Read off: 62%, 52%, 44%, 42% in January to April 2025 (mean about 50%), 54% in May, then 55% to 60% from June 2025 to March 2026, and 47% in April 2026 (printed). No test. | p. 14, Figure 10 |
 
 ## The statistical code linked by the authors
 

@@ -47,13 +47,13 @@ only version listed on 2026-12-12. The arXiv comments field says "Accepted at
 SEAA 2023. 8 pages, 5 figures"; the publisher's page was not opened, so the
 published version and its equivalence are not confirmed.
 
-**P-2023-04; primary empirical research; small expert-rating comparison.**
-Reviewed object: arXiv **v1**. Read on 2026-12-12: the abstract page and the v1
-PDF (8 pages), downloaded with `curl` and converted with `pdftotext -layout`;
-the whole text was read. The score table (Figure 3) is an image; its rows for
-questions 1 to 5 were rendered and read in correction round 1, and values taken
-from it are marked. The charts (Figures 4 and 5) were not read as images.
-The supplementary material (doi:10.5281/zenodo.8124936) was not opened.
+**P-2023-04; primary empirical research; small expert-rating comparison.** Reviewed
+object: arXiv **v1**. Read on 2026-12-12: the abstract page and the v1 PDF (8 pages),
+downloaded with `curl` and converted with `pdftotext -layout`; the whole text was read.
+The score table (Figure 3) is an image; its rows for questions 1 to 5 were rendered and
+read in correction round 1 and those for question 6 on 2026-12-31, and values taken from
+it are marked. Figure 5 was read as an image on 2026-12-31, Figure 4 was not. The
+supplementary material (doi:10.5281/zenodo.8124936) was not opened.
 
 ## Research question, design and population
 
@@ -80,14 +80,16 @@ requirements formulated by human RE experts.
 
 ## Directly observed findings
 
-- **Comparison (RQ3, favourable to ChatGPT).** §IV-C: ChatGPT's average exceeds
-  the expert average in most cells; the expert average is higher "in 4 out of
-  42 instances". The text names unambiguity for accuracy and robustness and
-  feasibility for transparency and explainability, for human oversight and for
-  other requirements. Figure 3 disagrees with the text on the fourth expert-higher cell: for human
-  oversight (Q5) feasibility it prints expert 5.68 against ChatGPT 5.80, and
-  for unbiased data (Q2) feasibility it prints expert 6.28 against ChatGPT
-  6.20. The count of four expert-higher cells holds either way.
+- **Comparison (RQ3, favourable to ChatGPT).** §IV-C: ChatGPT's average exceeds the
+  expert average in most cells; the expert average is higher "in 4 out of 42 instances".
+  The text names unambiguity for accuracy and robustness and feasibility for
+  transparency and explainability, for human oversight and for other requirements.
+  Figure 3 disagrees with the text on the fourth expert-higher cell: for human oversight
+  (Q5) feasibility it prints expert 5.68 against ChatGPT 5.80, and for unbiased data
+  (Q2) feasibility it prints expert 6.28 against ChatGPT 6.20. The panels of Figure 5
+  carry the data of other questions than their labels say, which explains the difference
+  (see *Further results of the original*). The count of four expert-higher cells holds
+  either way.
 - **Highest and lowest attributes (RQ1, RQ2).** Understandability is ChatGPT's
   highest-scoring attribute overall, followed by correctness, consistency and
   abstraction; unambiguity and feasibility are the lowest. Examples in the
@@ -107,12 +109,28 @@ requirements formulated by human RE experts.
   without human oversight could let a factually incorrect requirement pass as
   correct (§V).
 
+### Further results of the original (2026-12-31, #236)
+
+Before the rows of this source for REQ-1 are labelled again, a second session compared
+this brief with the original for results that it did not record (rule *What a brief
+leaves out*, `governance/hypothesis-evaluation.md`;
+[report](../../governance/reviews/issue-236-2026-12-31-look-report-10.md)). The table
+gives what it found. Values read off a figure are approximate. The table does not say
+what a result means for a hypothesis.
+
+| Result | What the original says | Where |
+| --- | --- | --- |
+| Panels of Figure 5 | Figure 5's panels do not carry the data their labels name. Against Figure 3, the panel labelled "Unbiased & Fair Data" plots Q5 (first cell 5.24 / 7.00), "Transparency & Explainability" plots Q6 (5.56 / 7.40), "Human Oversight" plots Q3 (4.96 / 7.00) and "Other TAI Requirements" plots Q2 (5.88 / 6.60). Q1 and Q4 are correct. §IV-C names its four expert-higher cells by these panel labels. By Figure 3 the four are: Q1 unambiguity 5.64 v 4.60, Q2 feasibility 6.28 v 6.20, Q3 feasibility 6.00 v 5.40, Q6 feasibility 5.20 v 4.20 (expert v ChatGPT) | pp. 4-6, Figures 3 and 5; §IV-C |
+| Question 6, all attributes | Q6 block in Figure 3 (expert / ChatGPT): abstraction 5.56/7.40, atomicity 5.08/5.40, consistency 6.12/6.40, correctness 6.24/6.40, unambiguity 4.80/6.60, understandability 6.20/7.40, feasibility 5.20/4.20. | p. 4, Figure 3 |
+| Spread of the ratings | Spread: the only dispersion reported is HR-STDEV, 1.34 to 2.96 across the 42 cells, drawn as whiskers on the expert bars. No spread for ChatGPT, no test. Example: Q1 unambiguity gap 1.04 against an expert SD of 2.14. | pp. 4 and 6, Figures 3 and 5 |
+| Time and effort | No time is measured. §V asserts: "This process can reduce time and effort compared to preparing requirements manually", and that LLM outputs "may have improved quality compared to manually crafted outputs, as observed here" | p. 7, §V |
+| Unambiguity and feasibility, cell by cell | Unambiguity: ChatGPT higher in 5 of 6 cells. Feasibility: ChatGPT higher in 3 of 6 only (Q1 6.80 v 6.64, Q4 6.60 v 6.36, Q5 5.80 v 5.68) and lower in 3 (Q2, Q3, Q6). The three gains are 0.12 to 0.24; two of the losses are 0.60 and 1.00. | p. 4, Figure 3 |
+
 ## Derived calculations
 
-42 − 4 = 38 cells in which ChatGPT's average is higher than the expert
-average. The 35 cells of questions 1 to 5 were read from Figure 3 (32 ChatGPT
-higher, 3 expert higher, no ties); the question 6 block rests on the text.
-No other calculation.
+42 − 4 = 38 cells in which ChatGPT's average is higher than the expert average. All 42
+cells were read from Figure 3 (38 ChatGPT higher, 4 expert higher, no ties). No other
+calculation.
 
 ## Source-author interpretation
 

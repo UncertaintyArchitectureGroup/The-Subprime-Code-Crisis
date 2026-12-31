@@ -478,6 +478,20 @@ comment condition.
   first reading the docstring or comment and then parsing the code; in 7 bottom-up; in 10 as
   needed, moving between the two (pp. 7–8). All stimuli had exact comments (§3.2, p. 4).
 
+### Further results of the original (2026-12-31, #236)
+
+Before the rows of this source for HUM-3 are labelled again, a second session compared
+this brief with the original for results that it did not record (rule *What a brief
+leaves out*, `governance/hypothesis-evaluation.md`;
+[report](../../governance/reviews/issue-236-2026-12-31-look-report-06.md)). The table
+gives what it found. Values read off a figure are approximate. The table does not say
+what a result means for a hypothesis.
+
+| Result | What the original says | Where |
+| --- | --- | --- |
+| How participants used the comments (18 of 29 cases) | With a comment shown: "Participants frequently used negative examples when they perceived a postcondition to be incorrect (18/29 cases), typically to confirm an initial judgment" (14/18). Easier postconditions "tended to afford clause comparison". The study has no condition without a comment. | p. 6 (top right) and p. 8, §6.4 |
+| Which postconditions were kept | Kept postconditions had to be "logically incorrect, rather than syntactically" for the incorrect one; cases where either was "logically trivial, prohibitively long, or referenced out-of-context functions" were filtered out. | p. 3, §3.1.2 |
+
 ## Derived calculations
 
 Recomputed by script on 2026-12-28 from the numbers in the paper.

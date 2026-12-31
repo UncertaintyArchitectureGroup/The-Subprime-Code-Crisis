@@ -160,7 +160,7 @@ all the competence, ownership or coordination they were expected to provide.
 | Warm-up adjustment | d = 0.725, p = .016 (§5.2.2) | Reported robustness to that adjustment, not an independent study |
 | Task time | No statistically significant mean difference; p = .391 (Figure 6) | Uncertain time effect; no equivalence or demonstrated absence of benefit |
 | Second-task completion | All 26 AI participants completed; four of 26 controls did not, within the cap (§5.2.2) | Favorable descriptive completion result: 26/26 versus 22/26; no reported inferential test for this contrast |
-| Encountered runtime errors | Median 1 (IQR 0–3) with AI versus 3 (2–5) without (Table 4, §6.2) | Fewer errors encountered during exercises, not measured escaped defects or deployed-code quality |
+| Errors encountered, syntax errors and Trio errors | Median 1 (IQR 0–3) with AI versus 3 (2–5) without (Table 4, §6.2) | Fewer errors encountered during exercises, not measured escaped defects or deployed-code quality |
 
 The paper's plotted intervals are not numerically tabulated with these results;
 this review does not invent their endpoints or reconstruct regressions. No
@@ -196,13 +196,37 @@ remain visible: assistance does not mechanically imply poor learning for every
 user. The observational copying comparison (§6.1) gives no demonstrated benefit
 from manually typing rather than pasting generated code.
 
-Four pilots changed platforms, tasks, compliance controls and quiz design
-(Table 2). Pilot D reported faster completion with AI (d = 1.11, p = .03) and
-lower quiz scores (d = 1.7, p = .003; Figure 5), before the main study added
-syntax hints. These are development-stage observations from the same research
-program, not independent replications to pool into a stronger verdict. Earlier
-pilots' noncompliance also explains design changes; it is not automatically a
+Four pilots changed platforms, tasks, compliance controls and quiz design (Table 2).
+Pilot D reported faster completion with AI (d = 1.11, p = .03) and lower quiz scores (d
+= 1.7, p = .003; the text cites Figure 5, which plots effects of about 1.0 and 1.3),
+before the main study added syntax hints. These are development-stage observations from
+the same research program, not independent replications to pool into a stronger verdict.
+Earlier pilots' noncompliance also explains design changes; it is not automatically a
 measured violation rate in the final study.
+
+### Further results of the original (2026-12-31, #236)
+
+Before the rows of this source for HUM-3 are labelled again, a second session compared
+this brief with the original for results that it did not record (rule *What a brief
+leaves out*, `governance/hypothesis-evaluation.md`;
+[report](../../governance/reviews/issue-236-2026-12-31-look-report-07.md)). The table
+gives what it found. Values read off a figure are approximate. The table does not say
+what a result means for a hypothesis.
+
+| Result | What the original says | Where |
+| --- | --- | --- |
+| Active time on the task | AI participants "spent much less active time on the task"; "Time spent coding shifted to time spent interacting with AI and understanding AI generations". Within each condition higher active time goes with a lower quiz score. Reading or checking time is not measured separately; no test. | p12; §6.3 and Fig 16, p18 |
+| Time spent composing queries | Participants spent "up to 11 minutes composing AI queries in total"; single queries up to about 6 minutes. | p12, p14, Fig 12 p15 |
+| How the assistant was used | Of 25 AI participants, 16 used the assistant to generate code, 4 asked only for generation, 21 asked explanation questions; queries: explanation 79, generation 51, debugging 9. | p14; Table 3, p16 |
+| Quiz score by subject | Quiz by subarea, figure estimates, AI vs No AI: debugging ~38% vs ~59%; conceptual ~47 vs ~63; code reading ~57 vs ~67; Task 1 items ~52 vs ~66; Task 2 items ~45 vs ~60. The text names debugging as the largest gap and code reading as the smallest. Exploratory, no tests. | Fig 8 and text, p11 |
+| Group means of quiz score and task time | Group means, figure estimates: quiz AI ~50% (CI ~42-59), No AI ~65% (~59-72); task time AI ~23.0 min (~20.7-25.5), No AI ~24.7 (~21.7-27.6). | Fig 6, p10 |
+| Quiz score and time by years of experience | Figure estimates, quiz AI vs No AI: 1-3 years ~49 vs ~55; 4-6 years ~49 vs ~70; 7+ years ~51 vs ~64. Time at 1-3 years ~22 vs ~33.5 min. The text says the control group scored higher at every level; no tests by level. | Fig 7, p10; text p11 |
+| Quiz score by pattern of use | Mean quiz score / minutes: generation-then-comprehension 86% / 24 (n=2); hybrid code-explanation 68% / 24 (n=3); conceptual inquiry 65% / 22 (n=7); AI delegation 39% / 19.5 (n=4); progressive reliance 35% / 22 (n=4); iterative AI debugging 24% / 31 (n=4). The abstract says three patterns "preserve learning outcomes". The groups were formed after the fact and are small. | Fig 11, p13; abstract |
+| Debugging queries, time and quiz score | Share of debugging queries goes with longer task time (r=0.43, p=.033) and lower quiz score (r=-0.41, p=.043); total queries r=0.35 (p=.088) and r=-0.22 (p=.293). | p14; Figs 18-19, p27 |
+| Self-reported learning, enjoyment and difficulty | Self-reported learning (7-point), figure estimates, AI ~4.1 vs No AI ~4.85; the text says the control group reported higher learning. Enjoyment ~5.3 vs ~5.8. Task difficulty (5-point) ~2.7 vs ~3.3; quiz difficulty ~3.7 vs ~3.8. | Figs 9-10, p12; p11 |
+| Self-reported reading of the introduction | AI participants wrote that they "didn't read the Trio library intro and code examples as closely" or wished they had paid more attention. | §6.4 and Table 6, p18 and p26 |
+| Errors met during the task | Table 4 counts all errors encountered; the text and Figures 14-15 say they include syntax errors as well as Trio errors. Per-task medians also differ (Task 1 and Task 2: 0 with AI, 2 without). | p12; Table 4, p17; Figs 14-15 |
+| Pilot D, text and figure | The text gives d = 1.11 and d = 1.7 and cites Figure 5, but the treatment-effect panel of Figure 5 plots about 1.0 and 1.3 (figure estimate). Text and figure disagree inside the source. Figure estimates of means: time ~22 vs ~30 min, quiz ~42 vs ~59. | p9, Fig 5 |
 
 ## Supplementary access and unresolved reporting issues
 

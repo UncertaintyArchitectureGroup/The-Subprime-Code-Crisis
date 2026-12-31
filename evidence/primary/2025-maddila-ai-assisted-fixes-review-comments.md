@@ -114,9 +114,10 @@ reviews".
   controlled trial because we want all engineers to experience the improvement".
   Both models are fine-tuned from Llama models on Meta's review data.
 - **Time outcomes (§4.2.2, page 7; Table 2, page 8).**
-  - TimeSpent: "The amount of time reviewers spend examining each diff. This is
-    time spent on the review page for a diff (AKA eyeball time)". How idle time
-    on the page is handled is not stated.
+  - TimeSpent: "The amount of time reviewers spend examining each diff. This is time
+    spent on the review page for a diff (AKA eyeball time)" (Table 2), and "the amount
+    of time that the reviewers spend actively looking at the review in Phabricator, i.e.
+    eyeball time" (§4.2.2). How idle time on the page is left out is not stated.
   - TimeInReview: time "when a diff is waiting for review or is being actively
     reviewed", without the author's rework time. It mixes waiting and work.
   - WallClock: from publishing the diff until it is accepted or abandoned.
@@ -167,10 +168,10 @@ reviews".
   more AI code suggestions are displayed"; this held (page 10) even when the
   suggestions "are only viewed without being accepted or rejected". No size,
   test, sample or time measure is given, and the number of suggestions was not assigned.
-- **Reviewers' reports (stated, no count or method).** Locator: §7.1, page 10.
-  Quote: "Qualitative feedback from engineers suggests the current experience
-  compels reviewers to read and vet any AI patches prior to accepting a diff,
-  thus increasing review times."
+- **Reviewers' reports (from "qualitative feedback groups"; no count).** Locator: §7.1,
+  page 10. Quote: "Qualitative feedback from engineers suggests the current experience
+  compels reviewers to read and vet any AI patches prior to accepting a diff, thus
+  increasing review times."
 
 ### Acceptance by authors (all four experiments)
 
@@ -216,6 +217,24 @@ reviews".
    1). Reviewers could still expand them (page 10).
 8. Successful patch generation is defined as compiling and passing checks (§1.1,
    page 1) and as a patch that could be generated and applied (§4.1, page 5).
+
+### Further results of the original (2026-12-31, #236)
+
+Before the rows of this source for HUM-3 are labelled again, a second session compared
+this brief with the original for results that it did not record (rule *What a brief
+leaves out*, `governance/hypothesis-evaluation.md`;
+[report](../../governance/reviews/issue-236-2026-12-31-look-report-05.md)). The table
+gives what it found. Values read off a figure are approximate. The table does not say
+what a result means for a hypothesis.
+
+| Result | What the original says | Where |
+| --- | --- | --- |
+| What followed the trial | "Given these regressions MetaMateCR was rolled back and a detailed investigation ... was conducted." | p. 9, 7.1 |
+| How the suggestion is shown to the reviewer | "Minor edits are visible in their entirety, while more significant changes are abbreviated and can be expanded into a modal dialog." | p. 9, 6.2 |
+| Whether review can be skipped | "At Meta, code review cannot be skipped and engineers still must review and comment on diffs". | p. 12, 9 |
+| Usual review times at the company | Cited from the authors' earlier work [9], not measured here: reviews often finish a few hours after publishing (median 2.5 hours), about 75% in under 24 hours. | p. 12, 9 |
+| Definition of TimeSpent | "TimeSpent is the amount of time that the reviewers spend actively looking at the review in Phabricator, i.e. eyeball time." Also "reviewers did not spend more time actively examining diffs". Table 2 has the looser "time spent on the review page". | p. 7, 4.2.2; p. 2, 1.4; p. 8, Table 2 |
+| Source of the reviewers' reports | "a detailed investigation of the data and qualitative feedback groups was conducted"; then "Qualitative feedback from engineers suggests ..." | pp. 9 and 10, 7.1 |
 
 ## Derived calculations (repository computations)
 
@@ -487,8 +506,9 @@ prefix). Differences and omissions:
    benchmark; for the trial data nothing is stated.
 9. *Affiliation.* "All with Meta" omits that one author is also listed with
    Concordia University.
-10. *Active time.* The record reads page time as "active checking time". It is
-    time on the review page, with idle time not addressed.
+10. *Active time.* The record reads page time as "active checking time". The paper
+    defines it both as time on the review page (Table 2) and as time "actively looking
+    at the review" (§4.2.2), and does not say how idle time is left out.
 
 The title, authors, version, date, Table 4 values, ActionableToApplied rates,
 Experiment 1 dates, the engineers' feedback quote and the missing sample sizes,

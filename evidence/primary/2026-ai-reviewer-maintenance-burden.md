@@ -173,21 +173,21 @@ efficiency for human pull requests (H3a) and lowers it for bot pull requests
   face a higher overall PR maintenance workload following treatment."); Table
   7 prints other values (below). The dependent variable is pull requests
   reviewed per maintainer by author type; the text calls it "submissions".
-- **Human-authored pull requests spike in the adoption month and later fall
-  below the comparison; bot-authored pull requests stay higher.** Locator: §5,
-  p. 15, Figure 5 (p. 16; the text calls it "Figures 4a and 4b"). Quotes:
-  human PRs "eventually falls below that of the control group", and
-  "bot-initiated PRs exhibit a steady and sustained increase over time." Read off the rendered Figure 5a (approximate; what the bars show is
-  not stated): leads from −12 to −2 lie between about −0.01 and +0.06, with
-  bars that mostly include zero; lead −1 is about +0.07 with a bar that appears
-  to exclude zero; month 0 is about +0.32, month 1 about +0.18, months 2 to 4
-  about +0.10 to +0.12, months 5 and 6 about +0.04 and +0.03, months 7 to 9
-  about −0.02, −0.05 and −0.10 with bars including zero, month 10 about −0.17
-  with a bar reaching about zero, and month 11 about −0.40 (bar about −0.64 to
-  −0.15). Figure 5b (bot): leads between about −0.02 and +0.03; months 0 to 11
-  between about +0.03 and +0.11, several bars including zero. Because first
-  adoption is March 2025 and the panel ends February 2026, months 10 and 11
-  can come only from the earliest cohorts.
+- **Human-authored pull requests spike in the adoption month and later fall below the
+  comparison; bot-authored pull requests stay higher.** Locator: §5, p. 15, Figure 5 (p.
+  16; the text calls it "Figures 4a and 4b"). Quotes: human PRs "eventually falls below
+  that of the control group", and "bot-initiated PRs exhibit a steady and sustained
+  increase over time." Read off the rendered Figure 5a (approximate; what the bars show
+  is not stated): leads from −12 to −2 lie between about −0.01 and +0.06, with bars that
+  mostly include zero; lead −1 is about +0.07 with a bar that appears to exclude zero;
+  month 0 is about +0.32, month 1 about +0.18, months 2 to 4 about +0.10 to +0.12,
+  months 5 and 6 about +0.04 and +0.03, months 7 to 9 about −0.02, −0.05 and −0.10 with
+  bars including zero, month 10 about −0.17 with a bar reaching about zero, and month 11
+  about −0.40 (bar about −0.64 to −0.15). Figure 5b (bot): leads between about −0.02 and
+  +0.03; months 0 to 11 between about +0.03 and +0.11; the bars of months 4, 5 and 7
+  include zero, the other nine do not. In Figure 5a the bars of months 0 to 4 exclude
+  zero. Because first adoption is March 2025 and the panel ends February 2026, months 10
+  and 11 can come only from the earliest cohorts.
 - **Human pull requests get smaller; bot pull requests get larger in
   additions.** Locator: §5, pp. 15–16, Table 4. Quote: "Table 4 shows that
   human-initiated PRs decrease in size." Text: "code additions −14.1%, modified
@@ -197,21 +197,20 @@ efficiency for human pull requests (H3a) and lowers it for bot pull requests
   bot commits 0.020 (0.021), not significant. The text says of bots "All three
   measures have positive coefficients, with average code additions increasing
   significantly by 3.8%."
-- **Copilot-reviewed human pull requests merge sooner; Copilot-reviewed bot
-  pull requests later (elapsed time, not effort).** Locator: §5, p. 17,
-  Table 5. Table 5 (643,272 pull requests, 500,419 merges, concordance 0.541;
-  baseline: pull requests not reviewed by Copilot): Copilot Reviewed × Human
-  PR 0.041 (0.011), hazard ratio 1.042, p < .01; Copilot Reviewed × Bot PR
-  −0.242 (0.078), hazard ratio 0.785, p < .05. Quote: "corresponding to an
-  approximately 4.2% increase in the instantaneous probability of merge".
-  Quote: "implying a 21.5% reduction in the likelihood of merge". The Figure 6
-  Kaplan–Meier curves (p. 17; restricted to the treated period) overlap in the
-  first part of the axis and separate later; read off the figure
-  (approximate), the share not yet merged at the right end is about 0.14 for
-  Copilot-reviewed human, 0.24 for not Copilot-reviewed and 0.30 for
-  Copilot-reviewed bot pull requests. The note says the axis is log10(hours +
-  1), but the axis runs to about 9, which would exceed the panel's length on a
-  log10 scale; the scale cannot be confirmed from the figure. No test of
+- **Copilot-reviewed human pull requests merge sooner; Copilot-reviewed bot pull
+  requests later (elapsed time, not effort).** Locator: §5, p. 17, Table 5. Table 5
+  (643,272 pull requests, 500,419 merges, concordance 0.541; baseline: pull requests not
+  reviewed by Copilot): Copilot Reviewed × Human PR 0.041 (0.011), hazard ratio 1.042, p
+  < .01; Copilot Reviewed × Bot PR −0.242 (0.078), hazard ratio 0.785, p < .05. Quote:
+  "corresponding to an approximately 4.2% increase in the instantaneous probability of
+  merge". Quote: "implying a 21.5% reduction in the likelihood of merge". The Figure 6
+  Kaplan–Meier curves (p. 17; restricted to the treated period) lie close together in
+  the first part of the axis, where the curve of Copilot-reviewed bot pull requests is
+  above the other two, and separate later; read off the figure (approximate), the share
+  not yet merged at the right end is about 0.14 for Copilot-reviewed human, 0.24 for not
+  Copilot-reviewed and 0.30 for Copilot-reviewed bot pull requests. The note says the
+  axis is log10(hours + 1), but the axis runs to about 9, which would exceed the panel's
+  length on a log10 scale; the scale cannot be confirmed from the figure. No test of
   proportional hazards is reported.
 - **The merge-speed advantage of Copilot review shrinks as pull requests get
   larger; larger pull requests merge more slowly.** Locator: §6.1, pp. 18–19,
@@ -224,12 +223,33 @@ efficiency for human pull requests (H3a) and lowers it for bot pull requests
   approximately 2.0%". The authors call this "a mechanism-relevant moderation
   test" and not mediation. The table lists "Project FE" where the text
   describes repository-stratified hazards.
-- **The continuous-treatment check prints larger coefficients with
-  inconsistent marks.** Locator: §7.1, p. 20, Table 7 (31,092 observations).
-  Human-Authored PRs 0.216 (0.234), marked p < 0.01; Bot-Authored PRs 0.233
-  (0.102), marked p < 0.01. Quote: "the results remain consistent under the on
-  and off switching identification". The first standard error is larger than
-  its coefficient (see Derived calculations).
+- **The continuous-treatment check prints larger coefficients with inconsistent marks.**
+  Locator: §7.1, p. 20, Table 7 (31,092 observations, half of the 62,184 of the main
+  panel, which the paper does not explain). Human-Authored PRs 0.216 (0.234), marked p <
+  0.01; Bot-Authored PRs 0.233 (0.102), marked p < 0.01. Quote: "the results remain
+  consistent under the on and off switching identification". The first standard error is
+  larger than its coefficient (see Derived calculations).
+
+### Further results of the original (2026-12-31, #236)
+
+Before the rows of this source for HUM-3 are labelled again, a second session compared
+this brief with the original for results that it did not record (rule *What a brief
+leaves out*, `governance/hypothesis-evaluation.md`;
+[report](../../governance/reviews/issue-236-2026-12-31-look-report-03.md)). The table
+gives what it found. Values read off a figure are approximate. The table does not say
+what a result means for a hypothesis.
+
+| Result | What the original says | Where |
+| --- | --- | --- |
+| What Copilot Reviewer posts on a pull request | The screenshots show Copilot posting a "Pull Request Overview" (prose summary with bullets), a "Reviewed Changes" table of File and Description, "Copilot reviewed 3 out of 3 changed files and generated 1 comment", "Files not reviewed (1)" and "Comments suppressed due to low confidence (1)". The second screenshot is an open PR with "At least 1 approving review is required" | p. 10, Figure 2a and 2b |
+| Share of pull requests that Copilot Reviewer covers | "Not every PR in the tratement repo is reviewed by Copilot Reviewer." The section names "limited usage, where only a small portion of PRs are review by Copilot Reviewer" and "on-and-off switching". No share or count is printed. | §7.1, p. 19 |
+| Pull requests over time, switching estimator | Under the switching estimator, "there is an respond spike by human-initiated PRs in the first month but dissipates quickly, falling below that of the control group; bot-initiated PRs exhibit a steady and sustained increase over time". No figure or coefficient is shown, and Table 7 prints only positive averages (0.216, 0.233) | §7.1, pp. 19 to 20 |
+| A maintainer's comment on a pull request that grew | An illustration, not a measurement: a maintainer's comment "after a very long PR review back and forth between a human author and Copilot Reviewer that led to an expansion of the PR's scope", asking for smaller PRs because it "currently does multiple unrelated things" | §8.2, p. 21, footnote 10 |
+| Who asks for the Copilot review | Treatment is assigned once "Copilot Reviewer" appears "in a maintainer's PR review process"; who requested it is not used. Figure 2b is labelled "A contributor requested an instant Copilot review"; in both screenshots of Figure 2 the person who asks is not the author of the pull request, and in Figure 2b that person also approves the change. The tool gives feedback "prior to or alongside human review". §8.2 describes a human author going back and forth with it. | §4.2, p. 11; Figure 2b and p. 10; p. 21 |
+| Consistency of Table 1 | Table 1: Additions [Bot] mean 2.182 (log), max 14.781; Bot PR Count mean 0.084 (log(1+x)). If months with no bot PR are zero, at most 0.084 / ln 2 = 12% of months are non-zero, so the additions mean cannot exceed about 1.79. Additions [Human] mean 4.478 with SD 0.375 and min 0 also does not fit a count series with SD above its mean. These are repository computations. | p. 13, Table 1 |
+| Pull requests by month since adoption: which intervals exclude zero | Human series: the bars for months 0 to 4 exclude zero (about +0.32, +0.18, +0.10, +0.11, +0.11); months 5 to 9 include zero. Bot series: the bars for months 0 to 3, 6 and 8 to 11 exclude zero; only 4, 5 and 7 include it. | p. 16, Figure 5 |
+| Time to merge, curves of Figure 6 | The Copilot-reviewed bot curve lies above the other two (slower merging) from near the start, by roughly 0.05 to 0.08 between about 1 and 2.5 log-hours; its wide band only touches the other curve there. | p. 17, Figure 6 |
+| Number of observations in Table 7 | Table 7 has 31,092 observations, exactly half of 62,184. The paper does not explain this. | p. 20, Table 7 |
 
 ## Derived calculations
 
@@ -258,13 +278,13 @@ values).
   (about p = 0.002), marked only p < .05; Table 6 interaction 0.030 / 0.005 =
   6.0 (p far below 0.001), where the text gives p = 0.005. The marks and the
   standard errors cannot all be right as printed.
-- Content per maintainer is not computed in the paper. Adding the log
-  coefficients for human pull requests reviewed (0.079) and human additions
-  per pull request (−0.152) gives −0.073, which would point to slightly fewer
-  human-added lines per maintainer-month; this is indicative only, because
-  both outcomes are log(1 + x) of different quantities (a count, and an
-  average with zero recorded for months without such pull requests), estimated
-  separately, with no joint uncertainty. For bot pull requests the same sum is
+- Content per maintainer is not computed in the paper. Adding the log coefficients for
+  human pull requests reviewed (0.079) and human additions per pull request (−0.152)
+  gives −0.073, which would point to slightly fewer human-added lines per
+  maintainer-month; this is indicative only, because both outcomes are log(1 + x) of
+  different quantities (a count, and an average; the paper adds one before the logarithm
+  "to address zeros" and does not say how months without such pull requests enter),
+  estimated separately, with no joint uncertainty. For bot pull requests the same sum is
   0.053 + 0.037 = 0.090, with the same caveats.
 
 ## Source-author interpretation

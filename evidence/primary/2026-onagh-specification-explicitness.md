@@ -51,12 +51,11 @@ conflicting signals: the replication repository cited as reference [122] has
 "ICSE2027" in its address, §XII says the data "will be archived on Zenodo upon
 acceptance", and v1 is dated after ICSE 2026 took place.
 
-**P-2026-19; primary empirical research; controlled between-subjects
-experiment.** Reviewed object: arXiv **v1**. Read on 2026-12-12: the abstract
-page and the v1 PDF (15 pages), downloaded with `curl` and converted with
-`pdftotext` in both modes; the text to the end of the conclusion was read.
-Figures 6 to 8 were read only through the text; the replication package was
-not opened.
+**P-2026-19; primary empirical research; controlled between-subjects experiment.**
+Reviewed object: arXiv **v1**. Read on 2026-12-12: the abstract page and the v1 PDF (15
+pages), downloaded with `curl` and converted with `pdftotext` in both modes; the text to
+the end of the conclusion was read. Figures 4 and 6 to 8 were read as images on
+2026-12-31; the replication package was not opened.
 
 ## Research question, design and population
 
@@ -68,12 +67,14 @@ participants predict the correctness of the generated code.
 - **Participants (§III-C).** 72 of 76 respondents from a convenience sample of
   300 people who had taken requirements engineering coursework in the last five
   years; unpaid. The paper calls them developers.
-- **Design.** Stratified random assignment by self-reported Python skill and
-  LLM familiarity to three conditions crossed with two tasks, 12 per cell. G1:
-  no written specification. G2: a structured template (goal, inputs, outputs,
-  acceptance criteria, constraints, assumptions). G3: a longer template that
-  also asks for functional requirements, invariants, negative requirements,
-  edge cases and tie-breaking rules.
+- **Design.** Stratified random assignment by self-reported Python skill and LLM
+  familiarity to three conditions crossed with two tasks, 12 per cell. G1: no written
+  specification. G2: a structured template (goal, inputs, outputs, acceptance criteria,
+  constraints, assumptions). G3: a longer template with goal, inputs, outputs,
+  functional requirements, constraints, invariants, negative requirements, edge cases
+  and tie-breaking rules; as printed (Figure 4) it has no field for acceptance criteria
+  or for assumptions, although the text (§III-B) numbers its items as if added to those
+  of G2.
 - **Tasks.** Two Python functions, "solvable within one hour but contained
   latent requirement ambiguities that had to be specified to avoid failures".
   Participants used the free version of ChatGPT-4o and wrote at least five
@@ -112,6 +113,29 @@ participants predict the correctness of the generated code.
   specification into prompts failed fewer tests (14.06 against 19.46), not
   significantly (IRR 0.76 [0.32, 1.83]).
 - **Not reported.** Time spent, including time to write the specifications.
+
+### Further results of the original (2026-12-31, #236)
+
+Before the rows of this source for REQ-1 are labelled again, a second session compared
+this brief with the original for results that it did not record (rule *What a brief
+leaves out*, `governance/hypothesis-evaluation.md`;
+[report](../../governance/reviews/issue-236-2026-12-31-look-report-09.md)). The table
+gives what it found. Values read off a figure are approximate. The table does not say
+what a result means for a hypothesis.
+
+| Result | What the original says | Where |
+| --- | --- | --- |
+| Calibration table, column "Act." | "Act." (mean categories on a five-point scale) Phase I: G1 2.13, G2 2.55, G3 3.71. Phase II: G1 2.33, G2 3.96, G3 4.13. No test is reported. | Table IV, p. 8 |
+| Participants' own tests | Before submitting, participants "confirmed that their code passed their own tests". No result on those tests is reported, while hidden tests failed. | Section III-D, pp. 3-4 |
+| Spread of the failures | G3 median about 11 failures, box about 3-16, whiskers 0 to 33 (33 = every test). G1 and G2 medians about 21 and 19, narrow ranges. Constraint-omission proportions overlap heavily (medians about 0.80, 0.67, 0.64) | Fig. 6a, 6c, p. 6 |
+| Failure types and diversity | Edge-case failures 48.15 / 47.92 / 31.02; constraint omission in G3 51.36; invariant violation in G2 85.42. Diversity F(2,69)=10.46, p<0.001; G3 below G1 and G2 (p<0.001); G1 vs G2 p=0.978. | Table I and Section VII-A, p. 6 |
+| Failures by element of the specification | Risk differences by element and failure class. Acceptance criteria: -0.32 (invariants), -0.32 (unsupported assumptions), -0.08 (edge cases). Invariants and negative requirements: 0.35. Exception handling: -0.06 (edge cases) | Fig. 7, p. 7 |
+| Reuse of the specification in prompts | G3 prompts referenced 60.0% of specified elements, G2 45.0%. Higher reuse: failure diversity 3.51 vs 3.85; calibration gap 7.77 points lower, 95% CI [-14.65, -0.89], p=0.027; "did not explain" the regression pattern. | Section VIII-C, Fig. 8, p. 9 |
+| Prompts and words written | 341 prompts in Phase I, 377 in Phase II; words per participant 598.6 to 937.1; debugging prompts 0.94 to 0.45, code-generation 1.51 to 2.01; "G3 participants used fewer debugging prompts than the other conditions" | Section VIII-B, pp. 8-9 |
+| Predicted correctness, mixed model | Mixed model: G2 vs G1 Phase I -13.20 [-28.73, 2.34], p=0.154; G2 x Phase II -24.75 [-41.54, -7.96], p=0.015; G3 x Phase II 0.01 [-16.69, 16.72]; Phase II vs I (G1) 3.30. | Table IV, p. 8 |
+| Who wrote the specifications and what the model was used for | The paper does not say that the specifications were drafted with AI: G2/G3 participants were "required to complete" a template; ChatGPT-4o is named "for reasoning, coding, debugging, and test generation". "participants were not allowed to introduce new behavior without first updating the specification". "Ask questions / clarify" is a listed LLM activity. | Sections III-B, III-D; Fig. 1; pp. 2-4 |
+| Regressions after the change | Regression rate G1 0.58%, G2 2.38%, G3 0.70%. G2 vs G1 OR 1.00 [0.11, 8.99]. With covariates, OR 0.96 (G2) and 2.38 (G3) | Table III and Section VIII, p. 8 |
+| Fields of the G3 template | The G3 template has Goal, Inputs, Outputs, Functional Reqs, Constraints, Invariants, Negative Reqs, Edge Cases, Tie-Breaking Rules. It has no Acceptance Criteria and no Assumptions field (assumptions appear only inside "Inputs"). The text numbers G3's items (v)-(viii), as if added to G2's (i)-(iv), so the source is not consistent. | Fig. 4 and Section III-B, pp. 3-4 |
 
 ## Derived calculations
 

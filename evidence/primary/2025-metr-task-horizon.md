@@ -451,6 +451,22 @@ Sections5–6 describe improved tool use/recovery and lower performance on messi
 
 **Contrary evidence for an inevitable verification burden:** Section6.4/Appendix B2 (pp16/29–31) tests five internal repository issues, split into six tasks. Maintainers and contractors differ sharply in implementation speed and context; scores also differ. Appendix B2’s “Time to score” prose (p31, following Table6) reports mean manual scoring times of **3.5 minutes for maintainers and 8 minutes for contractors**; all issues took less time to score than to complete. This small manual evaluation is a real counterexample to equating verification time with task duration. It is not a representative estimate of production security, maintenance, comprehensive review or net benefit of long autonomous work.
 
+### Further results of the original (2026-12-31, #236)
+
+Before the rows of this source for HUM-3 are labelled again, a second session compared
+this brief with the original for results that it did not record (rule *What a brief
+leaves out*, `governance/hypothesis-evaluation.md`;
+[report](../../governance/reviews/issue-236-2026-12-31-look-report-08.md)). The table
+gives what it found. Values read off a figure are approximate. The table does not say
+what a result means for a hypothesis.
+
+| Result | What the original says | Where |
+| --- | --- | --- |
+| Minutes to score and minutes to write, per issue | Maintainer minutes for issues 1, 8, 9-1, 9-2, 10, 11: 5, 20, 235, 5, 20, 5. Baseliner minutes: 81 (score 1), 113 (score .25), none, 69 (score 1, "run on a slight variant"), none, 93 (score .75). Slowdown 16x, ~5.5x, 14x, 18.6x. | pp. 21-22, Tables 3 and 5 |
+| What the scoring times are | Times are those "to score model solutions"; "Different issues had different average times to score, with easier issues generally being much quicker to score"; the scoring ratio was "less dramatic than time to complete" | p. 23, C.2 "Time to score" |
+| Agreement between scorers | "repo maintainers scored results much more consistently than contractors. Contractor correlations were between 50-60%. Repo maintainer correlations were between 88-91%" (no sample size or definition given) | p. 23, C.2 "Manual scoring methods and results" |
+| Scores of the models, per issue | Scale 0 / 0.25 / 0.75 / 1.0 ("could be merged as is"). Mean scores GPT-4o / Claude 3.5 Sonnet (New) / o1 (trials): issue 1 .35(5)/.45(5)/.875(6); 8: 0/0/0; 9-1: 0/0/0; 9-2: 0(5)/1.0(5)/.85(5); 10: 0/0/0; 11: .02(12)/0(11)/0(8) | pp. 21-22, Table 4 |
+
 ## External validity and forecasts
 
 Sections6–8/Appendices B–D discuss task selection, success-only baselines, elicitation, weighting and extrapolation sensitivity. The suite is largely automatically scored, static, comparatively tolerant of mistakes and limited in interaction/coordination. Longer realistic tasks and very high reliability require additional measurement. Context differences in the internal PR experiment caution against treating low-context contractor hours as employee labor replaced.

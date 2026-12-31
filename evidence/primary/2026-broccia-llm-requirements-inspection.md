@@ -119,6 +119,28 @@ figures; it prints no posterior intervals as numbers.
 - **Other covariates.** No other covariate shows an effect; the authors draw no
   conclusion from the self-reported proficiency variables (§6).
 
+### Further results of the original (2026-12-31, #236)
+
+Before the rows of this source for HUM-3 and REQ-1 are labelled again, a second session
+compared this brief with the original for results that it did not record (rule *What a
+brief leaves out*, `governance/hypothesis-evaluation.md`;
+[report](../../governance/reviews/issue-236-2026-12-31-look-report-09.md)). The table
+gives what it found. Values read off a figure are approximate. The table does not say
+what a result means for a hypothesis.
+
+| Result | What the original says | Where |
+| --- | --- | --- |
+| Duration of the inspection | Without ChatGPT about 63 minutes (95% interval about 36-112); with it about 65 (about 38-116) | Fig. 3a, p. 12 |
+| Detection of smells | F1 about 0.30 (about 0.13-0.52) without, about 0.22 (about 0.10-0.42) with. | Fig. 3b, p. 12 |
+| Classification of severity | F1 about 0.57 (0.40-0.72) without, about 0.555 (0.40-0.71) with. | Fig. 5a, p. 14 |
+| Detection by group and period | Group 1: period 1 about 0.22, period 2 about 0.345. Group 2: about 0.20 and about 0.26. All four intervals are wide and overlap. | Fig. 4a, p. 13 |
+| What Figures 4a and 5b plot | The Group 1, period 1 point in Fig. 4a (about 0.22) equals the "gpt" point in Fig. 3b, although Group 1 worked without ChatGPT in period 1. The "Period 1" point in Fig. 5b (about 0.555) equals the "gpt" point in Fig. 5a. Both figures therefore appear to be model predictions with LLM support held at "gpt", not the observed group-by-period cells. This is a repository inference from matching values; the paper says only that effects hold "all others constant at representative levels" | Figs. 3b, 4a, 5a, 5b; p. 12 |
+| Use of ChatGPT, self-reported | `gpt.use`: "Self-reported number of requirements for which the LLM was used during the inspection task (when available)", scale {0, 1-10, 11-20, 21-35, 36-40}. No distribution is reported. | Table 2, p. 8 |
+| Training before the sessions | The training lesson before the sessions covered "basic principles of prompt engineering" | Section 3.5.1, p. 9 |
+| Proficiency in the duration model | The duration model has the term "beta llm x prof.llm", an interaction of LLM support with self-rated LLM proficiency. | Section 3.6.3, p. 11 |
+| Preferences and unreported results | Post-test questionnaires gathered "qualitative comments ... participants' preferences between the two variants"; no result is reported. "Due to the page limitation, this section reports only meaningful results" | pp. 8, 12 |
+| Ambiguity among the smells | "ambiguities" is one of nine smell types. The score is macro-averaged over types, and no per-type result is given. | Table 1, p. 6; p. 9 |
+
 ## Derived calculations
 
 None beyond reading the text. Two points on the paper's own numbers: the
@@ -190,9 +212,9 @@ errors or rework) is observed.
 - Measurement validity: Minor concern. Ground truth by author consensus without
   an agreement statistic; self-recorded times; seeded smell types, at most one
   per requirement (§6).
-- Precision and reported uncertainty: Major concern. n = 34; intervals for the
-  main effect overlap and are shown only in figures; no interval is printed for
-  the carryover contrast (§4).
+- Precision and reported uncertainty: Major concern. n = 34; intervals for the main
+  effect overlap and are shown only in figures (see *Further results of the original*);
+  no interval is printed for the carryover contrast (§4).
 - Conflict of interest: Minor concern. Funding and competing interests are not
   stated: no funding or competing-interest statement appears in the
   manuscript (front matter and end matter of the v1 PDF); the authors

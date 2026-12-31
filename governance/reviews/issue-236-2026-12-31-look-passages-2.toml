@@ -1,0 +1,128 @@
+version = 1
+
+[[file]]
+path = "evidence/primary/2026-linux-foundation-oss-genai-survey.md"
+remove_sections = ["Hypothesis cards this source bears on (AC-2)"]
+
+[[file.remove]]
+text = '''
+State on 2026-12-26, after the re-labelling under #236 and the addition
+of an occurrence part: premise `Not informative` (`no-exposure`) / `Weak`;
+mechanism `Not informative` (`no-exposure`) / `Weak`; occurrence part (pull
+requests per available reviewer; one firm) `Not informative` (`no-exposure`) /
+`Weak`.
+'''
+
+[[file.remove]]
+text = '''REV-1 (review-process component) `Supports` / `Weak` (`linux-foundation-survey`); REV-1 (mechanism and consequences) `Cannot distinguish` / `Weak` (`linux-foundation-survey`); REV-2 `Cannot distinguish` / `Weak` (`linux-foundation-survey`)'''
+occurrences = 2
+
+[[file.remove]]
+text = '''
+Both the favourable
+and adverse reports can be true for different respondents and tasks.
+'''
+
+[[file.remove]]
+text = '''(mixed; adverse on larger projects)'''
+
+[[file.remove]]
+text = '''(favourable,'''
+
+[[file.remove]]
+text = '''(adverse)'''
+
+[[file.remove]]
+text = '''(mixed)'''
+
+[[file.keep]]
+text = '''low- and moderate-complexity tasks'''
+reason = '''the report's class of task complexity'''
+
+[[file.keep]]
+text = '''moderate [83% save time]'''
+reason = '''the report's class of task complexity'''
+
+[[file]]
+path = "governance/reviews/issue-177-2026-12-17-hum3-preregistration.md"
+
+[[file.remove]]
+text = '''The card's own text names several of them as adjacent observations and records that reading P-2026-04 as "wait longer" and P-2026-12 as "hand checking to automation" was done after the results were known.'''
+
+[[file.remove]]
+text = '''Read as a place, the word alone would keep both studies out of this neighbour.'''
+
+[[file.keep]]
+text = '''a row with no other result that has a direction is then `Not informative` (`mixed-results`), and the card names both results.'''
+reason = '''a reading rule of the record for any row of the part'''
+
+[[file.keep]]
+text = '''The rules of *Consistent and Not informative* apply as everywhere.'''
+reason = '''the heading of the rules'''
+
+[[file.keep]]
+text = '''Where the original does not describe what the receiver was given, the row is `Not informative` (`no-exposure`) in both parts, whatever its result, and the card lists it with its result.'''
+reason = '''a reading rule of the record for any row of the two parts'''
+
+[[file.keep]]
+text = '''A labeller who finds that a row tests another remedy gives `Not informative` (`no-exposure`), because that code comes first in the order, and names the remedy the source tests; the row is then labelled in that part. A row that reads `Weakens` or `Contradicts` leaves its matrix only in the change that labels it in the other part.'''
+reason = '''a procedure of the record for any row of the six parts'''
+
+[[file.keep]]
+text = '''Version 3 of the rules (*Consistent and Not informative*) reads some results'''
+reason = '''the heading of the rules'''
+
+[[file.keep]]
+text = '''The rules (*Consistent and Not informative*, *An exposure'''
+reason = '''the heading of the rules'''
+
+[[file]]
+path = "governance/reviews/issue-236-2026-12-26-hum3-occurrence-preregistration.md"
+field_sections = ["Sibling measures", "Measurement rivals"]
+
+[[file.remove]]
+text = '''Labeller A's row names it among the measures with no count of reviewers, and rater A pointed to its absence from the list.'''
+
+[[file.remove]]
+text = '''Labeller B's report mentions neither figure, so only one labeller is known to have weighed them.'''
+
+[[file.remove]]
+text = '''Labeller A listed the pair as hard for this reason and kept `Not informative` (`no-measure`).'''
+
+[[file.remove]]
+text = '''None, by what the briefs of the thirteen sources record on this date.'''
+
+[[file.remove]]
+text = '''Labeller A pointed to this. No label rests on the item.'''
+
+[[file.keep]]
+text = '''the tie-break of *Consistent and Not informative* applies until the independent reviewer or the maintainer resolves it. That rule gives no order for `Supports` against the two values that count for nothing; this record takes `Consistent` and `Not informative` as more cautious than `Supports`.'''
+reason = '''the heading of the rules, and the record's procedure where two labellers differ'''
+
+[[file.keep]]
+text = '''the reading of `no-exposure` and the definition of the indicator of AI use were all written with the results in view'''
+reason = '''the reading of a code that the record's fields give, for any row'''
+
+[[file.keep]]
+text = '''*Consistent and Not informative* also lets a record name a threshold for an agreement rate'''
+reason = '''the heading of the rules'''
+
+[[file.keep]]
+text = '''now says what `no-exposure` and `outside-population` mean in an occurrence matrix; the reading of `no-exposure` in the field *Exposure or intervention* was this record's own and gives way to the rule.'''
+reason = '''what two codes mean under the rules, for any row'''
+
+[[file.keep]]
+text = '''So for `denominator-undefined`, `definition-change` and `sample-change` the source's counting rule and the counts in both periods are asked for in addition to what rule 5 names, and for `selective-reporting` the other measures and baselines reported in full.'''
+reason = '''what the record asks for before a rival is removed, for any row'''
+
+[[file.keep]]
+text = '''It is a coverage share and belongs with item 4, which lists what is not a neighbour.'''
+reason = '''an ordinary use of the word, about a measure'''
+
+[[file.keep]]
+text = '''The order that *Rows, labelling and rating* supplied for `Supports` is now in the rule text.'''
+reason = '''the record's procedure where two labellers differ'''
+
+[[file.keep]]
+text = '''where the row is not `Not informative`, the card states beside the verdict each limit on it that the brief records'''
+reason = '''a duty of the card under rule 6, for any row'''

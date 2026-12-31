@@ -134,7 +134,7 @@ Full [PDF v3](https://arxiv.org/pdf/2510.10165v3), including Appendix Tables 11�
 | Exposure/comparator | Copilot's 2021 technical-preview language support: Python, JavaScript, Ruby, TypeScript and Go versus non-endorsed languages. Individual Copilot use is unobserved | §3.1, pp10–11 |
 | Period/unit | July 2020–July 2022, described as 12 months before/after introduction; repository-month and contributor-month outcomes | §§3.1–3.3, pp11–12 |
 | Identification | Difference-in-differences, unit/month effects, unit-clustered standard errors; relies on comparable counterfactual trends and no confounding language-specific shock | §3.4, pp15–16 |
-| Outcomes | Counts transformed as log(1+count). Rework: follow-up commits after initial PR submission. Reviews: formal PR reviews, not time. Core: top 25% of pre-treatment commit activity; peripheral: other 75%, not job grades | Table 2/§3.3, pp12–14 |
+| Outcomes | Counts transformed as log(1+count). Rework: follow-up commits after initial PR submission. Reviews: number of PRs for which the contributor gives a formal review (§3.3.2), not time. Core: top 25% of pre-treatment commit activity; peripheral: other 75%, not job grades | Table 2/§3.3, pp12–14 |
 | Project activity | Reported +17.7% lines added (β=.163, SE=.060), +4.1% commits (.040, .022), +4.3% PRs (.042, .015). Commits meet only p<.10; other two p<.01 | Table 5, p16 |
 | Project rework | +2.4% follow-up-commit activity (.024, .010, p<.05), with PR count controlled; not a per-PR defect rate | Table 5, p16 |
 
@@ -147,9 +147,32 @@ Use the appendix subgroup regressions for subgroup effects; Table 6's core-by-tr
 | Commits, bottom activity quartile | .3614; .0447; <.001 | +43.5%; +31.5 to +56.7% | Table 13, p29 |
 | Commits, top/core quartile | −.2149; .0551; <.001 | −19.3%; −27.6 to −10.1% | Table 13, p29 |
 | PRs, bottom quartile | .1630; .0317; <.001 | +17.7%; +10.6 to +25.3% | Table 14, p29 |
-| Reviews, top/core quartile | .0628; .0366; .086 | +6.5%; −0.9 to +14.4%, includes zero | Table 11, p29 |
+| Reviews, top/core quartile | .0628; .0366; .086 | +6.5%; −0.9 to +14.4%, includes zero; with PR count controlled | Table 11, p29 |
 
 Table 13's middle quartiles differ (+.1115 and −.0381 coefficients); bottom-quartile +43.5% cannot describe all peripheral contributors. Top-quartile PR change is inconclusive (Table 14, p=.147). Reviewed-repository count rises for the top quartile (Table 12, β=.0530, p=.006); that also measures activity, not review hours.
+
+### Further results of the original (2026-12-31, #236)
+
+Before the rows of this source for HUM-3 are labelled again, a second session compared
+this brief with the original for results that it did not record (rule *What a brief
+leaves out*, `governance/hypothesis-evaluation.md`;
+[report](../../governance/reviews/issue-236-2026-12-31-look-report-08.md)). The table
+gives what it found. Values read off a figure are approximate. The table does not say
+what a result means for a hypothesis.
+
+| Result | What the original says | Where |
+| --- | --- | --- |
+| Reviews, commits and pull requests per year | "Microsoft core contributors in our dataset conduct on average, 976 commits, 160 PRs, and 166 PR reviews annually before its introduction"; "expected to review approximately 10 more PRs annually"; "a reduction of 164 commits and 9 PR contributions per year per core contributor" | p. 23, §7.1 |
+| Interaction model for reviews and pull requests | Interaction model, PR Review: Copilot .04 (SE .023, no star), Core x Copilot .06* (.035, p<.1). PR Reviewed Repos: .008 (.012), .045 (.018). PRs: Copilot .091* (.03), Core x Copilot -.027 (.042) | p. 18, Table 6 |
+| Reviews, the three lower quartiles | PR reviews: 0-25% .0099 (SE .0243, p=.685); 25-50% .0117 (.0300, p=.697); 50-75% -.0073 (.0352, p=.835) | p. 29, Table 11 |
+| Repositories reviewed, the three lower quartiles | Reviewed repositories, lower three quartiles: .0061 (p=.670), .0078 (p=.630), .0125 (p=.486) | p. 29, Table 12 |
+| Pull requests, the two middle quartiles | PRs, middle quartiles: .0756 (SE .0399, p=.059), .0373 (.0465, p=.423) | p. 29, Table 14 |
+| Matched sample of projects | CEM-matched project sample (2,510 repositories, N=60,240): code added .202* (.06), commits .051 (.021), PRs .038* (.015), rework .019 (.01). No matched estimate for reviews. | p. 19, Table 8 |
+| Totals before and after | Pre vs post: commits core 4.1 to 3.4, peripheral 1.0 to 1.3 (x10^5); PRs core 6.8 to 6.4, peripheral 3.7 to 4.1 (x10^4). So total PRs 10.5 before and 10.5 after (repository calculation). No test; whether treatment and control are pooled is not stated. | p. 14, Figure 3 |
+| Who had access to Copilot and when | Preview access "restricted to selected GitHub contributors, specifically employees of Microsoft/GitHub and maintainers of popular repositories who volunteered"; public paid release June 2022, inside the window ending July 2022, with endorsement gradually added for C and Java (control languages). The paper gives no figure that shows a rise in use. | pp. 10-11, fn. 10 and §3.1 |
+| Contributors left out | 37,334 contributors; "we filtered out 5,308 contributors who participated in more than three of the repositories", then a language filter to 1,699. | p. 12, fn. 14 |
+| Definition of a review | PR reviews "are defined as the number of PR for which the contributor provides formal review during the observation period"; Table 2: "count of PR reviews conducted by a contributor in a given month" | p. 13, §3.3.2; pp. 12-13, Table 2 |
+| What the review estimate holds constant | Review regressions are "PR controlled" | p. 17, §4.2; p. 18, Table 6; p. 29, Table 11 title |
 
 ## Source strength
 

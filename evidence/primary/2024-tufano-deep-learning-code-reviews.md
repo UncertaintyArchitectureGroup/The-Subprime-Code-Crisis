@@ -208,6 +208,28 @@ set no margin.
   Means 3.5 (MCR), 3.7 (ACR) and 3.8 (CCR), median 4 in each. Coefficients: ACR
   0.099 (0.211), CCR 0.180 (0.212), both not significant.
 
+### Further results of the original (2026-12-31, #236)
+
+Before the rows of this source for HUM-3 are labelled again, a second session compared
+this brief with the original for results that it did not record (rule *What a brief
+leaves out*, `governance/hypothesis-evaluation.md`;
+[report](../../governance/reviews/issue-236-2026-12-31-look-report-05.md)). The table
+gives what it found. Values read off a figure are approximate. The table does not say
+what a result means for a hypothesis.
+
+| Result | What the original says | Where |
+| --- | --- | --- |
+| Number of injected issues found | Number of injected issues found, medians read off the figure: manual (MCR) about 1.5, ChatGPT review (ACR) 1, complete review (CCR) 4. The percentage boxes span about 23 to 81% (MCR) and 17 to 81% (ACR), both with median 50%. No test on the counts. | p. 7, Figure 5 |
+| Share of the program that reviewers commented on | Lines commented on, as a fraction of the program (axis says "(%)" but runs 0 to 1), medians read off: overall about 0.08, 0.10, 0.08 (MCR, ACR, CCR); code about 0.14, 0.14, 0.16; documentation about 0.01, 0.03, 0.03. | p. 7, Figure 2 |
+| Definition of reviewing time | "Time reviewing" is time on the code "excluding the time spent writing the review, or running the program". | pp. 5 and 6, Table II and II-D |
+| Time limits of participants | Authors list among other possible influences "possible time constraints that participants had while performing the review task". | p. 10, IV |
+| Length of the reviews provided | Provided ChatGPT reviews ranged from no issues (stopwatch, Python) to 14 (maze-generator, Java). The authors presume this length and reviewers' trust explain the wider spread of times. | p. 9, III-C |
+| Severity of issues in the model | With issue severity added to the logistic model, no "impact of it nor changes in the significant variables". | p. 8, III-B |
+| Low-severity issues | The paper says "We only observed a significant difference in the number of low-severity issues in the code (in favor of the treatment adopting the ChatGPT-based review)". No such test is printed. | p. 2, finding 3 |
+| Spread between reviewers | Automated reviews "result in a lower variability in the types of issues identified by different reviewers for the same program". No number or test. | p. 7, III-A; p. 9, III-E |
+| Differences between programs | Program word-utils: coefficient -2.029 (SE 0.706, p < 0.01) on identifying an injected issue, against the reference program. Program size itself is not modelled. | p. 8, Table IV |
+| Agreement of the two inspectors | The two inspectors "disagreed only on three reviews" of 72, on the number of reported and of injected issues. | p. 5, II-D |
+
 ## Derived calculations (repository computations)
 
 Computed by script from the printed values. Intervals are estimate ± 1.96 ×

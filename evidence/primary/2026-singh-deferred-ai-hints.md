@@ -34,10 +34,10 @@ with Deferred AI Assistance: Fostering Critical Engagement in Data Science
 Education*. [arXiv:2604.19931v1](https://arxiv.org/abs/2604.19931v1), 21 April
 2026, the only version listed. No comment, journal reference or venue; preprint.
 
-**P-2026-11; primary empirical research; randomized classroom experiment.**
-Reviewed object: arXiv **v1**. Read on 2026-11-29 through WebFetch (abstract page
-and v1 HTML, two passes; quotes confirmed by exact-string prompts; Figures 5–6,
-which carry perception distributions, not read).
+**P-2026-11; primary empirical research; randomized classroom experiment.** Reviewed
+object: arXiv **v1**. Read on 2026-11-29 through WebFetch (abstract page and v1 HTML,
+two passes; quotes confirmed by exact-string prompts; Figures 5 and 6 were read as
+images on 2026-12-31).
 
 ## Research question, design and population
 
@@ -59,11 +59,11 @@ two-level rubric, κ = 0.78.
 Every summary result of §4:
 
 - **Learning (null).** Matched post-test means (Table 2): Baseline 5.70 (SD 1.81),
-  AI-assistance 4.75 (1.65), Deferred 5.67 (1.84); "the difference in post-test
-  scores of students between conditions was not statistically significant (p =
-  0.18)" (partial quote). §1 (verbatim): "Across conditions, we found no
-  significant differences in the learning outcomes." Matched pre-test p = 0.82;
-  full-sample pre-test differences marginal (p = 0.09), AI-assistance lowest.
+  AI-assistance 4.75 (1.65), Deferred 5.67 (1.84); "the difference in post-test scores
+  of students between conditions was not statistically significant (p = 0.18)" (partial
+  quote). §1 (verbatim): "Across conditions, we found no significant differences in the
+  learning outcomes." Matched pre-test p = 0.82; pre-test differences among the 62
+  students who took the post-test marginal (p = 0.09), AI-assistance lowest.
 - **Hint quality (favourable to deferral).** Mixed model versus Baseline: "students
   in the Deferred AI-assistance condition (β̂=1.096, SE=0.37, p=0.003)" (partial
   quote); AI-assistance β = 0.75, SE 0.34, p = 0.03; Tukey: Deferred versus Baseline
@@ -79,8 +79,33 @@ Every summary result of §4:
   39% made revisions that partly hurt quality.
 - **Time (adverse cost).** Week 1 median time: Deferred 27.68 min versus 11.13
   (Baseline) and 11.60 (AI-assistance), p = 0.02; Week 2 not significant (p = 0.35).
-- **Perceptions.** Generally positive; the Deferred condition was perceived less
-  positively (figure values not read).
+- **Perceptions.** Generally positive. In Figure 6 the Deferred condition is rated lower
+  on engaging again and on practising data manipulation, not lower than AI-assistance on
+  debugging, and higher than AI-assistance on thinking critically about ChatGPT's
+  answers (see *Further results of the original*).
+
+### Further results of the original (2026-12-31, #236)
+
+Before the rows of this source for HUM-3 are labelled again, a second session compared
+this brief with the original for results that it did not record (rule *What a brief
+leaves out*, `governance/hypothesis-evaluation.md`;
+[report](../../governance/reviews/issue-236-2026-12-31-look-report-07.md)). The table
+gives what it found. Values read off a figure are approximate. The table does not say
+what a result means for a hypothesis.
+
+| Result | What the original says | Where |
+| --- | --- | --- |
+| When the post-test was taken and what it covered | The post-test was taken "at the end of the course", after the hint tasks of weeks 1-2 in a four-week course, and assessed knowledge of data manipulation, "particularly debugging skills". | pp4-5 |
+| What was checked | Each assignment showed one incorrect solution taken from earlier learners, next to a correct one. | pp4-5 |
+| Length of the hints | GPT-hints averaged 685 characters (SD 125) in Week 1 and 619 (SD 168) in Week 2; final student hints 450 / 372 / 305 and 370 / 298 / 246 characters by condition (order as in the table). | p6; Table 1, p7 |
+| Time per condition | Week 2 median minutes 10.12 / 10.30 / 12.73 (order of Table 1). The p = 0.02 of Week 1 is a three-group test. Time for writing the first hint and for reviewing the GPT-hint "could not" be measured separately. | Table 1, p7; p10 |
+| Mistakes that the AI hint did not name | Students in both AI arms "struggled to identify mistakes that were not identified in the GPT-hint"; most of them missed one trivial mistake (rounding to 5 decimals). | p9 |
+| Students who disregarded the AI hint | About 17% of AI-assistance students "appeared to disregard the GPT-hint despite viewing it", missing mistakes that it explained. | p8 |
+| Hints without a visible influence of the AI hint | About 34% of AI-assistance hints showed no negative influence; 32% of Deferred hints showed no major quality difference after revision. | p8 |
+| Distribution of the ratings of hints | Figure estimates of the share rated 1..7: Baseline .46, .05, .085, .12, .12, .12, .035; AI .25, .08, .145, .105, .185, .185, .05; Deferred .125, .07, .16, .25, .18, .14, .07. Share rated 6-7: AI ~.235, Deferred ~.21. | Fig 5, p7 |
+| Survey answers | Agree or strongly agree, figure estimates, Baseline / AI / Deferred: would engage again ~93 / 81 / 69%; helpful for debugging ~93 / 81 / 83%; for data manipulation ~78 / 79 / 59%. "Think critically about ChatGPT responses": AI ~78%, Deferred ~90%. | Fig 6, p9 |
+| Pre-test difference | p = 0.09 is the difference in pre-test scores of the 62 students who took the post-test ("these students"), not of all 97. | p7 |
+| Survey answers for the Deferred condition | On debugging the Deferred bar is not below the AI-assistance bar, and on thinking critically about ChatGPT responses it is above it; it is lower on engaging again and data manipulation. | Fig 6, p9 |
 
 ## Derived calculations
 
@@ -124,21 +149,20 @@ demonstrated added value. Strength if used: weak.
 - Design (studies): randomised. 97 students randomized to Baseline (no AI),
   AI-assistance and Deferred AI-assistance in one four-week online graduate
   course.
-- Selection: Major concern. 35 of 97 post-tests are missing because "a
-  printing mistake in the syllabus caused some to infer that it was optional";
-  the remaining 62 (20 / 27 / 15) were reduced by propensity score matching to
-  55 (20 / 20 / 15) (§4). Full-sample pre-test differences were marginal (p =
-  0.09). This attrition affects the learning outcome; the hint-quality model
-  uses the final hints of students in both weeks with student as a random
-  effect, so it does not depend on the post-test (read in the original on
-  2026-12-17, §4, hint quality; not recorded elsewhere in this brief). One
-  course at one institution.
+- Selection: Major concern. 35 of 97 post-tests are missing because "a printing mistake
+  in the syllabus caused some to infer that it was optional"; the remaining 62 (20 / 27
+  / 15) were reduced by propensity score matching to 55 (20 / 20 / 15) (§4). The
+  pre-test differences among these 62 were marginal (p = 0.09). This attrition affects
+  the learning outcome; the hint-quality model uses the final hints of students in both
+  weeks with student as a random effect, so it does not depend on the post-test (read in
+  the original on 2026-12-17, §4, hint quality; not recorded elsewhere in this brief).
+  One course at one institution.
 - Confounding: Minor concern. Assignment was randomized. Deferred students
   spent more time (Week 1 median 27.68 min against 11.13 and 11.60, p = 0.02),
   which may confound quality (§5); GPT hint quality varied (§5).
-- Measurement validity: Minor concern. Hint quality uses a two-level rubric
-  with κ = 0.78. Pre-test (ten introductory items) and post-test (six items,
-  maximum 10) are not isomorphic. Perception figures were not read (§3, §4).
+- Measurement validity: Minor concern. Hint quality uses a two-level rubric with κ =
+  0.78. Pre-test (ten introductory items) and post-test (six items, maximum 10) are not
+  isomorphic (§3, §4).
 - Precision and reported uncertainty: Hint-quality result: reported SE
   (Deferred β̂ = 1.096, SE 0.37, p = 0.003), `Minor concern` (wide). Learning
   null (Table 2) and time and Level 1 results: p-values only, `Minor concern`.

@@ -332,10 +332,11 @@ bound (30.7%) lies inside the PR interval (+12.3% to +59.4%).
   are excluded from the comments-per-PR count is not stated (the share measure
   counts comments "from someone other than the author").
 - **Reviewer participation.** Not reported in this edition.
-- **Backlog size.** Month 12 +0.51 (0.07) on 0.51; pooled +0.23 (0.04) (Figure
-  7B). Defined in the figure notes as "the number of PRs open at the firm when a
-  new PR is added", but in §3.5 (p.26–27) as PRs "unreviewed (i.e., unmerged and
-  have not received a comment)". The definitions differ; the unit is not stated.
+- **Backlog size.** Month 12 +0.51 (0.07) on 0.51; pooled +0.23 (0.04) (Figure 7B).
+  Defined in the figure notes as "the number of PRs open at the firm when a new PR is
+  added", but in §3.5 (p.26–27) as PRs "unreviewed (i.e., unmerged and have not received
+  a comment)". App. G.2 (p. 109) calls it "Open unreviewed requests per worker-month".
+  The definitions differ; the figure notes do not state the unit.
 - **PR size.** No significant change (App. Fig. A15).
 - **Calendar.** No noticeable change in meetings; review-related meetings +6.0%
   for agents, imprecise (plotted interval about −11.6% to +23.6%; App. Fig.
@@ -701,6 +702,30 @@ requests per available reviewer; one firm): `Not informative` (`no-measure`) /
 `Current use` path, so no state or date changes.
 
 **Protocol outcome: No protocol change.**
+
+### Further results of the original (2026-12-31, #236)
+
+Before the rows of this source for HUM-3 are labelled again, a second session compared
+this brief with the original for results that it did not record (rule *What a brief
+leaves out*, `governance/hypothesis-evaluation.md`;
+[report](../../governance/reviews/issue-236-2026-12-31-look-report-02.md)). The table
+gives what it found. Values read off a figure are approximate. The table does not say
+what a result means for a hypothesis.
+
+| Result | What the original says | Where |
+| --- | --- | --- |
+| Interview: size of pull requests and starting a review | Interview, senior software engineer: "Now, pull requests are getting bigger and harder to review. It is honestly becoming more anxiety inducing to even open the pull request and begin the review." | App. C, p.68 |
+| Interviews: time spent reviewing and correcting AI output | "it gets stuff wrong a lot, and you end up spending more time in the review process." (senior engineer). "My work became less about writing code directly and more about reviewing and correcting what Claude produced." (junior engineer; the appendix version adds "But it still sped up my coding work substantially.") | §5.2, p.38; App. C, p.67 |
+| Model assumption on reviewer time | The model assumes "each code change as reviewed by one reviewer from start to finish, so that the reviewer time it requires is also its elapsed time in review". This is a model assumption, not a measurement. | §3.1, pp.19-20 |
+| What a missing comment means | "pull requests that do not receive a comment may still be reviewed". The share of pull requests with a comment (35.17%) is therefore not the share that was reviewed. | §5.2, footnote 5, p.37 |
+| Who reviews | "Although firms do not hire completely separate code writers and reviewers, workers are not perfectly substitutable across these tasks." The source gives no reviewer count and no pull requests per reviewer. | §5.1, p.36; also §1, p.5 |
+| Bugs created, assistant arm | Jira bugs created per worker-month, assistants: baseline 0.91; month 16 -0.12 (SE 0.08); pooled -0.06 (0.04). Repository calculation: about -13% (-30% to +4%) at month 16. The interval includes zero. | App. Fig. A12A, p.80 |
+| Lines per pull request, assistant arm | Lines added per PR, assistants: baseline 1,192.51; month 16 +92.80 (173.85); pooled +111.49 (99.72). | App. Fig. A15A, p.83 |
+| Backlog, assistant arm | Backlog size, assistants: baseline 0.42; month 16 +0.07 (0.06); pooled +0.01 (0.03). | App. Fig. A14B, p.82 |
+| Lines added per adopting worker | Per adopting worker, lines added: assistants at month 12 4,812.1, "139.7% of the baseline mean"; agents at month 12 8,271.0, "172.1%", against 44.0% at firm level. "the true effect per user at month 12 lies between these two figures". | §4.4, p.33 |
+| Share of workers using the tool, pooled over the period after adoption | Worker take-up, pooled post-period: assistants 31.39% (SE 1.20), agents 19.63% (SE 0.93). These are the take-up levels that match the "pooled" outcome estimates. | Figure 2C-D, p.50 |
+| Take-up in the instrumental-variable figure, assistant arm | Assistant IV figure prints "Take-up share at k = 16 = 0.251", against 37.58% at month 16 in Figure 2C. The paper does not explain the gap. | App. Fig. A8A, p.76; Figure 2C, p.50 |
+| The backlog measure in the model's moment table | The model moment table calls the backlog slope 0.043 "Open unreviewed requests per worker-month". 0.043 is about 0.51/12 (repository calculation). | App. G.2, p.109 |
 
 ## Source strength
 

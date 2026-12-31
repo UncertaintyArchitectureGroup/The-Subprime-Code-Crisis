@@ -204,6 +204,25 @@ code; how distracting it is; and how it compares with chat-based aids.
   explanations that were nearly always right. What participants did with a wrong
   one was not studied.
 
+### Further results of the original (2026-12-31, #236)
+
+Before the rows of this source for HUM-3 are labelled again, a second session compared
+this brief with the original for results that it did not record (rule *What a brief
+leaves out*, `governance/hypothesis-evaluation.md`;
+[report](../../governance/reviews/issue-236-2026-12-31-look-report-06.md)). The table
+gives what it found. Values read off a figure are approximate. The table does not say
+what a result means for a hypothesis.
+
+| Result | What the original says | Where |
+| --- | --- | --- |
+| What the explanations are asked to contain | The example expression-level prompt: "explain the unfamiliar vocabulary and structures with less than 15 words each. Include ranges for parameter values and describe how changes in these parameters will affect the output." Example block notes are one-line summaries ("1. Creates a figure with two vertical subplots."). | p. 5, Figure 3; p. 7, Figure 5 |
+| What participants had besides the explanations | In each timed task "participants were provided an input image, a target output image, a goal ... and starter code". So there was a visible expected result for the task. The paper does not say in words that participants ran the code during the timed tasks, or that any explanation states that expected result. | p. 8, §5.3.2; p. 14, Appendix C ("to replicate a target image") |
+| Self-reported efficiency | "Explanations improved efficiency": Ivie 29 of 32 on the agreeing side (2, 6, 21); baseline 16 (4, 2, 10), 5 neutral, 11 disagreeing (2, 6, 3). Read from the figure; no test is printed for this item. | p. 11, Figure 8 |
+| Closing comparison of the two tools | Closing comparison: "Helped understand" 30 toward Ivie (15 + 15), 1 neutral, 1 toward baseline. "Easy to understand" 28 toward Ivie (7 + 21), 2 neutral, 2 toward baseline. "Ivie's explanations were clearer (median = 5, sigma = 0.87)". Also chat "more overwhelming" 26, 3 neutral, 3 Ivie; "distracting" chat 19, 9 neutral, Ivie 4. | p. 12, Figure 9; p. 10, §6.4 |
+| Comments on length and need of the explanations | Some participants said the chat explanations gave "too much information" (P2, P6, P9, P24) and praised Ivie's as concise and "easier to understand" (P22, P25). Explanations were "seen as unnecessary for code that programmers already familiar with" (P27, P30, P31), and some conveyed no useful information (P6: "Descriptions like 'object' are unhelpful"; P31). | p. 10, §7.2.1; p. 11, §7.2.2 D7 |
+| An example label beside the code it explains | In the paper's own example, the label on `on='City'` reads "Only rows with matching 'City' values in both DataFrames will be merged", beside the label on `how='left'`: "Retains all rows from df_all". A left join also keeps rows without a match, so the first label can mislead (repository reading; the paper does not remark on it). | p. 6, Figure 4 |
+| Stability of explanations for a whole file | For whole-file requests "the explanations might change each time a request is made. This is an artifact of the current implementation". This concerns the after-acceptance button, not the suggestion-time labels. | p. 6, §3.2.3 |
+
 ## Derived calculations (repository computations)
 
 Computed by script from the printed values and from points read off Figure 10.

@@ -51,12 +51,11 @@ AI-Supported Requirements Elicitation: An Empirical Study*.
 only version listed on 2026-12-15. The abstract page gives no venue. A
 published version was not searched for.
 
-**P-2026-22; primary empirical research; exploratory comparison of four
-single artifacts.** Reviewed object: arXiv **v1**. Read on 2026-12-15: the
-abstract page and the v1 PDF (8 pages), downloaded with `curl` and converted
-with `pdftotext` in both modes; the whole text up to the reference list was
-read. Figure 1 (study overview) and Figure 2 (a screenshot of the Writer
-applet) were read only through their captions.
+**P-2026-22; primary empirical research; exploratory comparison of four single
+artifacts.** Reviewed object: arXiv **v1**. Read on 2026-12-15: the abstract page and
+the v1 PDF (8 pages), downloaded with `curl` and converted with `pdftotext` in both
+modes; the whole text up to the reference list was read. Figure 1 (study overview) and
+Figure 2 (a screenshot of the Writer applet) were read as images on 2026-12-31.
 
 ## Research question, design and population
 
@@ -135,6 +134,22 @@ artifacts compared with alternative elicitation approaches?"
 - **Nothing after the document.** No condition's document was used to build or
   test anything; time spent per condition is not reported; the paper reports
   no count of missing, wrong or invented requirements.
+
+### Further results of the original (2026-12-31, #236)
+
+Before the rows of this source for REQ-1 are labelled again, a second session compared
+this brief with the original for results that it did not record (rule *What a brief
+leaves out*, `governance/hypothesis-evaluation.md`;
+[report](../../governance/reviews/issue-236-2026-12-31-look-report-09.md)). The table
+gives what it found. Values read off a figure are approximate. The table does not say
+what a result means for a hypothesis.
+
+| Result | What the original says | Where |
+| --- | --- | --- |
+| Open answers and observations | Open-ended answers and researcher observations were to be analysed, but the results section reports no finding drawn from them; only Tables II-III and the authors' readings. | Sections III-D, III-E, IV, pp. 5-8 |
+| Clarification in condition B | The platform journey for B had stages for "constraints, clarification activities"; the Writer screen shows a selected question "What assumptions exist ..." | Section III-A and Fig. 2, pp. 4-5 |
+| What discussion added, in the authors' reading | D may "reflect a broader set of requirements, concerns, and perspectives" than direct prompting; discussion added information "not fully captured by the problem description alone"; group A found requirements but struggled to write them up. | Sections IV-A and V, pp. 6-8 |
+| What the scenario contains | The paper does not call the scenario complete. It asks for a document "based exclusively on the information provided", and also says stakeholders contributed information "not fully captured by the problem description alone" | Section III-A, p. 3; Section V, p. 8 |
 
 ## Derived calculations
 

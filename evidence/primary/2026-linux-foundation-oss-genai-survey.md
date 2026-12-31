@@ -88,12 +88,14 @@ Foundation Research, October 2026 (cover date). DOI 10.70828/BUHS3754 (given on 
 not printed in the PDF text). [PDF](https://www.linuxfoundation.org/hubfs/Research%20Reports/Navigating-Open-Source-Software-Development-in-the-Generative-AI-Era.pdf?hsLang=en),
 CC BY-ND 4.0. Institutional research report; not peer reviewed.
 
-**P-2026-16; primary empirical research; self-selected web survey.** Reviewed
-object: the October 2026 PDF linked from the report page (no version number
-printed). Read on 2026-11-29 through WebFetch (report page and PDF text, two
-passes; quotes and denominators confirmed by exact-string prompts; chart images
-and sponsor logos not seen). The 2026-10-20 announcement recorded by #111 was not
-opened.
+**P-2026-16; primary empirical research; self-selected web survey.** Reviewed object:
+the October 2026 PDF linked from the report page (no version number printed). Read on
+2026-11-29 through WebFetch (report page and PDF text, two passes; quotes and
+denominators confirmed by exact-string prompts; chart images and sponsor logos not seen
+then). The PDF (37 pages, SHA-256
+`053eb0f4b4e1e6e42a95a9775485563d2a07065c0865bd56f70988a55f70a2d1`) was read in full on
+2026-12-31, with all figures as images. The 2026-10-20 announcement recorded by #111 was
+not opened.
 
 ## Research question, design and population
 
@@ -109,28 +111,26 @@ respondent estimates, not observed project data.
 
 ## Directly observed findings
 
-Every key finding stated in text, with its denominator; chart-only values are
-named and not recorded:
+The findings that the text states, with their denominators, as first recorded; what the
+figures and other passages add is under *Further results of the original*:
 
-- **Low-quality / AI-generated PRs (adverse).** p. 9 (verbatim): "On average, 25%
-  of incoming PRs are estimated to be AI-generated low-quality contributions";
-  the Figure 2 label (p. 10, n = 111) is "Average estimated percentage of incoming
-  PRs that are low-quality and/or AI-generated", so the item combines the two.
-  Means by project size: large 31%, medium 20%, small 23%. Cover: "1 in 4
-  incoming contributions are AI slop".
-- **Review time (mixed; adverse on larger projects).** Figure 1 (p. 9, n = 174) has
-  two categories, "Increased review time" and "Reduced review time", and rows for
-  all maintainers, project sizes and roles. The text states the increased-review
-  share by project size (verbatim): "large projects see a markedly higher
-  increased-review share (64%) than small (46%) or medium (55%) projects"; p. 6
-  (verbatim): "64% of maintainers on these projects report extended review
-  periods" (partial quote, large projects). The all-maintainers share and every
-  reduced-review-time share are **chart-only** (14 unaligned chart numbers in the
-  conversion; row assignment not confirmed) and are not recorded. Roles
-  (verbatim): "Solo maintainers stand out as the only role where reduced review
-  time approaches or exceeds the share reporting an increase"; "Lead and
-  co-maintainers bear the heaviest burden, reporting the highest rates of
-  increased review time (Figure 1)."
+- **Low-quality / AI-generated PRs (adverse).** p. 9 (verbatim): "On average, 25% of
+  incoming PRs are estimated to be AI-generated low-quality contributions"; the Figure 2
+  label (p. 10, n = 111) is "Average estimated percentage of incoming PRs that are
+  low-quality and/or AI-generated", so the item combines the two. Means by project size:
+  large 31%, medium 20%, small 23%. Infographic (p. 2): "1 in 4 incoming contributions
+  are AI slop".
+- **Review time (mixed; adverse on larger projects).** Figure 1 (p. 9, n = 174) has two
+  categories, "Increased review time" and "Reduced review time", and rows for all
+  maintainers, project sizes and roles. The text states the increased-review share by
+  project size (verbatim): "large projects see a markedly higher increased-review share
+  (64%) than small (46%) or medium (55%) projects"; p. 6 (verbatim): "64% of maintainers
+  on these projects report extended review periods" (partial quote, large projects). Of
+  all maintainers 52% report increased and 17% reduced review time; the other segments
+  are under *Further results of the original*. Roles (verbatim): "Solo maintainers stand
+  out as the only role where reduced review time approaches or exceeds the share
+  reporting an increase" (32% reduced, 23% increased); "Lead and co-maintainers bear the
+  heaviest burden, reporting the highest rates of increased review time (Figure 1)."
 - **Top concerns (Table 1, p. 8, n = 133).** Large projects: maintainer burnout
   first (63%); small and medium: contribution quality first (51%, 50%).
 - **Volume (Figure 3, n = 111).** 59% of maintainers report increased contribution
@@ -145,29 +145,61 @@ named and not recorded:
 - **Contributor practice.** 61% report detailed line-by-line review and full
   functional testing before submitting AI-assisted work (n = 137).
 - **Time savings (favourable, self-reported).** Figure 19 (p. 23, "Q23. Number of
-  respondents = 96."): estimated time reductions of 52% for code authoring, 44%
-  for code review and feedback, 20% for technical discussion and 19% for
-  discussion on proposals; for high-complexity tasks 64% save time and 21% need
-  more (n = 136); low- and moderate-complexity tasks (verbatim): "Generative AI
-  saves time most reliably for low [79% save time] and moderate [83% save time]
-  complexity tasks"; 66% reinvest saved time in technical debt (n = 139).
-  Executive summary (p. 6, verbatim, in parts): "Maintainers specifically benefit
-  from highly efficient technical discussions and proposal reviews," "saving
-  between 25% and 40% of their time". By role (p. 24, Figure 20, n = 96,
-  verbatim, in parts): maintainers versus contributors "discussion on proposals
-  (−26% vs. −7%)" and "technical discussion (−25% vs. −12%)"; contributors versus
-  maintainers "code authoring (−58% vs. −49%)", "meaning the pooled −52% figure is
-  largely contributor-driven". The text read gives no maintainer value of 40%, so
-  the upper end of the executive summary's range is not traced to a printed
-  figure.
-- **Perceived effects (Figure 8, chart-only rows).** Figure 8 also has rows for
-  lower maintenance burden, improved security, improved code quality, increased
-  sustainability and increased innovation; their values are chart-only and were
-  not read. Only the barrier-to-entry and community-trust rows are stated in text
-  (above).
+  respondents = 96."): estimated time reductions of 52% for code authoring, 44% for code
+  review and feedback, 20% for technical discussion and 19% for discussion on proposals;
+  for high-complexity tasks 64% save time and 21% need more (n = 136); low- and
+  moderate-complexity tasks (verbatim): "Generative AI saves time most reliably for low
+  [79% save time] and moderate [83% save time] complexity tasks"; 66% reinvest saved
+  time in technical debt (n = 139). Executive summary (p. 6, verbatim, in parts):
+  "Maintainers specifically benefit from highly efficient technical discussions and
+  proposal reviews," "saving between 25% and 40% of their time". By role (p. 24, Figure
+  20, n = 96, verbatim, in parts): maintainers versus contributors "discussion on
+  proposals (−26% vs. −7%)" and "technical discussion (−25% vs. −12%)"; contributors
+  versus maintainers "code authoring (−58% vs. −49%)", "meaning the pooled −52% figure
+  is largely contributor-driven". The upper end of the executive summary's range is not
+  traced: Figure 20 prints 25% and 26% for maintainers on technical discussion and
+  proposals, 42% on proposing changes and 46% on code review and feedback, and 40% only
+  for contributors, on code review and feedback.
+- **Perceived effects (Figure 8).** Figure 8 also has rows for lower maintenance burden,
+  improved security and improved code quality (values under *Further results of the
+  original*), and for increased sustainability (40% disagree, 31% agree) and increased
+  innovation (36% disagree, 40% agree); sums of the printed cells. The barrier-to-entry
+  and community-trust rows are stated in text (above).
 - **AI use in preparing the report (p. 29).** LF Research uses generative AI for
   tasks including synthesizing data and supporting drafting; "All AI-generated
   content is reviewed and revised as needed."
+
+### Further results of the original (2026-12-31, #236)
+
+Before the rows of this source for HUM-3 are labelled again, a second session compared
+this brief with the original for results that it did not record (rule *What a brief
+leaves out*, `governance/hypothesis-evaluation.md`;
+[report](../../governance/reviews/issue-236-2026-12-31-look-report-11.md)). The table
+gives what it found. Values read off a figure are approximate. The table does not say
+what a result means for a hypothesis.
+
+| Result | What the original says | Where |
+| --- | --- | --- |
+| Review time, all segments of Figure 1 | "impact of AI-assisted contributions on average review time", increased / reduced: All maintainers 52% / 17%; Large 64 / 7; Small 46 / 21; Medium 55 / 20; Co 57 / 13; Solo 23 / 32; Lead 61 / 29. n = 174. The figure does not show the rest (31% for all maintainers, repository calculation) | p. 9, Figure 1 |
+| Maintainers' own use of AI to vet contributions | Maintainers' use of AI "to vet AI-generated contributions": LLMs to explain/summarize complex logic 58%; check logic bugs or edge cases via AI chat/IDE 48%; automated vulnerability scanning 39%; generate test cases 38%; no AI tools 23%. n = 92, 193 responses. Text: "a partial counterweight against the added review burden". No effect is measured. | pp. 11-12, Figure 4 |
+| How AI-assisted contributions are verified, by project size | By project size, large / medium / small: trust-based 53/38/48; manual vetting ("maintainer inspects personally") 56/50/38; attestation requirements 41/31/20; no current verification 15/19/33; automated scanning tools 9/8/20. These are shares of projects, not of content. n = 131. | p. 14, Figure 7 and text |
+| Change in contribution volume, by project size | By size, increased / no change / decreased: Large 69/27/4; Small 57/40/3; Medium 52/43/5. n = 111. The question is framed as change "in contribution volume due to generative AI use"; the text says "since the rise of genAI". No dated baseline period or per-maintainer count is given. | p. 11, Figure 3 and text; p. 2 |
+| Size of the change in small projects | Small projects: "40% report no change at all alongside 21% seeing growth of more than 50%". No other size of a change is printed. | p. 11, text |
+| Vulnerability reports to one project (curl), cited by the report | The curl lead reported being "overwhelmed by AI slop in vulnerability reports" (2025), and by April 2026 had "stopped getting AI slop security reports" and was getting "an ever-increasing amount of really good security reports, almost all done with the help of AI". These are vulnerability reports, not pull requests, and not a survey result. | p. 10, text, footnotes 2-3 |
+| Time for code review with generative AI, by role | Reduction in "Code review & feedback" task time with genAI: maintainers 46%, contributors 40%. Authoring code: maintainers 49%, contributors 58%. n = 96, no n per role. | p. 24, Figure 20 |
+| Time per task before and after generative AI | Estimated time per task, before / after genAI: authoring code 4 h 18 min / 2 h 6 min; code review & feedback 2 h 30 min / 1 h 24 min. The times are what users of genAI recall, not time per change received. n = 96. | p. 23, Figure 19 |
+| Use of generative AI, all respondents | Use of genAI at all: OSS development 59%, other software 49%, other tasks 58%, none 20% (n = 234). Frequency: daily 52%, nearly every day 23%, weekly 20%, monthly 3%, less 2% (n = 187). These are respondents' own levels at one time, not the authors of the changes a given maintainer receives. | p. 34, Figures 31-32 |
+| How long respondents have used generative AI | How long respondents have used genAI: under 6 months 16%, 6-12 months 27%, 1-2 years 29%, over 2 years 28% (n = 187). 43% had used it for a year or less (repository calculation). This is not a measured rise in any project. | p. 34, Figure 33 |
+| What contributors use generative AI for, and with which tools | Contributors' use for OSS: new features 83%, debugging/testing 78%, refactoring 71%, documentation 69%, "Project management (e.g., code review, issue tagging)" 41% (n = 139). Tools: chatbots 76%, IDE 59%, autonomous agents 52% (n = 139). Daily or nearly daily: chat 76%, completion 65%, agentic 53% (n = 139) | pp. 17, 19-20, Figures 10, 13, 14 |
+| Willingness to contribute to unfamiliar projects | Willingness to contribute to unfamiliar projects with genAI: significant increase 43%, slight increase 28%, no change 26%, slight decrease 2%, significant decrease 1% (n = 136). This is willingness, not volume. | pp. 18-19, Figure 12 |
+| How AI-assisted work is checked before it is submitted | The other answers beside 61%: "High-level functional testing only" 34%, minimal review 4%, no review 1% (n = 137) | p. 21, Figure 16 |
+| Top concerns, full Table 1 | Full Table 1. Small: quality 51%, security 40%, contribution volume 35%. Medium: quality 50%, technical debt 35%, burnout 35%. Large: burnout 63%, quality 60%, contribution volume 43%. n = 133. | p. 8, Table 1 |
+| Maintenance burden, code quality and security (Figure 8) | Disagree / neutral / agree (sums of the printed cells, repository calculation): "Lower maintenance burden" 45/15/39; "Improved code quality" 43/23/33; "Improved security" 36/30/34. Printed cells for burden: 29, 16, 15, 20, 19. n = 118. | p. 15, Figure 8 |
+| Hours per week on open source | Hours per week on OSS: under 2: 7%; 2-5: 21%; 5-10: 17%; 10-15: 11%; 15-20: 11%; 20-30: 10%; 30-40: 15%; over 40: 8% (n = 138). All activity, not by role, not checking time. | p. 33, Figure 29 |
+| What saved time is used for | Reinvestment of saved time also includes quality assurance 53% and "Reducing time spent working on open source overall" 16% (n = 139) | p. 26, Figure 22 |
+| Project practices, among them automated checks | Practices used: CI/CD 73%, "Automated testing with strong coverage" 68%, peer review by other collaborators 56% (n = 139). Self-report, not tied to AI-assisted changes. | p. 33, Figure 30 |
+| What policies on AI ask for | Among projects with policies: contributor responsibility to review 76%, disclosure 76%, explicit ban 19% (n = 54). Text asserts, without a measure, that formal policies "reduce some review overhead for maintainers" | pp. 12-13, Figures 5-6 and text |
+| Share of low-quality or AI-generated pull requests, by role | Mean share "low-quality and/or AI-generated" by role: co 29%, solo 24%, lead 23%. | pp. 9-10, Figure 2 and text |
 
 ## Derived calculations
 
@@ -223,30 +255,30 @@ between the accounts, and mostly shows where to measure. Strength if used: weak.
   denominators from n = 96 to 234.
 - Confounding: Major concern. No comparison is attempted; reports cannot be
   separated from respondents' role, project size or views of the tools.
-- Measurement validity: Major concern. All quantities are respondent estimates,
-  not observed project data; the 25% headline item combines "low-quality and/or
-  AI-generated" PRs (Figure 2 label, p. 10), while the cover calls it "AI
-  slop"; time savings are retrospective self-estimates.
-- Precision and reported uncertainty: Major concern. The only stated
-  uncertainty is a margin of error of ±6.41% at 95% confidence for n = 234 (p.
-  29), which does not apply to items with smaller n; the relied-on items (for
-  example review time, n = 174; time savings, n = 96) have no interval, and
-  several values are chart-only. Per result: margin of error for n = 234 items;
-  none for the review-time (n = 174) and time-savings (n = 96) results.
-- Conflict of interest: Major concern. Sponsorship is disclosed: the report
-  page credits Red Hat as sponsor and lists LF Research, Futurewei, OpenSSF and
-  LF AI & Data as participating organizations; the foreword is by a Red Hat
-  author. Whether the report has a separate conflict-of-interest statement is
-  not recorded in this brief; original not reopened on 2026-12-17 (host not
-  reachable). Red Hat sells a generative-AI coding assistant, included in its
-  Ansible Automation Platform subscription (Red Hat product page "Automation
-  coding assistant", formerly Red Hat Ansible Lightspeed,
+- Measurement validity: Major concern. All quantities are respondent estimates, not
+  observed project data; the 25% headline item combines "low-quality and/or
+  AI-generated" PRs (Figure 2 label, p. 10), while the infographic (p. 2) and the title
+  of Figure 2 call it "AI slop"; time savings are retrospective self-estimates.
+- Precision and reported uncertainty: Major concern. The only stated uncertainty is a
+  margin of error of ±6.41% at 95% confidence for n = 234 (p. 29), which does not apply
+  to items with smaller n; the relied-on items (for example review time, n = 174; time
+  savings, n = 96) have no interval, and several values stand only in figures. Per
+  result: margin of error for n = 234 items; none for the review-time (n = 174) and
+  time-savings (n = 96) results.
+- Conflict of interest: Major concern. Sponsorship is disclosed: the report page credits
+  Red Hat as sponsor and lists LF Research, Futurewei, OpenSSF and LF AI & Data as
+  participating organizations; the foreword is by a Red Hat author. In the PDF (p. 36)
+  the logos of Red Hat, Futurewei, OpenSSF and LF AI & Data stand under "organizations
+  who sponsored this study", and one of the two authors "leads the Open Source
+  Operations at Futurewei". The report has no separate conflict-of-interest statement
+  (read on 2026-12-31). Red Hat sells a generative-AI coding assistant, included in its
+  Ansible Automation Platform subscription (Red Hat product page "Automation coding
+  assistant", formerly Red Hat Ansible Lightspeed,
   [D-2026-10](../documentary/2026-red-hat-automation-coding-assistant-page.md),
   https://www.redhat.com/en/technologies/management/ansible/automation-coding-assistant,
-  opened on 2026-12-17: "The coding assistant service is included with your
-  Ansible Automation Platform subscription"), which is a tool of the kind the
-  survey asks about, so the link counts under the decided reading (maintainer
-  decision card of 2026-12-17).
+  opened on 2026-12-17: "The coding assistant service is included with your Ansible
+  Automation Platform subscription"), which is a tool of the kind the survey asks about,
+  so the link counts under the decided reading (maintainer decision card of 2026-12-17).
 - Transparency of data, method or code: Minor concern. Method summary on p. 29
   (instrument period, channels, respondent count, margin of error); the
   underlying dataset is pointed to a Zenodo community (not opened); screening
@@ -265,14 +297,14 @@ net value for projects.
 
 ## Limitations, conflicts and external validity
 
-Convenience distribution, no stated screening or weighting, varying item
-denominators, retrospective self-estimates. Sponsorship: the report page credits
-Red Hat as sponsor and lists LF Research, Futurewei, OpenSSF and LF AI & Data as
-participating organizations; the PDF names sponsors only as logos (not seen),
-with Red Hat described in text. AI-assisted drafting and synthesis disclosed. The
-underlying dataset is pointed to a Zenodo community (not opened). Minor
-source-internal differences: attribution of AI assistance is 52% in text and 51%
-in Figure 17 (as extracted).
+Convenience distribution, no stated screening or weighting, varying item denominators,
+retrospective self-estimates. Sponsorship: the report page credits Red Hat as sponsor
+and lists LF Research, Futurewei, OpenSSF and LF AI & Data as participating
+organizations; the PDF shows the sponsors as logos (p. 36: Red Hat, Futurewei, OpenSSF,
+LF AI & Data), with Red Hat described in text (p. 37). AI-assisted drafting and
+synthesis disclosed. The underlying dataset is pointed to a Zenodo community (not
+opened). Minor source-internal differences: attribution of AI assistance is 52% in text
+and 51% in Figure 17 (as extracted).
 
 ## Repository locations using the source
 

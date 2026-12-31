@@ -161,6 +161,25 @@ Every summary result of §4 (Table 4 unless noted):
   responses by copying and pasting the instructions or starter code into ChatGPT"
   (partial quote); 14 wrote their own code and used ChatGPT to validate or debug.
 
+### Further results of the original (2026-12-31, #236)
+
+Before the rows of this source for HUM-3 are labelled again, a second session compared
+this brief with the original for results that it did not record (rule *What a brief
+leaves out*, `governance/hypothesis-evaluation.md`;
+[report](../../governance/reviews/issue-236-2026-12-31-look-report-07.md)). The table
+gives what it found. Values read off a figure are approximate. The table does not say
+what a result means for a hypothesis.
+
+| Result | What the original says | Where |
+| --- | --- | --- |
+| Exact recall of lines | At 48 hours accurate line recall 65% (17/26) without AI, 45% (13/29) with AI; no recall 4% (1) vs 41% (12). Immediately, no recall 4% (1) vs 24% (7). Descriptive. | §4.2.1 and Fig 4, pp8-9 |
+| Announcement of the second test | The same instrument was used twice; the advertisement announced a 48-hour follow-up and participants were reminded of it after the first recall test. The delayed test was not a surprise or held-out one. | p4 |
+| Time per task | Minutes, mean / median, No AI vs AI: Task 1 3.9/3.8 vs 4.0/3.3; Task 2 8.8/6.4 vs 6.4/4.4; Task 3 11.4/9.2 vs 5.9/5.5. No test reported. | Table 3, p7 |
+| Very short completion times | Three AI participants completed Task 3 in under 60 seconds; the authors write of "little deliberation". | p7, §5.2 p12 |
+| Copying from ChatGPT | The 15 who pasted instructions or starter code into ChatGPT were also "accepting the solution from ChatGPT". | p13 |
+| Self-reported effort | No AI effort rose at Task 2 (β = 1.31 [0.39, 2.22], p = .005) and Task 3 (β = 1.13 [0.22, 2.05], p = .015); group F(1,53) = 5.14, p = .027; group by task F = 4.46, p = .014. | pp8-9, Fig 5 |
+| Pupil diameter | An exploratory contrast at Task 3 found smaller pupil diameter with AI (β = 0.04 [0.002, 0.081], p = .039). | p9 |
+
 ## Derived calculations
 
 Recomputed by script: 59 − 4 = 55 (29 + 26). Recall decay from the reported

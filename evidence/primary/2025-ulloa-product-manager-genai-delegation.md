@@ -58,13 +58,12 @@ Independence note: Courtney Miller is also a co-author of P-2025-12 (a
 different question, with different data). A surname search of the registry on
 2026-12-15 found no other author of this paper.
 
-**P-2025-17; primary empirical research; survey, telemetry and interviews in
-one company.** Reviewed object: arXiv **v1**. Read on 2026-12-15: the abstract
-page and the v1 PDF (12 pages), downloaded with `curl` and converted with
-`pdftotext` in both modes; the whole text up to the reference list was read.
-Figures 1 to 4 were read only through their captions and the text that cites
-them; the bar values inside the figures were not read. The document linked
-from footnote 1 (survey, interview guide and a methods diagram) was not
+**P-2025-17; primary empirical research; survey, telemetry and interviews in one
+company.** Reviewed object: arXiv **v1**. Read on 2026-12-15: the abstract page and the
+v1 PDF (12 pages), downloaded with `curl` and converted with `pdftotext` in both modes;
+the whole text up to the reference list was read. Figures 2 to 4 were read as images on
+2026-12-31; Figure 1 was read through its caption and the text that cites it. The
+document linked from footnote 1 (survey, interview guide and a methods diagram) was not
 opened.
 
 ## Research question, design and population
@@ -118,10 +117,11 @@ integrated into their workflows?"
   saves me time". §4.1.4: "the
   majority of IC PMs (72%) also believe that GenAI improves the quality of
   their work."
-- **Effort not reported as lower (adverse to a net saving).** Locator: §4.1.4
-  (body text, page 6). Quote: "However, the effort required to do their work hasn't
-  decreased for most PMs (56%)." The wording of the survey item is not given
-  in the text.
+- **Effort not reported as lower (adverse to a net saving).** Locator: §4.1.4 (body
+  text, page 6). Quote: "However, the effort required to do their work hasn't decreased
+  for most PMs (56%)." Figure 4 prints the item, "Since I started using Generative AI,
+  the effort it takes to do my work has decreased": 44% agree, 28% are neutral and 28%
+  disagree, so the 56% are those who are neutral or disagree.
 - **Barriers.** Locator: §4.1.3. Quote: "47% of IC PMs cited concerns about
   output quality or inaccuracies, and 37% reported insufficient time to
   experiment." One quarter selected "none". In the coded open answers, "22
@@ -164,13 +164,33 @@ integrated into their workflows?"
   loss).** Locator: §4.2.2. Quote (P329): "I worry that we'll get to the point
   of AI talking to each other... and PMs no longer building the product
   judgment and core skills."
-- **Organisational pressure.** Locator: §4.2.3. Quote: "ICs reported generally
-  feeling supported, while 1 in 4 managers cited leadership pressure to drive
-  adoption." Quote (P59): "we are getting more performative posturing than
-  actual innovation." §4.1.1: 47% of individual contributors reported being
-  encouraged by their manager to use GenAI.
+- **Organisational pressure.** Locator: §4.2.3. Quote: "ICs reported generally feeling
+  supported, while 1 in 4 managers cited leadership pressure to drive adoption." Quote
+  (P59): "we are getting more performative posturing than actual innovation." §4.1.1
+  says that 47% of individual contributors reported being encouraged by their manager to
+  use GenAI; by Figure 2 the 47% are those who strongly agree, and 78% agree or strongly
+  agree.
 - **Roles.** Locator: §4.3.4. Quote: "In the survey, 91 (12%) ICs reported
   using GenAI for prototyping and coding."
+
+### Further results of the original (2026-12-31, #236)
+
+Before the rows of this source for REQ-1 are labelled again, a second session compared
+this brief with the original for results that it did not record (rule *What a brief
+leaves out*, `governance/hypothesis-evaluation.md`;
+[report](../../governance/reviews/issue-236-2026-12-31-look-report-10.md)). The table
+gives what it found. Values read off a figure are approximate. The table does not say
+what a result means for a hypothesis.
+
+| Result | What the original says | Where |
+| --- | --- | --- |
+| Concern about losing expertise | Likert item "I am concerned about deprecation of my PM expertise and skillset" (ICs): agree 14% + strongly 5% = 19%; disagree 39% + 25% = 64%; neutral 18%. | p. 6, Figure 4 |
+| Collaboration | "Generative AI has increased how much I collaborate with others": agree 21%, neutral 38%, disagree 42%. | p. 6, Figure 4 |
+| Time saved and quality | "saves me time": 36% strongly agree, 45% agree, 12% neutral, about 7% disagree. "improves the quality of my deliverables": 28% + 44%, 19% neutral, about 9% disagree. | p. 6, Figure 4 |
+| Barriers, counts | Figure 3 counts for coded barriers: low-quality output 22 (15.7%), overhead reduces efficiency 10 (7.1%), literacy needed 37 (26.4%) | p. 6, Figure 3 |
+| Encouragement to use AI | Figure 2 is a five-point scale. ICs encouraged by their manager: 31% agree + 47% strongly agree = 78%. Managers who encouraged: 26% + 68% = 94%. The paper's 47% and 68% are the "strongly agree" segments alone. | p. 5, Figure 2; §4.1.1 |
+| Wording of the item on effort | The item is printed: "Since I started using Generative AI, the effort it takes to do my work has decreased" | p. 6, Figure 4 |
+| Answers to the item on effort | Same item: agree 33% + 11% = 44%; disagree 20% + 8% = 28%; neutral 28%. The paper's "hasn't decreased for most PMs (56%)" adds neutral to disagree. | p. 6, Figure 4 |
 
 ## Derived calculations
 

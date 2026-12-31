@@ -160,6 +160,29 @@ pull requests (H5).
 - **No spec-driven tool output in the sample.** Locator: §6.3. Quote: "The
   sample contains no SDD tool output to measure, established two ways."
 
+### Further results of the original (2026-12-31, #236)
+
+Before the rows of this source for REQ-1 are labelled again, a second session compared
+this brief with the original for results that it did not record (rule *What a brief
+leaves out*, `governance/hypothesis-evaluation.md`;
+[report](../../governance/reviews/issue-236-2026-12-31-look-report-09.md)). The table
+gives what it found. Values read off a figure are approximate. The table does not say
+what a result means for a hypothesis.
+
+| Result | What the original says | Where |
+| --- | --- | --- |
+| What the text of a pull request cannot show | "we cannot observe whether a tool generated it or whether an agent consumed it"; "we cannot distinguish specifications written before implementation from descriptions written after" | Section 3, p. 3; Section 4.2.2, p. 6; Section 7.1 |
+| Defects and rework in six subgroups | Human-only: defects +0.015 (p=0.003), rework +0.011 (p=0.004). High-AI repos: rework +0.018 (p=0.003), defects +0.010 (p=0.185). Low-AI: defects +0.019 (p=0.001), rework +0.009 (p=0.061). Zero-AI defects -0.016 (p=0.377) | Table 6, p. 13 |
+| Variants with a linked issue | AI+issue: defects +0.014 (p=0.436), rework +0.017 (p=0.192). Human+issue: +0.012 (0.035), +0.013 (0.002). Top-20% quality issue: -0.007 (0.363), +0.019 (0.007). Issue vs ticket only: +0.007 (0.637), +0.026 (0.025) | Table 8, p. 15 |
+| AI-tagged work, January to March 2026 | Defects +0.003 (p=0.822), rework +0.016 (p=0.212), interaction +0.011 (p=0.861); all pull requests: defects +0.004 (p=0.435) | Section 5.6.10, p. 15 |
+| Largest and most complex changes | Top quintile defects / rework: churn +0.040 / +0.051; entropy +0.024 (p=0.057) / +0.039; JIT risk +0.028 / +0.039. Bottom 80% defects: +0.007, +0.000, +0.002, none significant. | Section 5.6.11, p. 15 |
+| Defects by quality tier | Raw: high quality 12.6%, no spec 12.0%, ordinary 14.5%. Within author: high -0.4pp (p=0.566), ordinary +2.0pp (p<0.001) | Section 5.6.7, p. 14 |
+| Other thresholds of quality | High quality vs no spec -0.006 (p=0.348; 1,117 authors); AI-tagged plus high quality -0.005 (p=0.790; 175 authors) | Table 7, p. 14 |
+| Other levels of the model | Pooled OR 1.20 (defects), 1.18 (rework), both p<0.001. Logistic 0.067 (p=0.006) defects; 0.178 (p<0.001) rework with repository fixed effects, "persists" | Tables 4, 5, pp. 9-10 |
+| Added value for predicting defects | Presence adds to the JIT model (p=0.003; delta R2 0.0002); quality adds nothing (p=0.142). Direction not stated. | Section 5.6.3, p. 12 |
+| Quality scores and their agreement with people | Score distribution median 48, p75 58, p90 66; issue-linked median 50 vs description-only 47. Agreement with humans is significant on four dimensions (0.39-0.45), weak on error states, data contracts, acceptance criteria (0.17-0.22) | pp. 6, 13 |
+| Time at which the specification was written | The paper defines the measure as a reference to "an upfront specification artifact" but states it "cannot distinguish specifications written before implementation from descriptions written after" | pp. 5-6 |
+
 ## Derived calculations
 
 Recomputed by script from figures in the paper: 24,298 / 88,052 = 27.6%;

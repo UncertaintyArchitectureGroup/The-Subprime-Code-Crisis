@@ -153,6 +153,24 @@ Every summary result of §4 (B = AI-condition coefficient):
   arousal B = −2.09 (p_adj = .004, g = −1.74): the human-partner condition was
   more positive and more arousing.
 
+### Further results of the original (2026-12-31, #236)
+
+Before the rows of this source for HUM-3 are labelled again, a second session compared
+this brief with the original for results that it did not record (rule *What a brief
+leaves out*, `governance/hypothesis-evaluation.md`;
+[report](../../governance/reviews/issue-236-2026-12-31-look-report-07.md)). The table
+gives what it found. Values read off a figure are approximate. The table does not say
+what a result means for a hypothesis.
+
+| Result | What the original says | Where |
+| --- | --- | --- |
+| Use of spare time in the first session | Participants "were instructed to use any extra time to study their solutions with their teammate" if the four tasks were finished in under 20 minutes. | §3.5, p8 |
+| Time left to study the solutions | Copilot sessions left "plenty of time for passive studying"; human pairs "sometimes finished late or with little time to review and consolidate"; with Copilot "participants rarely needed additional time". No minutes are reported and study time is not measured. | §5.2, p16; §5.5, p17 |
+| Tests given with each task | Each task came with a testing file (Pytest) and the IDE was set up to run and test code, in both conditions. | §3.2, p6 |
+| Medians of the scores | Score distributions, figure estimates of medians: Session 1 human ~82, AI ~90; solo retest human ~88, AI ~77; the AI-condition retest distribution has a second mode at low scores (about 20-45). The score includes time left. | Fig 3b, p11 |
+| Values of the model behind Table 2 | Human-condition constants: retest change -2.65, CI [-15.74, 10.34]; retest score 71.65 [59.40, 83.81]. Weaker-teammate retest difference CI [-30.46, 18.96], g = -0.20; stronger g = -0.28. | Table 2 |
+| Participants' remarks on understanding | k12 "didn't even think about the task" when pasting it to the AI; k15 said Copilot often removed the need to think; k7 reported a limited ability to think. k8 spoke of better understanding between the two people. k1 and k15 said it helped them understand code. | §4.1, p10; §4.2, pp11-12 |
+
 ## Derived calculations
 
 Per-participant data are not in the text, so no model can be re-estimated.

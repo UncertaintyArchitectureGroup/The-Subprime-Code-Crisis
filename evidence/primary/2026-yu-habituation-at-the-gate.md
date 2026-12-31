@@ -130,11 +130,11 @@ Results that point in different directions for HUM-3 are listed with equal
 detail. "No difference detected" is not a finding of no effect or of
 equivalence.
 
-- **Higher approval rate in each reviewer's later reviews.** Locator: §3.1 and
-  footnote 1, page 2. Quote: "aggregate AR rising from 30.1% to 36.8% (+6.7
-  pp)" (all reviews pooled); means of per-reviewer rates "30.5% → 36.6% (+6.1
-  pp)". The Wilcoxon signed-rank test on 400 pairs gives p < 10⁻⁶; Cohen's d is
-  0.25 and the standard deviation of the shift 0.25. No interval is printed.
+- **Higher approval rate in later reviews, over all reviewers together.** Locator: §3.1
+  and footnote 1, page 2. Quote: "aggregate AR rising from 30.1% to 36.8% (+6.7 pp)"
+  (all reviews pooled); means of per-reviewer rates "30.5% → 36.6% (+6.1 pp)". The
+  Wilcoxon signed-rank test on 400 pairs gives p < 10⁻⁶; Cohen's d is 0.25 and the
+  standard deviation of the shift 0.25. No interval is printed.
 - **About half of the reviewers became more approving; the others did not.**
   Locator: §3.1, page 2. Quote: "52% of reviewers showed a positive ΔAR (i.e.
   became more approving) while only 28% became less approving and 20% showed no
@@ -207,6 +207,22 @@ equivalence.
   observation window (Spearman ρ = +0.02, p = 0.009, negligible magnitude)."
   This is for agent pull requests by calendar time, not by reviewer
   experience, and the medians are not printed.
+
+### Further results of the original (2026-12-31, #236)
+
+Before the rows of this source for HUM-3 are labelled again, a second session compared
+this brief with the original for results that it did not record (rule *What a brief
+leaves out*, `governance/hypothesis-evaluation.md`;
+[report](../../governance/reviews/issue-236-2026-12-31-look-report-04.md)). The table
+gives what it found. Values read off a figure are approximate. The table does not say
+what a result means for a hypothesis.
+
+| Result | What the original says | Where |
+| --- | --- | --- |
+| Approval rates in the early period | Table 2 column "AR early (%)": Copilot 28.1, Devin 33.0, Codex 35.5, Cursor 39.8 (the levels to which the shifts +9.1, +3.8, +1.8, -1.4 pp apply). | p. 3, Table 2 |
+| Comparison of agent and human pull requests | The population comparison is not a within-reviewer test: "the per-reviewer calendar split yields only 26 agent-side reviewers with sufficient data in both periods". | p. 3-4 (3.5) |
+| The same reviewer across agents | "only 1-2 reviewer-agent pairs overlap for direct within-reviewer, within-agent comparison". Also stated without any statistic: "a reviewer who becomes more approving of Copilot PRs also tends to become more approving of Devin and Codex PRs." | p. 3 (3.4) |
+| Reviewers whose approval rate rose, fell or stayed | "52% of reviewers showed a positive ΔAR ... while only 28% became less approving and 20% showed no change" (the rise is an aggregate). | p. 2 (3.1) |
 
 ## Derived calculations (repository computations)
 

@@ -169,21 +169,21 @@ and safety outcomes"; RQ3 asks to what extent automated review reduces
 The motivation figures come from Meta's own telemetry and are reported without
 method, denominators or dates. They are reported here as the firm states them.
 
-- **Code per landed human diff and diffs per developer rose; most of the rise
-  is attributed to agentic AI (author side).** Locator: abstract (p. 1); §1
-  (p. 1); §2.5 (p. 3); §4.1 (p. 7); Figure 1a to 1c (p. 4, rendered). Quote
-  (abstract): "significant lines of code per human-landed diff grew by 105.9%
-  year over year and per-developer diff volume rose 51%, with agentic AI
-  responsible for over 80% of that growth." The body says "diffs per developer
-  per month increased by 51% year over year, with 80%+ of that increase
-  attributed to agentic AI assistance." "Significant" lines of code is not
-  defined; how growth was attributed to agentic AI is not stated; whether the
-  51% counts bot-authored diffs is not stated. No uncertainty is reported. In
-  the rendered Figure 1b the current-year bar (index about 151) is split into
-  about 30 "Human" and about 121 "AI", against 100 "Human" in the prior year,
-  so the figure shows about 80% of the whole current-year volume as AI, while
-  the text says 80%+ of the increase; the paper does not reconcile the two.
-  Values read off the figure are approximate.
+- **Code per landed human diff and diffs per developer rose; most of the rise is
+  attributed to agentic AI (author side).** Locator: abstract (p. 1); §1 (p. 1); §2.5
+  (p. 3); §4.1 (p. 7); Figure 1a to 1c (p. 4, rendered). Quote (abstract): "significant
+  lines of code per human-landed diff grew by 105.9% year over year and per-developer
+  diff volume rose 51%, with agentic AI responsible for over 80% of that growth." The
+  body says "diffs per developer per month increased by 51% year over year, with 80%+ of
+  that increase attributed to agentic AI assistance." "Significant" lines of code is not
+  defined; how growth was attributed to agentic AI is not stated; whether the 51% counts
+  bot-authored diffs is not stated. No uncertainty is reported. In the rendered Figure
+  1b the current-year bar (index about 151) is split into about 30 "Human" and about 121
+  "AI", against 100 "Human" in the prior year, so the figure shows about 80% of the
+  whole current-year volume as AI, while the text says 80%+ of the increase; the paper
+  does not reconcile the two. Figure 1c, which gives about 20% of the increase to
+  "Human", does not agree with Figure 1b, where the "Human" part falls from 100 to about
+  30. Values read off the figure are approximate.
 - **The share of diffs reviewed within 24 hours fell (receiving side,
   timeliness).** Locator: §1 (p. 1); §2.5 (p. 3); Figure 1d (p. 4, rendered).
   Quote: "In parallel, the percentage of diffs reviewed within 24 hours is
@@ -262,6 +262,23 @@ method, denominators or dates. They are reported here as the firm states them.
   interventions." §6.3: "Because diffs are not randomly assigned to RADAR,
   unobserved confounding can influence observed changes." No controlled
   experiment is reported.
+
+### Further results of the original (2026-12-31, #236)
+
+Before the rows of this source for HUM-3 are labelled again, a second session compared
+this brief with the original for results that it did not record (rule *What a brief
+leaves out*, `governance/hypothesis-evaluation.md`;
+[report](../../governance/reviews/issue-236-2026-12-31-look-report-03.md)). The table
+gives what it found. Values read off a figure are approximate. The table does not say
+what a result means for a hypothesis.
+
+| Result | What the original says | Where |
+| --- | --- | --- |
+| Which changes are kept from automatic acceptance | ACR's risk signals, which disqualify a diff from auto-acceptance, include "high calculated review effort (complexity score of 4 or above)" and "substantial structural changes". Diffs scored as costly to review therefore go to people, so the two groups whose elapsed times are compared differ in scored review effort. | §2.4, p. 3 |
+| Who receives the output of the automated review | ACR serves two roles: "providing comprehensive review feedback (general and inline comments) for diff authors and reviewers", and accept or reject decisions. §5.4 says instead that, unlike general-purpose tools that give feedback to authors and reviewers, ACR "is designed for a binary decision" | §2.4, p. 3; §5.4, p. 9 |
+| Choice of the author after approval | For human diffs "The author always retains full control: they can ship with RADAR Approval, wait for a human reviewer, or return the diff to 'Needs Review' status" | §2.9, p. 6 |
+| Incidents after automatic landing | Some runbooks "have caused incidents" and are "permanently blocked from RADAR-landing"; there are controls to "pause automation for use cases that trigger safety incidents". No count. | §2.7.2, p. 5; §2.6, p. 3 |
+| Figure 1b beside Figure 1c | Panel 1c shows about 20% "Human" and 80%+ "Agentic AI" as sources of the diff increase. Panel 1b shows the "Human" segment falling from 100 to about 30, so on 1b the human part cannot be a source of about 20% of an increase. | p. 4, Figure 1b and 1c |
 
 ## Derived calculations
 
@@ -500,12 +517,12 @@ model specification." "as RADAR absorbs low-risk volume, queue dynamics for
 remaining diffs may change, and some measured improvements may include these
 second-order effects."
 
-Further limits recorded by this review: inconsistent statements of design
-(§2.9 against §3 and §6.3); the 330% figure; revert denominators; no pre-change
-values for RQ2; Figure 1b against the text; the RQ3 comparator stated two ways;
-the §4.1 summary box says RADAR "reviewed and landed thousands of diffs" where
-Table 4 gives 535,290 and 331,720. Funding: not stated. Conflicts: not stated;
-see *Source strength*. Data: not released.
+Further limits recorded by this review: inconsistent statements of design (§2.9 against
+§3 and §6.3); the 330% figure; revert denominators; no pre-change values for RQ2; Figure
+1b against the text and against Figure 1c; the RQ3 comparator stated two ways; the §4.1
+summary box says RADAR "reviewed and landed thousands of diffs" where Table 4 gives
+535,290 and 331,720. Funding: not stated. Conflicts: not stated; see *Source strength*.
+Data: not released.
 
 External validity: one very large firm with a monorepo, strong testing and
 staged rollout, in 2025 to 2026 (dates not given), a firm-specific risk model

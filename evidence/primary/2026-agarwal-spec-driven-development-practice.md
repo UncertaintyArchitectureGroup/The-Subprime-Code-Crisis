@@ -185,6 +185,27 @@ Practitioner reports (interviews and Reddit; no measurement):
   "Participants who introduced SDD to their teams as individuals often met
   inertia."
 
+### Further results of the original (2026-12-31, #236)
+
+Before the rows of this source for REQ-1 are labelled again, a second session compared
+this brief with the original for results that it did not record (rule *What a brief
+leaves out*, `governance/hypothesis-evaluation.md`;
+[report](../../governance/reviews/issue-236-2026-12-31-look-report-09.md)). The table
+gives what it found. Values read off a figure are approximate. The table does not say
+what a result means for a hypothesis.
+
+| Result | What the original says | Where |
+| --- | --- | --- |
+| What tool users reported | Tool users described "better code with less debugging and rework, and larger or longer tasks completed with less supervision"; 18 of 21 carry "more reliable agent work" | Finding 7 and Table X, pp. 10, 30 |
+| Coded benefits and costs | Coded participants: reduced tokens and rework 7, faster delivery 7, reduced review and cognitive effort 5; token and model costs 14, time overhead 10; spec-code drift 14 (agent deviates 8, spec goes stale 7) | Table X, p. 30 |
+| Shared understanding in developer-only teams | In developer-only teams "the benefit was modest"; "some saw little change". Coded: shared understanding 3, modest 4, little or no change 3, only a goal 7. | Finding 6 and Table X, pp. 10, 30 |
+| Gaps that drafting showed | The agent's draft showed "what they had not yet decided" (coded: exposes gaps 5, clarity 4). "Intent did not become fully clear before implementation"; specs were refined as implementation showed what was needed; "A few found articulating intent a burden" | Finding 8 and Table X, pp. 10, 30 |
+| Drift during implementation | Implementation drift: "the agent departs from the spec while implementing it". Reddit posters blamed instructions or model and made "implicit conventions explicit". Those who saw decay blamed "incomplete or unlinked specs" | Finding 10, p. 11 |
+| Judging a specification and combining several | "correctness participants found hard to judge" (the spec; P8, P10). Features spanning several specs "encountered bugs during implementation" unless order and dependencies were managed. | Finding 11 and Table X, pp. 11, 30 |
+| Where the specifications came from and who reviewed them | Specs came from upstream artifacts (6 named), conversation or research with the agent (13), or existing code (5). "Humans wrote specs themselves mainly for the most uncertain work (P3, P10, P14)". Review: full 7, partial 7, delegated to agents 5. P5, P6, P12 reviewed agent-written tests. | Appendix H and Table X, pp. 29-30 |
+| Review comments on specifications in repositories | 210 of 266 repositories have no inline spec comment; 545 human comments, 112 of them starting a thread, in 31 repositories; in 63% of repositories only one person ever touched a spec. | Appendix D, p. 25 |
+| Token cost, one more participant | Besides R41's figures, P3 reports "80% of tokens are being used to make a plan" | Finding 9, p. 10 |
+
 ## Derived calculations
 
 Recomputed by script from figures in the paper: 8 + 13 = 21 participants; Table X, Finding 3: 11 participants coded

@@ -55,15 +55,14 @@ September 2025; v2: 6 February 2026). The PDF header names CHIWORK '26 (22 to
 placeholder DOI, so publication there is not confirmed. A published version
 was not searched for.
 
-**P-2025-18; primary empirical research; interview study.** Reviewed object:
-arXiv **v3**, the latest version on 2026-12-15; the C2 Candidate Register
-screened v2, and the two were not compared. Read on 2026-12-15: the abstract
-page and the v3 PDF (25 pages), downloaded with `curl` and converted with
-`pdftotext` in both modes. Read in full: the abstract, sections 1 and 3 to 6
-and the positionality and AI-usage statement. Not read: section 2 (background
-and related work), the reference list, and Supplementary Materials A and B
-(interview guide and code manual), which are not in the arXiv PDF. Figure 1
-and Tables 1 to 5 were read from the text layer.
+**P-2025-18; primary empirical research; interview study.** Reviewed object: arXiv
+**v3**, the latest version on 2026-12-15; the C2 Candidate Register screened v2, and the
+two were not compared. Read on 2026-12-15: the abstract page and the v3 PDF (25 pages),
+downloaded with `curl` and converted with `pdftotext` in both modes. Read in full: the
+abstract, sections 1 and 3 to 6 and the positionality and AI-usage statement. Section 2
+(background and related work) and the reference list were read on 2026-12-31. Not read:
+Supplementary Materials A and B (interview guide and code manual), which are not in the
+arXiv PDF. Figure 1 and Tables 1 to 5 were read from the text layer.
 
 ## Research question, design and population
 
@@ -182,6 +181,25 @@ paper gives no frequency.
   under iterating in small increments; seven under manual review and editing
   for production readiness; one (P15) under assessing production readiness
   critically.
+
+### Further results of the original (2026-12-31, #236)
+
+Before the rows of this source for REQ-1 are labelled again, a second session compared
+this brief with the original for results that it did not record (rule *What a brief
+leaves out*, `governance/hypothesis-evaluation.md`;
+[report](../../governance/reviews/issue-236-2026-12-31-look-report-10.md)). The table
+gives what it found. Values read off a figure are approximate. The table does not say
+what a result means for a hypothesis.
+
+| Result | What the original says | Where |
+| --- | --- | --- |
+| Correcting AI output | Stage 3: "AI-assisted outputs required substantial human intervention. Participants frequently corrected callbacks, adjusted backend logic", particularly where solutions "failed in edge cases". P17: "Sometimes Cursor gives you lines of code that don't do anything at all" | p. 9, §4.1.1 |
+| Rework | Rework described: P1, database connections "almost always" break "with wrong queries. I end up fixing it manually"; small changes "could cause cascading breakages"; agents enter "repetitive correction loops"; P15: "It forgets what the outcome was supposed to be and my earlier instructions" | p. 11, §4.3.1-4.3.2 |
+| Speed after the first version | AI tools "could slow down iteration after reaching the Minimum Viable Product (MVP) stage, especially for experienced practitioners" | p. 11, §4.3.1 |
+| Size and detail of requests | Stage 2 practice: avoid "broad or under-specified requests"; P11: "If I change it too much at once, it might hallucinate or just forget part of the request" | p. 8, §4.1.1 |
+| Difficulty of checking, by role | Table 5 (authors' synthesis): product managers have "difficulty assessing correctness; reliance on others for validation" and "high risk in misinformed decisions if outputs are incorrect"; UX researchers "difficulty validating AI-generated outputs" | p. 16, Table 5 |
+| Reports of better recall and of pauses | P18, "AI can keep track of all the details and recall them instantly"; P14, the pause while tools generate "gives me a moment to breathe and reset" (some participants: supports reflection) | p. 10, §4.2 |
+| Checks that participants named | Further Figure 1 counts for checking: hands-on testing of correctness, usability and visual quality, 5 (P2, P3, P10, P11, P14); expert removal of harmful code, 3 (P2, P17, P19); AI-assisted debugging with verification, 2 (P7, P8). Text, P3: "I check whether the component behaves as expected, not just whether it looks right" | p. 7, Figure 1; p. 9, §4.1.1 Stage 4 |
 
 ## Derived calculations
 

@@ -110,6 +110,33 @@ main-branch filter were applied.
   by project up, down and unchanged (§IV-C.4).
 - Tool cost: about 3,937 tokens and $0.48 per pull request (§V-A).
 
+### Further results of the original (2026-12-31, #236)
+
+Before the rows of this source for HUM-3 are labelled again, a second session compared
+this brief with the original for results that it did not record (rule *What a brief
+leaves out*, `governance/hypothesis-evaluation.md`;
+[report](../../governance/reviews/issue-236-2026-12-31-look-report-08.md)). The table
+gives what it found. Values read off a figure are approximate. The table does not say
+what a result means for a hypothesis.
+
+| Result | What the original says | Where |
+| --- | --- | --- |
+| Survey: pace of development | Development pace, 22 respondents: 3 minor deterioration, 4 no effect, 5 do not know, 8 minor improvement, 2 major improvement. | p. 6, Figure 7 Q1 |
+| Survey: knowledge sharing | Knowledge sharing: 9 no effect, 5 do not know, 5 minor and 3 major improvement, no deterioration. | p. 6, Figure 7 Q2 |
+| Survey: code quality | Code quality: 1 minor deterioration, 1 no effect, 3 do not know, 14 minor and 3 major improvement. §V-A prints "68.8% perceived a minor improvement", while the figure gives 14 of 22 (63.6%) | p. 6, Figure 7 Q3; p. 9, §V-A |
+| Survey: could the issues be found without the bot, importance, relatedness | Could respondents have found the issues themselves (1 none to 5 all), counts for 1-5: 1, 6, 10, 2, 3. Importance (1 trivial to 5 serious): 2, 6, 8, 4, 2. Relatedness: 0, 4, 7, 9, 2. | p. 6, Figure 8 |
+| Ratings per pull request | Mean rating 3.46 (SD 1.79), by project 4.04, 2.72, 3.00; of 10 survey answers 8 gave "5" for agreeableness and 9 for presentation, one gave "1" on both. | pp. 5-6, §IV-A, Figures 5 and 6 |
+| Which comments were analysed | 1,408 of 4,408 bot comments analysed (after the policy date, not active or pending, merged PRs); 21.3% "Won't Fix" | p. 7, §IV-C.1, Figure 9 |
+| Labels of comments by project | Closed/Resolved/Won't Fix: P1 21/314/234 (55% resolved), P2 9/105/37 (70%), P3 38/621/29 (90%) | p. 7, Figure 9 |
+| Reliability of the labels | Developers "might also disregard the expected labeling policy and use 'Resolved'"; the mandatory policy's users "do not provide reliable comment resolution labels" (authors' threat) | p. 7, §IV-C.2; p. 9, §VI-B |
+| Commits after the comments | 88 commits after the bot and before a human comment, 69 after the human comment (P1 40/38, P2 10/23, P3 38/8) | p. 7, §IV-C.2, Figure 10 |
+| Comments per pull request | "CodeReviewBot left a higher average of 3.65 comments per pull request" (human 0.31 before, 0.28 after) | p. 8, §IV-C.4 |
+| Human comments per pull request by project | P1 0.14 to 0.29 (significant rise, p<0.05), P2 0.37 to 0.08 (significant fall, p<0.05), P3 0.50 to 0.49 (p>=0.05); Poisson regression. | p. 8, §IV-C.4, Figure 12 |
+| Closure time by project, test | All three project changes "statistically significant (p-value < 0.001)" | p. 8, §IV-C.3 |
+| The authors on time and effort | "we did not find conclusive evidence supporting consistent time or effort savings" | p. 9, §V-A |
+| Open answers on advantages | 13 of 20 named quality advantages; some said it shortens review and helps spot overlooked code smells and potential bugs; auto-generated PR descriptions "were cited as beneficial in expediting the review process" (the tool also writes descriptions) | p. 8, §IV-D |
+| Open answers on disadvantages | Irrelevant suggestions "could slow down reviews"; automated reviews "missed critical issues that a human reviewer would catch"; altering context could introduce severe bugs; "reviewers may ignore ... the bot would have written it"; repeated reviews "often become redundant and unhelpful" | pp. 8-9, §IV-D, §V-B, §V-C |
+
 ## Derived calculations
 
 Recomputed by script (inputs as reported; minutes): overall closure time

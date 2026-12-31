@@ -214,10 +214,12 @@ human-written and standard" ChatGPT comments (RQ3).
   comments.** The code comes from C/C++ GitHub projects of the DARPA MUSE project
   (§3); nothing says that any of it was written by AI.
 - **Tasks (§5.1).** "This is a 16 question survey": 10 code files with three
-  short-answer questions each, three code-writing questions and, by subtraction
-  (the paper prints no number), three debugging questions. Code windows were
-  "between 15 and 50 lines long". Participants "were unable to test or run their
-  code" and were told not to use AI assistance.
+  short-answer questions each, three code-writing questions and, by subtraction (the
+  paper prints no number), three debugging questions. The counts agree only if a
+  "question" is a code file: three questions on each of 10 files are 30 already, and the
+  paper does not explain it. Code windows were "between 15 and 50 lines long".
+  Participants "were unable to test or run their code" and were told not to use AI
+  assistance.
 - **Outcome and raters (§5.1).** Each answer is marked correct or incorrect on a
   rubric with an answer key. "Three raters graded all responses in this study",
   with κ = 0.83; disagreements were settled by discussion and majority. Whether
@@ -359,6 +361,24 @@ COMCAT; "majority" is the share of questions on which most participants did.
   whole-file prompt made the plain ChatGPT comments of study 2 (Appendix B).
   Whether any altered code reached participants is not stated; §5.1 says that the
   code was identical.
+
+### Further results of the original (2026-12-31, #236)
+
+Before the rows of this source for HUM-3 are labelled again, a second session compared
+this brief with the original for results that it did not record (rule *What a brief
+leaves out*, `governance/hypothesis-evaluation.md`;
+[report](../../governance/reviews/issue-236-2026-12-31-look-report-06.md)). The table
+gives what it found. Values read off a figure are approximate. The table does not say
+what a result means for a hypothesis.
+
+| Result | What the original says | Where |
+| --- | --- | --- |
+| What the comments are asked to contain | The templates: function comments are a doc block with "@brief", a "detailed explanation of the function's purpose and functionality", "@param", "@return [Description of the return value]", "@exception [ExceptionType] [... when it can occur]"; inline ones are "Function: ... Approach: ..." and "Cond: [Conditions] ... Function: ...". | Journal Table 4; v1 Table I, p. 5 |
+| One function with three kinds of comment | One function with human, plain ChatGPT and COMCAT comments. COMCAT's is a long doc block ("@return 1 if successful, 0 otherwise") plus several inline lines ("// Cond: If the Worksheet or the specified cell is NULL / // Function: Return 0, ending execution early"). The human one is a short header with a "Usage:" line. The text states return behaviour. No test or expected input and output is given with it. | Journal §1, Table 1 (image) |
+| Time to generate the comments | "COMCAT typically takes less than a minute to run per 100 lines of code. Though this runtime is not trivial, developers can accomplish alternative tasks in parallel". No measurement is described. | Journal §6.2 |
+| How answers were scored | The rubric "defines correctness based on whether the participant's response accurately reflects the intended behavior of the code Snippet". Short answers must describe the functionality, identify key elements and have no "critical misunderstandings". Code writing and debugging allow minor errors because code could not be run; code writing gave predefined function signatures. The short-answer questions include "How can we tell that this function has executed correctly?" and "What will be the direct impact of this change?" | Journal §5.1 |
+| Comments per 100 lines | Comments per 100 lines, human against COMCAT: function 0.42 and 2.28; variable 0.24 and 8.34; block 2.46 and 3.67; branch 0.31 and 7.4; total 3.43 and 21.76. The added comments are mostly variable and branch. (Dataset figure, v1; the journal figure is not readable.) | v1 Figure 3, p. 9 |
+| Number of questions | "This is a 16 question survey" and also "Each participant is given 10 code files ... and is asked to answer three short answer questions per file", with three code-writing questions. 30 + 3 + any debugging exceeds 16 unless a "question" means a code window. The paper does not resolve this. | Journal §5.1 (v1 §V-A the same) |
 
 ## Derived calculations (repository computations)
 

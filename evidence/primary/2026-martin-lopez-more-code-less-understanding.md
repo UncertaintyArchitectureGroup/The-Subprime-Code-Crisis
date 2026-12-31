@@ -225,6 +225,28 @@ search records note. The paper cites, without stated data sharing, P-2023-01
   1.34 with AI and 1.30 without (first author), 1.50 and 1.48 (second). The
   paper reports "no significant difference" and prints no test.
 
+### Further results of the original (2026-12-31, #236)
+
+Before the rows of this source for HUM-3 are labelled again, a second session compared
+this brief with the original for results that it did not record (rule *What a brief
+leaves out*, `governance/hypothesis-evaluation.md`;
+[report](../../governance/reviews/issue-236-2026-12-31-look-report-04.md)). The table
+gives what it found. Values read off a figure are approximate. The table does not say
+what a result means for a hypothesis.
+
+| Result | What the original says | Where |
+| --- | --- | --- |
+| Lines of code in the models of time | Lines of Code shows no association with implementation time (estimate -0.00, CI [-0.00, 0.00], p = 0.633) or with answering time (0.00, [-0.00, 0.00], p = 0.189). Main effects, printed to two decimals; LOC is not defined as accepted AI content. | p. 9, Table VI; p. 11, Table VIII |
+| Time spent answering, by category | "BSc students were the only ones for which we did not observe an increase in the response time ... For Researchers and Professional developers, the increase in answering time was instead quite noticeable." Figure 3 medians, minutes, WAI/NAI: BSc about 10/11; MSc 15.5/14.7; researchers 15.8/10.6; professionals 13.6/10.9. No test by category. | p. 10, Figure 3; p. 11 |
+| Completeness, by category | Completeness medians by category, WAI/NAI, Figure 2: BSc about 80/38; MSc 80/10; researchers 86/54; professionals 85/37. "All of them experienced a significant increase in completeness and a reduction in the implementation time"; "professional developers benefited more ... as compared to BSc students". No test by category is printed. | p. 8, Figure 2 and text |
+| Time to implement, by category | Implementation-time medians by category, WAI/NAI, Figure 2: BSc about 42/47; MSc 40/47; researchers 53/72; professionals 39/69 minutes. | p. 8, Figure 2 |
+| Session effects and Treatment x Session | Treatment x Session: completeness p = 0.337, implementation time p = 0.142, answering time p = 0.124. Session 2 main effects: completeness +8.56 [1.78, 15.34], p = 0.014; answering time -0.18 [-0.29, -0.07], p = 0.002. | p. 9, text and Table V; p. 11, text and Table VIII |
+| Number of questions per treatment | The replication package shows "no relevant differences in the number of questions for the WAI and NAI treatment" (valid questions). | p. 7 |
+| Unit of the answering-time model | The model has "the number of valid questions included as an offset", "effectively modeling the average time per question". | p. 7 |
+| Who had time logs | Logistic model of who had time logs: each further year of experience raised the odds (OR = 1.83); "treatment assignment was not associated with inclusion". | p. 12 |
+| Control of the condition without AI | The setting of each participant was "double-checked ... by the experimenters present in the room, who also monitored the task execution" so that NAI participants did not use AI tools. | p. 4 (II-B) |
+| Task D4 and the size of the gain | For D4: "this is the task for which we observed the strongest help given by AI". No completeness gain is printed for any other task; Table V's "Task: D4 22.50" is a main effect on the level across treatments, not a gain. The MSc category (tasks D4 and E4) shows a median gap of about 70 in Figure 2, above D4's 57.5 (100 against 42.5). Medians do not add, so this does not show that another task gained more. | p. 8-9; Figure 2; Table V |
+
 ## Derived calculations (repository computations)
 
 Recomputed by script from the paper's numbers.

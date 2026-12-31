@@ -153,6 +153,24 @@ length of the bars is not printed. The widest is that of the merge rate, from
 about 52% to about 142% (read from the chart). None of the charts shows lines,
 commits, or pull requests opened or authored.
 
+### Further results of the original (2026-12-31, #236)
+
+Before the rows of this source for HUM-3 are labelled again, a second session compared
+this brief with the original for results that it did not record (rule *What a brief
+leaves out*, `governance/hypothesis-evaluation.md`;
+[report](../../governance/reviews/issue-236-2026-12-31-look-report-02.md)). The table
+gives what it found. Values read off a figure are approximate. The table does not say
+what a result means for a hypothesis.
+
+| Result | What the original says | Where |
+| --- | --- | --- |
+| What counts as AI adoption | "We define AI adoption in this report as the usage of developer-facing AI coding assistants—tools including GitHub Copilot, Cursor, Claude Code, Windsurf, and similar", including "agentic modes". The analysis covers history "as teams increased AI adoption". No level of adoption is given for the low or the high quarters. | Methodology Note, "Definitions" and "Background" |
+| Which AI functions were used | "AI usage remains surface-level. Across the dataset, most developers use only autocomplete features. Advanced capabilities like chat, context-aware review, or agentic task execution remain largely untapped." | "Four AI adoption patterns" |
+| Who used the tools | "Adoption skews toward less tenured engineers", with "lower adoption among senior engineers". "Usage remains uneven across teams". | "Four AI adoption patterns" |
+| Amount of code written | "Developers using AI are writing more code and completing more tasks". No measure of code volume is given for "more code". | Opening summary bullets |
+| What developers were doing, in the authors' words | "developers are not just writing code—they are initiating, unblocking, and validating AI-generated contributions across multiple workstreams". Author interpretation, not a measurement. | Finding #2 |
+| Order of the compared quarters | The team comparison is between "the two quarters with the lowest AI adoption and the two quarters with the highest". The page does not say the low quarters come first in time; it says only that the history was analysed "as teams increased AI adoption". | Methodology Note |
+
 ## Derived findings
 
 None. The page's three charts give, for each percentage, the number of teams and

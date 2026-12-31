@@ -188,6 +188,23 @@ reviewing code perceived as LLM-generated?" (RQ2).
   back-and-forth gaze pattern between the label and the corresponding code
   segments". No count of time spent on the prompt is given.
 
+### Further results of the original (2026-12-31, #236)
+
+Before the rows of this source for HUM-3 are labelled again, a second session compared
+this brief with the original for results that it did not record (rule *What a brief
+leaves out*, `governance/hypothesis-evaluation.md`;
+[report](../../governance/reviews/issue-236-2026-12-31-look-report-05.md)). The table
+gives what it found. Values read off a figure are approximate. The table does not say
+what a result means for a hypothesis.
+
+| Result | What the original says | Where |
+| --- | --- | --- |
+| Length of single reviews on the gaze timelines | Gaze timelines show how long single reviews lasted (read by eye, approximate seconds). Test manager: unlabelled storage.py about 190, labelled utils.py about 430. Developer with 2 years: unlabelled storage.py about 520, labelled utils.py about 590. Labelled temperature.py: about 600 (10-year engineer) and about 550 (security engineer). These are single people and different files, with no test. | pp. 8 to 10, Figures 7 to 10 |
+| Time on one labelled segment | One developer "spent around two minutes reviewing the first labelled code segment (gaze spanning between seconds 80–200)" and revisited the second later. | p. 9, text on Figure 8 |
+| Time on labelled segments, participants with higher trust | Of the higher-trust participants: "a similar reviewing flow across labelled and unlabelled files ... but with more time spent on LLM-labelled segments", called their "general tendency". No count. | p. 8, VI-B |
+| Self-reported thoroughness by author | "some participants reported reviewing PRs from known or more senior colleagues less thoroughly". No count. | p. 10, VII-a |
+| Reviews close to the time limit | The limit is 10 minutes. Three figures show a review at about 550 to 600 seconds: Figure 8 (labelled file; its unlabelled file is about 520), Figure 9 and Figure 10. | pp. 9 and 10 |
+
 ## Derived calculations (repository computations)
 
 Computed by script from the printed values and from Figures 5 and 6 digitised at
@@ -376,14 +393,13 @@ these code files", presented as entirely new, "whereas real PRs typically
 contain a mix of added, deleted, and modified lines"; and analysis choices such
 as priors are subjective.
 
-Repository additions: 32 people in two countries, four short Python files, one
-session of about an hour, no tests, no colleague as author, no consequence for
-the result, and participants told that performance would not be assessed. In
-Figures 8 and 9 two reviews run close to the 10-minute limit; how often the limit
-was reached is not stated. The paper lists "shared scripts and data from our
-BDA" as a contribution (page 2) and states that raw data cannot be shared (page
-11); what the package holds was not checked. Funding and conflicts: see *Source
-strength*.
+Repository additions: 32 people in two countries, four short Python files, one session
+of about an hour, no tests, no colleague as author, no consequence for the result, and
+participants told that performance would not be assessed. In Figures 8, 9 and 10 one
+review each runs close to the 10-minute limit; how often the limit was reached is not
+stated. The paper lists "shared scripts and data from our BDA" as a contribution (page
+2) and states that raw data cannot be shared (page 11); what the package holds was not
+checked. Funding and conflicts: see *Source strength*.
 
 ## Screening record H17 compared with the original (repository review)
 
