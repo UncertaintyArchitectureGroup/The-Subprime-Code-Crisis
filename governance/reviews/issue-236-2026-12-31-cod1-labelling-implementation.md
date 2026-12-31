@@ -104,7 +104,7 @@ Two matters that the reviewers put to the maintainer:
 - **P-2026-14 depends on two readings.** The matrix has `no-measure`, because accuracy scored by a rubric is not accepted change. If it were taken as the outcome, the code would be `no-exposure`, since both groups used AI. If, further, an agent counted as more of the exposure than a chatbot, the row would be `Weakens`: the reviewer reads accuracy of about 0.95 against 0.55 from Figure 4 for the first task, a larger growth than that of lines (about 50%). The row is `Moderate`, so the verdict of the first part would have to be derived again. The approved record does not say either.
 - **H0-A and the attenuation premise of H0-B** keep `Provisional support` from studies that the present rules would not count in the same way.
 
-The outcome of the review of these corrections is in the work record and in its own report beside this record.
+[Review 2](issue-236-2026-12-31-cod1-labelling-review-2.md) (2026-12-31, head `da83808`) was done by the session of part A of review 1 on `claude-sonnet-5-6` and read the corrections of both parts. Outcome: `Corrections required`, with two material findings: the brief of P-2025-01 says that the two briefs that name it use its results, while four name it and two of these only point to it (M1); and the trace above leaves out uses of both sources in the register, the HUM-3 card and the labelling rules (M2). No label, strength, verdict or added result is in question. This is the second such outcome, so by the [round limit](../independent-review.md) the maintainer decides how to go on.
 
 ## Next
 
