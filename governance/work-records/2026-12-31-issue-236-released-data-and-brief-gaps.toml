@@ -1,9 +1,10 @@
 record_version = 1
 title = "Issue #236: the released data of P-2026-14 and a corrected Code card (Flow D, same-PR final verification); the rule What a brief leaves out; the rows of P-2026-14 in COD-1 and the HUM-3 mechanism labelled and rated again"
 primary_flow = "Flow D with same-PR final verification for P-2026-14; with it a governance change of one approved rule in governance/hypothesis-evaluation.md, whose first use this is; a labelling and a strength rating of its two rows under the present rules by two models that did not write them, from script-made copies; one strength changes, no direction, verdict or protocol"
-human_decision = "The maintainer accepted all four parts of the proposal of 2026-12-31 (draft 3) on 2026-12-31 (15:37 UTC), in words, in the project chat, in answer to a request in Ukrainian that listed the parts with their consequences: the text of the Code card, the rule, no other general rules now, and the order of the remaining matrices. The decision record is a comment on #236."
+human_decision = "The maintainer accepted all four parts of the proposal of 2026-12-31 (draft 3) on 2026-12-31 (15:37 UTC), in words, in the project chat, in answer to a request in Ukrainian that listed the parts with their consequences: the text of the Code card, the rule, no other general rules now, and the order of the remaining matrices. The decision record is a comment on #236. Later edits of the approved words about P-2026-14 were chosen by the maintainer on two decision cards of the same day (16:23 and 18:53 UTC), recorded in another comment on #236."
 # Review 1, two parts, head ba2476311798b1a98b8a0db0c1ff02d4500bbcde: governance/reviews/issue-236-2026-12-31-released-data-review-1-part-a.md and -part-b.md
-independent_review = "Corrections required"
+# Review 2, head c51f5685cb8eba74087b636808277459d1c222d3: governance/reviews/issue-236-2026-12-31-released-data-review-2.md
+independent_review = "Confirmed"
 
 [changelog]
 decision = "Updated"
