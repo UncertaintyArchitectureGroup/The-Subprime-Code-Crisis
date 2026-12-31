@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "260c7ce1b5477dcbf9eea163562c9413de5a3660f7432d704de15955d19afa77",
+    "digest": "e5f66baeb0f4fed66287abde1e602395836e1f4ed06cc58af2c4fbd9852b736b",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -252,7 +252,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "5d6f34c0e6b399365dca53de58defd694a749d3ca776a062410223734480a95a"
+        "sha256": "634a08665854c69776f6a8c8b2007e8bfa76fa83aac774105e305aaf7b6018fc"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -392,7 +392,7 @@
       {
         "path": "evidence/primary/2023-kazemitabaar-novice-code-generators.md",
         "identity_mode": "content",
-        "sha256": "44e5fc817bfd711942e087fdbdbea2b65788de736b10301c06e6992d68ed203d"
+        "sha256": "5f01128c17218d97b48b5bc32fdaa5abac2162771d45b542663f4557700217da"
       },
       {
         "path": "evidence/primary/2023-mckinsey-developer-task-study.md",
@@ -402,7 +402,7 @@
       {
         "path": "evidence/primary/2023-ronanki-chatgpt-requirements-elicitation.md",
         "identity_mode": "content",
-        "sha256": "2f8d23a66b04af06aff7c36c72f04d08e149100095106225067bd909a2b1ba12"
+        "sha256": "7845688013940ffedfd6f69e96475dca655812057e8a641f4cd3ffbd4d801e5a"
       },
       {
         "path": "evidence/primary/2024-asam-heller-genai-startup-funding.md",
@@ -412,7 +412,7 @@
       {
         "path": "evidence/primary/2024-cihan-automated-code-review.md",
         "identity_mode": "content",
-        "sha256": "692fa4fea70b0e54acfa2307f7158d40e517e342e064cd939e9745a38657a88c"
+        "sha256": "331c48cf243287c2edc2729d5446578099f0f77dac0bc51444b894b12f6f5622"
       },
       {
         "path": "evidence/primary/2024-dora-accelerate-state-of-devops.md",
@@ -422,7 +422,7 @@
       {
         "path": "evidence/primary/2024-grandel-comcat-documentation-comprehension.md",
         "identity_mode": "content",
-        "sha256": "892b7b76d5fccdb9dbd276b95263ffe47e91b1937ec1810e426457124a2f4608"
+        "sha256": "727b306822ae951e0145fc780d012ad7e672a4593776cd92586aef02dc3ab46a"
       },
       {
         "path": "evidence/primary/2024-hoffmann-generative-ai-nature-of-work.md",
@@ -432,7 +432,7 @@
       {
         "path": "evidence/primary/2024-krishna-llm-srs-drafting.md",
         "identity_mode": "content",
-        "sha256": "a7e541189007db05a6ef20d79af932450b1d23fafeec20b422f8b43650e47144"
+        "sha256": "23b38db6bbf90ee0fe4f7a99105bc1648809106afb450190e0f497886ab93f56"
       },
       {
         "path": "evidence/primary/2024-stackoverflow-ai-attitudes.md",
@@ -442,12 +442,12 @@
       {
         "path": "evidence/primary/2024-tufano-deep-learning-code-reviews.md",
         "identity_mode": "content",
-        "sha256": "fac63a5dfb74dbb2de3cccaf64bba956ac712848ae1b2d2e76bc82fdfb85b888"
+        "sha256": "acde6526e426c2c98ef85109964ab6defbd6c68c9aaab5fb28817841f7a10373"
       },
       {
         "path": "evidence/primary/2024-yan-ivie-anchored-explanations.md",
         "identity_mode": "content",
-        "sha256": "9e01c92fddbf6fb123b075765670ae4ea6abaa478efd49fd9374b041ccea7ece"
+        "sha256": "4d00e7510eeea48af4ce0255fbbfad9dd3a641f0b852ba76f9337072d195dbe7"
       },
       {
         "path": "evidence/primary/2024-yeverechyahu-copilot-open-source-innovation.md",
@@ -477,7 +477,7 @@
       {
         "path": "evidence/primary/2025-collante-llms-code-review-process.md",
         "identity_mode": "content",
-        "sha256": "a4bbd2c78e4b3100ff8c8da107646d32e82ceeca3c9828630aef095597d67956"
+        "sha256": "438b48e052e145627192e9fbb0eaa6f6e58dd187c0d4b2c0cff43a2cd184bde0"
       },
       {
         "path": "evidence/primary/2025-deloitte-genai-q4.md",
@@ -492,7 +492,7 @@
       {
         "path": "evidence/primary/2025-faros-ai-productivity-paradox.md",
         "identity_mode": "content",
-        "sha256": "36cb572e7b10fcd68c0ee73d8014627b5b5020bd55fb5cb383f8d444c8273e66"
+        "sha256": "34970e1f9ca28427e2ac74e9ac3c94195e68fa6ceff572ddbb4ea83ab9092ca4"
       },
       {
         "path": "evidence/primary/2025-gitclear-code-quality.md",
@@ -512,17 +512,17 @@
       {
         "path": "evidence/primary/2025-hymel-llm-vs-expert-requirements.md",
         "identity_mode": "content",
-        "sha256": "cd57c2c133e3c2448d52530cda703b199f3aba42943cd83902592951094acd56"
+        "sha256": "37f200a3c5bdd25a8bf2a6100e69c92fd49a2da613cc2bc28081bbf30e53c3bf"
       },
       {
         "path": "evidence/primary/2025-li-vibe-coding-product-teams.md",
         "identity_mode": "content",
-        "sha256": "e2c18ce0bdfc7821dc3225e8e92bde0a5370608c036d9200a03ecde41d02a6f4"
+        "sha256": "9a972570e1309b2edb8dea4b0bb157b16478b1576fb38f5e0941c08338a285b1"
       },
       {
         "path": "evidence/primary/2025-maddila-ai-assisted-fixes-review-comments.md",
         "identity_mode": "content",
-        "sha256": "286b62d0643467628d68132a71a6fadfcaa4631100baf15503d29b1b25a404f6"
+        "sha256": "2ae8649bb538c350648e9b0fb11707e0d584cfb0abe3812222104f25ec727318"
       },
       {
         "path": "evidence/primary/2025-mckinsey-ai-adoption-value.md",
@@ -542,12 +542,12 @@
       {
         "path": "evidence/primary/2025-metr-task-horizon.md",
         "identity_mode": "content",
-        "sha256": "970f4761b89a3cb7a706c88abacc9af88e16ddde7b20375321617199b92a03bd"
+        "sha256": "254d6c232b7fed885e69ab095055aac7262a570abeef9db6f301fa89452cf78e"
       },
       {
         "path": "evidence/primary/2025-pasquale-llm-requirements-specification-consulting.md",
         "identity_mode": "content",
-        "sha256": "80618cd29d7a3e168e882d466ddc59e2c9f42a800d1c005bcf4f974c6eac9d63"
+        "sha256": "237dfdeb02449d71f43f489f3bb9d7c3c551cbbba5148ba9eaae625bec22641a"
       },
       {
         "path": "evidence/primary/2025-stray-nav-copilot-longitudinal.md",
@@ -557,12 +557,12 @@
       {
         "path": "evidence/primary/2025-ulloa-product-manager-genai-delegation.md",
         "identity_mode": "content",
-        "sha256": "91a7fd70907e1291cc6f8a38d4e31264bd8f5572f8da4c44466a822b05b30918"
+        "sha256": "51e223ae632c43e271b3038790f7077140056755b9605317935041d6c34b510c"
       },
       {
         "path": "evidence/primary/2025-xu-copilot-oss-activity.md",
         "identity_mode": "content",
-        "sha256": "ca7acc883a6eb2b4e6794faab1da35e613503af3365b34947f99a3bf4d1e8e25"
+        "sha256": "3fad6bd68981a0bb361d0e53501a99511e3c42efd28b1ee135da281f57b32340"
       },
       {
         "path": "evidence/primary/2025-ye-genai-effort-reallocation-firm-value.md",
@@ -577,17 +577,17 @@
       {
         "path": "evidence/primary/2026-agarwal-spec-driven-development-practice.md",
         "identity_mode": "content",
-        "sha256": "befe1f75f7c18004ae01cdf7e5ec50f6dd9000a8efb12664d927ca2c09d916b0"
+        "sha256": "865a044ec9ca3082948279bb992e0e1008307a2316b8e81a3e6602c4561d43a1"
       },
       {
         "path": "evidence/primary/2026-ai-impacts-skill-formation.md",
         "identity_mode": "content",
-        "sha256": "b780aaab2f4b0cfe29d9e267b467fb0f992836b4c2ccd6887ba761fdd783ba19"
+        "sha256": "f2b2ab31eab6155d86848a2d24e6ffd251e9915a2528b15efe45c8e3775d70a4"
       },
       {
         "path": "evidence/primary/2026-ai-reviewer-maintenance-burden.md",
         "identity_mode": "content",
-        "sha256": "683eb14948058473694df539cd0a6cc52fe04e031a0ce7da450b04e7f0bb55e7"
+        "sha256": "6dd1148ae0449e4fecb126167d2a944d28b2bb753ab5889b503a2c4a97edf7fb"
       },
       {
         "path": "evidence/primary/2026-anthropic-employment-and-organization.md",
@@ -607,27 +607,27 @@
       {
         "path": "evidence/primary/2026-bergh-chatgpt-retention-ownership.md",
         "identity_mode": "content",
-        "sha256": "994ce56fad6bacb0f86d1355b79fbf7813c362f2f4dbb04f9b5569136bbdc6d4"
+        "sha256": "aa41a8b73815c58a713097022795fe73f0a29c14e79b5155ddeb94d621abfd16"
       },
       {
         "path": "evidence/primary/2026-broccia-llm-requirements-inspection.md",
         "identity_mode": "content",
-        "sha256": "b5d7f2598ba1a29a4432e7ea69184fbbff568e9c322715128e8c7c39636cd3b2"
+        "sha256": "835f30885e620206005b0f58cbcd4c9bb1492300046c7d39fd47ed4b47531e42"
       },
       {
         "path": "evidence/primary/2026-chen-stratton-firm-production.md",
         "identity_mode": "content",
-        "sha256": "a7ed0c667e50a285fbab1127f8c8b5f9d5ff19df80a92e51bb908f6f882a1028"
+        "sha256": "bb4169285d1daea30d20914d801a3e2fdfe2e2125b34538a43b673c38d9e893f"
       },
       {
         "path": "evidence/primary/2026-crupi-manual-vs-automated-review.md",
         "identity_mode": "content",
-        "sha256": "0ceea63739de69aa1fe67eee21d70e6acb6a6311efef806bc44d790bc31bac7f"
+        "sha256": "7267d6a2ef472faf00550fb593ca6896e8d94c04d901b31884c7313bbe9c3d69"
       },
       {
         "path": "evidence/primary/2026-du-llm-static-false-positives.md",
         "identity_mode": "content",
-        "sha256": "2b8b4d1849b1b623d3f85521089463f0717747008a601ba67a9acf20fddda02e"
+        "sha256": "071ecf098b2fbf7477a293f77396aad4da0db5829661684c9c4a048f5c53a746"
       },
       {
         "path": "evidence/primary/2026-eun-boundary-contracts-pilot.md",
@@ -637,12 +637,12 @@
       {
         "path": "evidence/primary/2026-fang-conversation-to-contribution.md",
         "identity_mode": "content",
-        "sha256": "99d450e46d32cd9f66d898263eb0e403ab3bf19254957dcddfe54105c359fa66"
+        "sha256": "b6215da66c5a4655bdfbd1f8e7dc36a23f6562c281a4e07c5767d2d40c44aa39"
       },
       {
         "path": "evidence/primary/2026-gardella-pair-programming-retention.md",
         "identity_mode": "content",
-        "sha256": "4febe2720069c8e815fb4cb1d62384cc0852ef7a5f882a8e282cb7d8f5dee324"
+        "sha256": "402118dcb725020ef5b5643c43d17f5838b5450210397a4d3e69c6cd02766014"
       },
       {
         "path": "evidence/primary/2026-ghimire-agent-context-files-architecture.md",
@@ -652,22 +652,22 @@
       {
         "path": "evidence/primary/2026-he-enterprise-2x-mandate.md",
         "identity_mode": "content",
-        "sha256": "8bfaba4c8b9e67d428bb36bf97b1549c5c4866d182920095f753acadf7b28418"
+        "sha256": "152f847cb5599b51a54d0081691cbf328c4e3d203f7368fbfa1bc3f0e6567148"
       },
       {
         "path": "evidence/primary/2026-hill-specification-artifacts-defects.md",
         "identity_mode": "content",
-        "sha256": "cff5ada114b5f62295b133318dde0a9f15e1cf8bb485bc337df2a10b2e248df9"
+        "sha256": "06eeab68645f92fe9741a3e0ae193560800efbbfea02726f7a5ded17daada0fa"
       },
       {
         "path": "evidence/primary/2026-kaufman-llm-assertion-judgment.md",
         "identity_mode": "content",
-        "sha256": "8a432f981575ee2d65c594d7bc0a6b879edcc722fa07e7c34c88b84dd5a9e365"
+        "sha256": "0c7907eeb8dd3c65417ec89aaccd3008d98a0e61b5d78ac9bb8fbd24041c4b2d"
       },
       {
         "path": "evidence/primary/2026-khojah-same-scrutiny-more-time.md",
         "identity_mode": "content",
-        "sha256": "c7b3a684f80ff7d1e77bd4febcc1a1febbc9bbe5e4967e124ae0b4cf19f73486"
+        "sha256": "d5215c4c8e3866bf2198f4001923e3d286e5fe3ade9f2b8c7b676a1cabcb96d2"
       },
       {
         "path": "evidence/primary/2026-kim-generative-ai-solo-entrepreneurship.md",
@@ -682,17 +682,17 @@
       {
         "path": "evidence/primary/2026-linux-foundation-oss-genai-survey.md",
         "identity_mode": "content",
-        "sha256": "2cc305b5f294d60795e83ea92e955018757e694f24fb8357991a0072a92da38b"
+        "sha256": "a301b64c8a6b2f531485db0a972072aa523bcb1008527466184e1a9f712b02a0"
       },
       {
         "path": "evidence/primary/2026-martin-lopez-more-code-less-understanding.md",
         "identity_mode": "content",
-        "sha256": "0c80066b0f2d69c9b4b2a12db6cc4614128ec3ac6acee4bb347e2861cc81b8e7"
+        "sha256": "7e0c235527ed8a21c6f404a9a3c724b7552d9629d5bf0a67a783c4bb7b3abc94"
       },
       {
         "path": "evidence/primary/2026-meta-radar-low-risk-code-review.md",
         "identity_mode": "content",
-        "sha256": "6586a27c228033ea5884aa5409367f4fe2840f6b00fdc2c60cd8241452ec2c50"
+        "sha256": "272f7075e8c16432d82e3651bb730f4b7512e95318d00fdfab55bbe0ce26f329"
       },
       {
         "path": "evidence/primary/2026-metr-productivity-design-update.md",
@@ -702,7 +702,7 @@
       {
         "path": "evidence/primary/2026-onagh-specification-explicitness.md",
         "identity_mode": "content",
-        "sha256": "02212a81d9678f3be90693bc426fc2e89b2dfc14a3fcae79ed22f51955c109b7"
+        "sha256": "e180f7b135c2cc99067be1c1f8fa816d1550cd9fd6a1f5b42f1bd1bbd4b05d3a"
       },
       {
         "path": "evidence/primary/2026-rahman-fate-of-agent-authored-code.md",
@@ -717,7 +717,7 @@
       {
         "path": "evidence/primary/2026-salgado-neto-ai-supported-requirements-elicitation.md",
         "identity_mode": "content",
-        "sha256": "7a4122b089a7b0d2f185842bc3dea09f3aca696d3d432ce3463ec96ff0044c87"
+        "sha256": "536ba503b66e54640427a86e26a216ce2d4402f8507a32c2ba9d2856eabb8576"
       },
       {
         "path": "evidence/primary/2026-sawada-maintenance-of-agent-generated-files.md",
@@ -727,7 +727,7 @@
       {
         "path": "evidence/primary/2026-singh-deferred-ai-hints.md",
         "identity_mode": "content",
-        "sha256": "ca0f01d34bc14a6243d6b88554c4cdb37f79ee23eeb31474f38a8c3e464f7ea6"
+        "sha256": "d51b8732f59a0ec76303108e841fc9f0ab528832582b8e2dd193e5f2742ab7e1"
       },
       {
         "path": "evidence/primary/2026-tufano-spec-driven-test-generation.md",
@@ -737,7 +737,7 @@
       {
         "path": "evidence/primary/2026-working-with-ai-agents-code-test-review.md",
         "identity_mode": "content",
-        "sha256": "3c5999b034b572b749ada642e3e9606917f0ad3249b1b9ce125c46b362564227"
+        "sha256": "aec132d917058457b61bee464fbe5358a1b094ed6deaa282dfa72a9d7b2fc209"
       },
       {
         "path": "evidence/primary/2026-writing-code-vs-shipping-code.md",
@@ -752,7 +752,7 @@
       {
         "path": "evidence/primary/2026-yu-habituation-at-the-gate.md",
         "identity_mode": "content",
-        "sha256": "c7fbb01e958afed58869307f432131c299a361533920b433e28d863c2044ce80"
+        "sha256": "e4c5bd602cfc0c7a735fdc31cb8d95f67852bec50d3d39bc01bc78a263f9082a"
       },
       {
         "path": "evidence/primary/README.md",
@@ -3023,6 +3023,11 @@
         "path": "governance/reviews/issue-236-2026-12-31-cod1-strength-rating.md",
         "identity_mode": "content",
         "sha256": "9c29169e3d151b1d563c6750fcfb9568721225362a57ad8dd77c0ca283266666"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-31-look-implementation.md",
+        "identity_mode": "content",
+        "sha256": "614417ccf2200d3245b04c8f7661a529de30002422b6836ebc002517a0c2f039"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-31-look-passages-2.toml",
@@ -5469,8 +5474,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Shen & Tamkin, [*How AI Impacts Skill Formation*](https://arxiv.org/abs/2601.20245v2), arXiv v2, submitted 1 February 2026; v1 28 January 2026; reviewed object is a preprint",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-11-29",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "Immediate individual learning and task-completion observations in a randomized unfamiliar-library task; percentage/sample-reporting limits; no measured durable skill or shared ownership",
       "current_use": "`README.md`, `report/02_broken_mechanics.md`, `report/appendices/mechanism-hypotheses.md`, `REFERENCES.md`",
       "brief_path": "evidence/primary/2026-ai-impacts-skill-formation.md"
@@ -5480,8 +5485,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Chen & Stratton, [*Artificial Intelligence in the Firm: Bottlenecks in Software Production*](https://fion.ac/jellyfish.pdf), Job Market Paper, **19 November 2026 edition** (current at the URL; re-reviewed under #158 from a maintainer-supplied text extract, SHA256 dbd7eea4…e0fb32e); first version 7 January 2026; the 4 August 2026 edition (reviewed 22 October 2026) retained as history",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-12-31",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "Firm-level coding, uncertain tracked completion and review-process estimates (elapsed waiting and post-first-comment time, comments); observational adoption, pre-trend test stated only for added lines, upward pre-adoption drift in the merge-time event study (Figure 7A), a merge-time increase relative to not-yet-adopters (adopters' raw average does not rise, App. Figure A6) and a flat backlog pre-period; no measured ownership or active review labor",
       "current_use": "`README.md`; `report/01_the_illusion.md`; `report/02_broken_mechanics.md`; `report/appendices/mechanism-hypotheses.md`; `REFERENCES.md`",
       "brief_path": "evidence/primary/2026-chen-stratton-firm-production.md"
@@ -5524,8 +5529,8 @@
       "path": "evidence/SOURCES.md",
       "source": "METR, *Measuring AI Ability to Complete Long Software Tasks*, arXiv 2503.14499 **v4** (10 July 2026, re-reviewed under #158, current version; adds Chris Painter as listed author); NeurIPS 2025 conference paper; earlier versions v1 (18 March 2025, *…Long Tasks*, reviewed 21 October 2026), v2 (30 March 2025) and v3 (25 February 2026, retitled) retained as history; author post 19 March 2025 with later live-chart data",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-11-29",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "Historical benchmark methods/trend and bounded internal-PR scoring evidence (unchanged from v1 to v4); not current-model thresholds, global reliability or production review demand",
       "current_use": "`README.md`; `report/02_broken_mechanics.md` Ch5; `report/appendices/mechanism-hypotheses.md`; `REFERENCES.md`",
       "brief_path": "evidence/primary/2025-metr-task-horizon.md"
@@ -5535,8 +5540,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Xu et al., *AI-Assisted Programming Decreases the Productivity of Experienced Developers*",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-11-29",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "Language-availability DiD estimates of OSS project/contributor activity and rework/review-count proxies; not seniority, review hours or net delivery loss",
       "current_use": "`README.md` Evidence Map; `report/01_the_illusion.md` Ch1/Ch4 and references; `REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2025-xu-copilot-oss-activity.md"
@@ -5656,8 +5661,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Cihan et al., [*Automated Code Review In Practice*](https://arxiv.org/abs/2412.18531v2), arXiv v2, 28 December 2024 (v1 24 December); ICSE 2025 SEIP per arXiv comment, published version not checked",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-11-30",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "One firm's unadjusted before/after observations of an LLM review tool: comment resolution, longer average PR closure, diverging projects; no detection or ownership measure",
       "current_use": "`REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2024-cihan-automated-code-review.md"
@@ -5678,8 +5683,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Faros AI, *The AI Productivity Paradox Report 2025* (report page, 2025-07-23; data as of June 2025); full report not read",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-12-31",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "Vendor-customer telemetry: within-team activity, PR size and review-time increases with adoption, no significant company-level correlation; not causal",
       "current_use": "`TERMINOLOGY_AND_ATTRIBUTION.md`; `REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2025-faros-ai-productivity-paradox.md"
@@ -5700,8 +5705,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Kazemitabaar, Chow, Ma, Ericson, Weintrop & Grossman, [*Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming*](https://arxiv.org/abs/2302.07427v2), arXiv v2, 21 February 2023 (v1 15 February); CHI '23 per arXiv, ACM version not checked",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-12-31",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "Young novices (n = 69): large assisted authoring gains; unaided modification, immediate and one-week tests not significantly different; not equivalence or professional skill",
       "current_use": "`REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2023-kazemitabaar-novice-code-generators.md"
@@ -5733,8 +5738,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Du et al., [*Reducing False Positives in Static Bug Detection with LLMs*](https://arxiv.org/abs/2601.18844v1), arXiv v1, 26 January 2026; preprint",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-11-30",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "One firm's alarm triage: hybrid LLM filtering (LLM4PFA) removed 94–98% of false alarms with recall 0.75–0.88 (both hybrid techniques: 0.84–0.98, recall 0.65–0.88); interview-based manual time; author/employer conflicts",
       "current_use": "`REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2026-du-llm-static-false-positives.md"
@@ -5744,8 +5749,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Crupi, Tufano & Bavota, [*Studying Quality Improvements Recommended via Manual and Automated Code Review*](https://arxiv.org/abs/2602.11925v1), arXiv v1, 12 February 2026; ICPC '26 per manuscript, not checked",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-11-30",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "Retrospective OSS comparison: ChatGPT matched 10% (23% with partial) of 447 human recommendations; ~43% of sampled extra comments meaningful",
       "current_use": "`REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2026-crupi-manual-vs-automated-review.md"
@@ -5766,8 +5771,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Gardella, Prather, Leinonen, Denny, Pettit & Riggs, [*Fast and Forgettable*](https://arxiv.org/abs/2604.18538v1), arXiv v1, 20 April 2026; preprint",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-12-31",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "22 novices, Copilot versus a human pair: higher performance and lower workload; one-week retest difference imprecise (absolute ns, decrement marginal)",
       "current_use": "`REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2026-gardella-pair-programming-retention.md"
@@ -5777,8 +5782,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Singh, Brooks, Li, Kim & Wang, [*Hint-Writing with Deferred AI Assistance*](https://arxiv.org/abs/2604.19931v1), arXiv v1, 21 April 2026; preprint",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-11-29",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "One course: deferred AI improved hint quality versus no AI at more time; no significant learning difference after attrition and matching",
       "current_use": "`REFERENCES.md`, `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2026-singh-deferred-ai-hints.md"
@@ -5788,8 +5793,8 @@
       "path": "evidence/SOURCES.md",
       "source": "He, Agarwal, Denisov-Blanch, Azaletskiy, Koyejo & Vasilescu, [*AI Writes Faster Than Humans Can Review*](https://arxiv.org/abs/2607.01904v4), arXiv v4, 1 December 2026 (v1: 2 July 2026; v2: 27 October 2026; [v3](https://arxiv.org/abs/2607.01904v3): 10 November 2026, retained as history); preprint",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-12-28",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "One AI-forward firm's observational panel (564 developers, January 2024 to April 2026): authored pull requests per developer rose 2.09× (April 2026 against January-April 2025), of which adoption and use of AI account for 1.46× in the authors' main estimate; the authors say AI's effect on the company lies between about 1.5× and 2.09× and cannot be placed within that range. The company's pull requests grew 3.1× against 1.5× for the reviewer pool (about 2.0× per reviewer, a descriptive series that includes pull requests without human review); in the estimation sample, any human review fell from 89% to 68% and automated review rose from about 19% to about 84%. AI-labelled pull requests take about 20% longer from first human review to merge; no difference is detected in follow-up fixes (p = 0.78), and defects, checking time and understanding are not measured. Same author family as P-2025-12/P-2026-02",
       "current_use": "`REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2026-he-enterprise-2x-mandate.md"
@@ -5799,8 +5804,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Kaufman, Brun, Murali & Endres, [*Programmers Are Poor and Overconfident Judges of LLM-Generated Assertions*](https://arxiv.org/abs/2607.08885v1), arXiv v1, 9 July 2026; preprint",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-12-28",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "Controlled task, 86 programmers: 49% accuracy on incorrect assertions; no overall accuracy benefit of generated comments detected; participants less accurate with under-specified than with exact comments",
       "current_use": "`REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2026-kaufman-llm-assertion-judgment.md"
@@ -5821,8 +5826,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Bergh, Tag, Vassar & Renzella, [*Your Programming Students' Cognition with ChatGPT*](https://arxiv.org/abs/2609.21194v1), arXiv v1, 18 September 2026; preprint",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-12-31",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "55 novices: higher scores, lower immediate and 48-hour recall and ownership with ChatGPT; no detected difference in decay (p = .391, not an equivalence test); not durable or team ownership",
       "current_use": "`REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2026-bergh-chatgpt-retention-ownership.md"
@@ -5832,8 +5837,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Boysel & Lai / Linux Foundation Research, [*Navigating Open Source Software Development in the Generative AI Era*](https://www.linuxfoundation.org/research/oss-development-gen-ai-era-2026?hsLang=en), October 2026, DOI 10.70828/BUHS3754; institutional survey report",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-11-30",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "Self-selected survey (234): self-reported time savings alongside maintainer reports of longer review and low-quality and/or AI-generated PRs; not observed times",
       "current_use": "`REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2026-linux-foundation-oss-genai-survey.md"
@@ -5843,8 +5848,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Ronanki, Berger & Horkoff, [*Investigating ChatGPT's Potential to Assist in Requirements Elicitation Processes*](https://arxiv.org/abs/2307.07381v1), arXiv v1, 14 July 2023; SEAA 2023 per arXiv comments, not checked",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-12-16",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "Small blind expert rating: ChatGPT answers to six general requirements questions scored above the expert average in 38 of 42 cells; lowest on unambiguity and feasibility; no test, no specific system",
       "current_use": "`REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2023-ronanki-chatgpt-requirements-elicitation.md"
@@ -5854,8 +5859,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Krishna, Gaur, Verma & Jalote, [*Using LLMs in Software Requirements Specifications: An Empirical Evaluation*](https://arxiv.org/abs/2404.17842v1), arXiv v1, 27 April 2024; RE@Next! 2024 per arXiv comments, not checked",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-12-16",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "One system, three SRS documents rated by four reviewers: human first draft rated best overall, LLM drafts close on several criteria; drafting 7–47× faster than self-reported human writing; no downstream outcome",
       "current_use": "`REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2024-krishna-llm-srs-drafting.md"
@@ -5865,8 +5870,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Hymel & Johnson (Crowdbotics), [*Analysis of LLMs vs Human Experts in Requirements Engineering*](https://arxiv.org/abs/2501.19297v2), arXiv v2, 4 February 2025 (v1: 31 January 2025); preprint, sponsor-run",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-12-16",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "Sponsor-run paired rating (n = 50): idea owners rated a GPT-4 draft +1.1 of 10 more aligned than a one-hour freelance draft; no significant difference in perceived completeness (not an equivalence test); generation cost only; fixed document labels",
       "current_use": "`REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2025-hymel-llm-vs-expert-requirements.md"
@@ -5876,8 +5881,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Pasquale, Ragone, Piemontese & Amiri Darban, [*Exploring the Use of LLMs for Requirements Specification in an IT Consulting Company*](https://arxiv.org/abs/2507.19113v1), arXiv v1, 25 July 2025; RE 2025 Industrial Innovation Track per arXiv comments, not checked",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-12-16",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "One company, one feature: LLM-drafted user stories had fewer syntactic defects for two of three models, higher semantic rejection rates than analysts for all three, and gaps where analyst knowledge was unwritten; time saving is one analyst's estimate",
       "current_use": "`REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2025-pasquale-llm-requirements-specification-consulting.md"
@@ -5887,8 +5892,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Broccia, Frattini, Arora, ter Beek, Fantechi, Vogelsang & Ferrari, [*Human-AI Collaboration in Requirements Engineering: Evidence of the Negative Effect of LLMs on Requirements Inspection*](https://arxiv.org/abs/2608.21298v1), arXiv v1, 21 August 2026; preprint",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-12-16",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "Crossover experiment with 34 students: with ChatGPT, requirements-smell detection about 8% F1 lower (intervals overlap) and no credible time difference; reported smaller later gain for the ChatGPT-first group is not identifiable from the manuscript",
       "current_use": "`REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2026-broccia-llm-requirements-inspection.md"
@@ -5909,8 +5914,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Onagh & Nayebi, [*How Specification Explicitness Shapes Failure in LLM-Generated Code*](https://arxiv.org/abs/2611.20195v1), arXiv v1, 15 November 2026; ICSE 2026 per arXiv comments, not checked",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-12-16",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "Randomised experiment (n = 72): a constraint-complete template before LLM coding cut mean hidden-test failures from 21.5 to 11.4 of 33 (adjusted contrast not significant after correction); without written obligations participants over-estimated correctness by about 23 points; time not reported",
       "current_use": "`REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2026-onagh-specification-explicitness.md"
@@ -5920,8 +5925,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Agarwal, Singhal, Macvean, Vasilescu & Breaux, [*Spec-Driven Development as Prescribed and as Practiced*](https://arxiv.org/abs/2608.25202v5), arXiv v5, 16 November 2026 (v1: 25 August 2026); preprint",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-12-16",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "Descriptive mixed-methods study (21 interviews, 154 coded Reddit records, 266 repositories): how spec-driven development is practised with agents, with reported costs, drift and decay; in the sample 81.5% of spec files have one recorded commit and 98.3% one author; no outcome or comparison group, so it cannot show an effect of the practice",
       "current_use": "`REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2026-agarwal-spec-driven-development-practice.md"
@@ -5931,8 +5936,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Hill, [*Specification Artifacts in Open-Source Pull Request Workflows Do Not Reduce Defects*](https://doi.org/10.4230/LIPIcs.ESEM.2026.84), ESEM 2026 (LIPIcs), article 84, published 5 October 2026",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-12-16",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "Observational study of 88,052 pull requests in 119 open-source repositories: no protective association detected between specification artifacts (97.5% issue or ticket references) and SZZ-traced defects or rework after matching (−0.6 pp, p = 0.133; +0.5 pp, p = 0.146; no intervals); not a test of spec-driven tools or of independently grounded oracles, and not an equivalence result",
       "current_use": "`REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2026-hill-specification-artifacts-defects.md"
@@ -5942,8 +5947,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Salgado Neto, Araujo & de Souza Santos, [*Collaborative and AI-Supported Requirements Elicitation: An Empirical Study*](https://arxiv.org/abs/2606.24060v1), arXiv v1, 23 June 2026; preprint",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-12-16",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "Exploratory comparison of four requirements documents for one fictitious scenario (group without AI, group on a platform with AI synthesis, model only, discussion transcript plus model), each rated by the same two specialists: the manual document was rated lowest on all seven criteria and the two discussion-plus-model documents highest or joint highest on overall quality; one document per condition, scale and blinding not stated, no test, nothing observed after the document",
       "current_use": "`REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2026-salgado-neto-ai-supported-requirements-elicitation.md"
@@ -5953,8 +5958,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Ulloa, Butler, Haniyur, Miller, Amos, Sarkar & Storey, [*Product Manager Practices for Delegating Work to Generative AI*](https://arxiv.org/abs/2510.02504v1), arXiv v1, 2 October 2025; preprint",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-12-16",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "Survey of 885 Microsoft product managers (17% response, one division), usage logs for 731 and 15 interviews: reported frequent use, mostly for documents; 81% agree it often saves time while the text says effort has not decreased for 56%; respondents say they keep accountability and hesitate to delegate specifications; stated beliefs and practices only, no outcome or comparison; authors affiliated with the tool maker",
       "current_use": "`REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2025-ulloa-product-manager-genai-delegation.md"
@@ -5975,8 +5980,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Li, Hou, Lin, Zhu, Cao & El Ali, [*Vibe Coding in Product Teams*](https://arxiv.org/abs/2509.10652v3), arXiv v3, 1 May 2026 (v1: 12 September 2025); preprint",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-12-16",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "Interviews with 22 product team members who use vibe coding tools (May to June 2025): reported fast prototypes for early testing, rare production use, manual debugging, responsibility described as staying human; taking on more work and settling for first-draft output are reported for some participants without counts, and participants describe making assumptions and constraints explicit before generating (five named in Figure 1); stated practices and concerns only, no counts per theme, no outcome or comparison",
       "current_use": "`REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2025-li-vibe-coding-product-teams.md"
@@ -6129,8 +6134,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Xu, Medappa & Tunc, [*Does the AI Reviewer Alleviate or Aggravate the Maintenance Burden? Evidence from GitHub Copilot Reviewer*](https://arxiv.org/abs/2611.22793v1), arXiv v1, 17 November 2026; preprint (peer review not established)",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-12-25",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "Staggered difference-in-differences over 2,591 maintainers of 3,937 Python repositories (March 2024 to February 2026): maintainers who adopt Copilot Reviewer review about 10% more pull requests per month and see about 14% more review comments per pull request, while human pull requests get smaller (additions −14.1%); human pull requests reviewed spike in the adoption month and later fall to or below the comparison group (only the last one or two lags, from the earliest cohorts, are clearly below zero); Copilot-reviewed human pull requests merge sooner (hazard ratio 1.042) and bot pull requests later (0.785). Adoption is self-selected, contributors' AI use is not observed, the exposure is an AI tool on the reviewing side, and the measures are counts and elapsed time, not content per reviewer, effort, review quality or later understanding",
       "current_use": "`REFERENCES.md`, `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2026-ai-reviewer-maintenance-burden.md"
@@ -6140,8 +6145,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Hamza, Siemon & Awan, [*Does Working with AI Agents Change How Developers Code, Test, and Review?*](https://doi.org/10.4230/LIPIcs.ESEM.2026.67), ESEM 2026 (LIPIcs vol. 394), article 67, published 5 October 2026; the review process of this track is not stated",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-12-25",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "Within-developer before/after comparison in 103 AIDev repositories (669 developer–repository pairs, 532 reviewers), with a difference-in-differences against 228 pairs in 148 repositories without agents. After the first agent pull request, reviewers comment less (median 5.0 to 4.0), request changes less (3.5% to 2.6%), approve more (0.333 to 0.441) and turn reviews round faster (20.43 to 16.75 hours), but none of these differs detectably from controls (adjusted p 0.090 to 0.877; no intervals; control split at each repository's median pull-request date, not calendar-aligned). Pull-request descriptions lengthen (+76.8%) and test co-change rises, also against controls. No difference in developers' own pull-request size is detected (difference-in-differences +10.5 lines, adjusted p 0.053). Volume per reviewer, active checking time, detection and understanding are not measured, and non-significance is not equivalence; same public dataset as other AIDev studies",
       "current_use": "`REFERENCES.md`, `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2026-working-with-ai-agents-code-test-review.md"
@@ -6151,8 +6156,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Adams et al. (Meta), [*Automating Low-Risk Code Review at Meta: RADAR, Risk Calibration, and Review Efficiency*](https://arxiv.org/abs/2605.30208v2), arXiv v2, 12 June 2026 (v1: 28 May 2026); preprint; only v2 was read",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-12-25",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "Meta's own telemetry, with no method, dates or uncertainty: significant lines of code per human-landed diff +105.9% and diffs per developer per month +51% year over year, 80%+ of the increase attributed to agentic AI, and a falling share of diffs reviewed within 24 hours (figure only); all of these are author-side or elapsed-time measures with no reviewer count. Meta's automated review-and-landing funnel reviewed 535,290 diffs and landed 331,720; reviewed diffs have revert rates one third and production-incident rates one fiftieth of non-RADAR diffs, but eligibility selects low-risk diffs, so the comparison is of selected against unselected diffs, with no counts or denominators. Medians of time to close are \"over 330%\" lower (not interpretable as printed) and of review wall time 35% lower than for human-reviewed diffs, by an unspecified model. Active review effort, content per reviewer, later understanding, ownership and cost are not measured; the data are not released and all 31 authors list only Meta as their affiliation",
       "current_use": "`REFERENCES.md`, `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2026-meta-radar-low-risk-code-review.md"
@@ -6162,8 +6167,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Fang, Zhang, Tang, McMillan, Li & Huang, [*From Conversation to Contribution: Characterizing Coding Agent in Open-Source Software*](https://arxiv.org/abs/2607.05677v1), arXiv v1, 6 July 2026 (the PDF's printed title reads \"…Characterizing Vibe Coding in Open-Source Software\"); preprint",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-12-25",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "13,360 AI chat sessions logged in 1,356 public GitHub repositories, linked to histories. In 608 mostly young, solo-maintained repositories, before against after the first logged chat and with no comparison group: mean pull requests opened rose from 5.1 to 6.3 and merged ones went from 4.1 to 3.9 (both p < .001, medians 0), but neither change is reliable in the time-series models; commits per repository-month fell from 19.2 to 7.7 (p < .001); and mean issue resolution time rose from 10.5 to 29.4 days (p = .002). No difference was detected in review comments per pull request (1.7 to 2.1), unique reviewers are described only as \"low and stable\", and source-code churn of AI-related commits fell 13.2% per month and their total churn rose 7.1% per month, both within the period after adoption and measured across all 1,240 repositories, not only the 608. A 25-response survey rates others' AI-generated code as more likely to need extra maintenance than one's own (p = .029). Volume or content per reviewer, checking time, understanding, causality and any remedy are not measured",
       "current_use": "`REFERENCES.md`, `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2026-fang-conversation-to-contribution.md"
@@ -6173,8 +6178,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Yu, Liu, Jiang, Jia, Wang, Qian & Chen, [*Habituation at the Gate: Rising Approval and Declining Scrutiny in Human Review of AI Agent Code*](https://arxiv.org/abs/2606.22721v1), arXiv v1, 21 June 2026; preprint, accepted at the KDD 2026 Workshop on Agentic Software Engineering according to the authors' arXiv comment (workshop version and review process not checked)",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-12-25",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "Among 400 repeat reviewers of agent pull requests in the AIDev dataset (11,429 reviews), later reviews approve more than earlier ones (30.1% to 36.8%, paired p < 10⁻⁶) and carry fewer inline comments (1.01 to 0.79 per review from first to tenth experience decile; paired early-late p = 0.0014), and the median time from opening to review is longer (3.9 to 13.5 hours, no test printed). 28% of the reviewers became less approving, and by agent the interval excludes zero for Copilot only. Human pull-request approval did not rise in parallel, in a population-level monthly comparison with an uneven path. Volume per reviewer, active review time, code quality, defects found later and understanding are not measured, and the authors state that they cannot establish causality",
       "current_use": "`REFERENCES.md`, `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2026-yu-habituation-at-the-gate.md"
@@ -6184,8 +6189,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Khojah, Gomes de Oliveira Neto, Mohamad, Frattini & Leitner, [*Same Scrutiny, More Time: Eye Tracking Insights into Reviewing LLM-Labelled Code*](https://arxiv.org/abs/2606.26505v2), arXiv v2, 30 August 2026; accepted at ASE 2026 according to the arXiv comment (proceedings version not opened)",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-12-25",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "Laboratory eye-tracking crossover: 32 practitioners reviewed four short Python files (77 ± 10 lines on average), all human-written, with selected segments shown with or without an \"LLM-generated\" label that also carried a prompt and highlighting. Fixation time on labelled segments was higher (µ = 0.33 on the model's scale, 95% credibility interval 0.09 to 0.56), visibly in three of seven segments; no difference was detected in saccade length, the authors' measure of thoroughness (µ = 0.01, −0.07 to 0.10), which is not equivalence. The printed \"up to 60%\" more time does not match the paper's Figure 5 (about 39%). Volume per reviewer was fixed, faults found were not evaluated, and actual LLM-generated code, later understanding and any remedy were not studied",
       "current_use": "`REFERENCES.md`, `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2026-khojah-same-scrutiny-more-time.md"
@@ -6195,8 +6200,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Collante, Abedu, Khatoonabadi, Abdellatif, Alor & Shihab, [*The Impact of Large Language Models (LLMs) on Code Review Process*](https://arxiv.org/abs/2508.11034v2), arXiv v2, 13 November 2025 (v1: 14 August 2025); preprint, no venue stated",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-12-25",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "Observational comparison of public GitHub pull requests whose conversation records GPT assistance (1,600, of which 1,367 merged) with similar pull requests that mention GPT but were not labelled as assisted. Assisted pull requests merged sooner (adjusted coefficient −0.4921, standard error 0.0745, on log1p hours; medians about 9 against 23 hours), with shorter time to first response (1 against 3 hours) and shorter back-and-forth (3 against 24 hours); no difference was detected from last review to acceptance. Assistance is self-selected and self-disclosed, and use by authors and reviewers is pooled. Elapsed times are not reviewing effort, and volume per reviewer, review quality, detection and understanding are not measured",
       "current_use": "`REFERENCES.md`, `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2025-collante-llms-code-review-process.md"
@@ -6206,8 +6211,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Martin-Lopez, Tufano, Guglielmi, Sánchez, Sanz, Scalabrino, Oliveto, Segura & Bavota, [*More Code, Less Understanding? On the Impact of AI Assistants on Developers' Productivity and Code Ownership*](https://doi.org/10.1109/TSE.2026.3679627), IEEE Transactions on Software Engineering, 2026; accepted [author's version](https://sscalabrino.github.io/files/2026/TSE2026MoreCodeLess.pdf) read, publisher's version not opened",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-12-25",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "Randomised within-subject crossover with 69 analysed participants (47 students, 8 researchers, 14 professionals; 21 of 90 excluded). With AI allowed, median task completeness was 84 against 35, and correct answers to immediate, open-code questions about one's own code were less likely (OR 0.58, 95% CI [0.38, 0.91]; −5.95 percentage points, 95% CI [−10.8, −1.1]). The loss is uneven: almost none for BSc students, large on one test-writing task, and no difference detected but imprecise for professionals and researchers alone (OR 0.55, 95% CI [0.17, 1.79]); the time differences are not robust. It does not measure AI-generated content accepted, checking time, later understanding, a handoff or any remedy, so it cannot separate HUM-3 from HUM-1",
       "current_use": "`REFERENCES.md`, `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2026-martin-lopez-more-code-less-understanding.md"
@@ -6217,8 +6222,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Yan, Hwang, Wu & Head, [*Ivie: Lightweight Anchored Explanations of Just-Generated Code*](https://arxiv.org/abs/2403.02491v1), arXiv v1, 4 March 2024; authors' version of a CHI '24 paper ([doi.org/10.1145/3613904.3642239](https://doi.org/10.1145/3613904.3642239)), publisher's version not opened",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-12-25",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "Counterbalanced within-subjects laboratory study of the authors' own tool with 32 programmers, mostly graduate students, from one university. After five-minute tasks with Copilot-generated code, short AI explanations placed beside the code were followed by more correct quiz answers than a chat explainer (90.2% against 65.0%, p < 0.001). No difference was detected in time looking at the code (3.36 against 4.13 minutes, p = 0.14), which is not equivalence. Most correct answers repeated the explanations' wording in both conditions (12 sampled sessions). There is no condition without an AI explainer, and volume per person, intake time, fault finding and later understanding are not measured, so it cannot decide HUM-3's remedy part",
       "current_use": "`REFERENCES.md`, `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2024-yan-ivie-anchored-explanations.md"
@@ -6228,8 +6233,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Grandel, Andersen, Huang & Leach, [*ComCat: Expertise-Guided Context Generation to Enhance Code Comprehension*](https://doi.org/10.1145/3742475), ACM Transactions on Software Engineering and Methodology 35(3), Article 82, 13 February 2026 (read as a maintainer-supplied print of the HTML full text); earlier version [arXiv v1](https://arxiv.org/abs/2407.13648v1), 18 July 2024, under another title, retained as history",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-12-25",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "Online experiment by the tool's authors, two trials, 54 developers (15 students, 39 professionals): questions about short C/C++ code whose comments were, at random per question, the original human ones, written by an AI pipeline or, in the second trial only (24 professionals), by plain ChatGPT. Correct answers were 84.7% with the pipeline's comments against 71.4% with human ones (p < 0.001, d = 0.40), and higher on short answers, code writing and, with the smallest effect, debugging (82.8% against 75.8%, p = 0.041); for the students alone no difference was detected in code writing or debugging, and none was detected in time (p = 0.15, no times printed). The plain ChatGPT average was 68.4%, but which participants the pipeline's side of that comparison covers is not stated. There was no version without comments, and the source does not measure volume per receiver, AI-produced code, whether readers checked the comments, or later understanding",
       "current_use": "`REFERENCES.md`, `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2024-grandel-comcat-documentation-comprehension.md"
@@ -6239,8 +6244,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Tufano, Martin-Lopez, Tayeb, Dabić, Haiduc & Bavota, [*Deep Learning-based Code Reviews: A Paradigm Shift or a Double-Edged Sword?*](https://arxiv.org/abs/2411.11401v3), arXiv v3, 29 November 2024 (v1: 18 November 2024); publication venue and peer review not confirmed",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-12-25",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "Controlled experiment, random assignment not stated: 72 reviews of small Java and Python programs by 29 developers, unaided, with a ChatGPT review, or with an author-written review naming every injected issue. With the ChatGPT review more issues were reported (means 11.8 against 7.7), but no difference was detected in identifying injected issues (coefficient −0.004, standard error 0.351), in time (means 56 against 42 minutes, not significant, no estimates printed) or in confidence. With the complete review almost all injected issues were in the final review, largely by design, and no time saving was detected. It does not show equivalence, and does not measure volume per reviewer, AI-produced code, understanding or later defects",
       "current_use": "`REFERENCES.md`, `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2024-tufano-deep-learning-code-reviews.md"
@@ -6250,8 +6255,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Maddila et al. (Meta), [*AI-Assisted Fixes to Code Review Comments at Scale*](https://arxiv.org/abs/2507.13499v1), arXiv v1, 17 July 2025; preprint; a venue listing (FSE 2026 industry papers) could not be opened, so peer review is not confirmed",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-12-25",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "Two randomised trials at Meta compared reviews with and without AI-generated patches that answer reviewers' own comments. With patches visible to reviewers, time on the review page was higher (6.7%, p ≪ .001 in Table 4; 5.5%, p = .029 in the text) and so was time in review (5.5%, p = .029); with patches collapsed for reviewers no difference was detected (1.24%, p = .66; 0.42%, p = .86), which is not equivalence, and the two trials are not tested against each other. Neither trial detected a shorter time to close a diff. The unit of randomisation, sample sizes and intervals are not reported; content per reviewer, review depth, defects, later understanding and authors' time are not measured or not reported; all ten authors are listed with Meta, which built the tool",
       "current_use": "`REFERENCES.md`, `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2025-maddila-ai-assisted-fixes-review-comments.md"
@@ -10874,6 +10879,13 @@
     {
       "path": "governance/reviews/issue-236-2026-12-31-cod1-strength-rating.md",
       "title": "Issue #236: blind strength ratings of seven COD-1 rows (2026-12-31)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-31-look-implementation.md",
+      "title": "Issue #236 (step 6): what the briefs of 38 sources left out — implementation record",
       "instructions": [
         "AGENTS.md"
       ]

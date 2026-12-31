@@ -1,14 +1,27 @@
 +++
 source_ids = ["P-2026-35"]
 evidence_review = "Reviewed brief"
-integration_audit = "Verified"
-last_verified = "2026-12-25"
-verification_id = "issue-177-2026-12-25-hum3-final-verification-review"
+integration_audit = "Needs re-verification"
+last_verified = "—"
 independent_review = "Confirmed"
 current_use = ["REFERENCES.md", "report/appendices/mechanism-hypotheses.md"]
 +++
 
 # Yu et al.: approval rate, inline comments and time to review of 400 repeat reviewers of AI-agent pull requests on GitHub (January to July 2025)
+
+## Changed brief — 2026-12-31, #236: results that the brief left out
+
+2026-12-31: a second session compared this brief with the original. What it found is
+added under *Further results of the original*, and one passage that was wrong, imprecise
+or out of date is corrected
+([record](../../governance/reviews/issue-236-2026-12-31-look-implementation.md)). The
+source and the version read are unchanged, and evidence review stays **Reviewed brief**.
+Integration audit is **Needs re-verification** and `Last verified` is —, reset on this
+date under Flow D. The source is verified again in the one audit at the end of
+[#236](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236),
+as the maintainer decided on 2026-12-31
+([decision](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236#issuecomment-8264158278)).
+The state sentences of the dated sections below are history.
 
 ## Final verification proposal — 2026-12-25, #177 (HUM-3)
 
