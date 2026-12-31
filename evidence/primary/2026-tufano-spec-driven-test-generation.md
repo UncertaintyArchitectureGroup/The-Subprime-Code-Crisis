@@ -1,14 +1,27 @@
 +++
 source_ids = ["P-2026-18"]
 evidence_review = "Reviewed brief"
-integration_audit = "Verified"
-last_verified = "2026-12-16"
-verification_id = "issue-147-2026-12-16-c2-final-verification-review"
+integration_audit = "Needs re-verification"
+last_verified = "—"
 independent_review = "Confirmed"
 current_use = ["REFERENCES.md", "report/appendices/mechanism-hypotheses.md"]
 +++
 
 # Tufano et al.: test generation by an agent that first writes a contract for the code
+
+## Changed brief — 2026-12-31, #236: results that the brief left out
+
+2026-12-31: a session compared this brief with the original for TST-2. What it found is
+added under *Further results of the original*, and one passage that was wrong, imprecise
+or out of date is corrected
+([record](../../governance/reviews/issue-236-2026-12-31-tst2-rev1-look-implementation.md)).
+The source and the version read are unchanged, and evidence review stays **Reviewed
+brief**. Integration audit is **Needs re-verification** and `Last verified` is —, reset
+on this date under Flow D. The source is verified again in the one audit at the end of
+[#236](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236),
+as the maintainer decided on 2026-12-31
+([decision](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236#issuecomment-8264158278)).
+The state sentences of the dated sections below are history.
 
 ## Final verification proposal — 2026-12-16, #147 (C2)
 
@@ -110,6 +123,22 @@ generated specifications capture the violated contract. RQ4: token cost.
 - **Cost (adverse).** Table 4: 336.7M tokens against 243.9M (1.38×); tokens
   per uniquely detected bug 5.9M against 5.1M (+16.2%).
 
+### Further results of the original (2026-12-31, #236)
+
+Before the rows of this source for TST-2 are labelled under the records of 2026-12-31, a
+session that had seen no label compared this brief with the original for results that it
+did not record (rule *What a brief leaves out*, `governance/hypothesis-evaluation.md`;
+[report](../../governance/reviews/issue-236-2026-12-31-tst2-rev1-look-report-06.md)).
+The table gives what it found. Values read off a figure are approximate. The table does
+not say what a result means for a hypothesis.
+
+| Result | What the original says | Where |
+| --- | --- | --- |
+| What the baseline agent may write | "both the baseline and spec-driven agents are permitted to freely create and iterate on temporary auxiliary files during their run, such as markdown specifications (.spec.mds), task lists, and scratchpads" | p. 5, §4.3.1 |
+| Bugs that are always or never detected | Bugs at 0% or 100% detection across runs: baseline 59 of 90 (65.6%), spec-driven 52 of 90 (57.8%), "by shifting several previously undetected (0%) bugs into the intermediate region" | p. 6, §5.1.2 |
+| Detection at each number of runs | detect@2 45.3% [36.2, 54.6] against 51.3% [42.2, 60.3], p = 0.4545; detect@3 49.4% against 56.6%; detect@4 51.8% [41.8, 61.8] against 60.5% [50.7, 70.0]; detect@1 intervals [28.4, 45.3] and [32.9, 49.3]. | p. 7, Table 2 |
+| Test suites that do not pass on the fixed code | pass@k is the rate at which "the entire generated test suite compiles and passes on the fixed code". Baseline against spec-driven: 94.4/94.2% (k = 1), 98.0/97.8, 98.4/98.3, 98.7/98.7, 98.9/98.9. No test is printed. A suite that does not pass on fixed code includes compile failures as well as failing tests. | p. 5, §4.4.1; p. 6, Table 1 |
+
 ## Derived calculations
 
 Recomputed by script: 151 / 275 = 54.9%; 34 / 175 = 19.4%; 275 + 175 = 450 =
@@ -128,24 +157,22 @@ generation capable of matching expert human engineering rigor".
 
 ## Repository interpretation
 
-A vendor-run, well-specified paired comparison on real bugs. The executed
-outcome (fail on the buggy code, pass on the fixed code) is objective; it shows
-a moderate gain in detection that reaches significance only at four and five
-runs (p = 0.0352 at both; marginal at three, p = 0.0574), at 38% more tokens.
-The conditions differ by a whole extra phase, so the content of the contract
-is not separated from additional planning or computation as such; the authors
-leave a comparison with other "structured cognitive scaffolding techniques" to
-future work (§7). "Matching expert human
-engineering rigor" rests on a judge model from the same family, not on the
-executed outcome, and the developer-written suites were not run through the
-detection protocol. The contract is inferred by the agent from the fixed code
-and whatever repository text it finds (requirements, docstrings, comments,
-call sites; §2 and §3.1); no person reviewed it, because the human-review step was
-bypassed, so the intended behaviour is not independently supplied, and the
-fixed code is taken as correct. The study therefore shows
-that an explicit intermediate contract helps an agent test existing code, not
-that such a contract is an independent oracle. False alarms on correct code
-other than the fixed version were not measured.
+A vendor-run, well-specified paired comparison on real bugs. The executed outcome (fail
+on the buggy code, pass on the fixed code) is objective; it shows a moderate gain in
+detection that reaches significance only at four and five runs (p = 0.0352 at both;
+marginal at three, p = 0.0574), at 38% more tokens. The conditions differ by a whole
+extra phase, so the content of the contract is not separated from additional planning or
+computation as such; the authors leave a comparison with other "structured cognitive
+scaffolding techniques" to future work (§7). "Matching expert human engineering rigor"
+rests on a judge model from the same family, not on the executed outcome, and the
+developer-written suites were not run through the detection protocol. The contract is
+inferred by the agent from the fixed code and whatever repository text it finds
+(requirements, docstrings, comments, existing tests elsewhere in the repository, call
+sites; §2 and §3.1); no person reviewed it, because the human-review step was bypassed,
+so the intended behaviour is not independently supplied, and the fixed code is taken as
+correct. The study therefore shows that an explicit intermediate contract helps an agent
+test existing code, not that such a contract is an independent oracle. False alarms on
+correct code other than the fixed version were not measured.
 
 ## Hypothesis cards this source bears on (AC-2)
 

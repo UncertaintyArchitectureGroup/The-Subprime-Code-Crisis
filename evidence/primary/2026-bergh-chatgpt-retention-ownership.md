@@ -13,10 +13,14 @@ current_use = ["REFERENCES.md", "report/appendices/mechanism-hypotheses.md"]
 
 2026-12-31: a second session compared this brief with the original. What it found is
 added under *Further results of the original*
-([record](../../governance/reviews/issue-236-2026-12-31-look-implementation.md)). The
-source and the version read are unchanged, and evidence review stays **Reviewed brief**.
-Integration audit is **Needs re-verification** and `Last verified` is —, reset on this
-date under Flow D. The source is verified again in the one audit at the end of
+([record](../../governance/reviews/issue-236-2026-12-31-look-implementation.md)). On the
+same day a further session compared it with the original for REV-1. What it found is
+added under *Further results of the original, second look*, and one passage that was
+wrong, imprecise or out of date is corrected
+([record](../../governance/reviews/issue-236-2026-12-31-tst2-rev1-look-implementation.md)).
+The source and the version read are unchanged, and evidence review stays **Reviewed
+brief**. Integration audit is **Needs re-verification** and `Last verified` is —, reset
+on this date under Flow D. The source is verified again in the one audit at the end of
 [#236](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236),
 as the maintainer decided on 2026-12-31
 ([decision](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236#issuecomment-8264158278)).
@@ -192,6 +196,22 @@ what a result means for a hypothesis.
 | Self-reported effort | No AI effort rose at Task 2 (β = 1.31 [0.39, 2.22], p = .005) and Task 3 (β = 1.13 [0.22, 2.05], p = .015); group F(1,53) = 5.14, p = .027; group by task F = 4.46, p = .014. | pp8-9, Fig 5 |
 | Pupil diameter | An exploratory contrast at Task 3 found smaller pupil diameter with AI (β = 0.04 [0.002, 0.081], p = .039). | p9 |
 
+### Further results of the original, second look (2026-12-31, #236)
+
+Before the rows of this source for REV-1 are labelled under the records of 2026-12-31, a
+session that had seen no label compared this brief with the original for results that it
+did not record (rule *What a brief leaves out*, `governance/hypothesis-evaluation.md`;
+[report](../../governance/reviews/issue-236-2026-12-31-tst2-rev1-look-report-08.md)).
+The table gives what it found. Values read off a figure are approximate. The table does
+not say what a result means for a hypothesis.
+
+| Result | What the original says | Where |
+| --- | --- | --- |
+| Who wrote the text, in the participants' words | No AI: 13 (50%) sole author, 10 (38%) Google acknowledged, 3 (12%) Google secondary, none primary or co-author. AI: 2 (7%) sole; 16 (55%) ChatGPT acknowledged or secondary; 11 (38%) ChatGPT primary or co-author. §5.3: "All of the No AI participants would attribute themselves as the primary author". | §4.4, p. 10; Fig 8; §5.3, p. 12 |
+| Covariates | Prior programming experience was examined as a covariate on performance and retention, and LLM/ChatGPT experience on ownership: "No covariate was significant so all primary analyses are reported without covariates". No coefficients. | §3.9, p. 6 |
+| The excluded participants | The excluded AI participant who did not reach Task 3 had tried to use ChatGPT "as a tutor", asking for questions or hints instead of solutions; the exchange "became circular and self-contradicting". The two excluded No AI participants had tried to use Google search as an AI. | §5.1, pp. 10-11 |
+| Reliability of the measures | Recall scoring agreement: Krippendorff's α = .94 overall, .80-.99 per question. Psychological Ownership Scale Cronbach's α = 0.94. | §3.9, p. 6; §4.4, p. 10 |
+
 ## Derived calculations
 
 Recomputed by script: 59 − 4 = 55 (29 + 26). Recall decay from the reported
@@ -202,11 +222,12 @@ p-values (< .001, .005, .010) gives about .010 for both recall tests; the report
 
 ## Source-author interpretation
 
-Assistance raised task scores but lowered recall and ownership, which the
-authors read as "convergent evidence of reduced engagement" (§5.3, partial
-quote); §7 (verbatim): "We feel this is not a sustainable trade off and is
-detrimental to students." They call for assessment and tools that require
-students to explain, retrieve and contribute.
+Assistance raised task scores but lowered recall and ownership. The authors write that
+the two "are unlikely to be independent outcomes therefore the two results should be
+taken as convergent evidence of reduced engagement rather than as two separate effects"
+(§5.3, p. 12); §7 (verbatim): "We feel this is not a sustainable trade off and is
+detrimental to students." They call for assessment and tools that require students to
+explain, retrieve and contribute.
 
 ## Repository interpretation
 

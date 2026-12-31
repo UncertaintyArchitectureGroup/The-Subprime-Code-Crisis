@@ -1,13 +1,27 @@
 +++
 source_ids = ["P-2026-09"]
 evidence_review = "Reviewed brief"
-integration_audit = "Verified"
-last_verified = "2026-11-30"
+integration_audit = "Needs re-verification"
+last_verified = "—"
 independent_review = "Confirmed"
 current_use = ["REFERENCES.md", "report/appendices/mechanism-hypotheses.md"]
 +++
 
 # Armesto and Kolb: four successive agentic delivery configurations in three modernization programs
+
+## Changed brief — 2026-12-31, #236: results that the brief left out
+
+2026-12-31: a session compared this brief with the original for REV-1 and TST-2. What it
+found is added under *Further results of the original*, and one passage that was wrong,
+imprecise or out of date is corrected
+([record](../../governance/reviews/issue-236-2026-12-31-tst2-rev1-look-implementation.md)).
+The source and the version read are unchanged, and evidence review stays **Reviewed
+brief**. Integration audit is **Needs re-verification** and `Last verified` is —, reset
+on this date under Flow D. The source is verified again in the one audit at the end of
+[#236](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236),
+as the maintainer decided on 2026-12-31
+([decision](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236#issuecomment-8264158278)).
+The state sentences of the dated sections below are history.
 
 ## Final verification proposal — 2026-11-30, #146 (C1)
 
@@ -80,11 +94,12 @@ Programs*. [arXiv:2603.20028v1](https://arxiv.org/abs/2603.20028v1), 20 March 20
 the only version listed (comment: 18 pages, 4 figures, 12 tables). No journal
 reference; preprint.
 
-**P-2026-09; primary empirical research; retrospective descriptive field study by
-the platform developer.** Reviewed object: arXiv **v1**. Read on 2026-11-29 through
-WebFetch (abstract page and v1 HTML, two passes; quotes and Table 3 confirmed by
-exact-string prompts; per-project table values extracted by the helper model and
-cross-checked by recomputing Table 3 from them; figures seen only as captions).
+**P-2026-09; primary empirical research; retrospective descriptive field study by the
+platform developer.** Reviewed object: arXiv **v1**. Read on 2026-11-29 through WebFetch
+(abstract page and v1 HTML, two passes; quotes and Table 3 confirmed by exact-string
+prompts; per-project table values extracted by the helper model and cross-checked by
+recomputing Table 3 from them; figures seen only as captions until 2026-12-31, when
+Figures 1 to 3 were read as images).
 
 ## Research question, design and population
 
@@ -147,6 +162,28 @@ Every summary result of §4:
   reduces time-to-engineering-readiness, not only time-to-code."
 - **Caution (§4.5, verbatim).** "The main downstream quality metric is not a pure
   measure of defect generation" (partial quote).
+
+### Further results of the original (2026-12-31, #236)
+
+Before the rows of this source for REV-1 and TST-2 are labelled under the records of
+2026-12-31, a session that had seen no label compared this brief with the original for
+results that it did not record (rule *What a brief leaves out*,
+`governance/hypothesis-evaluation.md`;
+[report](../../governance/reviews/issue-236-2026-12-31-tst2-rev1-look-report-06.md)).
+The table gives what it found. Values read off a figure are approximate. The table does
+not say what a result means for a hypothesis.
+
+| Result | What the original says | Where |
+| --- | --- | --- |
+| Members of the modelled teams | "Traditional team = {1 architect, 2 backend, 1 frontend, 2 QA}" (6 people). "Agentic team = {1 senior architect, 2 junior AI operators, 2 junior QA}" (5 people). These are staffing scenarios, "not direct labor-hour logs". No reviewer role or review time is listed. | p. 6, §3.3 |
+| Stages that are measured | The measured stages are S = {Analysis, Planning, Implementation, Validation}. PR review (added in V4) is not a stage and has no duration or effort of its own. | pp. 6 and 11 |
+| Issue load of version 4 without one program | Table 11 also gives the issue-load ratio (V4/traditional): all projects .260; without Bank .255; without ACAS .291; without Mortgage .256. | p. 17, Table 11 |
+| Weeks of validation, by program | Validation weeks for Bank/ACAS/Mortgage: traditional 2.0/4.0/1.5; V3 1.5/2.0/1.0; V4 1.0/1.5/0.8. Sums (repository calculation): 7.5 for the traditional process, 12 (V1), 12 (V2), 4.5 (V3), 3.3 (V4). | p. 15, Tables 6-8; p. 11, Figure 4 |
+| Checks in each version | V1 had "limited integrated validation or repository-native review". V2 is "CLI-orchestrated delivery pipelines for context preparation, implementation, and validation". Figure 1: acceptance criteria are created in planning ("define done before code"), validation is "check against task acceptance criteria", and the tool execution layer does "edit, test, migrate, validate". The paper does not say who writes the criteria or whether a person or a tool decides in validation. | p. 4, Table 1; p. 2, Figure 1 |
+| Reviewer and shared responsibility in Figure 1 | Figure 1 shows a human "Reviewer" and a "PR / review loop", and "centaur = human-agent co-execution and shared responsibility". No share or depth of review and no ownership measure is reported. | p. 2, Figure 1 (text is inside the image) |
+| The authors on what changed between versions | "Across V1 through V4, multiple things can change at once: model capability, prompts, context-construction procedures, workflow maturity, review habits, and operator skill." | p. 12, §5.1; p. 13, §6 |
+| Issues found before validation | Pre-validation counts exist "For V4 only". The paper nevertheless says §4.5 shows that "review-stage containment increases in V4", with no count for any other configuration. It also says V4 moves discovery to review "where rework is usually cheaper" (rework not measured) and that review "likely diverts some issues". | p. 5, §3.2; p. 10, §4.3; p. 11, §4.5; pp. 13-14, §6 |
+| Issue load of version 2, by program | ACAS V2 issue load is 8.00 per 100 tasks, equal to its baseline of 8.00. Bank and Mortgage are higher. | p. 16, Table 9; Figure 3 |
 
 ## Derived calculations
 

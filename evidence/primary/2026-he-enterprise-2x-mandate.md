@@ -14,10 +14,14 @@ current_use = ["REFERENCES.md", "report/appendices/mechanism-hypotheses.md"]
 2026-12-31: a second session compared this brief with the original. What it found is
 added under *Further results of the original*, and 2 passages that were wrong, imprecise
 or out of date are corrected
-([record](../../governance/reviews/issue-236-2026-12-31-look-implementation.md)). The
-source and the version read are unchanged, and evidence review stays **Reviewed brief**.
-Integration audit is **Needs re-verification** and `Last verified` is —, reset on this
-date under Flow D. The source is verified again in the one audit at the end of
+([record](../../governance/reviews/issue-236-2026-12-31-look-implementation.md)). On the
+same day a further session compared it with the original for REV-1 and TST-2. What it
+found is added under *Further results of the original, second look*, and 2 passages that
+were wrong, imprecise or out of date are corrected
+([record](../../governance/reviews/issue-236-2026-12-31-tst2-rev1-look-implementation.md)).
+The source and the version read are unchanged, and evidence review stays **Reviewed
+brief**. Integration audit is **Needs re-verification** and `Last verified` is —, reset
+on this date under Flow D. The source is verified again in the one audit at the end of
 [#236](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236),
 as the maintainer decided on 2026-12-31
 ([decision](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236#issuecomment-8264158278)).
@@ -632,10 +636,12 @@ calculations*.
 
 ### Human and automated review coverage
 
-- **Any human review** "fell from 89% to 68%" of PRs; **automated AI review**
-  "increased from ∼19% to ∼84%" (§IV-C, p. 9; Figure 6, p. 8, whose label
-  says 85%). After June 2025, "82% of PRs received an automated review, whether or not
-  their author used AI that month" (§III-C, p. 5).
+- **Any human review** "fell from 89% to 68%" of PRs; **automated AI review** "increased
+  from ∼19% to ∼84%" (§IV-C, p. 9; Figure 6, p. 8, whose label says 85%). After June
+  2025, "82% of PRs received an automated review, whether or not their author used AI
+  that month" (§III-C, p. 5). By the published code both series count a review or
+  comment event of any bot or template, and not of AI reviewers alone (see *Further
+  results of the original, second look*).
 - **Substantive review** (with a human-written comment) "fell from ∼39% to ∼21% of PRs
   while silent approvals stayed at ∼50%" (p. 9; Figure 10, p. 14). Read off Figure 10,
   silent approvals are not flat (see *Further results of the original*).
@@ -730,7 +736,7 @@ what a result means for a hypothesis.
 | Result | What the original says | Where |
 | --- | --- | --- |
 | Reviews per reviewer, both kinds of review | Mean reviews per reviewer per month, read off. Silent approvals: January to April 2025 about 15.3, 14.3, 15.4, 16.0 (mean 15.3); April 2026 about 26 (March 27). Commented reviews: about 7.7, 9.2, 12.7, 14.0 (mean 10.9); April 2026 about 11.8. Sum of the two series (repository calculation, not printed): about 26 to about 38 (about 1.4 times). By the code the two kinds cover every review type and are averaged over the same accounts, so they can be added, unlike the medians of Figure 7. No test or interval. The March to April 2025 commented peak makes the ratio depend on the baseline (April 2025 sum about 30) | p. 14, Figure 9 |
-| Reverts and merges, company-wide | "the share of PRs that are reverts declined slightly company-wide (Figure 8)"; caption: "Merge and revert rates stayed stable as review was automated." Read off: revert rate about 3.2% on average in January to April 2025 and about 1.7% in April 2026; merge rate about 90% and about 85%. No test. | p. 9, text and Figure 8 (also p. 2: "Revert rates and post-merge fixes stayed flat") |
+| Reverts and merges | "the share of PRs that are reverts declined slightly company-wide (Figure 8)"; caption: "Merge and revert rates stayed stable as review was automated." Read off: revert rate about 3.2% on average in January to April 2025 and about 1.7% in April 2026; merge rate about 90% and about 85%. No test. | p. 9, text and Figure 8 (also p. 2: "Revert rates and post-merge fixes stayed flat") |
 | Human-review coverage and slowest cycle times of merged pull requests | Among merged PRs, human-review coverage, read off: about 95% on average in January to April 2025 (97% in January), about 90% to 93% from May to December 2025, 76% in April 2026 (printed label). The 90th-percentile cycle time of all merged PRs, read off: about 38 hours on average in January to April 2025, about 66 at the peak in October and November 2025, about 41 in April 2026, so back near the baseline. | p. 15, Figure 12 |
 | Active days, weekend days and hours of pull-request authors | Active weekend days per developer-month 0.29 to 0.59 (adoption +0.47\*\*\*, with month effects +0.27\*\*). Daily span 4.7 to 5.6 hours (+0.63\*\*\*, +0.34\*\*\*; "about 40 minutes"). PRs per active day 1.4 to 2.5 (+0.23\*\*\*, +0.08\*). The measures "overstate any change in hours". This is activity time, not checking time, and among PR authors. | p. 18 to 19, Suppl. E-C, Table XII |
 | Output per developer by months since adoption, second estimator | Event study by the imputation estimator at months 1, 3, 6, 9: +0.13\*, +0.20\*\*, +0.15 (no mark), +0.19 (no mark), against +0.24\*\*\*, +0.28\*\*\*, +0.24\*, +0.34\*\* with month effects. "from six months after adoption on they are not significant"; "the effect in the months after adoption is thus between about 1.2x and 1.4x" | p. 16, Table VII and text |
@@ -739,6 +745,27 @@ what a result means for a hypothesis.
 | Pull requests per engineer, months without output included | Per engineer, zero-output months included, authored PRs rose 2.42x (merged 2.31x) | p. 17, Suppl. D-D |
 | AI review and auto-approval late in the window | "late in the window the company began routing PRs through AI review and auto-approval, which reduced human-review latency for many PRs. This bypass biases the measured effect toward zero". Also: "a review process rebuilt around AI review bots and auto-approval"; "the fast bypassed lanes pull the aggregate down even as the queue stays slow"; Figure 12 caption: "PRs increasingly bypass human review". No number, test or comparison is given for the latency reduction. | p. 9, §IV-C b; p. 10, §V-A a; p. 15, Suppl. C-D and Figure 12 |
 | Silent approvals by month | The text says silent approvals "stayed at ∼50%" and Suppl. C-B "roughly flat". The figure it cites does not show a flat series. Read off: 62%, 52%, 44%, 42% in January to April 2025 (mean about 50%), 54% in May, then 55% to 60% from June 2025 to March 2026, and 47% in April 2026 (printed). No test. | p. 14, Figure 10 |
+
+### Further results of the original, second look (2026-12-31, #236)
+
+Before the rows of this source for REV-1 and TST-2 are labelled under the records of
+2026-12-31, a session that had seen no label compared this brief with the original for
+results that it did not record (rule *What a brief leaves out*,
+`governance/hypothesis-evaluation.md`;
+[report](../../governance/reviews/issue-236-2026-12-31-tst2-rev1-look-report-01.md)).
+The table gives what it found. Values read off a figure are approximate. The table does
+not say what a result means for a hypothesis.
+
+| Result | What the original says | Where |
+| --- | --- | --- |
+| How human-review coverage is counted in Table IV | By the code, the "Human Review Coverage" outcome of Table IV (-0.016 pooled, -0.002 post-mandate) counts any event that is not from a flagged account as human: `human = !is_automated` and `human_rev = any(human & identity != pr_author)`. Templated events are not excluded, although the paper marks an event as automated also when "its body matches a templated-tool pattern" (p. 4). | Code: R/data_layer.R section 2; R/03_rq3.R sections (1) and (4). Paper: p. 4, Table IV (p. 9) |
+| Bug-fix and revert pull requests with calendar-month effects | Table XI, counts per developer by type, with calendar-month effects ("+Mo. FE"): bug fix +0.22\*\* (baseline model +0.48\*\*\*); revert +0.06, no mark (baseline model +0.23\*\*). So the rise in bug-fix PRs is detected under month effects and the rise in revert PRs is not. | Table XI, p. 18 |
+| Fixes among AI-labelled pull requests | "Within author and month, AI-labeled PRs are 10 percentage points more likely to have a classifiable title (78% versus 63%)". "Among classifiable titles, however, AI-labeled PRs remain 8 percentage points more likely to be fixes post-mandate". For PRs without the label, the fix share is "15% in both the first half of 2024 and the first half of 2026". No test is printed. This is the share of pull requests that are fixes; the source does not say that they repair AI-written changes. | Suppl. E-B, p. 18 |
+| The authors on rework and the longer times | "The delay does not appear to reflect rework or evasion: buggier PRs would go through more review rounds, and PRs merged with less scrutiny would draw less human review, yet review rounds are flat and AI-authored PRs are no less likely to receive a human review (Table IV)." | p. 9, section IV-C b |
+| The authors on larger pull requests and the effect of adoption | "We interpret beta1 as the total effect of a developer's adoption, including the changes in that developer's work that follow from it, such as larger PRs that take longer to review (Table I)." | p. 5, section III-C |
+| The authors on how stable the times are across models | Review lead and total cycle effects "are larger and more stable across model variants than the comment effect". The variants are not shown in v4. | p. 9, section IV-C b |
+| What the code counts as an automated review | The paper calls the series "automated AI review" (about 19% to about 84%), and Figure 6 "AI review bots". By the published code the series is the share of PRs with any automated review or comment event: `is_auto = is_automated OR is_templated`, `share_auto = mean(has_auto)`, with no filter for AI reviewers. The paper's own list of bots in the review rows is "AI reviewers and deploy, coverage, and policy bots" (about 38% of review rows). The "82% of PRs received an automated review" figure is computed the same way (`auto_rev = any(!human)`). By the code, neither number is therefore shown to be a share of pull requests with a review by AI. | Code: R/figure_data.R (rev_raw, pr_flags, monthly_metrics); R/03_rq3.R sections (1) and end. Paper: pp. 3, 5, 9; Figure 6, p. 8 |
+| Which pull requests Figure 8 covers | The text says the revert share declined "company-wide (Figure 8)". By the code Figure 8 is drawn from the estimation-sample frame (`make_overview(fig_ov, ...)`, where `fig_ov` holds only PRs of authors with at least 3 active months), as Figures 6, 10 and 12 are. Footnote 5 also says that the "other overview figures" are computed on the estimation sample. | p. 9 text; footnote 5, p. 6; Figure 8, p. 9. Code: R/04_figures.R (make_overview); R/figure_data.R (fig_ov) |
 
 ## The statistical code linked by the authors
 

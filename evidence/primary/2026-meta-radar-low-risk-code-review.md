@@ -14,10 +14,14 @@ current_use = ["REFERENCES.md", "report/appendices/mechanism-hypotheses.md"]
 2026-12-31: a second session compared this brief with the original. What it found is
 added under *Further results of the original*, and 2 passages that were wrong, imprecise
 or out of date are corrected
-([record](../../governance/reviews/issue-236-2026-12-31-look-implementation.md)). The
-source and the version read are unchanged, and evidence review stays **Reviewed brief**.
-Integration audit is **Needs re-verification** and `Last verified` is —, reset on this
-date under Flow D. The source is verified again in the one audit at the end of
+([record](../../governance/reviews/issue-236-2026-12-31-look-implementation.md)). On the
+same day a further session compared it with the original for REV-1 and TST-2. What it
+found is added under *Further results of the original, second look*, and one passage
+that was wrong, imprecise or out of date is corrected
+([record](../../governance/reviews/issue-236-2026-12-31-tst2-rev1-look-implementation.md)).
+The source and the version read are unchanged, and evidence review stays **Reviewed
+brief**. Integration audit is **Needs re-verification** and `Last verified` is —, reset
+on this date under Flow D. The source is verified again in the one audit at the end of
 [#236](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236),
 as the maintainer decided on 2026-12-31
 ([decision](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236#issuecomment-8264158278)).
@@ -212,13 +216,13 @@ method, denominators or dates. They are reported here as the firm states them.
   section states the previous position: "Historically, at Meta, reviewer
   capacity and tooling improvements have been sufficient to keep review latency
   within acceptable bounds."
-- **Scale of RADAR (RQ1).** Locator: Table 4 (p. 8); §4.1 (p. 7). RADAR
-  reviewed diffs 535,290; RADAR landed diffs 331,720. Quote (§4.1): "Daily
-  throughput reached 25K diffs RADAR-reviewed." The introduction gives "25K+
-  diffs/day" (p. 1). The number of organisations covered, listed as an RQ1
-  metric in Table 3, is not reported. The split of landed diffs between bot
-  diffs, human diffs landed with deferred review and human diffs landed with no
-  human review is not reported.
+- **Scale of RADAR (RQ1).** Locator: Table 4 (p. 8); §4.1 (p. 7). RADAR reviewed diffs
+  535,290; RADAR landed diffs 331,720. Quote (§4.1): "Daily throughput reached 25K diffs
+  RADAR-reviewed." Table 3 defines the measure as "Peak daily diffs RADAR reviewed" (p.
+  8). The introduction gives "25K+ diffs/day" (p. 1). The number of organisations
+  covered, listed as an RQ1 metric in Table 3, is not reported. The split of landed
+  diffs between bot diffs, human diffs landed with deferred review and human diffs
+  landed with no human review is not reported.
 - **Revert and PI rates of RADAR-reviewed diffs are lower than those of
   non-RADAR diffs (selected against unselected diffs).** Locator: Table 4
   (p. 8, rendered at 300 dpi); §4.1 (p. 7); footnote 2 (p. 7). Table 4:
@@ -292,6 +296,28 @@ what a result means for a hypothesis.
 | Choice of the author after approval | For human diffs "The author always retains full control: they can ship with RADAR Approval, wait for a human reviewer, or return the diff to 'Needs Review' status" | §2.9, p. 6 |
 | Incidents after automatic landing | Some runbooks "have caused incidents" and are "permanently blocked from RADAR-landing"; there are controls to "pause automation for use cases that trigger safety incidents". No count. | §2.7.2, p. 5; §2.6, p. 3 |
 | Figure 1b beside Figure 1c | Panel 1c shows about 20% "Human" and 80%+ "Agentic AI" as sources of the diff increase. Panel 1b shows the "Human" segment falling from 100 to about 30, so on 1b the human part cannot be a source of about 20% of an increase. | p. 4, Figure 1b and 1c |
+
+### Further results of the original, second look (2026-12-31, #236)
+
+Before the rows of this source for REV-1 and TST-2 are labelled under the records of
+2026-12-31, a session that had seen no label compared this brief with the original for
+results that it did not record (rule *What a brief leaves out*,
+`governance/hypothesis-evaluation.md`;
+[report](../../governance/reviews/issue-236-2026-12-31-tst2-rev1-look-report-04.md)).
+The table gives what it found. Values read off a figure are approximate. The table does
+not say what a result means for a hypothesis.
+
+| Result | What the original says | Where |
+| --- | --- | --- |
+| The authors on automated review and static checks | ACR "enables RADAR to approve changes that static checks might flag as risky but are actually safe, such as large but trivial refactors or mechanical dead code cleanup, and to catch subtle risks that pattern matching cannot detect, such as logic errors or unintended behavioral changes." | p. 3, section 2.4 |
+| Checks beside the automated review | Human diffs: "Continuous Integration (CI) signals must be in an allowed state" (no such condition is printed for bot diffs; RACER, one source of bot diffs, "runs verification steps" before it submits). The funnel includes "deterministic validation before landing"; before deploy a change "typically undergoes peer review, automated testing, and staged rollout" | pp. 1, 2, 5 and 6; abstract, sections 2.1, 2.2, 2.7.3, 2.9 |
+| Deferred review, by organisation | Each organisation configures "whether deferred review is enabled, and which automation sources are permitted" | p. 5, section 2.7.4 |
+| The authors on the wider threshold | "Widening the approval envelope from p25 to p50 was associated with higher automation yield and improved downstream validation, while safety outcomes remained stable"; also "reducing friction at validation stages". No values before the change. | pp. 8 and 10, sections 4.2 and 5.5 |
+| The aim of saving review time and effort | RADAR "is intended to reduce time spent waiting for review and reduce review effort for eligible diffs"; reducing wall time "can prevent low risk diffs from competing with higher risk diffs for reviewer attention" | p. 9, section 4.3 |
+| The authors on accountability and ownership | Automation combined with policy to scale review "without removing accountability"; author criteria ensure diffs come "from engineers who have established context and accountability"; higher risk diffs go to reviewers "with clear ownership" | pp. 2, 3 and 5; sections 2.1, 2.5, 2.7.3 |
+| Code improvement as a share of changes | "code improvement activities including refactoring, dead code removal, and complexity reduction account for over 14% of diffs [14], and RACER automates many of these tasks" (figure from an earlier paper). "The scaling pressure is visible in product areas with high diff volume." | p. 9, section 5.3; p. 3, section 2.5 |
+| Changes that skip the risk score | Deterministic codemods: "Per-diff AI review: No", "DRS gating: No"; they "bypass the ACE pipeline entirely". OrgA "effectively" bypasses DRS gating for bot diffs. | p. 6, Table 1 and Figure 3; p. 5, section 2.7.4 |
+| Denominators of reverts and incidents | Table 4 states both reverts and PIs "out of RADAR reviewed diffs"; Table 3 defines both as counts over landed diffs. | p. 8, Tables 3 and 4 |
 
 ## Derived calculations
 

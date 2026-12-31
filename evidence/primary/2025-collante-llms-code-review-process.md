@@ -13,10 +13,13 @@ current_use = ["REFERENCES.md", "report/appendices/mechanism-hypotheses.md"]
 
 2026-12-31: a second session compared this brief with the original. What it found is
 added under *Further results of the original*
-([record](../../governance/reviews/issue-236-2026-12-31-look-implementation.md)). The
-source and the version read are unchanged, and evidence review stays **Reviewed brief**.
-Integration audit is **Needs re-verification** and `Last verified` is —, reset on this
-date under Flow D. The source is verified again in the one audit at the end of
+([record](../../governance/reviews/issue-236-2026-12-31-look-implementation.md)). On the
+same day a further session compared it with the original for REV-1. What it found is
+added under *Further results of the original, second look*
+([record](../../governance/reviews/issue-236-2026-12-31-tst2-rev1-look-implementation.md)).
+The source and the version read are unchanged, and evidence review stays **Reviewed
+brief**. Integration audit is **Needs re-verification** and `Last verified` is —, reset
+on this date under Flow D. The source is verified again in the one audit at the end of
 [#236](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236),
 as the maintainer decided on 2026-12-31
 ([decision](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236#issuecomment-8264158278)).
@@ -220,6 +223,21 @@ what a result means for a hypothesis.
 | --- | --- | --- |
 | Pull requests left out of the time analysis | "only pull requests with sequential timestamps were included in the analysis"; also "excluding anomalous data". No counts. | p. 12, 3.3.2; p. 22, 6.1 |
 | Accuracy of the rules that detect AI use | Accuracy by rule H1 to H4: Round 1 82, 98, 96, 66%; Round 3 98, 100, 97, 97%. | p. 29, Table A.6 |
+
+### Further results of the original, second look (2026-12-31, #236)
+
+Before the rows of this source for REV-1 are labelled under the records of 2026-12-31, a
+session that had seen no label compared this brief with the original for results that it
+did not record (rule *What a brief leaves out*, `governance/hypothesis-evaluation.md`;
+[report](../../governance/reviews/issue-236-2026-12-31-tst2-rev1-look-report-05.md)).
+The table gives what it found. Values read off a figure are approximate. The table does
+not say what a result means for a hypothesis.
+
+| Result | What the original says | Where |
+| --- | --- | --- |
+| Where the time to merge starts | RQ1 is "the total time required to resolve a PR, from its submission to completion". Figure 2 draws "(6) Resolution" from "First Commit" to "Merge", over "(1) At Submission" (first commit to before pull). The RQ1 approach cites a definition of resolution time as the time to be merged "after review". The variable `time_to_merge` itself is only "the latency of PR in hours". The paper does not say which start the regression and the 8.9 / 22.7 h medians use. | p. 3 (RQ1); p. 12, Figure 2; pp. 13 and 14 |
+| Phases without use of ChatGPT | "We did not identify any events that indicate any GPT-assisted activity during the Submission and Waiting after Acceptance phases". Table 3 note: "There is no evidence of GPT assistance being used during the submission or waiting after acceptance phases". "At Submission" is first commit to opening of the pull request. | p. 12, 3.3.2; p. 17, Table 3 note and text |
+| What marked a pull request as assisted, first round | Round 1 sample, matches labelled "Assistance" by filter: project name 4, PR title 6, modified files 23, PR body 1; total 34 (with overlaps), against 122 "Non Assistance". This is the first round, before the rules were refined. | p. 29, Table A.5 |
 
 ## Derived calculations (repository computations)
 

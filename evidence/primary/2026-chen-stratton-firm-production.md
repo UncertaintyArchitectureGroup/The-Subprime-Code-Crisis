@@ -14,10 +14,13 @@ current_use = ["README.md", "report/01_the_illusion.md", "report/02_broken_mecha
 2026-12-31: a second session compared this brief with the original. What it found is
 added under *Further results of the original*, and one passage that was wrong, imprecise
 or out of date is corrected
-([record](../../governance/reviews/issue-236-2026-12-31-look-implementation.md)). The
-source and the version read are unchanged, and evidence review stays **Reviewed brief**.
-Integration audit is **Needs re-verification** and `Last verified` is —, reset on this
-date under Flow D. The source is verified again in the one audit at the end of
+([record](../../governance/reviews/issue-236-2026-12-31-look-implementation.md)). On the
+same day a further session compared it with the original for REV-1. What it found is
+added under *Further results of the original, second look*
+([record](../../governance/reviews/issue-236-2026-12-31-tst2-rev1-look-implementation.md)).
+The source and the version read are unchanged, and evidence review stays **Reviewed
+brief**. Integration audit is **Needs re-verification** and `Last verified` is —, reset
+on this date under Flow D. The source is verified again in the one audit at the end of
 [#236](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236),
 as the maintainer decided on 2026-12-31
 ([decision](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236#issuecomment-8264158278)).
@@ -739,6 +742,24 @@ what a result means for a hypothesis.
 | Share of workers using the tool, pooled over the period after adoption | Worker take-up, pooled post-period: assistants 31.39% (SE 1.20), agents 19.63% (SE 0.93). These are the take-up levels that match the "pooled" outcome estimates. | Figure 2C-D, p.50 |
 | Take-up in the instrumental-variable figure, assistant arm | Assistant IV figure prints "Take-up share at k = 16 = 0.251", against 37.58% at month 16 in Figure 2C. The paper does not explain the gap. | App. Fig. A8A, p.76; Figure 2C, p.50 |
 | The backlog measure in the model's moment table | The model moment table calls the backlog slope 0.043 "Open unreviewed requests per worker-month". 0.043 is about 0.51/12 (repository calculation). | App. G.2, p.109 |
+
+### Further results of the original, second look (2026-12-31, #236)
+
+Before the rows of this source for REV-1 are labelled under the records of 2026-12-31, a
+session that had seen no label compared this brief with the original for results that it
+did not record (rule *What a brief leaves out*, `governance/hypothesis-evaluation.md`;
+[report](../../governance/reviews/issue-236-2026-12-31-tst2-rev1-look-report-02.md)).
+The table gives what it found. Values read off a figure are approximate. The table does
+not say what a result means for a hypothesis.
+
+| Result | What the original says | Where |
+| --- | --- | --- |
+| The model's split of labour between coding and review | With the estimates, a balanced split would be coding 0.506 / review 0.494; the estimates imply 0.508 / 0.492, "so the firm has only a small amount of reallocation left to do". Balanced output would be 2.91 issues per worker-month, 14.1% above the pre-period, against 13.7% measured: "further internal reallocation adds little to output". Model-derived. | §6.3.1, p.43 |
+| The model's ceiling on the share of review | The largest share of labour that can go to review is 0.823 (a model input; the implied review share is 0.492). §3.5 defines it as the share of engineers who are senior divided by the share of code that requires senior review. Model-derived; the two inputs are not printed. | App. G.3.3, p.113; §3.5, p.26 |
+| The model's account of the gap between coding and final output | Of the gap between the coding-productivity and final-output changes, "62.4% can be explained by the production bottleneck — labor withdrawn from coding, together with the code that accumulates in the backlog rather than being merged — and 37.6% by the residual fragmentation term". Pass-through 0.233 in log points. Model-derived. | §6.2, p.42 |
+| Wait for a first comment in the model's moment table | Model moment table: wait slope, "Days from opening to first human comment", 0.005 (the backlog slope beside it is 0.043). | App. G.2, p.109 |
+| Interviews: waiting for a senior engineer | Interview (junior software engineer): only one senior engineer could approve, and "He was so bandwidth constrained that he could only review my code once a week". Another (senior): "review and QA" were among the real bottlenecks; features "still need to be validated and approved by humans". No tool arm is compared. | §1, p.5 and App. C, p.67 (first); App. C, p.67 (second) |
+| Interview: review and ownership | Interview (senior): "It's typically our senior engineers who do reviews. It's about having ownership over the code and the impacts of shipping buggy code." A description of practice; no AI comparison. | App. C, p.68 |
 
 ## Source strength
 

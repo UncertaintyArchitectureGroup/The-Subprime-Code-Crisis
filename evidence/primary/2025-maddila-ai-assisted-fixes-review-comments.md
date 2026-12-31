@@ -14,10 +14,13 @@ current_use = ["REFERENCES.md", "report/appendices/mechanism-hypotheses.md"]
 2026-12-31: a second session compared this brief with the original. What it found is
 added under *Further results of the original*, and 3 passages that were wrong, imprecise
 or out of date are corrected
-([record](../../governance/reviews/issue-236-2026-12-31-look-implementation.md)). The
-source and the version read are unchanged, and evidence review stays **Reviewed brief**.
-Integration audit is **Needs re-verification** and `Last verified` is —, reset on this
-date under Flow D. The source is verified again in the one audit at the end of
+([record](../../governance/reviews/issue-236-2026-12-31-look-implementation.md)). On the
+same day a further session compared it with the original for REV-1. What it found is
+added under *Further results of the original, second look*
+([record](../../governance/reviews/issue-236-2026-12-31-tst2-rev1-look-implementation.md)).
+The source and the version read are unchanged, and evidence review stays **Reviewed
+brief**. Integration audit is **Needs re-verification** and `Last verified` is —, reset
+on this date under Flow D. The source is verified again in the one audit at the end of
 [#236](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236),
 as the maintainer decided on 2026-12-31
 ([decision](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236#issuecomment-8264158278)).
@@ -248,6 +251,20 @@ what a result means for a hypothesis.
 | Usual review times at the company | Cited from the authors' earlier work [9], not measured here: reviews often finish a few hours after publishing (median 2.5 hours), about 75% in under 24 hours. | p. 12, 9 |
 | Definition of TimeSpent | "TimeSpent is the amount of time that the reviewers spend actively looking at the review in Phabricator, i.e. eyeball time." Also "reviewers did not spend more time actively examining diffs". Table 2 has the looser "time spent on the review page". | p. 7, 4.2.2; p. 2, 1.4; p. 8, Table 2 |
 | Source of the reviewers' reports | "a detailed investigation of the data and qualitative feedback groups was conducted"; then "Qualitative feedback from engineers suggests ..." | pp. 9 and 10, 7.1 |
+
+### Further results of the original, second look (2026-12-31, #236)
+
+Before the rows of this source for REV-1 are labelled under the records of 2026-12-31, a
+session that had seen no label compared this brief with the original for results that it
+did not record (rule *What a brief leaves out*, `governance/hypothesis-evaluation.md`;
+[report](../../governance/reviews/issue-236-2026-12-31-tst2-rev1-look-report-05.md)).
+The table gives what it found. Values read off a figure are approximate. The table does
+not say what a result means for a hypothesis.
+
+| Result | What the original says | Where |
+| --- | --- | --- |
+| What WallClock includes | WallClock "includes both the TimeInReview and the time the authors spend making the fixes". | p. 7, 4.2.2 (also p. 9, 7.1: "total time in review that includes both reviewing and author fixes") |
+| Acceptance of the fixes by the smaller model | SmallLSFT's production acceptance of 16.13% is "a 4 pp and 1.25 pp improvement over GPT-4o" (offline and production). Elsewhere the production gain is 5.6 pp (16.13 against 10.53). | p. 2, 1.2; against p. 2, 1.5 and p. 11 |
 
 ## Derived calculations (repository computations)
 

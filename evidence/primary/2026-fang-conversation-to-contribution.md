@@ -14,10 +14,13 @@ current_use = ["REFERENCES.md", "report/appendices/mechanism-hypotheses.md"]
 2026-12-31: a second session compared this brief with the original. What it found is
 added under *Further results of the original*, and 3 passages that were wrong, imprecise
 or out of date are corrected
-([record](../../governance/reviews/issue-236-2026-12-31-look-implementation.md)). The
-source and the version read are unchanged, and evidence review stays **Reviewed brief**.
-Integration audit is **Needs re-verification** and `Last verified` is —, reset on this
-date under Flow D. The source is verified again in the one audit at the end of
+([record](../../governance/reviews/issue-236-2026-12-31-look-implementation.md)). On the
+same day a further session compared it with the original for REV-1. What it found is
+added under *Further results of the original, second look*
+([record](../../governance/reviews/issue-236-2026-12-31-tst2-rev1-look-implementation.md)).
+The source and the version read are unchanged, and evidence review stays **Reviewed
+brief**. Integration audit is **Needs re-verification** and `Last verified` is —, reset
+on this date under Flow D. The source is verified again in the one audit at the end of
 [#236](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236),
 as the maintainer decided on 2026-12-31
 ([decision](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236#issuecomment-8264158278)).
@@ -329,6 +332,25 @@ what a result means for a hypothesis.
 | Lines changed in the commit that follows a chat | Table I, lines changed in the commit that follows a chat, mean/median by purpose. Total: Code Writing 97,755/1,224; Failure Reporting 16,400/293; Delegation 18,460/1,104; Inquiry 25,246/205; Context 18,931/958; Workflow 10,213/644; Validation 15,835/48. Source: 3,792/88; 2,797/32; 3,342/37; 2,152/7; 2,574/156; 1,982/115; 1,728/0. A level under AI use, with no pre-adoption value. | p. 6, Table I |
 | Commits per repository in the validation cohort | Figure 3, validation cohort after month 0, read off the figure: about 15.5 (+1), 10 (+2), 7 (+3), 6.5 to 8 (+4 to +6), 5.5 to 6 (+7, +8), 1 to 3 (+9 to +12). | p. 7, Figure 3 |
 | Replication package | "Our replication package includes all scripts and materials." The words "replication package" are a hyperlink to https://anonymous.4open.science/r/vibe_coding_oss-CFE4/ (two link annotations on p. 3, because the words wrap). The address is not printed as text. | p. 3 (III-A) |
+
+### Further results of the original, second look (2026-12-31, #236)
+
+Before the rows of this source for REV-1 are labelled under the records of 2026-12-31, a
+session that had seen no label compared this brief with the original for results that it
+did not record (rule *What a brief leaves out*, `governance/hypothesis-evaluation.md`;
+[report](../../governance/reviews/issue-236-2026-12-31-tst2-rev1-look-report-04.md)).
+The table gives what it found. Values read off a figure are approximate. The table does
+not say what a result means for a hypothesis.
+
+| Result | What the original says | Where |
+| --- | --- | --- |
+| How the time to merge is measured | "issue-resolution time measured creation to closure, and PR-merge time measured creation to merge"; for efficiency "issues and PRs were assigned by creation time"; "mean and median times per repository before and after adoption" | p. 5, section III-B3 (RQ2-3) |
+| The authors on what a repository does not show | A commit "may show the final code change, but not whether AI was used..." and the purpose and reasoning "are usually not visible in the repository"; "important design reasoning and debugging context may become less accessible to maintainers and future contributors". Also "AI may help contributors work more independently by supporting code understanding, debugging, and implementation" | p. 10, sections VI-A and VI-B |
+| The authors on AI use after adoption | AI assistance "was used most heavily right after adoption and progressively phased out as repositories matured" (authors' reading of the falling share) | p. 6, section IV-A1 |
+| The authors on the validation cohort | For the validation cohort "the main patterns held" (section V-1; Table II shows two exceptions) | p. 9 |
+| Contributors and comments in the data | 2,369 contributors and 25,418 issue or pull-request comments across the dataset (all repositories and periods) | p. 3, section III-A2 |
+| Responsibility for AI-assisted code, survey | "Respondents also generally believed that human contributors remain responsible for AI-assisted code, and that OSS communities need clearer disclosure guidelines (mean = 4.2, p < .001)." | p. 9, section IV-C |
+| What counts as an AI-related commit | "AI-related commits refers to all artifact-containing commits, while analyses of AI-related development activity focus on mixed AI-artifact development commits"; chat-history-only commits are a separate class; files and churn are computed "after excluding AI-artifact files" | p. 4, section III-B2 |
 
 ## Derived calculations (repository computations)
 

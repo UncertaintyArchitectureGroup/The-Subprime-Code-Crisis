@@ -1,14 +1,27 @@
 +++
 source_ids = ["P-2026-14"]
 evidence_review = "Reviewed brief"
-integration_audit = "Verified"
-last_verified = "2026-12-31"
-verification_id = "issue-236-2026-12-31-released-data-review"
+integration_audit = "Needs re-verification"
+last_verified = "—"
 independent_review = "Confirmed"
 current_use = ["REFERENCES.md", "report/appendices/mechanism-hypotheses.md"]
 +++
 
 # Balepur et al.: a code-editing agent versus a restricted chatbot, and code comprehension
+
+## Changed brief — 2026-12-31, #236: results that the brief left out
+
+2026-12-31: a session compared this brief with the original for REV-1. What it found is
+added under *Further results of the original*, and 2 passages that were wrong, imprecise
+or out of date are corrected
+([record](../../governance/reviews/issue-236-2026-12-31-tst2-rev1-look-implementation.md)).
+The source and the version read are unchanged, and evidence review stays **Reviewed
+brief**. Integration audit is **Needs re-verification** and `Last verified` is —, reset
+on this date under Flow D. The source is verified again in the one audit at the end of
+[#236](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236),
+as the maintainer decided on 2026-12-31
+([decision](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236#issuecomment-8264158278)).
+The state sentences of the dated sections below are history.
 
 ## Final verification proposal — 2026-12-31, #236 (step 6): the released data and what this brief left out
 
@@ -23,9 +36,10 @@ This section supersedes the state sentences of the dated sections below.
   This is the first use of the rule *What a brief leaves out*. It is Flow D.
 - **Added.** What the released data show about the starter file, and every count of the
   code that was tried (*Released data*); the combined comprehension score and the fourth
-  panel of Figure 1; Figures 5 and 8 with intervals, the regressions of Appendix A.4, the
-  other rows of Tables 1 and 2 and Table 4; the design of the extension task; the checks
-  of the questions; §6.2; the values of Tables 5 and 6 and of Figure 9(a) marked as not read before.
+  panel of Figure 1; Figures 5, 7 and 8 with intervals, the regressions of Appendix A.4,
+  the other rows of Tables 1 and 2 and Table 4; the design of the extension task; the
+  checks of the questions; §6.2; the values of Tables 5 and 6 and of Figure 9(a) marked
+  as not read before.
 - **Corrected.** The five users who were dropped, by condition; the number of files behind
   Tables 5 and 6; the chatbot's time in Figure 4(c); which score the plotted Figures 5 to 7
   use.
@@ -372,6 +386,23 @@ Every summary result available in text, captions and tables:
   coefficient 0.467 ± 0.181; perceived modifiability against extension accuracy: adjusted
   R² 0.203, p < .001, coefficient 0.694 ± 0.366.
 
+### Further results of the original (2026-12-31, #236)
+
+Before the rows of this source for REV-1 are labelled under the records of 2026-12-31, a
+session that had seen no label compared this brief with the original for results that it
+did not record (rule *What a brief leaves out*, `governance/hypothesis-evaluation.md`;
+[report](../../governance/reviews/issue-236-2026-12-31-tst2-rev1-look-report-08.md)).
+The table gives what it found. Values read off a figure are approximate. The table does
+not say what a result means for a hypothesis.
+
+| Result | What the original says | Where |
+| --- | --- | --- |
+| Kinds of review, share of interactions | Share of agent interactions by review type, ℙ(Used): auto-accept 0.053; override (manual edits or Reject) 0.318; accept all 0.492; accept file by file 0.136. The released code counts the override category in another way (see *Released data: the kinds of review*). | Table 2, p. 7 |
+| Debugging prompts | Share of prompts that are iterative debugging: agent 0.040 (5 users); chatbot 0.058 (5 users). Chatbot debugging is defined as reporting an error or asking for a fix. Categories come from two different schemes; no test. | Table 1, p. 7; Table 4, p. 20 |
+| Extension of code that an agent wrote well, written feedback | "Users found extension tasks easy when agents wrote high-quality code", citing comments (U44, U54), modular structure (U5, U46), named functions (U21). The authors add that the benefit "resembled onboarding versus better understanding"; U31: comments helped, "but having not fully reviewed the code made it much harder to understand everything". No counts. | §6.2 "Make Code Quality Actionable", p. 8 |
+| Understanding, written feedback | "users were split": U57 wished the agent "made me understand where code is supposed to go", most praised accuracy and speed; chatbot side, U28 said it "really helped remember how to use [the code] later on", U5 called it useless. | §6.2 "Understanding is Polarizing", p. 8 |
+| Rarely reviewed changes, written feedback | "U46 rarely reviewed, despite knowing it would be 'detrimental in the long run'". | §6.2 "Who Needs to Think", p. 8 |
+
 ## Derived calculations
 
 59 − 5 = 54. Figure 4 gives no standard deviation, so no main-outcome effect size can
@@ -391,11 +422,14 @@ extracted; not re-checked verbatim) and are not adopted.
 
 ### Released data: the starter file and the growth of the code (2026-12-31)
 
-Calculated by the repository from the authors' data, twice and separately: by the session
-that wrote this section and by the session of the [report](../../governance/reviews/issue-236-2026-12-31-released-data-look-report.md)
-on another model, which has the full tables and the method. The paper gives none of the
-results under this heading, except where it is named. By the rule *What a brief leaves out*
-they give no row a direction.
+Calculated by the repository from the authors' data, twice and separately: by the
+session that wrote this section and by the session of the
+[report](../../governance/reviews/issue-236-2026-12-31-released-data-look-report.md) on
+another model, which has the full tables and the method. The rows for tokens and
+Halstead volume use the paper's parser over 54 users; the report has these two counts
+over 53 users and, for tokens, with its own tokenizer over 54. The paper gives none of
+the results under this heading, except where it is named. By the rule *What a brief
+leaves out* they give no row a direction.
 
 **The starter file.** The JavaScript starter file very probably has 36 lines. The authors do
 not print it and the release does not mark it. It is inferred from this: the first saved
@@ -456,7 +490,7 @@ requirements grew more than the code on every count of whole files, by means and
 | all 59 records | 0.584 / 0.949 | +62.4 / +48.5 | 0.700 / 1.000 | +42.9 / +35.7 |
 | without the 2 starter-identical files (25 / 27) | 0.589 / 0.951 | +61.3 / +47.8 | 0.667 / 1.000 | +50.0 / +40.5 |
 
-### Counts of the code
+##### Counts of the code
 
 **Table C0. The paper's own sample (26 chatbot, 27 agent) with the paper's parser, frontend.js.** "net" is the mean or median minus the starter's value.
 
@@ -572,6 +606,43 @@ requirements grew more than the code on every count of whole files, by means and
 (Tables C1-C4 use my own simple tokenizer for "tokens", so their token counts differ slightly from esprima's.)
 
 *Method, in the report's words.* The script takes each user's `initial_code`; accuracy is the mean of the 15 released Gemini judgements. "Minus starter" is the user's count less the starter's count; "diff" uses Python `difflib` on lines or tokens against the starter; "lines not found in starter" is a multiset difference of stripped non-blank lines; comments are removed by a small scanner that respects strings and template literals (not regular-expression literals). Medians are medians of the per-user counts. The paper's parser (`esprima` 4.0.1, the source archive downloaded from PyPI into the scratch directory) was used only for Table C0 and the reproduction.
+
+### Released data: ratings after the extension task (2026-12-31)
+
+Calculated by the repository from the authors' data, twice and separately: by the session of
+the [report](../../governance/reviews/issue-236-2026-12-31-tst2-rev1-look-report-08.md) and by
+the session that wrote this section. The paper reports the ratings after the initial task
+only. By the rule *What a brief leaves out* these figures give no row a direction.
+
+Means on a scale of 1 to 5 (standard error), after the exclusions of the authors' notebook.
+All four statements on the user's own work at both stages are given; the statements on
+preferred modes and on how helpful the tool was were not calculated.
+
+| Statement | After the initial task: agent, chatbot | After the extension task: agent, chatbot |
+| --- | --- | --- |
+| "The code feels like my own work." | 2.52 (0.22), 3.67 (0.21) | 3.92 (0.25), 3.67 (0.25) |
+| "I understand how my code works." | 3.33 (0.25), 4.15 (0.15) | 3.93 (0.25), 3.93 (0.22) |
+| "I could easily add new features" | 3.07 (0.26), 3.15 (0.24) | 3.33 (0.30), 3.22 (0.25) |
+| Read and reviewed what the tool wrote | 3.22 (0.27), 3.96 (0.16) | 3.89 (0.25), 4.11 (0.13) |
+
+Each cell has 27 users for a group, except the first statement: 25 and 24, then 26 and 24.
+In the last row the agent group was asked about "the AI-generated code" after the initial
+task and about "the AI chatbot's responses" after the extension. In the extension task both
+groups worked with the chatbot. After it the differences between the groups in ownership and
+in self-rated understanding are no longer there. No test was run. These are self-ratings
+after a further exposure that both groups had, and not measured comprehension.
+
+### Released data: the kinds of review (2026-12-31)
+
+Calculated twice and separately, as above. Table 2 of the paper describes the category
+"override" as changes by hand or by clicking "Reject". The notebook sorts each interval
+between two turns of the agent and calls it an override when it holds any record of the mode
+`diff`, `reject` or `reject_all`. Of 132 intervals this gives 42 overrides, 65 "accept all",
+18 "accept file by file" and 7 "auto-accept", as in the paper. Only 4 of the 42 hold a
+reject. The other 38 hold only `diff` records, which are refreshes of the preview (66) and
+uses of the save shortcut (7) in the view that shows the changes; 18 of the 38 also hold a
+click that keeps a change. Whether a user changed the code by hand in them was not tested.
+So the data do not show that the share of 0.318 is a share of changes by hand or of rejects.
 
 ## Source-author interpretation
 

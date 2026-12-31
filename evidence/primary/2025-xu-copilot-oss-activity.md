@@ -14,10 +14,13 @@ current_use = ["README.md", "report/01_the_illusion.md", "REFERENCES.md", "repor
 2026-12-31: a second session compared this brief with the original. What it found is
 added under *Further results of the original*, and 2 passages that were wrong, imprecise
 or out of date are corrected
-([record](../../governance/reviews/issue-236-2026-12-31-look-implementation.md)). The
-source and the version read are unchanged, and evidence review stays **Reviewed brief**.
-Integration audit is **Needs re-verification** and `Last verified` is —, reset on this
-date under Flow D. The source is verified again in the one audit at the end of
+([record](../../governance/reviews/issue-236-2026-12-31-look-implementation.md)). On the
+same day a further session compared it with the original for REV-1. What it found is
+added under *Further results of the original, second look*
+([record](../../governance/reviews/issue-236-2026-12-31-tst2-rev1-look-implementation.md)).
+The source and the version read are unchanged, and evidence review stays **Reviewed
+brief**. Integration audit is **Needs re-verification** and `Last verified` is —, reset
+on this date under Flow D. The source is verified again in the one audit at the end of
 [#236](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236),
 as the maintainer decided on 2026-12-31
 ([decision](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236#issuecomment-8264158278)).
@@ -187,6 +190,24 @@ what a result means for a hypothesis.
 | Contributors left out | 37,334 contributors; "we filtered out 5,308 contributors who participated in more than three of the repositories", then a language filter to 1,699. | p. 12, fn. 14 |
 | Definition of a review | PR reviews "are defined as the number of PR for which the contributor provides formal review during the observation period"; Table 2: "count of PR reviews conducted by a contributor in a given month" | p. 13, §3.3.2; pp. 12-13, Table 2 |
 | What the review estimate holds constant | Review regressions are "PR controlled" | p. 17, §4.2; p. 18, Table 6; p. 29, Table 11 title |
+
+### Further results of the original, second look (2026-12-31, #236)
+
+Before the rows of this source for REV-1 are labelled under the records of 2026-12-31, a
+session that had seen no label compared this brief with the original for results that it
+did not record (rule *What a brief leaves out*, `governance/hypothesis-evaluation.md`;
+[report](../../governance/reviews/issue-236-2026-12-31-tst2-rev1-look-report-03.md)).
+The table gives what it found. Values read off a figure are approximate. The table does
+not say what a result means for a hypothesis.
+
+| Result | What the original says | Where |
+| --- | --- | --- |
+| Rework by month since Copilot, before and after | Event study, monthly coefficients for PR rework (baseline month -1). All pre-period months not significant (p from .154 to .987; months -7 to -3 negative, about -.02 to -.03). Post months 0-5: none below .05 (month 5: .046, p=.064). Month 6 .077 (p=.003), 7 .054 (.044), 8 .039 (.169), 9 .077 (.004), 10 .096 (.001), 11 .055 (.065). Text: "an upward trend ... gradually becomes more positive over time". The test is run for rework only, not for reviews. | p. 17 and Figure 4; Appendix Table 10; §3.4.2 |
+| Sensitivity of the rework estimate to omitted variables | Oster analysis: rework coefficient .037 uncontrolled, .023 controlled; R-squared .000 and .818; delta 7.82; Rmax 1.00. The text instead says Rmax is 1.3 times the controlled R-squared, and the specification is "PR, repo x time FE" | p. 19, Table 9 and text |
+| The pool of core contributors | "growing burden of maintenance on a shrinking pool of experts"; "maintenance costs are concentrated among a shrinking pool of core contributors". No change in the number of reviewers or core contributors is measured; p. 17 speaks of "limited time", also not measured. | p. 1 abstract; p. 4; p. 22 §7.1; p. 17 |
+| Differences between the project groups before matching | Before matching, treated and control repositories differ at baseline: code added (log) 3.670 v 4.143 (p=.008), commits 1.470 v 1.664 (p=.012), PRs 1.066 v 1.202 (p=.032). After matching p=.210, .269, .572. | p. 18, Table 7 |
+| Means of rework, pull requests and reviews | Whole-sample means: PR rework (log) .273, PRs (log) .358 (repository-month); PR reviews (log) .789 (contributor-month) | pp. 14-15, Tables 3 and 4 |
+| Section 7.1 beside the tables | §7.1: core contributors review "approximately 10 more PRs annually", with "a reduction of 164 commits and 9 PR contributions per year". The paper's own estimates do not give the figure of 9 pull requests: top-quartile PRs are +.0644 (p=.147, Table 14), and Table 6 gives .091 - .027 = +.064. 164 of 976 commits is 16.8%, against the 19.3% of Table 13 (which would be about 189) | p. 23; pp. 18, 29 |
 
 ## Source strength
 

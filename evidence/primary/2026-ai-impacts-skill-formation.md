@@ -14,10 +14,13 @@ current_use = ["README.md", "report/02_broken_mechanics.md", "report/appendices/
 2026-12-31: a second session compared this brief with the original. What it found is
 added under *Further results of the original*, and 2 passages that were wrong, imprecise
 or out of date are corrected
-([record](../../governance/reviews/issue-236-2026-12-31-look-implementation.md)). The
-source and the version read are unchanged, and evidence review stays **Reviewed brief**.
-Integration audit is **Needs re-verification** and `Last verified` is —, reset on this
-date under Flow D. The source is verified again in the one audit at the end of
+([record](../../governance/reviews/issue-236-2026-12-31-look-implementation.md)). On the
+same day a further session compared it with the original for REV-1. What it found is
+added under *Further results of the original, second look*
+([record](../../governance/reviews/issue-236-2026-12-31-tst2-rev1-look-implementation.md)).
+The source and the version read are unchanged, and evidence review stays **Reviewed
+brief**. Integration audit is **Needs re-verification** and `Last verified` is —, reset
+on this date under Flow D. The source is verified again in the one audit at the end of
 [#236](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236),
 as the maintainer decided on 2026-12-31
 ([decision](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236#issuecomment-8264158278)).
@@ -241,6 +244,22 @@ what a result means for a hypothesis.
 | Self-reported reading of the introduction | AI participants wrote that they "didn't read the Trio library intro and code examples as closely" or wished they had paid more attention. | §6.4 and Table 6, p18 and p26 |
 | Errors met during the task | Table 4 counts all errors encountered; the text and Figures 14-15 say they include syntax errors as well as Trio errors. Per-task medians also differ (Task 1 and Task 2: 0 with AI, 2 without). | p12; Table 4, p17; Figs 14-15 |
 | Pilot D, text and figure | The text gives d = 1.11 and d = 1.7 and cites Figure 5, but the treatment-effect panel of Figure 5 plots about 1.0 and 1.3 (figure estimate). Text and figure disagree inside the source. Figure estimates of means: time ~22 vs ~30 min, quiz ~42 vs ~59. | p9, Fig 5 |
+
+### Further results of the original, second look (2026-12-31, #236)
+
+Before the rows of this source for REV-1 are labelled under the records of 2026-12-31, a
+session that had seen no label compared this brief with the original for results that it
+did not record (rule *What a brief leaves out*, `governance/hypothesis-evaluation.md`;
+[report](../../governance/reviews/issue-236-2026-12-31-tst2-rev1-look-report-08.md)).
+The table gives what it found. Values read off a figure are approximate. The table does
+not say what a result means for a hypothesis.
+
+| Result | What the original says | Where |
+| --- | --- | --- |
+| The groups before the task | Baseline differences, AI vs control: async pre-quiz 5/5 3 (0.115) vs 6 (0.231); 3-4 of 5 18 vs 15; prior asyncio use 18 (0.692) vs 20 (0.769); warm-up coding time 6.5 vs 8 min. No test printed. The pre-quiz and asyncio differences favour the control group; the warm-up time favours the AI group. | Table 1, p. 7 |
+| Quiz score and time by way of writing code | Quiz score (points, figure estimates): No AI ~17.5; AI manual coding ~16; code pasting ~12.5; hybrid ~14.5; manual copying ~13. Time (min): ~23; ~16.5; ~15; ~23; ~22. The text says the n = 4 who mostly wrote their own code and asked only clarification questions "were relatively fast and demonstrated high proficiency"; pasted n = 9, copied n = 9, hybrid n = 4. No tests; formed after the fact. | Fig 13, p. 16; §6.1 text, p. 15 |
+| Errors while the code was written | "Most of the participants in the AI group were able to complete the tasks the first time they ran their code", while most controls met several errors. 12 participants finished both tasks with no error, "only two were in the control group". Trio errors by condition (figure estimates), No AI vs AI: TypeError ~15 vs ~2; RuntimeWarning ~13 vs ~4. | p. 17; Fig 15 |
+| The lowest scores and requests for code | "3 of the 8 lowest-scoring participants asked AI to generate code without asking for explanations". | §6.1, p. 14 |
 
 ## Supplementary access and unresolved reporting issues
 

@@ -13,10 +13,13 @@ current_use = ["README.md", "report/02_broken_mechanics.md", "REFERENCES.md", "r
 
 2026-12-31: a second session compared this brief with the original. What it found is
 added under *Further results of the original*
-([record](../../governance/reviews/issue-236-2026-12-31-look-implementation.md)). The
-source and the version read are unchanged, and evidence review stays **Reviewed brief**.
-Integration audit is **Needs re-verification** and `Last verified` is —, reset on this
-date under Flow D. The source is verified again in the one audit at the end of
+([record](../../governance/reviews/issue-236-2026-12-31-look-implementation.md)). On the
+same day a further session compared it with the original for REV-1. What it found is
+added under *Further results of the original, second look*
+([record](../../governance/reviews/issue-236-2026-12-31-tst2-rev1-look-implementation.md)).
+The source and the version read are unchanged, and evidence review stays **Reviewed
+brief**. Integration audit is **Needs re-verification** and `Last verified` is —, reset
+on this date under Flow D. The source is verified again in the one audit at the end of
 [#236](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236),
 as the maintainer decided on 2026-12-31
 ([decision](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236#issuecomment-8264158278)).
@@ -479,6 +482,19 @@ what a result means for a hypothesis.
 | What the scoring times are | Times are those "to score model solutions"; "Different issues had different average times to score, with easier issues generally being much quicker to score"; the scoring ratio was "less dramatic than time to complete" | p. 23, C.2 "Time to score" |
 | Agreement between scorers | "repo maintainers scored results much more consistently than contractors. Contractor correlations were between 50-60%. Repo maintainer correlations were between 88-91%" (no sample size or definition given) | p. 23, C.2 "Manual scoring methods and results" |
 | Scores of the models, per issue | Scale 0 / 0.25 / 0.75 / 1.0 ("could be merged as is"). Mean scores GPT-4o / Claude 3.5 Sonnet (New) / o1 (trials): issue 1 .35(5)/.45(5)/.875(6); 8: 0/0/0; 9-1: 0/0/0; 9-2: 0(5)/1.0(5)/.85(5); 10: 0/0/0; 11: .02(12)/0(11)/0(8) | pp. 21-22, Table 4 |
+
+### Further results of the original, second look (2026-12-31, #236)
+
+Before the rows of this source for REV-1 are labelled under the records of 2026-12-31, a
+session that had seen no label compared this brief with the original for results that it
+did not record (rule *What a brief leaves out*, `governance/hypothesis-evaluation.md`;
+[report](../../governance/reviews/issue-236-2026-12-31-tst2-rev1-look-report-07.md)).
+The table gives what it found. Values read off a figure are approximate. The table does
+not say what a result means for a hypothesis.
+
+| Result | What the original says | Where |
+| --- | --- | --- |
+| Scoring time and the cost of a reviewer | A model is cost competitive only if its total cost is below the maintainer's cost "(plus ancilliary costs, e.g. the time of a code reviewer)", which is why scoring time was tracked; the authors plan a cost metric that "takes into account scoring effort, model cost, and model success rate". | p.23, App. C.2 "Time to score" |
 
 ## External validity and forecasts
 

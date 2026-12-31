@@ -1,14 +1,27 @@
 +++
 source_ids = ["P-2025-10"]
 evidence_review = "Reviewed brief"
-integration_audit = "Verified"
-last_verified = "2026-12-31"
-verification_id = "issue-236-2026-12-31-brief-corrections-review"
+integration_audit = "Needs re-verification"
+last_verified = "—"
 independent_review = "Confirmed"
 current_use = ["TERMINOLOGY_AND_ATTRIBUTION.md", "REFERENCES.md", "report/appendices/mechanism-hypotheses.md", "evidence/primary/2024-dora-accelerate-state-of-devops.md"]
 +++
 
 # DORA 2025: AI adoption, throughput, instability and capabilities
+
+## Changed brief — 2026-12-31, #236: results that the brief left out
+
+2026-12-31: a session compared this brief with the original for REV-1. What it found is
+added under *Further results of the original*, and 2 passages that were wrong, imprecise
+or out of date are corrected
+([record](../../governance/reviews/issue-236-2026-12-31-tst2-rev1-look-implementation.md)).
+The source and the version read are unchanged, and evidence review stays **Reviewed
+brief**. Integration audit is **Needs re-verification** and `Last verified` is —, reset
+on this date under Flow D. The source is verified again in the one audit at the end of
+[#236](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236),
+as the maintainer decided on 2026-12-31
+([decision](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236#issuecomment-8264158278)).
+The state sentences of the dated sections below are history.
 
 ## Final verification proposal — 2026-12-31, #236 (step 6): the intervals of Figure 28 and two case quotations
 
@@ -123,28 +136,30 @@ and registers a separate object only for a new study or dataset
 object. The separate "DORA AI Capabilities Model report" that the companion post
 links was not read and is not part of this registration.
 
-**Access boundary.** Both blog posts were retrieved as raw HTML through the proxy
-and parsed by script; quotes from them are byte-checked. The report PDF could not
-be downloaded on 2026-11-29 (egress proxy refused the host). Through WebFetch its text
-conversion is 117,615 characters and ends inside **p. 51** (first capability of
-the capabilities-model chapter); quotes from it were confirmed by exact-string
-prompts against that conversion (helper model; no byte-level copy). **Unread:**
-everything after p. 51, including the rest of the capabilities chapter, the VSM
-chapter (about p. 73), the methodology chapter and the appendix (from p. 138).
+**Access boundary.** Both blog posts were retrieved as raw HTML through the proxy and
+parsed by script; quotes from them are byte-checked. The report PDF could not be
+downloaded on 2026-11-29 (egress proxy refused the host). Through WebFetch its text
+conversion is 117,615 characters and ends inside **p. 51** (first capability of the
+capabilities-model chapter); quotes from it were confirmed by exact-string prompts
+against that conversion (helper model; no byte-level copy). **Unread:** everything after
+p. 51, including the rest of the capabilities chapter, the VSM chapter (about p. 73),
+the methodology chapter and the appendix (from p. 138). On 2026-12-31 a second session
+went through all 142 pages of the PDF for results on the outcome, the neighbours and the
+exposure of the second part of REV-1 only; what it found is under *Further results of
+the original*. For everything else the pages after p. 51 are still unread.
 
 ## Research question, design and population (pages read)
 
-A global survey of "nearly 5,000" technology professionals fielded 13 June to
-21 July 2025, with more than 100 hours of qualitative data. AI adoption is
-measured by a factor built with exploratory factor analysis; seven team profiles
-come from cluster analysis; estimates are reported with 89% credible intervals.
-Ten outcomes (p. 37): organizational performance, delivery throughput, friction,
-team performance, delivery instability, product performance, individual
-effectiveness, valuable work, burnout and code quality. Throughput is "how many
-changes can move through the system over a period of time"; instability "how well
-the software deployments go", with change fail rate and rework rate named (p. 13;
-the extracted layout of the third factors is unclear). Full estimation details
-are in the unread methodology chapter.
+A global survey of "nearly 5,000" technology professionals fielded 13 June to 21 July
+2025, with more than 100 hours of qualitative data. AI adoption is measured by a factor
+built with exploratory factor analysis; seven team profiles come from cluster analysis;
+estimates are reported with 89% credible intervals. Ten outcomes (p. 37): organizational
+performance, delivery throughput, friction, team performance, delivery instability,
+product performance, individual effectiveness, valuable work, burnout and code quality.
+Throughput is "how many changes can move through the system over a period of time";
+instability "how well the software deployments go", with change fail rate and rework
+rate named (p. 13; the factors of each are under *Further results of the original*).
+Full estimation details are in the unread methodology chapter.
 
 ## Directly observed findings (survey associations)
 
@@ -172,6 +187,30 @@ are in the unread methodology chapter.
   benefits at all" for teams with slower feedback loops; Booking.com, "up to 30%
   increases in merge requests". Neither compares a growth in activity with a growth
   in delivery; none is adopted.
+
+### Further results of the original (2026-12-31, #236)
+
+Before the rows of this source for REV-1 are labelled under the records of 2026-12-31, a
+session that had seen no label compared this brief with the original for results that it
+did not record (rule *What a brief leaves out*, `governance/hypothesis-evaluation.md`;
+[report](../../governance/reviews/issue-236-2026-12-31-tst2-rev1-look-report-07.md)).
+The table gives what it found. Values read off a figure are approximate. The table does
+not say what a result means for a hypothesis.
+
+| Result | What the original says | Where |
+| --- | --- | --- |
+| Sense of ownership of code | "with 78% certainty" AI adoption is not associated with a diminished sense of personal ownership of code; a "21%" probability that AI decreases it. Figure 30 shows lower mean agreement with AI than without on the four positive items, with intervals that overlap (read by eye). | p.46, Figure 30 |
+| Importance of reading code and knowing the codebase | AI adoption did not change the perceived importance of "Reading and reviewing code" or "Understanding your team's codebase" (only prompt engineering and syntax memorization rose). | p.47 |
+| Whether AI adoption softens the harm of instability | Checked whether AI adoption weakens the harm of instability: "no evidence of such a moderating effect". | p.41 |
+| Reliance on rollback | More frequent rollback use amplifies AI's association with team performance; "rollback reliance does not directly reduce instability". | pp.56-57, Figure 39 |
+| Perceived code quality | 59% say AI improved their code quality (31% only "slightly"), 30% no impact, 10% worsened. | p.30, Figure 25 |
+| Internal data and a clear AI stance as moderators | AI-accessible internal data amplifies AI's association with code quality ("high degree of certainty"); a clear AI stance amplifies the one with throughput ("lesser degree of certainty"). | pp.55-56, Figure 37; p.52, Figure 34 |
+| Use of AI in code review | 56% of those who perform code review use AI for it (53% of respondents perform it). | p.27, Figure 21 |
+| The authors on deciding and verifying | Friction "shifts from manual grind to deciding and verifying", including "assessing code that looks remarkably similar to correct code". | p.40 |
+| The authors on review queues | Code written faster "still needs to go through testing and review queues"; delivery pace is unlikely to change unless the surrounding workflows change. | p.81 |
+| Rework rate, change failure rate and lead time, all respondents | Rework rate (share of deployments unplanned to fix a user-facing bug), shares of respondents: 6.9, 5.8, 13.7, 26.1, 24.7, 15.4, 7.3% over the bands 0-2% to >64%. Change failure rate: 8.5, 8.1, 19.6, 26, 19.5, 12.5, 5.9%. Lead time commit to production: from under one hour 9.4% to over six months 2%. | pp.20-21, Figures 11, 14, 15 |
+| The authors on instability and large batches | On instability: "We have hypothesized that this is likely, in part, because it is harder to review larger batches of code." p.64: AI "can increase the volume and velocity of changes, which can also lead to more instability". A hypothesis of the authors, not a result. | p.57; p.64 |
+| What throughput and instability are made of | Throughput has three factors: lead time for changes (commit to production), deployment frequency, failed deployment recovery time. Instability has two: change fail rate, rework rate. The survey items are listed in the appendix. None counts changes admitted to review, and lead time from commit is not a review time. | p.13; pp.138-139 |
 
 ## Source-author interpretation (verbatim checks)
 

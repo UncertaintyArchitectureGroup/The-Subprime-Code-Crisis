@@ -13,10 +13,13 @@ current_use = ["REFERENCES.md", "report/appendices/mechanism-hypotheses.md"]
 
 2026-12-31: a second session compared this brief with the original. What it found is
 added under *Further results of the original*
-([record](../../governance/reviews/issue-236-2026-12-31-look-implementation.md)). The
-source and the version read are unchanged, and evidence review stays **Reviewed brief**.
-Integration audit is **Needs re-verification** and `Last verified` is —, reset on this
-date under Flow D. The source is verified again in the one audit at the end of
+([record](../../governance/reviews/issue-236-2026-12-31-look-implementation.md)). On the
+same day a further session compared it with the original for REV-1. What it found is
+added under *Further results of the original, second look*
+([record](../../governance/reviews/issue-236-2026-12-31-tst2-rev1-look-implementation.md)).
+The source and the version read are unchanged, and evidence review stays **Reviewed
+brief**. Integration audit is **Needs re-verification** and `Last verified` is —, reset
+on this date under Flow D. The source is verified again in the one audit at the end of
 [#236](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236),
 as the maintainer decided on 2026-12-31
 ([decision](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236#issuecomment-8264158278)).
@@ -298,6 +301,21 @@ what a result means for a hypothesis.
 | Files and commits per pull request | For files and commits the within-developer differences "reflect compression in the upper tails": developers with broader multi-file PRs "narrow their scope". The text says the same pattern is seen in controls; Table 2 prints control +0.0. | p. 67:5 |
 | Earlier use of assistants | "Earlier exposure to AI coding assistants may also attenuate observable changes in coding-related metrics, such as pull request size" | p. 67:10, §5 |
 | Size of pull requests by month since adoption | After adoption the treatment PR size stays at about 0.87 to 1.0 of its pre-period mean (months 1 to 6) and files changed stays flat at about 0.92; the control is below treatment in size in every post month (about 0.5 to 0.97), with wide bands. | p. 67:5, Figure 1 |
+
+### Further results of the original, second look (2026-12-31, #236)
+
+Before the rows of this source for REV-1 are labelled under the records of 2026-12-31, a
+session that had seen no label compared this brief with the original for results that it
+did not record (rule *What a brief leaves out*, `governance/hypothesis-evaluation.md`;
+[report](../../governance/reviews/issue-236-2026-12-31-tst2-rev1-look-report-04.md)).
+The table gives what it found. Values read off a figure are approximate. The table does
+not say what a result means for a hypothesis.
+
+| Result | What the original says | Where |
+| --- | --- | --- |
+| Spread of the turnaround | Violin plot of turnaround with an inner box, values read off the figure and approximate: upper quartile about 55 h before and 48 h after; upper whisker about 108 h and 101 h; the violin reaches about 510 h after and about 700 h, near the top of the axis, before. | p. 67:8, Figure 4 |
+| The authors on what else may move the review measures | "These measures may also be influenced by factors such as pull request quality, team conventions, or increased use of automated quality assurance tools." | p. 67:11, section 5 |
+| The authors on differences between developers | "developers differ substantially in both the magnitude and direction of behavioral change"; the authors suggest "repository norms, development practices, and developer roles". The paper's examples are description length and inline comments, not turnaround. | p. 67:9, section 4.4 |
 
 ## Derived calculations
 

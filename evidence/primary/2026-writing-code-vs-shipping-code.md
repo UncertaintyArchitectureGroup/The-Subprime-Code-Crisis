@@ -1,14 +1,26 @@
 +++
 source_ids = ["P-2026-01"]
 evidence_review = "Reviewed brief"
-integration_audit = "Verified"
-last_verified = "2026-12-31"
-verification_id = "issue-236-2026-12-31-brief-corrections-review"
+integration_audit = "Needs re-verification"
+last_verified = "—"
 independent_review = "Confirmed"
 current_use = ["README.md", "report/01_the_illusion.md", "report/02_broken_mechanics.md", "REFERENCES.md", "report/appendices/mechanism-hypotheses.md", "evidence/primary/2026-chen-stratton-firm-production.md"]
 +++
 
 # Writing Code vs. Shipping Code — September 2026 revision
+
+## Changed brief — 2026-12-31, #236: results that the brief left out
+
+2026-12-31: a session compared this brief with the original for REV-1. What it found is
+added under *Further results of the original*
+([record](../../governance/reviews/issue-236-2026-12-31-tst2-rev1-look-implementation.md)).
+The source and the version read are unchanged, and evidence review stays **Reviewed
+brief**. Integration audit is **Needs re-verification** and `Last verified` is —, reset
+on this date under Flow D. The source is verified again in the one audit at the end of
+[#236](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236),
+as the maintainer decided on 2026-12-31
+([decision](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236#issuecomment-8264158278)).
+The state sentences of the dated sections below are history.
 
 ## Final verification proposal — 2026-12-31, #236 (step 6): per-product and placebo rows
 
@@ -271,6 +283,27 @@ The autocomplete release estimate is uncertain: a **derived normal 95% approxima
 Appendix C4 (PDF82–83): lines changed count additions plus deletions; repositories are distinct weekly contributions. A release outcome counts recently contributed-to repositories with at least one GitHub release created that week, using a trailing twelve-week contribution window and counting each repository once per week. The construction uses repository/date, not a verified deployment, individual feature authorship, quality or consumer value.
 
 **Sensitivity matters:** Table OA7/PDF128 removes activity-span restrictions and lowers pooled sync commits to **97.2%**, versus 153.2% baseline. Contemporaneous controls give **85.5%** (OA11/PDF132); possible unobserved control adoption is one explanation, not proof that the baseline magnitude is correct. Matching variants cover commits/PRs only (PDF103), so cannot validate releases by association. The common-six-outcome sample still shows broad attenuation and positive releases (OA8/PDF129: sync releases **35.0%, SE6.1**), but PRs **112.4%** exceed commits **103.0%**. Preserve both sign evidence and magnitude/sample sensitivity.
+
+### Further results of the original (2026-12-31, #236)
+
+Before the rows of this source for REV-1 are labelled under the records of 2026-12-31, a
+session that had seen no label compared this brief with the original for results that it
+did not record (rule *What a brief leaves out*, `governance/hypothesis-evaluation.md`;
+[report](../../governance/reviews/issue-236-2026-12-31-tst2-rev1-look-report-07.md)).
+The table gives what it found. Values read off a figure are approximate. The table does
+not say what a result means for a hypothesis.
+
+| Result | What the original says | Where |
+| --- | --- | --- |
+| Lines added and deleted | Weeks 21 to 30, % (SE). Lines added against deleted: autocomplete 155.7 (12.9) against 244.7 (19.1); pooled sync 599.5 (12.3) against 1,115.7 (20.5). Text: deletions up 12.2 times, additions 7.0 times, "so more of what they write is rewritten or discarded", "a substantial rise in the reworking of code". These are gross deleted lines, not rework of reviewed changes. | p.39 Table 7 A; p.5, p.40 |
+| Size of commits | Lines per commit, pooled sync +67.3 (7.9), autocomplete +32.7 (12.1); files per commit +22.2 (1.3) and +6.5 (2.1). "no evidence of a decline in commit size". | p.39 Table 7 A; p.32; p.39-40 |
+| Branches created and deleted | Branches created +78.6 (2.4), deleted +109.0 (3.6), pooled sync. | p.39 Table 7 A |
+| Human commits on pull requests that an agent opened | On agent-initiated PRs, human developers "can, in principle, contribute commits", but "such cases are extremely rare". No number. | p.82, App. C.4.3 |
+| Pull requests created: sensitivity checks | Sensitivity of PR effects, pooled sync (autocomplete), against 86.0 (18.3) baseline: contemporaneous controls 63.6 (11.1); no activity window 72.9 (21.1); 0.1% winsorization 154.2 (19.5); longer pre-windows 89.9 to 142.5; balanced five-outcome sample 131.5 (18.1). | p.132 OA-11; p.128 OA-7; p.133 OA-12; p.129 OA-8 B |
+| Pull requests created, by activity before adoption | Pooled sync PRs created by decile of prior activity, D1 to D10: 330.5, 239.5, 152.7, 109.5, 99.7, 83.3, 68.1, 54.4, 43.6, 21.2%. | p.130 OA-9 |
+| Merged pull requests on public GitHub | Monthly merged PRs on public GitHub break from the pre-2025 linear trend around early 2025. Read off the figure, approximately: extrapolated trend about 4.5 million a month, three-month average about 12 million by mid-2026. No test. | p.44 Figure 10(b); p.45 text |
+| Review and approval in the population studied | Review and approval processes "that open-source developers largely avoid"; the developers studied "work individually or in small teams and face less of this friction". | p.50; p.37 |
+| The authors on review as the limit | "code review, quality control, and release capacity limit" how much reaches later stages; "the binding constraint appears to be shifting from writing code to reviewing, integrating, and distributing it"; agent PRs "still require human review before they can be merged". | p.5, p.38; p.50; p.4 |
 
 ## Additional observations and authors' interpretation
 

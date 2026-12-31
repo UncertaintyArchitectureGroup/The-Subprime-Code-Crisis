@@ -1,13 +1,27 @@
 +++
 source_ids = ["P-2025-12"]
 evidence_review = "Reviewed brief"
-integration_audit = "Verified"
-last_verified = "2026-11-30"
+integration_audit = "Needs re-verification"
+last_verified = "—"
 independent_review = "Confirmed"
 current_use = ["REFERENCES.md", "report/appendices/mechanism-hypotheses.md"]
 +++
 
 # He et al.: Cursor adoption, transient velocity and persistent complexity
+
+## Changed brief — 2026-12-31, #236: results that the brief left out
+
+2026-12-31: a session compared this brief with the original for REV-1. What it found is
+added under *Further results of the original*, and one passage that was wrong, imprecise
+or out of date is corrected
+([record](../../governance/reviews/issue-236-2026-12-31-tst2-rev1-look-implementation.md)).
+The source and the version read are unchanged, and evidence review stays **Reviewed
+brief**. Integration audit is **Needs re-verification** and `Last verified` is —, reset
+on this date under Flow D. The source is verified again in the one audit at the end of
+[#236](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236),
+as the maintainer decided on 2026-12-31
+([decision](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236#issuecomment-8264158278)).
+The state sentences of the dated sections below are history.
 
 ## Final verification proposal — 2026-11-30, #146 (C1)
 
@@ -123,27 +137,45 @@ Estimates are intent-to-treat on observable adoption; usage intensity is unknown
   according to the dynamic panel GMM estimations." Table 3 main effects:
   complexity → next-period lines added **−0.718\*\*\*** (0.098); warnings →
   next-period lines added **−0.588\*\*\*** (0.092).
-- GMM (§4.2, Table 3), velocity and adoption to quality — **null and control
-  results** (verbatim): "An increase in development velocity does not produce a
-  significant effect on static analysis warnings and code complexity." "Cursor
-  adoption does not have a significant effect on static analysis warnings."
-  "Notably, increases in codebase size are a major determinant of increases in
-  static analysis warnings and code complexity, and absorb most variance in the
-  two outcome variables." "However, even with strong controls for codebase size
-  dynamics, the adoption of Cursor still has a significant effect on code
-  complexity, leading to a 9% baseline increase on average compared to projects
-  in similar dynamics but not using Cursor." Table 3 (L = lines added, W =
-  warnings, C = complexity; standard errors in parentheses; \*\*\*p<0.001,
-  \*\*p<0.05): main effect L → W **−0.000** (0.015) and L → C **−0.006** (0.016),
-  both not significant; Cursor in L → W **−0.011** (0.033), not significant, and
-  in L → C **0.086\*\*** (0.030); lines of code (codebase size) in L → W
-  **0.845\*\*\*** (0.073) and in L → C **0.852\*\*\*** (0.059). 14,755
-  observations per model; Sargan p 0.248 / 0.141 / 0.633 / 0.639, AR(2) p
-  0.734 / 0.438 / 0.393 / 0.330.
+- GMM (§4.2, Table 3), velocity and adoption to quality — **null and control results**
+  (verbatim): "An increase in development velocity does not produce a significant effect
+  on static analysis warnings and code complexity." "Cursor adoption does not have a
+  significant effect on static analysis warnings." "Notably, increases in codebase size
+  are a major determinant of increases in static analysis warnings and code complexity,
+  and absorb most variance in the two outcome variables." "However, even with strong
+  controls for codebase size dynamics, the adoption of Cursor still has a significant
+  effect on code complexity, leading to a 9% baseline increase on average compared to
+  projects in similar dynamics but not using Cursor." Table 3 (L = lines added, W =
+  warnings, C = complexity; standard errors in parentheses; \*\*\*p<0.001, \*\*p<0.01,
+  \*p<0.05): main effect L → W **−0.000** (0.015) and L → C **−0.006** (0.016), both not
+  significant; Cursor in L → W **−0.011** (0.033), not significant, and in L → C
+  **0.086\*\*** (0.030); lines of code (codebase size) in L → W **0.845\*\*\*** (0.073)
+  and in L → C **0.852\*\*\*** (0.059). 14,755 observations per model; Sargan p 0.248 /
+  0.141 / 0.633 / 0.639, AR(2) p 0.734 / 0.438 / 0.393 / 0.330.
 - §4.2 summary (verbatim): "To summarize, the dynamic panel GMM models suggest
   that: (1) The adoption of Cursor leads to an inherently more complex codebase;
   and (2) The accumulation of static analysis warnings and code complexity
   decreases development velocity in the future."
+
+### Further results of the original (2026-12-31, #236)
+
+Before the rows of this source for REV-1 are labelled under the records of 2026-12-31, a
+session that had seen no label compared this brief with the original for results that it
+did not record (rule *What a brief leaves out*, `governance/hypothesis-evaluation.md`;
+[report](../../governance/reviews/issue-236-2026-12-31-tst2-rev1-look-report-07.md)).
+The table gives what it found. Values read off a figure are approximate. The table does
+not say what a result means for a hypothesis.
+
+| Result | What the original says | Where |
+| --- | --- | --- |
+| Warnings, complexity and duplicates under the other two estimators | Two-way fixed effects (TWFE): warnings +18.48% (±4.92), complexity +26.04% (±5.62), both significant. Callaway and Sant'Anna: warnings -10.49% (±11.2), complexity -3.80% (±10.9), duplicates -0.34%, none significant. Authors: quality estimates "vary significantly" and should be read "with appropriate caution". TWFE complexity shows marginally significant pre-trends. | pp.15-16, App. B.3, Table 6, Figure 6 |
+| Output under the other two estimators | Lines added: TWFE +82.74%, Callaway and Sant'Anna +53.60%. Commits: TWFE +17.83% (significant), Callaway and Sant'Anna -0.73% (not). | p.16 Table 6 |
+| Warnings and complexity in subsets | Warnings and complexity effects "stronger" in high-adoption and config-change subsets; weaker in very active repositories; consistent by language and cohort (slightly weaker in some cohorts); heavy adopters "may exhibit modest increases" in duplication; velocity gain persists longer where Cursor files keep changing. | pp.9-10, 16-17, Figures 4 and 7, Table 7 |
+| Kinds of warning | New warnings per repository per month, before and after: 16 of 20 categories up; Logic Error 7.57 to 9.66; Security 1.78 to 3.76; Error Handling 5.28 to 6.44; API Usage down 17.77 to 13.42. A convenience sample, descriptive only; authors call security ones "critical bugs". | pp.18-19, App. D, Table 8 |
+| The authors on complexity and understanding | Cognitive complexity "quantifies code understandability". Conjecture: a "comprehension tax", code that is "structurally valid but semantically opaque". No direct measure of anyone's understanding. | p.5; p.11 |
+| The authors on review effort | Warnings "should be viewed as an estimate of the effort required to review potential issues"; open-source coordination is "potentially reducing systematic code review"; AI code should get "extra scrutiny during review". | p.5; p.10 §5.1.3; p.11 |
+| Pull requests and contributors for each repository | Per repository over its life: pull requests median 18 (25th percentile 1, mean 719.6); contributors median 3 (25th percentile 1). Before adoption, treated against control means: PRs 1,075.58 against 266.03; users involved 1,247.79 against 414.90. No change in PRs after adoption is estimated. | p.4 Table 1; p.14 Table 5 |
+| Repositories in the estimates | The estimation settings have 801 treated and 1,172 control repositories (21,699 observations, "Original"); 806 and 1,380 are the counts at identification and matching. | p.17 Table 7; p.2 |
 
 ## Derived calculations
 

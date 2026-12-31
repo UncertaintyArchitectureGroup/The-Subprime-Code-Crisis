@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "7070d5a2579506ac2a563f6816b64494dee04fa471d281954f90efb3aaf8eedc",
+    "digest": "ce4b1cd20262279c74c875804df964d29c45d590aaa29638e49c2c8b78e81c3d",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -252,7 +252,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "634a08665854c69776f6a8c8b2007e8bfa76fa83aac774105e305aaf7b6018fc"
+        "sha256": "f21dfcad2127fb338e7c7f94ce0c773307ad51b3506ca0e2a55b0b3616aec71f"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -412,7 +412,7 @@
       {
         "path": "evidence/primary/2024-cihan-automated-code-review.md",
         "identity_mode": "content",
-        "sha256": "331c48cf243287c2edc2729d5446578099f0f77dac0bc51444b894b12f6f5622"
+        "sha256": "6133a188071662c2bfe1a5cb2ec73dcebf4eb17d59ff416085ff478a5da2e293"
       },
       {
         "path": "evidence/primary/2024-dora-accelerate-state-of-devops.md",
@@ -477,7 +477,7 @@
       {
         "path": "evidence/primary/2025-collante-llms-code-review-process.md",
         "identity_mode": "content",
-        "sha256": "438b48e052e145627192e9fbb0eaa6f6e58dd187c0d4b2c0cff43a2cd184bde0"
+        "sha256": "a89652e448a5ade38a52d2592abcc064f12c40f807e3ef34384ea5bc535ea398"
       },
       {
         "path": "evidence/primary/2025-deloitte-genai-q4.md",
@@ -487,12 +487,12 @@
       {
         "path": "evidence/primary/2025-dora-ai-assisted-development.md",
         "identity_mode": "content",
-        "sha256": "44c4b93af1201a4c67afa020614102e2954b5a2f543aeab39a5132b72b3356f4"
+        "sha256": "e1607091d6ca72880a3e95113f5de54f1965b63e08f9537a1f608ecd4d2663bb"
       },
       {
         "path": "evidence/primary/2025-faros-ai-productivity-paradox.md",
         "identity_mode": "content",
-        "sha256": "34970e1f9ca28427e2ac74e9ac3c94195e68fa6ceff572ddbb4ea83ab9092ca4"
+        "sha256": "9d1afd23e2986acf29e5b69e49aabb005c4220e5ef7fa05860ad22bbf04ae421"
       },
       {
         "path": "evidence/primary/2025-gitclear-code-quality.md",
@@ -507,7 +507,7 @@
       {
         "path": "evidence/primary/2025-he-cursor-velocity-quality.md",
         "identity_mode": "content",
-        "sha256": "4dfd82412d04441bdc1c04f99a3bf3a74392060af078aab75ec627f77618fab2"
+        "sha256": "47b502050aad4dc8750c40fcb56309a9840c148c7de6a35f5b879c685f099903"
       },
       {
         "path": "evidence/primary/2025-hymel-llm-vs-expert-requirements.md",
@@ -522,7 +522,7 @@
       {
         "path": "evidence/primary/2025-maddila-ai-assisted-fixes-review-comments.md",
         "identity_mode": "content",
-        "sha256": "2ae8649bb538c350648e9b0fb11707e0d584cfb0abe3812222104f25ec727318"
+        "sha256": "56ec28169f93a323fd8dc3eb0ce8f14726dde2b4c598de9830fe992904b44db3"
       },
       {
         "path": "evidence/primary/2025-mckinsey-ai-adoption-value.md",
@@ -542,7 +542,7 @@
       {
         "path": "evidence/primary/2025-metr-task-horizon.md",
         "identity_mode": "content",
-        "sha256": "254d6c232b7fed885e69ab095055aac7262a570abeef9db6f301fa89452cf78e"
+        "sha256": "ca679d21292cbb1ccd2ab6592c93da3817da8b290cc9569c9cd8a22df4e32f6a"
       },
       {
         "path": "evidence/primary/2025-pasquale-llm-requirements-specification-consulting.md",
@@ -562,7 +562,7 @@
       {
         "path": "evidence/primary/2025-xu-copilot-oss-activity.md",
         "identity_mode": "content",
-        "sha256": "e137d06920c5d7c46410b7789bff676f0b664c623894039f48b289be5740951e"
+        "sha256": "1c20ba6c3ccc42df5bfa7880ed4f37d303fdeef40f5662091c65127877414ffb"
       },
       {
         "path": "evidence/primary/2025-ye-genai-effort-reallocation-firm-value.md",
@@ -582,7 +582,7 @@
       {
         "path": "evidence/primary/2026-ai-impacts-skill-formation.md",
         "identity_mode": "content",
-        "sha256": "f2b2ab31eab6155d86848a2d24e6ffd251e9915a2528b15efe45c8e3775d70a4"
+        "sha256": "1628b7d527f7e8ce18718ae3290c40489b3538d4ea37bd7f8605fd89ce1bafda"
       },
       {
         "path": "evidence/primary/2026-ai-reviewer-maintenance-burden.md",
@@ -597,17 +597,17 @@
       {
         "path": "evidence/primary/2026-armesto-orchestrated-delivery.md",
         "identity_mode": "content",
-        "sha256": "c83585d80d2cb761aa19e2af5675700d586aeceb68ce34eaf1ff22314625a1f7"
+        "sha256": "01b08bd9295def7383e0f50b3c6a45fb5501771de8bc0d2c16f2e3d1a1116041"
       },
       {
         "path": "evidence/primary/2026-balepur-agent-comprehension.md",
         "identity_mode": "content",
-        "sha256": "048b16a404a1fafb58711e05b132257c69a802b6258d1ebe0af87267af51900b"
+        "sha256": "0fa3f570cd2b52c9ee3f61f62e49bb66242890573db32f821d052026448cce82"
       },
       {
         "path": "evidence/primary/2026-bergh-chatgpt-retention-ownership.md",
         "identity_mode": "content",
-        "sha256": "aa41a8b73815c58a713097022795fe73f0a29c14e79b5155ddeb94d621abfd16"
+        "sha256": "75d02fd54ee007321c8542a25f1c6bece4f735cc968b1e925e9b1104e87ea357"
       },
       {
         "path": "evidence/primary/2026-broccia-llm-requirements-inspection.md",
@@ -617,7 +617,7 @@
       {
         "path": "evidence/primary/2026-chen-stratton-firm-production.md",
         "identity_mode": "content",
-        "sha256": "bb4169285d1daea30d20914d801a3e2fdfe2e2125b34538a43b673c38d9e893f"
+        "sha256": "c0a8bbab46bb395c51552635c4e590b98e858d23451137f635ffbfca45f5bed8"
       },
       {
         "path": "evidence/primary/2026-crupi-manual-vs-automated-review.md",
@@ -627,7 +627,7 @@
       {
         "path": "evidence/primary/2026-du-llm-static-false-positives.md",
         "identity_mode": "content",
-        "sha256": "071ecf098b2fbf7477a293f77396aad4da0db5829661684c9c4a048f5c53a746"
+        "sha256": "2ca943477af55108fb7aa305e45bfcef72503fbe1621c5c3d1bdbbfb2cbb069c"
       },
       {
         "path": "evidence/primary/2026-eun-boundary-contracts-pilot.md",
@@ -637,7 +637,7 @@
       {
         "path": "evidence/primary/2026-fang-conversation-to-contribution.md",
         "identity_mode": "content",
-        "sha256": "b6215da66c5a4655bdfbd1f8e7dc36a23f6562c281a4e07c5767d2d40c44aa39"
+        "sha256": "172dbe22eea71cc4f6d1734758fcb553c74ad3a164a67db29f6f088e4c5cb9d5"
       },
       {
         "path": "evidence/primary/2026-gardella-pair-programming-retention.md",
@@ -652,7 +652,7 @@
       {
         "path": "evidence/primary/2026-he-enterprise-2x-mandate.md",
         "identity_mode": "content",
-        "sha256": "3d15d9acd698c8ae29769ee70ac52734412511966dd8ac1215ae38b3f9bee7f4"
+        "sha256": "949f58a5d1b9250cd5d994751ef727f09e353c94cf5773ca7b11cdda6803700a"
       },
       {
         "path": "evidence/primary/2026-hill-specification-artifacts-defects.md",
@@ -662,7 +662,7 @@
       {
         "path": "evidence/primary/2026-kaufman-llm-assertion-judgment.md",
         "identity_mode": "content",
-        "sha256": "0c7907eeb8dd3c65417ec89aaccd3008d98a0e61b5d78ac9bb8fbd24041c4b2d"
+        "sha256": "6b2dcef4ca2541054f8827327bd60d1fe54cd792b0112d6056ad4c3f0ac06c69"
       },
       {
         "path": "evidence/primary/2026-khojah-same-scrutiny-more-time.md",
@@ -682,7 +682,7 @@
       {
         "path": "evidence/primary/2026-linux-foundation-oss-genai-survey.md",
         "identity_mode": "content",
-        "sha256": "a301b64c8a6b2f531485db0a972072aa523bcb1008527466184e1a9f712b02a0"
+        "sha256": "8859c19ee5f9d133f65fbb2dd91c6f146c622488cf8553d7944b5deb47a389ab"
       },
       {
         "path": "evidence/primary/2026-martin-lopez-more-code-less-understanding.md",
@@ -692,7 +692,7 @@
       {
         "path": "evidence/primary/2026-meta-radar-low-risk-code-review.md",
         "identity_mode": "content",
-        "sha256": "272f7075e8c16432d82e3651bb730f4b7512e95318d00fdfab55bbe0ce26f329"
+        "sha256": "3893dd123226e7f0e8e7a98ec546ba788ca88abbc78f4ece9ca717d7c1bec3fa"
       },
       {
         "path": "evidence/primary/2026-metr-productivity-design-update.md",
@@ -732,17 +732,17 @@
       {
         "path": "evidence/primary/2026-tufano-spec-driven-test-generation.md",
         "identity_mode": "content",
-        "sha256": "f3504df9f49ea064de06250129dce0a5d8210a3117e2b9fc9083532120d92cf7"
+        "sha256": "72cd5d364aa5d0ecf5eff281d37fb41f9c2ff66921713448352aba2cf9ab713b"
       },
       {
         "path": "evidence/primary/2026-working-with-ai-agents-code-test-review.md",
         "identity_mode": "content",
-        "sha256": "aec132d917058457b61bee464fbe5358a1b094ed6deaa282dfa72a9d7b2fc209"
+        "sha256": "f09f5df092cb3d0cf00870dcb35552ed3c7e32845f19f29a970a5fb9256c79c6"
       },
       {
         "path": "evidence/primary/2026-writing-code-vs-shipping-code.md",
         "identity_mode": "content",
-        "sha256": "8b3632c014ed2daabbfdb2ffa7097ec34d733c5cd34466ecb2409bf193c5904b"
+        "sha256": "e3a31c2795174c8ed95ff26114f0cc2197821e2fe0efbfb963f38a9be0ae0d70"
       },
       {
         "path": "evidence/primary/2026-xia-post-merge-fate-of-agentic-code.md",
@@ -3195,9 +3195,59 @@
         "sha256": "92c3db798123b5c1cf7e56dc4664ab55de35cf116f2f4cec5ebaab5f09deba75"
       },
       {
+        "path": "governance/reviews/issue-236-2026-12-31-tst2-rev1-look-implementation.md",
+        "identity_mode": "content",
+        "sha256": "5a4858072bf9e2fceaa6e9801d36acd4495441c844a6f3691109c62a72968cf7"
+      },
+      {
         "path": "governance/reviews/issue-236-2026-12-31-tst2-rev1-look-passages.toml",
         "identity_mode": "content",
         "sha256": "26fb4c65b26145aeb10ad2d675186b6a998ea31ed34f97adf79d3a9749b8d26a"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-31-tst2-rev1-look-report-01.md",
+        "identity_mode": "content",
+        "sha256": "da194598a408f6ab489946e1a01e5a86a18e37bb579d4343b0446edc89f829dc"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-31-tst2-rev1-look-report-02.md",
+        "identity_mode": "content",
+        "sha256": "9eebcef18f12b0aca44fc63046a372d88167e5001670e31546197f89d0467a5b"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-31-tst2-rev1-look-report-03.md",
+        "identity_mode": "content",
+        "sha256": "12fc3e4e3d0a34514d6c2d882224dc0a18b12768f6e35aafbe35aa0d679bc200"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-31-tst2-rev1-look-report-04.md",
+        "identity_mode": "content",
+        "sha256": "e3fdb0ce87ba34eb9b689093ddca9db5f757977dc7af321d650770b0ffd1751a"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-31-tst2-rev1-look-report-05.md",
+        "identity_mode": "content",
+        "sha256": "df8b0bdb5f9d1b02d7b9bf90b318a086887c27c53a956029e50ac5ba201ba252"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-31-tst2-rev1-look-report-06.md",
+        "identity_mode": "content",
+        "sha256": "e3ef4662ed7a8ef16bf8d25d543d765c3e9284ea97fd8152390aed965a7225d8"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-31-tst2-rev1-look-report-07.md",
+        "identity_mode": "content",
+        "sha256": "4a3ed410700cf170a3ecfc255930d4579b2b5a96e7bfe0d3c390476d6968eac6"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-31-tst2-rev1-look-report-08.md",
+        "identity_mode": "content",
+        "sha256": "99f57a1b715566cf3e5bc44606060a85dfeb595cf07bc825a00562d28678dd69"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-31-tst2-rev1-look-tasks.md",
+        "identity_mode": "content",
+        "sha256": "585c711b739b500211ece5cf3bd527824a158c5788ebb2c89a75df7f4d6baa5b"
       },
       {
         "path": "governance/reviews/issue-242-2026-12-28-system-analyst-implementation.md",
@@ -5521,8 +5571,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Demirer, Musolff & Yang, *Writing Code vs. Shipping Code*, NBER WP35275, May 2026 revised September 2026; original PDF pinned, May history retained",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-12-31",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "September observational outcome estimates, positive releases, calibrated model and separate marketplace proxies; no identified universal bottleneck",
       "current_use": "`README.md`; `report/01_the_illusion.md` Ch1 synthesis; `report/02_broken_mechanics.md` Ch7 cross-reference; `report/appendices/mechanism-hypotheses.md`; `REFERENCES.md`; `evidence/primary/2026-chen-stratton-firm-production.md` (bounded comparison)",
       "brief_path": "evidence/primary/2026-writing-code-vs-shipping-code.md"
@@ -5697,8 +5747,8 @@
       "path": "evidence/SOURCES.md",
       "source": "DORA / Google Cloud, *State of AI-assisted Software Development 2025* (v. 2025.2), with announcement (2025-09-23) and AI Capabilities Model post (2025-12-10); pp. 1–51 read, VSM chapter held",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-12-31",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "Cross-sectional survey associations of AI adoption with higher instability and with higher throughput as the report's text states it (its 89% interval in Figure 28 includes zero), and DORA's capability interpretation; not causal, magnitudes not adopted",
       "current_use": "`TERMINOLOGY_AND_ATTRIBUTION.md`; `REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`; `evidence/primary/2024-dora-accelerate-state-of-devops.md`",
       "brief_path": "evidence/primary/2025-dora-ai-assisted-development.md"
@@ -5719,8 +5769,8 @@
       "path": "evidence/SOURCES.md",
       "source": "He, Miller, Agarwal, Kästner & Vasilescu, [*Speed at the Cost of Quality*](https://arxiv.org/abs/2511.04427v3), arXiv v3, 26 January 2026 (v1 6 November 2025); MSR '26",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-11-30",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "OSS matched DiD: transient velocity gain, persistent warning/complexity increases, GMM-estimated later slowdown; same author family as P-2026-02",
       "current_use": "`REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2025-he-cursor-velocity-quality.md"
@@ -5785,8 +5835,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Armesto & Kolb, [*Orchestrating Human-AI Software Delivery*](https://arxiv.org/abs/2603.20028v1), arXiv v1, 20 March 2026; preprint by the platform developer",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-11-30",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "Retrospective descriptive record, one firm: V1 (tool-centric) and V2 (CLI-orchestrated) lengthened validation with higher issue load; V3 and V4 shorter with fewer issues; effort modelled, not causal",
       "current_use": "`REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2026-armesto-orchestrated-delivery.md"
@@ -5840,8 +5890,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Balepur, Baumler, Chen, Choi, Rudinger & Boyd-Graber, [*(Im)Paired Programming*](https://arxiv.org/abs/2607.26375v1), arXiv v1, 29 July 2026; preprint; main-outcome group means are figure-only and not read",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-12-31",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "Randomized, 54 students: editing agent raised initial success, lowered comprehension; extension with chatbot not better after adjustment. The group means were read from Figure 4 on 2026-12-31; the words \"not read\" in the column *Source* are older. The data that the authors released were opened on the same day: the starter JavaScript file very probably has 36 lines (inferred), and whether the code or the requirements met grew more depends on the count",
       "current_use": "`REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2026-balepur-agent-comprehension.md"
@@ -5928,8 +5978,8 @@
       "path": "evidence/SOURCES.md",
       "source": "Tufano, McClure, Cambronero, Cheng, Shi, Wei, Chen, Ivančić, Dalloro & Rondon (Google), [*Grounding AI Agents in Contracts: An Empirical Evaluation of Spec-Driven Test Generation*](https://arxiv.org/abs/2608.17177v2), arXiv v2, 21 August 2026 (v1: 17 August 2026); SpecOps '26 per manuscript, not checked",
       "evidence_review": "Reviewed brief",
-      "integration_audit": "Verified",
-      "last_verified": "2026-12-16",
+      "integration_audit": "Needs re-verification",
+      "last_verified": "—",
       "can_support": "Vendor-run paired comparison on 90 internal bugs: an agent that first writes a contract from the code detected 63.2% against 53.4% with five runs (not significant with one or two), at 1.38× tokens; contract not independently grounded",
       "current_use": "`REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2026-tufano-spec-driven-test-generation.md"
@@ -11147,8 +11197,78 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-236-2026-12-31-tst2-rev1-look-implementation.md",
+      "title": "Issue #236 (step 6): what the briefs left out for TST-2 and REV-1 — implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-236-2026-12-31-tst2-rev1-look-passages.toml",
       "title": "governance/reviews/issue-236-2026-12-31-tst2-rev1-look-passages.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-31-tst2-rev1-look-report-01.md",
+      "title": "Issue #236: what the briefs of P-2026-12 left out for REV-1 and TST-2, report 1 of 8 (2026-12-31)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-31-tst2-rev1-look-report-02.md",
+      "title": "Issue #236: what the briefs of P-2026-04, P-2025-11 left out for REV-1 and TST-2, report 2 of 8 (2026-12-31)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-31-tst2-rev1-look-report-03.md",
+      "title": "Issue #236: what the briefs of P-2026-16, P-2025-03, P-2024-03 left out for REV-1 and TST-2, report 3 of 8 (2026-12-31)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-31-tst2-rev1-look-report-04.md",
+      "title": "Issue #236: what the briefs of P-2026-32, P-2026-33, P-2026-34 left out for REV-1 and TST-2, report 4 of 8 (2026-12-31)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-31-tst2-rev1-look-report-05.md",
+      "title": "Issue #236: what the briefs of P-2026-35, P-2026-37, P-2026-42 left out for REV-1 and TST-2, report 5 of 8 (2026-12-31)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-31-tst2-rev1-look-report-06.md",
+      "title": "Issue #236: what the briefs of P-2026-07, P-2026-09, P-2026-18, P-2026-13 left out for REV-1 and TST-2, report 6 of 8 (2026-12-31)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-31-tst2-rev1-look-report-07.md",
+      "title": "Issue #236: what the briefs of P-2025-02, P-2026-01, P-2025-12, P-2025-10 left out for REV-1 and TST-2, report 7 of 8 (2026-12-31)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-31-tst2-rev1-look-report-08.md",
+      "title": "Issue #236: what the briefs of P-2026-05, P-2026-15, P-2026-14 left out for REV-1 and TST-2, report 8 of 8 (2026-12-31)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-31-tst2-rev1-look-tasks.md",
+      "title": "Issue #236: the look for TST-2 and REV-1, task texts, copies and passages (2026-12-31)",
       "instructions": [
         "AGENTS.md"
       ]

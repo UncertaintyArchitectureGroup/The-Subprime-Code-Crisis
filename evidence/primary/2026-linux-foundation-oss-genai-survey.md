@@ -14,10 +14,13 @@ current_use = ["REFERENCES.md", "report/appendices/mechanism-hypotheses.md"]
 2026-12-31: a second session compared this brief with the original. What it found is
 added under *Further results of the original*, and 11 passages that were wrong,
 imprecise or out of date are corrected
-([record](../../governance/reviews/issue-236-2026-12-31-look-implementation.md)). The
-source and the version read are unchanged, and evidence review stays **Reviewed brief**.
-Integration audit is **Needs re-verification** and `Last verified` is —, reset on this
-date under Flow D. The source is verified again in the one audit at the end of
+([record](../../governance/reviews/issue-236-2026-12-31-look-implementation.md)). On the
+same day a further session compared it with the original for REV-1. What it found is
+added under *Further results of the original, second look*
+([record](../../governance/reviews/issue-236-2026-12-31-tst2-rev1-look-implementation.md)).
+The source and the version read are unchanged, and evidence review stays **Reviewed
+brief**. Integration audit is **Needs re-verification** and `Last verified` is —, reset
+on this date under Flow D. The source is verified again in the one audit at the end of
 [#236](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236),
 as the maintainer decided on 2026-12-31
 ([decision](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236#issuecomment-8264158278)).
@@ -214,6 +217,22 @@ what a result means for a hypothesis.
 | Project practices, among them automated checks | Practices used: CI/CD 73%, "Automated testing with strong coverage" 68%, peer review by other collaborators 56% (n = 139). Self-report, not tied to AI-assisted changes. | p. 33, Figure 30 |
 | What policies on AI ask for | Among projects with policies: contributor responsibility to review 76%, disclosure 76%, explicit ban 19% (n = 54). Text asserts, without a measure, that formal policies "reduce some review overhead for maintainers" | pp. 12-13, Figures 5-6 and text |
 | Share of low-quality or AI-generated pull requests, by role | Mean share "low-quality and/or AI-generated" by role: co 29%, solo 24%, lead 23%. | pp. 9-10, Figure 2 and text |
+
+### Further results of the original, second look (2026-12-31, #236)
+
+Before the rows of this source for REV-1 are labelled under the records of 2026-12-31, a
+session that had seen no label compared this brief with the original for results that it
+did not record (rule *What a brief leaves out*, `governance/hypothesis-evaluation.md`;
+[report](../../governance/reviews/issue-236-2026-12-31-tst2-rev1-look-report-03.md)).
+The table gives what it found. Values read off a figure are approximate. The table does
+not say what a result means for a hypothesis.
+
+| Result | What the original says | Where |
+| --- | --- | --- |
+| Backlog and review queues, in the authors' words | "review the mounting backlog of contribution proposals as they grow in both volume and complexity". No backlog, queue or complexity is measured. p. 27 cites "mounting review queues" as part of anecdotal public discussion; what it then says the study confirms does not name queues. | p. 11 text; p. 27 |
+| Reviewer pool and time, in the authors' words | "scale amplifies exposure to low-effort AI submissions rather than diluting it across a larger reviewer pool"; "amplifies the burden rather than disbursing it across more hands"; "even more work for already time-constrained maintainers". The number of reviewers and their time for review are not measured by segment. | p. 9; p. 5 (foreword); p. 20 |
+| The authors on easing of the coordination burden | Maintainers' larger savings on discussion are "consistent with their heavier review and communication workload and suggesting genAI is easing exactly the coordination burden that scales with project size". Also: "genAI is not shrinking the overall OSS workload so much as reallocating it". Author interpretation, not measured. | p. 24; p. 26 |
+| Length of review times | Foreword: "The largest projects report the longest review times". The survey measures no length of review time, only the share reporting an increase or reduction. p. 8 also calls the lengthening "measurably" so, on the same perception item. | p. 5; p. 8 |
 
 ## Derived calculations
 

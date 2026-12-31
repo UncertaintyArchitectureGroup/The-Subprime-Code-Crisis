@@ -13,10 +13,13 @@ current_use = ["REFERENCES.md", "report/appendices/mechanism-hypotheses.md"]
 
 2026-12-31: a second session compared this brief with the original. What it found is
 added under *Further results of the original*
-([record](../../governance/reviews/issue-236-2026-12-31-look-implementation.md)). The
-source and the version read are unchanged, and evidence review stays **Reviewed brief**.
-Integration audit is **Needs re-verification** and `Last verified` is —, reset on this
-date under Flow D. The source is verified again in the one audit at the end of
+([record](../../governance/reviews/issue-236-2026-12-31-look-implementation.md)). On the
+same day a further session compared it with the original for REV-1 and TST-2. What it
+found is added under *Further results of the original, second look*
+([record](../../governance/reviews/issue-236-2026-12-31-tst2-rev1-look-implementation.md)).
+The source and the version read are unchanged, and evidence review stays **Reviewed
+brief**. Integration audit is **Needs re-verification** and `Last verified` is —, reset
+on this date under Flow D. The source is verified again in the one audit at the end of
 [#236](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236),
 as the maintainer decided on 2026-12-31
 ([decision](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236#issuecomment-8264158278)).
@@ -503,6 +506,24 @@ what a result means for a hypothesis.
 | --- | --- | --- |
 | How participants used the comments (18 of 29 cases) | With a comment shown: "Participants frequently used negative examples when they perceived a postcondition to be incorrect (18/29 cases), typically to confirm an initial judgment" (14/18). Easier postconditions "tended to afford clause comparison". The study has no condition without a comment. | p. 6 (top right) and p. 8, §6.4 |
 | Which postconditions were kept | Kept postconditions had to be "logically incorrect, rather than syntactically" for the incorrect one; cases where either was "logically trivial, prohibitively long, or referenced out-of-context functions" were filtered out. | p. 3, §3.1.2 |
+
+### Further results of the original, second look (2026-12-31, #236)
+
+Before the rows of this source for REV-1 and TST-2 are labelled under the records of
+2026-12-31, a session that had seen no label compared this brief with the original for
+results that it did not record (rule *What a brief leaves out*,
+`governance/hypothesis-evaluation.md`;
+[report](../../governance/reviews/issue-236-2026-12-31-tst2-rev1-look-report-06.md)).
+The table gives what it found. Values read off a figure are approximate. The table does
+not say what a result means for a hypothesis.
+
+| Result | What the original says | Where |
+| --- | --- | --- |
+| Strategies and outcomes in the think-aloud study | Flows without printed numbers, read off the figure: every negative-example flow ends in "Perceived Incorrect", for correct postconditions too (false rejections) as for incorrect ones. On incorrect postconditions positive-example flows also all end in "Incorrect", and most intuition flows end in "Correct" (misses). | p. 8, Figure 6 |
+| Errors by kind of assertion in the think-aloud study | Each participant saw "3 incorrect postconditions and 2 correct", so 30 and 20 responses. With 11 wrong (p. 9) and 29 "perceived to be incorrect" (p. 8), 6 of the 30 incorrect ones were accepted and 5 of the 20 correct ones rejected, if all 50 had a verdict (repository calculation). | p. 4, §3.2; pp. 8-9 |
+| Two more functions | has_close_elements: 17.6% of the incorrect and 76.9% of the correct postconditions identified; any_int: 75.0% and 82.4%. | p. 8, Figure 5 |
+| Number of strategies and correct answers | "We observed no clear relationship between the number of strategies used and response correctness, nor with stimulus." | p. 8, §6.4 |
+| What the assertions were generated from | LLMs are "fairly proficient (but not yet perfect) at generating valid assertions from documentation"; the corpus postconditions come from Endres et al. The paper does not say whether the generating model saw the implementation. | p. 1, §1; pp. 3-4, §3.1.2 |
 
 ## Derived calculations
 

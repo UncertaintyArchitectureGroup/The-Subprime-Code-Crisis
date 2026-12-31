@@ -13,10 +13,13 @@ current_use = ["TERMINOLOGY_AND_ATTRIBUTION.md", "REFERENCES.md", "report/append
 
 2026-12-31: a second session compared this brief with the original. What it found is
 added under *Further results of the original*
-([record](../../governance/reviews/issue-236-2026-12-31-look-implementation.md)). The
-source and the version read are unchanged, and evidence review stays **Reviewed brief**.
-Integration audit is **Needs re-verification** and `Last verified` is —, reset on this
-date under Flow D. The source is verified again in the one audit at the end of
+([record](../../governance/reviews/issue-236-2026-12-31-look-implementation.md)). On the
+same day a further session compared it with the original for REV-1. What it found is
+added under *Further results of the original, second look*
+([record](../../governance/reviews/issue-236-2026-12-31-tst2-rev1-look-implementation.md)).
+The source and the version read are unchanged, and evidence review stays **Reviewed
+brief**. Integration audit is **Needs re-verification** and `Last verified` is —, reset
+on this date under Flow D. The source is verified again in the one audit at the end of
 [#236](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236),
 as the maintainer decided on 2026-12-31
 ([decision](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236#issuecomment-8264158278)).
@@ -182,6 +185,22 @@ what a result means for a hypothesis.
 | Amount of code written | "Developers using AI are writing more code and completing more tasks". No measure of code volume is given for "more code". | Opening summary bullets |
 | What developers were doing, in the authors' words | "developers are not just writing code—they are initiating, unblocking, and validating AI-generated contributions across multiple workstreams". Author interpretation, not a measurement. | Finding #2 |
 | Order of the compared quarters | The team comparison is between "the two quarters with the lowest AI adoption and the two quarters with the highest". The page does not say the low quarters come first in time; it says only that the history was analysed "as teams increased AI adoption". | Methodology Note |
+
+### Further results of the original, second look (2026-12-31, #236)
+
+Before the rows of this source for REV-1 are labelled under the records of 2026-12-31, a
+session that had seen no label compared this brief with the original for results that it
+did not record (rule *What a brief leaves out*, `governance/hypothesis-evaluation.md`;
+[report](../../governance/reviews/issue-236-2026-12-31-tst2-rev1-look-report-02.md)).
+The table gives what it found. Values read off a figure are approximate. The table does
+not say what a result means for a hypothesis.
+
+| Result | What the original says | Where |
+| --- | --- | --- |
+| Error bars of Charts 1 to 3 | Error bars (one standard error of the mean), read by eye: median review time +91.1% about 74 to 111; bugs per developer +9.1% about 5 to 15. For demand: PR size +154.7% about 140 to 163; also tasks +21.4% about 16 to 26, PR contexts +46.9% about 42 to 53, task contexts +9.0% about 1 to 18. | Charts 1-3 |
+| Tests behind the figures | No correlation coefficient, p-value or test is printed for any metric or for any team percentage. The methodology note states only the filter ("p-value < 0.05") on Spearman correlations. | Methodology Note; charts |
+| Conditions of AI use, in the authors' words | "AI usage is still driven by bottom-up experimentation with no structure, training, overarching strategy, instrumentation, or best practice sharing." "The rare companies that are seeing performance gains employ specific strategies". No measure is given. | "What should engineering leaders do next?" |
+| Review queues | Heading "Individual throughput soars, review queues balloon"; "revealing a critical bottleneck: human approval"; chart 1 title "human review becomes the bottleneck". No number of waiting PRs or share reviewed within a time is given anywhere. | Finding #1; chart 1 |
 
 ## Derived findings
 

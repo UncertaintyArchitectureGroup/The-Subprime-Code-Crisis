@@ -14,10 +14,14 @@ current_use = ["REFERENCES.md", "report/appendices/mechanism-hypotheses.md"]
 2026-12-31: a second session compared this brief with the original. What it found is
 added under *Further results of the original*, and 2 passages that were wrong, imprecise
 or out of date are corrected
-([record](../../governance/reviews/issue-236-2026-12-31-look-implementation.md)). The
-source and the version read are unchanged, and evidence review stays **Reviewed brief**.
-Integration audit is **Needs re-verification** and `Last verified` is —, reset on this
-date under Flow D. The source is verified again in the one audit at the end of
+([record](../../governance/reviews/issue-236-2026-12-31-look-implementation.md)). On the
+same day a further session compared it with the original for TST-2. What it found is
+added under *Further results of the original, second look*, and 2 passages that were
+wrong, imprecise or out of date are corrected
+([record](../../governance/reviews/issue-236-2026-12-31-tst2-rev1-look-implementation.md)).
+The source and the version read are unchanged, and evidence review stays **Reviewed
+brief**. Integration audit is **Needs re-verification** and `Last verified` is —, reset
+on this date under Flow D. The source is verified again in the one audit at the end of
 [#236](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236),
 as the maintainer decided on 2026-12-31
 ([decision](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236#issuecomment-8264158278)).
@@ -98,19 +102,18 @@ bug type) is an image; it was read on 2026-12-31.
 
 RQs (§1, §3.2): prevalence of false positives in industry (RQ1); effectiveness of
 LLM-based false-alarm reduction, by basic LLMs, prompting strategies, hybrid
-LLM-plus-static-analysis techniques and comparison with learning-based methods
-(RQ2); time and monetary cost (RQ3); results by bug type and failure cases (RQ4).
-Setting: Tencent's advertising and marketing services business line; proprietary
-static analyzer BkCheck; three bug types (null-pointer dereference, out-of-bounds,
-divide-by-zero), September 2024 to June 2025, mostly C/C++. Dataset (Table 1):
-**433 alarms, 328 false and 105 true** (NPD 107/29, DBZ 139/19, OOB 82/57),
-labelled in two manual rounds (developers, then reviewers, seniors for disputes);
-unresolved or context-incomplete cases were removed, and §3.1 asserts "it is
-highly unlikely that true positives were inadvertently discarded". Methods: four
-LLMs (GPT-4o, Claude-Opus-4, Qwen-3-Coder, DeepSeek-R1) with four prompting
-strategies; two hybrid techniques, LLM4SA and LLM4PFA; four learning-based
-baselines trained on public data. FPR_R is the share of false alarms eliminated;
-recall is on true bugs.
+LLM-plus-static-analysis techniques and comparison with learning-based methods (RQ2);
+time and monetary cost (RQ3); results by bug type and failure cases (RQ4). Setting:
+Tencent's advertising and marketing services business line; proprietary static analyzer
+BkCheck; three bug types (null-pointer dereference, out-of-bounds, divide-by-zero),
+September 2024 to June 2025, mostly C/C++. Dataset (Table 1): **433 alarms, 328 false
+and 105 true** (NPD 107/29, DBZ 139/19, OOB 82/57), labelled in two manual rounds
+(developers, then reviewers, seniors for disputes); unresolved or context-incomplete
+cases were removed. §3.1 says of the manual review, and not of the removed cases, that
+"it is highly unlikely that true positives were inadvertently discarded". Methods: four
+LLMs (GPT-4o, Claude-Opus-4, Qwen-3-Coder, DeepSeek-R1) with four prompting strategies;
+two hybrid techniques, LLM4SA and LLM4PFA; four learning-based baselines trained on
+public data. FPR_R is the share of false alarms eliminated; recall is on true bugs.
 
 ## Directly observed findings
 
@@ -164,13 +167,31 @@ what a result means for a hypothesis.
 | Cases that every method got wrong | Functions of all-method failures: 95.6 lines longer than the dataset average, 67.7 longer than cases only LLM4PFA got right; conditionals 21 and 18.9 higher. | p. 9, §4.5 |
 | Prose and Figure 3 on the type of bug | The prose says performance "is lowest on Null Pointer Dereference", but Figure 3 has OOB below NPD for LLM4PFA accuracy (GPT-4o .88 vs .92; Qwen .86 vs .96) and LLM4SA Qwen accuracy (.84 vs .92); CoT GPT-4o is lowest on DBZ for accuracy (.46) | p. 9, §4.5 and Figure 3 |
 
+### Further results of the original, second look (2026-12-31, #236)
+
+Before the rows of this source for TST-2 are labelled under the records of 2026-12-31, a
+session that had seen no label compared this brief with the original for results that it
+did not record (rule *What a brief leaves out*, `governance/hypothesis-evaluation.md`;
+[report](../../governance/reviews/issue-236-2026-12-31-tst2-rev1-look-report-06.md)).
+The table gives what it found. Values read off a figure are approximate. The table does
+not say what a result means for a hypothesis.
+
+| Result | What the original says | Where |
+| --- | --- | --- |
+| Precision of each method | Precision, F1 and FPR_P for every method. LLM4SA precision .63/.68/.85/.77, F1 .72/.70/.74/.81 (GPT-4o/Claude/Qwen/DeepSeek). LLM4PFA precision .93/.83/.93/.84, F1 .83/.85/.86/.85. Standalone prompting precision .26-.46. Devign, ReGVD, LLMAO, LineVul precision .35/.26/.22/.00. | p. 8, Tables 2 and 3 |
+| Limit on finding new bugs | "their capacity to discover new bugs remains bounded by the detection capabilities of static analyzers themselves" | p. 10, §5.1.1 |
+| The manual inspection that the labels come from | The two-round manual inspection is the routine process: "this review phase is part of Tencent's routine code review workflow", and its records are the ground-truth labels. BkCheck is "a critical gated check-in by scanning each commit". | p. 4, §3.1; p. 6, §4.2 and Figure 2 |
+| What the two hybrid techniques and the few-shot prompts use | LLM4SA gives the model "extensive code context surrounding the reported sink (e.g., callers, callees, and hundreds of lines of relevant code)". LLM4PFA "integrates static analysis-derived path constraints with agent-driven, context-aware reasoning" to judge source-to-sink reachability. Few-shot examples "were manually constructed". | p. 5, §3.2; p. 10, §5.2 |
+
 ## Derived calculations
 
 Recomputed by script: 328 / 433 = **75.8%** false; per-type totals 136, 158 and
 139. Missed true bugs implied by LLM4PFA recall on 105 true alarms: about **26**
-(GPT-4o), **13** (Claude), **22** (Qwen) and **15** (DeepSeek), rounded from the
-printed recall. Machine time is about 10× to 95× below the 600–1,200-second
-interview estimate, but the two are measured differently.
+     (GPT-4o), **13** (Claude), **22** (Qwen) and **15** (DeepSeek), rounded from the
+     printed recall. Machine time of LLM4PFA (12.6 to 58.3 seconds for an alarm, Table
+     4) is about 10× to 95× below the 600–1,200-second interview estimate, and that of
+     all methods together (2.1 to 109.5 seconds) about 5.5× to 570×, but machine time
+     and the interview estimate are measured differently.
 
 ## Source-author interpretation
 

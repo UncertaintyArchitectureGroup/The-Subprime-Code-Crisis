@@ -13,10 +13,13 @@ current_use = ["REFERENCES.md", "report/appendices/mechanism-hypotheses.md"]
 
 2026-12-31: a second session compared this brief with the original. What it found is
 added under *Further results of the original*
-([record](../../governance/reviews/issue-236-2026-12-31-look-implementation.md)). The
-source and the version read are unchanged, and evidence review stays **Reviewed brief**.
-Integration audit is **Needs re-verification** and `Last verified` is —, reset on this
-date under Flow D. The source is verified again in the one audit at the end of
+([record](../../governance/reviews/issue-236-2026-12-31-look-implementation.md)). On the
+same day a further session compared it with the original for REV-1. What it found is
+added under *Further results of the original, second look*
+([record](../../governance/reviews/issue-236-2026-12-31-tst2-rev1-look-implementation.md)).
+The source and the version read are unchanged, and evidence review stays **Reviewed
+brief**. Integration audit is **Needs re-verification** and `Last verified` is —, reset
+on this date under Flow D. The source is verified again in the one audit at the end of
 [#236](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236),
 as the maintainer decided on 2026-12-31
 ([decision](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236#issuecomment-8264158278)).
@@ -149,6 +152,23 @@ what a result means for a hypothesis.
 | The authors on time and effort | "we did not find conclusive evidence supporting consistent time or effort savings" | p. 9, §V-A |
 | Open answers on advantages | 13 of 20 named quality advantages; some said it shortens review and helps spot overlooked code smells and potential bugs; auto-generated PR descriptions "were cited as beneficial in expediting the review process" (the tool also writes descriptions) | p. 8, §IV-D |
 | Open answers on disadvantages | Irrelevant suggestions "could slow down reviews"; automated reviews "missed critical issues that a human reviewer would catch"; altering context could introduce severe bugs; "reviewers may ignore ... the bot would have written it"; repeated reviews "often become redundant and unhelpful" | pp. 8-9, §IV-D, §V-B, §V-C |
+
+### Further results of the original, second look (2026-12-31, #236)
+
+Before the rows of this source for REV-1 are labelled under the records of 2026-12-31, a
+session that had seen no label compared this brief with the original for results that it
+did not record (rule *What a brief leaves out*, `governance/hypothesis-evaluation.md`;
+[report](../../governance/reviews/issue-236-2026-12-31-tst2-rev1-look-report-03.md)).
+The table gives what it found. Values read off a figure are approximate. The table does
+not say what a result means for a hypothesis.
+
+| Result | What the original says | Where |
+| --- | --- | --- |
+| A rule that keeps a pull request open | A mandatory comment resolution policy was added after the tool, in place from 24 May 2024: "the comment resolution policy put in place after CodeReviewBot, so we do not have the same data from prior pull requests". "Active" and "Pending" comments "would not allow the pull request to be closed". Part of the period after the tool, and none of the period before it, therefore had a rule that holds closure until the bot's comments are dealt with. The authors say the policy "could be considered time-consuming for practitioners" (p. 10), but do not connect it to the before/after closure times. | p. 4 §III-C.2; p. 3 §III-A and Figure 1; p. 10 §VI-B |
+| What closure time is | "closure duration" has no stated start or end. A pull request is "either accepted or rejected". The outlier step says "the time it took to merge the PRs", and then "manually removed the remaining 7%" | pp. 4-5 §III-C.3 and 4 |
+| Pull requests closed before the tool commented | "some pull requests were closed before the CodeReviewBot could comment. The comments created by the tool arrived after the pull request was closed" | p. 5 §III-C.4; p. 10 §VI-B |
+| Dates of the study | Investigation from 25.08.2023; tool starts: Project 1 7 Nov 2023, Project 2 13 Nov 2023, Project 3 3 Apr 2024; data end 20 Sep 2024. The after period differs by project (about 10 months and about 6 months); the start of the before period is not given. | p. 3, §III-A and Figure 1 |
+| Number of practitioners and developers | "238 practitioners" (software division; abstract: across ten projects), but also "The size of their development teams (103 developers) and the diversity of projects (10 projects) employing the tool" | p. 1; p. 3 §III-A |
 
 ## Derived calculations
 
