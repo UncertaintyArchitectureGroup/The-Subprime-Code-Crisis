@@ -28,8 +28,8 @@ This section supersedes the state sentences of the dated sections below.
   every card row, every other finding and locator, and every mark of the strength
   checklist. Pages 52 to 142
   stay unread for this brief; the reviewer searched them as text.
-- **Uses.** The Code card, this brief's repository interpretation and its H0-A, H0-B
-  and ALT-2 rows, the registry row and the ALT-2 row of the 2024 DORA brief name higher
+- **Uses.** The Code card, this brief's repository interpretation, its H0-A, H0-B
+  and ALT-2 rows and its source hypothesis comparison, the registry row and the ALT-2 row of the 2024 DORA brief name higher
   throughput as the report's text gives it. The Code card, this brief and the registry
   row now add what Figure 28 shows; the 2024 row only says what the 2025 report states.
   No report, README or protocol text uses an estimate.
@@ -242,9 +242,11 @@ instability association fits a downstream-cost claim. Neither is causal, and the
 | HUM-2 | Weakens (weak) | No relationship with burnout in this survey; one cross-sectional self-report measure. |
 | ALT-5 | Cannot distinguish | Self-selected respondents and adoption; no assignment. |
 
-**Source hypothesis comparison.** The same pattern (activity up, instability up)
-is predicted by H0-B and by ALT-2 (early instability while teams adapt); a
-cross-sectional survey cannot tell them apart. Same entity as P-2024-02: the two
+**Source hypothesis comparison.** The same pattern (higher instability beside a
+throughput that the report's text gives as higher, with an 89% interval in Figure 28
+that includes zero; no measure of coding activity) is predicted by H0-B and by
+ALT-2 (early instability while teams adapt); a cross-sectional survey cannot tell
+them apart. Same entity as P-2024-02: the two
 DORA reports share a programme and method and form **one independence family**.
 
 ## Source strength

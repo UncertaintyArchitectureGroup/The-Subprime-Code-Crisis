@@ -2133,8 +2133,8 @@ of its two placebo tools, which is not an AI tool: pull requests +13.6% (SE 1.2)
 releases −5.3% (SE 2.6), while commits rose by 6.6% (SE 1.4) and the lines changed
 fell. For the other, GitHub Pro, pull requests are +23.4% (SE 7.9) and releases +12.1%
 (SE 22.1) (Table OA-10). The authors find no attenuation in the two placebos. They also
-say that Docker itself likely has a positive productivity effect (Appendix E.3). So
-such a gap can appear without AI. The present rules count a gap that a rival also
+say that Docker itself likely has a positive productivity effect (Appendix E.3). It is
+still not an AI tool, so such a gap can appear without AI. The present rules count a gap that a rival also
 predicts for nothing; under the earlier rules it could stand as support. No registered
 source measures correct, accepted useful change. `Open` does not say that the gap is
 absent or harmless.

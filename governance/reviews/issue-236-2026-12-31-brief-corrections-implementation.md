@@ -53,7 +53,7 @@ Search over the working tree for each Source ID and for `Faros`, `METR` with `fo
 | D-1 | `nodes/COD.md`, the bullet on the other 15 rows | Self-reported throughput | DORA, Figure 28, p. 38: about −0.001 to 0.059 | Direct | Changed here |
 | D-2 | `nodes/COD.md`, the paragraphs of 2026-11-29 and 2026-12-12; the brief of P-2024-02 (the sign of throughput reversed) | Adoption goes with higher self-reported throughput | DORA, pp. 38 and 42; as D-1 | Direct | Keep: dated text, and a sentence on what the 2025 report states. D-1 stands in the same card |
 | D-3 | `nodes/COD.md` (small batches), `nodes/REV.md` (no relationship with friction), the rows in COD-1, COD-2, REV-1 and REV-2, `TERMINOLOGY_AND_ATTRIBUTION.md`, D-2026-16, listing without the registry row | Other associations; the row labels | DORA, Figure 28 and the two posts; the interval of friction includes zero, as the text says | Direct; the row labels are repository judgments | Keep |
-| D-4 | The brief itself (repository interpretation; rows for H0-A, H0-B and ALT-2) and its registry row | Higher throughput | As D-1 | Direct and synthesis | Qualified here |
+| D-4 | The brief itself (repository interpretation; rows for H0-A, H0-B and ALT-2; source hypothesis comparison) and its registry row | Higher throughput | As D-1 | Direct and synthesis | Qualified here |
 | N-1 | `nodes/COD.md`, *What this means* | ALT-5 also predicts the gap | NBER, Table 6 and Table OA-10; the placebo rows are new in the brief | Synthesis (repository reading) | Changed here |
 | N-2 | `README.md` (lines 17, 109, 135, 159 and 161), `report/01_the_illusion.md` (lines 40, 390 to 400 and 474), `report/02_broken_mechanics.md` (lines 125 and 153) | Pooled estimates; selection, experiments and scope as open explanations | NBER, Table 6, pooled estimates; as N-1, and the per-tool rows | Direct | Keep: no pooled number changes, none cites a placebo, and the open explanations are named |
 | N-3 | `register.md` (*E-NBER*, comparison *C1*, independence notes, system model, comparison rules), `H0-A`, `H0-B`, `BAL-1`, `nodes/INT.md`, `nodes/VAL.md`, the rows in COD-1, REV-1 and INT-1 | The same, and marketplace series | NBER, Table 6, the marketplace series and the calibration; as N-2 | Direct and synthesis | Keep: *C1* says that selection stays relevant to the developer estimates |
@@ -78,8 +78,8 @@ The eight sources keep `Reviewed brief`, and `Verified` is proposed with `Last v
 
 - **One result points against COD-1 and is not counted.** In P-2026-14 accuracy grew more than lines in the first task. The Code card says so and says on which three readings it would count. If all three were decided so, with the score as the outcome itself, the row would be `Moderate` and material against the first part, and its verdict would have to be derived again.
 - **One placebo shows the gap without an AI tool.** The card says that such a gap can therefore appear without AI. It is an observation in the paper's own table; the paper finds no attenuation in the placebos and says that Docker itself likely has a positive productivity effect.
-- **The throughput gain of DORA 2025 is weaker than our brief let a reader think.** Four places in that brief use the association as the report's text gives it: its rows for H0-A, H0-B and ALT-2 and its repository interpretation. They and the registry row are qualified here.
-- **Two sentences of merged records need a note.** The [implementation record of COD-1](issue-236-2026-12-31-cod1-labelling-implementation.md) says of P-2026-14 that the verdict would have to be derived again if the row were `Weakens`, because "The row is `Moderate`". That strength belongs to the result on the extension task. The accuracy of the first task has a p and a d and no interval; on that reading, with the fit taken as a neighbour, the row was rated `Weak` in #208 ([rating record](issue-208-2026-12-20-c1-strength-rating.md)). If the score were decided to be the outcome itself, the fit would be direct and rule 2 of the rubric would give `Moderate`: the row would then be material against the first part, and its verdict would have to be derived again. The [labelling record](issue-236-2026-12-31-cod1-labelling.md) lists the throughput of P-2025-10 as "higher with adoption"; that is the report's text, and the interval of its Figure 28 includes zero. Merged records are not edited.
+- **The throughput gain of DORA 2025 is weaker than our brief let a reader think.** Five places in that brief use the association as the report's text gives it: its rows for H0-A, H0-B and ALT-2, its repository interpretation and its source hypothesis comparison. They and the registry row are qualified here.
+- **Two sentences of merged records need a note.** The [implementation record of COD-1](issue-236-2026-12-31-cod1-labelling-implementation.md) says of P-2026-14 that the verdict would have to be derived again if the row were `Weakens`, because "The row is `Moderate`". That strength belongs to the result on the extension task. The accuracy of the first task has a p and a d and no interval; on that reading, with the fit taken as a neighbour, rater C and a discarded rater A session rated the row `Weak` in #208 ([rating record](issue-208-2026-12-20-c1-strength-rating.md)). If the score were decided to be the outcome itself, the fit would be direct and rule 2 of the rubric would give `Moderate`: the row would then be material against the first part, and its verdict would have to be derived again. The [labelling record](issue-236-2026-12-31-cod1-labelling.md) lists the throughput of P-2025-10 as "higher with adoption"; that is the report's text, and the interval of its Figure 28 includes zero. Merged records are not edited.
 
 ## Not in this change
 
@@ -89,12 +89,12 @@ The eight sources keep `Reviewed brief`, and `Verified` is proposed with `Last v
 
 ## Independent review
 
-Review 1 (2026-12-31, head `f46eae0`) was done by two `independent-reviewer` sessions on `claude-sonnet-5-6`, which did not write this change; another session of that model was labeller A. [Part A](issue-236-2026-12-31-brief-corrections-review-1-part-a.md) opened all eight originals, labelled the two rows of P-2026-14 from the original first, and read the briefs. [Part B](issue-236-2026-12-31-brief-corrections-review-1-part-b.md) read the card, the other texts, the trace and the records. Outcome of both: `Corrections required`. Both labels are confirmed, and no strength or verdict is in question.
+Review 1 (2026-12-31, head `f46eae0`) was done by two `independent-reviewer` sessions on `claude-sonnet-5-6`, which did not write this change; another session of that model was labeller A. [Part A](issue-236-2026-12-31-brief-corrections-review-1-part-a.md) opened all eight originals, labelled the two rows of P-2026-14 from the original first, and read the briefs. [Part B](issue-236-2026-12-31-brief-corrections-review-1-part-b.md) read the card, the other texts, the trace and the records. Outcome of both: `Corrections required`. Both labels are confirmed, and neither part asks for a change of a strength or a verdict in this change; what each leaves open goes to the maintainer.
 
 | Point | What was done | Difference from the reviewer's words |
 | --- | --- | --- |
 | A, M1: one mean of Figure 4 rounded wrongly | 0.69 in the brief; a limit in the labelling record | None |
-| A, M2: the brief of P-2025-10 used higher throughput without its interval | Eight places of the brief and the registry row | The bullet *Added* of the brief says it too |
+| A, M2: the brief of P-2025-10 used higher throughput without its interval | Nine places of the brief and the registry row | The bullet *Added* of the brief says it too |
 | A, M3: "no standard error for any of these results" is false | Replaced | None |
 | A, M4: the bullet on uses of P-2026-14 left out two changed uses | Replaced | The registry row is described as it is: its *Source* cell keeps the older words. The bullet also says which state of the brief the labellers had |
 | B, M1: the lines of P-2026-14 count a whole file with starter code | The card and the brief say that the starter code is included; the card, the labelling record, the changelog, the handoff and this record name three readings in place of two | §3.2 in place of §3. *Derived calculations* of the brief says it too. The threshold of about 32 lines was computed again |
@@ -102,11 +102,19 @@ Review 1 (2026-12-31, head `f46eae0`) was done by two `independent-reviewer` ses
 | B, M3: a strength for the first task had been given in #208, and what follows from the first question was left out | Replaced in both records | "says" and "because" are added before the quotation |
 | B, M4: no relationship in the trace; four places in the brief of P-2025-10 and not two | A column in the trace, and a row for the four places | The source results are joined with what changed, in one column |
 | B, M5: a rule that the repository does not have | Replaced | The sentence that no approval is used is left out, because the new text says it. The work record says "Telling is not an approval" |
-| A, N1 to N3 and N5; B, N1 to N7 | Applied | B, N1: A's sentence on Docker is used, with B's last sentence |
+| A, N1 to N3 and N5; B, N1 to N7 | Applied | B, N1: A's sentence on Docker is used, with B's last sentence; B, N6: the registry row stands in D-4 and not in D-2, because it is changed |
 | A, N4: the note of 2026-12-20 on rating the row again | Added in the labelling record | None |
 | A, N6: the event is not the name of a report | The work record names the reports that the event covers | |
 
-The outcome of the review of these corrections is in the work record and in its own report beside this record.
+[Review 2](issue-236-2026-12-31-brief-corrections-review-2.md) (2026-12-31, head `f37dd81`, another session of `claude-sonnet-5-6`) read these corrections. Outcome: `Corrections required`. It was the second such outcome on this change, so the maintainer decided how to go on: on 2026-12-31 (13:21 UTC), on a decision card in the project thread, the maintainer chose "Звірити ще раз" ("Check once more"), for this case: everything is corrected and another model reads only the corrections.
+
+| Point | What was done | Difference from the reviewer's words |
+| --- | --- | --- |
+| M1: one more use of higher throughput in the brief of P-2025-10 without its interval, called "activity" | Replaced; the bullet on uses, trace row D-4 and two counts of this record follow | None |
+| M2: this record said that the work record names the reports that the event covers, and it did not | The sentence is added to the work record | None |
+| N1 to N7 | Applied | None |
+
+The outcome of the review that follows a correction is in the work record and in its own report beside this record.
 
 ## Next
 

@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "f311d801f8ebeb63f181705a83d4b0e5d4b4d5ba710ba0464cfee931612fbe04",
+    "digest": "50c145021e7e2cc612c9d068feab4fba55666d278b7383329e7a7aa49996ae25",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -182,7 +182,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "f649190950f72d87c9a058f22c12425385d58e868b1ae185a4c2cf199dadb822"
+        "sha256": "fc3945383727229dd6ce06c222c3114de44d28550f1e792da7dbd4c0c0e5679f"
       },
       {
         "path": "CITATION.cff",
@@ -487,7 +487,7 @@
       {
         "path": "evidence/primary/2025-dora-ai-assisted-development.md",
         "identity_mode": "content",
-        "sha256": "829a0c438eff94cb65b8c0527eb9f8bc231c298a069874d350be7c349c3a152b"
+        "sha256": "d4bbefa5b0bb6e74cb790c4ed2e0901b5451da9690965ea1ea292c1a4be7275f"
       },
       {
         "path": "evidence/primary/2025-faros-ai-productivity-paradox.md",
@@ -2937,7 +2937,7 @@
       {
         "path": "governance/reviews/issue-236-2026-12-31-brief-corrections-implementation.md",
         "identity_mode": "content",
-        "sha256": "18789b9e5e2b091f38bf1a042e85a9dee07e921db253133e41275811031b28ce"
+        "sha256": "74f62ac49d06fd0e9ca7df3895485112661c5bf0a787a3667186ebab8f24e6cc"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-31-brief-corrections-review-1-part-a.md",
@@ -3037,7 +3037,7 @@
       {
         "path": "governance/reviews/issue-236-2026-12-31-p-2026-14-labelling.md",
         "identity_mode": "content",
-        "sha256": "71e1d97e1034bae4cb6ab77f1a2ddc2f0a71ab075de0cd6850c5126b95e6a70c"
+        "sha256": "1bf8cb4dd07533cd9b8beb2e1f5f1a9ab5cde479730125fd78c39664c42aa6e2"
       },
       {
         "path": "governance/reviews/issue-242-2026-12-28-system-analyst-implementation.md",
@@ -3987,7 +3987,7 @@
       {
         "path": "governance/work-records/2026-12-31-issue-236-brief-corrections.toml",
         "identity_mode": "content",
-        "sha256": "3b76297377410feb3ab0faa6a48e35e16a5e18af28301d6ab8ba211411025a32"
+        "sha256": "4d0c0d8f3d9df0b8fd932bd726fe9400da817985c26cb227ecee093fd71478d9"
       },
       {
         "path": "governance/work-records/2026-12-31-issue-236-cod1-labelling.toml",
@@ -4047,7 +4047,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "7479f57c8f176f3cdaf1d8fd79a4122e377a9e3acb30fb397d4390446a64c32e"
+        "sha256": "3de8a908f5debfd1c3be3e657208d02c903d592223edd997379335f3698394e8"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -4562,7 +4562,7 @@
       {
         "path": "research/hypotheses/nodes/COD.md",
         "identity_mode": "content",
-        "sha256": "09023a1e8636eece05c708b4d0ba19094e9a2d5beb11284f81da1219b7837f54"
+        "sha256": "d74b4ed240c6020e57e0057ef88b528e80c70ea33d76de419d2a7aacdf576fb2"
       },
       {
         "path": "research/hypotheses/nodes/DEP.md",

@@ -3,6 +3,7 @@ title = "Issue #236: eight briefs corrected from their unchanged originals (Flow
 primary_flow = "Flow D with same-PR final verification for P-2025-11, P-2026-03, P-2025-10, P-2026-01, P-2026-10, P-2023-03, P-2026-15 and P-2026-14, from the points that independent reviews of the COD-1 labelling left for a next change; and a labelling of the two rows of P-2026-14 by two models that did not write them, from script-made copies; no verdict, label, strength, rule or protocol changes"
 human_decision = "No new approval is used. The corrections are Flow D with unchanged sources, and no verdict, label, strength or rule changes. The maintainer was told on 2026-12-31 (12:37 UTC), in the project thread, that they come next and that the question on P-2026-14 comes with the next proposal of rule changes. Telling is not an approval."
 # Records: governance/reviews/issue-236-2026-12-31-brief-corrections-review-1-part-a.md and -part-b.md (head f46eae0: both Corrections required), and -review-2.md (head f37dd81: Corrections required).
+# The verification_id issue-236-2026-12-31-brief-corrections-review covers the reports governance/reviews/issue-236-2026-12-31-brief-corrections-review-<n>[-part-<x>].md, among them the one that confirms the head.
 independent_review = "Corrections required"
 
 [changelog]
