@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "bbfe943883df729bdeac948bc35e886f81eda0bf1006e483d33b54505333a777",
+    "digest": "9d0e138ed601be3ce47049bbe3d6d84838d10e3e00d220893ebb9bd9f017a498",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -252,7 +252,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "a79fbf4b10da5e5d91797a156b1cca3636e0f0fb1889884941567fad80d5d729"
+        "sha256": "83372b4a6c916914a4947d100774ff3bcdd9711b78be9a9ba058d233a207d5cd"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -537,7 +537,7 @@
       {
         "path": "evidence/primary/2025-metr-experienced-developer-productivity.md",
         "identity_mode": "content",
-        "sha256": "879451d768876d7de661573a64a753116f80039b83cf4a64174303787aa4e99d"
+        "sha256": "9ae9e3d466744f58a9b8b9e3e52e4094c441e3808f52c57bcf193cf5b7c6ebbc"
       },
       {
         "path": "evidence/primary/2025-metr-task-horizon.md",
@@ -617,7 +617,7 @@
       {
         "path": "evidence/primary/2026-chen-stratton-firm-production.md",
         "identity_mode": "content",
-        "sha256": "c4e75155c6b07ccf477c6aa2f8a5f76d197723d4580d819c8719f336cd9928e1"
+        "sha256": "e175ceff54e0b1a8a995c4922b0c32a665fdfd6ca873c9045a3f3b008e4ac30a"
       },
       {
         "path": "evidence/primary/2026-crupi-manual-vs-automated-review.md",
@@ -2935,6 +2935,11 @@
         "sha256": "3c8752b7ffe56d20e8af8e065f9d83b51cff5f35691090f80cb866db7cca0a80"
       },
       {
+        "path": "governance/reviews/issue-236-2026-12-31-cod1-labelling-passages.toml",
+        "identity_mode": "content",
+        "sha256": "0a8becb42fdc470a3a1eae086bcc081bdb911c315c454e57aac54122702f56c6"
+      },
+      {
         "path": "governance/reviews/issue-242-2026-12-28-system-analyst-implementation.md",
         "identity_mode": "content",
         "sha256": "7cc7324b19ea1b853d0d80ff17f5ad526151ba2d00abc9948b7616f5a2e7d3e2"
@@ -3932,7 +3937,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "6ef4f104616c91ca78a909b26042c9e09cb2e68b3956645433c4513bef50cd0c"
+        "sha256": "6d9d42a8154fdbd4efc8dbb049e7a07b06da1c8cf7fa72800656a74c691333e0"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -4502,7 +4507,7 @@
       {
         "path": "research/hypotheses/register.md",
         "identity_mode": "content",
-        "sha256": "3c807891eac67424c2aa7341770061109a7581814ce28cf1f13e6c8e6f6a9c7d"
+        "sha256": "4f337dbdaadb91d026e12cb72a1e9a18dd76f88a8ed726f2679469121a6c1640"
       },
       {
         "path": "research/models.yaml",
@@ -5231,7 +5236,7 @@
       "source": "Chen & Stratton, [*Artificial Intelligence in the Firm: Bottlenecks in Software Production*](https://fion.ac/jellyfish.pdf), Job Market Paper, **19 November 2026 edition** (current at the URL; re-reviewed under #158 from a maintainer-supplied text extract, SHA256 dbd7eea4…e0fb32e); first version 7 January 2026; the 4 August 2026 edition (reviewed 22 October 2026) retained as history",
       "evidence_review": "Reviewed brief",
       "integration_audit": "Verified",
-      "last_verified": "2026-11-30",
+      "last_verified": "2026-12-31",
       "can_support": "Firm-level coding, uncertain tracked completion and review-process estimates (elapsed waiting and post-first-comment time, comments); observational adoption, pre-trend test stated only for added lines, upward pre-adoption drift in the merge-time event study (Figure 7A), a merge-time increase relative to not-yet-adopters (adopters' raw average does not rise, App. Figure A6) and a flat backlog pre-period; no measured ownership or active review labor",
       "current_use": "`README.md`; `report/01_the_illusion.md`; `report/02_broken_mechanics.md`; `report/appendices/mechanism-hypotheses.md`; `REFERENCES.md`",
       "brief_path": "evidence/primary/2026-chen-stratton-firm-production.md"
@@ -5253,7 +5258,7 @@
       "source": "METR, *Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity*",
       "evidence_review": "Reviewed brief",
       "integration_audit": "Verified",
-      "last_verified": "2026-11-29",
+      "last_verified": "2026-12-31",
       "can_support": "Randomized task-time effect for experienced contributors in familiar mature open-source repositories with early-2025 tools; not a universal seniority effect",
       "current_use": "`README.md` Evidence Map and outcome boundary; `report/01_the_illusion.md` Chapter 1 and references; `report/03_the_aftermath.md` Chapter 8 opening; `REFERENCES.md`; `evidence/primary/2023-copilot-task-productivity.md` (comparison boundary); `evidence/primary/2026-metr-productivity-design-update.md` (historical result); `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2025-metr-experienced-developer-productivity.md"
@@ -10498,6 +10503,13 @@
     {
       "path": "governance/reviews/issue-236-2026-12-30-hum3-exposure-strength-rating.md",
       "title": "Issue #236: blind strength ratings of the two HUM-3 rows that changed direction (2026-12-30)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-31-cod1-labelling-passages.toml",
+      "title": "governance/reviews/issue-236-2026-12-31-cod1-labelling-passages.toml",
       "instructions": [
         "AGENTS.md"
       ]

@@ -278,7 +278,9 @@ months after agent adoption the authors report about **36% more PRs opened and
 marginally insignificant. Resolved Jira issues rise an estimated **13.7%, with an
 approximate 95% interval of −3% to +31%** (pooled post-adoption coefficients:
 PRs about +16%, issues about +6%, interval −3% to +16%). PRs merged rise less than
-PRs opened. These are different outcomes, not a loss funnel or evidence of zero
+PRs opened (+26.0% against +35.7%). After assistant adoption they rise almost as
+much (month 12: +19.4% against +20.9%; month 16: +24.0% against +25.3%), while
+resolved issues do not rise detectably. These are different outcomes, not a loss funnel or evidence of zero
 completion gain; a formal test of their difference is not supplied. Jira
 resolution is the authors' completion proxy, not an independent deployment or
 user-benefit audit.
@@ -543,7 +545,7 @@ The May PDF supplied with the task is the 97-page May edition, not the accepted 
 
 [Current-edition source card](../../evidence/primary/2026-chen-stratton-firm-production.md) · [Existing coverage](#e-chen-stratton)
 
-**Source observation and scope.** The 19 November 2026 edition covers 655 selected firms overall; outcome-specific regression firm counts are not reported. The adoption analysis uses firm-month observations. Coding and tracked-completion totals are divided by active Jellyfish workers in each firm-month, not by labor-hours. On this basis, twelve months after agent adoption, the authors report +35.7% PRs opened, +36.0% commits and a marginally insignificant +13.7% resolved issues (they rule out more than +30.7%); PRs merged rise +26.0%. Submission-to-merge elapsed time rises 1.99 days (SE 0.64) on a 3.56-day baseline (pooled +1.09 days, SE 0.35). Among PRs with a comment, waiting for a first human comment and the time from that comment to merge both lengthen; comments per PR rise; formal change requests rise by a marginally insignificant amount; reviewer participation is not reported; Jira bug reports do not rise significantly. Figures 3–4 and 7 and App. Figures A12–A13, pp.51–52, 55, 80–81. [Original](https://fion.ac/jellyfish.pdf). This comparison was prepared with the 4 August 2026 edition (pooled +29.8% lines, +20.2% commits, +3.3% issues, +3.45 days on 7.03); the [brief](../../evidence/primary/2026-chen-stratton-firm-production.md) keeps that edition as history.
+**Source observation and scope.** The 19 November 2026 edition covers 655 selected firms overall; outcome-specific regression firm counts are not reported. The adoption analysis uses firm-month observations. Coding and tracked-completion totals are divided by active Jellyfish workers in each firm-month, not by labor-hours. On this basis, twelve months after agent adoption, the authors report +35.7% PRs opened, +36.0% commits and a marginally insignificant +13.7% resolved issues (they rule out more than +30.7%); PRs merged rise +26.0%; after assistant adoption they rise almost as much as PRs opened (month 12: +19.4% against +20.9%). Submission-to-merge elapsed time rises 1.99 days (SE 0.64) on a 3.56-day baseline (pooled +1.09 days, SE 0.35). Among PRs with a comment, waiting for a first human comment and the time from that comment to merge both lengthen; comments per PR rise; formal change requests rise by a marginally insignificant amount; reviewer participation is not reported; Jira bug reports do not rise significantly. Figures 3–4 and 7 and App. Figures A12–A13, pp.51–52, 55, 80–81. [Original](https://fion.ac/jellyfish.pdf). This comparison was prepared with the 4 August 2026 edition (pooled +29.8% lines, +20.2% commits, +3.3% issues, +3.45 days on 7.03); the [brief](../../evidence/primary/2026-chen-stratton-firm-production.md) keeps that edition as history.
 
 | Explanation and prediction | Comparison with the finding | What would separate the accounts |
 |---|---|---|

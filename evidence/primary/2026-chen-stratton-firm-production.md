@@ -2,12 +2,45 @@
 source_ids = ["P-2026-04"]
 evidence_review = "Reviewed brief"
 integration_audit = "Verified"
-last_verified = "2026-11-30"
+last_verified = "2026-12-31"
+verification_id = "issue-236-2026-12-31-cod1-briefs-review"
 independent_review = "Confirmed"
 current_use = ["README.md", "report/01_the_illusion.md", "report/02_broken_mechanics.md", "report/appendices/mechanism-hypotheses.md", "REFERENCES.md"]
 +++
 
 # Chen–Stratton: AI adoption and firm software production
+
+## Final verification proposal — 2026-12-31, #236 (step 6): pull requests merged after assistant adoption
+
+This section supersedes the state sentences of the dated sections below. The
+review of the source is the section of 2026-11-29 that follows.
+
+- **Trigger.** The source is unchanged: the 19 November 2026 edition, read in the
+  two maintainer-supplied copies named under *Object read, provenance and limits*.
+  `fion.ac` is refused by the egress proxy, so whether a later edition is
+  served was not checked. What changed is this brief. It gave the estimates of
+  pull requests merged after agent adoption and left out those after assistant
+  adoption: it had the month-16 coefficient of App. Figure A13A, without its
+  baseline mean, and not the sentence of §4.3 on assistants. A labeller of the
+  COD-1 rows asked for that baseline. A change to a brief that repository text
+  relies on, with the source unchanged, is Flow D.
+- **Added.** The sentence of §4.3 (p.31) and the printed values of App. Figure
+  A13A (p.81), in *Assistants* under *Published estimates and reproduced
+  calculations* and in the row A13 of the figure inventory.
+- **Not changed.** Every other finding, quotation, number and locator; the
+  strength checklist, whose marks cover the event-study estimates of both tools.
+- **Uses.** `README.md`, Chapters 1 and 2 and `REFERENCES.md` name no estimate of
+  merged pull requests and state the coding and completion estimates for agent
+  adoption; nothing in them changes. The two entries of the hypothesis register on
+  this source (*E-CHEN-STRATTON* and comparison *C2*) said that merged pull
+  requests rise less than pull requests opened; both now say that this is after
+  agent adoption and give the assistant values.
+- **States.** Evidence review stays **Reviewed brief**. Integration audit is
+  proposed as **Verified** with `Last verified` 2026-12-31, in the same pull
+  request as the change
+  ([same-PR final verification](../../governance/status-model.md#same-pr-final-verification);
+  [implementation record](../../governance/reviews/issue-236-2026-12-31-cod1-labelling-implementation.md)).
+  It stands only if an independent review confirms the head that carries it.
 
 ## Flow C re-review against the 19 November 2026 edition — 2026-11-29, #158 (part 2)
 
@@ -247,6 +280,16 @@ pooled +0.51 (0.20) on 3.52; issues β16 +0.04 (0.14), pooled 0.00 (0.08) on
 1.80; PR submission to merge β16 −0.44 (0.35), pooled −0.33 (0.23) on 3.95
 days (App. Fig. A14A, p.82). "For AI assistants, we do not observe significant
 effects on any of these margins" (p.5).
+
+**Pull requests merged, assistants** (added 2026-12-31). "For AI assistants, the
+increase in merges is close to the increase in pull requests opened: 0.581
+additional pull requests merged per worker-month, or 19.4% of the baseline mean
+of 3.00, compared to 20.9% for pull requests opened — roughly 79.2% of the
+additional pull requests opened are merged, in line with the baseline rate of
+85.4%." (p.31; month 12). Printed (App. Fig. A13A, p.81): β16 +0.72 (0.31),
+pooled +0.42 (0.17) on 3.00, that is +24.0% (+3.7% to +44.3%) and +14.0% (+2.9%
+to +25.1%), beside +25.3% and +14.5% for PRs opened. The month-12 value of the
+text is not printed in the figure. The paper gives no test of the difference.
 
 Significant coding estimates beside a marginally insignificant completion
 estimate are **not a test of their difference**. At month 12 the issue upper
@@ -584,7 +627,7 @@ for a later change and not used here.
 | A10 | 78 | Binned scatter: algorithm "length" label against Jira completion days | Label (axis: hours) rises concavely from about 4.4 for same-day tasks to about 6.2 at 30 days (printed β = 0.0523, SE 0.00007). A thirty-fold range of completion time maps to under two label hours, so the size measure is compressed. The axis in hours suggests the 0–3 labels are converted to hours (see ambiguity 6) | Qualifies the task-size null (A11) summarized above; follow-up for COD-1/COD-2 (task size), C1 #146 |
 | A11 | 79 | Event studies of Jira issue size (LLM label; cycle-time label) | Month-end coefficients near zero (0.00 to 0.01; −0.06). Agents, LLM label: pre-period −0.04, −0.04, −0.07 (excl. 0), −0.05 (excl. 0), −0.02, −0.03, −0.01, an upward drift into a flat post-period; other panels flat | Task-size summary above; follow-up as A10 |
 | A12 | 80 | Event studies, Jira bug reports | Covered above (A12B drifts upward from below zero; A12A flat); consistent | H0-B / quality null (uses above) |
-| A13 | 81 | Event studies, PRs merged | A13B covered above (flat pre-period). A13A (assistants): pre-period −0.08, −0.18, −0.23 (excl. 0), −0.15, −0.07, −0.08, −0.01, an upward drift; β16 +0.72 (0.31) | COD-1 (A13B, uses above) |
+| A13 | 81 | Event studies, PRs merged | A13B covered above (flat pre-period). A13A (assistants): pre-period −0.08, −0.18, −0.23 (excl. 0), −0.15, −0.07, −0.08, −0.01, an upward drift; β16 +0.72 (0.31), pooled +0.42 (0.17), baseline mean 3.00 (pooled value and baseline added 2026-12-31) | COD-1 (uses above) |
 | A14 | 82 | Assistants and review: A merge time, B backlog (event studies), C–D month-16 decomposition and intensity | A covered above. B: pre-period −0.04 to 0.00, mildly rising (month −4 excl. 0); β16 +0.07 (0.06). C: wait +0.21 days [−0.66, 1.07] (+5.6%), post-comment time −0.20 [−1.11, 0.70] (−4.9%). D: change requests 0.0 pp [−0.9, 0.9]; **share of PRs with a comment −5.7 pp [−9.1, −2.3] (−15.6%), excl. 0**; comments per PR −0.18 [−0.46, 0.10] (−9.4%) | **Qualifies the register's "no significant change" for assistants** (corrected in this change); REV-1 process |
 | A15 | 83 | Event studies, lines added per PR | Assistants: β16 +92.8 (173.9); pre-period all positive (+75 to +338; month −5 excl. 0). Agents: β12 −221.8 (239.0), pre-period −99 to +104, post-period drifting negative, every interval including zero | "No significant change" above; follow-up: COD-2 (batch size), C1 #146 |
 | A16 | 84 | Revelio employment, hires, separations | A–B covered above (A16B continuing trend). A flat near zero. C: assistant hires β16 +0.13 (0.06); several post-period months from month 5 exclude zero. D: agent hires pre-period negative (month −6 excl. 0), post near zero, β12 +0.03. E: assistant separations flat-positive, β16 +0.07. F: agent separations pre-period all negative (month −2 excl. 0), rising to β12 +0.08 (0.07) | Employment summary above; follow-up: HUM, C4 #149 |
