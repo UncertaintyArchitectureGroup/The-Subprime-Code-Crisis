@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "8dbb8ff048927d0bf0570c191fb9aea9248fbe4d3b412337da3af5e075934eeb",
+    "digest": "75f5772ab973f69345917caed84cb585922bf20043b921efcf48d4f3d0591f90",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -537,7 +537,7 @@
       {
         "path": "evidence/primary/2025-metr-experienced-developer-productivity.md",
         "identity_mode": "content",
-        "sha256": "be6c8f3dce71ecd15449b0241fe6ebc12f2903055335958ea5f43b37562ea3e3"
+        "sha256": "c0a98ad9ec97e3e0d17ea5744010cbdf27044736e19e1ab55f0824f4ec19e3a6"
       },
       {
         "path": "evidence/primary/2025-metr-task-horizon.md",
@@ -2942,7 +2942,7 @@
       {
         "path": "governance/reviews/issue-236-2026-12-31-cod1-labelling-implementation.md",
         "identity_mode": "content",
-        "sha256": "2fe02b4b01b14616b84ec541f22b28357b0a11adf2ea06e2b38327e50c9e68b1"
+        "sha256": "8ef993d6e151e026198340e1ce3d7179ec76b1292dbf3a718c2d2fe08921858e"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-31-cod1-labelling-passages.toml",
@@ -2972,7 +2972,7 @@
       {
         "path": "governance/reviews/issue-236-2026-12-31-cod1-labelling.md",
         "identity_mode": "content",
-        "sha256": "31af78d7bff5094504f8b39cb96ecf66a3a3160fc93b64361a76a5985aa51b5a"
+        "sha256": "bcc2ede551462cc803b728c1d9072749c05ccd5dc83838ab2dca3230337ed7cf"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-31-cod1-strength-rating.md",
@@ -3927,7 +3927,7 @@
       {
         "path": "governance/work-records/2026-12-31-issue-236-cod1-labelling.toml",
         "identity_mode": "content",
-        "sha256": "ea1c14728c08024de5da5b41f5a79d3e7aacc4c42d0c2ace02539b1d5a70e866"
+        "sha256": "629aadede1a2690d987d0a6e247e7b19a75b922c3b738814359477e8bf9b61f1"
       },
       {
         "path": "governance/work-records/README.md",
@@ -3982,7 +3982,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "34adac8216f5991bf38189b5be24e4eb5f8d151824650a5b169bfa01460bbc3a"
+        "sha256": "f088744e3f6d6c249ae0d1e5cc4a2a16555c341f0e5f1ef7e7ae7a5abd95bef9"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -4497,7 +4497,7 @@
       {
         "path": "research/hypotheses/nodes/COD.md",
         "identity_mode": "content",
-        "sha256": "64e779986f9ad844ad869ba5a8870c19187db53f67842ea240e8c91ad480b7b0"
+        "sha256": "1196f7e74d585eadc6e71ae5ec81dc4d367024627d9829b496fc22dd7dc0c0b0"
       },
       {
         "path": "research/hypotheses/nodes/DEP.md",

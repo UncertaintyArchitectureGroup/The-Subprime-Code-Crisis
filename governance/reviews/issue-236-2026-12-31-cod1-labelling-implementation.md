@@ -37,11 +37,11 @@ No other finding, quotation, number, locator, class or mark of either brief chan
 **Every use was traced.**
 
 - P-2026-04: `README.md`, Chapters 1 and 2 and `REFERENCES.md` state the coding and completion estimates for the adoption of agents and none on merged pull requests; nothing in them changes. Two entries of the register said without a condition that merged pull requests rise less than opened ones; both now say that this is after the adoption of agents and give the values for assistants.
-- P-2025-01: `README.md`, Chapters 1 and 3, `REFERENCES.md`, other briefs and the register use the results on task time and perception; nothing in them changes.
+- P-2025-01: `README.md`, Chapters 1 and 3, `REFERENCES.md`, the briefs of P-2023-01 and P-2026-03 and the register use the results on task time and perception; nothing in them changes.
 
 ## Integration audit trace (2026-12-31, final tree)
 
-Search for `P-2026-04`, `Stratton`, `jellyfish` and `merged`, and for `P-2025-01`, `METR`, `Becker` and `2507.09089`, over the working tree. Mentions of METR that stand for its task-horizon paper (P-2025-02) or its follow-up (P-2026-03) are not uses of P-2025-01. Dated history, work records and review records under `governance/` are not in the table. Each place was read for what the two added results bear on; the numbers of the unchanged claims were not derived again.
+Search for `P-2026-04`, `Stratton`, `jellyfish` and `merged`, and for `P-2025-01`, `METR`, `Becker` and `2507.09089`, over the working tree. Mentions of METR that stand for its task-horizon paper (P-2025-02) or its follow-up (P-2026-03) are not uses of P-2025-01. `CHANGELOG.md`, `governance/memory.md`, work records and review records are dated history and are not in the table; test fixtures that use the two Source IDs and the generated files are not in it either. Each place was read for what the two added results bear on; the numbers of the unchanged claims were not derived again.
 
 | ID | Location | Claim there | Source result and locator | Relationship | Action |
 | --- | --- | --- | --- | --- | --- |
@@ -53,12 +53,16 @@ Search for `P-2026-04`, `Stratton`, `jellyfish` and `merged`, and for `P-2025-01
 | C04-6 | `research/hypotheses/COD-1/` and `nodes/COD.md` | Rows and prose of COD-1 | As C04-5; Figures 3 and 4 | Direct and synthesis | Labelled again and rewritten here |
 | C04-7 | Rows and prose of REV-1, REV-2 and HUM-3; H0-A and H0-B | Time to merge, comments, change requests, backlog; coding against completion | Figures 3, 4 and 7, pp. 51–55; App. Figure A14 | Direct and synthesis | Keep: none names the growth of merged pull requests of this source. The cards of H0-A and H0-B get a dated note on COD-1 |
 | C04-8 | `REFERENCES.md`, `evidence/SOURCES.md`, `evidence/primary/README.md`; the briefs of P-2026-01, P-2025-02, P-2025-11 and P-2024-07 | Citation, registry row, index line, comparisons and pointers | Identity of the edition; no estimate of merged pull requests | Direct | `Last verified` changed in the registry; the others keep |
+| C04-9 | `research/hypotheses/register.md`, system model (link Code → Review queue, current constraint, how the constraint moves) | Activity grows faster than later-stage completion; opened pull requests rise after adoption | Figures 3 and 4, pp. 51–52 | Synthesis | Keep: none rests on the growth of merged pull requests |
+| C04-10 | `research/hypotheses/register.md`, assessment history, independence and version notes, comparison rules and the COD-1 gap map | Identity of the study and edition; the row of COD-1 has results in both directions | §4.3, p. 31; identity | Direct | Keep; the gap map changed here |
+| C04-11 | `governance/hypothesis-evaluation.md`, *Caps* | A cap on the strength of this source | Data partnership (identity) | Direct | Keep |
 | M01-1 | `report/01_the_illusion.md`, lines 313, 453 and 467 | Task time 19% longer with AI allowed; the forecasts of the developers; the citation | Figure 1; App. D.2 | Direct | Keep |
 | M01-2 | `report/01_the_illusion.md`, lines 380, 427 and 744; `report/03_the_aftermath.md`, line 15 | A bounded negative result on task time; perceptions can differ from it; the trial measures task time | As M01-1 | Synthesis | Keep: line 744 says what the trial measures beside activity metrics of other sources, and it uses no result on code volume |
 | M01-3 | `README.md`, line 109 | Names the trial of task time | Identity | Direct | Keep |
-| M01-4 | `research/hypotheses/register.md`, *E-METR-Productivity*, comparison *C4* and dependence notes; H0-A, HUM-1 and MKT-1 | Task time and perception; not a learning outcome (HUM-1) | As M01-1 | Direct and synthesis | *E-METR-Productivity* says here what the source is for COD-1; the others keep |
+| M01-4 | `research/hypotheses/register.md`, *E-METR-Productivity* and comparison *C4*; H0-A, HUM-1 and MKT-1 | Task time and perception; not a learning outcome (HUM-1) | As M01-1 | Direct and synthesis | *E-METR-Productivity* says here what the source is for COD-1; the others keep |
 | M01-5 | `research/hypotheses/COD-1/` and `nodes/COD.md` | The row and the prose of COD-1 | App. C.2.3, p. 22, for the amount of code | Direct | Labelled again and rewritten here |
-| M01-6 | `REFERENCES.md`, `evidence/SOURCES.md`, `evidence/primary/README.md`; the briefs of P-2023-01, P-2026-03, P-2025-10 and P-2025-12 | Citation, registry row, index line, comparisons and pointers | Task time; identity | Direct | `Last verified` changed in the registry; the others keep |
+| M01-6 | `REFERENCES.md`, `evidence/SOURCES.md`, `evidence/primary/README.md`; the briefs of P-2023-01, P-2026-03, P-2025-10 and P-2025-12 | Citation, registry row, index line, comparisons and pointers | Task-time result (P-2023-01, P-2026-03); a pointer only (P-2025-10, P-2025-12) | Direct | `Last verified` changed in the registry; the others keep |
+| M01-7 | `research/hypotheses/register.md`, *E-PENG*, independence and version notes, comparison rules and *Independence and contrasting results*; `research/hypotheses/HUM-3/card.md` | The accepted version; one research programme with its follow-up; the difference from the trial of Peng et al. isolates no cause; a reading of the original for HUM-3 is still to do | Identity; task time as M01-1 | Direct and synthesis | Keep |
 
 No file under `protocols/` names either source.
 
@@ -85,26 +89,35 @@ The gaps in the rules are in the labelling record, *What was found about the met
 
 Review 1 (2026-12-31, head `8138c8d`) was done by two `independent-reviewer` sessions on `claude-sonnet-5-6`, which did not write this change; other sessions of that model were labeller A and rater A. [Part A](issue-236-2026-12-31-cod1-labelling-review-1-part-a.md) read the added results against the originals and judged the labels, the strengths and the labelling record. [Part B](issue-236-2026-12-31-cod1-labelling-review-1-part-b.md) read the card, the register, the briefs' notes and the other records. Outcome of both: `Corrections required`.
 
-**Confirmed in review 1:** all 24 labels, among them the three rows that move to `Consistent`, the mixed row of P-2026-04 and the code of P-2026-14; the seven strengths; both verdicts; both added results; and the reading of App. Figures A21 to A28. For P-2026-01, P-2025-11, P-2026-03 and P-2025-10 the reviewer had the brief only.
+**Confirmed in review 1:** all 24 labels, among them the three rows that move to `Consistent`, the mixed row of P-2026-04 and the code of P-2026-14; the seven strengths; both verdicts; both added results; and the reading of App. Figures A21 to A28. For P-2026-01, P-2025-11, P-2026-03 and P-2025-10 the reviewer had the brief only. Part A did not open the originals of P-2026-15, P-2026-10 and P-2023-03 either.
 
 | Point | What was done | Difference from the reviewer's words |
 | --- | --- | --- |
-| A, M1: no trace of each use and no protocol outcome | The section *Integration audit trace* above, and a sentence in each of the two briefs | The reviewer's table was checked place by place. Rows were joined and split; lines 406, 408 and 744 of Chapter 1, the briefs by name, H0-A, H0-B, HUM-1 and MKT-1 were added; locators were written out |
+| A, M1: no trace of each use and no protocol outcome | The section *Integration audit trace* above, and a sentence in each of the two briefs | The reviewer's table was checked place by place. Rows were joined and split; lines 406, 408 and 744 of Chapter 1, the briefs by name, H0-A, H0-B, HUM-1 and MKT-1 were added; locators were written out; two search terms (`Chen`, `19%`) were left out |
 | A, M2: the labelling record said that both labellers used `no-measure` where a reading gives no direction | Replaced | None |
 | B, M1: the card did not give what P-2026-04 reports on quality, review and size beside the result on assistants | Added in the Code card | None |
 | B, M2: the register read as if results on merged pull requests were consistent with the narrowed part | Replaced | None |
 | A, N1 to N4 | Applied in the labelling record; N3 also in the Code card | N2: a sentence on how the reviewer resolved the code is added. N4: "The removed card sections" is "The card sections removed from the briefs" |
-| B, N1 to N3 and N5 to N10, N13 | Applied | N8: the words are put in the sentence without the Source ID. N10: "edition criterion" is given as the heading in `AGENTS.md` |
+| B, N1 to N3 and N5 to N10, N13 | Applied | N10: "edition criterion" is given as the heading in `AGENTS.md` |
 | B, N4: the gap map does not name the mixed row and the contrary row | Applied, shorter | "more readings of merged pull requests alone would not give it one direction" is left out, because it says what later evidence would do |
 | B, N11: no protocol outcome in the two briefs | Applied with A, M1 | One sentence in place of a line of its own |
 | B, N12: no checkpoint since the labelling | Posted in the issue before the pull request | |
 
 Two matters that the reviewers put to the maintainer:
 
-- **P-2026-14 depends on two readings.** The matrix has `no-measure`, because accuracy scored by a rubric is not accepted change. If it were taken as the outcome, the code would be `no-exposure`, since both groups used AI. If, further, an agent counted as more of the exposure than a chatbot, the row would be `Weakens`: the reviewer reads accuracy of about 0.95 against 0.55 from Figure 4 for the first task, a larger growth than that of lines (about 50%). The row is `Moderate`, so the verdict of the first part would have to be derived again. The approved record does not say either.
+- **P-2026-14 depends on two readings.** The matrix has `no-measure`, because accuracy scored by a rubric is not accepted change. If it were taken as the outcome, the code would be `no-exposure`, since both groups used AI. If, further, an agent counted as more of the exposure than a chatbot, the row would be `Weakens`: the reviewer reads accuracy of about 0.95 against 0.55 from Figure 4 for the first task, a larger growth than that of lines (about 50%). The row is `Moderate`, so the verdict of the first part would have to be derived again. This is the first task alone. In the extension task, which both groups did with a chatbot, the difference in accuracy is not detected (p = 0.45), while the files still differ in lines (+39.8%, initial code included). The approved record does not say either.
 - **H0-A and the attenuation premise of H0-B** keep `Provisional support` from studies that the present rules would not count in the same way.
 
-[Review 2](issue-236-2026-12-31-cod1-labelling-review-2.md) (2026-12-31, head `da83808`) was done by the session of part A of review 1 on `claude-sonnet-5-6` and read the corrections of both parts. Outcome: `Corrections required`, with two material findings: the brief of P-2025-01 says that the two briefs that name it use its results, while four name it and two of these only point to it (M1); and the trace above leaves out uses of both sources in the register, the HUM-3 card and the labelling rules (M2). No label, strength, verdict or added result is in question. This is the second such outcome, so by the [round limit](../independent-review.md) the maintainer decides how to go on.
+[Review 2](issue-236-2026-12-31-cod1-labelling-review-2.md) (2026-12-31, head `da83808`) was done by the session of part A of review 1 on `claude-sonnet-5-6` and read the corrections of both parts. Outcome: `Corrections required`, with two material findings: the brief of P-2025-01 says that the two briefs that name it use its results, while four name it and two of these only point to it (M1); and the trace above leaves out uses of both sources in the register, the HUM-3 card and the labelling rules (M2). No label, strength, verdict or added result is in question. This is the second such outcome, so by the [round limit](../independent-review.md) the maintainer decides how to go on. On 2026-12-31 (11:32 UTC) the maintainer chose "Звірити ще раз" ("Check once more") on a decision card in the project thread: the points of review 2 are corrected, and a model that did not write this change reads only these corrections. The permission is for this time.
+
+| Point of review 2 | What was done | Difference from the reviewer's words |
+| --- | --- | --- |
+| M1: which briefs use P-2025-01 | Replaced in the brief, in *Every use was traced* and in row M01-6 | None |
+| M2: uses missing from the trace | Rows C04-9 to C04-11 and M01-7 added, and the sentence on what the table leaves out | C04-10 also names the assessment history. M01-7 also names *E-PENG*, the independence and version notes, the comparison rules and *Independence and contrasting results*, which M01-4 named in part or not at all; it does not name §5.3, because in the HUM-3 card that section belongs to P-2026-14. The sentence also names test fixtures and generated files |
+| N1 to N6 | Applied | N4: the cell keeps the difference on N10, so it does not say "None" |
+| N7: `review_rounds = 2` | Set in the commit that filed the review | |
+
+The outcome of the review of these corrections is in the work record and in its own report beside this record.
 
 ## Next
 

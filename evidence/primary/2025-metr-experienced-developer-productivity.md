@@ -24,12 +24,13 @@ This section supersedes the state sentences of the dated sections below.
   measurement, precision and last items of the strength checklist.
 - **Not changed.** Every other finding, quotation, number and locator, and every
   mark of the task-time result.
-- **Uses.** `README.md`, Chapters 1 and 3, `REFERENCES.md`, the two briefs that
-  name this source and the register use the task-time and perception results,
-  and nothing in them changes for this addition. The Code card's text of
-  2026-12-31 on COD-1 names the new result, as coding activity only. The claim-to-source trace and the
-  protocol outcome (**No protocol change**) are in the implementation record,
-  *Integration audit trace*.
+- **Uses.** `README.md`, Chapters 1 and 3, `REFERENCES.md`, the briefs of
+  P-2023-01 and P-2026-03 and the register use the task-time and perception
+  results, and nothing in them changes for this addition. The briefs of P-2025-10
+  and P-2025-12 name this source only in a pointer. The Code card's text of
+  2026-12-31 on COD-1 names the new result, as coding activity only. The
+  claim-to-source trace and the protocol outcome (**No protocol change**) are in
+  the implementation record, *Integration audit trace*.
 - **States.** Evidence review stays **Reviewed brief**. Integration audit is
   proposed as **Verified** with `Last verified` 2026-12-31, in the same pull
   request as the change

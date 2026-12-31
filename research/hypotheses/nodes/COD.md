@@ -308,10 +308,10 @@ them.
 narrow hypotheses to what the registered evidence can test
 ([#146](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/146)).
 The original COD-1 and its matrix above were kept unchanged on that date. Both
-matrices were labelled again on 2026-12-31 (see below); the row labels and the
-certainty in this section are history. The narrowed part
-drops the claim about *correct, useful* change, which no registered family
-measures:
+matrices were labelled again on 2026-12-31 (see above for the first part and below
+for the narrowed part); the row labels and the certainty in this section are
+history. The narrowed part drops the claim about *correct, useful* change, which no
+registered family measures:
 
 *COD-1 (activity versus delivery output):* in the observed settings, after AI
 coding-assistant or agent adoption, measured coding activity (commits, PRs
