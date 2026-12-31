@@ -245,11 +245,14 @@ Every summary result available in text, captions and tables:
   initial accuracy. Figure 6 caption (verbatim): "Initial accuracy barely improves
   adjusted R^2 (0.40 → 0.42), so comprehension is distinct from task completion."
   The caption and the text fit the regression in the authors' notebook, which uses recall
-  and reasoning together: chatbot against agent 0.399, 95% CI 0.095 to 0.703. The figure as
-  drawn has adjusted R² 0.15 and no asterisk at the group; it fits the reasoning questions
-  alone (52 users), where the same coefficient is 0.385, −0.15 to 0.92 (repository
-  calculation). So the difference that the sentence states is detected on the combined
-  score and not on reasoning alone.
+  and reasoning together. Its coefficient for the chatbot group is 0.399 (95% CI 0.095 to
+  0.703). The model lets the effect of background differ between the groups, so this is the
+  difference for a user with a background score of zero and not the average one. The figure
+  as drawn has adjusted R² 0.15 and no asterisk at the group; it fits the reasoning
+  questions alone (52 users), where that coefficient is 0.385 (−0.15 to 0.92). At the mean
+  background score the same two models give a difference of 0.24 (0.14 to 0.33) on both
+  kinds of question and 0.15 (−0.01 to 0.31) on reasoning alone. Everything about the drawn
+  figure and the mean background is a repository calculation from the released data.
 - **A limit that the authors name.** Appendix A.9.2: "perhaps faulty implementations of
   zic-zac-zoe lead to easier LLM-generated questions, artificially boosting comprehension"
   of chatbot users. They answer it with Figure 6, where initial accuracy has little effect.
@@ -477,9 +480,9 @@ concern different outcomes (task correctness versus comprehension).
   result, which is reported as "(Cohen, 2013, p<0.002, Cohen's d>0.80)" (Figure
   1 caption), a bound, with per-type p and d in Table 7. Minor concern for the
   initial-task accuracy and time: Figure 4 prints p and d and no interval or
-  standard error (read on 2026-12-31). The authors' notebook gives a 95% interval for the
-  group difference in comprehension from a regression with background and initial
-  accuracy (0.095 to 0.703). Minor concern
+  standard error (read on 2026-12-31). For the average difference in
+  comprehension neither the paper nor the authors' notebook gives an interval; the
+  notebook gives one for the difference at a background score of zero. Minor concern
   for the extension result: the path model gives a standard error (total effect
   0.038, SE 0.103), wide relative to the estimate.
 - Conflict of interest: No concern. Public funding: "This material is based
