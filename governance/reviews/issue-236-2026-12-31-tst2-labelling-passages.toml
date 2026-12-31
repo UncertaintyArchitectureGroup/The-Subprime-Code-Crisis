@@ -1,0 +1,192 @@
+version = 1
+
+[[file]]
+path = "evidence/primary/2026-du-llm-static-false-positives.md"
+remove_sections = ["Hypothesis cards this source bears on (AC-2)"]
+
+[[file.remove]]
+text = '''State on 2026-12-28, after every row was labelled again and the remedy part was divided (#236): remedy, AI tools for the receiving role: `Weakens` / `Weak`.'''
+
+[[file.remove]]
+text = '''REV-2 `Cannot distinguish` / `Weak` (`tencent-alarm-triage`); TST-2 `Supports` / `Weak` (`tencent-alarm-triage`)'''
+occurrences = 2
+
+[[file.remove]]
+text = '''A narrow, favourable control result in one company:'''
+
+[[file.remove]]
+text = '''(favourable)'''
+
+[[file.remove]]
+text = '''(favourable,'''
+
+[[file.remove]]
+text = '''(limiting)'''
+
+[[file.keep]]
+text = '''Strong performance "partly'''
+reason = "an ordinary use of the word, quoted from the source"
+
+[[file]]
+path = "evidence/primary/2026-armesto-orchestrated-delivery.md"
+remove_sections = ["Hypothesis cards this source bears on (AC-2)"]
+
+[[file.remove]]
+text = '''COD-2 `Cannot distinguish` / `Weak` (`armesto-chiron-vendor`); REV-1 (mechanism and consequences) `Cannot distinguish` / `Weak` (`armesto-chiron-vendor`); TST-1 `Cannot distinguish` / `Weak` (`armesto-chiron-vendor`); TST-2 `Cannot distinguish` / `Weak` (`armesto-chiron-vendor`)'''
+occurrences = 2
+
+[[file.remove]]
+text = '''and raised validation-stage issue load relative to the
+traditional baseline'''
+
+[[file]]
+path = "evidence/primary/2026-kaufman-llm-assertion-judgment.md"
+remove_sections = ["Final verification proposal — 2026-12-28, #236 (step 4): what each comment condition was and what it brought", "Hypothesis cards this source bears on (AC-2)", "Repository locations using the source"]
+
+[[file.remove]]
+text = '''This source appears in these matrix rows: REV-1 (mechanism and consequences) `Cannot distinguish` / `Weak` (`kaufman-assertion-study`); REV-2 `Weakens` / `Weak` (`kaufman-assertion-study`); TST-1 `Cannot distinguish` / `Weak` (`kaufman-assertion-study`); TST-2 `Cannot distinguish` / `Weak` (`kaufman-assertion-study`);'''
+
+[[file]]
+path = "evidence/primary/2026-tufano-spec-driven-test-generation.md"
+remove_sections = ["Hypothesis cards this source bears on (AC-2)"]
+
+[[file.remove]]
+text = '''the register enters P-2026-19 for REQ-2 as `Cannot distinguish`, as it does this source'''
+
+[[file.keep]]
+text = '''a moderate gain in detection'''
+reason = "an ordinary use of the word, about the size of a difference"
+
+[[file]]
+path = "evidence/primary/2026-meta-radar-low-risk-code-review.md"
+remove_sections = ["Hypothesis cards this source bears on: HUM-3"]
+
+[[file.remove]]
+text = '''State on 2026-12-28, after every row was labelled again and the remedy part was divided (#236): premise: `Consistent` (`neighbour, ALT-3, ALT-5`) / `Weak`; mechanism: `Not informative` (`no-exposure`) / `Weak`; remedy, AI tools for the receiving role: `Consistent` (`neighbour, ALT-6b`) / `Weak`; occurrence part (pull requests per available reviewer; one firm): `Not informative` (`no-measure`) / `Weak`.'''
+
+[[file.remove]]
+text = '''
+The record's expected direction for part 1 is "Supports ... per author (not
+   per receiver)"; this brief judges part 1 `Cannot distinguish`, because the
+   card treats per-author output without receiver counts that way (P-2025-11).
+'''
+
+[[file.remove]]
+text = '''
+The results
+could promote readings favourable to automated review and to agentic code
+production: ALT-1 (a working substitute), against the need for a remedy under
+ALT-6b, and against part 2 of HUM-3.
+'''
+
+[[file.remove]]
+text = '''
+, each `Cannot distinguish`
+  when added
+'''
+
+[[file.keep]]
+text = '''is at most `Weak` for any'''
+reason = '''the rubric's own words on the cap of a vendor's study; the raters need to know that the cap applies'''
+
+[[file.keep]]
+text = '''strong testing and'''
+reason = '''describes the firm's testing'''
+
+[[file.remove]]
+text = '''The subset is chosen
+by a model trained to predict production incidents, by author experience and by
+scope, so lower revert and PI rates among selected diffs are what the selection
+alone predicts,'''
+
+[[file.remove]]
+text = '''Eligibility
+  selects diffs by DRS, a model trained to predict PIs, and by author and scope;'''
+
+[[file]]
+path = "evidence/primary/2026-he-enterprise-2x-mandate.md"
+remove_sections = ["HUM-3", "Repository locations using the source"]
+
+[[file.remove]]
+text = '''This source appears in these matrix rows: COD-1 `Weakens` / `Weak` (`cmu-vasilescu-group`); COD-2 `Cannot distinguish` / `Weak` (`cmu-vasilescu-group`); REV-1 (review-process component) `Supports` / `Moderate` (`cmu-vasilescu-group`); REV-1 (mechanism and consequences) `Cannot distinguish` / `Moderate` (`cmu-vasilescu-group`); REV-2 `Cannot distinguish` / `Weak` (`cmu-vasilescu-group`);'''
+
+[[file.remove]]
+text = '''
+The strength
+note "moderate for the review-load and coverage observations (large panel,
+within-firm)" below is read accordingly: the register's `Moderate` row for the
+REV-1 review-process component rests on the Table IV per-PR estimates; the load
+and coverage series are one firm's descriptive observations and are not counted
+as a modelled estimate.
+'''
+
+[[file.remove]]
+text = '''
+Of the rows, only those of COD-1 rest on one of them (merged
+  PRs, +0.347), and they are `Weak` already.
+'''
+
+[[file.remove]]
+text = '''
+One rating in the row list is out of date: the REV-1
+mechanism row is now `Weak`.
+'''
+
+[[file.remove]]
+text = '''
+Reading it as a
+  response to rising load is not supported by its timing.
+'''
+
+[[file.remove]]
+text = '''No row rests on either.'''
+
+[[file.keep]]
+text = '''
+"strong evidence that the
+  adoption and sustained usage of AI raises PR throughput
+'''
+reason = '''the authors' own words about their results'''
+
+[[file.keep]]
+text = '''| `denominator-undefined` | "the source's rule for counting the denominator" |'''
+reason = '''the name of a rival in rule 5, with what removes it; no reason of a row'''
+
+[[file.keep]]
+text = '''| `definition-change` | "the source's rules for numerator and denominator'''
+reason = '''the name of a rival in rule 5, with what removes it; no reason of a row'''
+
+[[file.keep]]
+text = '''| `sample-change` | "the counts in both periods with evidence'''
+reason = '''the name of a rival in rule 5, with what removes it; no reason of a row'''
+
+[[file.keep]]
+text = '''| `selective-reporting` | A record "that the original was checked for it"'''
+reason = '''the name of a rival in rule 5, with what removes it; no reason of a row'''
+
+[[file]]
+path = "governance/reviews/issue-236-2026-12-31-tst2-preregistration.md"
+
+[[file.remove]]
+text = '''They were asked whether the triage in P-2026-07 counts as a success of the remedy, although real bugs are lost and human time is not measured, and answered "Подумай сам. Думаю ні" ("Think for yourself. I think no"); the author's judgment is "no" as well.'''
+
+[[file.remove]]
+text = '''Requiring all three could only turn rows into `no-exposure`. No row is `Supports` under this record, so TST-2 would be `Open` too.'''
+
+[[file.remove]]
+text = '''In the HUM-3 part on AI tools three of the four are `Weakens` and P-2026-41 is `Not informative`, all `Weak`; those labels are on other outcomes. The boundary keeps possible contrary rows out of TST-2, and at `Weak` they would not change its verdict.'''
+
+[[file.remove]]
+text = '''The author knows of no registered source in which readings 1, 2, 4 or 5 make a result more favourable. Reading 3 works both ways: it takes a favourable headline to `mixed-results`, and it does the same to a result against the hypothesis where a single variant is favourable, as in P-2026-07.'''
+
+[[file.keep]]
+text = '''*Consistent and Not informative* and *Derived verdicts* (E5)'''
+reason = "the names of two sections of the rules; not labels"
+
+[[file.keep]]
+text = '''the row is `mixed-results`, whatever the authors recommend'''
+reason = "a rule of the approved record on when the code applies; not the code of a row"
+
+[[file.keep]]
+text = '''if that cost rises, N3 is against, and the row is `mixed-results`'''
+reason = "a rule of the approved record on when the code applies; not the code of a row"
