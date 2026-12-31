@@ -2,12 +2,37 @@
 source_ids = ["P-2023-03"]
 evidence_review = "Reviewed brief"
 integration_audit = "Verified"
-last_verified = "2026-11-30"
+last_verified = "2026-12-31"
+verification_id = "issue-236-2026-12-31-brief-corrections-review"
 independent_review = "Confirmed"
 current_use = ["REFERENCES.md", "report/appendices/mechanism-hypotheses.md"]
 +++
 
 # Kazemitabaar et al.: Codex for young novices, with a one-week retention test
+
+## Final verification proposal — 2026-12-31, #236 (step 6): what the completion rate counts
+
+This section supersedes the state sentences of the dated sections below.
+
+- **Trigger.** The source is unchanged (arXiv v2, read again on 2026-12-31). What
+  changed is this brief: it did not say what "completion" counts. Independent review 4
+  of the COD-1 labelling found it
+  ([record](../../governance/reviews/issue-236-2026-12-31-cod1-labelling-review-4.md),
+  N2). A change to a brief that repository text relies on, with the source unchanged,
+  is Flow D.
+- **Added.** The definition of Table 2: "number of seen tasks divided by total tasks
+  count", "regardless of correctness of tasks or skips". The text of §5.1.1 calls the
+  same measure finished tasks.
+- **Not changed.** Every number, quotation and locator, and every mark of the strength
+  checklist.
+- **Uses.** No card, chapter or other brief uses the completion rate.
+- **States.** Evidence review stays **Reviewed brief**. Integration audit is
+  proposed as **Verified** with `Last verified` 2026-12-31, in the same pull
+  request as the change
+  ([same-PR final verification](../../governance/status-model.md#same-pr-final-verification);
+  [implementation record](../../governance/reviews/issue-236-2026-12-31-brief-corrections-implementation.md), which has the claim-to-source
+  trace and the protocol outcome, **No protocol change**). It stands only if an
+  independent review confirms the head that carries it.
 
 ## Final verification proposal — 2026-11-30, #146 (C1)
 
@@ -103,7 +128,8 @@ retention post-test one week later with new tasks.
 Every summary result of §5 (Codex versus Baseline):
 
 - **Training, authoring (favourable).** Correctness 80.1% versus 44.4%,
-  t(67) = 6.92, p < .001, d = 1.67; time 210 s versus 361 s; completion 90.9% versus
+  t(67) = 6.92, p < .001, d = 1.67; time 210 s versus 361 s; completion rate (tasks
+  seen, solved or skipped, over all training tasks; Table 2) 90.9% versus
   79.0% (p = .006); fewer errors (1.28 versus 2.17 per task).
 - **Training, modification without the generator (null).** 66.2% versus 58.4%,
   p = .202, not significant; arrays 50% versus 29.2% (p = .022, not significant

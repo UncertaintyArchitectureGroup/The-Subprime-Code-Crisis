@@ -2,12 +2,39 @@
 source_ids = ["P-2026-15"]
 evidence_review = "Reviewed brief"
 integration_audit = "Verified"
-last_verified = "2026-11-30"
+last_verified = "2026-12-31"
+verification_id = "issue-236-2026-12-31-brief-corrections-review"
 independent_review = "Confirmed"
 current_use = ["REFERENCES.md", "report/appendices/mechanism-hypotheses.md"]
 +++
 
 # Bergh et al.: ChatGPT, novice coding scores, recall and ownership
+
+## Final verification proposal — 2026-12-31, #236 (step 6): what the recall test asks
+
+This section supersedes the state sentences of the dated sections below.
+
+- **Trigger.** The source is unchanged (arXiv v1, read again on 2026-12-31). What
+  changed is this brief: it described the recall test as narrower than it is and wrote
+  one non-detection as equality. Independent review 4 of the COD-1 labelling found both
+  ([record](../../governance/reviews/issue-236-2026-12-31-cod1-labelling-review-4.md),
+  N3 and N4). A change to a brief that repository text relies on, with the source
+  unchanged, is Flow D.
+- **Changed.** The ten questions "mixed general programming concepts with questions
+  about specific edge cases and implementation details of the submitted solutions"
+  (§3.5.3), so the test is not of one's own code alone; mental effort at Task 1 shows
+  no detected difference.
+- **Not changed.** Every number and locator, and every mark of the strength
+  checklist.
+- **Uses.** One cell of the HUM-3 card repeated "recall of one's own code" and is
+  corrected with this brief. The other uses speak of recall, or of cued recall.
+- **States.** Evidence review stays **Reviewed brief**. Integration audit is
+  proposed as **Verified** with `Last verified` 2026-12-31, in the same pull
+  request as the change
+  ([same-PR final verification](../../governance/status-model.md#same-pr-final-verification);
+  [implementation record](../../governance/reviews/issue-236-2026-12-31-brief-corrections-implementation.md), which has the claim-to-source
+  trace and the protocol outcome, **No protocol change**). It stands only if an
+  independent review confirms the head that carries it.
 
 ## Final verification proposal — 2026-11-30, #146 (C1)
 
@@ -93,7 +120,8 @@ did not attempt Task 3; No AI: two did not attempt Task 3), leaving **55 analyse
 (AI 29, No AI 26)**. AI condition: ChatGPT-4.5 (fixed model, memory off). Control:
 Google search with AI Overviews disabled and GenAI sites blocked. Three C tasks of
 increasing difficulty in a 30-minute budget, graded by unit tests (15 points).
-Cued recall: ten open questions about the participant's own code, scored 0–2 by
+Cued recall: ten open questions on general programming concepts and on the
+submitted solutions, scored 0–2 by
 three blind markers, immediately and 48 hours later, without access to the code.
 Also Paas mental-effort and difficulty ratings, pupil diameter, heart-rate
 variability and three ownership measures (7-point authorship, self-attributed
@@ -119,7 +147,7 @@ Every summary result of §4 (Table 4 unless noted):
   "This indicates that both groups forgot at the same rate over those 48 hours".
   (Authors' reading of a non-significant interaction; no equivalence test is
   reported.)
-- **Cognitive load.** Mental effort: groups equal at Task 1 (p = .953); effort rose
+- **Cognitive load.** Mental effort: no difference detected at Task 1 (p = .953); effort rose
   more in the No AI group at Tasks 2 and 3 (overall LRT pHolm = .047).
   Difficulty, pupil and heart-rate variability: **not significant** (pHolm .591,
   .308, .853). §5.2: the cardiac result "should be read as inconclusive rather
@@ -152,8 +180,8 @@ students to explain, retrieve and contribute.
 ## Repository interpretation
 
 A small, single-site experiment with novices and one tool: higher immediate
-task performance coexisted with lower immediate and 48-hour recall of one's own
-code and lower self-reported ownership. The group × time interaction was not significant
+task performance coexisted with lower immediate and 48-hour recall about the
+tasks and one's own solutions and lower self-reported ownership. The group × time interaction was not significant
 (p = .391); this is no statistically detected difference in forgetting over 48
 hours, not an equivalence test, and it does not rule out a difference in later
 loss. The authors read it as both groups forgetting "at the same rate". Because
@@ -195,8 +223,8 @@ independent team and population.
   GenAI was not controlled (15 of 29 copied the task into ChatGPT), time on
   task differed (about 16.4 versus 24.1 min, Table 3), and task order was fixed
   (§6). The control is web search, not unaided work.
-- Measurement validity: Minor concern. Unit-test grading and cued recall of
-  one's own code scored by three blind markers fit the outcomes; ownership is
+- Measurement validity: Minor concern. Unit-test grading and cued recall
+  about the tasks and one's own solutions scored by three blind markers fit the outcomes; ownership is
   self-report; HRV retained only 25–36% of intervals (§5.2).
 - Precision and reported uncertainty: Minor concern for the recall results,
   which carry test statistics, p-values and effect sizes (t(53.0) = 2.68, p =

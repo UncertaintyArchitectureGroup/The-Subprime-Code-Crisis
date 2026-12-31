@@ -2,12 +2,40 @@
 source_ids = ["P-2025-11"]
 evidence_review = "Reviewed brief"
 integration_audit = "Verified"
-last_verified = "2026-11-30"
+last_verified = "2026-12-31"
+verification_id = "issue-236-2026-12-31-brief-corrections-review"
 independent_review = "Confirmed"
 current_use = ["TERMINOLOGY_AND_ATTRIBUTION.md", "REFERENCES.md", "report/appendices/mechanism-hypotheses.md"]
 +++
 
 # Faros AI: team telemetry gains that do not appear at company level
+
+## Final verification proposal — 2026-12-31, #236 (step 6): the charts of the page
+
+This section supersedes the state sentences of the dated sections below.
+
+- **Trigger.** The source is unchanged (report page of 23 July 2025, read again on
+  2026-12-31). What changed is this brief. It was written from a text conversion
+  without the three charts, and it placed one result at company level that the page
+  reports elsewhere. Independent review 5 of the COD-1 labelling found both
+  ([record](../../governance/reviews/issue-236-2026-12-31-cod1-labelling-review-5.md),
+  M1 and M2). A change to a brief that repository text relies on, with the source
+  unchanged, is Flow D.
+- **Changed.** The unit of the 91% (median review time), the number of teams and
+  the error bars behind each percentage, and the place of the correlation with
+  code smells and test coverage.
+- **Not changed.** Every percentage and quotation recorded before, and every mark of
+  the strength checklist.
+- **Uses.** The register's cards use +98%, +91%, +21%, +154% and +9% and the
+  company-level result; none says that the page gives no unit or no counts, and none
+  names the correlation.
+- **States.** Evidence review stays **Reviewed brief**. Integration audit is
+  proposed as **Verified** with `Last verified` 2026-12-31, in the same pull
+  request as the change
+  ([same-PR final verification](../../governance/status-model.md#same-pr-final-verification);
+  [implementation record](../../governance/reviews/issue-236-2026-12-31-brief-corrections-implementation.md), which has the claim-to-source
+  trace and the protocol outcome, **No protocol change**). It stands only if an
+  independent review confirms the head that carries it.
 
 ## Final verification proposal — 2026-11-30, #146 (C1)
 
@@ -99,7 +127,8 @@ Outliers and metrics with insufficient history are excluded.
 
 In the page's own wording: "Developers on teams with high AI adoption complete
 21% more tasks and merge 98% more pull requests"; "PR review time increases 91%"
-(the page gives no unit or subject beyond this). Under the heading "Engineers
+(the page's first chart, read on 2026-12-31, labels the measure "Median Review
+Time", change from low to high AI adoption, n = 451 teams). Under the heading "Engineers
 juggle more workstreams per day": "Developers on teams with high AI adoption touch
 9% more tasks and 47% more pull requests per day" — pull requests a developer
 touches, a measure of context switching, not pull requests produced. The
@@ -109,11 +138,26 @@ quarters. "AI adoption is consistently associated with a 9% increase in bugs per
 developer and a 154% increase in average PR size." At company
 level (verbatim): "we observed no significant correlation between AI adoption
 and improvements at the company level", for throughput, DORA metrics or quality
-KPIs; only a "modest correlation" with fewer code smells and higher test coverage.
+KPIs. Separately, in its section on code quality and not as a company-level
+result, the page reports "a modest correlation between AI usage and positive
+quality indicators (fewer code smells and higher test coverage from limited time
+series data)".
+
+The page's three charts (read on 2026-12-31) print the average change from low to
+high adoption with the number of teams and error bars of one standard error of the
+mean: task throughput per developer +21.4% (n = 279), pull-request merge rate per
+developer +97.8% (n = 643), median review time +91.1% (n = 451), daily task
+contexts per developer +9.0% (n = 165), daily PR contexts per developer +46.9%
+(n = 616), bugs per developer +9.1% (n = 172) and PR size +154.7% (n = 488). The
+length of the bars is not printed. The widest is that of the merge rate, from
+about 52% to about 142% (read from the chart). None of the charts shows lines,
+commits, or pull requests opened or authored.
 
 ## Derived findings
 
-None. The page gives no counts behind the percentages, so none was recomputed.
+None. The page's three charts give, for each percentage, the number of teams and
+error bars of one standard error of the mean, but not the underlying values, so no
+percentage was recomputed.
 
 ## Source-author interpretation
 
@@ -180,11 +224,11 @@ family but only with weak strength given the inspectable method.
     developers across 1,255 teams"), sources, period (up to two years per
     company, aggregated by quarter), Spearman rank correlations with metrics
     standardized per company, and the team comparison rule. Not stated: the
-    company count, the counts behind the percentages, and a unit or subject
-    for "PR review time increases 91%". The team comparison has no concurrent
-    control and is confounded with time, tool and team changes; no uncertainty
-    measure is recorded in this brief beyond the p < 0.05 reporting filter
-    (page not reopened on 2026-12-17; host not reachable).
+    company count. The page's charts (read on 2026-12-31) give the number of
+    teams behind each percentage (165 to 643), error bars of one standard error
+    of the mean and, for the 91%, the label "Median Review Time". The team
+    comparison has no concurrent control and is confounded with time, tool and
+    team changes.
   - Objectivity and conflict of interest: Major concern. Faros AI sells
     engineering-intelligence and AI-ROI analytics, the report promotes those
     products, and the data are its own customers'. Only metrics with p < 0.05
