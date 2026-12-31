@@ -25,7 +25,8 @@ This section supersedes the state sentences of the dated sections below.
   same measure finished tasks.
 - **Not changed.** Every number, quotation and locator, and every mark of the strength
   checklist.
-- **Uses.** No card, chapter or other brief uses the completion rate.
+- **Uses.** No card, chapter or other brief gives the completion rate. The Code card
+  names completion once, in a list of measures of several sources.
 - **States.** Evidence review stays **Reviewed brief**. Integration audit is
   proposed as **Verified** with `Last verified` 2026-12-31, in the same pull
   request as the change

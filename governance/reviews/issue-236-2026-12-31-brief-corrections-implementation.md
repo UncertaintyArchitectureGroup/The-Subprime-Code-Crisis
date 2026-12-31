@@ -1,0 +1,94 @@
+# Issue #236 (step 6): eight briefs corrected from their originals after the COD-1 labelling — implementation record
+
+Author: `claude-opus-5-6` (session of #236, `hypothesis-steward` role). Date: 2026-12-31. Branch: `issue-236-brief-corrections`, from `7b06ab4` (pull request #256). Owning issue: [#236](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236), step 6; live plan: [#143](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/143). This is the author's record and not an independent review.
+
+Primary flow: Flow D for eight sources with [same-PR final verification](../status-model.md#same-pr-final-verification), and the labelling of two existing rows again.
+
+## Why
+
+Independent reviews 4 to 6 of the COD-1 labelling opened seven originals and listed where our briefs say less than the source, or say it wrongly. None of these points changed a label, so they were left for this change. The eighth source is P-2026-14: a labeller had asked for its group means, which the brief had marked as not read.
+
+**Approval.** No rule, verdict, label or strength changes, and no new approval is used. Flow D corrections of briefs with an unchanged source need an independent review and no decision of the maintainer. The maintainer was told on 2026-12-31 (12:37 UTC), in the project thread, that these corrections come next and that the question on P-2026-14 comes with the other gaps in the rules.
+
+## What changed
+
+Every point was checked against the original before it was written. The source of each point is the review that raised it: [review 4](issue-236-2026-12-31-cod1-labelling-review-4.md), [review 5](issue-236-2026-12-31-cod1-labelling-review-5.md), [review 6](issue-236-2026-12-31-cod1-labelling-review-6.md).
+
+| Source | Change in the brief | Where the original has it | Raised by | Difference from the reviewer's words |
+| --- | --- | --- | --- | --- |
+| P-2025-11 (Faros) | The 91% is median review time; the number of teams and the error bars behind each percentage; the "modest correlation" with fewer code smells and higher test coverage belongs to the section on code quality and not to the company-level result | The three charts of the report page; its section on code quality | Review 5, M1 and M2 | A list of the seven chart values with their number of teams, the width of the widest bar (about 52% to about 142%) and the measures that no chart shows are added |
+| P-2026-03 (METR) | The interval of the returning developers has no stated level; a heading is quoted as it stands; a row on completed tasks and on quality, which the page reports without figures | Opening results; "Wider adoption of AI has made it more difficult to measure task-level productivity" | Review 5, N1 to N3 | N3: the row says that some developers were less likely to complete tasks assigned to the AI-disallowed condition and that one completed none |
+| P-2025-10 (DORA 2025) | The 89% intervals of Figure 28, among them that of throughput, which includes zero; two second-hand quotations | Figure 28, p. 38; p. 10 | Review 5, N4 and N5 | N4: Adidas's "little or no AI benefits at all" for teams with slower feedback is added; the book is not named. N5: all ten intervals and not one |
+| P-2026-01 (NBER) | Pull requests against releases for each synchronous agent and for the two placebo tools; where the paper says how the asynchronous estimate is made | Table 6; Table OA-10; §5.2 | Review 6, N1 and matters 1 and 3 | Added: the other activity rows of Docker, which point both ways, and a sentence, marked as a repository reading, that the placebos do not remove adopter selection as an explanation. The precision mark stays: no matrix row relies on the asynchronous estimate |
+| P-2026-10 (Gardella et al.) | What the performance score is, and that most teams completed all tasks in both conditions | §3.6.3, Eq. 2; §4.1 | Review 4, N1 | None |
+| P-2023-03 (Kazemitabaar et al.) | The completion rate counts tasks seen, solved or skipped | Table 2; §5.1.1 | Review 4, N2 | None |
+| P-2026-15 (Bergh et al.) | The recall test asks about general concepts too; "no difference detected" in place of "equal" | §3.5.3; §4 | Review 4, N3 and N4 | None |
+| P-2026-14 (Balepur et al.) | The group means of Figure 4 with the printed p and d; what task accuracy is; the ratios; a precision mark for the initial-task results; its row for COD-1 in the table of cards | Figure 4; §3.2 | Labeller B of the COD-1 labelling; review 1, part A | — |
+
+All other findings, quotations, numbers and locators, every design class and every other checklist mark stay. `Last verified` of the eight sources becomes 2026-12-31.
+
+**Text that follows.**
+
+| File | Change |
+| --- | --- |
+| `research/hypotheses/nodes/COD.md` | The placebo row of P-2026-01 beside ALT-5; the interval of P-2025-10; a paragraph on the result of P-2026-14 that points against COD-1 and is not counted |
+| `research/hypotheses/HUM-3/card.md` | One cell: the recall test of P-2026-15 is not on one's own code alone |
+| `research/hypotheses/register.md` | Comparison *C5*: the level of the interval of P-2026-03 |
+| `research/hypotheses/COD-1/state.toml` | `review_rounds` counts the third round of the merged change |
+| `REFERENCES.md`, `evidence/SOURCES.md` | The entries of P-2026-14 no longer say that its means are not read; the dates |
+| `report/appendices/mechanism-hypotheses.md` | Built from the files above |
+| `governance/reviews/` | The [labelling record](issue-236-2026-12-31-p-2026-14-labelling.md) of P-2026-14 with its three files; this record; the reports of its reviews |
+| `CHANGELOG.md`, `governance/memory.md`, the work record, Repository Intelligence | As every change |
+
+## Integration audit trace (2026-12-31, final tree)
+
+Search over the working tree for each Source ID and for `Faros`, `METR` with `follow-up`, `update` or `uplift`, `DORA 2025`, `NBER`, `Demirer`, `Gardella`, `Kazemitabaar`, `Bergh` and `Balepur`. `CHANGELOG.md`, `governance/memory.md`, work records and review records are dated history and are not in the table; test fixtures, generated files and the notes of briefs that only list the Source IDs of one intake batch are not in it either. Each place was read for what the changed text bears on. "Listing" is the entry in `REFERENCES.md`, the registry row and the index line in `evidence/primary/README.md`.
+
+| ID | Location | Claim there | What in the brief changed, and where it is | Action |
+| --- | --- | --- | --- | --- |
+| F-1 | `nodes/COD.md` (dated sections and the row of P-2025-11), `nodes/REV.md` (review time +91%, average PR size +154%), `HUM-3/card.md`, `register.md` (PR size), the rows in COD-1, COD-2, REV-1 and HUM-3 | The percentages, and no significant company-level correlation | Unit, number of teams and error bars (charts); the place of the correlation with quality indicators | Keep: none gives a unit, says that counts are missing, or names that correlation |
+| F-2 | `TERMINOLOGY_AND_ATTRIBUTION.md`, the briefs of P-2026-04, P-2026-33 and S-2025-04, listing | Public statement; comparison of direction; pointers | As F-1 | Keep |
+| M-1 | `register.md`, comparison *C5* | The two estimates with their intervals | The level is not stated on the page | Changed here |
+| M-2 | `README.md` (line 109), `report/01_the_illusion.md` (lines 314, 453 and 468), `report/03_the_aftermath.md` (line 15), `nodes/COD.md` (task time), the row in COD-1, the briefs of P-2025-01, P-2023-01 and P-2025-10, listing | The current size of the effect is unreliably estimated; no interval | As M-1; the row on completion and quality | Keep |
+| D-1 | `nodes/COD.md`, the paragraph on the 17 rows that are not informative | Self-reported throughput | Figure 28: the interval includes zero | Changed here |
+| D-2 | `nodes/COD.md`, the paragraphs of 2026-11-29 and 2026-12-12; the brief of P-2024-02 (the sign of throughput reversed) | Adoption goes with higher self-reported throughput | As D-1 | Keep: dated text that gives the association as the report's text states it. D-1 stands in the same card |
+| D-3 | `nodes/COD.md` (small batches), `nodes/REV.md` (no relationship with friction), the rows in COD-1, COD-2, REV-1 and REV-2, `TERMINOLOGY_AND_ATTRIBUTION.md`, D-2026-16, listing | Other associations; the row labels | The interval of friction includes zero, as the text says | Keep |
+| N-1 | `nodes/COD.md`, *What this means* | ALT-5 also predicts the gap | The placebo rows (Table OA-10) | Changed here |
+| N-2 | `README.md` (lines 17, 109, 135, 159 and 161), `report/01_the_illusion.md` (lines 40, 390 to 400 and 474), `report/02_broken_mechanics.md` (lines 125 and 153) | Pooled estimates; selection, experiments and scope as open explanations | Per-tool and placebo rows | Keep: no pooled number changes, none cites a placebo, and the open explanations are named |
+| N-3 | `register.md` (*E-NBER*, comparison *C1*, independence notes, system model, comparison rules), `H0-A`, `H0-B`, `BAL-1`, `nodes/INT.md`, `nodes/VAL.md`, the rows in COD-1, REV-1 and INT-1 | The same, and marketplace series | As N-2 | Keep: *C1* says that selection stays relevant to the developer estimates |
+| N-4 | The briefs of P-2026-04, P-2025-11, P-2024-07, P-2025-20 and P-2026-31; listing | Comparison, authorship and citation | None of it | Keep |
+| G-1 | `HUM-3/card.md` (first-session score and the retest), `nodes/COD.md` (scores), the rows in COD-1 and HUM-3, listing | Higher performance; an imprecise retest | What the score combines | Keep: no place says that the score is one of correctness alone |
+| K-1 | `HUM-3/card.md` (the unaided tests), `nodes/COD.md` (completion, in a list), the rows in COD-1 and HUM-3, the brief of P-2026-38, listing | The unaided tests; the names of measures | What the completion rate counts | Keep: no place gives the completion rate |
+| B-1 | `HUM-3/card.md`, the table of nodes | Recall of one's own code | The recall test is wider | Changed here |
+| B-2 | `HUM-3/card.md` (lower cued recall), `nodes/COD.md`, `nodes/REV.md`, the rows in COD-1, REV-1 and HUM-3, the brief of P-2026-13, listing | Recall or comprehension; scores | As B-1 | Keep |
+| P-1 | `nodes/COD.md`, the paragraph on the 17 rows that are not informative | No level of accuracy in the brief | Figure 4 | Changed here, with the paragraph on the result |
+| P-2 | `HUM-3/card.md` (comprehension, lines, the extension task), `nodes/REV.md`, `nodes/COD.md` (the rating of 2026-12-20), the rows in REV-1, REV-2 and HUM-3, the brief of P-2025-13 | Comprehension; about 1.5 times as many lines; the extension result | Figure 4 adds the means and changes none of these | Keep |
+| P-3 | Listing | The main-outcome means are not read | Figure 4 | `REFERENCES.md` and the registry changed here; the index line keeps |
+
+No file under `protocols/` names one of the eight sources.
+
+**Protocol outcome: No protocol change.**
+
+## Source states
+
+The eight sources keep `Reviewed brief`, and `Verified` is proposed with `Last verified` 2026-12-31 and the event `issue-236-2026-12-31-brief-corrections-review`. It stands only if the independent review confirms the head that carries it.
+
+## What a reader should know
+
+- **One result points against COD-1 and is not counted.** In P-2026-14 accuracy grew more than lines in the first task. The Code card says so and says on which two readings it would count.
+- **One placebo shows the gap without an AI tool.** This is a further reason why the gap in P-2026-01 is not support for COD-1. It is an observation in the paper's own table; the paper finds no attenuation in the placebos.
+- **The throughput gain of DORA 2025 is weaker than our brief let a reader think.** Two statements in that brief still use the association as the report's text gives it: its row for H0-B and its repository interpretation. They are to be looked at when those hypotheses are assessed again.
+- **Two sentences of merged records are superseded.** The [implementation record of COD-1](issue-236-2026-12-31-cod1-labelling-implementation.md) says of P-2026-14 that the verdict would have to be derived again if the row were `Weakens`, "The row is `Moderate`". That strength belongs to the result on the extension task. The accuracy of the first task has a p and a d and no interval, and its strength has not been rated. The [labelling record](issue-236-2026-12-31-cod1-labelling.md) lists the throughput of P-2025-10 as "higher with adoption"; that is the report's text, and the interval of its Figure 28 includes zero. Merged records are not edited.
+
+## Not in this change
+
+- **P-2026-07.** Its brief leaves out results of its Table 2 on recall. They bear on TST-2 and on the HUM-3 part on AI tools, so they come with the labelling of TST-2.
+- **The two questions on P-2026-14** and the other gaps in the rules go to the maintainer in one proposal.
+
+## Independent review
+
+The reports are filed beside this record as `issue-236-2026-12-31-brief-corrections-review-<n>.md`, and the work record has the outcome.
+
+## Next
+
+The other matrices in the order of step 6 of #236. Each card without a pre-registration record gets one, with the maintainer's approval of its elements, before its first row is labelled.

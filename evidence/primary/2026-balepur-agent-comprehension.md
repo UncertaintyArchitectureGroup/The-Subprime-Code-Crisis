@@ -267,7 +267,7 @@ that suggests, but does not test, a review-based remedy.
 | Card | Direction | Why |
 | --- | --- | --- |
 | HUM-1 | Supports (immediate individual component, bounded) | Randomized agent use lowered comprehension of one's own code (caption: p < 0.002, d > 0.80) while raising initial completion; self-rated ownership was also lower ("feels like my own" 2.5 versus 3.7, Table 3, no test reported); no delayed, unaided or team measure. |
-| COD-1 | Context | The initial gain is in rubric-scored correct completion, not in coding activity, and the extension comparison is a different task done with a different tool (the restricted chatbot for both groups), where accuracy was similar (total effect 0.038, p = .712). That is not a comparison of candidate activity with correct, accepted change. |
+| COD-1 | Context | In the initial task rubric-scored accuracy is higher with the agent (0.95 against 0.55), and the JavaScript file has 1.50 times as many lines; no person accepts or rejects the code, and both groups used AI. The extension comparison is a different task done with a different tool (the restricted chatbot for both groups), where accuracy was similar (total effect 0.038, p = .712). That is not a comparison of candidate activity with correct, accepted change. |
 | ALT-1 | Weakens (within scope) | The agent supplied task completion but not the understanding needed to explain and extend the code. |
 | REV-2 | Context | File-by-file acceptance of agent edits is associated with higher comprehension (n = 7 versus 6), exploratory and not randomized. |
 | ALT-5 | Context | CS students at two US colleges, LLM-scored rubrics and LLM-generated questions (checked by the authors, as extracted), one agent setup. |

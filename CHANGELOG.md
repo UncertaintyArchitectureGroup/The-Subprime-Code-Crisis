@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-31 — #236 (step 6): eight briefs corrected from their originals; the Code card names a result against COD-1 that is not counted
+
+- The independent reviews of the COD-1 labelling had opened seven originals and listed where our briefs say less than the source or say it wrongly. Each point was checked against the original and corrected: P-2025-11, P-2026-03, P-2025-10, P-2026-01, P-2026-10, P-2023-03 and P-2026-15. The brief of an eighth source, P-2026-14, now has the group means of its main figure. No verdict, label or strength changes.
+- In P-2026-14, an experiment with students, the accuracy of the finished task grew more with an AI agent than the number of lines (0.95 against 0.55, and about 1.5 times as many lines). That points against COD-1, the hypothesis that AI raises coding activity more than it raises correct, accepted useful change. It is not counted, because a language model scored the task and no person accepted the change, and because both groups used AI. Two models labelled the rows of this source again and changed nothing. The two open questions go to the maintainer with the other gaps in the rules.
+- In P-2026-01 the gap between pull requests and releases also appears for Docker, a tool without AI that the study uses as a check. The card names it as a further reason why the gap is not support for COD-1. The study's authors find no attenuation in the two tools of this kind.
+- In P-2025-10 (DORA 2025) the interval of the higher throughput includes zero, although the text of the report says that throughput is higher. The brief and the card say so.
+- The eight sources are proposed as `Verified` with the date 2026-12-31, each with a trace of where it is used. No protocol change.
+
 ## 2026-12-31 — #236 (step 6): COD-1 labelled again; both of its verdicts go from `Provisional support` to `Open`
 
 - COD-1 is the hypothesis that AI raises coding activity more than it raises correct, accepted useful change; its narrowed part compares activity with releases and resolved issues and claims no cause. All rows of both evidence matrices were labelled again under the current rules by two models that did not write them, from copies of the briefs without the earlier labels, after the maintainer had approved what the hypothesis predicts and how a result is read. The two models agreed on the direction of every row. (`Open` means that the evidence does not settle the claim; `Weak` is the lowest strength a result can have; a P- number names a registered source.)

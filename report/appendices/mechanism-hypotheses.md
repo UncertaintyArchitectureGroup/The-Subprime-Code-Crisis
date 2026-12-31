@@ -2128,10 +2128,14 @@ coding activity together with releases or resolved issues, P-2026-01 and P-2026-
 activity grew more, for each kind of tool that they report both for. That gap no
 longer counts as support for COD-1, because two other explanations predict it too,
 and neither source removes them: changed scope, experimentation or counting (ALT-3),
-and who adopts and when (ALT-5). The present rules count such a result for nothing;
-under the earlier rules it could stand as support. No registered source measures
-correct, accepted useful change. `Open` does not say that the gap is absent or
-harmless.
+and who adopts and when (ALT-5). P-2026-01 itself reports such a gap for Docker, one
+of its two placebo tools, which is not an AI tool: pull requests +13.6% (SE 1.2),
+releases −5.3% (SE 2.6), while commits rose by 6.6% (SE 1.4) and the lines changed
+fell. For the other, GitHub Pro, pull requests are +23.4% (SE 7.9) and releases +12.1%
+(SE 22.1) (Table OA10). The authors find no attenuation in the two placebos. The
+present rules count a gap that a rival also predicts for nothing; under the earlier
+rules it could stand as support. No registered source measures correct, accepted
+useful change. `Open` does not say that the gap is absent or harmless.
 
 *Correct accepted useful change.* The part is `Open`. Of its 19 sources one,
 P-2026-01, reports results consistent with it, on a neighbouring measure and also
@@ -2176,12 +2180,32 @@ informative.
 - The other 15 rows have no growth on one of the two sides. P-2025-12, P-2026-02,
   P-2025-03 and P-2025-14 report coding activity only, and P-2025-01 lines of code
   and task time. P-2026-03 reports task time, and P-2025-10 self-reported
-  throughput. P-2023-01, P-2025-13, P-2026-05, P-2026-15, P-2026-10 and P-2023-03
-  report correctness, scores, time or completion of assigned tasks, without lines,
-  commits or pull requests. P-2026-14 reports lines and accuracy, and its brief
-  gives no level of accuracy from which a growth could be taken; both of its groups
-  used AI. P-2024-07 reports shares of a developer's public events. It is a new row:
-  its brief has had a judgment for COD-1 and the matrix had no row for it.
+  throughput, which is higher with adoption in the text of the report, while the 89%
+  credible interval in its Figure 28 includes zero (about −0.001 to 0.059, in
+  standardized units). P-2023-01, P-2025-13, P-2026-05, P-2026-15, P-2026-10 and
+  P-2023-03 report correctness, scores, time or completion of assigned tasks, without
+  lines, commits or pull requests. P-2026-14 reports lines and the accuracy of an
+  assigned task; the paragraph after this list says why that is not counted. P-2024-07
+  reports shares of a developer's public events. It is a new row: its brief has had a
+  judgment for COD-1 and the matrix had no row for it.
+
+*A result that points against this part and is not counted.* In the experiment of
+P-2026-14 students built a website with an editing agent or with a chatbot that gives
+short snippets. With the agent the share of the task's requirements that the code met
+was about 1.7 times as high (0.95 against 0.55), and the JavaScript file had about 1.5
+times as many lines, so accuracy grew more than the lines. In the next task, in which
+both groups used the chatbot, the accuracy is 0.53 against 0.45, with no difference
+detected (p = 0.45), and the file has about 1.4 times as many lines, those of the
+first task included. The source does not test how the two growths differ. The row
+stays `Not informative` (`no-measure`): a language model scored the code against a
+list of requirements and no person accepted or rejected it, while the record asks for
+correct and accepted change. The first result would count against COD-1 on two other
+readings together: that such a score measures correct, accepted change, and that an
+editing agent is more use of AI than a chatbot. The approved record says neither, and
+both questions go to the maintainer with the next proposal of rule changes. The group
+means were read from Figure 4 on 2026-12-31, and two models then labelled the row
+again with the same result ([labelling
+record](../../governance/reviews/issue-236-2026-12-31-p-2026-14-labelling.md)).
 
 *What rests on these rows elsewhere.* H0-A and the attenuation premise of H0-B have
 `Provisional support` on P-2026-01, and H0-A on P-2026-04 too. They have no matrix,
