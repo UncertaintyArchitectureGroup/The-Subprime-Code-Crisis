@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "50c145021e7e2cc612c9d068feab4fba55666d278b7383329e7a7aa49996ae25",
+    "digest": "630cab8fbd3b5fe303704122c8b35179db13f69b49aa3a906eb0bd8689a2e3b4",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -3987,7 +3987,7 @@
       {
         "path": "governance/work-records/2026-12-31-issue-236-brief-corrections.toml",
         "identity_mode": "content",
-        "sha256": "4d0c0d8f3d9df0b8fd932bd726fe9400da817985c26cb227ecee093fd71478d9"
+        "sha256": "26f988f1152c896235e9ce4bb1958c02ae830aecad643cd9a2c56214d033ec12"
       },
       {
         "path": "governance/work-records/2026-12-31-issue-236-cod1-labelling.toml",
