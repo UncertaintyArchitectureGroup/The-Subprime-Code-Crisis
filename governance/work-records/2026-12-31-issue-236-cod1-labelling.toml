@@ -2,8 +2,8 @@ record_version = 1
 title = "Issue #236: both matrices of COD-1 labelled again under the approved pre-registration record; both verdicts go from Provisional support to Open; the briefs of P-2026-04 and P-2025-01 corrected from the originals (Flow D, same-PR final verification)"
 primary_flow = "Re-labelling of two existing matrices (24 rows, one of them new) by two models that did not write the rows, from script-made copies, with a blind double rating of seven rows; and Flow D with same-PR final verification for P-2026-04 and P-2025-01, whose unchanged originals report one result each that their briefs had left out; three rows labelled again after the correction; the register, the Code card and the system links that rested on COD-1 follow; no rule, checklist class or protocol changes"
 human_decision = "On 2026-12-31 (08:33 UTC) the maintainer approved the pre-registration record of COD-1 with the answer 'А' in the project thread: the element of the exposure, the five readings of the outcome and that ALT-3 and ALT-5 also block rows of the narrowed part (governance/reviews/issue-236-2026-12-30-cod1-preregistration.md). No new approval is used for the labelling or for the corrections of the briefs."
-# No independent review of this change has been made yet. The value changes with the review records under governance/reviews/.
-independent_review = "Review unavailable"
+# Records: governance/reviews/issue-236-2026-12-31-cod1-labelling-review-1-part-a.md and -part-b.md (head 8138c8d: both Corrections required). The corrections are made and have not been reviewed yet.
+independent_review = "Corrections required"
 
 [changelog]
 decision = "Updated"

@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "a3a06e1696538885b0e2dc091322273aa4c6358aa95fd251438cfc7ddb22a002",
+    "digest": "cc1d72803a98e7e76cc2911fc518930b9fa399c609df37a65d029c5accf07d27",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -182,7 +182,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "214b356df60d923a0e81c8e5e88b9cdf80312702ad9b18c76a67c6f73ca8d4d2"
+        "sha256": "3c4f40b552fca3f4683e5d83b1eb8af5aee8f752446d3c8553f96b9d37dd589a"
       },
       {
         "path": "CITATION.cff",
@@ -537,7 +537,7 @@
       {
         "path": "evidence/primary/2025-metr-experienced-developer-productivity.md",
         "identity_mode": "content",
-        "sha256": "8cac3a4c9219947eaa222a0fba5aaf942a11d09c134ab46f67733aee264f0356"
+        "sha256": "be6c8f3dce71ecd15449b0241fe6ebc12f2903055335958ea5f43b37562ea3e3"
       },
       {
         "path": "evidence/primary/2025-metr-task-horizon.md",
@@ -617,7 +617,7 @@
       {
         "path": "evidence/primary/2026-chen-stratton-firm-production.md",
         "identity_mode": "content",
-        "sha256": "ab668a6654150e3ee5ddf150dedc1a1650e6caf73d3f7e142fef254b1c86b0fa"
+        "sha256": "1d160be920c51bcd594afa693ac515a00504c39ed18a6a6383040e31d0c52a11"
       },
       {
         "path": "evidence/primary/2026-crupi-manual-vs-automated-review.md",
@@ -862,7 +862,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "949674ced2f165bb90a94e855769c8e3a851ba758e47cb0db5357d223187acb0"
+        "sha256": "e73b2bcacc1a860319f47939df1e5fc9c1ca138409322e4a67b6c21dbbfca5ba"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -2942,7 +2942,7 @@
       {
         "path": "governance/reviews/issue-236-2026-12-31-cod1-labelling-implementation.md",
         "identity_mode": "content",
-        "sha256": "600f64ff48f076a914f56946085e6bc47e199c513d09b4c811cf9d7c6ac1dbca"
+        "sha256": "60b743cbe0652abc7eda368a0700ef6e2533e6ed9f949aa0b98bd5201544112f"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-31-cod1-labelling-passages.toml",
@@ -2955,9 +2955,19 @@
         "sha256": "13ab8d99f6414f8582aded1ae34b5bd1e9fe680339307ac115f473653cda8e89"
       },
       {
+        "path": "governance/reviews/issue-236-2026-12-31-cod1-labelling-review-1-part-a.md",
+        "identity_mode": "content",
+        "sha256": "5ef11e82ec851ebfed4cd908c87620272d2eabef4be7278249458f40f229b035"
+      },
+      {
+        "path": "governance/reviews/issue-236-2026-12-31-cod1-labelling-review-1-part-b.md",
+        "identity_mode": "content",
+        "sha256": "b558f93d5fb39790a39f6bdb670be9e70ab2a8236cd0979a8dc2ac4d30877e1c"
+      },
+      {
         "path": "governance/reviews/issue-236-2026-12-31-cod1-labelling.md",
         "identity_mode": "content",
-        "sha256": "ea6b813b1c355cad5b7d0c834940865dadb12fa52ad6d338602a718dd2603fb8"
+        "sha256": "31af78d7bff5094504f8b39cb96ecf66a3a3160fc93b64361a76a5985aa51b5a"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-31-cod1-strength-rating.md",
@@ -3912,7 +3922,7 @@
       {
         "path": "governance/work-records/2026-12-31-issue-236-cod1-labelling.toml",
         "identity_mode": "content",
-        "sha256": "1754ec343ffefb7f9f791e10cf15d850f3d5c674ed6ce0f38428a07df5376a66"
+        "sha256": "0a7df17e00855033eef8b2ab83861574696987853ff5e3377c39004044304e9e"
       },
       {
         "path": "governance/work-records/README.md",
@@ -3967,7 +3977,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "2399192a089728a40dc83e25b371d256f0d102176454b837a9cdd2d576a782b5"
+        "sha256": "34adac8216f5991bf38189b5be24e4eb5f8d151824650a5b169bfa01460bbc3a"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -4067,7 +4077,7 @@
       {
         "path": "research/hypotheses/COD-1/state.toml",
         "identity_mode": "content",
-        "sha256": "c891f89741a5943659522b43970143e606f373cf4db4b7499263b79c7cf516ee"
+        "sha256": "b488458ad1221a44374eea5676e323863124e21f2c6e767bfb23da8c639471ca"
       },
       {
         "path": "research/hypotheses/COD-1/statement.md",
@@ -4482,7 +4492,7 @@
       {
         "path": "research/hypotheses/nodes/COD.md",
         "identity_mode": "content",
-        "sha256": "e971da8fa55ec8afb2cc3f01bae88d7f17f32a194c1ac2559225e662c96067bf"
+        "sha256": "64e779986f9ad844ad869ba5a8870c19187db53f67842ea240e8c91ad480b7b0"
       },
       {
         "path": "research/hypotheses/nodes/DEP.md",
@@ -4537,7 +4547,7 @@
       {
         "path": "research/hypotheses/register.md",
         "identity_mode": "content",
-        "sha256": "28259ea1022d390821c2475d36a5de2f7b8a4ed653f62a459c4214ca6051373f"
+        "sha256": "4dd2754b72de130bf60b6728a3b479388d430d26765fd707219fad6192f53687"
       },
       {
         "path": "research/models.yaml",
@@ -10561,6 +10571,20 @@
     {
       "path": "governance/reviews/issue-236-2026-12-31-cod1-labelling-reports.md",
       "title": "Issue #236: COD-1, the four labelling reports and the two task texts (2026-12-31)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-31-cod1-labelling-review-1-part-a.md",
+      "title": "Issue #236, COD-1 labelled again and two briefs corrected: independent review 1, part A",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2026-12-31-cod1-labelling-review-1-part-b.md",
+      "title": "Issue #236, COD-1 labelled again and two briefs corrected: independent review 1, part B",
       "instructions": [
         "AGENTS.md"
       ]

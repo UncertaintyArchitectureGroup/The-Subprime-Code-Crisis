@@ -27,7 +27,9 @@ This section supersedes the state sentences of the dated sections below.
 - **Uses.** `README.md`, Chapters 1 and 3, `REFERENCES.md`, the two briefs that
   name this source and the register use the task-time and perception results,
   and nothing in them changes for this addition. The Code card's text of
-  2026-12-31 on COD-1 names the new result, as coding activity only.
+  2026-12-31 on COD-1 names the new result, as coding activity only. The claim-to-source trace and the
+  protocol outcome (**No protocol change**) are in the implementation record,
+  *Integration audit trace*.
 - **States.** Evidence review stays **Reviewed brief**. Integration audit is
   proposed as **Verified** with `Last verified` 2026-12-31, in the same pull
   request as the change

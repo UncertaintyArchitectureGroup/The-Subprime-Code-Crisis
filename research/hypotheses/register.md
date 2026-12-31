@@ -268,7 +268,8 @@ Releases are recently contributed-to repositories releasing, not deployed featur
 or user benefit. Complementarity is model-calibrated. Separate marketplace proxies
 include modest Android usage growth. This supports the H0-A/H0-B premise. Since
 2026-12-31 it no longer counts as support for COD-1: it is consistent with both of
-its parts and is also predicted by ALT-3 and ALT-5 (see the
+its parts, on a neighbouring measure for the first, and is also predicted by ALT-3
+and ALT-5 (see the
 [Code card](#code--cod-1-and-cod-2)). Review overload, ownership loss and full TCO
 remain unmeasured. The brief preserves the May attachment as history; this
 assessment uses September.
@@ -323,8 +324,9 @@ errors, derived intervals, reporting discrepancies and the NBER comparison; the
 maps every affected Code/Review/Integration function, including the unmeasured ones.
 For COD-1 the source counts as support for neither part since 2026-12-31: its
 results on merged pull requests and resolved issues point both ways in the first
-part, and in the narrowed part they are consistent with it and also predicted by
-ALT-3 and ALT-5 ([Code card](#code--cod-1-and-cod-2)).
+part. In the narrowed part, which counts merged pull requests on neither side, its
+results on resolved issues are consistent with it and also predicted by ALT-3 and
+ALT-5 ([Code card](#code--cod-1-and-cod-2)).
 
 **Edition note, 2026-11-29 (#158 part 2):** this entry now describes the 19
 November 2026 edition, re-reviewed from a maintainer-supplied text extract (see
@@ -354,7 +356,8 @@ differences from METR do not identify a universal seniority or task-type cause.
 active implementer task time in familiar mature OSS work: **19% longer** (95% CI
 +2 to +39%, interval restated in the dated follow-up). Completion, exclusion and
 imputation boundaries matter. Perceived savings differ from measured time. This
-qualifies automatic acceleration in H0-A/COD-1; it measures neither other reviewers'
+qualifies automatic acceleration in H0-A; for COD-1 it is not informative, because
+it reports no growth in correct, accepted change. It measures neither other reviewers'
 hours nor lost understanding, and it does not estimate today's tools.
 
 ### E-METR-Update
@@ -949,7 +952,7 @@ date on 2026-12-31 (#236, step 6).
 | Hypothesis | Outcome the hypothesis needs | Rows: Supports / Weakens / Cannot distinguish | Strongest test from public evidence | What the public evidence cannot tell apart | Route |
 | --- | --- | --- | --- | --- | --- |
 | COD-1 (correct accepted useful change) | Correct, accepted useful change against candidate activity | 0 / 1 / 0; labelled again on 2026-12-31: 1 `Consistent`, 17 `Not informative` | Straw in the wind | Attenuation against changed scope, experimentation and counting (ALT-3) and selection or calendar effects (ALT-5); no family measures correct accepted change | Primary data or a new study: activity against an independently assessed correct and accepted change measure in two independent settings |
-| COD-1 (activity versus delivery output) | Later-stage delivery output against coding activity after adoption | 0 / 0 / 0; labelled again on 2026-12-31: 2 `Consistent`, 3 `Not informative` | Hoop | Adoption effect against selection and calendar effects (ALT-5); a gap in delivery against a change in scope, experimentation or counting (ALT-3) | Public evidence measures the association. A new study or edition in which adopters do not select themselves, or with a pre-trend test for both sides, and with scope and counting held or measured |
+| COD-1 (activity versus delivery output) | Later-stage delivery output against coding activity after adoption | 0 / 0 / 0; labelled again on 2026-12-31: 2 `Consistent`, 3 `Not informative` | Hoop | Adoption effect against selection and calendar effects (ALT-5); a gap in delivery against a change in scope, experimentation or counting (ALT-3) | Public evidence measures the association. A new study or edition in which adopters do not select themselves and no other change coincides, and with scope and counting held or measured |
 | COD-2 | Correct useful completions per total effort under task selection and change-size limits | 0 / 0 / 4 | None available | Whether the policy helps at all; rising PR size is exposure, not an evaluation | Primary data: a predefined policy against actual practice |
 | REV-1 (review-process component) | Review elapsed time per PR with adoption | 4 / 0 / 2 | Hoop | Adoption effect against pre-existing trend and selection (ALT-5); the merge-time pre-period drifts upward | Public evidence measures the association; a new edition or study with a pre-trend test would test the drift (ALT-5). Passing would not confirm the mechanism |
 | REV-1 (demand/capacity mechanism and quality/ownership consequences) | Demand against competent capacity; active review effort; escaped defects; ownership | 0 / 1 / 14 | None available | Overload against absorbed load (ALT-1) or adaptation (ALT-2); a preserved function against one weakened but not yet visible | Primary data: active review effort, competent capacity, escaped defects and a delayed ownership check |
@@ -966,11 +969,12 @@ Such a row leaves that label only when each of its reasons is removed by evidenc
 that the brief records: for neighbour, a measure of correct and accepted change
 itself; for ALT-3, the gap with task mix, scope, release practice and counting
 unchanged; for ALT-5, a comparison in which adopters do not select themselves and no
-other change coincides. The 16 rows of the first part that are `no-measure`, and the
-three of the second, lack one side of the comparison or both. The observation to
-look for is a growth in lines, commits or opened pull requests beside a growth in
-correct and accepted change, or in a later-stage measure, over the same change in AI
-use.
+other change coincides. The row of P-2026-04 in the first part has results in both
+directions, and P-2026-12 stays against it. The 16 rows of the first part that are
+`no-measure`, and the three of the second, lack one side of the comparison or both.
+The observation to look for is a growth in lines, commits or opened pull requests
+beside a growth in correct and accepted change, or in a later-stage measure (for the
+narrowed part, releases or resolved tracked issues), over the same change in AI use.
 
 **Hypotheses that need primary data.** From the test types: COD-2, REV-1
 (demand/capacity mechanism and quality/ownership consequences), REV-2 (specified

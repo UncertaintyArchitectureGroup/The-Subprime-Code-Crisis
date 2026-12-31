@@ -35,7 +35,7 @@ The columns on favouring rows use section 4 of each report. P-2026-04 in the fir
 
 | Row | Label until now | Label now | Named results |
 | --- | --- | --- | --- |
-| P-2026-01, first part | `Supports` | `Consistent` (`neighbour, ALT-3, ALT-5`) | Weeks 21–30: releases +9.0% against pull requests +18.3% with autocomplete (ratio 0.49), +19.8% against +86.0% with synchronous agents (0.23) (Table 6) |
+| P-2026-01, first part | `Supports` | `Consistent` (`neighbour, ALT-3, ALT-5`) | Weeks 21–30: releases +9.0% against pull requests +18.3% with autocomplete (ratio 0.49), +19.8% against +86.0% added by synchronous agents (0.23) (Table 6) |
 | P-2026-04, first part | `Supports` | `Not informative` (`mixed-results`) | For the prediction: merged against opened pull requests after agent adoption +26.0% against +35.7% at month 12 (0.73) and +11.5% against +16.4% pooled (0.71); resolved issues against opened pull requests for both tools. Against it: merged against opened after assistant adoption +19.4% against +20.9% at month 12 (0.93), +24.0% against +25.3% at month 16 (0.95), +14.0% against +14.5% pooled (0.97) (§4.3, p. 31; Figures 3 and 4; App. Figure A13) |
 | P-2025-11, first part | `Supports` | `Not informative` (`no-measure`) | Merged pull requests +98% and completed tasks +21%, both on the later side; no growth in lines, commits or opened pull requests |
 | P-2026-12, first part | `Weakens` | `Weakens` | Merged against authored pull requests +0.347 against +0.354 log points (0.98) (footnote 6; Table I) |
@@ -48,7 +48,7 @@ The columns on favouring rows use section 4 of each report. P-2026-04 in the fir
 | P-2026-03, first part | `Cannot distinguish` | `Not informative` (`no-measure`) | Task time only |
 | P-2025-14, first part | `Cannot distinguish` | `Not informative` (`no-measure`) | Commit-based activity only, no significant change (§4.1) |
 | P-2025-13, first part | `Cannot distinguish` | `Not informative` (`no-measure`) | Correct tasks 60% against 25%; no amount of code (§4.1) |
-| P-2026-14, first part | `Cannot distinguish` | `Not informative` (`no-measure`; labeller A `no-exposure`) | Lines +50.3% and +39.8% (App. A, Tables 5 and 6); accuracy without a level from which a growth could be taken |
+| P-2026-14, first part | `Cannot distinguish` | `Not informative` (`no-measure`; labeller A `no-exposure`) | Lines +50.3% and +39.8% (App. A, Tables 5 and 6); the brief gives no level of accuracy, and acceptance is not measured |
 | P-2026-05, first part | `Cannot distinguish` | `Not informative` (`no-measure`) | Completion of the second task 26 of 26 against 22 of 26, and task time (§5.2.2) |
 | P-2026-15, first part | `Cannot distinguish` | `Not informative` (`no-measure`) | Coding scores 0.89 against 0.69 (Table 4) |
 | P-2026-10, first part | `Cannot distinguish` | `Not informative` (`no-measure`) | Task performance 14.09 points higher (Table 1) |
@@ -66,7 +66,7 @@ The columns on favouring rows use section 4 of each report. P-2026-04 in the fir
 
 *After a rule change* asks for it when a row moves to `Consistent`. Three rows do: P-2026-01 in both parts and P-2026-04 in the narrowed part. No row leaves `Weakens` or `Contradicts`. The reviewer is also asked for the one reason code on which the labellers differ and for P-2026-04 in the first part.
 
-**P-2026-14, `no-measure` or `no-exposure`.** Labeller A says that both groups of the study used AI, an editing agent or a chatbot, so they do not differ in the exposure. Labeller B says that the brief gives no growth in accuracy and that acceptance is not measured, so the outcome is not measured. Labeller A names `no-measure` as another label it considered, and labeller B says that `no-exposure` would fit next. When more than one code fits, the rules take the first in their order, and `no-measure` comes before `no-exposure`. The matrix has `no-measure`. The direction is the same.
+**P-2026-14, `no-measure` or `no-exposure`.** Labeller A says that both groups of the study used AI, an editing agent or a chatbot, so they do not differ in the exposure. Labeller B says that the brief gives no growth in accuracy and that acceptance is not measured, so the outcome is not measured. Labeller A names `no-measure` as another label it considered, and labeller B says that `no-exposure` would fit next. When more than one code fits, the rules take the first in their order, and `no-measure` comes before `no-exposure`. The matrix has `no-measure`. The direction is the same. Labeller B added that the label is to be looked at again if the group means of Figure 4 are read. The independent reviewer read them from the plot in review 1, took `no-exposure` at first and then resolved the code as the matrix has it, because acceptance is not measured; it calls this a close call.
 
 ## The second labelling, and why
 
@@ -82,14 +82,14 @@ The label of P-2026-04 in the first part would be `mixed-results` in either orde
 
 ## Results on both sides, and groups
 
-- **P-2026-12** is the one row against COD-1. The raw figures point the same way: merged pull requests per engineer 2.31×, authored per active developer 2.09×, with different denominators. What the source reports on quality, review and size stands beside the row in the card, as reading 5 of the record asks.
+- **P-2026-12** is the one row against COD-1. The raw figures point the same way: per engineer, months without output included, merged pull requests rose 2.31× and authored ones 2.42× (p. 17), a ratio of growth of 0.92. The brief gives only the first of the two. What the source reports on quality, review and size stands beside the row in the card, as reading 5 of the record asks.
 - **P-2026-04, groups.** The labels of both parts rest on the estimates for each kind of tool as a whole; the brief records no correction for the number of tools or of outcomes. Both labellers name groups in which resolved issues grew more than opened pull requests after agent adoption: senior individual contributors (+22.3% against +15.3%) and the middle tercile of prior activity (+10.4% against +4.0%). The brief marks no detected rise in pull requests there, so the last sentence of reading 3 gives them no direction. That sentence can set aside a result against COD-1, so the calling session looked at App. Figures A21 to A28 in the original on 2026-12-31. In every group with a detected rise in opened pull requests, resolved issues grew by less than nine tenths of it. An example is the group of firms for which software is an input, after agent adoption: issues +27.6% against pull requests about +39.8%, read from Figure A26, a ratio of about 0.7. In the groups in which issues grew as much or more, no rise in pull requests is detected.
 - **P-2026-01.** An earlier edition of May 2026 gives releases +10.2% against pull requests +11.0% with autocomplete, which would be proportional (0.93). The brief says that the September edition supersedes those figures, and both labellers used September.
 
 ## How it was run
 
 - **Copies.** `tools/labelling_copies.py` (SHA-256 `0204e9d8…9185a55`) made the copies of 20 files, 19 briefs and the pre-registration record, from the filed list (SHA-256 `0a8becb4…2702f56c6`): 60 listed passages and 13 sections, 86 removals in all; 22 label words were kept with a written reason, and none is unaccounted for. The copies of the first labelling were made at `39952ad`, those of the second and of the rating at `c35b9ad`. Each directory also held `AGENTS.md`, `DOCTRINE.md`, `GLOSSARY.md`, the rules, the templates, the role file with its skill, `evidence/README.md` and an extract of the source registry with the identity and state of each source.
-- **What was removed from the record.** The passage that says for which pair a sentence of the readings sets aside a result, so that the labellers would meet it in the brief and not in the record.
+- **What was removed from the record.** The passage that says for which pair a sentence of the readings sets aside a result, so that the labellers would meet it in the brief and not in the record. The card sections removed from the briefs also held some notes on dependence between sources.
 - **Runs.** Four sessions of the `strength-rater` role with its labelling task: labeller A on `claude-sonnet-5-6` and labeller B on `claude-opus-5-6`, two sessions each. No session saw another's report, the card or a matrix. Both models read the briefs in the same shuffled order.
 - **Task texts.** They name the fields of the record and have the labeller quote them. They name no result that a row relies on and no expected label.
 - **Comparison.** `python3 tools/rating_compare.py <A> <B> --direction`, once for each labelling. The ratios above were computed again from the briefs.
@@ -109,7 +109,7 @@ The label of P-2026-04 in the first part would be `mixed-results` in either orde
 
 These are findings and not changes. No rule and no field was changed after the labels were seen; a [dated entry](issue-236-2026-12-30-cod1-preregistration.md) in the record states the fact about P-2026-04. They go to the next proposal of rule changes. None changes a direction here.
 
-1. **No code for "gives no direction".** Readings 3 and 4 say when a pair gives no direction and name no code. Both labellers used `no-measure`.
+1. **No code for "gives no direction".** Readings 3 and 4 say when a pair gives no direction and name no code. Labeller B used `no-measure`. Labeller A met the case too (P-2026-14, and the assistant merged pull requests of P-2026-04 in the first labelling) and says that it decided no label.
 2. **"The pair" in readings 3 and 4** can mean a source in a matrix or one comparison of two growths. Both labellers read it as one comparison.
 3. **`Weakens` or `Contradicts`.** The rules do not say how to choose.
 4. **A contrary result in a group "that the source detects".** The rules do not say what this means for a difference that the source never tests.

@@ -34,7 +34,9 @@ review of the source is the section of 2026-11-29 that follows.
   adoption; nothing in them changes. The two entries of the hypothesis register on
   this source (*E-CHEN-STRATTON* and comparison *C2*) said that merged pull
   requests rise less than pull requests opened; both now say that this is after
-  agent adoption and give the assistant values.
+  agent adoption and give the assistant values. The claim-to-source trace and the
+  protocol outcome (**No protocol change**) are in the implementation record,
+  *Integration audit trace*.
 - **States.** Evidence review stays **Reviewed brief**. Integration audit is
   proposed as **Verified** with `Last verified` 2026-12-31, in the same pull
   request as the change
