@@ -2,12 +2,39 @@
 source_ids = ["P-2026-03"]
 evidence_review = "Reviewed brief"
 integration_audit = "Verified"
-last_verified = "2026-11-29"
+last_verified = "2026-12-31"
+verification_id = "issue-236-2026-12-31-brief-corrections-review"
 independent_review = "Confirmed"
 current_use = ["README.md", "report/01_the_illusion.md", "report/03_the_aftermath.md", "REFERENCES.md", "evidence/primary/2025-metr-experienced-developer-productivity.md", "report/appendices/mechanism-hypotheses.md"]
 +++
 
 # METR: follow-up selection and measurement limits
+
+## Final verification proposal — 2026-12-31, #236 (step 6): the level of an interval, a heading and one row
+
+This section supersedes the state sentences of the dated sections below.
+
+- **Trigger.** The source is unchanged (METR, 24 February 2026, read again on
+  2026-12-31). What changed is this brief: independent review 5 of the COD-1
+  labelling compared it with the page
+  ([record](../../governance/reviews/issue-236-2026-12-31-cod1-labelling-review-5.md),
+  N1 to N3). A change to a brief that repository text relies on, with the source
+  unchanged, is Flow D.
+- **Changed.** The interval of the returning developers is no longer called a 95%
+  interval, because the page gives no level; a heading of the page is quoted as it
+  stands there; one row says what the page reports, without figures, on completed
+  tasks and on quality.
+- **Not changed.** Both estimates, all four bounds, every other finding and every
+  mark of the strength checklist.
+- **Uses.** Comparison *C5* of the register repeated the level and is corrected with
+  this brief. The other uses give the estimates without a level, or no estimate.
+- **States.** Evidence review stays **Reviewed brief**. Integration audit is
+  proposed as **Verified** with `Last verified` 2026-12-31, in the same pull
+  request as the change
+  ([same-PR final verification](../../governance/status-model.md#same-pr-final-verification);
+  [implementation record](../../governance/reviews/issue-236-2026-12-31-brief-corrections-implementation.md), which has the claim-to-source
+  trace and the protocol outcome, **No protocol change**). It stands only if an
+  independent review confirms the head that carries it.
 
 ## Cluster-end Flow D proposal — 2026-11-29, #146 (C1)
 
@@ -132,9 +159,10 @@ Joel Becker, Nate Rush, Tom Cunningham, David Rein and Khalid Mahamud. [*We are 
 | --- | --- | --- |
 | Follow-up | Started August 2025; 57 developers: 10 returning and 47 new; 143 repositories, 800+ tasks | “Details of the productivity study” |
 | Comparator and tools | Randomized AI-allowed/disallowed work; later agentic workflows, with Claude Code and Codex named as adoption examples; exact model/build versions not supplied | Study details; “Wider adoption of AI has made it more difficult to measure task-level productivity” |
-| Raw time estimates | Returning: −18%, 95% CI −38 to +9%; new: −4%, CI −15 to +9% | Opening results paragraphs |
-| Selection | Reluctance to work without AI, task withholding and differential participation; lower pay than earlier trial | “Wider adoption of AI tools…”; study details |
+| Raw time estimates | Returning: −18%, CI −38 to +9% (level not stated on the page); new: −4%, CI −15 to +9% | Opening results paragraphs |
+| Selection | Reluctance to work without AI, task withholding and differential participation; lower pay than earlier trial | “Wider adoption of AI has made it more difficult to measure task-level productivity”; study details |
 | Measurement | Concurrent agents complicate time attribution | Opening summary; “Wider adoption of AI has made it more difficult to measure task-level productivity”, numbered problem 6 |
+| Completion and quality (added 2026-12-31) | Some developers were less likely to complete tasks that they had submitted when these were assigned to the AI-disallowed condition; one completed none of them. Some said that the quality of the final work differed between the conditions. No figure for either and no direction for quality | “Wider adoption of AI has made it more difficult to measure task-level productivity” |
 
 Both intervals cross zero. Negative signed time changes mean less estimated task time; the article's “speedup” terminology must not be converted into an equally sized throughput gain.
 
@@ -155,7 +183,8 @@ Both intervals cross zero. Negative signed time changes mean less estimated task
   ("Details of the productivity study").
 - Selection: Major concern. Reluctance to work without AI, task withholding
   and differential participation, with lower pay than the earlier trial
-  ($50/hour versus $150) ("Wider adoption of AI tools…"; study details).
+  ($50/hour versus $150) ("Wider adoption of AI has made it more difficult to
+  measure task-level productivity"; study details).
 - Confounding: Minor concern. Work is randomized; task mix and concurrent work
   limit interpretation (study details); departures from the randomized set
   through task withholding are marked under selection.
@@ -164,7 +193,7 @@ Both intervals cross zero. Negative signed time changes mean less estimated task
   difficult to measure task-level productivity", numbered problem 6), and the
   authors call the experiment an unreliable measure of the present magnitude.
 - Precision and reported uncertainty: Minor concern. Returning developers −18%
-  (95% CI −38 to +9%) and new developers −4% (CI −15 to +9%) (opening results
+  (CI −38 to +9%, level not stated on the page) and new developers −4% (CI −15 to +9%) (opening results
   paragraphs): intervals reported, wide, and both cross zero.
 - Conflict of interest: Minor concern. Funding and conflicts of interest are
   not stated: the article does not supply a separate funding declaration, as

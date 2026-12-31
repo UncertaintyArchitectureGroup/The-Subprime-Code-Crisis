@@ -2,12 +2,40 @@
 source_ids = ["P-2026-14"]
 evidence_review = "Reviewed brief"
 integration_audit = "Verified"
-last_verified = "2026-11-30"
+last_verified = "2026-12-31"
+verification_id = "issue-236-2026-12-31-brief-corrections-review"
 independent_review = "Confirmed"
 current_use = ["REFERENCES.md", "report/appendices/mechanism-hypotheses.md"]
 +++
 
 # Balepur et al.: a code-editing agent versus a restricted chatbot, and code comprehension
+
+## Final verification proposal — 2026-12-31, #236 (step 6): the group means of Figure 4
+
+This section supersedes the state sentences of the dated sections below.
+
+- **Trigger.** The source is unchanged (arXiv v1, read again on 2026-12-31). What
+  changed is this brief. It marked the group means of Figure 4 as not read, among them
+  the accuracy and the time of the initial task. A labeller of COD-1 asked for them
+  ([labelling record](../../governance/reviews/issue-236-2026-12-31-cod1-labelling.md)),
+  and independent review 1 of that labelling read two of them from the plot. A change
+  to a brief that repository text relies on, with the source unchanged, is Flow D.
+- **Added.** The seven pairs of means with the printed p and d; what task accuracy
+  is; the ratios that follow; a precision mark for the initial-task results.
+- **Not changed.** Every number, quotation and locator recorded before, and every other
+  mark of the strength checklist.
+- **Uses.** The rows of this source in COD-1 and in the HUM-3 mechanism were labelled
+  again by two models from this brief as it stood before independent review 1. The Code
+  card now names the result. The entry in `REFERENCES.md` no longer says that the means
+  are not read, and the registry row says that they were read. The other uses give
+  comprehension, lines and the extension result, and nothing in them changes.
+- **States.** Evidence review stays **Reviewed brief**. Integration audit is
+  proposed as **Verified** with `Last verified` 2026-12-31, in the same pull
+  request as the change
+  ([same-PR final verification](../../governance/status-model.md#same-pr-final-verification);
+  [implementation record](../../governance/reviews/issue-236-2026-12-31-brief-corrections-implementation.md), which has the claim-to-source
+  trace and the protocol outcome, **No protocol change**). It stands only if an
+  independent review confirms the head that carries it.
 
 ## Final verification proposal — 2026-11-30, #146 (C1)
 
@@ -82,13 +110,11 @@ ends in the reference list; in correction round 1, the v1 PDF at
 `arxiv.org/pdf/2607.26375v1`, characters 0–100,000 and the tail of 111,188, which
 carries Appendix A; quotes confirmed by exact-string prompts). Recorded here: the
 values printed in text, captions and tables, including the appendix Tables 5–8
-and the Figure 9 path-model values. **Not read:** the Figure 4 group means and
-intervals for background ability, initial accuracy, time and extension accuracy
-(figure-only; no image was seen); the Figure 9 panel (a) standardized coefficients
+and the Figure 9 path-model values; since 2026-12-31 also the group means of Figure 4,
+read from the vector drawing of page 5 of the v1 PDF. **Not read:** the Figure 9 panel (a) standardized coefficients
 (not legible in the conversion); the number-of-functions column of Tables 5 and 6
 and the entropy row of Table 6 (missing from the conversion). Table 3 is garbled in
-the PDF conversion and was read from the HTML. A magnitude for any Figure 4 outcome
-must not be used in the repository until the figure is read.
+the PDF conversion and was read from the HTML.
 
 ## Research question, design and population
 
@@ -111,11 +137,37 @@ comparison.
 
 ## Directly observed findings
 
+**Group means of Figure 4 (added 2026-12-31).** The figure is a box plot of the 27
+chatbot and 27 agent users with a circle for each mean. The means are printed nowhere
+as numbers; those below are read from the coordinates of the drawing. The p and d are
+printed under each panel, as "p=0.00" where they are smallest. Figure 4 gives no
+interval and no standard error for any of these results; for the group difference in
+extension accuracy the path model of Figure 9 gives a standard error (total effect
+0.038, SE 0.103).
+
+| Panel | Chatbot | Agent | Printed |
+| --- | --- | --- | --- |
+| (a) Background ability | 0.60 | 0.68 | p=0.12, d=0.4 |
+| (b) Task accuracy, initial task | 0.55 | 0.95 | p=0.00, d=1.4 |
+| (b) Task accuracy, extension task (both groups with the chatbot) | 0.45 | 0.53 | p=0.45, d=0.2 |
+| (c) Minutes until submission, initial task | 30.2 | 13.0 | p=0.00, d=1.2 |
+| (c) Minutes until submission, extension task | 14.0 | 14.7 | p=0.69, d=0.1 |
+| (d) Comprehension accuracy, code recall | 0.85 | 0.65 | p=0.00, d=1.3 |
+| (d) Comprehension accuracy, code reasoning | 0.81 | 0.69 | p=0.08, d=0.5 |
+
+Task accuracy is "the proportion of met rubric rules" (§3.2), judged by a language
+model: 15 rules in the initial task, 12 in the extension task. No reviewer or
+recipient decides whether to accept the submitted work. Users of the agent accept or
+reject its edits to their own code (§3.2, Figure 3). Two authors scored the code of ten
+agent and ten chatbot users by the same rubric and agreed on 98% of rules; the model's
+agreement with one of them was κ = 0.96 (§3.2). The median accuracy in the initial task
+is 0.40 with the chatbot and 1.00 with the agent.
+
 Every summary result available in text, captions and tables:
 
 - **Initial task (favourable to the agent).** §4.1 (verbatim): "Agents users finish
   the initial task more accurately/quickly than chatbot users" (no statistics in
-  the text; group means in Figure 4 only, not read). Figure 5 caption (verbatim, in
+  the text; group means in Figure 4, above). Figure 5 caption (verbatim, in
   parts): "BG ability only predicts initial task accuracy in chatbot users," "with
   agents equalizing users regardless of BG" (favourable to the agent); the same
   caption: "BG strongly predicts comprehension across groups" and "BG weakly
@@ -155,8 +207,7 @@ Every summary result available in text, captions and tables:
   better extend", the Figure 4 caption says agent users are more accurate in the
   initial task "but not when extending code without agents", and §4.3 speaks of
   "similar extension accuracy over ai groups" (partial quote). The printed total
-  effect is small and not significant; the group means are in Figure 4 only, not
-  read.
+  effect is small and not significant; the group means are in Figure 4, above.
 - **Code produced (Appendix A, Tables 5–6, JavaScript file, as extracted).** Initial
   task: lines 124.89 ± 3.61 (agent) versus 83.08 ± 5.27 (chatbot); volume 3929.71
   versus 2786.78; entropy 5.40 versus 5.21; comment-line proportion 0.13 versus
@@ -184,14 +235,18 @@ Every summary result available in text, captions and tables:
 
 ## Derived calculations
 
-59 − 5 = 54. The Figure 4 main-outcome means are figure-only and not read, so no
-main-outcome effect size can be recomputed; the Figure 1 caption's "d > 0.80" is a
-bound, not a value. From Appendix A: the Table 7 Δ values equal agent minus chatbot
+59 − 5 = 54. Figure 4 gives no standard deviation, so no main-outcome effect size can
+be recomputed; the Figure 1 caption's "d > 0.80" is a bound, not a value. From the
+means read from Figure 4 (0.548 and 0.951; 0.454 and 0.534): accuracy agent over
+chatbot is 1.74 in the initial task and 1.18 in the extension task, where no
+difference is detected. From Appendix A: the Table 7 Δ values equal agent minus chatbot
 means within rounding (0.701 − 0.793 = −0.092, printed −0.093; −0.367; −0.230;
 −0.009; 0.691 − 0.895 = −0.204, printed −0.203; −0.128, printed −0.127; −0.309);
 Figure 9: 0.065 + 0.177 − 0.204 = **0.038**, the printed total effect, and
 0.177 − 0.204 = −0.027, the printed total indirect effect; Table 5 lines
-124.89 / 83.08 = 1.50. The regression R²
+124.89 / 83.08 = 1.50 for the whole file, the starter code included; Table 6 lines
+144.79 / 103.56 = 1.40 for the whole file, the code of the initial task included. The
+regression R²
 values for the extension model differ between §4.3 and the Figure 7 caption (as
 extracted; not re-checked verbatim) and are not adopted.
 
@@ -204,7 +259,8 @@ prompting, encourage active review of edits and produce readable code.
 
 A randomized, short, single-task study with CS students: the editing agent raised
 initial task success and lowered comprehension of the resulting code by a large
-margin on three of four question types (change questions: Δ −0.009, p = 0.916). On
+margin on three of four question types (change questions: Δ −0.009, p = 0.916); over
+the two reasoning types together no difference is detected at .05 (Figure 4, p = 0.08). On
 the extension task the total group effect is 0.038 (p = .712): a positive path
 through initial accuracy (+0.177) and a negative path through comprehension
 (−0.204) offset each other. Agent users also rated the code less their own (2.5
@@ -218,7 +274,7 @@ that suggests, but does not test, a review-based remedy.
 | Card | Direction | Why |
 | --- | --- | --- |
 | HUM-1 | Supports (immediate individual component, bounded) | Randomized agent use lowered comprehension of one's own code (caption: p < 0.002, d > 0.80) while raising initial completion; self-rated ownership was also lower ("feels like my own" 2.5 versus 3.7, Table 3, no test reported); no delayed, unaided or team measure. |
-| COD-1 | Context | The initial gain is in rubric-scored correct completion, not in coding activity, and the extension comparison is a different task done with a different tool (the restricted chatbot for both groups), where accuracy was similar (total effect 0.038, p = .712). That is not a comparison of candidate activity with correct, accepted change. |
+| COD-1 | Context | In the initial task rubric-scored accuracy is higher with the agent (0.95 against 0.55), and the whole JavaScript file, starter code included (§3.2; its length is not given), has 1.50 times as many lines; no reviewer or recipient decides whether to accept the submitted work, and both groups used AI. The extension comparison is a different task done with a different tool (the restricted chatbot for both groups), where accuracy was similar (total effect 0.038, p = .712). That is not a comparison of candidate activity with correct, accepted change. |
 | ALT-1 | Weakens (within scope) | The agent supplied task completion but not the understanding needed to explain and extend the code. |
 | REV-2 | Context | File-by-file acceptance of agent edits is associated with higher comprehension (n = 7 versus 6), exploratory and not randomized. |
 | ALT-5 | Context | CS students at two US colleges, LLM-scored rubrics and LLM-generated questions (checked by the authors, as extracted), one agent setup. |
@@ -259,8 +315,9 @@ concern different outcomes (task correctness versus comprehension).
   extracted) (§3; Figure 1 caption).
 - Precision and reported uncertainty: Minor concern for the comprehension
   result, which is reported as "(Cohen, 2013, p<0.002, Cohen's d>0.80)" (Figure
-  1 caption), a bound, with per-type p and d in Table 7; the Figure 4 group
-  means and intervals were not read, so their width is not known. Minor concern
+  1 caption), a bound, with per-type p and d in Table 7. Minor concern for the
+  initial-task accuracy and time: Figure 4 prints p and d and no interval or
+  standard error (read on 2026-12-31). Minor concern
   for the extension result: the path model gives a standard error (total effect
   0.038, SE 0.103), wide relative to the estimate.
 - Conflict of interest: No concern. Public funding: "This material is based

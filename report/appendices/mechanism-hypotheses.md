@@ -986,7 +986,7 @@ The May PDF supplied with the task is the 97-page May edition, not the accepted 
 
 [Accepted-version source card](../../evidence/primary/2026-metr-productivity-design-update.md) · [Existing coverage](#e-metr-update)
 
-**Source observation and scope.** The dated research update describes 57 developers, including 10 returning participants. Later raw task-time estimates are −18% (95% CI −38% to +9%) for returning developers and −4% (−15% to +9%) for new developers. The authors identify participation/task withholding and concurrent-agent time attribution as reasons not to trust these as current general effect sizes. [Original, opening results and study/design discussion](https://metr.org/blog/2026-02-24-uplift-update/).
+**Source observation and scope.** The dated research update describes 57 developers, including 10 returning participants. Later raw task-time estimates are −18% (CI −38% to +9%) for returning developers and −4% (−15% to +9%) for new developers. The authors identify participation/task withholding and concurrent-agent time attribution as reasons not to trust these as current general effect sizes. [Original, opening results and study/design discussion](https://metr.org/blog/2026-02-24-uplift-update/).
 
 | Explanation and prediction | Comparison with the finding | What would separate the accounts |
 |---|---|---|
@@ -2128,10 +2128,16 @@ coding activity together with releases or resolved issues, P-2026-01 and P-2026-
 activity grew more, for each kind of tool that they report both for. That gap no
 longer counts as support for COD-1, because two other explanations predict it too,
 and neither source removes them: changed scope, experimentation or counting (ALT-3),
-and who adopts and when (ALT-5). The present rules count such a result for nothing;
-under the earlier rules it could stand as support. No registered source measures
-correct, accepted useful change. `Open` does not say that the gap is absent or
-harmless.
+and who adopts and when (ALT-5). P-2026-01 itself reports such a gap for Docker, one
+of its two placebo tools, which is not an AI tool: pull requests +13.6% (SE 1.2),
+releases −5.3% (SE 2.6), while commits rose by 6.6% (SE 1.4) and the lines changed
+fell. For the other, GitHub Pro, pull requests are +23.4% (SE 7.9) and releases +12.1%
+(SE 22.1) (Table OA-10). The authors find no attenuation in the two placebos. They also
+say that Docker itself likely has a positive productivity effect (Appendix E.3). It is
+still not an AI tool, so such a gap can appear without AI. The present rules count a gap that a rival also
+predicts for nothing; under the earlier rules it could stand as support. No registered
+source measures correct, accepted useful change. `Open` does not say that the gap is
+absent or harmless.
 
 *Correct accepted useful change.* The part is `Open`. Of its 19 sources one,
 P-2026-01, reports results consistent with it, on a neighbouring measure and also
@@ -2176,12 +2182,38 @@ informative.
 - The other 15 rows have no growth on one of the two sides. P-2025-12, P-2026-02,
   P-2025-03 and P-2025-14 report coding activity only, and P-2025-01 lines of code
   and task time. P-2026-03 reports task time, and P-2025-10 self-reported
-  throughput. P-2023-01, P-2025-13, P-2026-05, P-2026-15, P-2026-10 and P-2023-03
-  report correctness, scores, time or completion of assigned tasks, without lines,
-  commits or pull requests. P-2026-14 reports lines and accuracy, and its brief
-  gives no level of accuracy from which a growth could be taken; both of its groups
-  used AI. P-2024-07 reports shares of a developer's public events. It is a new row:
-  its brief has had a judgment for COD-1 and the matrix had no row for it.
+  throughput, which is higher with adoption in the text of the report, while the 89%
+  credible interval in its Figure 28 includes zero (about −0.001 to 0.059, in
+  standardized units). P-2023-01, P-2025-13, P-2026-05, P-2026-15, P-2026-10 and
+  P-2023-03 report correctness, scores, time or completion of assigned tasks, without
+  lines, commits or pull requests. P-2026-14 reports lines and the accuracy of an
+  assigned task; the paragraph after this list says why that is not counted. P-2024-07
+  reports shares of a developer's public events. It is a new row: its brief has had a
+  judgment for COD-1 and the matrix had no row for it.
+
+*A result that points against this part and is not counted.* In the experiment of
+P-2026-14 students built a website with an editing agent or with a chatbot that gives
+short snippets. With the agent the share of the task's requirements that the code met
+was about 1.7 times as high (0.95 against 0.55), and the whole JavaScript file, starter
+code included, had about 1.5 times as many lines, so accuracy grew more than the lines
+of the file. In the next task, in which both groups used the chatbot, the accuracy is
+0.53 against 0.45, with no difference detected (p = 0.45), and the file has about 1.4
+times as many lines, those of the first task included. The source does not test how the
+two growths differ. The row stays `Not informative` (`no-measure`): a language model
+scored the code against a list of requirements (close to one author's scoring on twenty
+submissions, κ = 0.96), and no reviewer or recipient decided whether to accept the
+finished work (users of the agent accepted or rejected its edits to their own code),
+while the record asks for correct and accepted change. The first result would count
+against COD-1 on three other readings together: that such a score measures correct,
+accepted change, that an editing agent is more use of AI than a chatbot, and that the
+lines of a whole file, starter code included, measure the coding activity. Users
+started from starter files (§3.2) whose length the source does not give; with more than
+about 32 starter lines in the JavaScript file, the accuracy would have grown by less
+than nine tenths of the growth in added lines, and the comparison would point the other
+way. The approved record settles none of the three, and they go to the maintainer with
+the next proposal of rule changes. The group means were read from Figure 4 on
+2026-12-31, and two models then labelled the row again with the same result ([labelling
+record](../../governance/reviews/issue-236-2026-12-31-p-2026-14-labelling.md)).
 
 *What rests on these rows elsewhere.* H0-A and the attenuation premise of H0-B have
 `Provisional support` on P-2026-01, and H0-A on P-2026-04 too. They have no matrix,
@@ -3750,7 +3782,7 @@ lines. `U` means unmeasured in registered sources.
 
 | Handoff (receiver) | Volume measure | Intake measure | Machine checking available | Registered observations | Owner |
 | --- | --- | --- | --- | --- | --- |
-| Self-check of AI-assisted work (author) | Generated content accepted per session | Delayed unassisted explanation or quiz | Varies | P-2026-05: lower immediate unassisted quiz performance with AI assistance than without; P-2026-15: lower cued recall of one's own code with AI assistance than without, immediately and at 48 hours (learning tasks); P-2026-14: lower comprehension of one's own code with an editing agent than with a restricted chatbot, with no detected difference on questions about changing the code; P-2026-38: fewer correct answers about one's own program with AI over all participants, with none detected for professionals and researchers alone; P-2023-03, P-2026-10 and P-2026-11: no clear difference on a later or post-test measure, or an imprecise one. HUM-1 predicts the losses without a volume mechanism, so they cannot separate the two cards | C1 [#146](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/146), HUM-1 |
+| Self-check of AI-assisted work (author) | Generated content accepted per session | Delayed unassisted explanation or quiz | Varies | P-2026-05: lower immediate unassisted quiz performance with AI assistance than without; P-2026-15: lower cued recall about the tasks and one's own solutions with AI assistance than without, immediately and at 48 hours (learning tasks); P-2026-14: lower comprehension of one's own code with an editing agent than with a restricted chatbot, with no detected difference on questions about changing the code; P-2026-38: fewer correct answers about one's own program with AI over all participants, with none detected for professionals and researchers alone; P-2023-03, P-2026-10 and P-2026-11: no clear difference on a later or post-test measure, or an imprecise one. HUM-1 predicts the losses without a volume mechanism, so they cannot separate the two cards | C1 [#146](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/146), HUM-1 |
 | Intent and requirements (product owner, analyst) | Requirement items or pages per reviewer | Self-recorded inspection time for a fixed document (P-2026-17, students); not measured against volume per receiver | Little | For volume per receiver, none identified. One registered experiment tests an AI tool for the receiver at this handoff: P-2026-17 (with ChatGPT, lower detection of seeded requirements smells with overlapping intervals and no credible time difference; the volume was fixed by the task), a `Weakens` row of the remedy part on AI tools (on one labeller's reading on 2026-12-26 and on both labellers' reading since 2026-12-28). The other C2 sources taken in under #147 have not been screened systematically for a measure of volume per receiver; two of them (P-2026-24 and P-2026-25) were considered for the premise on 2026-12-17 and have none | C2 [#147](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/147) |
 | Design (architect, lead) | Design decisions or documents per reviewer | U | Little | None registered | C2 #147 |
 | Code to review (reviewer) | Changed lines and PRs per reviewer | Active review time per line; elapsed time is a proxy only | Compiler, types, tests | P-2026-12: PRs per reviewer about 2× (3.1× PR volume against a 1.5× reviewer pool; a descriptive organisation-level series of total PR volume, not volume attributed to AI, and a count of changes, not content) and median PR size 35 → 61 lines; P-2025-11: average PR size +154% with adoption (vendor telemetry); P-2026-04: longer elapsed merge time relative to not-yet-adopters, with upward pre-adoption drift (waiting, not volume); P-2026-16: self-reported higher contribution volume and longer review time, with solo maintainers reporting reduced review time approaching or exceeding an increase. Other results show no rise in size, on measures that are not content per receiver: P-2026-31, smaller human pull requests (additions −14.1%) after maintainers adopt an AI reviewer, which is not upstream AI use; P-2026-32, no difference detected in the median size of developers' own pull requests within developers after agent adoption (adjusted p 0.805); P-2026-35, a flat monthly median size of agent pull requests (ρ = +0.02), with no comparison | C1 #146 |

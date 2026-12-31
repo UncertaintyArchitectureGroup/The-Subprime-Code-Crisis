@@ -2,12 +2,44 @@
 source_ids = ["P-2025-10"]
 evidence_review = "Reviewed brief"
 integration_audit = "Verified"
-last_verified = "2026-11-30"
+last_verified = "2026-12-31"
+verification_id = "issue-236-2026-12-31-brief-corrections-review"
 independent_review = "Confirmed"
 current_use = ["TERMINOLOGY_AND_ATTRIBUTION.md", "REFERENCES.md", "report/appendices/mechanism-hypotheses.md", "evidence/primary/2024-dora-accelerate-state-of-devops.md"]
 +++
 
 # DORA 2025: AI adoption, throughput, instability and capabilities
+
+## Final verification proposal — 2026-12-31, #236 (step 6): the intervals of Figure 28 and two case quotations
+
+This section supersedes the state sentences of the dated sections below.
+
+- **Trigger.** The source is unchanged (report v. 2025.2; the PDF was opened again on
+  2026-12-31). What changed is this brief: it recorded no interval, and it left out
+  two case quotations of the foreword. Independent review 5 of the COD-1 labelling
+  found both
+  ([record](../../governance/reviews/issue-236-2026-12-31-cod1-labelling-review-5.md),
+  N4 and N5). A change to a brief that repository text relies on, with the source
+  unchanged, is Flow D.
+- **Added.** The 89% credible intervals of Figure 28, among them that of delivery
+  throughput, which includes zero, also where this brief itself uses higher throughput;
+  two second-hand quotations from p. 10.
+- **Not changed.** Every association as the report's text states it, the direction of
+  every card row, every other finding and locator, and every mark of the strength
+  checklist. Pages 52 to 142
+  stay unread for this brief; the reviewer searched them as text.
+- **Uses.** The Code card, this brief's repository interpretation, its H0-A, H0-B
+  and ALT-2 rows and its source hypothesis comparison, the registry row and the ALT-2 row of the 2024 DORA brief name higher
+  throughput as the report's text gives it. The Code card, this brief and the registry
+  row now add what Figure 28 shows; the 2024 row only says what the 2025 report states.
+  No report, README or protocol text uses an estimate.
+- **States.** Evidence review stays **Reviewed brief**. Integration audit is
+  proposed as **Verified** with `Last verified` 2026-12-31, in the same pull
+  request as the change
+  ([same-PR final verification](../../governance/status-model.md#same-pr-final-verification);
+  [implementation record](../../governance/reviews/issue-236-2026-12-31-brief-corrections-implementation.md), which has the claim-to-source
+  trace and the protocol outcome, **No protocol change**). It stands only if an
+  independent review confirms the head that carries it.
 
 ## Final verification proposal — 2026-11-30, #146 (C1)
 
@@ -93,7 +125,7 @@ links was not read and is not part of this registration.
 
 **Access boundary.** Both blog posts were retrieved as raw HTML through the proxy
 and parsed by script; quotes from them are byte-checked. The report PDF could not
-be downloaded (egress proxy refused the host). Through WebFetch its text
+be downloaded on 2026-11-29 (egress proxy refused the host). Through WebFetch its text
 conversion is 117,615 characters and ends inside **p. 51** (first capability of
 the capabilities-model chapter); quotes from it were confirmed by exact-string
 prompts against that conversion (helper model; no byte-level copy). **Unread:**
@@ -125,7 +157,21 @@ are in the unread methodology chapter.
   relationship with friction or burnout. Throughput's relationship "has turned
   from negative to positive" relative to 2024 (p. 42).
 - p. 45: no detected impact of AI on developers' sense of meaningful work.
-- Effect sizes and intervals are in figures not inspected here; none is adopted.
+- Effect sizes and intervals are in figures; none is adopted. Figure 28 (p. 38) was
+  read on 2026-12-31 from the vector drawing of the page. The 89% credible interval
+  for delivery throughput runs from about −0.001 to 0.059 in standardized units, so
+  it includes zero although the text says that throughput is higher. The others, in
+  the same units: individual effectiveness 0.146 to 0.198, instability 0.067 to
+  0.129, organizational performance 0.066 to 0.123, valuable work 0.059 to 0.113,
+  code quality 0.039 to 0.102, product performance 0.028 to 0.083, team performance
+  0.002 to 0.055, burnout −0.017 to 0.036, friction −0.046 to 0.011.
+- p. 10 (foreword), second-hand case quotations, not DORA measurements (added
+  2026-12-31): Adidas, "productivity gains of 20% to 30%, as measured by increases in
+  commits, pull requests, and overall feature-delivery velocity", for teams with
+  loosely coupled architectures and fast feedback loops, and "little or no AI
+  benefits at all" for teams with slower feedback loops; Booking.com, "up to 30%
+  increases in merge requests". Neither compares a growth in activity with a growth
+  in delivery; none is adopted.
 
 ## Source-author interpretation (verbatim checks)
 
@@ -165,38 +211,42 @@ supports; this brief records it as source-author interpretation.
 
 ## Derived findings
 
-None. No numbers behind the figures were read, so nothing was recomputed.
+None. The interval ends of Figure 28 were read from the drawing on 2026-12-31 (top
+section); nothing was recomputed from data.
 
 ## Repository interpretation
 
 Large-sample cross-sectional survey associations: in 2025, higher AI adoption
-goes with higher self-reported throughput and product performance but also higher
-delivery instability. DORA's own interpretation is the whole-system argument
+goes with higher self-reported product performance and higher delivery instability;
+the report's text also gives higher throughput, whose 89% interval in Figure 28
+includes zero. DORA's own interpretation is the whole-system argument
 (amplifier, downstream loss) and a set of capabilities said to moderate AI's
 association (small batches, platforms, VSM); within the pages read only the
 AI-stance capability has a moderation result (p. 51), and the change-volume
 account of instability is stated in the announcement post, not in the report
-pages read. The positive throughput association weakens a strong claim that
-AI gains do not reach delivery; the instability association fits a downstream-cost
-claim. Neither is causal, and the moderation results are not intervention tests.
+pages read. The throughput estimate is positive but its interval includes zero, so
+it weakens a strong claim that AI gains do not reach delivery only slightly; the
+instability association fits a downstream-cost claim. Neither is causal, and the moderation results are not intervention tests.
 
 ## Hypothesis cards this source bears on (AC-2)
 
 | Card | Direction | Why |
 | --- | --- | --- |
-| H0-A | Mixed | Positive associations with throughput and product performance alongside higher instability; whole-system capacity ratio not measured. |
-| H0-B | Mixed | Throughput now positive weakens strong attenuation; the instability association (pp. 38–42) and the authors' "downstream chaos" reading (p. 3) support a partial loss. Associations only. |
+| H0-A | Mixed | Positive associations with throughput (89% interval includes zero) and product performance alongside higher instability; whole-system capacity ratio not measured. |
+| H0-B | Mixed | Throughput, positive in the report's text with an 89% interval that includes zero (Figure 28), weakens strong attenuation only slightly; the instability association (pp. 38–42) and the authors' "downstream chaos" reading (p. 3) support a partial loss. Associations only. |
 | DEP-1 / OPS-1 | Supports (weak) | Instability (change fail and rework rates) rises with adoption (pp. 38–42); self-reported, cross-sectional. The change-volume explanation is the announcement post's, not a report finding. |
-| ALT-2 | Supports (weak) | The authors read the 2024→2025 throughput reversal as adaptation; separate annual samples cannot show within-team adaptation. |
+| ALT-2 | Supports (weak) | The authors read the 2024→2025 throughput reversal (the 2025 interval includes zero) as adaptation; separate annual samples cannot show within-team adaptation. |
 | ALT-1 | Context | Within pp. 1–51 only the AI-stance capability has a moderation result (p. 51). Platforms, small batches and version control as moderators rest on the two posts and the p. 50 summary sentence ("shown to amplify the benefits of AI adoption"), with the capabilities chapter unread; no direction is assigned until that chapter is read. |
 | REV-2 / INTG-2 / DEP-2 / BAL-1 | Context | Small batches, platforms and VSM are proposed remedies, as moderators asserted in the posts and the p. 50 summary (chapter unread); any moderation estimates would not be tests of a specified intervention against a comparator. |
 | VAL-1 | Context | User-centric focus is said to amplify AI's benefit to team performance; user-task outcomes not measured. |
 | HUM-2 | Weakens (weak) | No relationship with burnout in this survey; one cross-sectional self-report measure. |
 | ALT-5 | Cannot distinguish | Self-selected respondents and adoption; no assignment. |
 
-**Source hypothesis comparison.** The same pattern (activity up, instability up)
-is predicted by H0-B and by ALT-2 (early instability while teams adapt); a
-cross-sectional survey cannot tell them apart. Same entity as P-2024-02: the two
+**Source hypothesis comparison.** The same pattern (higher instability beside a
+throughput that the report's text gives as higher, with an 89% interval in Figure 28
+that includes zero; no measure of coding activity) is predicted by H0-B and by
+ALT-2 (early instability while teams adapt); a cross-sectional survey cannot tell
+them apart. Same entity as P-2024-02: the two
 DORA reports share a programme and method and form **one independence family**.
 
 ## Source strength
@@ -225,10 +275,10 @@ DORA reports share a programme and method and form **one independence family**.
   survey items, not by delivery records; the extracted layout of the third
   factors is unclear (p. 13).
 - Precision and reported uncertainty: Minor concern. Estimates are reported
-  with 89% credible intervals (Research question, design and population), but
-  the effect sizes and intervals are in figures not inspected (Directly
-  observed findings), so their width is not recorded; original not opened on
-  2026-12-17.
+  with 89% credible intervals (Research question, design and population), and
+  Figure 28 (p. 38) draws them; read on 2026-12-31 (Directly observed
+  findings). They are about 0.05 to 0.06 wide in standardized units, and that of
+  delivery throughput includes zero.
 - Conflict of interest: Major concern. DORA is a Google Cloud research
   programme and the report lists platinum and gold sponsors, names not in the
   extract; no funding statement was found in the pages read, and a

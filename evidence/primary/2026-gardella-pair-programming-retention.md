@@ -2,12 +2,37 @@
 source_ids = ["P-2026-10"]
 evidence_review = "Reviewed brief"
 integration_audit = "Verified"
-last_verified = "2026-11-30"
+last_verified = "2026-12-31"
+verification_id = "issue-236-2026-12-31-brief-corrections-review"
 independent_review = "Confirmed"
 current_use = ["REFERENCES.md", "report/appendices/mechanism-hypotheses.md"]
 +++
 
 # Gardella et al.: Copilot versus a human pair partner, and a one-week retest
+
+## Final verification proposal — 2026-12-31, #236 (step 6): what the performance score is
+
+This section supersedes the state sentences of the dated sections below.
+
+- **Trigger.** The source is unchanged (arXiv v1, read again on 2026-12-31). What
+  changed is this brief: it did not say what "team performance" is. Independent review
+  4 of the COD-1 labelling found it
+  ([record](../../governance/reviews/issue-236-2026-12-31-cod1-labelling-review-4.md),
+  N1). A change to a brief that repository text relies on, with the source unchanged,
+  is Flow D.
+- **Added.** The score combines tasks completed with time left, and most teams
+  completed all tasks in both conditions, so the gain is largely one of speed.
+- **Not changed.** Every number, quotation and locator, and every mark of the strength
+  checklist.
+- **Uses.** The register's cards use the retest results and call the first-session
+  score a score or a performance; nothing in them changes.
+- **States.** Evidence review stays **Reviewed brief**. Integration audit is
+  proposed as **Verified** with `Last verified` 2026-12-31, in the same pull
+  request as the change
+  ([same-PR final verification](../../governance/status-model.md#same-pr-final-verification);
+  [implementation record](../../governance/reviews/issue-236-2026-12-31-brief-corrections-implementation.md), which has the claim-to-source
+  trace and the protocol outcome, **No protocol change**). It stands only if an
+  independent review confirms the head that carries it.
 
 ## Final verification proposal — 2026-11-30, #146 (C1)
 
@@ -106,9 +131,12 @@ cluster bootstrap, Benjamini–Hochberg adjustment within each RQ.
 
 Every summary result of §4 (B = AI-condition coefficient):
 
-- **Performance (favourable to AI, Table 1).** Team performance B = 14.09, 95% CI
+- **Performance (favourable to AI, Table 1).** Team performance (a
+  100-point score from the number of the four tasks completed and the time left,
+  §3.6.3, Eq. 2) B = 14.09, 95% CI
   [6.46, 22.89], p < .001, p_adj < .001, g = 0.99 (human-condition constant
-  74.30). Self-graded performance B = −0.23, p = .435, **not significant**.
+  74.30). §4.1: most teams completed all tasks in both conditions, faster with AI.
+  Self-graded performance B = −0.23, p = .435, **not significant**.
 - **Retention (Table 2).** Retest change (Session 2 minus Session 1) B = −18.88,
   CI [−32.87, −5.01], p = .015, **p_adj = .054**, g = −1.13; §4.2 (verbatim):
   "Relative retest performance was worse for the AI condition, a marginally

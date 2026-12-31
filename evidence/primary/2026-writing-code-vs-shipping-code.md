@@ -2,12 +2,41 @@
 source_ids = ["P-2026-01"]
 evidence_review = "Reviewed brief"
 integration_audit = "Verified"
-last_verified = "2026-11-29"
+last_verified = "2026-12-31"
+verification_id = "issue-236-2026-12-31-brief-corrections-review"
 independent_review = "Confirmed"
 current_use = ["README.md", "report/01_the_illusion.md", "report/02_broken_mechanics.md", "REFERENCES.md", "report/appendices/mechanism-hypotheses.md", "evidence/primary/2026-chen-stratton-firm-production.md"]
 +++
 
 # Writing Code vs. Shipping Code — September 2026 revision
+
+## Final verification proposal — 2026-12-31, #236 (step 6): per-product and placebo rows
+
+This section supersedes the state sentences of the dated sections below.
+
+- **Trigger.** The source is unchanged (September 2026 revision, 134 pages, the pinned
+  SHA256; the maintainer supplied the PDF and it was read again on 2026-12-31). What
+  changed is this brief: independent review 6 of the COD-1 labelling found results in
+  the original that bear on the comparison of activity with releases and that the
+  brief did not record
+  ([record](../../governance/reviews/issue-236-2026-12-31-cod1-labelling-review-6.md),
+  N1 and two matters for the maintainer). A change to a brief that repository text
+  relies on, with the source unchanged, is Flow D.
+- **Added.** The three product rows of the synchronous agents and the two placebo rows,
+  for pull requests against releases; where the paper says how the asynchronous
+  estimate is made.
+- **Not changed.** Every other finding, number and locator, and every mark of the
+  strength checklist.
+- **Uses.** `README.md`, Chapters 1 and 2, `REFERENCES.md`, the brief of P-2026-04 and
+  the register use the pooled estimates; none cites the placebos. The Code card now
+  names the placebo row beside ALT-5.
+- **States.** Evidence review stays **Reviewed brief**. Integration audit is
+  proposed as **Verified** with `Last verified` 2026-12-31, in the same pull
+  request as the change
+  ([same-PR final verification](../../governance/status-model.md#same-pr-final-verification);
+  [implementation record](../../governance/reviews/issue-236-2026-12-31-brief-corrections-implementation.md), which has the claim-to-source
+  trace and the protocol outcome, **No protocol change**). It stands only if an
+  independent review confirms the head that carries it.
 
 ## Cluster-end Flow D proposal — 2026-11-29, #146 (C1)
 
@@ -235,6 +264,8 @@ Table6 (PDF35, printed p33) gives incremental weeks21–30 estimates; parenthese
 
 Transcription checks: commits `30.2+153.2+60.7=244.1%`; repos `11.9+47.3+19.2=78.4%`; reported releases `9.0+19.8=28.8%`. These sums follow the authors' cumulative presentation; they are not compounded effects on one jointly observed adoption stack. There is **no marginal async release estimate** because releases cannot be separated into agent and human authorship; missing is not zero. Async PR growth exceeds commit growth, so attenuation is not strict monotonicity in every row.
 
+**Per-product and placebo rows (added 2026-12-31 from the unchanged original).** Table6 (PDF35), weeks21–30, PRs created against releases, standard errors in parentheses: Claude Code 178.9 (6.6) against 39.4 (6.8); GitHub Sync 65.5 (2.3) against 17.3 (3.8); OpenAI Codex sync 61.2 (3.8) against 5.2 (5.5), the last not distinguishable from zero. Commits for the same three are 295.5 (7.7), 126.3 (3.2) and 118.8 (4.6). Async rows have no release estimate. For the two non-AI placebo tools (Table OA-10, PDF131) the same comparison is: GitHub Pro 23.4 (7.9) against 12.1 (22.1); Docker 13.6 (1.2) against −5.3 (2.6). The other activity rows of Docker point both ways: commits 6.6 (1.4), files touched 8.4 (2.4), repositories touched 3.8 (0.6), lines changed −82.5 (13.0). The authors read the placebos as showing no attenuation; in the Docker row PRs rise and releases do not, without an AI tool, so the placebos do not remove adopter selection as an explanation of such a gap (repository reading). The authors also say that Docker itself likely has a positive productivity effect (Appendix E.3), so its row is not a pure placebo.
+
 The autocomplete release estimate is uncertain: a **derived normal 95% approximation**, `9.0 ± 1.96×5.0`, is **−0.8 to 18.8%**; pooled sync similarly gives **14.1 to 25.5%**. These intervals are calculations, not reported confidence intervals. No cumulative interval is calculated without covariance. The pooled positive release headline must not imply every tool-specific release effect is significant.
 
 Appendix C4 (PDF82–83): lines changed count additions plus deletions; repositories are distinct weekly contributions. A release outcome counts recently contributed-to repositories with at least one GitHub release created that week, using a trailing twelve-week contribution window and counting each repository once per week. The construction uses repository/date, not a verified deployment, individual feature authorship, quality or consumer value.
@@ -312,10 +343,12 @@ Demand, discovery/attention, entry selection, lag and changes in app scope/value
   (5.0), is wide: its derived approximation of −0.8 to 18.8% includes zero, a
   Minor concern for that estimate. (b) Minor concern. Standard errors are
   clustered by developer (Section 5). Table 6 prints standard errors beside
-  the pooled async row, for example commits 60.7 (2.4) (PDF35), but the brief
-  does not say that this row is the agent-authored interrupted-time-series
-  estimate; original not opened on 2026-12-17 (the publisher host was refused
-  by the proxy), so the mark stays at Minor concern. (c) Major concern. An
+  the pooled async row, for example commits 60.7 (2.4) (PDF35), and Section 5.2
+  (PDF27, printed p25) says that the async-agent effect is estimated from
+  agent-authored activity and that for agent-authored commits the specification
+  reduces to an interrupted time series (read on 2026-12-31). The mark stays at
+  Minor concern: no matrix row relies on this result, and it was not rated
+  again. (c) Major concern. An
   interval, standard error or test for the marketplace series is not stated in
   the brief; original not opened on 2026-12-17.
 - Conflict of interest: Major concern. Funding: Mack Institute at Wharton and
