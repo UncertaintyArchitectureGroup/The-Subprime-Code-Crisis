@@ -223,26 +223,24 @@ method, denominators or dates. They are reported here as the firm states them.
   covered, listed as an RQ1 metric in Table 3, is not reported. The split of landed
   diffs between bot diffs, human diffs landed with deferred review and human diffs
   landed with no human review is not reported.
-- **Revert and PI rates of RADAR-reviewed diffs are lower than those of
-  non-RADAR diffs (selected against unselected diffs).** Locator: Table 4
-  (p. 8, rendered at 300 dpi); §4.1 (p. 7); footnote 2 (p. 7). Table 4:
-  "Reverts (out of RADAR reviewed diffs)" one third of "the rate of non-RADAR
-  diffs", with a p-value printed as less than 1e with superscript 16 by
-  Fisher's exact test; PIs one fiftieth of the rate of non-RADAR diffs, with a
-  p-value printed as less than 1e with superscript 6 by Fisher's exact test
-  (read from the rendered table; paraphrase, because the text extraction
-  splits these cells). The exponents are printed as 16 and 6 with no minus
-  sign; reading them as minus 16 and minus 6 is an interpretation. No absolute rates, counts of reverts
-  or PIs, denominators for the non-RADAR group, period or intervals are given.
-  Table 3 defines reverts as a count of landed diffs, while Table 4 states the
-  rate "out of RADAR reviewed diffs", of which 62% were landed (Derived
-  calculations); which denominator the ratio uses is not stated. Footnote 2,
-  attached to the PI row: "All PIs were manually reviewed by domain experts and
-  none were deemed to have been detected by a human reviewer". Which PIs (RADAR,
-  non-RADAR or both) and what "detected" means are not stated. Eligibility
-  selects diffs by DRS, a model trained to predict PIs, and by author and scope;
-  the comparison is between selected and unselected diffs, not between
-  comparable diffs.
+- **Revert and PI rates of RADAR-reviewed diffs are lower than those of non-RADAR diffs
+  (selected against unselected diffs).** Locator: Table 4 (p. 8, rendered at 300 dpi);
+  §4.1 (p. 7); footnote 2 (p. 7). Table 4: "Reverts (out of RADAR reviewed diffs)" one
+  third of "the rate of non-RADAR diffs", with a p-value printed as less than 1e with
+  superscript 16 by Fisher's exact test; PIs one fiftieth of the rate of non-RADAR
+  diffs, with a p-value printed as less than 1e with superscript 6 by Fisher's exact
+  test (read from the rendered table; paraphrase, because the text extraction splits
+  these cells). The exponents are printed as 16 and 6 with no minus sign; reading them
+  as minus 16 and minus 6 is an interpretation. No absolute rates, counts of reverts or
+  PIs, denominators for the non-RADAR group, period or intervals are given. Table 3
+  defines reverts as a count of landed diffs, while Table 4 states the rate "out of
+  RADAR reviewed diffs", of which 62% were landed (Derived calculations); which
+  denominator the ratio uses is not stated. Footnote 2, attached to the PI row: "All PIs
+  were manually reviewed by domain experts and none were deemed to have been detected by
+  a human reviewer". Which PIs (RADAR, non-RADAR or both) and what "detected" means are
+  not stated. Eligibility selects diffs by DRS, a model trained to predict PIs, and by
+  author and scope, except for the two groups that skip the model (Table 1, §2.7.4); the
+  comparison is between selected and unselected diffs, not between comparable diffs.
 - **Approve and verification pass rates after the threshold change (RQ2).**
   Locator: Table 5 (p. 8); §4.2 (pp. 7 to 8). Table 5: DRS threshold policy
   change "p25 to p50"; "RADAR approve rate (L7, current)" 60.31%; "RADAR
@@ -376,16 +374,20 @@ a receiving-side timeliness measure. The paper gives no count of reviewers and
 no content per reviewer, so the volume each receiver must take in is not
 observed, and the timeliness series is elapsed time, not checking effort.
 
-RADAR hands checking to automation for a selected subset. The subset is chosen
-by a model trained to predict production incidents, by author experience and by
-scope, so lower revert and PI rates among selected diffs are what the selection
-alone predicts, whether or not automated review checks as well as a human
-reviewer would. The paper has no comparison of comparable diffs reviewed by
-RADAR and by people. The elapsed-time results compare RADAR-handled diffs with
-human-reviewed diffs, which differ in risk and kind, and the 330% figure cannot
-be read as printed. The threshold change is reported only with values after
-the change. The claims about safety at scale and knowledge transfer rest on
-undisclosed denominators and on an analysis that is not shown.
+RADAR hands checking to automation for a selected subset. Human diffs, AI codemods and
+RACER runbooks are chosen by a model trained to predict production incidents and by
+scope, human diffs also by author experience. Deterministic codemods with blanket
+approval skip both that model and the automated review of each diff; they are vetted
+once, as a kind of change (§2.7.2, Table 1, Figure 3). One organisation in effect skips
+the model for bot diffs (§2.7.4, although §2.8 gives it thresholds). The paper gives no
+numbers for these two groups. For the diffs that the model selects, lower revert and PI
+rates are what the selection alone predicts, whether or not automated review checks as
+well as a human reviewer would. The paper has no comparison of comparable diffs reviewed
+by RADAR and by people. The elapsed-time results compare RADAR-handled diffs with
+human-reviewed diffs, which differ in risk and kind, and the 330% figure cannot be read
+as printed. The threshold change is reported only with values after the change. The
+claims about safety at scale and knowledge transfer rest on undisclosed denominators and
+on an analysis that is not shown.
 
 The paper is therefore informative about what a firm did when it judged its
 review capacity short, and less informative about whether the substitute
@@ -624,6 +626,12 @@ match the original.
   register is a non-resetting `Current use` path.
 - `REFERENCES.md`: bibliography entry added in #177 intake batch 1 by the
   calling session. No report, README, map, protocol or attribution use.
+
+**TST-2 on 2026-12-31,** after every row of its matrix was labelled again (#236, step 6;
+[labelling record](../../governance/reviews/issue-236-2026-12-31-tst2-labelling.md)):
+`Consistent` (`neighbour, ALT-5`) / `Weak`. The row is new. The matrix holds the current
+label, and what this brief says elsewhere of TST-2 is history. The register is a
+non-resetting `Current use` path.
 
 ## Repository integration audit
 

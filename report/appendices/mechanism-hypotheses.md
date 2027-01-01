@@ -170,7 +170,8 @@ the card is `Open`. On 2026-12-30 four of its five matrices were labelled again 
 two new rules on the exposure (#236): two `Consistent` rows became `Not informative`,
 and no verdict changed. On 2026-12-31 every row of both COD-1 matrices was labelled
 again (#236, step 6). No row is `Supports`, and both parts went from `Provisional
-support` to `Open`.
+support` to `Open`. Later that day TST-2 was labelled again with three new rows
+(#236, step 6). No row is `Supports`, and it went from `Provisional support` to `Open`.
 No full-chain **Plausible — triangulated** verdict
 is assigned. Under the derived verdicts, that verdict needs `Supports` rows of at
 least `Moderate` strength from two independence families with different study
@@ -3013,7 +3014,8 @@ of generated specifications can miss errors, but shared-assumption exposure in
 delivered code was not studied. He et al.'s "quality assurance as a major
 bottleneck" for Cursor adopters is the authors' interpretation; testing was not
 measured. Armesto and Kolb's higher validation-stage issue load in V1
-(tool-centric agent use) and V2 (CLI-orchestrated pipelines) is retrospective and vendor-authored and does not say how
+(tool-centric agent use) and V2 (CLI-orchestrated pipelines; equal to the baseline in
+one of the three programs) is retrospective and vendor-authored and does not say how
 tests were produced. The logical possibility of a shared error still does not
 establish its prevalence or an AI-caused increase.
 
@@ -3032,7 +3034,8 @@ issue load in cumulative, non-ablated platform versions. ALT-1 (automated triage
 supplies part of the alarm-review function) is partly consistent; ALT-6b is
 undecided because the cost of missed true bugs is not valued. (Superseded on
 2026-12-15: the #181 re-derivation assigns `Provisional support` at `Very low`
-certainty; see the matrix below.) Next owner:
+certainty; since 2026-12-31 TST-2 is `Open` again, see the section of that date
+below.) Next owner:
 [#94](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/94)
 under [#146](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/146).
 
@@ -3065,8 +3068,9 @@ They change no verdict and no matrix row.
   effort.
 - Outcome: detection on defined failures, false alarms, escaped severity and
   total checking effort.
-- Test type: straw in the wind. Du et al. support one narrow part, lower false
-  alarm burden, with lost true detections and unmeasured human effort.
+- Test type: straw in the wind. No source measures detection, false alarms and human
+  effort together against actual checking. Until 2026-12-31 this field said that Du et
+  al. (P-2026-07) support one narrow part, lower false-alarm burden.
 - System links: better detection returns failures to Code and Requirements
   earlier; automated triage may move alarm review away from people (ALT-1)
   (inferred).
@@ -3081,17 +3085,22 @@ They change no verdict and no matrix row.
 
 **Assessment —** direction: Open · certainty: Not assessed · derived: yes
 
-**Evidence matrix — TST-2 — verdict: Provisional support**
+**Evidence matrix — TST-2 — verdict: Open**
 
-| Source | Direction | Strength | Independence family |
-| --- | --- | --- | --- |
-| P-2026-07 | Supports | Weak | tencent-alarm-triage |
-| P-2026-13 | Cannot distinguish | Weak | kaufman-assertion-study |
-| P-2026-09 | Cannot distinguish | Weak | armesto-chiron-vendor |
+| Source | Direction | Reason | Strength | Independence family |
+| --- | --- | --- | --- | --- |
+| P-2026-07 | Not informative | mixed-results | Weak | tencent-alarm-triage |
+| P-2026-13 | Not informative | no-exposure | Weak | kaufman-assertion-study |
+| P-2026-09 | Not informative | mixed-results | Weak | armesto-chiron-vendor |
+| P-2026-18 | Not informative | no-exposure | Weak | google-contract-test-generation |
+| P-2026-33 | Consistent | neighbour, ALT-5 | Weak | meta-internal-telemetry |
+| P-2026-12 | Not informative | null-imprecise | Weak | cmu-vasilescu-group |
 
-**Assessment —** direction: Supports · certainty: Very low · start: Very low · downgrades: indirectness, risk of bias · triangulated: no · derived: yes
+**Assessment —** direction: Open · certainty: Not assessed · derived: yes
 
-**Pre-registration —** record: retrospective · date: 2026-12-15 · post hoc: none
+**Pre-registration —** record: retrospective · date: 2026-12-31 · post hoc: the whole record, the neighbouring measures and the reading of the outcome included, was written with the results known; the maintainer approved it on 2026-12-31, before the rows were labelled
+
+**Coherence —** supports: 0/0 · consistent: 1/1 · against: 0/0 · null: 1 · not informative: 4 · blocked by: ALT-5 ×1; neighbour ×1
 
 *Measures TST-1 and TST-2 lack (maintainer decision of 2026-12-12; TST-2
 re-derived 2026-12-15).* No narrower part of TST-1 is supported by registered
@@ -3108,20 +3117,97 @@ needs missed requirement violations for jointly generated code and tests
 against independently grounded checks; its three rows cannot distinguish.
 TST-2 needs relevant detection, false alarms and human effort measured
 together against actual checking; its one `Supports` row (alarm triage at one
-firm) is weak and covers false alarms only.
+firm) is weak and covers false alarms only. (Since 2026-12-31 no row of TST-2 is
+`Supports` and TST-2 is `Open`; see the next section.)
+
+**TST-2 labelled again under the current rules, 2026-12-31 (#236, step 6):** TST-2
+moves from `Provisional support` at `Very low` certainty to **Open**. The maintainer
+approved the
+[pre-registration record](../../governance/reviews/issue-236-2026-12-31-tst2-preregistration.md)
+that day, before any row was labelled under it. Two labellers on two models, neither
+of which wrote the earlier rows, then labelled every row from copies of the briefs
+without the earlier labels, and gave each row the same direction and the same reason
+([labelling record](../../governance/reviews/issue-236-2026-12-31-tst2-labelling.md)).
+Three raters on three models gave `Weak` to each of the four rows that are new or no
+longer read `Supports` ([rating
+record](../../governance/reviews/issue-236-2026-12-31-tst2-strength-rating.md)).
+
+*What this means.* The earlier verdict rested on one source, P-2026-07, and covered
+false alarms only. False alarms are a neighbouring measure, and under the present rules
+a favourable result on a neighbour is not `Supports`, whatever detection it keeps. The
+record also says what detection is held to: where a source states the level that it
+requires, that level decides. The firm in P-2026-07 expects 90% of the real defects to
+be kept, and 26 of the 28 variants that the authors tested keep fewer. No source with a
+row here measures relevant detection, false alarms and human effort together against
+actual checking. `Open` does not say that independent checks or automated triage do not
+help.
+
+TST-2 is `Open`. Of its six sources one, P-2026-33, reports results consistent with it,
+on a neighbouring measure and also predicted by ALT-5. None is against it, one is null
+and four are not informative.
+
+- P-2026-07 (was `Supports`) has results in both directions. The two hybrid techniques,
+  with four models each, removed 84–98% of the false alarms and kept 65–88% of the real
+  defects, below the 90% that the firm expects. Chain-of-thought prompting kept 94% with
+  one of the four models and 90% with another; with these two it removed 25% and 24% of
+  the false alarms. The other 18 variants are below 90% (Tables 2 and 3, §5.1.1). What
+  the source reports in favour of the hybrid techniques: of the alarms that they keep
+  63–93% are real defects, against 24% of all alarms in the dataset (repository
+  calculation, 105 of 433); for the two chain-of-thought variants it is 29% and 28%. So
+  where people examine only the alarms that are kept, each finds more, and some real
+  defects are shown to no one. The record counts fewer false alarms with detection below
+  the required level against TST-2, also where each alarm examined finds more. Human
+  time is an interview estimate, and no result has a test.
+- P-2026-33 (new row) reports results consistent with TST-2, blocked by `neighbour` and
+  ALT-5: changes that a tool reviewed at Meta were reverted at one third and caused
+  incidents at one fiftieth of the rate of the other changes (Table 4). Three of the four
+  kinds of change that the tool takes pass rules and a risk score. Automated code changes
+  that were approved as a class skip the score, and so in effect do changes by bots in
+  one organisation (Table 1, §2.7.4). Selection for low risk alone predicts lower rates.
+  Neither detection nor human effort is measured. Fewer failures found later can also
+  mean a weaker later check.
+- P-2026-12 (new row) is null. While the share of pull requests with automated review
+  rose from about 19% to about 84% at one company, the share of pull requests that are
+  reverts went from about 3.2% on average in January to April 2025 to about 1.7% in April
+  2026 (read off Figure 8). The source gives no test for it, says both that the share
+  declined slightly and that it stayed stable, and warns that "revert shares are diluted
+  as PR volume grows" (p. 9). Its estimate for the months after the mandate is +0.003,
+  printed without a mark of significance (Table I).
+- P-2026-09 has results in both directions. Against 8.03 validation issues per 100 tasks
+  with the traditional process, the platform version that ran validation in a pipeline
+  had 8.17, and the two versions after it 4.19 and 2.09 (Table 3), without a test. In one
+  of the three programs the first of these equals the baseline (8.00). These versions
+  split the work into more tasks (5,850 against 3,200); the number of issues went from
+  257 to 478, 245 and 122 (Tables 6 to 8). The versions differ in more than their checks.
+  Fewer issues found in validation can also mean a weaker validation.
+- P-2026-18 (new row) compares two agents that both write tests. The one that first
+  writes a contract, from the fixed code and the texts around it (requirements,
+  docstrings, comments, tests), detected 63.2% of the bugs against 53.4% at five runs
+  (p = .0352) and used 16.2% more tokens for each detected bug (Tables 2 and 4). At one
+  to three runs no difference was detected. The contract is a further step of the same
+  tool, which the record counts as neither an independent oracle nor another kind of
+  check, and detection is not compared with actual checking.
+- P-2026-13 compares people who judged a generated check with and without a comment that
+  explains it. No difference in accuracy was detected (p > 0.1), and the mean time was
+  longer with every kind of comment (§6.2). A comment is not one of the three elements of
+  the exposure.
+
+*Rows set aside because the exposure does not differ, whose result goes against the
+prediction.* P-2026-13: judging took longer with a comment. P-2026-18, in one of its two
+results: more tokens for each detected bug. They do not count against TST-2, as the
+higher detection in P-2026-18 does not count for it.
 
 **Verdicts by function (Test)**
 
 | Function | Verdict | Matrix label |
 | --- | --- | --- |
 | Establish behavioral evidence and independently challenge assumptions | Open | TST-1 |
-| Discover edge and failure boundaries and assess regression risk | Provisional support at Very low certainty, for lower false-alarm burden only (2026-12-15) | TST-2 |
+| Discover edge and failure boundaries and assess regression risk | Open (since 2026-12-31) | TST-2 |
 | Make expectations reproducible and failures diagnosable | Open | — (no Test hypothesis) |
 | Teach the team intended behavior and feed failures back | Open | — (no Test hypothesis) |
 
-**Detection metrics (Test).** TST-1 is `Open` and TST-2 has only `Provisional
-support` at `Very low` certainty, so these are framed as "measure this to find
-out".
+**Detection metrics (Test).** TST-1 and TST-2 are `Open`, so these are framed as
+"measure this to find out".
 
 | Metric | Exact definition and unit | Data source | Problem signal (direction) | Leading or lagging | Minimum window | Gaming risk |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3135,8 +3221,8 @@ out".
 
 | Intervention | Function supplied | Evidence grade | Target metric and direction | Cost and preconditions | Protocol layer | Experiment (baseline, comparison, duration, stop rule) |
 | --- | --- | --- | --- | --- | --- | --- |
-| Independent oracles for critical behavior (TST-2) | Independent challenge of assumptions | Proposed (TST-2 has Provisional support at Very low certainty, for false-alarm burden only) | Escaped requirement violations down | Domain-owner time to state expected behavior | Protocol 2 | Baseline: escaped violations over two quarters; comparison: modules with independent oracles; two quarters; stop if no fall |
-| Automated triage of static-analysis alarms (TST-2) | Lower alarm-review burden | Proposed (TST-2 has Provisional support at Very low certainty; Du et al. report lost true detections) | False-alarm share down with detection kept above the owner's floor | Tooling; the owner must set a recall floor | Protocol 2 | Baseline: current triage; comparison: triage with the tool on the same alarms; 8 weeks; stop if recall falls below the floor |
+| Independent oracles for critical behavior (TST-2) | Independent challenge of assumptions | Proposed (TST-2 is Open; no source with a row in it has an independent oracle) | Escaped requirement violations down | Domain-owner time to state expected behavior | Protocol 2 | Baseline: escaped violations over two quarters; comparison: modules with independent oracles; two quarters; stop if no fall |
+| Automated triage of static-analysis alarms (TST-2) | Lower alarm-review burden | Proposed (TST-2 is Open; in Du et al. 26 of 28 variants keep fewer real defects than the firm expects) | False-alarm share down with detection kept above the owner's floor | Tooling; the owner must set a recall floor | Protocol 2 | Baseline: current triage; comparison: triage with the tool on the same alarms; 8 weeks; stop if recall falls below the floor |
 | Mutation testing on sampled modules | Discover failure boundaries | Proposed | Seeded-fault detection up | CI time | Protocol 2 | Baseline: one month; comparison: next quarter; stop if detection does not rise |
 
 ### Integration — INTG-1 and INTG-2
@@ -3273,7 +3359,7 @@ flowchart LR
 | Review queue → Review | Waiting changes | With adoption, changes wait longer before and after the first comment (association, not volume-linked); the link to upstream volume is inferred | REV-1 (review-process component), Provisional support (association only); volume link inferred (REV-1 demand/capacity mechanism is Open) |
 | Review → Code | Change requests and rework | With adoption, more comments per PR (association, not volume-linked) | REV-1 (review-process component), Provisional support (comments per PR); the volume link and the rework consequence are inferred |
 | Review → Test | Admitted changes | Not measured | inferred |
-| Test → Code | Failures and corrected assumptions | Not measured | inferred (TST-1 is Open; TST-2 has Provisional support for false-alarm reduction only) |
+| Test → Code | Failures and corrected assumptions | Not measured | inferred (TST-1 and TST-2 are Open) |
 | Test → Integration | Accepted changes | Not measured | inferred |
 | Review → Shared ownership | Human review coverage | Automated review covers more PRs and human review fewer (He et al., descriptive) | inferred (REV-1 demand/capacity mechanism and quality/ownership consequences is Open) |
 
@@ -3318,7 +3404,9 @@ flowchart LR
   `Open` (#236, step 5); (5) the link Code → Review queue, the current constraint
   and how it moves: they rested on COD-1 as a supported hypothesis, and both of
   its parts are `Open` since 2026-12-31 (#236, step 6). Their words were changed
-  to say what is observed and what is inferred; the model was not assessed again.
+  to say what is observed and what is inferred; (6) the link Test → Code named
+  provisional support for TST-2, which is `Open` since 2026-12-31 (#236, step 6). The
+  model was not assessed again.
 
 ### Summary of findings — C1 (Code, Review, Test)
 
@@ -3332,14 +3420,14 @@ flowchart LR
 | REV-2 (specified combination) | Detection and ownership at total review-path cost under the specified combination | Open | Open | Not assessed | — | — | 0 | None available | An evaluation of the specified combination against actual practice |
 | REV-2 (tested AI review aids) | Review detection or judgment accuracy at equal or lower review time, for the tested aids as studied (measured only by neighbours: recommendation overlap, assertion judgment, PR closure time) | Open | Open | Not assessed | — | — | 0 | Straw in the wind | A study in delivery settings where a current AI review aid matches human review on detection at comparable or lower total cost |
 | TST-1 | Missed requirement violations with jointly generated code and tests | Open | Open | Not assessed | — | — | 0 | None available | A comparison of jointly generated tests with independently grounded checks |
-| TST-2 | Relevant detection per total checking effort | Provisional support | Supports | Very low | indirectness, risk of bias | no | 1 | Straw in the wind | A study that measures detection, false alarms and human effort together against actual checking |
+| TST-2 | Relevant detection per total checking effort | Open | Open | Not assessed | — | — | 0 | Straw in the wind | A study that measures detection, false alarms and human effort together against actual checking |
 
 ### Evidence gap map — C1 (Code, Review, Test)
 
 Written for #163 Phase 3 (M8) on 2026-11-30 from the C1 matrices, method
 fields and summary of findings above. It assigns no verdict and changes no
 matrix row. Row counts are per matrix; a source can appear in several matrices.
-The two rows of COD-1 and the text on COD-1 below the table were brought up to
+The rows of COD-1 and TST-2 and the text on them below the table were brought up to
 date on 2026-12-31 (#236, step 6).
 
 | Hypothesis | Outcome the hypothesis needs | Rows: Supports / Weakens / Cannot distinguish | Strongest test from public evidence | What the public evidence cannot tell apart | Route |
@@ -3352,7 +3440,7 @@ date on 2026-12-31 (#236, step 6).
 | REV-2 (specified combination) | Detection and ownership at total review-path cost under the specified combination | 0 / 3 / 8 | None available for the combination | Whether the combination works; the component studies weaken only the tested aids (fits ALT-6b for those aids) | Primary data: the combination against actual practice |
 | REV-2 (tested AI review aids) | Review detection or judgment accuracy at equal or lower review time, for the tested aids as studied (measured only by neighbours: recommendation overlap, assertion judgment, PR closure time) | 0 / 3 / 1 | Straw in the wind | Later models and tools; aids used inside the specified combination | A study of a current aid in delivery settings, measuring detection and total cost |
 | TST-1 | Missed requirement violations with jointly generated code and tests | 0 / 0 / 3 | None available | Whether shared-assumption errors are common or rise with AI | Primary data: a controlled task comparing jointly generated tests with independently grounded checks |
-| TST-2 | Relevant detection per total checking effort | 1 / 0 / 2 | Straw in the wind | Better assurance per effort against fewer false alarms with lost true detections; human effort unmeasured | Primary data or a new study that measures detection, false alarms and human effort together against actual checking |
+| TST-2 | Relevant detection per total checking effort | 0 / 0 / 0; labelled again on 2026-12-31: 1 `Consistent`, 5 `Not informative` | Straw in the wind | Better assurance per effort against fewer false alarms with lost true detections, and against the choice of low-risk changes for the tool (ALT-5); human effort unmeasured | Primary data or a new study that measures detection, false alarms and human effort together against actual checking |
 
 **What would move the COD-1 rows.** Both parts are `Open`. In the first part one row
 is `Consistent`, blocked by neighbour, ALT-3 and ALT-5; one is against it, none is
@@ -3368,6 +3456,16 @@ directions, and P-2026-12 stays against it. The 16 rows of the first part that a
 The observation to look for is a growth in lines, commits or opened pull requests
 beside a growth in correct and accepted change, or in a later-stage measure (for the
 narrowed part, releases or resolved tracked issues), over the same change in AI use.
+
+**What would move the TST-2 rows.** TST-2 is `Open`. One of its six rows is
+`Consistent`, blocked by neighbour and ALT-5; none is against it, one is null and four
+are not informative. The row of P-2026-33 leaves that label only when both reasons are
+removed by evidence that the brief records: for neighbour, relevant detection per total
+checking effort, with human effort counted; for ALT-5, a comparison in which the changes
+that the tool handles are not chosen for their low risk. The observation to look for is
+the share of real failures found, the false alarms and the time of people, measured on
+the same cases with and without an independent oracle, a kind of check that was not
+there before, or automated checking.
 
 **Hypotheses that need primary data.** From the test types: COD-2, REV-1
 (demand/capacity mechanism and quality/ownership consequences), REV-2 (specified

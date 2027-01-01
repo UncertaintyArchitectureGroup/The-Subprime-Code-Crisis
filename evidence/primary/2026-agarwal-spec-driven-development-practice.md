@@ -248,31 +248,27 @@ practice that leads a developer to plan before acting".
 
 ## Repository interpretation
 
-A descriptive account of how a specification remedy is used once agents write
-most of the specification. It measures no defect, rework or delivery outcome,
-and it has no comparison group, so it cannot show that the remedy works or
-fails. What it does describe, within a self-selected and OpenSpec-heavy
-sample, is the form the remedy takes in practice: specs drafted by agents,
-read partially, rarely revised in the public record, with code checked mainly
-by agent-written tests (the first, second and last of these are practitioner
-reports). The paper does not say whether the tests come from the same agent
-that wrote the code; some participants used other agents or models for
-review. Much of that is not the remedy REQ-2 describes,
-which needs independently grounded examples and oracles. About half of the
-interviewees (11 of 21, Appendix J) were coded as anchoring verification in
-acceptance criteria or human-defined tests, and most of them did not raise
-verification as a challenge (§V-C), an association the authors do not present
-as prevention of defects. Whether human-set acceptance criteria meet the
-card's independent grounding is not reported. The reported costs
-(planning tokens, reading load, drift and decay) are the costs ALT-6b asks
-about, but they are reports from 21 interviewees and selected Reddit posts,
-without amounts apart from one team's unverified figure; the authors' own
-suggestion that any planning-before-acting practice might give the same
-benefit is the comparison with another investment that ALT-6b names, and it
-is untested. The repository
-shares are counts of files, not of practitioners or projects, and the content
-shares depend on an LLM judge whose accuracy against human labels is not
-reported.
+A descriptive account of how a specification remedy is used once agents write most of
+the specification. It measures no defect, rework or delivery outcome, and it has no
+comparison group, so it cannot show that the remedy works or fails. What it does
+describe, within a self-selected and OpenSpec-heavy sample, is the form the remedy takes
+in practice: specs drafted by agents, read partially, rarely revised in the public
+record, with code checked mainly by agent-written tests (the first, second and last of
+these are practitioner reports). The paper does not say whether the tests come from the
+same agent that wrote the code; some participants used other agents or models for
+review. Much of that is not the remedy REQ-2 describes, which needs independently
+grounded examples and oracles. About half of the interviewees (11 of 21, Appendix J)
+were coded as anchoring verification in acceptance criteria or human-defined tests, and
+most of them did not raise verification as a challenge (§V-C), an association the
+authors do not present as prevention of defects. Whether human-set acceptance criteria
+meet the card's independent grounding is not reported. The reported costs (planning
+tokens, reading load, drift and decay) are the costs ALT-6b asks about, but they are
+reports from 21 interviewees and selected Reddit posts, without amounts apart from two
+unverified statements, one team's and one interviewee's; the authors' own suggestion
+that any planning-before-acting practice might give the same benefit is the comparison
+with another investment that ALT-6b names, and it is untested. The repository shares are
+counts of files, not of practitioners or projects, and the content shares depend on an
+LLM judge whose accuracy against human labels is not reported.
 
 ## Hypothesis cards this source bears on (AC-2)
 

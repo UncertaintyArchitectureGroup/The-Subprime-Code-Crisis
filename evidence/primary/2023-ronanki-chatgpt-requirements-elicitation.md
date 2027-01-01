@@ -156,23 +156,23 @@ replaced by AI".
 
 ## Repository interpretation
 
-Five experts rated six ChatGPT answers above the average of thirty answers that
-five other experts gave orally in interviews, on general questions with no
-system, customer or domain to be wrong about. The comparison is between
-polished generated text and transcribed spoken answers, which may favour the
-generated text on understandability and consistency for reasons unrelated to
-requirements skill. "Correct" here is a rater's judgment of general statements
-about trustworthy AI, not agreement with a stakeholder's need. The two
-attributes on which ChatGPT scored lowest, unambiguity and feasibility, are the
-ones closest to whether a requirement can be implemented and checked, although
-on those too its averages were above the experts' in most cells.
+Five experts rated six ChatGPT answers above the average of thirty answers that five
+other experts gave orally in interviews, on general questions with no system, customer
+or domain to be wrong about. The comparison is between polished generated text and
+transcribed spoken answers, which may favour the generated text on understandability and
+consistency for reasons unrelated to requirements skill. "Correct" here is a rater's
+judgment of general statements about trustworthy AI, not agreement with a stakeholder's
+need. The two attributes on which ChatGPT scored lowest, unambiguity and feasibility,
+are the ones closest to whether a requirement can be implemented and checked, although
+its average was above the experts' on five of six questions for unambiguity and on three
+of six for feasibility.
 
 ## Hypothesis cards this source bears on (AC-2)
 
 | Card | Direction | Why |
 | --- | --- | --- |
 | ALT-1 | Supports (very weak; text quality only) | Blind expert ratings favoured ChatGPT's answers in 38 of 42 averaged cells. Six generated answers, one early-2023 model, no test, no specific system. |
-| REQ-1 | Context | ChatGPT's lowest scores were on unambiguity and feasibility (still above the expert average in most cells), and the authors judge the output not yet clear and feasible enough to implement. Whether such ambiguity propagates into later work is not measured. |
+| REQ-1 | Context | ChatGPT's lowest scores were on unambiguity and feasibility (above the expert average on five of six questions for unambiguity and on three of six for feasibility), and the authors judge the output not yet clear and feasible enough to implement. Whether such ambiguity propagates into later work is not measured. |
 
 **Source hypothesis comparison.** ALT-1 predicts generated requirements rated
 at least as good as expert ones; REQ-1 predicts that fluent drafts leave

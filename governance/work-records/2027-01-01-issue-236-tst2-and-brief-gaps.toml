@@ -1,0 +1,21 @@
+record_version = 1
+title = "Issue #236: TST-2 labelled again under the approved pre-registration record, with three new rows; its verdict goes from Provisional support to Open; the briefs of 44 sources gain the results that they had left out for HUM-3, REQ-1, TST-2 and REV-1 (Flow D)"
+primary_flow = "Re-labelling of one existing matrix (6 rows, three of them new) by two models that did not write the earlier rows, from script-made copies, with a blind rating of four rows by three models; and Flow D for 44 sources whose unchanged originals report results that their briefs did not record, found by sessions that had seen no label (rule What a brief leaves out); the Test node, the register and one system link follow; no rule, checklist class or protocol changes"
+human_decision = "On 2026-12-31 the maintainer approved the pre-registration records of TST-2 and REV-1, and one end audit of the changed briefs at the end of #236. On 2027-01-01, 14:00 UTC, the maintainer approved with one word ('погоджую', I approve) the exact texts of the TST-2 card, fourteen corrected readings of sources, and the conditions for COD-2 and TST-1, which are not part of this change. Decision records: comments 8264320803, 8264158278 and 8282642703 on issue #236."
+independent_review = "Review unavailable"
+
+[changelog]
+decision = "Updated"
+reason = "TST-2 changes its verdict, three source rows are added, the briefs of 44 sources gain results and lose their Last verified date, and the summary of findings, the gap map and the system model follow."
+
+[synchronization]
+assessed_surfaces = ["governance", "contributor-guidance", "history", "doctrine", "repository-architecture", "reader-navigation", "source-registry", "evidence", "evidence-indexes", "references", "report", "protocols"]
+
+[synchronization.non_applicable]
+doctrine = "No term, claim class, claim boundary or attribution text changes."
+contributor-guidance = "No rule, template, role file or skill changes."
+repository-architecture = "Uses the existing per-hypothesis card layout, register build, brief, registry and review-record layers."
+reader-navigation = "README.md, report navigation and every anchor that other files link to are unchanged."
+evidence-indexes = "No classification or index entry changes."
+references = "The identity and the version of every source are unchanged."
+protocols = "No protocol relies on the rows of TST-2 or on an added result; no data collection is planned."

@@ -295,6 +295,13 @@ statement; all authors at Google.
   that date.
 - Note of 2026-12-16 (#147 follow-up): the register enters P-2026-19 for REQ-2 as `Cannot distinguish`, as it does this source; the comparison with P-2026-19 in this brief predates that entry.
 
+**TST-2 on 2026-12-31,** after every row of its matrix was labelled again (#236, step 6;
+[labelling record](../../governance/reviews/issue-236-2026-12-31-tst2-labelling.md)):
+`Not informative` (`no-exposure`) / `Weak`. The row is new; until this date the matrix
+had none for this source, although this brief has a judgment for TST-2. The matrix holds
+the current label, and what this brief says elsewhere of TST-2 is history. The register
+is a non-resetting `Current use` path.
+
 ## Repository integration audit
 
 - Source ID and exact version: P-2026-18, arXiv v2 (2026-08-21), read 2026-12-12.

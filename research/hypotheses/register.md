@@ -170,7 +170,8 @@ the card is `Open`. On 2026-12-30 four of its five matrices were labelled again 
 two new rules on the exposure (#236): two `Consistent` rows became `Not informative`,
 and no verdict changed. On 2026-12-31 every row of both COD-1 matrices was labelled
 again (#236, step 6). No row is `Supports`, and both parts went from `Provisional
-support` to `Open`.
+support` to `Open`. Later that day TST-2 was labelled again with three new rows
+(#236, step 6). No row is `Supports`, and it went from `Provisional support` to `Open`.
 No full-chain **Plausible — triangulated** verdict
 is assigned. Under the derived verdicts, that verdict needs `Supports` rows of at
 least `Moderate` strength from two independence families with different study
@@ -880,7 +881,7 @@ flowchart LR
 | Review queue → Review | Waiting changes | With adoption, changes wait longer before and after the first comment (association, not volume-linked); the link to upstream volume is inferred | REV-1 (review-process component), Provisional support (association only); volume link inferred (REV-1 demand/capacity mechanism is Open) |
 | Review → Code | Change requests and rework | With adoption, more comments per PR (association, not volume-linked) | REV-1 (review-process component), Provisional support (comments per PR); the volume link and the rework consequence are inferred |
 | Review → Test | Admitted changes | Not measured | inferred |
-| Test → Code | Failures and corrected assumptions | Not measured | inferred (TST-1 is Open; TST-2 has Provisional support for false-alarm reduction only) |
+| Test → Code | Failures and corrected assumptions | Not measured | inferred (TST-1 and TST-2 are Open) |
 | Test → Integration | Accepted changes | Not measured | inferred |
 | Review → Shared ownership | Human review coverage | Automated review covers more PRs and human review fewer (He et al., descriptive) | inferred (REV-1 demand/capacity mechanism and quality/ownership consequences is Open) |
 
@@ -925,7 +926,9 @@ flowchart LR
   `Open` (#236, step 5); (5) the link Code → Review queue, the current constraint
   and how it moves: they rested on COD-1 as a supported hypothesis, and both of
   its parts are `Open` since 2026-12-31 (#236, step 6). Their words were changed
-  to say what is observed and what is inferred; the model was not assessed again.
+  to say what is observed and what is inferred; (6) the link Test → Code named
+  provisional support for TST-2, which is `Open` since 2026-12-31 (#236, step 6). The
+  model was not assessed again.
 
 ### Summary of findings — C1 (Code, Review, Test)
 
@@ -939,14 +942,14 @@ flowchart LR
 | REV-2 (specified combination) | Detection and ownership at total review-path cost under the specified combination | Open | Open | Not assessed | — | — | 0 | None available | An evaluation of the specified combination against actual practice |
 | REV-2 (tested AI review aids) | Review detection or judgment accuracy at equal or lower review time, for the tested aids as studied (measured only by neighbours: recommendation overlap, assertion judgment, PR closure time) | Open | Open | Not assessed | — | — | 0 | Straw in the wind | A study in delivery settings where a current AI review aid matches human review on detection at comparable or lower total cost |
 | TST-1 | Missed requirement violations with jointly generated code and tests | Open | Open | Not assessed | — | — | 0 | None available | A comparison of jointly generated tests with independently grounded checks |
-| TST-2 | Relevant detection per total checking effort | Provisional support | Supports | Very low | indirectness, risk of bias | no | 1 | Straw in the wind | A study that measures detection, false alarms and human effort together against actual checking |
+| TST-2 | Relevant detection per total checking effort | Open | Open | Not assessed | — | — | 0 | Straw in the wind | A study that measures detection, false alarms and human effort together against actual checking |
 
 ### Evidence gap map — C1 (Code, Review, Test)
 
 Written for #163 Phase 3 (M8) on 2026-11-30 from the C1 matrices, method
 fields and summary of findings above. It assigns no verdict and changes no
 matrix row. Row counts are per matrix; a source can appear in several matrices.
-The two rows of COD-1 and the text on COD-1 below the table were brought up to
+The rows of COD-1 and TST-2 and the text on them below the table were brought up to
 date on 2026-12-31 (#236, step 6).
 
 | Hypothesis | Outcome the hypothesis needs | Rows: Supports / Weakens / Cannot distinguish | Strongest test from public evidence | What the public evidence cannot tell apart | Route |
@@ -959,7 +962,7 @@ date on 2026-12-31 (#236, step 6).
 | REV-2 (specified combination) | Detection and ownership at total review-path cost under the specified combination | 0 / 3 / 8 | None available for the combination | Whether the combination works; the component studies weaken only the tested aids (fits ALT-6b for those aids) | Primary data: the combination against actual practice |
 | REV-2 (tested AI review aids) | Review detection or judgment accuracy at equal or lower review time, for the tested aids as studied (measured only by neighbours: recommendation overlap, assertion judgment, PR closure time) | 0 / 3 / 1 | Straw in the wind | Later models and tools; aids used inside the specified combination | A study of a current aid in delivery settings, measuring detection and total cost |
 | TST-1 | Missed requirement violations with jointly generated code and tests | 0 / 0 / 3 | None available | Whether shared-assumption errors are common or rise with AI | Primary data: a controlled task comparing jointly generated tests with independently grounded checks |
-| TST-2 | Relevant detection per total checking effort | 1 / 0 / 2 | Straw in the wind | Better assurance per effort against fewer false alarms with lost true detections; human effort unmeasured | Primary data or a new study that measures detection, false alarms and human effort together against actual checking |
+| TST-2 | Relevant detection per total checking effort | 0 / 0 / 0; labelled again on 2026-12-31: 1 `Consistent`, 5 `Not informative` | Straw in the wind | Better assurance per effort against fewer false alarms with lost true detections, and against the choice of low-risk changes for the tool (ALT-5); human effort unmeasured | Primary data or a new study that measures detection, false alarms and human effort together against actual checking |
 
 **What would move the COD-1 rows.** Both parts are `Open`. In the first part one row
 is `Consistent`, blocked by neighbour, ALT-3 and ALT-5; one is against it, none is
@@ -975,6 +978,16 @@ directions, and P-2026-12 stays against it. The 16 rows of the first part that a
 The observation to look for is a growth in lines, commits or opened pull requests
 beside a growth in correct and accepted change, or in a later-stage measure (for the
 narrowed part, releases or resolved tracked issues), over the same change in AI use.
+
+**What would move the TST-2 rows.** TST-2 is `Open`. One of its six rows is
+`Consistent`, blocked by neighbour and ALT-5; none is against it, one is null and four
+are not informative. The row of P-2026-33 leaves that label only when both reasons are
+removed by evidence that the brief records: for neighbour, relevant detection per total
+checking effort, with human effort counted; for ALT-5, a comparison in which the changes
+that the tool handles are not chosen for their low risk. The observation to look for is
+the share of real failures found, the false alarms and the time of people, measured on
+the same cases with and without an independent oracle, a kind of check that was not
+there before, or automated checking.
 
 **Hypotheses that need primary data.** From the test types: COD-2, REV-1
 (demand/capacity mechanism and quality/ownership consequences), REV-2 (specified

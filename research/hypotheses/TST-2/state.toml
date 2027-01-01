@@ -3,8 +3,8 @@ kind = "node"
 title = "Test"
 cluster = "C1"
 owning_issue = 94
-# Workflow fields: set by the hypothesis-steward when it next works on this hypothesis.
+# Workflow fields: set by the hypothesis-steward on 2027-01-01 (#236, step 6).
 # review_rounds is added once a review round is recorded.
-stage = "not-recorded"
-next_action = ""
+stage = "review"
+next_action = "#236, step 6: every row was labelled again on 2026-12-31 under the pre-registration record that the maintainer approved that day, three rows are new, and TST-2 went from Provisional support to Open. No labelling is due. What would move the card is a study that measures the share of real failures found, the false alarms and the time of people on the same cases, with and without an independent oracle, a kind of check that was not there before, or automated checking"
 blocked_on = ""

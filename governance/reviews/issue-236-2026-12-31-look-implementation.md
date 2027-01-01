@@ -8,7 +8,7 @@ Primary flow: Flow D. The one-time look at the originals that the rule *What a b
 
 - *The look.* The maintainer accepted part 2 of the [proposal, draft 3](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236#issuecomment-8258256361) on 2026-12-31 (15:37 UTC, "Ок роби всі", "OK, do all"; [decision record](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236#issuecomment-8258430642)): a one-time look for the 39 sources of HUM-3 and REQ-1. P-2026-14 had its look in pull request #258; this record is for the other 38.
 - *One verification at the end.* The maintainer decided on 2026-12-31 (20:00 UTC) that the sources whose briefs #236 changes are verified once, at the end of #236 ([decision record](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236#issuecomment-8264158278)).
-- *Ten readings.* The look also found ten places where a brief reads its source wrongly in our own words. Their old and new wording is in [a proposal](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236#issuecomment-8263303135). They are repository readings of evidence, so they are changed only when the maintainer has approved them.
+- *Ten readings.* The look also found ten places where a brief reads its source wrongly in our own words. Their old and new wording is in [a proposal](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236#issuecomment-8263303135). They are repository readings of evidence, so they are changed only when the maintainer has approved them. *Added 2027-01-01:* the maintainer approved all ten ([decision](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/236#issuecomment-8282642703)), and they are written into the briefs in this change ([implementation record of TST-2](issue-236-2027-01-01-tst2-labelling-implementation.md)).
 
 ## What was done
 
@@ -73,4 +73,4 @@ Eleven sessions of `claude-sonnet-5-6` compared each brief with its original, pa
 
 ## What follows in #236
 
-The rows of HUM-3 and REQ-1, and of COD-1, whose briefs now record something new on the outcome, a neighbour or the exposure are labelled again by two models from copies. This waits for the maintainer's answer on the ten readings, because a labeller reads the same passages.
+The rows of HUM-3 and REQ-1, and of COD-1, whose briefs now record something new on the outcome, a neighbour or the exposure are labelled again by two models from copies. This waits for the maintainer's answer on the ten readings, because a labeller reads the same passages. *Added 2027-01-01:* the answer is in, and that labelling follows in a later pull request.

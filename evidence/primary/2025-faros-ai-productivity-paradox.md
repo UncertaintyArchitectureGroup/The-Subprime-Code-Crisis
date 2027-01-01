@@ -219,13 +219,14 @@ delivery velocity or business outcomes".
 
 ## Repository interpretation
 
-Within-team telemetry in one vendor's customer base shows more merged PRs, much
-larger PRs and longer review time with higher adoption, while company-level
-outcomes show no significant correlation. This is the pattern H0-B and REV-1
-predict, observed descriptively. It does not identify a review-capacity
-mechanism: the team comparison is a within-team before/after on adoption
-quarters, without a concurrent control, and "no significant correlation" is
-not evidence of no effect. The bottleneck explanation is the authors'.
+Within-team telemetry in one vendor's customer base shows more merged PRs, much larger
+PRs and longer review time with higher adoption, while company-level outcomes show no
+significant correlation. This is the pattern H0-B and REV-1 predict, observed
+descriptively. It does not identify a review-capacity mechanism: the team comparison
+sets each team's two highest-adoption quarters against its two lowest-adoption quarters,
+without a concurrent control (the page does not say which came first), and "no
+significant correlation" is not evidence of no effect. The bottleneck explanation is the
+authors'.
 
 ## Hypothesis cards this source bears on (AC-2)
 
@@ -247,13 +248,13 @@ family but only with weak strength given the inspectable method.
 
 ## Source strength
 
-- Source kind: grey or vendor literature. A vendor's analysis of its own
-  customers' telemetry, published as a report page and not peer reviewed; the
-  team comparison is a within-team before/after on adoption quarters without a
-  concurrent control. The rubric keeps a comparison reported without a stated
-  design, such as before/after vendor telemetry, as grey literature.
-- Design (studies): Not applicable. Correlational and before/after telemetry
-  summary; see the grey-literature items.
+- Source kind: grey or vendor literature. A vendor's analysis of its own customers'
+  telemetry, published as a report page and not peer reviewed; the team comparison sets
+  each team's high-adoption quarters against its low-adoption quarters without a
+  concurrent control. The rubric keeps a comparison reported without a stated design,
+  such as before/after vendor telemetry, as grey literature.
+- Design (studies): Not applicable. Correlational telemetry summary with a comparison of
+  quarters within teams; see the grey-literature items.
 - Selection: Not applicable (grey literature; see "method stated" below).
 - Confounding: Not applicable (grey literature; see "method stated" below).
 - Measurement validity: Not applicable (grey literature; see "method stated"

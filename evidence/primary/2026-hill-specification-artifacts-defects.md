@@ -222,33 +222,33 @@ should not be read as a measurement of SDD tool adoption". Locator: §8. Quote:
 
 ## Repository interpretation
 
-The largest observational test located so far of whether an upfront
-specification artifact goes with fewer defects or less rework. It detects no
-protective association that survives correction: its only nominally
-significant protective estimate, less rework in the 3,562 pull requests of repositories with no
-detected AI use (−3.3 points, nominal p = 0.014; Table 6), is one of six
-subgroup tests and fails the corrected threshold. Other estimates point in
-the protective direction without reaching significance, among them the
-matched defect estimate (−0.6 points), the high-quality tiers for defects and
-the size-only quality coefficient. Its size-controlled
-within-author intervals lie wholly on the adverse side, which the author
-attributes to developers specifying their hardest work; with just-in-time
-controls the defect estimate loses significance (+0.006, p = 0.229) while
-rework stays adverse (+0.009, p = 0.024). Three limits bound
-its use here. First, the treatment is almost entirely the presence of an
-issue or ticket reference; it is not the remedy REQ-2 describes
-(independently grounded examples, acceptance oracles, traceability) and not
-spec-driven tooling. Second, the matched estimates, which the author treats
-as primary, are reported with p-values and no intervals. They show no
-detected difference; the approximate intervals derived above leave room for a
-defect reduction of up to about 1.4 points on a base of about 15%, and for
-rework they leave room for a reduction of no more than about 0.2 points. The title's "Do Not Reduce Defects" is stronger than the body, which says a
-small protective effect cannot be excluded. Third, both outcomes are noisy
-proxies (SZZ attribution; corrective titles on overlapping files), AI use is
-detected with 24.2% recall, the sample was extended while no effect was
-evident, and all analyses are post hoc. The paper's wording "indistinguishable"
-and "the null holds" is the author's; this brief reads the matched results as
-no detected difference.
+The largest observational test located so far of whether an upfront specification
+artifact goes with fewer defects or less rework. The paper says that it "cannot
+distinguish specifications written before implementation from descriptions written
+after" (§4.2.2); for pull requests linked to an issue, its closest proxy for a
+specification written before the code, it finds the same pattern (§5.6.12). It detects
+no protective association that survives correction: its only nominally significant
+protective estimate, less rework in the 3,562 pull requests of repositories with no
+detected AI use (−3.3 points, nominal p = 0.014; Table 6), is one of six subgroup tests
+and fails the corrected threshold. Other estimates point in the protective direction
+without reaching significance, among them the matched defect estimate (−0.6 points), the
+high-quality tiers for defects and the size-only quality coefficient. Its
+size-controlled within-author intervals lie wholly on the adverse side, which the author
+attributes to developers specifying their hardest work; with just-in-time controls the
+defect estimate loses significance (+0.006, p = 0.229) while rework stays adverse
+(+0.009, p = 0.024). Three limits bound its use here. First, the treatment is almost
+entirely the presence of an issue or ticket reference; it is not the remedy REQ-2
+describes (independently grounded examples, acceptance oracles, traceability) and not
+spec-driven tooling. Second, the matched estimates, which the author treats as primary,
+are reported with p-values and no intervals. They show no detected difference; the
+approximate intervals derived above leave room for a defect reduction of up to about 1.4
+points on a base of about 15%, and for rework they leave room for a reduction of no more
+than about 0.2 points. The title's "Do Not Reduce Defects" is stronger than the body,
+which says a small protective effect cannot be excluded. Third, both outcomes are noisy
+proxies (SZZ attribution; corrective titles on overlapping files), AI use is detected
+with 24.2% recall, the sample was extended while no effect was evident, and all analyses
+are post hoc. The paper's wording "indistinguishable" and "the null holds" is the
+author's; this brief reads the matched results as no detected difference.
 
 ## Hypothesis cards this source bears on (AC-2)
 

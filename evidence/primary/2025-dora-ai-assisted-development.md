@@ -255,17 +255,23 @@ section); nothing was recomputed from data.
 
 ## Repository interpretation
 
-Large-sample cross-sectional survey associations: in 2025, higher AI adoption
-goes with higher self-reported product performance and higher delivery instability;
-the report's text also gives higher throughput, whose 89% interval in Figure 28
-includes zero. DORA's own interpretation is the whole-system argument
-(amplifier, downstream loss) and a set of capabilities said to moderate AI's
-association (small batches, platforms, VSM); within the pages read only the
-AI-stance capability has a moderation result (p. 51), and the change-volume
-account of instability is stated in the announcement post, not in the report
-pages read. The throughput estimate is positive but its interval includes zero, so
-it weakens a strong claim that AI gains do not reach delivery only slightly; the
-instability association fits a downstream-cost claim. Neither is causal, and the moderation results are not intervention tests.
+Large-sample cross-sectional survey associations: in 2025, higher AI adoption goes with
+higher self-reported product performance and higher delivery instability; the report's
+text also gives higher throughput, whose 89% interval in Figure 28 includes zero. DORA's
+own interpretation is the whole-system argument (amplifier, downstream loss) and a set
+of capabilities said to moderate AI's association (small batches, platforms, VSM); the
+report gives a moderation result for each of its seven capabilities (Figures 31 to 44,
+pp. 51 to 62), some of them adverse: small batches slightly reduce the benefit for
+individual effectiveness (p. 58), without a user focus AI goes with lower team
+performance (p. 60), and with quality internal platforms it goes with more friction (p.
+62). The change-volume account of instability is stated in the announcement post. The
+report gives a like one as the authors' hypothesis and not as a result: "We have
+hypothesized that this is likely, in part, because it is harder to review larger batches
+of code" (p. 57); p. 64 says, as advice, that AI "can increase the volume and velocity
+of changes, which can also lead to more instability". The throughput estimate is
+positive but its interval includes zero, so it weakens a strong claim that AI gains do
+not reach delivery only slightly; the instability association fits a downstream-cost
+claim. Neither is causal, and the moderation results are not intervention tests.
 
 ## Hypothesis cards this source bears on (AC-2)
 
@@ -273,10 +279,10 @@ instability association fits a downstream-cost claim. Neither is causal, and the
 | --- | --- | --- |
 | H0-A | Mixed | Positive associations with throughput (89% interval includes zero) and product performance alongside higher instability; whole-system capacity ratio not measured. |
 | H0-B | Mixed | Throughput, positive in the report's text with an 89% interval that includes zero (Figure 28), weakens strong attenuation only slightly; the instability association (pp. 38–42) and the authors' "downstream chaos" reading (p. 3) support a partial loss. Associations only. |
-| DEP-1 / OPS-1 | Supports (weak) | Instability (change fail and rework rates) rises with adoption (pp. 38–42); self-reported, cross-sectional. The change-volume explanation is the announcement post's, not a report finding. |
+| DEP-1 / OPS-1 | Supports (weak) | Instability (change fail and rework rates) rises with adoption (pp. 38–42); self-reported, cross-sectional. The change-volume explanation is the announcement post's and, in the report, a hypothesis of the authors (p. 57) and advice (p. 64), not a finding. |
 | ALT-2 | Supports (weak) | The authors read the 2024→2025 throughput reversal (the 2025 interval includes zero) as adaptation; separate annual samples cannot show within-team adaptation. |
-| ALT-1 | Context | Within pp. 1–51 only the AI-stance capability has a moderation result (p. 51). Platforms, small batches and version control as moderators rest on the two posts and the p. 50 summary sentence ("shown to amplify the benefits of AI adoption"), with the capabilities chapter unread; no direction is assigned until that chapter is read. |
-| REV-2 / INTG-2 / DEP-2 / BAL-1 | Context | Small batches, platforms and VSM are proposed remedies, as moderators asserted in the posts and the p. 50 summary (chapter unread); any moderation estimates would not be tests of a specified intervention against a comparator. |
+| ALT-1 | Context | The report gives a moderation result for each of its seven capabilities (Figures 31 to 44, pp. 51 to 62), some of them adverse. No direction is assigned until the chapter is read for this card. |
+| REV-2 / INTG-2 / DEP-2 / BAL-1 | Context | Small batches, platforms and VSM are proposed remedies, as moderators in the posts and in the report's chapter on capabilities (not yet read for these cards); any moderation estimates would not be tests of a specified intervention against a comparator. |
 | VAL-1 | Context | User-centric focus is said to amplify AI's benefit to team performance; user-task outcomes not measured. |
 | HUM-2 | Weakens (weak) | No relationship with burnout in this survey; one cross-sectional self-report measure. |
 | ALT-5 | Cannot distinguish | Self-selected respondents and adoption; no assignment. |
@@ -347,8 +353,11 @@ DORA reports share a programme and method and form **one independence family**.
 ## What the source does not establish
 
 Causal effects of AI adoption; magnitudes adopted in this repository; that the
-capabilities cause better outcomes; review load or ownership outcomes; anything in
-the unread chapters, including VSM.
+capabilities cause better outcomes; review load; ownership beyond a self-reported sense
+of it (p. 46: with 78% certainty AI adoption is not associated with a diminished sense
+of personal ownership, with a 21% probability that it decreases it; Figure 30 shows
+weaker agreement with AI on the four positive items, with intervals that overlap);
+anything in the unread chapters, including VSM.
 
 ## Limitations, conflicts and external validity
 

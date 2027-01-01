@@ -807,6 +807,12 @@ records, not uses.
   (`null-imprecise`) / `Weak`. The matrices hold the current labels. The
   register is a non-resetting `Current use` path, so no state or date changes.
 
+**TST-2 on 2026-12-31,** after every row of its matrix was labelled again (#236, step 6;
+[labelling record](../../governance/reviews/issue-236-2026-12-31-tst2-labelling.md)):
+`Not informative` (`no-exposure`) / `Weak`. The matrix holds the current label, and what
+this brief says elsewhere of TST-2 is history. The register is a non-resetting
+`Current use` path.
+
 ## Repository integration audit
 
 - **Change of 2026-12-28 (#236, step 4), Flow D.** Source ID and version unchanged:

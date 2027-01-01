@@ -1,5 +1,14 @@
 # Changelog
 
+## 2027-01-01 — #236 (step 6): TST-2 goes from `Provisional support` to `Open`; 44 briefs gain results that they had left out
+
+- TST-2 is the hypothesis that independent and automated checks give more assurance for the same total effort. Its evidence matrix was labelled again under the current rules by two models that did not write the earlier rows, from copies of the briefs without the earlier labels, after the maintainer had approved what the hypothesis predicts and how a result is read. The two models agreed on every row. (`Open` means that the evidence does not settle the claim; a P- number names a registered source.)
+- The earlier support rested on one study, P-2026-07, in which language models filtered the false alarms of a code analyser at Tencent. It measures false alarms and lost defects and not the effort of people, and 26 of its 28 variants keep fewer real defects than the 90% that the firm expects. What speaks for the filters is on the card too: of the alarms that the eight most precise variants keep, 63–93% are real defects, against 24% before.
+- Three sources have a row for the first time. TST-2 is `Open`: of its six sources one, P-2026-33, reports results consistent with it, on a neighbouring measure and also predicted by the choice of low-risk changes (ALT-5); none is against it, one is null and four are not informative.
+- Before the labelling, sessions that had seen no label compared the briefs of 44 sources with their originals, for four hypotheses (HUM-3, REQ-1, TST-2 and REV-1). They found 425 results that the briefs did not record, and these are now in the briefs; passages that were wrong or out of date are corrected. Fourteen sentences in which a brief read its source wrongly in our own words are changed, each approved by the maintainer. The 44 sources lose their `Last verified` date and are verified once at the end of #236. The rows of HUM-3, REQ-1 and COD-1 that rest on changed briefs are labelled again next.
+- The entry of 2026-12-31 on the experiment with 54 students describes HUM-3 as "a person takes in and checks output more slowly than AI produces it". In the words of the card, a person can take in and verify output that someone else, or an AI tool, produced only at a limited rate.
+- No rule or protocol changes.
+
 ## 2026-12-31 — #236 (step 6): the experiment with 54 students gives no direction for COD-1; a rule on what a brief leaves out
 
 - The previous change said that P-2026-14, an experiment with students, points against COD-1, the hypothesis that AI raises coding activity more than it raises correct, accepted useful change. That rested on the number of lines in a whole file, starter code included. The authors' released data, which we had not opened, show that the starter file very probably has 36 lines. On some counts of the code it grew more than the requirements met, on others less. The Code card now says that the comparison is read neither for nor against COD-1.

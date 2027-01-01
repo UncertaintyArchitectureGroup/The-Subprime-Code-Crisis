@@ -309,6 +309,12 @@ text read.
   `Weak`. The matrices hold the current labels. The register is a non-resetting
   `Current use` path, so no state or date changes.
 
+**TST-2 on 2026-12-31,** after every row of its matrix was labelled again (#236, step 6;
+[labelling record](../../governance/reviews/issue-236-2026-12-31-tst2-labelling.md)):
+`Not informative` (`mixed-results`) / `Weak`. The matrix holds the current label, and
+what this brief says elsewhere of TST-2 is history. The register is a non-resetting
+`Current use` path.
+
 ## Repository integration audit
 
 - Source ID and exact version: P-2026-07, arXiv v1 (2026-01-26), read 2026-11-29.

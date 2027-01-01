@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "a5f7a7cd6cfa1ed68718551dbccaebad1e6f86ebf5ad3fab57010f8e43f9ec5e",
+    "digest": "4c5b45d8a597d9f4117122201fdd3a272072fd3da3a8eac06f90e0b84942b12b",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -182,7 +182,7 @@
       {
         "path": "CHANGELOG.md",
         "identity_mode": "content",
-        "sha256": "4a4efabd02764fd7295cbbc865fa342bcfc4ca247ac252ba6d6427517f0f880f"
+        "sha256": "98d912cd575f6ea48b1ad1ac080779e08e070733f4d5938a1b57faa2aef0eb8b"
       },
       {
         "path": "CITATION.cff",
@@ -252,7 +252,7 @@
       {
         "path": "evidence/SOURCES.md",
         "identity_mode": "content",
-        "sha256": "f21dfcad2127fb338e7c7f94ce0c773307ad51b3506ca0e2a55b0b3616aec71f"
+        "sha256": "aa52b5edddd210be412353ca68a9ac79987b0a557dbb0c87f7b01aea830903b6"
       },
       {
         "path": "evidence/datasets/README.md",
@@ -402,7 +402,7 @@
       {
         "path": "evidence/primary/2023-ronanki-chatgpt-requirements-elicitation.md",
         "identity_mode": "content",
-        "sha256": "7845688013940ffedfd6f69e96475dca655812057e8a641f4cd3ffbd4d801e5a"
+        "sha256": "87b59984a3c0677cfdaf7c709bc5cf94f5aa1609f1e0760260b2d9b8fd84b183"
       },
       {
         "path": "evidence/primary/2024-asam-heller-genai-startup-funding.md",
@@ -432,7 +432,7 @@
       {
         "path": "evidence/primary/2024-krishna-llm-srs-drafting.md",
         "identity_mode": "content",
-        "sha256": "23b38db6bbf90ee0fe4f7a99105bc1648809106afb450190e0f497886ab93f56"
+        "sha256": "0173c9a95b1828c21d83768ace6718d3e5f4f75c18cebe25070a5da5e32ad4f7"
       },
       {
         "path": "evidence/primary/2024-stackoverflow-ai-attitudes.md",
@@ -487,12 +487,12 @@
       {
         "path": "evidence/primary/2025-dora-ai-assisted-development.md",
         "identity_mode": "content",
-        "sha256": "e1607091d6ca72880a3e95113f5de54f1965b63e08f9537a1f608ecd4d2663bb"
+        "sha256": "f3ca3082b64099c62085c63ed0bdd299cf1e629b3ee358e2f83526a64d32a5a3"
       },
       {
         "path": "evidence/primary/2025-faros-ai-productivity-paradox.md",
         "identity_mode": "content",
-        "sha256": "9d1afd23e2986acf29e5b69e49aabb005c4220e5ef7fa05860ad22bbf04ae421"
+        "sha256": "b9670d382e63987f2ca8cb541083f8342c73c6be4f99e2ab7d3118b473f58681"
       },
       {
         "path": "evidence/primary/2025-gitclear-code-quality.md",
@@ -507,7 +507,7 @@
       {
         "path": "evidence/primary/2025-he-cursor-velocity-quality.md",
         "identity_mode": "content",
-        "sha256": "47b502050aad4dc8750c40fcb56309a9840c148c7de6a35f5b879c685f099903"
+        "sha256": "84a7eba9ad27184113504cd5ba72ed9e4e16e5cc08157a83e4f524e26714e52a"
       },
       {
         "path": "evidence/primary/2025-hymel-llm-vs-expert-requirements.md",
@@ -557,7 +557,7 @@
       {
         "path": "evidence/primary/2025-ulloa-product-manager-genai-delegation.md",
         "identity_mode": "content",
-        "sha256": "51e223ae632c43e271b3038790f7077140056755b9605317935041d6c34b510c"
+        "sha256": "55cada65c0e367b094e8a23d68ceae9bc50f1b6aecbdd19eaf8e36be8bf16989"
       },
       {
         "path": "evidence/primary/2025-xu-copilot-oss-activity.md",
@@ -577,7 +577,7 @@
       {
         "path": "evidence/primary/2026-agarwal-spec-driven-development-practice.md",
         "identity_mode": "content",
-        "sha256": "865a044ec9ca3082948279bb992e0e1008307a2316b8e81a3e6602c4561d43a1"
+        "sha256": "088c6f2ca49831fd98b6a47160e8ff94d0983393dd119298d8cbf79d11179fd7"
       },
       {
         "path": "evidence/primary/2026-ai-impacts-skill-formation.md",
@@ -587,7 +587,7 @@
       {
         "path": "evidence/primary/2026-ai-reviewer-maintenance-burden.md",
         "identity_mode": "content",
-        "sha256": "6dd1148ae0449e4fecb126167d2a944d28b2bb753ab5889b503a2c4a97edf7fb"
+        "sha256": "af302d8bf994dd735502cff120816a849b0906201cb53e63daa05badc36e2ec7"
       },
       {
         "path": "evidence/primary/2026-anthropic-employment-and-organization.md",
@@ -597,7 +597,7 @@
       {
         "path": "evidence/primary/2026-armesto-orchestrated-delivery.md",
         "identity_mode": "content",
-        "sha256": "01b08bd9295def7383e0f50b3c6a45fb5501771de8bc0d2c16f2e3d1a1116041"
+        "sha256": "406346257f3250f85542d0fc132c8d8a8b3c4968dcb3d2b1c174d90ee1713b90"
       },
       {
         "path": "evidence/primary/2026-balepur-agent-comprehension.md",
@@ -627,7 +627,7 @@
       {
         "path": "evidence/primary/2026-du-llm-static-false-positives.md",
         "identity_mode": "content",
-        "sha256": "2134ad24c9d005928bcd99827bba3d3926e4f88f852d7f4f6149f4aace7fb4f2"
+        "sha256": "1fdfbf3e0c71632afd744ea4cf7f90bf1ce91d1dd8be97b7eefd69a4866a5d7e"
       },
       {
         "path": "evidence/primary/2026-eun-boundary-contracts-pilot.md",
@@ -652,17 +652,17 @@
       {
         "path": "evidence/primary/2026-he-enterprise-2x-mandate.md",
         "identity_mode": "content",
-        "sha256": "5a8d7e18bdd59659ddb796b4f09d0fe6164ec1e685a26e29135eeada35821365"
+        "sha256": "0b24589770f000bb12d211589eea39c598e1d2c26a1fd87f38cb655ae76522b9"
       },
       {
         "path": "evidence/primary/2026-hill-specification-artifacts-defects.md",
         "identity_mode": "content",
-        "sha256": "06eeab68645f92fe9741a3e0ae193560800efbbfea02726f7a5ded17daada0fa"
+        "sha256": "ecc32458e70a0fc00e61c68de2e0615f3e21186567f56d4179faaeabd33087b3"
       },
       {
         "path": "evidence/primary/2026-kaufman-llm-assertion-judgment.md",
         "identity_mode": "content",
-        "sha256": "6b2dcef4ca2541054f8827327bd60d1fe54cd792b0112d6056ad4c3f0ac06c69"
+        "sha256": "206920ca764cc40c01f79b56917c2689df176081deccb2b279222fe9f722310e"
       },
       {
         "path": "evidence/primary/2026-khojah-same-scrutiny-more-time.md",
@@ -682,17 +682,17 @@
       {
         "path": "evidence/primary/2026-linux-foundation-oss-genai-survey.md",
         "identity_mode": "content",
-        "sha256": "8859c19ee5f9d133f65fbb2dd91c6f146c622488cf8553d7944b5deb47a389ab"
+        "sha256": "0d5659f67eed5ff90f6055ad9169fc503955e1e1f453268ec04e7f93a5f1b709"
       },
       {
         "path": "evidence/primary/2026-martin-lopez-more-code-less-understanding.md",
         "identity_mode": "content",
-        "sha256": "7e0c235527ed8a21c6f404a9a3c724b7552d9629d5bf0a67a783c4bb7b3abc94"
+        "sha256": "878930b45465304e56d5a8c8d79484b592615db5cc4cc474ee8d177535aeee09"
       },
       {
         "path": "evidence/primary/2026-meta-radar-low-risk-code-review.md",
         "identity_mode": "content",
-        "sha256": "3893dd123226e7f0e8e7a98ec546ba788ca88abbc78f4ece9ca717d7c1bec3fa"
+        "sha256": "dcced6abebedd97801ae0e9cd7b79b71570d5518884a095df32e015e7d1752ae"
       },
       {
         "path": "evidence/primary/2026-metr-productivity-design-update.md",
@@ -717,7 +717,7 @@
       {
         "path": "evidence/primary/2026-salgado-neto-ai-supported-requirements-elicitation.md",
         "identity_mode": "content",
-        "sha256": "536ba503b66e54640427a86e26a216ce2d4402f8507a32c2ba9d2856eabb8576"
+        "sha256": "93af3efddefde50e87612d79eeeb23d447e98a9864bb41735ae54447cde57e53"
       },
       {
         "path": "evidence/primary/2026-sawada-maintenance-of-agent-generated-files.md",
@@ -732,7 +732,7 @@
       {
         "path": "evidence/primary/2026-tufano-spec-driven-test-generation.md",
         "identity_mode": "content",
-        "sha256": "72cd5d364aa5d0ecf5eff281d37fb41f9c2ff66921713448352aba2cf9ab713b"
+        "sha256": "abf4db75e8d93a689a08e21aeb493aae3e63fdfeec7a02afcc39e23fec7d3bb9"
       },
       {
         "path": "evidence/primary/2026-working-with-ai-agents-code-test-review.md",
@@ -862,7 +862,7 @@
       {
         "path": "governance/memory.md",
         "identity_mode": "content",
-        "sha256": "e03229a15aaedfa92cfb71ddad15ffb42b39466699820d8ce19a38692fafab89"
+        "sha256": "47db95a6a9b15a3ce902c7b7fbbfac124e87833481f8cd6a33bc3b485aa81dde"
       },
       {
         "path": "governance/pr-process-and-synchronization.md",
@@ -3027,7 +3027,7 @@
       {
         "path": "governance/reviews/issue-236-2026-12-31-look-implementation.md",
         "identity_mode": "content",
-        "sha256": "614417ccf2200d3245b04c8f7661a529de30002422b6836ebc002517a0c2f039"
+        "sha256": "3be96934425ed1bd15756ef1f5958017ae7020311588e5f16b3e1f03729734fd"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-31-look-passages-2.toml",
@@ -3217,7 +3217,7 @@
       {
         "path": "governance/reviews/issue-236-2026-12-31-tst2-rev1-look-implementation.md",
         "identity_mode": "content",
-        "sha256": "5a4858072bf9e2fceaa6e9801d36acd4495441c844a6f3691109c62a72968cf7"
+        "sha256": "35b73ba4d78c0414049716890f1022c75007d7b98535b8b6f2da0551ead1d54c"
       },
       {
         "path": "governance/reviews/issue-236-2026-12-31-tst2-rev1-look-passages.toml",
@@ -3273,6 +3273,11 @@
         "path": "governance/reviews/issue-236-2026-12-31-tst2-strength-rating.md",
         "identity_mode": "content",
         "sha256": "a099df4cc94ff7f04be8c6784ca640603d9244f57dd16d1ce61d562d176e40ba"
+      },
+      {
+        "path": "governance/reviews/issue-236-2027-01-01-tst2-labelling-implementation.md",
+        "identity_mode": "content",
+        "sha256": "d0eae95058b3c08a3d46822bc0b6635ccad106662c59ae37c294a9b805e967e0"
       },
       {
         "path": "governance/reviews/issue-242-2026-12-28-system-analyst-implementation.md",
@@ -4235,6 +4240,11 @@
         "sha256": "b74e8d17269b66b9ed905047da1f224606a6bb7764ca1931a9c76b747a5c4133"
       },
       {
+        "path": "governance/work-records/2027-01-01-issue-236-tst2-and-brief-gaps.toml",
+        "identity_mode": "content",
+        "sha256": "b1d8cacb807ffdbcbadbb0ced35d8b34c91bd5a2877641f8219bc773a4bfcab9"
+      },
+      {
         "path": "governance/work-records/README.md",
         "identity_mode": "content",
         "sha256": "23b6a23e11c7ef8791537c19f6d4b1161bf68208a0fdce39ace0e4168d1e3540"
@@ -4287,7 +4297,7 @@
       {
         "path": "report/appendices/mechanism-hypotheses.md",
         "identity_mode": "content",
-        "sha256": "4e40509930a8bf2b296bd3469bdc16fcc862a59f84100c925534f9dd72ece207"
+        "sha256": "7e2794b45840dcb5c049524492b3bd14e7ff85b741c387619d2a6116042d9c4b"
       },
       {
         "path": "report/appendices/tco-results.json",
@@ -4767,12 +4777,12 @@
       {
         "path": "research/hypotheses/TST-2/matrix-main.md",
         "identity_mode": "content",
-        "sha256": "d21b7f5dcc951c5e8a61090bfbb9bbb8bbbb19b4089c8c106c72f49ff9af3e84"
+        "sha256": "969281e6eceead8a1b11cfa2c2a09fabf998b7af09c020dea5ccd310aa94d320"
       },
       {
         "path": "research/hypotheses/TST-2/state.toml",
         "identity_mode": "content",
-        "sha256": "c0fa9ae1620dab7ae56a0eaae3bf45e182ce240d5389a8f3af781ff892ee9de7"
+        "sha256": "a80bc44f9cbb045290dde877a14bc00635260d8d574bd6c4a0333bb13ceec275"
       },
       {
         "path": "research/hypotheses/TST-2/statement.md",
@@ -4847,7 +4857,7 @@
       {
         "path": "research/hypotheses/nodes/TST.md",
         "identity_mode": "content",
-        "sha256": "3d8c3750f128f73e133b5bda8b5822c29fa2099020ef990afa3f58ba8fea9924"
+        "sha256": "ce476808e9906a227d3d1325625dc77a4d18d5b8a8030d39a6f3670d361158d0"
       },
       {
         "path": "research/hypotheses/nodes/VAL.md",
@@ -4857,7 +4867,7 @@
       {
         "path": "research/hypotheses/register.md",
         "identity_mode": "content",
-        "sha256": "709544d10b8211404e9acd5ff284e37b543ac435f72925af5694619d0ca55096"
+        "sha256": "745f92a091f8b20a91825078aebb7138ed56ac5a901d5accb35b7dcd3207f144"
       },
       {
         "path": "research/models.yaml",
@@ -5796,7 +5806,7 @@
       "evidence_review": "Reviewed brief",
       "integration_audit": "Needs re-verification",
       "last_verified": "—",
-      "can_support": "OSS matched DiD: transient velocity gain, persistent warning/complexity increases, GMM-estimated later slowdown; same author family as P-2026-02",
+      "can_support": "OSS matched DiD: transient velocity gain, persistent warning/complexity increases in the authors' main estimate (one of their two others finds none), GMM-estimated later slowdown; same author family as P-2026-02",
       "current_use": "`REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2025-he-cursor-velocity-quality.md"
     },
@@ -5862,7 +5872,7 @@
       "evidence_review": "Reviewed brief",
       "integration_audit": "Needs re-verification",
       "last_verified": "—",
-      "can_support": "Retrospective descriptive record, one firm: V1 (tool-centric) and V2 (CLI-orchestrated) lengthened validation with higher issue load; V3 and V4 shorter with fewer issues; effort modelled, not causal",
+      "can_support": "Retrospective descriptive record, one firm: V1 (tool-centric) and V2 (CLI-orchestrated) lengthened validation with higher issue load over the three projects together; V3 and V4 shorter with fewer issues; effort modelled, not causal",
       "current_use": "`REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2026-armesto-orchestrated-delivery.md"
     },
@@ -6060,7 +6070,7 @@
       "evidence_review": "Reviewed brief",
       "integration_audit": "Needs re-verification",
       "last_verified": "—",
-      "can_support": "Survey of 885 Microsoft product managers (17% response, one division), usage logs for 731 and 15 interviews: reported frequent use, mostly for documents; 81% agree it often saves time while the text says effort has not decreased for 56%; respondents say they keep accountability and hesitate to delegate specifications; stated beliefs and practices only, no outcome or comparison; authors affiliated with the tool maker",
+      "can_support": "Survey of 885 Microsoft product managers (17% response, one division), usage logs for 731 and 15 interviews: reported frequent use, mostly for documents; 81% agree it often saves time and 44% that their effort has decreased (28% neutral, 28% disagree); respondents say they keep accountability and hesitate to delegate specifications; stated beliefs and practices only, no outcome or comparison; authors affiliated with the tool maker",
       "current_use": "`REFERENCES.md`; `report/appendices/mechanism-hypotheses.md`",
       "brief_path": "evidence/primary/2025-ulloa-product-manager-genai-delegation.md"
     },
@@ -11334,6 +11344,13 @@
       ]
     },
     {
+      "path": "governance/reviews/issue-236-2027-01-01-tst2-labelling-implementation.md",
+      "title": "Issue #236 (step 6): TST-2 labelled again, with three new rows — implementation record",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
       "path": "governance/reviews/issue-242-2026-12-28-system-analyst-implementation.md",
       "title": "Issue #242, Phase A: the `system-analyst` role — implementation record",
       "instructions": [
@@ -12673,6 +12690,13 @@
     {
       "path": "governance/work-records/2026-12-31-issue-236-released-data-and-brief-gaps.toml",
       "title": "governance/work-records/2026-12-31-issue-236-released-data-and-brief-gaps.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/work-records/2027-01-01-issue-236-tst2-and-brief-gaps.toml",
+      "title": "governance/work-records/2027-01-01-issue-236-tst2-and-brief-gaps.toml",
       "instructions": [
         "AGENTS.md"
       ]

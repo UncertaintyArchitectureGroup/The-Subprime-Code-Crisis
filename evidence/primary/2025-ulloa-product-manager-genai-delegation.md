@@ -130,11 +130,11 @@ integrated into their workflows?"
   saves me time". §4.1.4: "the
   majority of IC PMs (72%) also believe that GenAI improves the quality of
   their work."
-- **Effort not reported as lower (adverse to a net saving).** Locator: §4.1.4 (body
-  text, page 6). Quote: "However, the effort required to do their work hasn't decreased
-  for most PMs (56%)." Figure 4 prints the item, "Since I started using Generative AI,
-  the effort it takes to do my work has decreased": 44% agree, 28% are neutral and 28%
-  disagree, so the 56% are those who are neutral or disagree.
+- **Effort (mixed for a net saving).** Locator: §4.1.4 (body text, page 6). Quote:
+  "However, the effort required to do their work hasn't decreased for most PMs (56%)."
+  Figure 4 prints the item, "Since I started using Generative AI, the effort it takes to
+  do my work has decreased": 44% agree, 28% are neutral and 28% disagree, so the 56% are
+  those who are neutral or disagree.
 - **Barriers.** Locator: §4.1.3. Quote: "47% of IC PMs cited concerns about
   output quality or inaccuracies, and 37% reported insufficient time to
   experiment." One quarter selected "none". In the coded open answers, "22
@@ -232,19 +232,18 @@ adoption that starts from workers' values.
 
 ## Repository interpretation
 
-A large survey in one division of a company that builds and promotes the
-tools, with a 17% response. It describes what the people who own intent and
-requirements say they do: use GenAI often, mostly for documents, including
-specifications; report that it saves time (81%) while 56% do not report lower
-effort; and say they keep accountability for the result and hesitate to hand
-over specifications. All of
-this is stated belief and stated practice. The paper does not show that
-accountable ownership was in fact kept, that withheld tasks were done better,
-or that delegated drafts were worse. The time-saving and effort figures sit
-side by side without the item wording, so the gap between them cannot be
-interpreted beyond noting it. The statements about colleagues' unrevised
-output, pressure and skill loss are individual quotations selected by the
-authors and carry no frequency.
+A large survey in one division of a company that builds and promotes the tools, with a
+17% response. It describes what the people who own intent and requirements say they do:
+use GenAI often, mostly for documents, including specifications; report that it saves
+time (81%), while 44% agree that the effort of their work has decreased, 28% are neutral
+and 28% disagree; and say they keep accountability for the result and hesitate to hand
+over specifications. All of this is stated belief and stated practice. The paper does
+not show that accountable ownership was in fact kept, that withheld tasks were done
+better, or that delegated drafts were worse. The two items ask about different things,
+time saved and effort, and the paper does not say how the answers to one go with the
+answers to the other, so the gap between them cannot be interpreted beyond noting it.
+The statements about colleagues' unrevised output, pressure and skill loss are
+individual quotations selected by the authors and carry no frequency.
 
 ## Hypothesis cards this source bears on (AC-2)
 
@@ -253,7 +252,7 @@ authors and carry no frequency.
 | INT-2 | Context | The card's remedy is explicit problem and value hypotheses, decision owners and stop criteria, compared with actual selection. The source reports that product managers say decision accountability stays with them; it compares no practice and measures no value or learning. The register's "may support the ownership condition in INT-2/REQ-2" is not adopted as a direction, because nothing is compared. |
 | REQ-2 | Context | Some respondents say they validate output before relying on it and hesitate to delegate specifications; the cost of validating appears among the reported barriers ("high overhead (e.g., validating output) making use impractical"). No independent-check practice is defined or compared, and no propagation outcome is measured. |
 | REQ-1 | Context | The exposure exists in this setting: drafting and refining documents is the most reported use (73%), one respondent describes turning notes into specification requirements, and two others refer to drafting specifications with GenAI as current practice. One respondent reports extra work from colleagues' unrevised output. Neither unresolved assumptions nor semantic rework is measured. |
-| H0-B | Context | 81% agree GenAI often saves time, while §4.1.4 says effort has not decreased for 56%. Both are perceptions; the item wording and the joint distribution are not given. |
+| H0-B | Context | 81% agree GenAI often saves time; 44% agree that the effort of their work has decreased, 28% are neutral and 28% disagree. Both are perceptions; the joint distribution is not given. |
 | HUM-1 | Context | Respondents voice concern about losing judgment and core skills. This is a stated worry, not an observed change in capability. |
 
 **Source hypothesis comparison.** INT-2 and REQ-2 predict better outcomes

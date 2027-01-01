@@ -116,16 +116,16 @@ efficiency for human pull requests (H3a) and lowers it for bot pull requests
   with at least 100 stars and at least 10 pull requests, with at least one
   before and one after the announcement. Quote: "Our dataset consists of 3,937
   repositories." About 974,654 pull requests (p. 11).
-- **Treatment (§4.2, p. 11).** At the maintainer level: "A maintainer is
-  classified as treated once “Copilot Reviewer” appears in a maintainer’s PR
-  review process." Quote: "689 maintainers are assigned to the treatment
-  group." The control group is "1,902 maintainers with no observed Copilot
-  Reviewer assisted PR review during the study period". The first
-  Copilot-reviewed pull request of each maintainer is excluded "to mitigate
-  adoption bias". Adoption is chosen by maintainers or repositories; how a
-  person is identified as a maintainer is not stated. First adoption is March
-  2025 (Figure 3, p. 11); Figure 4 (p. 12, "Number of Repos") shows cohorts
-  from March 2025 to February 2026, largest in April 2025.
+- **Treatment (§4.2, p. 11).** At the maintainer level: "A maintainer is classified as
+  treated once “Copilot Reviewer” appears in a maintainer’s PR review process." Quote:
+  "689 maintainers are assigned to the treatment group." The control group is "1,902
+  maintainers with no observed Copilot Reviewer assisted PR review during the study
+  period". The first Copilot-reviewed pull request of each maintainer is excluded "to
+  mitigate adoption bias". Adoption is not assigned: a maintainer counts as treated once
+  the tool appears in the review process of their pull requests; how a person is
+  identified as a maintainer is not stated. First adoption is March 2025 (Figure 3, p.
+  11); Figure 4 (p. 12, "Number of Repos") shows cohorts from March 2025 to February
+  2026, largest in April 2025.
 - **Panel and outcomes (§4.3, Table 1, p. 13).** Monthly panel "from March
   2024 to Feb 2026"; the Table 1 note says "The unit of observation is
   maintainer-month", the text below it says repository-month. All outcomes are
@@ -335,15 +335,18 @@ code contributions via humans and bots."
 
 Repository inference, not a finding of the source.
 
-The study's exposure is an AI tool on the receiving side of the code-review
-handoff, chosen by maintainers, not AI assistance upstream. After adoption,
-maintainers review about 10% more pull requests per month (interval about 3% to
-19%) and see about 14% more review comments per pull request, while human pull
-requests are smaller on every size measure and bot pull requests carry slightly
-more additions. Counts of pull requests reviewed (a throughput count, not arrivals) and of comments per pull request per maintainer therefore rise, but
-content per receiver is not computed, and for human pull requests the size fall
-is larger than the count rise. The comment measure may include the AI
-reviewer's own comments; if it does, part of its rise is mechanical.
+The study's exposure is an AI tool on the receiving side of the code-review handoff,
+adopted by maintainers, not AI assistance upstream. The paper does not use who asked for
+each review. In both of its screenshots (Figure 2, p. 10) it is someone other than the
+author of the pull request; §8.2 (p. 21) mentions one author's long exchange with the
+tool. After adoption, maintainers review about 10% more pull requests per month
+(interval about 3% to 19%) and see about 14% more review comments per pull request,
+while human pull requests are smaller on every size measure and bot pull requests carry
+slightly more additions. Counts of pull requests reviewed (a throughput count, not
+arrivals) and of comments per pull request per maintainer therefore rise, but content
+per receiver is not computed, and for human pull requests the size fall is larger than
+the count rise. The comment measure may include the AI reviewer's own comments; if it
+does, part of its rise is mechanical.
 
 Two things move in opposite directions and both are kept here. On elapsed time
 to merge, human pull requests reviewed by Copilot merge sooner (hazard ratio
@@ -499,11 +502,12 @@ with more receiving-side counts, not fewer.
   with self-selected adoption). Time to merge (Tables 5 and 6, Figure 6):
   observational with controls (Cox models stratified by repository with month
   effects, comparing pull requests reviewed and not reviewed by Copilot).
-- Selection: Major concern. Adoption is chosen by maintainers or repositories
-  (§4.2, p. 11); the sample requires repositories active in February 2026,
-  after treatment (§4.1, p. 11); the funnel from 3,937 repositories to the 689 treated and
-  1,902 control maintainers, and how maintainers are identified, is not stated; which pull
-  requests are sent to Copilot is not addressed in the PR-level models.
+- Selection: Major concern. Adoption is not assigned; a maintainer counts as treated
+  once the tool appears in their review process (§4.2, p. 11); the sample requires
+  repositories active in February 2026, after treatment (§4.1, p. 11); the funnel from
+  3,937 repositories to the 689 treated and 1,902 control maintainers, and how
+  maintainers are identified, is not stated; which pull requests are sent to Copilot is
+  not addressed in the PR-level models.
 - Confounding, per named result: counts and sizes: Major concern. Leads are
   plotted (Figure 5) and mostly near zero, but the human lead at −1 is
   positive, no pre-trend test is reported, the control group is described as

@@ -189,24 +189,23 @@ stakeholder discussions rather than replacing stakeholder participation."
 
 ## Repository interpretation
 
-A very small exploratory comparison: four documents about one invented
-scenario, each rated by the same two people. It shows that these two raters
-scored the three model-written documents above the one document written by
-people, and scored the two documents in which a model wrote up a human
-discussion (B and D) at or above the one the authors produced with a model
-from the scenario text alone (C). The one discussion that people wrote up
-themselves (A) was rated below C on all seven criteria, so the pattern is
-consistent with model synthesis of a discussion, rather than discussion as
-such, making the difference. It cannot separate the
-approach from the particular group, from the platform's structure, or from
-how a model formats a document, which the authors list among their threats
-("differences among conditions may reflect not only the elicitation approach
-but also the mechanisms used to produce the final requirements artifacts").
-The scenario is fictitious and complete in itself, so there is no real
-stakeholder whose unstated intent a document could miss; the ratings are of
-document quality criteria, not of whether the requirements are right. The
-labels "controlled experiment" and "between-subjects" describe the intent of
-the design, not what one document per condition can support.
+A very small exploratory comparison: four documents about one invented scenario, each
+rated by the same two people. It shows that these two raters scored the three
+model-written documents above the one document written by people, and scored the two
+documents in which a model wrote up a human discussion (B and D) at or above the one the
+authors produced with a model from the scenario text alone (C). The one discussion that
+people wrote up themselves (A) was rated below C on all seven criteria, so the pattern
+is consistent with model synthesis of a discussion, rather than discussion as such,
+making the difference. It cannot separate the approach from the particular group, from
+the platform's structure, or from how a model formats a document, which the authors list
+among their threats ("differences among conditions may reflect not only the elicitation
+approach but also the mechanisms used to produce the final requirements artifacts"). The
+scenario is fictitious, so there is no real stakeholder whose unstated intent a document
+could miss, although the paper says that the discussions added information "not fully
+captured by the problem description alone" (§V); the ratings are of document quality
+criteria, not of whether the requirements are right. The labels "controlled experiment"
+and "between-subjects" describe the intent of the design, not what one document per
+condition can support.
 
 ## Hypothesis cards this source bears on (AC-2)
 

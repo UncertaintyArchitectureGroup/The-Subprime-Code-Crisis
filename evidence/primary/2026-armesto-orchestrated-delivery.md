@@ -207,16 +207,18 @@ contribution of any single foundation model, prompt, tool, or workflow feature."
 
 ## Repository interpretation
 
-A vendor-authored, retrospective, descriptive record with a pattern directly
-relevant to the thesis: the first two agentic configurations, V1 (tool-centric agent
-use) and V2 (CLI-orchestrated pipelines), shortened implementation but
-lengthened validation and raised validation-stage issue load relative to the
-traditional baseline, while later configurations that added shared planning,
+A vendor-authored, retrospective, descriptive record with a pattern directly relevant to
+the thesis: the first two agentic configurations, V1 (tool-centric agent use) and V2
+(CLI-orchestrated pipelines), shortened implementation but lengthened validation and,
+over the three projects together, raised validation-stage issue load relative to the
+traditional baseline (in one project, ACAS, the load with V2 equals the baseline, 8.00
+per 100 tasks, Table 9; the count of issues there rose from 200 to 360 with the number
+of tasks, Table 7), while later configurations that added shared planning,
 acceptance-criteria validation and review workflows shortened every stage and lowered
-issue load. Successive configurations at one firm are confounded with learning,
-time and backlog changes; §6 (verbatim): "Agentic configurations produce more
-granular backlogs than the traditional baseline." Effort figures are scenarios, not
-measured labour. No post-release defects, maintenance or lifecycle cost.
+issue load. Successive configurations at one firm are confounded with learning, time and
+backlog changes; §6 (verbatim): "Agentic configurations produce more granular backlogs
+than the traditional baseline." Effort figures are scenarios, not measured labour. No
+post-release defects, maintenance or lifecycle cost.
 
 ## Hypothesis cards this source bears on (AC-2)
 
@@ -312,6 +314,12 @@ statement appears.
   Code, Review and Test evidence matrices (COD-2 `Cannot distinguish` / `Weak` (`armesto-chiron-vendor`); REV-1 (mechanism and consequences) `Cannot distinguish` / `Weak` (`armesto-chiron-vendor`); TST-1 `Cannot distinguish` / `Weak` (`armesto-chiron-vendor`); TST-2 `Cannot distinguish` / `Weak` (`armesto-chiron-vendor`)) and the
   assessment sentences that name this source; see the
   [C1 implementation record](../../governance/reviews/issue-146-2026-11-29-c1-implementation.md).
+
+**TST-2 on 2026-12-31,** after every row of its matrix was labelled again (#236, step 6;
+[labelling record](../../governance/reviews/issue-236-2026-12-31-tst2-labelling.md)):
+`Not informative` (`mixed-results`) / `Weak`. The matrix holds the current label, and
+what this brief says elsewhere of TST-2 is history. The register is a non-resetting
+`Current use` path.
 
 ## Repository integration audit
 

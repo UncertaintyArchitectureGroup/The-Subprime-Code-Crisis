@@ -1729,6 +1729,12 @@ correct accepted useful change, `Weakens` / `Weak`; activity versus delivery out
 what this brief says elsewhere of its COD-1 rows is history. The register is a
 non-resetting `Current use` path.
 
+**TST-2 on 2026-12-31,** after every row of its matrix was labelled again (#236, step 6;
+[labelling record](../../governance/reviews/issue-236-2026-12-31-tst2-labelling.md)):
+`Not informative` (`null-imprecise`) / `Weak`. The row is new. The matrix holds the
+current label, and what this brief says elsewhere of TST-2 is history. The register is a
+non-resetting `Current use` path.
+
 ## Repository integration audit
 
 - Source ID and exact version: P-2026-12, arXiv v4 (1 December 2026), PDF SHA-256

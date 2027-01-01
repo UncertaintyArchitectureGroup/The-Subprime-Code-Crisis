@@ -31,7 +31,8 @@ of generated specifications can miss errors, but shared-assumption exposure in
 delivered code was not studied. He et al.'s "quality assurance as a major
 bottleneck" for Cursor adopters is the authors' interpretation; testing was not
 measured. Armesto and Kolb's higher validation-stage issue load in V1
-(tool-centric agent use) and V2 (CLI-orchestrated pipelines) is retrospective and vendor-authored and does not say how
+(tool-centric agent use) and V2 (CLI-orchestrated pipelines; equal to the baseline in
+one of the three programs) is retrospective and vendor-authored and does not say how
 tests were produced. The logical possibility of a shared error still does not
 establish its prevalence or an AI-caused increase.
 
@@ -50,7 +51,8 @@ issue load in cumulative, non-ablated platform versions. ALT-1 (automated triage
 supplies part of the alarm-review function) is partly consistent; ALT-6b is
 undecided because the cost of missed true bugs is not valued. (Superseded on
 2026-12-15: the #181 re-derivation assigns `Provisional support` at `Very low`
-certainty; see the matrix below.) Next owner:
+certainty; since 2026-12-31 TST-2 is `Open` again, see the section of that date
+below.) Next owner:
 [#94](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/94)
 under [#146](https://github.com/UncertaintyArchitectureGroup/The-Subprime-Code-Crisis/issues/146).
 
@@ -83,8 +85,9 @@ They change no verdict and no matrix row.
   effort.
 - Outcome: detection on defined failures, false alarms, escaped severity and
   total checking effort.
-- Test type: straw in the wind. Du et al. support one narrow part, lower false
-  alarm burden, with lost true detections and unmeasured human effort.
+- Test type: straw in the wind. No source measures detection, false alarms and human
+  effort together against actual checking. Until 2026-12-31 this field said that Du et
+  al. (P-2026-07) support one narrow part, lower false-alarm burden.
 - System links: better detection returns failures to Code and Requirements
   earlier; automated triage may move alarm review away from people (ALT-1)
   (inferred).
@@ -108,20 +111,97 @@ needs missed requirement violations for jointly generated code and tests
 against independently grounded checks; its three rows cannot distinguish.
 TST-2 needs relevant detection, false alarms and human effort measured
 together against actual checking; its one `Supports` row (alarm triage at one
-firm) is weak and covers false alarms only.
+firm) is weak and covers false alarms only. (Since 2026-12-31 no row of TST-2 is
+`Supports` and TST-2 is `Open`; see the next section.)
+
+**TST-2 labelled again under the current rules, 2026-12-31 (#236, step 6):** TST-2
+moves from `Provisional support` at `Very low` certainty to **Open**. The maintainer
+approved the
+[pre-registration record](../../governance/reviews/issue-236-2026-12-31-tst2-preregistration.md)
+that day, before any row was labelled under it. Two labellers on two models, neither
+of which wrote the earlier rows, then labelled every row from copies of the briefs
+without the earlier labels, and gave each row the same direction and the same reason
+([labelling record](../../governance/reviews/issue-236-2026-12-31-tst2-labelling.md)).
+Three raters on three models gave `Weak` to each of the four rows that are new or no
+longer read `Supports` ([rating
+record](../../governance/reviews/issue-236-2026-12-31-tst2-strength-rating.md)).
+
+*What this means.* The earlier verdict rested on one source, P-2026-07, and covered
+false alarms only. False alarms are a neighbouring measure, and under the present rules
+a favourable result on a neighbour is not `Supports`, whatever detection it keeps. The
+record also says what detection is held to: where a source states the level that it
+requires, that level decides. The firm in P-2026-07 expects 90% of the real defects to
+be kept, and 26 of the 28 variants that the authors tested keep fewer. No source with a
+row here measures relevant detection, false alarms and human effort together against
+actual checking. `Open` does not say that independent checks or automated triage do not
+help.
+
+TST-2 is `Open`. Of its six sources one, P-2026-33, reports results consistent with it,
+on a neighbouring measure and also predicted by ALT-5. None is against it, one is null
+and four are not informative.
+
+- P-2026-07 (was `Supports`) has results in both directions. The two hybrid techniques,
+  with four models each, removed 84–98% of the false alarms and kept 65–88% of the real
+  defects, below the 90% that the firm expects. Chain-of-thought prompting kept 94% with
+  one of the four models and 90% with another; with these two it removed 25% and 24% of
+  the false alarms. The other 18 variants are below 90% (Tables 2 and 3, §5.1.1). What
+  the source reports in favour of the hybrid techniques: of the alarms that they keep
+  63–93% are real defects, against 24% of all alarms in the dataset (repository
+  calculation, 105 of 433); for the two chain-of-thought variants it is 29% and 28%. So
+  where people examine only the alarms that are kept, each finds more, and some real
+  defects are shown to no one. The record counts fewer false alarms with detection below
+  the required level against TST-2, also where each alarm examined finds more. Human
+  time is an interview estimate, and no result has a test.
+- P-2026-33 (new row) reports results consistent with TST-2, blocked by `neighbour` and
+  ALT-5: changes that a tool reviewed at Meta were reverted at one third and caused
+  incidents at one fiftieth of the rate of the other changes (Table 4). Three of the four
+  kinds of change that the tool takes pass rules and a risk score. Automated code changes
+  that were approved as a class skip the score, and so in effect do changes by bots in
+  one organisation (Table 1, §2.7.4). Selection for low risk alone predicts lower rates.
+  Neither detection nor human effort is measured. Fewer failures found later can also
+  mean a weaker later check.
+- P-2026-12 (new row) is null. While the share of pull requests with automated review
+  rose from about 19% to about 84% at one company, the share of pull requests that are
+  reverts went from about 3.2% on average in January to April 2025 to about 1.7% in April
+  2026 (read off Figure 8). The source gives no test for it, says both that the share
+  declined slightly and that it stayed stable, and warns that "revert shares are diluted
+  as PR volume grows" (p. 9). Its estimate for the months after the mandate is +0.003,
+  printed without a mark of significance (Table I).
+- P-2026-09 has results in both directions. Against 8.03 validation issues per 100 tasks
+  with the traditional process, the platform version that ran validation in a pipeline
+  had 8.17, and the two versions after it 4.19 and 2.09 (Table 3), without a test. In one
+  of the three programs the first of these equals the baseline (8.00). These versions
+  split the work into more tasks (5,850 against 3,200); the number of issues went from
+  257 to 478, 245 and 122 (Tables 6 to 8). The versions differ in more than their checks.
+  Fewer issues found in validation can also mean a weaker validation.
+- P-2026-18 (new row) compares two agents that both write tests. The one that first
+  writes a contract, from the fixed code and the texts around it (requirements,
+  docstrings, comments, tests), detected 63.2% of the bugs against 53.4% at five runs
+  (p = .0352) and used 16.2% more tokens for each detected bug (Tables 2 and 4). At one
+  to three runs no difference was detected. The contract is a further step of the same
+  tool, which the record counts as neither an independent oracle nor another kind of
+  check, and detection is not compared with actual checking.
+- P-2026-13 compares people who judged a generated check with and without a comment that
+  explains it. No difference in accuracy was detected (p > 0.1), and the mean time was
+  longer with every kind of comment (§6.2). A comment is not one of the three elements of
+  the exposure.
+
+*Rows set aside because the exposure does not differ, whose result goes against the
+prediction.* P-2026-13: judging took longer with a comment. P-2026-18, in one of its two
+results: more tokens for each detected bug. They do not count against TST-2, as the
+higher detection in P-2026-18 does not count for it.
 
 **Verdicts by function (Test)**
 
 | Function | Verdict | Matrix label |
 | --- | --- | --- |
 | Establish behavioral evidence and independently challenge assumptions | Open | TST-1 |
-| Discover edge and failure boundaries and assess regression risk | Provisional support at Very low certainty, for lower false-alarm burden only (2026-12-15) | TST-2 |
+| Discover edge and failure boundaries and assess regression risk | Open (since 2026-12-31) | TST-2 |
 | Make expectations reproducible and failures diagnosable | Open | — (no Test hypothesis) |
 | Teach the team intended behavior and feed failures back | Open | — (no Test hypothesis) |
 
-**Detection metrics (Test).** TST-1 is `Open` and TST-2 has only `Provisional
-support` at `Very low` certainty, so these are framed as "measure this to find
-out".
+**Detection metrics (Test).** TST-1 and TST-2 are `Open`, so these are framed as
+"measure this to find out".
 
 | Metric | Exact definition and unit | Data source | Problem signal (direction) | Leading or lagging | Minimum window | Gaming risk |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -135,6 +215,6 @@ out".
 
 | Intervention | Function supplied | Evidence grade | Target metric and direction | Cost and preconditions | Protocol layer | Experiment (baseline, comparison, duration, stop rule) |
 | --- | --- | --- | --- | --- | --- | --- |
-| Independent oracles for critical behavior (TST-2) | Independent challenge of assumptions | Proposed (TST-2 has Provisional support at Very low certainty, for false-alarm burden only) | Escaped requirement violations down | Domain-owner time to state expected behavior | Protocol 2 | Baseline: escaped violations over two quarters; comparison: modules with independent oracles; two quarters; stop if no fall |
-| Automated triage of static-analysis alarms (TST-2) | Lower alarm-review burden | Proposed (TST-2 has Provisional support at Very low certainty; Du et al. report lost true detections) | False-alarm share down with detection kept above the owner's floor | Tooling; the owner must set a recall floor | Protocol 2 | Baseline: current triage; comparison: triage with the tool on the same alarms; 8 weeks; stop if recall falls below the floor |
+| Independent oracles for critical behavior (TST-2) | Independent challenge of assumptions | Proposed (TST-2 is Open; no source with a row in it has an independent oracle) | Escaped requirement violations down | Domain-owner time to state expected behavior | Protocol 2 | Baseline: escaped violations over two quarters; comparison: modules with independent oracles; two quarters; stop if no fall |
+| Automated triage of static-analysis alarms (TST-2) | Lower alarm-review burden | Proposed (TST-2 is Open; in Du et al. 26 of 28 variants keep fewer real defects than the firm expects) | False-alarm share down with detection kept above the owner's floor | Tooling; the owner must set a recall floor | Protocol 2 | Baseline: current triage; comparison: triage with the tool on the same alarms; 8 weeks; stop if recall falls below the floor |
 | Mutation testing on sampled modules | Discover failure boundaries | Proposed | Seeded-fault detection up | CI time | Protocol 2 | Baseline: one month; comparison: next quarter; stop if detection does not rise |

@@ -207,14 +207,18 @@ assurance is a bottleneck that should be addressed alongside adoption.
 
 ## Repository interpretation
 
-An observational quasi-experimental estimate in OSS: activity rises briefly in
-the DiD estimates, while the GMM models estimate a 1.84x baseline increase in
-lines added after adoption,
-static-quality proxies rise persistently, and a model-based estimate links those
-proxies to later activity loss. The persistence finding is the strongest part;
-the causal path from complexity to slowdown rests on GMM assumptions. Static
-metrics are proxies for maintainability, not measured defects, review labour,
-understanding or cost.
+An observational quasi-experimental estimate in OSS: activity rises briefly in the DiD
+estimates, while the GMM models estimate a 1.84x baseline increase in lines added after
+adoption, static-quality proxies rise persistently in the authors' main estimate, and a
+model-based estimate links those proxies to later activity loss. The rise depends on the
+estimator. Two of the authors' three find it; one of these two, two-way fixed effects,
+is prone to bias by the authors' own account and has marginally significant pre-trends
+for complexity. The third finds no significant change (warnings −10.49%, complexity
+−3.80%), and the authors say that its small cohorts likely reduce the power to find one.
+They prefer the main one, with reasons, and ask that the quality findings "be
+interpreted with appropriate caution" (Appendix B.3). The causal path from complexity to
+slowdown rests on GMM assumptions. Static metrics are proxies for maintainability, not
+measured defects, review labour, understanding or cost.
 
 The same GMM models limit a volume-to-debt reading. Higher development velocity
 (lines added) has no significant effect on warnings or complexity; codebase-size
@@ -233,9 +237,9 @@ remove these limits.
 | --- | --- | --- |
 | H0-A | Supports (bounded) | Short-run activity gains without matching persistent velocity in the DiD estimates, in OSS with one tool; the GMM models estimate a 1.84x baseline lines-added increase that, by the authors' estimate, a ∼5x warnings or ∼3x complexity increase would cancel. |
 | COD-1 | Mixed (bounded) | A large transient activity gain supports the activity premise, but correct useful change is not measured, and in GMM added lines have no significant effect on warnings or complexity (§4.2, Table 3), so the quality-proxy rise is not shown to be lower-quality output per unit of activity. |
-| DEBT-1 | Mixed (proxy, model-dependent) | Persistent complexity with a direct adoption effect of about 9% after size controls, and a GMM estimate that warnings and complexity lower later velocity, support a retained-obligation reading by proxy. Against it: the direct adoption effect on warnings is not significant, codebase-size growth absorbs most variance in both proxies, and velocity has no significant effect on either (§4.2). |
+| DEBT-1 | Mixed (proxy, model-dependent) | Persistent complexity in the authors' main estimate (not in one of their two others), with a direct adoption effect of about 9% after size controls, and a GMM estimate that warnings and complexity lower later velocity, support a retained-obligation reading by proxy. Against it: the direct adoption effect on warnings is not significant, codebase-size growth absorbs most variance in both proxies, and velocity has no significant effect on either (§4.2). |
 | H0-D | Context (proxy, model-dependent) | The downstream cost is a modelled future-velocity loss from quality proxies, not a measured outcome (no TCO, incidents or human outcomes). The proxy rise is mostly tied to codebase size, the warnings rise has no significant direct adoption effect, and only complexity keeps a ~9% direct effect (§4.2), so the source does not show a persistent-mismatch cost beyond added scope. |
-| ALT-2 | Weakens (within scope) | Quality proxies persist through the observed window rather than recovering; the window is short (≤ ~20 months). Persistence is mostly tied to codebase size (§4.2). |
+| ALT-2 | Weakens (within scope) | Quality proxies persist through the observed window rather than recovering, in the authors' main estimate and not in one of their two others; the window is short (≤ ~20 months). Persistence is mostly tied to codebase size (§4.2). |
 | ALT-3 | Partly consistent (warnings) | Lines added may reflect scope or counting changes, and commits show no overall effect. Codebase-size growth absorbing most variance in warnings and complexity, with no significant direct adoption effect on warnings (§4.2), fits an added-scope explanation of the warnings rise; it does not explain the ~9% complexity effect. |
 | ALT-5 | Context | Matched DiD reduces but does not remove selection; adoption is observed via config files; other AI tools may contaminate controls. The GMM models add codebase-size controls; the direct complexity effect survives them, the warnings effect does not. |
 | TST-1 / REV-1 | Context | "Quality assurance as a bottleneck" is an interpretation; testing and review were not measured. |

@@ -187,17 +187,18 @@ engineers" to save time in generating, validating and rectifying requirements.
 
 ## Repository interpretation
 
-One document per producer for one system, rated by four people, with results
-visible only as bar charts: this is an illustration, not an estimate. The
-abstract's "can match" is more favourable than §IV-A, which ranks the human
-first draft best overall and GPT-4 mostly below CodeLlama. The speed-up
-compares minutes of prompt tuning with self-reported, rounded hours of student
-writing; the LLM time covers tuning until the document held the required information
-in the right format, and does not separately measure checking the draft
-against stakeholders' needs; the timing used a smaller CodeLlama model than the
-one rated. The validation result (GPT-4's ratings near the human mean) concerns
-form criteria such as ambiguity and verifiability, judged without an external
-record of what the users need.
+One document per producer for one system, rated by four people, with results visible
+only as bar charts: this is an illustration, not an estimate. The abstract's "can match"
+is more favourable than §IV-A, which ranks the human first draft best overall and says
+that GPT-4 "almost always performs worse" than CodeLlama; in Figure 3 GPT-4 is below
+CodeLlama in 12 of 20 cells and above it in 8 (read off the figure; 12 of the 20
+differences are about 0.1 point or less). The speed-up compares minutes of prompt tuning
+with self-reported, rounded hours of student writing; the LLM time covers tuning until
+the document held the required information in the right format, and does not separately
+measure checking the draft against stakeholders' needs; the timing used a smaller
+CodeLlama model than the one rated. The validation result (GPT-4's ratings near the
+human mean) concerns form criteria such as ambiguity and verifiability, judged without
+an external record of what the users need.
 
 ## Hypothesis cards this source bears on (AC-2)
 
