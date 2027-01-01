@@ -199,8 +199,9 @@ efficiency for human pull requests (H3a) and lowers it for bot pull requests
   about −0.40 (bar about −0.64 to −0.15). Figure 5b (bot): leads between about −0.02 and
   +0.03; months 0 to 11 between about +0.03 and +0.11; the bars of months 4, 5 and 7
   include zero, the other nine do not. In Figure 5a the bars of months 0 to 4 exclude
-  zero. Because first adoption is March 2025 and the panel ends February 2026, months 10
-  and 11 can come only from the earliest cohorts.
+  zero above it and the bar of month 11 excludes it below. Because first adoption is
+  March 2025 and the panel ends February 2026, months 10 and 11 can come only from the
+  earliest cohorts.
 - **Human pull requests get smaller; bot pull requests get larger in
   additions.** Locator: §5, pp. 15–16, Table 4. Quote: "Table 4 shows that
   human-initiated PRs decrease in size." Text: "code additions −14.1%, modified
@@ -260,7 +261,7 @@ what a result means for a hypothesis.
 | A maintainer's comment on a pull request that grew | An illustration, not a measurement: a maintainer's comment "after a very long PR review back and forth between a human author and Copilot Reviewer that led to an expansion of the PR's scope", asking for smaller PRs because it "currently does multiple unrelated things" | §8.2, p. 21, footnote 10 |
 | Who asks for the Copilot review | Treatment is assigned once "Copilot Reviewer" appears "in a maintainer's PR review process"; who requested it is not used. Figure 2b is labelled "A contributor requested an instant Copilot review"; in both screenshots of Figure 2 the person who asks is not the author of the pull request, and in Figure 2b that person also approves the change. The tool gives feedback "prior to or alongside human review". §8.2 describes a human author going back and forth with it. | §4.2, p. 11; Figure 2b and p. 10; p. 21 |
 | Consistency of Table 1 | Table 1: Additions [Bot] mean 2.182 (log), max 14.781; Bot PR Count mean 0.084 (log(1+x)). If months with no bot PR are zero, at most 0.084 / ln 2 = 12% of months are non-zero, so the additions mean cannot exceed about 1.79. Additions [Human] mean 4.478 with SD 0.375 and min 0 also does not fit a count series with SD above its mean. These are repository computations. | p. 13, Table 1 |
-| Pull requests by month since adoption: which intervals exclude zero | Human series: the bars for months 0 to 4 exclude zero (about +0.32, +0.18, +0.10, +0.11, +0.11); months 5 to 9 include zero. Bot series: the bars for months 0 to 3, 6 and 8 to 11 exclude zero; only 4, 5 and 7 include it. | p. 16, Figure 5 |
+| Pull requests by month since adoption: which intervals exclude zero | Human series: the bars for months 0 to 4 exclude zero above it (about +0.32, +0.18, +0.10, +0.11, +0.11) and the bar for month 11 excludes it below (about −0.40); months 5 to 10 include or reach zero. Bot series: the bars for months 0 to 3, 6 and 8 to 11 exclude zero; only 4, 5 and 7 include it. | p. 16, Figure 5 |
 | Time to merge, curves of Figure 6 | The Copilot-reviewed bot curve lies above the other two (slower merging) from near the start, by roughly 0.05 to 0.08 between about 1 and 2.5 log-hours; its wide band only touches the other curve there. | p. 17, Figure 6 |
 | Number of observations in Table 7 | Table 7 has 31,092 observations, exactly half of 62,184. The paper does not explain this. | p. 20, Table 7 |
 

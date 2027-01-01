@@ -298,7 +298,8 @@ DORA reports share a programme and method and form **one independence family**.
 
 - Source kind: study (survey report, v. 2025.2, with first-party companion
   posts; not peer reviewed). Pages 1–51 read; the methodology chapter and the
-  appendix are unread (Citation, version and access).
+  appendix are unread (Citation, version and access). On 2026-12-31 a second session
+  read all 142 pages, for the second part of REV-1 only.
 - Design (studies): descriptive, survey or case study. A cross-sectional
   global survey of "nearly 5,000" technology professionals fielded 13 June to
   21 July 2025; AI adoption is a factor from exploratory factor analysis and
@@ -364,7 +365,8 @@ anything in the unread chapters, including VSM.
 DORA is a Google Cloud research programme; Google sells AI coding tools, and the
 report lists platinum and gold sponsors (names not in the extract). No funding
 statement was found in the pages read. Self-selected respondents, self-reported
-outcomes, cross-sectional associations, 2025 tools. Partial read (pp. 1–51).
+outcomes, cross-sectional associations, 2025 tools. Partial read (pp. 1–51; on 2026-12-31
+all pages, for the second part of REV-1 only).
 
 ## Repository locations using the source
 
@@ -398,7 +400,8 @@ register is a non-resetting `Current use` path.
 
 ## Repository integration audit
 
-- Source ID and exact version: P-2025-10, report v. 2025.2 (pp. 1–51 read),
+- Source ID and exact version: P-2025-10, report v. 2025.2 (pp. 1–51 read;
+  on 2026-12-31 all pages, for the second part of REV-1 only),
   blogs of 2025-09-23 and 2025-12-10, read 2026-11-29.
 - Search on 2026-11-29: ID, "DORA", "State of AI-assisted", "amplifier",
   "Capabilities Model", "value stream", "instability" across `report/`,

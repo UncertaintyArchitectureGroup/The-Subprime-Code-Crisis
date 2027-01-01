@@ -86,8 +86,8 @@ participants predict the correctness of the generated code.
   constraints, assumptions). G3: a longer template with goal, inputs, outputs,
   functional requirements, constraints, invariants, negative requirements, edge cases
   and tie-breaking rules; as printed (Figure 4) it has no field for acceptance criteria
-  or for assumptions, although the text (§III-B) numbers its items as if added to those
-  of G2.
+  and no separate field for assumptions (the "Inputs" field asks for them), although the
+  text (§III-B) numbers its items as if added to those of G2.
 - **Tasks.** Two Python functions, "solvable within one hour but contained
   latent requirement ambiguities that had to be specified to avoid failures".
   Participants used the free version of ChatGPT-4o and wrote at least five

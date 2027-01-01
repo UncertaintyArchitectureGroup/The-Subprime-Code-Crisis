@@ -23,6 +23,7 @@ Three sessions of the `strength-rater` role, one on each model, started after th
 - The checklist of P-2026-12 does not name the revert share of Figure 8 in its design, confounding or precision items. Counted as blank or as a descriptive series, the items are `Major concern`, and the value is `Weak`.
 - The strengths rest on the marks in the briefs. No original was opened for the rating.
 - All three models are of the Claude family; this is not a model-diversity check.
+- **Departure from `research/models.yaml`** (*added 2027-01-01 after review 1*). The `strength-rater` role runs on sonnet and on its alternate, fable, and opus takes the place only of a model that authored the rows. Rater B is on opus, the model that enters the three new rows; fable was not run, because its usage limit was reached; rater C, on haiku, is outside the file's list. Raters A and C are on models that wrote no row of this matrix and meet E6. No value changes. The maintainer may reject the departure.
 
 # Rater A (`claude-sonnet-5-6`)
 
