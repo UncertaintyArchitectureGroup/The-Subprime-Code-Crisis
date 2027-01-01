@@ -17,7 +17,7 @@
   ],
   "source_identity": {
     "algorithm": "sha256-path-content-v2",
-    "digest": "318840e4e7ebf4b4dedd09690e7f4b86c07ae5434aa8c806c2cf8f0ac5715336",
+    "digest": "4a9852fad7cb439c5f536c0d6dd0aefbb39d4b76872906f7c2582d8d0678104b",
     "inputs": [
       {
         "path": ".claude/README.md",
@@ -3273,6 +3273,36 @@
         "path": "governance/reviews/issue-236-2026-12-31-tst2-strength-rating.md",
         "identity_mode": "content",
         "sha256": "69e335633229cf335c8e38b48d644b560139e3725c70f9cadad47c028d8b675c"
+      },
+      {
+        "path": "governance/reviews/issue-236-2027-01-01-rev1-labelling-copies.txt",
+        "identity_mode": "content",
+        "sha256": "bad3347109c1b0ddb6ade02eb5ec5cf5354724c952b5b08d3e7cd98ba42a86bb"
+      },
+      {
+        "path": "governance/reviews/issue-236-2027-01-01-rev1-labelling-passages.toml",
+        "identity_mode": "content",
+        "sha256": "2d9aefdd666d1470197de234d15afefcebc6227db9192269fc3cab57851c677a"
+      },
+      {
+        "path": "governance/reviews/issue-236-2027-01-01-rev1-labelling-reports.md",
+        "identity_mode": "content",
+        "sha256": "fd76e8877c5a03864b16bc8cd0a4e48234a94482d6d85afe9024df63e1cf8651"
+      },
+      {
+        "path": "governance/reviews/issue-236-2027-01-01-rev1-labelling-settlement.md",
+        "identity_mode": "content",
+        "sha256": "542ce83ecbe77b61330980820a3334fbc081d8324c9522abfa76111f66f71b9f"
+      },
+      {
+        "path": "governance/reviews/issue-236-2027-01-01-rev1-labelling.md",
+        "identity_mode": "content",
+        "sha256": "ca0b79cccf5fc569b57490dcdee0af698094238d5f5640b1ac26fa9bf871a74e"
+      },
+      {
+        "path": "governance/reviews/issue-236-2027-01-01-rev1-strength-rating.md",
+        "identity_mode": "content",
+        "sha256": "a8fa11cc7946cc364ff4eab2a14540bb7d33034aab79419885960b266a121d52"
       },
       {
         "path": "governance/reviews/issue-236-2027-01-01-tst2-labelling-implementation.md",
@@ -11349,6 +11379,48 @@
     {
       "path": "governance/reviews/issue-236-2026-12-31-tst2-strength-rating.md",
       "title": "Issue #236: blind strength ratings of four TST-2 rows (2026-12-31)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2027-01-01-rev1-labelling-copies.txt",
+      "title": "governance/reviews/issue-236-2027-01-01-rev1-labelling-copies.txt",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2027-01-01-rev1-labelling-passages.toml",
+      "title": "governance/reviews/issue-236-2027-01-01-rev1-labelling-passages.toml",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2027-01-01-rev1-labelling-reports.md",
+      "title": "Issue #236: REV-1, the six labelling reports and the task text (2027-01-01)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2027-01-01-rev1-labelling-settlement.md",
+      "title": "Issue #236: REV-1, the reviewer's settlement of one row (2027-01-01)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2027-01-01-rev1-labelling.md",
+      "title": "Issue #236 (step 6): both matrices of REV-1 labelled again under the current rules, with eight new rows (2027-01-01)",
+      "instructions": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "path": "governance/reviews/issue-236-2027-01-01-rev1-strength-rating.md",
+      "title": "Issue #236: blind strength ratings of 13 REV-1 rows (2027-01-01)",
       "instructions": [
         "AGENTS.md"
       ]

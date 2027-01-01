@@ -1,0 +1,668 @@
+version = 1
+
+[[file]]
+path = "evidence/primary/2026-chen-stratton-firm-production.md"
+remove_sections = ["Repository interpretation and hypothesis bearings (19 November edition)"]
+
+[[file.remove]]
+text = '''State on 2026-12-28, after every row was labelled again and the remedy part was divided (#236): premise: `Not informative` (`mixed-results`) / `Weak`, as the independent reviewer resolved it (one of the two labellers gave `Consistent`); mechanism: `Not informative` (`no-exposure`) / `Weak`; occurrence part (pull requests per available reviewer; one firm): `Not informative` (`no-measure`) / `Weak`.'''
+
+[[file.remove]]
+text = '''
+The approved hypothesis treatment is H0-A/COD-1 **Provisional support** for the
+observable activity/completion premise; H0-B gains review-process evidence while
+its demand/capacity mechanism remains **Open**. REV-1 receives provisional support
+for the agent-associated process pattern; its complete causal quality/ownership
+proposition remains **Open**. REV-2 and INTG-1/2 remain **Open**.
+'''
+
+[[file.remove]]
+text = '''
+(COD-1 `Supports` / `Moderate`; REV-1
+(review-process component) `Supports` / `Moderate`; REV-1 (mechanism and
+consequences) `Cannot distinguish` / `Moderate`; REV-2 `Cannot distinguish` /
+`Weak`; all `jellyfish-firm-telemetry`)
+'''
+
+[[file.remove]]
+text = '''correct accepted useful change, `Not informative` (`mixed-results`) / `Weak`; activity versus delivery output, `Consistent` (`ALT-3, ALT-5`) / `Weak`'''
+
+[[file.keep]]
+text = '''
+so the null is weak
+evidence of no change in task size
+'''
+reason = '''how much one result of the paper shows; not the strength of a row'''
+
+[[file.keep]]
+text = '''
+the
+task-size null is weak evidence of no change
+'''
+reason = '''how much one result of the paper shows; not the strength of a row'''
+
+[[file.keep]]
+text = '''ambiguities below limit a strong composition-adjustment claim'''
+reason = '''a limit of one claim about task size; not the strength of a row'''
+
+[[file.keep]]
+text = '''Consistent with §6.3'''
+reason = '''two places of the paper that agree; not a label'''
+
+[[file]]
+path = "evidence/primary/2026-he-enterprise-2x-mandate.md"
+remove_sections = ["HUM-3", "Repository locations using the source"]
+
+[[file.remove]]
+text = '''This source appears in these matrix rows: COD-1 `Weakens` / `Weak` (`cmu-vasilescu-group`); COD-2 `Cannot distinguish` / `Weak` (`cmu-vasilescu-group`); REV-1 (review-process component) `Supports` / `Moderate` (`cmu-vasilescu-group`); REV-1 (mechanism and consequences) `Cannot distinguish` / `Moderate` (`cmu-vasilescu-group`); REV-2 `Cannot distinguish` / `Weak` (`cmu-vasilescu-group`);'''
+
+[[file.remove]]
+text = '''
+The strength
+note "moderate for the review-load and coverage observations (large panel,
+within-firm)" below is read accordingly: the register's `Moderate` row for the
+REV-1 review-process component rests on the Table IV per-PR estimates; the load
+and coverage series are one firm's descriptive observations and are not counted
+as a modelled estimate.
+'''
+
+[[file.remove]]
+text = '''
+Of the rows, only those of COD-1 rest on one of them (merged
+  PRs, +0.347), and they are `Weak` already.
+'''
+
+[[file.remove]]
+text = '''
+One rating in the row list is out of date: the REV-1
+mechanism row is now `Weak`.
+'''
+
+[[file.remove]]
+text = '''
+Reading it as a
+  response to rising load is not supported by its timing.
+'''
+
+[[file.remove]]
+text = '''No row rests on either.'''
+
+[[file.keep]]
+text = '''
+"strong evidence that the
+  adoption and sustained usage of AI raises PR throughput
+'''
+reason = '''the authors' own words about their results'''
+
+[[file.keep]]
+text = '''| `denominator-undefined` | "the source's rule for counting the denominator" |'''
+reason = '''the name of a rival in rule 5, with what removes it; no reason of a row'''
+
+[[file.keep]]
+text = '''| `definition-change` | "the source's rules for numerator and denominator'''
+reason = '''the name of a rival in rule 5, with what removes it; no reason of a row'''
+
+[[file.keep]]
+text = '''| `sample-change` | "the counts in both periods with evidence'''
+reason = '''the name of a rival in rule 5, with what removes it; no reason of a row'''
+
+[[file.keep]]
+text = '''| `selective-reporting` | A record "that the original was checked for it"'''
+reason = '''the name of a rival in rule 5, with what removes it; no reason of a row'''
+
+[[file]]
+path = "evidence/primary/2025-faros-ai-productivity-paradox.md"
+remove_sections = ["Hypothesis cards this source bears on (AC-2)"]
+
+[[file.remove]]
+text = '''
+State on 2026-12-26, after the re-labelling under #236 and the addition
+of an occurrence part: premise `Consistent` (`neighbour, ALT-3, ALT-5`) /
+`Weak`; mechanism `Not informative` (`no-exposure`) / `Weak`; occurrence part
+(pull requests per available reviewer; one firm) `Not informative`
+(`no-measure`) / `Weak`.
+'''
+
+[[file.remove]]
+text = '''COD-1 `Supports` / `Weak` (`faros-vendor-telemetry`); COD-2 `Cannot distinguish` / `Weak` (`faros-vendor-telemetry`); REV-1 (review-process component) `Supports` / `Weak` (`faros-vendor-telemetry`); REV-1 (mechanism and consequences) `Cannot distinguish` / `Weak` (`faros-vendor-telemetry`)'''
+occurrences = 2
+
+[[file.remove]]
+text = '''correct accepted useful change, `Not informative` (`no-measure`) / `Weak`; activity versus delivery output, `Not informative` (`no-measure`) / `Weak`'''
+
+[[file.remove]]
+text = '''
+This is the pattern H0-B and REV-1
+predict, observed descriptively.
+'''
+
+[[file]]
+path = "evidence/primary/2026-linux-foundation-oss-genai-survey.md"
+remove_sections = ["Hypothesis cards this source bears on (AC-2)"]
+
+[[file.remove]]
+text = '''
+State on 2026-12-26, after the re-labelling under #236 and the addition
+of an occurrence part: premise `Not informative` (`no-exposure`) / `Weak`;
+mechanism `Not informative` (`no-exposure`) / `Weak`; occurrence part (pull
+requests per available reviewer; one firm) `Not informative` (`no-exposure`) /
+`Weak`.
+'''
+
+[[file.remove]]
+text = '''REV-1 (review-process component) `Supports` / `Weak` (`linux-foundation-survey`); REV-1 (mechanism and consequences) `Cannot distinguish` / `Weak` (`linux-foundation-survey`); REV-2 `Cannot distinguish` / `Weak` (`linux-foundation-survey`)'''
+occurrences = 2
+
+[[file.remove]]
+text = '''
+Both the favourable
+and adverse reports can be true for different respondents and tasks.
+'''
+
+[[file.remove]]
+text = '''(mixed; adverse on larger projects)'''
+
+[[file.remove]]
+text = '''(favourable,'''
+
+[[file.remove]]
+text = '''(adverse)'''
+
+[[file.remove]]
+text = '''(mixed)'''
+
+[[file.keep]]
+text = '''low- and moderate-complexity tasks'''
+reason = '''the report's class of task complexity'''
+
+[[file.keep]]
+text = '''moderate [83% save time]'''
+reason = '''the report's class of task complexity'''
+
+[[file.keep]]
+text = '''"Automated testing with strong coverage"'''
+reason = "an ordinary use of the word, quoted from the source"
+
+[[file]]
+path = "evidence/primary/2024-cihan-automated-code-review.md"
+remove_sections = ["Hypothesis cards this source bears on (AC-2)"]
+
+[[file.remove]]
+text = '''State on 2026-12-28, after every row was labelled again and the remedy part was divided (#236): remedy, AI tools for the receiving role: `Weakens` / `Weak`.'''
+
+[[file.remove]]
+text = '''REV-1 (review-process component) `Cannot distinguish` / `Weak` (`beko-case-study`); REV-2 `Weakens` / `Weak` (`beko-case-study`)'''
+occurrences = 2
+
+[[file]]
+path = "evidence/primary/2025-xu-copilot-oss-activity.md"
+
+[[file.remove]]
+text = '''
+State on 2026-12-26, after the re-labelling under #236 and the addition
+of an occurrence part: premise `Not informative` (`no-exposure`) / `Weak`;
+occurrence part (pull requests per available reviewer; one firm)
+`Not informative` (`no-exposure`) / `Weak`.
+'''
+
+[[file.remove]]
+text = '''COD-1 `Cannot distinguish` / `Weak` (`xu-oss-did`); REV-1 (review-process component) `Cannot distinguish` / `Weak` (`xu-oss-did`); REV-1 (mechanism and consequences) `Cannot distinguish` / `Weak` (`xu-oss-did`)'''
+
+[[file.remove]]
+text = '''correct accepted useful change, `Not informative` (`no-measure`) / `Weak`'''
+
+[[file]]
+path = "evidence/primary/2026-working-with-ai-agents-code-test-review.md"
+remove_sections = ["Hypothesis cards this source bears on: HUM-3 (AC-6)"]
+
+[[file.remove]]
+text = '''
+State on 2026-12-26, after
+  the re-labelling under #236 and the addition of an occurrence part: premise
+  `Weakens` / `Weak`; mechanism `Not informative` (`no-exposure`) / `Weak`;
+  occurrence part (pull requests per available reviewer; one firm)
+  `Not informative` (`no-measure`) / `Weak`.
+'''
+
+[[file.remove]]
+text = '''
+F01 says the source "weakens the premise as far as
+  authored PR size per developer is concerned"; this brief judges it
+  `Cannot distinguish`, because authored pull request size is output per
+  author, not content per receiver, and the DiD point estimate is positive.
+'''
+
+[[file.remove]]
+text = '''
+, each `Cannot distinguish` when
+  added
+'''
+
+[[file]]
+path = "evidence/primary/2026-meta-radar-low-risk-code-review.md"
+remove_sections = ["Hypothesis cards this source bears on: HUM-3"]
+
+[[file.remove]]
+text = '''State on 2026-12-28, after every row was labelled again and the remedy part was divided (#236): premise: `Consistent` (`neighbour, ALT-3, ALT-5`) / `Weak`; mechanism: `Not informative` (`no-exposure`) / `Weak`; remedy, AI tools for the receiving role: `Consistent` (`neighbour, ALT-6b`) / `Weak`; occurrence part (pull requests per available reviewer; one firm): `Not informative` (`no-measure`) / `Weak`.'''
+
+[[file.remove]]
+text = '''
+The record's expected direction for part 1 is "Supports ... per author (not
+   per receiver)"; this brief judges part 1 `Cannot distinguish`, because the
+   card treats per-author output without receiver counts that way (P-2025-11).
+'''
+
+[[file.remove]]
+text = '''
+The results
+could promote readings favourable to automated review and to agentic code
+production: ALT-1 (a working substitute), against the need for a remedy under
+ALT-6b, and against part 2 of HUM-3.
+'''
+
+[[file.remove]]
+text = '''
+, each `Cannot distinguish`
+  when added
+'''
+
+[[file.keep]]
+text = '''is at most `Weak` for any'''
+reason = '''the rubric's own words on the cap of a vendor's study; the raters need to know that the cap applies'''
+
+[[file.keep]]
+text = '''strong testing and'''
+reason = '''describes the firm's testing'''
+
+[[file.remove]]
+text = '''`Consistent` (`neighbour, ALT-5`) / `Weak`'''
+
+[[file]]
+path = "evidence/primary/2026-fang-conversation-to-contribution.md"
+remove_sections = ["Hypothesis cards this source bears on (HUM-3, #177 AC-6)"]
+
+[[file.remove]]
+text = '''State on 2026-12-28, after every row was labelled again and the remedy part was divided (#236): premise: `Weakens` / `Weak`; mechanism: `Not informative` (`no-exposure`) / `Weak`; occurrence part (pull requests per available reviewer; one firm): `Not informative` (`no-measure`) / `Weak`.'''
+
+[[file.remove]]
+text = '''
+With these the picture for
+   part 1 is mixed, as search review 4 (M-1) found; this brief records
+   `Cannot distinguish`.
+'''
+
+[[file.remove]]
+text = '''
+; ALT-3 and ALT-5 are recorded here as Cannot distinguish (indirect); the
+    screening record's support is not kept
+'''
+
+[[file.remove]]
+text = '''
+The record says "May weaken part 1" and gives
+   `expected_direction` "Weakens part 1 at repository level".
+'''
+
+[[file.remove]]
+text = '''
+Results that point in different directions for HUM-3 are listed with equal
+detail.
+'''
+
+[[file.remove]]
+text = '''The results relevant to volume at review point in both directions.'''
+
+[[file.remove]]
+text = '''
+, each `Cannot distinguish` when
+  added
+'''
+
+[[file.keep]]
+text = '''The rubric caps at `Weak` a study that a vendor'''
+reason = '''the rubric's own words on the cap of a vendor's study'''
+
+[[file]]
+path = "evidence/primary/2026-yu-habituation-at-the-gate.md"
+remove_sections = ["Hypothesis cards this source bears on (HUM-3, #177 AC-6)"]
+
+[[file.remove]]
+text = '''the premise row became `Not informative` (`no-exposure`) / `Weak`: the early and the late reviews are all of pull requests by AI agents, so the two do not differ in AI use upstream. The matrices hold the current labels; the judgments on this card elsewhere in this brief are those made at intake and are not changed here. The register is a non-resetting `Current use` path.'''
+
+[[file.remove]]
+text = '''
+State on 2026-12-26, after
+  the re-labelling under #236 and the addition of an occurrence part: premise
+  `Consistent` (`neighbour, ALT-3, ALT-5`) / `Weak`; mechanism `Not informative`
+  (`no-exposure`) / `Weak`; occurrence part (pull requests per available
+  reviewer; one firm) `Not informative` (`no-measure`) / `Weak`.
+'''
+
+[[file.remove]]
+text = '''
+The primary arm says the paper "contradicts ALT-2 as adaptation that preserves scrutiny, but fits ALT-2 read as learning to trust", and F02 calls it "the opposite of
+   successful adaptation".
+'''
+
+[[file.remove]]
+text = '''
+Results that point in different directions for HUM-3 are listed with equal
+detail.
+'''
+
+[[file.remove]]
+text = '''
+; this brief records
+   `Cannot distinguish`
+'''
+
+[[file.remove]]
+text = '''
+, each `Cannot distinguish` when
+  added
+'''
+
+[[file.keep]]
+text = '''The rubric caps at `Weak` a study that a vendor runs'''
+reason = '''the rubric's own words on the cap of a vendor's study'''
+
+[[file]]
+path = "evidence/primary/2025-collante-llms-code-review-process.md"
+remove_sections = ["Hypothesis cards this source bears on (HUM-3, #177 AC-6)"]
+
+[[file.remove]]
+text = '''State on 2026-12-28, after every row was labelled again and the remedy part was divided (#236): mechanism: `Not informative` (`no-exposure`) / `Weak`; remedy, AI tools for the receiving role: `Not informative` (`no-exposure`) / `Weak`.'''
+
+[[file.remove]]
+text = '''
+The record says the source "May contradict part 2's 'wait
+    longer' response". The observed direction is contrary, but volume per receiver
+    is not measured, so this brief records `Cannot distinguish`.
+'''
+
+[[file.remove]]
+text = '''
+, each `Cannot distinguish` when
+  added
+'''
+
+[[file.keep]]
+text = '''The rubric caps at `Weak` a study that a vendor runs on'''
+reason = '''the rubric's own words on the cap of a vendor's study'''
+
+[[file]]
+path = "evidence/primary/2025-maddila-ai-assisted-fixes-review-comments.md"
+remove_sections = ["Hypothesis cards this source bears on (HUM-3, #177 AC-6)"]
+
+[[file.remove]]
+text = '''State on 2026-12-28, after every row was labelled again and the remedy part was divided (#236): premise: `Not informative` (`no-exposure`) / `Weak`; mechanism: `Not informative` (`no-exposure`) / `Weak`; remedy, AI tools for the receiving role: `Weakens` / `Weak`; occurrence part (pull requests per available reviewer; one firm): `Not informative` (`no-measure`) / `Weak`.'''
+
+[[file.remove]]
+text = '''
+The record expects "Supports the part 3 prediction that a
+   receiver verifies an added AI artifact". That prediction concerns
+   representations that replace reading, such as summaries. This brief marks
+   remedy 3 `Not applicable` and remedies 4 and 5 `Cannot distinguish`.
+'''
+
+[[file.remove]]
+text = '''
+, each `Cannot distinguish`
+  when added
+'''
+
+[[file.keep]]
+text = '''
+The rubric caps at `Weak`
+a study that a vendor runs
+'''
+reason = '''the rubric's own words on the cap of a vendor's study; the raters need to know that the cap applies'''
+
+[[file]]
+path = "evidence/primary/2025-metr-task-horizon.md"
+
+[[file.remove]]
+text = '''
+Register rows, retained: REV-1 (demand/capacity mechanism and quality/ownership
+consequences) `Weakens` / `Weak`; REV-2 `Cannot distinguish` / `Weak`; family
+`metr-horizon`. Reasons: the counterexample is the same five-issue internal
+exercise in one repository, with manual scoring of benchmark submissions rather
+than production assurance; conference publication does not enlarge it. No
+verdict rests on these rows.
+'''
+
+[[file.remove]]
+text = '''
+Matrix rows stay REV-1 (mechanism and consequences)
+`Weakens` / `Weak` and REV-2 `Cannot distinguish` / `Weak` (`metr-horizon`).
+'''
+
+[[file.remove]]
+text = '''
+(REV-1 (mechanism and consequences) `Weakens` /
+`Weak`; REV-2 `Cannot distinguish` / `Weak`; both `metr-horizon`)
+'''
+
+[[file.remove]]
+text = '''
+State on
+2026-12-26, after the re-labelling under #236: mechanism `Not informative`
+(`no-exposure`) / `Weak`.
+'''
+
+[[file.remove]]
+text = '''This small manual evaluation is a real counterexample to equating verification time with task duration.'''
+
+[[file.remove]]
+text = '''**Contrary evidence for an inevitable verification burden:**'''
+
+[[file.remove]]
+text = '''(the counterexample the repository uses)'''
+
+[[file]]
+path = "evidence/primary/2026-kaufman-llm-assertion-judgment.md"
+remove_sections = ["Final verification proposal — 2026-12-28, #236 (step 4): what each comment condition was and what it brought", "Hypothesis cards this source bears on (AC-2)", "Repository locations using the source"]
+
+[[file.remove]]
+text = '''This source appears in these matrix rows: REV-1 (mechanism and consequences) `Cannot distinguish` / `Weak` (`kaufman-assertion-study`); REV-2 `Weakens` / `Weak` (`kaufman-assertion-study`); TST-1 `Cannot distinguish` / `Weak` (`kaufman-assertion-study`); TST-2 `Cannot distinguish` / `Weak` (`kaufman-assertion-study`);'''
+
+[[file]]
+path = "evidence/primary/2026-writing-code-vs-shipping-code.md"
+
+[[file.remove]]
+text = '''Added in #147 C2 matrices, 2026-12-16: a `Cannot distinguish` / `Weak` row in the INT-1 matrix'''
+
+[[file.remove]]
+text = '''P-2026-01 directly supports only this bounded empirical node;'''
+
+[[file.remove]]
+text = '''Keep only as empirical support for the upstream-growth premise,'''
+
+[[file.remove]]
+text = '''P-2026-01 independently supports only the bounded upstream-activity premise;'''
+
+[[file.remove]]
+text = '''The paper provides unusually direct evidence for a central Subprime Code Crisis claim: increasing the rate at which code is produced does not automatically increase shipped, adopted, or valuable software at the same rate.'''
+
+[[file.remove]]
+text = '''The paper strengthens the case for measuring production attenuation and complementary human capacity.'''
+
+[[file.remove]]
+text = '''COD-1 `Supports` / `Moderate` (`nber-github-cohorts`); REV-1 (mechanism and consequences) `Cannot distinguish` / `Weak` (`nber-github-cohorts`)'''
+
+[[file.keep]]
+text = '''The authors interpret attenuation as weak links/complementarity'''
+reason = "the authors' reading of their model; not the strength of a row"
+
+[[file.keep]]
+text = '''indicates strong complementarity'''
+reason = "the authors' reading of a model value; not the strength of a row"
+
+[[file.remove]]
+text = '''correct accepted useful change, `Consistent` (`neighbour, ALT-3, ALT-5`) / `Weak`; activity versus delivery output, `Consistent` (`ALT-3, ALT-5`) / `Weak`'''
+
+[[file]]
+path = "evidence/primary/2025-he-cursor-velocity-quality.md"
+remove_sections = ["Hypothesis cards this source bears on (AC-2)"]
+
+[[file.remove]]
+text = '''Added in #147 C2 matrices, 2026-12-16: a `Cannot distinguish` / `Weak` row in the DES-1 matrix'''
+
+[[file.remove]]
+text = '''COD-1 `Cannot distinguish` / `Weak` (`cmu-vasilescu-group`); REV-1 (mechanism and consequences) `Cannot distinguish` / `Weak` (`cmu-vasilescu-group`); TST-1 `Cannot distinguish` / `Weak` (`cmu-vasilescu-group`)'''
+occurrences = 2
+
+[[file.keep]]
+text = '''even with strong controls for codebase size dynamics'''
+reason = "the authors' own words about their model"
+
+[[file.remove]]
+text = '''correct accepted useful change, `Not informative` (`no-measure`) / `Weak`'''
+
+[[file]]
+path = "evidence/primary/2025-dora-ai-assisted-development.md"
+remove_sections = ["Hypothesis cards this source bears on (AC-2)"]
+
+[[file.remove]]
+text = '''COD-1 `Cannot distinguish` / `Weak` (`dora-survey`); COD-2 `Cannot distinguish` / `Weak` (`dora-survey`); REV-1 (mechanism and consequences) `Cannot distinguish` / `Weak` (`dora-survey`); REV-2 `Cannot distinguish` / `Weak` (`dora-survey`)'''
+occurrences = 2
+
+[[file.keep]]
+text = '''like strong automated testing'''
+reason = "the authors' own words about a practice"
+
+[[file.keep]]
+text = '''"Strong version control practices"'''
+reason = "the name of a capability in the report"
+
+[[file.keep]]
+text = '''a set of capabilities said to moderate AI's association'''
+reason = "what a variable does in the report's model; not a strength"
+
+[[file.remove]]
+text = '''correct accepted useful change, `Not informative` (`no-measure`) / `Weak`; activity versus delivery output, `Not informative` (`no-measure`) / `Weak`'''
+
+[[file.remove]]
+text = '''The throughput estimate is positive but its interval includes zero, so it weakens a strong claim that AI gains do not reach delivery only slightly; the instability association fits a downstream-cost claim.'''
+
+[[file]]
+path = "evidence/primary/2026-armesto-orchestrated-delivery.md"
+remove_sections = ["Hypothesis cards this source bears on (AC-2)"]
+
+[[file.remove]]
+text = '''COD-2 `Cannot distinguish` / `Weak` (`armesto-chiron-vendor`); REV-1 (mechanism and consequences) `Cannot distinguish` / `Weak` (`armesto-chiron-vendor`); TST-1 `Cannot distinguish` / `Weak` (`armesto-chiron-vendor`); TST-2 `Cannot distinguish` / `Weak` (`armesto-chiron-vendor`)'''
+occurrences = 2
+
+[[file.remove]]
+text = '''`Not informative` (`mixed-results`) / `Weak`'''
+
+[[file]]
+path = "evidence/primary/2026-ai-impacts-skill-formation.md"
+
+[[file.remove]]
+text = '''
+The accepted HUM-1 successor is **Provisional support for the immediate
+individual-learning component**, with the specified displacement mechanism,
+durable learning, collective ownership and remedy still **Open**. Existing
+COD-1/COD-2 and REV-1/REV-2 verdicts are unchanged; added coverage does not
+establish their separate mechanisms or remedies.
+'''
+
+[[file.remove]]
+text = '''COD-1 `Cannot distinguish` / `Weak` (`shen-tamkin-rct`); REV-1 (mechanism and consequences) `Cannot distinguish` / `Weak` (`shen-tamkin-rct`)'''
+
+[[file.remove]]
+text = '''
+State on 2026-12-26, after the re-labelling under #236: mechanism
+`Not informative` (`no-exposure`) / `Weak`.
+'''
+
+[[file.remove]]
+text = '''correct accepted useful change, `Not informative` (`no-measure`) / `Weak`'''
+
+[[file.remove]]
+text = '''Favorable'''
+
+[[file]]
+path = "evidence/primary/2026-bergh-chatgpt-retention-ownership.md"
+remove_sections = ["Hypothesis cards this source bears on (AC-2)"]
+
+[[file.remove]]
+text = '''COD-1 `Cannot distinguish` / `Weak` (`bergh-novice-rct`); REV-1 (mechanism and consequences) `Cannot distinguish` / `Weak` (`bergh-novice-rct`)'''
+occurrences = 2
+
+[[file.remove]]
+text = '''
+State on 2026-12-26, after the re-labelling under #236: mechanism
+`Not informative` (`no-exposure`) / `Weak`.
+'''
+
+[[file.remove]]
+text = '''correct accepted useful change, `Not informative` (`no-measure`) / `Weak`'''
+
+[[file.remove]]
+text = '''(favourable to AI)'''
+
+[[file.remove]]
+text = '''(adverse)'''
+occurrences = 2
+
+[[file.remove]]
+text = '''(null)'''
+
+[[file]]
+path = "evidence/primary/2026-balepur-agent-comprehension.md"
+remove_sections = ["Hypothesis cards this source bears on (AC-2)"]
+
+[[file.remove]]
+text = '''COD-1 `Cannot distinguish` / `Weak` (`balepur-comprehension-rct`); REV-1 (mechanism and consequences) `Cannot distinguish` / `Weak` (`balepur-comprehension-rct`); REV-2 `Cannot distinguish` / `Weak` (`balepur-comprehension-rct`)'''
+occurrences = 2
+
+[[file.remove]]
+text = '''State on 2026-12-26, after the re-labelling under #236: mechanism `Not informative` (`no-exposure`) / `Weak`.'''
+
+[[file.remove]]
+text = '''(favourable to the agent)'''
+occurrences = 2
+
+[[file.remove]]
+text = '''(adverse)'''
+
+[[file.remove]]
+text = '''(null)'''
+
+[[file.keep]]
+text = '''is still moderate, so all analyses are exploratory'''
+reason = "the authors' own words about their sample size"
+occurrences = 2
+
+[[file.remove]]
+text = '''The labels stay. The strength of the COD-1 row goes from `Moderate` to `Weak`.'''
+
+[[file.remove]]
+text = '''correct accepted useful change, `Not informative` (`no-measure`) / `Moderate`, and `Weak` since the'''
+
+[[file]]
+path = "evidence/documentary/2025-github-code-review-ownership.md"
+remove_sections = ["Hypothesis cards this source bears on (AC-2)"]
+
+[[file.remove]]
+text = '''REV-1 (mechanism and consequences) `Cannot distinguish` / `Weak` (`github-vendor-commentary`); REV-2 `Cannot distinguish` / `Weak` (`github-vendor-commentary`)'''
+occurrences = 2
+
+[[file]]
+path = "governance/reviews/issue-236-2026-12-31-rev1-preregistration.md"
+
+[[file.remove]]
+text = '''They were asked whether a study must rule out the other causes of a longer wait, and answered "Так" ("Yes").'''
+
+[[file.remove]]
+text = '''; the sentence of 4 on the first commit leaves out, for P-2026-12, a longer total time of the changes labelled as AI-written (about 22%) and a time of the slowest tenth of all merges that rose and fell back'''
+
+[[file.keep]]
+text = '''*Consistent and Not informative* and *Derived verdicts* (E5)'''
+reason = "the names of two sections of the rules; not labels"
+
+[[file.keep]]
+text = '''A neighbour that points the other way makes the row `mixed-results`'''
+reason = "a rule of the approved record on when the code applies; not the code of a row"
